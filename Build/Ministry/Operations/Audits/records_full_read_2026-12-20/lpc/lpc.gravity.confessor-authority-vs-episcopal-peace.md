@@ -38,3 +38,9 @@ Taken from Doc_04 §3 (Candidate 8). relations[] carries the gravity<->gravity e
 
 - Description uses "we/our" in an etic record; left as is per instructions.
 - The not_for line originally named only "Cyprian's letters"; the description's first paragraph also says "rests mainly on one set of writings, Cyprian's letters", while De Lapsis is a treatise. Left, since "mainly" keeps it true.
+
+## Round 1 review fixes
+
+- N4 (`description` paragraph 7). OLD: "The forces around it hold the tension in place." NEW: "The forces around it frame the tension." Applied as worded. The same paragraph now says "The Valerianic persecution ended the phase in which the tension appears", so not every force holds the tension in place; the old opening was a universal the paragraph itself contradicts.
+- Ruling 3 (paragraph 1, "rests mainly on one set of writings, Cyprian's letters"): ruled FAIR; no change. The reviewer's exact wording is offered only if the lead wants it.
+- Ruling 7 (we/our voice in an etic record): left for the project lead.

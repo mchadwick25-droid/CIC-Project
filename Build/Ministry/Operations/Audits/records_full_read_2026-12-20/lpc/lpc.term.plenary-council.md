@@ -29,3 +29,6 @@ Re-derived from Doc_06 SS2.2 (lpclex013, down-tiered to Tier 2 alongside bishop-
 
 ## Not settled
 - confidence.divergence_note (not spoken) still says the record "does not treat the two formulas as reconcilable restatements"; that is compatible with the fix (they are not restatements), but its "institutional interest runs opposite" wording is the same imputed motive removed from the spoken field. Left for the project lead.
+
+## Round 1 review fixes
+- Finding 5 (confidence.divergence_note): not applied. FIX_FULL.md item 4 bars changes to a divergence_note; left for the project lead. No other change.

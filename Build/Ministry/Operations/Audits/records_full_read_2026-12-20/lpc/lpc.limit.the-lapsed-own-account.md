@@ -32,3 +32,12 @@ Grounded in World Capsule Core's own 'Where This World Is Quiet' section and Doc
 ## 6. Not settled
 
 None.
+
+## Round 1 review fixes
+
+Review: lpc_full_read_review_round1_part6_2026-12-20.md.
+
+- Finding 1 (blocking), applied as worded. statement, last sentence. OLD: "Every account we have of the lapsed is a bishop's account of them, written to decide what should be done, never their own." NEW: "Almost every account we have of the lapsed is a bishop's, written to decide what should be done. A few come from others, like Celerinus, a confessor who grieved for his sister. None is in the lapsed person's own words." use_note.means. OLD: "The lapsed left nothing in their own words, so every account of them is a bishop's, written to decide what should be done." NEW: "The lapsed left nothing in their own words, and nearly every account of them is a bishop's, written to decide what should be done." Class: contradicted universal. Passage: cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, Epistle XX SS2, lines 30572-30575: "grieve with me at the (spiritual) death of my sister, who in this time of devastation has fallen from Christ; for she has sacrificed"; SS3, lines 30617-30626: "those our sisters, Numeria and Candida ... I know, therefore, that she has not sacrificed." Also Epistle XXX, lines 31710-31719, the Roman clergy "having ... had no bishop appointed as yet ... we should deal with the case of the lapsed." Added a sources entry for Epistle XX SS2-3, lines 30572-30575 and 30617-30626.
+- Finding 3, applied as worded. statement, first sentence. OLD: "The lapsed are the one group our whole first crisis was actually about, and they left us nothing in their own words." NEW: "Our first crisis turned on the lapsed, and they left us nothing in their own words." Class: universal. Passage: Epistle XXI SS2, same file, lines 30697-30702, Lucian: "If any one, after my being called away, shall ask for peace from you, grant it in my name" (the crisis also turned on the confessors' grants of peace).
+- why_sources_cannot_answer left as is: it quotes a build document, review-facing, and its own claim (no lapsed believer's first-person statement) stays true.
+- Gates: readability of new statement FK 5.9 / FRE 79.3; means FK 10.0 / FRE 66.2.

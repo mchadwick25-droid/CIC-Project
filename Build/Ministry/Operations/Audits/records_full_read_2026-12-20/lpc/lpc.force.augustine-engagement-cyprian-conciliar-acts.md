@@ -35,3 +35,14 @@ Taken from Doc_08 §3 Force 2B-4 (Cell 2B, Ongoing/Internal). relations[] carrie
 ## Not settled
 - The relation target lpc.force.transmission-asymmetric-span-133-year-silence (not assigned to me) frames the years between Cyprian and Augustine as a silence; Optatus, vendored with a source record in this world, writes in that span. The project lead may want that record read against Optatus.
 - The record is register etic but speaks in "we"; left as it stands (FULL.md: do not rewrite register).
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/lpc_full_read_review_round1_part1_2026-12-20.md. Base for dates: ff184f9a.
+
+- Finding 6 (non-blocking), notes corrected. My earlier note said the year "appears only in the ANF editor's proem, which says 'a.d. 258' (line 56838), not 256." That was incomplete. The NPNF editor's endnote at On Baptism II.2, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml line 11253, reads: "The Council of Carthage, A.D. 256, in which eighty-seven African bishops declared in favor of rebaptizing heretics." Two editors disagree (256 and 258); no primary vendored text gives the year. So "256" falls under the dates rule, not under "unsupported".
+- Dates item 1 restored. description. OLD: "made by Cyprian's council at Carthage" NEW: "made by Cyprian's council of 256".
+- Dates item 2 restored. manifestations. OLD: "the rebaptism ruling of Cyprian's council at Carthage" NEW: "the rebaptism ruling of Cyprian's council of 256".
+- Dates item 3 restored, span only (the ranking stays out). OLD: "It tests, across the long gap between the two bishops, whether communion can hold" NEW: "It tests, across the 133 years between the two bishops, whether communion can hold".
+- Rulings 2 and 3 (relation to the 133-year-silence record; etic register in "we"): left for the project lead.

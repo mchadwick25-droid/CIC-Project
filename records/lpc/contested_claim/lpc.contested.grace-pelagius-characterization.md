@@ -31,8 +31,10 @@ sources:
     16, Pelagius's own answer to the synod that a man could be without sin by his own labour and God's
     grace (cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 9730-9741); 31, Augustine's fear
     that Pelagius meant by grace the capability of nature created with free will, weighed against his
-    answers (lines 9990-10014); On the Grace of Christ I.3, Augustine's judgment that Pelagius places
-    God's help either in nature and free will or in the gift of the law and teaching (lines 10671-10676),
+    answers, after which he finds that Pelagius really means the grace preached in the Church (lines 9990-10014);
+    On the Grace of Christ I.3, Augustine's judgment that Pelagius places
+    God's help either in nature and free will or in the gift of the law and teaching, in the books he published
+    on the freedom of the will (lines 10671-10676),
     and I.45, that volition and action stand in no need of God's assistance on Pelagius's view (line 11330);
     the editor's preface on the works' influence on the Reformers and the Jansenists (line 695)
   license: public-domain
@@ -61,8 +63,9 @@ held_against:
   against a named living opponent -- a genre that can sharpen or simplify an opponent's position for
   rhetorical effect, a risk this record names rather than assumes away simply because the corpus is Native
   and richly attested. Augustine himself shows the risk in his own pages. He says he had feared that
-  Pelagius meant by grace only our nature as created with free will, and then weighs Pelagius's own answers
-  before judging (On the Proceedings of Pelagius 31).
+  Pelagius meant by grace only our nature as created with free will, and then weighed Pelagius's own answers.
+  At the time he judged in Pelagius's favor (On the Proceedings of Pelagius 31). Later, reading Pelagius's
+  books, he judged the reverse (On the Grace of Christ I.3).
 concedes: That Augustine argued this position, at length, across thirteen dedicated works, against a named
   opponent, is Documented at the highest confidence this world's own Registry assigns -- the anti-Pelagian
   corpus's own raw-frequency count for 'grace' (1,798 occurrences) is, by a wide margin, the single highest

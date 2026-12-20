@@ -38,3 +38,7 @@ Derived from Story-Chunks/lpcstory005_celerinus-writes-to-lucian.md, recast into
 
 ## Not settled
 Nothing.
+
+## Round 1 review fixes
+
+- No finding in the review; nothing changed (ruling 11).

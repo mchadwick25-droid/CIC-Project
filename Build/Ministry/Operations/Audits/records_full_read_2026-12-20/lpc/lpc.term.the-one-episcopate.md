@@ -26,3 +26,6 @@ Re-derived from Doc_03 Section C (Tier 2, doctrinal ground beneath the paired fo
 
 ## Not settled
 - senses.evidential says "It is widely accepted that the sentence used here is common to both forms" with no vendored passage; it is an unspoken build field and was left. The record is citation_specificity B / verified-via-authority; unchanged.
+
+## Round 1 review fixes
+- Finding 6 (non-blocking), sources. Added a new source entry (lpc.source.cyprian-epistles): "Epistle LI 24 -- 'one episcopate diffused through a harmonious multitude of many bishops', against one who 'is endeavouring to make a human church'; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 33984-33994". Applied as worded. Passage read at lines 33984-33992: "although there is one Church, divided by Christ throughout the whole world into many members, and also one episcopate diffused through a harmonious multitude of many bishops; in spite of God's tradition ... is endeavouring to make a human church". This ties the gravity of separation to the one office, which carries the kept sentence "Separation is serious because the office is one". No spoken field changed.

@@ -31,3 +31,7 @@ Re-derived from Doc_06 SS2.1 (lpclex004, Tier 1, G8 Tensional -- 'Doc_05 SS9.2 n
 ## Not settled
 - confidence.divergence_note (not spoken) still says none of the Augustine occurrences "carries this sense"; for the base sense (confessed and lived) that is not true (City of God XVIII.52). Left for the project lead, since it is not a spoken field.
 - senses.evidential still says "The evidence base is essentially one Registry row read through one lexicon entry", though the record also cites De Lapsis; a process statement, left.
+
+## Round 1 review fixes
+- Ruling (evidential, "one Registry row"). Old: "The evidence base is essentially one Registry row read through one lexicon entry." New: "The evidence is mainly the Epistles, with De Lapsis beside them." Applied as worded. The same field already names the Epistles as "our primary evidence" and quotes De Lapsis 2 (cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 43650-43661: "We look with glad countenances upon confessors illustrious with the heraldry of a good name"), and the record cites lpc.source.cyprian-de-lapsis.
+- Finding 4 (confidence.divergence_note): not applied. FIX_FULL.md item 4 bars changes to a divergence_note; left for the project lead.

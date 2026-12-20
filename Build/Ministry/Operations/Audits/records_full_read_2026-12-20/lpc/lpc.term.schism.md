@@ -27,3 +27,7 @@ Derived from Doc_06 §2 and §3 and Lexicon-Chunks/lpclex015_schism.md.
 ## Not settled
 - senses.informational is not listed as a spoken field in engine/m1/spoken_fields.py; use_note.status was still set to provisional because the record's own meaning text changed.
 - senses.evidential's count ("103 occurrences of 'schism'") is build talk in an unspoken field; not recounted.
+
+## Round 1 review fixes
+- Finding 3 (blocking), senses.informational. OLD: "Against it our bishops hold firmly to unity, for the episcopate is one." NEW: "Against it our bishops hold firmly to unity, to show that the episcopate is one." Applied as worded. Passage: cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 42284-42288 (De Unitate 5): "this unity we ought firmly to hold and assert, especially those of us that are bishops who preside in the Church, that we may also prove the episcopate itself to be one and undivided." Locus already cites lines 42284-42291.
+- Field grade after edit: informational FK 5.9, FRE 73.0.

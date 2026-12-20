@@ -22,3 +22,11 @@ Pontius, Life and Passion of Cyprian, section 15. English in the ANF translation
 
 ## Not settled
 None.
+
+
+## Round 1 review fixes
+
+Review file: Build/Ministry/Operations/Audits/lpc_full_read_review_round1_part9_2026-12-20.md.
+
+Finding 3 (non-blocking): no change to the record. The new words "keeping watch before the officer's door" stand on Pontius, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 28185-28186, "kept watch before the officer's door".
+- Correction to my earlier notes: the old words "keeping watch in the street" were NOT an unsupported specific. The Acta puts the people in the street: cic/texts/knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt, line 4881, "quoniam omnes in uico ante ianuam hospitii principis manserant". The earlier tally's count of one unsupported specific should read as one stretch-free rewording instead.

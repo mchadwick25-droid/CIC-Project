@@ -31,3 +31,11 @@ Taken from Doc_08 §3 Force 2B-2 (Cell 2B, Ongoing/Internal). relations[] carrie
 
 ## Not settled
 - None.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/lpc_full_read_review_round1_part1_2026-12-20.md. Base for dates: ff184f9a.
+
+- Finding 1 (blocking), applied in the reviewer's words with "Cyprian" kept. description. OLD: "He let the dying who held a martyr's certificate be received in peace." NEW: "If one of them lay dying, held a martyr's certificate, had confessed, and had received the laying on of hands for repentance, Cyprian let him be received in peace." Passage: cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, Epistle XIV 3, lines 30223-30227: "if any who had received a certificate from the martyrs were departing from this life, having made confession, and received the imposition of hands on them for repentance, they should be remitted to the Lord with the peace promised them by the martyrs." Locus already covers lines 30185-30245.
+- Finding 5 (non-blocking, optional), record wording declined; notes reason corrected. The earlier reason ("Decius named only in editor notes") was wrong as stated: City of God XVIII.52 (cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 37345-37348) gives others' reckoning, "the seventh by Decius, the eighth by Valerian". But that passage does not tie Decius to Cyprian's persecution or the certificates. In anf05 every hit for "Deci" (lines 27559, 27593, 27609, 29476, 30686, 31981, 33583, 33616, 36006, 37657, 56544, 60322, 60409, 63719, 64284, 64296, 64531) sits in an editor's note, heading or introduction, not in Cyprian's or Pontius's words. The kept sentence, "The persecution made many confessors, and each could press this claim", is true and needs no new source. Consistency with lpc.force.decian-persecution-libelli-system (whose name and opening carry "Decian") is left for the project lead with the review's ruling 1.

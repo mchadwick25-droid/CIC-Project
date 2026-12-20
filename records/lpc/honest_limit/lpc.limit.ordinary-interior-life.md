@@ -41,8 +41,8 @@ statement: We can tell you what was decided about a person, and how carefully, a
   tell you what an ordinary believer actually felt walking up to the altar, or standing at the font, or
   sitting in the congregation on an ordinary week. Almost never, that is. There are a few real exceptions,
   and none of them is really ordinary. Augustine's own Confessions describes his own baptism at Milan, before
-  he was a bishop, in his own first person -- "how greatly did I weep in Thy hymns and canticles." But he
-  wrote that down years afterward, already a bishop, about a conversion he examined at book length. Among Cyprian's letters is one from Celerinus, a confessor who was not a bishop. He writes that even in the days of Easter joy he wept day and night, in sackcloth and ashes, for a sister who had sacrificed. Both of our own voices are otherwise bishops. What we have is mostly what a bishop saw and decided, not what an unremarkable person in front of him was feeling. Ask us what was
+  he was a bishop, in his own first person -- "How greatly did I weep in Thy hymns and canticles." But he
+  wrote that down years afterward, already a bishop, about a conversion he examined at book length. Among Cyprian's letters is one from Celerinus, a confessor who was not a bishop. He writes that even in the days of Easter joy he wept day and night, in sackcloth and ashes, for a sister who had sacrificed. Our own two voices, Cyprian and Augustine, are bishops. What we have is mostly what a bishop saw and decided, not what an unremarkable person in front of him was feeling. Ask us what was
   decided, and we will not run short. Ask us what an ordinary believer felt from inside, and that -- with
   these few exceptions -- is still not ours to give you.
 why_sources_cannot_answer: 'Nearly every text in this world''s own Native corpus is authored by Cyprian or Augustine,
@@ -53,7 +53,7 @@ why_sources_cannot_answer: 'Nearly every text in this world''s own Native corpus
   his lapsed sister (cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30569-30579). A second
   real exception exists:
   Confessions IX.vi.14, Augustine''s own account of his baptism at Milan in 387, before he held any office
-  -- "how greatly did I weep in Thy hymns and canticles, deeply moved by the voices of Thy sweet-speaking
+  -- "How greatly did I weep in Thy hymns and canticles, deeply moved by the voices of Thy sweet-speaking
   Church" -- verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 13731-13732.
   Neither resolves the general absence. Augustine''s is a single, retrospectively written account, composed years
   later by a man who was by then a bishop and already the subject of intense attention, about his own

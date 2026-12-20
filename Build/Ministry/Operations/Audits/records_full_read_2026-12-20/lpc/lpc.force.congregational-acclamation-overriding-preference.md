@@ -35,3 +35,15 @@ Taken from Doc_08 §3 Force 1B-2 (Cell 1B, Initiating/Internal). relations[] car
 
 ## Not settled
 - None.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/lpc_full_read_review_round1_part1_2026-12-20.md. Base for dates: ff184f9a.
+
+- Finding 2 (blocking), applied as worded. description. OLD: "Cyprian gave place to men of older standing, and Augustine wept and at first refused the higher office." NEW: "Cyprian gave place to men of older standing. Augustine wept when the people seized him to be a presbyter. Later he at first refused to be made bishop, because his own bishop still lived." Passages: cic/texts/possidius_vita-augustini_weiskotten1919.txt ch. IV, lines 1816-1817: "they demanded it with great zeal and clamor, while he wept freely"; ch. VIII, lines 2137-2139: "the presbyter refused to accept the episcopate contrary to the custom of the Church, since his bishop was still living." Possidius locus extended to name ch. IV lines 1816-1817 and ch. VIII lines 2137-2139.
+- Finding 4 (non-blocking), applied in other words, so the restored date span (Dates item 4) could follow the conversion. OLD: "Cyprian was a man of the liberal arts and of rich eloquence who became a Christian. While he was still a beginner in the faith, the people of Carthage chose him" NEW: "Cyprian was a man of rich eloquence. Before he became a Christian, Pontius says, the liberal arts may have shaped his mind. Roughly two or three years later, while he was still a beginner in the faith, the people of Carthage chose him". Passage: cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, Pontius 1-2, line 27669: "the profuse fertility of his eloquence"; lines 27705-27706: "He may have had pursuits previously, and liberal arts may have imbued his mind while engaged therein".
+- Finding 7 (non-blocking), no record change, as the review says. Notes correction: my earlier "no vendored sermon located" was wrong. cic/texts/augustine_sermones-341-396-et-appendix-lat_migne-pl39.txt, Sermo 355, lines 5548-5551: "Apprehensus, presbyter factus sum, et per hunc gradum perveni ad episcopatum." No lpc source record covers that file, so it still cannot carry a sentence. Possible new source record, for the project lead.
+- Dates item 4 restored: "Roughly two or three years later" (see the new wording under finding 4).
+- Dates item 5 restored. OLD: "Augustine was seized at Hippo" NEW: "In 391 Augustine was seized at Hippo".
+- Dates item 6 restored. OLD: "Later he was made bishop beside Valerius" NEW: "A few years later he was made bishop beside Valerius".

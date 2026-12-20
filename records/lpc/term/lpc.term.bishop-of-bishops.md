@@ -22,8 +22,8 @@ relations:
   target: lpc.witness.scripture-above-councils
 use_note:
   means: >-
-    The term names the rule, stated at the council on the baptism of heretics, that no bishop stands
-    over another and each answers to Christ.
+    The term names the rule, stated at the council of 256, that no bishop stands over another and each
+    answers to Christ.
   not_for:
   - a claim that it is a manifesto against the bishop of Rome or a theory of divided powers
   - a claim that Cyprian's words name Stephen as their target
@@ -83,8 +83,8 @@ senses:
     to the man in the chair. Augustine later quotes these words with praise. He calls them holy humility,
     just before he says that local councils yield to plenary Councils. It underwrites communion''s own capacity to survive disagreement: if
     no one can compel a colleague, disagreement need not mean separation.'
-  evidential: The 256 Council preface is directly quoted and re-verified at source, and re-quoted across
-    nine independent review rounds. The vendored text prints an editor's remark inside this passage reading
+  evidential: The 256 Council preface is directly quoted and re-verified at source.
+    The vendored text prints an editor's remark inside this passage reading
     it as a rebuke of Stephen of Rome; that is the 19th-century editor's own reading of motive, not Cyprian's
     words, and nothing here rests on it. Doc_04 finds no evidence this question formed ordinary believers,
     catechumens, or most clergy in either phase. Some heard it, since the preface records presbyters, deacons

@@ -58,7 +58,7 @@ description: >-
   A church organized enough to hold factions could also carry an election against a faction that opposed
   it. And the councils that met and left written acts are what Augustine later read and argued with.
 manifestations:
-- councils of dozens of bishops, such as the one at Carthage that ruled on the baptism of heretics
+- councils of dozens of bishops, such as the council of 256 at Carthage that ruled on the baptism of heretics
 - the Felicissimus schism, a real internal faction the church was already organized enough to hold
 matrix_cell: 1B
 ---

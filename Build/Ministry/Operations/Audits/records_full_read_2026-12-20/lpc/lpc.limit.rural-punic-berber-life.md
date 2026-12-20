@@ -33,3 +33,9 @@ Grounded in Phase One §2, Doc_07 §7, and lpc.core's own thin_topics field, all
 ## 6. Not settled
 
 - Letter CCIX: the NPNF headnote reports its genuineness argued both ways from a single manuscript (npnf101, lines 54425-54430). It is printed in Goldbacher's CSEL 57 as Augustine's. Left for the lead if the doubt matters.
+
+## Round 1 review fixes
+
+- Finding 6, applied in other words. why_sources_cannot_answer. OLD: "... Letter CCIX SS2-3 (...) and Letter LXVI SS1-2 (the Mappalian peasants, and Punic translation for them)." NEW: "... Letter CCIX SS2-3 (...), Letter LXVI SS1-2 (the Mappalian peasants, and Punic translation for them), and Letter XVII SS2 (Augustine defending Punic names such as Namphanio, lines 23494-23522)."
+- Finding 6, optional statement sentence, applied in other words. ADDED after the Letter LXVI sentence: "Augustine also defended Punic names when an outsider mocked them." The reviewer's wording, "the Punic names of our martyrs", was not used: in Letter XVII Augustine calls them "certain Carthaginian names of deceased persons" (line 23495), and only Maximus (Letter XVI, line 23404) calls Namphanio a martyr. Passage: cic/texts/npnf101_augustine-confessions-letters.xml, Letter XVII SS2, lines 23494-23497: "As to your collecting of certain Carthaginian names of deceased persons, by which you think reproach may be cast ... against our religion"; lines 23509-23511: "you could not have so forgotten yourself when writing to Africans as to think that Punic names were a fit theme for censure"; lines 23518-23521: "the cradle of this language is still warm, i.e. in which this language was originally, and until very recently, the language of the people." Added a sources entry for Letter XVII SS2, lines 23494-23522.
+- Ruling 3 (Letter CCIX genuineness): spoken sentences ruled supported; no change; the manuscript question is left for the project lead.

@@ -30,3 +30,9 @@ Re-derived from Doc_09_Story_Inventory.md's own Story Index (row lpcstory006) an
 ## Not settled
 - The source entry for lpc.source.delehaye-cyprien-dantioche-et-cyprien-de-carthage is unvendored; nothing spoken rests on it in this record, so it was left.
 - Jerome's De viris illustribus 68, which Delehaye cites for the name, has no vendored source record in lpc; the naming is carried here through Delehaye's vendored text.
+
+## Round 1 review fixes
+
+- Finding 3 (blocking, over-removal of the dating). Applied as worded. claim: after "He wrote after the death, as one who lived on." NEW: "Harnack, in 1913, dated the account to within a year of the death, and called that the common view." concedes. OLD: "writing after the death as one who outlived him -- exactly". NEW: "writing after the death as one who outlived him, and dated by Harnack to within a year of it -- exactly". Passage: cic/texts/harnack_vita-cypriani-commentary-lat-deu_1913.txt, lines 367-381: "sie kann aber auch schwerlich später als ein Jahr nach dem Martyrium Cyprians niedergeschrieben sein ... Man wird daher nicht irren, wenn man das Jahr 259 als Jahr der Abfassung feststellt (dies ist auch die herrschende Ansicht)." New source entry lpc.source.harnack-vita-cypriani-commentary (kind vendored) with that locus.
+- Rulings (a) Delehaye on Cyprian of Antioch: for the lead, not acted on. (b) Jerome's naming via Delehaye: supported; no change.
+- Body: already empty.

@@ -29,3 +29,6 @@ Relations: five terms per this term's own Related-Terms line. Enchiridion Chapte
 
 ## Not settled
 - senses.evidential keeps a method sentence ("a manual written to instruct instructors is stronger evidence of centrality than word-frequency would be"); it is a claim about the project's reasoning, with record-talk words already present at the base. Left as it was.
+
+## Round 1 review fixes
+- No finding or ruling asks for a spoken change here. The catechesis evidential method sentence was ruled fair and its placement left for the project lead. No change.

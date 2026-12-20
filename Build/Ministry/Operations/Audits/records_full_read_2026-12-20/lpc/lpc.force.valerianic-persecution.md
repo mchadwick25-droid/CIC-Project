@@ -29,3 +29,13 @@ Taken from Doc_08 §3 Force 2A-1 (Cell 2A, Ongoing/External). relations[] carrie
 
 ## Not settled
 - The Passio of Montanus and Lucius source record limits its licensed use to chapter 8; I used line 5918 only in these notes to test the limit, not in the record.
+
+## Round 1 review fixes
+
+Review: lpc_full_read_review_round1_part2_2026-12-20.md.
+
+### Date (span) restored
+- `description` paragraph 2: OLD (pass) "The man who had spent years deciding what to do with those who failed the first test"; NEW (as at ff184f9a) "The man who had spent seven years deciding what to do with those who failed the first test". The line now matches the base. No vendored text read contradicts it; whether it may be voiced waits on the lead.
+
+### Rulings
+- Montanus and Lucius used only in notes: no spoken sentence depends on it; no change.

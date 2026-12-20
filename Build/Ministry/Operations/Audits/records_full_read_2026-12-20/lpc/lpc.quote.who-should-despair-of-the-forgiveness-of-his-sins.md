@@ -30,3 +30,14 @@ Augustine, Sermon XXVII, section 4. English in the NPNF translation at cic/texts
 ## Not settled
 
 None.
+
+
+## Round 1 review fixes
+
+Review file: Build/Ministry/Operations/Audits/lpc_full_read_review_round1_part9_2026-12-20.md.
+
+Finding 2 (non-blocking), applied as worded. Field claim_guards[0].
+- Old words: "The passage speaks only of those Jews who heard Peter after the Holy Spirit came."
+- New words: "The passage speaks only of those Jews who heard Peter at Pentecost, after the Holy Spirit came."
+- Passages: Sermon XXVII section 4, cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, line 13577: "after that the Holy Ghost had been received, when all they on whom the Holy Ghost had come, spake with the tongues of all nations"; Augustine names the day in Exposition on Psalm 133 section 2, cic/texts/npnf108_augustine-exposition-psalms.xml, line 26751: "on whom when gathered into one place the Holy Spirit descended on the day of Pentecost". Locus for the latter added to sources (lpc.source.augustine-expositions-on-the-psalms).
+- "Jerusalem" stays out; the sermon does not name the city. use_note.means did not carry Pentecost and is unchanged.

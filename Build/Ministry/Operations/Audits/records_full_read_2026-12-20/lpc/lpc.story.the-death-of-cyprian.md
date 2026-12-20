@@ -36,3 +36,13 @@ Derived from Story-Chunks/lpcstory006_the-death-of-cyprian.md, recast into first
 
 ## Not settled
 - `use_note.years` (258 to 258) rests on the editor date held above; it is a code-like field and was not changed.
+
+## Round 1 review fixes
+
+Dates 15-19 restored as at ff184f9a; the pass's removal of "On the sentence the two texts are not independent witnesses" kept (reviewer agrees).
+15. `text`: "executed on 14 September" -> "executed on 14 September 258".
+16. `telling`: "put to death on 14 September, and two texts" -> "put to death on 14 September, in the year 258, and two texts".
+17. `telling_long`: the same as 16.
+18. `events[0].line`: "Cyprian was executed on 14 September." -> "Cyprian was executed on 14 September 258."
+19. `events[0].rests_on`: "executed on 14 September" -> "executed on 14 September 258".
+Ruling 10 (`use_note.years` 258): left for the project lead.

@@ -26,3 +26,12 @@ Taken from Doc_08 §3 Force 2B-3 (Cell 2B, Ongoing/Internal). No gravity<->force
 
 ## Not settled
 - The removed body said sources[] was deliberately empty because the force rests on a judgment about a legal condition. Under these instructions each changed sentence needed a locus, so sources now carries three entries. The project lead may want to confirm that.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/lpc_full_read_review_round1_part1_2026-12-20.md. Base for dates: ff184f9a.
+
+- Dates item 8 restored, span only (the held "Cyprian never asked the magistrate for anything" stays out). description. OLD: "Later a bishop could call on the law against a rival communion." NEW: "A century and a third later, a bishop could call on the law against a rival communion."
+- Dates item 9 restored. manifestations. OLD: "...Augustine's later recourse to the law against the Donatist schism" NEW: "...Augustine's later recourse to the law against the Donatist schism a century and a half afterward". As the review notes, items 8 and 9 disagreed with each other before the pass (a century and a third against a century and a half); both are restored as they stood, for the project lead.
+- Ruling 4 (sources list no longer empty): left for the project lead.

@@ -21,7 +21,8 @@ confidence:
 sources:
 - source_id: lpc.source.optatus-against-the-donatists
   locus: Against the Donatists, Book I (Caecilian, bishop at Carthage, never separated from the Chair
-    of Cyprian; sixty years and more since the great persecution) -- cic/texts/optatus_against-the-donatists.txt,
+    of Cyprian; sixty years and more since the great persecution; bishops who betrayed the records of the
+    law of God were the first fathers of the schism) -- cic/texts/optatus_against-the-donatists.txt,
     lines 153-187
   license: public-domain
 - source_id: lpc.source.augustine-on-baptism-against-the-donatists
@@ -81,7 +82,8 @@ description: >-
 
   Third, some of our concerns are sharper in one phase than in the other, and that may reflect what we
   hold as well as how we lived. The quarrel over the lapsed and the tension between confessors and bishop
-  belong to the first phase, though Augustine still speaks of the Church's rule on penance.
+  belong to the first phase, though Augustine still speaks of the Church's rule on penance. The charge
+  that bishops handed over the sacred books in persecution runs through the Donatist quarrel.
   The quarrel over grace and human weakness belongs to the second.
 manifestations:
 - the roughly 133-year gap between Cyprian's martyrdom (258) and Augustine's ordination (391), from which

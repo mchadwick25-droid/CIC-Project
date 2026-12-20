@@ -42,3 +42,26 @@ Taken from Doc_08 §3 Force 3B-2 (Cell 3B, Ending/Internal; Transmission dimensi
 - cic/texts/augustine_sermones-guelferbytani-lat_morin1917.txt is vendored but has no source record in this world (only lpc.limit.the-silent-century names it). Possible new source record for the project lead.
 - The year 391 for Augustine's ordination rests on Weiskotten's editorial notes; the ancient texts give only "almost forty" years of ministry before a death in 430.
 - `confidence.divergence_note` no longer matches the sources list.
+
+## Round 1 review fixes
+
+Review: lpc_full_read_review_round1_part2_2026-12-20.md.
+
+### Finding 2 (non-blocking): applied in other words
+- Field: `description` paragraph 5.
+- OLD: "The quarrel over the lapsed and the tension between confessors and bishop belong to the first phase, though Augustine still speaks of the Church's rule on penance."
+- NEW: same sentence, followed by "The charge that bishops handed over the sacred books in persecution runs through the Donatist quarrel."
+- Change from the reviewer's words: added "in persecution" so it matches lpc.force.recurring-contest-failed-member.
+- Passages: Optatus, Against the Donatists, Book I, chs. XIII-XV, cic/texts/optatus_against-the-donatists.txt, lines 177-187: "some Bishops of that period ... impiously betrayed the records of the law of God" and "Betrayers were also the originators of your Schism"; On Baptism Book II ch. 6 sec. 9, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 11369-11372 ("those who deliver up the sacred books"; "traditors of your number").
+- Locus: the existing Optatus Book I entry (lines 153-187) now also names "bishops who betrayed the records of the law of God were the first fathers of the schism".
+- Readability: whole `description` FK 7.7, FRE 67.3.
+
+### Finding 3 (non-blocking): declined, as the reviewer asked
+No change required. Left for the lead (For the project lead item 6).
+
+### Finding 6 (non-blocking): declined
+Consistency flag only; no concrete fix. The Morin sermons file has no lpc source record, so the sentence cannot go back. Left for the lead (item 5).
+
+### Rulings
+- "391" in `manifestations[0]`: unchanged; stays under the dates rule. Left for the lead.
+- Stale `divergence_note`: not touched (code-like field, policy). Left for the lead.

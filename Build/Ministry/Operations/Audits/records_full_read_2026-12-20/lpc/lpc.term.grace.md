@@ -35,3 +35,11 @@ Derived from Doc_06 §2.1 and Lexicon-Chunks/lpclex007_grace.md. The Reported-Ex
 ## Not settled
 - Pelagius's own Letter to Demetrias is vendored (cic/texts/pelagius_epistula-ad-demetriadem-lat_migne.txt) but has no source record in lpc. A possible new source record for the project lead; nothing here rests on it.
 - confidence.divergence_note (not spoken) still says "No Pelagian first-person answer survives in our own record"; untrue for the same reasons as the evidential fix. Left, not a spoken field.
+
+## Round 1 review fixes
+- Finding 2, senses.informational. Old: "His book takes grace to be the power our nature has, as God created it with a free will." New: "As we read the book we received as his, it takes grace to be the power our nature has, as God created it with a free will." Applied as worded. Passage: cic/texts/npnf105_augustine-anti-pelagian-writings.xml, On the Proceedings of Pelagius 30, line 9996: "he perhaps meant by the term “grace” the capability possessed by nature as created by God with a free will, as it is understood in that book which I received as his and to which I replied". FK 9.36, FRE 76.0.
+- Finding 3 (confidence.divergence_note): not applied. FIX_FULL.md item 4 bars changes to a divergence_note; left for the project lead.
+- Date 2, senses.evidential. Old (pass): "the controversy came after Cyprian's death." New (restored from ff184f9a): "the controversy postdates Cyprian by over a century."
+- Date 3, senses.translational. Old (pass): "argued at length against named opponents". New: "argued against named opponents over roughly a decade". The span "over roughly a decade" is restored from ff184f9a; the pass's supported change from "a named opponent" to "named opponents" (Caelestius beside Pelagius, npnf105 line 9979) is kept.
+- Date 4, senses.meant_here. Same old and new words as date 3.
+- No vendored ancient text contradicts these spans; whether they may be voiced is left for the project lead.

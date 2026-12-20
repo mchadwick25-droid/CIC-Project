@@ -14,7 +14,7 @@ use_note:
     - "a claim that we have a woman's own writing"
     - "a claim that a woman's spoken words set down by a man are her own writing"
   years: {from: 246, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: B
   verification_state: verified-direct
@@ -37,6 +37,11 @@ sources:
   locus: Passio of Montanus and Lucius 8, Quartillosia's account of her vision in her own first person,
     in a text men wrote
   license: public-domain
+- source_id: lpc.source.augustine-anti-pelagian-corpus
+  locus: On the Soul and its Origin, Book I, Chapter 12, "the saint herself, or whoever it was that wrote
+    the account" of Perpetua and Dinocrates, and Book IV, Chapter 26, Perpetua's dream of wrestling an Egyptian
+    (cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 14379 and 15774)
+  license: public-domain
 relations: []
 statement: >-
   Women appear throughout our own writings, but almost always in someone else's words. Numidicus's own
@@ -44,7 +49,7 @@ statement: >-
   discussed, weighed, and sent to their peace by two men writing to each other about them. In our later
   years there is a woman we know as Albina, and a community of nuns at Hippo. We know them only through
   one of our own bishop's letters to them and about them. From our own two cities, in our years from 246
-  to 430, we have no text a woman wrote herself. That holds in our early years and our later ones. That
+  to 430, we have no text a woman wrote herself. That holds in our early years and our later ones. Augustine did read an account of the martyr Perpetua's dreams. He says it may be her own, or may be another's. That
   is not because one half of our writings is thinner than the other. Now and then we have a woman's spoken words, set down by men. One martyr account gives a woman's vision in her own first person. Quartillosia
   was held in prison with the martyrs. Her husband and son had been put to death three days before. She
   told what she saw: her son, who had suffered, coming to the prison. That is one voice, kept inside a
@@ -68,4 +73,3 @@ nearest_material:
 - lpc.figure.numidicus
 - lpc.story.numidicus
 ---
-Grounded in Doc_09_Story_Inventory.md §7 item 4 (checked directly for its own cross-phase claim rather than assumed from a Cyprian-phase-only summary) and Doc_02_Source_Ecology.md §6. demo_tag: exclude -- this record shares cell F6-P with lpc.demo.compel-three-phase (B-7); its own framing vocabulary, which names what our record lacks, risks false-tagging as a citable candidate for a demonstration about an unrelated topic (Augustine's coercion doctrine), the same collision risk pahc.limit.womens-own-words's own precedent names and excludes for. Distinguished from lpc.limit.the-lapsed-own-account: narrower (named women specifically, cross-phase) rather than the lapsed as a class.

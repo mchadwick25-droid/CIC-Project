@@ -53,7 +53,7 @@ speaker_or_author: lpc.figure.augustine
 license: verbatim
 modern_lens_note: A modern listener may think Augustine keeps quiet about babies who die unbaptized, or
   that he spares them. He says such babies 'will be involved in the mildest condemnation of all'. He says
-  that a man who teaches they will not be condemned 'greatly deceives both himself and others'.
+  that one who teaches they will not be condemned 'greatly deceives both himself and others'.
 modern_rendering: So it may rightly be said that infants who leave the body unbaptized will share the
   mildest condemnation of all. And so a person who teaches that they will not be condemned greatly deceives
   both himself and others.

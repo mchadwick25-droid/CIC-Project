@@ -39,3 +39,8 @@ Taken from Doc_04 §3 (Candidate 5). The body follows Doc_04 §5 in keeping this
 
 - The `divergence_note` (confidence block) speaks of Persistence tests and Doc_04 sections; it is not a spoken field and was not changed.
 - The description is written in "we/our" while the record is `register: etic`; per instructions etic fields are not rewritten, so the voice was left as it is.
+
+## Round 1 review fixes
+
+- N3 (`description` last paragraph). OLD: "But each of these reaches it mostly through bishops quoting texts to one another, not through pressure on how the church lived." NEW: "But each of these reaches it mostly through what bishops wrote, not through pressure on how the church lived." Applied as worded. Unsupported specific ("to one another"): cic/texts/npnf101_augustine-confessions-letters.xml, lines 27545-27548 (Letter XLIII heading), "To Glorius, Eleusius, the Two Felixes, Grammaticus, and All Others to Whom This May Be Acceptable"; lines 29868-29869 (Letter LIV heading), "To His Beloved Son Januarius". Neither names its addressees as bishops. Paragraph FK 8.8, FRE 58.1 by the tester on the paragraph alone; see gate results.
+- Rulings 5 (`divergence_note`) and 6 (we/our voice in an etic record): left for the project lead.

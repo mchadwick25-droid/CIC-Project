@@ -42,8 +42,8 @@ name: The Illegal-to-Established Shift in the Office's Political Capacity
 kind: ongoing
 description: >-
   Between the two phases, the bishop's office changed its legal position. In Cyprian's day it had no legal
-  protection. Valerian's rescript ordered that bishops, presbyters and deacons be punished at once. Later
-  a bishop could call on the law against a rival communion.
+  protection. Valerian's rescript ordered that bishops, presbyters and deacons be punished at once. A century
+  and a third later, a bishop could call on the law against a rival communion.
 
 
   The shift is the old condition of illegality turned upside down, the same fact appearing at both ends
@@ -56,6 +56,6 @@ description: >-
   against which this new power was used.
 manifestations:
 - Valerian's rescript that bishops be punished at once, set against Augustine's later recourse to the
-  law against the Donatist schism
+  law against the Donatist schism a century and a half afterward
 matrix_cell: 2B
 ---

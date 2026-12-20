@@ -60,7 +60,7 @@ text: The Catholics, already acquainted with the life and teaching of the holy A
   with great zeal and clamor, while he wept freely.
 speaker_or_author: lpc.figure.possidius
 license: verbatim
-modern_lens_note: "A modern listener may hear 'they demanded it with clamor' and picture an orderly election. Possidius describes something closer to a seizure. The people laid hands on a man who stood unaware among them and brought him to the bishop to be ordained, while he wept. Pontius tells of Cyprian at Carthage, too, chosen by the favor of the people while crowds pressed at his door."
+modern_lens_note: "A modern listener may hear 'they demanded it with great zeal and clamor' and picture an orderly election. Possidius describes something closer to a seizure. The people laid hands on a man who stood unaware among them and brought him to the bishop to be ordained, while he wept. Pontius tells of Cyprian at Carthage, a century and a half earlier, chosen by the favor of the people while crowds pressed at his door."
 modern_rendering: The Catholics already knew the life and teaching of the holy Augustine, and they seized
   him. He was standing there among the people, feeling safe and unaware of what was about to happen...
   So they seized him and, as is the custom in such cases, brought him to the bishop to be ordained. They

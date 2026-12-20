@@ -30,3 +30,7 @@ Derived from Story-Chunks/lpcstory003_numidicus.md, recast into first-person reg
 
 ## Not settled
 Nothing.
+
+## Round 1 review fixes
+
+- No finding in the review; nothing changed (ruling 11).

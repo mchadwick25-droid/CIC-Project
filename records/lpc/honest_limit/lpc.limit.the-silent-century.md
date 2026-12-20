@@ -37,7 +37,7 @@ sources:
     65-73 and 837)
   license: public-domain
 relations: []
-statement: Between Cyprian's death in 258 and Augustine's ordination in 391, our own pastoral voice is quiet. About a hundred and thirty years lie between those two dates. Optatus, one of our bishops, wrote in those years against the Donatists, answering a book by Parmenian. That does not mean nothing happened in those years. It means this account gives few pastor's words of our own for them.
+statement: Between Cyprian's death in 258 and Augustine's ordination in 391, our own pastoral voice is quiet. About a hundred and thirty years lie between those two dates. Optatus, one of our bishops, wrote in those years against the Donatists, answering a book by Parmenian. That does not mean nothing happened in those years. It means this account gives few words from our own pastors for those years.
 why_sources_cannot_answer: 'This world''s construction window runs from roughly 246 to 430. Its Native corpus,
   as this build has assessed it, attests two bounded phases: Cyprian''s, ending 258, and Augustine''s,
   beginning 391. No ordinary-pastoral voice from in between has been assessed. The vendored Optatus of

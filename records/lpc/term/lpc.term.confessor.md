@@ -86,7 +86,7 @@ senses:
     Registry gives as 'the confessors'; De Lapsis carries the regulating argument, directly quoted --
     'We look with glad countenances upon confessors illustrious with the heraldry of a good name.' A full
     sweep finds 'confessor' well over a hundred times in Cyprian's own corpus, most of them in the Epistles.
-    It comes up more often there than communion, schism, or the lapsed. The evidence base is essentially one Registry row read through one lexicon entry.
+    It comes up more often there than communion, schism, or the lapsed. The evidence is mainly the Epistles, with De Lapsis beside them.
   translational: 'A modern listener will almost certainly hear ''confessor'' as a priest who hears confessions
     -- the later, Western, sacramental sense -- or a vague honorific for a saintly figure. We mean the
     opposite direction entirely: not one who hears confession, but one who made confession, under interrogation,

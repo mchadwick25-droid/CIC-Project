@@ -34,3 +34,17 @@ Taken from Doc_08 §3 Force 1A-2 (Cell 1A, Initiating/External). relations[] car
 
 ## Not settled
 - The divergence note mismatch above, for the project lead.
+
+## Round 1 review fixes
+
+Review: lpc_full_read_review_round1_part2_2026-12-20.md.
+
+### Finding 5 (non-blocking): applied as worded
+- Field: `description` paragraph 5.
+- OLD: "Augustine wept when the people of Hippo seized him to be ordained a presbyter."
+- NEW: "Even after the faith was established, Augustine wept when the people of Hippo seized him to be ordained a presbyter."
+- Passage for the tears: Possidius, Vita Augustini ch. IV, cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 1808-1818: "they laid hands on him ... they demanded it with great zeal and clamor, while he wept freely". The "established" marker repeats the record's own next sentence ("Later, the faith went from illegal to established"), which was not under review. I did not find a separate passage for it in this check.
+- Readability: the sentence alone is FK 12.3, FRE 42.7, but the field gate scores the whole `description`: FK 7.6, FRE 62.0, passing. Records gate and regate show no finding for this record.
+
+### Ruling
+- Stale `divergence_note`: code-like field, not touched; left for the lead.

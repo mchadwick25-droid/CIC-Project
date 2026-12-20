@@ -45,7 +45,15 @@ sources:
   license: public-domain
 - source_id: lpc.source.augustine-answer-to-petilian
   locus: Book II, Chapter 17, §38, Petilian's charge of persecution under the name of peace and unity,
-    as Augustine quotes it (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, line 16106)
+    as Augustine quotes it (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, line 16106);
+    the 1887 English edition's Preface to the anti-Donatist writings, on his principles of coercion finding
+    their natural development in the intolerance of the Papacy and the horrors of the Inquisition (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    line 10741)
+  license: public-domain
+- source_id: lpc.source.lancel-actes-de-la-conference-de-carthage-411
+  locus: the Gesta of the 411 Conference, read against the Migne printing -- the Donatist mandate's heading,
+    the bishops of the catholic truth that suffers persecution and does not inflict it (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt,
+    lines 129600-129603 and 129671-129674)
   license: public-domain
 - source_id: lpc.source.shaw-sacred-violence
   locus: the standard modern treatment of the Donatist/Circumcellion violence Augustine's own coercion
@@ -63,8 +71,8 @@ claim: >-
   Augustine's change on force was a real change of mind. He came to it through his work as a pastor in
   the Donatist schism. It was not a story he built afterward to make a settled practice look like the
   fruit of careful thought. The change came in three steps. First he held that no one should be forced
-  into the church (Letter XCIII §17). Then, before the laws that compelled were sent into Africa, he
-  joined in asking the emperors for a narrow protection that was not granted (Letter 185 §§25-26). Last,
+  into the church (Letter XCIII §17). Then, earlier in his own episcopate, before the laws that compelled were
+  sent into Africa, he joined in asking the emperors for a narrow protection that was not granted (Letter 185 §§25-26). Last,
   he defended at length a compulsion already in force.
 held_against:
 - This world's own already-reviewed lexicon entry names, without adjudicating it, the live question of
@@ -76,21 +84,27 @@ held_against:
   record only through Augustine's own later account is why he left that opinion (Letter XCIII §17), written
   when he was already arguing the later position.
 - This doctrine is argued in this world's own corpus by Augustine himself, in his own defense. The Donatist
-  side reaches it only as Augustine quotes it, as when he sets out Petilian's charge that the Catholics
-  persecute under the name of peace and unity (Answer to Petilian II.17.38). Augustine wrote both Letter
+  side reaches it mostly as Augustine quotes it, as when he sets out Petilian's charge that the Catholics
+  persecute under the name of peace and unity (Answer to Petilian II.17.38). At the conference of 411
+  the Donatist bishops also called their own church the one that suffers persecution and does not inflict
+  it (Gesta of the Conference of Carthage). Augustine wrote both Letter
   XCIII and Letter 185 when the laws that compelled were already in force (Letter XCIII §16; Letter 185
   §26), which sharpens rather than dilutes the risk that his account of the earlier opinion was shaped,
   in the telling, by the argument it now serves.
+- Nineteenth-century editors read this warrant as an ancestor of later persecution. The preface to the
+  1887 English edition of his anti-Donatist writings says his principles of coercion found their natural
+  development in the intolerance of the Papacy and the horrors of the Inquisition.
 concedes: 'The three-phase sequence itself -- Letter XCIII §17''s own retrospective account of an earlier
   opinion, which Letter XXIII §7 shows him holding at the time; Letter 185 §§25-26''s own narrow, unsuccessful
-  solicitation of legal protection, sought before the laws that compelled were sent into Africa; and the
+  solicitation of legal protection early in Augustine''s episcopate, sought before the laws that compelled were sent into Africa; and the
   later, sustained defense -- is Documented and directly re-verified in this world''s own already-built
   lexicon entry, which this world''s own construction (Doc_01) is explicitly bound against compressing
   into one position. Cyprian''s own corpus contains nothing corresponding to any phase of this development
   at all, since the controversy postdates him entirely. What remains genuinely open, and what this record
-  does not resolve, is the question this world''s own lexicon entry names and declines to adjudicate:
+  does not resolve, are the two questions this world''s own lexicon entry names and declines to adjudicate:
   whether the sequence itself records a real change of mind or a retrospective self-presentation, and
-  how far Augustine''s own framing of the compulsion as a healing correction should be credited.'
+  how far Augustine''s own framing of the compulsion as a healing correction should be credited against
+  later readers who saw in it an ancestor of the Inquisition.'
 divergence_partners:
 - lpc.source.augustine-correction-of-the-donatists
 - lpc.source.augustine-letter-93-to-vincentius

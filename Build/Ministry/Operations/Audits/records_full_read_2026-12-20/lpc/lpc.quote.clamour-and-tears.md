@@ -27,3 +27,11 @@ The passage is Vita Augustini IV, Augustine's ordination as presbyter in 391, at
 
 ## Not settled
 None.
+
+
+## Round 1 review fixes
+
+Finding 6 (non-blocking): applied as worded. Date 3: restored.
+- modern_lens_note, first sentence. OLD: "'they demanded it with clamor'" NEW: "'they demanded it with great zeal and clamor'". Passage: cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 1816-1817: "they demanded it with great zeal and clamor, while he wept freely."
+- Date 3, modern_lens_note, last sentence. OLD (pass): "Pontius tells of Cyprian at Carthage, too, chosen by the favor of the people while crowds pressed at his door." NEW: "Pontius tells of Cyprian at Carthage, a century and a half earlier, chosen by the favor of the people while crowds pressed at his door." The span "a century and a half earlier" stood before the pass (git diff ff184f9a); restored pending the lead's ruling on dates. No vendored text contradicts it.
+- Field grade: FK 9.5 / FRE 60.0.

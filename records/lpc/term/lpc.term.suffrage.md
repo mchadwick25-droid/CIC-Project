@@ -35,7 +35,9 @@ sources:
 - source_id: lpc.source.cyprian-epistles
   locus: Epistle XXXIX -- 'your suffrage and God's judgment,' against a rival faction's 'ancient venom';
     verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 32372-32373;
-    Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 5904-5906
+    Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 5904-5906; Epistle LXVII 5 --
+    the episcopate conferred 'by the suffrage of the whole brotherhood' and by the sentence of the bishops
+    assembled; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 37556-37570
   license: public-domain
 - source_id: lpc.source.pontius-life-and-passion-of-cyprian
   locus: Pontius's Life of Cyprian, a third, non-episcopal witness -- 'by the judgment of God and the
@@ -80,13 +82,14 @@ senses:
     account of Augustine's two offices rests on. The pattern is attested through different figures and
     different words, at the same office in both phases, not one recurring term.
   translational: A modern listener will hear 'suffrage' as the right to vote, and expect a franchise,
-    a ballot, and a procedure. We mean neither. We mean the people's acclaim, and it truly puts a man
-    in office. The man acclaimed may resist, as Cyprian and Augustine both did. A faction may work against
-    it, but it cannot stop it.
+    a ballot, and a procedure. We mean neither. We mean the people's acclaim. With God's judgment and
+    the bishops, it truly puts a man in office. The man acclaimed may resist, as Cyprian and Augustine
+    both did. A faction worked against Cyprian's election, but it did not stop it.
   heard_today: A modern listener will hear 'suffrage' as the right to vote, and expect a franchise,
     a ballot, and a procedure.
-  meant_here: We mean the people's acclaim, and it truly puts a man in office. The man acclaimed may
-    resist, as Cyprian and Augustine both did. A faction may work against it, but it cannot stop it.
+  meant_here: We mean the people's acclaim. With God's judgment and the bishops, it truly puts a man
+    in office. The man acclaimed may resist, as Cyprian and Augustine both did. A faction worked against
+    Cyprian's election, but it did not stop it.
 quick_meaning: For us, suffrage is the voice of the people that puts a man into office. It can go against
   his own wishes.
 ---

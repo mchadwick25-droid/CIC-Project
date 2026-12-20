@@ -35,6 +35,7 @@ use_note:
   not_for:
     - "a claim that it was a private confession said alone"
     - "a claim that it was complete once both parties felt differently"
+    - "a claim that we have the own account of a lapsed believer who walked this road back"
   years: {from: 246, to: 258}
   status: provisional
 confidence:
@@ -53,8 +54,9 @@ sources:
     penance for a set time, and according to the rules of discipline come to public confession, and
     by imposition of the hand of the bishop and clergy receive the right of communion'; verified directly
     against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 29767-29778; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt,
-    lines 2566-2569; Epistle IX 4 -- the lapsed are to 'plead their cause both before me and before the confessors themselves
-    and before the whole people'; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 29825-29828; Epistle
+    lines 2566-2569; Epistle XI 2-3 -- the wishes of each one 'looked into in your presence, and with your
+    judgment', with co-bishops and 'in the presence of the confessors'; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
+    lines 29984-29988 and 30022-30026; Epistle
     XIII 2 -- the bishops meeting with the clergy in the presence of the people, a common consultation; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
     lines 30136-30144; Epistle XLV 2 -- the returning confessors' own words before the assembled people; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
     lines 33009-33029; Epistle XLIX -- Maximus, Urbanus, Sidonius and Macharius write that they have made peace with Cornelius;
@@ -88,13 +90,14 @@ false_friend:
 senses:
   informational: 'Discipline is the road; reconciliation is the arrival -- two names for one thing. What
     matters is that it is a road at all: there is an order to it, the order takes time, and it is visible.
-    The visibility is not cruelty. The one who fell must plead the cause before the bishop, the confessors
-    and the whole people, and it is that same church that takes the person back. And
+    The visibility is not cruelty. The case of each one who fell is looked into before the bishop and
+    the confessors, in front of the whole people and with their judgment. It is that same church that
+    takes the person back. And
     the bishop holds it -- not because he is more forgiving than anyone else, but because peace granted
     by whoever feels moved to grant it is a favor, not the church''s own peace. It is what a shepherd does with a sheep
     that has failed. Its subject is the lapsed, and it brought our tension with the confessors, who claimed
-    the power to grant peace directly. The road itself was older: our rules of discipline already set
-    a time of penance, public confession and the laying on of hands.'
+    the power to grant peace directly. The road itself was older: for smaller sins, our rules of discipline
+    already set a time of penance, public confession and the laying on of hands.'
   evidential: The Epistles (Confidence A) carry the process in operation, including Epistles XX-XXI; De
     Lapsis (Confidence B) carries the argument for episcopal control of it; Pontius reports Cyprian's
     own conduct of the office more broadly. A full sweep returns 31 corpus-wide occurrences of 'penitence,'

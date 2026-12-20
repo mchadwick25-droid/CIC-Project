@@ -29,3 +29,6 @@ Re-derived from Doc_06 SS2.2 (lpclex008, down-tiered to Tier 2 -- 'the single la
 ## Not settled
 - senses.evidential is build talk ("evidence", "Doc_03", "Tier") and is not a spoken field in engine/m1/spoken_fields.py; left as it is. Its count "119 occurrences of 'preach'" could not be reproduced exactly: a raw case-insensitive count from Sermon I (line 9380) to the end of cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml gives 131 matches, editor notes and headings included.
 - The third source locus (Cyprian's treatises "originally preached or read") carries no exact passage; no kept sentence depends on it.
+
+## Round 1 review fixes
+- Review result: Pass. No finding names this record; rulings on its unsettled items (evidential count, third locus) are policy for the project lead. No change.

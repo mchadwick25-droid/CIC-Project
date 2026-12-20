@@ -26,3 +26,10 @@ Derived from Doc_03 and Doc_06 §2 and Lexicon-Chunks/lpclex011_suffrage.md.
 
 ## Not settled
 - senses.evidential (unspoken build talk) and the locus for Letters XXXI and CCXIII are vague; Letter CCXIII (cic/texts/npnf101_augustine-confessions-letters.xml, line 55243) concerns the naming of Eraclius, so it is not Augustine's account of his own election. No kept sentence rests on it.
+
+## Round 1 review fixes
+- Finding 4 (blocking), senses.translational and senses.meant_here. OLD: "A faction may work against it, but it cannot stop it." NEW: "A faction worked against Cyprian's election, but it did not stop it." Applied as worded. Passage: cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 32369-32373 (Epistle XXXIX): "the malignity and treachery of certain of the presbyters ... retaining that ancient venom against my episcopate, that is, against your suffrage and God's judgment, they renew their old attack upon me". One case, not a rule.
+- Finding 10 (non-blocking), senses.translational and senses.meant_here. OLD: "We mean the people's acclaim, and it truly puts a man in office." NEW: "We mean the people's acclaim. With God's judgment and the bishops, it truly puts a man in office." Applied as worded. Passages: lines 32372-32373 ("your suffrage and God's judgment"); lines 37556-37570 (Epistle LXVII 5): "by the suffrage of the whole brotherhood, and by the sentence of the bishops who had assembled in their presence ... the episcopate was conferred upon him".
+- Locus added to the cyprian-epistles source entry: "Epistle LXVII 5 -- the episcopate conferred 'by the suffrage of the whole brotherhood' and by the sentence of the bishops assembled; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 37556-37570".
+- Field grades after edit: translational FK 5.5, FRE 74.4; meant_here FK 5.4, FRE 74.7.
+- Finding 7: no fix in this record (reviewer's ruling). Left for the lead: a source record for Jerome's Lives (npnf203) that would let "deacon" stand, and the mismatch with lpc.figure.pontius. Also left for the lead: the Letter CCXIII locus.

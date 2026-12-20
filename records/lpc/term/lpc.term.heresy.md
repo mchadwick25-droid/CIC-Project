@@ -67,7 +67,14 @@ sources:
   locus: Letter XXXIII (to Proculeianus) 4 -- the letters of the debate to be 'read to the two congregations,
     in order that they may yet come to be no longer divided, but one'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml,
     lines 26105-26107; Letter XXXIV -- 'my special charge does not extend beyond the Church of Hippo', and
-    the question 'affects Proculeianus and myself', lines 26278-26280
+    the question 'affects Proculeianus and myself', lines 26278-26280; Letter XXXIV -- the rival party
+    more numerous at Constantina and 'soon to hold a council' at Milevis, lines 26275-26277; Letter XXXIV 6 --
+    Proculeianus 'calls himself a bishop of so many years’ standing', lines 26287-26288
+  license: public-domain
+- source_id: lpc.source.augustine-correction-of-the-donatists
+  locus: The Correction of the Donatists 7 (30) -- 'the conference and disputation which took place between
+    us and their bishops at Carthage'; verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    line 19664
   license: public-domain
 retrieval:
   tier: 1
@@ -81,7 +88,7 @@ retrieval:
     heresy, rather than about the validity of a specific act performed outside one communion -- ask about
     the specific validity question instead
 plain_meaning: 'For us, this word raises one sharp question: whether a baptism given outside our one church
-  counts at all. We answer it twice, in two different ways, first with Cyprian and later with Augustine.'
+  counts at all. We answer it twice, in two different ways, a century and a half apart.'
 world_word: heresy
 distortion_risk: high
 false_friend:
@@ -94,11 +101,11 @@ senses:
     baptized? One answer, Cyprian''s own: no. What is given outside is not given, because there is nothing
     outside to give it, so bring them to the water. That is not a technicality; it follows from taking
     the one body seriously, and it is ruled on in council and defended against Rome at real cost. The
-    other answer came later, from a man arguing against that very ruling. What
+    other answer came a century and a half later, from a man arguing against that very ruling. What
     was given outside was given, though not rightly, and does no good where the person stands. Bring
     them in, and what they already carry will begin to work. By the second time it is not one convert
     at the door. In Augustine''s own town two congregations stand divided, and he hopes they may become
-    one. The question tests communion and asks where the edge of the church lies. It bears
+    one. The other side has its own bishops and councils, in Hippo and in other towns. The question tests communion and asks where the edge of the church lies. It bears
     directly on reconciliation -- whether a returning person is received or re-made -- and on the one
     episcopate, since a rival consecration''s validity decides whether the rival''s own bishops are
     bishops at all.'

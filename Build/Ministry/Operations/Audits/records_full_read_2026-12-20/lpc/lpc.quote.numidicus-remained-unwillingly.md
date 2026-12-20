@@ -20,3 +20,8 @@ Cyprian, Epistle XXXIV in the ANF numbering (40 in the Oxford numbering). Englis
 
 ## Not settled
 The existing quoted span 'Burned, I should rather say preserved' is not character for character the ANF wording ("burned (I should rather say, preserved)"). It was there before this pass and passes the gates; it was left as it is.
+
+
+## Round 1 review fixes
+
+Ruling on the quoted span 'Burned, I should rather say preserved': the reviewer found it fair (same words in the same order as line 32106, 'burned (I should rather say, preserved)'); the punctuation change was offered as optional. Not applied; no edit to this record in this round.

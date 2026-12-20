@@ -111,7 +111,7 @@ description: >-
   Of everything in our life, this concern connects least to the forces acting on it. It links to the council
   setting of the organized Carthaginian church. It links to the Donatist appeal that supplied the occasion,
   and to Augustine's engagement with Cyprian's conciliar acts. But each of these reaches it mostly through
-  bishops quoting texts to one another, not through pressure on how the church lived. That fits what
+  what bishops wrote, not through pressure on how the church lived. That fits what
   we see: the question seldom shaped ordinary formation.
 manifestations:
 - 'Cyprian''s formula, that no bishop sets himself over the rest, in the preface to the Council of 256: "neither does any of us set himself

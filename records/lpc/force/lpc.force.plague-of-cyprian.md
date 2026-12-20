@@ -38,8 +38,8 @@ description: >-
   De Mortalitate.
 
 
-  It struck without sorting anyone. The righteous died as well as the unrighteous. Yet Cyprian taught
-  that it still searched each heart. It showed whether the healthy would tend the sick, and whether kin
+  It struck the righteous and the unrighteous alike. Yet Cyprian taught that their deaths were not the
+  same. He said it searched each heart. It showed whether the healthy would tend the sick, and whether kin
   would love their kin.
 
 
@@ -48,6 +48,6 @@ description: >-
   gathered the people and urged mercy even toward enemies. Then each served as his means allowed, and good was done
   to all, not only to the household of faith.
 manifestations:
-- De Mortalitate, Cyprian's own treatise directly addressing the plague
+- De Mortalitate, Cyprian's own treatise directly addressing the plague of c. 249-262
 matrix_cell: 2A
 ---

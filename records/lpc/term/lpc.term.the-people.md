@@ -69,7 +69,7 @@ false_friend:
 - a modern democratic electorate, with a formal ballot and a fixed voting procedure
 senses:
   informational: We are not an audience. We put men into office and say so out loud; we can also stand
-    in front of a bishop's own seat and refuse to go home. At Hippo the people wanted a particular
+    in front of a bishop's own seat and refuse to go home. At Hippo in 411 the people wanted a particular
     wealthy man made their presbyter and did not get the ordination; they clamored, they abused another bishop present,
     and when told the bishop was bound by a promise they grew still more excited, calculating the promise
     might break. He held his ground. Real leverage, loudly exercised, and finally bounded by one man's
@@ -81,13 +81,13 @@ senses:
     not a settled headword.
   translational: A modern listener may hear either a passive congregation or a modern democratic electorate
     with formal voting rights. Neither is right. We mean a body whose consent and demand truly call a man
-    to office. It can press hard, even with uproar. Its voice works within our custom, with the nearby
-    bishops gathered, and it can still be refused.
+    to office. It can press hard, even with uproar. When a bishop is chosen, its voice works within
+    our custom, with the nearby bishops gathered. It can still be refused.
   heard_today: A modern listener may hear either a passive congregation or a modern democratic electorate
     with formal voting rights.
   meant_here: We mean a body whose consent and demand truly call a man to office. It can press hard,
-    even with uproar. Its voice works within our custom, with the nearby bishops gathered, and it can
-    still be refused.
+    even with uproar. When a bishop is chosen, its voice works within our custom, with the nearby bishops
+    gathered. It can still be refused.
 quick_meaning: For us, 'the people' names the congregation when it acts. They consent, they demand, and
   they elect -- unlike the flock, which is the congregation being cared for.
 ---

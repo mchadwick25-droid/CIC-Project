@@ -28,3 +28,21 @@ Taken from Doc_08 §3 Force 2A-2 (Cell 2A, Ongoing/External). relations[] carrie
 ## Not settled
 - `name` reads "Epidemic Disease -- the Plague of c. 249-262". The date range rests on no vendored passage with a source record in this world. `name` may not be changed in this pass; the project lead may want to drop the range.
 - Pontius's source record lists its licensed content as Cyprian's election and the Curubis exile; this record now also uses Pontius chs. 9-10 (the plague), which I read directly in the vendored file.
+
+## Round 1 review fixes
+
+Review: lpc_full_read_review_round1_part2_2026-12-20.md.
+
+### Finding 4 (non-blocking): applied as worded
+- Field: `description` paragraph 2.
+- OLD: "It struck without sorting anyone. The righteous died as well as the unrighteous. Yet Cyprian taught that it still searched each heart."
+- NEW: "It struck the righteous and the unrighteous alike. Yet Cyprian taught that their deaths were not the same. He said it searched each heart."
+- Passage: On the Mortality ch. 15, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 47028-47033: "without any difference made between one and another, the righteous die as well as the unrighteous, is no reason for you to suppose that it is a common death for the good and evil alike. The righteous are called to their place of refreshing, the unrighteous are snatched away to punishment". Ch. 16, lines 47050-47052: "searches out the righteousness of each one". The existing locus (lines 47024-47058) covers both.
+- Readability: new words FK 2.3, FRE 93.0; whole `description` FK 5.6, FRE 75.1.
+
+### Date restored
+- `manifestations[0]`: OLD (pass) "De Mortalitate, Cyprian's own treatise directly addressing the plague"; NEW (as at ff184f9a) "De Mortalitate, Cyprian's own treatise directly addressing the plague of c. 249-262". The line now matches the base exactly. No vendored text read contradicts it; whether it may be voiced waits on the lead.
+
+### Rulings
+- Pontius chs. 9-10 sentences: ruled SUPPORTED; no change. Widening the source record's licensed scope is left for the lead.
+- `name` "c. 249-262": code-like field; left for the lead.

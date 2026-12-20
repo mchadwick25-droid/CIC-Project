@@ -52,6 +52,11 @@ sources:
     Father, who has not the Church for his mother'; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
     lines 42318-42322
   license: public-domain
+- source_id: lpc.source.cyprian-epistles
+  locus: Epistle LI 24 -- 'one episcopate diffused through a harmonious multitude of many bishops', against
+    one who 'is endeavouring to make a human church'; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
+    lines 33984-33994
+  license: public-domain
 - source_id: lpc.source.cyprian-seventh-council-of-carthage
   locus: the 256 Council preface -- 'For neither does any of us set himself up as a bishop of bishops', and every bishop
     'has his own proper right of judgment'; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 56868-56878

@@ -26,6 +26,10 @@ sources:
 - source_id: lpc.source.augustine-sermons-on-selected-lessons
   locus: Sermon XXVII, section 4; English at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 13577-13584
   license: public-domain
+- source_id: lpc.source.augustine-expositions-on-the-psalms
+  locus: Exposition on Psalm 133, section 2 (the Holy Spirit came on the gathered disciples on the day of
+    Pentecost); English at cic/texts/npnf108_augustine-exposition-psalms.xml, line 26751
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -34,7 +38,7 @@ retrieval:
   - participant asks whether a great sin like that could be forgiven
   prefer_instead: []
 claim_guards:
-- "The passage speaks only of those Jews who heard Peter after the Holy Spirit came. The speaker must not say from it that the Jews as a people, or the Jews of any later time, bore guilt for Christ's death."
+- "The passage speaks only of those Jews who heard Peter at Pentecost, after the Holy Spirit came. The speaker must not say from it that the Jews as a people, or the Jews of any later time, bore guilt for Christ's death."
 - "The passage does not say what Augustine's people did to Jews in daily life; the speaker must not speak of harm done, or of any teaching that stirred it up, from this passage."
 relations: []
 text: "Who should despair of the forgiveness of his sins, when the crime of killing Christ was forgiven to those who were guilty of it?"

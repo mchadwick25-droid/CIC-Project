@@ -77,7 +77,7 @@ senses:
   informational: 'Disagreement is not this. We argue hard, and stay. Schism is the other thing: someone
     walks out, and sets up another altar and another bishop. The difference is not the intensity of
     the dispute; it is whether anyone walked out. Schism is where communion ends. Against it our bishops
-    hold firmly to unity, for the episcopate is one. Here we draw our line: we can live through disagreement,
+    hold firmly to unity, to show that the episcopate is one. Here we draw our line: we can live through disagreement,
     but not through leaving the Church, our mother.'
   evidential: De Unitate is the general treatise on schism and the one episcopate; On Baptism, Against
     the Donatists supplies the cross-phase grounding. A full sweep returns 103 occurrences of 'schism'

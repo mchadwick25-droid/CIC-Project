@@ -99,7 +99,7 @@ text: 'Our own deacon Pontius, writing in praise of his bishop after Cyprian had
 telling: 'Our bishop Cyprian was executed by the sword, and afterward his deacon, Pontius, wrote the story of his life. There was too much to tell, he said, so he chose a single fact that was proof enough of the good Cyprian did.
 
 
-  Cyprian was chosen bishop of Carthage "by the judgment of God and the favour of the people." Yet he had only recently been baptized, and people considered him a novice, a beginner in the faith.
+  In 248 Cyprian was chosen bishop of Carthage "by the judgment of God and the favour of the people." Yet he had only recently been baptized, and people considered him a novice, a beginner in the faith.
 
 
   When the whole people rushed forward to honor him, he humbly stepped back and gave way to older men. He considered himself unworthy, but a crowd of believers still pressed at the doors of the house where he was.
@@ -108,10 +108,10 @@ telling: 'Our bishop Cyprian was executed by the sword, and afterward his deacon
   Pontius named two things side by side, the judgment of God and the favor of the people. In our own reading, the people''s favor was the way we saw God''s judgment at work.
 
 
-  Later, certain presbyters were renewing their old attack on him, so Cyprian wrote to us, the people. These men had long hated him as bishop, he wrote, and to him that meant they hated our choice and God''s judgment as well.
+  By 251 certain presbyters were renewing their old attack on him, so Cyprian wrote to us, the people. These men had long hated him as bishop, he wrote, and to him that meant they hated our choice and God''s judgment as well.
 
 
-  Another time, Cyprian and his fellow bishops wrote to the churches of Legio, Asturica and Emerita. A bishop, they wrote, should be chosen in the presence of the people, who knew each man''s life best. That was how Sabinus had been made bishop there. The whole community of believers gave their voice for him, and the assembled bishops gave their judgment.'
+  In 257 Cyprian and his fellow bishops wrote to the churches of Legio, Asturica and Emerita. A bishop, they wrote, should be chosen in the presence of the people, who knew each man''s life best. That was how Sabinus had been made bishop there. The whole community of believers gave their voice for him, and the assembled bishops gave their judgment.'
 absent_detail: The specific claim that Cyprian was a neophyte rests on Pontius alone; no other witness
   of ours backs or corrects it, and we do not claim more certainty about it than that one telling supports.
   Pontius is writing in praise, and he says so himself.
@@ -123,7 +123,7 @@ events:
 - line: After Cyprian's death, Pontius passed over much and named one fact as proof enough of his good works.
   rests_on: settled on one fact as enough
   essential: false
-- line: By God's judgment and the people's favor, Cyprian was chosen bishop of Carthage.
+- line: In 248, by God's judgment and the people's favor, Cyprian was chosen bishop of Carthage.
   rests_on: by God's judgment and the people's favor, he was chosen bishop
   essential: true
 - line: He was still newly baptized, a beginner.
@@ -135,17 +135,17 @@ events:
 - line: For us, the people's favor was how God's judgment became visible.
   rests_on: our own reading (Inferential-Thin); Pontius section 5 gives the pairing of God's judgment and the people's favor, not this relation between them
   essential: true
-- line: Later, in a letter to us, the people, Cyprian said certain presbyters still held an ancient venom against his episcopate, that is, against our suffrage and God's judgment.
+- line: In 251, in a letter to us, the people, Cyprian said certain presbyters still held an ancient venom against his episcopate, that is, against our suffrage and God's judgment.
   rests_on: certain presbyters who still held an ancient venom against his episcopate, Cyprian himself would name our suffrage and God's judgment side by side
   essential: true
-- line: Cyprian and his fellow bishops wrote to the churches of Legio, Asturica and Emerita that a bishop should be chosen in the presence of the people; Sabinus had been made bishop there by the suffrage of the whole brotherhood and the sentence of the bishops.
+- line: In 257 Cyprian and his fellow bishops wrote to the churches of Legio, Asturica and Emerita that a bishop should be chosen in the presence of the people; Sabinus had been made bishop there by the suffrage of the whole brotherhood and the sentence of the bishops.
   rests_on: 'Ep. LXVII, lines 37409-37416: ''a.d. 257''; ''To the Clergy and People Abiding in Spain''; ''Cyprian with His Fellow-Bishops''; lines 37563-37571: ''the bishop should be chosen in the presence of the people''; ''by the suffrage of the whole brotherhood, and by the sentence of the bishops'''
   essential: false
-telling_short: Our deacon Pontius wrote our bishop Cyprian's life and chose one fact as proof enough of the good he did. Cyprian was chosen bishop of Carthage "by the judgment of God and the favour of the people." He had only recently been baptized, and he stepped back from the office, but a crowd of believers crowded outside the house where he was. For us, the people's favor was the way we saw God's judgment at work. Later Cyprian wrote to us that some presbyters had long hated him as bishop, which meant hating our choice and God's judgment.
+telling_short: Our deacon Pontius wrote our bishop Cyprian's life and chose one fact as proof enough of the good he did. In 248 Cyprian was chosen bishop of Carthage "by the judgment of God and the favour of the people." He had only recently been baptized, and he stepped back from the office, but a crowd of believers crowded outside the house where he was. For us, the people's favor was the way we saw God's judgment at work. In 251 Cyprian wrote to us that some presbyters had long hated him as bishop, which meant hating our choice and God's judgment.
 telling_medium: 'Our bishop Cyprian was executed by the sword, and afterward his deacon, Pontius, recorded his life. There was too much to tell, so he chose one fact as proof enough of the good Cyprian did.
 
 
-  Cyprian was chosen bishop of Carthage "by the judgment of God and the favour of the people." He had only recently been baptized, and people considered him a novice.
+  In 248 Cyprian was chosen bishop of Carthage "by the judgment of God and the favour of the people." He had only recently been baptized, and people considered him a novice.
 
 
   When the whole people rushed forward to honor him, he humbly stepped back and gave way to older men. Even so, a crowd of believers crowded outside the house where he was.
@@ -154,17 +154,17 @@ telling_medium: 'Our bishop Cyprian was executed by the sword, and afterward his
   In our own reading, the people''s favor was the way we saw God''s judgment at work.
 
 
-  Later, certain presbyters were renewing their old attack on him, so Cyprian wrote to us. These men had long hated him as bishop, he wrote, and that meant they hated our choice and God''s judgment too.
+  By 251 certain presbyters were renewing their old attack on him, so Cyprian wrote to us. These men had long hated him as bishop, he wrote, and that meant they hated our choice and God''s judgment too.
 
 
-  Another time, Cyprian and his fellow bishops told the churches of Legio, Asturica and Emerita that a bishop should be chosen in the presence of the people. That was how Sabinus had been made bishop there.'
+  In 257 Cyprian and his fellow bishops told the churches of Legio, Asturica and Emerita that a bishop should be chosen in the presence of the people. That was how Sabinus had been made bishop there.'
 telling_long: >-
   Our bishop Cyprian was executed by the sword, and afterward his deacon, Pontius, wrote the story of
   his life. There was too much to tell, he said, so he chose a single fact that was proof enough of the
   good Cyprian did.
 
 
-  Cyprian was chosen bishop of Carthage "by the judgment of God and the favour of the people."
+  In 248 Cyprian was chosen bishop of Carthage "by the judgment of God and the favour of the people."
   Yet he had only recently been baptized, and people considered him a novice, a beginner in the faith.
 
 
@@ -196,12 +196,12 @@ telling_long: >-
   the people's favor was the way we saw God's judgment at work.
 
 
-  Later, certain presbyters of our church plotted to keep Cyprian away from us and
+  Three years later, in 251, certain presbyters of our church plotted to keep Cyprian away from us and
   renewed their old attack on him. So he wrote a letter to us, the people. These men had long hated him
   as bishop, he said, and to him that meant they hated our choice and God's judgment as well.
 
 
-  Another time, Cyprian and his fellow bishops wrote to the churches of Legio, Asturica and Emerita. A bishop, they wrote,
+  In 257 Cyprian and his fellow bishops wrote to the churches of Legio, Asturica and Emerita. A bishop, they wrote,
   should be chosen in the presence of the people, who knew each man's life best and had watched his conduct.
   That was how Sabinus had been made bishop there. The whole community of believers gave their voice for
   him, and the assembled bishops gave their judgment.

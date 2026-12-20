@@ -36,6 +36,11 @@ sources:
     and Epistle LXXXI, "Xistus was martyred in the cemetery" with four deacons -- verified directly against
     the same file, lines 41184-41186
   license: public-domain
+- source_id: lpc.source.augustine-general-correspondence
+  locus: Letter XVI SS2-3, Maximus of Madaura to Augustine, in his own words, mocking the martyrs we honored,
+    the crowds at their tombs, and the God we claim to see among us in secret places -- verified directly
+    against cic/texts/npnf101_augustine-confessions-letters.xml, lines 23402-23430
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -52,8 +57,8 @@ positions:
   Demetrianus said many people around him were saying the same thing.
 tensions:
 - This is one neighbor's charge, reported and answered in our own bishop's words, not kept in a stranger's
-  own words. We still cannot tell you what an outsider would have found strangest about us, in his own
-  voice. Our bishop does not say that we hid in catacombs. He does speak of our hiding places and our dangers,
+  own words. We cannot rank what an outsider found strangest about us. One outsider, Maximus of Madaura,
+  did tell Augustine in his own letter what he mocked in us. Our bishop does not say that we hid in catacombs. He does speak of our hiding places and our dangers,
   and he prays that peace may soon be restored. He also wrote that Xistus was martyred in the cemetery,
   and four deacons with him. Whether Constantine corrupted what we were is a different matter. Augustine
   took up the charge behind it when a Donatist bishop said we had no business with kings.

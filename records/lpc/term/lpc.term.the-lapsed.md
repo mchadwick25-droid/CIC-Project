@@ -66,7 +66,7 @@ sources:
     at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 7855-7887. The same correspondence
     includes Epistles XX-XXI, two lay confessors' own first-person voices; Epistle XVI -- the confessors to
     Cyprian, 'we have granted peace'; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30385-30392;
-    Epistle LIV 15 -- the brethren murmur when those stained by sacrifices return, and 'Scarcely do I persuade
+    Epistle LIV 15 -- the brethren rejoice when the less guilty return and murmur when the violent, or those stained by sacrifices who are proud besides, return, and 'Scarcely do I persuade
     the people'; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 35064-35080; Epistle IX
     2 -- 'in smaller sins sinners may do penance for a set time'; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
     lines 29767-29772
@@ -93,8 +93,9 @@ senses:
   informational: 'What a persecution like this does is not kill a church outright -- it empties one at
     a table, one certificate at a time, and leaves the survivors in a room with the people who did not
     hold. Two demands arrive at once, and both are serious. The fallen ask to be let back in, and some confessors
-    grant them peace at once. Many brethren who stood murmur against taking them back as if nothing was
-    weighed. To say they
+    grant them peace at once. Our brethren rejoice when the less guilty come back. They murmur when
+    the violent come back, or those stained by sacrifices who are still proud. Our bishop can scarcely
+    persuade them to receive such men. To say they
     are finished would say a single hour under pressure decides a life. To let them straight back would
     say the hour was nothing. So neither is said: there is a road, it is walked in the open, and it ends
     inside. Our rules of penance already served for smaller sins. The lapsed brought a far graver case to that

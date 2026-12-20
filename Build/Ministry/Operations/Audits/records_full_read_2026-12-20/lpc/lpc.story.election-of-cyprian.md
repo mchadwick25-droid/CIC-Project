@@ -35,3 +35,22 @@ Derived from Story-Chunks/lpcstory001_election-of-cyprian.md, recast from third-
 
 ## Not settled
 - `use_note.years` (248 to 257) rests on the editor dates held above; it is a code-like field and was not changed.
+
+## Round 1 review fixes
+
+Dates 1-14 restored as at ff184f9a (`git diff ff184f9a`), keeping the pass's sound place change ("the churches of Legio, Asturica and Emerita" for "Spain", Ep. LXVII salutation, anf05 lines 37424-37436) and heart change:
+1. `telling`: "Cyprian was chosen bishop of Carthage" -> "In 248 Cyprian was chosen bishop of Carthage".
+2. `telling`: "Later, certain presbyters were renewing" -> "By 251 certain presbyters were renewing".
+3. `telling`: "Another time, Cyprian and his fellow bishops wrote to the churches of Legio, Asturica and Emerita." -> "In 257 Cyprian and his fellow bishops wrote to the churches of Legio, Asturica and Emerita."
+4. `events[1].line`: "By God's judgment and the people's favor, Cyprian was chosen ..." -> "In 248, by God's judgment and the people's favor, Cyprian was chosen ...".
+5. `events[5].line`: "Later, in a letter to us, the people, ..." -> "In 251, in a letter to us, the people, ...".
+6. `events[6].line`: "Cyprian and his fellow bishops wrote to the churches of Legio ..." -> "In 257 Cyprian and his fellow bishops wrote to the churches of Legio ...".
+7. `telling_short`: "Cyprian was chosen bishop of Carthage" -> "In 248 Cyprian was chosen bishop of Carthage".
+8. `telling_short`: "Later Cyprian wrote to us" -> "In 251 Cyprian wrote to us".
+9. `telling_medium`: "Cyprian was chosen" -> "In 248 Cyprian was chosen".
+10. `telling_medium`: "Later, certain presbyters" -> "By 251 certain presbyters".
+11. `telling_medium`: "Another time, Cyprian and his fellow bishops told the churches" -> "In 257 Cyprian and his fellow bishops told the churches".
+12. `telling_long`: "Cyprian was chosen" -> "In 248 Cyprian was chosen".
+13. `telling_long`: "Later, certain presbyters of our church plotted" -> "Three years later, in 251, certain presbyters of our church plotted".
+14. `telling_long`: "Another time, Cyprian and his fellow bishops wrote" -> "In 257 Cyprian and his fellow bishops wrote".
+No vendored text read contradicts these years. Whether they may be voiced is the project lead's open question (ruling 9, `use_note.years`, left for the lead).

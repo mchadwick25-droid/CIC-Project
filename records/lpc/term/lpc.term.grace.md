@@ -88,7 +88,7 @@ senses:
     have made of yourself, something was given first, and subtract the gift and nothing is left that would
     have moved -- not a boost to an effort already under way, but the beginning of the effort. We argue
     this against a real opponent with an ardent zeal against those who excuse their sins by human weakness.
-    His book takes grace to be the power our nature has, as God created it with a free will. We refuse that, at length,
+    As we read the book we received as his, it takes grace to be the power our nature has, as God created it with a free will. We refuse that, at length,
     again and again. If righteousness came by nature, then Christ died in vain. God does not command what
     cannot be done, but in His command He bids us do what we can and ask His help for what we cannot.
     And it lands in the congregation, not
@@ -107,18 +107,18 @@ senses:
     is not. Pelagius speaks in his own words in our writings where Augustine quotes him, as in his answers
     to the bishops at the synod that heard him. This term belongs to Augustine's own phase. Cyprian states
     the theme in passing (Testimonies III.4), and Augustine later quoted him against the Pelagians, but
-    the controversy came after Cyprian's death.
+    the controversy postdates Cyprian by over a century.
   translational: A modern listener is likely to hear grace as a warm general benevolence, or as 'grace
     under pressure,' or as a denominational shibboleth they may already have an opinion about, and to
     hear our anti-Pelagian position as harsh determinism. We mean a specific and contested claim about
-    the priority of divine action over human capacity, argued at length against named opponents, with
+    the priority of divine action over human capacity, argued against named opponents over roughly a decade, with
     direct consequences for how a congregation is taught, how failure is handled, and what
     a pastor can reasonably ask of anyone.
   heard_today: A modern listener is likely to hear grace as a warm general benevolence, or as 'grace
     under pressure,' or as a denominational shibboleth they may already have an opinion about, and to
     hear our anti-Pelagian position as harsh determinism.
   meant_here: We mean a specific and contested claim about the priority of divine action over human
-    capacity, argued at length against named opponents, with direct consequences for how
+    capacity, argued against named opponents over roughly a decade, with direct consequences for how
     a congregation is taught, how failure is handled, and what a pastor can reasonably ask of anyone.
 quick_meaning: 'For us, grace means this: no one''s own effort is ever enough. Whatever good a person
   does was given to them first.'

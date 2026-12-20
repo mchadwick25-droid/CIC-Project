@@ -24,7 +24,7 @@ confidence:
 sources:
 - source_id: lpc.source.cyprian-epistles
   locus: Epistle LIX (Oxford Ep. 62), section 3; English at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
-    lines 36072-36089; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 10888-10896
+    lines 36072-36089; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 10888-10896; the letter of these bishops on the captivity, section 1, lines 36009-36012; the same eight named among the bishops of Numidia in Ep. LXIX, lines 38004-38013, and Ep. LXXI, lines 38349-38352; Latin 'coepiscopos in Numidia praesidentes', Hartel line 14359
   license: public-domain
 retrieval:
   tier: 1
@@ -49,7 +49,7 @@ text: Finally, we give you the warmest thanks that you have wished us to be shar
   may.
 speaker_or_author: lpc.figure.cyprian
 license: verbatim
-modern_lens_note: "A modern listener may want the sum in today's money. Cyprian gives no such figure. What he says plainly is where it came from: the clergy and people of his own church. He thanks the bishops who wrote to him for the chance to give."
+modern_lens_note: "A modern listener may want the sum in today's money. Cyprian gives no such figure. What he says plainly is where it came from and where it went: the clergy and people of his own church gave it, and the bishops who wrote to him were to give it out there for the captives. He thanks these bishops of Numidia for the chance to give."
 modern_rendering: Finally, we give you our warmest thanks. You wanted us to share in your concern, and
   in so great and needed a work. You offered us fruitful fields in which to sow the seeds of our hope.
   We expect a harvest of the richest fruit from this heavenly work that brings salvation. So we have sent

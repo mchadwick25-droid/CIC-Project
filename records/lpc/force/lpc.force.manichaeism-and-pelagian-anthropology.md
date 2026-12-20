@@ -51,7 +51,7 @@ kind: ongoing
 description: >-
   Two rival systems pressed on this world. The first was Manichaeism, an organized system that Augustine
   belonged to for roughly nine years before his conversion. It remained a recurring target for him afterward.
-  The second was Pelagian teaching about human nature. Augustine labored against it for almost ten years,
+  The second was Pelagian teaching about human nature. The controversy over it ran through the 410s and 420s. Augustine labored against it for almost ten years,
   and it fills a corpus of thirteen works.
 
 
@@ -60,7 +60,7 @@ description: >-
   the Pelagian error.
 
 
-  This force drew out the world's fullest written teaching on grace and human incapacity. Augustine had
+  This force drew out much of the world's written teaching on grace and human incapacity. Augustine had
   taught grace before the controversy began. In his Confessions he had asked God to give what God commands,
   and Pelagius could not bear those words.
 

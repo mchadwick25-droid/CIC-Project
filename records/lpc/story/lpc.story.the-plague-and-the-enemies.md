@@ -87,7 +87,7 @@ telling: 'A dreadful plague broke out in our city and went from house to house, 
 absent_detail: Whether the persecutors themselves were among those helped is not something Pontius says
   one way or the other, and no text outside his own describes the relief operation at all. No pagan Carthaginian
   of ours left a word about being helped by us during this epidemic.
-modern_contrast: 'A modern listener may hear ''love your enemies'' as a maxim available anywhere. But the setting here is not found everywhere. It was said to a frightened congregation, in a city where the dead were left where they fell. It was said by a bishop who would himself be banished and later executed.'
+modern_contrast: 'A modern listener may hear ''love your enemies'' as a maxim available anywhere. But the setting here is not found everywhere. It was said to a frightened congregation, in a city where the dead were left where they fell. It was said by a bishop who would himself be banished, and executed a few years later.'
 heart: Pontius says that when plague struck and people put out their own, Cyprian taught us to love even our enemies. Then good was done to all people, not only to our own.
 events:
 - line: A dreadful plague broke out and carried off countless people every day.

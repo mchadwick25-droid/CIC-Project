@@ -56,7 +56,7 @@ description: >-
 
 
   Cyprian grieved over those who fell of their own accord. Many ran to the market-place before they were
-  even seized. The demand reached into each household. It sorted the congregation into those who had
+  even seized. The demand reached into households. It sorted the congregation into those who had
   stood and those who had not. Cyprian still counted the fallen among his brethren. He wrote that when
   the flock is wounded, it is the shepherd who is wounded most.
 

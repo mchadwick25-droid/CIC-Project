@@ -51,7 +51,7 @@ relations:
 name: The Donatist Schism
 kind: ongoing
 description: >-
-  Possidius tells that the Catholic Church in Africa had long lain low, while the Donatist party grew
+  The Donatist church was strong for most of the century between the two phases. Possidius tells that the Catholic Church in Africa had long lain low, while the Donatist party grew
   strong and held a large multitude of the Africans. It was still a live problem for the pastor through
   Augustine's years as bishop.
 

@@ -32,16 +32,21 @@ sources:
     "the ministrations are constantly distributed according to the quality of the men and their degrees"
   license: public-domain
 - source_id: lpc.source.augustine-on-the-catechising-of-the-uninstructed
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: On the Catechising of the Uninstructed, the whole work, written to the deacon Deogratias on teaching
+    beginners (cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23938-26841)
   license: public-domain
 - source_id: lpc.source.augustine-creedal-catechetical-works
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: A Treatise on Faith and the Creed; Concerning Faith of Things Not Seen; On the Creed, a sermon to
+    the catechumens, each the whole work (cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml,
+    lines 26842-28131, 28132-28695 and 30450-31037)
   license: public-domain
 - source_id: lpc.source.augustine-sermons-on-selected-lessons
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: Sermons on Selected Lessons of the New Testament, the whole body (cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml,
+    lines 9332-21762)
   license: public-domain
 - source_id: lpc.source.augustine-tractates-on-john-and-related-exegesis
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: Lectures or Tractates on the Gospel According to St. John, the whole work (cic/texts/npnf107_augustine-homilies-john-soliloquies.xml,
+    lines 455-13625)
   license: public-domain
 relations:
 - type: associated-with
@@ -79,8 +84,9 @@ description: >-
 
 
   It recurs in Augustine's sermons and his Tractates on John, in the works written to teach those preparing
-  for baptism, and in Cyprian's book on the Lord's Prayer. The pastor's office leans on it. But nothing else leans on it the way three concerns do: the pastor's office, the discipline of
-  penance, and keeping communion. It is the channel through which those concerns are taught and enforced.
+  for baptism, and in Cyprian's book on the Lord's Prayer. The pastor's office leans on it. Other concerns do not lean on it the way they lean on three others: the
+  pastor's office, the discipline of penance, and keeping communion. It is one channel through which the
+  pastor's office and penance are taught.
 
 
   Its power to shape believers is strong and direct. That is what the works for those preparing for baptism
@@ -92,7 +98,7 @@ description: >-
 
 
   It depends on a shared language to teach in: the Latin words for the faith that this world inherited.
-  It also connects to every outside pressure that kept bearing on the world. These are the Valerianic
+  It also connects to outside pressures that kept bearing on the world. Among them are the Valerianic
   persecution, the plague, the Donatist split, and the rival teachings of the Manichees and the Pelagians.
   This concern is one channel through which outside pressure reaches an ordinary believer. Often this
   world answers a crisis with teaching. The plague shows it. Cyprian wrote On the Mortality to his people.
@@ -101,7 +107,7 @@ description: >-
 manifestations:
 - 'the Sermons and Tractates on John: Augustine''s vast body of preaching and scripture commentary'
 - the catechetical works, written explicitly for converts and catechumens
-- 'De Mortalitate, Cyprian''s treatise for his people in the time of the plague: a pressure answered with
+- 'De Mortalitate, Cyprian''s treatise for his people in the time of the plague of c. 249-262: a pressure answered with
   teaching, and with shared care as well'
 classification: supporting
 ---

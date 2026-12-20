@@ -35,3 +35,9 @@ Grounded in Phase One §2, Doc_07 §7, and the Doc_09 §5 and §7 cross-check. C
 ## 6. Not settled
 
 - The Passio of Montanus and Lucius is written in the first person plural by imprisoned believers (lpc.source.passio-montani-et-lucii, attribution_status, Knopf lines 5632-5639). Its source record licenses chapter 8 only, and I did not read the rest, so it is not voiced here. If the lead extends that license, it may be a further exception for this record.
+
+## Round 1 review fixes
+
+- Finding 5, applied as worded (second option). statement. OLD: "Both of our own voices are otherwise bishops." NEW: "Our own two voices, Cyprian and Augustine, are bishops." Reason: after the Celerinus sentences, "otherwise" could be heard as about Celerinus. Readability of the whole statement FK 8.8 / FRE 63.6.
+- Finding 5, quote case, applied. statement and why_sources_cannot_answer. OLD: "how greatly did I weep in Thy hymns and canticles" NEW: "How greatly did I weep in Thy hymns and canticles". Passage: cic/texts/npnf101_augustine-confessions-letters.xml, Confessions IX.vi.14, line 13731: "How greatly did I weep in Thy hymns".
+- Ruling 2 (Passio of Montanus and Lucius): spoken sentence ruled supported; no change. License question left for the project lead.

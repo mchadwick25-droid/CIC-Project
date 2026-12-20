@@ -48,7 +48,7 @@ text: Since mindful of their conspiracy, and retaining that ancient venom agains
   their sacrilegious machinations with their accustomed craft.
 speaker_or_author: lpc.figure.cyprian
 license: verbatim
-modern_lens_note: "A modern listener may hear 'ancient venom' as ordinary rhetorical exaggeration against a rival. Cyprian's own point is more specific. He says the venom is aimed at his office as bishop, and that this means it is aimed at our suffrage and God's judgment. On his own reading, to reject him was to reject the people's choice and God's judgment."
+modern_lens_note: "A modern listener may hear 'ancient venom' as ordinary rhetorical exaggeration against a rival. Cyprian's own point is more specific. He says the venom is aimed at his office as bishop. So it is aimed at the people's suffrage and God's judgment. On his own reading, to reject him was to reject the people's choice and God's judgment."
 modern_rendering: For they have not forgotten their conspiracy. They still carry that old venom against
   my office as bishop, which means against your suffrage and against God's judgment. They are renewing
   their old attack on me, and once again they are starting their sacrilegious plots with their usual cunning.

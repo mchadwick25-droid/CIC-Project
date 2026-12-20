@@ -27,3 +27,13 @@ This is the text the term lpc.term.bishop-of-bishops cites; this record gives it
 ## Not settled
 - The code-like field use_note.years {from: 256, to: 256} carries the same year, which no ancient vendored passage gives (the ANF editor's heading says 258). Left as is per the rules on code-like fields.
 - The modern_lens_note sentence on the one episcopate rests on De Unitate 5 (lpc.source.cyprian-de-unitate), which the record's sources do not list. The sentence was not changed, so no locus was added.
+
+
+## Round 1 review fixes
+
+Dates 1 and 2: restored. Ruling on modern_lens_note: sources entry added.
+- Date 1, use_note.means. OLD (pass): "Cyprian tells a council of bishops at Carthage that none makes himself a bishop of bishops, and each has his own right of judgment." NEW (restored as before the pass, git diff ff184f9a): "At the council of 256, Cyprian says no bishop makes himself a bishop of bishops, and each has his own right of judgment." (FK 9.1 / FRE 69.1)
+- Date 2, retrieval.retrieve_when. OLD (pass): "participant asks what Cyprian said at the start of the council at Carthage" NEW (restored): "participant asks what Cyprian said at the start of the council of 256".
+- Date check: no ancient vendored text contradicts 256. The council preface, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 56851-56852, gives only "in the kalends of September". The ANF editor's own notes disagree with each other: the Proemium heading, lines 56835-56838, prints "a.d. 258", while an editor's note at line 38426 reads "In the year of Christ 256, a little after the seventh council". This conflict is for the lead.
+- Ruling (modern_lens_note "the episcopate is one undivided office rather than a hierarchy of ranks"): supported; sources entry added for lpc.source.cyprian-de-unitate, locus "On the Unity of the Church, section 5 (the episcopate one and undivided, each part held by each one for the whole); cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 42285-42291". Passage, lines 42285-42291: "prove the episcopate itself to be one and undivided ... The episcopate is one, each part of which is held by each one for the whole." Field text unchanged.
+- use_note.years (256) left for the lead (code-like field).

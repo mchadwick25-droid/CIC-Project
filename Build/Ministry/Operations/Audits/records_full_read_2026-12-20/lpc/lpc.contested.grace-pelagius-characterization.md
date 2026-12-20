@@ -26,3 +26,9 @@ Re-derived from Doc_03_Lexicon_Candidate_List.md's own row for 'grace' ([CT], 'R
 
 ## Not settled
 - `concedes` and the source locus state that the 'grace' count (1,798) is "by a wide margin, the single highest of any term in this world's own lexicon". That is a statistic about the project's lexicon, not a claim about the world; it was not recounted here.
+
+## Round 1 review fixes
+
+- Finding 10 (non-blocking). Applied as worded, with the earlier sentence's tense adjusted. held_against[2]. OLD: "...and then weighs Pelagius's own answers before judging (On the Proceedings of Pelagius 31)." NEW: "...and then weighed Pelagius's own answers. At the time he judged in Pelagius's favor (On the Proceedings of Pelagius 31). Later, reading Pelagius's books, he judged the reverse (On the Grace of Christ I.3)." Passages: cic/texts/npnf105_augustine-anti-pelagian-writings.xml, Proceedings 31, lines 9990-10000 ("Now, however, since he anathematizes those persons ... it is quite evident that he really means the grace which is preached in the Church of Christ"); Grace of Christ I.3, lines 10671-10676 ("is proved, notwithstanding, to hold, in the books which he has published on the freedom of the will ..."). Locus for both extended in the lpc.source.augustine-anti-pelagian-corpus entry.
+- Ruling on the 1,798 count: for the project lead; not acted on.
+- Body: already empty.

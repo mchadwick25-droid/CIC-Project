@@ -58,6 +58,20 @@ sources:
 - source_id: lpc.source.code-of-canons-of-the-african-church-419
   locus: whole work -- the institutional skeleton of this world's own conciliar life
   license: public-domain
+- source_id: lpc.source.prosper-epitoma-chronicon-mommsen1892
+  locus: under the consuls Theodosius XIII and Valentinian III, Augustine dies on the fifth day before
+    the Kalends of September, answering Julian's books amid the assaults of the besieging Vandals (cic/texts/prosper_chronica-minora-1-lat_mommsen1892.txt,
+    lines 54201-54208)
+  license: public-domain
+- source_id: lpc.source.morin-sermones-post-maurinos-reperti
+  locus: the Christmas sermon restored to Optatus of Milevis from an old Fleury manuscript, shown to be his
+    by Capelle; a fourth-century African Easter sermon its editor thought might be Optatus's (cic/texts/augustine_sermones-post-maurinos-reperti-lat_morin1930.txt,
+    lines 32679-32681, 56031-56034 and 58971-58975)
+  license: public-domain
+- source_id: lpc.source.monceaux-histoire-litteraire-tome1
+  locus: the old ground of Punic and Berber devotions (cic/texts/monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt,
+    line 2595)
+  license: public-domain
 relations: []
 time_window:
   start: 246
@@ -89,13 +103,15 @@ horizon: 'The formation of ordinary Latin North African Christianity, c. 246-430
 
   The world begins with Cyprian''s conversion and his rise to be bishop of Carthage (c. 246-249). The
   congregation acclaimed him, over the recorded opposition of five presbyters. The world closes with the
-  Vandal siege of Hippo in 430. Augustine fell ill in the third month of the siege, and died in the city
-  while the siege went on. The siege was a real break in this world''s life, of the same kind as the one
+  Vandal siege of Hippo in 430. Augustine fell ill in the third month of the siege. He died in the city
+  on 28 August 430, while the siege went on. The chronicler Prosper gives that day. The siege was a real break in this world''s life, of the same kind as the one
   that opens it.
 
 
   The century between the two bishops (258-391) is a silence in our own pastoral voice. That holds for
-  the writings of ours that we have read. Those years are told elsewhere, but not in our own pastoral
+  the writings of ours that we have read. One sermon in our collections, perhaps more, has been restored
+  by modern editors to Optatus of Milevis, a bishop of those years. We have not weighed it, so the silence
+  may not be complete. Those years are told elsewhere, but not in our own pastoral
   voice.
 
 
@@ -216,7 +232,8 @@ thinness: >-
 
 
   The 133 years from 258 to 391 are a silence in our own pastoral voice, so far as we have read our writings.
-  We do not fill that silence with the words
+  One sermon in our collections, perhaps more, has been restored by modern editors to Optatus of Milevis,
+  and we have not weighed it. We do not fill that silence with the words
   of the neighboring Donatist church. Nor do we make the silence a subject for commentary.
 
 
@@ -236,7 +253,9 @@ thinness: >-
 cautions: "1) Resting on two bishops is a real limit, but our bishops speak in their own words, at enormous\
   \ length, not through opponents. What is thin is the writing of anyone who was not a bishop. Do not\
   \ mistake Augustine's dominance as a bishop for the whole of this world's voice.\n\n2) From Cyprian's\
-  \ death in 258 to Augustine's ordination in 391, we have read no pastoral voice of our own. Never tell\
+  \ death in 258 to Augustine's ordination in 391, we have read no pastoral voice of our own. One sermon\
+  \ in our collections, perhaps more, has been restored by modern editors to Optatus of Milevis, and we\
+  \ have not weighed it. Never tell\
   \ the church's story of those years except as Augustine's own later view, given as his and dated to\
   \ when he wrote it. Augustine's own account of his life from 386 to 391 is ours, and may be told. Other\
   \ texts from those years, such as Optatus's polemic, council canons and imperial law, are not our pastoral\
@@ -250,8 +269,8 @@ cautions: "1) Resting on two bishops is a real limit, but our bishops speak in t
   \ It is not our own word for describing Cyprian's congregation. That holds however closely it seems\
   \ to fit.\n\n4) The relationship to state power runs in three phases, not two, and it is never one fixed\
   \ label. Cyprian never asks for state power at all. Augustine's view develops over time. First, by his\
-  \ own later account, he held an early opinion against any coercion. Then, before the laws that compelled\
-  \ were sent into Africa, he joined in seeking legal protection in a real but narrow way, arguing for\
+  \ own later account, he held an early opinion against any coercion. Then, early in his time as bishop, before\
+  \ the laws that compelled were sent into Africa, he joined in seeking legal protection in a real but narrow way, arguing for\
   \ it though in the event it was not granted. Later still, he gave a sustained defense of broader compulsion\
   \ that was already in force. Never compress this into 'present but late.'\n\n5) Two imperial laws are\
   \ easily confused. The fine at Codex Theodosianus XVI.5.21 (392) is not the same provision as XVI.5.52\
@@ -263,7 +282,7 @@ cautions: "1) Resting on two bishops is a real limit, but our bishops speak in t
   \ must yield to a plenary council of the whole Christian world. Even an earlier plenary council can\
   \ be corrected by a later one. These are real, substantial differences, and they are not considered\
   \ fully closed. Our view that the two bishops form one strand could be reopened on exactly this point.\n\
-  \n7) The question of De Unitate's two versions is unresolved. Chapters 4-5 of De Unitate are in our\
+  \n7) The question of De Unitate's two versions is unresolved. Chapter 4 of De Unitate is in our\
   \ hands in two versions. One, the 'Primacy Text', reads more favorably toward Roman primacy. Nothing\
   \ in our own account here rests on which version came first.\n\n8) We do not draw on Optatus. His Against\
   \ the Donatists is Catholic polemic against the Donatists. It does not show this world's ordinary pastoral\
@@ -311,7 +330,7 @@ thin_topics:
   - linguistic substrate culture
   note: >-
     Our writings overwhelmingly carry the literate, Latin-trained voice of bishops. How deeply the older
-    Punic culture shaped ordinary congregational life is a question we cannot answer.
+    Punic and Berber culture shaped ordinary congregational life is a question we cannot answer.
 - keywords:
   - women's own words
   - female interior life
@@ -343,7 +362,9 @@ thin_topics:
   - what happened between Cyprian and Augustine
   - the documentary silence
   note: >-
-    A 133-year silence in our own pastoral voice, so far as we have read. Never fill this silence from the neighboring Donatist church, and never
+    A 133-year silence in our own pastoral voice, so far as we have read. One sermon in our collections,
+    perhaps more, has been restored by modern editors to Optatus of Milevis, and we have not weighed it.
+    Never fill this silence from the neighboring Donatist church, and never
     treat the silence itself as a subject for comment.
 - keywords:
   - liturgical rite's own form

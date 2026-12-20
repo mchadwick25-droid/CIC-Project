@@ -51,7 +51,7 @@ relations:
 name: Augustine's Engagement with Cyprian's Conciliar Acts
 kind: ongoing
 description: >-
-  Augustine read the ruling on rebaptism made by Cyprian's council at Carthage, and argued at length that
+  Augustine read the ruling on rebaptism made by Cyprian's council of 256, and argued at length that
   it was wrong. He did this in On Baptism, Against the Donatists.
 
 
@@ -66,7 +66,7 @@ description: >-
 
 
   This engagement gives Augustine's account of what councils can decide: a council which follows can
-  correct an earlier one. It tests, across the long gap between the two bishops, whether communion can
+  correct an earlier one. It tests, across the 133 years between the two bishops, whether communion can
   hold despite disagreement. It also reopens the question of whether sacraments are valid outside the
   church's boundary.
 
@@ -80,7 +80,7 @@ description: >-
 manifestations:
 - '"[E]ven of the plenary Councils, the earlier are often corrected by those which follow them" (Augustine,
   On Baptism, Against the Donatists)'
-- Augustine reading the rebaptism ruling of Cyprian's council at Carthage and arguing at length that
+- Augustine reading the rebaptism ruling of Cyprian's council of 256 and arguing at length that
   it was wrong
 matrix_cell: 2B
 ---

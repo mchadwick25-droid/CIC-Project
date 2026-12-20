@@ -36,3 +36,8 @@ Grounded directly in Permanent Prompt line 21 and Phase One §2, and cross-confi
 - Bruns's vendored file carries the Council of Carthage under Gratus (c. 345-348) and the council under Genethlius, our own bishops' pastoral rulings from inside this span. The Bruns source record (lpc.source.bruns-codex-canonum-ecclesiae-africanae) names its work as the 419 Codex and says the other councils bound in the scan are "not separately cataloged", so I did not voice them. A possible new source record or an extended license for the lead.
 - lpc.source.optatus-against-the-donatists is marked named-not-rechecked and "NOT drawn on for a specific claim". This record now draws on it, with the lines read and given above. The lead may want that source record's divergence note updated (outside my assigned files).
 - The years 258 and 391 are kept. 258 matches the Acta's consular date (Tusco et Basso); 391 for Augustine's ordination has no year in Possidius or another vendored primary text I found; it is modern dating.
+
+## Round 1 review fixes
+
+- Finding 4 (and ruling 4), applied as worded. statement, last sentence. OLD: "It means this account gives few pastor's words of our own for them." NEW: "It means this account gives few words from our own pastors for those years." Class: grammar only; the claim ("few", not "none") is unchanged. Passage: cic/texts/optatus_against-the-donatists.txt, Book I.IV, line 67: "Parmenian our brother ... Since they are unwilling to be in communion, as we are, with |8 the whole body of Bishops"; Book II.III, line 837: "Siricius, who to-day is our colleague".
+- Rulings 4 (Gratus's council, Optatus divergence note) and 5 (258 and 391): left for the project lead. Dates unchanged.

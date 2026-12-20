@@ -31,3 +31,7 @@ No body text removed (record unchanged).
 - `dates.display` (not changed in this pass) carries "converted 386, baptized 387" and "395/396" and "died 430". Possidius gives no year numbers; the years come from Weiskotten's notes or other works, not from a passage with a source record cited here. Flagged for the project lead.
 - `names[1]` reads "Augustinius of Hippo Regius"; likely a spelling slip for "Augustinus". Names are not changed in this pass.
 - `citation_specificity: A` with locus "the whole Vita Augustini": the passages are found (above), but the locus is not exact.
+
+## Round 1 review fixes
+
+- N6 (`names[1].name`, "Augustinius of Hippo Regius, presbyter 391, bishop 395/396-430"; proposed "Augustine of Hippo Regius, ..."): declined here. `names` is a code-like field the brief leaves for the project lead. Record not edited; body left as it is.

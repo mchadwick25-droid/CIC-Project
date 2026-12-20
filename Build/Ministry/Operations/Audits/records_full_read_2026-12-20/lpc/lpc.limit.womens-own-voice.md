@@ -29,3 +29,15 @@ No body text removed (record unchanged).
 ## 6. Not settled
 
 None.
+
+## Round 1 review fixes
+
+- Finding 8 (optional), applied in other words. statement. ADDED after "That holds in our early years and our later ones.": "Augustine did read an account of the martyr Perpetua's dreams. He says it may be her own, or may be another's." The reviewer's "older account" was not used: no vendored text with an lpc source record dates the Passion of Perpetua; the date rests only on a source record's divergence_note. Held: "older"; needs a vendored passage that dates Perpetua's martyrdom before 246. Passages: cic/texts/npnf105_augustine-anti-pelagian-writings.xml, On the Soul and its Origin, Book I, Chapter 12, line 14379: "nor does the saint herself, or whoever it was that wrote the account, say that the boy ... died without baptism"; Book IV, Chapter 26, line 15774: "St. Perpetua, for instance, seemed to herself in dreams to be wrestling with an Egyptian". Added a sources entry (lpc.source.augustine-anti-pelagian-corpus) with those lines.
+- use_note.status: reviewed to provisional (statement changed).
+- Body: this record was left unchanged by the pass, so the body rule applies now. Body cut from the record.
+
+### Removed body (verbatim)
+
+```
+Grounded in Doc_09_Story_Inventory.md §7 item 4 (checked directly for its own cross-phase claim rather than assumed from a Cyprian-phase-only summary) and Doc_02_Source_Ecology.md §6. demo_tag: exclude -- this record shares cell F6-P with lpc.demo.compel-three-phase (B-7); its own framing vocabulary, which names what our record lacks, risks false-tagging as a citable candidate for a demonstration about an unrelated topic (Augustine's coercion doctrine), the same collision risk pahc.limit.womens-own-words's own precedent names and excludes for. Distinguished from lpc.limit.the-lapsed-own-account: narrower (named women specifically, cross-phase) rather than the lapsed as a class.
+```

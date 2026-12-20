@@ -27,3 +27,11 @@ Taken from Doc_08 §3 Force 1B-3 (Cell 1B, Initiating/Internal). relations[] car
 
 ## Not settled
 - confidence.divergence_note (not a spoken field; not changed) says no lpc.source.tertullian-* record exists. lpc.source.tertullian-de-pudicitia now exists and is vendored.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/lpc_full_read_review_round1_part1_2026-12-20.md. Base for dates: ff184f9a.
+
+- Finding 9 (non-blocking), applied in other words, to avoid naming Tertullian of Carthage twice in a row. description. OLD: "Before our years begin, North African Latin Christianity already had its own writers. Tertullian of Carthage wrote before Cyprian, and argued against the heretics of his day." NEW: "Before our years begin, North African Latin Christianity already had a writer of its own, Tertullian of Carthage. He wrote before Cyprian, and argued against the heretics of his day." Passages: cic/texts/optatus_against-the-donatists.txt, I.9, line 139: "by Tertullian of Carthage, and by other champions of the Catholic Church"; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, Reply to Faustus XIII.4, line 5571: "this heresy began not only after Tertullian, but after Cyprian".
+- Ruling 5 (stale divergence_note): left for the project lead; not changed.

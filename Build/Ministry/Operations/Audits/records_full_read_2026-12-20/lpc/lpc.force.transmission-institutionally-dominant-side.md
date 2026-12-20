@@ -27,3 +27,7 @@ No body text removed (record unchanged).
 
 ## Not settled
 - The `sources[].locus` values still read "see this record's own body text", and the body gives no passage. Exact loci are listed above if the project lead wants them filled in a later pass; I did not edit an otherwise sound record to add them.
+
+## Round 1 review fixes
+
+Review: lpc_full_read_review_round1_part2_2026-12-20.md, second read: no faulty sentence found; no change, body left alone. Placeholder loci ("see this record's own body text") are left for the lead (item 9).

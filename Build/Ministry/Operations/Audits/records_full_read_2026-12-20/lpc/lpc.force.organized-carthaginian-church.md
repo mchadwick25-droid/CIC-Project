@@ -30,3 +30,11 @@ Taken from Doc_08 §3 Force 1B-1 (Cell 1B, Initiating/Internal). relations[] car
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+
+Review: lpc_full_read_review_round1_part2_2026-12-20.md.
+
+### Date restored
+- `manifestations[0]`: OLD (pass) "councils of dozens of bishops, such as the one at Carthage that ruled on the baptism of heretics"; OLD (base ff184f9a) "councils of dozens of bishops, including the council of 256"; NEW "councils of dozens of bishops, such as the council of 256 at Carthage that ruled on the baptism of heretics". The year goes back and the pass's sound wording stays (Seventh Council, anf05 lines 56853-56862).
+- Contradiction check: the ANF editor's heading gives "a.d. 258" (anf05 lines 56836-56840). That is an editor's heading, not a primary text, so it does not contradict 256. The 256 vs 258 question is left for the lead.

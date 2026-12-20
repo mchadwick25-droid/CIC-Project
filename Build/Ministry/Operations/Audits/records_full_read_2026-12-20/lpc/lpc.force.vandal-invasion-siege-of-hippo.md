@@ -27,3 +27,7 @@ Taken from Doc_08 §3 Force 3A-1 (Cell 3A, Ending/External). relations[] carries
 
 ## Not settled
 None beyond the divergence note wording above.
+
+## Round 1 review fixes
+
+Review: lpc_full_read_review_round1_part2_2026-12-20.md. No finding names a fix for this record; no change. The "Gallic" wording in `divergence_note` is left for the lead.

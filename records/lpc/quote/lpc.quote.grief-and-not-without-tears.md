@@ -8,7 +8,7 @@ register: emic
 canon_cells:
 - F5-P
 use_note:
-  means: "In reply to eight bishops he names, Cyprian says he read of captives with great grief and tears."
+  means: "In reply to eight bishops of Numidia, Cyprian says he read of captives with great grief and tears."
   not_for:
     - "a claim about who took the captives or where"
     - "a claim that the opening is only a formal greeting"
@@ -24,7 +24,7 @@ confidence:
 sources:
 - source_id: lpc.source.cyprian-epistles
   locus: Epistle LIX (Oxford Ep. 62), section 1; English at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
-    lines 36009-36012; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 10802-10805
+    lines 36009-36012; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 10802-10805; the same eight named among the bishops of Numidia in Ep. LXIX, lines 38004-38013, and Ep. LXXI, lines 38349-38352; Latin 'coepiscopos in Numidia praesidentes', Hartel line 14359
   license: public-domain
 retrieval:
   tier: 2
@@ -44,7 +44,7 @@ text: With excessive grief of mind, and not without tears, dearest brethren, I h
 speaker_or_author: lpc.figure.cyprian
 license: verbatim
 modern_lens_note: 'A modern listener may hear this as a formal opening. It is the first thing Cyprian
-  says to the eight bishops he names, before any argument: he read their news of captured brothers and
+  says to the eight bishops of Numidia, before any argument: he read their news of captured brothers and
   sisters in grief and in tears.'
 modern_rendering: With great grief of mind, and not without tears, dearest brothers, I have read your
   letter. You wrote it to me out of your loving concern, about the captivity of our brothers and sisters.

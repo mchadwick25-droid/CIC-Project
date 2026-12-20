@@ -31,3 +31,10 @@ Taken from Doc_08 §3 Force 2A-3 (Cell 2A, Ongoing/External). relations[] carrie
 
 ## Not settled
 - None.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/lpc_full_read_review_round1_part1_2026-12-20.md. Base for dates: ff184f9a.
+
+- Dates item 7 restored, span only, in a sentence of its own ahead of the pass's Possidius sentence (which stays). OLD: "Possidius tells that the Catholic Church in Africa had long lain low" NEW: "The Donatist church was strong for most of the century between the two phases. Possidius tells that the Catholic Church in Africa had long lain low". "Strong" rests on Possidius ch. VII, cic/texts/possidius_vita-augustini_weiskotten1919.txt lines 2056-2059: "while the heretics were gaining strength, especially the rebaptizing Donatist party which comprised a large multitude of the Africans"; the span is the restored date. The old "dominant across large parts" was not restored, as the review rules.

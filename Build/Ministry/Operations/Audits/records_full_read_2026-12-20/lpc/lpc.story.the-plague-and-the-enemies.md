@@ -28,3 +28,7 @@ Derived from Story-Chunks/lpcstory002_the-plague-and-the-enemies.md, recast into
 
 ## Not settled
 Nothing.
+
+## Round 1 review fixes
+
+- Date 21 (`modern_contrast`). OLD (after pass): "It was said by a bishop who would himself be banished and later executed." NEW: "It was said by a bishop who would himself be banished, and executed a few years later." The base words "executed a few years later" restored; the pass's supported "banished" kept (Pontius 11, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, line 28000: "Banishment followed these actions"). "and later" dropped so "later" is not said twice. Field FK 7.8, FRE 64.2.

@@ -8,7 +8,7 @@ register: emic
 canon_cells:
 - F1-I
 use_note:
-  means: "Cyprian tells a council of bishops at Carthage that none makes himself a bishop of bishops, and each has his own right of judgment."
+  means: "At the council of 256, Cyprian says no bishop makes himself a bishop of bishops, and each has his own right of judgment."
   not_for:
     - "a claim that it is an early anti-papal manifesto"
     - "a claim that it states a modern principle of separated powers among equal branches"
@@ -30,13 +30,17 @@ sources:
   locus: Augustine's own three independent quotations of the identical proposition while arguing against
     it at length; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 11292, 11626, 12207
   license: public-domain
+- source_id: lpc.source.cyprian-de-unitate
+  locus: On the Unity of the Church, section 5 (the episcopate one and undivided, each part held by each
+    one for the whole); cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 42285-42291
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
   - participant asks whether one bishop could overrule another
   - participant asks about church government, councils, or the origins of papal authority
   - participant asks how disputes between bishops were settled
-  - participant asks what Cyprian said at the start of the council at Carthage
+  - participant asks what Cyprian said at the start of the council of 256
   prefer_instead:
   - participant is asking about a bishop's own authority over his own congregation rather than about bishops'
     authority over each other -- ask about the flock instead

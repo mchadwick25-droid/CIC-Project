@@ -19,3 +19,8 @@ Acta Proconsularia of Cyprian, 5.1. Latin in Gebhardt's edition at cic/texts/geb
 
 ## Not settled
 The Pontius passage that decides the change is cited only here; the record's sources list the Acta alone, and no Pontius source entry was added, to stay within scope.
+
+
+## Round 1 review fixes
+
+Ruling: the not_for line 'a claim that Pontius quotes this cry' was found supported (Life 18, lines 28267-28276); no sources entry needed. No edit in this round.

@@ -36,3 +36,11 @@ Taken from Doc_08 §3 Force 1A-1 (Cell 1A, Initiating/External). relations[] car
 
 ## Not settled
 - The `name` field, which I may not change, reads "The Decian Persecution and the *libelli* System (250)". The year 250 and the name Decius rest on the ANF editor's notes, not on Cyprian's text.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/lpc_full_read_review_round1_part1_2026-12-20.md. Base for dates: ff184f9a.
+
+- Finding 8 (non-blocking), applied as worded. description. OLD: "The demand reached into each household." NEW: "The demand reached into households." Passage: cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, Epistle LI 13, lines 33683-33686: "has protected his wife and his children, and his whole family, by himself undergoing the danger; one who has compelled his inmates or friends to the crime".
+- Ruling 1 (name field "(250)" and "Decian"): left for the project lead; not changed.

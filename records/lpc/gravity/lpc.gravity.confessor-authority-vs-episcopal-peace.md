@@ -84,7 +84,7 @@ description: >-
   Lapsis show both sides. Neither side depends on a rival's telling.
 
 
-  The forces around it hold the tension in place. The Decian persecution put confessors in one congregation
+  The forces around it frame the tension. The Decian persecution put confessors in one congregation
   on a mass scale. Their claim was not new: Tertullian, in On Modesty, already tells of sinners who ask
   imprisoned martyrs for peace. The Valerianic persecution ended the phase in which the tension
   appears. The confessors' claim is itself a force. All three forces belong

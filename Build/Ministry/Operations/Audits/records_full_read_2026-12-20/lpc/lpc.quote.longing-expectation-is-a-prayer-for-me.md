@@ -19,3 +19,8 @@ Named directly in the Permanent Prompt's own 'what our own life actually gave us
 
 ## Not settled
 text mismatch to report (not fixed, per the quote rule): the record's text begins "But now I imagine"; the vendored line reads "but now I imagine" in the middle of a sentence (line 9398). Capitalization only; every other character matches.
+
+
+## Round 1 review fixes
+
+Ruling on the capital 'But' in text: left for the lead (transcription convention). No edit in this round.

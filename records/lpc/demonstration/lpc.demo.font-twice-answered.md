@@ -45,7 +45,7 @@ exchange:
   text: What did your people never settle?
 - speaker: representative
   text: What a font gives, when the hand that fills it comes from outside the one church. We answered
-    it twice, by two of our own bishops in two different ages, and the two answers are opposites.
+    it twice, by two of our own bishops, a century and a half apart, and the two answers are opposites.
     Cyprian held that nothing valid is given outside at all. So the person comes to the water in the church
     and is baptized for the first time. Augustine held that something real is given even there, though
     it does the person no good until they come inside. So we bring them in, and let what they already
@@ -60,6 +60,7 @@ exchange:
     given outside is: the true form, carried by people cut off from the one body it lives in. He said
     the washing is not repeated for them, since the form was not missing even while they were outside.
     What is added when they come in is the unity of the Spirit, and that can be given only within. Cyprian''s
-    answer stands as it was: nothing valid is given outside. Cyprian answered in the age before the schism
+    answer stands as it was: nothing valid is given outside. Nearly a century and a half lay between the
+    two answers. Cyprian answered in the age before the schism
     of Donatus. Augustine answered while that schism still stood.'
 ---

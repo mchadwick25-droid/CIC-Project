@@ -26,3 +26,6 @@ Derived from Doc_06 §2.3 and Lexicon-Chunks/lpclex018_libellatici-sacrificati.m
 
 ## Not settled
 - None.
+
+## Round 1 review fixes
+- No finding, date or ruling names this record. No change.

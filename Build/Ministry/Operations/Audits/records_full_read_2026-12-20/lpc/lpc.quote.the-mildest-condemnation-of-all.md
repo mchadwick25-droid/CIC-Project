@@ -20,3 +20,14 @@ Augustine, On the Merits and Forgiveness of Sins, Book I, chapter 21 (XVI in the
 
 ## Not settled
 None.
+
+
+## Round 1 review fixes
+
+Review file: Build/Ministry/Operations/Audits/lpc_full_read_review_round1_part9_2026-12-20.md.
+
+Finding 4 (non-blocking), applied in other words. Field modern_lens_note, third sentence.
+- Old words: "He says that a man who teaches they will not be condemned"
+- New words: "He says that one who teaches they will not be condemned"
+- Why other words: "anyone" dropped the field's Flesch Reading Ease to 58.4; "one" keeps the source's breadth and scores FRE 60.2.
+- Passage: cic/texts/npnf105_augustine-anti-pelagian-writings.xml, line 2558: "That person, therefore, greatly deceives both himself and others, who teaches that they will not be involved in condemnation".

@@ -33,3 +33,9 @@ Re-derived from Doc_06 SS2.1 (lpclex006, Tier 1, G6 Primary -- 'the question on 
 
 ## Not settled
 - None.
+
+## Round 1 review fixes
+- Finding 1 (over-shrink), senses.informational. Old: "In Augustine's own town two congregations stand divided, and he hopes they may become one. The question tests communion..." New: adds after "one." the sentence "The other side has its own bishops and councils, in Hippo and in other towns." Applied as worded. Passages: cic/texts/npnf101_augustine-confessions-letters.xml, Letter XXXIV, lines 26275-26277: "that I should rather go to Constantina, ... because in that town his party was more numerous; or that I should go to Milevis, because there, as they say, they are soon to hold a council"; Letter XXXIV 6, lines 26287-26288 (of Proculeianus in Hippo): "him, who calls himself a bishop of so many years’ standing"; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, The Correction of the Donatists 7 (30), line 19664: "the conference and disputation which took place between us and their bishops at Carthage". Loci added: Letter XXXIV lines 26275-26277 and 26287-26288 on the general-correspondence source entry; new source entry lpc.source.augustine-correction-of-the-donatists, line 19664.
+- Date 5, plain_meaning. Old (pass): "first with Cyprian and later with Augustine." New (restored from ff184f9a): "a century and a half apart."
+- Date 6, senses.informational. Old (pass): "The other answer came later, from a man arguing against that very ruling." New (restored from ff184f9a): "The other answer came a century and a half later, from a man arguing against that very ruling."
+- No vendored ancient text contradicts either span; whether such spans may be voiced is left for the project lead.

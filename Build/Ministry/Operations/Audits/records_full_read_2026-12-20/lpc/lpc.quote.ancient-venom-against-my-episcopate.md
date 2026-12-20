@@ -26,3 +26,11 @@ The passage is Ep. XXXIX, not Ep. XL; lpc.source.cyprian-epistles's divergence_n
 
 ## Not settled
 - Text field begins 'Since' where the vendored line reads 'since' (mid-sentence). The removed body said a transcription convention allows this; the quote text was not changed.
+
+
+## Round 1 review fixes
+
+Finding 7 (non-blocking): applied in other words. The reviewer's sentence ("...and so at the people's suffrage and God's judgment.") put the field at FRE 59.7, under the floor, so it is split in two.
+- modern_lens_note. OLD: "He says the venom is aimed at his office as bishop, and that this means it is aimed at our suffrage and God's judgment." NEW: "He says the venom is aimed at his office as bishop. So it is aimed at the people's suffrage and God's judgment." (field FK 7.4 / FRE 62.3)
+- Passage: cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, Ep. XXXIX 1, lines 32372-32374: "that ancient venom against my episcopate, that is, against your suffrage and God's judgment".
+Ruling on the capital "Since" in text: left for the lead; text not touched.

@@ -30,3 +30,11 @@ Taken from Doc_08 §3 Force 2A-4 (Cell 2A, Ongoing/External). relations[] carrie
 
 ## Not settled
 - None.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/lpc_full_read_review_round1_part1_2026-12-20.md. Base for dates: ff184f9a.
+
+- Finding 3 (blocking), applied as worded. description. OLD: "This force drew out the world's fullest written teaching on grace and human incapacity." NEW: "This force drew out much of the world's written teaching on grace and human incapacity." Passage: cic/texts/possidius_vita-augustini_weiskotten1919.txt ch. XVIII, lines 3003-3005: "against these he labored for almost ten years, writing and publishing many books".
+- Dates item 10 restored, keeping the pass's sound Possidius sentence. OLD: "Augustine labored against it for almost ten years, and it fills a corpus of thirteen works." NEW: "The controversy over it ran through the 410s and 420s. Augustine labored against it for almost ten years, and it fills a corpus of thirteen works."

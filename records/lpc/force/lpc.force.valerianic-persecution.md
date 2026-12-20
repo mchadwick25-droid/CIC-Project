@@ -41,7 +41,7 @@ description: >-
   in part from the Acta Proconsularia.
 
 
-  The thing had not finished with them. The man who had spent years deciding what to do with those
+  The thing had not finished with them. The man who had spent seven years deciding what to do with those
   who failed the first test was taken by the second. He did not fail it.
 
 

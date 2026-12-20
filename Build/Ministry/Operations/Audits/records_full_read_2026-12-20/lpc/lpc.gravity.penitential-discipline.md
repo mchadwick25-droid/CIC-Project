@@ -39,3 +39,7 @@ Taken from Doc_04 §3 (Candidate 2). relations[] carries the gravity<->gravity e
 
 - Description uses "we/our" in an etic record; left as is.
 - "The Decian persecution" as a label rests on Prosper's chronicle (later teller), lines 51135-51137 of cic/texts/prosper_chronica-minora-1-lat_mommsen1892.txt; Prosper is not among this record's sources.
+
+## Round 1 review fixes
+
+- No finding. Ruling 4 ("The Decian persecution" as a label) ruled FAIR; no change. Ruling 8 (we/our voice in an etic record): left for the project lead.

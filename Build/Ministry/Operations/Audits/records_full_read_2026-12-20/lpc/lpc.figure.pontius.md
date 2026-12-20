@@ -29,3 +29,7 @@ No body text removed (record unchanged).
 
 - `dates.display` (not changed) calls the work "the first Christian biography" and gives "258". No passage of this world supports "first"; flagged.
 - Locus "the whole Life and Passion" is not exact.
+
+## Round 1 review fixes
+
+- Ruling 13 (`dates.display`, "the first Christian biography"): ruled a ranking no text supports (Jerome, De viris illustribus 68, gives none), but `dates` is not spoken and is left for the project lead. Record not edited.

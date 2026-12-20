@@ -28,3 +28,10 @@ This is an authored exemplar, not an observed turn.
 
 ## Not settled
 - The world_core record carries the same gap as "Nearly a century and a half later" in `formation_logic`, as part of its date frame; see the world_core notes.
+
+## Round 1 review fixes
+
+- Date to restore 1, exchange[1].text. OLD (this pass): "by two of our own bishops in two different ages, and". NEW: "by two of our own bishops, a century and a half apart, and" (the words as they stood at ff184f9a). Restored under the dates rule pending the project lead's ruling. No vendored text contradicts the span; the reviewer searched all cic/texts files for "century and a half" and found no primary text giving it, which is why it is a date-frame question for the lead.
+- Date to restore 2, exchange[3].text. OLD (this pass): "...nothing valid is given outside. Cyprian answered in the age before the schism of Donatus." NEW: "...nothing valid is given outside. Nearly a century and a half lay between the two answers. Cyprian answered in the age before the schism of Donatus. Augustine answered while that schism still stood." The restored sentence is the base wording; the pass's two sentences on the ages stay beside it (Letter XCIII SS35, cic/texts/npnf101_augustine-confessions-letters.xml, lines 38830-38835).
+- Finding 11 (consistency with the world_core's "Nearly a century and a half later" and "A century later"): settled by the two restorations; the records now agree. If the lead rules against editor-only spans, the world_core lines must change the same way.
+- Body: already empty.

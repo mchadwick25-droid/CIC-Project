@@ -26,3 +26,8 @@ Re-derived from Doc_03 Section A (candidate roster, Tier 2 -- 'supporting and di
 
 ## Not settled
 - divergence_note and senses.evidential give counts of plebs (three in the English edition, 89 in Hartel) in unspoken build fields; not recounted.
+
+## Round 1 review fixes
+- Finding 5 (blocking), senses.translational and senses.meant_here. OLD: "Its voice works within our custom, with the nearby bishops gathered, and it can still be refused." NEW: "When a bishop is chosen, its voice works within our custom, with the nearby bishops gathered. It can still be refused." Applied as worded. Passage: cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 37556-37561 (Epistle LXVII 5): "that for the proper celebration of ordinations all the neighbouring bishops of the same province should assemble with that people for which a prelate is ordained. And the bishop should be chosen in the presence of the people". Against the wider scope: cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 1803-1817 (Possidius IV), a presbyter's call where the people "brought him to the bishop to be ordained".
+- Date restored, senses.informational. OLD (after pass): "At Hippo the people wanted a particular". NEW (as at ff184f9a): "At Hippo in 411 the people wanted a particular". The year stands on the NPNF editor's heading "(a.d. 411.)" (cic/texts/npnf101_augustine-confessions-letters.xml, line 44463); no vendored text contradicts it. Restored pending the project lead's ruling on voicing such dates.
+- Field grades after edit: translational FK 6.9, FRE 64.6; meant_here FK 5.1, FRE 77.3; informational FK 8.7, FRE 66.6.

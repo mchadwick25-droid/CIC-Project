@@ -32,7 +32,9 @@ sources:
     cic/texts/npnf101_augustine-confessions-letters.xml lines 23816-23845
   license: public-domain
 - source_id: lpc.source.possidius-vita-augustini-weiskotten1919
-  locus: 'Vita Augustini ch. VIII, "under compulsion and constraint he yielded and accepted the ordination"
+  locus: 'Vita Augustini ch. IV, the people demanded his ordination as presbyter "while he wept freely",
+    lines 1816-1817; ch. VIII, he refused the episcopate since his bishop was still living, lines 2137-2139,
+    and "under compulsion and constraint he yielded and accepted the ordination"
     -- verified directly against cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 2142-2143
     (the phrase is hyphenated across a line wrap in the source file -- "under com-" then "pulsion and constraint")'
   license: public-domain
@@ -50,15 +52,15 @@ relations:
 name: Congregational Acclamation Overriding a Reluctant Convert's Preference
 kind: initiating
 description: >-
-  Cyprian was a man of the liberal arts and of rich eloquence who became a Christian. While he was still
-  a beginner in the faith, the people of Carthage chose him as their bishop by acclamation. Five presbyters opposed him.
+  Cyprian was a man of rich eloquence. Before he became a Christian, Pontius says, the liberal arts may
+  have shaped his mind. Roughly two or three years later, while he was still a beginner in the faith, the people of Carthage chose him as their bishop by acclamation. Five presbyters opposed him.
   Later he wrote that certain presbyters kept up an old venom against his office as bishop. That venom,
   he said, was against his people's choice and God's judgment. A companion who knew him told it the same
   way from outside. God judged and the people chose, and he was made bishop while still new to the faith.
 
 
-  The pattern comes back in the second phase. Augustine was seized at Hippo and made a presbyter against
-  his wishes, as he later told us himself. Later he was made bishop beside Valerius, while Valerius still
+  The pattern comes back in the second phase. In 391 Augustine was seized at Hippo and made a presbyter against
+  his wishes, as he later told us himself. A few years later he was made bishop beside Valerius, while Valerius still
   lived.
 
 
@@ -71,8 +73,9 @@ description: >-
   different people and in different words, not through one recurring term. But it appears in both phases.
 
 
-  Two conditions shaped it. The man chosen drew back. Cyprian gave place to men of older standing, and
-  Augustine wept and at first refused the higher office. And the people's choice held even when some
+  Two conditions shaped it. The man chosen drew back. Cyprian gave place to men of older standing. Augustine
+  wept when the people seized him to be a presbyter. Later he at first refused to be made bishop, because
+  his own bishop still lived. And the people's choice held even when some
   in the church resisted it.
 manifestations:
 - '"your suffrage and God''s judgment" (Cyprian''s own words on his election)'

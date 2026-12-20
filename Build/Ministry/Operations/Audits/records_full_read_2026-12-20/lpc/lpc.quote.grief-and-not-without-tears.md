@@ -23,3 +23,12 @@ Cyprian, Epistle LIX in the ANF numbering (62 in the Oxford numbering), section 
 
 ## Not settled
 None. (The bishops' province could be shown only by a passage in Cyprian's or a later teller's own words naming them as Numidian; the eight names alone do not do it.)
+
+
+## Round 1 review fixes
+
+Finding 4 (non-blocking, over-removal): applied in the reviewer's sense ("eight bishops of Numidia").
+- use_note.means. OLD: "In reply to eight bishops he names, Cyprian says..." NEW: "In reply to eight bishops of Numidia, Cyprian says he read of captives with great grief and tears." (FK 7.8 / FRE 71.1)
+- modern_lens_note. OLD: "...says to the eight bishops he names, before any argument..." NEW: "...says to the eight bishops of Numidia, before any argument..." (FK 9.3 / FRE 63.9)
+- sources[0].locus: appended the Ep. LXIX and LXXI lines and Hartel line 14359.
+- Passage: cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 38004-38013 (Ep. LXIX greeting, among others: 'to their brethren Januarius, Saturninus, Maximus, Victor, another Victor, Cassius, Proculus, Modianus, ... Nemesianus, Nampulus, Antonianus, Rogatianus, Honoratus, greeting'), and lines 38349-38352 (Ep. LXXI, Cyprian and others to Stephen: 'a letter which our colleagues previously wrote to our fellow-bishops presiding in Numidia'); Latin cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, line 14359, 'coepiscopos in Numidia praesidentes'. All eight names of Ep. LIX (lines 36009-36010: 'Januarius, Maximus, Proculus, Victor, Modianus, Nemesianus, Nampulus, and Honoratus') stand in the Ep. LXIX greeting. Fair synthesis from Cyprian's own letters, all under lpc.source.cyprian-epistles; the ANF headings naming Numidia are the editor's and are not relied on.

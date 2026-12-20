@@ -35,8 +35,8 @@ relations:
 name: The Inherited Latin Theological Vocabulary
 kind: initiating
 description: >-
-  Before our years begin, North African Latin Christianity already had its own writers. Tertullian of
-  Carthage wrote before Cyprian, and argued against the heretics of his day. A Latin theological vocabulary
+  Before our years begin, North African Latin Christianity already had a writer of its own, Tertullian of
+  Carthage. He wrote before Cyprian, and argued against the heretics of his day. A Latin theological vocabulary
   was already at work in his writings.
 
 

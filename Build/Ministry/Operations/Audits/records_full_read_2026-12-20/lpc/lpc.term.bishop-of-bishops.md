@@ -31,3 +31,8 @@ Re-derived from Doc_06 SS2.2 (lpclex012, down-tiered to Tier 2 -- no evidence th
 - The `years` field (256 to 256) and the source record's citation keep the date 256, which no vendored ancient text gives (ANF heading 258, NPNF heading 257). I did not touch the code-like field.
 - senses.evidential says the passage was "re-quoted across nine independent review rounds"; that is a claim about the project's process, not about the sources, and I could not check it.
 - confidence.divergence_note is not a spoken field and was left.
+
+## Round 1 review fixes
+- Date 1, use_note.means. Old (pass): "The term names the rule, stated at the council on the baptism of heretics, that no bishop stands over another and each answers to Christ." New (restored from ff184f9a): "The term names the rule, stated at the council of 256, that no bishop stands over another and each answers to Christ." No vendored ancient text gives a year; the ANF heading (anf05 lines 56835-56839, a.d. 258) and the NPNF heading are editors'. Restored per the dates rule; senses.evidential still says "The 256 Council preface", so the record is consistent. Left for the project lead.
+- Ruling (evidential, "nine independent review rounds"). Old: "The 256 Council preface is directly quoted and re-verified at source, and re-quoted across nine independent review rounds." New: "The 256 Council preface is directly quoted and re-verified at source." Applied as worded: a claim about the project's process, borne by no text.
+- Ruling on `years` 256 and the source citation: not touched (code-like field and dates policy); left for the project lead.

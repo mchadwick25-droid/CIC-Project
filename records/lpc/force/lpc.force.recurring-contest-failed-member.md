@@ -19,9 +19,10 @@ confidence:
     Interaction Matrix cells.'
 sources:
 - source_id: lpc.source.cyprian-epistles
-  locus: Epistle IX (ANF numbering), sec. 3-4 (the confessors' petitions to be examined when the
-    Church has peace; offenders to plead before the bishop, the confessors and the whole people) -- cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
-    lines 29790-29832; Epistle LXXI, sec. 2 (clergy who rebelled or were ordained among heretics received
+  locus: Epistle IX (ANF numbering), sec. 3-4 (the martyrs ask that their wishes be examined when the
+    Church has peace; presbyters who rashly gave the eucharist to the lapsed are to be withheld from offering
+    and to plead their cause before the bishop, the confessors and the whole people) -- cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
+    lines 29783-29832; Epistle LXXI, sec. 2 (clergy who rebelled or were ordained among heretics received
     back as laymen) -- cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 38353-38370
   license: public-domain
 - source_id: lpc.source.cyprian-de-lapsis
@@ -35,7 +36,13 @@ sources:
   license: public-domain
 - source_id: lpc.source.augustine-on-baptism-against-the-donatists
   locus: On Baptism, Against the Donatists, Book II (Cyprian's letters and council weighed
-    against later councils; baptism given outside the Church) -- cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 11233-11578
+    against later councils; baptism given outside the Church; in ch. 6 sec. 9, the charge against those who
+    delivered up the sacred books, lines 11369-11372) -- cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 11233-11578
+  license: public-domain
+- source_id: lpc.source.optatus-against-the-donatists
+  locus: Against the Donatists, Book I, chs. XIII-XV (bishops who betrayed the records of the law of God
+    in the persecution were the first fathers of the Donatist schism) -- cic/texts/optatus_against-the-donatists.txt,
+    lines 173-187
   license: public-domain
 relations:
 - type: associated-with
@@ -66,7 +73,9 @@ description: >-
   That the contest lasts into the second phase is a qualified claim, not an assumed one. Augustine still
   speaks of penance by name. He notes the Church's rule that no one who has done penance for an offense
   may join the clergy. Yet he would receive returning Donatist clergy in their offices, for the sake of
-  peace. But the old quarrel over the lapsed does not return. What we find beyond penance is a family
+  peace. The old quarrel over those who failed in persecution comes back in a new shape. The Donatist
+  quarrel turns on men who handed over the sacred books in persecution, and each side lays that charge
+  against the other. What we find beyond penance is a family
   resemblance to two other concerns: sacramental validity, and grace and human incapacity. The debate over grace reshapes the old concern but does not
   continue it. So the later link is a resemblance, not a direct connection. This force connects to penitential
   discipline and sacramental validity, both in the first phase. It does not connect to grace.

@@ -41,6 +41,11 @@ sources:
     account shows he shared the exile and was at Cyprian's side the night before the martyrdom (cic/texts/delehaye_passions-martyrs-genres-litteraires-fra_1921.txt,
     lines 3903-3908)
   license: public-domain
+- source_id: lpc.source.harnack-vita-cypriani-commentary
+  locus: the introduction, on when Pontius wrote -- hardly later than a year after the martyrdom, so the
+    year 259, which Harnack calls the prevailing view (cic/texts/harnack_vita-cypriani-commentary-lat-deu_1913.txt,
+    lines 367-381)
+  license: public-domain
 - source_id: lpc.source.delehaye-cyprien-dantioche-et-cyprien-de-carthage
   locus: the further, related hazard this world's own Registry records -- the later conflation of Cyprian
     of Carthage with Cyprian of Antioch, what an unguarded hagiographic tradition does to a figure over
@@ -51,7 +56,8 @@ relations:
 claim: >-
   Pontius gives us direct testimony of Cyprian's death (Life §§15-19). The account shows that its author
   shared Cyprian's exile and was with him on his last night. Jerome names him as Cyprian's deacon. He wrote
-  after the death, as one who lived on. The Scriptural patterns and the talk of God's
+  after the death, as one who lived on. Harnack, in 1913, dated the account to within a year of the death,
+  and called that the common view. The Scriptural patterns and the talk of God's
   plan decorate a real public execution. They do not show that the account cannot be trusted.
 held_against:
 - The account itself discloses its own patterning on Scripture as an authorial aside, not a reader's inference
@@ -75,7 +81,7 @@ held_against:
   the core both texts attest and marks the details only Pontius gives as his.
 concedes: 'Pontius meets Tier 1''s own author test on the elements CF V7.4 names, as far as the account
   and its later naming show -- a companion at Cyprian''s side through his exile and his last night, named
-  by Jerome as his deacon, writing after the death as one who outlived him -- exactly as lpcstory001 and lpcstory002
+  by Jerome as his deacon, writing after the death as one who outlived him, and dated by Harnack to within a year of it -- exactly as lpcstory001 and lpcstory002
   are assigned Tier 1 on that same basis. The tier''s genus clause excludes an eyewitness, and Pontius was at
   Cyprian''s side through his last night. What is genuinely unresolved is which of CF V7.4''s own two clauses governs when they point in
   opposite directions at one and the same account. That is a Construction Framework question, and Doc_09
