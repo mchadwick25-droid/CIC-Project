@@ -527,3 +527,9 @@ Status: OPEN. Owner: this world's build thread; the items above wait on Mark.
 Item 70 did not say this, and it should have. The full read of this world's records (draft pull request 2050) corrected `syr.voice.craft` `voice_and_stance` in twelve places against the vendored texts, through the same review rounds as the rest of that record. That field is the text the blind test measured. The tested passage files (`Build/worlds/syr/syr_Voice_and_Stance.md`; `Build/Ministry/Features/Voice-and-Stance/passages/syr.txt`) were not edited, so the live field now differs from the tested text in those places. Whether that calls for a retest is Mark's to rule; a retest spends. The same matter is recorded for witt in its OG-113 (six sentences). This note changes no record.
 
 Status: OPEN. Owner: this world's build thread; waits on Mark.
+
+## 72. Recorded story tellings that now differ from their audio, 2026-12-20
+
+The story tellings of this world are recorded as audio (`cic-website/audio/worlds/manifest.json`). The record corrections of 2026-12-19 and 2026-12-20 (draft pull requests 2048 and 2050) changed the `telling` text of 7 recorded stories: `syr.story.basil-legend`, `syr.story.choirs-tradition`, `syr.story.edessa-flood-201`, `syr.story.jacob-deliverance`, `syr.story.jacob-nicaea`, `syr.story.qyama-morning`, `syr.story.simeon-martyrdom`. Each recording now differs from its text. The earlier entries for those corrections did not say this, and they should have. Re-recording spends credits and is Mark's call; nothing was re-recorded.
+
+Status: OPEN. Owner: this world's build thread; waits on Mark.

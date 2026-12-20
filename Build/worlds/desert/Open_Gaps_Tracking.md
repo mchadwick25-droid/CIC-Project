@@ -1208,3 +1208,9 @@ Still open, for Mark:
 - Held claims and items the fixers could not settle, each listed in its record's notes file with what was searched.
 
 Status: OPEN. Owner: this world's build thread; the items above wait on Mark.
+
+### OG-63. Recorded story tellings that now differ from their audio, 2026-12-20.
+
+The story tellings of this world are recorded as audio (`cic-website/audio/worlds/manifest.json`). The record corrections of 2026-12-19 and 2026-12-20 (draft pull request 2053) changed the `telling` text of 4 recorded stories: `desert.story.antony-call`, `desert.story.antony-withdrawal`, `desert.story.sarah-answer`, `desert.story.sarapion-anthropomorphite`. Each recording now differs from its text. The earlier entries for those corrections did not say this, and they should have. Re-recording spends credits and is Mark's call; nothing was re-recorded.
+
+Status: OPEN. Owner: this world's build thread; waits on Mark.

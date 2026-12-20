@@ -1154,3 +1154,9 @@ Still open, for Mark:
 - The `m9:voicing-pair/alx` waiver at 94, as above: whether the three historians' rows get `voice_of` rulings, or the records should cite them less.
 
 Status: OPEN. Owner: this world's build thread; the items above wait on Mark.
+
+### OG-64. Recorded story tellings that now differ from their audio, 2026-12-20.
+
+The story tellings of this world are recorded as audio (`cic-website/audio/worlds/manifest.json`). The record corrections of 2026-12-19 and 2026-12-20 (draft pull request 2051) changed the `telling` text of 7 recorded stories: `alx.story.didymus-meeting`, `alx.story.gregory-formation`, `alx.story.john-young-robber`, `alx.story.leonides-martyrdom`, `alx.story.origen-daring-deed`, `alx.story.origen-demetrius`, `alx.story.potamiaena`. Each recording now differs from its text. The earlier entries for those corrections did not say this, and they should have. Re-recording spends credits and is Mark's call; nothing was re-recorded.
+
+Status: OPEN. Owner: this world's build thread; waits on Mark.

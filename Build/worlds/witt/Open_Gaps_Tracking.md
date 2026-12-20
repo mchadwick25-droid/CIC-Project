@@ -3093,3 +3093,9 @@ Still open, for Mark:
 - Held claims, each listed in its record's notes file with what was searched.
 
 Status: OPEN. Owner: this world's build thread; the items above wait on Mark.
+
+## OG-114. Recorded story tellings that now differ from their audio, 2026-12-20.
+
+The story tellings of this world are recorded as audio (`cic-website/audio/worlds/manifest.json`). The record corrections of 2026-12-19 and 2026-12-20 (draft pull request 2052) changed the `telling` text of 7 recorded stories: `witt.story.augsburg-before-cajetan`, `witt.story.brussels-martyrs`, `witt.story.diet-of-augsburg-1530`, `witt.story.first-german-mass-sung`, `witt.story.household-and-kate-on-prayer`, `witt.story.household-catechism-lesson-typical-practice`, `witt.story.worms-1521`. Each recording now differs from its text. The earlier entries for those corrections did not say this, and they should have. Re-recording spends credits and is Mark's call; nothing was re-recorded.
+
+Status: OPEN. Owner: this world's build thread; waits on Mark.
