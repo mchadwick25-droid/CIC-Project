@@ -36,3 +36,10 @@ sentence's core clause is complete at that point.
 ## Not settled
 - Dates: `use_note.years` 313 left as it is.
 - Not a spoken field, so not changed: `retrieval.retrieve_when` reads "when it stopped being illegal". Lactantius ch. XXXIV (Galerius's edict) and `ijc.force.constantine-alliance` place the legal end of persecution earlier, in 311. The project lead may want this retrieval line reworded.
+
+## Round 1 review fixes
+Review: Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part15_2026-12-20.md. Cross-set check: `grep -n <id>` over all round 1 review parts; no other part names this record.
+
+- Finding 3 (`modern_lens_note`): applied as worded. Old: "'Commonweal' is old English for the common good or the state." New: "'Commonweal' is an old word for the common good or the state." Reason: spoken aloud, "old English" is heard as the language Old English. Passage for the rest of the note, unchanged: cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml, line 10684 (ch. XLVIII): "so that that God, who is seated in heaven, might be benign and propitious to us".
+- Body: already empty; nothing removed.
+- Left for the project lead: `retrieval.retrieve_when` "participant asks when it stopped being illegal and what changed" (ruling; not spoken; Lactantius ch. XXXIV gives Galerius's edict, and `ijc.force.constantine-alliance` starts the legal end in 311). `use_note.years` 313 stays.

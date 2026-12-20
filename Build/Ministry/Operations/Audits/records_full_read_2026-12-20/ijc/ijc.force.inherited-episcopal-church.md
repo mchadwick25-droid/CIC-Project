@@ -33,3 +33,11 @@ that answer).
 
 ## Not settled
 - Dates: `description` keeps "By 312"; `manifestations[0]` keeps "before 312".
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part5_2026-12-20.md` (finding 4).
+
+- Finding 4 (non-blocking), `sources` canons-nicaea locus: applied in other words. OLD: "line 3405". Reviewer's wording: "lines 3404-3405". NEW: "lines 3405-3406". Why: numbered with awk, cic/texts/npnf214_seven-ecumenical-councils.xml line 3404 holds only the page break and the heading "Canon VI."; line 3405 reads "Let the ancient customs in" and line 3406 reads "Egypt, Libya and Pentapolis prevail, that the Bishop of Alexandria have". The canon's words therefore stand on 3405-3406.
+
+Possible widening for the project lead: none.
+Left for the lead: "By 312", "before 312" (dates question).

@@ -63,3 +63,18 @@ The text is written at the register bar: short sentences, everyday words; every 
 - Dates: "In the year 384" (text, telling), "debate of 384" (tellable_as), "In 384" (use_note.means), `years` 384. The year rests on the editor's introduction and chronology (npnf210 lines 694 and 40382-40384: "In 384 the attempt was repeated"); no ancient passage read gives it. Left as is.
 - `narrative_tier_justification` keeps "both sides' own documents survive" and "The rare episode where the opposing voice speaks in its own words inside this world's own record" (unvoiced field, archivist phrasing and "The rare episode"). Not changed; the spoken fields now say "a rare place".
 - `absent_detail` keeps "is carried only as far as we wrote of it" (wording close to archivist talk; claim not false). Not changed.
+
+## Round 1 review fixes
+Review: ijc_full_read_review_round1_part7_2026-12-20.md.
+
+- Finding 1 (blocking), applied as worded. Field `absent_detail`. Old: "Of the emperor's own deliberation we tell only what Ambrose later wrote. His letters were read before the council, and the emperor heeded them." New: "Of the emperor's own deliberation we tell little beyond its outcome." The softened limit stays (rule a: Ep. LVII.3 names where the letters were read and who was present). The positive sentence came out: it rested on Ep. LVII, outside the `work` line of `ijc.source.ambrose-epistles` (Ep. 17-18, 20-22, 40-41, 51, 61-63). Ground of the new limit, in scope: cic/texts/npnf210_ambrose-select-works-letters.xml, lines 40926-40933, Ep. XVIII.1: "you, O Emperor, although still young in years and experience, yet a veteran in the power of faith, did not approve the prayer of the heathen".
+- `sources` locus clause removed from the `ijc.source.ambrose-epistles` entry: "Ep. LVII.2-3 (the two petitions read in the consistory, and Valentinian heeded them, lines 44272-44302)". Put in its place: "Ep. XVIII.1 (the emperor did not approve the prayer of the heathen, lines 40926-40933)". License line untouched.
+- No telling changed. No date changed (review: none to restore).
+
+### Possible widening for the project lead
+- cic/texts/npnf210_ambrose-select-works-letters.xml, lines 44272-44302, Ambrose Ep. LVII.2-3 (to Eugenius): his two petitions on Symmachus's memorial "were read in the consistory", Bauto and Rumoridus present, and "Valentinian at that time listened to my suggestion". Outside the `work` line of `ijc.source.ambrose-epistles`. If widened, the removed sentence could return (saying "consistory", the emperor's council, not "council").
+
+### Left for the lead
+- `use_note.years` (384) and the year 384 in `text`, `telling`, `tellable_as` (dates rule).
+- "modern" in `modern_contrast` ("A modern reader ...").
+- `narrative_tier_justification` "both sides' own documents survive" and "inside this world's own record" (archivist wording, unvoiced field).

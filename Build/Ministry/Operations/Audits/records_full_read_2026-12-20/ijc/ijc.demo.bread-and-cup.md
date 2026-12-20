@@ -22,3 +22,9 @@ No body text removed (record unchanged).
 
 ## Not settled
 - The quoted span in the representative turn is the quote record's modern_rendering, not the NPNF wording character for character (for example "what the blessing made holy" where the vendored text reads "what the blessing consecrated"). The repo's witness-quotation-verbatim and quote-verbatim checks pass it, and I did not change it; whether a demonstration may quote a modern rendering inside quotation marks is for the project lead.
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part9_2026-12-20.md.
+
+- No finding against this record. Checked against the world brief's shared shapes; nothing to change. Record not edited.

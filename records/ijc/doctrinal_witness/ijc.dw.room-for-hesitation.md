@@ -20,9 +20,6 @@ sources:
 - source_id: ijc.source.hilary-de-synodis
   locus: De Synodis
   license: public-domain
-- source_id: ijc.source.augustine-confessions
-  locus: "VI.4.6 (npnf101 lines 9077-9078) and VII.19.25 (npnf101 lines 11390-11392), Augustine's own early doubt in his own words"
-  license: public-domain
 retrieval:
   tier: 1
   retrieve_when: []

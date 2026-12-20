@@ -41,3 +41,6 @@ question's factual ground, held with its limits) and F3-I.
 
 ## Not settled
 - Dates: `use_note.years` 312 to 451 rests on the standard chronology; left as it is.
+
+## Round 1 review fixes
+Review: ijc_full_read_review_round1_part4_2026-12-20.md. The review passes this record; no finding, ruling or date names a change to it, and no other review part names it. Checked against the world shapes in the brief (Callinicum, Julius, the Tome, bishops against an emperor, the close of our years, archivist wording): nothing to change. No edit made. Dates are left for the project lead.

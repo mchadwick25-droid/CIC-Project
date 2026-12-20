@@ -32,3 +32,11 @@ reach: sola fide as a Reformation-era formulation.
 - `use_note.not_for[3]` ("a claim that De Mysteriis's authorship has never been questioned") now guards a point the record no longer voices; it forces no false statement, so I left it. The project lead may drop it.
 - `positions[2]` says "known to us", which leans toward archivist phrasing; it is true of the files I searched, so I left it.
 - Dates: `use_note.years` 385-390 rests on the editor's introduction ("about a.d. 387"); left as it is.
+
+## Round 1 review fixes
+
+Review part 1 grades this record PASS. No change made.
+- R4 (`not_for[3]` on authorship, which guards a point the record no longer voices): for the lead; left.
+- R5 (`positions[2]` "No live 4th-century dispute over this claim itself is known to us"): graded FAIR; the optional rewording was not applied.
+- R6 (dates, years 385-390): for the lead; left.
+- Scope check: De Mysteriis IX.50-54 in scope. No other review part names this record.

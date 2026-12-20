@@ -52,3 +52,8 @@ gravity's other (self-)sources make from inside the claim.
 ## Not settled
 - Dates: 341, 381, 451 and `use_note.years` 341 to 451 rest on the standard chronology; left as they are.
 - Other records of this world (ijc.term.primatus, ijc.figure.damasus) still voice the epigraphic program; not mine to touch.
+
+## Round 1 review fixes
+Review: ijc_full_read_review_round1_part4_2026-12-20.md.
+- Finding 4 (non-blocking): declined. The review finds nothing wrong in "Leo stated it in his letters." and offers "his letters and his sermons" with a new leo-sermons entry as a way to be stronger. That adds a claim and a sources entry; under FULL_ADD.md (optional points) it is not added. Listed here as not settled for the project lead.
+- No date restored. Left for the project lead: 341, 381, 451 and `use_note.years` 341 to 451 (dates); the epigram claims in ijc.term.primatus and ijc.figure.damasus belong to other records.

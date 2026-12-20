@@ -49,3 +49,7 @@ later protest. This is held_against material: it strengthens the unresolved hold
 (the objection itself is real and contemporary) rather than weakening
 it.
 ```
+
+## Round 1 review fixes
+
+Review part 11 found this record sound (pass) and named no finding, date or ruling against it. No other review part names a fix for it. No change made in round 1.

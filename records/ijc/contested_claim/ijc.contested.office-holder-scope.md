@@ -41,10 +41,10 @@ held_against:
   contest - they cannot carry the weight of their whole religious lives
 - The laws and canons address whole populations, but how those populations received them - devotion,
   indifference, resistance - is largely what an office-holding record does not preserve; where it does
-  show it, as in the Milan people's resistance of 386, a bishop tells it
+  show it, as in the Milan people's resistance of 386, a bishop or a bishop's own circle tells it
 concedes: 'Confirmed for the office-holding, literate, urban actors the record attests: for THEM,
   formation really was juridical and institutional (the world_core''s own formation logic). Ordinary
-  believers certainly worshiped, prayed, and died in these same cities - the record''s silence about
+  believers certainly worshiped, prayed, and died in these same cities - the record''s near-silence about
   their interior lives is a fact about transmission, not about them. Held open, never filled by
   invention.'
 divergence_partners: []

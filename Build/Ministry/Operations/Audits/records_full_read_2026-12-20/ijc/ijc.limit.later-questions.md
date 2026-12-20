@@ -32,3 +32,10 @@ The spoken field speaks plain modern English - complete sentences, concrete acti
 - Chrysostom, Homily VII on Romans iii (npnf111 lines 41960-41968) says Paul shows the justified "without needing works, but looking for faith only". The volume is vendored and has a source record here, but that record is registered for Homilies V and XXIII only. If its license is widened, this limit should say that our preachers did speak of faith only, in Paul's sense, without making a party fight of it.
 - Dates: use_note.years left as they are.
 - Theodoret's letter to Dioscorus (npnf203 lines 31684-31687) says "Through faith alone I look for finding some mercy in the day of the Lord's appearing". The source record ijc.source.theodoret-he names the Ecclesiastical History; whether it covers the letters in the same volume is for the project lead. Not added.
+
+## Round 1 review fixes
+
+Review: ijc_full_read_review_round1_part10_2026-12-20.md (record passed; no finding). No other part names this record. No change.
+
+## Left for the lead
+- Widening for Chrysostom Homily VII on Romans (npnf111 lines 41967-41968) and Theodoret's letter to Dioscorus (npnf203 line 31686), as already listed.

@@ -37,3 +37,18 @@ see's standing).
 
 ## Not settled
 - Not settled: dates. use_note.years 449 to 451; left as they are.
+
+## Round 1 review fixes
+Review: Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part3_2026-12-20.md. Dates to restore in this review: none.
+
+### Finding 3 (blocking, false limit): applied in other words
+- senses.evidential. OLD: "It is the one Tome we tell of, so this one letter shows what a Tome is." NEW: "It is the Tome we tell of most, and through it we see what a Tome is."
+- Passage: cic/texts/npnf214_seven-ecumenical-councils.xml, lines 14689-14692, Constantinople Canon V: "In regard to the tome of the Western [Bishops], we receive those in Antioch also who confess the unity of the Godhead". Our canons name another tome, so "the one Tome" was false.
+- The review's added sentence "Our canons also speak of a tome sent by the Western bishops." was NOT added: the reviewer made it optional ("only if that last sentence is kept"), it would add a new claim and a new `sources` entry (this record does not cite ijc.source.canons-constantinople-381), and Canon V does not say the tome was "sent". Listed under Not settled.
+### Checked and left
+- senses.translational "Doctrine was settled by scripture read together with creed, council, and see." speaks of doctrine generally, not of the Tome settling it; left. The Tome is said to "define" in plain_meaning, quick_meaning and use_note.means (world entries 43-45).
+### Not settled
+- Optional: a sentence naming the tome of the Western bishops (Canon V, npnf214 lines 14689-14692) with a new canons-constantinople-381 entry.
+- "modern" in false_friend ("the modern bookish sense") left; for the project lead. Dates (use_note.years) left.
+### Possible widening for the project lead
+- None.

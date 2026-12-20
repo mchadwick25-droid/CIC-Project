@@ -47,7 +47,7 @@ senses:
     to attack it. Chalcedon''s own Definition takes it up, and judges it to agree with the confession of
     Peter.'
   evidential: 'Leo''s letter to Flavian is read among his own letters, and the council''s acts tell how the
-    bishops received it. It is the one Tome we tell of, so this one letter shows what a Tome is.'
+    bishops received it. It is the Tome we tell of most, and through it we see what a Tome is.'
   personal: "For its bearers and defenders, the letter was the see made portable. Peter's voice reached a council where Peter's successor did not go."
   translational: "\"Was the Bible your only authority?\" Doctrine was settled by scripture read together with creed, council, and see. A Tome shows that in one document: scriptural argument carried by the standing of a see."
 quick_meaning: A doctrine-defining letter that carries the full weight of the church that sends it.

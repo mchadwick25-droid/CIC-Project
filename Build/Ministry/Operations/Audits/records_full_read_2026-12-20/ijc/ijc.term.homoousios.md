@@ -39,3 +39,14 @@ mattered).
 
 ## Not settled
 - Not settled: dates. senses.personal, "357 onward" and "from 335"; informational "in 325", "in 381", "in 451": standard chronology and editor's notes; left as they are.
+
+## Round 1 review fixes
+Review: Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part3_2026-12-20.md. Dates to restore in this review: none.
+
+### Finding 5 (non-blocking): applied as worded
+- senses.informational. OLD: "Constantinople in 381 ruled that the faith of Nicaea must not be set aside, and Chalcedon in 451 declared it pre-eminent." NEW: "The council at Constantinople ruled that the faith of Nicaea must not be set aside, and Chalcedon declared it pre-eminent." The years 381 and 451 were added by the pass (not in the field at 09aa8fc1); the dates question is the lead's, so the new years come out and the field's older years (325) stay.
+- Passages: npnf214 lines 13969-13976 (Canon I: "shall not be set aside, but shall remain firm") and lines 20215-20222 (Definition: "shall be pre-eminent"). Unchanged loci.
+### Left for the project lead
+- Whether the years may be voiced; existing dates ("in 325", "357 onward", "from 335", use_note.years).
+### Possible widening for the project lead
+- None.

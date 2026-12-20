@@ -32,3 +32,18 @@ No wording is changed.
 
 ## Not settled
 - Not settled: dates. `use_note.years` 449 rests on the standard chronology; left as it is.
+
+## Round 1 review fixes
+
+Review: `Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part16_2026-12-20.md`.
+
+- Finding 1 (blocking), applied as worded, and the pass's second `ijc.source.leo-letters` entry folded into the first (a record cites one source once). `sources`: OLD two entries, the second reading "Letter XXVIII (the Tome), secs. 1-2 (...; cic/texts/npnf212_leo-great-gregory-great.xml, lines 5135-5165); Letter XVI (being born again joined to baptism; lines 4136-4141)". NEW one entry: "Letter XXVIII (the Tome), sec. 1 (cic/texts/npnf212_leo-great-gregory-great.xml, lines 5140-5151); secs. 1-2 (Eutyches turns not to the prophets, the Apostles' letters or the Gospel; he would not search the Scriptures, nor listen to the confession of the whole body of the faithful; lines 5135-5165)". Quoted lines stay first; the first entry's license line is kept as it was. Removed clause: "Letter XVI (being born again joined to baptism; lines 4136-4141)". Scope: `records/ijc/source/ijc.source.leo-letters.md`, `work:` names Ep. 28, 104-106, the Chalcedon-era correspondence, Ep. LIX and Ep. IV ch. II; not Letter XVI. No spoken sentence rested on it.
+- Finding 4, applied as worded. `modern_lens_note`: OLD "so it comes before the new birth, and Leo calls it the rudiments." NEW "so it comes before the new birth. Leo speaks of the rudiments of the Creed." Passage: npnf212 lines 5141-5142, "who has not even grasped the rudiments of the Creed?" Readability: FK 5.5, FRE 80.8.
+
+### Possible widening for the project lead
+- Leo, Letter XVI (to the Sicilian bishops): `cic/texts/npnf212_leo-great-gregory-great.xml`, lines 4136-4141; joins being born again to baptism ("sought not the remedy of being born again, desired to be baptized").
+
+### Left for the lead
+- `use_note.years` (449) and `divergence_note`, unchanged.
+
+Gates: `records ijc` PASS; `regate ijc --base origin/main` PASS; m1_world checks (horizon, quote-verbatim, quote-locus, reading-card, schema-validation, retrieval-negatives-structured, witness-quotation-verbatim, narratability) 0 failures. PyYAML loads.

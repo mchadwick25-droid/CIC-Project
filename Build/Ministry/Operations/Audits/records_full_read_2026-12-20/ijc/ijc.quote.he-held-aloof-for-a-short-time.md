@@ -36,3 +36,11 @@ the subject the excerpt cuts off ("He had held back").
 
 ## Not settled
 - Dates: `confidence.divergence_note` "a century after Nicaea" and `use_note.years` 439-451 rest on standard chronology; left as they are.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part14_2026-12-20.md` (record passed). Cross-set: part 10 line 115 notes a duplicate `source_id` entry.
+
+- Brief rule "never add a second entry for a source the record already cites": the pass had added a second `ijc.source.socrates-he` entry. Merged into the first entry's locus, quoted lines kept first. OLD second entry locus: "Ecclesiastical History I.8, Eusebius's letter naming the great council convened at Nicaea (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 2981-2982)". NEW first locus: "Ecclesiastical History I.8, on Eusebius of Caesarea at the Council of Nicaea (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 2972-2978); Eusebius's letter naming the great council convened at Nicaea (lines 2981-2982)". Passage, lines 2981-2982: "the transactions of the great council convened at Nicæa". Nothing removed from what is cited. No spoken field changed.
+
+Left for the lead: `divergence_note` "a century after Nicaea"; `use_note.years` 439-451.
+Gates: as for the set, all pass.

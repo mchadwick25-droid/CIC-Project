@@ -29,8 +29,8 @@ held_against:
 - 'The two earliest accounts do not agree: Lactantius, writing close to the events, reports a DREAM before battle; Eusebius, writing after Constantine''s death, reports a mid-day VISION seen by
   the whole army - told to him by Constantine "long afterwards" and confirmed by oath. The details are
   not reconcilable into one clean story, and the vendored edition''s own notes say as much'
-- What Constantine himself believed, and when, is not directly recoverable - the Milan decree that
-  followed the victory, as Lactantius gives it, still speaks broadly of "the supreme Divinity", and his baptism waits
+- What Constantine himself believed, and when, is not directly recoverable - the decree agreed at
+  Milan in the names of Constantine and Licinius, as Lactantius gives it, still speaks broadly of "the supreme Divinity", and his baptism waits
   until his deathbed
 - The story's later tellings grow in the telling - the fully-formed conversion narrative is the
   tradition's own construction, built on divergent seeds

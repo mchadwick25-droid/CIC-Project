@@ -16,7 +16,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: ijc.source.ambrose-epistles
-  locus: Ep. XVII-XVIII (Ambrose's two replies; npnf210 lines 40413-41432); Ep. XVIII.2 (the heathen utterances sound, weighty and grand, lines 40936-40949); Ep. XVIII.32 (Constantius commanded the altar removed, not replaced, lines 41350-41354); Ep. LVII.2-3 (the two petitions read in the consistory, and Valentinian heeded them, lines 44272-44302)
+  locus: Ep. XVII-XVIII (Ambrose's two replies; npnf210 lines 40413-41432); Ep. XVIII.2 (the heathen utterances sound, weighty and grand, lines 40936-40949); Ep. XVIII.32 (Constantius commanded the altar removed, not replaced, lines 41350-41354); Ep. XVIII.1 (the emperor did not approve the prayer of the heathen, lines 40926-40933)
   license: public-domain
 - source_id: ijc.source.symmachus-memorial
   locus: the Memorial itself (npnf210 from line 40354); sec. 5 and 7 (the act of Constantius lasted only a short time, lines 40728-40756); sec. 18 (the deed of the emperor's brother, lines 40904-40910)
@@ -50,7 +50,7 @@ text: >-
   It is also a rare place where we hear the defeated side
   making its own case, in its own words, at full strength.
 telling: "The altar of Victory stood in the Senate house in Rome. Constantius had it removed and it was put back, and then Gratian removed it again.\n\nIn the year 384, Symmachus petitioned the young emperor to bring the altar back. He was prefect of Rome and an eloquent voice of the old religion. Rome's ancient worship, he said, had guarded Rome's ancient greatness, and so great a secret could not be reached by one road alone.\n\nAmbrose answered him twice in writing. A Christian emperor's state, Ambrose argued, may not fund what the faith knows to be false. What Symmachus called reverence for the past was, to Ambrose, the past's own long error.\n\nThe altar stayed removed."
-absent_detail: "Ordinary pagans' religion - as against a senatorial orator's - is not what the Memorial speaks of. Of the emperor's own deliberation we tell only what Ambrose later wrote. His letters were read before the council, and the emperor heeded them. The wider legal suppression of the old cults is carried only as far as we wrote of it (we know the laws existed; Theodoret tells of Marcellus, bishop of Apamea, pulling down the temples of the idols, and Socrates and Sozomen tell of the destruction of the Serapeum)."
+absent_detail: "Ordinary pagans' religion - as against a senatorial orator's - is not what the Memorial speaks of. Of the emperor's own deliberation we tell little beyond its outcome. The wider legal suppression of the old cults is carried only as far as we wrote of it (we know the laws existed; Theodoret tells of Marcellus, bishop of Apamea, pulling down the temples of the idols, and Socrates and Sozomen tell of the destruction of the Serapeum)."
 modern_contrast: >-
   A modern reader may hear this as a free-speech or minority-religious-rights dispute - a lone
   dissenting voice silenced by an intolerant establishment. That is not quite this world's own

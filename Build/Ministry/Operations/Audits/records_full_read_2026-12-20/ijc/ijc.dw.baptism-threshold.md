@@ -37,3 +37,28 @@ comparable material was found for it.
 ## Not settled
 - Dates: `text` "in 380, within two years of taking power and fifteen years before his death" (year and spans from the standard chronology; Sozomen VII.4 gives no year). `use_note.years` 337-380. Left as they are.
 - Paulinus 48 (lines 5762-5768) tells of "baptized infants" at Easter; the Latin `infantes` may mean the newly baptized, so I did not use it.
+
+## Round 1 review fixes
+
+Review: `Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part1_2026-12-20.md`.
+
+- Finding 2 (blocking), applied as worded.
+  - `text`, old: "If you mean a felt inward rebirth, we pointed first to the washing itself. Yet Augustine tells how his own felt. Worry over his past life left him, and he wept at the hymns of the church." New: "If you mean a felt inward rebirth, we pointed first to the washing itself. We tell less of how it felt."
+  - `tensions[1]`, old: "We mostly tell who crossed the threshold and when. Augustine also tells how his own crossing felt." New: "We mostly tell who crossed the threshold and when. We tell less of how the crossing felt."
+  - Removed `sources` entry: `ijc.source.augustine-confessions`, locus "Confessions I.11.18 (his own baptism deferred, and the cry on all sides that one not yet baptized may be let alone; npnf101 lines 4471-4479); IX.6.14 (baptized, worry over his past life left him and he wept at the church's hymns; npnf101 lines 13717-13735)", license public-domain.
+  - Why: `records/ijc/source/ijc.source.augustine-confessions.md` line 17, "Confessions, Book 9 ch. 7 and Book 8 ONLY". The softened limit ("We tell less of how it felt") stays, since Confessions IX.6.14 contradicts the old "We did not write how it felt" (rule a).
+- Finding 3 (blocking), applied in other words.
+  - `tensions[0]`, old: "Deferred baptism sat beside infant baptism in the same church. Augustine speaks of infants presented for baptism. So the custom was not one settled practice." New: "Deferred baptism sat beside the baptism of children in the same church. Paulinus tells of baptized children coming from the font at Easter, who pointed Ambrose out to their parents. So the custom was not one settled practice."
+  - Why other words: the reviewer's "pointing to their parents" reads as if the children pointed at their parents; the passage has them point Ambrose out to them. Passage: `cic/texts/paulinus-milan_vita-ambrosii_kaniecka1928.txt` lines 5759-5765 (Vita 48): "the same night in which we kept the vigil of Haster; and many baptized infants as they were coming from the font saw him, so that some said he was sitting on the throne in the sanctuary, while others pointed him out with their fingers to their parents". "Children", not "infants", per ruling R3.
+  - Paulinus locus: added "Vita Ambrosii 48 (... lines 5759-5765)" to the existing entry (no new entry; license line untouched).
+  - Removed `sources` entry: `ijc.source.augustine-city-of-god`, locus "City of God XIII.4 (the infants presented for baptism; npnf102 lines 23899-23901)", license public-domain. Why: `ijc.source.augustine-city-of-god.md` line 17 limits it to Book V.24-26 and XIX.17; its body: "NOT DRAWN ON HERE. The other twenty books".
+- R3: applied (children, not infants).
+- R2 (dates "in 380 ... fifteen years before his death", years 337-380): for the lead; left.
+- `use_note.not_for[0]` now agrees with the text; unchanged.
+- "Ambrose went from baptism to a bishop's chair in about a week" checked against the world shape: it counts from baptism, which matches Paulinus 9 (lines 3326-3327, "on being baptized ... on the eighth day was consecrated bishop"). Left.
+- Dates restored: none listed.
+
+### Possible widening for the project lead
+- `cic/texts/npnf101_augustine-confessions-letters.xml` lines 4471-4479 (Confessions I.11.18): Augustine's own baptism deferred in boyhood.
+- Same file, lines 13717-13735 (Confessions IX.6.14): Augustine baptized; "solicitude about our past life left us"; he wept at the hymns.
+- `cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml` lines 23899-23901 (City of God XIII.4): infants presented for baptism.

@@ -22,3 +22,8 @@ No body text removed (record unchanged; body left as it is).
 
 ## Not settled
 - Dates: `speaker_or_author` "(325)" and `use_note.years` 325 left as they are.
+
+## Round 1 review fixes
+Review: Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part15_2026-12-20.md. Cross-set check: `grep -n <id>` over all round 1 review parts; part 9 (line 56) names this record only as holding the creed's resurrection line ("He suffered and the third day he rose again", npnf214 lines 2415-2416) in a ruling on another record; it asks nothing of this record.
+
+- Second read in part 15: no finding. No change made.

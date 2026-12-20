@@ -33,5 +33,5 @@ dates:
   floruit: 'victor at the Milvian Bridge 312; the Milan agreement 313; convened Nicaea 325; dedicated
     Constantinople 330'
 narratable: true
-bridge_line: "He was the emperor who gave the church back its worship and began to fund it. His alliance made a bishop's office a power the state had to reckon with."
+bridge_line: "He was the emperor who gave the Christians in his lands back their worship and began to fund the church. His alliance made a bishop's office a power the state had to reckon with."
 ---

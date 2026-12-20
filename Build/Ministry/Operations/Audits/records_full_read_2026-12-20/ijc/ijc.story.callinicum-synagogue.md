@@ -55,3 +55,19 @@ The text is written at the register bar: short sentences, everyday words; every 
 - Dates: "the 388 fight" (tellable_as), "In 388" (use_note.means), `years` 388. The year rests on the editor's chronology (npnf210 line 1464 area); Paulinus places it after Maximus's death (sec. 22, line 4158) but gives no year. Left as is.
 - Optional point not added: Paulinus gives a cause for the burning ("because either the Jews or the Valentinians had insulted the Christian monks", sec. 22, lines 4160-4162). Not added (would be new content).
 - `narrative_tier_justification` keeps "both of Ambrose's own letters on the affair survive" (unvoiced field). Not changed.
+
+## Round 1 review fixes
+Review: ijc_full_read_review_round1_part7_2026-12-20.md.
+
+- Finding 2 (blocking), applied as worded in the brief's shape (the reviewer's second option). Fields `text` and `telling`. Old: "At Callinicum, a small town in the East," New: "At Callinicum, a town in the East,". "small" voiced Ambrose's polemic as fact: cic/texts/npnf210_ambrose-select-works-letters.xml, lines 43255-43256, Ep. XL.13: "for what could there be in so mean a town?". Paulinus calls it a fortified city: cic/texts/paulinus-milan_vita-ambrosii_kaniecka1928.txt, lines 4159-4160, "in a certain fortified city".
+
+### Telling changed
+- `telling`, first sentence. Old: "At Callinicum, a small town in the East, Christians burned the town's synagogue". New: "At Callinicum, a town in the East, Christians burned the town's synagogue". One word dropped; passages as above.
+
+- Consistency shapes checked in every spoken field: "a town in the East" (both fields); "judged it wrong too" (no ranking); "a remedy" (no "usual"); no "burned community with no recourse"; Paulinus tells it too (`absent_detail`). Nothing else changed. No `sources` entry or locus clause removed. The locus clause "and so mean a town" (Ep. XL.13) is in scope and was left.
+
+### Left for the lead
+- Year 388 in `use_note.means`, `use_note.years`, `tellable_as`; "the 386 standoff" in `absent_detail` (dates rule).
+- "modern" in `modern_contrast`.
+- `retrieval.retrieve_when` "in this window" (not spoken; no review fix names it).
+- Ammianus on Callinicum ("a strong fortress, and also a great commercial mart", cic/texts/ammianus-marcellinus_roman-history_yonge1862.txt, lines 17084-17085) lies outside `ijc.source.ammianus-marcellinus` (27.3 only). Possible widening, not used.

@@ -51,3 +51,7 @@ alone.
 ## Not settled
 - Dates: `use_note.years` 412-413; `narrative_tier_justification` "some fifteen to twenty years after Ambrose's death"; `absent_detail` and `modern_contrast` "within a generation" / "a generation after Ambrose's death". These rest on the edition's front matter (lines 6-7) and the editor's introduction, not on Paulinus's text. Left as they are.
 - Source record kind: `ijc.source.paulinus-vita-ambrosii` is kind vendored; no new entry added here.
+
+## Round 1 review fixes
+Review: ijc_full_read_review_round1_part7_2026-12-20.md. No finding names this record (also searched review parts 1-16 for its id: none). Read again against the brief's source-scope rule and its shapes (Callinicum, women, vigil, penance, Ambrose's election, 452 close, "window"): no fault found; record not edited.
+- Left for the lead: years 412-413, "fifteen to twenty years", "within a generation" (dates rule); "modern" in `modern_contrast`.

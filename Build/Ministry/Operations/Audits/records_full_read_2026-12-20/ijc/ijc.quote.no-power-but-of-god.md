@@ -43,3 +43,8 @@ and a record that files it under only one of them has taken half of it.
 ## Not settled
 - Not a spoken field, so not changed: `confidence.divergence_note` says "One preacher, at Antioch, in the 390s" and that "this world holds no other" reading of Romans 13. Neither was tested against the world's files.
 - Dates: `use_note.years` 390-398 left as they are.
+
+## Round 1 review fixes
+Review: Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part15_2026-12-20.md. Cross-set check: `grep -n <id>` over all round 1 review parts; no other part names this record.
+
+- No finding against this record; all changes checked and found warranted by the review. No change made. Left for the project lead: `confidence.divergence_note` "One preacher, at Antioch, in the 390s" and "this world holds no other".

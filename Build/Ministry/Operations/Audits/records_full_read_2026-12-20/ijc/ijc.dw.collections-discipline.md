@@ -39,3 +39,9 @@ began on the 6th of July," per note 6) stated as flat fact.
 
 ## Not settled
 - Dates: `use_note.years` 440-451 (Leo's years from the standard chronology); left as it is.
+
+## Round 1 review fixes
+
+Review part 1 grades this record PASS. No change made.
+- R16 (dates, years 440-451): for the lead; left.
+- Scope check: Leo Sermons IX and X are in the leo-sermons record's work line. No other review part names this record.

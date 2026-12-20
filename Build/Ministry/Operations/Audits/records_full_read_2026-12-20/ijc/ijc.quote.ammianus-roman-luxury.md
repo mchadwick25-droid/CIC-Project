@@ -47,3 +47,17 @@ The old body held no sentence that only cites the passage, so the body is empty.
 ## Not settled
 - `speaker_or_author` (not to be changed) still says "a pagan historian's outside verdict on the 366 election's stakes". "Pagan" rests on the editor's "general belief" (lines 750-752), and "366" on the standard chronology.
 - Dates: `use_note.years` 378-391 rests on the standard chronology. Left as it is.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part12_2026-12-20.md`.
+
+- Finding 1 (blocking), applied in other words. `sources[0].locus`: OLD "Res Gestae XXVII.3.14-15 (cic/texts/ammianus-marcellinus_roman-history_yonge1862.txt, lines 23191-23207); lens note: XIV.9.7, lines 2387-2394, and XXI.16.18, lines 14735-14744". NEW "Res Gestae XXVII.3.14-15 (cic/texts/ammianus-marcellinus_roman-history_yonge1862.txt, lines 23191-23207); XXVII.3.13, line 23185". The clause citing XIV.9.7 and XXI.16.18 is removed; those passages lie outside `ijc.source.ammianus-marcellinus` (`work`: "Res Gestae, Book 27.3"; `claim_guards` names 21.16.18 as not ours to draw on). `modern_lens_note`: OLD "Elsewhere he says a man is a deacon, as the Christians call him, and that synods are what they call their meetings." NEW "He tells his readers that the Basilica of Sicininus is a church of the Christians." Passage: cic/texts/ammianus-marcellinus_roman-history_yonge1862.txt, XXVII.3.13, lines 23184-23185: "in the Basilica of Sicininus, which is a Christian church." The reviewer's "is a Christian church" scored FRE 58.1 for the whole note, below the floor; "a church of the Christians" says the same and scores FK 7.4, FRE 60.2.
+- Finding 2, applied as worded. `use_note.means`: OLD "... and contrasts it with plainer, abstemious provincial clergy." NEW "... and contrasts it with some plainer, abstemious priests in the provinces." Passage: lines 23200-23201: "they were to live in imitation of some of the priests in the provinces". (This `means` sentence scored FK 15.5 before and after; the records and regate gates pass it.)
+- Finding 4, left for the project lead: `speaker_or_author` still says "pagan"; the field is frozen in this pass.
+
+### Possible widening for the project lead
+- cic/texts/ammianus-marcellinus_roman-history_yonge1862.txt, XIV.9.7, lines 2387-2394: Ammianus calls a man "a deacon, as the Christians call him".
+- Same file, XXI.16.18, lines 14735-14744: priests going "to and fro to different synods, as they call the meetings".
+Both are outside the source record's Book 27.3 scope.
+
+Status stays provisional. No date changed. License line unchanged.

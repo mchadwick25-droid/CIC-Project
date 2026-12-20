@@ -33,3 +33,8 @@ jurisdictional question by consulting what was already customary.
 ## Not settled
 - The "later centuries argued" sentence in `modern_lens_note` stands on the NPNF editor's notes, not on an ancient text. Kept because a lens note speaks from outside; the project lead may want it named as later commentators' judgment.
 - Dates: `use_note.years` 325 left as it is.
+
+## Round 1 review fixes
+Review: Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part15_2026-12-20.md. Cross-set check: `grep -n <id>` over all round 1 review parts; no other part names this record.
+
+- No finding against this record. The review's ruling on "that is just what later centuries argued about" is FAIR (npnf214, lines 3426-3429); no change. Whether lens notes may name later commentators, and the removed "modern reader" sentence, are for the project lead. No change made.

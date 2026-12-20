@@ -32,7 +32,7 @@ modern_rendering: >-
 speaker_or_author: Paschasinus, legate of Rome, at Chalcedon, Session IV
 license: verbatim
 modern_lens_note: >-
-  A chain of custody read aloud in what was in effect a court. The judges and the great Senate presided, and the Holy Gospels were placed beside the bishops. The judges then asked each bishop to declare whether Leo's letter agreed with the faith of Nice and Constantinople. What is being certified is a faith handed on, from Nice to Constantinople to Ephesus to Leo. The last clause is a limit the council places on itself: it may guard what it received and it may not add to it. When the recitation was translated into Greek the bishops answered together, 'so we all believe, so we were baptized, so we baptize.' They placed the faith they held in their own baptisms.
+  A chain of custody read aloud in what was in effect a court. The judges and the great Senate presided, and the Holy Gospels were placed beside the bishops. What is being certified is a faith handed on, from Nice to Constantinople to Ephesus to Leo. The last clause is a limit the council places on itself: it may guard what it received and it may not add to it. When the recitation was translated into Greek the bishops answered together, 'so we all believe, so we were baptized, so we baptize.' They placed the faith they held in their own baptisms. After that, the judges asked each bishop to declare whether Leo's letter agreed with the faith of Nice and Constantinople.
 retrieval:
   tier: 1
   retrieve_when:

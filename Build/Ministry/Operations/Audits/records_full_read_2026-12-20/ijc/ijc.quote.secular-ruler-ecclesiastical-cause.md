@@ -24,3 +24,10 @@ No body text removed (record unchanged).
 
 ## Not settled
 - Not settled: dates. `speaker_or_author` "in 385" and `confidence.divergence_note` "written some eighteen years later" rest on the standard chronology, not on a line of the vendored Sulpicius text; left as they are per the dates rule. `speaker_or_author` is not an editable field in this pass in any case.
+
+## Round 1 review fixes
+
+Review part 16: no finding on this record (second read found no faulty sentence, or record not read sentence by sentence). No other review part asks a change of it. Not edited; body left as it is.
+
+### Left for the lead
+- `use_note.years` and the date in `speaker_or_author` or `means`, unchanged.

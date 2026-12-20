@@ -30,3 +30,7 @@ question's content).
 ## Not settled
 - Dates: "Julius (341)" and "three weeks later" rest on the standard chronology; left as they are.
 - `description` fails the readability floor (FK 15.9, FRE 32.1). It already failed at the base and I did not change it; the regate reports it as not a regression.
+
+## Round 1 review fixes
+Review: ijc_full_read_review_round1_part4_2026-12-20.md. The review passes this record; no finding, ruling or date names a change to it, and no other review part names it. Checked against the world shapes in the brief (Callinicum, Julius, the Tome, bishops against an emperor, the close of our years, archivist wording): nothing to change. No edit made. Dates are left for the project lead.
+- Left for the project lead: `description` readability (FK 15.9, FRE 32.1), failing at the base and unchanged; "Julius (341)" and "three weeks later" (dates).

@@ -29,7 +29,7 @@ claim: What Homoian Christians actually believed and taught - the position's own
 held_against:
 - Nearly the entire record of Homoian theology survives through opponents - later Nicene historians
   writing after their side had won, plus Hilary's contemporary but adversarial quotations
-- 'The one substantial piece of Homoian self-testimony (Auxentius on Ulfila) survives as partly-erased
+- 'The one substantial piece of Homoian self-testimony outside the creeds (Auxentius on Ulfila) survives as partly-erased
   marginal material in a single manuscript, with no public-domain English translation - and even its
   author''s own identity carries a confidence gap: he is very likely (dominant, not unanimous
   identification) the same Auxentius who confronts Ambrose at Milan in 386, but the case rests on

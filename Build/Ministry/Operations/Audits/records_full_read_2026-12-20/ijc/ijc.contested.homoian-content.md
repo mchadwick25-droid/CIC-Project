@@ -38,3 +38,11 @@ same divergence is carried on ijc.gravity.orthodoxy-enforcement's own
 confidence block. canon_cells: F2-E (where is your own record thinnest
 - the Homoian silence is among this world's sharpest answers).
 ```
+
+## Round 1 review fixes
+
+Review part 11, finding B2 (blocking, false limit). Applied as worded.
+
+- `held_against[1]`. Old opening: "The one substantial piece of Homoian self-testimony (Auxentius on Ulfila) survives as partly-erased marginal material in a single manuscript". New opening: "The one substantial piece of Homoian self-testimony outside the creeds (Auxentius on Ulfila) survives as partly-erased marginal material in a single manuscript". The rest of the item is unchanged.
+- Passages read: `cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml` line 8549-8550 (Socrates II.37, the creed of Ariminum given in full: "We believe in one only and true God, the Father Almighty, the Creator and Framer of all things"); lines 9537-9541 (Socrates II.41, the creed confirmed at Constantinople given in full: "We believe in one God the Father Almighty, of whom are all things"). Hilary, De Synodis 11 (npnf209 lines 7933-7990, the record's own locus) gives the Sirmium formula in full. These are the Homoian establishment's own creeds, handed on by opponents, so the letter on Ulfila is not the one piece of their self-testimony.
+- No `sources` entry added or removed. The `ijc.source.auxentius-letter-ulfila` entry stays as it is.

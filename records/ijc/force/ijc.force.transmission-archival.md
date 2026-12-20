@@ -18,7 +18,7 @@ sources:
   locus: ch. 103 (Damasus published many brief works in heroic metre; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 41380-41385)
   license: public-domain
 - source_id: ijc.source.leo-letters
-  locus: the collected letters themselves
+  locus: Ep. CIV-CVI (to Marcian, to Pulcheria, to Anatolius; cic/texts/npnf212_leo-great-gregory-great.xml, Letter CIV from line 8998, Letter CV from line 9162, Letter CVI from line 9285)
   license: public-domain
 - source_id: ijc.source.chalcedon-acts
   locus: Session XVI (Lucentius asks that the legates' opposition be placed in the minutes; cic/texts/npnf214_seven-ecumenical-councils.xml, lines 22801-22813)
@@ -36,7 +36,7 @@ kind: ongoing
 matrix_cell: 2B
 description: "This is how this world passed itself on, as a force of its own. Some institutions had a strong culture of keeping what they wrote. They kept council acts, decretals, and bishops' letters. These were Rome's own see and the keepers of council acts. Damasus of Rome also published many short works in verse. The keeping of papers was not neutral. At Chalcedon, Rome's legates asked that their objection be put in the minutes. What is written down and kept is part of how a claim lasts. This is why what we wrote has the shape it does. The juridical self-presentation is kept. Ordinary believers seldom speak in their own words. The losing side is heard mostly inside the books of those who opposed it."
 manifestations:
-- Leo's letters kept as one body under his own name - writing as the claim's instrument
+- Leo's letters to emperor, empress and see - writing as the claim's instrument
 - Damasus publishing many short works in heroic verse
 - words without a see or council behind them, heard mostly where others chose to quote them
 ---

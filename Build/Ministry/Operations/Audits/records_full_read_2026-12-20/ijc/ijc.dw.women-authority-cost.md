@@ -50,3 +50,14 @@ actor.
 ## Not settled
 - Dates: `use_note.years.from` 386 and the record's Milan year; the vendored editor's chronology and the Ep. XX heading give 385 (editor's, not ancient). Left as it is.
 - `divergence_note` still calls the volume's chronology a warrant for naming Justina; that is an editor's note. Not a spoken field; left for the project lead.
+
+## Round 1 review fixes
+
+Reviews: ijc_full_read_review_round1_part2_2026-12-20.md (finding 3); ijc_full_read_review_round1_part10_2026-12-20.md (rulings and "For the build thread").
+
+- Finding 3 (non-blocking), applied as worded. Field `tensions[0]`. OLD: "For Justina it is Augustine and later tellers." NEW: "For Justina it is Ambrose, who blames a woman without naming her, then Augustine and later tellers." Passage: cic/texts/npnf210_ambrose-select-works-letters.xml, Ep. XX.17, lines 41641-41643: "we know that those temptations are more severe which arise through women"; Ep. XX.18, lines 41663-41672: "Why should I relate that Jezebel, ... also persecuted Elisha ... or that Herodias caused John the Baptist to be slain? ... Of women change follows on change, their hatreds alternate". Ep. XX is within the ambrose-epistles source record's list. The field scores FK 6.5, FRE 70.6.
+- Part 10, "For the build thread": the `ambrose-epistles` locus named the editor's chronology table as a source. OLD locus: "Ep. XX.6-7; the volume's chronology for 386, entry on Justina". NEW: "Ep. XX.6-7; Ep. XX.17-18 (npnf210 lines 41637-41672), a woman blamed for the trial without being named". Removed locus clause: "the volume's chronology for 386, entry on Justina" (an editor's table, not a passage of Ambrose's letters; no spoken sentence rests on it now, since Augustine IX.7.15 and Sozomen VII.13 name Justina). License line untouched.
+- Women shape (brief: Justina and Pulcheria are "among the women we tell of"). Field `text`. OLD: "Two cases from our own account show it, and both times the cost was steep." NEW: "Two of the women we tell of show it, and both times the cost was steep." Why: the old words could be heard as our only two cases, while Leo's collection prints Galla Placidia's own letter (npnf212, Ep. LVI, lines 7203-7212, "To the Lord Theodosius, Conqueror and Emperor, her ever august son, Galla Placidia"). No other spoken line says the empresses speak only through men; tensions[0] speaks of these two women only, and is true: Justina has no words of her own in our files, and Pulcheria's Ep. LXXVII is printed only as the editor's summary (npnf212 lines 7908-7919).
+- Part 10 rulings: `divergence_note` still names "the same volume's own chronology"; left for the project lead (code-like field per the brief). `years.from: 386`: for the project lead.
+- Scope check (rule b): Confessions IX.7.15 in scope; Leo Ep. XCV and CV within the Chalcedon-era correspondence; Sozomen unscoped. No entry removed.
+- Dates: none to restore.

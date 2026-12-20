@@ -28,7 +28,7 @@ modern_rendering: >-
 speaker_or_author: Jerome, Lives of Illustrious Men
 license: verbatim
 modern_lens_note: >-
-  This is easy to read as a hobby. Yet in Jerome's short notice of Damasus, these verses are the only work he names.
+  This is easy to read as a hobby. In Jerome's short notice of Damasus, these verses are the only works he speaks of.
 retrieval:
   tier: 1
   retrieve_when:
@@ -41,7 +41,7 @@ relations:
 use_note:
   means: "Jerome records that Damasus, bishop of Rome, had a fine talent for verse and published many short works in it, and that he died under Theodosius near eighty."
   not_for:
-    - "a claim that this notice itself describes the verse inscriptions over the martyrs' tombs"
+    - "a claim that this notice names any shrine, tomb or inscription"
     - "a claim that Jerome writes as a disinterested witness rather than as one who praises Damasus"
   years: {from: 392, to: 393}
   status: provisional

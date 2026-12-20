@@ -34,3 +34,19 @@ perspective, rather than a teacher's ranking of the institution.
 ## Not settled
 - `ijc.limit.marriage-money` (not my record) is named in the removed body as covering "any account of marriage or money from an ordinary household's own perspective". Confessions IX.9 may contradict that limit too; whoever holds it should check.
 - Dates: `use_note.years` 377-396; left as it is.
+
+## Round 1 review fixes
+
+Review: `Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part1_2026-12-20.md`.
+
+- Finding 4 (blocking), applied as worded.
+  - `text`, old: "Augustine does tell of one household from the inside. His mother bore a hot-tempered husband with patience, and there was no strife between them." New: "We tell little of an ordinary marriage from inside the household." The following sentence "Our treatises tell where our teachers ranked marriage, and why." is kept.
+  - Removed `sources` entry: `ijc.source.augustine-confessions`, locus "Confessions IX.9.19 (his mother bore a husband violent in anger, and there was never domestic strife between them; npnf101 lines 13969-14009)", license public-domain. Why: source record line 17, "Book 9 ch. 7 and Book 8 ONLY". The limit stays softened ("We tell little of") because IX.9.19 contradicts the old "What we did not leave you is any household's own account" (rule a).
+  - `not_for[2]` left as rewritten, as the reviewer says.
+- R13 (`ijc.limit.marriage-money`, same fault elsewhere): not my record; not touched.
+- R14 (dates, years 377-396): for the lead; left.
+- Scope check: Concerning Widows I.2 and XI.67-XII.69 in scope; Ambrose Ep. LXIII.40 is in the epistles record's list ("Ep. 63 ... section 40"). Checked the three paths against npnf210 lines 45069-45077: "high and steep ... rocky and rough ... smooth and even it reaches the camp of the saints by a longer circuit. This way is taken by most." Left.
+- Dates restored: none listed.
+
+### Possible widening for the project lead
+- `cic/texts/npnf101_augustine-confessions-letters.xml` lines 13969-14009 (Confessions IX.9.19): Monica's married life with a husband quick to anger, told from inside the household.

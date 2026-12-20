@@ -32,3 +32,15 @@ text.
 ## Not settled
 - Dates: "For decades afterward" (span) left as it is.
 - The Hilary locus reads only "De Synodis"; the record is marked citation_specificity A and I did not fix exact lines for the "for decades afterward" sentence, which I did not change.
+
+## Round 1 review fixes
+
+Review: ijc_full_read_review_round1_part2_2026-12-20.md (part 11 names the same entry under "same fault elsewhere").
+
+- Finding 1 (blocking), applied as worded. Field `sources`. Removed the whole new entry: `source_id: ijc.source.augustine-confessions`, locus "VI.4.6 (npnf101 lines 9077-9078) and VII.19.25 (npnf101 lines 11390-11392), Augustine's own early doubt in his own words", license public-domain. Why: `records/ijc/source/ijc.source.augustine-confessions.md` line 17 reads "Confessions, Book 9 ch. 7 and Book 8 ONLY". Book VI and Book VII lie outside it. Kept, under rule (a): text "A private believer's quiet doubt we seldom hear. The doubters we hear are mostly bishops with pens."; tensions[1]; not_for[0]. The old limit ("none of us wrote down") is contradicted by Augustine's own lines, so the softened limit stays. Book 8 offers no in-scope ground for a doubt of belief, so no entry replaces it.
+- Ruling, Hilary locus "De Synodis" not line-exact: non-blocking, no concrete fix; left as it is.
+- Dates: none to restore. "For decades afterward" stays (for the project lead).
+
+### Possible widening for the project lead
+- cic/texts/npnf101_augustine-confessions-letters.xml, line 9077 (Confessions VI.4.6): "all this time I restrained my heart from assenting to anything,". Augustine's own withheld assent.
+- Same file, lines 11390-11392 (VII.19.25): "But I thought differently, thinking only of my Lord Christ as of a man of excellent wisdom". Augustine's own early wrong belief about Christ.

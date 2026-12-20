@@ -30,3 +30,16 @@ from an ordinary believer's own vantage, not a teacher's.
 ## Not settled
 - Confessions IX.9 (npnf101 from line 13962) tells Monica's married life with her husband; vendored but outside the source record's license (VIII and IX.7 only). why_sources_cannot_answer's "absent from a corpus" is left as it is pending that decision.
 - Dates: use_note.years left as they are.
+
+## Round 1 review fixes
+
+Review: ijc_full_read_review_round1_part10_2026-12-20.md (record passed; no finding). Cross-set: part1 line 132.
+
+- Part1 line 132 asks to soften "What we still cannot give you is a wedding, or a family's daily life from inside." and "... we still cannot tell you." to "we tell little of", on Confessions IX.9.19 (npnf101 lines 13969-14009, Monica's married life). Declined. The brief's rule (a) names "we cannot give you ..." as a sound softened limit; the voice may not tell IX.9 (the source record's `work`: "Confessions, Book 9 ch. 7 and Book 8 ONLY"), so "cannot tell you" is a true statement of what the voice tells (FULL_ADD, after the fourth world); and the part10 reviewer, who had the record in set, ruled the same sentence fair ("we still cannot tell you" is fair).
+- Part1's note on "the record" and "corpus" in `why_sources_cannot_answer`: that field is not spoken; no concrete fix given; left.
+
+## Possible widening for the project lead
+- Confessions IX.9.19, npnf101 lines 13969-14009: Monica's married life from inside. If licensed, this limit should become "we tell little of".
+
+## Left for the lead
+- `use_note.years` unchanged. `use_note.means` (unchanged, pre-existing) grades FK 12.1, FRE 52.9; regate reports it as not a regression.

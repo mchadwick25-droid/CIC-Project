@@ -40,3 +40,22 @@ introduction, npnf209:3707-3741.
 
 ## Not settled
 - Dates: `text` "an eyewitness of the 386 basilica siege" (year from the standard chronology; Augustine gives no year) and "a generation earlier" (span between Hilary and Milan; Jerome says only that Hilary died under Valentinian; the editor's endnote gives 367-8). `use_note.years` 325-386 likewise. Left as they are.
+
+## Round 1 review fixes
+
+Review: `Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part1_2026-12-20.md`.
+
+- Finding 1 (blocking), applied as worded.
+  - `text`, old: "Julius used it in a live dispute, and the Eastern bishops wrote back against him." New: "Julius used it in a live dispute, in answer to the Eastern bishops, who had written against him."
+  - `tensions[0]`, old: "When Julius claimed Rome's custom, the Eastern bishops wrote back against him." New: "Julius claimed Rome's custom in answer to the Eastern bishops, who had written against him."
+  - Sozomen locus: added "III.10 (Julius replies to the letter of the bishops convened at Antioch and accuses them of violating the laws of the Church; npnf202 lines 31361-31378)" to the existing entry (no new entry).
+  - Passages: npnf202 lines 31256-31263 (Sozomen III.8): "forwarded the letter of Julius to the bishops of the East. The bishops could scarcely brook such documents, and they assembled together at Antioch, ... and framed a reply to Julius". Lines 31361-31373 (III.10): "He replied at the same time to the letter of the bishops who were convened at Antioch, for just then he happened to have received their epistle, ... and of having violated the laws of the Church, by neglecting to invite him to join their Synod". Lines 6467-6469 (Socrates II.17): "Julius first replied to the bishops who had written to him from Antioch". npnf204 lines 23549-23551 (Apol. c. Ar. 35): "the custom has been for word to be written first to us".
+- Finding 8 (non-blocking), applied as worded. `text`, old: "Jerome says Hilary of Poitiers had already written a book of hymns, a generation earlier." New: "Jerome says Hilary of Poitiers wrote a book of hymns. Hilary wrote a generation earlier." Passage: npnf203 lines 41346-41347 (De Viris 100): "also a book of <i>Hymns and mysteries</i>"; lines 41352-41353: "He died at Poictiers during the reign of Valentinianus and Valens." The span "a generation earlier" is the record's own and stays under the dates rule; it is no longer put in Jerome's mouth.
+- Finding 7 (non-blocking, for the project lead): not acted on. The De Viris 100 locus and the Jerome sentence stay as the reviewer graded them in scope; whether De Viris 100 (Hilary) falls within "notices of this world's own figures" is left for the lead.
+- Cross-set (part 14, closing note on Socrates VI.8): checked. `text`, old: "At least one was new, and people knew it was new." New: "At least one was new at Milan, and people knew it was new." Reason: Socrates VI.8 (npnf202 lines 17764-17781) traces responsive singing to Ignatius of Antioch, "whence it was transmitted by tradition to all the other churches", so the practice itself is not told as new; Augustine (npnf101 lines 13770-13772, Confessions IX.7) and Paulinus 13 (lines 3622-3623, "began first to be practiced in the church of Milan") tell it as new at Milan. "it was not Milan's own before then" and `positions[1]` ("the honest local birth-date ... We did not claim antiquity where memory refuted it") are about Milan and stay.
+- R1 (dates "386", "a generation earlier", years 325-386): for the lead; left.
+- Dates restored: none listed.
+- Scope check of every `sources` entry (rule b): Confessions IX.7 in scope; Paulinus 13 in scope; Sozomen III.8 and III.10 in scope (no narrower scope stated); Nicaea Canon 6 and Apol. c. Ar. 35 (the Julius letter) in scope; Jerome De Viris 100 left for the lead (finding 7). No entry or locus removed.
+
+### Possible widening for the project lead
+None new from this record (De Viris 100 is finding 7, listed above).

@@ -55,3 +55,14 @@ The spoken field speaks plain modern English - complete sentences, concrete acti
 - The first `sources` entry names a record (ijc.dw.women-authority-cost), not a source record. It was there before and is left.
 - The same false limits stand in ijc.dw.women-authority-cost (not assigned to me): its `text` ends "Neither left us her own voice." and says Pulcheria had "nothing beyond it in her own words", against Leo Ep. LXXVII (npnf212 lines 7908-7919); its sources locus still names "the volume's chronology for 386". The owner of that record should check both.
 - Galla Placidia's own letter to Theodosius (Leo Ep. LVI, npnf212 lines 7200-7240) shows a woman of this world speaking in her own words; not added here (beyond the question's two women).
+
+## Round 1 review fixes
+
+Review: ijc_full_read_review_round1_part10_2026-12-20.md (record passed; no finding). Applied the world shape on women from the brief.
+
+- `exchange[1].text`. Old: "Yes, twice by our own telling, and both times the cost was steep." New: "Yes, at least twice by our own telling, and in both cases the cost was steep." Why: "twice by our own telling" closed the count at two, while this world also tells Galla Placidia pressing the emperor on the faith in her own letter: cic/texts/npnf212_leo-great-gregory-great.xml lines 7234-7236 (Ep. LVI), "For this cause we pray your clemency to oppose such disturbances with the Truth, and to order the Faith of the catholic religion to be preserved without spot". ijc.limit.f5-ordinary-day and part7 finding 3 (ijc.figure.pulcheria, "among the women we tell of") take the same shape. Readability of the turn FK 7.7, FRE 67.8.
+- Checked and left: "We know both women only through men with their own stake in the telling" speaks of Justina and Pulcheria only; Pulcheria's one letter in Leo's collection (Ep. LXXVII, npnf212 lines 7908-7919) is printed only as the editor's summary, and npnf214 holds no letter of hers (grep "Pulcheria": lines 15131, 18943, 20346, 21398, 22407, all others' words). "That is two cases, not a pattern" speaks of the two told here; left.
+
+## Left for the lead
+- `confidence.divergence_note` and the first `sources` entry naming a record (ijc.dw.women-authority-cost).
+- "the council that closed our own era" (Chalcedon, 451; our years close at 452): it tells nothing after 452 and does not use "window" or "boundary"; left as it is.

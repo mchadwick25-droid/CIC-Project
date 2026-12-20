@@ -51,7 +51,7 @@ false_friend:
 - a modern legislature whose majority vote all parties then accept
 - a merely advisory conference with no binding force claimed
 senses:
-  informational: "The same pattern ran through our whole time: Nicaea (325), Constantinople (381), Ephesus (431), Chalcedon (451). Bishops were called to one place. There were 318 fathers at Nicaea and 150 at Constantinople. They argued to a ruling meant to bind all. For Nicaea the emperor gave some bishops the public post and some horses."
+  informational: "The same pattern ran through our whole time: Nicaea (325), Constantinople (381), Ephesus (431), Chalcedon (451). Bishops were called to one place. We spoke of the 318 fathers at Nicaea and the 150 at Constantinople. They argued to a ruling meant to bind all. For Nicaea the emperor gave some bishops the public post and some horses."
   evidential: "We teach the word through the councils' own canons and creeds. Chalcedon's session extracts even show the arguing. They also show the mechanism failing. The same council that defined who Christ is produced a canon on rank that Rome refused to receive. A vote taken is not, in our world, a question closed."
   personal: "To be summoned was to be caught up in the life of the whole empire. After the arguing and the vote, the decision still had to be received, and whether it held depended on who received it."
   translational: "\"Church councils decided everything by committee?\" The vote was real. But reception was a separate act. A council's authority was itself one of the things councils kept having to contest."

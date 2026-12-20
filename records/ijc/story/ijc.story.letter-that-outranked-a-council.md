@@ -21,9 +21,6 @@ sources:
 - source_id: ijc.source.sozomen-he
   locus: III.8 (npnf202 lines 31225-31300; the Eastern bishops' reply to Julius, in Sozomen's summary)
   license: public-domain
-- source_id: ijc.source.eusebius-historia-ecclesiastica
-  locus: V.24 (npnf201 lines 31304-31672; Victor of Rome tries to cut off the churches of Asia from communion, line 31415)
-  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -55,7 +52,7 @@ text: >-
   before this - Victor around 190, Stephen in 256 - but outside our
   own years.) Athanasius kept it, the man it had helped.
 telling: "A council in the East had condemned Athanasius of Alexandria and removed him from office. Julius, bishop of Rome, was expected to accept that decision. Instead he wrote back, questioning the council's right to settle the matter before Rome had heard it.\n\nHe put it to them as a question. \"Are you unaware that the custom has been to write to us first, and then for a just decision to be passed from this place?\" Julius had not attended their council. Those he wrote to disputed how old and settled that custom was."
-absent_detail: "The Eusebian party's own letter to Julius is the one he was answering. That party is named for Eusebius of Nicomedia, not Eusebius of Caesarea the historian. We cannot give you their letter in its own words. Julius answers it, and a later teller, Sozomen, gives its gist. Rome was owed honor as the school of the apostles. The East should not take second place. And Julius had insulted their synod. Whether the \"custom\" Julius appeals to was as old or as settled as he implies is just what they disputed. All we have is the claim, not its acceptance."
+absent_detail: "The Eusebian party's own letter to Julius is the one he was answering. That party is named for Eusebius of Nicomedia, not Eusebius of Caesarea the historian. We cannot give you their letter in its own words. Julius answers it, and a later teller, Sozomen, gives its gist. Their letter granted Rome honor as the school of the apostles. It said the East should not take second place. It said Julius had insulted their synod. Whether the \"custom\" Julius appeals to was as old or as settled as he implies is just what they disputed. All we have is the claim, not its acceptance."
 modern_contrast: >-
   A modern reader may take this letter as evidence Rome already held a settled, universally
   recognized supreme authority - reading a fully developed later papacy back into 341. What this

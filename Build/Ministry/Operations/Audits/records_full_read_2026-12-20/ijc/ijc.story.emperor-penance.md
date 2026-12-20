@@ -54,3 +54,15 @@ The text is written at the register bar: short sentences, everyday words; every 
 - Dates: `text`/`telling` "In the year 390" and `use_note.means` "the 390 massacre" rest on editors' notes (npnf203 line 16515, "This was in 390"); "decades later" and "decades afterward" are spans from the standard chronology.
 - The telling's first quotation, "I, I say, have no reason to charge you with defiance, but I have reason to fear," is a modernized rendering of Ep. LI.13 ("no cause for a charge of contumacy against you, but have cause for fear"). It renders the passage fairly, so under the recorded-tellings rule I left it. It does not match the vendored file word for word.
 - `modern_contrast` "This world's own contemporary record is quieter" and `narrative_tier_justification` ("corroborated", "attested in the scholarship"): archivist wording; left.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part8_2026-12-20.md`.
+
+- Finding 3 (blocking), applied as worded. `absent_detail` old: "Theodosius's own inward state we know only as these later tellers give it." New: "Theodosius's own inward state we know only through what others wrote of him." The old words named only Sozomen and Theodoret, but two other texts speak to his mind: Ambrose Ep. LI.6, cic/texts/npnf210_ambrose-select-works-letters.xml lines 44077-44079, "that which you yourself show by revoking it too late you consider to be grave"; Paulinus, Life of Ambrose 24, cic/texts/paulinus-milan_vita-ambrosii_kaniecka1928.txt lines 4369-4371, "When the most merciful emperor heard this he so took it to heart that he did not scorn public penance". Grade 8.0, FRE 64.5.
+- Finding 5 (non-blocking, called optional by the reviewer): declined. It would add a new `sources` entry and a new claim (Paulinus as a teller of the exchange). FULL_ADD.md, "Optional points": do not add. No sentence of the record says "only" Sozomen and Theodoret, so none denies Paulinus (Life 24, lines 4359-4371) or Augustine (City of God V.26).
+
+### Not settled
+- Finding 5: adding Paulinus, Life 24 (lines 4359-4371), and "Paulinus, Sozomen and Theodoret tell that" in `absent_detail`, for the lead or the build thread.
+
+### Left for the project lead
+- Dates (390, "decades later", "decades afterward"); `modern_contrast` "This world's own contemporary record is quieter" and "earliest evidence" (archivist wording; the reviewer ruled it for the lead); `narrative_tier_justification` "corroborated", "attested in the scholarship"; `use_note.years`.

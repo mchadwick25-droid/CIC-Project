@@ -32,3 +32,6 @@ did you argue about - the argument's whole institutional weather).
 
 ## Not settled
 - Dates: `description` keeps "353-361", "364-378", "359", "360", "from 380"; `manifestations[1]` keeps "roughly two decades". These rest on the standard chronology and editor's notes (Socrates II.37's consulate of Eusebius and Hypatius is the ancient date for 359).
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part5_2026-12-20.md`: "Pass", no finding. No other part names this record. No change. Left for the lead: dates and "roughly two decades".

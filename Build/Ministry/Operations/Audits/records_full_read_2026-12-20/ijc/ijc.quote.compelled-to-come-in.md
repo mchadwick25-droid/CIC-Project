@@ -70,3 +70,9 @@ participant's to have rather than the record's to manage away.
 
 ## Not settled
 - Dates: `speaker_or_author` "c. 417" and "imperial tribune Boniface" (the editor's summary at line 19307 calls Boniface "Tribune, and afterwards Count in Africa", from Epistle 220; that is the editor's word, not Augustine's in this treatise). `speaker_or_author` may not be changed; left as it is.
+
+## Round 1 review fixes
+
+Review: ijc_full_read_review_round1_part13_2026-12-20.md. Ruling 2 (`speaker_or_author` "c. 417", "imperial tribune Boniface"): not a spoken sentence and a field this pass may not change; left for the project lead. No other review part names this record (grep over parts 1-N). No dates to restore. Record not edited this round.
+
+Scope check (FIX_FULL_IJC rule a-c): the record's one `sources` entry is inside its source record's `work` scope; no entry or locus clause was added by the pass; no possible widening to list.

@@ -41,3 +41,7 @@ reception. canon_cells: F3-T (was your church "Catholic" - is there a
 church today I could visit that's yours: the honest answer runs through
 this contest) and F1-E (who had the right to decide).
 ```
+
+## Round 1 review fixes
+
+Review part 11 found this record sound (pass) and named no finding, date or ruling against it. No other review part names a fix for it. No change made in round 1.

@@ -53,3 +53,25 @@ without it this world only argues with the alliance from the outside
 ## Not settled
 - `speaker_or_author` "writing after the sack of Rome": the only vendored support is the editor's Argument to Book I (line 1235, "the recent sack of Rome by the Goths"), plus V.23's account of the barbarians who spared those who fled to the sacred places (lines 11038-11041). `speaker_or_author` may not be changed; left for the project lead.
 - Dates: `use_note.years` 415 rests on the standard chronology; left as it is.
+
+## Round 1 review fixes
+
+Review: ijc_full_read_review_round1_part13_2026-12-20.md.
+
+### Finding 1 (non-blocking): applied as worded
+- Field `modern_lens_note`. Old words: "His point is that some pagan rulers got these same gifts of long rule and victory."
+- New words: "He grants that some pagan rulers got these same gifts of long rule and victory. So such gifts are not what makes an emperor happy."
+- Passage: cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, City of God V.24, lines 11060-11076: "For neither do we say that certain Christian emperors were therefore happy because they ruled a long time ... These and other gifts or comforts of this sorrowful life even certain worshippers of demons have merited to receive ... But we say that they are happy if they rule justly". In scope (V.24).
+- Readability of the whole lens note: FK 5.9, FRE 71.3.
+- `use_note.status` was already provisional.
+
+### Ruling 3: not a spoken sentence; `speaker_or_author` and `use_note.years` left for the project lead.
+
+### Scope check (FIX_FULL_IJC rule a-c)
+Only source entry is City of God V.24 (in scope). No sources entry or locus clause added or removed. No possible widening to list.
+
+### Dates
+None to restore.
+
+### Removed body (verbatim)
+Body already empty; nothing removed this round.

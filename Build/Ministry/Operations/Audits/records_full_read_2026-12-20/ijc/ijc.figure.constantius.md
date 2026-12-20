@@ -22,3 +22,6 @@ No body text removed (record unchanged).
 
 ## Not settled
 - Dates: `dates` (born 317, died 361) and `dates.floruit` ("sole emperor 353-361 after defeating Magnentius; the twin councils of 359 and the Homoian settlement of 360") rest on the standard chronology; left under the dates rule.
+
+## Round 1 review fixes
+- No finding of round 1 (part 6 or any other part) names this record. Its `bridge_line` was held to the world shapes in the brief (Callinicum, Damasus, women, vigil, Homoian creeds, Julius, Tome, bishops against emperors, penance, singing, Ambrose's election, the 452 close) and to the archivist-wording and source-scope rules; nothing to change. Record left as it is, body included.

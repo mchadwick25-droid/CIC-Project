@@ -29,3 +29,8 @@ written into the record seventy years before.
 ## Not settled
 - Dates: none in spoken fields.
 - Body sentence removed (now in this file) said Canon 3 reasoning was written "seventy years before"; not voiced anywhere in the record, so not tested.
+
+## Round 1 review fixes
+Review: Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part15_2026-12-20.md. Cross-set check: `grep -n <id>` over all round 1 review parts; no other part names this record.
+
+- Finding 1 (no `use_note` block): declined here, left for the project lead as the task directs. No `use_note` block is added. No other change.

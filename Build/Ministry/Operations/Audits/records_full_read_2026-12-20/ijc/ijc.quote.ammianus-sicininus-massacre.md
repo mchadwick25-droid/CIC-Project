@@ -45,3 +45,8 @@ The old body's only file path stood inside a sentence of build talk, so the body
 ## Not settled
 - `speaker_or_author` (not to be changed) still says "a pagan historian's outside account of the 366 election". "Pagan" rests on the editor's preface.
 - Dates: "366" in `speaker_or_author` and `not_for[0]`, and `use_note.years` 378-391, rest on the standard chronology. Left as they are.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part12_2026-12-20.md`.
+
+- No finding requires a change here. Finding 4 (`speaker_or_author` "pagan" against the changed `means`) and "366" and years 378-391 are left for the project lead. Record not edited in this round.

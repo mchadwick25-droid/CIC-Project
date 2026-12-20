@@ -15,10 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: ijc.source.socrates-he
-  locus: IV.29
-  license: public-domain
-- source_id: ijc.source.socrates-he
-  locus: III.15 (npnf202 lines 11191-11220, three men of Merum die under torture in Julian's reign); IV.18 (npnf202 lines 13198-13235, the believers of Edessa and the woman who hurries toward death under Valens)
+  locus: IV.29; III.15 (npnf202 lines 11191-11220, three men of Merum die under torture in Julian's reign); IV.18 (npnf202 lines 13198-13235, the believers of Edessa and the woman who hurries toward death under Valens)
   license: public-domain
 statement: >-
   You ask about testimony forced out of tortured slaves, and about believers who ran toward death as

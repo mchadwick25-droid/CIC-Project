@@ -44,3 +44,9 @@ itself. The closing dash matches the source's unspaced em dash
 ## Not settled
 - Dates: `use_note.years` 451 left as it is.
 - The 9-word quoted span ("so we all believe, so we were baptized, so we baptize") was already there and stays; the world's count of records with such spans is unchanged.
+
+## Round 1 review fixes
+Review: Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part15_2026-12-20.md. Cross-set check: `grep -n <id>` over all round 1 review parts; no other part names this record.
+
+- Finding 2 (`modern_lens_note`): applied as worded. Old: the sentence "The judges then asked each bishop to declare whether Leo's letter agreed with the faith of Nice and Constantinople." stood third, before the recitation and the bishops' answer. New: that sentence is taken from there and put last as "After that, the judges asked each bishop to declare whether Leo's letter agreed with the faith of Nice and Constantinople." Passage: cic/texts/npnf214_seven-ecumenical-councils.xml, Session IV: Paschasinus's recitation at lines 20106-20118; lines 20119-20122: "When this had been translated into Greek by Beronician ... the most reverend bishops cried out: So we all believe, so we were baptized, so we baptize"; then lines 20123-20128: "The most glorious judges and the great senate said: Since we see that the Holy Gospels have been placed alongside of your holiness, let each one of the bishops here assembled declare whether the epistle of most blessed archbishop Leo is in accordance with the exposition of the 318 fathers ...". The acts put the question after the answer. No other words changed. Field grades FK 8.4, FRE 65.9.
+- Body: already empty; nothing removed. Locus unchanged (it already names lines 20099-20102 and 20119-20128).

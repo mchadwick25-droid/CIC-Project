@@ -68,3 +68,15 @@ The text is written at the register bar: short sentences, everyday words; every 
 - Dates: `text`/`telling` "in 399" and `use_note.years` 399 rest on the editor's note (npnf202, "399 a.d." beside Socrates VI.5) and the standard chronology.
 - "Arcadius" is named in the vendored passages only by the editors (npnf109 introduction); Socrates VI.5 sits in Socrates's book on Arcadius's reign and says "the emperors". Left as fair.
 - "the Great Church": no vendored passage on Eutropius uses that name; it is the bishop's church, which is fair. For the project lead if the name must stand on a passage.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part8_2026-12-20.md`.
+
+### Telling changed
+- Finding 2 (blocking), applied as worded. `telling` old: "Later he was executed." New: "Later Eutropius was executed." The nearest man named before "he" was John. Passages: Socrates VI.5, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 17361-17362, "Eutropius, though bearing the consulate, was decapitated"; Sozomen VIII.7, lines 43137-43138, "Eutropius soon after paid the penalty of his impious plan, and was beheaded". `text` already said "Later Eutropius was executed." Telling 205 words; `records ijc` passes.
+
+- Scope check (brief rule b): the two new entries (Socrates VI.5, Sozomen VIII.7) lie inside their source records' scope (whole Historia Ecclesiastica of each). Kept.
+- Cross-set: part 4 names this record only as an example of a bishop standing in John's career; no change asked.
+
+### Left for the project lead
+- Date 399; `use_note.years`.

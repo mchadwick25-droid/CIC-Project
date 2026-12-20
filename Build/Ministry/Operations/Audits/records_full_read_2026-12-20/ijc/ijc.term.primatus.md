@@ -42,3 +42,21 @@ that's yours - the direct living-tradition question this term grounds).
 
 ## Not settled
 - Not settled: dates. informational "in 341"; use_note.years 341 to 451; left as they are.
+
+## Round 1 review fixes
+Review: Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part3_2026-12-20.md. Dates to restore in this review: none.
+
+### Finding 2 (blocking): applied as worded
+- senses.evidential. OLD: "Jerome tells that Damasus had a fine talent for verse." NEW: removed. Passage: npnf203 lines 41382-41385 (ch. CIII, quoted in martyrium's notes): nothing on Rome's standing, Peter or the see's claim, so the sentence stood as an added link.
+- No `sources` entry removed; the `ijc.source.jerome-de-viris` entry now grounds no spoken sentence here: left for the project lead.
+### Finding 6 (non-blocking): applied as worded
+- senses.translational. OLD: "is a question later tellers still argue over." NEW: "is a question the churches after us still argue over." The dispute is between churches, as the pre-pass line had it ("what traditions still dispute today"); "later tellers" names historians.
+### Cross-set (part 4, line 85; world rule on "window")
+- Part 4 says primatus "still voices the epigram program". At HEAD the only Damasus sentence was the Jerome sentence removed above; no spoken field now names epigrams, inscriptions or building ("built in stone" was held by the pass). Nothing more to change.
+- false_friend. OLD: "the developed medieval or modern papacy read back into this window" NEW: "the developed medieval or modern papacy read back into our years" (world rule: no line calls our years a "window"). "modern" in that line left as it is (by design; for the lead).
+### Checked
+- Julius line does not invert the answer order: "Julius asserted it in writing in 341" (npnf204 lines 23549-23587). Left.
+### Left for the project lead
+- jerome-de-viris entry; "modern" in false_friend; date 341 and use_note.years.
+### Possible widening for the project lead
+- None.

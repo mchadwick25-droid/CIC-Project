@@ -25,3 +25,9 @@ No body text removed (record unchanged).
 
 ## Not settled
 - Dates: `speaker_or_author` "(451)" and `use_note.years` rest on the standard chronology; left as they are.
+
+## Round 1 review fixes
+
+Review: ijc_full_read_review_round1_part13_2026-12-20.md. Second read by the reviewer: no finding. No other review part names this record (grep over parts 1-N). No dates to restore. Record not edited this round.
+
+Scope check (FIX_FULL_IJC rule a-c): the record's one `sources` entry is inside its source record's `work` scope; no entry or locus clause was added by the pass; no possible widening to list.

@@ -97,3 +97,25 @@ Native sources themselves support - not contradictions of the legacy
 absent-stories finding, which concerned invented narrative, never
 attested episodes not yet built.
 ```
+
+## Round 1 review fixes
+
+Review part 11, findings B4, B5, B6, B7 (all blocking). All applied as worded. One further change under the world brief's rule on archivist wording.
+
+- B4, `sources[4]` (`ijc.source.augustine-confessions`) locus. Old: "Confessions IX.6-7 (his baptism and tears at the hymns; the Milan standoff; npnf101 lines 13728-13808); IX.9, IX.11 (npnf101 lines 13962-14231)". New: "Confessions IX.7 (the Milan standoff; hymns and psalms sung lest the people pine away; npnf101 lines 13764-13775)". Why: `records/ijc/source/ijc.source.augustine-confessions.md` line 17, "Confessions, Book 9 ch. 7 and Book 8 ONLY". Removed locus clauses: IX.6 (lines 13728-13735), IX.9 and IX.11 (lines 13962-14231). The softened limit in `thin_topics[3].note` ("seldom what we wrote down") stays under rule (a); IX.7 itself, lines 13770-13772, tells the people's worship: "hymns and psalms should be sung, lest the people should pine away in the tediousness of sorrow".
+- B5, `cautions` item 6. Old: "Most come from the Confessions, among them what he saw in Ambrose's Milan." New (the words before the pass, restored): "One is what he saw in Ambrose's Milan, told in the Confessions." Why: as licensed, the world draws on Confessions IX.7 only, against City of God V.24-26 and XIX.17 and the letter on the correction of the Donatists, so "Most" was false. The old words were true.
+- B6, `cautions` item 5. Removed sentence: "They are the authenticity of much Damasine decretal material." Item 5 now reads: "CONTESTED DATING AND ATTRIBUTION are carried openly. They are never silently resolved. They are the two divergent conversion accounts (Eusebius vs. Lactantius). They are also what Constantine meant by calling himself a bishop of those outside." Why: the world file's ruling, "The doubt over the rulings that go under Damasus's name is a modern scholars' doubt: it is NOT voiced; `ijc.contested.damasine-decretals` carries it." `cautions` is a voice-diet field (`engine/m1/spoken_fields.py`, world_core). The rest of the caution's guidance is kept.
+- B7, `thin_topics[0].note`. Old: "ordinary believers' lived experience is structurally absent from what our office-holders wrote". New: "ordinary believers' lived experience is seldom told in what our office-holders wrote, and then through the office-holders' eyes". Passages: `cic/texts/npnf101_augustine-confessions-letters.xml` lines 13766-13772 (IX.7, "The pious people kept guard in the church, prepared to die with their bishop"); `cic/texts/npnf210_ambrose-select-works-letters.xml` lines 41475-41500 (Ep. XX.3-5, the people "were going there"; "a certain Castulus ... had been seized by the people"). Now consistent with `ijc.contested.office-holder-scope` ("we wrote little of their own lives").
+- World rule on archivist wording, `thinness`. Old: "We hold council acts and canons. We hold papal and episcopal letters. We hold imperial religious laws, as the church historians report them. We also hold the century's contest over authority, told by the people in it (Eusebius, Ambrose, Leo)." New: "We tell of council acts and canons. We tell of papal and episcopal letters. We tell of imperial religious laws, as the church historians report them. We also tell the century's contest over authority in the words of the people in it (Eusebius, Ambrose, Leo)." Why: the project lead's ruling of 2026-12-16 (limit lines say what we tell; the voice never speaks of its evidence as an archivist would); the brief names "among the letters we hold" as such wording. No claim added or dropped. Whole `thinness` scores FK 6.4, FRE 66.7.
+
+### Possible widening for the project lead
+- `cic/texts/npnf101_augustine-confessions-letters.xml` lines 13728-13735 (Confessions IX.6: Augustine's baptism and his tears at the hymns and canticles of the church).
+- Same file, lines 13962-14231 (Confessions IX.9 and IX.11: Monica's life as a wife; her last days and death).
+  Both lie outside `ijc.source.augustine-confessions` ("Book 9 ch. 7 and Book 8 ONLY").
+
+### Checked and left as it is
+- `cautions` item 3 ("Some institutions kept their papers ... The shape of what was kept is itself a mark of the primacy contest"): speaks of what those institutions kept, not of the voice's own holdings; the review passed it. Left.
+- `thinness` "Justina and Pulcheria act as real political principals. But we know them only through others.": the review found this holds (Pulcheria's Ep. LXXVII is given only in the editor's summary; no letter of Justina is vendored). Galla Placidia's own letter (Ep. LVI) is covered by "thin" and by `thin_topics[1].note` ("seldom in their own words"). Left.
+
+### Not settled (left for the lead)
+- `time_window`, and the dates in `horizon`, `thinness` and `cautions` 7: dates, left as they are.

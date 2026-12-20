@@ -28,3 +28,24 @@ No body text removed (record unchanged; body left in place).
 - The record body (left untouched because nothing changed) says "nothing approaching her own testimony survives". The Leo volume lists "From Pulcheria Augusta to Leo" (Letter LXXVII, line 7908) but prints only the editor's summary of it, so the body's claim holds for this edition. Noted only.
 - Dates: `names`/`dates` (code-like): "Aelia Pulcheria (399-453), Augusta from 414", "born 399", "died 453", "floruit: Augusta 414; with Marcian from 450 the convening power behind Chalcedon 451". These rest on the standard chronology and editor's matter (npnf212 lines 700-710; npnf214 heading line 18943), not on an ancient text. Left as they are.
 - Second `sources` locus: Anatolius's letter is an ancient letter printed inside Percival's editorial Notes; the words are Anatolius's, the placement is the editor's.
+
+## Round 1 review fixes
+Review: ijc_full_read_review_round1_part7_2026-12-20.md.
+
+- Finding 3 (blocking, false limit), applied as worded. Field `bridge_line`. Old: "She and Justina are the two women we tell of with real power in the church's affairs." New: "She and Justina are among the women we tell of with real power in the church's affairs." Passage: cic/texts/npnf212_leo-great-gregory-great.xml, lines 7189-7197 (the list of her letters, "From Galla Placidia Augusta to Theodosius") and Ep. LVI from line 7199, where Galla Placidia herself presses Leo's cause before Theodosius on the faith. Within `ijc.source.leo-letters` ("with the surrounding Chalcedon-era correspondence"). This reverses my earlier "Not settled" entry on this line.
+- The record was unchanged by the pass, so the body is now cut (below). No `sources` entry changed. No telling.
+
+### Left for the lead
+- `names`/`dates` (399-453, Augusta 414, floruit "with Marcian from 450 the convening power behind Chalcedon 451"); the review's ruling on the floruit's "convening" resting on the editor's summary of Ep. LXXVII.
+- Second locus (Anatolius's letter inside Percival's Notes): existing, left.
+
+### Removed body (verbatim)
+```
+The record's second documented female political principal. Leo writes
+to her as a real convening power, not a courtesy addressee - the
+correspondence is direct evidence of her agency in bringing Chalcedon
+about. Carried per Doc_02 SS6: her documented role is mediated through
+sources with their own stakes in how it is remembered; nothing
+approaching her own testimony survives. Part of the
+women-in-their-own-words honest limit.
+```

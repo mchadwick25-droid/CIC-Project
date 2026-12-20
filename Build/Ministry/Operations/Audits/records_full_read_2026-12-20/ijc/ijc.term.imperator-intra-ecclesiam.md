@@ -39,3 +39,11 @@ counter-evidence to a simple yes).
 ## Not settled
 - Not settled: dates. informational "the standoff of 386", use_note.means "the 386 basilica crisis", years 386: rest on the standard chronology; left as they are.
 - false_friend line 1 contains the word "modern" ("the modern separation of church and state"); the horizon gate passes it, so left as it is.
+
+## Round 1 review fixes
+Review: Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part3_2026-12-20.md. Dates to restore in this review: none.
+
+No finding names this record (review: Pass). No change.
+- Checked against the world shapes: evidential "So the standoff is told by two men who were there." is true (Ambrose and Augustine were both at Milan; Confessions IX.7.15, npnf101 lines 13766-13769) and does not deny Paulinus's telling; left, since naming Paulinus would add a new claim and source entry.
+- Left for the project lead: "modern" in false_friend line 1; date 386 and use_note.years.
+- Possible widening for the project lead: none.

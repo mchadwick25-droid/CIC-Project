@@ -31,7 +31,7 @@ kind: ending
 matrix_cell: 3B
 description: "From 451 forward, the break that began at Chalcedon decides whose writings and self-understanding are passed on as the norm. It also decides whose are passed on as a rejected minority. This is the same way of keeping that shaped all we tell. Now it works at a moment of lasting division, not passing division. The communities on the losing side do not feel their exclusion as a fair hearing that has ended. What we tell is largely the prevailing side's telling. We cannot give their own account of what happened to them. The pattern shows earlier in the Homoian case. We read their creeds mostly in the books of those who opposed them. Transmission, not only disagreement, helps make a fracture last."
 manifestations:
-- the losing sides of the window's contests heard mainly in their opponents' accounts
+- the losing sides of our contests heard mainly in their opponents' accounts
 - Homoian creeds read mainly inside the books of those who opposed them
 - from 451, "orthodox" and "rejected" as labels that decide what later ages can read
 ---

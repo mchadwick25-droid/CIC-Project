@@ -53,3 +53,12 @@ The text is written at the register bar: short sentences, everyday words; every 
 ## Not settled
 - Dates: `text`/`telling` "In 314", "Sixteen years later", "in 330"; `use_note.means` "In 330"; `modern_contrast` "within a century of this rescript". 314 and 330 rest on the 1917 editor's appendix headings (Appendix IV "A.D. 314", Appendix X "A.D. 330"); the rescript itself is dated only "February 5 at Sardica".
 - `modern_contrast` "Both halves of this world's record are true at once": archivist wording ("record"), not a factual fault; left.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part8_2026-12-20.md` (Pass, no finding). No change to the record.
+
+- Cross-set: part 16 notes `modern_contrast` "Both halves of this world's record are true at once" as archivist wording. Part 8 rules it for the project lead (suggested words if reworded: "Both halves of what this world tells are true at once"). Left as it is, under the brief's item 4.
+- Scope check: Optatus Appendix X, III, XII in scope.
+
+### Left for the project lead
+- Dates (314, 330, "Sixteen years later", "within a century"); the `modern_contrast` wording above.

@@ -31,3 +31,6 @@ record).
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part5_2026-12-20.md`: "Pass", no finding. No other part names this record. No change.

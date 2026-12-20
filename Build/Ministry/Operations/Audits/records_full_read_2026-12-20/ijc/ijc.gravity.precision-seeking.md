@@ -34,3 +34,10 @@ did it matter so much - this gravity is the why).
 
 ## Not settled
 - Dates: `use_note.years` 325 to 451 rests on the standard chronology; left as it is.
+
+## Round 1 review fixes
+Review: ijc_full_read_review_round1_part4_2026-12-20.md.
+- Finding 1 (blocking), applied as worded. `sources`, entry ijc.source.canons-constantinople-381, locus. OLD: "lines 13436-13439". NEW: "lines 13393-13396". Passage: cic/texts/npnf214_seven-ecumenical-councils.xml, heading at line 13342 ("The Holy Creed Which the 150 Holy Fathers Set Forth"), lines 13393-13396: "And [we believe] in the Holy Ghost, the Lord and Giver-of-Life, who proceedeth from the Father, who with the Father and the Son together is worshipped and glorified, who spake by the prophets." Lines 13436-13439, cited above in the earlier sections of these notes, lie in the editor's notes on the creed in Epiphanius's Ancoratus; those earlier line numbers are wrong and are corrected here. The spoken sentence "Constantinople affirmed the full divinity of the Spirit" is unchanged.
+- Scope: the entry rests on "the associated creed tradition" in the source record's `work` line. In scope.
+- No date restored (the review lists none).
+- Left for the project lead: `use_note.years` 325 to 451 (dates).

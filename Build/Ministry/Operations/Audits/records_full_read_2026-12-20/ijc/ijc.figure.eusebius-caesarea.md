@@ -23,3 +23,6 @@ No body text removed (record unchanged).
 ## Not settled
 - Dates: `dates` (born c. 260, died 339) and `dates.floruit` "bishop of Caesarea from c. 313; present and subscribing at Nicaea 325" rest on the standard chronology; left under the dates rule.
 - `dates.floruit` "the alliance's chief literary voice to his death" is a ranking in a dates key this pass may not change.
+
+## Round 1 review fixes
+- No finding of round 1 (part 6 or any other part) names this record. Its `bridge_line` was held to the world shapes in the brief (Callinicum, Damasus, women, vigil, Homoian creeds, Julius, Tome, bishops against emperors, penance, singing, Ambrose's election, the 452 close) and to the archivist-wording and source-scope rules; nothing to change. Record left as it is, body included.

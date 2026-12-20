@@ -16,10 +16,7 @@ confidence:
     Documented as Leo's own words in the standard English of the NPNF Leo volume, read directly at the line cited. One editorial footnote stands inside the quoted run in the vendored file and is dropped; nothing else is altered.
 sources:
 - source_id: ijc.source.leo-letters
-  locus: "Letter XXVIII (the Tome), sec. 1 (cic/texts/npnf212_leo-great-gregory-great.xml, lines 5140-5151)"
-  license: public-domain
-- source_id: ijc.source.leo-letters
-  locus: "Letter XXVIII (the Tome), secs. 1-2 (Eutyches turns not to the prophets, the Apostles' letters or the Gospel; he would not search the Scriptures, nor listen to the confession of the whole body of the faithful; cic/texts/npnf212_leo-great-gregory-great.xml, lines 5135-5165); Letter XVI (being born again joined to baptism; lines 4136-4141)"
+  locus: "Letter XXVIII (the Tome), sec. 1 (cic/texts/npnf212_leo-great-gregory-great.xml, lines 5140-5151); secs. 1-2 (Eutyches turns not to the prophets, the Apostles' letters or the Gospel; he would not search the Scriptures, nor listen to the confession of the whole body of the faithful; lines 5135-5165)"
   license: public-domain
 text: >-
   For what learning has he acquired about the pages of the New and Old Testament, who has not even grasped the rudiments of the Creed? And that which, throughout the world, is professed by the mouth of every one who is to be born again , is not yet taken in by the heart of this old man.
@@ -30,7 +27,7 @@ modern_rendering: >-
 speaker_or_author: Leo of Rome, Letter XXVIII (the Tome), sec. 1
 license: verbatim
 modern_lens_note: >-
-  The order is the argument. Leo is not saying scripture is insufficient - a few lines later he faults Eutyches for not searching 'the length and breadth of the Holy Scriptures.' He is saying that a man who has not taken in the Creed is not equipped to read the Testaments at all. The sequence he has in mind is baptismal rather than academic. The Creed is what 'every one who is to be born again' professes, so it comes before the new birth, and Leo calls it the rudiments. Asked whether the Bible was the only authority, Leo does not set scripture and the Creed against each other here. He faults Eutyches for neglecting both. He treats the Creed as what a man must take in before he can learn from the Testaments.
+  The order is the argument. Leo is not saying scripture is insufficient - a few lines later he faults Eutyches for not searching 'the length and breadth of the Holy Scriptures.' He is saying that a man who has not taken in the Creed is not equipped to read the Testaments at all. The sequence he has in mind is baptismal rather than academic. The Creed is what 'every one who is to be born again' professes, so it comes before the new birth. Leo speaks of the rudiments of the Creed. Asked whether the Bible was the only authority, Leo does not set scripture and the Creed against each other here. He faults Eutyches for neglecting both. He treats the Creed as what a man must take in before he can learn from the Testaments.
 retrieval:
   tier: 1
   retrieve_when:

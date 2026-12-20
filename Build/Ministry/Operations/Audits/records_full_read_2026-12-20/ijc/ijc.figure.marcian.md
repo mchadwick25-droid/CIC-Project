@@ -26,3 +26,7 @@ at the world's final attempt at universal settlement.
 ## Not settled
 - Dates: `names` and `dates` (code-like keys, not changed): "c. 392-457, Eastern emperor 450-457", "born: c. 392 (scholarly convention)", "died: 457". These rest on the standard chronology and Percival's council heading (npnf214 line 18943: "Emperors.—Marcian and Pulcheria (in the east)"), an editor's heading.
 - `dates.floruit` says "with Pulcheria convened Chalcedon 451". The Definition names Marcian and Valentinian as the emperors whose command assembled the synod (npnf214 lines 20190-20193); Anatolius's letter names Marcian and Pulcheria at the altar of Euphemia (lines 20343-20352). "convened with Pulcheria" rests on Leo's letters to her and the editor's heading, not on a convening text. Code-like field; left for the project lead.
+
+## Round 1 review fixes
+Review: ijc_full_read_review_round1_part7_2026-12-20.md. No finding names this record (also searched review parts 1-16 for its id: none). Read again against the brief's source-scope rule and its shapes (Callinicum, women, vigil, penance, Ambrose's election, 452 close, "window"): no fault found; record not edited.
+- Left for the lead: `names`/`dates` (c. 392, 450-457, 457) and `dates.floruit` "with Pulcheria convened Chalcedon 451" (review's ruling: "with Pulcheria" rests on the editor's summary of Ep. LXXVII).

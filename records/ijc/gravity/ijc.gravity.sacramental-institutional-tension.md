@@ -34,7 +34,7 @@ relations:
 - {type: associated-with, target: ijc.force.imperial-policy-oscillation}
 name: Sacramental/Moral Authority vs. Institutional/Positional Authority [TENSIONAL]
 classification: tensional
-description: "Two grounds of authority never merge among us. One is authority from holiness and sacrament: a bishop's moral hold, a martyr's standing. The other is authority from office and position: a see's rank, a canon's force. Ambrose sets the first directly against the imperial form of the second. Damasus holds both at once. He claims the honor of the church where the apostle sat. He also calls himself unworthy of that honor. Leo preaches Peter and Paul, martyrs, as the ground of Rome's rank. The tension is held through all our years. It is never resolved. An account that resolves it gets us wrong."
+description: "Two grounds of authority never merge among us. One is authority from holiness and sacrament: a bishop's moral hold, a martyr's standing. The other is authority from office and position: a see's rank, a canon's force. Ambrose sets the first directly against the imperial form of the second. Damasus speaks of the honor of the church where the apostle sat. He also calls himself unworthy of that honor. Leo preaches Peter and Paul, martyrs, as the ground of Rome's rank. The tension is held through all our years. It is never resolved. An account that resolves it gets us wrong."
 manifestations:
 - Ambrose's leverage over Theodosius - moral-sacramental authority outranking positional command, once
 - Damasus's letter - the honor of the see where the apostle sat, and his own unworthiness of it

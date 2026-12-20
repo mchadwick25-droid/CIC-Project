@@ -23,3 +23,7 @@ No body text removed (record unchanged; body left in place).
 
 ## Not settled
 - Dates: `names`/`dates` years (c. 328, 364-378, 378) rest on the standard chronology (Socrates's editor dates the reign at npnf202 line 1305). Left as they are.
+
+## Round 1 review fixes
+Review: ijc_full_read_review_round1_part7_2026-12-20.md. No finding names this record (also searched review parts 1-16 for its id: none). Read again against the brief's source-scope rule and its shapes (Callinicum, women, vigil, penance, Ambrose's election, 452 close, "window"): no fault found; record not edited.
+- Left for the lead: `names`/`dates` (c. 328-378, Adrianople) and `divergence_note`.

@@ -16,7 +16,7 @@ Sentences read: 19 | supported+fair: 11 | stretch: 4 | unsupported: 0 | contradi
 
 ## Checked and left as it is
 - Acts with signatures, canons, laws, letters between named men: Chalcedon acts (npnf214 Sessions IV and XVI); Theodoret II.17 and V.10-11 copy Damasus's synodical letters whole (npnf203 lines 10196, 16066, 16132).
-- "The Homoian church ... we know mostly from its enemies' histories": fair. The Homoian creeds and acts in the world's files come through Hilary, Socrates, Sozomen, Theodoret and Ambrose; the only Homoian document of their own (Auxentius's letter) is unvendored.
+- "The Homoian church ... we know mostly from its enemies' histories": fair. The Homoian creeds and acts in the world's files come through Hilary, Socrates, Sozomen, Theodoret and Ambrose; Socrates gives the Homoian creeds in full (II.37, npnf202 line 8557; II.41, lines 9484-9485 and the creed at 9540-9545), and Hilary's De Synodis gives the Sirmium creed (the editor's introduction, npnf209 line 1743, says he cites it at full length); Auxentius's letter is unvendored and is not their only self-testimony. [Line corrected in round 1, finding 8.]
 - "nearly all of it was kept by the winners" and "the events and documents are solid, the coverage is narrow, and the framing is interested": fair synthesis of the above.
 
 ## Held claims
@@ -33,3 +33,14 @@ ijc.force.transmission-archival and ijc.contested.damasine-decretals.
 
 ## Not settled
 - The `theodoret-he` entry (II.17; V.10-11) now supports only the general "letters between named men" sentence, since the Damasus sentence is held. I left the entry as it is.
+
+## Round 1 review fixes
+
+Review: ijc_full_read_review_round1_part2_2026-12-20.md.
+
+- Finding 2 (blocking), applied as worded. Field `positions[2]`. OLD: "what was kept leans toward the side that kept it - the shape of what we hold is itself a sign of who held power". NEW: "what was kept leans toward the side that kept it. The shape of what we tell is itself a sign of who held power". Why: "what we hold" speaks of the community's words as a store of documents (ruling of 2026-12-16 in WORLD_ijc.md). Same field already said "what was kept"; no passage changes.
+- Same fault, same record (rule 3). Field `use_note.not_for[0]`. OLD: "a claim that what we kept covers the whole church fairly or evenly". NEW: "a claim that what we tell covers the whole church fairly or evenly". Why: archivist wording; now matches tensions[0] ("what we tell is the first and not the second").
+- Finding 8 (notes only), applied in other words: the "Checked and left as it is" line on the Homoian church is corrected in place above (marked "[Line corrected in round 1, finding 8.]"). Passages: npnf202 line 8557 (Socrates II.37, "like to the Father who begat him, according to the Scriptures"); lines 9484-9485 (II.41 heading, "the Acacians assemble at Constantinople, and confirm the Creed of Ariminum"); lines 9540-9545 (the creed). The spoken sentence "we know mostly from its enemies' histories" stays true.
+- Ruling on the `theodoret-he` entry: keep it; left as it is.
+- Scope check (rule b): the confessions entry cites IX.7.15 (npnf101 lines 13764-13768), inside "Book 9 ch. 7". Lactantius 44, Vita Constantini I.28-29 and Sozomen VII.13 have no narrower scope. No entry removed.
+- Dates: none to restore.

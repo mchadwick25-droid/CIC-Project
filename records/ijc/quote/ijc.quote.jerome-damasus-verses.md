@@ -31,7 +31,7 @@ retrieval:
   tier: 2
   retrieve_when:
   - "participant asks how Rome advanced its own standing"
-  - "participant asks what a bishop did with the tombs of the martyrs"
+  - "participant asks what Damasus of Rome was known for"
 relations:
 - {type: illustrates, target: ijc.figure.damasus}
 use_note:

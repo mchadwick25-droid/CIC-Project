@@ -36,3 +36,19 @@ quotes the same letter at ch. 13: that one is the act, this one is the reason, a
 ## Not settled
 - Not settled: dates. `use_note.years` 390 and the speaker line rest on the standard chronology; left as they are.
 - `confidence.divergence_note` ("Documented as ... read directly at the section cited") uses record-talk; it is a confidence field, not changed here.
+
+## Round 1 review fixes
+
+Review: `Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part16_2026-12-20.md`.
+
+- Finding 5, applied as worded. `modern_lens_note`: OLD "and that he bore much for love of him." NEW "and that he bore other things for love of him." Passage: `cic/texts/npnf210_ambrose-select-works-letters.xml`, Letter LI sec. 14, lines 44194-44196, "I pass over other things, which I could have avoided, but I bore them for love of you, as I believe." The letter gives no measure. Readability of the sentence: FK 8.8, FRE 76.6.
+- Duplicate entry (round 1 part 10, "For the build thread"; brief: never a second entry for a source already cited): the pass's second `ijc.source.ambrose-epistles` entry folded into the first entry's locus. OLD second entry locus "Letter LI to the Emperor Theodosius, secs. 6 and 12-14 (...; cic/texts/npnf210_ambrose-select-works-letters.xml, lines 44074-44080 and 44168-44196)". NEW first entry locus: "Letter LI to the Emperor Theodosius, sec. 11 (cic/texts/npnf210_ambrose-select-works-letters.xml, lines 44159-44166); secs. 6 and 12-14 (the deed at Thessalonica done on the emperor's orders; so many perished and he does not mourn; Ambrose a debtor to his kindness, dare not offer the sacrifice if he is present; things borne for love of him; lines 44074-44080 and 44168-44196)". All passages lie in Letter LI, which the source record lists. Quoted lines stay first; license line kept as it was. No clause removed.
+- Rule (a) check: the corrected limit ("This letter does not say what the wronged person should do while waiting") stays; it is true of Letter LI (lines 44030-44210) and replaces a false limit. Chrysostom's Homily XXII on Romans is not cited by any entry or sentence.
+
+### Possible widening for the project lead
+- Chrysostom, Homily XXII on Romans, `cic/texts/npnf111_chrysostom-homilies-acts-romans.xml`, about lines 53760-53790 ("If thine enemy hunger, feed him"; "For he that is wronged, when he is feeble..."): what the wronged should do. Outside `ijc.source.chrysostom-homilies-romans` (Homilies V and XXIII). Used only to show the old limit false.
+
+### Left for the lead
+- `use_note.years` (390) and `divergence_note`, unchanged.
+
+Gates: as for the other records of this set, all PASS / 0 failures; PyYAML loads.

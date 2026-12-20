@@ -28,7 +28,7 @@ statement: >-
   sick and the dying. Here is our problem. Most of our writing comes from courts and bishops, and it noticed
   ordinary people mostly when they filled a basilica or a riot. We know the crowds of our cities were
   there. During one siege they appear, singing, and for a moment we hear them. The women we tell of acting are mostly empresses. One of them, Galla Placidia, speaks in a letter of
-  her own to the emperor Theodosius. Most of the others we know only through men's accounts. The daily
+  her own to the emperor Theodosius in the East, the younger one. Most of the others we know only through men's accounts. The daily
   bread, the household, the deathbed of an ordinary believer: those lives were lived, but we cannot tell
   them to you. We will not invent them.
 why_sources_cannot_answer: Every Native voice is a bishop, an emperor, a court, or their circle; no

@@ -46,3 +46,16 @@ Pietri (1976) is the referenced modern treatment. canon_cells: F2-E
 your record thinnest - forged-attribution risk is that answer's honest
 core for this strand).
 ```
+
+## Round 1 review fixes
+
+Review: `ijc_full_read_review_round1_part11_2026-12-20.md`, finding B1 (blocking). Applied as worded.
+
+- `sources[2]` removed. Old entry: `ijc.source.chalcedon-acts`, locus "Percival's introduction to the councils (npnf214 lines 890-905, forgeries such as the false decretals made to advance papal claims) and his note on the canonical collections (lines 2218-2232)". Why: `records/ijc/source/ijc.source.chalcedon-acts.md` line 17 scopes the source to "The Definition of Faith, the Canons (esp. Canon 28), and Percival's extracts from the Acts of the Fourth Ecumenical Council". Lines 890-905 and 2218-2232 are Percival's general preface and his survey of the canonical collections, outside that scope.
+- `held_against[1]`. Old: "The transmission channel (later compilers of canon collections) is itself an interested party - Percival, the councils' own editor, names the false decretals as forgeries made to advance papal claims". New: "The transmission channel (later compilers of canon collections) is itself an interested party." Passage read: `cic/texts/npnf214_*.xml` lines 897-899, "Forgeries, as the false decretals, to advance papal claims we are unfortunately familiar with"; lines 2219-2225, the Isidore Mercator collection "containing the 'false decretals'", "made somewhere about the year 850"; line 2216, "the Papal Decretals from Siricius to Anastasius II". None names Damasus, so the clause tied the record's subject to the false decretals on no passage, and the passage lies outside the source record's scope in any case.
+- `held_against[0]` (the doubt in modern scholarship) left as it is: the world's ruling makes this record the one place that carries that doubt.
+
+### Possible widening for the project lead
+- `cic/texts/npnf214_*.xml` lines 890-905: Percival's general preface on papal claims at the councils; says forgeries "as the false decretals" were made "to advance papal claims".
+- `cic/texts/npnf214_*.xml` lines 2218-2232: Percival's survey of canonical collections; the Isidore Mercator collection with the "false decretals", about 850, "undoubtedly spurious".
+  Either a widening of `ijc.source.chalcedon-acts` or a new source record for Percival's apparatus. Neither names Damasus.

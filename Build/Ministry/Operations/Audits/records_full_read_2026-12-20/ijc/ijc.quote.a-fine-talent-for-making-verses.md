@@ -49,3 +49,12 @@ The old body held no sentence that only cites the passage, so nothing was kept. 
 - `confidence.divergence_note` (not a spoken field, left as it is) still says "a bishop he had served as secretary" and "known as his defining public work". "Defining" is a stretch. The project lead should decide on it.
 - Dates: `divergence_note` "c. 393" and `use_note.years` 392-393 rest on the standard chronology (ch. CXXXV gives "the fourteenth of the Emperor Theodosius", npnf203 line 41788). Left as they are.
 - `retrieval.retrieve_when[0]` ("whether this world's church is the same as any church today") does not fit this quote. It was left alone because no removed claim forces the change.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part12_2026-12-20.md`.
+
+- Finding 3, applied as worded. `modern_lens_note`: OLD "This is easy to read as a hobby. Yet in Jerome's short notice of Damasus, these verses are the only work he names." NEW "This is easy to read as a hobby. In Jerome's short notice of Damasus, these verses are the only works he speaks of." Passage: cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, De Viris CIII, lines 41382-41385: "had a fine talent for making verses and published many brief works in heroic metre. He died in the reign of the Emperor Theodosius at the age of almost eighty." No work is named by title.
+- World shape rule (Damasus: "No inscriptions"; Jerome's notice names no shrine), applied in my own words. `use_note.not_for[0]`: OLD "a claim that this notice itself describes the verse inscriptions over the martyrs' tombs". NEW "a claim that this notice names any shrine, tomb or inscription". The old line took the inscriptions as given, which no licensed passage here grounds (the reviewer's search of damasus near martyr/tomb/inscri found only an editor's endnote). The notice at lines 41382-41385 names none of the three.
+- Ruling on `confidence.divergence_note` ("secretary", "defining"): left for the project lead (a `divergence_note`; part 14 of the review names the same words).
+- Ruling on `retrieve_when[0]`: no fault forces a change; left as it is.
+- Dates "c. 393" and years 392-393: left for the project lead.

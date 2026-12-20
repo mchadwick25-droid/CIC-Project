@@ -64,7 +64,8 @@ speaker_or_author: Augustine of Hippo, writing after the sack of Rome
 license: verbatim
 modern_lens_note: >-
   'Happy' means blessed or truly well-off, not cheerful. 'Worshippers of demons' is Augustine's term
-  for pagans. His point is that some pagan rulers got these same gifts of long rule and victory.
+  for pagans. He grants that some pagan rulers got these same gifts of long rule and victory. So such
+  gifts are not what makes an emperor happy.
 retrieval:
   tier: 2
   retrieve_when:

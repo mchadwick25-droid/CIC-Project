@@ -49,3 +49,14 @@ anywhere.
 - The first representative turn ends on a question ("Can we tell you how our people met this book?"). COMMON.md says no spoken field may end with a question; the repo gates pass it as a flow demonstration, and it carries no claim, so I left it for the project lead.
 - Hearing the lessons read and preached in church (Ambrose, Letter XX.4 and XX.14; Sermon against Auxentius 8, npnf210 line 42187: "You heard what was read to-day") is a third channel that neither this demonstration nor ijc.dw.how-we-read tells. I did not add it (new content). Whether to add it is for the project lead.
 - ijc.limit.reading-alone (not my record) says in statement and use_note.means "We do not have an ordinary believer's own account of that struggle" and "We have no ordinary believer's own account"; Confessions IX.5-6 bears on both. Reported for that record's holder.
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part9_2026-12-20.md.
+
+- Finding 2, applied as worded. sources: removed the entry {source_id: ijc.source.augustine-confessions, locus: "Confessions IX.6 (npnf101 lines 13728-13735)", license: public-domain}. Outside "Book 9 ch. 7 and Book 8 ONLY". The softened limits ("we tell little of an ordinary believer's own struggle with the Bible"; "We tell little of what the listening felt like from the inside") stay (rule (a)).
+- Finding 6, applied as worded. exchange[3].text. Old: "We tell of two ways: people said the creed together". New: "We tell of two ways here: people said the creed together". Ambrose Ep. XX.4 (npnf210 lines 41476-41478, "after the lessons and the sermon, when the Catechumens were dismissed, I was teaching the creed") tells a third way, the hearing of the lessons; "here" no longer closes the list. Adding that way is new content, left for the project lead.
+
+### Possible widening for the project lead
+- cic/texts/npnf101_augustine-confessions-letters.xml, lines 13657-13666 (Confessions IX.5): Augustine, not understanding the first part of Isaiah, laid it aside.
+- Same file, lines 13728-13735 (Confessions IX.6): he wept at the hymns and canticles, and "the truth was poured forth into my heart". Both lie outside "Book 9 ch. 7 and Book 8 ONLY".

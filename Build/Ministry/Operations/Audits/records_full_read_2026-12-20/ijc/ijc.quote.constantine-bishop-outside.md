@@ -32,3 +32,9 @@ this edition's wording is what is quotable here.
 
 ## Not settled
 - `not_for` line 2 says the saying "rests on Eusebius's single report in a posthumous panegyric". "Posthumous" rests on the standard dating of the Life of Constantine; I did not open a passage in this edition that states it. Left as it is.
+
+## Round 1 review fixes
+
+Review: ijc_full_read_review_round1_part13_2026-12-20.md. Ruling 1 (`not_for` "posthumous panegyric"): found SUPPORTED by the reviewer; nothing to change. No other review part names this record (grep over parts 1-N). No dates to restore. Record not edited this round.
+
+Scope check (FIX_FULL_IJC rule a-c): the record's one `sources` entry is inside its source record's `work` scope; no entry or locus clause was added by the pass; no possible widening to list.

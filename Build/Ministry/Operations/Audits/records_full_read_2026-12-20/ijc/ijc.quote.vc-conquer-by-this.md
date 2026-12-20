@@ -25,3 +25,11 @@ No body text removed (record unchanged).
 ## Not settled
 - Not settled: dates. `use_note.years` 337-340 rests on the standard chronology; left as it is.
 - Entry 52 check (the "stopped hunting the church" claim): this record does not make it.
+
+## Round 1 review fixes
+
+Review part 16: no finding on this record (second read found no faulty sentence, or record not read sentence by sentence). No other review part asks a change of it. Not edited; body left as it is.
+
+### Left for the lead
+- The word "modern" in `modern_lens_note` (brief: leave and list).
+- `use_note.years` and the date in `speaker_or_author` or `means`, unchanged.

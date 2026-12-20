@@ -49,3 +49,9 @@ The text is written at the register bar: short sentences, everyday words; every 
 ## Not settled
 - Not settled: source record kind / scope. The fix rests on Confessions Book VIII (npnf101 around lines 12361, 12872), which the world file says no record draws on yet. I added no sources entry for it.
 - ijc.limit.jesus-to-you (not my record) is said by this record's old body to carry the same wording ("the corpus is doctrinal and administrative, not confessional testimony"). Confessions VIII bears on it. Reported for that record's holder.
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part9_2026-12-20.md.
+
+- No finding against this record. Checked against the world brief's shared shapes; nothing to change. Record not edited.

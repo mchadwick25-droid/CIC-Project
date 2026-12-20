@@ -29,3 +29,11 @@ inside Ambrose's list of three ways, whose first term is virginity.
 
 ## Not settled
 - Not settled: dates. The year 396 in `confidence.divergence_note` and `use_note.years` rests on the editor's chronology (npnf210 lines 773 and 44565); left as it is.
+
+## Round 1 review fixes
+
+Review part 16: no finding on this record. Checked against the world rules: one `sources` entry (Letter LXIII sec. 40, listed in the source record's set), no new entry or clause, no out-of-scope passage. No change.
+
+### Left for the lead
+- `use_note.years` (396) and the 396 in `divergence_note`.
+- Reviewer's nuance for later work only (sec. 40, lines 45069-45071, "A careful guide points out many paths, that each may walk along the one which he prefers"): not acted on; it would add a claim.

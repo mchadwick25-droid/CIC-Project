@@ -43,3 +43,13 @@ and it is one of this world's clearest instances of it.
 ## Not settled
 - Possible new source record for the project lead: Jerome's Apology against Rufinus (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, from line 50868; II.20 at lines 53850-53860) would support Jerome's work for Damasus.
 - Dates: `use_note.years` 392-393 rests on standard chronology; left as it is.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part14_2026-12-20.md`. Cross-set: part 3 line 32 mentions this record's `not_for` guard only; nothing to apply here.
+
+- Finding 3 (non-blocking), applied as worded. `retrieval.retrieve_when` line 2 OLD: "participant asks what a bishop did with the tombs of the martyrs". NEW: "participant asks what Damasus of Rome was known for". Passage: Jerome, De Viris 103, `cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml`, lines 41382-41385: "had a fine talent for making verses and published many brief works in heroic metre. He died in the reign of the Emperor Theodosius at the age of almost eighty." The notice names no tombs.
+
+Not settled: `retrieve_when` line 1 "participant asks how Rome advanced its own standing" also leads toward the held inscription and primacy claims (world rule: Jerome's notice may not ground a shrine or a primacy claim). The review gave no concrete fix for it, so it stays; listed for the project lead.
+Possible widening for the project lead (from the review): Jerome, Apology against Rufinus II.20 (npnf203 lines 53850-53860, "He had given me some papers about church affairs to get copied") would need a new source record.
+Left for the lead: `use_note.years` 392-393.
+Gates: as for the set, all pass.

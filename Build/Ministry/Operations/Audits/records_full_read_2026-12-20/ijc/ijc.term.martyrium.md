@@ -45,3 +45,17 @@ world's most durable physical remains).
 - Rufinus's Apology / Epilogue in cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml (around line 45585) has no source record in this world; a possible new source record for the project lead if Jerome's service to Damasus is to be voiced.
 - The record's scope (martyr shrines as an instrument of Rome's primacy) now has no voiced support; the project lead may want to decide whether the term keeps that scope.
 - Not settled: dates. use_note.years 312 to 451 left as it is.
+
+## Round 1 review fixes
+Review: Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part3_2026-12-20.md. Dates to restore in this review: none.
+
+### Finding 1 (blocking): applied, option (a)
+- senses.informational. OLD: "At Rome, Jerome tells, Damasus the bishop had a fine talent for making verses. He published many short works in heroic metre." NEW: removed; the field now ends "A blind man who touched their bier was given his sight."
+- senses.evidential. OLD: "Jerome, in his book of famous men, tells of Damasus's gift for verse." NEW: removed; the Augustine sentence stays.
+- Passage: cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 41382-41385, De Viris ch. CIII: "Damasus, ... bishop of Rome, had a fine talent for making verses and published many brief works in heroic metre. He died in the reign of the Emperor Theodosius at the age of almost eighty." The notice names no martyr, shrine, grave or inscription, so in a martyr-shrine sense it implies a link no passage gives (world rule: Jerome's notice may not stand as ground for a shrine). Option (a) chosen over (b) because the world file says that notice may not stand as a ground for a shrine.
+- No `sources` entry removed. The `ijc.source.jerome-de-viris` entry now grounds no spoken sentence here: left for the project lead.
+### Finding 7 (non-blocking, "metre"): applied by finding 1; the word left with the removed sentence.
+### Left for the project lead
+- Whether the jerome-de-viris entry stays; `retrieval.retrieve_when` "Damasus's building or inscription program" (the record no longer speaks to it; the review puts it under the lead, so not changed); `use_note.years` 312-451; the relation to ijc.quote.a-fine-talent-for-making-verses (code-like, untouched).
+### Possible widening for the project lead
+- None. IX.7.16 is inside the Augustine record's "Book 9 ch. 7".

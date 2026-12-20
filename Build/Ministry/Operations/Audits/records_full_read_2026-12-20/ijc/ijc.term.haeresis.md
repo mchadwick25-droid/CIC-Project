@@ -38,3 +38,12 @@ F1-I (what you argued about).
 
 ## Not settled
 - Dates: "from 325" in `senses.evidential` left as it is.
+
+## Round 1 review fixes
+
+Review: ijc_full_read_review_round1_part2_2026-12-20.md.
+
+- Finding 6 (non-blocking), applied as worded. `sozomen-he` locus clause. OLD: "VII.7 (npnf202 lines 40775-40778), a bishop to be elected to the vacant see of Constantinople". NEW: "VII.5 (npnf202 lines 40668-40683), Demophilus told to conform or give up the churches". Passage: cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, Sozomen VII.5, lines 40668-40670: "The emperor sent to command Demophilus to conform to the doctrines of Nicæa, ... or else to vacate the churches"; lines 40680-40683, Demophilus and his followers quit the church. Removed locus clause: the VII.7 clause above (it named the weaker passage; nothing else rests on it).
+- Brief shape ("none calls our years a window"). Field `senses.translational`. OLD: "... all at once or slowly across this window, we cannot be sure." NEW: "... all at once or slowly across our years, we cannot be sure." No passage changes.
+- Left for the project lead: "from 325" date; false_friend lines unchanged.
+- Dates: none to restore.

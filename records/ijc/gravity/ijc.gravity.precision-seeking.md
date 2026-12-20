@@ -24,7 +24,7 @@ sources:
   locus: Ep. XXVIII
   license: public-domain
 - source_id: ijc.source.canons-constantinople-381
-  locus: the Creed of the 150 Fathers (the Spirit worshipped and glorified with the Father and the Son; cic/texts/npnf214_seven-ecumenical-councils.xml, lines 13436-13439)
+  locus: the Creed of the 150 Fathers (the Spirit worshipped and glorified with the Father and the Son; cic/texts/npnf214_seven-ecumenical-councils.xml, lines 13393-13396)
   license: public-domain
 relations:
 - {type: illustrated-by, target: ijc.quote.nicene-creed}

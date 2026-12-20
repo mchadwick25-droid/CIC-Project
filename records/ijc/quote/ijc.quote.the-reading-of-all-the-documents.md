@@ -18,9 +18,6 @@ sources:
 - source_id: ijc.source.theodoret-he
   locus: "Chalcedon, the acts as printed in the volume's prolegomena on Theodoret, section 'Theodoret and Chalcedon' (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 3288-3292)"
   license: public-domain
-- source_id: ijc.source.theodoret-he
-  locus: "Chalcedon, the acts as printed in the volume's prolegomena on Theodoret, the shouting of both parties at Theodoret's entry and the presidents' rulings until the documents were read (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 3231-3300)"
-  license: public-domain
 text: >-
   The most illustrious Presidents and the most honourable Assessors said: ‘The vulgar cries are not worthy of bishops, nor will they assist either side. Suffer, therefore, the reading of all the documents.’
 modern_rendering: >-
@@ -30,7 +27,7 @@ modern_rendering: >-
 speaker_or_author: the imperial Presidents and Assessors at Chalcedon, Session I
 license: verbatim
 modern_lens_note: >-
-  The ruling is a procedural one and that is the whole point: when the bishops on both sides were shouting - 'Cast out the murderer Dioscorus', 'Cast out the Jew' - the men chairing did not rule on the theology. They ruled that the shouting would help neither side, and they called for the papers. Their way here was to read the documents. The acts of our council set down the abuse along with the argument, even the cries that make the church look worst.
+  The ruling is a procedural one and that is the whole point: when the bishops on both sides were shouting - 'Cast out the murderer Dioscorus', 'Cast out the Jew' - the men chairing did not rule on the theology. They ruled that the shouting would help neither side, and they called for the papers. Their way here was to read the documents. The acts of our council set down the abuse along with the argument, even the cries that make the church look bad.
 retrieval:
   tier: 1
   retrieve_when:

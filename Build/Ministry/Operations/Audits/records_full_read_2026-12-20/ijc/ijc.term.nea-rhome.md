@@ -35,3 +35,8 @@ fact) lives at ijc.contested.canon-28-meaning via presbeia.
 
 ## Not settled
 - Not settled: dates. informational "in 330" (standard chronology; Socrates I.16 gives no year), "in 381", "of 451"; left as they are.
+
+## Round 1 review fixes
+Review: Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part3_2026-12-20.md. Dates to restore in this review: none.
+
+No finding names this record (review: Pass). No change. Left for the project lead: dates ("in 330", "in 381", "of 451", use_note.years). Possible widening: none.

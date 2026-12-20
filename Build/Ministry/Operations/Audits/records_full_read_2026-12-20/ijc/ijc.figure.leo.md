@@ -21,3 +21,7 @@ No body text removed (record unchanged).
 
 ## Not settled
 - Dates: `dates.died` "461 ..." and `dates.floruit` "bishop of Rome 440-461; the Tome to Flavian 449; Chalcedon and the Canon 28 rejection 451-452" rest on the standard chronology; left under the dates rule. The world's 452 close is the lead's ruling.
+
+## Round 1 review fixes
+- No finding of round 1 (part 6 or any other part) names this record. Its `bridge_line` was held to the world shapes in the brief (Callinicum, Damasus, women, vigil, Homoian creeds, Julius, Tome, bishops against emperors, penance, singing, Ambrose's election, the 452 close) and to the archivist-wording and source-scope rules; nothing to change. Record left as it is, body included.
+- Left for the project lead: `dates.died` "nine years past this world's own 452 close; his death is outside the window" (calls our years a "window", in a dates key).

@@ -18,7 +18,7 @@ sources:
   locus: VIII (the church that entered the persecution already organized; VIII.2, decrees that all the rulers of the churches be imprisoned, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, line 43579); X.5 (Constantine's letters calling bishops to Rome and to Arles, from line 50202)
   license: public-domain
 - source_id: ijc.source.canons-nicaea
-  locus: Canon 6 (the ancient customs already assumed; cic/texts/npnf214_seven-ecumenical-councils.xml, line 3405)
+  locus: Canon 6 (the ancient customs already assumed; cic/texts/npnf214_seven-ecumenical-councils.xml, lines 3405-3406)
   license: public-domain
 relations:
 - {type: associated-with, target: ijc.gravity.church-state-alliance}

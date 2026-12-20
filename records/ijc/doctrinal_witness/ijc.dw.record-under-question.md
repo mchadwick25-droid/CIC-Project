@@ -39,7 +39,7 @@ text: "The spine of our story is documents: council acts with dates and signatur
 positions:
 - "the documentary core (councils, canons, laws, letters) is strong and checkable"
 - "the gaps in what we wrote have a clear shape and can be named. They are the losing side, the ordinary believer, and the founding accounts that differ"
-- "what was kept leans toward the side that kept it - the shape of what we hold is itself a sign of who held power"
+- "what was kept leans toward the side that kept it. The shape of what we tell is itself a sign of who held power"
 tensions:
 - '"well told" and "fairly told" are different claims; what we tell is the first and not the second'
 relations:
@@ -48,7 +48,7 @@ relations:
 use_note:
   means: "Our core of acts, canons, laws, and letters is strong and checkable, but kept mostly by winners, narrow in coverage, and interested in framing."
   not_for:
-    - "a claim that what we kept covers the whole church fairly or evenly"
+    - "a claim that what we tell covers the whole church fairly or evenly"
     - "a claim that the Homoian side or ordinary believers are well represented"
     - "a claim that the vision and dream accounts of Constantine agree"
   years: {from: 325, to: 451}

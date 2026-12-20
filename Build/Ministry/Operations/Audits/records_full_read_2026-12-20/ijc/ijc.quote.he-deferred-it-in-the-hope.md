@@ -29,3 +29,12 @@ could not show it. Verified by reading at the file line the record itself names.
 
 ## Not settled
 - Dates: `use_note.years` 337-340 rests on standard chronology; left as it is.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part14_2026-12-20.md`.
+
+- Finding 4 (non-blocking), applied as worded (add, not swap). New `sources` entry `ijc.source.canons-nicaea`, locus "Canon XI, twelve years of penance for communicants who fell without compulsion and heartily repent (cic/texts/npnf214_seven-ecumenical-councils.xml, lines 4124-4131)", license public-domain (the value other ijc entries for that source carry). Passage, Canon XI (div at line 4122), lines 4124-4131: "As many as were communicants, if they heartily repent, shall pass three years among the hearers; for seven years they shall be prostrators; and for two years they shall communicate with the people in prayers, but without oblation." It grounds the kept sentence "Deferring baptism was rational in a world that treated sin after baptism as very hard to undo." The Socrates V.22 entry stays (true, lines 16521-16523). Inside the source record's scope ("The Creed and Canons of the First Ecumenical Council"). No spoken field changed.
+
+Possible widening for the project lead (from the review): Augustine, Confessions I.11 on deferred baptism lies outside the Confessions record's scope (Book 9 ch. 7 and Book 8 only). Not cited.
+Left for the lead: `use_note.years` 337-340; `divergence_note` and `formation_confidence` as they stand.
+Gates: as for the set, all pass.

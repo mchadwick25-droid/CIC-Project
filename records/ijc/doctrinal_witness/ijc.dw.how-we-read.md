@@ -32,7 +32,7 @@ sources:
 retrieval:
   tier: 1
   retrieve_when: []
-text: "We read our scriptures as binding authority. We read them to settle questions of office, law, and boundary. Rome read Christ's words to Peter, that he would build his church on that rock, as a standing grant of office. It was more than a blessing. Our century's fight over the Son was a fight over scriptural words. Was the Son 'like the Father,' language scripture could carry? Or was he 'of one being' with the Father, a phrase scripture nowhere uses? At issue was which wording kept scripture's meaning better. Both sides argued it from the same texts, at councils, with office and exile riding on the outcome. Past council rulings were read the way a court reads precedent: 'let the ancient customs prevail.' Which books counted as scripture we leave aside; we say nothing on it. We barely said how someone who could not read received all this. What we do tell is the channels: confessing the creed and singing hymns and psalms together."
+text: "We read our scriptures as binding authority. We read them to settle questions of office, law, and boundary. Rome read Christ's words to Peter, that he would build his church on that rock, as a standing grant of office. It was more than a blessing. Our century's fight over the Son was a fight over scriptural words. Was the Son 'like the Father,' language scripture could carry? Or was he 'of one being' with the Father, a phrase scripture nowhere uses? At issue was which wording kept scripture's meaning better. Both sides argued it from the same texts, at councils, with office and exile riding on the outcome. Past council rulings were read the way a court reads precedent: 'let the ancient customs prevail.' Which books counted as scripture we leave aside here. We barely said how someone who could not read received all this. What we do tell is the channels: confessing the creed and singing hymns and psalms together."
 positions:
 - scripture read juridically - for warrant, office, and boundary - is this world's characteristic habit
 - the Nicene argument was an argument about how to be faithful to scripture's own words, on both sides
@@ -47,7 +47,7 @@ relations:
 use_note:
   means: "We read scripture and council rulings as binding authority for office, law, and boundary, and both sides in the fight over the Son argued from the same scripture."
   not_for:
-    - "a claim that our texts take up the fixing of the biblical canon"
+    - "a claim about which books counted as scripture"
     - "a claim that devotional reading was absent rather than thinly recorded"
     - "a claim that only one side of the Nicene dispute argued from scripture"
     - "a claim about how the unlettered received scripture beyond the channels we tell of"

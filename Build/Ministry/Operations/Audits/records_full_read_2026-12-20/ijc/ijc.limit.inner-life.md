@@ -33,3 +33,21 @@ The spoken field speaks plain modern English - complete sentences, concrete acti
 ## Not settled
 - Paulinus, Vita Ambrosii 38 and 47 (cic/texts/paulinus-milan_vita-ambrosii_kaniecka1928.txt, lines 5116-5122 and 5672-5680) tells Ambrose's constancy in prayer day and night and that he died praying with arms stretched in the form of a cross. Not added (it would add a claim; it is not prayer alone).
 - Dates: use_note.years left as they are.
+
+## Round 1 review fixes
+
+Review: ijc_full_read_review_round1_part10_2026-12-20.md. Also part11 line 129 (same Book 8 bar).
+
+- Finding 1 (blocking), applied as worded.
+  - `statement`. Old: "...they tell little of how any of them prayed alone. Augustine, who was with us at Milan, tells of one such hour. His mind would not settle. He went off by himself under a fig tree, wept, and asked God why his old sins could not end that very hour. Two more things we can say." New: "...they tell little of how any of them prayed alone. Two things we can say." Passage that the cut sentences rested on: cic/texts/npnf101_augustine-confessions-letters.xml, lines 13083-13102 (Confessions VIII.12.28), "I stole away from Alypius; for it suggested itself to me that solitude was fitter for the business of weeping" and "I flung myself down, how, I know not, under a certain fig-tree". Book 8 may ground a corrected limit only; no new positive sentence may tell it. The softened limit "tell little of" stays (rule a): Book 8 contradicts the old "do not tell us".
+  - `use_note.means`. Old: "We say little of prayer alone beyond one hour of Augustine, but we tell of songs in a siege and of pardon after a man repented." New: "We say little of how our writers prayed alone, but we tell of songs in a siege and of pardon after a man repented."
+  - `why_sources_cannot_answer`. Removed: "The licensed exception is Augustine's own hour of weeping prayer in the Milan garden (Confessions VIII.12.28), told as an outside witness." Kept "nearly unrecorded" and "keeps few".
+  - `sources`, augustine-confessions locus clause. Old: "VIII.12.28 (npnf101 lines 13083-13102), alone under a fig tree, weeping and crying to God". New: "VIII.12.28 (npnf101 lines 13083-13102), grounds the limit only". The IX.7.15 clause stays (lines 13764-13771, "The pious people kept guard in the church ... hymns and psalms should be sung").
+- Checked: the rest of `statement` (siege singing, IX.7.15; penance, Ep. LI) unchanged. Readability of the new statement FK 5.2, FRE 79.5.
+
+## Possible widening for the project lead
+- Confessions VIII.12.28, cic/texts/npnf101_augustine-confessions-letters.xml lines 13083-13102: Augustine at Milan goes off alone, weeps under a fig tree and cries to God "How long". Would let this limit tell one hour of prayer alone.
+- Confessions IX.7.15, line 13767 (in scope already): Monica "lived in prayer" during the vigil. Not added (optional point; would add a claim).
+
+## Left for the lead
+- `use_note.years`, `formation_confidence` unchanged.

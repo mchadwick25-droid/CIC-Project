@@ -32,3 +32,12 @@ text field attributes each part to its actual speaker.
 
 ## Not settled
 - Dates: `text` "Nicaea met nearly three hundred years after Jesus" rests on the standard chronology; left as it is (FULL_ADD item 1).
+
+## Round 1 review fixes
+
+Review: ijc_full_read_review_round1_part2_2026-12-20.md (result: Pass; no finding).
+
+- Brief shape ("none calls our years a window"). Field `tensions[1]`. OLD: "guarding the inheritance and enforcing it by law went hand in hand in this window". NEW: "guarding the inheritance and enforcing it by law went hand in hand in our years". No passage changes.
+- Ruling: "Nicaea met nearly three hundred years after Jesus" is a dating question for the project lead; left as it is.
+- Scope check (rule b): Chalcedon Session IV and the Definition are from the Acts, not Percival's preface. No entry removed.
+- Dates: none to restore.

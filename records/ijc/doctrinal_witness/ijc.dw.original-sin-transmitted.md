@@ -17,9 +17,6 @@ sources:
 - source_id: ijc.source.leo-letters
   locus: Ep. LIX.4 (to the clergy and people of Constantinople; npnf212 lines 7396-7410)
   license: public-domain
-- source_id: ijc.source.augustine-city-of-god
-  locus: City of God XIII.14 (we all were in that one man; condemned man begot condemned children; npnf102 lines 24330-24345); XVI.27 (infants born in sin, not actual but original; npnf102 lines 31218-31237)
-  license: public-domain
 text: >-
   Yes, we taught that original sin passed down from Adam to everyone. We say so in plain words, in a letter written against a different error entirely. Writing to Constantinople against
   Eutyches, Leo states why the Word had to become flesh at all. The state of everyone descended from

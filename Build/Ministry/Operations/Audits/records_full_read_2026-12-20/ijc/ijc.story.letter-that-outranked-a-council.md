@@ -44,3 +44,16 @@ The text is written at the register bar: short sentences, everyday words; every 
 ## Not settled
 - Dates: "341" in `tellable_as`, `use_note.means`, `use_note.years` and `modern_contrast`; "Victor around 190, Stephen in 256" in `text`; "years later". These rest on editors' chronology.
 - The world's opening year (what "our own years" begins from) is taken from the record as it stood; I did not change it.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part8_2026-12-20.md`.
+
+- Finding 1 (blocking), applied as worded. `sources`: the entry `source_id: ijc.source.eusebius-historia-ecclesiastica`, `locus: V.24 (npnf201 lines 31304-31672; Victor of Rome tries to cut off the churches of Asia from communion, line 31415)` taken out. The source record limits this world to Books VIII-X (`records/ijc/source/ijc.source.eusebius-historia-ecclesiastica.md` line 17: "Books VIII-X ... earlier books used only as background"). The corrected ranking ("the earliest such claim from our own years", in `text`, `tellable_as`, `use_note.means`, `modern_contrast`) stays, as the brief's rule (a) directs. The sentence "Victor around 190, Stephen in 256" stood before the pass and is unchanged.
+- Finding 4 (non-blocking), applied as worded. `absent_detail` old: "Rome was owed honor as the school of the apostles. The East should not take second place. And Julius had insulted their synod." New: "Their letter granted Rome honor as the school of the apostles. It said the East should not take second place. It said Julius had insulted their synod." Passage: Sozomen III.8, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 31264-31275: "They confessed in this epistle, that the Church of Rome was entitled to universal honor, because it was the school of the apostles"; "the second place in point of honor ought not to be assigned to them"; "expressed their indignation against him for having insulted their Synod". Grade 6.3, FRE 70.6.
+- Cross-set: no other review part names this record. Julius shape (claim made in answer to the Eastern bishops' letter) holds: `text` "he wrote back", `absent_detail` "the one he was answering".
+
+### Possible widening for the project lead
+- Eusebius, Church History V.24, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml line 31415: Victor of Rome "attempted to cut off from the common unity the parishes of all Asia". And VII.5, line 39448 (Stephen), per the reviewer. Both now registered to the Alexandria world; they would ground "Rome had asserted its standing before this".
+
+### Left for the project lead
+- Dates (341, "Victor around 190, Stephen in 256", "years later"); `use_note.years`; `formation_confidence`.

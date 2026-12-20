@@ -25,3 +25,8 @@ No body text removed (the record is unchanged).
 ## Not settled
 - Dates: "386" in `use_note.means` and `years` rests on the standard chronology. Left as it is.
 - `retrieval.retrieve_when[1]` ("what a bishop said to an emperor's face") does not fit a sermon preached to the congregation. It was not changed, because retrieval lines change only when a removed claim forces it.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part12_2026-12-20.md`, second read of unchanged records.
+
+- No faulty spoken sentence. The reviewer's suggestion for `retrieve_when[1]` ("participant asks what a bishop preached about the emperor's place") is declined: the brief allows a `retrieve_when` change only where a line points to a claim that was taken out, and none was. Listed for the project lead. Record not edited.

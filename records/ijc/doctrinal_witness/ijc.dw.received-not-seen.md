@@ -43,7 +43,7 @@ positions:
 tensions:
 - a world three centuries downstream defends testimony handed down by others. At the councils the faith
   is received and kept. The bishops did not see it for themselves.
-- guarding the inheritance and enforcing it by law went hand in hand in this window
+- guarding the inheritance and enforcing it by law went hand in hand in our years
 relations:
 - type: associated-with
   target: ijc.quote.nothing-further-can-it-add

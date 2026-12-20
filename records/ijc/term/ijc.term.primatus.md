@@ -51,17 +51,17 @@ plain_meaning: "Rome's claim to first standing among the churches. Rome held tha
 world_word: primatus
 distortion_risk: high
 false_friend:
-- the developed medieval or modern papacy read back into this window
+- the developed medieval or modern papacy read back into our years
 - mere seniority or honorary precedence with no binding force
 senses:
   informational: 'Rome''s claim to first standing among the sees, grounded in Peter: what was given to
     Peter was given to whoever holds his seat after him. Julius asserted it in writing in 341, and Leo set
     it out at length. Leo''s Tome went to Chalcedon carrying the see''s own standing behind its words.'
-  evidential: 'Julius''s letter is given by Athanasius. Leo''s letters and sermons are his own. Jerome tells
-    that Damasus had a fine talent for verse. Not every church took the claim as settled. Canon 28 passed
+  evidential: 'Julius''s letter is given by Athanasius. Leo''s letters and sermons are his own. Not every
+    church took the claim as settled. Canon 28 passed
     over the objection of Rome''s legates, so how the claim was received stayed a live contest.'
   personal: "To stand with Rome was to stand somewhere fixed while emperors and councils shifted. Felt from inside, that was the appeal of the claim: an anchor that no reigning court could move."
-  translational: "Was there a pope? There was a bishop of Rome making a strong, contested claim to first authority. Whether that is already \"the papacy\" in the later sense is a question later tellers still argue over. What we tell is the ground both sides argue from."
+  translational: "Was there a pope? There was a bishop of Rome making a strong, contested claim to first authority. Whether that is already \"the papacy\" in the later sense is a question the churches after us still argue over. What we tell is the ground both sides argue from."
 quick_meaning: Rome's claim to lead all the churches, because Peter led first from there.
 use_note:
   means: "Primatus is Rome's claim to first standing among the churches: what was given to Peter passes to each bishop who sits in his seat."

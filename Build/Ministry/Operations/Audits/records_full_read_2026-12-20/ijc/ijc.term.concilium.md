@@ -32,3 +32,12 @@ caveat is the honest other half).
 
 ## Not settled
 - Dates: the years 325, 381, 431, 451 in `senses.informational` rest on the standard chronology; left as they are.
+
+## Round 1 review fixes
+
+Review: ijc_full_read_review_round1_part2_2026-12-20.md.
+
+- Finding 4 (non-blocking), applied as worded. Field `senses.informational`. OLD: "There were 318 fathers at Nicaea and 150 at Constantinople." NEW: "We spoke of the 318 fathers at Nicaea and the 150 at Constantinople." Passage: cic/texts/npnf214_seven-ecumenical-councils.xml, Chalcedon Session IV, lines 20127-20129: "the exposition of the 318 fathers assembled at Nice and with the decrees of the 150 fathers afterwards assembled in the royal city". Why: Eusebius counts otherwise as an eyewitness (npnf201 line 64361, "bishops exceeded two hundred and fifty"), and Socrates says "more than three hundred" (npnf202 line 3307); the numbers are the council's way of naming the fathers, not a headcount. Field now FK 6.4, FRE 67.1.
+- Scope check (rule b): Leo Ep. CV is among the letters the leo-letters record lists; Chalcedon Sessions IV and XVI are Percival's extracts from the Acts, not his preface; Vita Constantini unscoped. No entry removed.
+- Left for the project lead: false_friend "a modern legislature ..." ("modern" in false_friend; brief says leave). Years 325, 381, 431, 451.
+- Dates: none to restore.

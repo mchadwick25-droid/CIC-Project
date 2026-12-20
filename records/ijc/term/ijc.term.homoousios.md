@@ -52,8 +52,8 @@ false_friend:
 senses:
   informational: 'The word the council of Nicaea confessed in 325, against those who said there was a time
     when the Son was not. Decades later a rival party-word, "like" (homoios), took shape against it. For
-    two imperial reigns the empire set the word aside. Constantinople in 381 ruled that the faith of Nicaea
-    must not be set aside, and Chalcedon in 451 declared it pre-eminent.'
+    two imperial reigns the empire set the word aside. The council at Constantinople ruled that the faith
+    of Nicaea must not be set aside, and Chalcedon declared it pre-eminent.'
   evidential: 'Nicaea''s creed sets this word down plainly. Yet Eusebius of Caesarea, who was at the council,
     wrote home to his church to explain the care with which he signed. Socrates gives his letter. So the
     word was argued over at the very moment it was taken up, not only later.'

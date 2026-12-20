@@ -41,3 +41,11 @@ treatment. canon_cells: F3-E (did Constantine corrupt the church /
 evidential questions about the alliance's founding story - a
 participant pressing "did that really happen?" meets this record).
 ```
+
+## Round 1 review fixes
+
+Review part 11, finding N1 (non-blocking, called optional). Applied as worded. It corrects how the existing reference to the decree is placed; it adds no new witness or example.
+
+- `held_against[1]`. Old: "the Milan decree that followed the victory, as Lactantius gives it, still speaks broadly of \"the supreme Divinity\"". New: "the decree agreed at Milan in the names of Constantine and Licinius, as Lactantius gives it, still speaks broadly of \"the supreme Divinity\"".
+- Passage: `cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` line 10680 (ch. 48 opens "Not many days after the victory, Licinius ...": that victory is Licinius's over Daia, and he issues the edict at Nicomedia); line 10684, "When we, Constantine and Licinius, emperors, had an interview at Milan", and in the same edict "that thus the supreme Divinity, to whose worship we freely devote ourselves". Correction to the pass notes above: the words "Not many days after the victory" refer to Licinius's victory, not the Milvian Bridge.
+- No `sources` entry added or removed. `claim` untouched, so `use_note.status` stays `reviewed`.

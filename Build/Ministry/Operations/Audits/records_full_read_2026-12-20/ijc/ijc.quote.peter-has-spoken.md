@@ -23,3 +23,8 @@ No body text removed (record unchanged; body left as it is).
 ## Not settled
 - Dates: `speaker_or_author` "(451)" and `use_note.years` 451 left as they are.
 - Body (left in place, record unchanged) says the canon came "three weeks later"; not voiced, not tested.
+
+## Round 1 review fixes
+Review: Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part15_2026-12-20.md. Cross-set check: `grep -n <id>` over all round 1 review parts; no other part names this record.
+
+- Second read in part 15: no finding. No change made. The body's "three weeks later" is not spoken and the record is unchanged, so the body stays.

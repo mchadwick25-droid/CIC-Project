@@ -41,3 +41,7 @@ ijc.term.homoousios rather than double-tagged here.
 ## Not settled
 - Dates: 359, 360, 380 and `use_note.years` 312 to 451 rest on the standard chronology; left as they are.
 - `confidence.divergence_note` names a modern scholar (Hanson); it is unvoiced and was left.
+
+## Round 1 review fixes
+Review: ijc_full_read_review_round1_part4_2026-12-20.md. The review passes this record; no finding, ruling or date names a change to it, and no other review part names it. Checked against the world shapes in the brief (Callinicum, Julius, the Tome, bishops against an emperor, the close of our years, archivist wording): nothing to change. No edit made. Dates are left for the project lead.
+- Left for the project lead: `divergence_note` names Hanson and says "surviving Homoian self-testimony" (unspoken field); "Chalcedon's settlement" in `manifestations` (the review asks the lead).

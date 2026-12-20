@@ -37,3 +37,8 @@ other worlds' corpora and are not reached for.
 ## Not settled
 - Dates: "(410)", "later 4th and early 5th centuries", "within living memory of that claim's consolidation" kept as they are. "consolidation" of Rome's claim is a development framing resting on no single passage; left with the span.
 - `confidence.divergence_note` says the vendored base carries the 410 sack only obliquely; Socrates VII.10 tells it directly. Not a spoken field; left.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part5_2026-12-20.md` (finding 8); cross-set: part 7 names this record only as a witness that Galla Placidia is told of (no change asked).
+
+- Finding 8 (non-blocking), `confidence.divergence_note` ("this build's vendored base carries the 410 sack only obliquely"): left for the lead (divergence_note). The reviewer's point is true: Socrates VII.10, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 19232-19262, "Rome taken and sacked by Alaric". No spoken field changed; record left as it is.

@@ -31,3 +31,11 @@ conciliar idiom; its genre is itself the world's signature.
 ## Not settled
 - Dates: `text` "in 325" and "A century of councils" (year and span from the standard chronology); `use_note.years` 325-451. Left as they are.
 - `tensions[0]` "for two reigns" (Constantius and Valens) is not tied to a locus in this record's `sources`; Socrates and Sozomen tell both reigns. I did not add a source entry because the sentence was not changed.
+
+## Round 1 review fixes
+
+Review part 1 grades this record PASS. No change made.
+- R11 (`tensions[0]` "for two reigns"): SUPPORTED; left.
+- R12 (dates "in 325", "A century of councils", years 325-451): for the lead; left.
+- Cross-set: part 9 finding 7 concerns `ijc.demo.who-was-jesus`, which is not mine; it cites this record's already corrected line "Our councils did not write devotional memoirs about Jesus." Nothing to change here.
+- Scope check: Nicaea Creed, Chalcedon Definition, Leo Ep. XXVIII: all in scope.

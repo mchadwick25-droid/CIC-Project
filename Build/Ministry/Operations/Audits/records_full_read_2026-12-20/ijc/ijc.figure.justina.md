@@ -24,3 +24,8 @@ No body text removed (record unchanged).
 - Dates: `dates.died` "c. 388" rests on the standard chronology; left under the dates rule. Sozomen VII.14 (npnf202 line 41288) says only that "the Empress Justina was dead" by Theodosius's settling of Italy.
 - `dates.floruit` holds "no formal regency title is attested" and "the Homoian court's principal in the 386 basilica demand": record-talk ("attested") and a date in a dates key this pass may not change.
 - The Ambrose source entry's locus is "Ep. XX"; the exact lines are above. Not changed because no sentence changed.
+
+## Round 1 review fixes
+- No finding of round 1 (part 6 or any other part) names this record. Its `bridge_line` was held to the world shapes in the brief (Callinicum, Damasus, women, vigil, Homoian creeds, Julius, Tome, bishops against emperors, penance, singing, Ambrose's election, the 452 close) and to the archivist-wording and source-scope rules; nothing to change. Record left as it is, body included.
+- "We know her words only as her enemies told them." Kept: the reviewer found it a true limit (Sozomen VII.13, Theodoret V.13, Ambrose Ep. XX, Augustine IX.7, Paulinus all hostile; no own letter of hers vendored). It concerns Justina alone and does not say the empresses in general speak only through other men's accounts.
+- Left for the project lead: `dates.floruit` "no formal regency title is attested" (record-talk in a dates key).

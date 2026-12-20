@@ -21,6 +21,9 @@ sources:
 - source_id: ijc.source.socrates-he
   locus: "Ecclesiastical History V.22, on churches that shut out from communion those who sinned after baptism (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 16521-16523)"
   license: public-domain
+- source_id: ijc.source.canons-nicaea
+  locus: "Canon XI, twelve years of penance for communicants who fell without compulsion and heartily repent (cic/texts/npnf214_seven-ecumenical-councils.xml, lines 4124-4131)"
+  license: public-domain
 text: >-
   Being at length convinced that his life was drawing to a close, he felt the time was come at which he should seek purification from sins of his past career, firmly believing that whatever errors he had committed as a mortal man, his soul would be purified from them through the efficacy of the mystical words and the salutary waters of baptism. Impressed with these thoughts, he poured forth his supplications and confessions to God, kneeling on the pavement in the church itself, in which he also now for the first time received the imposition of hands with prayer.
 modern_rendering: >-

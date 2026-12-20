@@ -42,3 +42,8 @@ is this world's clearest never-settled thing).
 - plain_meaning and use_note.means quote "prerogative of honor" in American spelling; npnf214 line 14399 reads "prerogative of honour". The quote-verbatim gate passes it; left as it is (unchanged fields).
 - senses.translational contains the word "modern" ("the modern assumption"); the horizon gate passes it; left as it is.
 - Not settled: dates. informational "In 381"; years 381 to 451; left as they are.
+
+## Round 1 review fixes
+Review: Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part3_2026-12-20.md. Dates to restore in this review: none.
+
+No finding names this record (review: Pass). No change. The review's ruling on "prerogative of honor" (American spelling of the canon's "honour") found it fair; left. Left for the project lead: "modern" in senses.translational; dates. Possible widening: none.

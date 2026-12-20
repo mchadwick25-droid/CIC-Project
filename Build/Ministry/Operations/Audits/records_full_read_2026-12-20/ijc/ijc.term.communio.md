@@ -36,3 +36,9 @@ excludes also connects.
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+
+Review: ijc_full_read_review_round1_part2_2026-12-20.md (result: Pass; no finding). No change.
+
+- Scope check (rule b): Leo Ep. LXXX.2 (npnf212 lines 8047-8083, to Anatolius) is Chalcedon-era correspondence; "The boon of communion with us, therefore, must neither harshly be withheld nor rashly granted". Ambrose Ep. LI is in the ambrose-epistles list. No entry removed. No window, archivist or "modern" wording in spoken fields.

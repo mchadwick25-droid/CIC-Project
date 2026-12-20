@@ -43,3 +43,12 @@ hold up - this force is the answer's mechanism).
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part5_2026-12-20.md` (finding 1).
+
+- Finding 1 (blocking), `manifestations[0]`: applied as worded. OLD: "Leo's letters kept as one body under his own name - writing as the claim's instrument". NEW: "Leo's letters to emperor, empress and see - writing as the claim's instrument". Class: unsupported specific (how the letters were kept). Passages: cic/texts/npnf212_leo-great-gregory-great.xml, line 8998: "Leo, the Bishop, to Marcian Augustus." (Letter CIV); line 9162 ff.: "Letter CV. ... (To Pulcheria Augusta about the self-seeking of Anatolius.)"; line 9285 ff.: "Letter CVI. To Anatolius, Bishop of Constantinople, in rebuke of his self-seeking." Confirmed the reviewer's point: the one passage on letters kept "in scrinio" (npnf212, lines 22970-22971) is John the Deacon on Gregory, long after our years.
+- Same fault in `sources`: the leo-letters locus OLD "the collected letters themselves" (it rested on the same collection claim) NEW "Ep. CIV-CVI (to Marcian, to Pulcheria, to Anatolius; cic/texts/npnf212_leo-great-gregory-great.xml, Letter CIV from line 8998, Letter CV from line 9162, Letter CVI from line 9285)". These letters are named in the source record's `work` (Ep. 104, 105, 106). Locus clause removed: "the collected letters themselves".
+
+Possible widening for the project lead: none.
+Telling changed: none (force record).

@@ -46,3 +46,11 @@ C-T: "Was Jesus God? Did you believe in the Trinity?" - Leo's Tome at Chalcedon 
 - Dates: `use_note.means` and `years` "451"; `absent_detail` "Session II, 10 October 451; Canon 28, 31 October 451"; telling "Three weeks later". Editors' chronology.
 - `sources` carries an entry whose `source_id` is a force record (`ijc.force.chalcedon-failed-consensus`), with the locus "known through standard scholarship, not witnessed in the vendored extracts". That locus is not true: the Fourth Session extract printed as "Canon XXX" (npnf214 lines 22505-22536) shows the Egyptian bishops postponing their subscription to Leo's letter until a new archbishop of Alexandria was ordained. Note that this passage shows postponement of the Tome, not outright rejection of the definition; "Egypt rejected the definition at once" (`modern_contrast`) stays by the world's decision (entries 43-45). I did not edit the entry. For the project lead.
 - `modern_contrast` "This world's own record holds two separate contests apart" and "this record's own ending": archivist wording, left.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part8_2026-12-20.md` (Pass, no finding). No change to the record.
+
+### Left for the project lead
+- Dates (451, 10 and 31 October, "Three weeks later").
+- The `sources` entry `source_id: ijc.force.chalcedon-failed-consensus`, locus "known through standard scholarship, not witnessed in the vendored extracts": the reviewer finds it contradicted (npnf214 lines 22509-22515, the Egyptian bishops postpone their subscription to Leo's letter) and offers a true locus under `ijc.source.chalcedon-acts` (npnf214 lines 22505-22536). Ruled for the lead; not acted on.
+- `modern_contrast` "this record's own ending" (archivist wording; ruled for the lead).

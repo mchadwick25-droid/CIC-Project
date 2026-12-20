@@ -42,3 +42,7 @@ canon_cells: F3-I (who held authority among you - the emperor's claimed
 place in the church's order is part of that answer, held at its real
 uncertainty).
 ```
+
+## Round 1 review fixes
+
+Review part 11 found this record sound (pass) and named no finding, date or ruling against it. No other review part names a fix for it. No change made in round 1.

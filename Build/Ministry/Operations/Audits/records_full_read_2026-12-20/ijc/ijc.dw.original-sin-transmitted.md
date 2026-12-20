@@ -29,3 +29,17 @@ Reformation-era formulation.
 
 ## Not settled
 - Dates: `use_note.means` "Leo's 449 letter" and `use_note.years` 449 (year from the standard chronology; the letter's text refers to the recent council at Ephesus but gives no year). Left as they are.
+
+## Round 1 review fixes
+
+Review: `Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part1_2026-12-20.md`.
+
+- Finding 5 (blocking), applied as worded.
+  - Removed `sources` entry: `ijc.source.augustine-city-of-god`, locus "City of God XIII.14 (we all were in that one man; condemned man begot condemned children; npnf102 lines 24330-24345); XVI.27 (infants born in sin, not actual but original; npnf102 lines 31218-31237)", license public-domain. Why: the source record (line 17) limits it to Book V.24-26 and XIX.17; its body: "NOT DRAWN ON HERE. The other twenty books".
+  - No spoken field changed. `positions[0]` ("prior to and apart from any individual's own act") rests as fair synthesis on Leo, Ep. LIX.4, `cic/texts/npnf212_leo-great-gregory-great.xml` lines 7397-7400: "such was the state of all mortals resulting from our first ancestors that, after the transmission of original sin to their descendants, no one would have escaped the punishment of condemnation, had not the Word become flesh". The earlier cut of "Our engagement with it is real but occasional" stands.
+- `retrieval.retrieve_when` (infant baptism lines): the review gives no fix; left.
+- R15 (dates "Leo's 449 letter", years 449): for the lead; left.
+- Dates restored: none listed.
+
+### Possible widening for the project lead
+- `cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml` lines 24330-24345 (City of God XIII.14) and lines 31218-31237 (XVI.27): inherited sin from Adam; infants born in original sin.

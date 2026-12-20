@@ -46,3 +46,12 @@ The text is written at the register bar: short sentences, everyday words; every 
 - Dates: `text`/`telling` "Within a year" (span between the battle and the Milan edict; Lactantius gives the 6th kalends of November and the ides of June, the year count rests on the editor); `absent_detail` "decades on" and `use_note.means` "decades later" (rest on the standard chronology); `use_note.years` 312.
 - "Within a year, toleration was law": Galerius's edict (Lactantius ch. XXXIV, anf07 lines 10478-10500, "in consequence of this our toleration") had already made toleration law in 311, before the battle. The sentence is not contradicted, since Milan restated and widened it, but a listener may hear that toleration began only then. For the project lead.
 - `modern_contrast` says "this world's own record holds a second, incompatible telling": archivist wording ("record"), not a factual fault; left.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part8_2026-12-20.md` (Pass; entry 52 found fixed). No change to the record.
+
+- Cross-set: part 6 confirms the telling's "Constantine won at the bridge, and within a year toleration was law" agrees with `ijc.force.constantine-alliance`. No change asked.
+- Scope check: Lactantius ch. XLIV and XLVIII lie in its source record's scope.
+
+### Left for the project lead
+- Dates ("Within a year", "decades", 312); whether "Within a year, toleration was law" should mention Galerius's edict of 311; `modern_contrast` "this world's own record" (archivist wording; ruled for the lead).

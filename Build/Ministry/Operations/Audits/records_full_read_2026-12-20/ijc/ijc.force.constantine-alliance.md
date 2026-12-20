@@ -34,3 +34,15 @@ corrupt the church - the initiating event the question is about).
 ## Not settled
 - Dates: `description` keeps "(312)", "(313)", "edict of 311" as they were; they rest on the standard chronology (Lactantius 44 gives 27 October only, ch. 48 the ides of June and the consulship).
 - The record is marked `citation_specificity: A` / `verified-direct`; the Nicaea manifestation stands on Life of Constantine III.6 (ijc.source.eusebius-vita-constantini, vendored), which is not in this record's `sources`. I added no entry because the sentence was not changed.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part5_2026-12-20.md` (findings 2, 3); cross-set: part 6, finding 6.
+
+- Finding 2 (non-blocking), `description`: applied as worded. OLD: "In the world's own experience, the throne that had hunted the church now stands with it." NEW: "The throne of Diocletian and Galerius had hunted the church. Now the emperor stands with it." Passage: Lactantius, Of the Manner in Which the Persecutors Died, ch. 11, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml, line 10139: "So, during the whole winter, Diocletian and Galerius held councils together"; ch. 15, line 10198: "And now Diocletian raged, not only against his own domestics, but indiscriminately against all". Against Constantine as persecutor: ch. 24, line 10337: "Constantine Augustus, having assumed the government, made it his first care to restore the Christians to the exercise of their worship". Locus clause added to the existing Lactantius entry: "11-15 (Diocletian and Galerius plan and carry out the persecution, lines 10139-10198)". Scope: the source record's `work` reads "esp. ch. 44 ... and ch. 48", a focus, not a limit (as the reviewer ruled for ch. 24 and 34).
+- Finding 3a (non-blocking), `manifestations[1]`: applied as worded. OLD: "imperial letters and funds flowing to churches within Eusebius's own record". NEW: "imperial letters and funds flowing to churches, as Eusebius tells it". Archivist wording ("record") removed; claim unchanged, on the existing locus X.5-7.
+- Finding 3b (non-blocking), `sources`: applied as worded. NEW entry `ijc.source.eusebius-vita-constantini`, locus "III.6 (Constantine convokes the council at Nicaea and lends the public means of conveyance; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 64274-64288)", license public-domain (copied: every other ijc entry for that source carries public-domain). Passage, lines 64281-64288: "he convoked a general council ... he allowed some the use of the public means of conveyance". Source record kind vendored; not on the world's no-new-cite list; `work` is the whole Vita Constantini.
+- Part 6, finding 6: applied. Lactantius locus "line 10339" corrected to "line 10337", where the sentence "made it his first care to restore the Christians" stands (line 10339 is the editor's footnote).
+
+Possible widening for the project lead: none.
+Left for the lead: dates 312, 313, 311 (dates question).
+Telling changed: none (force record).

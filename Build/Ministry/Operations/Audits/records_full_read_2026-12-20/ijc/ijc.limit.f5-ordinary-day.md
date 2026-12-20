@@ -45,3 +45,14 @@ The spoken field speaks plain modern English - complete sentences, concrete acti
 - Augustine's Confessions IX.8-13 (npnf101 from line 13823: Monica's upbringing, household, last talk at Ostia and death) is vendored, but the source record ijc.source.augustine-confessions licenses only VIII and IX.7. It would answer part of this cell (an ordinary believer's household and deathbed). For the project lead: widen the license or keep the limit as "we cannot tell".
 - Dates: use_note.years {from: 312, to: 451} left as they are.
 - why_sources_cannot_answer still says daily-life texture "has no counterpart here"; Ambrose's Concerning Widows is a moral treatise, not a household manual; left.
+
+## Round 1 review fixes
+
+Review: ijc_full_read_review_round1_part10_2026-12-20.md. Cross-set: part2 line 125, part9 lines 27 and 49.
+
+- Finding 5 (non-blocking), applied as worded. `statement`. Old: "One of them, Galla Placidia, speaks in a letter of her own to the emperor Theodosius." New: "One of them, Galla Placidia, speaks in a letter of her own to the emperor Theodosius in the East, the younger one." Passage: cic/texts/npnf212_leo-great-gregory-great.xml lines 7200-7212 (Ep. LVI), "To the Lord Theodosius, Conqueror and Emperor, her ever august son, Galla Placidia ... perpetual Augusta and mother"; lines 7212-7214, "on our very arrival in the ancient city ... the most blessed Apostle Peter" (she writes from Rome); line 7227, Flavianus "the bishop of Constantinople". "Son" and "mother" make him the younger; the brief's shape reads "the younger Theodosius in the East". Readability of the statement FK 6.5, FRE 73.6.
+- Part2 line 125 says a Book 8 locus was added here. Checked: this record's augustine-confessions entry reads "Confessions IX.7" only, as at base; no Book 8 locus. Nothing to do.
+- Part9 lines 27 and 49 bear on ijc.demo.ordinary-day (not mine); they quote this record's wording as the shape to follow. No change here.
+
+## Left for the lead
+- `use_note.years` unchanged; "the 386 vigil" in `why_sources_cannot_answer` (not spoken).

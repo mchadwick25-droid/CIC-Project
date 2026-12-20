@@ -45,3 +45,16 @@ window's live counter-position).
 ## Not settled
 - Not settled: dates. false_friend line 1, "for about two decades this was the establishment"; senses.translational, "over half a century". Both rest on the standard chronology (357-378; 325-381), not on a single passage; left as they are.
 - Socrates II.41 (npnf202 lines 9606-9612) says Ulfilas, bishop of the Goths, gave his assent to the creed of Constantinople. Not added (it would be a new claim).
+
+## Round 1 review fixes
+Review: Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part3_2026-12-20.md. Dates to restore in this review: none.
+
+### Finding 4 (non-blocking): applied as worded
+- senses.informational. OLD: "They also condemned anyone who called the Son unlike the Father." NEW: "The creed brought to Seleucia also condemned anyone who called the Son unlike the Father."
+- Passage: cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, Socrates II.40 (chapter heading line 9264, "Acacius ... dictates a new Form of Creed in the Synod at Seleucia"), lines 9322-9328: "a new term has recently been coined by some who assert the anomoion of the Son to the Father: we reject the first two, as expressions which are not found in the Scriptures; but we utterly anathematize the last". The Socrates locus already names II.40; no locus change.
+### Cross-set (part 16, line 112)
+- `retrieval.prefer_instead` "which this world's record does not directly reconstruct" is archivist wording, but it is a retrieval line, not spoken, and no review gives a concrete fix; left for the project lead.
+### Left for the project lead
+- Dates ("for about two decades", "over half a century", use_note.years); Ulfilas's assent (Socrates II.41, npnf202 lines 9606-9612), not added. The waived auxentius-letter-ulfila entry is unchanged.
+### Possible widening for the project lead
+- None.

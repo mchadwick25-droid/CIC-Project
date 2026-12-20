@@ -36,3 +36,9 @@ before commit - the scene exists in the complete acts only.
 
 ## Not settled
 - `confidence.divergence_note` says the Egyptian rejection "is NOT witnessed in this edition's own extracts", and the removed body said the Session IV extract lacks it. Both are wrong: npnf214 lines 22512-22538 carry the Session IV matter of the Egyptian bishops. I did not edit the confidence block. `verification_state: verified-via-authority` could be reviewed by the project lead; I may not raise it.
+
+## Round 1 review fixes
+Review: ijc_full_read_review_round1_part4_2026-12-20.md.
+- Finding 3 (non-blocking): not applied; left for the project lead. It asks for new wording of `confidence.divergence_note`, which the brief leaves to the lead. The note is contradicted by cic/texts/npnf214_seven-ecumenical-councils.xml, lines 22504-22521 ("the most religious bishops of Egypt have postponed for the present their subscription to the letter of the most holy Archbishop Leo"). `verification_state` and `citation_specificity` are also the lead's.
+- Finding 6 (non-blocking): passed by the review to the project lead ("reject" and "refusal" in `description` against the Session IV postponement, npnf214 lines 22513-22516, "not because they oppose the Catholic Faith"). Not changed, under the world ruling of entries 43-45.
+- No spoken field changed. No date restored.

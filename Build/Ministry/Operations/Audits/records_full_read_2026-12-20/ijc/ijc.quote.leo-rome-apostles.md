@@ -23,3 +23,6 @@ No body text removed (record unchanged).
 
 ## Not settled
 - Dates: `use_note.years` 440-451 rests on standard chronology; left as it is.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part14_2026-12-20.md`. The finding on this record (5, 6 or 7) concerns the unvoiced body of an unchanged record. Per the task message the record stays unchanged; the finding is left for the project lead. No edit made.

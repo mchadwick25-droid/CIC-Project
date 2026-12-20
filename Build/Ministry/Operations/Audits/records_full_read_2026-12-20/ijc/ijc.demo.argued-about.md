@@ -26,3 +26,11 @@ No body text removed (record unchanged).
 ## Not settled
 - Dates: "For half a century" and "For roughly two decades" (spans from the standard chronology).
 - The record's only `sources` entry is a term record (`ijc.term.homoios`), as it was; I added nothing.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part8_2026-12-20.md`. No change to the record (body left as it is).
+
+- Finding 6 (notes only), applied. Correction to the line above: the creed at cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 9534-9566 is in Socrates II.41 (chapter heading at line 9485), the Constantinople synod of 360 confirming the Ariminum creed (lines 9521-9525: "these confirmed the creed read at Ariminum"), not the creed read at Seleucia in II.40. The record's sentence still stands on II.41 and II.37 (lines 8581-8590).
+
+### Left for the project lead
+- Spans "half a century", "roughly two decades"; a term record as the only `sources` entry; whether "'Arian' is not a fair word" may be said.

@@ -30,7 +30,7 @@ modern_rendering: >-
 speaker_or_author: ijc.figure.constantine
 license: verbatim
 modern_lens_note: >-
-  'Commonweal' is old English for the common good or the state. 'The Divinity' is a formal name
+  'Commonweal' is an old word for the common good or the state. 'The Divinity' is a formal name
   for God here, not a thinker's abstraction. The same edict speaks of 'that God, who is seated in
   heaven'.
 retrieval:

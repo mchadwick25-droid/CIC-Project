@@ -24,7 +24,7 @@ confidence:
     verified-via-authority rather than verified-direct.
 sources:
 - source_id: ijc.source.ammianus-marcellinus
-  locus: "Res Gestae XXVII.3.14-15 (cic/texts/ammianus-marcellinus_roman-history_yonge1862.txt, lines 23191-23207); lens note: XIV.9.7, lines 2387-2394, and XXI.16.18, lines 14735-14744"
+  locus: "Res Gestae XXVII.3.14-15 (cic/texts/ammianus-marcellinus_roman-history_yonge1862.txt, lines 23191-23207); XXVII.3.13, line 23185"
   license: public-domain
 text: 'I do not deny, when I consider the ostentation that reigns at Rome, that those who desire such
   rank and power may be justified in labouring with all possible exertion and vehemence to obtain their
@@ -49,13 +49,13 @@ speaker_or_author: "Ammianus Marcellinus, Res Gestae XXVII.3 (a pagan historian'
 license: verbatim
 modern_lens_note: >-
   'The everlasting Deity' is Ammianus's own way of naming the divine. He writes about Christians as an
-  outsider. Elsewhere he says a man is a deacon, as the Christians call him, and that synods are what
-  they call their meetings. He is not a believer conceding a point.
+  outsider. He tells his readers that the Basilica of Sicininus is a church of the
+  Christians. He is not a believer conceding a point.
 relations:
 - {type: illustrates, target: ijc.figure.damasus}
 - {type: illustrates, target: ijc.gravity.primacy-claiming}
 use_note:
-  means: "The historian Ammianus, writing from outside the church, judges that Rome's bishopric was fought over for its wealth and luxury, and contrasts it with plainer, abstemious provincial clergy."
+  means: "The historian Ammianus, writing from outside the church, judges that Rome's bishopric was fought over for its wealth and luxury, and contrasts it with some plainer, abstemious priests in the provinces."
   not_for:
     - "a claim that this is the church's own self-account rather than a critical outsider's verdict"
     - "a claim that 'the everlasting Deity' shows Ammianus writing as a Christian believer"

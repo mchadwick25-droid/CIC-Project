@@ -58,3 +58,14 @@ The text is written at the register bar: short sentences, everyday words; every 
 ## Not settled
 - Not settled: dates. exchange[1].text, "Two years later" (Callinicum 388 to Thessalonica 390): rests on the standard chronology and the editor's dating, not on an ancient line I read. Left as it is.
 - ijc.story.callinicum-synagogue (not my record) carries the same "usual remedy" wording in text and telling, and its absent_detail says no other teller backs Ambrose's version, while Paulinus, Life 22-23 tells the affair. Reported for that record's holder.
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part9_2026-12-20.md.
+
+- Finding 4, applied as worded. exchange[1].text. Old: "He judged it worse that anyone should answer for burning a Valentinian house". New: "He judged it wrong too that anyone should answer for burning a Valentinian house". Passage: cic/texts/npnf210_ambrose-select-works-letters.xml, lines 43305-43307 (Ep. XL.16): "Shall, then, the burning of the temple of the Valentinians be also avenged? But what is but a temple in which is a gathering of heathen?" He asks; he does not rank. "worse than heathen" is the editor's summary (line 43063), not Ambrose's word, and ranks the Valentinians, not the wrong.
+- Finding 5, applied in other words. exchange[1].text. Old: "At Callinicum, on the eastern frontier,". New: "At Callinicum, a town in the East,". The reviewer offered "a small town in the East"; the brief for this world fixes one shape for Callinicum, "a town in the East" (not "small"), and ijc.story.callinicum-synagogue is moving to it. Passages: cic/texts/paulinus-milan_vita-ambrosii_kaniecka1928.txt, lines 4158-4159 (Life 22): "in the regions of the Hast, in a certain fortified city"; npnf210 line 43256 (Ep. XL.13): "so mean a town". "Frontier" is in neither.
+- Cross-set (part 7, line 105, and the world brief's Callinicum shape), applied. exchange[1].text. Old: "They never had to pay for what they burned. It left a burned community with no recourse. We do not give that community's voice". New: "They never had to pay for what they burned. We do not give that community's voice". No vendored passage tells what became of the community after the order was reversed (searched npnf210 Ep. XL, XLI and Paulinus 22-23); the sentence before and after already say what is true.
+- Part 7's other two points (frontier, "worse") are findings 5 and 4 above.
+- Not touched: "Two years later" (date; for the project lead, as the review rules).
+- Body: already empty.

@@ -26,3 +26,7 @@ No body text removed (record unchanged; body left in place).
 ## Not settled
 - Dates: "Lactantius tells it differently, and earlier" (text), "he tells it earlier than Eusebius does" (telling), "the earlier and plainer account" (use_note.means), "this earlier account" (absent_detail); `narrative_tier_justification` "within a few years of the events". These rest on the standard dating of De Mortibus and the Life of Constantine, not on a passage. Left as they are. `years` 312 likewise (Lactantius gives the day, the sixth of the kalends of November, line 10616, but not the year).
 - "by that mark" (text, telling): if the project lead reads it as an added causal link (Lactantius credits "the hand of the Lord"), the fewest-words fix would be "bearing that mark". Not changed.
+
+## Round 1 review fixes
+Review: ijc_full_read_review_round1_part7_2026-12-20.md. No finding names this record (also searched review parts 1-16 for its id: none). Read again against the brief's source-scope rule and its shapes (Callinicum, women, vigil, penance, Ambrose's election, 452 close, "window"): no fault found; record not edited.
+- Left for the lead: year 312 (`use_note.years`); "modern" in `modern_contrast`. Body left in place (record not edited).

@@ -15,7 +15,6 @@ confidence:
 sources:
   - {source_id: ijc.limit.reading-alone, locus: "statement used directly", license: public-domain}
   - {source_id: ijc.dw.how-we-read, locus: "the reception channels, used directly", license: public-domain}
-  - {source_id: ijc.source.augustine-confessions, locus: "Confessions IX.6 (npnf101 lines 13728-13735)", license: public-domain}
 canon_question_id: _fleet.canon.f2-p-01
 exchange:
   - speaker: participant
@@ -25,5 +24,5 @@ exchange:
   - speaker: participant
     text: "But what about someone like me, who will never read it like an expert?"
   - speaker: representative
-    text: "We tell of two ways: people said the creed together, and they sang hymns and psalms, as they did under siege. We tell little of what the listening felt like from the inside, and we will not pretend to know more. So you are not behind, because those are ways our people met this book."
+    text: "We tell of two ways here: people said the creed together, and they sang hymns and psalms, as they did under siege. We tell little of what the listening felt like from the inside, and we will not pretend to know more. So you are not behind, because those are ways our people met this book."
 ---

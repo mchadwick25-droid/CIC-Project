@@ -47,8 +47,8 @@ false_friend:
 senses:
   informational: 'The Homoian confession: the Son is like the Father, as the scriptures say. Its creeds set
     aside the word "substance," since scripture does not use it. So they would not call the Son of one
-    substance with the Father, or of like substance. They also condemned anyone who called the Son unlike
-    the Father. Under Constantius II and again under Valens this was the confession the empire enforced;
+    substance with the Father, or of like substance. The creed brought to Seleucia also condemned
+    anyone who called the Son unlike the Father. Under Constantius II and again under Valens this was the confession the empire enforced;
     bishops who refused it were removed and exiled.'
   evidential: 'Hilary of Poitiers, who opposed it, wrote out in full the Sirmium creed that silenced all
     talk of substance. From his exile he explained it to the bishops of Gaul and Britain. Later tellers

@@ -36,3 +36,11 @@ record thinnest - this force is the reason the answer is what it is).
 - Return message count: the ijc.source.auxentius-letter-ulfila entry was NOT removed, but after this pass no spoken sentence of this record rests on it. The project lead may decide whether to keep the entry.
 - Dates: "From 451 forward" kept.
 - The description still speaks of what the break decides for later ages ("passed on as the norm"), beyond the world's close in 452; it is the force's purpose and was not changed.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part5_2026-12-20.md` (finding 5).
+
+- Finding 5 (non-blocking), `manifestations[0]`: applied as worded. OLD: "the losing sides of the window's contests heard mainly in their opponents' accounts". NEW: "the losing sides of our contests heard mainly in their opponents' accounts". Build talk ("window") removed; claim fair on Socrates II.37 (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 8516-8560) and Symmachus's Memorial among Ambrose's letters (npnf210, divisions at lines 40354, 40413, 40656, 40913).
+
+Left for the lead: the `ijc.source.auxentius-letter-ulfila` entry (kept, not removed); "From 451 forward" (dates); `manifestations[2]` "labels that decide what later ages can read" (whether the voice may speak of what follows 452); `sources` chalcedon-acts locus "the record's own one-sidedness" (unspoken, left).
+Possible widening for the project lead: none.

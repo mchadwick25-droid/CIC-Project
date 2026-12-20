@@ -46,3 +46,13 @@ The text is written at the register bar: short sentences, everyday words; every 
 ## Not settled
 - Dates: "386" in `tellable_as`, `use_note.means`, `use_note.years` and the telling's "imperial law of January 386". The `sources` locus itself notes that the vendored edition dates Ep. XX and the law to 385; left as the record states.
 - The telling quotes Ambrose as "I cannot give up the basilica, but I must not fight." The vendored line reads "I cannot surrender the basilica, but I may not fight" (line 41755). This is a modernized rendering that is fair to the passage, so under the recorded-tellings rule I left it; it does not match the file word for word.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part8_2026-12-20.md` (Pass, no finding).
+
+- World brief, archivist wording rule, applied. `absent_detail` old: "How close the soldiers actually came to storming the building cannot be known from anything we have." New: "We cannot tell how close the soldiers actually came to storming the building." Same limit, said as what we tell. Ambrose Ep. XX.11-13, cic/texts/npnf210_ambrose-select-works-letters.xml lines 41558-41586, has the soldiers surrounding the basilica and some coming in "for prayer not for fighting"; no text tells how near they came to taking it by force. Grade 8.3, FRE 62.3.
+- Cross-set: part 9 cites this record's `absent_detail` (three tellers: Augustine, Ambrose, Paulinus) as the shape another record should follow; it already holds.
+- Scope check: Confessions cited at IX.7 only (in scope). Sozomen VII.4 in scope.
+
+### Left for the project lead
+- Date 386 against the edition's 385 (locus note); `use_note.years`.

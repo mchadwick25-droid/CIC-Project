@@ -35,3 +35,19 @@ The spoken form is a modern-English translation, not a summary; the original wor
 - `confidence.divergence_note` ("The acts reach us through the conciliar collections; ... is preserved because a notary was writing it down") uses archivist wording and names a notary no line shows; it is a confidence field and was not changed here.
 - `retrieval.retrieve_when` line "how much of this world's account would survive scholarly checking" is a trigger line, left as it is.
 - The quoted acts stand inside the editor's prolegomena of the Theodoret volume; the same session is also vendored in npnf214 under ijc.source.chalcedon-acts. Whether the citation should move there is for the project lead.
+
+## Round 1 review fixes
+
+Review: `Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part16_2026-12-20.md`.
+
+- Finding 3, applied as worded. `modern_lens_note`: OLD "even the cries that make the church look worst." NEW "even the cries that make the church look bad." Passage: `cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml`, lines 3271-3280, "Cast out the fighter against God! Cast out the Jew!" ... "Cast out the murderer Dioscorus!"; nothing ranks them. Readability: FK 8.0, FRE 76.8.
+- Finding 2 (non-blocking, reviewer asked no fix) and brief rule (b) with the one-entry-per-source rule: the pass's NEW second `ijc.source.theodoret-he` entry is REMOVED. Its words: "Chalcedon, the acts as printed in the volume's prolegomena on Theodoret, the shouting of both parties at Theodoret's entry and the presidents' rulings until the documents were read (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 3231-3300)" with `license: public-domain`. Why: a new entry citing the editor's prolegomena, which lies outside the `work:` of `ijc.source.theodoret-he` (the Historia Ecclesiastica), and a second entry for a source the record already cites. The base entry (lines 3288-3292) stays exactly as it was. The spoken sentences of the note stood at base on the same scene (base note already quoted lines 3272 and 3280) and on the quoted text itself; no sentence was taken out.
+
+### Possible widening for the project lead
+- `cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml`, lines 3231-3300: the acts of Chalcedon's first session as quoted in the editor's prolegomena (from Labbe, note 84), the shouting at Theodoret's entry and the presidents' rulings until Constantine the secretary read the documents. Whether this stands under `ijc.source.theodoret-he`; the scene is not in npnf214 (reviewer searched "vulgar cries", "Cast out the Jew", "murderer Dioscorus").
+
+### Left for the lead
+- `divergence_note` ("reach us", "preserved", "a notary was writing it down"); reviewer's minimal wording if edited: "what a shouting room sounded like is set down in the acts." Not changed here (divergence_note is the lead's).
+- `use_note.years` (451), unchanged.
+
+Gates: all PASS / 0 failures; PyYAML loads.

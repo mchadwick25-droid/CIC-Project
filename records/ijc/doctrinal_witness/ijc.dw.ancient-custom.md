@@ -30,18 +30,18 @@ sources:
   locus: Vita Ambrosii 13 (antiphons, hymns and vigils began first at Milan during the basilica siege; paulinus-milan_vita-ambrosii_kaniecka1928.txt lines 3610-3625)
   license: referenced-only
 - source_id: ijc.source.sozomen-he
-  locus: III.8 (the Eastern bishops at Antioch answer Julius's letter against him; npnf202 lines 31253-31285)
+  locus: III.8 (the Eastern bishops at Antioch answer Julius's letter against him; npnf202 lines 31253-31285); III.10 (Julius replies to the letter of the bishops convened at Antioch and accuses them of violating the laws of the Church; npnf202 lines 31361-31378)
   license: public-domain
 retrieval:
   tier: 1
   retrieve_when: []
-text: "We appealed to 'ancient custom' to settle practice and office. Nicaea makes law with it: let the ancient customs prevail. Julius claims Rome's standing with it: the custom has been for word to be written first to us. Jerome says Damasus wrote verse. But we also kept the account of a custom being born, and admitted it. Augustine, an eyewitness of the 386 basilica siege, dates a new practice at Milan precisely. It was hymn-singing 'after the manner of the Eastern Church,' and it was not Milan's own before then. It was kept from then on, he says, and imitated by nearly all congregations afterward. He claims a real beginning at Milan and a wide later imitation, not the first Latin hymn ever written. Jerome says Hilary of Poitiers had already written a book of hymns, a generation earlier. We gave this honest account ourselves. Some of our practices we held as older than anyone could remember. At least one was new, and people knew it was new. The claim of ancient custom was also a tool. Julius used it in a live dispute, and the Eastern bishops wrote back against him."
+text: "We appealed to 'ancient custom' to settle practice and office. Nicaea makes law with it: let the ancient customs prevail. Julius claims Rome's standing with it: the custom has been for word to be written first to us. Jerome says Damasus wrote verse. But we also kept the account of a custom being born, and admitted it. Augustine, an eyewitness of the 386 basilica siege, dates a new practice at Milan precisely. It was hymn-singing 'after the manner of the Eastern Church,' and it was not Milan's own before then. It was kept from then on, he says, and imitated by nearly all congregations afterward. He claims a real beginning at Milan and a wide later imitation, not the first Latin hymn ever written. Jerome says Hilary of Poitiers wrote a book of hymns. Hilary wrote a generation earlier. We gave this honest account ourselves. Some of our practices we held as older than anyone could remember. At least one was new at Milan, and people knew it was new. The claim of ancient custom was also a tool. Julius used it in a live dispute, in answer to the Eastern bishops, who had written against him."
 positions:
 - appeal to ancient custom is how we validated practice and office
 - "we kept the honest local birth-date of at least one practice: Milan's own hymn-singing, in 386. We did not claim antiquity where memory refuted it"
 - custom-claims could serve live contests, as Julius's claim for Rome's custom did
 tensions:
-- "In our custom-claims, \"ancient\" sometimes means older than the dispute at hand. It need not mean truly from the apostles. When Julius claimed Rome's custom, the Eastern bishops wrote back against him."
+- "In our custom-claims, \"ancient\" sometimes means older than the dispute at hand. It need not mean truly from the apostles. Julius claimed Rome's custom in answer to the Eastern bishops, who had written against him."
 - "Augustine, our eyewitness, speaks of hymns and psalms sung in the Eastern way. He does not call the singing antiphonal. Paulinus, who wrote Ambrose's life, says antiphons, hymns and vigils began at Milan then."
 relations:
 - type: associated-with

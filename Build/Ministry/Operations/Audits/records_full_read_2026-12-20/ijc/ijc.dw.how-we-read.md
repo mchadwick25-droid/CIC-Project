@@ -35,3 +35,19 @@ documented business, and no claim about it is made beyond that.
 - "We barely said how someone who could not read received all this." is a horizon statement; Ambrose, Sermon against Auxentius 34 (lines 42636-42642) does say a little on it ("they all have become teachers, who scarcely could be disciples"), which "barely" allows. Left as it is.
 - The quoted span 'of one being' in `text` is not a phrase of the Hilary translation (it says "of one substance"); the quote gates (quote-verbatim, witness-quotation-verbatim) pass, so I left it.
 - Dates: `use_note.years` 325-451; left as it is.
+
+## Round 1 review fixes
+
+Review: `Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part1_2026-12-20.md`.
+
+- Finding 6 / ruling R7 (blocking, false limit), applied as worded.
+  - `text`, old: "Which books counted as scripture we leave aside; we say nothing on it." New: "Which books counted as scripture we leave aside here."
+  - `use_note.not_for[0]`, old: "a claim that our texts take up the fixing of the biblical canon". New: "a claim about which books counted as scripture".
+  - Passage: `cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml` line 17817 (Church History III.25, "The Divine Scriptures that are accepted and those that are not"); line 17996 "First then must be put the holy quaternion of the Gospels"; line 18016 "These then belong among the accepted"; line 18020 "Among the disputed"; line 18031 "Among the rejected writings". Book III is outside the Eusebius source record's Books VIII-X, so no claim is built on it and no entry added; it still makes the old limit false.
+- R8: fair; left. R9 (optional: drop quote marks around 'of one being'): not applied; the reviewer graded it fair, gates pass.
+- R10 (dates, years 325-451): for the lead; left.
+- Scope check of every `sources` entry: Leo Sermon III, De Synodis loci (lines 7957-7964, 8149-8153, inside the treatise), Nicaea Canon 6, Chalcedon Session IV, Confessions IX.7: all in scope. None removed.
+- Dates restored: none listed.
+
+### Possible widening for the project lead
+- `cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml` lines 17817-18031 (Church History III.25): the books accepted, disputed and rejected, should the canon of scripture be voiced.

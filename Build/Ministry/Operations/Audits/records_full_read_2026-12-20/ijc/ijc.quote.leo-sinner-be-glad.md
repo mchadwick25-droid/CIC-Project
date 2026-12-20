@@ -31,3 +31,6 @@ This quote is spoken by ijc.demo.want-to-believe; its rendering follows the regi
 
 ## Not settled
 - Dates: `use_note.years` 440-451 rests on standard chronology; left as it is.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part14_2026-12-20.md` (record passed). Checked against the world rules in the brief; nothing to change. Left for the lead: `use_note.years` 440-451. The word "modern" in `modern_lens_note` ("a specific modern cultural context") left as the brief says; listed for the lead.

@@ -44,3 +44,11 @@ the answer must carry this limit or it is not honest) and F5-E (how do historian
 know about daily life like yours) - this record answers
 both questions.
 ```
+
+## Round 1 review fixes
+
+Review part 11, findings B3 (blocking, false limit) and N2 (non-blocking). Both applied as worded.
+
+- B3, `concedes`. Old: "the record's silence about their interior lives is a fact about transmission, not about them." New: "the record's near-silence about their interior lives is a fact about transmission, not about them." Passage: `cic/texts/npnf101_augustine-confessions-letters.xml` lines 13766-13772 (Confessions IX.7, inside the licensed Book 9 ch. 7): "The pious people kept guard in the church, prepared to die with their bishop ... There my mother, Thy handmaid, bearing a chief part of those cares and watchings, lived in prayer ... hymns and psalms should be sung, lest the people should pine away in the tediousness of sorrow". This also matches the record's own `use_note.means` ("we wrote little of their own lives") and the world shape ("silence" becomes "near-silence").
+- N2, `held_against[2]`. Old: "where it does show it, as in the Milan people's resistance of 386, a bishop tells it". New: "where it does show it, as in the Milan people's resistance of 386, a bishop or a bishop's own circle tells it". Passage: `cic/texts/paulinus-milan_vita-ambrosii_kaniecka1928.txt` lines 3610-3622 (Vita 13): the soldiers "did not at all prevent the Catholic people from entering the church" and "with the people likewise acclaimed the Catholic faith". Paulinus was no bishop; the Life's own title, line 43 and line 2824, "A PAULINO EIUS NOTARIO", places him in Ambrose's circle.
+- No `sources` entry added or removed. `use_note.status` was already `provisional`.

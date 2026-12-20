@@ -42,3 +42,14 @@ The spoken field speaks plain modern English - complete sentences, concrete acti
 ## Not settled
 - ijc.limit.f5-ordinary-day (not my record) carries the same "none of us wrote them down" sentence in statement and use_note.means, and its why_sources_cannot_answer says no ordinary believer's testimony survives. Confessions IX.9-11 contradicts it. Reported for that record's holder.
 - Also in the same file: Ambrose, On the Decease of His Brother Satyrus (npnf210 from line 16972) is a deathbed and mourning text; I did not read it closely and built nothing on it.
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part9_2026-12-20.md.
+
+- Finding 1, applied as worded. sources: removed the entry {source_id: ijc.source.augustine-confessions, locus: "Confessions IX.9, IX.11 (npnf101 lines 13962-14231)", license: public-domain}. The source record's work line is "Confessions, Book 9 ch. 7 and Book 8 ONLY". The softened limit "those lives were lived, and we tell little of them" stays (rule (a)).
+- Finding 3, applied as worded. exchange[1].text. Old: "The women we tell of acting are mostly two empresses, and even they speak only through other men's accounts." New: "The women we tell of acting are mostly empresses. One of them, Galla Placidia, speaks in a letter of her own to the emperor Theodosius. Most of the others we know only through men's accounts." Passage: cic/texts/npnf212_leo-great-gregory-great.xml, lines 7200-7210, "Letter LVI. (From Galla Placidia Augusta to Theodosius). To the Lord Theodosius, Conqueror and Emperor, her ever august son, Galla Placidia, most pious and prosperous, perpetual Augusta and mother." This matches ijc.limit.f5-ordinary-day, which the demo uses directly. No new sources entry: the demo's ground for this line is that limit record, which cites Leo's letters.
+- Finding 3, second part, applied as worded. exchange[1].text. Old: "Our writing comes from courts and bishops". New: "Most of our writing comes from courts and bishops". Same limit record.
+
+### Possible widening for the project lead
+- cic/texts/npnf101_augustine-confessions-letters.xml, lines 13962-14231 (Confessions IX.9 and IX.11): Monica's household and her deathbed at Ostia. It would support a line on an ordinary household and deathbed; it lies outside "Book 9 ch. 7 and Book 8 ONLY".

@@ -58,3 +58,11 @@ record.
 ## Not settled
 - Dates: `identity` says "across all our years (c. 312-451)". This rests on the standard chronology. The world ruling of 2026-12-15 closes the years at 452. Left as it is under the dates rule.
 - `characteristic_concerns[0]`: "Never settled in all our years". This is a voice-horizon statement, left as it is.
+
+## Round 1 review fixes
+Review: `ijc_full_read_review_round1_part12_2026-12-20.md`.
+
+- Finding 5, applied as worded. `flavor_notes[office-holder-scope].note`: OLD "Almost all we tell was written by office-holders: a bishop, an emperor, a court." NEW "Most of what we tell was written by bishops, emperors and courts, or by our historians after them." Passage: cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, editor's introduction, lines 870-871 ("trained as a pleader or advocate") and 884 ("Socrates was a layman and a lawyer"). The editor's note only shows the old near-universal was too wide; it is not voiced.
+- World shape rule (Women: Leo's collection prints Galla Placidia's own letter), applied in my own words. `characteristic_concerns[3]`: OLD "our own office-holder skew is named rather than smoothed over. The ordinary believer, the woman, the Homoian voice: we know all of them secondhand or not at all". NEW "our own office-holder skew is named, not smoothed over. The ordinary believer, the woman, the Homoian voice: we mostly know them secondhand or not at all". Passage: cic/texts/npnf212_leo-great-gregory-great.xml, Letter LVI, lines 7200-7215: "(From Galla Placidia Augusta to Theodosius)" ... "When on our very arrival in the ancient city, we were engaged in paying our devotion to the most blessed Apostle Peter". A woman's own letter stands in our texts, so "all of them" was a false limit. "rather than" became "not" to keep FRE above 60 (61.5).
+- Ruling on `characteristic_concerns[0]` ("Never settled in all our years"): FAIR; unchanged.
+- Ruling on `identity` "c. 312-451": left for the project lead (date).

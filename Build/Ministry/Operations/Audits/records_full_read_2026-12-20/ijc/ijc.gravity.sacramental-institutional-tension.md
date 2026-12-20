@@ -39,3 +39,9 @@ question is among the window's most honest answers).
 
 ## Not settled
 - Dates: `use_note.years` 312 to 451 rests on the standard chronology; left as it is.
+
+## Round 1 review fixes
+Review: ijc_full_read_review_round1_part4_2026-12-20.md.
+- Finding 5 (non-blocking, names a concrete fix), applied as worded. `description`. OLD: "Damasus holds both at once. He claims the honor of the church where the apostle sat." NEW: "Damasus speaks of the honor of the church where the apostle sat." The next sentence ("He also calls himself unworthy of that honor.") stays. Passage: cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, Theodoret V.10, lines 16081-16090 ("Inasmuch as your love renders to the apostolic see the reverence which is its due ... For even though in the holy church in which the holy apostle sat ... we nevertheless confess ourselves to be unworthy of the honour"). The letter shows the see's honor and Damasus's own unworthiness; it does not show him holding two grounds of authority at once. Readability after the change: FK 6.2, FRE 68.1.
+- `use_note.means` ("the tension is managed") left, as the review rules.
+- No date restored. Left for the project lead: `use_note.years` 312 to 451 (dates).

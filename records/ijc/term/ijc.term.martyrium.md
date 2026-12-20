@@ -39,10 +39,8 @@ false_friend:
 senses:
   informational: At Milan, a vision showed Ambrose where the bodies of the martyrs Gervasius and Protasius
     lay. They were dug up and carried with due honor to the Ambrosian Basilica. A blind man who touched
-    their bier was given his sight. At Rome, Jerome tells, Damasus the bishop had a fine talent for making
-    verses. He published many short works in heroic metre.
+    their bier was given his sight.
   evidential: Augustine, who was then at Milan, tells of the martyrs found and brought to Ambrose's basilica.
-    Jerome, in his book of famous men, tells of Damasus's gift for verse.
   personal: "The people met the martyrs with loud joy. Their coming spread the praise of God and checked the empress's fury against the bishop."
   translational: "This is not a relic market and not a private cemetery. It is closer to a public memorial, kept in the church."
 quick_meaning: "A shrine that honors a martyr, one who kept faith under persecution."
