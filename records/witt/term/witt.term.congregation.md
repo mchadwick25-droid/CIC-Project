@@ -32,7 +32,9 @@ sources:
   license: public-domain
 - source_id: witt.source.luther-large-catechism
   locus: >-
-    the Large Catechism, Creed Third Article -- 'eine christliche Gemeinde oder Sammlung... holy Christendom'
+    the Large Catechism, Creed Third Article -- 'eine christliche Gemeinde oder Sammlung... holy Christendom';
+    Baptism, 'by which we are first received into the Christian Church' (lines 3769-3770); Short Preface,
+    the three parts (lines 229-233, 251)
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: >-

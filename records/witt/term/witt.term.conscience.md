@@ -115,7 +115,7 @@ senses:
     Christian liberty is preached 'only to poor, humble, captive consciences.' Even false worship is defined
     here: it 'concerns the conscience alone that seeks in its own works help, consolation, and salvation.'
   evidential: >-
-    'Terrified' is the Apology's most repeated word for the troubled conscience, used 29 times in all.
+    'Terrified' is a word our Apology uses again and again for the troubled conscience.
     Our founder's writings and our confession both speak of it.
   personal: >-
     So much of our teaching landed here. We referred justification by faith to it. We gave absolution

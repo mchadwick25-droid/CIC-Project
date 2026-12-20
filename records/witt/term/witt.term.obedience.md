@@ -57,7 +57,7 @@ relations:
   target: witt.term.conscience
 plain_meaning: We owe obedience to parents and rulers as though to God himself. This obedience has limits.
   We never obey when we are told to sin, and no ruler may command what we believe.
-world_word: obedience -- owed to parents and magistrates as to God, save only when commanded to sin
+world_word: obedience -- owed to parents and magistrates as to God, but never to a command to sin or a command over faith
 false_friend:
 - obedience heard as servility, or the limit-clause heard as a general right of resistance
 senses:

@@ -29,7 +29,7 @@ sources:
   locus: >-
     Hymn V: the two youths John and Henry; Sophists from Louvain bid them abjure; monkish garb and 'gown of ordination'
     taken; 'True priests of God's own making' (cic/texts/luther_hymns_bacon-allen.txt, lines 1741-1808); the heading's
-    'in the year MDXXII' beside the editor's '[July 1, 1523]' (lines 1741-1742)
+    'in the year MDXXII' beside the editor's '[July 1, 1523]' (lines 1744-1745)
   license: public-domain
 - source_id: witt.source.luther-letters-currie
   locus: >-

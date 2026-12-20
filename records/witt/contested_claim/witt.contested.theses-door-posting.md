@@ -65,7 +65,7 @@ held_against:
   ecclesiastical superior, enclosing the Theses for his own reading and for university debate. It mentions
   no door, no hammer, and no public act of any kind (Doc_09 witt-S01). Luther's own later words on how
   the Theses first went out name no door either. To Leo X he wrote that the Disputation was made public at
-  his university and for it only (v1 1892-1894). To Christoph Scheurl, on 5 March 1518, he wrote that he had
+  his university and for it only (v1 1895-1896). To Christoph Scheurl, on 5 March 1518, he wrote that he had
   meant to submit the theses only to a few learned men, but that they were now "spread abroad and
   translated everywhere" (Currie 3683-3690).
 - >-

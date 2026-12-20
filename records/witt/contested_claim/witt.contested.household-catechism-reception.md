@@ -82,7 +82,7 @@ held_against:
   written protocols, and nothing in this library can test it against those protocols. That the founder
   believed reception was failing is Documented. Yet in a letter to the Elector John of 20 May 1530 he also
   writes that the young people of the land are "so well instructed in Scripture and Catechism" that he is
-  touched to hear them pray (Currie 13716-13719). How well it worked, as a state of affairs, is exactly what
+  touched to see them pray (Currie 13716-13719). How well it worked, as a state of affairs, is exactly what
   this library cannot show either way.
 - >-
   The confessional voice's own attestation narrows the dispute rather than settling it. The Apology states

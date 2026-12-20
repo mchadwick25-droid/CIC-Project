@@ -67,7 +67,7 @@ description: 'Some of this force is told in our own texts. The first item is An 
   Inside this world, 1522 is remembered as bloodshed the Word made unnecessary: "I could have brought great
   bloodshed upon Germany... I did nothing; I left it to the Word" (v2 14932-14935). The wrong had a real cause,
   yet the Word forbids answering it with "flails and cudgels" (v3 10665-10672, 11035). By 1529 the catechism
-  remembers the "murder, and riot of our enemies," and how prayer checked it: "the prayer of a few godly men intervened like a wall of iron on our side" (LC
+  remembers how prayer checked our enemies: "the prayer of a few godly men intervened like a wall of iron on our side" (LC
   3190-3196). The text names no event, and we supply none. Beyond this prayer, we do not tell how our
   households lived through 1525.
 

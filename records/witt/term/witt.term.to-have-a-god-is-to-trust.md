@@ -25,6 +25,11 @@ sources:
 - source_id: witt.source.luther-selections-from-the-table-talk
   locus: the Table Talk -- 'as the Faith is, so is also God' (Contested as verbatim)
   license: public-domain
+- source_id: witt.source.melanchthon-augsburg-confession
+  locus: >-
+    the Augsburg Confession XX -- without faith it does not 'expect anything from God'
+    (cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, lines 603-607)
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:

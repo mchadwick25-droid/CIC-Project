@@ -20,7 +20,7 @@ sources:
 - source_id: witt.force.reformed-rival-by-absence
   locus: >-
     the Marburg reports and Articles are in the Library (Weimar edition 30/3, from file line 7649); our side of that
-    break is told from the founder's letters (Currie, lines 12739-12765)
+    break is told from the founder's letters (Currie, lines 12739-12766)
   license: public-domain
 - source_id: witt.force.absent-inputs-1525-and-1555
   locus: >-

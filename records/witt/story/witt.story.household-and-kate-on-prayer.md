@@ -49,7 +49,7 @@ retrieval:
     witt.story.household-catechism-lesson-typical-practice instead)
   - "the participant asks about the doctrine of prayer (retrieve witt.term.prayer)"
 claim_guards:
-- "making Katharina's voice or role bigger than the little we hold of her words; it must not be filled out into a fuller portrait. We hold this one question, one line a letter quotes, and a few things his letters tell."
+- "making Katharina's voice or role bigger than the little we hold of her words; it must not be filled out into a fuller portrait. We hold this question, one line a letter quotes, and a few things his letters tell."
 relations:
 - type: associated-with
   target: witt.figure.luther

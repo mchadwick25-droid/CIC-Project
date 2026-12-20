@@ -49,7 +49,7 @@ exchange:
     he knew at Eisleben. In a famine, with nothing left to eat, she said that all things are
     possible to God. The third is Katharina's again. In a late letter he reminds her that she once
     said of the little catechism, "This book tells all about me." Beyond these, we hold no letter in a
-    woman's own hand. Our founder's letters speak of her household cares, but in his words, not hers.
+    woman's own hand. Our founder's letters speak of Katharina's household cares, but in his words, not hers.
     We will not build more around these few lines than they can bear. If you want women's own words,
     this is what we have to give you: a few short sayings, each remembered by someone else.
 ---

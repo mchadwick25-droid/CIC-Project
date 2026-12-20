@@ -47,7 +47,7 @@ senses:
   informational: Our hymn's own heading names two young monks 'burnt at Brussels by the Sophists of Louvain,'
     who 'for God's dear Word... shed their blood,' and, stripped of 'monkish garb,' were made 'true priests
     of God's own making.'
-  evidential: Told in a hymn and in our founder's letters, all in a translator's English. His letters also
+  evidential: Told in a hymn and in our founder's letters. His letters also
     name others of ours who were put to death, such as Henry of Zutphen.
   personal: This ballad shows what a faithful life looks like under ultimate pressure. Our founder wrote
     of the same two youths that we have lived to see holy martyrs.

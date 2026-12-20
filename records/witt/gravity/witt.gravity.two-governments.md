@@ -110,8 +110,8 @@ description: 'The temporal sword is ordained by God and is to be obeyed "save on
   lord, sword, or law would be needed'' (v3 12139-12191). ''Lawful civil ordinances are good works of God... Christians
   are necessarily bound to obey their own magistrates and laws save only when commanded to sin'' (AC 411-428).
 
-  The program of the household catechism assumes that territorial rulers support pastors. The founder says that with
-  earnest prayer first, and with "the aid of the authorities," one could be sure the change came from God. Princes sign the Confession.
+  The program of the household catechism assumes that territorial rulers support pastors. The founder says that if the mass had
+  been abolished with earnest prayer first, and with "the aid of the authorities," one could be sure the change came from God. Princes sign the Confession.
 
   It shaped the world as taught obedience. The Large Catechism teaches it to the household under the Fourth
   Commandment, and the princes and cities who sign the Confession profess it.

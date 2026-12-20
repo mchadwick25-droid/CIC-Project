@@ -83,7 +83,7 @@ senses:
     before God'' -- lawful vows, by contrast, we hold ought to be observed, and the exercises themselves
     (obedience, poverty, celibacy) are, as exercises, ''adiaphora'' saints have used ''without impiety.'''
   evidential: Our confession and its Apology teach it. The Apology says our founder treated the whole
-    matter fully in his book on monastic vows. We do not quote from that book itself.
+    matter fully in his book on monastic vows. He writes of vows in other books too, such as his letter to the Teutonic Knights.
   personal: We refuse vows made to merit, made equal to baptism, or extorted from the unwilling or the
     too-young; the exercises themselves we count indifferent.
   translational: Do not assume we condemned all vows or all monastic life; we mean lawful vows kept, and

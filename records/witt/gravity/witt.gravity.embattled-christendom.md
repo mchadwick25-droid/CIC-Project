@@ -93,7 +93,7 @@ description: '''here we battle not against pope or bishop, but against the devil
   in "must" and "free" rests on it too.
 
   The catechism gives each house a prayer for morning and evening. It asks that "the evil enemy" may not gain
-  power over us. Even a table talk with Kate is framed by it. She asks why we are "very cold and careless in praying", and
+  power over us. Even a story Luther tells of Kate is framed by it. She once asked why we are "very cold and careless in praying", and
   Luther answers that "the devil driveth on his servants continually".
 
   Much in this world shows it: the fierceness of the polemical writing, the Confession''s opening on the Turk,
