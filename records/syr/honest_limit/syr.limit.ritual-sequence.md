@@ -46,8 +46,7 @@ statement: >
   Christ. Our poet sings to the newly baptized that they were sealed with
   chrism, made perfect in baptism, and fed from the Body. Our old Teaching
   of the Apostles says the Gospel is read last of all the Scriptures, and
-  the people stand to hear it. Beyond such pieces, no text of ours tells
-  how a whole morning went from first to last. Only at the very end of
+  the people stand to hear it. Beyond such pieces, we cannot show how a whole morning went from first to last. Only at the very end of
   our years did the synod of 410 rule on places. On Sunday the archdeacon
   reads the Gospel and stands at the head of the deacons. He seats the
   priests in their seats and sets the subdeacons at the doors. We would rather hand you the pieces honestly than arrange them
