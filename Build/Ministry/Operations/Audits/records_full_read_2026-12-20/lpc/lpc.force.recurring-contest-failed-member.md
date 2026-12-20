@@ -48,3 +48,10 @@ Review: lpc_full_read_review_round1_part2_2026-12-20.md; extra item from lpc_ful
 - NEW: "Epistle IX (ANF numbering), sec. 3-4 (the martyrs ask that their wishes be examined when the Church has peace; presbyters who rashly gave the eucharist to the lapsed are to be withheld from offering and to plead their cause before the bishop, the confessors and the whole people) -- ..., lines 29783-29832"
 - Passage confirmed: cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, heading at line 29709 "To the Clergy, Concerning Certain Presbyters Who Had Rashly Granted Peace to the Lapsed"; sec. 4, lines 29816-29829: "let those certain ones among you who are rash and incautious and boastful ... so that they may meanwhile be withheld from offering, and have to plead their cause both before me and before the confessors themselves and before the whole people". The ones who plead are the presbyters, not the lapsed. Sec. 3, lines 29787-29791: "the blessed martyrs ... have directed letters to me, and have asked that their wishes should then be examined, and peace granted them,--when our Mother, the Church herself, should first have received peace". So "confessors' petitions" also became "the martyrs ask". Line range now starts at sec. 3's first line (29783).
 - Spoken fields: searched the record for "plead", "whole people" and "offender". No spoken field repeats the misreading. The sentence "That rival system meant a formal process had to settle the contest, not the bishop's word alone" does not give the pleading to the lapsed; it was not in this review's findings and I left it.
+
+
+## Round 2 recheck fixes
+
+Applied from the round 2 recheck (reviewer's minimal fix, checked against the lines the reviewer cites), by the build thread:
+- OLD: "What we find beyond penance is a family"
+  NEW: "Beyond penance and this charge, we find a family"

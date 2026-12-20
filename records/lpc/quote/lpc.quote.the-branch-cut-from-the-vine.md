@@ -28,7 +28,7 @@ sources:
     (the sermon starts at line 30996)
   license: public-domain
 - source_id: lpc.source.augustine-on-baptism-against-the-donatists
-  locus: On Baptism, Against the Donatists, Book III, chapter 17, section 22 (those baptized outside the
+  locus: On Baptism, Against the Donatists, Book III, chapter 18, section 23 (those baptized outside the
     Church are not freed from sins on coming to unity by a repetition of baptism); English at
     cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, line 11896
   license: public-domain

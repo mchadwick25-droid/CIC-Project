@@ -65,3 +65,10 @@ Consistency flag only; no concrete fix. The Morin sermons file has no lpc source
 ### Rulings
 - "391" in `manifestations[0]`: unchanged; stays under the dates rule. Left for the lead.
 - Stale `divergence_note`: not touched (code-like field, policy). Left for the lead.
+
+
+## Round 2 recheck fixes
+
+Applied from the round 2 recheck (reviewer's minimal fix, checked against the lines the reviewer cites), by the build thread:
+- OLD: "lines 11297-11304 license"
+  NEW: "lines 11297-11304; ch. 6 sec. 9, the charge against those who delivered up the sacred books, lines 11369-11372 license"

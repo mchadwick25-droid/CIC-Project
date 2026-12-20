@@ -56,7 +56,7 @@ statement: >-
 why_sources_cannot_answer: 'Both anchor figures write from, and about, two specific port and coastal cities;
   nothing in this world''s own vendored corpus documents rural congregational life or Punic- or Berber-language
   Christian practice directly, beyond glimpses in Augustine''s letters: Letter CCIX SS2-3 (Fussala, forty
-  miles from Hippo, and the search for a bishop who knew Punic) Letter LXVI SS1-2 (the Mappalian
+  miles from Hippo, and the search for a bishop who knew Punic), Letter LXVI SS1-2 (the Mappalian
   peasants, and Punic translation for them), and Letter XVII SS2 (Augustine defending Punic names such as Namphanio, lines 23494-23522). lpc_Rep_Phase1_Ecology_Assessment.md §2 names this directly: ''The evidence
   is urban. Datus is a town bishop and should sound like one.'' Doc_07_Integrated_Ecology_Analysis.md
   §7 independently confirms this voice is naturally and unfixably thin ''on rural and Punic- or Berber-speaking

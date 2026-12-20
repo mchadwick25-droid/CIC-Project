@@ -43,3 +43,10 @@ Re-derived from Doc_03_Lexicon_Candidate_List.md's own row for 'compel them to c
 - Date to restore 4, concedes. NEW: "Letter 185 SSSS25-26''s own narrow, unsuccessful solicitation of legal protection early in Augustine''s episcopate, sought before the laws that compelled were sent into Africa". ("early in Augustine''s episcopate" is the base wording.)
 - Ruling (b), the lexicon entry's Inquisition sentence and possible false limit: not in this assignment; not touched. Ruling (c), Letter XXXIV SS1: optional; not added (no new content beyond what the review requires).
 - Gates: records lpc PASS; regate lpc PASS. Body: already empty.
+
+
+## Round 2 recheck fixes
+
+Applied from the round 2 recheck (reviewer's minimal fix, checked against the lines the reviewer cites), by the build thread:
+- OLD: "Nineteenth-century editors read this warrant as an ancestor of later persecution. The preface to the 1887 English edition"
+  NEW: "A nineteenth-century translator read this warrant as an ancestor of later persecution. The translator's preface in the 1887 English edition"

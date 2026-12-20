@@ -54,7 +54,7 @@ sources:
     penance for a set time, and according to the rules of discipline come to public confession, and
     by imposition of the hand of the bishop and clergy receive the right of communion'; verified directly
     against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 29767-29778; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt,
-    lines 2566-2569; Epistle XI 2-3 -- the wishes of each one 'looked into in your presence, and with your
+    lines 2566-2569; Epistle XI 1 and 3 -- the wishes of each one 'looked into in your presence, and with your
     judgment', with co-bishops and 'in the presence of the confessors'; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
     lines 29984-29988 and 30022-30026; Epistle
     XIII 2 -- the bishops meeting with the clergy in the presence of the people, a common consultation; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,

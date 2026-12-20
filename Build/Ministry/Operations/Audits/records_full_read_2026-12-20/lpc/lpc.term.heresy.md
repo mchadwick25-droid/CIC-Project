@@ -39,3 +39,12 @@ Re-derived from Doc_06 SS2.1 (lpclex006, Tier 1, G6 Primary -- 'the question on 
 - Date 5, plain_meaning. Old (pass): "first with Cyprian and later with Augustine." New (restored from ff184f9a): "a century and a half apart."
 - Date 6, senses.informational. Old (pass): "The other answer came later, from a man arguing against that very ruling." New (restored from ff184f9a): "The other answer came a century and a half later, from a man arguing against that very ruling."
 - No vendored ancient text contradicts either span; whether such spans may be voiced is left for the project lead.
+
+
+## Round 2 recheck fixes
+
+Applied from the round 2 recheck (reviewer's minimal fix, checked against the lines the reviewer cites), by the build thread:
+- OLD: "The other side has its own bishops and councils, in Hippo and in other towns."
+  NEW: "The other side has its own bishop in Hippo. It has its own bishops and councils in other towns too."
+- OLD: "lines 26287-26288"
+  NEW: "lines 26287-26289"

@@ -51,7 +51,7 @@ description: >-
 
   Here the confessors' authority stood against the peace that the bishop regulates. Penance was not made
   in a vacuum. Cyprian set its rules while this parallel system was already sending out documents on a
-  large scale. If one of them lay dying, held a martyr's certificate, had confessed, and had received the laying on of hands for repentance, Cyprian let him be received in peace. The rest he put
+  large scale. If a lapsed person lay dying, held a martyr's certificate, had confessed, and had received the laying on of hands for repentance, Cyprian let him be received in peace. The rest he put
   off until the bishops could meet together and set everything in order.
 
 

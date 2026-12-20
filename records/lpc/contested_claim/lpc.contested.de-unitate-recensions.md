@@ -31,7 +31,7 @@ sources:
     42104-42114 and 42263-42278); Epistle LXXI, to Stephen, is dated 255 in the same edition (line 38295)
   license: public-domain
 - source_id: lpc.source.chapman-les-interpolations-dans-le-traite-de-unitate
-  locus: the 1902-03 study of the two forms of De Unitate 4-5, named in this world's own Registry; unvendored
+  locus: the 1902-03 study of the two forms of De Unitate 4, named in this world's own Registry; unvendored
     and not read by this build
 - source_id: lpc.source.van-den-eynde-double-edition-de-unitate
   locus: '''La double édition du De unitate de S. Cyprien'' (1933), restating the textual problem three

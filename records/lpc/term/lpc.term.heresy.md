@@ -69,7 +69,7 @@ sources:
     lines 26105-26107; Letter XXXIV -- 'my special charge does not extend beyond the Church of Hippo', and
     the question 'affects Proculeianus and myself', lines 26278-26280; Letter XXXIV -- the rival party
     more numerous at Constantina and 'soon to hold a council' at Milevis, lines 26275-26277; Letter XXXIV 6 --
-    Proculeianus 'calls himself a bishop of so many years’ standing', lines 26287-26288
+    Proculeianus 'calls himself a bishop of so many years’ standing', lines 26287-26289
   license: public-domain
 - source_id: lpc.source.augustine-correction-of-the-donatists
   locus: The Correction of the Donatists 7 (30) -- 'the conference and disputation which took place between
@@ -105,7 +105,7 @@ senses:
     was given outside was given, though not rightly, and does no good where the person stands. Bring
     them in, and what they already carry will begin to work. By the second time it is not one convert
     at the door. In Augustine''s own town two congregations stand divided, and he hopes they may become
-    one. The other side has its own bishops and councils, in Hippo and in other towns. The question tests communion and asks where the edge of the church lies. It bears
+    one. The other side has its own bishop in Hippo. It has its own bishops and councils in other towns too. The question tests communion and asks where the edge of the church lies. It bears
     directly on reconciliation -- whether a returning person is received or re-made -- and on the one
     episcopate, since a rival consecration''s validity decides whether the rival''s own bishops are
     bishops at all.'

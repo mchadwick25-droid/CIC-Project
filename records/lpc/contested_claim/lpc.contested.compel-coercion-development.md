@@ -91,8 +91,7 @@ held_against:
   XCIII and Letter 185 when the laws that compelled were already in force (Letter XCIII §16; Letter 185
   §26), which sharpens rather than dilutes the risk that his account of the earlier opinion was shaped,
   in the telling, by the argument it now serves.
-- Nineteenth-century editors read this warrant as an ancestor of later persecution. The preface to the
-  1887 English edition of his anti-Donatist writings says his principles of coercion found their natural
+- A nineteenth-century translator read this warrant as an ancestor of later persecution. The translator's preface in the 1887 English edition of his anti-Donatist writings says his principles of coercion found their natural
   development in the intolerance of the Papacy and the horrors of the Inquisition.
 concedes: 'The three-phase sequence itself -- Letter XCIII §17''s own retrospective account of an earlier
   opinion, which Letter XXIII §7 shows him holding at the time; Letter 185 §§25-26''s own narrow, unsuccessful

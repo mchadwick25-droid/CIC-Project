@@ -29,7 +29,7 @@ sources:
   locus: Life of Augustine, chapter XXXI; English at cic/texts/possidius_vita-augustini_weiskotten1919.txt,
     lines 4924-4938; Latin on the facing page, lines 4887-4899; the sentence before (in private
     talk he often told us that even good Christians should not die without repentance), English lines
-    4921-4924, Latin lines 4882-4886
+    4921-4924, Latin lines 4882-4887
   license: public-domain
 retrieval:
   tier: 1

@@ -93,8 +93,7 @@ senses:
   informational: 'What a persecution like this does is not kill a church outright -- it empties one at
     a table, one certificate at a time, and leaves the survivors in a room with the people who did not
     hold. Two demands arrive at once, and both are serious. The fallen ask to be let back in, and some confessors
-    grant them peace at once. Our brethren rejoice when the less guilty come back. They murmur when
-    the violent come back, or those stained by sacrifices who are still proud. Our bishop can scarcely
+    grant them peace at once. When men come back from the schism, our brethren rejoice at the less guilty. They murmur when the violent come back, or those stained by sacrifices who are proud as well. Our bishop can scarcely
     persuade them to receive such men. To say they
     are finished would say a single hour under pressure decides a life. To let them straight back would
     say the hour was nothing. So neither is said: there is a road, it is walked in the open, and it ends

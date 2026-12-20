@@ -41,3 +41,8 @@ None.
 ```
 Grounded in Doc_09_Story_Inventory.md §7 item 4 (checked directly for its own cross-phase claim rather than assumed from a Cyprian-phase-only summary) and Doc_02_Source_Ecology.md §6. demo_tag: exclude -- this record shares cell F6-P with lpc.demo.compel-three-phase (B-7); its own framing vocabulary, which names what our record lacks, risks false-tagging as a citable candidate for a demonstration about an unrelated topic (Augustine's coercion doctrine), the same collision risk pahc.limit.womens-own-words's own precedent names and excludes for. Distinguished from lpc.limit.the-lapsed-own-account: narrower (named women specifically, cross-phase) rather than the lapsed as a class.
 ```
+
+
+## Round 2 recheck fixes
+
+Applied from the round 2 recheck, by the build thread: the two Perpetua sentences moved to the end of `statement` ("Augustine also read an account of the martyr Perpetua's dreams. He says it may be her own, or may be another's."), and "That is not because" rejoined to the sentence before as "It is not because". No claim changed.

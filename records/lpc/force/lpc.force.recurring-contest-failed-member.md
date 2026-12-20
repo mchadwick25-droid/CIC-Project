@@ -75,7 +75,7 @@ description: >-
   may join the clergy. Yet he would receive returning Donatist clergy in their offices, for the sake of
   peace. The old quarrel over those who failed in persecution comes back in a new shape. The Donatist
   quarrel turns on men who handed over the sacred books in persecution, and each side lays that charge
-  against the other. What we find beyond penance is a family
+  against the other. Beyond penance and this charge, we find a family
   resemblance to two other concerns: sacramental validity, and grace and human incapacity. The debate over grace reshapes the old concern but does not
   continue it. So the later link is a resemblance, not a direct connection. This force connects to penitential
   discipline and sacramental validity, both in the first phase. It does not connect to grace.

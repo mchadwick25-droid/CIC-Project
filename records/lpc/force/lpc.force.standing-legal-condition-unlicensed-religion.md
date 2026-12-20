@@ -60,7 +60,7 @@ description: >-
   In the second phase, the condition was removed. It shaped what the office could be. Our life did not organize itself around it.
 
 
-  A chosen man could hold back, and a congregation could overcome him by acclamation. Cyprian withdrew in humility, thinking himself unworthy, and the people crowded his doors. Even after the faith was established, Augustine wept when the people of Hippo seized him to be ordained a presbyter. Later, the faith went from illegal to established, and that ended exactly this condition.
+  A chosen man could hold back, and a congregation could overcome him by acclamation. Cyprian withdrew in humility, thinking himself unworthy, and the people crowded his doors. Even after the faith was established, Augustine wept when the people of Hippo seized him to be ordained a presbyter. The move from illegal to established had already ended this condition.
 manifestations:
 - a faith that Roman law did not protect, living in a Roman province; persecution came in waves
 matrix_cell: 1A

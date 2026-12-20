@@ -38,3 +38,10 @@ Review: Build/Ministry/Operations/Audits/lpc_full_read_review_round1_part1_2026-
 
 - Finding 3 (blocking), applied as worded. description. OLD: "This force drew out the world's fullest written teaching on grace and human incapacity." NEW: "This force drew out much of the world's written teaching on grace and human incapacity." Passage: cic/texts/possidius_vita-augustini_weiskotten1919.txt ch. XVIII, lines 3003-3005: "against these he labored for almost ten years, writing and publishing many books".
 - Dates item 10 restored, keeping the pass's sound Possidius sentence. OLD: "Augustine labored against it for almost ten years, and it fills a corpus of thirteen works." NEW: "The controversy over it ran through the 410s and 420s. Augustine labored against it for almost ten years, and it fills a corpus of thirteen works."
+
+
+## Round 2 recheck fixes
+
+Applied from the round 2 recheck (reviewer's minimal fix, checked against the lines the reviewer cites), by the build thread:
+- OLD: "Augustine labored against it for almost ten years, and it fills"
+  NEW: "Possidius says Augustine labored against it for almost ten years. It fills"

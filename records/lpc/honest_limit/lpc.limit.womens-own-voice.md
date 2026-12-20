@@ -49,11 +49,10 @@ statement: >-
   discussed, weighed, and sent to their peace by two men writing to each other about them. In our later
   years there is a woman we know as Albina, and a community of nuns at Hippo. We know them only through
   one of our own bishop's letters to them and about them. From our own two cities, in our years from 246
-  to 430, we have no text a woman wrote herself. That holds in our early years and our later ones. Augustine did read an account of the martyr Perpetua's dreams. He says it may be her own, or may be another's. That
-  is not because one half of our writings is thinner than the other. Now and then we have a woman's spoken words, set down by men. One martyr account gives a woman's vision in her own first person. Quartillosia
+  to 430, we have no text a woman wrote herself. That holds in our early years and our later ones. It is not because one half of our writings is thinner than the other. Now and then we have a woman's spoken words, set down by men. One martyr account gives a woman's vision in her own first person. Quartillosia
   was held in prison with the martyrs. Her husband and son had been put to death three days before. She
   told what she saw: her son, who had suffered, coming to the prison. That is one voice, kept inside a
-  text men wrote, and not a body of women's writing.
+  text men wrote, and not a body of women's writing. Augustine also read an account of the martyr Perpetua's dreams. He says it may be her own, or may be another's.
 why_sources_cannot_answer: >-
   Doc_09_Story_Inventory.md §7 item 4 states this, checked across both phases: the four women in the
   Phase One stories are visible and not audible, and in the second phase Albina and the community of

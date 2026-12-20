@@ -38,3 +38,10 @@ Re-derived from Doc_06 SS2.1 (lpclex003, Tier 1, G2 Primary -- 'the operative ha
 - Finding 9 (non-blocking), senses.informational. OLD: "The road itself was older: our rules of discipline already set a time of penance, public confession and the laying on of hands." NEW: "The road itself was older: for smaller sins, our rules of discipline already set a time of penance, public confession and the laying on of hands." Applied as worded. Passage: lines 29767-29772 (Epistle IX 2): "although in smaller sins sinners may do penance for a set time, and according to the rules of discipline come to public confession, and by imposition of the hand of the bishop and clergy receive the right of communion".
 - Field grades after edit: informational FK 8.0, FRE 71.2.
 - Left for the lead: whether the Roman confessors (Epistles XLV, XLIX) belong in this term at all; evidential counts.
+
+
+## Round 2 recheck fixes
+
+Applied from the round 2 recheck (reviewer's minimal fix, checked against the lines the reviewer cites), by the build thread:
+- OLD: "Epistle XI 2-3 --"
+  NEW: "Epistle XI 1 and 3 --"

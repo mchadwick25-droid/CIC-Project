@@ -47,3 +47,10 @@ Review: Build/Ministry/Operations/Audits/lpc_full_read_review_round1_part1_2026-
 - Dates item 4 restored: "Roughly two or three years later" (see the new wording under finding 4).
 - Dates item 5 restored. OLD: "Augustine was seized at Hippo" NEW: "In 391 Augustine was seized at Hippo".
 - Dates item 6 restored. OLD: "Later he was made bishop beside Valerius" NEW: "A few years later he was made bishop beside Valerius".
+
+
+## Round 2 recheck fixes
+
+Applied from the round 2 recheck (reviewer's minimal fix, checked against the lines the reviewer cites), by the build thread:
+- OLD: "Before he became a Christian, Pontius says, the liberal arts may have shaped his mind. Roughly two or three years later, while"
+  NEW: "Pontius says the liberal arts may have shaped his mind before he became a Christian. Roughly two or three years after his conversion, while"

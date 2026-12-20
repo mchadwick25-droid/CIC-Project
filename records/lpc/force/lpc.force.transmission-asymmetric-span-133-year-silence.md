@@ -27,7 +27,7 @@ sources:
   license: public-domain
 - source_id: lpc.source.augustine-on-baptism-against-the-donatists
   locus: On Baptism, Against the Donatists, Book II, ch. 3 (all letters of bishops written since the canon
-    closed may be refuted by wiser men or by councils) -- cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 11297-11304
+    closed may be refuted by wiser men or by councils) -- cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 11297-11304; ch. 6 sec. 9, the charge against those who delivered up the sacred books, lines 11369-11372
   license: public-domain
 - source_id: lpc.source.augustine-confessions
   locus: Confessions, Book V, ch. VIII (Monica stays the night near the ship at an oratory in memory of

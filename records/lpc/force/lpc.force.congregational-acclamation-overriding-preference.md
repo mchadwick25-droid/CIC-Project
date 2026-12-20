@@ -52,8 +52,7 @@ relations:
 name: Congregational Acclamation Overriding a Reluctant Convert's Preference
 kind: initiating
 description: >-
-  Cyprian was a man of rich eloquence. Before he became a Christian, Pontius says, the liberal arts may
-  have shaped his mind. Roughly two or three years later, while he was still a beginner in the faith, the people of Carthage chose him as their bishop by acclamation. Five presbyters opposed him.
+  Cyprian was a man of rich eloquence. Pontius says the liberal arts may have shaped his mind before he became a Christian. Roughly two or three years after his conversion, while he was still a beginner in the faith, the people of Carthage chose him as their bishop by acclamation. Five presbyters opposed him.
   Later he wrote that certain presbyters kept up an old venom against his office as bishop. That venom,
   he said, was against his people's choice and God's judgment. A companion who knew him told it the same
   way from outside. God judged and the people chose, and he was made bishop while still new to the faith.

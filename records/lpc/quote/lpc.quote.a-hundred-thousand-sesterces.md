@@ -24,7 +24,7 @@ confidence:
 sources:
 - source_id: lpc.source.cyprian-epistles
   locus: Epistle LIX (Oxford Ep. 62), section 3; English at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
-    lines 36072-36089; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 10888-10896; the letter of these bishops on the captivity, section 1, lines 36009-36012; the same eight named among the bishops of Numidia in Ep. LXIX, lines 38004-38013, and Ep. LXXI, lines 38349-38352; Latin 'coepiscopos in Numidia praesidentes', Hartel line 14359
+    lines 36072-36089; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 10888-10896; Cyprian's reply to these bishops about the captivity, Ep. LIX section 1, lines 36009-36012; the same eight named among the bishops of Numidia in Ep. LXIX, lines 38004-38013, and Ep. LXXI, lines 38349-38352; Latin 'coepiscopos in Numidia praesidentes', Hartel line 14359
   license: public-domain
 retrieval:
   tier: 1

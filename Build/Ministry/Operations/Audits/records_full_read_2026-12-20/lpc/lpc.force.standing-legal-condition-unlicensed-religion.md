@@ -48,3 +48,10 @@ Review: lpc_full_read_review_round1_part2_2026-12-20.md.
 
 ### Ruling
 - Stale `divergence_note`: code-like field, not touched; left for the lead.
+
+
+## Round 2 recheck fixes
+
+Applied from the round 2 recheck (reviewer's minimal fix, checked against the lines the reviewer cites), by the build thread:
+- OLD: "Later, the faith went from illegal to established, and that ended exactly this condition."
+  NEW: "The move from illegal to established had already ended this condition."

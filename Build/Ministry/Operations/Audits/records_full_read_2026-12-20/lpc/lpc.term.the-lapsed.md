@@ -33,3 +33,10 @@ Derived from Doc_06 §2.1 and Lexicon-Chunks/lpclex002_the-lapsed.md. citation_s
 - Finding 2 (blocking), senses.informational. OLD: "Many brethren who stood murmur against taking them back as if nothing was weighed." NEW: "Our brethren rejoice when the less guilty come back. They murmur when the violent come back, or those stained by sacrifices who are still proud. Our bishop can scarcely persuade them to receive such men." Applied in other words: the reviewer's "as if nothing was weighed" and "among them" are not in the passage, and the passage also names the brethren's joy at the less guilty, which the reviewer's wording left out. Passage: cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 35066-35075 (Epistle LIV 15): "For as they rejoice and are glad when those who are endurable and less guilty return, so, on the other hand, they murmur and are dissatisfied as often as the incorrigible and violent, and those who are contaminated either by adulteries or by sacrifices, and who, in addition to this, are proud besides, so return to the Church ... Scarcely do I persuade the people; nay, I extort it from them, that they should suffer such to be admitted."
 - Same finding, sources (cyprian-epistles locus). OLD: "Epistle LIV 15 -- the brethren murmur when those stained by sacrifices return". NEW: "Epistle LIV 15 -- the brethren rejoice when the less guilty return and murmur when the violent, or those stained by sacrifices who are proud besides, return". Lines unchanged (35064-35080).
 - Field grade after edit: informational FK 6.6, FRE 76.0.
+
+
+## Round 2 recheck fixes
+
+Applied from the round 2 recheck (reviewer's minimal fix, checked against the lines the reviewer cites), by the build thread:
+- OLD: "Our brethren rejoice when the less guilty come back. They murmur when the violent come back, or those stained by sacrifices who are still proud."
+  NEW: "When men come back from the schism, our brethren rejoice at the less guilty. They murmur when the violent come back, or those stained by sacrifices who are proud as well."

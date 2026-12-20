@@ -51,8 +51,7 @@ kind: ongoing
 description: >-
   Two rival systems pressed on this world. The first was Manichaeism, an organized system that Augustine
   belonged to for roughly nine years before his conversion. It remained a recurring target for him afterward.
-  The second was Pelagian teaching about human nature. The controversy over it ran through the 410s and 420s. Augustine labored against it for almost ten years,
-  and it fills a corpus of thirteen works.
+  The second was Pelagian teaching about human nature. The controversy over it ran through the 410s and 420s. Possidius says Augustine labored against it for almost ten years. It fills a corpus of thirteen works.
 
 
   These were two ways of accounting for a person that this world had to reckon with. A bishop answered
