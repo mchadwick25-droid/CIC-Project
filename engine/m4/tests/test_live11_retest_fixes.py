@@ -210,9 +210,9 @@ def test_the_person_claim_flags_over_both_runs():
     flagged = live11_replay.person_claim_flags_over_runs()
     # the retest's syr Q4 sentence on Bardaisan and Mani is not among them:
     # its tagged record, syr.dw.god, carries what it credits to Bardaisan.
-    # Nor is the first run's ijc Q6 sentence on Constantius and Valens, since
-    # the full read of 2026-12-20: its tagged record, ijc.term.homoousios, now
-    # cites Socrates IV.2, where Valens drives out those who held the homoousion
+    # Nor is the first run's ijc Q6 sentence on Constantius and Valens: its
+    # tagged record, ijc.term.homoousios, cites Socrates IV.2, where Valens
+    # drives out those who held the homoousion
     assert len(flagged) == 10
     assert {(f["run"], f["world"], f["q"]) for f in flagged} >= {("retest", "pahc", 2), ("retest", "ijc", 5)}
 
