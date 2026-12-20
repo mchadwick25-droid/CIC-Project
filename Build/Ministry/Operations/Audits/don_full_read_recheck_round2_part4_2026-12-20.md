@@ -76,3 +76,12 @@ Matters 1, 3, 6, 8, 9, 11, 13, 17, 19 and 20 were checked in every spoken field 
 - `cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt`: 100-140, 530-546, 640-652.
 - `cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml`: 10904-10912, 15500-15514, 16657, 17670, 17720-17723, 19493-19494.
 - Source records `don.source.augustine-answer-to-petilian` (scope) and the Optatus ids; all don loci for that Answer to Petilian id (I.10.11 is cited widely); license values for each new entry; duplicate `source_id` check; grep of the eight records for banned and matter words.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Round 2 was a targeted recheck of the round 1 findings and the fix diff, and a test of the twenty shared matters in the spoken fields of every record, changed or not. Across the 20 files it returned 11 pass (parts 1, 3, 8, 9, 11 and 13 clean; parts 6, 12, 17, 18 and 19 with non-blocking findings) and 9 revise (parts 2, 4, 5, 7, 10, 14, 15, 16 and 20), with 15 blocking and 27 non-blocking findings. Every round 1 finding was found fixed or rightly declined, and no date was missing. Most of the blocking findings stood in sentences the fix round had not touched: a shared matter still told another way (the Maximianists, Marculus's vision, a limit said as a lack), four line ranges, and one false limit. The build thread opened each passage and applied all 42 (commit 4781c580, 33 records). Where its words differ from the reviewer's, the record's notes file gives OLD and NEW under "Round 2 review fixes (applied by the build thread)". The departures: `don.story.bagai-reconciliation` (telling, `tellable_as` and `use_note.means` brought to one shape for the reception of the two bishops); `don.dw.the-emperor-and-the-church` (the limit on Donatus's sentence, raised from outside its part); `don.story.tyconius-condemnation` (two telling sentences made true to the letter's words); `don.contested.bishop-count-411-conference` (`use_note.means`); `don.contested.rebaptism-boundary` (the limit kept in the record's own third person); `don.demo.did-the-empire-change-you` (the list opens "Among those times,"). The line range in the notes file of `don.figure.augustine` was corrected there. Items the reviewers listed for the project lead are in the tracker entry OG-74.
+
+The round 2 corrections went to round 3, the last round the build cycle allows.
+
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

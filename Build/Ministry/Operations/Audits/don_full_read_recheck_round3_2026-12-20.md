@@ -131,3 +131,12 @@ These sentences are not plainly contradicted by a passage, so they are not findi
 - `cic/texts/optatus_against-the-donatists.txt` line 1904 (grep for the sentence), lines 283-287, 7131-7136.
 - `cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt` grep for "286" (line 73364).
 - grep of all `records/don` for "harshest", "fiercest", "reordination", "reordain", "ordaining either", "ordained again".
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Round 3 is the last round the build cycle allows; no fourth round was run. It found all 42 round 2 findings fixed and returned REVISE with 2 blocking and 2 non-blocking findings, and said of each that its fix is a wording pointer and changes no substance. The build thread opened each passage and applied all four as the reviewer worded them (commit 4d40b71b): `don.contested.bishop-count-411-conference` `use_note.means` (279 named, 286 present; Breviculus I.14, Petschenig lines 63414-63418; the two sentences were then joined with ", and" because the use-note gate takes one sentence); `don.demo.someone-like-me` ("cursed in harsh words"); `don.story.bagai-reconciliation` `text` (two phrases brought to the shape of its own telling); `don.demo.did-the-empire-change-you` ("after each ruling"). The reviewer also listed, without raising them, the same two wordings in two records the round had not changed; the build thread brought both to the shape the reviews had cleared in the sibling records: `don.dw.becoming-one-of-us` `text` ("without a new ordination, and those they had baptized were not baptized again") and `don.dw.what-we-argued-among-ourselves` `positions[1]` ("in harsh terms").
+
+These seven changes in six records are the build thread's own and no reviewer has seen them. Each repeats wording a reviewer wrote or cleared, and none adds a claim, so they start no new round; they are put to the project lead in the tracker entry OG-74 and in the pull request.
+
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).
