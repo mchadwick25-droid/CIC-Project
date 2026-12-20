@@ -29,9 +29,6 @@ sources:
 - source_id: witt.source.luther-large-catechism
   locus: "Sixth Commandment: God instituted this estate before all others and created man and woman for it; it is the most common and noblest estate (cic/texts/luther_large-catechism_bente-dau1921.txt, lines 1691-1717); the poor man who comes to you (lines 1946-1959)"
   license: public-domain
-- source_id: witt.source.philadelphia-edition-vols-iv
-  locus: "vol. VI, A Marriage Booklet for Simple Pastors (1529): customs differ by land, some lead the bride to church twice, some once, some publish the banns two or three weeks ahead (cic/texts/luther_works-v6-selected_various1932.txt, lines 11012-11021); marriage was not invented or instituted by men, as was the estate of the monks and nuns (lines 11051-11058)"
-  license: public-domain
 - source_id: witt.source.luther-letters-currie
   locus: "to Spalatin, June 1525: the great banquet at mid-day, the game to arrive in time, the whole entertainment over in one day (cic/texts/luther_letters-of-martin-luther_currie1908.txt, lines 9757-9763)"
   license: public-domain

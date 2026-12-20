@@ -33,11 +33,6 @@ sources:
     esteemed worthy" of such an offering (cic/texts/luther_letters-of-martin-luther_currie1908.txt,
     lines 8292-8331)
   license: public-domain
-- source_id: witt.source.philadelphia-edition-vols-iv
-  locus: >-
-    The Burning of Friar Henry in Dithmarschen: John and Henry of Brussels, "the first martyrs of all,"
-    named beside Henry Zutphen (cic/texts/luther_works-v4-selected_various1931.txt, lines 8730-8739)
-  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:

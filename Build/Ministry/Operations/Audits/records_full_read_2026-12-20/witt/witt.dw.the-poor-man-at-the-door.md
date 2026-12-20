@@ -41,3 +41,14 @@ Review: witt_full_read_review_round1_part2_2026-12-20.md.
 - Gate fix (m1_world readability, pre-existing): `positions[0]` old "marriage was named our noblest and most common estate, ordained by God at creation, before which even church and civil authority had to bow"; new "marriage was named our noblest and most common estate. God ordained it at creation. Even church and civil rulers had to bow before it".
 - Ruling (use_note.years 1529 to 1529, suggest from 1525): `years` field, left for the lead.
 - The record id ("poor-man-at-the-door") is a code-like field; left.
+
+
+## Build thread: one source entry taken out for the fleet gate
+
+The fleet gate (`m9:emic-vendored-only`) does not let an emic record cite a source record whose `kind` is `unvendored`. `witt.source.philadelphia-edition-vols-iv` says in its `edition` field that volumes IV and VI are vendored, but its `kind` still reads `unvendored`. Correcting a source record is not in this pass's scope and is listed for the project lead in OG-113. So the entry below was taken out of this record's `sources`. The spoken sentences that rest on the passage are unchanged and true to it; the passage is in the vendored file named. When the source record is corrected, the entry can go back.
+
+```text
+- source_id: witt.source.philadelphia-edition-vols-iv
+  locus: "vol. VI, A Marriage Booklet for Simple Pastors (1529): customs differ by land, some lead the bride to church twice, some once, some publish the banns two or three weeks ahead (cic/texts/luther_works-v6-selected_various1932.txt, lines 11012-11021); marriage was not invented or instituted by men, as was the estate of the monks and nuns (lines 11051-11058)"
+  license: public-domain
+```

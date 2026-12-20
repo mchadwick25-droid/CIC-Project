@@ -38,3 +38,16 @@ Review: witt_full_read_review_round1_part14_2026-12-20.md.
 - Same fault elsewhere (part 2): checked; this record already voiced 1523 and now carries both years, so it agrees with the rule given for the world.
 - "Within months" and "within the year" stand on the editors' dating; left for the lead with the dates rule.
 - No body text to remove (body already empty).
+
+
+## Build thread: one source entry taken out for the fleet gate
+
+The fleet gate (`m9:emic-vendored-only`) does not let an emic record cite a source record whose `kind` is `unvendored`. `witt.source.philadelphia-edition-vols-iv` says in its `edition` field that volumes IV and VI are vendored, but its `kind` still reads `unvendored`. Correcting a source record is not in this pass's scope and is listed for the project lead in OG-113. So the entry below was taken out of this record's `sources`. The spoken sentences that rest on the passage are unchanged and true to it; the passage is in the vendored file named. When the source record is corrected, the entry can go back.
+
+```text
+- source_id: witt.source.philadelphia-edition-vols-iv
+  locus: >-
+    The Burning of Friar Henry in Dithmarschen: John and Henry of Brussels, "the first martyrs of all,"
+    named beside Henry Zutphen (cic/texts/luther_works-v4-selected_various1931.txt, lines 8730-8739)
+  license: public-domain
+```
