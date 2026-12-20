@@ -59,3 +59,10 @@ Records: witt.force.papal-force-ongoing, parishes-state-as-reported, popular-ins
 - The "Round 1 review fixes" section of each record's notes file in `records_full_read_2026-12-20/witt/`.
 - Lines opened: TT 3143-3152; LC 3188-3196, 4327 (grep); SC file 45-53; Currie 12744-12756; v2 14760-14767; v3 20798-20804; AC 45-56, 629-634; `records/witt/source/witt.source.luther-small-catechism.md`.
 - Greps: the 1543 treatise titles over `cic/texts`; record talk, modern names and post-window years over the ten records' spoken fields.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Round 2 was a targeted recheck of the round 1 findings and the fix diff. Across the 18 files it returned 15 pass (9 with non-blocking findings) and 3 revise, with 3 blocking findings: `witt.force.internal-radical-force` (part 3), `witt.term.indulgence` (part 7) and `witt.term.pope-and-antichrist` (part 8). The build thread applied the three blocking corrections and every non-blocking finding that gave a concrete fix (commit 89eb0796). One was declined: part 13 F1, long quoted spans inside `sources` loci, which are never spoken and which the long-quotation test does not scan. Notes that were not findings and touch dates or `divergence_note` fields are carried in OG-113 for the project lead. The round 2 corrections went to round 3, the last round, as one recheck of that diff.
+
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

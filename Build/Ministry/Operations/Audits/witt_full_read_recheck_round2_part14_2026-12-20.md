@@ -59,3 +59,10 @@ None.
 - Records read whole: brussels-martyrs, household-and-kate-on-prayer, the body of composing-the-magnificat and diet-of-augsburg-1530. Source record witt.source.philadelphia-edition-vols-iv.
 - Passages read: Table Talk lines 3138-3152, 3434-3442, 3640-3656; v4 lines 8722-8745; v3 lines 6325-6365; Currie lines 4228-4244, 26696-26720; Bacon lines 1742-1747.
 - Searches: "first martyrs of all" and "Burning of Friar Henry" in v4; "MDXXII" in Bacon; "censured understandingly" in Table Talk; "October" in Currie lines 4200-4330; "first", "student", "October", "July", "summer" in the Augsburg record; "only", "monks", "modern" in the Brussels record; "one question", "only", "no word" in the household record; "students" in the other records; "Antichrist", "variance", "Marburg" across the six.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Round 2 was a targeted recheck of the round 1 findings and the fix diff. Across the 18 files it returned 15 pass (9 with non-blocking findings) and 3 revise, with 3 blocking findings: `witt.force.internal-radical-force` (part 3), `witt.term.indulgence` (part 7) and `witt.term.pope-and-antichrist` (part 8). The build thread applied the three blocking corrections and every non-blocking finding that gave a concrete fix (commit 89eb0796). One was declined: part 13 F1, long quoted spans inside `sources` loci, which are never spoken and which the long-quotation test does not scan. Notes that were not findings and touch dates or `divergence_note` fields are carried in OG-113 for the project lead. The round 2 corrections went to round 3, the last round, as one recheck of that diff.
+
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

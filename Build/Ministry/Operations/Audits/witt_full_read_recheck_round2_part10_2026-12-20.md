@@ -66,3 +66,10 @@ Every `sources` entry in the twelve records has exactly `source_id`, `locus` and
 - Passages opened at the lines given: luther_works-v1-selected_jacobs-spaeth1915.txt 1378-1383; luther_works-v2-selected_jacobs-spaeth1916.txt 2248-2251, 2386-2390, 7102-7106, 8638-8645, 8919-8922, 11678-11680, 14757-14767, 14862-14866; luther_works-v3-selected_various1930.txt 12317-12320, 13131-13142, 20903-20909; melanchthon_augsburg-confession_anon-pg275.txt 44-50, 408-416, 600-608, 794-798, 1280-1292; melanchthon_apology-augsburg-confession_bente-dau1921.txt 4952-4957, 8718-8722, 9619, 9644-9650; luther_large-catechism_bente-dau1921.txt 3861-3864; luther_hymns_bacon-allen.txt 3693-3696.
 - Searches: "vow" in the v2 and v3 files; "such a vow is nothing at all"; "teutonic"; "lawful vows ought"; build-talk words (attest, register, lexicon, library, this pass, this build, documented, modern, evidentiary, read entire) across the twelve records; "priest in his own", "only martyr", "one martyr", "rename", "no report" across the twelve records; AD years in both diffs.
 - A read-only parse of each record's front matter to check `sources` entries for keys and repeats.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Round 2 was a targeted recheck of the round 1 findings and the fix diff. Across the 18 files it returned 15 pass (9 with non-blocking findings) and 3 revise, with 3 blocking findings: `witt.force.internal-radical-force` (part 3), `witt.term.indulgence` (part 7) and `witt.term.pope-and-antichrist` (part 8). The build thread applied the three blocking corrections and every non-blocking finding that gave a concrete fix (commit 89eb0796). One was declined: part 13 F1, long quoted spans inside `sources` loci, which are never spoken and which the long-quotation test does not scan. Notes that were not findings and touch dates or `divergence_note` fields are carried in OG-113 for the project lead. The round 2 corrections went to round 3, the last round, as one recheck of that diff.
+
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

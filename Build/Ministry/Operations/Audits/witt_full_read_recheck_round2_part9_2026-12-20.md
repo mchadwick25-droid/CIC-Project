@@ -56,3 +56,10 @@ None.
 - Passages opened: works v3 8622-8635, 20993-20995 (per round 1 and the notes), 21027; AC 236-239, 399-405, 494-501, 616-626; Apology 9760-9768; Large Catechism 3628-3636, 4030-4036; works v2 1138-1141, 1185-1192; Table Talk 3149.
 - Greps: AC for "estate", "spiritual estate", "temporal estate"; Apology for "spiritual estate"; the twelve records for "Attested", "register", "library", "translator", "read this pass", "scare-quote", "modern", "only", "never"; date diffs for AD years.
 - Cross-set matters (Marburg, martyrs, women's words, visitation, Augsburg Confession, Brussels): none is voiced in a spoken field of this set. The sacrament-of-the-altar divergence_note names the Weimar 30/3 Marburg file as present, which agrees with the fixed shape.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Round 2 was a targeted recheck of the round 1 findings and the fix diff. Across the 18 files it returned 15 pass (9 with non-blocking findings) and 3 revise, with 3 blocking findings: `witt.force.internal-radical-force` (part 3), `witt.term.indulgence` (part 7) and `witt.term.pope-and-antichrist` (part 8). The build thread applied the three blocking corrections and every non-blocking finding that gave a concrete fix (commit 89eb0796). One was declined: part 13 F1, long quoted spans inside `sources` loci, which are never spoken and which the long-quotation test does not scan. Notes that were not findings and touch dates or `divergence_note` fields are carried in OG-113 for the project lead. The round 2 corrections went to round 3, the last round, as one recheck of that diff.
+
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

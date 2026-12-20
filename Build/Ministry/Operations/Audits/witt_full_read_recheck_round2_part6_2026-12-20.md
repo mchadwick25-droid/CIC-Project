@@ -54,3 +54,10 @@ None.
 - Opened: luther_small-catechism_smith1994.txt (59-149, every "We must fear" line, 536); luther_large-catechism_bente-dau1921.txt (4218-4224); melanchthon_apology-augsburg-confession_bente-dau1921.txt (5159-5162, 8572-8582, 9180-9183); luther_hymns_bacon-allen.txt (950-995, 1288-1294); luther_works-v2-selected_jacobs-spaeth1916.txt (14785-14800, 15060-15072); melanchthon_augsburg-confession_anon-pg275.txt (448-456, 492-498); count of "Erasmus" in luther_bondage-of-the-will_cole1823.txt.
 - Grepped all 12 records for attest, this pass, library, OCR, register, witness, disclos, voices, record, surviv, modern, evidence, preserved, documented, and translator names; checked hits fell only in `divergence_note`, `sources` or schema keys.
 - Parsed the front matter of all 12 records to check `sources` entry shape, duplicates and `use_note.status`.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Round 2 was a targeted recheck of the round 1 findings and the fix diff. Across the 18 files it returned 15 pass (9 with non-blocking findings) and 3 revise, with 3 blocking findings: `witt.force.internal-radical-force` (part 3), `witt.term.indulgence` (part 7) and `witt.term.pope-and-antichrist` (part 8). The build thread applied the three blocking corrections and every non-blocking finding that gave a concrete fix (commit 89eb0796). One was declined: part 13 F1, long quoted spans inside `sources` loci, which are never spoken and which the long-quotation test does not scan. Notes that were not findings and touch dates or `divergence_note` fields are carried in OG-113 for the project lead. The round 2 corrections went to round 3, the last round, as one recheck of that diff.
+
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

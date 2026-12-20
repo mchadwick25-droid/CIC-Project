@@ -57,3 +57,10 @@ Whole-record read: each of the seven reads as one voice after the fixes. No cont
 - Each record's notes file, section "Round 1 review fixes".
 - Passages opened: Bacon hymns 147-152, 692-700, 1742-1746; CR 27 Confutatio 9500-9514; Apology 4262-4270, 6895-6901, 8486-8490, 9060-9076 (and article headings 8300-9300); Table Talk 2392-2396; Large Catechism 1900-1912, 1940-1962; Currie 9752-9765, 12739-12768; Weimar 30/3 9886-9889, 10529-10532; witt.term.martyr lines 36-59.
 - Script over the seven records: `sources` key shape and duplicates; spoken fields for modern, record-talk words, late years, "door", "household".
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Round 2 was a targeted recheck of the round 1 findings and the fix diff. Across the 18 files it returned 15 pass (9 with non-blocking findings) and 3 revise, with 3 blocking findings: `witt.force.internal-radical-force` (part 3), `witt.term.indulgence` (part 7) and `witt.term.pope-and-antichrist` (part 8). The build thread applied the three blocking corrections and every non-blocking finding that gave a concrete fix (commit 89eb0796). One was declined: part 13 F1, long quoted spans inside `sources` loci, which are never spoken and which the long-quotation test does not scan. Notes that were not findings and touch dates or `divergence_note` fields are carried in OG-113 for the project lead. The round 2 corrections went to round 3, the last round, as one recheck of that diff.
+
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

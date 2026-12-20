@@ -129,3 +129,14 @@ No changed line adds a ranking, a universal, a staged scheme or a causal link. N
 - Source lines opened with real line numbers (awk NR): Currie 3680-3691, 7147-7210, 9356-9361, 10898-10945, 12735-12770, 13714-13720, 26712-26718; v1 1170-1240, 1890-1897; v2 14755-14768; v3 13504-13511, 20860-20909; LC 227-253, 1944-1960, 3189-3197, 3767-3771, 4325-4328; AC 420-429, 494, 596-608, 627-635; Apology 6355-6380; TT 132-141, 2390-2397, 2829-2841, 3142-3152; Hymns 1740-1746.
 - Greps: "Antichrist", "Pope", "Pontiff" in the AC file; "terrified" count, "theses", "1517" in the Apology file; "Teutonic" in v3; "12765", "12766" in record-thinnest; "1892", "1895" in theses-door-posting; long-quote test in `engine/m1/tests/test_embedded_quotations.py`.
 - No network, no model calls, no engine run, no git writes. Only this file was written.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Round 3 is the last round the build cycle allows; no fourth round was run. It found 19 of the 22 round 2 findings fixed, and raised 2 blocking and 3 non-blocking findings. All five were applied as the reviewer worded them, or more narrowly (commit c0403cf9): `witt.term.indulgence` `senses.evidential` now says only "It does not name the Theses."; `witt.term.pope-and-antichrist` `use_note.means`, `world_word` and `senses.informational` now say the confession claims no difference in teaching from the Church of Rome; the Currie locus in `witt.demo.record-thinnest` and the pronoun in `witt.force.internal-radical-force` are corrected.
+
+Because the two blocking corrections came in the last round, no independent recheck has seen them. `witt.term.indulgence` and `witt.term.pope-and-antichrist` therefore do not stand at Cleared review; they wait on the project lead's eye and are named in OG-113 and in the pull request. The other records of this pass stand at Cleared review.
+
+After this round the build thread checked the pass against this world's earlier decisions and found that the first pass had reversed OG-112 (2026-12-17): it had begun to tell the Peace of 1555 and to quote the peasants' Twelve Articles in voiced fields. Those sentences in `witt.core.witt`, `witt.voice.craft`, `witt.demo.record-thinnest`, `witt.force.imperial-frame` and `witt.gravity.the-word` were put back to the wording they had before the pass (commit 3cdfe873). That restoration had no review round of its own; the wording restored is the wording reviewed on 2026-12-17. Whether the voice should tell either stays with the project lead (OG-110, item 1; OG-113). The two date notes in this file are carried in OG-113.
+
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

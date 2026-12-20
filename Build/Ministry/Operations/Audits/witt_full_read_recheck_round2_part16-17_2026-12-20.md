@@ -57,3 +57,10 @@ None.
 - `luther_works-v2-selected_jacobs-spaeth1916.txt` lines 4908-4916.
 - Source records `witt.source.melanchthon-apology-of-the-augsburg-confession`, `witt.source.luther-large-catechism`, `witt.source.luther-open-letter-to-the-christian-nobility`.
 - All 13 records for "marburg", "martyr", "antichrist", "visitation", "varian", "priest in his own", "brussels", "matron", "katharina", "Rome".
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Round 2 was a targeted recheck of the round 1 findings and the fix diff. Across the 18 files it returned 15 pass (9 with non-blocking findings) and 3 revise, with 3 blocking findings: `witt.force.internal-radical-force` (part 3), `witt.term.indulgence` (part 7) and `witt.term.pope-and-antichrist` (part 8). The build thread applied the three blocking corrections and every non-blocking finding that gave a concrete fix (commit 89eb0796). One was declined: part 13 F1, long quoted spans inside `sources` loci, which are never spoken and which the long-quotation test does not scan. Notes that were not findings and touch dates or `divergence_note` fields are carried in OG-113 for the project lead. The round 2 corrections went to round 3, the last round, as one recheck of that diff.
+
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

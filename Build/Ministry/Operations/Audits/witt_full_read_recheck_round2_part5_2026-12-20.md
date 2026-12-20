@@ -70,3 +70,10 @@ Fix: add to the locus: "; Baptism, 'by which we are first received into the Chri
 - luther_works-v1-selected_jacobs-spaeth1915.txt lines 1347-1348, 2316-2321.
 - Whole-word "calling" in the AC and Apology files.
 - Not rechecked: the fixer's counts of "office" and "estate" in Luther's files (calling notes); the second sentence of calling's evidential is unchanged in substance from round 1.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Round 2 was a targeted recheck of the round 1 findings and the fix diff. Across the 18 files it returned 15 pass (9 with non-blocking findings) and 3 revise, with 3 blocking findings: `witt.force.internal-radical-force` (part 3), `witt.term.indulgence` (part 7) and `witt.term.pope-and-antichrist` (part 8). The build thread applied the three blocking corrections and every non-blocking finding that gave a concrete fix (commit 89eb0796). One was declined: part 13 F1, long quoted spans inside `sources` loci, which are never spoken and which the long-quotation test does not scan. Notes that were not findings and touch dates or `divergence_note` fields are carried in OG-113 for the project lead. The round 2 corrections went to round 3, the last round, as one recheck of that diff.
+
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

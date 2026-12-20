@@ -52,3 +52,10 @@ Rulings in round 1 that found a sentence faulty: none beyond the findings above 
 - Greps: "If you wish", "evil enemy", "Appendix I", "The Simple Way a Father" in SC; "Turk", "devil", "Church of Rome", "ask help of saints", "regularly called", "Antichrist" in AC; "Sacramentarians" in Cole; line checks in Currie, Table Talk, Kidd; in the seven records, "martyr", "Marburg", "Brussels", "only", "priest in his own", "Antichrist", "rename", "modern", "scholar", "Kate", "Katharina", "one question", "one sentence".
 - Script check of `sources` entry shape and duplicates in the seven records; `engine/m1/embedded_quotations.py` scope note.
 - Not checked: nothing in scope left unchecked.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Round 2 was a targeted recheck of the round 1 findings and the fix diff. Across the 18 files it returned 15 pass (9 with non-blocking findings) and 3 revise, with 3 blocking findings: `witt.force.internal-radical-force` (part 3), `witt.term.indulgence` (part 7) and `witt.term.pope-and-antichrist` (part 8). The build thread applied the three blocking corrections and every non-blocking finding that gave a concrete fix (commit 89eb0796). One was declined: part 13 F1, long quoted spans inside `sources` loci, which are never spoken and which the long-quotation test does not scan. Notes that were not findings and touch dates or `divergence_note` fields are carried in OG-113 for the project lead. The round 2 corrections went to round 3, the last round, as one recheck of that diff.
+
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

@@ -41,3 +41,10 @@ None.
 - Jacobs v1 lines 995-1020. Currie lines 3655-3700, 7144-7216 and 14030-14074. Table Talk lines 125-150 and 3152-3194. Kidd lines 5785-5795 and 5945-5953. Bacon-Allen lines 103-112, 683-693 and 870-873.
 - Table Talk, searched for "here I stand", "cannot do otherwise", "can do no other" and "student". Kidd, the Luther files, Foerster and Seipt, searched for the forms of Speratus. All vendored texts, searched for "beneath his window" and "under the window".
 - A YAML parse of each record's front matter, to check the `sources` shape and duplicates and to scan the spoken fields.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Round 2 was a targeted recheck of the round 1 findings and the fix diff. Across the 18 files it returned 15 pass (9 with non-blocking findings) and 3 revise, with 3 blocking findings: `witt.force.internal-radical-force` (part 3), `witt.term.indulgence` (part 7) and `witt.term.pope-and-antichrist` (part 8). The build thread applied the three blocking corrections and every non-blocking finding that gave a concrete fix (commit 89eb0796). One was declined: part 13 F1, long quoted spans inside `sources` loci, which are never spoken and which the long-quotation test does not scan. Notes that were not findings and touch dates or `divergence_note` fields are carried in OG-113 for the project lead. The round 2 corrections went to round 3, the last round, as one recheck of that diff.
+
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

@@ -65,3 +65,10 @@ Marburg, Henry of Zutphen, Leonhard Kaiser, the women's words, "a father is a pr
 - Passages opened: luther_works-v2-selected_jacobs-spaeth1916.txt 14755-14768, 14985-15005; luther_letters-of-martin-luther_currie1908.txt 7145-7210; luther_large-catechism_bente-dau1921.txt 4244-4258; melanchthon_augsburg-confession_anon-pg275.txt 785-800; melanchthon_apology-augsburg-confession_bente-dau1921.txt lines 566, 567, 698, 699, 3197, 3387, 5375, 6228, and a search for "terrified".
 - Search of the six records for martyr, monk, Brussels, Kaiser, Henry, Marburg, visitation, Antichrist, Katharina, matron, "priest in his", "only", 1522, 1523.
 - Source record check: records/witt/source/witt.source.luther-letters-currie.md exists.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Round 2 was a targeted recheck of the round 1 findings and the fix diff. Across the 18 files it returned 15 pass (9 with non-blocking findings) and 3 revise, with 3 blocking findings: `witt.force.internal-radical-force` (part 3), `witt.term.indulgence` (part 7) and `witt.term.pope-and-antichrist` (part 8). The build thread applied the three blocking corrections and every non-blocking finding that gave a concrete fix (commit 89eb0796). One was declined: part 13 F1, long quoted spans inside `sources` loci, which are never spoken and which the long-quotation test does not scan. Notes that were not findings and touch dates or `divergence_note` fields are carried in OG-113 for the project lead. The round 2 corrections went to round 3, the last round, as one recheck of that diff.
+
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).
