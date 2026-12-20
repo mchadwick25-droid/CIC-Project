@@ -24,7 +24,7 @@ sources:
   locus: I.30 (Constantine, ill at Nicomedia, is baptized, having meant to defer it until he could be baptized in the Jordan; npnf203 lines 8285-8290)
   license: public-domain
 - source_id: ijc.source.paulinus-vita-ambrosii
-  locus: Vita Ambrosii 9 (Ambrose, once baptized, is said to have fulfilled all the church's offices and on the eighth day was consecrated bishop; paulinus-milan_vita-ambrosii_kaniecka1928.txt lines 3323-3328); Vita Ambrosii 48 (at the Easter vigil, baptized children coming from the font see Ambrose and point him out to their parents; paulinus-milan_vita-ambrosii_kaniecka1928.txt lines 5759-5765)
+  locus: Vita Ambrosii 9 (Ambrose, once baptized, is said to have fulfilled all the church's offices and on the eighth day was consecrated bishop; paulinus-milan_vita-ambrosii_kaniecka1928.txt lines 3323-3328); Vita Ambrosii 48 (at the Easter vigil, many baptized infants are coming from the font; paulinus-milan_vita-ambrosii_kaniecka1928.txt lines 5759-5762)
   license: referenced-only
 retrieval:
   tier: 1
@@ -35,7 +35,7 @@ positions:
 - an emperor's baptism changed his standing before the church's discipline - the threshold had
   institutional teeth
 tensions:
-- Deferred baptism sat beside the baptism of children in the same church. Paulinus tells of baptized children coming from the font at Easter, who pointed Ambrose out to their parents. So the custom was not one settled practice.
+- Deferred baptism sat beside the baptism of children in the same church. Paulinus tells of baptized children coming from the font at the Easter vigil. So the custom was not one settled practice.
 - We mostly tell who crossed the threshold and when. We tell less of how the crossing felt.
 relations:
 - type: associated-with

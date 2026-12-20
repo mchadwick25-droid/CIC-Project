@@ -60,3 +60,7 @@ Review: ijc_full_read_review_round1_part4_2026-12-20.md.
 - No date restored (the review lists none).
 - Left for the project lead: 386, 388, 390 and `use_note.years` 386 to 390 (dates).
 - Possible widening for the project lead: none.
+
+## Round 2 recheck
+
+- Round 2 recheck, part 4 finding 1 (non-blocking), applied by the build thread. Field `description`: "Its short span limits how far it reaches." became "Its sharpest form, an emperor kept from the offering, has a short span.", so the sentence no longer calls the whole span short after Liberius and John are named.

@@ -62,3 +62,7 @@ Review: `Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part1_2026
 - `cic/texts/npnf101_augustine-confessions-letters.xml` lines 4471-4479 (Confessions I.11.18): Augustine's own baptism deferred in boyhood.
 - Same file, lines 13717-13735 (Confessions IX.6.14): Augustine baptized; "solicitude about our past life left us"; he wept at the hymns.
 - `cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml` lines 23899-23901 (City of God XIII.4): infants presented for baptism.
+
+## Round 2 recheck
+
+- Round 2 recheck, part 1 finding 1 (non-blocking), applied by the build thread. Field `tensions[0]`: "Paulinus tells of baptized children coming from the font at Easter, who pointed Ambrose out to their parents." became "Paulinus tells of baptized children coming from the font at the Easter vigil." Paulinus 48 (lines 5759-5766) has Ambrose just dead, only some of the children pointing, and the parents unable to see him; the clause is cut and the locus narrowed to lines 5759-5762.

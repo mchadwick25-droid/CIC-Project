@@ -119,3 +119,7 @@ Review part 11, findings B4, B5, B6, B7 (all blocking). All applied as worded. O
 
 ### Not settled (left for the lead)
 - `time_window`, and the dates in `horizon`, `thinness` and `cautions` 7: dates, left as they are.
+
+## Round 2 recheck
+
+- Round 2 recheck, part 11 finding 1 (non-blocking), applied in part by the build thread. Field `thinness`: "We kept mostly arguments and legal acts, not memoirs." became "We wrote mostly arguments and legal acts, not memoirs." The optional change to `cautions` 1 ("Nearly every voice we have") was not made; that field was not touched in this round and the wording is the base wording. For the project lead.

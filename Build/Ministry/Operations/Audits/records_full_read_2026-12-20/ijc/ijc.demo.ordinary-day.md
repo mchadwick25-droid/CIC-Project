@@ -53,3 +53,7 @@ Review: Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part9_2026-
 
 ### Possible widening for the project lead
 - cic/texts/npnf101_augustine-confessions-letters.xml, lines 13962-14231 (Confessions IX.9 and IX.11): Monica's household and her deathbed at Ostia. It would support a line on an ordinary household and deathbed; it lies outside "Book 9 ch. 7 and Book 8 ONLY".
+
+## Round 2 recheck
+
+- Round 2 recheck, part 9 finding 1 (non-blocking), applied by the build thread. Field `exchange[1].text`: "to the emperor Theodosius" became "to the emperor Theodosius in the East, the younger one", matching `ijc.limit.f5-ordinary-day` (Leo Ep. LVI, npnf212 lines 7200-7210).

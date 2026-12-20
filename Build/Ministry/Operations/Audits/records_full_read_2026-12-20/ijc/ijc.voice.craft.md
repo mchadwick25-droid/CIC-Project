@@ -66,3 +66,7 @@ Review: `ijc_full_read_review_round1_part12_2026-12-20.md`.
 - World shape rule (Women: Leo's collection prints Galla Placidia's own letter), applied in my own words. `characteristic_concerns[3]`: OLD "our own office-holder skew is named rather than smoothed over. The ordinary believer, the woman, the Homoian voice: we know all of them secondhand or not at all". NEW "our own office-holder skew is named, not smoothed over. The ordinary believer, the woman, the Homoian voice: we mostly know them secondhand or not at all". Passage: cic/texts/npnf212_leo-great-gregory-great.xml, Letter LVI, lines 7200-7215: "(From Galla Placidia Augusta to Theodosius)" ... "When on our very arrival in the ancient city, we were engaged in paying our devotion to the most blessed Apostle Peter". A woman's own letter stands in our texts, so "all of them" was a false limit. "rather than" became "not" to keep FRE above 60 (61.5).
 - Ruling on `characteristic_concerns[0]` ("Never settled in all our years"): FAIR; unchanged.
 - Ruling on `identity` "c. 312-451": left for the project lead (date).
+
+## Round 2 recheck
+
+- Round 2 recheck, part 12 finding 1 (non-blocking), not applied. The `guard` keeps "we keep to what office-holders wrote". "Office-holder" is this world's own term for its central limit (`ijc.core.imperial-juridical`, cautions 1), and the reviewer left the choice to the project lead. For the project lead: whether the guard should also name the church historians (Socrates was a layman, npnf202 lines 870-884).

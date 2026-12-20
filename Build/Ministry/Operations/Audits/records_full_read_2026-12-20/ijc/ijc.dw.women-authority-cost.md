@@ -61,3 +61,7 @@ Reviews: ijc_full_read_review_round1_part2_2026-12-20.md (finding 3); ijc_full_r
 - Part 10 rulings: `divergence_note` still names "the same volume's own chronology"; left for the project lead (code-like field per the brief). `years.from: 386`: for the project lead.
 - Scope check (rule b): Confessions IX.7.15 in scope; Leo Ep. XCV and CV within the Chalcedon-era correspondence; Sozomen unscoped. No entry removed.
 - Dates: none to restore.
+
+## Round 2 recheck
+
+- Round 2 recheck, part 2 finding 1 (non-blocking), applied by the build thread. Field `tensions[0]`: "who blames a woman without naming her" became "who speaks against women without naming one"; the matching locus words in `sources` now read "women blamed for the trial, none of them named". Ep. XX.17-18 (npnf210 lines 41641-41672) speaks of "women" in the plural.

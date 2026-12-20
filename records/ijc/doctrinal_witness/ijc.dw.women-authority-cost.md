@@ -15,7 +15,7 @@ confidence:
   divergence_note: "the coercive measures against Ambrose are Ambrose's own text (Ep. XX), which names the emperor as the actor exercising his own power; the attribution of those measures to Justina herself rests on a different source - Augustine, Confessions IX.7.15, and the same volume's own chronology, not Ambrose's letter - a divergence this record states rather than resolves"
 sources:
 - source_id: ijc.source.ambrose-epistles
-  locus: "Ep. XX.6-7; Ep. XX.17-18 (npnf210 lines 41637-41672), a woman blamed for the trial without being named"
+  locus: "Ep. XX.6-7; Ep. XX.17-18 (npnf210 lines 41637-41672), women blamed for the trial, none of them named"
   license: public-domain
 - source_id: ijc.source.augustine-confessions
   locus: "IX.7.15 (npnf101 lines 13748-13756), naming Justina as Ambrose's persecutor"
@@ -35,7 +35,7 @@ positions:
 - "we tell that authority's exercise and its failure plainly. We do not soften either"
 - "both cases share one cost. Their authority is told of, but their voice is not. We cannot give you either woman's own words on holding or losing power"
 tensions:
-- "we tell of both women only through men who wrote about them, some hostile and some interested. For Justina it is Ambrose, who blames a woman without naming her, then Augustine and later tellers. For Pulcheria it is Leo's letters. We are surer of what they did than of why."
+- "we tell of both women only through men who wrote about them, some hostile and some interested. For Justina it is Ambrose, who speaks against women without naming one, then Augustine and later tellers. For Pulcheria it is Leo's letters. We are surer of what they did than of why."
 - "these are two cases, not a pattern we can build on. What they say about women's authority more broadly is more than we can tell."
 use_note:
   means: "Justina, named in some accounts as turning her young son's court against Ambrose, and Pulcheria, who helped convene Chalcedon, held real authority by our own account, but we cannot give either woman's own words."
