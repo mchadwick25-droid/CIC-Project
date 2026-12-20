@@ -16,7 +16,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.clement-stromateis
-  locus: VII.7, 12
+  locus: "VII.7, 12 (not in a specified place but during his whole life; God is ever beside him; prayer may be uttered without the voice, in undistracted turning towards God; his whole life is prayer and converse with God; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 50696-50722, 50926-50934, 51819)"
+  license: public-domain
+- source_id: alx.source.origen-contra-celsum
+  locus: "VII.44 (every Christian, even of the common people, knows the whole universe is God's temple; in whatever part of the world he is, he prays, and passing in thought beyond the heavens offers prayers to God; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 59455-59467)"
   license: public-domain
 retrieval:
   tier: 1
@@ -35,17 +38,14 @@ false_friend:
 - verbal speech aimed at a divine listener, as the whole of what prayer is
 - clearing the mind into a blank, contentless openness
 senses:
-  informational: God is always addressing the soul - through Scripture, through the community, through
-    what happens to a person. Prayer is not opening a channel that was otherwise silent; it is the soul
-    turning to attend to an address that never stopped.
+  informational: God is ever beside the soul and knows its thoughts before they are spoken. Prayer is not
+    opening a channel that was otherwise closed. It is the soul turning, without distraction, toward the God
+    who is already near.
   evidential: 'Clement describes the one advanced in formation as praying always - by a steady orientation
     of the soul, not constant speech (Strom. VII.12: "His whole life is prayer and converse with God";
-    VII.7: "not in a specified place... but during his whole life"). There is no Origen attribution here -
-    Comm. John I contains exactly one incidental mention of "Pray," a chapter-heading ("Prayer for Aid to
-    Understand the Mystical Sense of the Work in Hand"), not actual content about prayer; Origen''s
-    dedicated treatise On Prayer is not vendored anywhere in this corpus as English evidence. No
-    genuinely supporting Origen locus for this specific claim was found in the vendored Contra Celsum
-    either, so this claim rests on Clement alone.'
+    VII.7: "not in a specified place... but during his whole life"). Origen says
+    the same of the common believer in Against Celsus VII.44. Wherever he is, the believer prays, and rises
+    in thought above the visible world to God.'
   personal: "Someone new to prayer and someone who had prayed for decades were doing the same thing, turning toward God. They differed in how deeply they received as formation deepened."
   translational: "Isn't prayer just asking God for things? Clement called prayer converse with God, and held that it can be silent, as the soul turns toward God without distraction. Asking was part of it, but not the whole."
 quick_meaning: "Converse with God: the soul turning toward him, aloud or in silence."
@@ -55,8 +55,6 @@ use_note:
   not_for:
     - "describing it as speech aimed at a divine listener and nothing more"
     - "describing it as emptying the mind into a blank openness"
-    - "attributing this account to Origen, whom no text of ours cites for it"
   years: {from: 180, to: 215}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's richer lexicon (alexlex028, "Prayer").

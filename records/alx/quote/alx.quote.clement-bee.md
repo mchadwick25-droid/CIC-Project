@@ -17,6 +17,12 @@ sources:
 - source_id: alx.source.clement-stromateis
   locus: "I.1 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 27492-27495)"
   license: public-domain
+- source_id: alx.source.clement-stromateis
+  locus: "I.6, The Benefit of Culture (go to the bee, who feeds on the whole meadow and makes one honeycomb; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 28052-28053)"
+  license: public-domain
+- source_id: alx.source.eusebius-historia-ecclesiastica
+  locus: "V.11.2 (Clement names Pantaenus as his teacher in the Hypotyposes, and it seems to Eusebius he means him in Stromata I; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 28697-28705)"
+  license: public-domain
 text: He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic
   meadow, engendered in the souls of his hearers a deathless element of knowledge.
 modern_rendering: >-
@@ -26,24 +32,24 @@ modern_rendering: >-
 speaker_or_author: alx.figure.clement
 license: verbatim
 modern_lens_note: >
-  Real risk: 'Sicilian bee' is a classical praise-epithet (bees gathering
-  nectar from many flowers as a stock ancient image for wide, digested
-  reading), not a literal comparison or a diminutive nickname. A modern reader
-  unfamiliar with the convention may find the image merely odd rather than
-  recognizing it as high praise.
+  Real risk: 'Sicilian bee' is praise, not a literal comparison or a
+  belittling nickname. Clement uses the bee elsewhere for the learner: she
+  feeds on the whole meadow and makes one honeycomb. A reader today may find
+  the image merely odd and miss that it is high praise for wide learning made
+  one's own.
 retrieval:
   tier: 2
   retrieve_when:
   - "participant asks how a teacher taught and what a class was like"
   - "participant asks who someone learned from and how teaching passed on"
 use_note:
-  means: "Clement, opening the Stromateis, praises his final teacher, whom he does not name here and Eusebius names as Pantaenus, as a Sicilian bee who gathered prophetic and apostolic teaching into his hearers' souls."
+  means: "Clement praises his last teacher as a bee who fed his hearers' souls, but he gives no name, and Eusebius thinks it was Pantaenus."
   not_for:
     - "a claim that Clement names Pantaenus here, when that identification comes only through Eusebius"
-    - "a literal or belittling comparison rather than a classical praise-epithet for wide, digested reading"
+    - "a literal or mocking comparison, when the bee is praise for wide learning"
     - "evidence of how a catechetical school was formally organized or run"
   years: {from: 180, to: 215}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: "Clement opens his Stromateis, notes kept against forgetting, recalling his teachers."
   source_says: "He gives teachers' lands, not names: Greece, Magna Graecia, Syria, Egypt, the East. The last, found hidden in Egypt, gave him rest. Such men kept the apostles' tradition."
@@ -63,11 +69,5 @@ reading_card:
     contributes: alx.term.didaskalos; alx.gravity.learning-formation
     whose_view: 'Build/worlds/alx/Doc_02_Source_Ecology.md §3.2 (Clement: representativeness partial)'
     open: alx.contested.didaskaleion-institution, held_against
-    reads_differently_today: alx.quote.clement-bee, modern_lens_note
+    reads_differently_today: alx.quote.clement-bee, modern_lens_note; Stromateis I.6 (the bee feeds on the whole meadow and makes one honeycomb), anf02 lines 28052-28053
 ---
-Clement's tribute to his final teacher. PRECISION CAUTION (from the
-figure record): Clement does not name him; the identification with
-Pantaenus runs through Eusebius (HE V.11). Any voicing must say 'the
-teacher scholarship identifies as Pantaenus'. Serves F3-I (who held
-authority - the teacher's kind of authority, shown from inside).
-Verified verbatim.

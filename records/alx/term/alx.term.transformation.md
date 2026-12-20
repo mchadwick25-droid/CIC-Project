@@ -15,10 +15,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.clement-stromateis
-  locus: I, IV, VII
+  locus: "I, IV, VII; VII.7 (as the physician ministers health to those who co-operate with him, so God ministers eternal salvation to those who co-operate; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 51066-51075)"
   license: public-domain
 - source_id: alx.source.athanasius-de-incarnatione
-  locus: 14-20
+  locus: "14-20; 14.1-2 (the portrait renewed on the same wood; the soul born and created anew in the likeness of God's image; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 16718-16730)"
   license: public-domain
 retrieval:
   tier: 1
@@ -36,11 +36,8 @@ false_friend:
 - self-help or personal development
 - better behavior without a changed direction
 senses:
-  informational: The soul does not transform itself - it receives, responds, and is changed by its encounter
-    with divine reality, reaching below behavior into what the soul actually wants.
-  evidential: Clement and Athanasius both attest a change whose source is the encounter with God, not
-    self-produced effort; the same conviction runs through catechesis, illumination, and the whole formation
-    sequence.
+  informational: "The soul is not changed by its own effort alone. Clement says God gives salvation to those who work with him, as a doctor gives health to patients who work with him. So the soul responds and is changed by its meeting with God, below behavior, in what it actually wants."
+  evidential: "Clement says the change comes as God works with those who work with him. Athanasius says the Son came to renew us, as a stained portrait is painted anew on the same wood. The soul is born and made anew in the likeness of God's image."
   personal: "Someone could improve their conduct and still want the same lesser things. That was not transformation, only better behavior with the same direction."
   translational: "Isn't spiritual growth just becoming a better version of yourself? This world placed the change elsewhere, in a soul reordered by an encounter it did not produce on its own."
 quick_meaning: The soul reordered by contact with God, not self-improvement.
@@ -52,8 +49,5 @@ use_note:
     - "treating better behavior with an unchanged direction as transformation"
     - "adding Origen's speculative final-restoration extension"
   years: {from: 180, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's richer lexicon (alexlex021, "Transformation") at Mark's direction, as a
-draft, not a final version. Origen's speculative final-restoration extension (the apokatastasis material)
-is left to alx.term.apokatastasis, per the old record's own note.

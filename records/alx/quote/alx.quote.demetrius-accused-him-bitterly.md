@@ -34,7 +34,7 @@ modern_rendering: >-
 speaker_or_author: Eusebius of Caesarea, Church History VI.8
 license: verbatim
 modern_lens_note: >-
-  The failure recorded here is INTERNAL and it is a bishop's: not persecution from outside, but the head of the Alexandrian church turning on the teacher he had promoted, and doing it by circular letter to bishops everywhere. 'This deed of his boyhood' is Origen's self-castration, which the same Demetrius had first praised - Eusebius says so four sentences earlier. And this is the church's own standard history saying it, not a hostile source: the tradition kept the record of its own rupture and kept both men in it.
+  The failure recorded here is INTERNAL and it is a bishop's: not persecution from outside, but the head of the Alexandrian church turning on the teacher he had promoted, and doing it by circular letter to bishops everywhere. 'This deed of his boyhood' is Origen's self-castration, which the same Demetrius had first praised - Eusebius says so a few sentences earlier. And this is a church history saying it, not a hostile source: the tradition kept the record of its own rupture and kept both men in it.
 retrieval:
   tier: 1
   retrieve_when:
@@ -49,9 +49,9 @@ use_note:
   not_for:
     - "Demetrius's motive of 'human weakness' as fact rather than the partisan Eusebius's reading"
     - "Alexandria's own voice, when the narrator is Eusebius of Caesarea"
-    - "a claim that outside persecution, rather than his own bishop, drove Origen from Alexandria"
+    - "a claim that this passage tells of persecution from outside, when it tells of his own bishop's charges"
   years: {from: 231, to: 232}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: Eusebius of Caesarea, writing decades later, on Bishop Demetrius and Origen.
   source_says: Demetrius first praised Origen's youthful act. When Origen grew famous, he denounced it
@@ -61,7 +61,7 @@ reading_card:
     confidence: Contested
   contributes: It shows the teacher-bishop tension as a rupture inside the church.
   whose_view: 'Eusebius admired Origen and disliked Demetrius''s memory: an outsider''s partisan account.'
-  open: "Demetrius's side and the synod documents are lost."
+  open: "Demetrius's side is known only from what others report."
   reads_differently_today: "The failure is inside the church: its head turning on the teacher he promoted. 'This deed of his boyhood' is Origen's self-castration."
   complicated_by:
   - alx.story.origen-demetrius
@@ -75,9 +75,3 @@ reading_card:
     open: alx.story.origen-demetrius, absent_detail; alx.quote.demetrius-accused-him-bitterly, use_note.not_for
     reads_differently_today: alx.quote.demetrius-accused-him-bitterly, modern_lens_note
 ---
-Opened for F3-P, served by alx.dw.church-failure alone, which cites "VI.8 (the rupture)"
-for its opening claim - the greatest teacher driven out by his own bishop - and could not show it.
-
-Registered ETIC, unlike alx.quote.dionysius-nepos and alx.quote.dionysius-plague, which come through
-the same volume: there the speaker is Alexandria's own bishop and Eusebius is only the carrier; here
-the voice narrating Alexandria's failure is Eusebius's own.

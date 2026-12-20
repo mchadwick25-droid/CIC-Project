@@ -33,6 +33,9 @@ sources:
 - source_id: alx.source.gregory-address-to-origen
   locus: VI-IX
   license: public-domain
+- source_id: alx.source.origen-contra-celsum
+  locus: "III.51 (hearers are first instructed in private, then admitted to a class of beginners who have not yet received the mark of complete purification, to be made better daily; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 44839-44855)"
+  license: public-domain
 - source_id: alx.source.athanasius-de-incarnatione
   locus: 54 ('made man that we might be made God', npnf204 line 18744, verified)
   license: public-domain
@@ -61,11 +64,11 @@ name: Transformation of the Soul Toward God [PRIMARY - literate-attested ecology
 description: |-
   Formation is a real turning toward a share in the divine life. It is active work, done step by step. Theosis is its goal, and not the same thing. Clement said the Word who made us cares for the whole nature of his creature, and heals both body and soul. Clement named steps: from heathen ways to faith, from faith to knowledge, and knowledge ending in love. In baptism, he said, we are lit up, and that light is knowledge.
 
-  Its practice is the city's. It holds contemplation, asceticism, prayer, and teaching for baptism. The intensified desert versions are not part of it.
+  Its practice is the city's. It holds contemplation, asceticism, prayer, and teaching for baptism. The harder ways of the desert are not what we mean here.
 
   We can show this only for the part of the community that our literate texts reach. Whether it held for the whole community is left open.
 manifestations:
-- the staged catechumenate as a path of becoming (Paedagogus)
+- the staged path into the church, from private teaching to the class of beginners not yet purified (Origen, Against Celsus III.51)
 - prayer and fasting as formation instruments (Festal Letters)
 - purification by confession and contemplation by analysis (Stromateis V.11)
 - Gregory's first-person account of being re-formed by teaching (Address, Arguments VI-IX)

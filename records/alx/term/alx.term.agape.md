@@ -16,7 +16,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.clement-stromateis
-  locus: IV, VI, VII
+  locus: "IV, VI, VII (the same work differs as it is done by fear or by love, IV.18; love is not desire, and the gnostic is allied to God by free choice and the habit that results from training, VI.9; to faith, knowledge, and to knowledge, love, VII.10; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 39568-39570, 47056-47061, 47087-47092, 51308-51315)"
   license: public-domain
 - source_id: alx.source.athanasius-de-incarnatione
   locus: "(whole)"
@@ -36,12 +36,13 @@ false_friend:
 - warm feelings or affection toward someone
 - a discipline of willpower, forcing loving acts
 senses:
-  informational: Love here is not manufactured by deciding to be more loving. It is what a soul's desire
-    looks like once formation has genuinely reordered it toward God and toward others - the natural
-    overflow of a changed direction, not a performance of the will.
-  evidential: Clement holds knowledge of God and love of God as one reality, not two achievements; a soul
-    that truly knows God, in this account, loves as a matter of course, not as a separate effort.
-  personal: "Two people could do the same generous act. In one, desire had been reordered by formation, and the love was real. In the other, the act came from will alone, and we did not call it love."
+  informational: Love here is not a passing feeling. Our teacher Clement says love is not desire. The
+    one who loves is joined to God by free choice and by the habit that training builds. Love is what
+    such a changed soul freely gives, the overflow of a life turned toward God and others.
+  evidential: 'Clement ties knowing God and loving God closely. He writes "to faith, knowledge; and to
+    knowledge, love". In his account, a soul that truly knows God goes on to love, as the fruit of that
+    knowing.'
+  personal: "Two people could do the same generous act, one from fear and the other from love. Our teacher said the same work differs by which of these moves it."
   translational: "Isn't love mainly a feeling that comes and goes on its own? This world located love elsewhere. It was the visible fruit of a soul changed by formation, not a feeling to be manufactured."
 quick_meaning: Not a feeling - the fruit of a soul truly formed.
 distortion_risk: high
@@ -49,10 +50,8 @@ use_note:
   means: "Agape meant love as the fruit of a soul turned toward God and others by formation, not a feeling or an act of will alone."
   not_for:
     - "glossing it as warm feeling or affection"
-    - "describing love as something a person can produce by deciding to be more loving"
+    - "describing love as made by one decision, apart from the habit that training builds"
     - "treating it as God's love for humanity rather than the soul's own love as a fruit of formation"
   years: {from: 180, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's richer lexicon (alexlex038, "Love / Agape") at Mark's direction, as a
-draft, not a final version.

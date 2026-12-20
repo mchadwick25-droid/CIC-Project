@@ -44,8 +44,8 @@ description: >-
   Our teachers spoke of God as one who teaches. Clement said the Word first exhorts us, then trains
   us, and at last teaches us. Origen said the Word set stumbling blocks in Scripture on purpose, so
   that readers would search for a sense worthy of God. Clement said the Lord did not wish us to be
-  persecuted. He foretold it, and so trained us to endure. This way of speaking of God makes our practices one act of God, not two. Take it away and the
-  practices remain, but unexplained.
+  persecuted. He foretold it, and so trained us to endure. In each of these, God is the one who
+  teaches and trains us.
 manifestations:
 - the Instructor (Paidagogos) as a whole - Christ the pedagogue of souls
 - 'scriptural difficulty read as intentional teaching (Philocalia I-X: solecisms, stumbling-blocks, the

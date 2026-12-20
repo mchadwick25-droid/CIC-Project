@@ -75,7 +75,7 @@ positions:
 tensions:
 - pre-Nicene subordinationist-sounding language vs the Nicene settlement - the world's own development,
   told as development
-- 'the translational gap: ''Trinity'' as a modern participant means post-Nicene systematization this window
+- 'the translational gap: ''Trinity'' as a participant today means it is a later, fuller account that this window
   only begins'
 use_note:
   means: "This witness says the teachers called Jesus God's Word, and Athanasius said Nicaea's word was not new but kept what the fathers gave."

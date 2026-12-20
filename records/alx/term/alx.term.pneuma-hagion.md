@@ -19,7 +19,10 @@ sources:
   locus: IV, VI, VII
   license: public-domain
 - source_id: alx.source.origen-de-principiis
-  locus: I.3
+  locus: I.3 (Scriptures inspired by the Holy Spirit; the Spirit who searches the deep things of God reveals God to whom He will; unceasing sanctification and the ceaseless working of Father, Son and Holy Spirit in us; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 23527-23534, 23619-23642, 23843-23851); II.8.2 (praying with the spirit, joined with the Holy Spirit and the understanding; lines 26605-26616)
+  license: public-domain
+- source_id: alx.source.clement-paidagogos
+  locus: I.6 (faith with baptism is trained by the Holy Spirit; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 19396-19397)
   license: public-domain
 retrieval:
   tier: 1
@@ -40,11 +43,7 @@ senses:
   informational: The Spirit does not arrive for special occasions and then leave. Scripture's depths,
     a teacher's opening of a text, a catechumen's slow reorientation - all of this is the Spirit's
     ordinary, continuous work, not something the Spirit occasionally enhances from outside.
-  evidential: Clement treats the Spirit as present throughout the community's ongoing formation life;
-    Origen gives the fullest surviving account of the Spirit's role in Scripture's inspiration and
-    sanctification (De Principiis I.3, "On the Holy Spirit," supports "Scripture" specifically; the
-    Spirit's role in illumination and prayer is not evidenced at this locus, since Origen's
-    prayer-focused treatise, On Prayer, is not vendored as an English text anywhere in this corpus).
+  evidential: "Clement says that faith, with baptism, is trained by the Holy Spirit. Origen says the Scriptures were inspired by the Holy Spirit. The Spirit, who alone searches the deep things of God, reveals God to whom He will. Origen speaks of the Spirit's unceasing work of making us holy, and of the ceaseless working of Father, Son and Holy Spirit in us. He also links praying with the spirit to the Holy Spirit and to the understanding."
   personal: "When someone saw a familiar passage in a new way, they had not simply hit on a new idea. Their ability to see had been opened, and we credited that to the Spirit's ordinary work."
   translational: "Isn't the Spirit felt mainly in rare moments, such as visible gifts? This world looked elsewhere. The Spirit was the steady agent behind the slow work of formation, not an occasional visitor."
 quick_meaning: Not an occasional visitor - always at work in the soul's own change.
@@ -53,10 +52,7 @@ use_note:
   means: "The Holy Spirit was understood as always at work in Scripture, prayer, and the soul's change, not an occasional visitor."
   not_for:
     - "describing the Spirit as visiting only in extraordinary moments"
-    - "claiming Origen evidences the Spirit's role in prayer, which the cited locus does not support"
+    - "claiming the Spirit works in Scripture alone, and not in prayer or in the soul's change"
   years: {from: 180, to: 254}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's richer lexicon (alexlex044, "Holy Spirit / Pneuma Hagion") at Mark's
-direction, as a draft, not a final version. The old record's citation of Athanasius's Letters to
-Serapion is omitted here since no corresponding source record exists yet in the new registry.

@@ -16,7 +16,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.dionysius-extant-fragments
-  locus: the Decian-era letters
+  locus: the Decian-era letters; Epistle III to Fabius (some sacrificed pale and trembling, others with alacrity; the martyrs received the fallen on repentance; the aged Serapion absolved at death; cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml, lines 10145-10160, 10360-10378, 10402-10475); Epistle X, against Germanus (the time of Decius; lines 10796-10797, 11105)
   license: public-domain
 retrieval:
   tier: 2
@@ -33,13 +33,11 @@ false_friend:
 - apostates cast out forever
 - a purely legal category
 senses:
-  informational: Those who sacrificed, bought certificates, or fled denial under persecution - and then,
-    when peace came, stood at the church's door asking to come home. The great pastoral crisis of the
-    Decian years.
+  informational: "These are the ones who gave way and sacrificed to the idols under persecution. Some went pale and trembling, and some went with eagerness. Then some asked to be taken back into the church. It was a pastoral crisis of the Decian years."
   evidential: 'Dionysius''s letters carry the crisis first-hand: the dying lapsed reconciled, the rigorists
     resisted, the bishops held the door open with discipline.'
   personal: "The deeper question was whether failure was final. The church said no, though its rigorists disagreed."
-  translational: "'When someone wronged the community, could they come back?' - the lapsed are this world's well documented yes."
+  translational: "'When someone fell away from the faith, could they come back again?' For the lapsed, the answer this world gave was yes, through repentance and under the church's discipline."
 quick_meaning: Those who fell under persecution - and could return through repentance.
 distortion_risk: medium
 use_note:
@@ -48,8 +46,5 @@ use_note:
     - "describing them as apostates cast out forever"
     - "treating the term as a purely legal or administrative status"
   years: {from: 248, to: 264}
-  status: reviewed
+  status: provisional
 ---
-Modern hearing: 'lapsed member' as administrative status. World
-hearing: a wound in the body, healed with cost. Pairs with the
-john-young-robber story for the restoration cells.

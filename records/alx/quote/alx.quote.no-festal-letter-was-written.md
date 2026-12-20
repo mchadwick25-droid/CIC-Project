@@ -71,7 +71,7 @@ reading_card:
   whose_view: A later Alexandrian church headnote, not Athanasius's own words.
   open: The edition prints fragments of a Letter 29 for 357; if genuine, the Index is wrong.
   reads_differently_today: Read the last sentence as a plain note. The yearly letter fixed Easter and
-    taught all Egypt. This year the bishop hid in his own city, under a Christian emperor.
+    taught all Egypt. This year the bishop fled and was hunted in his own city, under a Christian emperor.
   sources:
     setting: alx.source.athanasius-festal-letters; Festal Index XXIX, npnf204 lines 64360-64370
     source_says: alx.source.athanasius-festal-letters, Festal Index XXIX-XXX, npnf204 lines 64362-64376
@@ -79,5 +79,5 @@ reading_card:
     contributes: alx.term.episkopos; alx.force.post-nicene-authority-shift; alx.force.arian-controversy
     whose_view: alx.quote.no-festal-letter-was-written, use_note.not_for
     open: Editor's note to Letter XXIX, npnf204 line 68615
-    reads_differently_today: alx.quote.no-festal-letter-was-written, modern_lens_note
+    reads_differently_today: alx.quote.no-festal-letter-was-written, modern_lens_note; Festal Index XXIX (had fled, and was sought for in the city), npnf204 lines 64366-64369
 ---

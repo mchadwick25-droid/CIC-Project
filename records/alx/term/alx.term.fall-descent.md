@@ -19,7 +19,7 @@ confidence:
     scholarship this record draws on.
 sources:
 - source_id: alx.source.origen-de-principiis
-  locus: I-II
+  locus: "I-II; I.8.1 (angels' offices assigned by merits displayed before this world was formed; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 24651-24655); II.8.3-4 (the soul so named as having cooled from divine warmth; these views not advanced dogmatically but as opinions for investigation and discussion; lines 26697-26764); II.9.7 (the causes of each one's diversity antecedent to bodily birth; lines 27114-27117); Prologue of Rufinus (Origen's books corrupted by heretics; the translator does not reproduce expressions inconsistent with each other; lines 22318-22329)"
   license: public-domain
 retrieval:
   tier: 2
@@ -49,9 +49,7 @@ senses:
     confessed without hesitation; it is the ground the Incarnation answers. One teacher reached further
     back, toward rational beings cooling from contemplation of God into embodied life before this world
     began - offered as exploration, not settled teaching.
-  evidential: Origen's own De Principiis carries the pre-cosmic account; whether he held it as his
-    considered position or it reflects a later systematization pressed onto him is a genuinely disputed
-    question in the scholarship, unresolved either way.
+  evidential: "Origen's own De Principiis carries the account of a fall before the world began. He says such views are opinions for inquiry, not set down as dogma. Rufinus, a later teller who put the book into Latin, says heretics had corrupted Origen's writings, and that he left out what clashed with the rest. So how much of it is Origen's own is not settled."
   personal: "A person could hold the confessed fall without doubt and still find the account of a fall before the world began uncertain. The two were held with different degrees of confidence."
   translational: "Isn't \"the Fall\" just the Genesis story, later made into original sin? This world confessed fallenness just as deeply. It also had a bolder, contested account of a fall before the world began, credited to one teacher. Whether he held it as his own is disputed, and it was left open."
 quick_meaning: "We confessed that humanity had fallen. Some credit Origen with an account of a fall before the world began. Whether it was his own view is disputed."
@@ -63,14 +61,5 @@ use_note:
     - "calling it a heresy already condemned in this world"
     - "reducing the fall to the Eden narrative alone"
   years: {from: 203, to: 254}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's richer lexicon (alexlex074, "Fall / Descent") at Mark's explicit
-direction to state the contest framing explicitly, as a draft, not a final version.
-
-CONTEST (stated, fully): whether Origen held the pre-cosmic descent of souls as his own settled
-position, or it reflects a later systematization pressed onto him, is a named live scholarly debate
-(alx.contested.origen-positions) - part of the same theologically linked cluster as Nous, Apokatastasis,
-and Logikos (the old system's own "four Origen-cluster CT terms," one Meaning contest). The 553
-condemnation is OUT OF HORIZON and does not exist for this world's voice; the voice knows the unease,
-not a verdict.

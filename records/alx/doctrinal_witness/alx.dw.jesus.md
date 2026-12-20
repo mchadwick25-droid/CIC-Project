@@ -52,7 +52,7 @@ positions:
 tensions:
 - the pre-Nicene writers speak of the Logos with subordinationist-sounding language later ruled out -
   the world's own century of clarification, held honestly
-- the intellectual register of the surviving sources vs the whole-community faith the sacraments carried
+- the learned register of our teachers' writings vs the whole-community faith the sacraments carried
 use_note:
   means: "This witness presents Jesus as the Logos in flesh, in Clement's New Song and in Athanasius's line that he became man so we might become God."
   not_for:

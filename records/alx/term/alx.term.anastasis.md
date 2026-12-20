@@ -21,6 +21,9 @@ sources:
 - source_id: alx.source.athanasius-de-incarnatione
   locus: "4.5, 8.4 and 20-21 (men turned back to what was not would be bereft even of being; he took a body so that, as men had turned toward corruption, he might turn them again toward incorruption and quicken them from death; his body rose incorruptible as first-fruits of the resurrection of all, and this corruptible must put on incorruption; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 16232-16237, 16438-16441, 17017-17020, 17066-17073)"
   license: public-domain
+- source_id: alx.source.athanasius-de-incarnatione
+  locus: "27.1-2 (all Christ's disciples despise death and tread it down as dead, and no longer fear it; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 17359-17371)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -44,7 +47,7 @@ senses:
   evidential: Athanasius said that men, turned from God, were falling back toward nothing. He reads the
     resurrection as the Word turning them again toward incorruption and raising them from death, with the
     body sharing fully. This account is his.
-  personal: "Anyone who grew in prayer and shared life already lived in the resurrection at work in them. It was more than a hope for later."
+  personal: "Those who believed in Christ already showed the resurrection at work in them. They no longer feared death but trod it underfoot. It was more than a hope for later."
   translational: "Isn't resurrection just a body brought back to life? Athanasius said more. Christ rose with a body that could not decay, the first fruits of the rising of all. We are sown like seeds in the earth. We shall rise again, and what decays will put on what cannot decay."
 quick_meaning: 'Death undone: we shall rise, and what decays will put on what cannot decay.'
 distortion_risk: high

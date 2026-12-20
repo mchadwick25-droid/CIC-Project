@@ -38,9 +38,8 @@ modern_rendering: >-
 speaker_or_author: alx.figure.gregory-thaumaturgus
 license: verbatim
 modern_lens_note: >
-  No significant modern-lens risk identified for this quote - the
-  spark/kindled-flame image for a sudden love of learning is a live metaphor
-  in modern English as well.
+  Little modern-lens risk here. A spark that lights a flame is still a plain
+  picture of love newly kindled.
 use_note:
   means: "The Address to Origen, ascribed to Gregory Thaumaturgus, describes love kindled at once for the Holy Word and for Origen, his teacher."
   not_for:
@@ -49,7 +48,7 @@ use_note:
     - "one student's experience generalized as how every pupil came to faith"
     - "taking it as showing the school at Alexandria, when Gregory studied under Origen at Caesarea"
   years: {from: 238, to: 238}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: Gregory, a law student from Pontus, in his farewell thanks to Origen at Caesarea, usually dated
     c. 238.
@@ -60,8 +59,7 @@ reading_card:
     confidence: Documented
   contributes: It shows love of the Word kindled through love of a teacher.
   whose_view: "One gifted pupil's praise, not the ordinary student's experience."
-  open: Nautin disputed its authorship and date. This formation weakened after Origen's rupture.
-  reads_differently_today: "Little modern-lens risk: a spark and a kindled flame for sudden love of learning still read plainly."
+  reads_differently_today: "Little modern-lens risk: a spark and a kindled flame for a love newly lit still read plainly."
   sources:
     setting: alx.source.gregory-address-to-origen, work field; anf06 editor's introduction, lines 631-632
     source_says: alx.source.gregory-address-to-origen, Address VI, anf06 lines 2985-3025
@@ -69,12 +67,5 @@ reading_card:
     contributes: alx.gravity.learning-formation; alx.term.didaskalos
     whose_view: Build/worlds/alx/Doc_02_Source_Ecology.md §3.6 (one gifted pupil); alx.quote.gregory-spark,
       use_note.not_for
-    open: alx.source.gregory-address-to-origen, confidence.divergence_note; alx.gravity.learning-formation,
-      description
     reads_differently_today: alx.quote.gregory-spark, modern_lens_note
 ---
-The one first-person account of what this formation FELT like from
-inside: love of the Word kindled through the love of a teacher. Serves
-C-P ('Who is Jesus to you - not to your church, to you?') and F4-I.
-Genre caution (epideictic) and the Nautin dating caveat travel with the
-source record. Verified verbatim.

@@ -22,6 +22,15 @@ sources:
 - source_id: alx.source.athanasius-de-decretis
   locus: whole work (post-325)
   license: public-domain
+- source_id: alx.source.origen-de-principiis
+  locus: "praef. 2-3 (that alone is to be accepted as truth which differs in no respect from ecclesiastical and apostolical tradition; the apostles left other points for lovers of wisdom to examine; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 22433-22453)"
+  license: public-domain
+- source_id: alx.source.origen-philocalia
+  locus: "XIII.4 (seek the hidden meaning of the Divine writings with unfaltering faith, and pray, for prayer is most necessary for understanding Divine things; cic/texts/origen_philocalia_lewis1911.txt, line 152)"
+  license: public-domain
+- source_id: alx.source.athanasius-de-decretis
+  locus: "27 (what the labour-loving Origen wrote as inquiring and by way of exercise is not to be taken as his own sentiments; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 28645-28677)"
+  license: public-domain
 relations:
 - type: associated-with
   target: alx.gravity.logos-unity
@@ -39,24 +48,18 @@ relations:
   target: alx.term.kanon-pisteos
 name: Speculative Freedom vs Doctrinal Boundary [TENSIONAL]
 description: >-
-  The tradition dared to speculate. Origen was free to explore what Scripture leaves open, and he saw inquiry as devotion. Against this stood the tradition's boundary-drawing: the Rule of Faith, then the drawn homoousian line. The two worked at different times. They meet in our own bond with Origen. We hold inheritance and unease together. That is a fact about us, never a verdict.
+  The tradition dared to speculate. Origen was free to explore what Scripture leaves open, and he saw inquiry as devotion. Beside this stood the tradition's boundary-drawing: the Rule of Faith, then the drawn homoousian line. Origen himself took as truth only what differs in nothing from the teaching handed down from the apostles. The two meet in our own bond with Origen. We hold inheritance and unease together. That is a fact about us, never a verdict.
 manifestations:
 - Origen's speculative method in De Principiis (offered as inquiry, not dogma - his own prefatory discipline)
 - the Rule of Faith as the early boundary practice (Stromateis)
 - the homoousian line and its enforcement as the late boundary pole (De Decretis; the post-Nicene reconfiguration)
 classification: tensional
 use_note:
-  means: "Origen's speculative freedom to explore what Scripture leaves open stands against the boundary-drawing of the rule of faith and later the homoousian line."
+  means: "Origen was free to explore what Scripture left open, but the rule of faith, and then the homoousian line, set the bounds."
   not_for:
     - "issuing a verdict on Origen as heretic or hero"
     - "citing a formal condemnation of Origen as a fact of this world"
     - "treating the Origen-Demetrius rupture as the foundation of the tension"
   years: {from: 203, to: 400}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from Doc_04 SS3.6 T3 with its evidence-shift intact:
-confirmed on LATE-HORIZON, Eusebius-independent evidence (the
-homoousian boundary; the first Origenist controversy's eruption at the
-horizon's very edge, c. 399-400); the mid-horizon Origen-Demetrius
-instance stays illustration (HIGH-risk). The 553 condemnation is out of
-horizon and does not exist for this world's voice.

@@ -18,6 +18,9 @@ sources:
 - source_id: alx.source.eusebius-historia-ecclesiastica
   locus: "Church History VII.25.4-5, quoting Dionysius of Alexandria On Promises (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 41418-41428)"
   license: public-domain
+- source_id: alx.source.eusebius-historia-ecclesiastica
+  locus: "Church History VII.25.6-27, the authorship argument from words, diction and style that follows the quoted passage (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 41431-41645)"
+  license: public-domain
 text: >-
   But I could not venture to reject the book, as many brethren hold it in high esteem. But I suppose that it is beyond my comprehension, and that there is a certain concealed and more wonderful meaning in every part. For if I do not understand I suspect that a deeper sense lies beneath the words. I do not measure and judge them by my own reason, but leaving the more to faith I regard them as too high for me to grasp. And I do not reject what I cannot comprehend, but rather wonder because I do not understand it.
 modern_rendering: >-
@@ -32,7 +35,7 @@ modern_rendering: >-
 speaker_or_author: Dionysius of Alexandria, quoted at Eusebius, Church History VII.25
 license: verbatim
 modern_lens_note: >-
-  This is a bishop declining to use a critical result he has just proved. In the same chapter Dionysius argues from vocabulary, grammar, and style that the Apocalypse cannot be by the author of the Fourth Gospel - authorship analysis a modern scholar would recognize as their own method, done in the third century. Then he refuses to let it settle the book's standing, because the churches read it. The move a modern reader expects, criticism deciding the canon, is exactly the one he does not make: he separates 'who wrote this' from 'may we keep it.'
+  This is a bishop declining to let a critical result decide a book's standing. In the same chapter, just after this passage, Dionysius argues from vocabulary, grammar, and style that the Apocalypse was not written by the author of the Fourth Gospel. That is authorship analysis a modern scholar would recognize as their own method, done in the third century. Yet he will not reject the book, because many brethren hold it in high esteem. He also calls its writer holy and inspired. The move a modern reader expects, criticism deciding the canon, is exactly the one he does not make: he separates 'who wrote this' from 'may we keep it.'
 retrieval:
   tier: 1
   retrieve_when:
@@ -46,10 +49,10 @@ use_note:
   means: "Dionysius, quoted by Eusebius at VII.25, declines to reject the Apocalypse although he cannot grasp it, suspecting a hidden, deeper meaning."
   not_for:
     - "a claim that Dionysius accepted the apostle John as its author, when the same chapter argues otherwise"
-    - "the stylistic authorship argument itself, which precedes this passage rather than appearing in it"
+    - "the style argument about who wrote it, which comes after this passage"
     - "the full treatise On Promises, which we know only through Eusebius's selection"
   years: {from: 248, to: 264}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: Dionysius, in On the Promises, on the Revelation of John; Eusebius quotes it.
   source_says: Some earlier writers rejected the book. Dionysius will not, since many brethren value it,
@@ -76,9 +79,3 @@ reading_card:
       use_note.not_for (treatise lost)
     reads_differently_today: alx.quote.dionysius-too-high-for-me-to-grasp, modern_lens_note
 ---
-Opened for F2-E, served by alx.dw.record alone, which cites VII.25 for "Dionysius weighed
-the Apocalypse's authorship by style, like a critic" and could not show it.
-
-The passage chosen is the one AFTER the stylistic argument rather than the argument itself, because
-the cell asks how the world's account holds up under scrutiny, and the answer is not that it could do
-criticism - it is what it did with the result.

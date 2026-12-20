@@ -16,7 +16,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.eusebius-historia-ecclesiastica
-  locus: VII.24 (Nepos; the Arsinoite conference)
+  locus: VII.24 (Nepos; the Arsinoite conference; the doctrine long prevailing there, the three-day examination, Coracion giving up the teaching; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 41344-41381)
   license: public-domain
 - source_id: alx.source.dionysius-extant-fragments
   locus: the 'On the Promises' fragments
@@ -28,8 +28,10 @@ held_against:
   npnf201 ~line 41290, verified)
 - Porphyry attacked the method from outside in the same era (HE VI.19)
 concedes: 'The allegorical-spiritual mode dominated the LITERATE ALEXANDRIAN tradition - that much is
-  Widely Accepted. Its reach and its uncontestedness beyond that tradition are not: the Arsinoite churches
-  followed Nepos until Dionysius''s three-day conference patiently won them over.'
+  Widely Accepted. Its reach and its uncontestedness beyond that tradition are not. In the Arsinoite
+  district the teaching Nepos stood for had long prevailed, and whole churches had split over it. Dionysius
+  met their presbyters and teachers for three days. Then Coracion, who led the teaching, said he would no
+  longer hold it.'
 divergence_partners: []
 relations:
 - type: associated-with
@@ -43,10 +45,5 @@ use_note:
     - "ignoring Nepos and the Arsinoite churches that followed him"
     - "denying that allegory dominated the literate Alexandrian tradition"
   years: {from: 248, to: 265}
-  status: reviewed
+  status: provisional
 ---
-Sourced from the corpus scrub's lead (F14), re-verified by direct read
-of the vendored locus. Doubly valuable: it corrects a too-smooth
-picture of the world's signature practice AND gives the world one of
-its best stories of disagreement handled inside the household - the
-Dionysius conference is a step-4 story lead (F3/F6 material).

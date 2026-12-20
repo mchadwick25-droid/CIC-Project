@@ -16,18 +16,22 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.eusebius-historia-ecclesiastica
-  locus: V.10-VI.6 (the succession scaffold - the contested construction itself)
+  locus: "V.10-VI.6, with VI.26 and VI.29 (the succession scaffold - the contested construction itself: Pantaenus had charge of the school of the faithful, Clement succeeded him, Origen took charge in his eighteenth year, left it to Heraclas, and Heraclas was succeeded by Dionysius; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 28538-28540, 28561-28568, 32732-32733, 33040-33042, 36332-36335, 36553-36557); I.1.1 (his stated plan to write the successions of the holy apostles; lines 6878-6885); VI.3.1 (when Origen began no one was left at Alexandria to give instruction, all driven away by persecution; lines 32670-32674); editor's notes to V.10 (origin of the school obscure, date entirely unknown, yet a regular theological school by Pantaenus's time; Jerome draws on Eusebius; lines 28539-28568)"
   license: public-domain
 claim: The 'Catechetical School of Alexandria' was a formal school. It had a line of heads that did not break, from the late second century on. The line ran Pantaenus, Clement, Origen, Heraclas, Dionysius and so on.
 held_against:
-- 'Modern scholarship divides on whether any formal institution predates c. 215-230: the orderly succession
-  derives almost entirely from Eusebius, whose Constantinian-apologetic project predisposes him toward
-  tidy successions (the prior build carried the split as van den Broek 1995 and van den Hoek 1997 against
-  Scholten 1995 - consult-only literature)'
+- 'Modern scholarship divides on whether any formal institution predates c. 215-230. The orderly succession
+  derives almost entirely from Eusebius, who opens his history by saying his plan is to record successions
+  (I.1.1). His own account also shows a gap: when Origen began, no one was left at Alexandria to give
+  instruction, since all had been driven away by persecution (VI.3.1). The NPNF editor McGiffert calls the
+  origin of the school obscure and its date entirely unknown, and holds that Jerome adds no tradition of
+  his own to Eusebius (notes to V.10).'
 - Clement's own writings never describe a formal school institution he headed
 concedes: A real tradition of learned Christian teaching in Alexandria across the whole horizon is not
   in doubt - teachers, pupils, succession of influence. What is contested is its INSTITUTIONAL form and
-  continuity before Origen's era. The world is therefore anchored on the tradition, not the institution.
+  continuity before Origen's era. The NPNF editor McGiffert, while calling its origin obscure, still judges
+  it a regular theological school by Pantaenus's time (notes to V.10). The world is therefore anchored on
+  the tradition, not the institution.
 divergence_partners:
 - alx.source.eusebius-historia-ecclesiastica
 use_note:
@@ -37,11 +41,5 @@ use_note:
     - "speaking of the School as a settled institution rather than of a teaching tradition"
     - "saying Clement headed a formal school"
   years: {from: 180, to: 265}
-  status: reviewed
+  status: provisional
 ---
-Carried from the prior build's Contested finding (its Doc_01/Doc_02
-line, cleared through review), re-anchored: the HIGH author-gravity
-screen on Eusebius's institutional claims IS this record. Voice
-consequence for later steps: the Representative may speak of teachers
-and the teaching tradition freely, but never of 'the School' as a
-documented continuous institution.

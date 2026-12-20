@@ -16,10 +16,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.athanasius-de-incarnatione
-  locus: "(whole, formula at 54)"
+  locus: "(whole, formula at 54) (corruption was not external to the body, so life had to be wound closely to the body, 44; He was made man that we might be made God, 54; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 18270-18290, 18743-18744)"
   license: public-domain
 - source_id: alx.source.origen-comm-john
-  locus: I-II
+  locus: "I-II (those perfected in the spirit must be made to partake of that Word which, after it was made flesh, rose again to what it was in the beginning, I.9; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 20745-20751)"
   license: public-domain
 retrieval:
   tier: 1
@@ -30,7 +30,7 @@ retrieval:
   - asking about the Son's ontological status specifically (retrieve alx.term.son-of-god)
   - asking about Christ's resurrection specifically (retrieve alx.term.anastasis)
 relations: []
-plain_meaning: "The Logos entering human nature, above all to heal it from within."
+plain_meaning: "The Logos entering human nature to heal it from within."
 world_word: the Incarnation
 false_friend:
 - a moral example sent to show people how to live
@@ -39,9 +39,9 @@ senses:
   informational: The Logos did not visit humanity the way a guest visits a house. The Logos became
     genuinely human, took on real mortality, and reversed what was dying from inside the very nature that
     was dying - not by giving instructions from outside it.
-  evidential: 'Athanasius states the aim directly, verbatim: "For He was made man that we might be made
-    God" (verbatim - see alx.quote.athanasius-made-god); Origen reads the Logos''s entry into flesh as
-    the ground of the soul''s genuine participation in divine life.'
+  evidential: 'Athanasius states the aim directly: "For He was made man that we might be made God". Origen
+    says that those who bear fruit in the Spirit must be made to share in the Word. This is the Word who
+    was made flesh and then rose again to what he was in the beginning, with God.'
   personal: "We held that the Logos came into the very condition he healed. A teacher or example works from outside. So formation could claim more than imitation gives."
   translational: "Wasn't the Incarnation mainly about giving people a good example, or new facts about God? This world meant more. The Logos entered human nature to heal it from within, and not only to teach it from outside."
 quick_meaning: The Logos entering human nature, to heal it from within.
@@ -49,13 +49,9 @@ distortion_risk: high
 use_note:
   means: "The Incarnation meant the Logos entered human nature to heal it from within, so that we might be made God."
   not_for:
-    - "describing it as a moral example sent to show people how to live"
+    - "describing it only as a moral example sent to show people how to live"
     - "describing it as information God delivered by taking human form"
     - "reading made God as becoming a god"
   years: {from: 203, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's richer lexicon (alexlex039, "Incarnation") at Mark's direction, as a
-draft, not a final version. The old record also carried the Homoousios contest (already governed at
-alx.term.homoousios), which is not repeated here to avoid duplicating a contest already stated at its
-governing record.

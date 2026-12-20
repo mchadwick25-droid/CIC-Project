@@ -20,6 +20,9 @@ sources:
 - source_id: alx.source.eusebius-historia-ecclesiastica
   locus: VI.8 (the rupture); VI.41-45 (the lapsed under Decius, Serapion absolved at the point of death at VI.44, Dionysius to Novatus at VI.45)
   license: public-domain
+- source_id: alx.source.eusebius-historia-ecclesiastica
+  locus: "VI.8 (Demetrius, having nothing else to say against him, accused him bitterly; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 33217-33233); VI.43 (Novatus at Rome held there was no longer a hope of salvation for the fallen; lines 38265-38270)"
+  license: public-domain
 - source_id: alx.source.nicene-creed-325
   locus: the closing anathemas (npnf214 lines 2418-2429)
   license: public-domain
@@ -42,11 +45,11 @@ retrieval:
   - "participant asks for the detail of the Demetrius-Origen rupture - retrieve alx.quote.demetrius-accused-him-bitterly"
 text: >-
   You ask about our failures. We do not hide them, and we leave the wounds in view.
-  Our greatest teacher was driven out by his own bishop, not by pagans.
+  Our teacher Origen was bitterly accused by his own bishop, not by pagans.
   The church remembered both men rather than erasing either. Under
-  persecution, many gave way. Some sacrificed to the gods. When peace
-  came, the community fought bitterly over them. The strict party
-  demanded they stay out. The tradition that won here brought the
+  persecution, many gave way. Some sacrificed to the gods. Afterward
+  the churches fought hard over them. A strict party at Rome, led by
+  Novatus, said they had no hope left. The tradition that won here brought the
   repentant back in, even at the deathbed, and Dionysius defended doing
   so. At Nicaea the council condemned Arius. Later tellers say the emperor
   sent him into exile. Later he sent our own bishop Athanasius into exile, after rival bishops accused him.

@@ -16,7 +16,13 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.clement-stromateis
-  locus: II.19, 22; V.14
+  locus: "II.19, 22; V.14 (the image of God is the divine and royal Word, and the image of the image is the human mind; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 43257-43259)"
+  license: public-domain
+- source_id: alx.source.clement-protrepticus
+  locus: "X (the image of God is his Word, and the image of the Word is the true man, the mind in man, and therefore rational; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 17943-17947)"
+  license: public-domain
+- source_id: alx.source.athanasius-de-incarnatione
+  locus: "11.3 (God gives men a share in his own Image, so that perceiving the Image, the Word, they may get an idea of the Father; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 16581-16586)"
   license: public-domain
 - source_id: alx.source.athanasius-de-incarnatione
   locus: 3-5
@@ -45,9 +51,7 @@ false_friend:
 - dignity or rights language alone ("we bear God's image" as a moral claim)
 - a status conferred rather than a capacity given
 senses:
-  informational: We are made in the image specifically of the Logos, not of an undifferentiated divine
-    stuff - so reason, love, and the capacity to perceive divine reality are not extras added onto human
-    nature, but what the Logos's image looks like in a creature.
+  informational: "We are made in the image of the Logos. Clement says the image of God is the Word, and the image of the Word is the mind in us, which is why we are rational. Athanasius says God gave us a share in his own Image, so that we might know the Word and, through him, the Father. So reason and the power to know God are not extras added onto human nature. They are what the Logos's image looks like in a creature."
   evidential: Genesis 1:26-27 is the foundational text; Clement reads the image as the soul's constitution
     in the likeness of the Logos, and Athanasius as given in creation and restored from within by the
     incarnate Logos.

@@ -35,16 +35,17 @@ tellable_as: a story Clement told as true tradition about the Apostle John and a
 text: 'Clement told this as a story handed down about John. In a city near Ephesus, the aged apostle entrusted
   a promising young man to the bishop''s care, to be raised in the faith. The bishop taught and baptized
   him - and then relaxed his watch. The young man fell in with idle companions, then with worse, until
-  at last he ran to the hills and became chief of a band of robbers. Years later John returned and asked
-  the bishop for the deposit he had left. The bishop wept: ''He is dead - dead to God. He is a robber
-  on the mountain.'' The old apostle tore his clothes, called for a horse, and rode out to the mountain
-  himself. When the young man saw him he fled; John, forgetting his age, rode after him, crying out: ''Why
-  do you flee from me, child - from your own father, unarmed and old? Pity me. There is still hope of
-  life for you. I will answer for you to Christ. If need be, I will gladly endure your death, as the Lord
-  died for us. Stop. Believe. Christ has sent me.'' The young man stopped, threw down his weapons, and
+  at last he ran to the hills and became chief of a band of robbers. Time passed, and John came back and
+  asked the bishop for the deposit he had left. The bishop wept. The young man was dead, he said, dead
+  to God, and now held the mountain with a band of robbers. The old apostle tore his clothes, called for
+  a horse, and rode out to the mountain himself. When the young man saw him he fled. John, forgetting his
+  age, followed with all his strength and cried out to him. Why did his child flee from his own father,
+  old and unarmed? He begged him for pity. There was still hope of life for him, John said, and he would
+  answer for him to Christ. If need be, he would gladly endure death for him, as the Lord died for us.
+  He told him to stand and believe, for Christ had sent him. The young man stopped, threw down his weapons, and
   wept. John led him back, prayed with him, wrestled beside him in fasting, and did not leave until he
   had restored him to the church.'
-telling: "In a city not far from Ephesus, the aged apostle John once left a promising young man in the bishop's care. Clement, one of our teachers, passed this on as a true account, handed down and kept in memory.\n\nThe bishop taught the young man and baptized him. Then he relaxed his watch. The young man fell in with idle companions, and then with worse ones. At last he ran to the hills and became chief of a band of robbers.\n\nYears later John came back and asked the bishop to return what he had left in his keeping. The bishop wept. The young man was dead to God, he said, a robber on the mountain. The old apostle tore his clothes, called for a horse and rode out to the mountain himself.\n\nWhen the young man saw him, he fled. John forgot his age and rode after him. He begged his child not to run from his own father, old and unarmed. There was still hope of life for him, John said, and he would answer for him to Christ.\n\nThe young man stopped, threw down his weapons and wept. John led him back, prayed with him and fasted beside him in the struggle. He did not leave until he had restored him to the church."
+telling: "In a city not far from Ephesus, the aged apostle John once left a promising young man in the bishop's care. Clement, one of our teachers, passed this on as a true account, handed down and kept in memory.\n\nThe bishop taught the young man and baptized him. Then he relaxed his watch. The young man fell in with idle companions, and then with worse ones. At last he ran to the hills and became chief of a band of robbers.\n\nTime passed, and John came back and asked the bishop to return what he had left in his keeping. The bishop wept. The young man was dead to God, he said, a robber on the mountain. The old apostle tore his clothes, called for a horse and rode out to the mountain himself.\n\nWhen the young man saw him, he fled. John forgot his age and followed with all his strength. He begged his child not to run from his own father, old and unarmed. There was still hope of life for him, John said, and he would answer for him to Christ.\n\nThe young man stopped, threw down his weapons and wept. John led him back, prayed with him and fasted beside him in the struggle. He did not leave until he had restored him to the church."
 absent_detail: "Clement does not name the city himself. He writes only of one of the cities not far off, and adds that some give its name, but he does not give it. The bishop and the young man remain unnamed. Whether the events happened as told cannot be established. Clement passes it on as a true account, handed down, and the telling keeps his attribution rather than claiming more."
 modern_contrast: >
   A modern reader may hear this as a simple crime-and-redemption arc (a
@@ -61,7 +62,7 @@ use_note:
     - "reading it as a simple redemption arc that skips the bishop's relaxed watch and the cost of restoration"
     - "stating the city as Smyrna where Clement himself does not commit to it"
   years: {from: 180, to: 215}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: "Clement ends his treatise on the rich man with a story about the apostle John."
   source_says: He tells it so the truly repentant may trust in hope of salvation.
@@ -83,21 +84,3 @@ reading_card:
     open: alx.story.john-young-robber, absent_detail; anf02 footnote at line 57257
     reads_differently_today: alx.story.john-young-robber, modern_contrast
 ---
-The world's best story for restoration-after-falling: serves F4-I (when
-someone wronged the community, could they come back?) and F6-P ('if
-someone left your community for good, what would you have wanted them
-to know?'). Every narrative element above is in Clement's telling;
-the dialogue is condensed and modernized in wording, not invented (the vendored text (anf02, within div vi.v, lines 57244-57330)
-splits the bishop's speech and John's interjection into two separate
-speeches; renders "He is a robber on the mountain" as "now he has taken
-possession of the mountain in front of the church, along with a band
-like him"; and has John say "my son" (here "child"), "I will give
-account to Christ for thee" (here "I will answer for you to Christ"),
-and "Stand" (here "Stop"), while dropping "For thee I will surrender my
-life" entirely. See the vendored text at the cited lines for the
-original phrasing).
-
-CENTER-CELL MAPPING (V1.2 birth condition applied to the existing
-fleet - one story and one term per center cell where they genuinely
-belong, honest empties recorded). Added to C-P: "Would Jesus have wanted anything to do with someone like me?" - the apostle riding after the fallen young man to bring him back is this world's own handed-down answer. Content unchanged; the added
-cell and this note are the whole edit.

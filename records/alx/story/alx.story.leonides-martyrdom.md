@@ -16,7 +16,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.eusebius-historia-ecclesiastica
-  locus: VI.1-2 (the Origen-childhood chapters)
+  locus: VI.1-2 (the Origen-childhood chapters); VI.2.1 for letters and living witnesses (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 32514-32518); VI.2.5 for the mother hiding his clothing to keep him at home (lines 32549-32554); VI.2.7-10 for Leonides teaching his son the Scriptures (lines 32566-32599); VI.2.12-13 (lines 32607-32613)
   license: public-domain
 retrieval:
   tier: 2
@@ -35,13 +35,14 @@ tellable_as: the remembered account of how the persecution entered Origen's boyh
 text: 'Under the emperor Severus, about the year 202, the persecution struck Alexandria. Leonides, father
   of the sixteen-year-old Origen, was arrested and held for beheading. The boy burned to go and die beside
   his father - to volunteer. His mother begged him to spare her; he would not listen. So she hid all his
-  clothes, and shame kept him home. He did the one thing left: he wrote to his father in prison - ''Take
+  clothes, and so kept him home. He did the one thing left: he wrote to his father in prison - ''Take
   heed not to change your mind on our account.'' Leonides did not change his mind. He was beheaded, the
   family''s property was seized, and Origen, not yet seventeen, was left the eldest of seven children of a
   confessor''s widow.'
-telling: "About the year 202, under the emperor Severus, persecution struck Alexandria. Leonides was arrested and held for beheading. His son Origen was sixteen. Eusebius tells what happened next in that house. He wrote a century later, from our church's memory, from Origen's own letters and from reports about him.\n\nThe boy burned to give himself up and die beside his father. His mother begged him to spare her, but he would not listen. So she hid all his clothes, and shame kept him at home.\n\nOrigen did the one thing left to him. He wrote to his father in prison. We have one line of that letter, \"Take heed not to change your mind on our account.\"\n\nLeonides did not change his mind. He was beheaded, and the family's property was seized. Not yet seventeen, Origen was left the eldest of seven children, and his mother was a widow."
-absent_detail: We have no word from Leonides himself, only the fact of his death and his son's letter as Eusebius reports it; the mother is unnamed - present, decisive, and anonymous, the whole problem of our knowledge in one figure. The prison letter's text beyond the one quoted line
-  is lost.
+telling: "About the year 202, under the emperor Severus, persecution struck Alexandria. Leonides was arrested and held for beheading. His son Origen was sixteen. Eusebius tells what happened next in that house. He wrote a century later, from letters and from people still living who had known Origen.\n\nThe boy burned to give himself up and die beside his father. His mother begged him to spare her, but he would not listen. So she hid all his clothes, and that kept him at home.\n\nOrigen did the one thing left to him. He wrote to his father in prison. We have one line of that letter, \"Take heed not to change your mind on our account.\"\n\nLeonides did not change his mind. He was beheaded, and the family's property was seized. Not yet seventeen, Origen was left the eldest of seven children, and his mother was a widow."
+absent_detail: We have nothing written by Leonides himself. Eusebius tells how he taught his son the Scriptures
+  and how he died. The mother is present and decisive, yet she goes unnamed. Of the prison letter, Eusebius
+  gives only one line.
 modern_contrast: >
   A modern reader may hear the teenage Origen's wish to die beside his father
   as an alarming death-wish, a crisis. Eusebius admires the boy's zeal and his
@@ -57,13 +58,13 @@ use_note:
     - "naming the mother or supplying the prison letter beyond its one quoted line"
     - "treating Eusebius's report as first-person testimony"
   years: {from: 202, to: 203}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: Eusebius at Caesarea, a century later, on Origen's boyhood.
   source_says: Leonides was jailed under Severus. Origen's mother hid his clothes to stop him seeking
     death, so he wrote urging his father not to waver.
   historians_conclude:
-    text: "Eusebius puts Leonides' death in Severus's tenth year, which the NPNF editor McGiffert reads as 201-202; Eusebius's Chronicle agrees."
+    text: "Eusebius puts Leonides' death in Severus's tenth year. Editor McGiffert reads that as 201-202 and says the Chronicle agrees."
     confidence: Widely Accepted
   contributes: It shows persecution taking a family's father and property.
   whose_view: Eusebius alone tells the household details, from letters and people who knew Origen, not firsthand.
@@ -84,8 +85,3 @@ reading_card:
       32545-32565; alx.story.leonides-martyrdom, absent_detail
     reads_differently_today: alx.story.leonides-martyrdom, modern_contrast
 ---
-Serves F5-P (did belonging cost you - family, standing: it cost this
-family a father and its property) and F3-I (was it actually dangerous:
-episodic, real, and lethal). The restrained-zeal element also grounds
-the F6-E rash-martyrdom answer alongside Clement's censure. The unnamed
-mother is called out in absent_detail, not silently narrated.

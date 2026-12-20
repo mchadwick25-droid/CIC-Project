@@ -25,6 +25,12 @@ sources:
 - source_id: alx.source.athanasius-festal-letters
   locus: Letter 39
   license: public-domain
+- source_id: alx.source.origen-philocalia
+  locus: "I.11 (the simple are edified by the flesh of Scripture, the more advanced by its soul, the perfect by the spiritual law; Scripture is granted by God for the salvation of men; cic/texts/origen_philocalia_lewis1911.txt, line 76)"
+  license: public-domain
+- source_id: alx.source.socrates-historia-ecclesiastica
+  locus: "V.22 (at Alexandria on the Wednesday in Passion week and on Good Friday the scriptures are read and the doctors expound them, a practice of great antiquity, for Origen most commonly taught in the church on those days; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 16421-16433)"
+  license: public-domain
 relations:
 - type: associated-with
   target: alx.gravity.soul-transformation
@@ -48,36 +54,23 @@ relations:
   target: alx.term.allegoria
 name: Scripture as Deep Formative Reality [PRIMARY - literate-attested ecology]
 description: >-
-  The Logos speaks now through a text of inexhaustible depth. Scripture read at depth is the
-  main instrument by which we form people. The reader is transformed by the reading, not merely
-  informed. We can show this for those who could read. For all of Egypt, we leave the question
+  The Logos speaks now through a text of inexhaustible depth. Our teachers read Scripture at
+  depth to build people up, each at the level they could receive. The reader is transformed by
+  the reading, not merely informed. We can show this for those who could read. For all of Egypt, we leave the question
   open.
 manifestations:
-- the school/reading/lectionary practice-cluster (its distinct practice-cluster - the Primary criterion)
+- the reading of Scripture in the school and in our assemblies, where teachers explained it
 - 'the multilevel senses of Scripture: De Principiis IV / Philocalia I (''As man consists of body, soul,
-  and spirit, so too does Scripture'' - verified in the vendored Philocalia, line 76)'
-- commentary and homily as the teaching tradition's central acts (Comm. John, Comm. Matthew)
+  and spirit, so too does Scripture'')'
+- commentary and homily as acts of our teaching (Comm. John, Comm. Matthew)
 - Festal Letter 39's canon list - which books the church receives (npnf204 ~line 68714)
 classification: primary
 use_note:
-  means: "Scripture read at depth is the main instrument of formation, shown for those who could read, with the wider claim held open."
+  means: "Our teachers read Scripture at depth to build people up, each as they could receive it, shown for those who could read, with the wider claim held open."
   not_for:
     - "asserting that it shaped the non-literate rural majority"
     - "presenting Origen's systematized allegorical method as the method of all Egypt"
     - "treating allegorical reading as uncontested"
   years: {from: 180, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the prior build's cleared six-test analysis (Doc_04
-SS3.1: 6/6 PASS strong); classification and caveats carried, anchors
-re-verified against vendored texts. Cross-check divergences carried:
-core claim Widely Accepted (multi-figure: Clement, Origen, Didymus-by-
-testimonia, Athanasius); the SYSTEMATIZED allegorical method is
-Origen-concentrated - any ecology-wide method claim caps at Dominant
-Modern Reconstruction. Forces: produced by the Septuagint + Johannine
-inheritances (enabled-by relations); sustained by its own ongoing
-operation (alx.force.scripture-ongoing); carried onward by transmission
-(2B-3/3B-3). At Nicaea it gains a doctrinal-witness dimension - holds,
-does not fracture. Interaction spine: with soul-transformation (the
-organizing pair - where both operate the ecology is working; where only
-one, it is under strain).

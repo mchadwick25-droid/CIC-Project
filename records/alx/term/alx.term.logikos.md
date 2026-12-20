@@ -22,7 +22,13 @@ sources:
   locus: "I.5 (\"On Rational Natures\")"
   license: public-domain
 - source_id: alx.source.clement-stromateis
-  locus: "(the Logos-kinship register - not yet pinned to a specific chapter; flagged below)"
+  locus: "(the Logos-kinship register - not pinned to a specific chapter)"
+  license: public-domain
+- source_id: alx.source.clement-protrepticus
+  locus: "I (we the rational creatures of the Word of God, on whose account we date from the beginning; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 15273-15276)"
+  license: public-domain
+- source_id: alx.source.origen-de-principiis
+  locus: "I.6.1 (these subjects treated with great solicitude and caution, as investigation and discussion rather than fixed and certain decision; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 24234-24236); Prologue of Rufinus (Origen's books corrupted in numerous places by heretics and malevolent persons; lines 22326-22329)"
   license: public-domain
 retrieval:
   tier: 2
@@ -52,9 +58,7 @@ senses:
     being able to know God, something answers to the Word the way an eye answers to light. That much is
     close to the confessed center. One teacher extended it further, into a whole cosmology of rational
     natures, their descent, and their hoped-for restoration.
-  evidential: Clement carries the Logos-kinship register independent of any speculative cosmology;
-    Origen's De Principiis develops the wider rational-natures framework, whose continuity with later
-    condemned propositions is the same disputed question that runs through this whole cluster.
+  evidential: "Clement calls us the rational creatures of the Word, with no wider scheme of the world. Origen's De Principiis builds the wider view. He says he treats those things as inquiry and talk, not as fixed rulings. Later tellers, such as Rufinus, who put his book into Latin, say others spoiled his books in many places."
   personal: "A person could hold that they were made for God and able to know him. They did not have to settle Origen's further guesses about where rational natures came from or where they were headed."
   translational: "Isn't \"rational\" just IQ or skill at argument? This world meant kinship with the Word. To know God was a creature's native calling. Behind that core stood one teacher's bolder, contested cosmology of rational natures."
 quick_meaning: "Made for the Word and able to know God. A wider view built on this is contested, and so is whether it was one teacher's own."
@@ -66,25 +70,5 @@ use_note:
     - "presenting Origen's rational-natures cosmology as settled or shared by all Alexandrian teachers"
     - "treating the link to propositions his critics condemned as established"
   years: {from: 180, to: 254}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's richer lexicon (alexlex090, "Logikos / Rational Nature") at Mark's
-explicit direction to state the contest framing explicitly, as a draft, not a final version. The old
-record's citation of Chadwick (modern Origen scholarship) is omitted here since the new source registry
-carries only primary texts.
-
-CONTEST (stated, fully): whether Origen's rational-natures cosmology - the grades of rational beings,
-their descent, their hoped-for restoration - is his own settled framework or a later systematization
-pressed onto him is a named live scholarly debate (alx.contested.origen-positions) - part of the same
-theologically linked cluster as Nous, Apokatastasis, and Fall/Descent (the old system's own "four
-Origen-cluster CT terms," one Meaning contest). The 553 condemnation is OUT OF HORIZON and does not
-exist for this world's voice; the voice knows the unease, not a verdict.
-
-De Principiis I.5 is literally titled "On Rational Natures" (anf04, div
-id vi.v.ii.v, line 23916 - Book I per div vi.v.ii, chapter V); the
-Origen locus is "I.5". No specific Stromateis chapter discussing
-rational-nature-as-Logos-kinship can be confidently pinned down (checked
-"kinship", "akin to reason", "rational nature" - no clean hit in anf02);
-that locus is left flagged as vague rather than falsely precise, and
-citation_specificity is set to C to reflect what is actually verifiable
-pending a real Stromateis locus.

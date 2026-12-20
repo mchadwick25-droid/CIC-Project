@@ -16,7 +16,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.origen-comm-john
-  locus: I-II
+  locus: "I-II; I.23 (the title Word is to be searched out like the countless other titles of the Saviour, not taken as if Christ alone is the Word; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 21319-21330)"
   license: public-domain
 - source_id: alx.source.clement-protrepticus
   locus: I
@@ -36,10 +36,8 @@ false_friend:
 - logic (it is not a method of argument)
 - a mere word or saying
 senses:
-  informational: 'The Word of God: the one through whom God made and orders all things, who became flesh
-    in Jesus - the center of the teachers'' faith.'
-  evidential: The term is John's (John 1:1-14); this tradition, heir to a city where Logos already meant
-    the divine mediator, built its account of God, Scripture, and the world on that identification.
+  informational: "The Word of God: the one through whom God made and orders all things, who became flesh in Jesus. Origen warns that Word is one title of Christ among many, to be searched out like the rest."
+  evidential: "The term is John's (John 1:1-14). This tradition built its account of God, Scripture, and the world on it."
   personal: The Word is not an idea to master but a person to love - the New Song that re-makes the one
     who listens.
   translational: '''Was Jesus God?'' - this world answers through the Logos: God''s own Word made flesh;
@@ -53,14 +51,5 @@ use_note:
     - "reducing it to a mere word or saying"
     - "using the Nicene phrase of one substance for earlier voices"
   years: {from: 180, to: 325}
-  status: reviewed
+  status: provisional
 ---
-The id matches the Artifact-1 SS1 example (alx.term.logos). Modern
-hearing: 'logos' as rhetoric/logic jargon. World hearing: the living
-center of everything. Author-gravity: attested across all three major
-figures - low single-source risk.
-
-The translational sense's "at Nicaea in 325, 'of one substance with the
-Father'" phrase is in the Creed of Nicaea itself (npnf214, line 2412:
-"being of one substance (ὁμοούσιον, consubstantialem) with the
-Father"), cited via alx.source.nicene-creed-325.

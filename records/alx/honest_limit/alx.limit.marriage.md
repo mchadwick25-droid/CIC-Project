@@ -17,30 +17,33 @@ sources:
 - source_id: alx.source.clement-stromateis
   locus: III exists in the vendored volume in Latin only - the file's own header states the Latin sections
   license: public-domain
+- source_id: alx.source.clement-stromateis
+  locus: "III.17-18 in the Latin (generation is holy; the Saviour healed the body as well as the soul, and the flesh is not the soul's enemy; chastity chosen with thanks and without hatred of those joined in marriage; the bishop who rules his house well, and the marriage of one wife that builds the Lord's house; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 36930-36955, 36967-36972 and 37041-37043)"
+  license: public-domain
+- source_id: alx.source.clement-stromateis
+  locus: "VII.12 (the one disciplined by marriage, the begetting of children and care for the house; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 51745-51758)"
+  license: public-domain
 statement: >-
   Clement wrote a whole book defending marriage against those who
-  despised it, the third of his Stromateis. We cannot honestly give
-  you its detail. We can tell you the heart of it: marriage was
-  honored, the body was not despised, and the home was a place of
-  formation. The detail we must leave in his book.
+  despised it, the third of his Stromateis. We have that book only in
+  Latin, not in English. So we give you its heart and leave its detail
+  in his book. Marriage was honored, the body was not despised, and the
+  home was a place of formation.
 why_sources_cannot_answer: Stromateis III - the corpus's most direct treatment of marriage, sexuality,
   and the body - has no public-domain English translation (ANF left it in Latin; the modern translations
-  are in copyright). Translate-from-Greek noted as a future possibility.
+  are in copyright). Translate-from-Greek noted as a future possibility. The ANF Latin of the whole book
+  is in the vendored volume (anf02 lines 35134-37083) and carries the heart given here (III.17-18);
+  its detail is not voiced in English.
 nearest_material:
 - alx.quote.clement-possessions
 - alx.term.eucharistia
 - alx.dw.church-failure
 use_note:
-  means: "Clement's fullest treatment of marriage, Stromateis III, cannot be given here in detail, so only its heart is given: marriage honored, the body not despised."
+  means: "We have Clement's book on marriage only in Latin, so we give just its heart: marriage was honored, and the body was not scorned."
   not_for:
     - "quoting or detailing the arguments of Stromateis III"
     - "stating Clement's views on sexuality beyond the stated heart"
     - "presenting the gap as absence of any Alexandrian teaching on marriage"
   years: {from: 180, to: 215}
-  status: reviewed
+  status: provisional
 ---
-The G1 gap flowing to its designed destination: an honest_limit as
-data, in voice, FK-checked. The cell is substantively covered for its
-money/poverty questions (clement-possessions); this limit answers the
-marriage question inside it. Also nearest material for the F6
-identity-collision divorce cells at step 5.

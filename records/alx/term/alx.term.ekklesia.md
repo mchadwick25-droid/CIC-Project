@@ -19,7 +19,13 @@ sources:
   locus: "VII.5 (the Church as \"the assemblage of the elect\" made holy \"through knowledge\")"
   license: public-domain
 - source_id: alx.source.athanasius-festal-letters
-  locus: "(annual formation calendar)"
+  locus: "(annual formation calendar); Letter II.8 (the fast of forty days, the Paschal week and the seven weeks of Pentecost; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 65106-65120)"
+  license: public-domain
+- source_id: alx.source.clement-paidagogos
+  locus: "I.6 (His counsel is the salvation of men, and this has been called the church; the virgin mother, the Church, nurses her children with the Word; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 19319-19324, 19668-19676)"
+  license: public-domain
+- source_id: alx.source.origen-comm-matthew
+  locus: "XIII.30 (one named a brother who commits great sins is not rightly called a brother; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 36216-36228)"
   license: public-domain
 retrieval:
   tier: 1
@@ -40,14 +46,9 @@ false_friend:
 - a building where Christians meet
 - an organization with a membership roll
 senses:
-  informational: Ekklesia means the called-out assembly - people gathered because the Logos addressed
-    them and they answered, not an institution someone joined by registering. The community exists
-    because formation cannot happen alone.
-  evidential: 'Clement treats the community as where genuine knowledge actually develops, not merely
-    where it is announced: the Church is holy "through knowledge," and is "not now the place, but the
-    assemblage of the elect"; Athanasius''s Festal Letters show a bishop governing the whole community''s
-    shared formation life across a year, not just an organization''s calendar.'
-  personal: "A baptized person who never shared in the community's life belonged only in name. For Clement the church was no place, but the assemblage of the elect, made holy by knowledge."
+  informational: "Ekklesia means the called-out assembly. These are people gathered because the Logos addressed them and they answered. It is not an institution someone joined by registering. The Church is also a mother who calls her children to her and nurses them with the Word."
+  evidential: 'Clement calls the Church holy "through knowledge". He says it is "not now the place, but the assemblage of the elect". He also pictures the Church as a mother who nurses her children with the Word. Each year Athanasius''s Festal Letters call the whole community to one shared fast and feast, from the forty days to Pentecost.'
+  personal: "Bearing the name was not enough. Origen says that one named a brother who lives in grave sin is not rightly called a brother. For Clement the church was no place, but the assemblage of the elect, made holy by knowledge."
   translational: "Isn't the church basically a building, or a group with a list of members? This world meant something else: people actually gathered around the Logos, not a roll of names."
 quick_meaning: Not a building or a list of members. It is the assembly gathered around the Logos.
 distortion_risk: high
@@ -55,16 +56,7 @@ use_note:
   means: "Ekklesia meant the called-out assembly gathered around the Logos, not a building or a membership roll."
   not_for:
     - "describing the church as a building or an organization with members"
-    - "saying baptism alone settles belonging regardless of sharing the community's life"
+    - "saying that being named a brother settles belonging, whatever one's life"
   years: {from: 180, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's richer lexicon (alexlex043, "Church / Ekklesia") at Mark's direction, as
-a draft, not a final version.
-
-Stromateis VII.5 ("The Holy Soul a More Excellent Temple Than Any
-Edifice Built by Man") directly supports the evidential claim: "how
-shall we not with propriety call the Church holy, through knowledge...
-For it is not now the place, but the assemblage of the elect, that I
-call the Church." Sources and wording cite alx.source.clement-stromateis
-at VII.5.

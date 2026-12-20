@@ -48,8 +48,9 @@ text: >-
   out to the villages. He called together the elders and the teachers, with
   any of the people who wished to come, and sat with them for three days,
   morning to evening, examining the book argument by argument. He wrote
-  afterward that he loved Nepos - his faith, his hard work in the Scriptures,
-  his psalms - 'but the truth should be loved and honored most of all.' He
+  afterward that he loved Nepos for his faith, his hard work in the Scriptures
+  and his psalms. Even so, he wrote, 'the truth should be loved and honored
+  most of all.' He
   wrote that he rejoiced in the brethren's constancy, sincerity, and
   willingness to reconsider, as they weighed the arguments together, point
   by point. The leader of the other side, Coracion, was persuaded, and said
@@ -58,7 +59,7 @@ text: >-
 telling: "The village churches near Arsinoe loved a bishop named Nepos. He had written a book against the allegorists. The promises in Scripture, he said, meant a thousand-year kingdom of plenty on this earth, plainly read. Nepos had died, and his book now ruled whole congregations. We know his book only from the bishop who answered it.\n\nOur bishop Dionysius went out to the villages. He told the story himself, in his book On the Promises, and Eusebius later quoted it. He called together the elders and the teachers, and any of the people who wished to come. For three days, from morning to evening, he sat with them and examined the book, argument by argument.\n\nHe wrote afterward that he loved Nepos for his faith, his hard work in the Scriptures and his psalms. Even so, he wrote, \"the truth should be loved and honored most of all.\" He rejoiced in the constancy and sincerity of the believers, and in their willingness to reconsider as they weighed the arguments together.\n\nAt the end, Coracion, the leader of the other side, was persuaded. He said so in front of everyone. Some of the other believers, the account says, were glad at the spirit of agreement all had shown."
 absent_detail: The arguments exchanged across the three days are summarized by Dionysius, not transcribed;
   we hear the villagers' own voices only in his report of their patience and honesty. Nepos's book itself
-  is lost - it is known only through the man who refuted it, and a telling should say so.
+  we know only through the man who refuted it, and a telling should say so.
 modern_contrast: >
   A modern reader may hear three days of a bishop examining a beloved local
   teacher's book as either an inquisition (a trial aimed at punishing dissent)
@@ -74,7 +75,7 @@ use_note:
     - "reporting the arguments exchanged, which we have only in Dionysius's summary"
     - "describing Nepos's book or the villagers' own words as if we still had them"
   years: {from: 248, to: 265}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: Dionysius, bishop of Alexandria, recalls a visit to the Arsinoite villages; Eusebius quotes
     him.
@@ -83,7 +84,7 @@ reading_card:
     text: "McGiffert, the NPNF editor, calls it 'a decided victory for Dionysius'. Yet belief in the thousand years held on in far parts of Egypt for generations."
     confidence: Contested
   contributes: "It shows disputed belief met by patient argument, not decree."
-  whose_view: Only Dionysius's side survives; Nepos's book is lost.
+  whose_view: We hear only Dionysius; Nepos's book we know through him.
   open: He says the teaching caused 'schisms and apostasies of entire churches'; the harmony was won from
     a real split.
   reads_differently_today: "Neither a trial to punish dissent nor an agreement to stay divided: authority worked through argument toward a truth held in common again."
@@ -98,25 +99,3 @@ reading_card:
     open: alx.source.eusebius-historia-ecclesiastica, HE VII.24.6, npnf201 lines 41336-41345
     reads_differently_today: alx.story.arsinoite-conference, modern_contrast
 ---
-Serves three cells honestly: F1-E (how disputed belief was actually
-decided - by patient open argument, here), F4-T (the end-times cell:
-this world read the promises spiritually against chiliasm), F6-I (what
-troubled them, handled inside the household). Companion records:
-alx.quote.dionysius-nepos, alx.contested.allegory-from-within.
-
-The sources locus (VII.24, npnf201 lines 41290-41382) covers Nepos's
-identification and the Refutation of Allegorists material (41290-41320)
-as well as the conference narrative itself ("three successive days,"
-line 41358; Dionysius's rejoicing, line 41361; Coracion named, line
-41375). The vendored HE VII.24.8-9 has Dionysius's own stated rejoicing
-(§8) directed at "the constancy, sincerity, docility, and intelligence of
-the brethren... as we considered in order and with moderation the
-questions and the difficulties and the points of agreement" - i.e. over
-the manner of the three days' arguing, which comes before Coracion's
-recantation, not after. The satisfaction at the harmonious final outcome
-("the spirit of conciliation and harmony which all had manifested") is
-attributed in §9 to "some of the other brethren," not claimed by
-Dionysius for himself. The text keeps Dionysius's own rejoicing over the
-brethren's manner during the examining, placed before Coracion's
-recantation, with the satisfaction at the outcome attributed to "some of
-the other brethren" per the vendored text.

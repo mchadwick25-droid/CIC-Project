@@ -21,6 +21,9 @@ sources:
 - source_id: alx.source.clement-stromateis
   locus: I, VI, VII
   license: public-domain
+- source_id: alx.source.eusebius-historia-ecclesiastica
+  locus: "VI.3 (later tellers say of Origen that his manner of life was as his doctrine, and his doctrine as his life, and that the catechetical school was entrusted to him alone by Demetrius, who presided over the church; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 32779-32786, 32796-32798)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -41,9 +44,9 @@ false_friend:
 - a credentialed expert who transmits information
 - an appointed office, like a modern faculty position
 senses:
-  informational: The question asked of a teacher here is not who appointed them, but what they have
-    become - whether the community can see, in how they live, that formation has genuinely done its
-    work in them. That visible wisdom is the whole ground of their authority.
+  informational: The question asked of a teacher here was not only who appointed them, but what they
+    had become. The community looked to see, in how they lived, whether formation had done its work in
+    them. That visible wisdom was the ground of their authority.
   evidential: Gregory Thaumaturgus describes, from the student's own side, what a genuine teacher gave
     him - not opinions to memorize but a way of perceiving; Clement's account of the mature believer as
     teacher rests on the same visible-wisdom ground.
@@ -52,16 +55,11 @@ senses:
 quick_meaning: A teacher whose authority rests on visible wisdom, not a title.
 distortion_risk: high
 use_note:
-  means: "A didaskalos was a teacher whose authority rested on the wisdom the community could see in them, not on appointment or title."
+  means: "A didaskalos was a teacher whose authority rested on the wisdom the community could see in them, not on appointment or title alone."
   not_for:
-    - "describing a teacher as a credentialed expert or an appointed officeholder"
+    - "describing a teacher's authority as resting on credentials or appointment alone"
     - "claiming the teacher outranked the bishop"
     - "asserting a chartered school behind the title"
   years: {from: 180, to: 238}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's richer lexicon (alexlex029, "Teacher / Didaskalos") at Mark's direction,
-as a draft, not a final version. The old record notes that the Alexandrian catechetical school's exact
-institutional form (a chartered school with continuous succession, versus a looser teaching tradition
-later formalized by Eusebius) is itself disputed among historians - that institutional question is left
-for its own governed entry, not yet imported, rather than asserted here.

@@ -53,7 +53,7 @@ senses:
     from this; their only cause, he said, is the rejection of better things.
   evidential: Clement said whatever goes against right reason, the Word, is sin. Athanasius said the soul
     sins by rejecting better things and turning from the way to God.
-  personal: "A soul turned from God still desired things. But it wanted pleasure, power, or approval instead of the good that could truly satisfy it."
+  personal: "A soul turned from God still desired things. But it wanted bodily pleasures instead of the good that could truly satisfy it."
   translational: "Isn't sin just breaking God's rules? Athanasius said that if it were only a wrong deed, repentance would be enough. But turning from God brought corruption and death on us. The Word paid the debt of death for all. Clement called him the physician of the sick soul, and also our judge."
 quick_meaning: "The soul turned from God toward lesser goods. It brought corruption and death, not only a broken rule."
 distortion_risk: high

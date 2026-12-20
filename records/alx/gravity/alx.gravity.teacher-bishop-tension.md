@@ -52,8 +52,8 @@ description: >-
   alongside the bishops. Didymus taught alongside Athanasius.
 manifestations:
 - the school head and the bishop as distinct standing offices across four generations
-- the Origen-Demetrius rupture as the tension's acute expression (illustration, NOT foundation - Eusebius
-  screen)
+- the break between Origen and Demetrius, as later tellers tell it, an example of the tension and not
+  its root
 - Athanasius and Didymus holding the two kinds of authority simultaneously in the late horizon
 classification: tensional
 use_note:

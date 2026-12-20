@@ -18,6 +18,9 @@ sources:
 - source_id: alx.source.athanasius-de-incarnatione
   locus: "On the Incarnation of the Word, sec. 29 (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 17442-17450)"
   license: public-domain
+- source_id: alx.source.athanasius-de-incarnatione
+  locus: "On the Incarnation of the Word, sec. 27.4 (death, conquered on the Cross, is bound hand and foot like a defeated tyrant and trampled by all who pass by; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 17381-17391)"
+  license: public-domain
 text: >-
   Now if by the sign of the Cross, and by faith in Christ, death is trampled down, it must be evident before the tribunal of truth that it is none other than Christ Himself that has displayed trophies and triumphs over death, and made him lose all his strength. And if, while previously death was strong, and for that reason terrible, now after the sojourn of the Saviour and the death and Resurrection of His body it is despised, it must be evident that death has been brought to nought and conquered by the very Christ that ascended the Cross.
 modern_rendering: >-
@@ -32,7 +35,7 @@ modern_rendering: >-
 speaker_or_author: Athanasius of Alexandria, On the Incarnation sec. 29
 license: verbatim
 modern_lens_note: >-
-  The argument is EVIDENTIAL, not devotional: Athanasius points at something he thinks anyone can check - that the Christians around him no longer behave as though death were terrible - and reasons back from the observed effect to its cause. 'Trophies and triumphs' is Roman triumph-procession language, a victorious general parading a defeated enemy through the streets. And the resurrection here is not a corpse restarted; it is death itself losing its strength, with the body carried through rather than left behind.
+  The argument is EVIDENTIAL, not devotional. Athanasius points at something he thinks anyone can check: the Christians around him no longer act as though death were terrible. He reasons back from that effect to its cause. 'Trophies and triumphs' is victory language. Just before, he pictures death as a beaten tyrant, bound hand and foot, mocked by all who pass by. And the resurrection here is not a corpse restarted. It is death itself losing its strength, with the body carried through rather than left behind.
 retrieval:
   tier: 1
   retrieve_when:
@@ -51,7 +54,7 @@ use_note:
     - "a claim that resurrection here means only a corpse brought back to life"
     - "Origen's argument from the disciples' sincerity"
   years: {from: 296, to: 373}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: "Athanasius, in On the Incarnation of the Word, dated by its editor in or shortly before 318, exact year uncertain."
   source_says: Martyrs and believers now scorn death. As daylight shows the sun has risen, this shows
@@ -62,8 +65,7 @@ reading_card:
   contributes: It shows resurrection as death itself losing its strength.
   whose_view: Athanasius's own argument; his doctrinal voice may not show ordinary believers' formation.
   open: That Christians no longer feared death is his observation, not a checkable fact.
-  reads_differently_today: 'This argues from evidence, not devotion: people no longer fear death, so something
-    caused it. ''Trophies and triumphs'' is the language of a Roman victory parade.'
+  reads_differently_today: 'This argues from evidence, not devotion. People no longer fear death, so something caused it. ''Trophies and triumphs'' is victory talk: death is a tyrant, bound and mocked.'
   sources:
     setting: alx.source.athanasius-de-incarnatione, work field; the editor's date, npnf204 lines 12082-12092
     source_says: alx.source.athanasius-de-incarnatione, On the Incarnation §§28-29, npnf204 lines 17405-17460
@@ -72,11 +74,5 @@ reading_card:
     whose_view: Build/worlds/alx/Doc_02_Source_Ecology.md §3.3; Doc_05_Ecological_Reconstruction.md §7
       construction note
     open: alx.quote.athanasius-death-trampled-down, use_note.not_for
-    reads_differently_today: alx.quote.athanasius-death-trampled-down, modern_lens_note
+    reads_differently_today: alx.quote.athanasius-death-trampled-down, modern_lens_note; On the Incarnation §27.4 (death bound hand and foot like a defeated tyrant), npnf204 lines 17381-17391
 ---
-Opened for F1-T, served by alx.term.anastasis alone, which cites de Incarnatione 8-10 and
-20-32 for the term and could not show it in use.
-
-Chosen from that range because sec. 29 is where the word does work rather than gets defined: death
-"brought to nought" is the term's whole content, and the sentence holds cross and resurrection in one
-clause, which is what the term record says the world meant by it.

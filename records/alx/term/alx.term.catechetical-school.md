@@ -19,7 +19,7 @@ confidence:
     resolving it, per the old system's own governed-contest treatment.
 sources:
 - source_id: alx.source.eusebius-historia-ecclesiastica
-  locus: V-VI
+  locus: V-VI; V.10 (a school of sacred learning established in ancient times, "as we have been informed", and "They say" of Pantaenus; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 28561-28578)
   license: public-domain
 - source_id: alx.source.clement-stromateis
   locus: "(whole)"
@@ -28,13 +28,13 @@ sources:
   locus: "(whole)"
   license: public-domain
 - source_id: alx.source.socrates-historia-ecclesiastica
-  locus: IV.25
+  locus: IV.25 (Didymus praised for his learning and as a bulwark of the faith, with no word of a school; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 13797-13850)
   license: public-domain
 - source_id: alx.source.palladius-lausiac-history
-  locus: "IV"
+  locus: "IV (Didymus the blind author, who interpreted the Old and New Testament; cic/texts/palladius_lausiac-history_clarke1918.txt, line 211)"
   license: public-domain
 - source_id: alx.source.jerome-de-viris
-  locus: "109"
+  locus: "109; also 38, 54 and 69 (Clement led the school after Pantaenus; Origen made Heraclas his assistant in the school for catechetes; Dionysius had charge of the catechetical school under Heraclas; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 40245-40252, 40538-40543, 40838-40844; 109 at lines 41448-41466 names no school)"
   license: public-domain
 retrieval:
   tier: 2
@@ -55,19 +55,8 @@ false_friend:
 - a settled historical institution, like an ancient university with a founding date
 - an official position with named, dated office-holders
 senses:
-  informational: The community remembered a line of teachers - Pantaenus, Clement, Origen, on to Didymus
-    - and valued that handing-on enough to keep the names. Whether a formal institution with an office
-    and a succession stood behind that memory was not a question the community itself stopped to settle.
-  evidential: 'Eusebius, writing generations later, is the main source for an institutional succession and
-    carries real risk of over-reading his own sources; Clement and Gregory Thaumaturgus attest the
-    teaching relationship itself, independent of any institutional claim. Didymus''s own place in the
-    line is not attested in Eusebius''s vendored text itself - every "Didymus" occurrence in the vendored
-    npnf201 is either inside the volume''s editorial apparatus (McGiffert''s own notes, or Jerome quoted
-    within the Prolegomena''s testimonia section - npnf201 line 5785 is Jerome''s own words quoted there,
-    not McGiffert''s commentary, but either way it is front-matter apparatus, not Eusebius''s own History
-    text), not ancient History text itself, or refers to a different Didymus, the addressee of
-    Dionysius''s letters at HE VII.11/VII.20; Didymus is instead attested here by Socrates, HE IV.25,
-    Palladius, Lausiac History ch. IV, and Jerome, De Viris Illustribus 109.'
+  informational: "The community remembered a line of teachers. It ran from Pantaenus to Clement and Origen, then to Heraclas and Dionysius. The community valued that handing-on enough to keep the names. Was there a formal school, with an office and a line of heads, behind that memory? The community did not stop to settle that."
+  evidential: "Eusebius wrote generations later. He is the main witness for a line of heads, and for its start he leans on what he was told. Clement and Gregory Thaumaturgus show the bond of teacher and student itself, apart from any claim about a school. Eusebius does not place Didymus in the line. Socrates, Palladius and Jerome praise Didymus for his learning. None of the three names him head of the school."
   personal: "A student who found a teacher with visible wisdom, and read Scripture beside that teacher, was truly being taught. This held whatever the answer to the question of a formal school."
   translational: "Wasn't the \"Catechetical School\" a real university, with a founding date and a faculty? The sources show less. They show teachers, students, and a remembered line of names. Whether a formal school stood behind them is still argued."
 quick_meaning: Real teachers and real students. That it was a formal school rests almost entirely on Eusebius.
@@ -79,9 +68,5 @@ use_note:
     - "naming continuous, dated office-holders of the school"
     - "taking Eusebius's tidy succession as established, or reading Eusebius as vouching for Didymus's place in it"
   years: {from: 180, to: 398}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's richer lexicon (alexlex059, "Catechetical School / Didaskaleion").
-The old record's citation of a modern secondary
-scholarly source ("The Alexandrian Church: People and Institutions") is omitted here since the new
-source registry carries only primary texts.

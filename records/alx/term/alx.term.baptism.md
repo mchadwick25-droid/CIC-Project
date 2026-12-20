@@ -18,6 +18,15 @@ sources:
 - source_id: alx.source.clement-paidagogos
   locus: I.6-7
   license: public-domain
+- source_id: alx.source.clement-stromateis
+  locus: "II.9 (quoting the Shepherd: they gave the seal, descended into the water and again ascended, alive; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 32907-32911)"
+  license: public-domain
+- source_id: alx.source.origen-comm-romans
+  locus: "V, on Rom. 6:3-4 (the apostle handed on the power and meaning of the mysteries, not only their type; those baptized are baptized into Christ's death and buried with him; cic/texts/origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836.txt, lines 23435-23443)"
+  license: public-domain
+- source_id: alx.source.origen-comm-john
+  locus: "VI.17 (the washing with water is symbolic of the soul's cleansing, yet no less in itself a gift to one who yields to the power of the Trinity's invocation; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 26129-26136)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -33,18 +42,10 @@ false_friend:
 - a public statement of a private decision already made
 - an empty ritual that only symbolizes something
 senses:
-  informational: The name given to baptism - photismos, illumination - is the same word used for the
-    nous being opened. The body goes under the water and the breath stops; the body is lifted out and
-    breathes again. That bodily crossing is the soul's real sharing in Christ's death and resurrection,
-    not a picture of it.
-  evidential: 'Clement calls baptism the washing that opens the soul to what follows (Paed. I.6: "Being
-    baptized, we are illuminated; illuminated, we become sons; being made sons, we are made perfect;
-    being made perfect, we are made immortal"). There is no Athanasius attribution here - De Incarnatione
-    contains zero occurrences of "bapti*" anywhere in the vendored work; no Athanasius locus connecting
-    baptism to Christ''s victory over death was found in the vendored corpus, so this claim rests on
-    Clement alone.'
+  informational: "The name given to baptism is illumination. Clement repeats the Shepherd's word that the seal was given by going down into the water and coming up again, alive. He says it sheds light around the mind and frees the eye of the spirit to see God. Origen calls the water a sign of the soul's cleansing. Yet he says it is no less a gift in itself to one who yields to the power of calling on the Trinity. He also says the apostle taught the power of the rite, and not only its type."
+  evidential: 'Clement names it grace, illumination and washing. In Paed. I.6 he says: "Being baptized, we are illuminated; illuminated, we become sons; being made sons, we are made perfect; being made perfect, we are made immortal." Origen says we are baptized into Christ''s death and buried with him.'
   personal: "Clement said that at regeneration we are illuminated, which is to know God. He held that nothing was lacking to that faith, though its end waited for the resurrection."
-  translational: "Isn't baptism just a ceremony that marks a faith someone already has? This world meant something that happened. It was not only announced. It was a real change in the body and the soul together."
+  translational: "Isn't baptism just a ceremony that marks a faith someone already has? This world meant something that happened. It was not only announced. Clement says our characters are not the same as they were before our washing."
 quick_meaning: "Not a ceremony marking a choice. A real crossing, in the body, into the new life."
 distortion_risk: high
 use_note:
@@ -53,5 +54,5 @@ use_note:
     - "describing it as a public statement of a private decision or as an empty symbol"
     - "attributing this account to Athanasius, who is not cited for it"
   years: {from: 180, to: 215}
-  status: reviewed
+  status: provisional
 ---

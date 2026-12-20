@@ -20,6 +20,12 @@ sources:
 - source_id: alx.source.athanasius-de-incarnatione
   locus: 27-32 (death's defeat shown in the martyrs)
   license: public-domain
+- source_id: alx.source.origen-contra-celsum
+  locus: "I.31 (the disciples were not afraid to endure the same sufferings with their Master and devoted themselves to a life of danger; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 37299-37308); II.39 and II.45 (their weakness from cowardly fear, then courage before the Jews and death for the doctrine of Jesus; lines 40855-40860, 41033-41039)"
+  license: public-domain
+- source_id: alx.source.origen-comm-john
+  locus: "II.28 (every one who bears witness to the truth may be called a witness (martyr), and the name is kept for those who shed their blood; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 24181-24187)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when: []
@@ -39,11 +45,11 @@ text: >-
   means witness first), and by what we believed the risen one was
   still doing in our own streets.
 positions:
-- The apostles saw what they told. They died for it, and they gained nothing from it.
+- The apostles saw what they told. They faced danger and death for it.
 - the church's own fearlessness before death is treated as an ongoing sign
 - The argument is public. It was made to a hostile critic. It was not whispered among believers.
 tensions:
-- ancient standards of testimony vs modern evidential expectations - the gap is stated, not hidden
+- ancient standards of testimony vs later, stricter tests - the gap is stated, not hidden
 - 'Origen''s argument is apologetic literature: its force was contested by its first target and remains
   contestable'
 relations:
@@ -56,7 +62,5 @@ use_note:
     - "a claim that the argument settled the matter, when its first target, Celsus, contested it"
     - "Origen's own wording"
   years: {from: 248, to: 373}
-  status: reviewed
+  status: provisional
 ---
-The evidential Center cell: the world's own kind of evidence, honestly
-distinguished from modern kinds.

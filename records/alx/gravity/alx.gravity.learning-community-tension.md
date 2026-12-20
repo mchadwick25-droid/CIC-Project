@@ -19,6 +19,15 @@ sources:
 - source_id: alx.source.athanasius-festal-letters
   locus: the annual letters as whole-church pedagogy
   license: public-domain
+- source_id: alx.source.clement-stromateis
+  locus: "IV.15 (knowledge is not in all, being communicated to few; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 39233-39238)"
+  license: public-domain
+- source_id: alx.source.clement-stromateis
+  locus: "I.1 (if knowledge belong not to all, yet written compositions are for the many; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 27294-27295)"
+  license: public-domain
+- source_id: alx.source.clement-paidagogos
+  locus: "I.6 (some dare call themselves perfect and gnostics, while Paul owned he was not yet perfect; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 19907-19911)"
+  license: public-domain
 relations:
 - type: associated-with
   target: alx.force.teacher-bishop-ongoing
@@ -32,10 +41,10 @@ relations:
 name: Learning-Community (School-Breadth) Tension [TENSIONAL]
 description: 'One pole is the depth-formation the school could give the few. The other is the breadth-formation owed to the whole worshipping community. The poles are separated by population. Both are real. Neither is given up. We held the tension ourselves. What we have makes it hard to see from the community side. The school side is well told. The community side is thin.'
 manifestations:
-- Clement's true-gnostic ideal against the Gnostic elite-knowing it refuses (knowledge for all, not a
-  secret few)
+- Clement's true gnostic set against those who boast they are perfect and gnostics; he says knowledge
+  is not in all but given to few, yet his writings are for the many
 - 'the two formation channels: school (teacher-student depth) and whole-community (baptism, Eucharist,
-  the calendar - no literacy required)'
+  the calendar)'
 - the Festal Letters as the bishop's whole-community formation instrument
 classification: tensional
 use_note:
@@ -45,10 +54,5 @@ use_note:
     - "resolving the tension toward either pole"
     - "treating the school's depth-formation as the whole community's"
   years: {from: 180, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from Doc_04 SS3.6 T2. The community pole's interior is
-Inferential-Thin BY STRUCTURE (the stratum bias), so this record's
-formation_confidence takes the conservative DMR reading; the tension's
-school-side attestation is Widely Accepted. Post-Nicene tilt toward the
-community-breadth/office pole (post-nicene-authority-shift).

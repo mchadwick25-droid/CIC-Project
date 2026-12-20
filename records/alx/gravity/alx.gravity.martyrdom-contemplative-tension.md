@@ -22,6 +22,18 @@ sources:
 - source_id: alx.source.dionysius-extant-fragments
   locus: the Decian-era letters
   license: public-domain
+- source_id: alx.source.clement-stromateis
+  locus: "IV.4 (if confession to God is martyrdom, each soul which has lived purely in the knowledge of God is a witness both by life and word; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 37788-37792)"
+  license: public-domain
+- source_id: alx.source.eusebius-historia-ecclesiastica
+  locus: "VI.39.5 (what Origen endured under Decius: bonds, bodily tortures, the iron collar and the dungeon; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 37486-37491)"
+  license: public-domain
+- source_id: alx.source.eusebius-historia-ecclesiastica
+  locus: "VI.5.1 and VI.41.7, 15, 19 (Potamiaena, blooming in body and mind; the old virgin Apollonia; Julian, lame with gout; Dioscorus, a boy about fifteen; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 32954-32961, 37877-37880, 37976-37980, 38034-38040)"
+  license: public-domain
+- source_id: alx.source.athanasius-vita-antonii
+  locus: "46-47 (Antony longed to suffer martyrdom under Maximinus, then withdrew to his cell and was daily a martyr to his conscience; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 32366-32401)"
+  license: public-domain
 relations:
 - type: associated-with
   target: alx.force.persecution
@@ -35,11 +47,11 @@ relations:
   target: alx.story.potamiaena
 name: Martyrdom-as-Formation vs Contemplative-Ascent-as-Formation [TENSIONAL]
 description: |-
-  Two pictures of the fully formed life compete. One is the martyr's witness unto death. The other is the soul's long contemplative climb. They belonged to different practices and different groups of people.
+  Two pictures of the fully formed life compete. One is the martyr's witness unto death. The other is the soul's long contemplative climb. Yet the two could meet. Clement said that a soul which has lived purely in the knowledge of God is a witness by life and word. Origen taught the climb, and later tellers say he bore chains and tortures under Decius.
 
-  Martyrdom is the one confirmed way of formation that did not stop at the literate. It reached everyone. But we know its inner life only from saints' lives and martyr accounts. So what we know of it is inferred and thin.
+  Martyrdom did not stop at the learned. Later tellers name among our martyrs a young woman, an old virgin, a man lame with gout, and a boy of fifteen. But we know its inner life only from saints' lives and martyr accounts. So what we know of it is inferred and thin.
 
-  Once toleration came in 311 and 313, the martyr pole faded into memory.
+  After toleration came in 311 and 313, the martyrs lived on in our memory. Antony had longed to be a martyr. Afterward, in his cell, he was daily a martyr to his conscience.
 manifestations:
 - Leonides's martyrdom and the young Origen restrained from joining him (HE VI.1-2 - story lead)
 - Origen's imprisonment and torture under Decius (HE VI.39)
@@ -52,9 +64,5 @@ use_note:
     - "narrating martyrs' inner life as known beyond what saints' lives and martyr accounts tell"
     - "describing martyrs and contemplatives as the same people practicing one path"
   years: {from: 202, to: 313}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from Doc_04 SS3.6 T4. The martyr pole's cross-stratum reach
-is this world's one gravity-level bridge past the literate sources; its
-interior thinness is stated, not filled (Article-20-shaped discipline
-carries into the new build as spec principle 8 honesty).
