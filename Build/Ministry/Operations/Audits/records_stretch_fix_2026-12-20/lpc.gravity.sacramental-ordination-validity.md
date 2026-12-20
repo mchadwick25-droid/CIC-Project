@@ -31,3 +31,18 @@ Taken from Doc_04 §3 (Candidate 6), with the 2B-1 asymmetry independently re-ve
 - "Cyprian reasons about both questions in the same way" (rebaptism and the failed member) and the closing paragraph on how the link "runs one way only" are build synthesis with no locus in this record. The reader did not grade them faulty; left as they are.
 - "Unlike conciliar authority, it is not thin" compares with another record; left.
 - Unchanged paragraphs were rewrapped in the folded description block; their words are the same.
+
+## Round 1 review fixes
+Review: lpc_stretch_fix_review_round1_part1_2026-12-20.md.
+
+- Finding 5 (non-blocking, guard could deny a break the sources report). Applied as worded.
+  - use_note.not_for. OLD: "a claim that the disagreement broke communion". NEW: "a claim that Cyprian or Augustine put the other side outside communion".
+  - Passage: anf05 lines 40038-40053, Epistle LXXIV section 25 (Firmilian), on Stephen: "breaking peace with each one of them in various kinds of discord ... at another time with you who are in the south ... so that not only peace and communion, but also a shelter and entertainment, were denied to them when they came". Cyprian's own side: anf05 56869-56871 (256 preface), "nor rejecting any one from the right of communion". Augustine's: npnf104 11599-11601.
+- Ruling 6 ("Cyprian reasons about both questions in the same way": fair but unanchored). Applied by adding the locus; the sentence was left as it is, since the ruling finds it fair and COMMON.md says to leave fair sentences unchanged. The reviewer's optional rewording was not used.
+  - sources: added lpc.source.cyprian-epistles, locus "Epistle LXXI SS2, clergy who rebelled after Catholic ordination and clergy ordained among heretics are both to be received back to communicate as laymen -- verified directly against ... lines 38353-38366", in this record's existing style.
+  - Passage: anf05 lines 38353-38364, Epistle LXXI section 2: "if, again, any presbyters or deacons, who either have been before ordained in the Catholic Church, and have subsequently stood forth as traitors and rebels against the Church, or who have been promoted among the heretics by a profane ordination ... that these also be received when they return, on this condition, that they communicate as laymen".
+- Ruling 7 (closing "runs one way only" paragraph): for the lead; left as it is, per the task message.
+- Ruling 8 (stretch: comparison with another concern). Applied.
+  - description. OLD: "Augustine's On Baptism argues it through seven books. Unlike conciliar authority, it is not thin. Two separate bishops argue it at length, more than a century apart." NEW: "Augustine's On Baptism argues it through seven books. Two separate bishops argue it at length, more than a century apart."
+  - Passage: none compares this concern with conciliar authority.
+- Gates: records lpc PASS; regate lpc PASS. Front matter parses. Body empty. No confidence mark changed.

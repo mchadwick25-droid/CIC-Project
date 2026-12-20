@@ -30,3 +30,11 @@ Grounded directly in On Baptism II.3.4 and Cyprian, Epistle 73, SS9 -- both veri
 
 ## 6. Not settled
 None.
+
+## Round 1 review fixes
+
+Review: lpc_stretch_fix_review_round1_part2_2026-12-20.md.
+
+- F7 (non-blocking), applied as worded, in `positions[1]` and `text`, inserted right after "Custom without truth, he wrote, is only the old age of error.": "Augustine agreed that truth comes before custom. But he held that the custom Cyprian opposed had truth on its side." Class: one-sided summary.
+  - Passage: cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, On Baptism IV.5.8, lines 12115-12118, after quoting Cyprian against custom: "This is clearly true, since reason and truth are to be preferred to custom. But when truth supports custom, nothing should be more strongly maintained."; On Baptism V.23, line 13141: "but the custom, which is opposed to Cyprian, may be supposed to have had its origin in apostolic tradition".
+  - New source entry: Book IV, Chapter 5, SS8 and Book V, Chapter 23, lines 12115-12118 and 13141.

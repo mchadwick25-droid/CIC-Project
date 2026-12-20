@@ -31,3 +31,8 @@ structural sub-claim's Contested level is what held_against records.
 ## Not settled
 - `held_against[1]` has a doubled name ("Malki Malki 2024"); a typo in a field outside this pass, left.
 - The Synod of 410 canon on the son of the covenant (see Held claims) bears on this contest and may deserve a line if the lead wants it.
+
+## Round 1 review fixes
+- Finding 12 (non-blocking). `held_against[0]` OLD: "only existence, vowed celibacy, and the discipline of fasting, watching and prayer are solidly evidenced" NEW: "only existence, vowed celibacy, the warning given before baptism, and the discipline of fasting, watching and prayer are solidly evidenced". `claim` OLD: "It had a rule, an enclosure and ranks within it." NEW: "It had a written rule of an order, an enclosure and ranks within it." Passage: cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 57 (Dem. VII.20): "the preachers of the Church, to warn all (who are in) the covenant of God before baptism". `sources`: added syr.source.aphrahat-demonstrations-hallock with that locus, worded as in the revised syr.gravity.covenant-life. Applied as worded.
+- Ruling, "Malki Malki 2024": typo fixed to "Malki 2024" in `held_against[1]`.
+- Ruling on the 410 canon about the son of the covenant: for the lead. Not added.

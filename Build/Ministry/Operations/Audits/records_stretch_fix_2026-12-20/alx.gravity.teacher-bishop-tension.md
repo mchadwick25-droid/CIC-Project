@@ -30,3 +30,18 @@ particulars (DMR/HIGH-risk, retained as illustration only).
 
 ## Not settled
 - "The two stood apart through all our years" and "never made one" were left as the gravity's own frame. Eusebius VI.3.8 shows the bishop entrusting the school, and the revised alx.dw.councils tells that Dionysius led the school before becoming bishop. These do not plainly contradict "two authorities", but the project lead may want the frame tested.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/alx_stretch_fix_review_round1_2026-12-20.md. Each passage below was opened and read at the lines given before the change was made.
+
+### Ruling R11 (stretch): applied in other words
+- `description`. OLD: "Two real authorities, never made one. ... The two stood apart through all our years. Pantaenus and Clement taught alongside the episcopate." NEW: "Two real kinds of authority, held in two offices. ... Twice a head of the school later became bishop: Heraclas, then Dionysius. Pantaenus and Clement taught alongside the bishops." Class: stretch (a "never" and "through all our years" the passages do not bear). Passages: Eusebius VI.3.8, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 32796-32797, "the catechetical school had been entrusted to him alone by Demetrius"; VI.26, lines 36333-36339, Origen left "the charge of the catechetical school in that city to Heraclas" and "Demetrius ... died ... and Heraclas succeeded him"; VI.29.4, lines 36553-36559, "Heraclas, having received the episcopal office after Demetrius, was succeeded in the charge of the catechetical school by Dionysius"; VI.35, lines 37078-37080, "Dionysius received the episcopate of the churches of Alexandria". I left out the reviewer's "the bishop gave the school its head": the passages show this once (Demetrius to Origen), and the record already says so; Heraclas was given the school by Origen. "the episcopate" became "the bishops" for the readability gate (FRE was 58.5). New `sources` entry for VI.26, VI.29.4 and VI.35.
+- `use_note.means`. OLD: "The teacher known for learning and the bishop who holds the office handed down are two real authorities that were never made one." NEW: "Teacher and bishop held two real kinds of authority, learning and the office handed down, and one man could hold each in turn." (reworded from the reviewer's for the readability gate).
+
+### Confidence
+None changed.
+
+### Removed body
+No body text.

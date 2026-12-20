@@ -33,3 +33,15 @@ Taken from Doc_04 §3 (Candidate 1), cross-checked against Doc_04 §4's own Clas
 ## Not settled
 - "The Vandal invasion and the siege of Hippo": Letter CCXXVIII speaks of barbarians and sieges of towns but does not name the Vandals or Hippo's siege. Those names rest on the linked force record lpc.force.vandal-invasion-siege-of-hippo, not on a passage read here. Left in place as not flagged.
 - Unchanged paragraphs were rewrapped in the folded description block; their words are the same.
+
+## Round 1 review fixes
+Review: lpc_stretch_fix_review_round1_part1_2026-12-20.md.
+
+- Finding 3 (blocking, stretch: a phase-one fact spoken for the whole span, contradicted for 391-430). Applied as worded.
+  - description. OLD: "The law gave our office no protection. Valerian's order said that bishops, presbyters and deacons should be punished at once. No outside power upheld the office." NEW: "In Cyprian's day the law gave our office no protection. Valerian's order said that bishops, presbyters and deacons should be punished at once. No outside power upheld the office then."
+  - Passages: anf05 lines 41166-41168, Epistle LXXXI: "Valerian had sent a rescript to the Senate, to the effect that bishops and presbyters and deacons should immediately be punished". Contrary for the second phase: cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, line 19389, Letter 185 section 7: "the laws which seemed to be opposed to them are in reality their truest friends"; line 19531, section 20, on the time before "the kings of the earth" served the Lord, when "acts of impiety could not possibly be prevented by the laws".
+- Ruling 4 (Vandal invasion and siege of Hippo: supported by an uncited vendored text). lpc has a source record for the vendored file (records/lpc/source/lpc.source.possidius-vita-augustini-weiskotten1919.md, edition "vendored as cic/texts/possidius_vita-augustini_weiskotten1919.txt"), so the locus was added; the sentence is unchanged.
+  - sources: added lpc.source.possidius-vita-augustini-weiskotten1919, locus "SS28; cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 3981-3984 (...) and lines 4079-4084 (...)", in the style lpc.story.the-psalms-on-the-wall already uses for this source.
+  - Passage: chapter XXVIII (English heading at line 3922). Lines 3981-3984: "Vandals and Alans, with some of the Gothic tribe interspersed, ... came by ship from the regions of Spain across the sea and poured into Africa and overran it." Lines 4079-4084: "this same enemy also came to besiege the city of the Hippo-Regians ... For almost fourteen months they shut up and besieged the city ... We ourselves with other of our fellow-bishops from the neighboring regions took refuge in this city".
+- "For the project lead" item on inter-concern talk ("It reinforces penitential discipline ..."): not acted on.
+- Gates: records lpc PASS; regate lpc PASS. Front matter parses. Body empty. No confidence mark changed.

@@ -26,3 +26,13 @@ Derived from Doc_06 §2.3 and Lexicon-Chunks/lpclex016_compel-them-to-come-in.md
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+
+Review: lpc_stretch_fix_review_round1_part2_2026-12-20.md.
+
+- F10 (non-blocking), applied in other words, `senses.informational`. Class: record-talk. No claim changed.
+  - OLD "This is the end of a three-phase development, and our own record does not permit compressing it into one position:" NEW "This is the end of a change in three steps, and we will not fold those steps into one view:". I kept "the end of" rather than the reviewer's "This came in three steps" so the sentence keeps its own claim.
+  - OLD "It is not an organizing force of our own ecology, and that is a finding rather than an omission -- nothing in this ecology organizes around it;" NEW "It is not an organizing force of our own life. Nothing in our life organizes around it;".
+- Readability of that field: FK 12.7, FRE 53.8 (base FK 15.2, FRE 44.3). Still above the ceiling; regate passes (not a regression). Not shortened further, since the review asked only for the record-talk.
+- `senses.evidential` still carries "re-verified", "re-verified at source", "surviving", "Native record" and "corpus". Not named in the review; left pending the lead's ruling on whether `senses.evidential` is spoken.

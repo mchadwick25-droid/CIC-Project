@@ -60,3 +60,9 @@ dispute.
 ## 6. Not settled
 - The 424 acts are outside the window and later than the world's own writings; they are used only in this etic record, named as outside the window.
 - `use_note.years` still starts at 315; no remaining sentence pins 315. Left for the lead (same question as in the syr.term.catholicos notes).
+
+## Round 1 review fixes
+Review file: syr_stretch_fix_review_round1_part2_2026-12-20.md. 
+- N5, applied as worded. held_against[0]. OLD: "He also says Simeon was ordained, while Papa still lived, by bishops who had withdrawn from him." NEW: "He also reports a story that Simeon was ordained, while Papa still lived, by bishops who had withdrawn from him." Passage: cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt, line 2061 ("Ferunt hunc Simeonem, Papa adhuc vivente, ab episcopis qui ab isto recesserant ordinatum fuisse").
+- N5, applied as worded. sources[] locus for the 424 synod. OLD: "the synod annuls it and proclaims Papa first" NEW: "the acts report that the Fathers annulled it and ordered Papa proclaimed first". Passage: cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 19022-19030 ("Tout ce qui avait été fait contre Mar Papa fut détruit et annulé par les Pères"; "Les Pères ordonnèrent : « Mar Papa sera proclamé en tête de tous »").
+- R1, R2: for the lead; left.

@@ -21,6 +21,15 @@ sources:
 - source_id: alx.source.clement-paidagogos
   locus: "I.2 (the Word who made man cares for the whole nature of his creature and heals both body and soul; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 18795-18798)"
   license: public-domain
+- source_id: alx.source.clement-paidagogos
+  locus: "I.6 (being baptized, we are illuminated; in illumination what we receive is knowledge; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 19292-19293, 19375-19380)"
+  license: public-domain
+- source_id: alx.source.clement-stromateis
+  locus: "VII.10 (the first saving change is from heathenism to faith, the second from faith to knowledge, and the latter ends in love; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 51353-51357)"
+  license: public-domain
+- source_id: alx.source.clement-stromateis
+  locus: "V.11 (the mode of purification by confession, and that of contemplation by analysis; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 42705-42706)"
+  license: public-domain
 - source_id: alx.source.gregory-address-to-origen
   locus: VI-IX
   license: public-domain
@@ -50,17 +59,15 @@ relations:
   target: alx.term.katechesis
 name: Transformation of the Soul Toward God [PRIMARY - literate-attested ecology]
 description: |-
-  Formation is a real turning toward a share in the divine life. Clement said the Word who made us cares for the whole nature of his creature, and heals both body and soul. It is active work, done step by step. The steps are catechesis, purification, illumination, knowledge, and wisdom. Theosis is its goal, and not the same thing.
+  Formation is a real turning toward a share in the divine life. It is active work, done step by step. Theosis is its goal, and not the same thing. Clement said the Word who made us cares for the whole nature of his creature, and heals both body and soul. Clement named steps: from heathen ways to faith, from faith to knowledge, and knowledge ending in love. In baptism, he said, we are lit up, and that light is knowledge.
 
   Its practice is the city's. It holds contemplation, asceticism, prayer, and teaching for baptism. The intensified desert versions are not part of it.
 
   We can show this only for the part of the community that our literate texts reach. Whether it held for the whole community is left open.
 manifestations:
 - the staged catechumenate as a path of becoming (Paedagogus)
-- prayer and fasting as formation instruments (Festal Letters; On Prayer's English translation excluded
-  from the vendorable base - G5 accepted absence; its Greek original is separately vendored as an
-  original-language witness only, not English evidence)
-- the purification-illumination-union progression in the school tradition (Stromateis)
+- prayer and fasting as formation instruments (Festal Letters)
+- purification by confession and contemplation by analysis (Stromateis V.11)
 - Gregory's first-person account of being re-formed by teaching (Address, Arguments VI-IX)
 classification: primary
 use_note:

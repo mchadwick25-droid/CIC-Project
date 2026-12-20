@@ -44,3 +44,7 @@ canon_cells includes C-I: "Who was Jesus, to you and your people?" - the Ihidaya
 
 ## Not settled
 - `canon_cells` keeps C-I ("Who was Jesus, to you and your people?"), set because the term was taken as Christ's own title. With the double sense held, the record speaks of Christ only through Aphrahat's VI.6 line and Ephrem's pearl. I may not change canon_cells; the lead should decide whether C-I still fits.
+
+## Round 1 review fixes
+- Finding 15 (non-blocking). `senses.informational` OLD: "Neither he nor Aphrahat says that the vowed share Christ's singleness." NEW: "In the hymn on the pearl, Ephrem speaks of Christ, not of the vowed." Passage: npnf213 lines 21861-21916 (Pearl Hymn II), read for vow, virgin and solitary: the "solitary one, thou type exact of the Only-Begotten" line addresses the pearl as a type of Christ; nothing there speaks of the vowed. Applied as worded.
+- Ruling on canon cell C-I: for the lead. Left.

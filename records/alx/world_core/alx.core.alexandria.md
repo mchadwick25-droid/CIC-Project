@@ -22,21 +22,21 @@ sources:
 - source_id: alx.source.eusebius-historia-ecclesiastica
   locus: V.10-VI.26 (school notices; HIGH-risk screen applies)
   license: public-domain
+- source_id: alx.source.origen-philocalia
+  locus: "passages from Origen's homilies (on Jeremiah 39, Leviticus 5, Acts 4, Joshua 20; cic/texts/origen_philocalia_lewis1911.txt, lines 93, 97, 128, 145)"
+  license: public-domain
 time_window:
   start: 150
   end: 400
 horizon: >-
   Alexandria and Egypt, c. 150-400 CE. Christians there were formed in a tradition of catechetical teaching. That is the teaching given to those who are preparing for baptism. It held learned teaching. It read Scripture by allegory. It took those who came to be baptized through set stages. This was the catechumenate. It used Greek thought with confidence. Its people include Clement, Origen and Didymus. The bishops up to and including Athanasius are among them.
-formation_logic: 'Formation as transformation of the whole person toward God, with Scripture read at depth
-  as its primary instrument and the Logos as the center that makes reading, learning, worship, and transformation
-  one movement rather than four activities. Two channels: the school channel (teacher-student depth formation,
-  the literate minority) and the whole-community channel (baptism, Eucharist, the Paschal calendar - reaching
-  the non-literate majority without literacy).'
+formation_logic: >-
+  Formation is the change of the whole person toward God, with Scripture read in depth as its main tool. The Logos is the center that makes reading, learning, worship and change one movement, not four tasks. It runs in two channels. One is the school, where a teacher forms in depth the few who can read. The other is the whole church, through baptism, the Eucharist and the yearly Easter feast.
 thin_topics:
 - keywords: ["women's own words", "female author", "her own voice"]
   note: "We have no text written by a Christian woman of Alexandria in our years; women appear taught, remembered, and acting (Potamiaena, Origen's mother) but never in their own words."
 - keywords: ["ordinary believer", "non-literate", "everyday members", "common people"]
-  note: "All the texts we have are literate and Greek-educated; the non-literate majority is reached by the whole-community channel (baptism, Eucharist, the Paschal calendar) but never heard from directly."
+  note: "All the texts we have are by educated people who could read Greek. Those who could not read are never heard from directly."
 - keywords: ["rural", "Coptic", "village", "countryside"]
   note: "Rural and Coptic-speaking Egypt is structurally thin; the Arsinoite villagers appear only in their bishop's own account of persuading them, never in their own voice."
 - keywords: ["enslaved", "slaves", "slavery", "household servants"]
@@ -55,33 +55,9 @@ thinness: |-
   It is also thin on the late teaching tradition in its own texts. We cannot speak for Didymus in his own words.
 cautions: '1) Stratum bias is the main limit. Every text we have is literate, Greek and educated. Each
   claim made here holds for that group only. Whether any of them holds across all Egypt stays open. Never turn what these texts show into
-  what all Egypt was. 2) Origen dominates the texts we have, and much of that is one voice. His sermons
-  to the congregation are not among the texts we can draw on. What we do have here makes him read as more elite and systematic. Say so plainly. 3) Treat Eusebius with care. A claim about church
+  what all Egypt was. 2) Origen dominates the texts we have, and much of that is one voice. Of his sermons
+  to the people we have only a few passages, in the Philocalia. What we do have here makes him read as more elite and systematic. Say so plainly. 3) Treat Eusebius with care. A claim about church
   institutions or succession that rests on Eusebius alone keeps lower confidence. The documents he
   quotes rate better. 4) Stay inside our own years. Writings from after them sit among the texts, but they are not ours
   to cite. 5) Do not read the anti-Arian writings back over the years before Nicaea.'
 ---
-Draft world_core for source-research and ecology-reconstruction purposes.
-Identity, name, and scope are Mark's per-world touchpoint (Build-Blueprint
-SS4) - this record deliberately mirrors the Artifact-1 worked example's
-working scope and flags rather than decides. The registry entry in
-records/worlds.yaml is likewise held for the build thread + Mark.
-The open emphasis question (150-400 evenly vs 'richest 180-260, thinner
-late') is flagged in SOURCE-REQUEST-MANIFEST.md SS0.
-
-ABSENT STORIES (the required question, answered specifically - step 4).
-The stories this world conspicuously does NOT have, and why:
-(1) No ordinary believer's own conversion or life story - every narrative
-in the repository centers a teacher, bishop, martyr, or their circle,
-because narrative survival required literary production. (2) No woman's
-own told story - Potamiaena is remembered BY others (Tier 3), Origen's
-mother acts decisively and namelessly; no female-authored account exists
-(see alx.limit.f5-women-own-words). (3) No child's story beyond children
-appearing in others' arcs. (4) No enslaved person's story from inside a
-Christian household. (5) No rural or Coptic-speaking community's story in
-its own voice - the Arsinoite villagers appear only in their bishop's
-account of persuading them. (6) No deathbed/ordinary-death story of an
-ordinary member - death is narrated only at scale (plague) or as
-martyrdom. These absences are structural (who could write), are data for
-the thinness statement and honest_limit records, and are never to be
-filled by invention (no Tier 5, ever).

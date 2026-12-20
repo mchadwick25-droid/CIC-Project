@@ -101,7 +101,7 @@ description: >-
   bishop sets himself up as a bishop of bishops, and each bishop has his own right of judgment.
   Augustine's On Baptism argues at length against Cyprian's own ruling on rebaptism. Yet it never treats
   him as outside communion. Letter 185 takes the same tone with the Donatist split: a pastor's tone,
-  meant to correct. That these are one concern across both bishops, and not two separate facts, is our
+  meant to correct. The same letter also defends the laws used against them. That these are one concern across both bishops, and not two separate facts, is our
   own reading of their words.
 
 
@@ -117,12 +117,12 @@ description: >-
   arguing with a father, not a rejection. It also shapes how Augustine answered the Donatists. They
   cited Cyprian's letters, he said, yet set aside his example of peace. It supports four other concerns:
   the pastor's office, the discipline of penance, the weight of councils, and whether a sacrament is
-  valid. That last question is where it is tested hardest.
+  valid. That last question tests it too.
 
 
-  Every force linked to this concern tested it rather than created it. The organized church at Carthage
-  gave it colleagues who could meet and who already disagreed. The Donatist schism tested it at its
-  hardest edge. Augustine's reading of Cyprian's council acts tested it across the century between the
+  The forces linked to this concern tested it. The organized church at Carthage
+  gave it colleagues who could meet and who already disagreed. The Donatist schism tested it where
+  communion had already broken. Augustine's reading of Cyprian's council acts tested it across the century between the
   two bishops. Cyprian kept it at his council, and Augustine kept it in his reading of Cyprian.
 manifestations:
 - 'Cyprian''s preface to the Council of 256: "neither does any of us set himself up as a bishop of bishops...

@@ -29,3 +29,18 @@ annual whole-community pedagogy).
 
 ## Not settled
 None.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/alx_stretch_fix_review_round1_2026-12-20.md. Each passage below was opened and read at the lines given before the change was made.
+
+### Finding 7: applied as worded
+- `use_note.means`. OLD: "Our teachers said God teaches by his Word, by hard places in Scripture and by trials he told of, which ties our practices into one act." NEW: "Our teachers said God teaches by his Word, by hard places in Scripture, and by foretelling trials so we could endure them." Class: added causal link (training by the trials, not the foretelling). Passage: Stromateis IV.11, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 38903-38908, "it was not that He wished us to be persecuted, but He intimated beforehand what we shall suffer by the prediction of what would take place, training us to endurance".
+- `description`. OLD: "This makes our practices one act of God, not two." NEW: "This way of speaking of God makes our practices one act of God, not two." (the referent of "This").
+
+### Confidence
+None changed.
+
+### Removed body
+No body text.

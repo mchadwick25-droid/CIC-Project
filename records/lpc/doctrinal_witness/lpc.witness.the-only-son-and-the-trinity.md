@@ -55,7 +55,7 @@ tensions:
 - We did not hold this without dispute. An Arian bishop named Maximinus
   held a public conference at Hippo with Augustine. He had come to Africa with the
   Goths. The question at issue was this very doctrine of the Trinity. Later the Vandals besieged that
-  same city. A chronicler tells that their king sought to overturn our faith with the Arian error. This
+  same city. A chronicler tells that some years later their king sought to overturn our faith with the Arian error. This
   claim itself was contested by real
   opponents in our own time, not merely a settled inheritance nobody thought to argue about.
 text: For us, Jesus being God and the Trinity belong to one confession. We confess Jesus Christ, the only

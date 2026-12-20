@@ -24,3 +24,11 @@ Grounded directly in Cyprian, Epistle LXXII to Jubaianus, section 21 (ANF number
 
 ## 6. Not settled
 - A quoted span in `tensions[0]` and `text`, "an ever-burning Gehenna will burn up the condemned.", differs in case from the file ("An ever-burning Gehenna"). Pre-existing, outside the report's findings; left unchanged.
+
+## Round 1 review fixes
+
+Review: lpc_stretch_fix_review_round1_part2_2026-12-20.md.
+
+- F5 (non-blocking), applied as worded, `tensions[0]`. OLD "In these words he speaks of heretics, and of a pagan who heard and would not believe." NEW "In these words he speaks of heretics, of those who leave the Church, and of a pagan who heard and would not believe." Class: incomplete summary. Passage: cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, On the Unity 6, lines 42316-42320: "Whoever is separated from the Church and is joined to an adulteress, is separated from the promises of the Church; nor can he who forsakes the Church of Christ attain to the rewards of Christ." Now matches the record's own claim_guard ("heretics and those who split from the Church").
+- F5 note on the limit search: the reviewer's grep also found Cyprian's Testimonies I.21 quoting Isaiah on nations "which have not heard my name" (anf05 lines 51209 and 51218, under the heading "That the Gentiles should rather believe in Christ", line 51099). That is about the nations coming to faith, not about the fate of those who never heard, so the limit "He does not speak here of people who never heard of Christ" stands for the cited words.
+- Ruling 2 (Gehenna quotation): ruled FAIR; no change.

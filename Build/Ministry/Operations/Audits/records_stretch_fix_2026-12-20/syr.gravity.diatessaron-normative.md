@@ -30,3 +30,8 @@ syr.force.peshitta-transition at the forces step.
 
 ## Not settled
 - The Doctrine of Addai's "Diatessaron" is a manuscript reading (Cureton's MS has "Ditornon"; the St Petersburg MS "Diatessaron"), per the editor's note at addai lines 219-221. The revised syr.dw.gospel-harmony voices it as "the Diatessaron" too; matched.
+
+## Round 1 review fixes
+Review file: syr_stretch_fix_review_round1_part2_2026-12-20.md. 
+- N1, applied as worded. description. OLD: "There they heard the Old and New Testament read, and the Diatessaron." NEW: "There they heard the reading of the Old and New Testament, of the Diatessaron." Class: one reading turned into two. Passage: cic/texts/addai_doctrine-of-addai.txt, line 65 ("came to the prayer of the service, and to the reading of the Old and New Testament, of the Diatessaron"). Matches syr.dw.gospel-harmony.
+- Checked and left: manifestations[0] "to hear the Diatessaron read" names one part of the same reading; it does not split it, so left. R9: fair, nothing to change.

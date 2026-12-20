@@ -31,3 +31,9 @@ rather than collapsed.
 
 ## 6. Not settled
 - None.
+
+## Round 1 review fixes
+Review file: syr_stretch_fix_review_round1_part2_2026-12-20.md. 
+- B3, applied as worded. description. OLD: "Rank among our clergy stayed a sore point through our years." NEW: "Rank among our clergy was a sore point in 344, and again in 410." Class: frequency or universality. Passages: cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt lines 36244-36246 ("Quis est in ordinatione antiquior ?"); cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt lines 17654-17656 ("chacun d'eux s'applique à ravir l'autorité à son profit").
+- Task message (say whose synod it is), applied. description. OLD: "a synod set the seat of Seleucia and Ctesiphon first" NEW: "a synod of the bishops of the East set the seat of Seleucia and Ctesiphon first". Passage: cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, Canon XII, lines 17186-17190 ("nous tous évêques de ces contrées de l'Orient").
+- N8 (name field): left for the lead.

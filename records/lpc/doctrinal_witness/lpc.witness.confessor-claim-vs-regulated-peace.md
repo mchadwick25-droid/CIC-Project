@@ -47,7 +47,7 @@ retrieval:
   tier: 2
   retrieve_when:
   - participant asks whether a survivor's own suffering carries special authority
-  - participant asks what this world never fully settled about who may grant peace
+  - participant asks how this world weighed a confessor's plea against the bishop's process
   do_not_retrieve_when: []
 relations:
 - type: associated-with

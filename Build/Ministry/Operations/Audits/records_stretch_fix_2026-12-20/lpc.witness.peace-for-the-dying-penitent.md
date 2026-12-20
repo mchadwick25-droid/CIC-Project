@@ -25,3 +25,16 @@ Grounded directly in Cyprian, Epistle XII section 1 and Epistle LII section 2 --
 
 ## 6. Not settled
 None.
+
+## Round 1 review fixes
+
+Review: lpc_stretch_fix_review_round1_part2_2026-12-20.md.
+
+- F6 (non-blocking), applied in other words. Class: limit narrower than the texts (a `not_for` holding back a passage that exists).
+  - Added to `positions` (new third item) and to the end of `text`: "In another letter, sent by Cyprian and many other bishops, they wrote of what they had decided before. The lapsed were to do a long and full penance. But if sickness pressed, they were to receive peace at the point of death."
+  - Passage: cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, Epistle LIII (Oxford Ep. LVII), superscription lines 34251-34258 ("Cyprian, Liberalis, Caldonius, ... Rogatus and Monulus, to Cornelius their brother"); section 1, lines 34274-34279: "We had indeed decided some time ago, dearest brother, having mutually taken counsel one with another, that they who ... had lapsed ... should undergo a long and full repentance; and if the risk of sickness should be urgent, should receive peace on the very point of death"; section 2, lines 34305-34308: "help only being afforded to the sick in their departure". Latin: cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 8632-8636 ("agerent diu paenitentiam plenam et si periculum infirmitatis urgueret, pacem sub ictu mortis acciperent") and 8681.
+  - I did not use the reviewer's "A synodal letter gives the rule more fully", for two reasons: "synod" comes only from the editor's Argument heading (lines 34241-34243), and no passage says Ep. LIII's earlier decision is the same council as Ep. LII's clause. So the new sentences do not tie the two together. "He gives that decision in one clause" (positions[1]) stays, as it is true of Ep. LII.
+  - New source entry: Epistle LIII, sections 1-2, lines 34274-34279 and 34305-34308, Latin 8632-8636 and 8681.
+  - `use_note.not_for` OLD "a claim that the council is dated, placed or described beyond one clause" NEW "a claim that the council is dated, placed or named". (Ep. LIII gives no date or place either.)
+  - `tensions[0]` OLD "These two letters do not tell us how the two fit together." NEW "These letters do not tell us how the two fit together." (Ep. LIII names no certificate; checked lines 34236-34320.)
+  - Readability of the new sentences: FK 5.9, FRE 77.8; regate passes.

@@ -99,15 +99,14 @@ senses:
     outside -- and the whole community knows which, because the consequences are public: whether you are
     received, whether you may come to the table, whether your standing is the one you had before. What
     is remarkable is what it is meant to survive. At the council of 256, Cyprian held that no one should
-    be put out of communion for thinking differently on the baptism of heretics. It holds across more than one lifetime, too: a century
-    on, one bishop argues at book length that the first one''s ruling was wrong, and argues with him,
-    not against his memory as an outsider''s. Communion names our belonging, so much else
+    be put out of communion for thinking differently on the baptism of heretics. It holds across more than one lifetime, too. After Cyprian
+    died a martyr, one bishop argues at book length that Cyprian''s ruling was wrong, and argues with him,
+    not against his memory as an outsider''s. Communion names our belonging. Much else
     we hold touches it: reconciliation is its restoration, the lapsed are those who lost it, heresy
     and schism are the questions of its boundary, and our two conciliar formulas argue about how its holders
     relate.'
-  evidential: 'The 256 Council preface carries our governing statement, directly quoted and re-verified
-    at source: ''judging no man, nor rejecting any one from the right of communion, if he should think
-    differently from us.'' On Baptism, Against the Donatists is the conduct evidence for the second phase
+  evidential: 'The 256 Council preface carries our governing statement, in Cyprian''s own words: ''judging no man, nor rejecting any one from the right of communion, if he should think
+    differently from us.'' On Baptism, Against the Donatists shows the second phase in deed
     -- disputing Cyprian''s specific ruling at book length without placing him outside; Letter 185 carries
     the pastoral-corrective register. A full sweep, editorial notes left out, returns about a hundred occurrences in Cyprian''s corpus
     alone. The underlying quoted facts reach Documented; that they together name one cross-phase pattern,

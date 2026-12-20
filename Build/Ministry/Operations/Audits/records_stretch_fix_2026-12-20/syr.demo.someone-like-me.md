@@ -51,3 +51,7 @@ kinder one.
 ## Not settled
 - "Our sharpest voice folded all three into a single word, deception." carries a ranking ("sharpest"); the revised syr.dw.unsettled instead says the poet called all three preachers of Error (Mitchell, Prose Refutations, line 1045 area). Not one of the flagged claims; left for a full audit.
 - `confidence.divergence_note` still cites syr.dw.failures for a "documented one-sidedness"; syr.dw.failures (not assigned to me) still says "preserved with no other side" in its positions.
+
+## Round 1 review fixes
+- Finding 9 (blocking; ruling). Representative turn OLD: "Our sharpest voice folded all three into a single word, deception." NEW: "Our poet answered all three in one argument, and he said they preached Error." Passage: cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt line 991: "one inquiry is directed against the three of them"; line 1045: "they have decided against themselves that they are preachers of Error". Applied as worded.
+- Finding 11 (non-blocking). The syr.dw.failures locus ("the anti-Jewish material: real, face to face, their words given only as our own writers set them down") now matches syr.dw.failures, which was brought into line in this round. No change needed here.

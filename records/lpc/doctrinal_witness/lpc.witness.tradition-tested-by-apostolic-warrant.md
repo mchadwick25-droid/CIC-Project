@@ -24,7 +24,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: lpc.source.cyprian-epistles
-  locus: Epistle 73, SS8-9, testing Stephen's claimed tradition against the Gospel and the apostles' own
+  locus: Epistle 73, SS2 and SS9, testing Stephen's claimed tradition against the Gospel and the apostles' own
     writings -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines
     39108-39120 and 39325-39331
   license: public-domain
@@ -34,7 +34,7 @@ sources:
     13135-13141
   license: public-domain
 - source_id: lpc.source.augustine-on-baptism-against-the-donatists
-  locus: Book II, Chapter 7, SS10, the custom of not baptizing again those baptized among heretics, coming,
+  locus: Book II, Chapter 7, SS12, the custom of not baptizing again those baptized among heretics, coming,
     he supposes, from apostolical tradition -- verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
     line 11417
   license: public-domain

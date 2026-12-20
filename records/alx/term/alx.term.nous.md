@@ -21,6 +21,9 @@ sources:
 - source_id: alx.source.athanasius-de-incarnatione
   locus: 3-5
   license: public-domain
+- source_id: alx.source.clement-stromateis
+  locus: "II.19 and V.14 (conformity with the image and likeness is not meant of the body but in mind and reason; the image of the image is the human mind; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 34091-34094, 43256-43259)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -41,7 +44,8 @@ relations:
 - type: associated-with
   target: alx.term.logikos
 plain_meaning: The highest faculty of the soul - the mind's eye, able to perceive divine reality directly
-  rather than reasoning step by step toward it. Where the image of God is most fully present.
+  rather than reasoning step by step toward it. Where the image of God is, in the mind and not in the
+  body, as Clement said.
 world_word: nous (the mind's eye)
 false_friend:
 - intellect as abstract reasoning or raw cleverness
@@ -52,23 +56,17 @@ senses:
     directly reaches.
   evidential: Clement's Stromateis develops the contemplative faculty at length; Athanasius's account is
     less speculative and more formation-focused than Origen's own systematic (and more contested) nous-cosmology.
-  personal: "Formation, at its deepest, was the nous turned back toward the God it was made to see. It was a purification of perception, not a gathering of learning."
+  personal: "Formation turned the nous back toward the God it was made to see. It was a purification of perception, not a gathering of learning."
   translational: '''So forming the mind means better arguments or more doctrine?'' - no; this world meant
     a different kind of seeing, more like sight or contact than argument.'
 quick_meaning: The soul's highest power - to see God directly, not to reason toward him.
 distortion_risk: high
 use_note:
-  means: "Nous meant the soul's highest faculty, the mind's eye that perceives divine reality directly, where the image of God is most fully present."
+  means: "Nous meant the soul's highest power, the mind's eye that sees God directly; Clement put God's image in the mind, not the body."
   not_for:
     - "describing it as abstract reasoning or raw cleverness"
     - "presenting Origen's pre-cosmic nous-cosmology as settled"
     - "equating forming the nous with education or doctrinal mastery"
   years: {from: 180, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Origen's contested cosmology of the nous (the soul's pre-cosmic condition, later connected to condemned
-propositions) is carried here as a live, unresolved scholarly dispute rather than settled ground.
-Whether Origen's nous-cosmology is his own settled position or a later systematization pressed onto him
-is a named live scholarly debate (alx.contested.origen-positions) - part of the same theologically
-linked cluster as Apokatastasis, Fall/Descent, and Logikos, one shared Meaning contest. The 553
-condemnation is out of horizon and does not exist for this world's voice.

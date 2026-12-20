@@ -81,7 +81,7 @@ tensions:
   present is "the practice delivered from divine tradition and apostolic observance." Cyprian traces the
   principle and the practice. Augustine traces the names. Neither one alone is all that a listener today
   might mean by "apostolic succession."
-text: 'Our bishops'' office was traced back to the apostles by name. It was done in two ways, by two different
+text: 'Our bishops'' office was traced back to the apostles. It was done in two ways, by two
   hands. Augustine, writing with two fellow bishops, did it most directly. A Donatist presbyter had claimed
   an "episcopal succession" for his own side. Augustine answered with the real one. He counted back from
   the present bishop of Rome, Anastasius. He went through Siricius, Damasus, Liberius, and on down the list. He

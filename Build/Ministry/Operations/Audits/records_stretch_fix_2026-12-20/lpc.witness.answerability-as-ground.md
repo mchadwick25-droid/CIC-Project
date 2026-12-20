@@ -35,3 +35,19 @@ Taken from Doc_07_Integrated_Ecology_Analysis.md §2I ('Formation Logic... every
 
 ## Not settled
 - The divergence_note (not a spoken field) still describes the whole "unity/convergence reading" as the build's synthesis. It is now more cautious than the spoken fields need; left as it is under the rule not to edit confidence except to lower marks.
+
+## Round 1 review fixes
+Review: lpc_stretch_fix_review_round1_part1_2026-12-20.md.
+
+- Finding 1 (blocking, stretch: ruling scoped to one question spoken as a general rule). Applied as worded.
+  - positions[0]. OLD: "So we reject no colleague from communion for thinking differently." NEW: "So on the baptism question he rejected no colleague from communion for thinking differently."
+  - text. OLD: "And our bishop told his colleagues in council to judge no one, and reject no one from communion, for thinking differently." NEW: "At the council on baptizing those who came from heresy, our bishop told his colleagues to judge no one on that question. He would reject no one from communion for thinking differently."
+  - Passage: cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 56862-56871, Seventh Council of Carthage, preface: "decreeing ... that heretics who come to the Church must be baptized ... It remains, that upon this same matter each of us should bring forward what we think, judging no man, nor rejecting any one from the right of communion, if he should think differently from us."
+- Finding 2 (blocking, stretch: link held as unsupported still spoken). Applied as worded.
+  - tensions. OLD: "We do not claim this conviction settles every hard case it touches. The very font we take this answerability to serve, we have answered twice, in opposite ways, a century and a half apart." NEW: "We do not claim this duty settles every hard case. The font we have answered twice, in opposite ways, a century and a half apart."
+  - Passage: no passage ties the font to answerability (Epistle LXVI, anf05 37255-37362, and On the Lapsed 4, anf05 43712-43730, neither mentions baptism; see Held claims above). The rest of the tension stands on npnf104 lines 12157-12158 and 12997-12998 as before.
+- Finding 8 (non-blocking, unclear referent). Applied, at the first new use in each spoken field.
+  - text. OLD: "Our bishop tied it to this very duty." NEW: "Cyprian tied it to this very duty."
+  - positions[0]. OLD: "Our bishop said shepherds must gather and heal the lapsed" NEW: "Cyprian said shepherds must gather and heal the lapsed". Passage: anf05 37340-37362, Epistle LXVI section 4 (Cyprian's letter to Stephen).
+- Ruling 10 (divergence_note): for the lead; not acted on.
+- Gates: records lpc PASS; regate lpc PASS. Front matter parses. Body empty. use_note.status stays provisional. No confidence mark changed.

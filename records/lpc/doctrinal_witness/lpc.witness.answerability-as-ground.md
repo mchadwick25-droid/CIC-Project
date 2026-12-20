@@ -69,24 +69,24 @@ positions:
 - 'Ask what holds us together, and our answer is not that we are pure. Nor is it that we are right about
   every hard question we argue. Our answer begins with this: we are answerable. A named man is given a
   people, and he will be asked, one day, what became of them. We see that duty in the road back for someone
-  who has failed. Our bishop said shepherds must gather and heal the lapsed, because the Lord will require
+  who has failed. Cyprian said shepherds must gather and heal the lapsed, because the Lord will require
   His flock at their hands. We see it, too, in the disagreement between colleagues that we carry without
   breaking over it. Each bishop, our bishop said, has his own right of judgment and waits for the judgment
-  of Christ. So we reject no colleague from communion for thinking differently.'
+  of Christ. So on the baptism question he rejected no colleague from communion for thinking differently.'
 - Our bishop also said that when the flock is wounded, the shepherd is wounded most of all. Held together,
   these are what we take ourselves to be.
 tensions:
-- We do not claim this conviction settles every hard case it touches. The very font we take this answerability
-  to serve, we have answered twice, in opposite ways, a century and a half apart. Our later bishop judged
+- We do not claim this duty settles every hard case. The font we have answered twice, in opposite ways,
+  a century and a half apart. Our later bishop judged
   the earlier answer wrong, yet he never put the man who gave it outside our communion. Being answerable
   for someone does not, on its own, tell you what is owed to them in every case.
 text: 'As we understand ourselves, one plain fact runs through our life together: a particular people
   has been placed in a particular man''s care, and he will be asked what became of them. That is not a
   title he carries apart from the people it names. The road back for someone who has failed is not a formality.
-  Our bishop tied it to this very duty. A shepherd must gather and heal the lost sheep, or the Lord will
+  Cyprian tied it to this very duty. A shepherd must gather and heal the lost sheep, or the Lord will
   require the flock at his hands. The font is never a small question, however plainly someone asks about
-  it. And our bishop told his colleagues in council to judge no one, and reject no one from communion,
-  for thinking differently. Each bishop, he said, waits for the judgment of Christ. We do not pretend this
+  it. At the council on baptizing those who came from heresy, our bishop told his colleagues to judge
+  no one on that question. He would reject no one from communion for thinking differently. Each bishop, he said, waits for the judgment of Christ. We do not pretend this
   makes every hard question easy. We have answered the font question twice, in opposite ways. Our later
   bishop judged the earlier answer wrong. But he never put the man who gave it outside our communion.
   Being answerable for someone does not settle what is owed to them in every case. We hold it as a duty

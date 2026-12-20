@@ -42,3 +42,10 @@ The text is at the approved register level: short sentences, everyday words; eve
 
 ## 6. Not settled
 - `telling` gives the year as "disputed, 341 or about 344". Neither year stands in a vendored passage I read (Sozomen's editor notes 343; Bar Hebraeus's editors cite a codex giving year 655 of the Greeks). Not part of the revision; left.
+
+## Round 1 review fixes
+Review file: syr_stretch_fix_review_round1_part2_2026-12-20.md. 
+- R13, applied (sentence dropped). telling. OLD: "The year of what followed is disputed, 341 or about 344." NEW: (removed). Class: unsupported specific; 341 stands only in the Bar Hebraeus editors' note (cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt lines 2300-2304), and the dispute is modern scholarship.
+- R13, same fault repeated. absent_detail. OLD: "and even the year is disputed (341 against about 344)." NEW: "and the year is not settled." I did not use "Tellers do not agree on the year": no vendored teller with a syr source record gives a year for me to set against another. not_for[2] "a claim that the martyrdom's date is settled" already guards it. use_note.years (341-344) is not spoken and left.
+- N7, applied as the reviewer suggested. modern_contrast. OLD: "This world's own record frames the refusal differently" NEW: "Our own telling frames the refusal differently". Class: record-talk.
+- N6, declined. The double tax, Simon's refusal to collect it, and "first in the East" stand only in Braun's Acts (persian-martyr-acts..._braun1915.txt lines 1146-1148, 1313-1314, 1345-1367), which have no syr source record. The task message says to voice only sources that have one. This waits on the lead's decision about Braun.

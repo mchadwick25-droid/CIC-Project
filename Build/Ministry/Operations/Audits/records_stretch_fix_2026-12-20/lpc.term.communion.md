@@ -30,3 +30,12 @@ Re-derived from Doc_06 SS2.1 (lpclex005, Tier 1, G3 Primary -- 'the name of belo
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+
+Review: lpc_stretch_fix_review_round1_part2_2026-12-20.md.
+
+- F2 (blocking), applied in other words. `senses.informational` OLD "It holds across more than one lifetime, too: a century on, one bishop argues at book length that the first one''s ruling was wrong," NEW "It holds across more than one lifetime, too. After Cyprian died a martyr, one bishop argues at book length that Cyprian''s ruling was wrong,". Class: unsupported specific ("a century on"). No cited passage dates On Baptism. The reviewer's "Long after Cyprian" would still assert a length of time; what I can show is only that Augustine writes after Cyprian's martyrdom: cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, line 10820 (On Baptism I, Augustine's own words), "what God may enable us to say in respect of the authority of the blessed martyr Cyprian". "The first one's" was changed to "Cyprian's" because Cyprian is now named in the same sentence. The "council of 256" wording was left, as instructed (lead question).
+- F9 (non-blocking), applied as worded. `senses.informational` OLD "Communion names our belonging, so much else we hold touches it:" NEW "Communion names our belonging. Much else we hold touches it:". Class: added causal link. The list after the colon is unchanged.
+- F10 (non-blocking), applied in other words. `senses.evidential` OLD "directly quoted and re-verified at source:" NEW "in Cyprian''s own words:". Passage: anf05 lines 56858-56871, "Cyprian said: ... It remains, that upon this same matter each of us should bring forward what we think, judging no man, nor rejecting any one from the right of communion, if he should think differently from us." OLD "is the conduct evidence for the second phase" NEW "shows the second phase in deed". Class: record-talk. No claim changed. Other process words in that field ("A full sweep ... returns", "reach Documented") were not named by the review and were left, pending the lead's ruling on whether `senses.evidential` is spoken.
+- Readability: `senses.informational` now FK 9.7, FRE 60.6 (base FK 12.3, FRE 53.8).

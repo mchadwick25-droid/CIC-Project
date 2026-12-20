@@ -64,6 +64,11 @@ sources:
     a good account of you" -- verified directly against cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml,
     line 20796
   license: public-domain
+- source_id: lpc.source.possidius-vita-augustini-weiskotten1919
+  locus: SS28; cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 3981-3984 (English text of
+    the Vandals and Alans pouring into Africa) and lines 4079-4084 (English text of the siege of Hippo,
+    almost fourteen months, with Possidius and other bishops inside)
+  license: public-domain
 relations:
 - type: associated-with
   target: lpc.witness.answerability-as-ground
@@ -130,9 +135,9 @@ description: >-
   Pontius's narrative.
 
 
-  Many of the forces acting on us bear on this concern. The law gave our office no protection.
-  Valerian's order said that bishops, presbyters and deacons should be punished at once. No outside
-  power upheld the office. A personal bond held it together. The congregation's acclamation shows how a
+  Many of the forces acting on us bear on this concern. In Cyprian's day the law gave our office no
+  protection. Valerian's order said that bishops, presbyters and deacons should be punished at once. No
+  outside power upheld the office then. A personal bond held it together. The congregation's acclamation shows how a
   man comes to hold the office. The Decian and Valerianic persecutions make a bishop's duty to his flock
   acute. They work through the flock's own failure and the bishop's own test. The plague is a pressure
   the bishop shares. He does not judge it. The Vandal invasion and the siege of Hippo test the bond at

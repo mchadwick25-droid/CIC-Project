@@ -30,7 +30,7 @@ text: >-
   Our own account of how we knew our practices went back to the apostles was a
   story. Addai the apostle came to Edessa, healed the king, and set the
   church's life in order. That is our own story. In it, the king's scribe
-  wrote these things down and laid them among the records.
+  wrote these things down, and the keeper of the king's writings laid them up.
   What our other writings show is practice older than proof. When they begin, the practices are already there: assembly on the first day,
   fasting, and the covenant already established enough to need correcting.
   Our story of Addai tells of the people coming daily to the service to hear

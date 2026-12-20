@@ -28,3 +28,10 @@ Grounded directly in the Enchiridion, Chapter 56, and Possidius, Chapter 17 -- b
 
 ## 6. Not settled
 None.
+
+## Round 1 review fixes
+
+Review: lpc_stretch_fix_review_round1_part2_2026-12-20.md.
+
+- F8 (non-blocking), applied as worded, `tensions[0]`. OLD "A chronicler tells that their king sought to overturn our faith with the Arian error." NEW "A chronicler tells that some years later their king sought to overturn our faith with the Arian error." Class: time blur (the next sentence's "in our own time" could seem to cover the king's persecution).
+  - Passage: cic/texts/prosper_chronica-minora-1-lat_mommsen1892.txt, Augustine's death in the year block "Theodosio XIII et Valentiniano III. a. 430" (OCR "a. -130"), lines 54199-54208: "Aurelius Augustinus episcopus ... moritur ... inter impetus obsidentium Vandalorum"; entry 1327 in the year block "Aetio II et Segisvulto. a. 437", lines 54389-54394: "Gisiricus rex Wandalorum ... catholicam fidem Arriana impiotate subvertcre".

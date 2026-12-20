@@ -31,3 +31,8 @@ Holds the legend (doctrine-of-addai source record) and the earliest-attestation 
 
 ## 6. Not settled
 - The revised syr.dw.gospel-harmony notes put "legend" to the lead as an open question. I followed the revised record (no emic "legend"). If the lead rules that the emic voice may call the story a legend, `text`, `positions[0]` and `not_for[1]` here could go back.
+
+## Round 1 review fixes
+Review file: syr_stretch_fix_review_round1_part2_2026-12-20.md. 
+- N3, applied as worded. text. OLD: "In it, the king's scribe wrote these things down and laid them among the records." NEW: "In it, the king's scribe wrote these things down, and the keeper of the king's writings laid them up." Class: two men folded into one; also clears "records". Passage: cic/texts/addai_doctrine-of-addai.txt, line 91 ("Labubna ... the king's scribe, wrote these things of Addai the Apostle ... Hannan also, the Tabularius, the king's Sharrir, set the hand of witness, and placed it among the records of the writings of the kings").
+- Lead item 5 ("legend"): left.

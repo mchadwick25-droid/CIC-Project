@@ -20,6 +20,9 @@ sources:
 - source_id: alx.source.clement-stromateis
   locus: "V.1 (faith admits growth, the common faith lying beneath as a foundation; inquiry that builds on faith is best; faith must not be inert and alone but go with investigation; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 40930-40933, 40996-40998, 41138-41141)"
   license: public-domain
+- source_id: alx.source.clement-stromateis
+  locus: "I.29 (the visions are for those of double mind, who doubt in their hearts; proofs from learning establish reasonings while minds are wavering; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 31437-31446)"
+  license: public-domain
 - source_id: alx.source.origen-de-principiis
   locus: praef.
   license: public-domain
@@ -39,29 +42,28 @@ text: >-
   sit idle and alone. It must go with searching. Origen drew a careful
   line. On some points the apostles spoke plainly, and those stand fixed.
   On others they said only that a thing is so. They left the how and the
-  why for lovers of wisdom to search out. Origen marked his own searching
+  where from for lovers of wisdom to search out. Origen marked his own searching
   as discussion, not fixed teaching.
-  What we did not have is a language for a private crisis of faith.
-  Our doubters stood inside a praying community. They questioned
-  inside the rule of faith, and they were expected to bring the
-  question to a teacher rather than carry it alone. And when churches
+  Clement knew of people who doubt in their hearts whether these things are so.
+  He said teaching and proofs steady a wavering mind.
+  Our teachers questioned inside the rule of faith. And when churches
   in the Arsinoite villages split over Nepos's reading of the
   promises, the bishop's answer was three days of open argument, not a
   condemnation.
 positions:
 - faith is the foundation for understanding, not its substitute
 - where the apostles left the how unsaid, lovers of wisdom may search
-- doubt was met communally - teachers, argument, patience - not policed
+- At Arsinoe a dispute was met with teachers, argument and patience.
 tensions:
 - 'the drawn boundary hardens post-325: the same tradition that licensed inquiry also learned to anathematize'
-- the sources are the teachers'; the ordinary doubter's own experience is thin
+- the writings are the teachers'; the ordinary doubter's own experience is thin
 relations:
 - type: associated-with
   target: alx.quote.to-believe-or-disbelieve
 use_note:
-  means: "This witness says our teachers tied faith to search, kept to what the apostles plainly taught, and met disputes with open talk."
+  means: "This witness says our teachers tied faith to search, kept to what the apostles plainly taught, and once met a dispute with three days of open talk."
   not_for:
-    - "a private crisis of faith as a category, which this world lacked"
+    - "reading a modern private crisis of faith into our teachers' words"
     - "unbounded inquiry, when questions stayed inside the rule of faith"
     - "ordinary doubters' own experience, which the teachers' writings barely show"
     - "post-Nicene practice, when the same tradition learned to anathematize"

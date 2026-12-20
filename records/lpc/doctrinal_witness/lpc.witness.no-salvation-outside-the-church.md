@@ -73,8 +73,8 @@ tensions:
   and persecuted us. He told him what awaits those who will not believe. On the day of judgment, he wrote,
   "an ever-burning Gehenna will burn up the condemned." There will be no "respite or end to their torments."
   Yet he pressed the same man to turn while he lived. "To him who still remains in this world," he wrote,
-  "no repentance is too late." In these words he speaks of heretics, and of a pagan who heard and would
-  not believe. He does not speak here of people who never heard of Christ. We do not claim to know what
+  "no repentance is too late." In these words he speaks of heretics, of those who leave the Church, and
+  of a pagan who heard and would not believe. He does not speak here of people who never heard of Christ. We do not claim to know what
   he would have said of them.
 claim_guards:
 - Epistle LXXII and On the Unity speak of heretics and those who split from the Church; To Demetrianus

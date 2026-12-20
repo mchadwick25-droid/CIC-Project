@@ -27,3 +27,14 @@ Derived from Doc_06 §2.4 and Lexicon-Chunks/lpclex019_certificates-letters-of-p
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+
+Review: lpc_stretch_fix_review_round1_part2_2026-12-20.md.
+
+- F10 (non-blocking), applied in other words, `senses.evidential`. Class: record-talk. No claim changed.
+  - OLD "certificates survive only in one general letter of theirs" NEW "Of the confessors' own certificates, we have only one general letter of theirs".
+  - OLD "Epistles XX-XXI do preserve two confessors writing" NEW "Epistles XX-XXI do give two confessors writing".
+  - OLD "as close as our record comes to their own side." NEW "the nearest we come to hearing their own side."
+  - Also, in the same field and of the same kind: OLD "re-verified at source, scoped to his own division" NEW "counted in his own division"; OLD "the figure that attests the term" NEW "the figure that counts".
+- Whether `senses.evidential` is spoken at all is the lead's question; this only removes the named record-talk words.

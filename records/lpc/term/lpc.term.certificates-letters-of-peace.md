@@ -88,14 +88,14 @@ senses:
     someone who knows them, or a token that can be spent. This is the mechanism behind the confessor-authority
     tension, and without it that tension is a claim with no instrument: the lapsed are the subject, reconciliation
     is the road, the confessor is the claimant, and the certificate is the thing that moves between them.'
-  evidential: Cyprian's own crisis correspondence carries the whole argument, re-verified at source, scoped
-    to his own division of the vendored text. 'Certificate' and 'certificates' occur 42 times within that
+  evidential: Cyprian's own crisis correspondence carries the whole argument, counted
+    in his own division of the vendored text. 'Certificate' and 'certificates' occur 42 times within that
     division, of which 4 sit inside editorial notes, leaving 38 in Cyprian's own text -- the figure that
-    attests the term, not the naive 42. The confessors' own certificates survive only in one general letter
+    counts, not the naive 42. Of the confessors' own certificates, we have only one general letter
     of theirs to Cyprian (Epistle XVI), which says 'we have granted peace' to all whose conduct has been
     satisfactory 'in your estimation'; the rest is Cyprian quoting, paraphrasing, and objecting to them,
-    though Epistles XX-XXI do preserve two confessors writing in their own first-person voices about a
-    specific reconciliation, as close as our record comes to their own side.
+    though Epistles XX-XXI do give two confessors writing in their own first-person voices about a
+    specific reconciliation, the nearest we come to hearing their own side.
   translational: 'A modern listener who has just heard about the sacrifice-certificate will assume this
     is the same document, or a version of it, and will tend to hear ''letter of peace'' as a devotional
     gesture. We mean the opposite document, traveling the opposite way: the sacrifice-certificate proves

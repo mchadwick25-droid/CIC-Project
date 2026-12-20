@@ -20,6 +20,9 @@ sources:
 - source_id: alx.source.athanasius-de-incarnatione
   locus: 8-10, 54
   license: public-domain
+- source_id: alx.source.athanasius-de-incarnatione
+  locus: "44.2 (when man needed a cure, the Physician and Saviour had to appear in what had come to be, to cure the things that were, and so he became man; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 18254-18261)"
+  license: public-domain
 - source_id: alx.source.origen-comm-john
   locus: "I; II (the Son is God by sharing in the Father's divinity, and the Father is 'the only true God'; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 22535-22545)"
   license: public-domain
@@ -36,8 +39,8 @@ text: >-
   that we might be made God. They did not all speak of the Word in one
   way. Origen called the Father the only true God, and said the Son is
   God by sharing in the Father's divinity. Jesus is God's own self-expression,
-  entering what he made in order to remake it. His death is the doctor
-  entering the sickness. His resurrection - the anastasis - is
+  entering what he made in order to remake it. He came as Physician and Saviour
+  into what had come to be, to cure it. His resurrection - the anastasis - is
   unbreakable life let loose in human flesh. And, our teachers said,
   it meant nothing less than a shared life - God's own - opened to those
   who followed him.
@@ -57,7 +60,5 @@ use_note:
     - "the whole community's faith, when the texts we have are intellectual"
     - "the Nicene question of whether Jesus was God"
   years: {from: 180, to: 373}
-  status: reviewed
+  status: provisional
 ---
-The Center cell's answer-ground. Companion quotes: clement-new-song,
-athanasius-made-god.

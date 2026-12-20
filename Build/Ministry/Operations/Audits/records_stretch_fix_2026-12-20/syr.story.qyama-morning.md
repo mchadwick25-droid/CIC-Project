@@ -35,3 +35,7 @@ The text is at the approved register level: short sentences, everyday words; eve
 
 ## Not settled
 - None.
+
+## Round 1 review fixes
+- Finding 3 (blocking). `telling` OLD: "They walk through the dark streets. They will raise the madrasha, the teaching hymn." NEW: "They walk through the dark streets. They keep watch, and sing psalms and pray. A madrasha is raised, the teaching hymn." `text` OLD: "walking through the dark streets. They will raise the madrasha. The hymn is itself the teaching." NEW: "walking through the dark streets. They keep watch, and sing psalms and pray. A madrasha is raised. The hymn is itself the teaching." Passage: cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25803-25804 (Dem. VI.2): "they are wakeful and vigilant and sing psalms and pray." No in-window passage says the covenanters sang the madrashe (held in syr.term.qyama, item 1). Applied as worded.
+- Same fault in `use_note.means`. OLD: "shows the covenant's vigil with sung madrashe, the harmony read," NEW: "shows the covenant's vigil with psalms and prayer, a madrasha raised, the harmony read,". Same passage. Applied in my own words so the means no longer makes the vowed the singers of the madrashe.

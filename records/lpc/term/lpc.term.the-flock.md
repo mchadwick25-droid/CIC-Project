@@ -72,8 +72,9 @@ sources:
     dishonors 'the flock of Christ'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 49091-49097
   license: public-domain
 - source_id: lpc.source.augustine-sermons-on-selected-lessons
-  locus: Sermon I 2 -- its own cognate image of gathering 'into His fold'; verified directly against
-    cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, line 9407
+  locus: Sermon I 1-2 -- noticing that the day of the public shows 'has dispersed many from hence',
+    and its own cognate image of gathering 'into His fold'; verified directly against
+    cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 9398-9401 and 9407
   license: public-domain
 - source_id: lpc.source.augustine-general-correspondence
   locus: Letter CXXVI -- 'the crowd having gathered in front of the steps, and persisting in the same determination with terrible and incessant clamour and shouting'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 44486-44507
@@ -98,7 +99,7 @@ false_friend:
 - a soft, sentimental way of describing churchgoers, with a passive congregation and a gently benevolent
   pastor
 - a bishop understood as a remote regional administrator rather than the man who preaches to these people
-  himself and knows who did not come
+  himself and notices when they stay away
 senses:
   informational: 'Much about our office grows from this. We keep a penitential road open
     because a shepherd does not write off a sheep. We preach to them again and again because these particular
@@ -109,12 +110,12 @@ senses:
     work; communion is the standing of those inside the charge; the one episcopate is what many such charges
     make together; and our two conciliar formulas argue about how the holders of those charges relate
     to each other.'
-  evidential: 'Cyprian''s own words carry this image throughout, directly quoted and re-verified at source:
+  evidential: 'Cyprian''s own words carry this image throughout:
     ''it is the shepherd that is chiefly wounded in the wound of his flock,'' and that a portion of the
     flock is assigned to each pastor, who must give account of his doing to the Lord (Epistle LIV 14).
     A whole-word count over the Cyprian volume of the vendored edition, with editorial notes excluded,
     returns 102 occurrences of flock, shepherd, and pastor. Augustine''s own
-    Sermons carry the cognate fold image, though far less densely. The dense verbal evidence is Cyprian''s;
+    Sermons carry the cognate fold image, though far less densely. The image is thickest in Cyprian''s own words;
     our cross-phase claim rests on conduct, not on comparable word-counts.'
   personal: A man who holds this office and has no particular people has not got the office at all.
   translational: 'A modern listener often hears ''flock'' as soft and a little patronizing -- pious language
@@ -122,14 +123,14 @@ senses:
     several removes from ordinary life. We do not mean either. The flock is a charge that can be lost,
     and its failure is reckoned to the one who holds it. Our people are not passive: they elect, they
     demand, and they can press a bishop hard. And the bishop is not remote -- he is the man who preached
-    to you himself and knows which of you did not come.'
+    to you himself, and who notices when many of you stay away.'
   heard_today: A modern listener often hears 'flock' as soft and a little patronizing -- pious language
     for churchgoers, gentle on the pastor's side, passive on theirs, and 'bishop' as a regional administrator
     several removes from ordinary life.
   meant_here: 'The flock is a charge that can be lost, and its failure is reckoned to the one who holds
     it. Our people are not passive: they elect, they demand, and they can press a bishop hard. And
-    the bishop is not remote -- he is the man who preached to you himself and knows which of you did
-    not come.'
+    the bishop is not remote -- he is the man who preached to you himself, and who notices when many
+    of you stay away.'
 quick_meaning: For us, the flock is not the church in general. It is the particular people one bishop
   is given, in one place. He answers for them, and they can press him face to face.
 ---

@@ -53,19 +53,18 @@ plain_meaning: 'The Gospel woven into one: the four Gospel accounts joined into 
 world_word: Ewangeliyon da-Mhallete
 false_friend:
 - the four Gospels (the plural, four-witness canon experience)
-- a surviving book (the harmony survives only in fragments and translations)
+- a book we hold whole in our own tongue (an Arabic copy keeps the harmony's shape, not our own Syriac words)
 senses:
   informational: The Gospel told as one story, woven from the four. A Greek history says Tatian made
-    this weaving and called it the Diatessaron. Our story of Addai tells of it read before the people of
-    Edessa, with the Old and New Testament.
+    this weaving and called it the Diatessaron. Our story of Addai tells how the people of Edessa heard the
+    reading of the Old and New Testament, of the Diatessaron.
   evidential: An Arabic copy keeps the harmony's shape. It opens with John's word on the Word and runs
     straight on into Luke. It cannot give you our own Syriac words. Of our own writings, only our story
     of Addai names the harmony, and it calls it the Diatessaron.
   personal: To hear the Gospel here was to hear one unbroken story of Jesus from beginning to end - a
     different formation than weighing four witnesses against each other.
-  translational: '''Was your Bible the same as ours?'' - the Scriptures largely yes, but the Gospel came
-    as one woven narrative, not four books; the four ''separated'' Gospels displaced it only after this
-    world''s window closed.'
+  translational: '''Was your Bible the same as ours?'' The Scriptures largely yes, but the Gospel came
+    to us as one woven story, not four books.'
 quick_meaning: The one woven Gospel story. The four accounts were joined into a single telling, and
   our story of Addai tells of it read before the people.
 distortion_risk: medium

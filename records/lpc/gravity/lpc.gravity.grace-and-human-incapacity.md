@@ -100,8 +100,8 @@ description: >-
   form, we leave open.
 
 
-  It is real and written about at great length, but it belongs to one phase. It explains why the
-  anti-Pelagian writings exist and why they are so large. But the controversy does not reach back to
+  It is real and written about at great length, but it belongs to one phase. The anti-Pelagian
+  writings were written on it. But the controversy does not reach back to
   Cyprian. It came more than a century after him.
 
 

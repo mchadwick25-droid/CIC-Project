@@ -17,9 +17,6 @@ sources:
 - source_id: syr.source.ephrem-vita-tradition
   locus: Jacob of Serug's memra on Ephrem
   license: in-copyright-consultation
-- source_id: syr.source.synodicon-orientale-chabot
-  locus: 'Synod of Mar George, Canon IX (the religious women called virgins, literally daughters of the covenant, are to learn the psalms, keep the church office and the times of their hymns, and recite hymns at burials, memorials and vigils; cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 32386-32394 and 32426-32428)'
-  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -43,10 +40,9 @@ text: >-
   sing true teaching in the same sweet forms. The very music that had carried
   error became the carrier of the faith. And his teaching reached the whole
   city, women and men alike, through the women's voices. That is the later
-  tradition's telling. Long after, a synod of bishops told the daughters of
-  the covenant to recite their hymns at burials and on vigils. Whether Ephrem himself founded and led
+  tradition's telling. Whether Ephrem himself founded and led
   their choirs, only the later memory says.
-telling: "How the daughters of the covenant came to sing is a story from the next age. Jacob of Serug told it in a verse homily around the year 500, more than a century after Ephrem died. Only that later memory says Ephrem himself founded and led the choirs.\n\nIn Jacob's telling, the people of Edessa were charmed by the songs of Bardaisan, a philosopher of Edessa's royal court. They were charmed as well by the songs of Mani, who founded a new religion. So Ephrem gathered the daughters of the covenant and taught them to sing true teaching in the same sweet forms. Through the women's voices, his teaching reached the whole city, women and men alike.\n\nLater still, a synod of bishops told the daughters of the covenant to learn the psalms and keep the church's office. They were to recite their hymns at burials and on vigils."
+telling: "How the daughters of the covenant came to sing is a story from the next age. Jacob of Serug told it in a verse homily around the year 500, more than a century after Ephrem died. Only that later memory says Ephrem himself founded and led the choirs.\n\nIn Jacob's telling, the people of Edessa were charmed by the songs of Bardaisan. They were charmed as well by the songs of Mani, who founded a new religion. So Ephrem gathered the daughters of the covenant and taught them to sing true teaching in the same sweet forms. Through the women's voices, his teaching reached the whole city, women and men alike."
 absent_detail: 'The two evidentiary layers must never be blended: later accounts of the choirs'' singing
   and the later memory that Ephrem personally organized them. The later tradition''s own formation
   interest - a successor community wanting its greatest teacher at the origin of its beloved institution

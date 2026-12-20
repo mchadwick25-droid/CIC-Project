@@ -58,8 +58,8 @@ positions:
 - restoration of the fallen prevailed over rigorism - with real struggle
 - Bishops condemned at Nicaea. Later, rival bishops' charges led the emperor to exile our own bishop. The blame was not his alone.
 tensions:
-- honoring the office vs telling the truth about its holders - the record does both, uncomfortably
-- the asker's wound (a church that protected harm-doers) meets a record of a church that fought about
+- honoring the office and telling the truth about those who hold it pull apart; our writings do both, and it is not easy
+- the asker's wound (a church that protected harm-doers) meets the story of a church that fought about
   exactly this and did not always choose well
 relations:
 - type: associated-with

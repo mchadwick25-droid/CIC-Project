@@ -30,3 +30,12 @@ Taken from World Capsule Core's own §'What This World Holds Without Resolution'
 ## Not settled
 - confidence.divergence_note (not spoken) still says "That the two were never fully reconciled into one settled rule is World Capsule Core's own synthesis". The spoken fields no longer say that. Left as it is, since this pass does not rewrite confidence notes; a later pass may want to align it.
 - retrieval.retrieve_when "what this world never fully settled about who may grant peace" left; still fair given the tension's first sentence.
+
+## Round 1 review fixes
+Review: lpc_stretch_fix_review_round1_part1_2026-12-20.md.
+
+- Ruling 9 (retrieval line fair only through the old tension; the text now says the bishop said which comes first). Applied as worded.
+  - retrieval.retrieve_when. OLD: "participant asks what this world never fully settled about who may grant peace". NEW: "participant asks how this world weighed a confessor's plea against the bishop's process".
+  - Passage: anf05 lines 44123-44131, On the Lapsed 18, a martyr's request is to be granted "If this thing be just and lawful, if it can be done without opposing the Lord Himself by God’s priest" (Latin, cyprian_de-lapsis lines 733-738).
+- Ruling 10 (divergence_note): for the lead; not acted on.
+- Gates: records lpc PASS; regate lpc PASS. Front matter parses. Body empty. No confidence mark changed.

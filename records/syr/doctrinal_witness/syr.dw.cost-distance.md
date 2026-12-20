@@ -30,7 +30,7 @@ retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  Belonging could cost everything on the Persian side of our world. When the persecution came, our bishop was charged with being a friend of Rome's Caesar. Then we were taxed, then hunted. Priests and teachers were sought out most. Monks and holy virgins died too. Bishops died
+  Belonging could cost everything on the Persian side of our world. Later tellers say our bishop was charged with being a friend of Rome's Caesar. They tell how we were then taxed, then hunted. Priests and teachers were sought out most. Monks and holy virgins died too. Bishops died
   among the first, and we learned what our promises were worth. On the Roman side the
   cost was quieter. Carrying the name marked you out in a city of many religions. Rival teachers were at the door. And we knew distance. Our people were spread across two
   empires, often far from those they loved, and what held them together was a
@@ -39,8 +39,8 @@ positions:
 - the cost was real and unevenly distributed - Persian-side lives, Roman-side standing
 - shared practice and shared texts held a scattered people together across borders
 tensions:
-- the inward texture of ordinary members' costs is thin in the record - what survives is the leaders'
-  and the martyrs' price, and the difference is named
+- the inward cost to ordinary members is thinly told. What we hold is the leaders' and the martyrs'
+  price, and we name the difference
 use_note:
   means: "We say belonging could cost Persian-side Christians their lives and Roman-side Christians their standing, while a shared name and practice held a scattered people together."
   not_for:

@@ -66,7 +66,7 @@ false_friend:
 senses:
   informational: 'The solitary: our name for one who took the vow and did not marry. Aphrahat names the
     solitaries next to the "sons of a covenant." Ephrem calls the lone pearl a "type exact of the Only-Begotten."
-    Neither he nor Aphrahat says that the vowed share Christ''s singleness.'
+    In the hymn on the pearl, Ephrem speaks of Christ, not of the vowed.'
   evidential: Aphrahat wrote to the solitaries in his sixth book. He calls it the Demonstration concerning
     Solitaries. He says he wrote his first ten books in the year 648 of Alexander, about 337.
   personal: 'For someone drawn to a single life: Aphrahat says that whoever takes up the yoke of Christ should

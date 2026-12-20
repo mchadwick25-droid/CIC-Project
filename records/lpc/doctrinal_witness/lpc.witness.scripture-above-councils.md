@@ -34,6 +34,12 @@ sources:
     is the antiquity of error" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
     lines 39049, 39108-39120 and 39328
   license: public-domain
+- source_id: lpc.source.augustine-on-baptism-against-the-donatists
+  locus: Book IV, Chapter 5, SS8, truth to be preferred to custom, but when truth supports custom it must be
+    held, and Book V, Chapter 23, the custom opposed to Cyprian presumed to come from apostolic tradition --
+    verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 12115-12118
+    and 13141
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -56,7 +62,7 @@ positions:
 - >-
   Cyprian stood on the other side of this same dispute, over the baptism of heretics. Augustine wrote
   those words against people who held up Cyprian's letters. Yet Cyprian too would not keep a practice
-  merely because it was custom. Custom without truth, he wrote, is only the old age of error. What we
+  merely because it was custom. Custom without truth, he wrote, is only the old age of error. Augustine agreed that truth comes before custom. But he held that the custom Cyprian opposed had truth on its side. What we
   owe our obedience to is truth, tested against the Lord's own word, not custom for its own sake.
 tensions:
 - We do not claim we held scripture as our only authority in every sense that phrase could carry. Our
@@ -68,7 +74,7 @@ text: Scripture stood above our bishops' own writings, but it was not our only a
   can be corrected, and a council can be corrected by a later, greater council, but scripture cannot
   be corrected that way at all. Augustine wrote this against people who
   held up Cyprian's letters. Cyprian had argued the other side of this same dispute, over the baptism
-  of heretics. Yet he too would not let custom stand against truth. Custom without truth, he wrote, is only the old age of error. Truth is
+  of heretics. Yet he too would not let custom stand against truth. Custom without truth, he wrote, is only the old age of error. Augustine agreed that truth comes before custom. But he held that the custom Cyprian opposed had truth on its side. Truth is
   what we owe our obedience to. Our
   bishops and councils held real authority over disputes among us.
 ---

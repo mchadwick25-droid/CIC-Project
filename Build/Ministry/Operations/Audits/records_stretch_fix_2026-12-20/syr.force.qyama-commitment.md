@@ -30,3 +30,6 @@ force-relationship.
 
 ## Not settled
 - None.
+
+## Round 1 review fixes
+- No change this round. The review passed this record or raised only items for the lead (finding 13, the `name` of syr.force.qyama-commitment, is for the lead and was left). The ruling on syr.limit.f5-women-own-words ("not one line written by one of them was kept") found it supported; the ruling on syr.source.aphrahat-select-demonstrations `work` found it fair. No mention of the 410 synod in this record.

@@ -28,3 +28,11 @@ Taken from Doc_04 §3 (Candidate 7). relations[] carries the gravity<->gravity e
 
 ## Not settled
 - Unchanged paragraphs were rewrapped in the folded description block; their words are the same.
+
+## Round 1 review fixes
+Review: lpc_stretch_fix_review_round1_part1_2026-12-20.md.
+
+- Finding 9 (non-blocking, stretch: causal). Applied in other words.
+  - description. OLD: "It explains why the anti-Pelagian writings exist and why they are so large." NEW: "The anti-Pelagian writings were written on it."
+  - Same as the reviewer's wording. Passage: the record's own manifestation of works prompted by a live controversy, on npnf105 (anti-Pelagian corpus, work divisions from line 2146 to 22741); line 16676-16678, "The Manicheans say that the good God is not the Creator of all natures; the Pelagians that God is not the Purifier ... The catholic Church condemns both". No passage gives a cause for the writings' size.
+- Gates: records lpc PASS; regate lpc PASS. Front matter parses. Body empty. No confidence mark changed.

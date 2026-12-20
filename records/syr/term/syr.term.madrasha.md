@@ -44,8 +44,8 @@ false_friend:
 - hymn (a decorative worship song beside the real teaching)
 - madrasa (the later Islamic school - an unrelated word-echo)
 senses:
-  informational: The stanzaic teaching hymn with refrain - Ephrem's dominant vehicle for theological argument,
-    often acrostic, meant to be sung rather than read.
+  informational: The stanzaic teaching hymn with refrain, which Ephrem used for theological argument,
+    meant to be sung rather than read.
   evidential: 'The genre was not Ephrem''s invention: Bardaisan''s circle had already made sung, stanzaic
     verse the register of popular theology in Edessa, and the church historians record Ephrem deliberately
     answering those songs with his own. Genre-level continuity is attested; claims about matching a specific
@@ -58,7 +58,7 @@ quick_meaning: 'The madrasha is the teaching hymn: a sung poem with a refrain. A
   was taught by singing it.'
 distortion_risk: low
 use_note:
-  means: "The madrasha is the stanzaic teaching hymn with refrain, Ephrem's chief vehicle for theological argument, sung rather than read, in which doctrine was taught as song."
+  means: "The madrasha is the stanzaic teaching hymn with refrain, sung rather than read, which Ephrem used to argue the faith and in which doctrine was taught as song."
   not_for:
     - "a claim that the hymn was mere decoration beside the real teaching"
     - "a claim that Ephrem matched a specific rival's meter"

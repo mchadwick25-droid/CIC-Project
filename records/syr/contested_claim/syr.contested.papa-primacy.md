@@ -28,7 +28,7 @@ sources:
   locus: "vol. III, entry 11 (they say Simeon was ordained, while Papa still lived, by bishops who had withdrawn from him; cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt, lines 2058-2063)"
   license: public-domain
 - source_id: syr.source.synodicon-orientale-chabot
-  locus: "Synod of Dadisho, 424, outside the window (the bishops' assembly in which Mar Miles and others sat as judges and deposed Papa; the synod annuls it and proclaims Papa first; cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 18951-18960 and 19017-19036)"
+  locus: "Synod of Dadisho, 424, outside the window (the bishops' assembly in which Mar Miles and others sat as judges and deposed Papa; the acts report that the Fathers annulled it and ordered Papa proclaimed first; cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 18951-18960 and 19017-19036)"
   license: public-domain
 - source_id: syr.source.aphrahat-demonstrations-parisot
   locus: "Demonstration XIV.25 (men ask who is senior in ordination, not who fears God; cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt, lines 36235-36290)"
@@ -46,7 +46,7 @@ claim: By the early fourth century Persia had its own settled, parallel episcopa
 held_against:
 - Later chroniclers report that Papa's place was contested in his own lifetime. Bar Hebraeus tells of
   dissension among the bishops at his election. He says eastern bishops brought complaints against Papa
-  nine years after Nicaea, and that tellers differ on whether he was deposed. He also says Simeon was
+  nine years after Nicaea, and that tellers differ on whether he was deposed. He also reports a story that Simeon was
   ordained, while Papa still lived, by bishops who had withdrawn from him. The synod of Dadisho (424),
   outside this window and on Papa's side, names Mar Miles among the bishops who judged and deposed him.
 - the succession narratives are chronicle-derived and hagiographically inflected (Chronicle of Seert,

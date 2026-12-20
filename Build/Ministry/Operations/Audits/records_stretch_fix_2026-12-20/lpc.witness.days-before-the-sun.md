@@ -29,3 +29,12 @@ Grounded directly in Augustine, City of God XI.7 and XII.10 -- both verified aga
 
 ## 6. Not settled
 None.
+
+## Round 1 review fixes
+
+Review: lpc_stretch_fix_review_round1_part2_2026-12-20.md.
+
+- F4 (non-blocking), applied in other words, in `tensions[0]` and `text`. Class: stretch (misplaced claim).
+  - OLD "He also read morning and evening as figures for how creatures come to know and praise their Maker." NEW "He also read evening as a figure for knowing created things, and morning as the creature turning to praise and love its Maker."
+  - Passage: cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, City of God XI.7, lines 20419-20433: "For the knowledge of the creature is, in comparison of the knowledge of the Creator, but a twilight; and so it dawns and breaks into morning when the creature is drawn to the praise and love of the Creator" and "the knowledge of created things contemplated by themselves is, so to speak, more colorless ... morning returns when the creature returns to the praise and love of the Creator". I did not use the reviewer's "what creatures know of themselves", since it reads as self-knowledge; the passage speaks of knowing created things.
+- F4 optional point, applied. `tensions[0]` and `text` OLD "not 6,000 years had yet passed." NEW "not 6,000 years had yet passed since man was made." Passage: same file, City of God XII.12, lines 22684-22688: "why man was not created ... and came into being so lately that, according to Scripture, less than 6000 years have elapsed since He began to be"; and the Latin of XII.10, cic/texts/augustine_civitate-dei-1-13-lat_hoffmann-csel40-1.txt, lines 32545-32548: "cum ex litteris sacris ab institutione hominis nondum conpleta annorum sex milia conputemus". Added a source entry: "Book XII, Chapter 12, less than 6000 years since man "began to be" ... lines 22684-22688" ("began to be" matches line 22688). `use_note.means` left as it is (still true).

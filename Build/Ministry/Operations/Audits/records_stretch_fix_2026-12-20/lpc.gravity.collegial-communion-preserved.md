@@ -30,3 +30,19 @@ Taken from Doc_04 §3 (Candidate 3). relations[] carries the gravity<->gravity e
 ## Not settled
 - "The Donatist schism tested it at its hardest edge" and "That last question is where it is tested hardest" keep a ranking word. The reader did not grade them; the Donatist case is the one where communion was broken, so they were left. A stricter pass may want "at its edge".
 - Unchanged paragraphs were rewrapped in the folded description block; their words are the same.
+
+## Round 1 review fixes
+Review: lpc_stretch_fix_review_round1_part1_2026-12-20.md.
+
+- Finding 4 and ruling 1 (blocking, stretch: ranking). Applied as worded.
+  - description. OLD: "That last question is where it is tested hardest." NEW: "That last question tests it too."
+  - description. OLD: "The Donatist schism tested it at its hardest edge." NEW: "The Donatist schism tested it where communion had already broken."
+  - Passage: no passage ranks where collegial communion is tested most. The twin record lpc.gravity.sacramental-ordination-validity now reads "Collegial communion is tested here." That the Donatist break had already happened stands on npnf104 lines 11300-11301 (On Baptism II.3.4, "You are wont, indeed, to bring up against us the letters of Cyprian") and lines 19387-19395 (Letter 185 section 7, the Donatists as a body under the laws).
+- Finding 6 (non-blocking, one-sided reading of Letter 185). Applied as worded.
+  - description. Added after "a pastor's tone, meant to correct.": "The same letter also defends the laws used against them."
+  - Passage: npnf104 line 19389, Letter 185 section 7: "the laws by which they had proposed to crush an innocent victim were turned against the Donatists; save that, through the mercy of Christ, the laws which seemed to be opposed to them are in reality their truest friends".
+  - The manifestation line "Letter 185's pastoral, corrective tone toward the Donatist schism" was left as it is: the reviewer named no fix for it and it is not false.
+- Finding 10 (non-blocking, universal). Applied as worded.
+  - description. OLD: "Every force linked to this concern tested it rather than created it." NEW: "The forces linked to this concern tested it."
+  - Passage: no locus states this of every linked force; the three forces named after it keep their earlier loci.
+- Gates: records lpc PASS; regate lpc PASS. Front matter parses. Body empty. No confidence mark changed.

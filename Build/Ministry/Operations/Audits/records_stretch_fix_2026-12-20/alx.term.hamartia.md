@@ -31,3 +31,24 @@ with the broadly attested core.
 
 ## Not settled
 - `senses.informational` (sin as an arrow turned toward lesser goods) and `senses.evidential` ("Genesis 3 and Romans 3:23 read sin as falling short of the mark; Clement's Paedagogus treats it as the soul's turning from wisdom toward lesser goods") were not named and not checked against Paedagogus I in this pass. "Lesser goods" in the rewritten fields is kept as the record's own wording; the closest located passage is De Incarnatione 5.1 ("turned to the things of corruption").
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/alx_stretch_fix_review_round1_2026-12-20.md. Each passage below was opened and read at the lines given before the change was made.
+
+### Finding 8: applied as worded
+- New `sources` entry: alx.source.athanasius-contra-gentes, Contra Gentes 3-5, cic/texts/npnf204_athanasius-select-works-letters.xml, lines 12858-12969. Passages: lines 12859-12861, "men, making light of better things, and holding back from apprehending them, began to seek in preference things nearer to themselves"; lines 12952-12953, "neither is there any cause of them at all, but only the rejection of better things"; lines 12961-12966, "so the soul too, turning from the way toward God ... has swerved from the goal of truth". This now supports the kept words "turned from God toward lesser goods" in `plain_meaning`, `quick_meaning` and `use_note.means`, which were left as they are (fair, as the review rules).
+
+### Ruling R16: applied as worded for evidential, in other words for informational
+- `senses.informational`. OLD: "The soul is like an arrow made to fly toward God; sin is the arrow turned toward lesser goods. Wrong acts are what a mis-aimed soul produces, not the condition itself." NEW: "Athanasius likened the soul to a charioteer who drives past the goal. Sin is the soul turning from the way to God, choosing things nearer to itself over better things. Wrong deeds come from this; their only cause, he said, is the rejection of better things." Class: unsupported image. The last sentence keeps the old field's point (acts flow from the condition) in the words of Contra Gentes 5, lines 12951-12953, "All of which things are a vice and sin of the soul: neither is there any cause of them at all, but only the rejection of better things."
+- `senses.evidential`. OLD: "Genesis 3 and Romans 3:23 read sin as falling short of the mark; Clement's Paedagogus treats it as the soul's turning from wisdom toward lesser goods, answered by formation re-orienting desire." NEW: "Clement said whatever goes against right reason, the Word, is sin. Athanasius said the soul sins by rejecting better things and turning from the way to God." Class: stretch and misattribution. Passage: Paedagogus I.13, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 21135-21148, "Everything that is contrary to right reason is sin ... obedience to reason—the Word—which we call faith ... whatever is done through error of reason is transgression, and is rightly called, (ἁμάρτημα) sin." New `sources` entry for Paedagogus I.13.
+
+### Held claims (round 1)
+- "answered by formation re-orienting desire" (old evidential): no passage read sets this out in Paedagogus I; dropped with the misattributed sentence.
+
+### Confidence
+None changed.
+
+### Removed body
+No body text.

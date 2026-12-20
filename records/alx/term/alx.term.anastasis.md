@@ -18,6 +18,9 @@ sources:
 - source_id: alx.source.athanasius-de-incarnatione
   locus: 8-10, 20-32
   license: public-domain
+- source_id: alx.source.athanasius-de-incarnatione
+  locus: "4.5, 8.4 and 20-21 (men turned back to what was not would be bereft even of being; he took a body so that, as men had turned toward corruption, he might turn them again toward incorruption and quicken them from death; his body rose incorruptible as first-fruits of the resurrection of all, and this corruptible must put on incorruption; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 16232-16237, 16438-16441, 17017-17020, 17066-17073)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -29,8 +32,8 @@ retrieval:
 relations:
 - type: associated-with
   target: alx.quote.athanasius-death-trampled-down
-plain_meaning: Death reversed, both kinds. The soul reunited with God. The body truly transformed, not
-  left behind.
+plain_meaning: Death undone. Christ rose with a body that could not decay, and we shall rise again. The
+  body is changed, not left behind.
 world_word: anastasis (resurrection)
 false_friend:
 - a corpse simply reanimated
@@ -38,20 +41,15 @@ false_friend:
 senses:
   informational: The Logos entered human nature - flesh, suffering, mortality itself - and began turning
     it back from within. What was dying starts to live, because Life has entered it.
-  evidential: Athanasius reads the resurrection as the Logos's reversal of the soul's drift toward non-being,
-    with the body sharing fully (De Incarnatione 8-10, 20-32). There is no Clement side to this claim -
-    Stromateis IV.26, "How the Perfect Man Treats the Body and the Things of the World" (anf02 lines
-    40510-40682, quoted at 40553 and 40578), contains no occurrence of "resurrect*" and actually argues the
-    soul "sojourning in the body" is "willing rather to be absent from the body, and present with God,"
-    which runs toward this very record's own false_friend rather than against it. No genuine Clement
-    locus for "resurrection as formation's completion" was found in the vendored Stromateis; this claim
-    is sourced to Athanasius alone, and the Clement side is left thin/unsupported rather than asserted.
+  evidential: Athanasius said that men, turned from God, were falling back toward nothing. He reads the
+    resurrection as the Word turning them again toward incorruption and raising them from death, with the
+    body sharing fully. This account is his.
   personal: "Anyone who grew in prayer and shared life already lived in the resurrection at work in them. It was more than a hope for later."
   translational: "Isn't resurrection just a body brought back to life? Athanasius said more. Christ rose with a body that could not decay, the first fruits of the rising of all. We are sown like seeds in the earth. We shall rise again, and what decays will put on what cannot decay."
-quick_meaning: 'Death reversed: the soul rejoined to God, and the body truly changed.'
+quick_meaning: 'Death undone: we shall rise, and what decays will put on what cannot decay.'
 distortion_risk: high
 use_note:
-  means: "Anastasis meant the reversal of death in both soul and body, begun by the Logos entering human nature, in Athanasius's account."
+  means: "Anastasis meant death undone, begun when the Word took a body and rose, as Athanasius told it."
   not_for:
     - "attributing this account of resurrection to Clement, whose cited locus does not support it"
     - "describing it as a corpse simply reanimated"

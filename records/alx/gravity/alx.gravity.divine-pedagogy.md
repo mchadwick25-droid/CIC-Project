@@ -44,7 +44,7 @@ description: >-
   Our teachers spoke of God as one who teaches. Clement said the Word first exhorts us, then trains
   us, and at last teaches us. Origen said the Word set stumbling blocks in Scripture on purpose, so
   that readers would search for a sense worthy of God. Clement said the Lord did not wish us to be
-  persecuted. He foretold it, and so trained us to endure. This makes our practices one act of God, not two. Take it away and the
+  persecuted. He foretold it, and so trained us to endure. This way of speaking of God makes our practices one act of God, not two. Take it away and the
   practices remain, but unexplained.
 manifestations:
 - the Instructor (Paidagogos) as a whole - Christ the pedagogue of souls
@@ -53,7 +53,7 @@ manifestations:
 - persecution met as training to endure: Clement says the Lord did not want it, but told of it first, to train us to endure
 classification: supporting
 use_note:
-  means: "Our teachers said God teaches by his Word, by hard places in Scripture and by trials he told of, which ties our practices into one act."
+  means: "Our teachers said God teaches by his Word, by hard places in Scripture, and by foretelling trials so we could endure them."
   not_for:
     - "presenting it as a force with a set of practices of its own"
     - "treating Origen's systematic form of it as settled across Alexandria"

@@ -25,3 +25,13 @@ Grounded directly in Augustine, Letter LIII SS2 and Answer to Petilian II.51, an
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+Review: lpc_stretch_fix_review_round1_part1_2026-12-20.md.
+
+- Finding 7 (non-blocking, stretch: opening says more than the next sentences allow). Applied in slightly other words.
+  - text. OLD: "Our bishops' office was traced back to the apostles by name. It was done in two ways, by two different hands." NEW: "Our bishops' office was traced back to the apostles. It was done in two ways, by two hands."
+  - Why "two hands" in place of "two different hands": with only "by name" removed, the text field scored Flesch Reading Ease 59.7 under regate (floor 60). Dropping "different" brings it back over the floor; the meaning is unchanged, since the next sentences name the two men.
+  - Passage: anf05 lines 31252-31260, Epistle XXVI: Cyprian names Peter only, then "Thence, through the changes of times and successions, the ordering of bishops and the plan of the Church flow onwards". Augustine's names stay supported at npnf101 29636-29711 and npnf104 16912.
+  - The retrieval line "traced back to the apostles by name" was left: it is a question a participant may ask, not a spoken claim, and Augustine's list does answer it.
+- Gates: records lpc PASS; regate lpc PASS. Front matter parses. Body empty. No confidence mark changed.

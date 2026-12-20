@@ -79,15 +79,13 @@ senses:
     and the servant is sent to the highways and hedges to compel them to come in, that the house may be
     filled. It was not said ''compel'' of those who came first, because the early church could not compel
     -- it was only growing toward the strength in which it could. The later church can, and so may. This
-    is the end of a three-phase development, and our own record does not permit compressing it into one
-    position: an early opinion, by later account, against any coercion at all; then a real but narrow
+    is the end of a change in three steps, and we will not fold those steps into one view: an early opinion, by later account, against any coercion at all; then a real but narrow
     solicitation of legal protection, argued and not granted; and only later the sustained defense of
     broader compulsion, after he changed his mind because of cases his colleagues showed him. Cyprian never solicits state power at all, and
     nothing in his own phase corresponds to this. It is where our second phase meets the power available
     to it, and a hard test of our own claim that communion is preserved rather than broken: the
     coercion is argued as recovering a separated party, not expelling one still inside. It is not an organizing
-    force of our own ecology, and that is a finding rather than an omission -- nothing in this ecology
-    organizes around it; the shift changes the instruments available to a bishop, not the thing a bishop
+    force of our own life. Nothing in our life organizes around it; the shift changes the instruments available to a bishop, not the thing a bishop
     is.'
   evidential: Letter 185, SS24, the imperial-coercion defense, and Letter XCIII, SS17, the retrospective
     account of the earlier opinion, are both directly quoted and re-verified. The parable exegesis is

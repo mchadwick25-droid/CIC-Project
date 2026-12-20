@@ -24,3 +24,21 @@ identity-collision-adjacent care lives in step-5 demonstrations.
 
 ## Not settled
 - The text now has "Later tellers say ..." followed by "Later he sent ...". Both are true; the second "he" is the emperor. Left for the lead's ear rather than rewording more.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/alx_stretch_fix_review_round1_2026-12-20.md. Each passage below was opened and read at the lines given before the change was made.
+
+### Finding 10 (record-talk): applied in other words for tensions[0], as worded for tensions[1]
+- `tensions[0]`. OLD: "honoring the office vs telling the truth about its holders - the record does both, uncomfortably". NEW: "honoring the office and telling the truth about those who hold it pull apart; our writings do both, and it is not easy". The reviewer's swap ("our writings do both") alone left the line at FRE 55, below the gate; the rest is a plainer saying of the same thing, and drops a dash used as punctuation.
+- `tensions[1]`. OLD: "meets a record of a church". NEW: "meets the story of a church".
+
+### Ruling R3: not changed
+- The reviewer found both sentences fair (Socrates I.8, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 2962-2964, "an edict of the emperor sent Arius himself into exile"; Apologia c. Ar. 87, cic/texts/npnf204_athanasius-select-works-letters.xml, lines 26124-26126, "instead of granting me a hearing, he sent me away into Gaul") and offered an optional fix only. Fair sentences are left as they are.
+
+### Confidence
+None changed.
+
+### Removed body
+No body text.

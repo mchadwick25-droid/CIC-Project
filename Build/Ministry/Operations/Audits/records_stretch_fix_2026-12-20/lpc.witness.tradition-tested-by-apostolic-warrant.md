@@ -31,3 +31,11 @@ Grounded directly in Cyprian, Epistle 73, and Augustine, On Baptism V.23 -- both
 
 ## 6. Not settled
 None.
+
+## Round 1 review fixes
+
+Review: lpc_stretch_fix_review_round1_part2_2026-12-20.md.
+
+- F1 (blocking), applied as worded, in `sources` only (no spoken field changed).
+  - Locus 3 OLD "Book II, Chapter 7, SS10, the custom ..." NEW "Book II, Chapter 7, SS12, the custom ...". Passage: cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, line 11392 opens "Chapter 7.—</span>10."; line 11408 opens "11."; line 11417 opens "12.  Cease, then, to bring forward against us the authority of Cyprian" and carries "And this custom, coming, I suppose, from apostolical tradition". So line 11417 is On Baptism II.7.12.
+  - Locus 1 OLD "Epistle 73, SS8-9" NEW "Epistle 73, SS2 and SS9". Passage: cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, line 39103 opens "2. He forbade one coming from any heresy"; lines 39108-39120 carry "Whence is that tradition? Whether does it descend from the authority of the Lord and of the Gospel, or does it come from the commands and the epistles of the apostles?"; SS8 opens at line 39271 and SS9 at 39316, and lines 39325-39331 carry "custom without truth is the antiquity of error". Now agrees with lpc.witness.scripture-above-councils, which labels lines 39108-39120 as SS2.

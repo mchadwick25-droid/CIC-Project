@@ -45,9 +45,9 @@ sources:
   license: public-domain
 - source_id: alx.source.athanasius-festal-letters
   locus: >-
-    Festal Index VIII-IX, XII-XIV, XXIX-XXXIII (years with no letter, the bishop in exile, in
-    flight or in hiding; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 64140-64162,
-    64189-64223, 64362-64409)
+    Festal Index VIII-IX, XXX-XXXIII (years the Index says no letter went out, the bishop in exile
+    or in hiding, and for which the edition holds no letter;
+    cic/texts/npnf204_athanasius-select-works-letters.xml, lines 64140-64162, 64372-64409)
   license: public-domain
 - source_id: alx.source.athanasius-ad-afros
   locus: >-

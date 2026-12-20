@@ -37,7 +37,7 @@ relations:
   target: syr.force.shapur-persecution
 name: The Persistent Unresolved Plurality of Authority [2B-1 - ongoing/internal]
 kind: ongoing
-description: 'Rank among our clergy stayed a sore point through our years. The bishop''s office was real but fragile. Later tellers say Papa''s own bishops brought charges against him. They say the persecution killed our heads, and for a time the bishops set no head over themselves. Our letter of 344 grieves that men asked who was senior in ordination, not who feared God. The teacher who wrote it in the name of the whole church never names his own rank. In 410, at the very end of our years, a synod set the seat of Seleucia and Ctesiphon first. The same canon tells of bishops who each tried to seize authority for himself.'
+description: 'Rank among our clergy was a sore point in 344, and again in 410. The bishop''s office was real but fragile. Later tellers say Papa''s own bishops brought charges against him. They say the persecution killed our heads, and for a time the bishops set no head over themselves. Our letter of 344 grieves that men asked who was senior in ordination, not who feared God. The teacher who wrote it in the name of the whole church never names his own rank. In 410, at the very end of our years, a synod of the bishops of the East set the seat of Seleucia and Ctesiphon first. The same canon tells of bishops who each tried to seize authority for himself.'
 manifestations:
 - a letter written in the name of bishops and clergy gathered together, by a man whose own writings never name his rank
 - a head whose own bishops brought charges against him, as later tellers say

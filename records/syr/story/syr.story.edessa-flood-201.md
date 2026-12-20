@@ -40,7 +40,7 @@ narrative_tier_justification: 'Tier 2 (collected/archival tradition): the Chroni
 tellable_as: the city chronicle's account of the great flood and the church it destroyed - our
   earliest hard trace, if that line stood in the first writing
 text: >-
-  The Chronicle of Edessa records that in the year 513 of the Greeks,
+  A later chronicle of our city tells that in the year 513 of the Greeks,
   about the year 201, in the month of November, the river Daisan rose
   against the city in the night. King Abgar watched from the great tower
   by torchlight as the waters beat on the western wall. The wall gave way.
@@ -54,9 +54,9 @@ text: >-
 telling: "In November of the year 513 of the Greeks, around the year 201, the river Daisan rose against Edessa in the night. King Abgar stood on the great tower and watched the water by torchlight. That same hour the waters broke down the western wall and swept through the city, overthrowing the king's palace.\n\nThe city's chronicle sets down this account, drawn from the archives where the royal scribes had filed it. No bishop or believer is named in it.\n\nOne line among the losses matters most to us. \"And they destroyed the temple of the church of the Christians.\" Whether the line stood in the first writing, we cannot say. If it is original, a church building stood in Edessa to be destroyed, and that line is our earliest hard trace.\n\n\"More than two thousand men were killed in that event. The waters came upon many of them suddenly as they slept in the night, and they drowned. The city was filled with the sound of mourning.\""
 absent_detail: 'No Christian voice speaks in the account: no bishop or believer is named, and we hold nothing of the community''s own experience of the disaster. The account was filed by the royal court''s own scribes, and we cannot say whether the church-destruction line stood in the first writing - the telling keeps ''the chronicle sets down'' audible.'
 modern_contrast: 'A modern reader might take this chronicle entry as a straightforward
-  eyewitness civic record. This world''s own record is more careful: it is an archival compilation made about 340 years later, and the detail that this world''s
+  eyewitness civic record. We hold it more carefully: it is an archival compilation made about 340 years later, and the detail that this world''s
   earliest church building was destroyed in the flood carries a real, unresolved
-  scholarly dispute this record holds open rather than smoothing over.'
+  scholarly dispute we hold open rather than smoothing over.'
 use_note:
   means: "The city's chronicle tells of a flood about the year 201 and a church it destroyed, our earliest hard trace if that line is original."
   not_for:

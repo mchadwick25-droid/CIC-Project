@@ -27,6 +27,12 @@ sources:
 - source_id: alx.source.clement-paidagogos
   locus: "I.2 (the Word alone is judge because he alone is sinless; the Word is the only physician of human infirmities and the holy charmer of the sick soul; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 18744-18745, 18788-18790)"
   license: public-domain
+- source_id: alx.source.athanasius-contra-gentes
+  locus: "3-5 (men, making light of better things, began to seek things nearer to themselves; sin of the soul has no cause but the rejection of better things; like a charioteer who passes wide of the goal, the soul turning from the way toward God sins; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 12858-12969)"
+  license: public-domain
+- source_id: alx.source.clement-paidagogos
+  locus: "I.13 (everything contrary to right reason is sin; obedience to reason, the Word, is faith; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 21135-21148)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -42,10 +48,11 @@ false_friend:
 - a checklist of wrong acts needing forgiveness
 - a broken law and nothing more, with no corruption to heal
 senses:
-  informational: The soul is like an arrow made to fly toward God; sin is the arrow turned toward lesser
-    goods. Wrong acts are what a mis-aimed soul produces, not the condition itself.
-  evidential: Genesis 3 and Romans 3:23 read sin as falling short of the mark; Clement's Paedagogus treats
-    it as the soul's turning from wisdom toward lesser goods, answered by formation re-orienting desire.
+  informational: Athanasius likened the soul to a charioteer who drives past the goal. Sin is the soul
+    turning from the way to God, choosing things nearer to itself over better things. Wrong deeds come
+    from this; their only cause, he said, is the rejection of better things.
+  evidential: Clement said whatever goes against right reason, the Word, is sin. Athanasius said the soul
+    sins by rejecting better things and turning from the way to God.
   personal: "A soul turned from God still desired things. But it wanted pleasure, power, or approval instead of the good that could truly satisfy it."
   translational: "Isn't sin just breaking God's rules? Athanasius said that if it were only a wrong deed, repentance would be enough. But turning from God brought corruption and death on us. The Word paid the debt of death for all. Clement called him the physician of the sick soul, and also our judge."
 quick_meaning: "The soul turned from God toward lesser goods. It brought corruption and death, not only a broken rule."

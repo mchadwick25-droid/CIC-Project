@@ -11,7 +11,7 @@ use_note:
   means: "The two bishops split on whether a baptism or ordination outside the church is real."
   not_for:
     - "a claim that the two answered alike"
-    - "a claim that the disagreement broke communion"
+    - "a claim that Cyprian or Augustine put the other side outside communion"
     - "a claim that our writings say little on the question"
   years: {from: 246, to: 430}
   status: provisional
@@ -27,6 +27,11 @@ sources:
   locus: Epistle LXXIII to Pompey, SSSS1-2, Cyprian sets out Stephen's reply on the baptism of heretics and
     answers it -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines
     39079-39108
+  license: public-domain
+- source_id: lpc.source.cyprian-epistles
+  locus: Epistle LXXI SS2, clergy who rebelled after Catholic ordination and clergy ordained among heretics
+    are both to be received back to communicate as laymen -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
+    lines 38353-38366
   license: public-domain
 - source_id: lpc.source.cyprian-seventh-council-of-carthage
   locus: the preface to the Council, Cyprian's ruling "that heretics who come to the Church must be baptized"
@@ -87,8 +92,7 @@ description: >-
 
 
   It comes up again and again. Cyprian's letters on rebaptism raise it, and so does the ruling of the
-  Council of 256. Augustine's On Baptism argues it through seven books. Unlike conciliar authority, it
-  is not thin. Two separate bishops argue it at length, more than a century apart.
+  Council of 256. Augustine's On Baptism argues it through seven books. Two separate bishops argue it at length, more than a century apart.
 
 
   Other concerns in this world lean on it. Collegial communion is tested here. Cyprian stayed in communion

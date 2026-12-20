@@ -31,3 +31,9 @@ The text is at the approved register level: short sentences, everyday words; eve
 ## Not settled
 - The record's id and `use_note.years` keep 201, matching syr.dw.outsiders-empire, though the vendored edition's note computes 202 (line 368).
 - `narrative_tier_justification` ("compiled c. 540s") rests on Assemani's introduction (etic); not a spoken field; left.
+
+## Round 1 review fixes
+Review file: syr_stretch_fix_review_round1_part2_2026-12-20.md. 
+- N4, applied as worded. text. OLD: "The Chronicle of Edessa records that in the year 513 of the Greeks," NEW: "A later chronicle of our city tells that in the year 513 of the Greeks,". Class: later chronicle voiced as our own. Passage: cic/texts/chronicle-of-edessa_cowper.txt, lines 53-59 (the year 513 entry; line 59 "the scribes of Edessa, recorded this event"). Matches syr.dw.outsiders-empire ("A later chronicle of our city tells of the great flood").
+- N7, applied in other words. modern_contrast. OLD: "This world's own record is more careful:" NEW: "We hold it more carefully:"; and OLD "scholarly dispute this record holds open" NEW "scholarly dispute we hold open". Class: record-talk. The reviewer's "Our own city's chronicle is more careful" would make the chronicle describe itself as a later compilation, which it does not, so I made the care ours.
+- R11, R12: for the lead or not spoken; left.

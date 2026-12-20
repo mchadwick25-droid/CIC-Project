@@ -51,11 +51,11 @@ tellable_as: a typical morning gathering as it would have gone - offered openly 
 text: >-
   No single morning like this was written down. Pieced together from separate sources, a typical one might have gone like this. Before dawn in Nisibis, in the years before the city was given away, those bound by the covenant gather for the vigil. They are men and women who have
   taken the vow, unmarried, walking through the dark streets.
-  They will raise the madrasha. The hymn is itself the teaching. Doctrine is carried on the tune, stanza answering refrain, until the whole gathering holds the argument by heart. The Gospel read out is one unbroken story, the harmony, heard as a
+  They keep watch, and sing psalms and pray. A madrasha is raised. The hymn is itself the teaching. Doctrine is carried on the tune, stanza answering refrain, until the whole gathering holds the argument by heart. The Gospel read out is one unbroken story, the harmony, heard as a
   single unfolding account. The feast this season keeps the Lord's birth and
   his baptism together, in one observance, as this city then did. When the
   light is full, the covenanters keep their fast.
-telling: "Before dawn in Nisibis, those bound by the covenant gather for the vigil. No single morning like this was written down. This one is pieced together from separate accounts of the years before the city was handed to Persia in 363.\n\nThe covenanters are men and women who have taken the vow and stay unmarried. They walk through the dark streets. They will raise the madrasha, the teaching hymn.\n\nThe hymn carries the teaching on its tune, stanza answering refrain, until the whole gathering holds the argument by heart. The Gospel read out is the harmony, the Gospels woven into one unbroken story.\n\nThe feast this season keeps the Lord's birth and his baptism together in one observance, as this city then did. When the light is full, the covenanters keep their fast."
+telling: "Before dawn in Nisibis, those bound by the covenant gather for the vigil. No single morning like this was written down. This one is pieced together from separate accounts of the years before the city was handed to Persia in 363.\n\nThe covenanters are men and women who have taken the vow and stay unmarried. They walk through the dark streets. They keep watch, and sing psalms and pray. A madrasha is raised, the teaching hymn.\n\nThe hymn carries the teaching on its tune, stanza answering refrain, until the whole gathering holds the argument by heart. The Gospel read out is the harmony, the Gospels woven into one unbroken story.\n\nThe feast this season keeps the Lord's birth and his baptism together in one observance, as this city then did. When the light is full, the covenanters keep their fast."
 absent_detail: 'This is a reconstruction: no such specific morning is told anywhere, and no text tells the interior experience of the worshippers. The calendar detail (birth and baptism kept together) belongs to
   pre-363 Nisibis specifically and must not be generalized to Edessa after the move or to the Persian-side
   communities.'
@@ -66,7 +66,7 @@ modern_contrast: 'A modern reader might take this as an account of one particula
   offered openly as reconstruction of what a typical gathering would have looked like,
   never as a remembered event.'
 use_note:
-  means: "A reconstruction of a typical pre-363 Nisibis morning, every element told separately, shows the covenant's vigil with sung madrashe, the harmony read, and the vow kept with fasting."
+  means: "A reconstruction of a typical pre-363 Nisibis morning, every element told separately, shows the covenant's vigil with psalms and prayer, a madrasha raised, the harmony read, and the vow kept with fasting."
   not_for:
     - "a claim that the scene is a remembered event with named participants"
     - "a claim that Nisibis practice describes all Syriac Christian communities"
