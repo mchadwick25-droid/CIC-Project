@@ -18,6 +18,9 @@ sources:
 - source_id: ijc.source.socrates-he
   locus: "Ecclesiastical History I.8, on Eusebius of Caesarea at the Council of Nicaea (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 2972-2978)"
   license: public-domain
+- source_id: ijc.source.socrates-he
+  locus: "Ecclesiastical History I.8, Eusebius's letter naming the great council convened at Nicaea (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 2981-2982)"
+  license: public-domain
 text: >-
   ...had held aloof for a short time, after mature consideration whether he ought to receive this definition of the faith, at length acquiesced in it, and subscribed it with all the rest: he also sent to the people under his charge a copy of the Creed, with an explanation of the word homoousios, that no one might impugn his motives on account of his previous hesitation.
 modern_rendering: >-
@@ -29,7 +32,7 @@ modern_rendering: >-
 speaker_or_author: Socrates Scholasticus, Ecclesiastical History
 license: verbatim
 modern_lens_note: >-
-  A bishop at the most famous council in this world's history hesitated in public, signed, and then had to write home explaining himself. That is the honest answer to whether there was room for doubt here: there was, it was visible, and it cost something. 'Homoousios' - of one substance - is the word he had to explain, and the need to explain it is the evidence.
+  A bishop at the great council of Nicaea hesitated in public, signed, and then had to write home explaining himself. That is the honest answer to whether there was room for doubt here: there was, it was visible, and it cost something. 'Homoousios', of one substance, is the word he had to explain. The need to explain it shows what his doubt cost him.
 retrieval:
   tier: 1
   retrieve_when:
@@ -45,16 +48,5 @@ use_note:
     - "a claim that every bishop at Nicaea accepted the creed without hesitation"
     - "a claim that Socrates is a neutral party to the controversy"
   years: {from: 439, to: 451}
-  status: reviewed
+  status: provisional
 ---
-Serves F1-P alongside ijc.dw.room-for-hesitation, which cites this exact locus and cannot show
-it.
-
-The opening ellipsis marks the excerpt starting mid-sentence, where Socrates turns from the council
-to Eusebius. Kept to the whole of the hesitation-and-explanation arc rather than cut to "held
-aloof", because the letter home is the half that shows what the hesitation cost.
-
-The text keeps the source's own "had held aloof" right after the ellipsis, although "having held
-aloof" would read more smoothly: that would be a word substitution, which is not allowed at any
-size, and the rougher start honestly marks a real mid-sentence cut. The spoken rendering supplies
-the subject the excerpt cuts off ("He had held back").

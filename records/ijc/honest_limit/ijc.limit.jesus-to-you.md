@@ -17,15 +17,22 @@ sources:
 - source_id: ijc.source.leo-sermons
   locus: Sermon XXI.I
   license: public-domain
+- source_id: ijc.source.augustine-confessions
+  locus: Confessions VIII.12.29 (npnf101 lines 13115-13135), reading Paul's word to put on the Lord Jesus Christ, and the gloom of doubt gone
+  license: public-domain
 relations:
 - {type: illustrated-by, target: ijc.quote.leo-sinner-be-glad}
 statement: >-
-  You ask who Jesus was to us ourselves, not just to our councils. We have the church's public words about him, not its private ones. We can tell you what some of our own men went into exile
-  rather than take back. We cannot show you one ordinary person's own answer, because we have no such pages.
+  You ask who Jesus was to us ourselves, not just to our councils. Most of what we can give you is the
+  church's public words about him. We can tell you what some of our own men went into exile rather than
+  take back. We can also tell you one private hour. At Milan, Augustine read in silence Paul's word to
+  put on the Lord Jesus Christ, and the gloom of his doubt was gone. We cannot show you one ordinary
+  person's own answer.
 why_sources_cannot_answer: 'The surviving corpus is doctrinal, juridical, and administrative - creeds,
   canons, letters between office-holders. Personal devotion to Jesus certainly existed (men do not
   accept exile over words that mean nothing to them), but no first-person devotional testimony from
-  an ordinary believer survives in this world''s own base; the nearest things are public instruments
+  an ordinary believer survives in this world''s own base apart from Augustine''s account of his turning
+  at Milan (Confessions VIII.12.29), licensed here as an outside witness; the nearest things otherwise are public instruments
   and public worship glimpsed once, under siege. Leo''s own Nativity preaching comes closer than anything else in the record to a direct
   address on "would Jesus have wanted anything to do with someone like me" - "Let the sinner be glad
   in that he is invited to pardon. Let the gentile take courage in that he is called to life" (Sermon
@@ -38,19 +45,9 @@ nearest_material:
 - ijc.story.emperor-penance
 - ijc.source.leo-sermons
 use_note:
-  means: "We have the church's public words about Jesus, not its private ones; we have no ordinary person's own answer."
+  means: "We can give you the church's public words on Jesus and one private hour of Augustine, but not one plain believer's own answer."
   not_for:
     - "a claim about what Jesus personally meant to an ordinary believer of this world"
   years: {from: 312, to: 451}
-  status: reviewed
+  status: provisional
 ---
-C-P held as an honest limit rather than manufactured interiority: the
-personal-register center question is exactly where the office-holder
-record is thinnest, and the exile-price argument (conviction proven by
-cost) is the honest inference the statement offers in place of absent
-testimony. The world's capacity to witness personally is real but
-indirect - carried by the vigil (people prepared to die with their
-bishop) and the penance (a guilty man received back), listed as
-nearest material.
-
-The spoken field speaks plain modern English - complete sentences, concrete action before principle. It is a translation, not a summary: every sourced claim, name, figure, and honest-limit boundary is preserved. This sits at the record layer, not the prompt.

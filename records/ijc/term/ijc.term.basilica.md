@@ -15,10 +15,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: ijc.source.ambrose-epistles
-  locus: Ep. XX (the contested buildings named and fought over)
+  locus: "Ep. XX (the contested buildings named and fought over); XX.1-2 (npnf210 lines 41455-41463), the Portian basilica outside the walls and the new basilica within them"
   license: public-domain
 - source_id: ijc.source.eusebius-vita-constantini
-  locus: the church-building program under imperial patronage
+  locus: "the church-building program under imperial patronage; III.36-37 (npnf201 lines 65103-65145), the walls, floors, gilded roof and porticos of Constantine's church at the Holy Sepulchre"
   license: public-domain
 retrieval:
   tier: 3
@@ -37,12 +37,9 @@ distortion_risk: low
 false_friend:
 - a purely architectural term with no institutional weight
 senses:
-  informational: The hall-form churches raised across this window under imperial and episcopal patronage
-    - Rome's great basilica over Peter's shrine among the first - and the buildings whose possession could
-    become the whole contest, as at Milan in 386.
-  evidential: These buildings are the part of this world archaeology can still touch - foundations, floors,
-    and successor churches on the same sites; at Milan the record of a specific contested building meets
-    the surviving fabric of the episcopal complex.
+  informational: The hall-form churches raised across this window under imperial and episcopal patronage,
+    and the buildings whose possession could become the whole contest, as at Milan in 386.
+  evidential: "Eusebius tells what such a building was. Constantine's church at the Holy Sepulchre rose to a vast height. It had marble floors, a gilded roof, and long porticos on great columns. Ambrose uses the word for the buildings fought over at Milan. One was the Portian basilica outside the walls, and one the new basilica within them."
   personal: "A congregation shut inside its besieged church learned what the building meant to them. It was ground they held."
   translational: "Here the word is not the modern honor given to certain churches by the pope. It is the ordinary word for the great hall where the church met."
 quick_meaning: Our great hall-style church building - and sometimes the prize fought over.
@@ -51,12 +48,5 @@ use_note:
   not_for:
     - "a claim that a basilica was a purely architectural term with no institutional weight"
   years: {from: 312, to: 451}
-  status: reviewed
+  status: provisional
 ---
-Rebuilt from the reviewed legacy lexicon (Doc_06 Tier 3;
-Lexicon-Chunks/ijclex011_basilica.md), widened per this build's step-4
-coverage work to carry the F5-E archaeological question (what would
-archaeologists find - the material-culture evidence the legacy Doc_02
-SS5 already registered: the Milan complex, Old St. Peter's), which the
-legacy chunk's own retrieve-when did not yet serve. Material-culture
-claims stay at the program level the sources support.

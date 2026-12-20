@@ -24,7 +24,7 @@ text: 'Let the city of Constantinople have, as we desire, its high rank, and und
   a foundation.'
 modern_rendering: >-
   Let the city of Constantinople have, as we desire, its high rank. And under the protection of God's
-  right hand, let it long enjoy your merciful rule. Yet things secular stand on a different basis from
+  right hand, let it long enjoy the rule of Your Clemency. Yet things secular stand on a different basis from
   things divine. And there can be no sure building except on that rock which the Lord has laid as a
   foundation.
 speaker_or_author: ijc.figure.leo
@@ -41,8 +41,3 @@ relations:
 - {type: illustrates, target: ijc.story.tome-that-would-not-bend}
 - {type: illustrates, target: ijc.force.leo-rejects-canon-28}
 ---
-Text verified verbatim against the vendored file. The
-rejection's core sentence, to the emperor himself: civil rank and
-ecclesiastical standing are different orders of thing - the direct
-denial of Canon 28's premise, and of the reasoning Canon 3 had already
-written into the record seventy years before.

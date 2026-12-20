@@ -15,7 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: ijc.source.lactantius-de-mortibus
-  locus: 44; 48
+  locus: 24 (Constantine's first care on taking power was to restore the Christians to their worship; cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml, line 10339); 34 (Galerius's edict of toleration, lines 10480-10498); 44; 48
   license: public-domain
 - source_id: ijc.source.eusebius-historia-ecclesiastica
   locus: X.5-7 (the toleration and favor laws quoted)
@@ -27,22 +27,9 @@ relations:
 name: Constantine's Victory and the Edict of Milan [1A - initiating/external]
 kind: initiating
 matrix_cell: 1A
-description: 'The world''s beginning as an external event: Constantine''s victory at the Milvian Bridge
-  (312) and the legal toleration formalized at Milan (313) - the persecution''s legal end had already begun
-  with Galerius''s own edict of 311, with Milan confirming and extending it - converting
-  episcopal office from a hunted status into a state-recognized one. In the world''s own experience: an
-  emperor, once an enemy, now stands with the church - asking its bishops to gather, judge, and settle
-  its disputes, rather than hunting it. Nothing before this event made this world possible; everything
-  in it presupposes this event having happened.'
+description: "This is the world's beginning, as an event from outside. Constantine won his victory at the Milvian Bridge (312). Toleration was then set in law at Milan (313). The legal end of persecution had already begun with Galerius's own edict of 311. Milan confirmed it and carried it further. The bishop's office had been hunted. Now the state recognized it. In the world's own experience, the throne that had hunted the church now stands with it. The emperor asks its bishops to gather, judge, and settle its disputes. Without this event, this world would not have begun. Everything in it presupposes that this event happened."
 manifestations:
 - the persecution's legal end - toleration and restitution in the agreement's own text
 - imperial letters and funds flowing to churches within Eusebius's own record
 - the emperor as convener - Nicaea summoned at imperial initiative and expense
 ---
-Rebuilt from the reviewed Doc_08 Force 1A-1. Gravity connection per the
-inverted table: produces ijc.gravity.church-state-alliance directly
-(jointly with 1B-1). Cross-cell connections: with 1B-1 (the alliance is
-only formative because a functioning church existed to receive it) and
-reshaped, later, by 2A-2 (Western fragmentation changes what the
-alliance means for Strand A). canon_cells: F3-E (did Constantine
-corrupt the church - the initiating event the question is about).

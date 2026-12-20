@@ -15,7 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: ijc.source.chalcedon-acts
-  locus: Canon XXVIII and the session record of the legates' objection
+  locus: Canon XXVIII and the session record of the legates' objection; the acclamation of the Tome (cic/texts/npnf214_seven-ecumenical-councils.xml, line 20000)
   license: public-domain
 - source_id: ijc.source.leo-letters
   locus: Ep. CIV-CVI
@@ -32,14 +32,6 @@ matrix_cell: 3B
 description: "The world's two never-reconciled grounds of authority collide head-on, in the documents, at the world's own close. Chalcedon grants Constantinople rank on the political-geographic ground. The Roman legates object, and are overruled. Leo refuses to ratify. He writes to the emperor, the empress, and the see itself. From Rome's side this is not one disputed canon among many. It strikes at the ground its claim rests on. Rank might be granted for a city's nearness to the throne. If so, rank does not rest on apostolic inheritance alone."
 manifestations:
 - the legates' recorded objection at the council itself
-- Canon 28 passing anyway - the claim contested at the very council Leo is remembered for dominating
+- Canon 28 passing anyway - the claim contested at the very council that acclaimed Leo's Tome
 - three rejection letters, each refusing the same ground in its recipient's own register
 ---
-Derived from Doc_08 Force 3B-1: THIS force, not 3A-1, is what Doc_04 names "the world's own
-closing event... itself a primacy-claiming collision". Gravity
-connection per the inverted table: ijc.gravity.primacy-claiming's
-direct closing evidentiary instance. Cross-cell: produced at delay by
-2A-1 (the imperial-proximity logic it keeps alive) and reactive to
-3A-1. canon_cells: F6-I (what did your people never settle - the rank
-contest closing the window unresolved is the plainest answer in the
-record).

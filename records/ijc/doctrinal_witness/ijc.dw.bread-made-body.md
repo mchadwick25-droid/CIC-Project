@@ -15,7 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: ijc.source.ambrose-de-mysteriis
-  locus: ch. IX.50-54
+  locus: ch. IX.50-54 (a real change of nature by Christ's word, taught to the newly baptized; npnf210 lines 33199-33272)
   license: public-domain
 retrieval:
   tier: 1
@@ -31,11 +31,7 @@ positions:
   creation into being and effected the Virgin birth
 - "this was teaching for the newly baptized. It was not a contested position argued against opponents. No live 4th-century dispute over this claim itself is known to us"
 tensions:
-- 'this world''s own record does not use later scholastic vocabulary ("transubstantiation," "substance
-  and accidents" in the Aristotelian sense) - the doctrine of a real change is plainly taught; its later
-  precise philosophical formulation is not this record''s own language'
-- the treatise's authorship was questioned by some modern writers on doctrinal grounds, though the
-  edition's own introduction judges there is no sufficient foundation for their arguments
+- We do not use the later words of the schools, like transubstantiation, or substance and accidents in Aristotle's sense. We plainly teach a real change. The later, exact wording of the schools is not our own.
 use_note:
   means: "We taught the newly baptized that consecration, by Christ's own word, changes the very nature of bread and cup into his Body and Blood."
   not_for:
@@ -44,10 +40,5 @@ use_note:
     - "a claim that this teaching was a contested position in its own century"
     - "a claim that De Mysteriis's authorship has never been questioned"
   years: {from: 385, to: 390}
-  status: reviewed
+  status: provisional
 ---
-
-De Mysteriis, addressed to the newly baptized, teaches a real change of
-nature in the elements at length and by name (file lines 33189-33271).
-ijc.limit.later-questions covers the one question this record does not
-reach: sola fide as a Reformation-era formulation.

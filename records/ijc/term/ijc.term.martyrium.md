@@ -17,6 +17,9 @@ sources:
 - source_id: ijc.source.jerome-de-viris
   locus: "ch. 103 (Damasus \"had a fine talent for making verses\"; the notice names no martyr, shrine, grave or inscription)"
   license: public-domain
+- source_id: ijc.source.augustine-confessions
+  locus: "IX.7.16 (a vision shows Ambrose where Gervasius and Protasius lay; the bodies transferred with due honour to the Ambrosian Basilica; a blind man touches the bier and sees; the people's joy; the persecutor's fury restrained; npnf101 lines 13778-13808)"
+  license: public-domain
 retrieval:
   tier: 3
   retrieve_when:
@@ -32,29 +35,21 @@ plain_meaning: "A martyr's shrine: where the dead who kept faith under persecuti
 world_word: martyrium
 distortion_risk: low
 false_friend:
-- martyr-cult as it works in worlds where it is itself the devotional center (here it serves the primacy project)
+- martyr-cult as it works in worlds where it is itself the devotional center
 senses:
-  informational: Damasus furnished the martyr shrines of Rome with commissioned verse inscriptions in
-    a lettering made for the purpose - public, legible claims that this see's memory of its dead runs
-    back to the apostles unbroken.
-  evidential: The program is attested by a contemporary who worked in Damasus's own chancery - Jerome
-    records his verse-making - and by the surviving inscriptions themselves, in stone or early copy; what
-    this build cannot quote is any single epigram's text in English.
-  personal: "A pilgrim reading verses at a grave was shown memory made lasting."
-  translational: "This is not a relic market and not a private cemetery. It is closer to a public memorial landscape."
+  informational: At Milan, a vision showed Ambrose where the bodies of the martyrs Gervasius and Protasius
+    lay. They were dug up and carried with due honor to the Ambrosian Basilica. A blind man who touched
+    their bier was given his sight. At Rome, Jerome tells, Damasus the bishop had a fine talent for making
+    verses. He published many short works in heroic metre.
+  evidential: Augustine, who was then at Milan, tells of the martyrs found and brought to Ambrose's basilica.
+    Jerome, in his book of famous men, tells of Damasus's gift for verse.
+  personal: "The people met the martyrs with loud joy. Their coming spread the praise of God and checked the empress's fury against the bishop."
+  translational: "This is not a relic market and not a private cemetery. It is closer to a public memorial, kept in the church."
 quick_meaning: "A shrine that honors a martyr, one who kept faith under persecution."
 use_note:
   means: "A martyrium is a shrine to a martyr, one who kept faith under persecution."
   not_for:
     - "a claim that martyr-cult here was itself the devotional center of the world"
   years: {from: 312, to: 451}
-  status: reviewed
+  status: provisional
 ---
-Rebuilt from the reviewed legacy lexicon (Doc_06 Tier 3;
-Lexicon-Chunks/ijclex012_martyrium.md). The deliberately narrowed scope
-(instrument of primatus, not independent devotional depth) is the
-legacy build's own reviewed judgment, kept. The missing-epigrams
-limitation is stated in the evidential sense and recorded at
-ijc.search.damasus-epigrams-english. canon_cells: F5-E (what
-archaeologists would find - inscriptions and shrines are among this
-world's most durable physical remains).

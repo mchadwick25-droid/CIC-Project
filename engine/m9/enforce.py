@@ -184,7 +184,7 @@ ACCEPTED_OPEN: dict[str, Waiver] = {
     "m1:readability/don": Waiver(count=134, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; don's own build thread"),
     "m1:readability/gallic": Waiver(count=32, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; gallic's own build thread"),
     "m1:readability/hal": Waiver(count=41, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; hal's own build thread"),
-    "m1:readability/ijc": Waiver(count=47, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; ijc's own build thread"),
+    "m1:readability/ijc": Waiver(count=34, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; ijc's own build thread"),
     "m1:readability/pahc": Waiver(count=40, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; pahc's own build thread"),
     "m1:readability/rzg": Waiver(count=24, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; rzg's own build thread"),
     "m1:readability/syr": Waiver(count=17, deadline="2027-01-15", owner="pre-existing spoken-field content exceeds the FK/FRE ceiling; syr's own build thread"),

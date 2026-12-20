@@ -23,7 +23,10 @@ sources:
   locus: "the sermon preached inside the crisis (from line 42065)"
   license: public-domain
 - source_id: ijc.source.augustine-confessions
-  locus: "IX.7 (npnf101 from line 13766)"
+  locus: "IX.7 (npnf101 from line 13766; the hymns and psalms sung lest the people pine away in the tediousness of sorrow, lines 13770-13774)"
+  license: public-domain
+- source_id: ijc.source.sozomen-he
+  locus: "VII.4 (npnf202 lines 40566-40640; Theodosius's law at Thessalonica leading his subjects to the faith professed by Damasus and Peter of Alexandria)"
   license: public-domain
 retrieval:
   tier: 1
@@ -53,8 +56,8 @@ text: >-
   and stood around the building. He stayed inside with the people, and the people stayed with him. Augustine, who was in the city, remembered it
   plainly: the faithful kept guard in the church, prepared to die with their
   bishop. And it was then, he says, that Milan began to sing - hymns and
-  psalms after the manner of the Eastern churches, so the waiting did not have
-  to be endured in silence. That custom, he wrote, was kept from then till
+  psalms after the manner of the Eastern churches, so the people would not
+  waste away in the weariness of sorrow. That custom, he wrote, was kept from then till
   now, and imitated by nearly all congregations across the world. In the
   middle of it, Ambrose preached the sentence we kept: the emperor is
   within the Church, not above it. The court did not take the building.
@@ -63,27 +66,16 @@ absent_detail: "We have no unnamed congregant's own account. We know the vigil's
 modern_contrast: >-
   A modern reader may map this onto a familiar shape - a persecuted minority congregation resisting
   an oppressive government - and assume the 'Homoian court' was an outside power imposed on the
-  church. It was not: for this stretch of the reign, the Homoian confession WAS the empire's own
-  established church, and this is an intra-Christian contest over which confession the state itself
-  backed, not church against a secular or pagan state. It is also this record's richest direct
-  evidence of ordinary lay participation, corroborated from outside by Augustine - not only a story
-  about clergy and emperors.
+  church. It was not. The court in Milan was itself Christian. It backed the Homoian confession by
+  its own law. Theodosius, ruling in the East, had made the faith of Damasus of Rome and Peter of
+  Alexandria the law there. So this is a fight among Christians over which confession the state
+  should back. It is not the church against a secular or pagan state. It is also a story of ordinary
+  lay people, seen from outside by Augustine, and not only of clergy and emperors.
 use_note:
   means: "In 386 a congregation held its Milan basilica against the Homoian court, singing hymns and psalms, in a dispute over which confession the state backed."
   not_for:
     - "a claim that a persecuted minority resisted a secular or pagan state"
     - "a claim that the court acted with force and no legal pretext"
   years: {from: 386, to: 386}
-  status: reviewed
+  status: provisional
 ---
-Rebuilt from the reviewed legacy Doc_09 story 4
-(Story-Chunks/ijcstory004) - the world's richest single narrative and
-its one direct glimpse of ordinary believers. All three sources
-verified in the vendored corpus; the three verbatim quote records carry
-the exact sentences. canon_cells: F3-I (what happened when authority
-was contested), F4-I (why and how you prayed - the singing's origin is
-this world's most concrete worship answer), F5-P (did belonging cost
-you anything - a congregation prepared to die with its bishop is the
-record's plainest answer).
-
-The text is written at the register bar: short sentences, everyday words; every claim, name, quote, and reviewed constraint holds.

@@ -18,6 +18,9 @@ sources:
 - source_id: ijc.source.eusebius-vita-constantini
   locus: "I.28-32 (npnf201 from line 61185); the edition's notes doubt the details of the daylight vision"
   license: public-domain
+- source_id: ijc.source.lactantius-de-mortibus
+  locus: "ch. XLIV (Maxentius routed at the Milvian bridge and driven into the Tiber; anf07 lines 10612-10640) and ch. XLVIII (the Milan edict giving Christians and all others liberty of worship; anf07 lines 10676-10700)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -47,10 +50,10 @@ text: >-
   standard of it and carry it before his armies. He did. Then came the battle at the Milvian Bridge. Eusebius is
   careful about how he knows this. He is a witness once removed, reporting
   what a ruler wanted remembered about his own rise, after that ruler's death.
-  But what followed is not in doubt in anyone's account. An emperor who had
-  seen this sign stopped hunting the church that carried it. Within a year,
+  But what followed is not in doubt in anyone's account. The emperor who had
+  seen this sign won at the bridge. Within a year,
   toleration was law.
-telling: "Eusebius tells what Constantine himself told him, long afterward and under oath. While he was on campaign, about noon, Constantine said he saw with his own eyes a cross of light in the sky above the sun. It carried the words \"Conquer by this.\" His whole army, he said, saw it too.\n\nThat night, Eusebius says, Christ appeared to Constantine in his sleep with the same sign. Christ commanded him to make a standard of it and to carry it before his armies. Constantine did so, and then came the battle at the Milvian Bridge.\n\nEusebius reports what a ruler wanted remembered about his own rise, and he wrote it after that ruler's death.\n\nConstantine stopped hunting the church, and within a year toleration was law."
+telling: "Eusebius tells what Constantine himself told him, long afterward and under oath. While he was on campaign, about noon, Constantine said he saw with his own eyes a cross of light in the sky above the sun. It carried the words \"Conquer by this.\" His whole army, he said, saw it too.\n\nThat night, Eusebius says, Christ appeared to Constantine in his sleep with the same sign. Christ commanded him to make a standard of it and to carry it before his armies. Constantine did so, and then came the battle at the Milvian Bridge.\n\nEusebius reports what a ruler wanted remembered about his own rise, and he wrote it after that ruler's death.\n\nConstantine won at the bridge, and within a year toleration was law."
 absent_detail: "What Constantine actually experienced, and when his own convictions actually changed, is not recoverable - the account is his own telling, decades on, through his own admiring historian. The earlier account (Lactantius) has a dream, and shields, not a standard; the two are told side by side, never merged. The outcome is not in doubt; the experience is testimony."
 modern_contrast: >-
   A modern reader may take Eusebius's account as a straightforward eyewitness report, the way a
@@ -65,14 +68,5 @@ use_note:
     - "a claim that Eusebius's account is a straightforward eyewitness report"
     - "a claim that it is the single correct version of what happened"
   years: {from: 312, to: 312}
-  status: reviewed
+  status: provisional
 ---
-Rebuilt from the reviewed legacy Doc_09 story 1
-(Story-Chunks/ijcstory001) with its tier discipline intact; text
-re-verified against the vendored VC passage (the quote record carries
-the verbatim sentence). The tension-with relation to the dream story
-encodes the two accounts' documented divergence
-(ijc.contested.constantine-conversion) at the story layer, per the
-legacy chunk's own pairing instruction.
-
-The text is written at the register bar: short sentences, everyday words; every claim, name, quote, and reviewed constraint holds.

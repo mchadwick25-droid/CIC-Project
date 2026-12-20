@@ -15,30 +15,28 @@ confidence:
   divergence_note: null
 sources:
 - source_id: ijc.source.jerome-de-viris
-  locus: ch. 103 (the commissioned verse program)
+  locus: ch. 103 (Damasus published many brief works in heroic metre; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 41380-41385)
   license: public-domain
 - source_id: ijc.source.leo-letters
-  locus: the chancery-preserved corpus itself, as evidence of the preserving institution
+  locus: the collected letters themselves
+  license: public-domain
+- source_id: ijc.source.chalcedon-acts
+  locus: Session XVI (Lucentius asks that the legates' opposition be placed in the minutes; cic/texts/npnf214_seven-ecumenical-councils.xml, lines 22801-22813)
+  license: public-domain
+- source_id: ijc.source.symmachus-memorial
+  locus: the Memorial printed beside Ambrose's replies, Epistles XVII and XVIII (cic/texts/npnf210_ambrose-select-works-letters.xml, divisions at lines 40354, 40413, 40656, 40913)
+  license: public-domain
+- source_id: ijc.source.socrates-he
+  locus: II.37 (the creed of Sirmium read at Ariminum, given in full by Socrates; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 8516-8560)
   license: public-domain
 relations:
 - {type: associated-with, target: ijc.force.transmission-schism-selection}
 name: Transmission - Archival and Documentary Preservation [2B - ongoing/internal, transmission]
 kind: ongoing
 matrix_cell: 2B
-description: "This is how this world passed itself on, as a force of its own. Some institutions had a strong culture of keeping what they wrote. They kept council acts, decretals, and bishops' letters far better than anything else. These were Rome's growing chancery and the keepers of council acts. They also included Damasus's deliberate program of public inscription, which he commissioned. The world's institutions did not treat the keeping of papers as neutral. What is written down and kept is part of how a claim lasts. This is why what we wrote has the shape it does. The juridical self-presentation is kept. The ordinary believer's experience is not. Nor is the losing side's testimony."
+description: "This is how this world passed itself on, as a force of its own. Some institutions had a strong culture of keeping what they wrote. They kept council acts, decretals, and bishops' letters. These were Rome's own see and the keepers of council acts. Damasus of Rome also published many short works in verse. The keeping of papers was not neutral. At Chalcedon, Rome's legates asked that their objection be put in the minutes. What is written down and kept is part of how a claim lasts. This is why what we wrote has the shape it does. The juridical self-presentation is kept. Ordinary believers seldom speak in their own words. The losing side is heard mostly inside the books of those who opposed it."
 manifestations:
-- Leo's corpus surviving through his own see's record-keeping - the archive as the claim's instrument
-- Damasus commissioning inscription in a lettering made for permanence and public reading
-- material without an institutional patron surviving incidentally or not at all
+- Leo's letters kept as one body under his own name - writing as the claim's instrument
+- Damasus publishing many short works in heroic verse
+- words without a see or council behind them, heard mostly where others chose to quote them
 ---
-Rebuilt from the reviewed Doc_08 Force 2B-2 (the required Cell 2B
-transmission dimension, its own named force, never subsumed). Per
-Doc_08's own finding this force connects to no single gravity - a
-cross-cutting force, and the empty gravity-relations here are the
-honest encoding, not an omission; its full synthesis (who transmitted,
-under what conditions, with what selection effects) is Doc_08 SS6,
-restated in this record's description at record scale. The Layer-2
-interiority (how transmitting institutions understood their own
-selection) is Inferential-Thin per Doc_08 SS7 and is not asserted.
-canon_cells: F2-E (where is your own record thinnest / how much would
-hold up - this force is the answer's mechanism).

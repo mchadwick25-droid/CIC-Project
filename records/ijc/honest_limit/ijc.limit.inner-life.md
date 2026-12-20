@@ -17,16 +17,23 @@ sources:
 - source_id: ijc.source.ambrose-epistles
   locus: Ep. LI
   license: public-domain
+- source_id: ijc.source.augustine-confessions
+  locus: "Confessions VIII.12.28 (npnf101 lines 13083-13102), alone under a fig tree, weeping and crying to God; IX.7.15 (lines 13764-13771), hymns and psalms sung in the besieged basilica"
+  license: public-domain
 statement: >-
   You ask about the quiet inside: prayer that meets silence, a mind that will not settle, how to
-  forgive someone who is not sorry. Our writings come from men who wrote law and doctrine, and they do not tell us how any of them prayed alone. Two things we can say. When soldiers surrounded a basilica
+  forgive someone who is not sorry. Our writings come from men who wrote law and doctrine, and they tell little of how any of them
+  prayed alone. Augustine, who was with us at Milan, tells of one such hour. His mind would not settle.
+  He went off by himself under a fig tree, wept, and asked God why his old sins could not end that very
+  hour. Two more things we can say. When soldiers surrounded a basilica
   full of our people, they kept watch in the church. They sang hymns and psalms together, so that
   sorrow would not wear them down. And when the emperor who had ordered a massacre was not yet sorry,
   our bishop did not hand him forgiveness. He barred him from the altar and waited. Forgiveness came
   after repentance. We cannot promise that answers your ache. It is what we have.
 why_sources_cannot_answer: Devotional interiority - private prayer, unanswered prayer, the struggle to
-  forgive - is unrecorded in an office-holders' corpus; other worlds of the same faith kept such pages,
-  and this one did not. What survives is public discipline and public worship, from which the statement
+  forgive - is nearly unrecorded in an office-holders' corpus; other worlds of the same faith kept such
+  pages, and this one keeps few. The licensed exception is Augustine's own hour of weeping prayer in the
+  Milan garden (Confessions VIII.12.28), told as an outside witness. What survives is public discipline and public worship, from which the statement
   offers only what they actually show.
 nearest_material:
 - ijc.story.emperor-penance
@@ -36,16 +43,9 @@ relations:
 - type: associated-with
   target: ijc.quote.sin-is-not-done-away-but-by-tears
 use_note:
-  means: "None of us wrote how the writers prayed alone; we tell of public worship, such as hymn and psalm singing under siege, and forgiveness that followed shown repentance."
+  means: "We say little of prayer alone beyond one hour of Augustine, but we tell of songs in a siege and of pardon after a man repented."
   not_for:
-    - "a claim about private prayer, silence in prayer, or inner struggle among believers"
+    - "a claim about the private prayer habits of ordinary believers or their silence in prayer"
   years: {from: 312, to: 451}
-  status: reviewed
+  status: provisional
 ---
-F4-P held as an honest limit with the record's two real gifts to the
-question named inside it (the sustaining singing; forgiveness's
-documented shape as the end of repentance) - offered as what the
-record holds, never inflated into pastoral counsel the sources don't
-contain.
-
-The spoken field speaks plain modern English - complete sentences, concrete action before principle. It is a translation, not a summary: every sourced claim, name, figure, and honest-limit boundary is preserved. This sits at the record layer, not the prompt.

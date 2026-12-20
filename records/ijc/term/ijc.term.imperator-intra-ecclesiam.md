@@ -16,10 +16,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: ijc.source.ambrose-sermo-contra-auxentium
-  locus: '36 (the formula''s own sentence)'
+  locus: '35-36 (tribute is due to Caesar but the Church belongs to God; the emperor is within the Church, not above it; a good emperor seeks the aid of the Church; npnf210 lines 42645-42666)'
   license: public-domain
 - source_id: ijc.source.augustine-confessions
-  locus: IX.7 (independent eyewitness to the standoff and the singing)
+  locus: "IX.7.15 (the people kept guard in the church, prepared to die with their bishop; hymns and psalms sung lest they pine away; npnf101 lines 13747-13772)"
   license: public-domain
 retrieval:
   tier: 1
@@ -40,12 +40,12 @@ false_friend:
 - a claim about which see outranks which (it is about office and altar, not rank)
 senses:
   informational: 'Ambrose preached this in the standoff of 386. The Homoian court wanted a Milan church.
-    The emperor may ask what any believer may ask, but he may not command what no believer may
-    command. The people held the building under siege, sustained by singing.'
-  evidential: 'The formula survives in Ambrose''s own sermon from inside the crisis - a self-reported confrontation,
-    and the record says so; but the standoff itself has an independent eyewitness in the young Augustine,
-    then at Milan, who describes the vigil and the new hymn-singing. Event corroborated; precise wording
-    on Ambrose''s word alone.'
+    Tribute is due to Caesar, he said, but the church belongs to God and cannot be Caesar''s by right.
+    A good emperor seeks the Church''s aid and does not refuse it. The people kept watch in the church,
+    ready to die with their bishop, sustained by singing.'
+  evidential: 'Ambrose spoke these words himself, in a sermon preached inside the crisis. The young Augustine
+    was then at Milan with his mother. He tells of the people''s watch in the church and of the new singing
+    of hymns. So the standoff is told by two men who were there. The exact words are Ambrose''s alone.'
   personal: "Inside those walls the claim was no theory. The people kept watch in the church, prepared to die with their bishop, and they sang hymns and psalms together so that the long weariness of sorrow would not wear them down."
   translational: "Is this an early separation of church and state? No, the claim is nearly the opposite, because it puts the emperor inside the Church's life while denying him mastery over what belongs to God."
 quick_meaning: "Ambrose's claim that the emperor belonged inside the Church and did not stand above it."
@@ -55,15 +55,5 @@ use_note:
     - "a claim that this formula divided church and state into separate powers"
     - "a claim that this formula is about which see outranks which"
   years: {from: 386, to: 386}
-  status: reviewed
+  status: provisional
 ---
-Rebuilt from the reviewed legacy lexicon (Doc_06 Tier 1;
-Lexicon-Chunks/ijclex005_imperator_intra_ecclesiam.md). Strand C's
-signature formula; the legacy chunk's Reported-Experience Status is
-carried in the evidential sense (event corroborated by Augustine;
-wording single-source) rather than smoothed. The formula's exact
-English wording in the vendored edition is verified at
-ijc.quote.ambrose-emperor-in-church. canon_cells: F3-I (who held
-authority), F3-E (did Constantine corrupt the church / did the empire
-change what you were - this formula is the world's own strongest
-counter-evidence to a simple yes).

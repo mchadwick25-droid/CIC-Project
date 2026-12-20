@@ -30,8 +30,9 @@ modern_rendering: >-
 speaker_or_author: ijc.figure.constantine
 license: verbatim
 modern_lens_note: >-
-  'Commonweal' is archaic English for the common good or the state; 'the Divinity' is this
-  translation's own formal register for God, not a philosophical abstraction.
+  'Commonweal' is old English for the common good or the state. 'The Divinity' is a formal name
+  for God here, not a thinker's abstraction. The same edict speaks of 'that God, who is seated in
+  heaven'.
 retrieval:
   tier: 2
   retrieve_when:
@@ -44,16 +45,5 @@ use_note:
   not_for:
     - "a claim that Constantine issued the Milan agreement alone"
   years: {from: 313, to: 313}
-  status: reviewed
+  status: provisional
 ---
-Text verified verbatim against the vendored file. The
-so-called Edict of Milan's own opening, as Lactantius preserves the
-promulgated text (jointly issued with Licinius; the speaker attribution
-carries Constantine as the world's own figure, with Licinius named in
-the text itself). The world's legal beginning in its own words:
-liberty of religion first, restitution of church property following in
-the same document. This quote is truncated at "appeared best"
-with a trailing ellipsis, which continues "so that
-that God, who is seated in heaven, might be benign and propitious to
-us..." - the truncation itself is a defensible editorial choice: the
-sentence's core clause is complete at that point.

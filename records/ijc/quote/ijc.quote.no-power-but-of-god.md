@@ -20,7 +20,7 @@ confidence:
     the theory behind a scene this world can already show.
 sources:
 - source_id: ijc.source.chrysostom-homilies-romans
-  locus: "Homilies on Romans, Homily XXIII, on Romans 13:1 (cic/texts/npnf111_chrysostom-homilies-acts-romans.xml, lines 53973-53991)"
+  locus: "Homilies on Romans, Homily XXIII, on Romans 13:1 (cic/texts/npnf111_chrysostom-homilies-acts-romans.xml, lines 53973-53991; 'it is the thing he speaks of', not the ruler, at lines 53991-53993)"
   license: public-domain
 text: >-
   And to show that these regulations are for all, even for priests, and monks, and not for men of
@@ -47,14 +47,11 @@ modern_rendering: >-
 speaker_or_author: John Chrysostom, preaching on Romans 13
 license: verbatim
 modern_lens_note: >-
-  "Power" here is exousia, the office or authority, and the whole argument depends on it not
-  meaning the officeholder - which is exactly the distinction English blurs. A modern reader
-  arrives at Romans 13 expecting either a doctrine of divine right or a text to be explained away,
-  and Chrysostom does neither. He grants that rule as such is God's ordering of the world and
-  refuses, in the next breath, to say that any particular ruler was chosen by God. That leaves
-  obedience owed to an office by someone who may hold its occupant to be a criminal. Note also who
-  he says it binds first: apostles, evangelists, prophets, priests and monks, before anyone in
-  secular life.
+  "Power" here is exousia, the office or authority. The whole argument depends on it not meaning
+  the one who holds the office. Chrysostom grants that rule as such is God's ordering of the world.
+  In the next breath he will not say that any one ruler was chosen by God. So obedience is owed to
+  rule as God's order, with no claim that its holder was picked by God. Note also whom he names as
+  bound: apostles, evangelists, prophets, priests and monks, and not only people in secular life.
 retrieval:
   tier: 2
   retrieve_when:
@@ -75,16 +72,5 @@ use_note:
     - "a claim that Chrysostom taught that particular rulers are divinely chosen"
     - "a claim that clergy and monks were exempt from civil authority"
   years: {from: 390, to: 398}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim against the vendored file at line 53993.
-DISCLOSED: the NPNF prints a variant note and a Greek gloss elsewhere in
-the homily, and a bracketed editorial objection immediately after the
-last sentence quoted; none of that is inside this quotation, and the
-editorial objection is described in ijc.source.chrysostom-homilies-romans
-rather than dropped.
-
-Declared BOTH illustrates church-state-alliance AND tension-with
-episcopal-independence, deliberately. The passage is the alliance's own
-best argument and the independence's own escape clause in one paragraph,
-and a record that files it under only one of them has taken half of it.

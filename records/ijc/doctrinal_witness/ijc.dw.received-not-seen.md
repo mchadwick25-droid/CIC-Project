@@ -18,7 +18,7 @@ sources:
   locus: The Creed
   license: public-domain
 - source_id: ijc.source.chalcedon-acts
-  locus: Session IV
+  locus: "Session IV (npnf214 lines 20097-20124), the legate's recital and the bishops' cry; Definition of Chalcedon (npnf214 lines 20244-20252), the faith of the 318 fathers kept inviolate"
   license: public-domain
 retrieval:
   tier: 1
@@ -26,8 +26,8 @@ retrieval:
 text: >-
   What we had about Jesus came to us by inheritance. Nicaea met nearly three hundred years after
   Jesus, and what we had about him was handed to us by others. We had three things: the
-  scriptures, the faith each person confessed at baptism, and the creed. Our councils wrote the creed
-  exactly so that the inheritance could not be lost or changed. Chalcedon shows us doing it. At the
+  scriptures, the faith each person confessed at baptism, and the creed. Our councils guarded the creed
+  so that the inheritance could not be lost or changed. Chalcedon shows us doing it. At the
   council of Chalcedon, when the judges asked the assembly to declare its faith, Rome's legate
   Paschasinus spoke first. He recited the whole chain out loud. The rule of faith was set out at
   Nicaea, confirmed at Constantinople, explained at Ephesus by Cyril, and shown in Leo's own writings.
@@ -41,9 +41,9 @@ positions:
 - the councils understood their own work as guarding an inheritance, not discovering new truth
 - the chain of custody was itself the argument - "the faith of the fathers" recited as pedigree
 tensions:
-- a world three centuries downstream defends testimony it cannot independently verify - its own record
-  says "we received," never "we checked," and the difference is audible to a modern ear
-- guarding the inheritance and enforcing it by law became, in this window, the same operation
+- a world three centuries downstream defends testimony handed down by others. At the councils the faith
+  is received and kept. The bishops did not see it for themselves.
+- guarding the inheritance and enforcing it by law went hand in hand in this window
 relations:
 - type: associated-with
   target: ijc.quote.nothing-further-can-it-add
@@ -54,11 +54,5 @@ use_note:
     - "a claim that the councils checked for themselves the testimony they received"
     - "a claim that the assembled bishops, rather than the Roman legate Paschasinus, recited the chain of faith at Chalcedon"
   years: {from: 325, to: 451}
-  status: reviewed
+  status: provisional
 ---
-
-Session IV's recital is in the vendored extract (npnf214 from line
-20105). The chain-of-custody recital itself is Rome's own legate
-Paschasinus speaking first, not the assembled bishops collectively - they
-respond afterward with a shorter collective acclamation of assent. The
-text field attributes each part to its actual speaker.
