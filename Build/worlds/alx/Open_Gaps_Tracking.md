@@ -1133,7 +1133,9 @@ Commentary and confidence. 119 record bodies were emptied; they are kept word fo
 
 Reviews. Opus, three rounds, the cap. Round 1, 17 parts: 11 revise, 6 pass, 24 blocking findings, all applied or declined with reasons. Round 2, 16 files: 14 pass, 2 revise, 2 blocking (an unsupported "highest of all creatures" in `alx.term.son-of-god`; a false example about Didymus in `alx.core.alexandria`), both fixed. Round 3: pass, nothing blocking; three locus wordings corrected. The files are `Build/Ministry/Operations/Audits/alx_full_read_review_round1_part*_2026-12-20.md`, `alx_full_read_recheck_round2_part*_2026-12-20.md` and `alx_full_read_recheck_round3_2026-12-20.md`, each with its disposition. The records of this pass stand at Cleared review.
 
-Gates. The records, regate, commentary and spelling gates pass. `m1:readability/alx` was tightened from 4 to 2 in `engine/m9/enforce.py` (both left are `alx.force.arab-conquest`). The embedded-quotation baseline for alx in `engine/m1/tests/test_embedded_quotations.py` went from 7 to 6 (the reworded speech in `john-young-robber`).
+Gates. The records, regate, commentary and spelling gates pass. `m1:readability/alx` was tightened from 4 to 2 in `engine/m9/enforce.py` (both left are `alx.force.arab-conquest`). The embedded-quotation baseline for alx in `engine/m1/tests/test_embedded_quotations.py` went from 7 to 6 (the reworded speech in `john-young-robber`). One pinned test line in `engine/m4/tests/test_live11_retest_fixes.py` follows the corrected guard line of `alx.quote.clement-bee`.
+
+One waiver count was raised, and it needs Mark's eye: `m9:voicing-pair/alx` went from 53 to 94. The gate counts each emic record that cites a shelf row whose role is context and which carries no `voice_of`. All 94 are citations of three later historians: Eusebius's Church History (68), Socrates (19) and Palladius (7). The pass added 41 because records now cite, passage by passage, what they had drawn from those books under vague pointers or with no pointer at all; much of it is Dionysius's and Origen's own letters as Eusebius quotes them. The records voice these as later tellers. The count falls only when the shelf map rules `voice_of` for those rows (CM-8), which is not this thread's to decide.
 
 Still open, for Mark:
 
@@ -1149,5 +1151,6 @@ Still open, for Mark:
 - Reading cards name McGiffert and Robertson in `historians_conclude` and `open`; whether that is wanted.
 - Force, figure and demonstration records carry no `use_note`, so the provisional mark has nowhere to sit on them. Some demonstrations cite other records as their sources, not texts.
 - Held claims, each listed in its record's notes file with what was searched.
+- The `m9:voicing-pair/alx` waiver at 94, as above: whether the three historians' rows get `voice_of` rulings, or the records should cite them less.
 
 Status: OPEN. Owner: this world's build thread; the items above wait on Mark.

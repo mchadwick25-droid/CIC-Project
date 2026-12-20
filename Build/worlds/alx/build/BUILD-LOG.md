@@ -305,7 +305,9 @@ all 155 voiced alx records have been read. Source records were not in scope.
 - Reviews: Opus, three rounds (the cap); round 3 passed with nothing blocking.
   Files in `Build/Ministry/Operations/Audits/alx_full_read_*_2026-12-20.md`.
 - Waiver `m1:readability/alx` tightened 4 to 2. Embedded-quotation baseline
-  for alx 7 to 6.
+  for alx 7 to 6. Waiver `m9:voicing-pair/alx` raised 53 to 94: the records
+  now cite Eusebius, Socrates and Palladius passage by passage, and those
+  shelf rows carry no `voice_of` yet (OG-63).
 - Package rebuilt and repinned; site page data recompiled; the Library index
   regenerated.
 
