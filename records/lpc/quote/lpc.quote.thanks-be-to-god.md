@@ -14,7 +14,7 @@ use_note:
     - "a claim that the Acta is a court transcript"
     - "a claim that the words show relief or irony"
   years: {from: 258, to: 258}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -48,8 +48,7 @@ text: 'Thascium Cyprianum gladio animadverti placet. Cyprianus episcopus dixit: 
 speaker_or_author: The Acta Proconsularia of Cyprian
 license: verbatim
 modern_lens_note: A modern listener may hear 'Thanks be to God' as relief or irony. In the Acta it is
-  Cyprian's whole answer to his death sentence, the words of the church's own prayer.
+  Cyprian's whole answer to his death sentence.
 modern_rendering: It is decided that Thascius Cyprian be put to death by the sword. Bishop Cyprian said,
   “Thanks be to God.”
 ---
-Acta Proconsularia of Cyprian, 4.3. Latin in Knopf and Krueger's edition at cic/texts/knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt, lines 4910-4911. The same text is in Hartel's edition at cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt, lines 41577-41579, and in Gebhardt's at cic/texts/gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt, lines 6624-6626; those two OCR files carry misreads and line numbers inside the passage. The words before the sentence, 'and having said this he read the decree from the tablet', are left out. Thascius is Cyprian's own first name. The English is a translation made for this record. The passage carries the story lpc.story.the-death-of-cyprian.

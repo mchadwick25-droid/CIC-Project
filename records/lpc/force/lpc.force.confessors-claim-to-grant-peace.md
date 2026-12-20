@@ -17,7 +17,13 @@ confidence:
     ''confessor'' across all eight vendored Augustine volumes, none in this sense), not assumed from silence.'
 sources:
 - source_id: lpc.source.cyprian-epistles
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: Epistle XIV (to the presbyters and deacons at Rome) 2-3, thousands of certificates given daily,
+    the dying received with the peace the martyrs promised, the rest put off until the bishops assemble;
+    cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 30185-30245
+  license: public-domain
+- source_id: lpc.source.tertullian-de-pudicitia
+  locus: On Modesty (De Pudicitia) XXII, adulterers and fornicators who seek peace from imprisoned martyrs;
+    cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 9554-9566
   license: public-domain
 relations:
 - type: associated-with
@@ -43,18 +49,16 @@ description: >-
   is not any man's to give out of his own suffering, however real.
 
 
-  This is the one tension of its kind among us: the confessors' authority set against the peace that the
-  bishop regulates. It also explains why the penitential discipline takes such an insistent, often-restated
-  form. Penance was not made in a vacuum. It was built against a working parallel system that already
-  circulated documents on a large scale. That parallel system is why the contest over the lapsed had to
-  be settled by a formal process, not by a bishop's word alone.
+  Here the confessors' authority stood against the peace that the bishop regulates. Penance was not made
+  in a vacuum. Cyprian set its rules while this parallel system was already sending out documents on a
+  large scale. He let the dying who held a martyr's certificate be received in peace. The rest he put
+  off until the bishops could meet together and set everything in order.
 
 
-  The Decian edict made confessors a large class with a claim. The force belongs to Cyprian's years alone.
-  That limit rests on a check, not on an assumption from silence. In the writings of Augustine that we
-  hold, the word "confessor" never carries this sense.
+  The persecution made many confessors, and each could press this claim. Tertullian, too, mocked those
+  who sought peace from martyrs in prison. In Cyprian's years the certificates came by the thousand. In
+  the writings of Augustine that we hold, the word "confessor" never carries this sense.
 manifestations:
 - '"thousands of certificates were daily given, contrary to the law of the Gospel" (Cyprian''s own words)'
 matrix_cell: 2B
 ---
-Taken from Doc_08 §3 Force 2B-2 (Cell 2B, Ongoing/Internal). relations[] carries the gravity<->force edges (G2, G8) and the force<->force edges (1A-1, 2B-1) named above.

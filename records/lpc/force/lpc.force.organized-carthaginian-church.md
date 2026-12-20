@@ -17,10 +17,14 @@ confidence:
     own bare occurrence.'
 sources:
 - source_id: lpc.source.cyprian-seventh-council-of-carthage
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: The Seventh Council of Carthage under Cyprian, opening and judgments (bishops of Africa, Numidia
+    and Mauritania meet at Carthage; Cyprian asks each to speak, judging no man and rejecting no one from
+    communion) -- cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 56853-56880
   license: public-domain
 - source_id: lpc.source.cyprian-epistles
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: Epistle XXXIX (ANF numbering), secs. 1-3 (the old opposition to Cyprian's episcopate; the faction
+    of Felicissimus; the agreement that nothing new be done about the lapsed until all met in one place)
+    -- cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 32354-32431
   license: public-domain
 relations:
 - type: associated-with
@@ -46,15 +50,15 @@ description: >-
 
 
   Because it was organized, bishops who disagreed could still keep communion. That needs colleagues who
-  can meet, and who already disagree. It also made a ruled process of penance possible. A loose community
-  could not have run one. And it gave both formulas of conciliar authority the councils they speak about.
+  can meet, and who already disagree. It could also settle penance by a ruled process. Cyprian, the confessors,
+  the clergy and the bishops had agreed that nothing new would be done about the lapsed until all met
+  and decided together. And it gave both formulas of conciliar authority the councils they speak about.
 
 
   A church organized enough to hold factions could also carry an election against a faction that opposed
   it. And the councils that met and left written acts are what Augustine later read and argued with.
 manifestations:
-- councils of dozens of bishops, including the council of 256
+- councils of dozens of bishops, such as the one at Carthage that ruled on the baptism of heretics
 - the Felicissimus schism, a real internal faction the church was already organized enough to hold
 matrix_cell: 1B
 ---
-Taken from Doc_08 §3 Force 1B-1 (Cell 1B, Initiating/Internal). relations[] carries the gravity<->force edges (G2, G3, G5) and the force<->force edges (1B-2, 2B-4) named above.

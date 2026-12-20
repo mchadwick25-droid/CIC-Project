@@ -14,7 +14,7 @@ use_note:
     - "a claim that it describes monks, which the sentences before it do"
     - "a claim that the passage itself names the people the first believers came from"
   years: {from: 391, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -43,8 +43,8 @@ claim_guards:
   the passage alone does not say so.'
 - The passage does not mention bishops, a college of bishops or communion between churches; it is about
   the shared life of the first believers.
-- The sentences before it, which say the verse 'begat the Monasteries', and the next section, on the name
-  of monks, are outside the passage.
+- The sentences before it say the verse did 'beget the Monasteries'. They are outside the passage, and so
+  is the next section, on the name of monks.
 relations:
 - type: associated-with
   target: lpc.gravity.collegial-communion-preserved
@@ -67,4 +67,3 @@ modern_rendering: All came from there, and they were the first to live together 
   to hear, See how good and how pleasant it is for brothers to live together. They were the first to hear
   it, but they did not hear it alone.
 ---
-Augustine, Exposition on Psalm 133 (Psalm 132 in the Vulgate and in PL 37), section 2. English in the NPNF translation at cic/texts/npnf108_augustine-exposition-psalms.xml, lines 26754-26763. Latin at cic/texts/augustine_enarrationes-in-psalmos-lat_migne-pl36-37.txt, lines 123237-123247 (OCR text). Three Bible cross-references (Acts iv. 34, 35; Acts ii. 45; Acts iv. 32) sit inside the line range, at lines 26756, 26759 and 26762, and are not part of the passage. The sentences before the passage in section 2, from the verse as a trumpet through the Jewish origin of the Apostles and of the five hundred and the hundred and twenty, are left out. In the Latin, anima una et cor unum in Deum is 'one soul and one heart toward God', which the NPNF renders 'one mind and one heart God-wards'. The passage is tied to the gravity lpc.gravity.collegial-communion-preserved only loosely: it speaks of the unity of the first believers, not of bishops keeping communion through disagreement.

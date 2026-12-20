@@ -8,14 +8,14 @@ register: emic
 canon_cells:
 - F1-I
 use_note:
-  means: "At the council of 256, Cyprian says no bishop makes himself a bishop of bishops, and each has his own right of judgment."
+  means: "Cyprian tells a council of bishops at Carthage that none makes himself a bishop of bishops, and each has his own right of judgment."
   not_for:
     - "a claim that it is an early anti-papal manifesto"
     - "a claim that it states a modern principle of separated powers among equal branches"
     - "a claim that Cyprian's words name Stephen as their target, or answer an accusation that bishops shielded a bishop who did wrong"
     - "a claim that ordinary believers or most clergy were formed by this question"
   years: {from: 256, to: 256}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -36,7 +36,7 @@ retrieval:
   - participant asks whether one bishop could overrule another
   - participant asks about church government, councils, or the origins of papal authority
   - participant asks how disputes between bishops were settled
-  - participant asks what Cyprian said at the start of the council of 256
+  - participant asks what Cyprian said at the start of the council at Carthage
   prefer_instead:
   - participant is asking about a bishop's own authority over his own congregation rather than about bishops'
     authority over each other -- ask about the flock instead
@@ -67,4 +67,3 @@ modern_rendering: None of us sets himself up as a bishop over other bishops, and
   who has the power both to place us in the government of His Church and to judge how we conduct ourselves
   there.
 ---
-This is the text the term lpc.term.bishop-of-bishops cites; this record gives it a quote record and a modern_rendering. The passage stands at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 56871-56884; two translator's endnotes inside the span are not part of the quoted text. Augustine quotes the same proposition back while arguing against it, in cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml at lines 11292, 11626 and 12207.

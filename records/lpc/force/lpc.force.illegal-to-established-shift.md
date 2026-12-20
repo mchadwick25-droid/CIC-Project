@@ -17,7 +17,20 @@ confidence:
     and is stated here as that document''s rather than this one''s. Doc_04 §2 declined to advance this
     as its own candidate gravity, finding nothing in this ecology organizes around the shift itself --
     a classification finding, not a confidence divergence, carried here for completeness.'
-sources: []
+sources:
+- source_id: lpc.source.cyprian-epistles
+  locus: Epistle LXXXI (to Successus), Valerian's rescript that bishops, presbyters and deacons be punished
+    at once; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 41160-41176
+  license: public-domain
+- source_id: lpc.source.possidius-vita-augustini-weiskotten1919
+  locus: Vita Augustini ch. XII, the defender of the church not silent before the law, Crispinus before
+    the proconsul and his appeal to the emperor; cic/texts/possidius_vita-augustini_weiskotten1919.txt
+    lines 2464-2496
+  license: public-domain
+- source_id: lpc.source.augustine-letter-93-to-vincentius
+  locus: Letter XCIII 17, his own town brought over to Catholic unity by fear of the imperial edicts;
+    cic/texts/npnf101_augustine-confessions-letters.xml lines 38244-38262
+  license: public-domain
 relations:
 - type: associated-with
   target: lpc.contested.compel-coercion-development
@@ -28,21 +41,21 @@ relations:
 name: The Illegal-to-Established Shift in the Office's Political Capacity
 kind: ongoing
 description: >-
-  Between the two phases, the bishop's office changed its legal position. At first it had no legal standing
-  at all. Later it could ask the state to act against a rival communion.
+  Between the two phases, the bishop's office changed its legal position. In Cyprian's day it had no legal
+  protection. Valerian's rescript ordered that bishops, presbyters and deacons be punished at once. Later
+  a bishop could call on the law against a rival communion.
 
 
   The shift is the old condition of illegality turned upside down, the same fact appearing at both ends
   of the story with the opposite sign. What a bishop could do had changed, though what a bishop was had
-  not -- Cyprian never asked the magistrate for anything, and a century and a third later, the emperors
-  could be asked, and eventually were.
+  not. In Augustine's day the church's defender went to law against a Donatist bishop. The case came
+  before the proconsul and then the emperor.
 
 
-  It changes the tools a bishop has, not what a bishop is. A rival communion, the Donatist church, is
-  what made the new state power worth using.
+  It changes the tools a bishop has, not what a bishop is. The Donatist church was the rival communion
+  against which this new power was used.
 manifestations:
-- Cyprian never asking the magistrate for anything, set against Augustine's later recourse to state action
-  against the Donatist schism a century and a half afterward
+- Valerian's rescript that bishops be punished at once, set against Augustine's later recourse to the
+  law against the Donatist schism
 matrix_cell: 2B
 ---
-Taken from Doc_08 §3 Force 2B-3 (Cell 2B, Ongoing/Internal). No gravity<->force edge -- Doc_08 §5's own gravity-by-gravity list and lpc_Force_Index.md §1's own 'Connected Gravities: --' both confirm this force connects to no classified gravity, consistent with Doc_04 §2's own decision not to advance the underlying shift as a candidate. relations[] carries the force<->force edges (1A-2, 2A-3) named above, plus one contested_claim edge (lpc.contested.compel-coercion-development). sources[] is deliberately empty. This force rests on a judgment about where a legal condition sits, not on a vendored text that makes a claim.

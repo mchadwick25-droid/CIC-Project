@@ -22,12 +22,12 @@ use_note:
     held them fallen.
   not_for:
   - a claim that it was an identity document or a license
-  - a claim that the Latin word appears in the English volume, which renders it certificates
+  - a claim that the English rendering of Cyprian uses the Latin word, which it renders certificates
   - a claim that Latin libellus names only this paper
   years:
     from: 246
     to: 258
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -73,20 +73,18 @@ false_friend:
 senses:
   informational: 'The empire asked for a sacrifice, and then wrote down that one had been made. A demand
     satisfied with money rather than incense produced a class of people who had not, in their own minds,
-    worshipped anything, and who nonetheless held a document saying they had. This is the administrative
-    fact underneath the lapsed, and therefore underneath our whole penitential discipline and the confessor-authority
-    tension: the crisis was documentary rather than merely moral.'
+    worshipped anything, and who nonetheless held a document saying they had. Our bishop still counts
+    them among the fallen. Yet he will not put them on a par with those who sacrificed.'
   evidential: Our own bishop Cyprian names this paper. In De Lapsis he speaks of those who have defiled
     their conscience with certificates, and in his letter to Antonianus he writes of those who receive
     certificates and sets them beside those who sacrificed. The English calls it a certificate. The Latin
     word is libellus.
-  translational: A modern listener may picture a formal identity document or license. We mean a compliance
-    record produced by an empire-wide administrative demand, whose existence is exactly what made failure
-    documentary and public rather than private.
+  translational: A modern listener may picture a formal identity document or license. We mean a paper
+    that satisfied a ruler's edict. Taking it was itself a profession of denial, even with no sacrifice
+    made.
   heard_today: A modern listener may picture a formal identity document or license.
-  meant_here: We mean a compliance record produced by an empire-wide administrative demand, whose existence
-    is exactly what made failure documentary and public rather than private.
+  meant_here: We mean a paper that satisfied a ruler's edict. Taking it was itself a profession of denial,
+    even with no sacrifice made.
 quick_meaning: The libelli were papers saying a person had sacrificed. Some people bought one and never
   sacrificed. Holding that paper made a person one of the lapsed.
 ---
-Derived from Doc_06 §2.3 and Lexicon-Chunks/lpclex017_libelli.md.

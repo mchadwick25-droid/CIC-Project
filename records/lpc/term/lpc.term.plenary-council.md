@@ -25,7 +25,7 @@ use_note:
     - "a claim that it restates Cyprian's formula"
     - "a claim that the question reached ordinary formation in either phase"
   years: {from: 391, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -48,6 +48,12 @@ sources:
     lines 11302-11303; Latin at cic/texts/augustine_scripta-contra-donatistas-opera-omnia-t9-lat_migne-pl43.txt,
     lines 7926-7945
   license: public-domain
+- source_id: lpc.source.augustine-on-baptism-against-the-donatists
+  locus: On Baptism, Against the Donatists II.2-4 -- Augustine quotes Cyprian's bishop-of-bishops words
+    and calls them 'the holy humility of this address' (II.3); 'the holy Cyprian, whose dignity is only
+    increased by his humility' would 'unquestionably have yielded' to a plenary Council (II.4); verified
+    directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 11291-11314
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -68,15 +74,15 @@ false_friend:
 senses:
   informational: 'Two moves sit in one sentence, and the second is the surprising one. Narrower yields
     to wider -- that is a hierarchy. But the widest is itself revisable, when experience brings to light
-    what was hidden. A past ruling is authoritative and correctable at the same time, which is precisely
-    what a man needs who intends to honor a predecessor while overturning what he decided. This is the
-    hinge of our own interpretive tradition: it makes a prior ruling into a body of arguable precedent
-    rather than fixed deposit. It is deployed specifically against the earlier ruling on heresy and rebaptism,
-    and it stands in direct contradiction to the paired bishop-of-bishops formula.'
+    what was hidden. A past ruling is authoritative and correctable at the same time. So Augustine can
+    honor Cyprian while setting aside what Cyprian decided. It makes a past council''s ruling open to
+    later correction, not fixed for good. It is used against the earlier ruling on heresy and rebaptism.
+    Yet Augustine sets it right after Cyprian''s bishop-of-bishops words, which he quotes with praise
+    as holy humility.'
   evidential: 'On Baptism, Against the Donatists II.3 is directly quoted and re-verified at source; a
     full sweep returns 31 occurrences of ''plenary'' within the treatise itself. Augustine''s own formula
-    is spoken in defense of overturning Cyprian''s specific ruling, his institutional interest running
-    opposite to Cyprian''s own in the paired entry. The same ecological bound as that paired entry applies:
+    is spoken in defense of overturning Cyprian''s specific ruling. He sets it right after quoting Cyprian''s
+    bishop-of-bishops words with praise. The same ecological bound as that paired entry applies:
     no evidence this question reached ordinary formation in either phase.'
   translational: 'A modern listener is likely to hear a straightforward claim of centralized institutional
     authority -- Rome or a general council laying down the law -- and miss that the same sentence makes
@@ -92,4 +98,3 @@ senses:
 quick_meaning: 'For us, this is the other rule: small councils yield to bigger ones. Even the biggest
   council can later be corrected.'
 ---
-Re-derived from Doc_06 SS2.2 (lpclex013, down-tiered to Tier 2 alongside bishop-of-bishops) and Lexicon-Chunks/lpclex013_plenary-council.md. evidentiary_weight set to load-bearing on the same independent-axis reasoning as its paired entry (see bishop-of-bishops' own provenance note). Relations: four terms per this term's own Related-Terms line.

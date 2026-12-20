@@ -15,7 +15,7 @@ use_note:
     - "a claim that the Acta is a court transcript"
     - "a claim that we have any spectator's own account"
   years: {from: 258, to: 258}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: B
   verification_state: verified-direct
@@ -89,7 +89,7 @@ narrative_tier_justification: 'Widely Accepted. Tier 1 on the core that Pontius 
   only Pontius gives are marked as his and carry Contested confidence, or Inferential-Thin where hagiographic
   convention shapes them. The two texts differ on who tied the cloths over Cyprian''s eyes.'
 tellable_as: How two texts of ours tell the death of our great bishop Cyprian, and where they differ
-text: 'This is how two early texts tell the death of our great bishop Cyprian, executed on 14 September 258. One is by his deacon, Pontius, who wrote it in the form of a saint''s life. The other is the Acta Proconsularia, an early Christian compilation built around the records of his hearings. Where both texts agree, we say so plainly. We say which text tells each part.
+text: 'This is how two early texts tell the death of our great bishop Cyprian, executed on 14 September. One is by his deacon, Pontius, who wrote it in the form of a saint''s life. The other is the Acta Proconsularia, an early Christian compilation built around the records of his hearings. Where both texts agree, we say so plainly. We say which text tells each part.
 
 
   The night before the sentence, Cyprian was held in an officer''s house. Pontius says that he and the other friends were with him, as usual. The people stayed outside. Pontius writes that they kept watch before the officer''s door, anxious that nothing should be done in the night without their knowing. The Acta tells it more briefly, and it adds one detail: when the whole people of the brethren came there, Cyprian had the young women guarded, since the whole people had stayed in the street before the officer''s door.
@@ -98,7 +98,7 @@ text: 'This is how two early texts tell the death of our great bishop Cyprian, e
   In the morning a great crowd went with him. Pontius says he went out walled in on every side by a mixed crowd. The Acta says that a large crowd gathered at Sextus''s place, as the proconsul Galerius Maximus had ordered.
 
 
-  The proconsul read the sentence from a tablet. Pontius reports that it named Cyprian the standard-bearer of the sect and an enemy of the gods, an example to his own people, and said that with his blood discipline would begin to be made firm. The Acta gives the sentence in nearly the same words. On the sentence the two texts are not independent witnesses. The Acta gives Cyprian''s answer: he gave thanks to God.
+  The proconsul read the sentence from a tablet. Pontius reports that it named Cyprian the standard-bearer of the sect and an enemy of the gods, an example to his own people, and said that with his blood discipline would begin to be made firm. The Acta gives the sentence in nearly the same words. The Acta gives Cyprian''s answer: he gave thanks to God.
 
 
   Then the crowd of the brethren called out. The Acta gives their words: they asked to be beheaded with him. It goes on to say that an uproar rose among the brethren because of this, and a large crowd followed him.
@@ -115,7 +115,7 @@ text: 'This is how two early texts tell the death of our great bishop Cyprian, e
 
   Pontius adds details of his own. He says the ground was level, with trees planted thickly all around, so that it gave a fine view. People who could not see had climbed into the branches, so that even this was not lacking to him: as with Zacchaeus, he was gazed at from the trees. He writes that the executioner could barely grip the blade with the trembling fingers of his failing right hand, until the hour of glory came and strengthened the centurion''s hand with power from above. We tell that part as Pontius''s reading. Pontius calls the people blessed because they suffered with their bishop in words spoken aloud, and he says they all wished that the whole congregation might suffer together and share a like glory. The Acta calls the executioner a spiculator.'
 telling: >-
-  Our great bishop Cyprian was put to death on 14 September, in the year 258, and two texts of ours tell
+  Our great bishop Cyprian was put to death on 14 September, and two texts of ours tell
   how he died. One is a saint's life by his deacon, Pontius, and the other is the Acta, a Christian compilation
   built around the records of his hearings.
 
@@ -160,8 +160,8 @@ heart: >-
   with him. Two texts of ours tell his death; they agree on the core and differ on who tied the cloths
   over his eyes.
 events:
-- line: Cyprian was executed on 14 September 258.
-  rests_on: executed on 14 September 258
+- line: Cyprian was executed on 14 September.
+  rests_on: executed on 14 September
   essential: true
 - line: 'Two early texts tell it: a saint''s life by his deacon Pontius, and the Acta, a Christian compilation built around the records of his hearings.'
   rests_on: One is by his deacon, Pontius, who wrote it in the form of a saint's life.
@@ -224,7 +224,7 @@ telling_medium: 'Our great bishop Cyprian was executed on 14 September. His deac
 
   And so the blessed Cyprian suffered martyrdom.'
 telling_long: >-
-  Our great bishop Cyprian was put to death on 14 September, in the year 258, and two texts of ours tell
+  Our great bishop Cyprian was put to death on 14 September, and two texts of ours tell
   how he died. One is a saint's life by his deacon, Pontius, who was with him on his last night. The other
   is the Acta, a Christian compilation built around the records of his hearings.
 
@@ -288,4 +288,3 @@ telling_long: >-
 
   And so the blessed Cyprian suffered martyrdom.
 ---
-Derived from Story-Chunks/lpcstory006_the-death-of-cyprian.md, recast into first-person register. Quotations from Pontius are in cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 28160-28303, and the English renderings of the Acta are this build's own.

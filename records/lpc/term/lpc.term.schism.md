@@ -31,7 +31,7 @@ use_note:
   years:
     from: 246
     to: 430
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: B
   verification_state: verified-via-authority
@@ -51,7 +51,7 @@ sources:
   locus: De Unitate, the general treatise on schism and the one episcopate; De Unitate 17 -- one 'who
     separates himself from the company of His clergy and people... dares to set up another altar'; verified
     directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 42693-42706; Latin
-    at cic/texts/cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei.txt, lines 897-906; De Unitate 10 -- those 'who appoint themselves prelates without any law of ordination, who assume to themselves the name of bishop, although no one gives them the episcopate'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 42458-42462; Latin at cic/texts/cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei.txt, lines 547-550
+    at cic/texts/cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei.txt, lines 897-906; De Unitate 10 -- those 'who appoint themselves prelates without any law of ordination, who assume to themselves the name of bishop, although no one gives them the episcopate'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 42458-42462; Latin at cic/texts/cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei.txt, lines 547-550; De Unitate 5 -- 'this unity we ought firmly to hold and assert, especially those of us that are bishops' ... 'The episcopate is one'; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 42284-42291; De Unitate 6 -- he 'can no longer have God for his Father, who has not the Church for his mother'; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 42318-42322
   license: public-domain
 - source_id: lpc.source.cyprian-seventh-council-of-carthage
   locus: the 256 Council preface -- 'It remains, that upon this same matter each of us should bring forward what we think, judging no man, nor rejecting any one from the right of communion, if he should think differently from us'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 56868-56871; Latin at cic/texts/cyprian_sententiae-episcoporum-lat_hartel1868-csel3-tei.txt, lines 121 and 138-139
@@ -76,9 +76,9 @@ false_friend:
 senses:
   informational: 'Disagreement is not this. We argue hard, and stay. Schism is the other thing: someone
     walks out, and sets up another altar and another bishop. The difference is not the intensity of
-    the dispute; it is whether anyone walked out. Schism is the negative boundary of communion and the
-    thing the one episcopate exists to make intelligible. It is also where we draw our own line against
-    our neighbors: the conviction that disagreement is survivable and separation is not.'
+    the dispute; it is whether anyone walked out. Schism is where communion ends. Against it our bishops
+    hold firmly to unity, for the episcopate is one. Here we draw our line: we can live through disagreement,
+    but not through leaving the Church, our mother.'
   evidential: De Unitate is the general treatise on schism and the one episcopate; On Baptism, Against
     the Donatists supplies the cross-phase grounding. A full sweep returns 103 occurrences of 'schism'
     in Cyprian's corpus alone. How this world characterizes its own opponents belongs to a later, separate
@@ -94,4 +94,3 @@ senses:
 quick_meaning: 'For us, schism means a split in the one church: someone leaves its clergy and people and
   sets up another altar. It is a tear, not a mere argument.'
 ---
-Derived from Doc_06 §2 and §3 and Lexicon-Chunks/lpclex015_schism.md.

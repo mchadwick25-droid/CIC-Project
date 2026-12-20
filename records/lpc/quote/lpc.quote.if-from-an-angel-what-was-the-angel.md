@@ -11,10 +11,10 @@ use_note:
   means: "The writer says evil arose out of what God made good, since angel and man were good works of God before any evil arose in them."
   not_for:
     - "a claim that God made evil or willed it"
-    - "a claim about why the first will turned bad, since the passage only says where it arose"
+    - "a claim that the passage itself says how evil could arise from a good work, which the next sentence gives"
     - "a claim that all the writer's own people agreed with this account"
   years: {from: 418, to: 420}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -23,7 +23,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: lpc.source.augustine-on-marriage-and-concupiscence
-  locus: "On Marriage and Concupiscence, Book II, chapter 48, 'Original Sin Arose from Adam's Depraved Will. Whence the Corrupt Will Sprang'; English at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 13929-13933"
+  locus: "On Marriage and Concupiscence, Book II, chapter 48, 'Original Sin Arose from Adam's Depraved Will. Whence the Corrupt Will Sprang'; English at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 13929-13933 (the next sentence, on the good made out of nothing, runs on at lines 13933-13934)"
   license: public-domain
 retrieval:
   tier: 2
@@ -33,7 +33,7 @@ retrieval:
   - "participant asks how a good creation could turn bad"
   prefer_instead: []
 claim_guards:
-- "The passage does not say why the will first turned bad or that God caused it; the speaker must not supply a cause beyond what it states."
+- "The passage does not say that God caused the corrupt will. The next sentence, outside the quotation, gives the reason: evil could arise in the good because the good was made out of nothing, not out of God. The speaker must not present that reason as part of the quoted words."
 relations: []
 text: "If from an angel, what was the angel, but the good work of God? If from man, what was even he, but the good work of God? Nay, inasmuch as the corrupt will arose in the angel from an angel, and in man from man, what were both these, previous to the evil arising within them, but the good work of God, with a good and laudable nature? Behold, then, evil arises out of good; nor was there any other source, indeed, whence it could arise, but out of good."
 speaker_or_author: lpc.figure.augustine
@@ -50,4 +50,3 @@ modern_rendering: >-
   a good and praiseworthy nature? See, then: evil arises out of good. There was no other source it
   could arise from, but good.
 ---
-Augustine, On Marriage and Concupiscence, Book II, chapter 48. English in the NPNF translation at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 13929-13933. The passage answers an opponent who argued that if sin comes from nature, then nature is evil.

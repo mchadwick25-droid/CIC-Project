@@ -15,7 +15,7 @@ use_note:
     - "a claim that Cyprian wrote both recensions"
     - "a claim that anything we say about the church rests on either recension's wording"
   years: {from: 251, to: 256}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: B
   verification_state: verified-via-authority
@@ -25,11 +25,14 @@ confidence:
 sources:
 - source_id: lpc.source.cyprian-de-unitate
   locus: the classic treatise on schism and the one episcopate; De Unitate 4-5, the disputed passage;
-    De Unitate 5's episcopatus unus est, written c. 251, four to five years before the Stephen controversy
+    De Unitate 5's episcopatus unus est, written c. 251, four to five years before the Stephen controversy;
+    the editor's notes print the primacy readings of chapter 4 as interpolated and 'beyond all question
+    spurious', and date the treatise to 251 (cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines
+    42104-42114 and 42263-42278); Epistle LXXI, to Stephen, is dated 255 in the same edition (line 38295)
   license: public-domain
 - source_id: lpc.source.chapman-les-interpolations-dans-le-traite-de-unitate
-  locus: the foundational 1902-03 study first identifying and arguing the two-recension interpolation
-    thesis
+  locus: the 1902-03 study of the two forms of De Unitate 4-5, named in this world's own Registry; unvendored
+    and not read by this build
 - source_id: lpc.source.van-den-eynde-double-edition-de-unitate
   locus: '''La double édition du De unitate de S. Cyprien'' (1933), restating the textual problem three
     decades after Chapman'
@@ -44,28 +47,33 @@ claim: De Unitate 4-5 survives in a single authorial text, and the version of ch
   is a later interpolation into Cyprian's own original wording, not evidence of anything Cyprian himself
   wrote or revised.
 held_against:
-- Chapman's own foundational study (1902-03) first identified and argued the interpolation thesis at length,
-  but the question he opened has not, on this world's own Registry's own account, been closed by scholarly
-  consensus in the seven decades since -- van den Eynde's 1933 restatement of the 'double edition' question
-  shows the matter still argued three decades later, and this world's own Doc_03 (row 3) still carries
-  it as 'a further, separately unresolved transmission fact,' not a settled interpolation finding.
+- The charge that the primacy readings of De Unitate 4 are a later hand's insertion is older than Chapman's
+  study (1902-03). The ANF edition this world reads (1886) already prints those readings in its notes
+  as interpolated, calls them 'beyond all question spurious', and says the treatise was subjected to
+  falsifying interpolations 'long since exposed and detected' -- the verdict of a modern editor writing
+  as a partisan of one side, not a settled finding. Chapman's study and van den Eynde's 1933 article on
+  the 'double edition' are named in this world's own Registry but are not read by this build, so this
+  record does not say what either argued. This world's own Doc_03 (row 3) still carries the question as
+  'a further, separately unresolved transmission fact,' not a settled interpolation finding.
 - 'An alternative reading -- that Cyprian himself authored both recensions, at different moments or for
-  different audiences, rather than one being a later hand''s addition to the other -- remains live specifically
-  because the instrument this world''s own Registry names as capable of closing the question, Bévenot''s
-  1971 Oxford critical edition (row 51), has not been read by this build: naming the edition does not
-  itself close the question, per that source record''s own divergence_note, which states this directly
-  rather than implying resolution from acquisition alone.'
-- Whichever recension is prior, the passage in question (De Unitate 5's episcopatus unus est) is not,
-  on this world's own Doc_01 finding, Cyprian's own answer at all to the later dispute with Stephen, in which he held baptism given outside the church void -- it predates that controversy by four to five years -- so a reading that treats either recension
-  as evidence of Cyprian's own considered position on conciliar primacy specifically, rather than on schism
-  and the one episcopate in general, risks importing a later dispute's own stakes into a passage written
-  before that dispute existed.
-concedes: 'That the treatise addresses schism and the one episcopate, and that it was written amid the
-  Novatianist and Felicissimus crises around 251, is not in dispute -- this world''s own Registry (row
-  3) licenses De Unitate for exactly that general subject matter, independent of which recension of chapters
-  4-5 is read. What remains genuinely open, and what this record does not resolve in either direction,
-  is the recension question itself: this world''s own construction (Doc_01, Doc_05) states plainly that
-  nothing in its own reasoning rests on either recension''s own specific wording, draws only on the treatise''s
+  different audiences, rather than one being a later hand''s addition to the other -- is not ruled out
+  by anything this build has read. The instrument this world''s own Registry names as capable of closing
+  the question, Bévenot''s 1971 Oxford critical edition (row 51), has not been read by this build: naming
+  the edition does not itself close the question, per that source record''s own divergence_note, which
+  states this directly rather than implying resolution from acquisition alone.'
+- Whichever recension is prior, the teaching of these chapters, De Unitate 5's episcopatus unus est among
+  it, is not, on this world's own Doc_01 finding, Cyprian's own answer at all to the later dispute with
+  Stephen, in which he held baptism given outside the church void. The ANF edition dates the treatise to
+  251 and Cyprian's council letter to Stephen on that question to 255, so the treatise comes four to five
+  years before that controversy. A reading that treats either recension as evidence of Cyprian's own considered
+  position on conciliar primacy specifically, rather than on schism and the one episcopate in general,
+  risks importing a later dispute's own stakes into a passage written before that dispute existed.
+concedes: 'That the treatise addresses schism and the one episcopate is not in dispute; the ANF edition
+  dates it to 251 and sets it against Novatian''s schism. This world''s own Registry (row 3) licenses
+  De Unitate for exactly that general subject matter, independent of which recension of chapters 4-5 is
+  read. What remains genuinely open, and what this record does not resolve in either direction, is the
+  recension question itself: this world''s own construction (Doc_01, Doc_05) states plainly that nothing
+  in its own reasoning rests on either recension''s own specific wording, draws only on the treatise''s
   general, undisputed subject matter, and names the recension question exactly as Doc_03 §''Tags'' frames
   it -- a genuine, named, unresolved textual-scholarship contest, not a settled fact this record can report
   either way.'
@@ -74,4 +82,3 @@ divergence_partners:
 - lpc.source.van-den-eynde-double-edition-de-unitate
 - lpc.source.bevenot-de-lapsis-and-de-unitate-critical-edition
 ---
-Re-derived from Doc_01_World_Identification_Boundaries_Orientation.md's own 'Episcopatus unus est (De Unitate 5) is not Cyprian's own answer to Stephen' paragraph, Doc_03_Lexicon_Candidate_List.md's own row 3 (schism, [CT]), Doc_05_Ecological_Reconstruction.md's own 'distinctive interpretive object' section, Doc_06_Full_Lexicon_Development.md §3's own contest-type specification ('Application to this world, secondarily Historical scope'), and records/lpc/term/lpc.term.schism.md's own already-authored senses.informational paragraph, all read directly this session. relations[] carries one term edge (lpc.term.schism) named in this script's own docstring under RECIPROCITY -- not to any Primary gravity, per this script's own docstring, PRIMARY-GRAVITY COVERAGE (Doc_01 and Doc_05 both state directly that nothing in this world's own construction rests on the disputed passage). Unlike don.contested.bishop-count-411-conference, this contest remains genuinely, currently open -- this record does not adjudicate which recension is prior.

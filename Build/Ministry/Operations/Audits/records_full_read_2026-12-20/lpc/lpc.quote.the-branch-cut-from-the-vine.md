@@ -1,0 +1,2 @@
+Sentences read: 13 | supported+fair: 13 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read whole; text matches NPNF 106 lines 12936-12937 (Sermon 21.32); 'the washing of the flesh is not repeated in their case' and 'the Unity of the Spirit ... cannot be given but within' (lines 12929-12932) carry modern_lens_note. No change.

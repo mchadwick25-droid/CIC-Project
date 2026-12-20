@@ -31,7 +31,7 @@ use_note:
     - "a claim that De Unitate carries Cyprian's argument against Stephen"
     - "a claim that the term rests on the disputed two-recension wording of De Unitate chapters 4 and 5; only the one sentence of chapter 5 below is used"
   years: {from: 246, to: 258}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: B
   verification_state: verified-via-authority
@@ -48,7 +48,13 @@ sources:
     (episcopatus unus est, cuius a singulis in solidum pars tenetur), Cyprian's own ecclesiology of the
     single, undivided episcopate -- verified directly against cic/texts/cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei.txt,
     lines 339-340, and cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 42290-42291; the disputed
-    two-recension wording of chapters 4-5 is not used
+    two-recension wording of chapters 4-5 is not used; De Unitate 5 -- the Church is one as the rays of the sun are one, and a branch broken from the tree cannot bud; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 42294-42305; De Unitate 6 -- he 'can no longer have God for his
+    Father, who has not the Church for his mother'; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
+    lines 42318-42322
+  license: public-domain
+- source_id: lpc.source.cyprian-seventh-council-of-carthage
+  locus: the 256 Council preface -- 'For neither does any of us set himself up as a bishop of bishops', and every bishop
+    'has his own proper right of judgment'; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 56868-56878
   license: public-domain
 retrieval:
   tier: 2
@@ -68,9 +74,10 @@ false_friend:
 senses:
   informational: 'This is not a federation of independent officers and not a chain of command. One office,
     each part of it held by each man for the whole, in the place where he holds it. A colleague''s judgment
-    cannot simply be overridden, because the part he holds, he holds for the whole; and separation is
-    so serious for exactly the same reason: to break from the body is not to leave an organization but
-    to step outside the thing itself. This is the doctrinal ground beneath both views of councils. It is why Cyprian can say that no bishop sets himself over the rest. It is also what Augustine''s view, that lesser and earlier councils yield to plenary and later ones, has to work within. It also underwrites communion and gives schism its own real gravity.'
+    cannot simply be overridden: at our council Cyprian said that none of us sets himself up as a bishop
+    of bishops, and every bishop has his own right of judgment. Separation is serious because the office
+    is one: to break from the body is not to leave an organization but to step outside the thing itself.
+    The one episcopate also underwrites communion and gives schism its own real gravity.'
   evidential: De Unitate carries this ecclesiology. The treatise predates the dispute with Stephen, in which Cyprian held baptism given outside the church void, by several
     years and does not carry Cyprian's own argument in it; the phrase episcopatus unus est is not
     evidence for that dispute, and this entry draws on the treatise for its general ecclesiology alone.
@@ -78,13 +85,12 @@ senses:
     Text,' more favorable to Roman primacy -- on which nothing here depends. It is widely accepted that the sentence used here is common to both forms. The edition that would settle the question, Bévenot's, is not read in this build; the open question is carried in lpc.contested.de-unitate-recensions.
   translational: 'A modern listener may hear either a bureaucratic hierarchy or a loose association of
     independent congregations. We mean neither: a single office shared corporately, each holder holding
-    his part for the whole, which makes both equality among bishops and the seriousness of separation
-    follow from the same conviction.'
+    his part for the whole. No bishop sets himself over the rest, and to break from this one office is
+    a grave thing.'
   heard_today: A modern listener may hear either a bureaucratic hierarchy or a loose association of
     independent congregations.
-  meant_here: We mean a single office shared corporately, each holder holding his part for the whole,
-    which makes both equality among bishops and the seriousness of separation follow from the same conviction.
+  meant_here: We mean a single office shared corporately, each holder holding his part for the whole.
+    No bishop sets himself over the rest, and to break from this one office is a grave thing.
 quick_meaning: For us, the episcopate is one office, shared by every bishop. Each one holds his part on
   behalf of the whole.
 ---
-Re-derived from Doc_03 Section C (Tier 2, doctrinal ground beneath the paired formulas) and Doc_06 SS2's own Tier 2 confirmation, plus Lexicon-Chunks/lpclex014_the-one-episcopate.md. Relations: eight terms per this term's own Related-Terms line.

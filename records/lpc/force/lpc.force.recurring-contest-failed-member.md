@@ -19,16 +19,23 @@ confidence:
     Interaction Matrix cells.'
 sources:
 - source_id: lpc.source.cyprian-epistles
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: Epistle IX (ANF numbering), sec. 3-4 (the confessors' petitions to be examined when the
+    Church has peace; offenders to plead before the bishop, the confessors and the whole people) -- cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
+    lines 29790-29832; Epistle LXXI, sec. 2 (clergy who rebelled or were ordained among heretics received
+    back as laymen) -- cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 38353-38370
   license: public-domain
 - source_id: lpc.source.cyprian-de-lapsis
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: On the Lapsed (Treatise III, ANF numbering), whole treatise (the lapsed of the persecution
+    and the terms of their return) -- cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 43604-44620
   license: public-domain
 - source_id: lpc.source.augustine-correction-of-the-donatists
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: The Correction of the Donatists, secs. 45-46 (the Church's rule that no one who has
+    done penance for any offense be admitted to the clergy; returning Donatist clergy received in their
+    offices for the sake of peace) -- cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 19824-19840
   license: public-domain
 - source_id: lpc.source.augustine-on-baptism-against-the-donatists
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: On Baptism, Against the Donatists, Book II (Cyprian's letters and council weighed
+    against later councils; baptism given outside the Church) -- cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 11233-11578
   license: public-domain
 relations:
 - type: associated-with
@@ -56,9 +63,11 @@ description: >-
   questions of boundary and return, and Cyprian reasons about them in the same way.
 
 
-  That the contest lasts into the second phase is a qualified claim, not an assumed one. The concern does
-  not continue under its own name. What we find is a family resemblance to two other concerns: sacramental
-  validity, and grace and human incapacity. The debate over grace reshapes the old concern but does not
+  That the contest lasts into the second phase is a qualified claim, not an assumed one. Augustine still
+  speaks of penance by name. He notes the Church's rule that no one who has done penance for an offense
+  may join the clergy. Yet he would receive returning Donatist clergy in their offices, for the sake of
+  peace. But the old quarrel over the lapsed does not return. What we find beyond penance is a family
+  resemblance to two other concerns: sacramental validity, and grace and human incapacity. The debate over grace reshapes the old concern but does not
   continue it. So the later link is a resemblance, not a direct connection. This force connects to penitential
   discipline and sacramental validity, both in the first phase. It does not connect to grace.
 
@@ -70,4 +79,3 @@ manifestations:
 - the lapsed under Cyprian; ordinary post-baptismal sin and schism-tempted believers under Augustine
 matrix_cell: 2B
 ---
-Taken from Doc_08 §3 Force 2B-1 (Cell 2B, Ongoing/Internal). relations[] carries the gravity<->force edges (G2, G6) and the force<->force edges (1A-1, 2B-2) named above -- deliberately NOT G7, per this force's own asymmetric family-resemblance finding above.

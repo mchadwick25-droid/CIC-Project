@@ -37,7 +37,7 @@ use_note:
   years:
     from: 246
     to: 258
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: B
   verification_state: verified-direct
@@ -53,7 +53,8 @@ sources:
   locus: De Lapsis, the founding document of the controversy, directly quoted throughout; De Lapsis
     27 -- 'He says that he has done what another has actually committed', said of the one who bought
     a certificate; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
-    lines 44362-44365; Latin at cic/texts/cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt, lines 1047-1049
+    lines 44362-44365; Latin at cic/texts/cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt, lines 1047-1049; De Lapsis 15 -- 'the memory of their very grave and extreme sin is taken away'; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
+    lines 44024-44026
   license: public-domain
 - source_id: lpc.source.cyprian-epistles
   locus: the Epistles' own lapsed-crisis correspondence; Epistle LI 3 (to Antonianus) -- 'those who
@@ -63,7 +64,12 @@ sources:
     Epistle LI 14 -- the plea of one who obtained a certificate, 'I pay a price for this purpose'; verified
     directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 33696-33716; Latin
     at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 7855-7887. The same correspondence
-    includes Epistles XX-XXI, two lay confessors' own first-person voices
+    includes Epistles XX-XXI, two lay confessors' own first-person voices; Epistle XVI -- the confessors to
+    Cyprian, 'we have granted peace'; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30385-30392;
+    Epistle LIV 15 -- the brethren murmur when those stained by sacrifices return, and 'Scarcely do I persuade
+    the people'; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 35064-35080; Epistle IX
+    2 -- 'in smaller sins sinners may do penance for a set time'; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
+    lines 29767-29772
   license: public-domain
 retrieval:
   tier: 1
@@ -86,13 +92,13 @@ false_friend:
 senses:
   informational: 'What a persecution like this does is not kill a church outright -- it empties one at
     a table, one certificate at a time, and leaves the survivors in a room with the people who did not
-    hold. Two demands arrive at once, and both are serious: those who stood say the fallen cannot simply
-    be taken back as if nothing was weighed, and the fallen themselves ask to be let back in. To say they
+    hold. Two demands arrive at once, and both are serious. The fallen ask to be let back in, and some confessors
+    grant them peace at once. Many brethren who stood murmur against taking them back as if nothing was
+    weighed. To say they
     are finished would say a single hour under pressure decides a life. To let them straight back would
     say the hour was nothing. So neither is said: there is a road, it is walked in the open, and it ends
-    inside. This term generates our whole penitential apparatus -- reconciliation exists because the lapsed
-    exist, and the confessors'' own rival claim to grant peace exists because there is peace to be granted.
-    It is the concrete instance of communion as a status: a thing lost and regained, not simply possessed
+    inside. Our rules of penance already served for smaller sins. The lapsed brought a far graver case to that
+    road, and the confessors'' rival claim to grant peace arose over them. It is the concrete instance of communion as a status: a thing lost and regained, not simply possessed
     or not.'
   evidential: De Lapsis (Confidence B) is the founding document, directly quoted throughout; the Epistles'
     own lapsed-crisis correspondence (Confidence A) carries the working detail, including Epistles XX-XXI,
@@ -102,15 +108,14 @@ senses:
     of the process survives anywhere in our corpus.
   translational: 'A modern listener often hears a category of lapsed or lapsed-Catholic believers -- people
     who drifted away, stopped attending, lost interest. Gentle, gradual, private. We mean something else
-    entirely: a documented act under state compulsion, on a specific occasion, with a certificate as evidence,
-    carrying a public consequence for standing in the community. The lapsed did not drift off. They stayed,
+    entirely: an act under state compulsion, on a specific occasion. One offered the sacrifice, or bought
+    a certificate saying one had. It carried a public consequence for standing in the community. The lapsed did not drift off. They stayed,
     and asked to be readmitted, and we had to decide in public what to do with them.'
   heard_today: A modern listener often hears a category of lapsed or lapsed-Catholic believers -- people
     who drifted away, stopped attending, lost interest. Gentle, gradual, private.
-  meant_here: We mean a documented act under state compulsion, on a specific occasion, with a certificate
-    as evidence, carrying a public consequence for standing in the community. The lapsed did not drift
+  meant_here: We mean an act under state compulsion, on a specific occasion. One offered the sacrifice,
+    or bought a certificate saying one had. It carried a public consequence for standing in the community. The lapsed did not drift
     off. They stayed, and asked to be readmitted, and we had to decide in public what to do with them.
 quick_meaning: For us, the lapsed are our own people. Under threat, they gave in to the order to sacrifice,
   and now they want to come back.
 ---
-Derived from Doc_06 §2.1 and Lexicon-Chunks/lpclex002_the-lapsed.md. citation_specificity is B because De Lapsis (row 2) is this term's founding-document ground, and the Epistles corroborate at A.

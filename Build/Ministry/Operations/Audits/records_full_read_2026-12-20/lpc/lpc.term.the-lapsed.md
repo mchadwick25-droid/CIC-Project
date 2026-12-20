@@ -1,0 +1,30 @@
+Sentences read: 27 | supported+fair: 21 | stretch: 1 | unsupported: 1 | contradicted: 2 | false limit: 0 | rests on unvendored/editor: 0 | changed: 4 | held: 0
+
+# lpc.term.the-lapsed
+
+## Changes
+1. senses.informational. OLD: "Two demands arrive at once, and both are serious: those who stood say the fallen cannot simply be taken back as if nothing was weighed, and the fallen themselves ask to be let back in." NEW: "Two demands arrive at once, and both are serious. The fallen ask to be let back in, and some confessors grant them peace at once. Many brethren who stood murmur against taking them back as if nothing was weighed." Class: contradicted (it set all who stood against readmission, while the confessors who stood were the ones granting peace). Passages: Epistle XVI, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30385-30392: "to all, concerning whom the account of what they have done since the commission of their sin has been, in your estimation, satisfactory, we have granted peace"; Epistle LIV 15, lines 35064-35080: the brethren "murmur and are dissatisfied" when those "contaminated ... by sacrifices" return; "Scarcely do I persuade the people".
+2. senses.informational. OLD: "This term generates our whole penitential apparatus -- reconciliation exists because the lapsed exist, and the confessors' own rival claim to grant peace exists because there is peace to be granted." NEW: "Our rules of penance already served for smaller sins. The lapsed brought a far graver case to that road, and the confessors' rival claim to grant peace arose over them." Class: contradicted. Passages: Epistle IX 2, lines 29767-29772 ("in smaller sins sinners may do penance for a set time, and according to the rules of discipline come to public confession"); De Lapsis 15, lines 44024-44026 ("their very grave and extreme sin").
+3. senses.translational and senses.meant_here. OLD: "a documented act under state compulsion, on a specific occasion, with a certificate as evidence, carrying a public consequence for standing in the community." NEW: "an act under state compulsion, on a specific occasion. One offered the sacrifice, or bought a certificate saying one had. It carried a public consequence for standing in the community." Class: unsupported specific (a certificate for every case; the passages tie certificates to the libellatici). Passages: De Lapsis 27, lines 44362-44365 ("He says that he has done what another has actually committed"); Epistle LI 3, lines 33453-33455 ("certificates, or have offered abominable sacrifices").
+4. sources: added loci for Epistles XVI, LIV 15, IX 2 and De Lapsis 15. use_note.status reviewed to provisional.
+
+## Checked and left as it is
+- use_note.means, plain_meaning, quick_meaning: De Lapsis 27 and Epistle LI 3. Supported.
+- "To say they are finished ... To let them straight back would say the hour was nothing ... there is a road": Epistle LI and De Lapsis 15-17. Fair synthesis.
+- The opening image of the informational field (a church emptied one table at a time) is composed color over De Lapsis 7-9; fair.
+- not_for "a claim that we have a lapsed believer's own account" and the matching divergence_note line: tested. Epistle XXVI 1-2 (cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 31250-31300) reports letters from lapsed, but the editor notes "the Letter of the Lapsed to Which He Replies is Wanting", and only Cyprian's report of their words is in the file. Searched Epistles I-LXXXII and De Lapsis in cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml for a letter written by a lapsed person; none found. Left.
+
+## Held claims
+None.
+
+## Confidence
+None.
+
+## Removed body (verbatim)
+```text
+Derived from Doc_06 §2.1 and Lexicon-Chunks/lpclex002_the-lapsed.md. citation_specificity is B because De Lapsis (row 2) is this term's founding-document ground, and the Epistles corroborate at A.
+```
+
+## Not settled
+- senses.evidential uses "survives" and counts (96 and 114) in an unspoken build field; not recounted or changed.
+- The lapsed-account search covered the Cyprian files of this world, not every Augustine file; the record's years (246-258) keep the claim to Cyprian's time.

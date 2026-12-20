@@ -18,10 +18,18 @@ confidence:
     in this force''s own Layer 3 rather than smoothed into one uniform recurring term.'
 sources:
 - source_id: lpc.source.cyprian-epistles
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: Epistle XXXIX 1-3, certain presbyters keep the ancient venom against my episcopate, that is,
+    against your suffrage and God's judgment; the five presbyters linked with Felicissimus;
+    cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 32346-32410
   license: public-domain
 - source_id: lpc.source.pontius-life-and-passion-of-cyprian
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: Life and Passion of Cyprian 2-5, liberal arts and eloquence, chosen bishop by God's judgment and
+    the people's favour while still a neophyte, his withdrawal to older men, some resisted him;
+    cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 27656-27880
+  license: public-domain
+- source_id: lpc.source.augustine-general-correspondence
+  locus: Letter XXI 1, to Valerius, constrained to accept the second place at the helm;
+    cic/texts/npnf101_augustine-confessions-letters.xml lines 23816-23845
   license: public-domain
 - source_id: lpc.source.possidius-vita-augustini-weiskotten1919
   locus: 'Vita Augustini ch. VIII, "under compulsion and constraint he yielded and accepted the ordination"
@@ -42,19 +50,20 @@ relations:
 name: Congregational Acclamation Overriding a Reluctant Convert's Preference
 kind: initiating
 description: >-
-  Cyprian was a trained public speaker who became a Christian in middle life. Roughly two or three years
-  later, the people of Carthage chose him as their bishop by acclamation. Five presbyters opposed him.
+  Cyprian was a man of the liberal arts and of rich eloquence who became a Christian. While he was still
+  a beginner in the faith, the people of Carthage chose him as their bishop by acclamation. Five presbyters opposed him.
   Later he wrote that certain presbyters kept up an old venom against his office as bishop. That venom,
-  he said, was against his people's choice and God's judgment. A deacon who knew him told it the same
+  he said, was against his people's choice and God's judgment. A companion who knew him told it the same
   way from outside. God judged and the people chose, and he was made bishop while still new to the faith.
 
 
-  The pattern comes back in the second phase. In 391 Augustine was seized at Hippo and made a presbyter
-  against his wishes, as he later told our people himself. A few years later he was made bishop beside
-  Valerius, while Valerius still lived.
+  The pattern comes back in the second phase. Augustine was seized at Hippo and made a presbyter against
+  his wishes, as he later told us himself. Later he was made bishop beside Valerius, while Valerius still
+  lived.
 
 
-  We know this from Cyprian's Epistle XXXIX, from Pontius, and from Augustine's own sermons and letters.
+  We know this from Cyprian's Epistle XXXIX, from Pontius, from Possidius, and from Augustine's own letter
+  to Valerius.
 
 
   This force gives the pastoral office its two-way shape. A bishop answers to the people who placed him,
@@ -62,16 +71,15 @@ description: >-
   different people and in different words, not through one recurring term. But it appears in both phases.
 
 
-  Two conditions shaped it. An office with no legal protection is one a sensible man declines, so the
-  acclamation had to override reluctance. And a church organized enough to hold factions was organized
-  enough to elect a bishop over a faction's opposition.
+  Two conditions shaped it. The man chosen drew back. Cyprian gave place to men of older standing, and
+  Augustine wept and at first refused the higher office. And the people's choice held even when some
+  in the church resisted it.
 manifestations:
 - '"your suffrage and God''s judgment" (Cyprian''s own words on his election)'
 - '"by the judgment of God and the favour of the people, he was chosen to the office of the priesthood
-  and the degree of the episcopate while still a neophyte" (the outside account of a deacon who knew
-  him)'
+  and the degree of the episcopate while still a neophyte" (the outside account of a companion who
+  knew him)'
 - 'Possidius, Vita Augustini ch. VIII: Valerius''s announcement, and Augustine''s refusal and his yielding
   "under compulsion and constraint"'
 matrix_cell: 1B
 ---
-Taken from Doc_08 §3 Force 1B-2 (Cell 1B, Initiating/Internal). relations[] carries the gravity<->force edge (G1) and the force<->force edges (1A-2, 1B-1) named above.

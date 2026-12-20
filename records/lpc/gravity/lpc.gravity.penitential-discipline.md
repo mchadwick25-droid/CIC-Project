@@ -19,7 +19,7 @@ use_note:
   years:
     from: 246
     to: 258
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-via-authority
@@ -34,13 +34,16 @@ confidence:
     finding carried here for completeness.'
 sources:
 - source_id: lpc.source.cyprian-epistles
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: Epistle IX SS2, penance "for a set time" with "imposition of the hand of the bishop and clergy";
+    Epistle XXXIX SS3, the five presbyters "linked with Felicissimus"; Epistle LI SS28-29, the "heretical
+    institution" that bids the penitent mourn yet die "without the pale of the Church"
   license: public-domain
 - source_id: lpc.source.cyprian-de-lapsis
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: On the Lapsed, the treatise written once peace was restored to the Church (opening SS1-2), and SS20
+    on what the martyrs cannot grant
   license: public-domain
 - source_id: lpc.source.pontius-life-and-passion-of-cyprian
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: Life and Passion SS7, "Who was there to teach penitence to the lapsed"
   license: public-domain
 relations:
 - type: illustrated-by
@@ -93,13 +96,13 @@ description: >-
 
 
   It recurs strongly: in De Lapsis, in the letters about the lapsed, and in Pontius's narrative. One more
-  limit belongs here. Several of Cyprian's writings support each other. But the claim that this concern
-  spans both phases rests on Cyprian's years alone.
+  limit belongs here. Several of Cyprian's writings support each other. But all of them come from
+  Cyprian's years.
 
 
   Other concerns in this world depend on it. The confessor tension exists only because this one does.
   Its answer for one believer is to take that person back, not shut that person out for ever. That mirrors,
-  at a smaller scale, the logic of collegial communion. It is our model way of shaping believers. It explains
+  at a smaller scale, the logic of collegial communion. It explains
   two schisms. The Novatianists refused to readmit the lapsed at all. The Felicissimus schism offered
   an easier rival road back. It also explains the confessor tension.
 
@@ -125,15 +128,14 @@ description: >-
 
   It is itself an ongoing pressure within our own life. Four forces connect to it. The Decian persecution
   created its subject matter. The organized Carthaginian church made a regulated process possible at all.
-  It answers the recurring contest over the failed member. It was built against a rival claim, the confessors'
-  claim to grant peace. Its life in the second phase is qualified, not assumed: the concern does not continue
+  It answers the recurring contest over the failed member. It was pressed against a rival claim, the
+  confessors' claim to grant peace. Its life in the second phase is qualified, not assumed: the concern does not continue
   under its own name. So its ties to the forces stay rooted in the first phase.
 manifestations:
-- De Lapsis, Cyprian's founding treatise of the penitential controversy
+- De Lapsis, Cyprian's treatise on the lapsed, written once peace had returned
 - the Novatianist schism (a rigorist refusal to readmit the lapsed) and the Felicissimus schism (a laxer
   rival route back), both explained by this concern
-- the confessors' competing claim to grant peace, which the regulated penitential process was built to
-  answer
+- the confessors' competing claim to grant peace, against which Cyprian held to the regulated penitential
+  process
 classification: primary
 ---
-Taken from Doc_04 §3 (Candidate 2). relations[] carries the gravity<->gravity edges (G1, G3, G4, G6, G7, G8) and the gravity<->force edges (1A-1, 1B-1, 2B-1, 2B-2) named above -- 2B-1's own asymmetric family-resemblance finding (first-phase, toward G6, not toward G7) is discussed at G6's own record below, per Doc_08 §5's own G6 entry.

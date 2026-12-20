@@ -9,13 +9,13 @@ canon_cells:
 - C-I
 - F1-T
 use_note:
-  means: "Augustine tells his congregation that the crime of killing Christ was forgiven to the people of Jerusalem who heard Peter preach, repented and were baptized."
+  means: "Augustine says the Jews who heard Peter and then turned and were baptized were forgiven for killing Christ."
   not_for:
     - "a claim that Augustine speaks here for all Christians in his world, since this is one sermon"
     - "a claim about how Christians treated Jews in daily life"
     - "a claim about what happened to Jews who did not repent and were not baptized"
   years: {from: 391, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -34,7 +34,7 @@ retrieval:
   - participant asks whether a great sin like that could be forgiven
   prefer_instead: []
 claim_guards:
-- "The passage speaks only of those in Jerusalem who heard Peter at Pentecost. The speaker must not say from it that the Jews as a people, or the Jews of any later time, bore guilt for Christ's death."
+- "The passage speaks only of those Jews who heard Peter after the Holy Spirit came. The speaker must not say from it that the Jews as a people, or the Jews of any later time, bore guilt for Christ's death."
 - "The passage does not say what Augustine's people did to Jews in daily life; the speaker must not speak of harm done, or of any teaching that stirred it up, from this passage."
 relations: []
 text: "Who should despair of the forgiveness of his sins, when the crime of killing Christ was forgiven to those who were guilty of it?"
@@ -49,4 +49,3 @@ setting:
 modern_rendering: 'Who should despair of having his sins forgiven, when the crime of killing Christ was
   forgiven to those who were guilty of it?'
 ---
-Augustine, Sermon XXVII, section 4. English in the NPNF translation at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 13577-13584.

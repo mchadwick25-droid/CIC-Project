@@ -32,7 +32,7 @@ use_note:
   years:
     from: 391
     to: 430
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: B
   verification_state: verified-via-authority
@@ -54,7 +54,15 @@ sources:
     of 'grace' -- by a wide margin the highest raw-frequency count of any term in this lexicon; On the
     Proceedings of Pelagius 34 -- 'we certainly do not deserve by any faith that we should have faith
     itself'; verified directly against cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines
-    10082-10082
+    10082-10082; On Nature and Grace 2 -- 'If righteousness come by nature, then Christ died in vain',
+    lines 6929-6932; On Nature and Grace 7 -- the author's ardent zeal 'against those who find a defence
+    for their sins in the infirmity of human nature', line 6992; On Nature and Grace 50 -- 'God therefore
+    does not command impossibilities', and He counsels us to do what we can and ask His aid in what we
+    cannot, line 7677; On the Proceedings of Pelagius 16 -- 'Pelagius answered', anathematizing such
+    opinions 'as fools, not as heretics', line 9740; On the Proceedings of Pelagius 30 -- grace taken as
+    'the capability possessed by nature as created by God with a free will', as understood in the book
+    received as his, line 9996; On the Predestination of the Saints 8 -- 'the martyr Cyprian' and his title 'That we must
+    boast in nothing, since nothing is our own', line 20975
   license: public-domain
 retrieval:
   tier: 1
@@ -79,43 +87,39 @@ senses:
   informational: 'The claim is simple to state and hard to sit with: you did not start it. Whatever you
     have made of yourself, something was given first, and subtract the gift and nothing is left that would
     have moved -- not a boost to an effort already under way, but the beginning of the effort. We argue
-    this against a real opponent who is not a fool: God commanded it, therefore it can be done; a person
-    who tries can obey. We refuse that, at length, again and again, because the alternative makes all
-    of pastoral work a matter of exhorting people to try harder. And it lands in the congregation, not
+    this against a real opponent with an ardent zeal against those who excuse their sins by human weakness.
+    His book takes grace to be the power our nature has, as God created it with a free will. We refuse that, at length,
+    again and again. If righteousness came by nature, then Christ died in vain. God does not command what
+    cannot be done, but in His command He bids us do what we can and ask His help for what we cannot.
+    And it lands in the congregation, not
     only in argument: the person who has failed is told the failure is not the last word, and also that
-    the recovery will not be their own achievement. Grace is the one gravity in our own ecology that is
-    formation content rather than formation medium -- a sustained catechetical and polemical project,
-    propagated through preaching and catechesis, structurally like penitential discipline in addressing
-    the compromised believer, but in a different register. It is also freestanding: nothing else in our
-    ecology depends on it resolving one way or the other.
+    the recovery will not be their own achievement.
 
 
     Reported as our own self-understanding, not assessed here for historical accuracy; confidence calibration
-    applies to the historical-event layer only. This term''s formational centrality is exceptionally well
-    evidenced -- the highest raw frequency in this lexicon, across thirteen dedicated works -- and what
-    this status covers is the World Meaning above as a first-person rendering of the conviction: how it
+    applies to the historical-event layer only. What this status covers is the World Meaning above as a first-person rendering of the conviction: how it
     was held and taught from inside, not a historical assessment of the doctrine''s own correctness.'
   evidential: The anti-Pelagian corpus (Confidence B), licensed directly for this term, carries the whole
     evidentiary base. A full sweep, scoped to its own thirteen works and excluding the introductory essay,
     dedications, and indexes, returns 1,798 raw occurrences of 'grace' (1,665 markup-stripped) -- by a
     wide margin the single highest raw-frequency count in this lexicon. The entire evidentiary base is
     one voice within one evidence stream; the density of the evidence could easily read as breadth, and
-    is not. No Pelagian first-person answer survives in our own Native record. This term belongs to Augustine's
-    own phase. Cyprian states the theme in passing (Testimonies III.4), and Augustine later quoted him
-    against the Pelagians, but the controversy postdates Cyprian by over a century.
+    is not. Pelagius speaks in his own words in our writings where Augustine quotes him, as in his answers
+    to the bishops at the synod that heard him. This term belongs to Augustine's own phase. Cyprian states
+    the theme in passing (Testimonies III.4), and Augustine later quoted him against the Pelagians, but
+    the controversy came after Cyprian's death.
   translational: A modern listener is likely to hear grace as a warm general benevolence, or as 'grace
     under pressure,' or as a denominational shibboleth they may already have an opinion about, and to
     hear our anti-Pelagian position as harsh determinism. We mean a specific and contested claim about
-    the priority of divine action over human capacity, argued against a named opponent over roughly a
-    decade, with direct consequences for how a congregation is taught, how failure is handled, and what
+    the priority of divine action over human capacity, argued at length against named opponents, with
+    direct consequences for how a congregation is taught, how failure is handled, and what
     a pastor can reasonably ask of anyone.
   heard_today: A modern listener is likely to hear grace as a warm general benevolence, or as 'grace
     under pressure,' or as a denominational shibboleth they may already have an opinion about, and to
     hear our anti-Pelagian position as harsh determinism.
   meant_here: We mean a specific and contested claim about the priority of divine action over human
-    capacity, argued against a named opponent over roughly a decade, with direct consequences for how
+    capacity, argued at length against named opponents, with direct consequences for how
     a congregation is taught, how failure is handled, and what a pastor can reasonably ask of anyone.
 quick_meaning: 'For us, grace means this: no one''s own effort is ever enough. Whatever good a person
   does was given to them first.'
 ---
-Derived from Doc_06 §2.1 and Lexicon-Chunks/lpclex007_grace.md. The Reported-Experience Status paragraph is carried in senses.informational.

@@ -1,0 +1,2 @@
+Sentences read: 19 | supported+fair: 19 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read and found sound, no change. text matches Tractate VI on John, section 7 (npnf107, lines 1420-1421); the guard on section 15 stands ('not only was baptism not profitable to thee... Even holy things may be hurtful', section 15 in the same tractate).

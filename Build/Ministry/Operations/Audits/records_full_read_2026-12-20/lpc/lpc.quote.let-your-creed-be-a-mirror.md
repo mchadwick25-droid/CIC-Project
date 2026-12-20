@@ -1,0 +1,2 @@
+Sentences read: 19 | supported+fair: 19 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read and found sound, no change. text matches NPNF Sermon VIII section 13 (npnf106, line 11171; the sermon heading at line 10975 reads 'Again on the Lord's Prayer, Matt. vi. To the Competentes', so claim guard 1 holds) and the PL 38 Latin at lines 27719-27724 has 'indumenta mentis tuae', so the 'mind' notes and rendering hold.

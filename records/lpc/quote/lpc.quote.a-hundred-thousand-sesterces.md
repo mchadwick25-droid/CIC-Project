@@ -14,7 +14,7 @@ use_note:
     - "a claim that the ransom freed anyone"
     - "a claim about what share of the church's wealth the sum was"
   years: {from: 246, to: 258}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -49,9 +49,7 @@ text: Finally, we give you the warmest thanks that you have wished us to be shar
   may.
 speaker_or_author: lpc.figure.cyprian
 license: verbatim
-modern_lens_note: 'A modern listener may want the sum in today''s money. Our sources give no such figure.
-  What Cyprian says plainly is where it came from: the clergy and people of one church, collected for
-  captives in another province. He thanks the Numidian bishops for the chance to give.'
+modern_lens_note: "A modern listener may want the sum in today's money. Cyprian gives no such figure. What he says plainly is where it came from: the clergy and people of his own church. He thanks the bishops who wrote to him for the chance to give."
 modern_rendering: Finally, we give you our warmest thanks. You wanted us to share in your concern, and
   in so great and needed a work. You offered us fruitful fields in which to sow the seeds of our hope.
   We expect a harvest of the richest fruit from this heavenly work that brings salvation. So we have sent
@@ -59,4 +57,3 @@ modern_rendering: Finally, we give you our warmest thanks. You wanted us to shar
   Lord's mercy, we preside. It came from the gifts of the clergy and people who live among us. You will
   hand it out there as carefully as you can.
 ---
-Cyprian, Epistle LIX in the ANF numbering (62 in the Oxford numbering), section 3. English in the ANF translation at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 36072-36089. Latin in Hartel's edition at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 10888-10896. Two editor's notes inside the passage, one of them a modern-currency estimate, are stripped and are not part of the quotation. The passage carries the story lpc.story.hundred-thousand-sesterces.

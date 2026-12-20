@@ -9,15 +9,15 @@ canon_cells:
 - C-E
 use_note:
   means: >-
-    No one among us names anyone who saw the risen Jesus, and Augustine argues from what the apostles
-    wrote.
+    No one among us claims to have known anyone who saw the risen Jesus, and Augustine argues from what
+    the apostles wrote.
   not_for:
   - a claim that anyone among them knew someone who saw Jesus
   - a claim that the argument rests on a chain of living memory
   years:
     from: 246
     to: 430
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: B
   verification_state: verified-direct
@@ -37,7 +37,7 @@ sources:
     lines 45334-45390
   license: public-domain
 relations: []
-statement: 'Had anyone among us known someone who saw him? No one among us names an eyewitness, or claims
+statement: 'Had anyone among us known someone who saw him? No one among us claims to have known an eyewitness, or claims
   a living memory passed hand to hand back to one. That much I cannot give you. But we do argue for the
   resurrection''s own credibility, and not only by confessing it. Augustine pointed to
   the world itself. Obscure, unlearned men persuaded the whole world of something incredible, by testifying,
@@ -52,8 +52,3 @@ nearest_material:
 - lpc.term.catechesis
 - lpc.witness.the-pattern-we-are-modelled-on
 ---
-Celled to C-E ('What did your people actually have about Jesus -- writings, memories, people? How did
-it reach you? / Had anyone among you known someone who saw him? / How do you know the resurrection really
-happened?'). City of God XXII.5 argues for the resurrection's own credibility at length, from the apostles'
-own testimony. What remains a genuine, checked absence is any personal or living chain of witness within
-this world's own community.

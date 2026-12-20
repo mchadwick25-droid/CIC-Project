@@ -13,7 +13,7 @@ use_note:
     - "a claim that preaching and catechesis organize the world by themselves"
     - "a claim that other concerns lean on it as they lean on the office, penance and communion"
   years: {from: 246, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: B
   verification_state: verified-via-authority
@@ -25,7 +25,11 @@ confidence:
     as the record''s own top-line citation_specificity rather than smoothed to A.'
 sources:
 - source_id: lpc.source.cyprian-minor-pastoral-treatises
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: On the Lord's Prayer; On the Mortality, the treatise to his brethren on the plague
+  license: public-domain
+- source_id: lpc.source.pontius-life-and-passion-of-cyprian
+  locus: Life and Passion SS9-10, Cyprian urges the assembled people to mercy, "loved even his enemies", and
+    "the ministrations are constantly distributed according to the quality of the men and their degrees"
   license: public-domain
 - source_id: lpc.source.augustine-on-the-catechising-of-the-uninstructed
   locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
@@ -75,8 +79,7 @@ description: >-
 
 
   It recurs in Augustine's sermons and his Tractates on John, in the works written to teach those preparing
-  for baptism, and in Cyprian's book on the Lord's Prayer. The pastor's office depends on it as its main
-  task. But nothing else leans on it the way three concerns do: the pastor's office, the discipline of
+  for baptism, and in Cyprian's book on the Lord's Prayer. The pastor's office leans on it. But nothing else leans on it the way three concerns do: the pastor's office, the discipline of
   penance, and keeping communion. It is the channel through which those concerns are taught and enforced.
 
 
@@ -91,15 +94,14 @@ description: >-
   It depends on a shared language to teach in: the Latin words for the faith that this world inherited.
   It also connects to every outside pressure that kept bearing on the world. These are the Valerianic
   persecution, the plague, the Donatist split, and the rival teachings of the Manichees and the Pelagians.
-  This concern is the channel through which outside pressure reaches an ordinary believer. That is how
-  this world tends to respond: it turns crisis into teaching. The plague is the clearest case. It produced
-  no new concern and no new practice, only a treatise, and that treatise came entirely through preaching
-  and teaching.
+  This concern is one channel through which outside pressure reaches an ordinary believer. Often this
+  world answers a crisis with teaching. The plague shows it. Cyprian wrote On the Mortality to his people.
+  Pontius tells how he gathered the people and taught them mercy, even toward enemies. Then the work of
+  care was shared out among them, each as he was able.
 manifestations:
 - 'the Sermons and Tractates on John: Augustine''s vast body of preaching and scripture commentary'
 - the catechetical works, written explicitly for converts and catechumens
-- 'De Mortalitate, Cyprian''s treatise answering the plague of c. 249-262: a pressure that produced teaching,
-  not new structure'
+- 'De Mortalitate, Cyprian''s treatise for his people in the time of the plague: a pressure answered with
+  teaching, and with shared care as well'
 classification: supporting
 ---
-Taken from Doc_04 §3 (Candidate 4). relations[] carries all three of Doc_04 §6's own Interaction Matrix edges for Candidate 4 (Reinforcing with G1, Reinforcing with G2, Reinforcing with G7) -- G1 and G2 appear as edges on their own records, so G7 is the only edge this record's own row adds, not the only gravity-level relationship G4 has in total -- and the gravity<->force edges (1B-3, 2A-1, 2A-2, 2A-3, 2A-4, the last four an expansion of Doc_08 §5's own prose set-reference 'every force in Cell 2A', cross-checked against lpc_Force_Index.md §3's own identical expansion) named above.

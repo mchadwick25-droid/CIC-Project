@@ -18,10 +18,26 @@ confidence:
     limit as a confidence divergence in the Pelagian half''s own Documented rating.'
 sources:
 - source_id: lpc.source.augustine-anti-manichaean-corpus
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: Writings in Connection with the Manichaean Controversy, the whole section; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    lines 682-9984
   license: public-domain
 - source_id: lpc.source.augustine-anti-pelagian-corpus
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: the anti-Pelagian treatises, from On the Merits and Forgiveness of Sins to On the Gift of Perseverance;
+    cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 2146-22741
+  license: public-domain
+- source_id: lpc.source.augustine-confessions
+  locus: Confessions IV.1, a period of nine years from my nineteenth to my eight and twentieth year among
+    the Manichaeans; cic/texts/npnf101_augustine-confessions-letters.xml, lines 6312-6335
+  license: public-domain
+- source_id: lpc.source.possidius-vita-augustini-weiskotten1919
+  locus: Vita Augustini ch. XVIII, against the Pelagians he labored for almost ten years, writing many books
+    and very frequently arguing in the church; cic/texts/possidius_vita-augustini_weiskotten1919.txt,
+    lines 2999-3006
+  license: public-domain
+- source_id: lpc.source.augustine-on-the-gift-of-perseverance
+  locus: On the Gift of Perseverance 53, the Confessions published before the Pelagian heresy, and Pelagius
+    at Rome could not bear the words 'Give what Thou commandest'; cic/texts/npnf105_augustine-anti-pelagian-writings.xml,
+    lines 22529-22532
   license: public-domain
 relations:
 - type: associated-with
@@ -35,23 +51,24 @@ kind: ongoing
 description: >-
   Two rival systems pressed on this world. The first was Manichaeism, an organized system that Augustine
   belonged to for roughly nine years before his conversion. It remained a recurring target for him afterward.
-  The second was Pelagian teaching about human nature. The controversy over it ran through the 410s and
-  420s, and it fills a corpus of thirteen works.
+  The second was Pelagian teaching about human nature. Augustine labored against it for almost ten years,
+  and it fills a corpus of thirteen works.
 
 
-  These were two ways of accounting for a person that this world had to reckon with. A bishop had to answer
-  them from the pulpit, because the people in front of him had heard them.
+  These were two ways of accounting for a person that this world had to reckon with. A bishop answered
+  them in his books and from the pulpit. Augustine argued very often in the church with people who held
+  the Pelagian error.
 
 
-  This force directly and entirely produces the world's teaching on grace and human incapacity. The anti-Pelagian
-  writings are our single densest body of text.
+  This force drew out the world's fullest written teaching on grace and human incapacity. Augustine had
+  taught grace before the controversy began. In his Confessions he had asked God to give what God commands,
+  and Pelagius could not bear those words.
 
 
   The Manichaean half is named here but not developed. That is a limit on what we say, not a judgment
   that the Manichaean pressure was slight.
 manifestations:
 - Manichaeism, an organized rival system Augustine belonged to for roughly nine years before his conversion
-- the thirteen-work anti-Pelagian corpus, with 1,798 raw occurrences of "grace" within its bounds
+- the thirteen-work anti-Pelagian corpus, the fruit of almost ten years of labor against the Pelagians
 matrix_cell: 2A
 ---
-Taken from Doc_08 §3 Force 2A-4 (Cell 2A, Ongoing/External). relations[] carries the gravity<->force edges (G4, G7) and the force<->force edge (3B-1) named above.

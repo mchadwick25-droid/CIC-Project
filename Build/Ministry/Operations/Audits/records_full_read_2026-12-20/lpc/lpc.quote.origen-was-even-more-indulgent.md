@@ -1,0 +1,2 @@
+Sentences read: 24 | supported+fair: 24 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read and found sound, no change. text matches City of God XXI.17 (npnf102, lines 43949-43970); the lens note's 'tender-hearted Christians the chapter has just described' stands on the chapter's opening in the same division ('those tender-hearted Christians who', line 43953).

@@ -1,0 +1,2 @@
+Sentences read: 16 | supported+fair: 16 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read; no change. text matches cic/texts/npnf108_augustine-exposition-psalms.xml, Psalm CXLVII section 13 (lines 28341-28363) once the editor's footnote on 'fixum/fisco' inside the sentence is set aside (a note, not a mismatch); modern_rendering, setting, means and the guard (tenth named as an option the preacher calls little) all stand on the passage.
