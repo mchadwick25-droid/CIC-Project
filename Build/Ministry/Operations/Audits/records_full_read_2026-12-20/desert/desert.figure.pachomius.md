@@ -93,3 +93,5 @@ Review: desert_full_read_review_round1_part13_2026-12-20.md; parts 4 and 5 also 
 - Readability: bridge_line FK 9.2 / FRE 62.9.
 - Finding 8 and parts 4, 5: `dates.died` (nine houses, low thousands) and `dates.floruit` ("the first", "his brother John") left for the lead (`dates` field).
 - Body: already empty.
+
+- Lead, on license lines: a note above says `license: in-copyright-consultation` was added to entries for unvendored sources. Those lines were taken out again before the round 1 fixes were committed. At the base those entries had no license line, and they have none now. Whether such entries should carry one is with the project lead.

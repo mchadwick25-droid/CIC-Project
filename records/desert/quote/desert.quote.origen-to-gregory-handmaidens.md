@@ -53,8 +53,8 @@ modern_lens_note: >-
   serves Christianity, and each is worth having in its place. A modern reader may hear either a
   defense of a broad education or a fear of pagan learning. Neither is quite it. Origen is saying
   that reading scripture WELL can use tools, geometry and astronomy among them. On this world's
-  own account, most of the desert did not work from that idea, though the more learned monks held
-  to Origen. Its ascetics read scripture by learning it by heart and living by it. Antony, whose
+  own account, most of the desert did not work from that idea. The more learned monks did hold
+  to Origen, but on whether God has a body. Its ascetics read scripture by learning it by heart and living by it. Antony, whose
   name was known far beyond Egypt, had not learned letters. Both are
   ways of taking the text seriously; they are not the same way.
 retrieval:

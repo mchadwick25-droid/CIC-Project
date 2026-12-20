@@ -47,3 +47,6 @@ Review: desert_full_read_review_round1_part15_2026-12-20.md.
   - The `not_for` line "a systematic doctrine of irresistible grace" agrees with the new wording; left as it is.
 - Sources check: both entries have exactly source_id, locus, license; no Praktikos slip.
 - Left for the lead: `confidence.divergence_note` ("against Augustine's followers", "The NPNF edition's own apparatus") rests on editor's notes; not changed under the brief.
+
+## Round 2 review fixes (applied by the lead)
+- part 15 finding 2: added locus clause now cites lines 38589-38591.

@@ -107,3 +107,8 @@ Review: desert_full_read_review_round1_part12_2026-12-20.md.
 - Ruling on the Evagrius locus ("partly supported"): applied. Old locus: "the systematized register's own attributed formation (Greek philosophical training under the Cappadocian Fathers, consult-only) ..." New: "the systematized register's own attributed formation: ordained reader by Basil and deacon by Gregory of Nazianzus (Palladius XXXVIII, line 457; Socrates IV.23, npnf202 lines 13527-13529) ...". Passages: cic/texts/palladius_lausiac-history_clarke1918.txt, line 457: "He was ordained reader by the holy Basil"; npnf202 line 13528: "He was ordained deacon at Constantinople by Gregory of Nazianzus".
 - Sources slips: three entries had no `license` line. Added public-domain (apophthegmata), in-copyright-consultation (rubenson-letters, kind unvendored; the value other worlds use for copyrighted consult-only books), cc-by-4.0 (evagrius-praktikos, as its source record gives).
 - Left for the lead: `concedes` resting on Rubenson (unvendored).
+
+## Round 2 review fixes (applied by the lead)
+- part 12 finding 1: the Basil and Gregory loci moved to the Palladius and Socrates entries; the Praktikos entry now cites the Praktikos (ch. 6, lines 187-196).
+
+- Lead, on license lines: a note above says `license: in-copyright-consultation` was added to entries for unvendored sources. Those lines were taken out again before the round 1 fixes were committed. At the base those entries had no license line, and they have none now. Whether such entries should carry one is with the project lead.

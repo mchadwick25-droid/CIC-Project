@@ -66,3 +66,6 @@ Review: desert_full_read_review_round1_part15_2026-12-20.md.
   - Sources: added "and ch. XVIII ... (same file, lines 30914-30916)" after the quoted lines in the Cassian locus (quoted lines stay first); added an entry `desert.source.evagrius-praktikos` (kind vendored), locus Praktikos SS6, lines 187-197, license cc-by-4.0 as its source record gives.
 - Sources check: every entry has exactly source_id, locus, license; no Praktikos public-domain slip.
 - Left for the lead: `confidence.divergence_note` ("The scheme is Evagrian before it is Cassian's ... an act of concealment about where it came from") carries the same Evagrius-as-author framing and a motive no vendored text gives; not changed under the brief.
+
+## Round 2 review fixes (applied by the lead)
+- part 15 finding 1: not_for now says "Evagrius names the same eight" (his order differs: Praktikos 6, lines 187-196).

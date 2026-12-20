@@ -38,3 +38,6 @@ with the recension named.
 
 ## 6. Not settled
 None.
+
+## Round 1 review fixes (applied by the lead)
+- Part 19 finding 1: `modern_lens_note` now reads "\"Association\" is the word this English text of the rule uses." (Schodde, line 174). The round 1 fixer had not applied it.

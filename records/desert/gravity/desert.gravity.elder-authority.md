@@ -20,10 +20,10 @@ sources:
   locus: "elder authority in practice (e.g. Pambo, ch. X.7, cic/texts/palladius_lausiac-history_clarke1918.txt, line 243); also ch. XXXII, the Tabennesiot rule report grounding this record's Rule-content contrast; ch. LIX.1, Amma Talis (line 571)"
   license: public-domain
 - source_id: desert.source.pachomian-corpus
-  locus: "the Rule's contrasting office-based model, as Palladius reports it; nothing done without the knowledge of the prior in the Ethiopic rules (Part II; cic/texts/pachomius_rules-ethiopic_schodde1885.txt, line 200); also the second attesting stream (alongside the Apophthegmata) answering the Rubenson/Antony-literacy Cross-Check question, matching desert.gravity.withdrawal's own use of this source for the identical question"
+  locus: "the Rule's contrasting office-based model, as Palladius reports it; nothing done without the knowledge of the prior in the Ethiopic rules (Part II; cic/texts/pachomius_rules-ethiopic_schodde1885.txt, lines 200-204); also the second attesting stream (alongside the Apophthegmata) answering the Rubenson/Antony-literacy Cross-Check question, matching desert.gravity.withdrawal's own use of this source for the identical question"
   license: public-domain
 - source_id: desert.source.cassian-institutes
-  locus: "Institutes IV.1 and IV.7 - from the rule of the Egyptians and of the monks of Tabenna, the new brother handed over to an Elder placed over ten juniors, who are entrusted to him by the Abbot, and whom he teaches and governs (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 18525-18527, 18727-18732)"
+  locus: "Institutes IV.1 and IV.7 - from the rule of the Egyptians and of the monks of Tabenna, the new brother handed over to an Elder placed over ten juniors, who are entrusted to him by the Abbot, and whom he teaches and governs (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 18530-18531, 18727-18732)"
   license: public-domain
 relations:
 - type: associated-with
@@ -54,7 +54,7 @@ description: >-
   and semi-anchoritic strands a disciple lived under it day by day. In the
   cenobitic strand it was present, but set within the Rule. In Cassian's telling,
   a new brother there was given to an elder whom the Abbot set over ten
-  juniors to teach and govern. In the sayings many words are handed on under the name of the elder who spoke them. Many others are given only to an old man. That order is only an arrangement. It does not show how authority worked in life. Teaching and training rest on it. Most of
+  juniors to teach and govern. Here the Abbot gave the elder his charge. So the bond sat inside the Rule's order. In the sayings many words are handed on under the name of the elder who spoke them. Many others are given only to an old man. That order is only an arrangement. It does not show how authority worked in life. Teaching and training rest on it. Most of
   its teaching came as a word for one person, not as a general treatise.
   It appears in every strand, though its weight differs. It supports
   discernment. It is one side of a

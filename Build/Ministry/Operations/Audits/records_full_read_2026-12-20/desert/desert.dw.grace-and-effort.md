@@ -54,3 +54,6 @@ the whole vendored Cassian).
 - Finding 2, applied as worded. tensions[0] (above) and use_note.not_for[0]. Old: "the Egyptian elders' own words, when this is Cassian's telling, written years later far from Egypt". New: "the Egyptian elders' own words, when this is Cassian's telling, written years later in Gaul". Passage: cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 36729-36730 (Part II Preface): "that he might leave this province that is frozen as it were with the cold of Gaul". The rest of the held matter (Western controversy, Prosper) stays held.
 - Ruling on the Matthew dash: fair to leave (reviewer); left.
 - divergence_note left as it is (lead's field).
+
+## Round 2 review fixes (applied by the lead)
+- part 1 finding 1: tensions[0] now names Cassian as the one who wrote it down in Gaul.

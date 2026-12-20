@@ -43,7 +43,7 @@ false_friend:
 - the later Byzantine hesychast method (the Jesus Prayer technique)
 senses:
   informational: "Interior and exterior stillness, cultivated across all three strands - easier to reach in a solitary cell than in the Pachomian round of common labor and prayer, which is a real difference of texture between the strands."
-  evidential: "The Life of Antony teaches it: a voice tells Antony that if he truly wishes to be in quiet, he must go into the inner desert. Our sayings teach it too, and the counsel given to Arsenius sums it up: flee, keep silence, and live in silent contemplation. The later Byzantine hesychast method does not belong to our time. Cassian does pass on a short verse the oldest fathers gave for unceasing prayer."
+  evidential: "The Life of Antony teaches it: a voice tells Antony that if he truly wishes to be in quiet, he must go into the inner desert. Our sayings teach it too, and the counsel given to Arsenius sums it up: flee, keep silence, and live in silent contemplation. The later Byzantine hesychast method does not belong to our time. In Cassian's Conference, Abbot Isaac passes on a short verse the oldest fathers gave for unceasing prayer."
   personal: "Stillness here was pursued to expose disturbance, not soothe it. A person entered the quiet expecting to meet what the noise had covered - and stayed."
   translational: Not mindfulness, not stress relief, not a wellness practice. The nearest honest word is 'stillness', and its purpose ran opposite to comfort.
 quick_meaning: "Stillness sought on purpose - quiet that shows you what the noise was hiding."

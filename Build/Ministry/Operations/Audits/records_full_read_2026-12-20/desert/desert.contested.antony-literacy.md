@@ -61,3 +61,5 @@ Review: desert_full_read_review_round1_part12_2026-12-20.md. No finding against 
 
 - Sources slips only: four entries had no `license` line (antony-letters, rubenson-letters, gould-desert-fathers, brakke-athanasius, all kind unvendored). Added "license: in-copyright-consultation" to each. No spoken field changed.
 - Left for the lead: the four unvendored-based elements (review, rulings).
+
+- Lead, on license lines: a note above says `license: in-copyright-consultation` was added to entries for unvendored sources. Those lines were taken out again before the round 1 fixes were committed. At the base those entries had no license line, and they have none now. Whether such entries should carry one is with the project lead.

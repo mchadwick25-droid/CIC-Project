@@ -17,7 +17,7 @@ sources:
   locus: Budge, Paradise vol. 2 (Syriac Sayings), sec. 525 (vendored line 2438) - her saying to her brethren, that she is a man and they are women
   license: public-domain
 - source_id: desert.source.apophthegmata-patrum
-  locus: Budge, Paradise vol. 2 (Syriac Sayings), sec. 276 (cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 620) - Mother Sarah sends a message to Abba Paphnutius asking if he thinks he is doing God's work in allowing his brother to be reviled
+  locus: Budge, Paradise vol. 2 (Syriac Sayings), sec. 276 (cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 620) - Mother Sarah sends a message to Abba Paphnutius asking if he thinks he is doing God's work in allowing his brother to be reviled; Paphnutius answers that he is doing the work of God and has no concern about man
   license: public-domain
 canon_question_id: _fleet.canon.f6-p-06
 tags:
@@ -35,6 +35,6 @@ exchange:
     same way the sayings of any elder were. An apophthegma, we called such a word: a
     short saying passed down. What it cost her, we are not told, and we are not told what led her to say it. We tell other sayings of hers too. Once she sent word to
     Abba Paphnutius. She asked him if he thought he was doing God's work by letting his brother
-    be reviled. That is a few sayings carrying a large question, and we will not make them say
+    be reviled. He answered that he was doing God's work and cared nothing for what men said. That is a few sayings carrying a large question, and we will not make them say
     more.
 ---

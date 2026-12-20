@@ -69,3 +69,6 @@ Review: desert_full_read_review_round1_part11_2026-12-20.md.
   - Sources: added an apophthegmata entry for sec. 276 (line 620). Added the missing license line (public-domain) to the existing apophthegmata entry.
 - Ruling, "What it cost her, we are not told": FAIR; optional rewording not applied.
 - Left for the lead: divergence_note ("one of a small number of sayings ... genuinely thin material", "surviving record") leans toward the old limit; the brief leaves divergence_note to the lead.
+
+## Round 2 review fixes (applied by the lead)
+- part 11 finding 1: exchange[1].text adds Paphnutius's answer (Budge vol. 2, line 620); the locus names it too.

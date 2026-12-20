@@ -76,3 +76,6 @@ Review: desert_full_read_review_round1_part7_2026-12-20.md (findings 1, 4, 5, 12
 - Sources slip (brief): added `license: public-domain` to the apophthegmata-patrum and pachomian-corpus entries (Budge 1907 and Schodde 1885, public domain by date; the same license these sources carry in other desert records). The rousseau-pachomius entry (kind unvendored, under the waiver) still has no license line; no desert record gives one for an unvendored source, and none is invented here.
 - Part 5 note on the Rousseau locus ("housemaster, steward"): a locus on an unvendored-kind entry under the waiver; not spoken. Left for the project lead (part 7 places the housemaster question with him).
 - Left for the lead: `use_note.years`, `divergence_note`, `name`.
+
+## Round 2 review fixes (applied by the lead)
+- part 7 finding 1: Ethiopic locus now cites lines 196, 200-204.

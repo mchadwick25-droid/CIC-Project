@@ -20,7 +20,7 @@ sources:
   locus: "the opening of Book the First, Chapter I (cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 50); the Chapter I heading crediting the work to Bishop Palladius for the Prefect Lausus (same file, line 52)"
   license: public-domain
 - source_id: desert.source.palladius-lausiac-history
-  locus: "Palladius's own book for Lausus, opening with his letter to Lausus the chamberlain (cic/texts/palladius_lausiac-history_clarke1918.txt, line 179); the name Arsenius occurs nowhere in the book, so the Arsenius sayings that open Chapter I are not from it"
+  locus: "Palladius's own book for Lausus; his letter to Lausus the chamberlain stands among its opening pieces (cic/texts/palladius_lausiac-history_clarke1918.txt, line 179); the name Arsenius occurs nowhere in the book, so the Arsenius sayings that open Chapter I are not from it"
   license: public-domain
 text: >-
   And again, we begin, by the power of our Lord, the Third (sic) Part with the Counsels of the holy Old Men, and the Questions and the Answers [which they gave] to the Brethren
@@ -28,7 +28,7 @@ modern_rendering: "And again, by the power of our Lord, we begin the Third Part.
 speaker_or_author: the compiler's rubric opening Book the First
 license: verbatim
 modern_lens_note: >-
-  Read this as a title page, because that is its job, and notice what it admits before a single saying is quoted. 'We begin' - a compiler is speaking, not an elder. 'The Third Part' - this is a section of a larger arrangement someone made. And the chapter heading that follows credits the material to a bishop's book written for a court official. So the first lines already show that someone gathered and arranged the sayings after the elders spoke them. The arranger was a seventh-century Syriac compiler. He arranged fourth-century Egyptian sayings. The heading credits the chapter to Bishop Palladius's book for Lausus. But that book does not hold these sayings of Arsenius. So the credit is the compiler's claim, not a sure link. What it cannot give is a saying you can date to the man whose name is on it.
+  Read this as a title page, because that is its job, and notice what it admits before a single saying is quoted. 'We begin' - a compiler is speaking, not an elder. 'The Third Part' - this is a section of a larger arrangement someone made. And the chapter heading that follows credits the material to a bishop's book written for a court official. So the first lines already show that someone gathered and arranged the sayings after the elders spoke them. The arranger was a seventh-century Syriac compiler. He arranged sayings of Egyptian elders of the fourth and fifth centuries. The heading credits the chapter to Bishop Palladius's book for Lausus. But that book does not hold these sayings of Arsenius. So the credit is the compiler's claim, not a sure link. What it cannot give is a saying you can date to the man whose name is on it.
 retrieval:
   tier: 1
   retrieve_when:

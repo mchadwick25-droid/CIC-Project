@@ -80,3 +80,5 @@ Review: desert_full_read_review_round1_part6_2026-12-20.md.
 - Cross-set: part 7 (line 109) mentions this record only to say its "fabricate" wording is on another matter; that wording sat in the Socrates locus, now removed. No other action.
 - Left for the lead: the name field ("doctrinally distinct rival ascetic movement"), which the review's ruling calls a stretch on Sozomen II.21 (npnf202 lines 29624-29627) and Bell (lines 3380-3388); the divergence_note (still names Nepheros as the Layer 1 basis).
 - Body: already empty. Readability of the changed paragraph: FK 5.1, FRE 76.6.
+
+- Lead, on license lines: a note above says `license: in-copyright-consultation` was added to entries for unvendored sources. Those lines were taken out again before the round 1 fixes were committed. At the base those entries had no license line, and they have none now. Whether such entries should carry one is with the project lead.

@@ -73,3 +73,6 @@ Not settled / left for the lead:
 - evidential "A longer set of rules for the brothers speaks of the association, with Christ as its Head" rests on Part III (line 250); it does not give the homily to Pachomius, so left; flagged.
 - Whether "Koinonia" may name the body (no vendored text uses the word) is the lead's question.
 - `use_note.years` not touched.
+
+## Round 2 review fixes (applied by the lead)
+- part 4 finding 1: senses.informational now says the five thousand stands in the same telling, kept with a longer set of rules (Ethiopic Part I, line 182).

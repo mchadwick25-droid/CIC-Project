@@ -14,7 +14,7 @@ confidence:
   divergence_note: "Contested for whether this represents the Egyptian elders' own teaching or Cassian's own: the Conferences are written up in Gaul, decades later, in Latin, by a participant with his own argument to make against Augustine's followers. The NPNF edition's own apparatus flags this Conference as semi-Pelagian and notes that Prosper of Aquitaine extracted passages from it as erroneous. The words are quoted verbatim from the vendored file; what they are evidence FOR is Cassian's own reporting, not an unmediated desert voice."
 sources:
 - source_id: desert.source.cassian-conferences
-  locus: "Conference XIII (Third Conference of Abbot Chaeremon, On the Protection of God), ch. XVIII (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 38582-38586); the same sentence goes on that God draws others who are unwilling and resisting and forces them to a good will (same file, lines 38588-38590)"
+  locus: "Conference XIII (Third Conference of Abbot Chaeremon, On the Protection of God), ch. XVIII (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 38582-38586); the same sentence goes on that God draws others who are unwilling and resisting and forces them to a good will (same file, lines 38589-38591)"
   license: public-domain
 - source_id: desert.source.jerome-de-viris
   locus: "Gennadius, Lives of Illustrious Men, ch. LXXXV (Prosper): Prosper wrote against certain works of Cassian, and the two differed on the grace of God and free will (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 43662-43671)"

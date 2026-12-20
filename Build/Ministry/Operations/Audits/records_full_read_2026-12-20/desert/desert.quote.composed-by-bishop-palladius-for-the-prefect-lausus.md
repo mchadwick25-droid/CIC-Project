@@ -45,3 +45,6 @@ Finding 1 (blocking), `modern_lens_note`: applied in other words.
 - Why other words: the reviewer's wording dropped "seventh-century" and "fourth-century". Under the dates-stay rule (FULL_ADD item 1) those centuries stay as they stood until the project lead rules; only the unsupported "had already passed through a fifth-century Greek book" clause and the "links" sentence went out. Budge v1, line 45 gives the compiler's date ("probably early in the seventh century"). Split into short sentences to pass readability (field FK 6.6, FRE 70.8).
 - `sources`: added an entry for desert.source.palladius-lausiac-history (kind vendored, license public-domain as in the other 39 citations), after the existing first entry so the quote checker still reads line 50 first.
 - Not settled: dates ("seventh-century", "fourth-century") left for the project lead. The record has no `use_note`, so no status to move (for the lead).
+
+## Round 2 review fixes (applied by the lead)
+- part 14 findings 1 (blocking) and 2: modern_lens_note now says "sayings of Egyptian elders of the fourth and fifth centuries" (Budge vol. 2, line 392, has Arsenius forty years in Scete after the palace); the Lausiac History locus now says the letter stands among the opening pieces.

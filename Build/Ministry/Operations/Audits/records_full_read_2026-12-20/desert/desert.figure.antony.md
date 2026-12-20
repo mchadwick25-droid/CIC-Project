@@ -105,3 +105,5 @@ own "Antony Has Himself Buried Where No One Will Find Him"
 documentedStories entry against this world's own record set, with a
 reciprocal associated-with relation.
 ```
+
+- Lead, on license lines: a note above says `license: in-copyright-consultation` was added to entries for unvendored sources. Those lines were taken out again before the round 1 fixes were committed. At the base those entries had no license line, and they have none now. Whether such entries should carry one is with the project lead.

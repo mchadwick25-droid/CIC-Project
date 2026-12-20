@@ -92,3 +92,5 @@ Review: desert_full_read_review_round1_part6_2026-12-20.md.
 - Cross-set: part 1 (line 78) asks whether this record should name Piamun's "living martyrs" (Cassian, Conference XVIII.7). Marked there as the lead's to decide; not acted on.
 - Left for the lead: dates "303-311/313" and "c. 311-313" (editor dates; dates rule); divergence_note (says no vendored source carries the end of persecution; Socrates I.2, npnf202 lines 1966-1972, does).
 - Body: already empty. Readability: description FK 6.8, FRE 64.9; manifestations[1] FK 5.3, FRE 74.5.
+
+- Lead: a note above calls line 31584 "Life 9". It is Life 13 (round 2, part 6). The record's own locus is right.

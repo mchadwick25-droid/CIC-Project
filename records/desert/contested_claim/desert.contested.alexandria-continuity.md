@@ -19,10 +19,10 @@ sources:
 - source_id: desert.source.rubenson-letters
   locus: "the one register where this world's own evidence raises a conceptual-affinity question with Alexandria's intellectual tradition at all - contested, and at this world's founding moment rather than its margins"
 - source_id: desert.source.palladius-lausiac-history
-  locus: "ch. XI, Ammonius, who had learned by heart the Old and New Testaments and passages in the writings of Origen, Didymus, Pierius and Stephen (cic/texts/palladius_lausiac-history_clarke1918.txt, line 251); ch. XXXII, the angel gives Pachomius the brass tablet (line 399)"
+  locus: "ch. XI, Ammonius, who had learned by heart the Old and New Testaments and passages in the writings of Origen, Didymus, Pierius and Stephen (cic/texts/palladius_lausiac-history_clarke1918.txt, line 251); ch. XXXII, the angel gives Pachomius the brass tablet (line 399); ch. XXXVIII, Evagrius ordained reader by Basil and deacon by Gregory of Nazianzus (line 457)"
   license: public-domain
 - source_id: desert.source.socrates-historia-ecclesiastica
-  locus: "Book VI, ch. VII, the Egyptian monks and Theophilus: some drawing arguments from Origen's books oppose the anthropomorphite monks (npnf202 lines 17563-17640); ch. X, Theophilus assembles a number of bishops to condemn Origen's writings (lines 17885-17900)"
+  locus: "Book VI, ch. VII, the Egyptian monks and Theophilus: some drawing arguments from Origen's books oppose the anthropomorphite monks (npnf202 lines 17563-17640); ch. X, Theophilus assembles a number of bishops to condemn Origen's writings (lines 17885-17900); Book IV, ch. XXIII, Evagrius ordained deacon at Constantinople by Gregory of Nazianzus (lines 13527-13529)"
   license: public-domain
 - source_id: desert.source.cassian-conferences
   locus: "Conference XIV (Nesteros), chs. VIII-IX (npnf211 lines 38874-39000): four senses of scripture, and from practical knowledge one proceeds to spiritual; Conference XVIII (Piamun), ch. V (lines 42486-42539): the shared life from the believers at Jerusalem"
@@ -34,7 +34,7 @@ sources:
   locus: "SS69, summoned by the bishops, Antony enters Alexandria and denounces the Arians (npnf204 lines 32924-32935)"
   license: public-domain
 - source_id: desert.source.evagrius-praktikos
-  locus: "the systematized register's own attributed formation: ordained reader by Basil and deacon by Gregory of Nazianzus (Palladius XXXVIII, cic/texts/palladius_lausiac-history_clarke1918.txt, line 457; Socrates IV.23, npnf202 lines 13527-13529) - a channel distinct from, and not evidence for, an Alexandrian one"
+  locus: "the ordered teaching itself: the eight thoughts set out in order (ch. 6, cic/texts/evagrius_praktikos_dysinger.txt, lines 187-196); its writer's formation under Basil and Gregory of Nazianzus is told by Palladius and Socrates (the entries above) - a channel distinct from, and not evidence for, an Alexandrian one"
   license: cc-by-4.0
 - source_id: desert.source.cassian-institutes
   locus: "Book II, ch. V (npnf211 lines 17140-17150): in the early days of the faith the few monks received that mode of life from the Evangelist Mark, the first to preside over the Church of Alexandria as Bishop"

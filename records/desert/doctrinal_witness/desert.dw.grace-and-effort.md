@@ -36,7 +36,7 @@ positions:
 - "God observed acting differently on different people: beginning the willing in some, completing the work in others, rescuing some who were not willing at all (XIII.18)"
 - "the fathers' judgment is said to rest on experience, not on chattering words, and it is argued from cases in Scripture (XIII.11, XIII.18)"
 tensions:
-- "this teaching is Cassian's telling of Abbot Chaeremon. He wrote it down in Gaul, years after he had lived among the elders. He wrote it for two brothers, Honoratus and Eucherius"
+- "this teaching is Cassian's telling of Abbot Chaeremon. Cassian wrote it down in Gaul, years after he had lived among the elders. He wrote it for two brothers, Honoratus and Eucherius"
 - "the question Chaeremon answers is grace and the will, not faith against works. The homilies under Macarius's name do say, with Paul, that the Spirit is given by the hearing of faith and not by the works of the law"
 relations:
 - type: associated-with

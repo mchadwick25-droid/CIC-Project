@@ -14,7 +14,7 @@ confidence:
   divergence_note: "Inferential/Thin throughout, per the prior build's cleared Story Repository Chunk Template's own rule: a Tier 4 reconstruction always carries this level regardless of individual element quality, since the reconstruction itself - assembling several independently attested elements into one day - is not itself independently attested as a single account."
 sources:
 - source_id: desert.source.apophthegmata-patrum
-  locus: "Budge, Paradise vol. 2 (Syriac Sayings), sec. 527 (vendored line 2442) - the men in the cells kept a daily rule of assembled service and hand-work; sec. 637 (vendored line 2810) - the Fathers sang the Psalms in their cells; sec. 85 (vendored line 226) - a congregation on the Sabbath or on Sunday, with wine at table; sec. 103 (vendored line 262) - a brother in the Cells fled to his cell so as to eat nothing in the church when the brethren were assembled. Neither sec. 527 nor sec. 637 names the settlement"
+  locus: "Budge, Paradise vol. 2 (Syriac Sayings), sec. 527 (vendored line 2442) - the men in the cells kept a daily rule of assembled service and hand-work; sec. 637 (vendored line 2810) - the Fathers sang the Psalms in their cells; sec. 85 (vendored line 226) - a congregation on the Sabbath or on Sunday, with wine at table; sec. 103 (vendored line 262) - on the evening of the Great Sabbath, the brethren in the Cells ate in the church, and one brother fled to his cell to eat nothing; sec. 499 (vendored line 1072) - the old men eating in the church. Neither sec. 527 nor sec. 637 names the settlement"
   license: public-domain
 - source_id: desert.source.kellia-excavations
   locus: "the cell as basic architectural unit - single cells to multi-room hermitages, each with an attached oratory"

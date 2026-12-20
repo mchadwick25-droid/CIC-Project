@@ -96,3 +96,5 @@ Review: desert_full_read_review_round1_part12_2026-12-20.md.
   - First apophthegmata locus old: "the Amoun/Antony founding link's most likely home, paraphrase-only under the compiler screen (no vendored edition; ...)" new: "the collection's own cross-strand compilation - elders associated with all three patterns gathered into one teaching corpus (Budge vol. II, vendored as cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt; exact lines in the next entry)".
 - Sources slips: the first apophthegmata entry and the nepheros-archive entry had no `license` line; added public-domain and in-copyright-consultation.
 - Left for the lead: Nepheros and `concedes` resting on unvendored books.
+
+- Lead, on license lines: a note above says `license: in-copyright-consultation` was added to entries for unvendored sources. Those lines were taken out again before the round 1 fixes were committed. At the base those entries had no license line, and they have none now. Whether such entries should carry one is with the project lead.

@@ -17,7 +17,7 @@ sources:
   locus: "the elder-mediated model, by contrast; in Budge's Syriac recension the sayings are gathered in thematic chapters, many under an elder's name, many under 'an old man' (Book I, ch. I, saying 1, Abba Arsenius; cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, lines 52-58)"
   license: public-domain
 - source_id: desert.source.pachomian-corpus
-  locus: "the Rule's office-based model, by contrast; the Ethiopic rules on what is given 'by his superiors' and on nothing done without 'the knowledge of the prior' (Part II; cic/texts/pachomius_rules-ethiopic_schodde1885.txt, lines 196, 200); a stranger from a cloister without this order not to eat with them (Part I, line 174)"
+  locus: "the Rule's office-based model, by contrast; the Ethiopic rules on what is given 'by his superiors' and on nothing done without 'the knowledge of the prior' (Part II; cic/texts/pachomius_rules-ethiopic_schodde1885.txt, lines 196, 200-204); a stranger from a cloister without this order not to eat with them (Part I, line 174)"
   license: public-domain
 - source_id: desert.source.palladius-lausiac-history
   locus: "ch. XXXII - as Palladius reports the Rule, including its offices: the Superior asking 'the second' after the sections (XXXII.4), the stranger from a monastery with a different rule (XXXII.5), the angel's reason for the Rule, that the perfect need no legislation and it is given for those without a discerning mind (XXXII.7), Aphthonius 'second in the monastery' (XXXII.8) (cic/texts/palladius_lausiac-history_clarke1918.txt, lines 399-405); ch. LIX.1, Amma Talis and the sixty young women kept in by love of her (line 571)"

@@ -49,3 +49,6 @@ Review: desert_full_read_review_round1_part16_2026-12-20.md.
 - Finding 2 (non-blocking), `modern_lens_note`. Old: "On this world's own account, the desert did not work from that idea." New: "On this world's own account, most of the desert did not work from that idea, though the more learned monks held to Origen." Applied in other words: I dropped "of Nitria" from the reviewer's wording because Socrates VI.7 at the cited lines speaks of the monks in the desert and those "of a cultivated mind", without naming Nitria in that sentence. Passage: Socrates VI.7, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 17670-17682, "the greater part of whom were quite illiterate" ... "Such as had a cultivated mind indeed were not beguiled by this plausibility, and therefore still adhere to Dioscorus and Origen; but the more ignorant who greatly exceeded the others in number". Added a `sources` entry for desert.source.socrates-historia-ecclesiastica (kind: vendored), all three lines together, at the end of the list.
 - Readability of the whole `modern_lens_note` after the change: FK 7.1, FRE 68.3.
 - Body: already empty; nothing cut.
+
+## Round 2 review fixes (applied by the lead)
+- part 16 finding 1: modern_lens_note now says the more learned monks held to Origen on whether God has a body (Socrates VI.7, npnf202 lines 17671-17681).

@@ -51,7 +51,7 @@ relations:
 use_note:
   means: "In Cassian, Abbot Serapion of Scetis lists eight principal faults, from gluttony through dejection, acedia and vainglory to pride."
   not_for:
-    - "the eight as Cassian's or Serapion's own scheme, when Serapion says all agree on them and Evagrius gives the same list"
+    - "the eight as Cassian's or Serapion's own scheme, when Serapion says all agree on them and Evagrius names the same eight"
     - "the eight faults merged into a shorter list or counted any other way"
     - "the faults as sins committed rather than thoughts that assail"
   years: {from: 385, to: 429}

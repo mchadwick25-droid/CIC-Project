@@ -116,3 +116,8 @@ Review: desert_full_read_review_round1_part13_2026-12-20.md. Also read parts 2 a
 - Readability after the change: cautions FK 7.1 / FRE 66.6; thin_topics notes all FK <= 10, FRE >= 63.
 - Limit test for the new limit sentence "We cannot say whether their life formed a distinct pattern of its own": unchanged words from the old line; searched Bell (Melitian, Meletian, monaster), npnf202 Sozomen II.21 and Socrates for Melitian monks' rule of life; no vendored text describes a distinct Melitian pattern of daily life. Kept.
 - Left for the lead: dates in `horizon`, `time_window`, cautions 6) (dates rule).
+
+## Round 2 review fixes (applied by the lead)
+- part 13 finding 1: cautions 1) adds "Where he gives a teaching as the elders' own words, such as the steps from faith to love, say that he does." (Praktikos prologue 8-9, lines 158-164).
+
+- Lead, on license lines: a note above says `license: in-copyright-consultation` was added to entries for unvendored sources. Those lines were taken out again before the round 1 fixes were committed. At the base those entries had no license line, and they have none now. Whether such entries should carry one is with the project lead.

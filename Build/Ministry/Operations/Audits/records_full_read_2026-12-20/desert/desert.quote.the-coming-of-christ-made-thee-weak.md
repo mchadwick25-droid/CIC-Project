@@ -35,3 +35,5 @@ The modern_rendering is a modern-English translation of the text field, not a su
 ## Round 1 review fixes
 
 Review: desert_full_read_review_round1_part17_2026-12-20.md. The review found no faulty spoken sentence in this record and lists no date to restore; no other review part names it. No change made. `sources` license lines checked against their source records: correct. Any `divergence_note`, body or policy item the review raises for this record is left for the project lead.
+
+- Lead: after the round 1 fixes, "Saviour" was respelled "Savior" in one locus and in `modern_lens_note` (American spelling gate; neither place is a quotation).
