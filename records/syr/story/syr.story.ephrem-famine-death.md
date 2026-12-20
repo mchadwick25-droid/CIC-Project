@@ -21,7 +21,7 @@ sources:
   locus: III.16 (the famine account)
   license: public-domain
 - source_id: syr.source.palladius-paradise-syriac
-  locus: 'Chapter lviij: Ephraim fences off places in the streets, sets three hundred beds for the dying and for those who would live, brings in the famine-stricken from the villages and serves them every day (cic/texts/palladius_paradise-v1-syriac_budge1907.txt, lines 1293-1294)'
+  locus: 'Chapter lviij: Ephraim fences off places in the streets, sets three hundred beds for the dying and for those who would live, brings in the famine-stricken from the villages and serves them every day (cic/texts/palladius_paradise-v1-syriac_budge1907.txt, line 1293)'
   license: public-domain
 retrieval:
   tier: 2

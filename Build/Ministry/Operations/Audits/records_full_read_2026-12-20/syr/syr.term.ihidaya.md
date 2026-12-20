@@ -28,3 +28,6 @@ No body text.
 ## Not settled
 - dates: senses.evidential "about 337" is the editor's conversion of Aphrahat's year 648 of Alexander (NPNF note at Dem. XXII.25, line 28561). Left as it is under the dates rule.
 - confidence.divergence_note names "modern scholars"; it is not a spoken field and was not changed.
+
+## Round 1 review fixes
+- No finding or faulty-sentence ruling names this record; the reviewer passed it. Nothing changed.

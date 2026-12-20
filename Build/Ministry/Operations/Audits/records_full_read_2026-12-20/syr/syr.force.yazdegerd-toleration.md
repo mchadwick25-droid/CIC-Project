@@ -33,3 +33,10 @@ and world_core.
 ## Not settled
 - Dates: description "In 399" (accession) rests on the editor's note in the Synodicon (Chabot, line 16430, "à l'avènement de Yezdegerd (399)"); "410" rests on Chabot's dating of the synod. Left under the dates rule.
 - The `name` field, which I may not change, still says "Yazdegerd I's Accession and Formal Toleration (399)". "Formal toleration" is not a phrase any vendored text supports. For the project lead.
+
+## Round 1 review fixes
+Review: Build/Ministry/Operations/Audits/syr_full_read_review_round1_part3_2026-12-20.md
+
+- Finding 8 (non-blocking), applied. The two Socrates VII.8 entries are merged into one: OLD first entry "VII.8 (the favor Marutha won at the Persian court)" folded into the exact entry, which now reads "VII.8 (the favor Marutha won at the Persian court; the Roman emperor sends Maruthas ... lines 19131-19140, 19160 and 19174-19179)". Nothing spoken changed.
+- `name` "Formal Toleration (399)": left for the project lead. "399" and "410": dates rule, left.
+- Gates: records syr PASS, regate PASS, m1_world names no line for this record. Front matter parses.

@@ -30,7 +30,7 @@ sources:
   locus: "I.13, McGiffert's notes (the correspondence very likely forged after a Christian Abgar of the late second century and foisted back; Eusebius the first to mention it; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 9450-9467 and 9500-9512)"
   license: public-domain
 - source_id: syr.source.ancient-syriac-documents
-  locus: "the volume's introductory notices (Coxe: the mission of Thaddaeus seems historical, and Lardner calls the history a fiction of Eusebius's time or not long before; Pratten: Abgar bar Manu, 160-170, first king whose coins drop the Baal symbols for the Cross, nothing disproves the visit of Thaddaeus, and how early Christianity came is not certain; cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml, lines 60794-60832 and 60886-60920)"
+  locus: "the volume's introductory notices (Coxe: the mission of Thaddaeus seems historical, and Lardner calls the history a fiction of Eusebius's time or not long before; Pratten: Abgar bar Manu, 160-170, first king whose coins drop the Baal symbols for the Cross, nothing disproves the visit of Thaddaeus, and how early Christianity came is not certain, yet the later Documents prove many converts there early in the second century; cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml, lines 60794-60832 and 60886-60923)"
   license: public-domain
 - source_id: syr.source.segal-edessa
   locus: the city history
@@ -58,7 +58,8 @@ held_against:
 - 'later editors read the legend as carrying apostolic origins back in time: McGiffert holds the letters
   were foisted back on the Abgar who lived in Jesus'' day'
 - 'outside the legend, no early writing tells by what route or hands Christianity first reached Edessa.
-  Pratten grants that it came early, but says of the date: ''How early, is not so certain.'''
+  Pratten says ''How early, is not so certain,'' but he holds that it had many converts there early in
+  the second century'
 concedes: 'The legend is genuinely this world''s own: its self-understanding, told and retold within it,
   and the blessing on the city was part of how Edessa understood itself. Not every later editor rejects
   the whole of it: Coxe judged the mission of Thaddaeus likely historical, and Pratten found nothing to

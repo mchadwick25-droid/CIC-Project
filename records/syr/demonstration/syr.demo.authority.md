@@ -31,6 +31,9 @@ sources:
 - source_id: syr.source.synodicon-orientale-chabot
   locus: Synod of Isaac, 410, Canon XXI (trouble where bishops each seize authority; the seat of Seleucia and Ctesiphon first, its bishop head of all the bishops; cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 17637-17656 and 17716-17720)
   license: public-domain
+- source_id: syr.source.aphrahat-demonstrations-parisot
+  locus: "Dem. XIV.1 and the editor's preface (we, gathered together, write to our brethren the bishops, priests and deacons of Seleucia and Ctesiphon; the editor grants the opening is of doubtful meaning, since the case of the words bishops, priests, deacons is uncertain; cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt, lines 33093-33108 and 961-967)"
+  license: public-domain
 canon_question_id: _fleet.canon.f3-i-01
 exchange:
 - speaker: participant
@@ -46,8 +49,9 @@ exchange:
     Flock to a disciple. Long years in the flock had proved that disciple
     first. The vowed life had its own honor among us. Our poet praised a
     bishop who had lived as a solitary from his early days. Our sage also
-    wrote a letter in the name of bishops, priests, deacons and the whole
-    church, gathered together. His own writings never name his rank. That
+    wrote a letter for a church gathered together. Its opening may name
+    bishops, priests and deacons as the writers with him, or only as the
+    ones it was sent to. His own writings never name his rank. That
     letter grieves that men asked who was senior in ordination, not who
     feared God. Rank was a sore point among our clergy. In 410, at the very
     end of our years, a synod set the seat of Seleucia and Ctesiphon first.

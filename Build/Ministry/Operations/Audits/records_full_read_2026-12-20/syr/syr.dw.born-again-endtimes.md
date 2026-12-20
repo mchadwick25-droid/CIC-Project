@@ -34,3 +34,7 @@ The Epiphany-cycle hymns are attributed in the text ('their churches sang') beca
 
 ## Not settled
 - The Nativity Hymn I passage on being caught up (npnf213 line 17614) has a source record in this world (syr.source.ephrem-nativity-hymns) but is not listed in this record's sources; the record does not lean on it, so no source was added.
+
+## Round 1 review fixes
+
+- The review passed this record; no finding names it. Ruling on Nativity Hymn I (npnf213 line 17614) not in sources: not a spoken sentence, no change. Record not edited in this round.

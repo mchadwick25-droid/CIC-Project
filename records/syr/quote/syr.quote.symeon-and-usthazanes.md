@@ -32,7 +32,7 @@ modern_rendering: >-
 speaker_or_author: Sozomen, Ecclesiastical History
 license: verbatim
 modern_lens_note: >-
-  The first cause given is institutional visibility: what provoked the Magi was churches being built and clergy appointed. The same chapter adds the charge that the bishop was a friend of Rome's Caesar. For a world living under Persian rule rather than Roman, being organized was itself the danger - which is the opposite of the imperial-church story a reader may be carrying over from the West.
+  Sozomen tells it in two steps. As the Christians grew in number, formed churches and appointed priests and deacons, the Magi grew deeply angry. Then the Jews charged the bishop, Symeon, with being a friend of the Caesar of the Romans, and Sapor believed them.
 retrieval:
   tier: 1
   retrieve_when:

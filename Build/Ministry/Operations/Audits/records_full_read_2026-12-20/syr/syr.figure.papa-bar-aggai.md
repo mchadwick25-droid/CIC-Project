@@ -21,3 +21,7 @@ No body text.
 ## Not settled
 - `dates.floruit` (prose in a dates field, changed by an earlier pass) says "bishop of Seleucia-Ctesiphon around the turn of the fourth century"; the see stands in Bar Hebraeus's list of catholicoi and in Chabot's note; dates field not changed.
 - dates: Bar Hebraeus's ordination "anno Graecorum 577" (editor: Chr. 266) and "sixty-nine years" in office; left as in the record's locus.
+
+## Round 1 review fixes
+- N1 (non-blocking), applied as worded, with the optional addition. Synodicon locus OLD: "the same synod tells of rebel bishops who would have no head and were rebuked by Mar Papa, lines 18885-18900". NEW: "the same synod tells of rebel bishops rebuked by Mar Papa, lines 18892-18900". Passage: cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, Synod of Dadisho; "ne veulent plus avoir de chef, ni de directeur" is at line 18882 and is Dadisho's complaint about his own day's rebels; Agapit's reading from line 18892 tells of "d'évèques rebelles et indociles qui ... avaient reçu une réprimande sévère du ... fidèle Mar Papa" (lines 18897-18900).
+- Bar Hebraeus locus: added "entry 11, tellers say Simeon was ordained while Papa still lived, by bishops who had left him, lines 2059-2066". Passage: cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt, lines 2059-2065 (OCR as vendored): "11 .Po5i Fapam Simeon Barsabob" ... "FerunthuncSimeonem,Papa adhuc vivente, ab episcopis qui ab isto re- cesserant ordinatum fuisse." No spoken field changed.

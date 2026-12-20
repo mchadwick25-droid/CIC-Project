@@ -41,3 +41,8 @@ The text is at the approved register level: short sentences, everyday words; eve
 ## Not settled
 - Ephrem's Testament (vine dream in Ephrem's own voice) and the summarized later Life (the roll vision given to the Solitary, with Ephrem named) are vendored inside cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml (lines 10895-10910, 11780-11812) but have no source record of their own in this world. Possible new source record for the project lead. They bear on two unspoken fields left as they are: `narrative_tier_justification` ("neither is corroborated anywhere") and `confidence.divergence_note` ("not something this world's material settles").
 - Dates: `use_note.years` 306-373 (code field). Left.
+
+## Round 1 review fixes
+
+- Finding 1 (blocking, false limit), applied as worded. Field `absent_detail`. OLD: "Nothing says when either was told, or by whom, or whether Ephraim knew of the first one." NEW: "This chapter does not say when either was told, or by whom, or whether Ephraim knew of the first one." Passage: cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 11800-11812 (Ephrem's Testament inside the editor's dissertation: "There grew a vine-shoot on my tongue: and increased and reached unto heaven"), which tells the vine dream in Ephrem's own voice, so the unscoped limit was false. The scoped sentence is true of cic/texts/palladius_paradise-v1-syriac_budge1907.txt, Book I ch. lviij, lines 1289-1294 ("It is said concerning him that when he was a youth he saw a dream"; no teller or time named for either vision).
+- Ruling on item 1 (Testament without a source record): for the project lead; not acted on.

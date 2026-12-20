@@ -28,3 +28,10 @@ No body text.
 ## Not settled
 - Dates: description "344" (Dem. XIV) rests on Aphrahat's own year 655 in Dem. XXII.25 converted to AD by the editor (NPNF lines 13035-13041); "410" rests on Chabot's dating of the synod. Left as they are under the dates rule.
 - manifestations[0] scores FK 10.15 (FRE 61.5); the fleet gates pass it, so it was left unchanged.
+
+## Round 1 review fixes
+Review: Build/Ministry/Operations/Audits/syr_full_read_review_round1_part3_2026-12-20.md
+
+- Finding 10 (non-blocking), applied as worded. description, OLD: "The teacher who wrote it in the name of the whole church never names his own rank. In 410, ..." NEW: "The teacher who wrote it in the name of the whole church never names his own rank. Yet the letter speaks for those who lay hands on others. In 410, ..." Passages: Aphrahat, Dem. XIV.25, cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt, lines 36242-36244: "cum sanctam manuum impositionem homines a nobis accipiunt"; Dem. XIV.1, same file, lines 33099-33100: "[nos] episcopi, presbyteri, diaconi, totaque ecclesia Dei". The XIV.25 locus now names the laying on of hands from us (same line range). The limit sentence stays: it is true, and the new sentence keeps a listener from reading it as "he held no office". manifestations[0] ("by a man whose own writings never name his rank") is literally true and was left.
+- Body: the record already had no body text; nothing to cut.
+- Whole description after edit: FK 6.2, FRE 76.2. Gates: records syr PASS, regate PASS, m1_world names no line for this record. Front matter parses.

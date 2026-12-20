@@ -56,3 +56,4 @@ use_note:
   years: {from: 160, to: 180}
   status: provisional
 ---
+Address to the Greeks, ch. XXIX (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 6964-6978): the quotation begins partway through the edition's sentence, at line 6970, where the edition has a dash and a lower-case "retiring".

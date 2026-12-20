@@ -35,6 +35,9 @@ sources:
 - source_id: syr.source.chronicle-of-edessa
   locus: entries 6 and 8 (Bardesanes born in the year 465; the flood of 513 destroys the temple of the church of the Christians; cic/texts/chronicle-of-edessa_cowper.txt, lines 49 and 53)
   license: public-domain
+- source_id: syr.source.aphrahat-demonstrations-parisot
+  locus: Nau's preface to the Book of the Laws of Countries in Patrologia Syriaca I.2 (Bardesanes brought up at the royal court with Abgar son of Manu; Julius Africanus, quoted, says he saw him at the court of Abgar the king; cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt, lines 46662 and 46677-46678)
+  license: public-domain
 relations:
 - type: associated-with
   target: syr.gravity.raza-shrara-method
@@ -50,7 +53,7 @@ description: "Edessa, where the community took shape, lay inside Roman rule. It 
 manifestations:
 - Osroene's staged annexation (Abgar IX's execution c. 213; provincialization 214) with the city's Aramaic
   culture intact
-- Bardaisan teaches and argues in Syriac, and by 201 a church building stands in the city
+- Bardaisan teaches and argues in Syriac, and is seen at the court of King Abgar; by 201 a church building stands in the city
 - believing rightly means, from the start, telling truth apart from a neighbor's plausible teaching
 matrix_cell: 1A
 ---

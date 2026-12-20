@@ -47,3 +47,10 @@ Written in short sentences, at the approved register level, with all claims and 
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+
+Finding 4 (non-blocking), applied as worded. Field `exchange[1].text`, sentence 1.
+OLD: "We would call him by a name our teacher gave him: the Physician."
+NEW: "We would call him by a name both our sage and our poet used: the Physician."
+Passages: cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, lines 39 and 41: "disciples of our wise Physician", "disciples of our illustrious Physician"; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, line 24455 (Homily on the Sinful Woman): "lo! the great Physician is in thy house". The Ephrem locus in `sources` now adds line 24455.

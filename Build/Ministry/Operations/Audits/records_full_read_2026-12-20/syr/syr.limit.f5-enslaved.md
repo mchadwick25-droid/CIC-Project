@@ -39,3 +39,10 @@ other worlds' evidence.
 ## 6. Not settled
 
 None.
+
+## Round 1 review fixes
+
+Review: syr_full_read_review_round1_part12_2026-12-20.md.
+
+- Finding 6. statement. OLD: "Our poet did sing to them." NEW: "Our poet did sing of them." Applied as worded. Same fault repeated, fixed too: statement OLD "Another hymn tells the baptized slave that though he is a slave on earth, he is a son of the free on high." NEW "Another hymn says that the baptized slave, though a slave on earth, is a son of the free on high."; use_note.means OLD "our poet's hymns speak to slaves" NEW "our poet's hymns speak of slaves"; why_sources_cannot_answer OLD "These speak to or about enslaved believers" NEW "These speak about enslaved believers". Passages: cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Nativity Hymn XII, lines 18944-18947 ("He that has a servant, let him set him free ... the slave that bears the burden of the yoke of two masters", Mary speaking to her Son); Epiphany Hymn IV.7, lines 20499-20501 ("For the bondman who has put on Him ... is son of the free on high"). Both speak of slaves in the third person.
+- Finding 7. why_sources_cannot_answer: added the search for servant and captive and the French search of the 410 synod (esclave, servit, affranch, maitres), and named Sozomen HE II.12 (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 29077-29090: "Tarbula, the sister of Symeon the bishop, a holy virgin, was arrested with her servant, who shared in the same mode of life") and the synod of 410, Canon II (cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 16996-17000: "mutilé de force ou par ses maitres ou par les barbares ... peut être recu dans le clergé de l'Église"). The closing limit stays: the English "servant" does not settle that Tarbula's companion was enslaved, and the canon is a rule. The reviewer's possible fuller statement about Tarbula's servant is for the lead; not added.

@@ -25,3 +25,6 @@ No body text.
 
 ## Not settled
 - "The Scriptures largely yes" in senses.translational is a loose comparison with a modern Bible; Addai names the Old Testament, the New, the Prophets and the Acts of the Apostles (line 65 and the paragraph before it), so it was left as fair.
+
+## Round 1 review fixes
+- No finding or faulty-sentence ruling names this record; the reviewer passed it. Nothing changed.

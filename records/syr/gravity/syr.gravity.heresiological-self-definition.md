@@ -33,6 +33,9 @@ sources:
 - source_id: syr.source.aphrahat-demonstrations-parisot
   locus: 'Demonstration III.9 (who will reward Marcion, who does not confess our Maker as good, Valentinus, or the school of Manes, though they fast; cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt, lines 9991-10007)'
   license: public-domain
+- source_id: syr.source.aphrahat-demonstrations-parisot
+  locus: 'Demonstration XXIII.3 (the good God lets rain grow wheat and tares alike, so that the craft of the sons of the evil one, who set up two roots, one good and one evil, comes to nothing; cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt, lines 721-736)'
+  license: public-domain
 relations:
 - type: associated-with
   target: syr.gravity.raza-shrara-method
@@ -45,7 +48,7 @@ relations:
 - type: associated-with
   target: syr.force.frontier-plural-milieu
 name: Heresiological Self-Definition Against Named Rivals (Bardaisan, Marcion, Mani) [SUPPORTING - C3]
-description: 'We knew what we believed by answering our rivals by name, and their followers lived among us. We answered Bardaisan''s teaching on how the world was made, and the songs that later tellers say his son Harmonius set to tunes. We answered Marcion, who would not confess our Maker as good, and Mani with his two roots of light and darkness. Most of this answering is Ephrem''s work. He argues against all three in his prose discourses, often in one argument, and he likens them to one another. Yet he also sets out how each one''s teaching differs. Later tellers say he made songs of sound teaching to answer the songs of Harmonius. Aphrahat names Marcion and Mani only once, beside Valentinus, when he speaks of fasting that wins no reward. He never names Bardaisan.'
+description: 'We knew what we believed by answering our rivals by name, and their followers lived among us. We answered Bardaisan''s teaching on how the world was made, and the songs that later tellers say his son Harmonius set to tunes. We answered Marcion, who would not confess our Maker as good, and Mani with his two roots of light and darkness. Most of this answering is Ephrem''s work. He argues against all three in his prose discourses, often in one argument, and he likens them to one another. Yet he also sets out how each one''s teaching differs. Later tellers say he made songs of sound teaching to answer the songs of Harmonius. Aphrahat names Marcion and Mani only once, beside Valentinus, when he speaks of fasting that wins no reward. He never names Bardaisan. In another of his books he argues, without naming anyone, against those who set up two roots, one good and one evil.'
 manifestations:
 - 'the Prose Refutations: sustained prose argument against all three by name'
 - 'genre as contest: answering Bardaisanite song with orthodox song, remembered in the Harmonius tradition'

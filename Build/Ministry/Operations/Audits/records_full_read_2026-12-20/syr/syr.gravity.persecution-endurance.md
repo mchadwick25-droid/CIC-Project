@@ -28,3 +28,16 @@ No body text.
 
 ## Not settled
 - Dates: `description` "Shapur II" and `use_note.means` "Shapur II's persecution". The king is named Sapor by Sozomen II.9-14; the regnal numeral "II" and the years 337-350 in `use_note.years` rest on the standard chronology and the NPNF editor's note to Aphrahat XXII.25 ("in the years 337 and 344", npnf213, line 28561). Left as is per the addendum.
+
+## Round 1 review fixes
+
+Date to restore 1 and finding 3 (non-blocking), applied together in other words. Field `manifestations[2]`.
+OLD (after the pass): "the martyr memory: Simeon and his clergy, the named bishops, the time when the bishops set no head over themselves"
+NEW: "the martyr memory: Simeon and his clergy, the named bishops, the years without a head, when the bishops set no head over themselves until after Julian died"
+Why other words: the dates rule puts the span "the years without a head" back exactly as it stood at aeb86dcd; the reviewer's finding 3 wording drops that span. I restored the span and kept the pass's sound clause and the reviewer's "until after Julian died", so both the date rule and finding 3 are met.
+Passage: cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt, lines 2485-2488 ("Turn episcopi caput sibi constituere practermiserunt, eo quod illi quos adhuc constituerant omnes occisi fuissent") and lines 2577-2588 ("Cum autem impius Julianus ... interiisset ... jussitque dirutas in Perside ecclesias restitui. Turn episcopi congregati Tamuzam elegerunt atque catholicum ordinarunt"). Matches syr.gravity.authority-ambiguity, `manifestations` ("until after Julian died").
+Locus: the Bar Hebraeus entry now reads entries 13-14, lines 2473-2487 and 2577-2588.
+Not settled (dates): "the years without a head" (plural years) is the span the project lead is to rule on; Bar Hebraeus carries the gap from Barbaschemin's death to after Julian's death, but gives no count; the count "annos circiter viginti" is the Abbeloos-Lamy editors' footnote.
+`manifestations` is not a spoken field for gravity records (engine/m1/spoken_fields.py), so it is not readability-graded.
+
+Ruling 1: "Aphrahat writes his later Demonstrations while Shapur persecutes the church" is supported (tomus II, lines 8112-8122, "trigesimus sextus Saporis, regis Persae, qui persecutionem excitavit"). The numeral "II" and `years` are the dates question, left for the project lead. No change.

@@ -33,3 +33,10 @@ Seed of C1 (precondition-for); intensifies under 2A-2 (Connection 4).
 
 ## Not settled
 - The Syriac terms raza and shrara do not appear in any vendored English or Latin translation; the pairing of the English "mysteries/types" with "Truth" in The Pearl is vendored, but the naming of the terms rests on Brock (unvendored). Left as world vocabulary.
+
+## Round 1 review fixes
+
+Review: syr_full_read_review_round1_part4_2026-12-20.md. Dates to restore: none.
+
+- Finding 6, description. OLD: "It held that the world itself is woven with real connections that a formed eye can perceive." NEW: "We hold that the world itself is woven with real connections that a formed eye can perceive." Applied as worded (pronoun without referent). Passage: The Pearl, Hymn I.1-2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 21794-21806 ("I saw in it mysteries pertaining to the Kingdom; semblances and types of the Majesty"). FK 7.0, FRE 75.1.
+- Ruling on raza and shrara: fair; the Brock question is for the project lead. No change.

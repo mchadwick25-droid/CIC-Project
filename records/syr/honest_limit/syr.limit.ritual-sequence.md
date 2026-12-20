@@ -33,6 +33,9 @@ sources:
 - source_id: syr.source.ancient-syriac-documents
   locus: 'The Teaching of the Apostles, ordinance 8 (at the conclusion of all the Scriptures let the Gospel be read, and the people listen to it standing; cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml, lines 62759-62768)'
   license: public-domain
+- source_id: syr.source.synodicon-orientale-chabot
+  locus: 'Synod of Isaac, 410, Canon XV (on Sunday, before the bishop, the archdeacon reads the Gospel, seats the priests on their seats, stands at the head of the deacons and sets the subdeacons at the doors; priests on their seats at the prayer or before the altar at the oblation, deacons among the people in their rank; cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 17275-17290 and 17351-17357)'
+  license: public-domain
 statement: >
   We cannot walk you through a whole service step by step. We have no book
   of our own that lays out an order of worship from first to last. What we
@@ -44,10 +47,12 @@ statement: >
   chrism, made perfect in baptism, and fed from the Body. Our old Teaching
   of the Apostles says the Gospel is read last of all the Scriptures, and
   the people stand to hear it. Beyond such pieces, no text of ours tells
-  how a whole morning went: who stood where, and what was said in what
-  order. We would rather hand you the pieces honestly than arrange them
+  how a whole morning went from first to last. Only at the very end of
+  our years did the synod of 410 rule on places. On Sunday the archdeacon
+  reads the Gospel and stands at the head of the deacons. He seats the
+  priests in their seats and sets the subdeacons at the doors. We would rather hand you the pieces honestly than arrange them
   into a service we cannot show you.
-why_sources_cannot_answer: "This world's registered sources are mostly hymnic and homiletic-catechetical (Ephrem's cycles, Aphrahat's Demonstrations, the Chronicle's civic notices). They sing and teach the MEANING of baptism, the sealing and the covenant vow. Searched all the world's vendored files for baptism, baptize, seal, chrism, oblation, service, ordinance and reading. Found pieces of order: Aphrahat XII.9 (repentance, then baptism, joining the people, then the Body and Blood), Aphrahat VII.20 (the warning to the covenant before baptism), Ephrem's Epiphany Hymn III.17 (sealed with chrism, perfected in baptism, joined to the flock, fed from the Body), the Teaching of the Apostles in the Ancient Syriac Documents (Sunday service with reading and the oblation; the Gospel read last with the people standing), the Doctrine of Addai (the people came day by day to the prayer of the service and the reading of the Old and New Testament and the Diatessaron), and the Acts of Sharbil (the seal given while he confessed Father, Son and Spirit). No ordo or step-by-step account of a whole service falls within this world's source registry. The statement's scope is the full SEQUENCE only: the elements themselves (font, sealing, vow, second birth) are attested substance in this world's term and witness records, not limits."
+why_sources_cannot_answer: "This world's registered sources are mostly hymnic and homiletic-catechetical (Ephrem's cycles, Aphrahat's Demonstrations, the Chronicle's civic notices). They sing and teach the MEANING of baptism, the sealing and the covenant vow. Searched all the world's vendored files for baptism, baptize, seal, chrism, oblation, service, ordinance and reading. Found pieces of order: Aphrahat XII.9 (repentance, then baptism, joining the people, then the Body and Blood), Aphrahat VII.20 (the warning to the covenant before baptism), Ephrem's Epiphany Hymn III.17 (sealed with chrism, perfected in baptism, joined to the flock, fed from the Body), the Teaching of the Apostles in the Ancient Syriac Documents (Sunday service with reading and the oblation; the Gospel read last with the people standing), the Doctrine of Addai (the people came day by day to the prayer of the service and the reading of the Old and New Testament and the Diatessaron), and the Acts of Sharbil (the seal given while he confessed Father, Son and Spirit). Searched the French of the synod of 410 in Chabot's Synodicon for liturg, oblation, office, bapteme, lecture and ordre: Canon XV (lines 17275-17290 and 17351-17357) sets places and duties on Sunday (the archdeacon reads the Gospel, seats the priests, heads the deacons, sets the subdeacons at the doors; deacons stand among the people in their rank), and Canon XIII (line 17258) has the oblation offered on one altar in each church. These give places and duties, not a full order from first to last. No ordo or step-by-step account of a whole service falls within this world's source registry. The statement's scope is the full SEQUENCE only: the elements themselves (font, sealing, vow, second birth) are attested substance in this world's term and witness records, not limits."
 nearest_material:
 - syr.term.qyama
 - syr.term.raza-shrara
@@ -55,7 +60,7 @@ relations: []
 use_note:
   means: "We keep the pieces of baptism and some bits of order, but we hold no full order of worship to show a whole service."
   not_for:
-    - "a claim that tells a step-by-step service of who stood where and what was said"
+    - "a claim that tells a whole service step by step, from first to last"
     - "a claim that no text of ours tells of the elements themselves (font, sealing, vow)"
     - "a claim that borrows a church order from another place"
     - "a claim that no text of ours sets any of the pieces in order"

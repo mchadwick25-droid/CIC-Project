@@ -44,13 +44,13 @@ narrative_tier_justification: 'Tier 3 (attributed/hagiographic tradition): Theod
   figure, which this record does not propagate further. He is the earliest source for the specific miracle;
   unambiguous hagiography by genre. Ephrem''s genuine hymns commemorate the city''s deliverance, which
   anchors the memory without attesting the miracle''s particulars.'
-tellable_as: the city's remembered deliverance - Jacob's prayer on the wall, as the church told it
+tellable_as: "the city's remembered rescue: Jacob's prayer on the wall, as the church told it"
 text: >-
   Shapur's army lay against the walls of Nisibis, and the river had been
   turned against the city. The tradition tells that Ephrem begged Bishop Jacob to climb the wall, look at the enemy, and curse them. Jacob agreed and went up into a tower. Looking out over the
   numberless camp, he called down no other curse than the smallest of plagues: mosquitoes and gnats. The clouds of them came. They
   maddened the elephants and the horses. The Persians left their camp and fled. The city sang of its rescue afterward.
-telling: "Ephrem's hymns sing that Nisibis was saved when it was besieged. They say nothing of gnats. The story of Jacob's prayer is a tale told of the siege, and Ephrem does not sing it. We cannot say which siege it belongs to, whether that of 338, 346 or 350.\n\nIn the tale, the army of Shapur, king of Persia, lay against the walls, and the river had been turned against the city. Ephrem begged Bishop Jacob to go up on the wall and curse the enemy. Jacob agreed and climbed into a tower, where he looked out over the numberless camp.\n\nThen, as the tale has it, he called down no other curse on them than mosquitoes and gnats. Clouds of them came after his prayer and drove the elephants and the horses wild, until the Persians left their camp and fled."
+telling: "Ephrem's hymns sing that Nisibis was saved when it was besieged. They say nothing of a plague of gnats. The story of Jacob's prayer is a tale told of the siege, and Ephrem does not sing it. We cannot say which siege it belongs to, whether that of 338, 346 or 350.\n\nIn the tale, the army of Shapur, king of Persia, lay against the walls, and the river had been turned against the city. Ephrem begged Bishop Jacob to go up on the wall and curse the enemy. Jacob agreed and climbed into a tower, where he looked out over the numberless camp.\n\nThen, as the tale has it, he called down no other curse on them than mosquitoes and gnats. Clouds of them came after his prayer and drove the elephants and the horses wild, until the Persians left their camp and fled."
 absent_detail: 'The miracle is the tradition''s own telling, not an event we can vouch for; even which siege it belongs
   to (338, 346, or 350) is unsettled. The roles must never be reversed: the tradition credits Jacob''s
   prayer, with Ephrem as the one who urges and sings - crediting the miracle to Ephrem is a misattribution we reject.'

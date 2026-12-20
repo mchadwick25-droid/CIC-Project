@@ -38,7 +38,7 @@ text: >-
   pearl. That was his way of reading. We do not say every teacher among us read
   so. Asked whether the Bible was the only authority, we would have found the
   question strange. Scripture was supreme and everywhere: sung, quoted, woven
-  into every argument. But it reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice. The book and the community that sang it were never
+  into every argument. But it reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice. Our founding story named the books to read in the churches, and said to read no others. It had the Law, the Prophets and the Gospel read every day before the people. The book and the community that sang it were never
   rivals. The question assumes a separation we had not made.
 positions:
 - Ephrem read Scripture by symbol toward truth. We do not say every teacher read so

@@ -34,7 +34,7 @@ dates:
     and Marcionite communities'
   died: '435'
 narratable: false
-bridge_line: the bishop just past this world's horizon, who bade every church read the Gospels set apart, not our one woven Gospel
+bridge_line: the bishop just past this world's horizon, who bade the churches provide and read the Distinct Gospel, the Gospels set apart
 relations:
 - type: associated-with
   target: syr.force.transmission-ending

@@ -28,7 +28,7 @@ sources:
   locus: the one Gospel read
   license: public-domain
 - source_id: syr.source.ephrem-epiphany-hymns
-  locus: 'Hymns II and X: one feast sings of the birth in the days of Augustus, and of the birth joined to the baptism (cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 20137-20160 and 21133-21160)'
+  locus: 'Hymns I-II: in the cycle for the feast of the Epiphany, Hymn I sings the baptism and Hymn II sings the birth ''in this feast''; the cycle''s authorship is disputed (cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 20126-20160)'
   license: public-domain
 retrieval:
   tier: 1
@@ -37,7 +37,7 @@ retrieval:
     in practice
   prefer_instead:
   - a specific named historical worship event (this is typical/composite)
-  - post-363 Edessa or the Persian side specifically (the calendar detail does not travel)
+  - other places or times (the calendar detail is told for this scene only)
 relations:
 - type: illustrates
   target: syr.gravity.covenant-life
@@ -47,10 +47,9 @@ narrative_tier: 4
 narrative_tier_justification: 'Tier 4 (historically grounded reconstruction): a composite typical scene
   - no named individual, no dated occasion, every element separately attested (the covenant vow and discipline:
   Demonstration 6; the harmony as the Gospel read: both anchor authors; the combined Nativity-Epiphany observance: the
-  calendar finding specific to pre-363 Nisibis). Confidence Inferential-Thin as Tier 4 requires, regardless
+  Epiphany hymn cycle, Hymns I-II, whose authorship is disputed). Confidence Inferential-Thin as Tier 4 requires, regardless
   of each element''s own strength.'
-tellable_as: a typical morning gathering as it would have gone - offered openly as reconstruction, never
-  as a remembered event
+tellable_as: a typical morning as it might have gone, pieced together and not a day we remember
 text: >-
   No single morning like this was written down. Pieced together from separate accounts, a typical one might have gone like this. Before dawn in Nisibis, in the years before the city was given away, those bound by the covenant gather for the vigil. They are men and women who have
   taken the vow, unmarried, walking through the dark streets.
@@ -59,8 +58,7 @@ text: >-
   his baptism together, in one observance. When the
   light is full, the covenanters keep their fast.
 telling: "Before dawn in Nisibis, those bound by the covenant gather for the vigil. No single morning like this was written down. This one is pieced together from separate accounts of the years before the city was handed to Persia in 363.\n\nThe covenanters are men and women who have taken the vow and stay unmarried. They walk through the dark streets. They keep watch, and sing psalms and pray. A madrasha is raised, the teaching hymn.\n\nThe hymn carries the teaching on its tune, stanza answering refrain. The Gospel read out is the harmony, the Gospels woven into one unbroken story.\n\nThe feast this season keeps the Lord's birth and his baptism together in one observance. When the light is full, the covenanters keep their fast."
-absent_detail: 'This is a reconstruction: no such specific morning is told anywhere, and no text tells the interior experience of the worshippers. The calendar detail (birth and baptism kept together) must not be generalized to Edessa after the move
-  or to the Persian-side communities.'
+absent_detail: 'This is a reconstruction: no such specific morning is told anywhere, and no text tells the interior experience of the worshippers. The calendar detail (birth and baptism kept together) is told for this scene only. It must not be told as the practice of every Syriac community.'
 modern_contrast: 'A modern reader might take this as an account of one particular,
   remembered morning. This world''s own record is explicit that it is not: a composite
   scene built from separately attested elements - the vow, the sung hymns, the harmonized

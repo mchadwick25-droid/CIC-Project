@@ -55,8 +55,7 @@ concedes: 'McGiffert, annotating Eusebius, finds no reason to think he taught a 
   only on isolated points. The anti-fatalist free-will argument in the dialogue his pupils tell is real
   and serious - peoples under every horoscope keep their own laws; Christians everywhere keep one. Eusebius
   himself calls him a most skillful disputant who wrote dialogues against Marcion''s followers, and a powerful
-  defender of the faith. Ecclesial standing and doctrinal content are separate tests: both truths stand
-  together.'
+  defender of the faith. Eusebius''s praise of him and the faults in his teaching can both be true.'
 divergence_partners:
 - syr.source.possekel-bardaisan
 - syr.source.ramelli-bardaisan

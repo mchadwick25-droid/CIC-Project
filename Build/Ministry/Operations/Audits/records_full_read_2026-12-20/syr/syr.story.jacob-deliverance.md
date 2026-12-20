@@ -11,7 +11,7 @@ Sentences read: 25 | supported+fair: 21 | stretch: 0 | unsupported: 4 | contradi
 
 ## Checked and left as it is
 - Siege, river turned against the city, Jacob's curse of "mosquitoes and gnats", elephants and horses maddened, Persians abandon camp and flee: cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 11138-11182.
-- "They say nothing of gnats": true; grep of the Nisibene Hymns (lines 13699-17504) finds no gnat or mosquito; the only hits in cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml are in Gwynn's introduction (lines 10813, 12109).
+- "They say nothing of gnats": see Round 1 review fixes, finding 5. (Corrected: the Nisibene Hymns range does hold one gnat, at line 16765, a Gospel image; the line was reworded.)
 - "The story of Jacob's prayer ... Ephrem does not sing it": true of the vendored hymns. Hymn XIII (Concerning Mar Jacob, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 14690-14790) does praise Jacob as the city's first priest and says that, "being dead and buried within her", he "preserved her" in a later siege; that is not the prayer-on-the-wall story and does not contradict the line.
 - "The city sang of its rescue afterward": Nisibene Hymns I-III (siege and deliverance).
 - absent_detail's role guard (Ephrem urges, Jacob prays): cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, line 11171.
@@ -24,16 +24,21 @@ None.
 
 ## Removed body (verbatim)
 ```
-Re-derived from syrstory003 (Tier 2; kept deliberately distinct
-from the Tier 3 siege legend so a well-attested institutional fact
-and a miracle account are never blended - the legacy chunk's own
-standing rule, enforced in the do_not_retrieve_when). Serves F1-I
-(the councils question) beside syr.dw.decides.
+Re-derived from syrstory006 (Tier 3), with both legacy corrections
+carried: the force-connection points to the frontier condition
+(1A-2, syr.force.two-empires-frontier), not the Persian persecution
+force; and 'teacher' language without the unattested malpana title.
+The gnats line verified verbatim in vendored Theodoret II.26 ('he
+discharged no other curse than to that mosquitoes and gnats might
+be sent forth upon them').
 
 The text is at the approved register level: short sentences, everyday words; every claim, name, quote, and hedge is kept.
-
-canon_cells includes C-T: "Was Jesus God?" - the tradition's memory of its own bishop standing at Nicaea with those who confessed the Son as true God grounds this world's yes.
 ```
 
 ## Not settled
 - Dates: "whether that of 338, 346 or 350" (telling), "(338, 346, or 350)" (absent_detail), use_note.not_for line and years 338-350: the candidate years rest on the editor's introduction and standard chronology, not on Theodoret; left as they are per the addendum.
+
+## Round 1 review fixes
+- Finding 5 (telling). Applied as worded. OLD: "They say nothing of gnats." NEW: "They say nothing of a plague of gnats." Passage: cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, line 16765, inside the Nisibene Hymns range: "strainest out gnats, and swallowest the just", a Gospel image, not the siege. The earlier search claim in this file ("finds no gnat or mosquito") was wrong and is corrected above. No plague of gnats or mosquitoes appears in the hymns range (grep gnat, mosquito over lines 13699-17504: only line 16765).
+- Finding 6 (notes). Applied. The "Removed body (verbatim)" block above now holds the body actually removed from this record, taken from `git show aeb86dcd:records/syr/story/syr.story.jacob-deliverance.md`. The block that stood there before belonged to syr.story.jacob-nicaea.
+- Gate fix (not a finding): `tellable_as` failed readability at the base (FRE 59.7). OLD: "the city's remembered deliverance - Jacob's prayer on the wall, as the church told it". NEW: "the city's remembered rescue: Jacob's prayer on the wall, as the church told it". Same claim, plainer word; now FK 5.9, FRE 77.8.

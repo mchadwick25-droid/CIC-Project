@@ -13,9 +13,8 @@ confidence:
   formation_confidence: Widely Accepted
   divergence_note: null
 sources:
-- source_id: syr.source.aphrahat-select-demonstrations
-  locus: the manuscript colophon tradition ('Mar Jacob, the Persian sage', a manuscript dated 512 - per the edition's
-    introduction)
+- source_id: syr.source.aphrahat-demonstrations-parisot
+  locus: 'Codicum descriptio, colophons of the oldest codex (the first part finished in Elul of the Greek year 785, September 474; the second part written thirty-eight years later; its colophon names this treasure of Mar Jacob, the Persian Sage, written in the latter Canun of the Greek year 823, which the editor reckons January 510; cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt, lines 3606-3607, 3627, 3744-3747 and 3770-3771)'
   license: public-domain
 - source_id: syr.source.synodicon-orientale-chabot
   locus: 'Synod of Isaac, 410, acts (our father Mar Isaac, catholicos of the East; the honorable bishop Mar Marouta; our holy fathers Mar Isaac and Mar Marouta speak to the king; cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 16501-16503, 16571 and 16686-16687)'
@@ -40,7 +39,8 @@ senses:
   informational: A title of honor set before a name. Our bishops at the synod of 410 use it for their own
     catholicos and bishops. Later tellers in Edessa set it before the names of bishops, of Ephrem, and of
     Thomas the Apostle.
-  evidential: Our synod of 410 calls its leaders Mar Isaac and Mar Marutha while they live. Later tellers
+  evidential: Our synod of 410 calls its leaders Mar Isaac and Mar Marutha while they live. A manuscript
+    dated 512 calls the author of the Demonstrations Mar Jacob, the Persian Sage. Later tellers
     in Edessa write of Mar Jacob, bishop of Nisibis, and of Mar Ephraim when they tell of their deaths.
     Our writings do not say whether Ephrem was called Mar while he lived.
   personal: A word of honor said with warmth. Our synod speaks of our father Mar Isaac and of the honorable

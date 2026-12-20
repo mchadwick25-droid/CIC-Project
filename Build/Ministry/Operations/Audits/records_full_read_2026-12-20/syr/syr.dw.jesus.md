@@ -32,3 +32,7 @@ No body removed (record unchanged).
 ## Not settled
 
 - Sources loci are vague ("opening sections", "Hymn I", "XVII") on a record marked citation_specificity A; the passages were found as above, so nothing is unsupported, but the loci were not rewritten because no sentence changed.
+
+## Round 1 review fixes
+
+No finding on this record in review part 2 (second read: every sentence holds, or all changes hold). No change.

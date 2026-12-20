@@ -66,8 +66,8 @@ text: >-
   deacon of the church at Edessa, with no journey told.
 telling: "Ephrem's fame reached the Greek church in his own century. Sozomen, a Greek historian of the next century, writes that Basil greatly admired him and was astonished at his learning. Basil later became bishop of Caesarea in Cappadocia. Palladius of Galatia and Jerome both name Ephrem a deacon of the church at Edessa.\n\nIn his own writings, Basil credits an explanation of Scripture to an unnamed Syrian. He says the Syrian knew little of worldly wisdom but much of the knowledge of the Truth.\n\nBasil never names him. Jerome, Palladius and Sozomen write of Ephrem, but none of them tells of a meeting. The meeting is a story of later tellers.\n\nThe later Life of Ephrem tells the story with love for both men. A vision prompted the poet to travel to Caesarea to see the great Basil. The two holy men had no common language, yet they recognized each other in the Spirit. And Basil himself, the Life says, ordained Ephrem a deacon."
 absent_detail: The vision, the journey, the wordless recognition, and the ordination-by-Basil are the
-  legend's own furniture. The genuine kernel (Basil's recorded admiration; the diaconate attested by Jerome
-  and Palladius) stands apart from it.
+  legend's own furniture. Apart from it, Sozomen tells of Basil's admiration, and Jerome
+  and Palladius both name Ephrem a deacon of Edessa.
 modern_contrast: 'A modern reader might take this story either as literal biographical
   fact - an actual meeting between Basil and Ephrem - or dismiss the whole tradition
   once told that Basil never names his Syrian. This world''s own record does neither: it

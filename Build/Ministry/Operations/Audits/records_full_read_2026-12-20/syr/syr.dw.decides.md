@@ -25,3 +25,10 @@ No body text.
 ## Not settled
 - "the sage never names his own office" is a limit I could test only by reading Parisot's preface on the question (lines 900-960, which builds the case for his office from Demonstration XIV without citing a self-naming) and the English demonstrations in npnf213 and Hallock; the Latin of all 22 Demonstrations was not read whole.
 - Dates: "the year 344" and "In 410" rest on the standard conversion of the sage's and the synod's own dating. Left as is.
+
+## Round 1 review fixes
+
+- Same fault elsewhere (part 2 review, Theodoret locus): applied. `sources` Theodoret locus OLD "I.7 (James, bishop of Nisibis, ..." NEW "I.6 (James, bishop of Nisibis, ...". Passage: cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, line 6228, heading "Chapter VI.—General Council of Nicæa"; the next chapter heading, "Chapter VII", is at line 6362, so lines 6244-6253 and 6269-6270 fall in Chapter VI. (The div id reads iv.viii.i.vii, which is the edition's internal count, not its chapter number.) Now agrees with syr.dw.was-jesus-god.
+- Ruling on "the sage never names his own office" (`tensions`): fair; no change.
+- Gate readability (m1_world): `positions[0]` OLD "'episcopal authority was real: local bishops, occasional synods, one bishop at Nicaea'" NEW "'our bishops had real power: local bishops, synods at times, and one bishop at Nicaea'". `positions[3]` OLD "refutation and communal boundary, not trial, were how false teaching was actually met" NEW "we met false teaching by answering it and drawing the line, not by trial". Same claims.
+- Left for the lead: "the year 344" and "In 410".

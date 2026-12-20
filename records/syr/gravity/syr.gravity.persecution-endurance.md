@@ -28,7 +28,7 @@ sources:
   locus: IV.14-15 (Valens sends Barses, bishop of Edessa, into exile; at Edessa the prefect brings the priests and deacons before him, and eighty of them are arrested and exiled to Thrace; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 13921-13926, 13946-13950 and 13976-14001)
   license: public-domain
 - source_id: syr.source.bar-hebraeus-chronicon-ecclesiasticum
-  locus: "vol. III, entry 13 (after Barbaschemin and his companions were slain, the bishops left off setting a head over themselves, since all they had set up had been slain; cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt, lines 2473-2487)"
+  locus: "vol. III, entries 13-14 (after Barbaschemin and his companions were slain, the bishops left off setting a head over themselves, since all they had set up had been slain; after Julian died and Sapor ordered the churches restored, the bishops gathered and chose Tamuza; cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt, lines 2473-2487 and 2577-2588)"
   license: public-domain
 relations:
 - type: associated-with
@@ -50,7 +50,7 @@ description: 'On the Persian side, faith takes the shape of endurance. Aphrahat 
 manifestations:
 - 'Demonstration 5 ''Of Wars'': the frontier community reading its danger through Daniel'
 - 'Demonstration 21 ''Of Persecution'': pastoral teaching composed under the persecution itself'
-- 'the martyr memory: Simeon and his clergy, the named bishops, the time when the bishops set no head over themselves'
+- 'the martyr memory: Simeon and his clergy, the named bishops, the years without a head, when the bishops set no head over themselves until after Julian died'
 classification: supporting
 use_note:
   means: "On the Persian side, faithfulness took the shape of endurance under Shapur II's persecution, with the martyrs' names kept with care, while Roman-side Edessa did not suffer as Persia did."

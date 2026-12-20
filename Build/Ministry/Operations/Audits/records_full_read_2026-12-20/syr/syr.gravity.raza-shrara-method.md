@@ -40,3 +40,13 @@ The force-side relation is carried on syr.force.rival-movements.
 ## Not settled
 - The Syriac words raza and shrara occur in no vendored file of this world (searched the English and Latin files for raza, shrar, and the Syriac-script forms; the Parisot Syriac pages are OCR noise; the Synodicon hits are outside the window). The English of the vendored Ephrem gives "mysteries", "types", "symbol" and "Truth". The words rest on the unvendored Brock and Murray. Kept, since they are the record's name and the term record's world word; for the project lead.
 - `use_note.years` 337-373: standard chronology, left.
+
+## Round 1 review fixes
+
+Finding 4 (non-blocking), applied as worded. Field `manifestations[1]`.
+OLD: "the same reading turned on rivals: Ephrem says Bardaisan made the names of the months mean what he wished"
+NEW: "the same reading used to test rivals: Ephrem says Bardaisan bent the names of the months to his will, and that types set by God would run through all the months"
+Class: stretch (added framing: the passage shows Ephrem judging a rival's allegory by a test, not the method used as a weapon).
+Passage: cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt, line 2494 ("as far as these things assist Bardaisan, so far he draws them after his will") and line 2496 ("But if from God allegories had been placed in the names of the Months, in all the Months of the year he would have designed allegories and types in their names"). The existing locus (lines 2494-2496) already covers it.
+
+Ruling 2 (Syriac words raza and shrara in no vendored file): policy, left for the project lead. No change.

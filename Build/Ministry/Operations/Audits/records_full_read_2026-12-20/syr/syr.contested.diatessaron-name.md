@@ -36,3 +36,15 @@ themselves.
 ## Not settled
 - Dates: `held_against[1]` "(420s-430s)" for Theodoret's account rests on the standard chronology (Hogg gives Rabbula d. 435 and Theodoret "a few years" later); left as it is.
 - The etic fields remain above grade 10, as before.
+
+## Round 1 review fixes
+
+Finding 5 (non-blocking), `held_against[0]` and `use_note.means`: applied, with the limit sharpened.
+- held_against[0] OLD: "The one text of this world's own that names the harmony, the Doctrine of Addai, calls it the Diatessaron in Phillips's English, ...; it does not call it the Mixed"
+- NEW: "The one text of this world's own that gives the harmony a name of its own, the Doctrine of Addai, calls it the Diatessaron in Phillips's English, ...; it does not call it the Mixed. Aphrahat, quoting its opening words, calls it only the Gospel of our Saviour, as Parisot reads him"
+- means OLD: "... since the one text of ours that names the harmony, our story of Addai, calls it the Diatessaron."
+- means NEW: "... since our story of Addai, the one text of ours that gives the harmony a name of its own, calls it the Diatessaron."
+- Why the limit wording changed: once Aphrahat's "Gospel of our Saviour" stands in held_against, "the one text that names the harmony" would read as false; "a name of its own" keeps the limit true (reviewer's search for Diatessaron, mixed, Mhallete, Mepharr, Distinct Gospel across syr files found no other title).
+- Passages: cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Dem. I.10, lines 24764-24766 ("as is written in the beginning of the Gospel of our Saviour:—In the beginning was the Word"); cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt, Parisot's preface, lines 2262-2265 ("Sicut scriptum est in capite Evangelii Vivificatoris nostri : In principio erat Verbum » ; his revera Diatessaron orditur").
+- Added two `sources` entries with these loci (syr.source.aphrahat-select-demonstrations; syr.source.aphrahat-demonstrations-parisot), license public-domain.
+- Parisot's "mixtum, ut vocant Syri" (line 2258) not added: listed for the project lead by the reviewer.

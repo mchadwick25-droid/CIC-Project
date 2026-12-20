@@ -41,14 +41,14 @@ held_against:
   338 pole
 - Theodoret's Ecclesiastical History sets Jacob, still bishop, at a siege under Constantius in which Sapor
   breached the wall with the dammed river. Gwynn dates that breaching to the siege of 350, so Theodoret
-  is the witness for the 350 pole; Gwynn, and the charge reported by Theodoret's own editor, hold that
-  he confused the sieges
+  is the witness for the 350 pole. Gwynn holds that he confused that siege with Jacob's siege of 338.
+  Theodoret's own editor reports the view that Volagesus, not Jacob, was bishop in 350
 - the siege's own hagiographic tradition (Theodoret) resists clean dating, and even which siege its story
   belongs to is open (338, 346 and 350 are candidate years), so neither pole can be waved through
   on narrative grounds alone
 concedes: Jacob's episcopate from c. 309, his presence at Nicaea in 325, and his standing as the city's
   remembered intercessor are solid. The witnesses conflict - Theodoret's story against the Chronicle of
-  Edessa and Ephrem's hymns - and the later editors of both volumes side with 338. Neither date is to be
+  Edessa and Ephrem's hymns as Gwynn reads them - and Gwynn, the editor of Ephrem's volume, sides with 338. Neither date is to be
   silently adopted.
 divergence_partners: []
 use_note:

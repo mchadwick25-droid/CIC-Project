@@ -35,3 +35,19 @@ No body removed (record unchanged).
 
 - Dates: "about twenty by one count" (`tensions`, `use_note.not_for`) rests on the modern editors' footnote in Bar Hebraeus, cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt, lines 2514-2515 ("In Actis additur sedem Seleuciensem post illius obitum vacasse, annos circiter viginti"), which reports the martyr acts (not vendored). Left as it is under the dates rule. The ancient entry itself (lines 2486-2489) says only that the bishops set no head over themselves.
 - Dates: `years` (338-363) rests on standard chronology.
+
+## Round 1 review fixes
+
+Finding 7 (non-blocking). Applied in other words (the reviewer's rewording for `text`, plus the loci, plus `positions[2]` and `use_note.means` where the same claim repeated). Passages: Aphrahat Dem XXI.8 (Of Persecution, heading line 27414), cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 27634-27637 ("I will instruct thee about the persecuted, that they have received a great reward, while the persecutors have come to scorn and contempt"); Dem VIII.25 (Of the Resurrection of the Dead, heading line 26376), lines 26840-26841 ("have no doubt as to the Resurrection of the dead"). Dem XXI gives reward, not resurrection, as the vindication of the persecuted; Dem VIII does not tie resurrection to persecution.
+- `text`: OLD "He was with it, and he promised it resurrection." NEW "He was with it, and it received a great reward. Our sage taught that the dead will rise."
+- `positions[2]`: OLD "resurrection, not exemption, is the promised vindication" NEW "a great reward, not exemption, is what the persecuted received; our sage also taught that the dead will rise"
+- `use_note.means`: OLD "We answered why God allows suffering with Aphrahat's roll-call of the persecuted from Abel through Jesus to the martyrs, holding that God's answer was presence and resurrection rather than exemption." NEW "We say God was with the persecuted, from Abel to Jesus and the martyrs, and gave them a great reward, not escape." (Shortened to pass readability: FK 9.1, FRE 69.1; the old one scored FK 16.7.)
+- `sources`, Dem XXI locus: OLD "XXI (the persecution engaged; the litany of the persecuted)" NEW "XXI (the persecution engaged; the litany of the persecuted); XXI.8 (I will instruct thee about the persecuted, that they have received a great reward; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 27634-27637); VIII.25 (have no doubt as to the Resurrection of the dead; lines 26840-26841)".
+- `use_note.status`: reviewed to provisional (spoken fields changed).
+- Consistency: syr.demo.suffering (not in my set) still says "It was presence, and resurrection after." Left for its holder.
+
+### Removed body (verbatim)
+
+```
+Litany: Dem XXI.22. The silence of the vacancy's interior is stated as absence (Doc_08 2A-1 Layer 2) and carried in tensions.
+```

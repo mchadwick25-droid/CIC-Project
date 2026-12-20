@@ -24,3 +24,7 @@ No body text.
 
 ## Not settled
 - `use_note.years` 200-373: standard chronology, left.
+
+## Round 1 review fixes
+
+The review has no finding and no ruling for this record. No change.

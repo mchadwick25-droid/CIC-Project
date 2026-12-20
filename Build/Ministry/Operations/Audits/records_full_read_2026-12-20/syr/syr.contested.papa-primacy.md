@@ -29,3 +29,7 @@ No body text.
 - Dates: "341", "c. 344", "424", "410", "the letter of 344", `use_note.years` 315-344: left.
 - `concedes` quotes 'settled parallel hierarchy' and 'no real structure' as names of positions, not of a vendored text; the gates pass, so left.
 - The `claim` field fails the readability floor at base (unchanged).
+
+## Round 1 review fixes
+
+Finding 6 (non-blocking, notes only), applied. No record change. Correction to "Held claims" above: the reason for holding the Chronicle of Seert should read "not vendored for Papa's years, and no source record in this world". Two parts are vendored (cic/texts/chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt and the seconde-partie PO 13 file), but neither has a syr source record, and the first-part file reaches Papa only in its index. The removal stands.

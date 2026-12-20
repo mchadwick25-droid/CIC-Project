@@ -25,6 +25,9 @@ sources:
 - source_id: syr.source.aphrahat-demonstrations-parisot
   locus: "Demonstrations I-XXII in Parisot's Latin, from De Fide to De Morte et Novissimis Temporibus (cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt, lines 4435 and 56692)"
   license: public-domain
+- source_id: syr.source.aphrahat-demonstrations-parisot
+  locus: "Demonstration XXIII (De acino) in Parisot's Latin, Patrologia Syriaca I, tomus II; its close says he wrote this letter in the month Ab, year 656 of Alexander, the thirty-sixth year of Sapor who stirred up the persecution, after the first twenty-two set in the order of the letters (cic/texts/patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt, lines 247-8137; close at lines 8112-8137)"
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -50,8 +53,8 @@ senses:
     'Letters', and the first twenty-two follow the twenty-two-letter Syriac alphabetic acrostic.
   evidential: Composed in two dated phases (1-10 in 336/337; 11-22 in 344; 23 in August 345) - the rare
     early Christian corpus that dates itself. Ten of the twenty-three exist in public-domain English,
-    and the first twenty-two can all be read in Parisot's public-domain Latin; beyond these, modern copyrighted
-    translations are consulted but never voiced verbatim.
+    and all twenty-three can be read in Parisot's public-domain Latin. Modern copyrighted translations
+    are consulted but never voiced verbatim.
   personal: 'Aphrahat wrote these for his own community under pressure: practical teaching on faith, love,
     penance, and endurance. He wrote them for a friend and for the brethren of the Church in many places.'
   translational: '''Demonstrations'' here means reasoned showings, not protests: structured teaching documents,
@@ -64,7 +67,7 @@ use_note:
   not_for:
     - "a claim that a Demonstration is a protest or a sermon"
     - "a claim that tahwyata names Ephrem's writings"
-    - "a claim that all twenty-three can be quoted verbatim from public-domain translations"
+    - "a claim that all twenty-three can be quoted verbatim from public-domain English translations"
   years: {from: 336, to: 345}
   status: provisional
 ---

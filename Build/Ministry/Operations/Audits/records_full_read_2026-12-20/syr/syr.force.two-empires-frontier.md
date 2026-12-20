@@ -33,3 +33,11 @@ a strand (world_core caution 8).
 ## Not settled
 - Dates: description and manifestations[0] "298" and "363", and the span "century of contest" (298 to 363 is 65 years), rest on the standard chronology and editors' notes (npnf213 line 12207 for 363). No ancient vendored text contradicts them. Left under the dates rule.
 - The first source (syr.source.millar-roman-near-east) is unvendored; nothing in the new wording rests on it alone.
+
+## Round 1 review fixes
+Review: Build/Ministry/Operations/Audits/syr_full_read_review_round1_part3_2026-12-20.md
+
+- Finding 4 (non-blocking), applied as worded. description, OLD: "Aphrahat wrote in Persia and dated his work by the years of the Persian king." NEW: "Aphrahat wrote in Persia. He dated his last discourses both by the Greek years and by the years of the Persian king." Passage: Aphrahat, Dem. XXII.25, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 28556-28561: "The first ten I wrote in the six hundred and forty-eighth year of the kingdom of Alexander ... And these twelve last I wrote in the six hundred and fifty-fifth year of the kingdom of the Greeks and of the Romans, which is the kingdom of Alexander, and in the thirty-fifth year of the Persian King." The Aphrahat locus now names both datings (same lines).
+- Finding 6 (non-blocking), applied. "Edessa lay on the Roman side." kept; Socrates IV.18 added to the existing Socrates entry (no new duplicate entry): cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 13194-13211 (Book IV, heading at line 12220; chapter XVIII "Events at Edessa"; "certain circumstances that occurred at Edessa in Mesopotamia ... The Emperor Valens wishing to inspect this edifice").
+- Finding 5 ("century of contest" against 298 to 363): not applied. The review makes it conditional on the lead ("if the lead allows") and it falls under the dates rule. Left for the project lead.
+- Whole description after edit: FK 5.8, FRE 74.0. Gates: records syr PASS, regate PASS, m1_world names no line for this record. Front matter parses.

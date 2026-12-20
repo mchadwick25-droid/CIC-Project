@@ -25,7 +25,7 @@ sources:
   locus: the bishops' cycle (Jacob remembered)
   license: public-domain
 - source_id: syr.source.ephrem-nisibene-hymns
-  locus: 'Nisibene Hymn XIII (three priests set in the three seasons of siege, Mar Jacob the first; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 14690-14717); Hymn XVII (to Abraham, "a wall as Jacob"; same file, lines 15116-15196)'
+  locus: 'Nisibene Hymn XIII (three priests set in the three seasons of siege, Mar Jacob the first; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 14690-14717); Hymn XIV (the first priest who begat the flock and gave milk to her infancy; same file, lines 14886-14894); Hymn XVII (to Abraham, "a wall as Jacob"; same file, lines 15116-15196)'
   license: public-domain
 retrieval:
   tier: 2
@@ -43,26 +43,25 @@ narrative_tier_justification: 'Tier 2 (collected tradition): two independent lat
   no contemporary fourth-century document independently confirms it, and the wider Jacob dossier is legend-heavy
   (Peeters) - so collected community memory with reasonably secure attribution, below documented-narrative
   strength.'
-tellable_as: the tradition's memory of its own bishop standing at the great council
+tellable_as: what later tellers say of our own bishop standing at the great council
 text: >-
   In the year 325, the bishops of the whole world gathered at Nicaea to answer
-  Arius. The tradition remembers that Jacob, bishop of Nisibis, was among
+  Arius. Later tellers say that Jacob, bishop of Nisibis, was among
   them: one voice from the Syriac-speaking frontier, standing with those who
   confessed the Son as true God. Ephrem's hymns for Nisibis name Jacob
-  first of the three bishops who led the city through its sieges, and they
-  call him its wall. Theodoret, writing after our years, calls him the
+  first of the three bishops who led the city through its sieges. They call
+  him the one who begat its flock, and its wall. Theodoret, writing after our years, calls him the
   city's bishop, guardian, and commander in chief.
-telling: "Jacob, bishop of Nisibis, is remembered among the bishops at the great council of Nicaea. In the year 325, bishops from the whole world gathered there to answer Arius. Our tradition holds Jacob to be one voice from our Syriac-speaking frontier. He stood with those who confessed the Son as true God.\n\nNo speech of Jacob's at the council is told here. No document from the fourth century itself confirms that he was there.\n\nAt home in Nisibis, Ephrem praised Jacob as the city's wall."
-absent_detail: No speech of Jacob's at the council is told here - only the memory of his presence and his stand. The telling keeps 'the tradition
-  remembers' audible rather than claiming a contemporary document.
+telling: "Later tellers place Jacob, bishop of Nisibis, among the bishops at the great council of Nicaea. In the year 325, bishops from the whole world gathered there to answer Arius. They tell of Jacob as one voice from our Syriac-speaking frontier. He stood with those who confessed the Son as true God.\n\nNo speech of Jacob's at the council is told here. No document from the fourth century itself confirms that he was there.\n\nAt home in Nisibis, Ephrem praised Jacob as the city's wall."
+absent_detail: No speech of Jacob's at the council is told here, only his presence and his stand as later tellers give them. The telling keeps 'later
+  tellers say' audible rather than claiming a document from his own time.
 modern_contrast: 'A modern reader might assume a bishop''s attendance at so famous a
   council is as firmly documented as the council''s more famous participants. This
   world''s own record is more cautious: no contemporary fourth-century source confirms
-  it directly - this is the community''s own later, collected memory of its own
-  bishop''s place at Nicaea, reasonably secure but resting on later tellers,
-  not eyewitness record.'
+  it directly. It is what later tellers say of our own bishop''s place at
+  Nicaea, reasonably secure but not eyewitness record.'
 use_note:
-  means: "Our tradition places Jacob of Nisibis among the bishops at Nicaea in 325, a tradition that no document from that time backs."
+  means: "Later tellers place Jacob of Nisibis among the bishops at Nicaea in 325, though no document from that time backs it."
   not_for:
     - "a claim that Jacob's attendance is shown by a fourth-century document"
     - "a claim that blends the Nicaea tradition with the siege miracle legend"

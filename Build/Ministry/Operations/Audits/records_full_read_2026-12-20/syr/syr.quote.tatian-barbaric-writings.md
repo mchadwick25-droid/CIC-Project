@@ -51,3 +51,12 @@ philosophy he was trained in.
 ## 6. Not settled
 
 Dates: `not_for` "Tatian wrote before 200" and `years` 160-180 rest on the standard chronology. Left as it is.
+
+## Round 1 review fixes
+
+Review: syr_full_read_review_round1_part13_2026-12-20.md.
+
+- Finding 3 (the emptied body was the only place that said the quote starts mid-sentence), applied in other words. `text` is protected and `divergence_note` changes are left for the project lead, so the disclosure went into the record body as one citation sentence (the addendum's quote-body rule allows a sentence that only cites the passage):
+  NEW body: "Address to the Greeks, ch. XXIX (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 6964-6978): the quotation begins partway through the edition's sentence, at line 6970, where the edition has a dash and a lower-case "retiring"."
+  Passage: anf02, line 6970: "evil,—retiring by myself, I sought how I might be able to discover"; the sentence opens at line 6964 with the list of rites Tatian had examined. The record's `text` reads "Retiring by myself". No other field changed.
+- Dates: none to restore; "before 200" and years 160-180 stay (dates rule).

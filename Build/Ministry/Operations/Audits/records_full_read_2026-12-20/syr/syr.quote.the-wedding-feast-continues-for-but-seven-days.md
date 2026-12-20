@@ -38,3 +38,16 @@ modern_rendering is a modern-English translation of this record's own text field
 ## Not settled
 - Dates: use_note.years 337 left as it is.
 - The related record syr.limit.marriage (not assigned to me) may carry the same "only the ascetic vantage" limit; the Laws of Countries passage above bears on it.
+
+## Round 1 review fixes
+
+Review: syr_full_read_review_round1_part14_2026-12-20.md.
+
+- Finding 3 (modern_lens_note), applied in other words. Added at the end: "Aphrahat also wrote that God set marriage in the world, that it is very good, and that he would not fault it, though he held virginity better." The reviewer wrote "the single life"; the passage's own word is "virginitas", so the sentence says virginity. The optional scope line ("Much of what this world kept was written from the side of the vow") was not added; it is a claim about the whole corpus.
+  Passage: cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt, Demonstration XVIII, sec. 8, lines 47848-47853: "Coniugium autem a Deo in mundo constitutum, absit nobis vitio quodam modo vertere. Scriptum enim est : Vidit Deus cuncta quae fecerat, et erant valde bona. Nihilominus alia inveniuntur aliis meliora." Lines 47982-47984: "Tandem creavit coniugium, ad generationem temporalem, et bonum est valde ; praestabilior autem est virginitas."
+  New sources entry: syr.source.aphrahat-demonstrations-parisot, locus "Demonstration XVIII, sec. 8, marriage set in the world by God and not to be faulted, though virginity is better (cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt, lines 47848-47853 and 47982-47984)", license public-domain.
+- Finding 4 (use_note.not_for line 2), applied as worded.
+  OLD: "married people's own view of marriage, which we do not hold here"
+  NEW: "married people's own view of marriage, which this passage does not give"
+  Passage: npnf213, lines 25940-25947 (Dem VI.6): married people appear only as the "daughters of Eve" set against the vowed. The old line was a world-wide limit that no search can show and that the Book of the Laws (anf08, lines 68967-68984) and Dem XVIII.8 above run against.
+- Dates: none to restore; years 337 stay (dates rule).

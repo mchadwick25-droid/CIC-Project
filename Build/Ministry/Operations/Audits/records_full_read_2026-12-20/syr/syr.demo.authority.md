@@ -33,3 +33,15 @@ No body text.
 ## Not settled
 - Dates: "In 410" left.
 - Some loci listed for this record point to other records (syr.dw.authority-lived, syr.gravity.authority-ambiguity, syr.contested.aphrahat-episcopacy) rather than to vendored passages; I did not add loci because no sentence changed.
+
+## Round 1 review fixes
+
+Same fault elsewhere (Demonstration 14 authorship), applied: softened.
+Field `exchange[1].text`.
+OLD: "Our sage also wrote a letter in the name of bishops, priests, deacons and the whole church, gathered together."
+NEW: "Our sage also wrote a letter for a church gathered together. Its opening may name bishops, priests and deacons as the writers with him, or only as the ones it was sent to."
+Why: the old sentence states as settled that the letter was written in the bishops' name. The vendored editor whose reading it follows grants the opening is uncertain. cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt, lines 961-967 (Parisot's preface, p. xix): "Sed quia utrumque locum ... dubiae esse significationis ... propter incertam in priore vocabulorum flexionem episcopi, presbyteri, diaconi". His own text supplies the "we" in brackets, lines 33097-33100: "[nos] episcopi, presbyteri, diaconi, totaque ecclesia Dei", and the letter is addressed to bishops, priests and deacons of Seleucia and Ctesiphon (lines 33102-33106). Gwynn agrees the reading is disputed: npnf213 lines 13307-13315. The new wording keeps the bishops-as-writers reading as possible and claims no more. "His own writings never name his rank" left as is.
+Added a `sources` entry for syr.source.aphrahat-demonstrations-parisot with the exact lines. Readability of the turn after the change: FK 5.4, FRE 80.2.
+The reviewer's second read found nothing else; no other change.
+Removed body (verbatim): No body text.
+Note: syr.gravity.authority-ambiguity carries the same sentence and is not in this set; left for the build thread.

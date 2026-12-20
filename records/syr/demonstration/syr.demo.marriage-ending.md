@@ -48,7 +48,8 @@ exchange:
     No text of ours gives a ruling on that. What we wrote about marriage was
     written mostly by people who had given it up, for others who had too. Two
     things come near it. A dialogue from Edessa, told by the pupils of
-    Bardaisan, says our brethren there did not kill a wife who was unfaithful.
+    Bardaisan, says the Christians there did not kill a wife who fell into
+    impurity.
     They withdrew from her and gave her over to the judgment of God. And our
     sage counseled a man who chose holiness not to let his wife live with him.
     The sons and daughters of the covenant took a vow. We called this the

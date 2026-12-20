@@ -24,7 +24,7 @@ sources:
   locus: 'Dem. VII.2-4 and VII.23 (disciples of our wise Physician; the medicine of penitence; the woman who had multiplied wrongdoings came to the Lord and was forgiven; cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, lines 39-41 and 60)'
   license: public-domain
 - source_id: syr.source.ephrem-three-homilies
-  locus: 'Homily on the Sinful Woman (she weeps at the door and Simon closes it; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 24418-24450)'
+  locus: 'Homily on the Sinful Woman (she weeps at the door and Simon closes it; the great Physician is in his house; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 24418-24450 and 24455)'
   license: public-domain
 canon_question_id: _fleet.canon.c-p-01
 exchange:
@@ -33,7 +33,7 @@ exchange:
     I want to believe in Jesus, but I can't. What would you say to me?
 - speaker: representative
   text: >-
-    We would call him by a name our teacher gave him: the Physician. A physician was there for wounds. Our own
+    We would call him by a name both our sage and our poet used: the Physician. A physician was there for wounds. Our own
     teacher taught that of all who ever put on a body, only one carried no
     wound. And he does not turn away the one who is sorry. We taught that hiding a wound was what kept it from healing. And
     we told more than once of a woman who came to him in tears

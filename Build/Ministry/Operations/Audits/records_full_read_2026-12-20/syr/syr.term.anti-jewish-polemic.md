@@ -43,3 +43,8 @@ things. This term record adds the one thing those don't provide: citation-anchor
 ## Not settled
 - `use_note.years` 336-373: standard chronology, left.
 - `senses.evidential` and `senses.informational` use record-talk words ("attested", "verified", "survives"); these fields are not in the spoken-field registry and were not changed.
+
+## Round 1 review fixes
+
+Finding 5 (non-blocking), applied as worded. No word change. Added a `sources` entry for syr.source.ephrem-epiphany-hymns: "Hymn III.4 and III.25 (... cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 20335-20339 and 20451-20456)".
+Passage: npnf213, Hymn III (heading at line 20313, "Hymn III."), stanza 4, lines 20335-20339 ("From the peoples he separated the People, by the former seal of circumcision; but by the seal of anointing, the peoples He separates from the People"), and stanza 25, lines 20451-20456 ("The steel circumcised alike, the gainsayers and the sons of Hagar. If circumcision be the sign of the sheep, lo! by it the goats are signed"). This is Ephrem arguing against a Jewish practice (circumcision), which the `use_note.means` sentence names; the Pearl II.1 and Homily On Our Lord 32 loci concern unbelief, not practice, and stay as further strands.

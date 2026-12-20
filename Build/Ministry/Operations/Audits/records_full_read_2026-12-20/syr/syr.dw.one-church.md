@@ -30,3 +30,8 @@ The one-name line is verbatim in the vendored BLC text; its provenance (the comp
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+
+- Finding 8 (non-blocking): applied as worded. `text` OLD "Later tellers say our poet also met their songs with songs of his own." NEW "Later tellers say our poet also met the songs of Bardaisan's son with songs of his own." Passages: cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, Sozomen III.16, lines 32084-32101, "Harmonius, his son ... composed similar poems in accordance with the doctrines of the Church"; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, Theodoret IV.26, lines 15057-15066, "Harmonius the son of Bardesanes had once composed certain songs ... Ephraim adopted the music of the songs, but set them to piety".
+- Gate readability (m1_world): `positions[2]` OLD "its self-understanding was one people under one name, across every border it knew" NEW "we were one people with one name, across every border we knew". Same claim.

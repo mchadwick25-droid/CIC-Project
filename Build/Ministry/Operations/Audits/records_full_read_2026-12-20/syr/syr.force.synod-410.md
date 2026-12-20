@@ -32,3 +32,7 @@ not filled. This force is why the world ends at 410 and not 373 or
 - Dates: name and description "410". The acts give "la 11e année du règne de Yezdegerd"; "A. D. 410" is Chabot's heading (line 16077). Left under the dates rule.
 - Dates: manifestations[1] "a seat once stood empty for about twenty years, some say longer". The span comes only from the editor's note to Bar Hebraeus (cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt, lines 2508-2516, citing the Acts of the martyrs and Elias of Nisibis). Left under the dates rule.
 - The gedsh source entry (unvendored) still stands beside the new Synodicon entry; left for the project lead.
+
+## Round 1 review fixes
+
+Review: syr_full_read_review_round1_part4_2026-12-20.md. No finding and no date to restore for this record; the rulings on it (unused source entries, citation marks, dates, gedsh) are policy for the project lead. No change.

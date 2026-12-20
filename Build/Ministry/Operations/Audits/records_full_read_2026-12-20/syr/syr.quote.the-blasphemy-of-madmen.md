@@ -42,3 +42,7 @@ modern_rendering is a modern-English translation of this record's own text field
 ## 6. Not settled
 
 The unvoiced `divergence_note` says "Ephrem's opponents - Mani, Marcion, Bardaisan - are quoted only by him", which the Book of the Laws (anf08, lines 67898-69032) contradicts for Bardaisan. Left as it is, outside the spoken fields; the project lead may want it corrected. Dates: `years` 340-373 standard chronology, left as it is.
+
+## Round 1 review fixes
+
+- Finding 1 (part 13): asks to change `confidence.divergence_note` ("quoted only by him", contradicted for Bardaisan by anf08, lines 67898-69032). Left for the project lead; divergence_note is not mine to change in this assignment. Record not edited.

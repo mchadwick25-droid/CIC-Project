@@ -37,3 +37,7 @@ The text is at the approved register level: short sentences, everyday words; eve
 ## Not settled
 - Dates: `use_note.years` 372-373 and the tier justification's datings (Palladius c. 420, death 373) rest on the standard chronology; left as they are.
 - The two Palladius recensions differ (the source record says to name the recension); the spoken fields say "the early notices" and do not pick a reading.
+
+## Round 1 review fixes
+- Finding 9 (`sources` locus, Palladius Paradise). Applied as worded. OLD: "(cic/texts/palladius_paradise-v1-syriac_budge1907.txt, lines 1293-1294)". NEW: "(cic/texts/palladius_paradise-v1-syriac_budge1907.txt, line 1293)". Line 1293 holds the account ("three hundred beds"; "every day he performed for them with the greatest possible solicitude the constant service of which they were in need"); line 1294 is blank.
+- Notes correction: where this file cites "budge1907, line 1294" for "died after a month", read line 1295: "when that year of famine had been fulfilled ... he went into his cell; and after a period of one month he brought his life to a close". The same correction applies to "Changes" item 2 above (lines 1293-1294 should read line 1293).

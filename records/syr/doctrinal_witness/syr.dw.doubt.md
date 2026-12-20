@@ -15,7 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: syr.source.aphrahat-select-demonstrations
-  locus: I (faith as a building that rises)
+  locus: I (faith as a building that rises; Simon, when in respect of his faith he doubted, began to sink; doubt ye not, lest ye sink; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 24960-24972)
   license: public-domain
 - source_id: syr.source.ephrem-hymns-on-faith-pearl
   locus: the warnings against prying scrutiny
@@ -31,24 +31,25 @@ retrieval:
   retrieve_when: []
 text: >-
   Our word for the life of belief was not certainty but faith. Faith, the sage taught, is a building. It rests on one foundation stone and goes up piece by piece. Fasting, prayer and love are each added like courses of stone. A
-  building is not finished in a day. What we distrusted was not the struggling
-  believer. It was the prying scrutinizer, the one who would take the Godhead
-  apart like a problem to be solved. Our own poet sang against that scrutiny
+  building is not finished in a day. Our sage did warn against doubt. He tells
+  how Simon began to sink when he doubted. We also distrusted the prying
+  scrutinizer, the one who would take the Godhead apart like a problem to be
+  solved. Our own poet sang against that scrutiny
   while asking questions of his own, hymn after hymn. And we did not run from
   hard challenges. The sage records a debater's taunt: if your faith were true, would your prayers not have stopped the persecution? He says the taunt troubled him, and he answered it from Scripture. We prayed
   that we would not perish among doubts. But a private inner crisis of doubt is not a story our writers tell. Our faith was questioned, and it kept growing.
 positions:
-- faith is a structure that grows over a life - incompleteness is its normal condition
+- faith is a building that grows over a life; being unfinished is its normal state
 - hard questions were engaged in the open, including the hardest, why God does not stop this
-- what is warned against is prying dissection of God, not the struggling questioner
+- prying dissection of God was warned against, and so was doubt
 tensions:
-- the modern inner experience of doubt is not directly attested - the record's questioners are mostly
-  outsiders or opponents, and honesty requires saying the category difference out loud
+- the inner experience of doubt as later readers know it is not a story our writers tell; the questioners
+  we hear of are mostly outsiders or opponents, and honesty requires saying the category difference out loud
 relations:
 - type: associated-with
   target: syr.quote.as-a-stonecutter-i-have-brought-stones
 use_note:
-  means: "We say faith was a building rising over a lifetime, that hard outside questions were answered openly, and that only prying scrutiny of the Godhead was warned against."
+  means: "We say faith grew like a building, hard questions were met in the open, and our teachers warned against doubt and against prying into God."
   not_for:
     - "an account of private inner crises of doubt, which our writings do not describe"
     - "a claim that all questioning was discouraged"

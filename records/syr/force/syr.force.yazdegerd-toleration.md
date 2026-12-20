@@ -14,10 +14,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: syr.source.socrates-historia-ecclesiastica
-  locus: VII.8 (the favor Marutha won at the Persian court)
-  license: public-domain
-- source_id: syr.source.socrates-historia-ecclesiastica
-  locus: VII.8 (the Roman emperor sends Maruthas to the Persian king, Isdigerdes; the king permits him to erect churches wherever he wished; he is again sent as ambassador; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 19131-19140, 19160 and 19174-19179)
+  locus: VII.8 (the favor Marutha won at the Persian court; the Roman emperor sends Maruthas to the Persian king, Isdigerdes; the king permits him to erect churches wherever he wished; he is again sent as ambassador; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 19131-19140, 19160 and 19174-19179)
   license: public-domain
 - source_id: syr.source.bar-hebraeus-chronicon-ecclesiasticum
   locus: vol. III, entries 15-16 (no bishop would take the office under Shapur's hostile son, so Qayyoma offered himself; peace made between Arcadius and Yazdegerd, who himself also persecuted Christians; through Marutha's coming peace is given back to the Christians; Isaac ordained; cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt, lines 2692-2707, 2810-2841)

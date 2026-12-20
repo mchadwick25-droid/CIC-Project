@@ -15,7 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: syr.source.tatian-address-to-greeks
-  locus: "ch. XLII, Concluding Statement as to the Author (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 7457-7464); chs. I, XXX and XXXV, the Greeks railing at those called Barbarians (lines 5684-5687, 7013-7016 and 7268-7271); the ANF editors' notes placing him by the Euphrates and Tigris and in Mesopotamia (lines 5545-5546 and 5633-5635)"
+  locus: "ch. XLII, Concluding Statement as to the Author (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 7457-7464); chs. I, XXX and XXXV, the Greeks railing at those called Barbarians (lines 5684-5687, 7013-7016 and 7268-7271); the ANF editor's note placing him by the Euphrates and Tigris (lines 5545-5546); the translator's note that Epiphanius calls him a native of Mesopotamia (lines 5631-5634)"
   license: public-domain
 text: These things, O Greeks, I Tatian, a disciple of the barbarian philosophy, have composed for you.
   I was born in the land of the Assyrians, having been first instructed in your doctrines, and afterwards
@@ -29,8 +29,8 @@ license: verbatim
 modern_lens_note: >-
   'Barbarian philosophy' is Tatian's own name for Christianity, taken from the Greek insult and worn
   on purpose. The Greeks called non-Greeks barbarians and mocked them for it, and he takes their word
-  for his own school. 'The land of the Assyrians' names a land, not the ancient empire. Later editors
-  place it in Mesopotamia, between the Euphrates and the Tigris.
+  for his own school. 'The land of the Assyrians' names a land, not the ancient empire. A later teller,
+  Epiphanius, says he came from Mesopotamia. A later editor places him by the Euphrates and the Tigris.
 retrieval:
   tier: 2
   retrieve_when:

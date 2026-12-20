@@ -41,3 +41,7 @@ modern_rendering is a modern-English translation of this record's own text field
 ## 6. Not settled
 
 Dates: `years` 340-373 standard chronology, left as it is. The unvoiced `divergence_note` says "the argument is carried by the image rather than stated beside it", but the conclusion is stated (line 21797); left as it is, outside the spoken fields.
+
+## Round 1 review fixes
+
+- Finding 2 (part 13): asks to change `confidence.divergence_note` ("the argument is carried by the image rather than stated beside it", against npnf213 lines 21800-21801). Left for the project lead; divergence_note is not mine to change in this assignment. Record not edited.

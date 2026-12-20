@@ -36,3 +36,11 @@ No body text.
 - Theodoret's letters (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 35084-35087) say that "Like Valentinus and Bardesanes they have denied that the body of our Lord was assumed of our nature", a docetic charge. The syr source record for Theodoret covers only the Ecclesiastical History, so the letter was not voiced; possible new source record for the project lead.
 - The etic fields remain above grade 10 (as before this pass); regate reports no regression.
 - Dates: none in spoken fields; `use_note.years` 200-373 left.
+
+## Round 1 review fixes
+
+Finding 6 (non-blocking), `concedes` closing sentence: applied as worded.
+- OLD: "Ecclesial standing and doctrinal content are separate tests: both truths stand together."
+- NEW: "Eusebius's praise of him and the faults in his teaching can both be true."
+- Passage: cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, IV.30, lines 26633-26638 ("most skillful disputant ... (for he was a powerful defender of the faith)") and lines 26652-26656 ("he fancied that he had come over to the more correct opinion. Nevertheless he did not entirely wash off the filth of the old heresy").
+- Ruling 1 (Theodoret's letters) is left for the project lead.

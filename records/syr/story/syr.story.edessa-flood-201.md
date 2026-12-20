@@ -35,8 +35,8 @@ relations:
 narrative_tier: 2
 narrative_tier_justification: 'Tier 2 (collected/archival tradition): the Chronicle was compiled c. 540s
   from civic archives, ~340 years after the event - archival-derived collection, not eyewitness. The church-destruction
-  detail carries a real named scholarly dispute (Bauer''s interpolation argument vs Barnard''s rebuttal),
-  held open and never resolved either way.'
+  line is told as the chronicle''s own line; whether it stood in the first writing is held open, and no
+  text vendored for this world takes up that question.'
 tellable_as: the city chronicle's account of the great flood and the church it destroyed - our
   first hard trace of a church here, if that line stood in the first writing
 text: >-
@@ -45,18 +45,18 @@ text: >-
   against the city in the night. King Abgar watched from the great tower
   by torchlight as the waters beat on the western wall. The wall gave way.
   The flood swept through and destroyed the king's palace, and more than
-  two thousand people died in the water, many in their sleep. And among
+  two thousand men died in the water, many in their sleep. And among
   the losses, the chronicle sets down one line that matters most to our
   memory: the waters destroyed the temple of the church of the Christians.
   Whether the line stood in the first writing, we cannot say. If it is
   original, a church building stood in Edessa to be destroyed, and that
   short line is the oldest hard trace of a church building in our city.
-telling: "In November of the year 513 of the Greeks, around the year 201, the river Daisan rose against Edessa in the night. King Abgar stood on the great tower and watched the water by torchlight. That same hour the waters broke down the western wall and swept through the city, overthrowing the king's palace.\n\nThe city's chronicle sets down this account, drawn from the archives where the city's scribes had filed it. No bishop or believer is named in it.\n\nOne line among the losses matters most to us. \"And they destroyed the temple of the church of the Christians.\" Whether the line stood in the first writing, we cannot say. If it is original, a church building stood in Edessa to be destroyed, and that line is our earliest hard trace of a church building in the city.\n\nMore than two thousand men were killed in that event. The waters came on many of them suddenly as they slept in the night, and they drowned. The chronicle says that the city was filled with the sound of lamentation."
-absent_detail: 'No Christian voice speaks in the account: no bishop or believer is named, and we hold nothing of the community''s own experience of the disaster. The account was filed by the city''s own scribes, and we cannot say whether the church-destruction line stood in the first writing - the telling keeps ''the chronicle sets down'' audible.'
+telling: "In November of the year 513 of the Greeks, around the year 201, the river Daisan rose against Edessa in the night. King Abgar stood on the great tower and watched the water by torchlight. That same hour the waters broke down the western wall and swept through the city, overthrowing the king's palace.\n\nThe city's chronicle sets down this account, drawn from the archives, where the city's scribes wrote it down and its archive keepers stored it. No bishop or believer is named in it.\n\nOne line among the losses matters most to us. \"And they destroyed the temple of the church of the Christians.\" Whether the line stood in the first writing, we cannot say. If it is original, a church building stood in Edessa to be destroyed, and that line is our earliest hard trace of a church building in the city.\n\nMore than two thousand men were killed in that event. The waters came on many of them suddenly as they slept in the night, and they drowned. The chronicle says that the city was filled with the sound of lamentation."
+absent_detail: 'No Christian voice speaks in the account: no bishop or believer is named, and we hold nothing of the community''s own experience of the disaster. The account was written by the city''s own scribes and kept in its archives, and we cannot say whether the church-destruction line stood in the first writing - the telling keeps ''the chronicle sets down'' audible.'
 modern_contrast: 'A modern reader might take this chronicle entry as a straightforward
   eyewitness civic record. We hold it more carefully: it is an archival compilation made about 340 years later, and the detail that this world''s
-  earliest church building was destroyed in the flood carries a real, unresolved
-  scholarly dispute we hold open rather than smoothing over.'
+  earliest church building was destroyed in the flood may not have stood in the
+  first writing. We hold that open rather than smoothing it over.'
 use_note:
   means: "The city's chronicle says a flood about the year 201 destroyed a church, our first hard trace of a church here if the line was in the first writing."
   not_for:

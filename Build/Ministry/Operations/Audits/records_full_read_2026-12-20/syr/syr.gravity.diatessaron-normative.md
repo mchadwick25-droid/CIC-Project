@@ -20,3 +20,6 @@ No body text.
 
 ## Not settled
 None. (Sources entries "Gospel citations passim" for Aphrahat and the unvendored Petersen survey carry no kept sentence.)
+
+## Round 1 review fixes
+- No finding or faulty-sentence ruling names this record; the reviewer passed it. Nothing changed.

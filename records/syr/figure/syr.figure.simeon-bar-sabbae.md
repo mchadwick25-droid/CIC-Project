@@ -32,6 +32,6 @@ dates:
   died: traditionally 341; Kosinski and Burgess argue c. 344 - the anchor date for the whole chronicle-derived
     succession, held open and never resolved either way
 narratable: true
-bridge_line: the bishop who told the king he would not worship the sun, and who urged his clergy on as
-  they died before him
+bridge_line: the bishop who told the king he would not worship the sun, and who urged on the clergy who
+  died before him
 ---

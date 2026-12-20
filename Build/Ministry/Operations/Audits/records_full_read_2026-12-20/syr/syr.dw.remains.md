@@ -37,3 +37,13 @@ Kayaalp discipline from Doc_02 SS6: the baptistery is secure; the five-aisled pl
 
 - The Nisibis baptistery was this record's one dated building. If the project lead wants it back, the inscription needs a vendored text or a ruling on consultation-only sources. The Kayaalp source entry stays in `sources`, carrying only the `not_for` guard.
 - Dates: `years` (201-373) rests on standard chronology; left as it is.
+
+## Round 1 review fixes
+
+Finding 1 (blocking). Applied as worded. `use_note.means`: OLD "We say Edessa's church is known only from a chronicler's line, and that our texts are what we can show." NEW "We say the Edessa church the flood destroyed is known only from one chronicle line, and that our texts are what we can show." Passage: cic/texts/chronicle-of-edessa_cowper.txt, line 67 ("In the year 624, Conon the bishop laid the foundations of the Church of Edessa; and Sha'ad, the bishop who came after him, built and finished the structure"), line 75 ("there was building and enlargement in the church of Edessa"), line 79 ("Abraham became bishop in Edessa, and he built the house (or church) of the Confessors"), line 101 ("was built the great Beth-ma'amuditho (House of Baptizing) of Edessa"). The old rider made the whole Edessa church known from one line, which these entries contradict.
+
+Finding 6 (non-blocking). Applied in other words. `text`, added after the first sentence: "A later city chronicle does date some of them: the church Bishop Conon founded, and the great house of baptism." The reviewer wrote "Our city chronicle"; "A later" used because the chronicle is a later writer reporting on the community (voiced as later tellers per FULL.md item 5), and "built later" dropped as unneeded. Passages: lines 67 and 101 as above. `tensions` (which repeated `positions[0]`): OLD "the church the flood destroyed at Edessa is told in one chronicle line only, and legend must be sorted from fact" NEW "the flood's church at Edessa is told in one chronicle line, other Edessa buildings only by their dates in that chronicle, and legend must be sorted from fact".
+- `sources`, Chronicle of Edessa locus: now "the archive-derived civic record (the waters destroyed the temple of the church of the Christians; Conon the bishop laid the foundations of the Church of Edessa; the great House of Baptizing of Edessa was built; cic/texts/chronicle-of-edessa_cowper.txt, lines 53, 67 and 101)". Line 53: "And they destroyed the temple of the church of the Christians."
+
+Not acted on (for the lead): Nisibis baptistery on a consultation-only source; `years`.
+No body text. `use_note.status` already provisional.

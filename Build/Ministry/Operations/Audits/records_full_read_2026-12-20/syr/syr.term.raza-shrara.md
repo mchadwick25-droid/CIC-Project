@@ -37,3 +37,12 @@ razas, not definitions.
 ## Not settled
 - The Syriac words raza and shrara occur in no vendored file of this world (searched every edition named by records/syr/source/*.md for raza, shrar and Syriac-script forms; the Parisot Syriac pages are OCR noise). They rest on the unvendored Brock and Murray. The English "mysteries", "types", "symbol" and "Truth" are in the vendored Ephrem. Kept as the world word; for the project lead.
 - `use_note.years` 337-373: standard chronology, left.
+
+## Round 1 review fixes
+
+Finding 1 (blocking), applied as worded. Field `senses.translational`.
+OLD: "The modern word ''symbol'' is the false friend here."
+NEW: "The word ''symbol'' as people use it today is the false friend here."
+Reason: the horizon gate bars "modern" in an emic spoken field; `senses.translational` is a card-page spoken field (engine/m1/spoken_fields.py, term block). The claim is unchanged; only the wording moves off the barred word. FK 3.6, FRE 91.4 for the whole field.
+
+Ruling 3 (Syriac words raza and shrara in no vendored file): policy, left for the project lead. No change.

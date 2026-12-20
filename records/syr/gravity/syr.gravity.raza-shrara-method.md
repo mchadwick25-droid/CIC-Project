@@ -61,7 +61,7 @@ name: Symbolic-Typological Theological Method (raza/shrara) [PRIMARY - C1]
 description: 'Our teachers taught in symbol and type, and Ephrem warned against prying disputation. A raza, a symbol or mystery in Scripture or in nature, was bound to the shrara, the truth it showed. So Ephrem taught theology in sung hymns and in the reading of types. Even when he argued against rivals, he reasoned with types and pictures from nature. This rests above all on Ephrem. Aphrahat''s use of types is real but plainer.'
 manifestations:
 - 'the Pearl hymns: a whole theology read out of one pearl held to the light'
-- 'the same reading turned on rivals: Ephrem says Bardaisan made the names of the months mean what he wished'
+- 'the same reading used to test rivals: Ephrem says Bardaisan bent the names of the months to his will, and that types set by God would run through all the months'
 classification: primary
 use_note:
   means: "Doctrine here is taught in symbol and type, in sung hymns and the reading of types, above all by Ephrem."

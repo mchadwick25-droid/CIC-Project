@@ -37,3 +37,9 @@ The raza method, grounded in the same textual base as the method gravity.
 
 - Dates: `years` (200-373) rests on standard chronology; left as it is.
 - The Doctrine of Addai is legend-tier (its source record says so); it is used only for how the church read Scripture, not as an event.
+
+## Round 1 review fixes
+
+Finding 5 (non-blocking). Applied in other words. `text`, added after "...and the covenant's practice.": "Our founding story named the books to read in the churches, and said to read no others. It had the Law, the Prophets and the Gospel read every day before the people." Passage: cic/texts/addai_doctrine-of-addai.txt, line 79 ("But the Law, and the Prophets, and the Gospel, which ye read every day before the people ... these Books read ye in the churches of Christ, and with these read not any others"). The reviewer's wording ("read these books and no others. But it told the church to read them, together, before the people") was placed later and reworded: "these books" had no referent in the text, "together" is not in the passage, and placing it after the "But it reached us through others" sentence avoids two "But" sentences in a row. Existing locus (lines 65 and 79) already covers it. FK 6.5, FRE 76.9.
+
+No body text. `use_note.status` already provisional.

@@ -28,9 +28,9 @@ relations:
 text: On a certain day a pearl did I take up, my brethren; I saw in it mysteries pertaining to the Kingdom;
   semblances and types of the Majesty; it became a fountain, and I drank out of it mysteries of the Son.
 modern_rendering: >-
-  One day, my brothers, I picked up a pearl. In it I saw the mysteries of the
-  Kingdom - pictures and signs of the Majesty. It became a fountain, and from
-  it I drank the mysteries of the Son.
+  One day, my brothers, I picked up a pearl. In it I saw mysteries of the
+  Kingdom, likenesses and symbols of the Majesty. It became a fountain, and
+  from it I drank mysteries of the Son.
 speaker_or_author: syr.figure.ephrem
 license: verbatim
 modern_lens_note: >-

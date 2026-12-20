@@ -21,7 +21,7 @@ sources:
   locus: 'Hogg''s introduction, section 16 (Rabbula, Bishop of Edessa, d. 435, orders presbyters and deacons to provide and read in all the churches a copy of the Distinct Gospel; Theodoret found more than two hundred copies held in respect in the churches; the harmony could not be suppressed; the Peshitta from the fourth century onwards more and more exclusively used; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 1910-1945)'
   license: public-domain
 - source_id: syr.source.aphrahat-select-demonstrations
-  locus: 'Gwynn''s introduction on Aphrahat''s Scriptures (follows the Peshitto in the Old Testament; New Testament canon apparently that of the Peshitto; sometimes follows the Diatessaron, which circulated largely in the East until far on in the following century, sometimes the separate Gospels; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 13645-13676)'
+  locus: 'Gwynn''s introduction on Aphrahat''s Scriptures (follows the Peshitto rather than the Greek in the Old Testament, but not seldom departs from both; New Testament canon apparently that of the Peshitto; sometimes follows the Diatessaron, which circulated largely in the East until far on in the following century, sometimes the separate Gospels; it cannot be claimed that he always or even usually follows the Peshitto text; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 13645-13676)'
   license: public-domain
 relations:
 - type: associated-with
@@ -31,9 +31,10 @@ relations:
 claim: Bishop Rabbula of Edessa, at the close of our years or just after, was the one who set the harmony aside. By his own act, the
   four separate gospels of the Peshitta took its place.
 held_against:
-- 'Gwynn, introducing Aphrahat, finds that Aphrahat already follows the Peshitto in the Old Testament, that
-  his New Testament canon is apparently that of the Peshitto, and that he cites the separate Gospels as well
-  as the Diatessaron. Hogg writes that the Peshitta came into more and more exclusive use from the fourth
+- 'Gwynn, introducing Aphrahat, finds that Aphrahat follows the Peshitto rather than the Greek in the Old
+  Testament, though not seldom he departs from both, and that his list of New Testament books is apparently
+  that of the Peshitto. In the Gospels he sometimes follows the Diatessaron and sometimes the separate Gospels,
+  and Gwynn says it cannot be claimed that he always or even usually follows the Peshitto text. Hogg writes that the Peshitta came into more and more exclusive use from the fourth
   century onwards. On that reading Rabbula promoted a shift already under way rather than originating it.'
 - 'What the texts give of Rabbula''s own act is his canon, as Hogg quotes it: presbyters and deacons are to
   provide and read a copy of the Distinct Gospel in all the churches. It does not name the Peshitta, and

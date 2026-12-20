@@ -43,3 +43,6 @@ canon_cells includes C-E: "What did your people actually have about Jesus - writ
 - Dates: `use_note.years` from 200 and the tier justification's "c. 200 attested start" and dating of the Doctrine rest on later scholarship, not on a vendored ancient text; left as they are per the addendum.
 - The record carries citation_specificity A with locus "whole text" for its main source; the new entry gives exact lines for the changed sentences only.
 - Footnote 86 in cic/texts/addai_doctrine-of-addai.txt (line 269, Cureton/Phillips) calls the Palut paragraph a later insertion; that is an editor's note and is not voiced.
+
+## Round 1 review fixes
+- No finding names this record; the review passes it. No change in this round.

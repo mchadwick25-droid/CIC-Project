@@ -36,3 +36,11 @@ modern_rendering is a modern-English translation of this record's own text field
 
 ## Not settled
 Dates: use_note.years 372-373 left as it is.
+
+## Round 1 review fixes
+
+Review: syr_full_read_review_round1_part14_2026-12-20.md.
+
+- Finding 1 (modern_lens_note), applied as worded. Added after the Aphrahat sentence: "He is not speaking of this crowd or of Ephrem."
+  Passage: cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Demonstration XVII, sec. 3, lines 27123-27133: "the venerated name of Godhead has been applied also to righteous men ... I have made thee a God unto Pharaoh". The section speaks of Moses and righteous men; it names neither Edessa's citizens nor Ephrem. Nothing else changed.
+- Dates: none to restore; years 372-373 stay (dates rule).

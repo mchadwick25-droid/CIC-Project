@@ -39,7 +39,7 @@ relations:
   target: syr.force.rival-movements
 name: Inherited Symbolic-Typological Disposition (raza/shrara) [1B-1 - initiating/internal]
 kind: initiating
-description: "Much of our theology is done in symbol and song. The raza, the hidden sign, is bound to the shrara, the truth it discloses. Aphrahat in plain prose and Ephrem in song both work this way. It held that the world itself is woven with real connections that a formed eye can perceive."
+description: "Much of our theology is done in symbol and song. The raza, the hidden sign, is bound to the shrara, the truth it discloses. Aphrahat in plain prose and Ephrem in song both work this way. We hold that the world itself is woven with real connections that a formed eye can perceive."
 manifestations:
 - Ephrem's hymns as the native vehicle of doctrine
 - Aphrahat's plainer typology working the same underlying conviction

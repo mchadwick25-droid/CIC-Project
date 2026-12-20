@@ -44,3 +44,10 @@ general theodicy the record does not itself offer.
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+
+Finding 4 (non-blocking), `exchange[1].text`: applied as worded.
+- After "It was presence, and resurrection after." added: "Our teacher also said these things came on us because of our sins, and so that what is written would come true."
+- Passage: cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Dem. XXI.23, lines 27988-27990 ("And also in our days these things happened to us also on account of our sins; but also that what is written might be fulfilled, even as our Redeemer said:—These things are to be.").
+- Locus of syr.source.aphrahat-select-demonstrations extended to name this passage (inside the existing lines 27954-27994).

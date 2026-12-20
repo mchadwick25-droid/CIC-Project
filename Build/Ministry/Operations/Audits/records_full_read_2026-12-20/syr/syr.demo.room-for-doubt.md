@@ -49,3 +49,15 @@ madrasha is labeled where the hymns themselves are the subject: plain meaning fi
 
 ## Not settled
 - syr.dw.doubt (not assigned here) still carries the frame that the record warns only against prying ("What we distrusted was not the struggling believer"); Aphrahat's Dem. I warning against doubt (npnf213 lines 24960-24972) bears on it. For whoever holds that record.
+
+## Round 1 review fixes
+
+Finding 2 (blocking, consistency with syr.dw.doubt): syr.dw.doubt is held by another fixer and was not edited here. Checked that this record is itself true to Aphrahat Dem. I and to Ephrem.
+
+Same fault elsewhere (other reviewer), `exchange[1].text`: applied.
+- OLD: "They did warn against doubt. The same teacher tells how Simon began to sink when he doubted. They also warned against taking God apart like a puzzle to be solved. Even our own poet asked hard questions, hymn after hymn - each a madrasha, our teaching-song."
+- NEW: "He did warn against doubt. He tells how Simon began to sink when he doubted. Our poet warned against prying into God, as if a pearl could be broken to take a piece of it. Even so, our poet asked hard questions, hymn after hymn - each a madrasha, our teaching-song."
+- Why: the warning against doubt is Aphrahat's (the "One of them" of the building image), so "They" became "He". The warning against prying is Ephrem's alone in the vendored texts; I searched Aphrahat in npnf213 (lines 24000-28100) for search, pry, scrutin, investig, dispute and Hallock for scrutin, prying, pry: no warning against scrutinizing God. "Taking God apart like a puzzle" became Ephrem's own image of breaking the pearl to take a part of it.
+- Passages: cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Dem. I, lines 24960-24972 ("when in respect of his faith he doubted, and began to sink ... Doubt ye not, lest ye sink down in the midst of the world, even as Simon when he doubted began to sink"); The Pearl, Hymn I.3, lines 21833-21838 ("Search thou out the sea, but search not out the Lord of the sea! ... Who would linger and be searching on into the depths of the Godhead?"); Hymn IV.1, lines 21990-21992 ("much more doth that prying blind. the faith"); Hymn IV.3, lines 22011-22014 ("if a man would break thee to take a part from thee, thou art like the faith which with the heretics perishes, seeing they have broken it in pieces and spoiled it").
+- Added a `sources` entry for syr.source.ephrem-hymns-on-faith-pearl with these loci.
+- Still open for the holder of syr.dw.doubt: its "only prying scrutiny ... was warned against" frame (finding 2).

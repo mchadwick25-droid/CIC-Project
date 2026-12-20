@@ -41,7 +41,7 @@ modern_lens_note: >-
   The square brackets are Budge's, supplying what the Syriac leaves implicit. "O man, we know that
   thou art God" will stop a modern reader, and should - the Greek recension has "a man of God". Aphrahat
   does say that the name of Godhead was given as an honor to righteous men, as when God made Moses a
-  god to Pharaoh. Read it as a witness
+  god to Pharaoh. He is not speaking of this crowd or of Ephrem. Read it as a witness
   to what the Syriac text on the page actually said rather than to what anyone believed. "Keeper of
   a house for receiving strangers" means running a guest-house or hostel: Ephrem is not
   taking an office, he is undertaking to run a relief operation and be personally accountable for

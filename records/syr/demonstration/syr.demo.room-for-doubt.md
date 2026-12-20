@@ -16,6 +16,7 @@ sources:
   - {source_id: syr.dw.doubt, locus: "text used directly", license: public-domain}
   - {source_id: syr.dw.penitence-prayer, locus: "text used directly", license: public-domain}
   - {source_id: syr.source.aphrahat-select-demonstrations, locus: "Dem. I (Simon, when in respect of his faith he doubted, began to sink; doubt ye not, lest ye sink; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 24960-24972)", license: public-domain}
+  - {source_id: syr.source.ephrem-hymns-on-faith-pearl, locus: "The Pearl, Hymn I.3 (search thou out the sea, but search not out the Lord of the sea; who would be searching on into the depths of the Godhead; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 21830-21838) and Hymn IV.1-3 (that prying blinds the faith; the diver pries not into his pearl; if a man would break thee to take a part from thee, thou art like the faith which the heretics have broken in pieces; lines 21990-22014)", license: public-domain}
   - {source_id: syr.source.aphrahat-demonstrations-hallock, locus: "Dem. VII.3-5 (gangrene comes to the wound of him who is ashamed to show it; the healed returns to the conflict; cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, lines 40-42)", license: public-domain}
 canon_question_id: _fleet.canon.f1-p-01
 exchange:
@@ -29,10 +30,10 @@ exchange:
     anyone to start out complete. One of them
     said faith is like a building: it sits on one foundation stone and goes up
     slowly, piece by piece - prayer, fasting, love, each added over time. A
-    building is not finished in a day, and neither is a believer. They did
-    warn against doubt. The same teacher tells how Simon began to sink when he
-    doubted. They also warned against taking God apart like a puzzle to be
-    solved. Even our own poet asked hard questions, hymn after hymn - each
+    building is not finished in a day, and neither is a believer. He did
+    warn against doubt. He tells how Simon began to sink when he doubted.
+    Our poet warned against prying into God, as if a pearl could be broken
+    to take a piece of it. Even so, our poet asked hard questions, hymn after hymn - each
     a madrasha, our teaching-song. And a debater once threw a hard one at
     our teacher: if your faith were real, wouldn't your prayers have stopped
     the killing? He did not dodge it, and he did not pretend it was easy. So we

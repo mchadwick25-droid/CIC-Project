@@ -31,3 +31,7 @@ transmission-level force (3B-2), not a mid-window dynamic.
 ## Not settled
 - The source entry syr.source.aphrahat-select-demonstrations ("Gospel citations passim") now carries no sentence of this record; left in place for the project lead to keep or drop.
 - citation_specificity A / verified-direct: the kept sentences now have exact loci; nothing kept lacks a passage.
+
+## Round 1 review fixes
+
+Review: syr_full_read_review_round1_part4_2026-12-20.md. No finding and no date to restore for this record; the rulings on it (unused source entries, citation marks, dates, gedsh) are policy for the project lead. No change.

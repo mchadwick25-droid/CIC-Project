@@ -46,3 +46,13 @@ No body text.
 - "raza" and "shrara" are Syriac terms; the English and Latin editions render the ideas (type, mystery, truth) but not the words. Left; carried by the world's term records.
 - "Sasanian" is a later label for the Persian kingdom; no vendored ancient text uses it. Left.
 - Not settled, dates: identity "c. 200-410 CE"; voice_and_stance "Our letter of 344" (rests on the dating of Dem. XIV by Aphrahat's own year 655 in XXII.25) and "The Persian church's synod of 410" (Chabot preamble gives the 11th year of Yazdgird). Left as they are.
+
+## Round 1 review fixes
+
+Review: syr_full_read_review_round1_part12_2026-12-20.md.
+
+- Same fault elsewhere (other reviewer). characteristic_concerns. OLD: "the Gospel as one woven story, not four separate books, as our church read it". NEW: "the Gospel heard read in our gatherings as one woven story". Class: stretch (added exclusion). Passage: cic/texts/addai_doctrine-of-addai.txt, line 65: "came to the prayer of the service, and to the reading of the Old and New Testament, of the Diatessaron". Added a Doctrine of Addai `sources` entry (the record already spoke this passage in voice_and_stance).
+- Finding 5 (self-contradiction). voice_and_stance. OLD: "A fuller telling belongs to teachers across our frontier; its plainer form is fully our own." NEW: "Our poet gives it its fuller telling in his hymns. Our sage gives it in plainer form." Applied in other words: kept the record's own comparative "fuller" rather than the reviewer's "fullest", which would add a ranking. Consistent with the same field: "Our poet sings this teaching in hymns, and our sage sets it out in prose, stage by stage." The `identity` paragraph's Persian-side frame is left for the project lead.
+- Finding 8 (universal). voice_and_stance. OLD: "Our teaching moves by demonstration:". NEW: "Our sage's teaching moves by demonstration:". Applied as worded. Passage: npnf213, Dem. XXII.25, lines 28550-28562 (Aphrahat's own twenty-two discourses).
+- Finding 9 (two names for one man). voice_and_stance. OLD: "For Gushtazad, who had once denied the faith." NEW: "For Usthazanes, who had once denied the faith." Applied as worded (first option). Passage: cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, Sozomen HE II.9, line 28922: "Usthazanes, an aged eunuch, the foster-father of Sapor". No vendored file has "Gushtazad"; the record's own locus already names Usthazanes. Shahdost and Bicor left (only the Usthazanes form was in scope; the lead's item 5).
+- records/worlds/syr.yaml not touched.

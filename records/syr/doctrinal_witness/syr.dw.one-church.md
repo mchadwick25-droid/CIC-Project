@@ -36,7 +36,7 @@ text: >-
   Our streets held rival communities who all invoked Christ. Marcion's people had their
   smaller Bible and their stranger God. Bardaisan's circle had their songs.
   Later came the teaching of Mani and its preachers. The church handled them not with councils or
-  force, in these years, but by keeping the line clear. We set the Church apart from their teachings. Their teaching we answered by name in prose. Later tellers say our poet also met their songs with songs of his own.
+  force, in these years, but by keeping the line clear. We set the Church apart from their teachings. Their teaching we answered by name in prose. Later tellers say our poet also met the songs of Bardaisan's son with songs of his own.
   And we held to the wholeness we had received: one God, the whole of
   Scripture, the body's resurrection. What we would have wanted said of us is
   the line our own era kept: wherever they are, Christians are all called
@@ -45,7 +45,7 @@ text: >-
 positions:
 - rival Christ-invoking communities were near neighbors, not distant abstractions
 - the church's response in our years was refutation and boundary, not coercion
-- its self-understanding was one people under one name, across every border it knew
+- we were one people with one name, across every border we knew
 tensions:
 - the 'one name' line is preserved in the rival's own dialogue - the record's ironies run deep, and the
   attribution stays honest

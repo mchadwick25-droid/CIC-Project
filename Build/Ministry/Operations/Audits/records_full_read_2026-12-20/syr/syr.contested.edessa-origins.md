@@ -39,3 +39,12 @@ clearest worked example of legend-vs-record honesty.
 - Dates: "early fourth century" (Eusebius), "c. 200", "the 201 flood" (Cowper's note gives A.D. 202 for year 513), "160-170" (from Pratten's notice): left as they are.
 - The `claim` field fails the readability floor at base (unchanged; not mine to rewrite).
 - syr.source.segal-edessa (unvendored) is still listed as a source; no sentence now rests on it alone.
+
+## Round 1 review fixes
+
+Finding 2 (blocking), applied as worded. Field `held_against[3]`.
+OLD: "Pratten grants that it came early, but says of the date: 'How early, is not so certain.'"
+NEW: "Pratten says 'How early, is not so certain,' but he holds that it had many converts there early in the second century"
+Passage: cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml, lines 60919-60923: "How early, is not so certain.  But the evidence furnished by the later portions of these Documents, which there is nothing to contradict and much to confirm, proves that early in the second century Christianity had already made many converts there." The first sentence of the line (no early writing tells the route) is unchanged.
+Locus: the syr.source.ancient-syriac-documents locus now runs to line 60923 and names the second-century converts.
+Dates: none restored.

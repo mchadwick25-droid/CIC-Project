@@ -66,3 +66,13 @@ lexicon register bar.
 ## Not settled
 - The Book of the Laws is the dialogue of Bardaisan's pupils, a voice this world treats as contested (syr.contested.bardaisan-nicene-floor). The turn marks it as "told by the pupils of Bardaisan". Whether the lead wants that text voiced on a pastoral question is for the lead.
 - "unfaithful" renders "when they commit impurity" in the Book of the Laws; the passage speaks of wives or sisters.
+
+## Round 1 review fixes
+
+Finding 3 (non-blocking) with ruling 6, and the task's "same fault elsewhere" item, `exchange[1].text`: applied in other words.
+- OLD: "A dialogue from Edessa, told by the pupils of Bardaisan, says our brethren there did not kill a wife who was unfaithful."
+- NEW: "A dialogue from Edessa, told by the pupils of Bardaisan, says the Christians there did not kill a wife who fell into impurity."
+- Passage: cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml, Book of the Laws of Countries, lines 68982-68984 ("nor do those who are in Edessa kill their wives or their sisters when they commit impurity, but they withdraw from them, and give them over to the judgment of God").
+- Why: records/syr/source/syr.source.bardaisan-book-of-laws.md treats the dialogue as a named comparandum, never this world's own voice, so "our brethren" is dropped; the reply now credits the dialogue of Bardaisan's school. The reviewer's "written down by Bardaisan's pupils" was not used: the turn's existing "told by the pupils of Bardaisan" already stood and was passed. "fell into impurity" follows ruling 6 ("unfaithful" narrowed "commit impurity").
+- `confidence.divergence_note` not touched (divergence_note is not mine to change; it already says "commits impurity").
+- Left for the project lead: whether a comparandum text should answer a pastoral question at all (ruling 7).

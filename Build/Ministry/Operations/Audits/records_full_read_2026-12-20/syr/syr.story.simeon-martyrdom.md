@@ -25,3 +25,7 @@ No body text.
 ## Not settled
 - Dates: `use_note.years` 341-344 (code field) rests on modern chronology; the editor's note in npnf202 gives A.D. 343. Left.
 - `narrative_tier_justification` (not spoken) speaks of Syriac Martyrdom redactions and modern scholarship that no vendored text carries.
+
+## Round 1 review fixes
+
+Review result: pass; no finding for this record. Items 1-2 (code-field years 341-344; unspoken tier justification) left for the project lead. No change made.

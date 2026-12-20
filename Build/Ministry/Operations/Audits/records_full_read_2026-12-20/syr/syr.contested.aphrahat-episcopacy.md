@@ -36,3 +36,19 @@ way.
 ## Not settled
 - Dates: `use_note.years` 336-345 and "1364" rest on the edition; left.
 - Gwynn's introduction sits in div iii.iii.iii, outside the div (iii.ix) that syr.source.aphrahat-select-demonstrations names; the record already relied on "the edition's introduction". The project lead may want a source record for Gwynn's introductions in NPNF 13.
+
+## Round 1 review fixes
+
+Finding 1 (blocking, false limit), applied as worded except one phrase. Field `held_against[2]`.
+OLD: "the only text that names his see is a heading in a manuscript dated 1364, calling him 'Bishop of Mar Mathai'. It is very late. Gwynn, who accepts it, can only guess that it came from a collection made by Bar Hebraeus"
+NEW: "only a heading in a manuscript dated 1364 gives him a see of his own, calling him 'Bishop of Mar Mathai'. It is very late. Gwynn accepts it and guesses that it came from a collection made by Bar Hebraeus. Earlier, the Armenian translator and Gennadius made the author Jacob, bishop of Nisibis; Gwynn holds that they mixed him up with that more famous namesake"
+Passage: cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 13151-13155 (Gwynn's introduction): "Misled by it, the Armenian translator, and Gennadius in his biographical work, fell into the error of identifying the Jacob who wrote the Demonstrations with a namesake, the earlier and more conspicuous Jacob of Nisibis". Confirmed in Gennadius himself, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 42120-42134: "James, surnamed the Wise, was bishop of Nisibis ... All his writings are contained in twenty-six books". The reviewer's "only by mixing him up" voiced Gwynn's judgment as fact; I name it as Gwynn's ("Gwynn holds"). The sentence rests on Gwynn's passage under the record's own source; Gennadius (npnf203 div v.iv) has no syr source record, so it is not cited directly.
+1b (part of finding 1): "can only guess" became "guesses". Passage: lines 13392-13405 (note 341): "its scribe was probably well informed in this matter ... It may be conjectured that this ms. ... may have obtained this passage of Aphrahat, and the heading which assigns his see, from some collection made by Gregory".
+Locus: the source locus now adds lines 13148-13156 and names both passages.
+
+Finding 5 (non-blocking), applied as worded. Field `use_note.means`.
+OLD: "resting on an inference from Demonstration 14's synodal circular, and"
+NEW: "resting on an inference from Demonstration 14's synodal letter and on a very late heading, and"
+Passage: lines 13388-13391: "evidence confirmed by, and in its turn confirming, the statement of the fourteenth-century scribe who makes him Bishop of the second see of the East."
+
+Dates: none restored (review lists none). "1364" left as is.

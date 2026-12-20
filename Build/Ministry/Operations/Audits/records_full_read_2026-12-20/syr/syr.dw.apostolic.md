@@ -26,3 +26,8 @@ No body text.
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+
+- Finding 5 (blocking, misattribution): applied as worded in `text`, adjusted in `positions` and `means`. `text` OLD "What our other writings show is practice older than proof. When they begin, the practices are already there: assembly on the first day, fasting, and the covenant already established enough to need correcting." NEW "The other writings of our time show practice older than proof. A dialogue from Bardaisan's school already speaks of Christians who gather on the first day and fast on the days of the readings. Our sage's letters show the covenant already set enough to need correcting." `text` last sentence OLD "Our writings show it only from the point where they begin." NEW "The writings of our time show it only from the point where they begin." `positions[1]` "when our writings begin" to "when the writings of our time begin"; `positions[2]` "our writings show" to "the writings of our time show"; `use_note.means` "shown in our other writings" to "shown in the other writings of our time". Passages: cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml, Book of the Laws of Divers Countries, lines 68966-68975, "On one day, the first of the week, we assemble ourselves together, and on the days of the readings ... we abstain from taking sustenance"; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Dem VI, lines 25834-25848 (counsel to "my beloved solitaries ... and to the virgins"). Loci made exact: Book of the Laws entry (lines 68966-68975); Aphrahat VI entry (lines 25834-25848).
+- This record was unchanged by the pass; it has no body text, so nothing was cut. use_note.status was already provisional.

@@ -30,7 +30,7 @@ sources:
   locus: the entry on Isaac (the synod of 410, held with Marutha present); vol. III, entries 13-14 (the bishops set no head over themselves, since all they had set up were killed; after Julian's death Shapur ordered the churches restored and the bishops chose Tamuza; cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt, lines 2485-2489 and 2577-2588)
   license: public-domain
 - source_id: syr.source.theodoret-historia-ecclesiastica
-  locus: I.7 (James, bishop of Nisibis, named among the bishops gathered at the council of Nicaea; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 6244-6253 and 6269-6270)
+  locus: I.6 (James, bishop of Nisibis, named among the bishops gathered at the council of Nicaea; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 6244-6253 and 6269-6270)
   license: public-domain
 - source_id: syr.source.synodicon-orientale-chabot
   locus: Synod of Isaac, 410, preamble and Canon XXI (in the eleventh year of King Yazdgird, after peace was restored to the churches; trouble where bishops each seize authority; the seat of Seleucia and Ctesiphon first, its bishop head of all the bishops; cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 16153-16172, 17637-17656 and 17716-17720)
@@ -63,10 +63,10 @@ text: >-
   In practice, disputed belief was met with teaching, with
   answers in writing, and with our own boundary - not with a standing court.
 positions:
-- 'episcopal authority was real: local bishops, occasional synods, one bishop at Nicaea'
+- 'our bishops had real power: local bishops, synods at times, and one bishop at Nicaea'
 - the sage said he wrote by the mind of the whole Church, and he wrote the letter of 344 in an assembly's name
 - no settled way of deciding disputes stood over the whole church; in 410 a synod set one seat first
-- refutation and communal boundary, not trial, were how false teaching was actually met
+- we met false teaching by answering it and drawing the line, not by trial
 tensions:
 - the sage never names his own office; we know the first shape of our bishops in Persia mostly from later tellers - both stay open
 - '''how do we know how that worked'' - thinly: we have teaching and letters, not

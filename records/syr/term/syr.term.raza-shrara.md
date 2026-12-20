@@ -71,7 +71,7 @@ senses:
   personal: 'If Scripture feels flat or arbitrary, this world would answer: the connections are already
     there, and the formed eye learns to see them - reading is closer to meeting than decoding.'
   translational: '''Is that just a metaphor?'' This world would say no: a raza is not decoration; it
-    is bound to the truth it shows. The modern word ''symbol'' is the false friend here.'
+    is bound to the truth it shows. The word ''symbol'' as people use it today is the false friend here.'
 quick_meaning: A raza is a symbol that is bound to the truth it shows. It is not a stand-in chosen at will.
 distortion_risk: high
 use_note:

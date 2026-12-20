@@ -26,3 +26,6 @@ No body text.
 ## Not settled
 - dates: description "a sore point in 344" rests on Aphrahat's own year 655 of the Greeks, converted to 344 by the editor (Parisot preface, lines 814-817; NPNF note at Dem. XXII.25). Description and use_note "In 410" rest on the Synodicon's dating of the Synod of Isaac. Left as they are under the dates rule.
 - The first source entry's locus ("X (Of Pastors); the synodal letter tradition around Demonstration 14") is vague; no kept sentence depends on Demonstration X.
+
+## Round 1 review fixes
+- No finding or faulty-sentence ruling names this record; the reviewer passed it. Nothing changed.

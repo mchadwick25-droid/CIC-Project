@@ -33,3 +33,9 @@ The text is at the approved register level: short sentences, everyday words; eve
 
 ## Not settled
 - tensions[0] uses the word "modern" ("an unconditioned modern acceptance"); unchanged, and the gates passed, but the horizon rule may apply to it.
+
+## Round 1 review fixes
+
+- Finding 10 (non-blocking): applied as worded. `positions[1]` OLD "God does not reject the penitent - concealment, not sin, is what blocks healing" NEW "God does not reject the penitent; hiding the wound, not the wound itself, is what lets it fester". Passage: cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, VII.3, line 40, "For gangrene comes to the wound of him who is ashamed to show it"; VII.6, line 43, "the healing of him who has been smitten a second time will be difficult" (so concealment is not the one cause).
+- Ruling on `tensions` "modern": not spoken; left for the lead.
+- Gate readability (m1_world): `positions[2]` OLD "the sinful woman's welcome is the community's own picture of how he receives the unworthy" NEW "the sinful woman's welcome is our own picture of how he takes in the unworthy". Same claim.

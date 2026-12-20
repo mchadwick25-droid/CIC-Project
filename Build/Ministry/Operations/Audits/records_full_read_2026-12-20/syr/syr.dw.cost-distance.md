@@ -41,3 +41,13 @@ No body text.
 
 - The Aphrahat VI.4 source entry (counsel to the solitaries) now carries no sentence of `text`; it may have been meant for the `not_for` line on where the covenant lived. Left in place.
 - Dates: the record's `years` span (200-410) rests on standard chronology; left as it is.
+
+## Round 1 review fixes
+
+Finding 3 (non-blocking). Applied in other words. `text`: OLD "We sang the same songs and wrote letters to one another." NEW "Syrians sang our poet's songs. Our sage answered a friend's letter by writing his teaching." Passages: Sozomen III.16, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 32101-32102 ("From that period the Syrians sang the odes of Ephraim"); Aphrahat Dem I.1, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 24590-24596 ("I have received thy letter, my beloved ... I will write to thee"). The reviewer's "letters to a brother" was not used: Dem I.1 says "my beloved", not "brother", and it is one letter answered. Both sentences now claim nothing about crossing the two empires. Existing loci already cover both passages.
+
+Finding 4 (non-blocking). Applied as worded. `text`: OLD "Our city remembers its own martyrs too" NEW "Edessa remembers its own martyrs too". Passage: cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml, lines 64834-64836 ("in the days of Cona, bishop of Edessa, Licinius made a persecution against the Church").
+
+Gate fix: `positions[1]` failed readability (FK 10.7, FRE 39.6). OLD "shared practice and shared texts held a scattered people together across borders" NEW "shared practice and shared texts held our people together across borders" (under 12 words; same claim; `text` keeps "spread across two empires").
+
+Ruling (Aphrahat VI.4 entry): no change needed, per the reviewer. No body text. `use_note.status` already provisional.

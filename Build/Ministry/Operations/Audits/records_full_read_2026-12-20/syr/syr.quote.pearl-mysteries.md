@@ -34,3 +34,13 @@ modern_rendering is a modern-English translation of this record's own text field
 ## 6. Not settled
 
 Dates: `years` 340-373 standard chronology, left as it is.
+
+## Round 1 review fixes
+
+Review: syr_full_read_review_round1_part13_2026-12-20.md.
+
+- Finding 4 (modern_rendering), applied as worded (the shared wording of syr.quote.a-pearl-upon-the-palm).
+  OLD: "One day, my brothers, I picked up a pearl. In it I saw the mysteries of the Kingdom - pictures and signs of the Majesty. It became a fountain, and from it I drank the mysteries of the Son."
+  NEW: "One day, my brothers, I picked up a pearl. In it I saw mysteries of the Kingdom, likenesses and symbols of the Majesty. It became a fountain, and from it I drank mysteries of the Son."
+  Passage: cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 21794-21797, The Pearl, Hymn I.1: "I saw in it mysteries pertaining to the Kingdom; semblances and types of the Majesty; it became a fountain, and I drank out of it mysteries of the Son." The edition has no article before "mysteries" in either place; the added "the" and the dash are gone. Nothing added or dropped. Status was already provisional.
+- Dates: none to restore (review says none).

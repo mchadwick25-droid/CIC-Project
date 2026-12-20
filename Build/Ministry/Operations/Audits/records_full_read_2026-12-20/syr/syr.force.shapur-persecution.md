@@ -27,3 +27,9 @@ No body text.
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+
+Review: syr_full_read_review_round1_part4_2026-12-20.md (second read of this unchanged record). Dates to restore: none. Body: the record had no body text, so nothing was cut.
+
+- Finding 8, manifestations[1]. OLD: "the martyred bishops later tellers name, Shahdost, Barba'shmin, Milles and others, and a chorepiscopus who died with about two hundred and fifty of his clergy". NEW: "the martyred bishops later tellers name, Shahdost, Barba'shmin, Milles and others, and a chorepiscopus, Mareabdes, and about two hundred and fifty clergy who died with bishop Dausas". Applied as worded (the "his" in Sozomen may be Dausas's). Passage: Sozomen II.13, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 29149-29158: "Isaac, and Dausas. The latter had been made prisoner by the Persians ... He died about this time in defense of the dogma; and Mareabdes, a chorepiscopus, and about two hundred and fifty of his clergy, who had also been captured by the Persians, suffered with him." The second Sozomen locus was reworded to match (no longer reads the clergy as Mareabdes's). The manifestation scores above grade 10 as before (names and a list); the regate and m1 readability checks pass.

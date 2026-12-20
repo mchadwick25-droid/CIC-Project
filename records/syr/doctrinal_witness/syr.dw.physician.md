@@ -37,8 +37,8 @@ text: >-
   of him, sung in our hymns and taught in our letters.
 positions:
 - Jesus is the Physician; wounds are the reason for his coming, not an obstacle to it
-- God does not reject the penitent - concealment, not sin, is what blocks healing
-- the sinful woman's welcome is the community's own picture of how he receives the unworthy
+- God does not reject the penitent; hiding the wound, not the wound itself, is what lets it fester
+- the sinful woman's welcome is our own picture of how he takes in the unworthy
 tensions:
 - the world's welcome runs through repentance - it will not be flattened into an unconditioned modern
   acceptance, nor hardened into a test

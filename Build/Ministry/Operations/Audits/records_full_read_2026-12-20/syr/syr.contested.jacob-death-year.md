@@ -40,3 +40,15 @@ hedge.
 - The vendored editors (Gwynn, and Valesius as Jackson reports him) treat 338 as settled ("It is certain ..."). The record's Contested standing now rests on Theodoret alone against the Chronicle of Edessa and Ephrem. The project lead may wish to revisit `formation_confidence: Contested`; I did not change it.
 - Gwynn's introduction sits in div iii.iii.ii, outside the div (iii.iv) that syr.source.ephrem-nisibene-hymns names.
 - The `claim` field fails the readability floor at base (unchanged).
+
+## Round 1 review fixes
+
+Finding 3 (blocking), applied in slightly other words. Field `held_against[2]`, last clause.
+OLD: "Gwynn, and the charge reported by Theodoret's own editor, hold that he confused the sieges"
+NEW: "Gwynn holds that he confused that siege with Jacob's siege of 338. Theodoret's own editor reports the view that Volagesus, not Jacob, was bishop in 350"
+Passages: cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 11989-11994: "The siege in which St. Jacob was within the city took place in the year 338, and he died the same year.  The attempt of Sapor to employ the intercepted waters of the Mygdonius ... belongs to a later siege, the third, of the year 350"; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 4027-4035 (note 127): "(e) the siege of Nisibis in 350 confounded with that of 359 ... According to Valerius Volagesus, and not Jacobus, was bishop of Nisibis in 350." The reviewer wrote "Valesius's view"; the vendored note spells the name "Valerius", so I name no one rather than correct the editor.
+Field `concedes` (finding 3 and finding 7 together), applied as worded.
+OLD: "Theodoret's story against the Chronicle of Edessa and Ephrem's hymns - and the later editors of both volumes side with 338."
+NEW: "Theodoret's story against the Chronicle of Edessa and Ephrem's hymns as Gwynn reads them - and Gwynn, the editor of Ephrem's volume, sides with 338."
+Passages: npnf213 lines 11989-11991 (Gwynn: 338); npnf203 note 127 gives no year for Jacob's death and does not name 338; Gwynn's naming of the three bishops, npnf213 lines 12095-12098 (note 285).
+Dates: none restored.

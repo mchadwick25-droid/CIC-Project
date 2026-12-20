@@ -14,7 +14,7 @@ Loci added for Bar Hebraeus, Socrates VII.8 and the Synodicon.
 Nothing in the spoken fields was left unchanged. The existing Aphrahat locus (Dem. X) was left as it is.
 
 ## Held claims
-None. The covenant and teacher strands of the old manifestation were not restated; no vendored text says how the 410 synod bore on them.
+None. The covenant and teacher strands of the old manifestation were not restated. (Corrected in round 1: the 410 canons do touch the covenant order. Chabot's notes read "Litt. : «le fils de l'alliance»" at synodicon line 17049 and "Aux : fils de l'alliance" at line 17109, for the "sanctifiés" of the canon at lines 17088-17090. The old manifestation was still a false limit, so no supported claim was lost.)
 
 ## Confidence
 None.
@@ -31,3 +31,12 @@ gravity.
 ## Not settled
 - The `name` field, which I may not change, still says "the Ambiguity Resolved Only From Without". The description now says the order came "with help from outside", which the Synodicon supports; "only" is not supported. For the project lead.
 - Dates: "410" rests on Chabot's dating. Left under the dates rule.
+
+## Round 1 review fixes
+Review: Build/Ministry/Operations/Audits/syr_full_read_review_round1_part3_2026-12-20.md
+
+- Finding 1 (blocking), applied in other words. description, OLD: "After the persecution killed our heads, the bishops for a while set no head over themselves." NEW: "They also say the persecution killed our heads. After that, for a while, the bishops set no head over themselves." The reviewer's single sentence scored FK 10.5 / FRE 55.4 on its own, so it was split; the attribution to later tellers is the same. Passage: Bar Hebraeus, Chronicon Ecclesiasticum vol. III, entry 13, cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt, lines 2485-2489: "Tum episcopi caput sibi constituere praetermiserunt, eo quod illi quos adhuc constituerant omnes occisi fuissent." Now voiced as later tellers, in step with syr.force.authority-ambiguity-condition.
+- Finding 3 (non-blocking), applied as worded. description, OLD: "Rank among our bishops stayed unsettled through our years." NEW: "Rank among our bishops was long unsettled." Loci added to the synodicon source entry: Synod of Isaac preface, cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 16405-16408 ("afin que, par leur venue et leur réunion, les disputes cessassent, les schismes et les divisions n'existassent plus"), and Canon XXI, lines 17639-17656 ("Le trouble et la confusion règnent dans certains pays ... chacun d'eux s'applique à ravir l'autorité à son profit"; the words "ravir l'autorité" stand at line 17655, so the range runs to 17656, not 17652).
+- Finding 9 (non-blocking), applied. The "Held claims" line above is corrected (Chabot's notes at lines 17049 and 17109, canon at lines 17088-17090). Notes only; nothing spoken changed for it.
+- "Resolved Only From Without" in `name`: left for the project lead. "410": dates rule, left.
+- Whole description after edit: FK 6.0, FRE 71.1. Gates: records syr PASS, regate PASS, m1_world horizon/narratability/quote-verbatim/readability name no line for this record. Front matter parses.

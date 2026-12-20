@@ -45,3 +45,16 @@ to his turning from Greek instruction to the "barbaric writings".
 
 ## Not settled
 Dates: use_note.years 160-180 left as it is.
+
+## Round 1 review fixes
+
+Review: syr_full_read_review_round1_part14_2026-12-20.md.
+
+- Finding 2 (modern_lens_note), applied as worded.
+  OLD: "Later editors place it in Mesopotamia, between the Euphrates and the Tigris."
+  NEW: "A later teller, Epiphanius, says he came from Mesopotamia. A later editor places him by the Euphrates and the Tigris."
+  Passages: cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 5545-5546 (ANF editor's preface): "In Tatian, another Assyrian follows the Star of Bethlehem, from Euphrates and the Tigris." Lines 5631-5634 (translator's Introductory Notice): "know nothing very definite either as to the time or place of his birth. Epiphanius (Hær., xlvi.) declares that he was a native of Mesopotamia". The translator reports Epiphanius and does not place Tatian himself.
+- Locus of the same sources entry corrected to match.
+  OLD: "the ANF editors' notes placing him by the Euphrates and Tigris and in Mesopotamia (lines 5545-5546 and 5633-5635)"
+  NEW: "the ANF editor's note placing him by the Euphrates and Tigris (lines 5545-5546); the translator's note that Epiphanius calls him a native of Mesopotamia (lines 5631-5634)"
+- Dates: none to restore; years 160-180 stay (dates rule).

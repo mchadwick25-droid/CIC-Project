@@ -38,3 +38,7 @@ The 'sure thing' chain is verbatim in Dem XVII.2. The world's idiom is reported,
 
 - `positions[2]` fails the readability gate (FK 11.8, FRE 35.5) at the base already; unchanged, so left.
 - Dates: `years` (325-373) rests on standard chronology.
+
+## Round 1 review fixes
+
+No finding on this record in review part 2 (second read: every sentence holds, or all changes hold). No change.

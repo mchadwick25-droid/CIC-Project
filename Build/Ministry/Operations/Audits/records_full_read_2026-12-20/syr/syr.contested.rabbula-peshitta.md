@@ -35,3 +35,13 @@ records). Leaving it cell-less is correct, not a gap.
 ## Not settled
 - Dates: `concedes` "two-century normative run" and "early fifth century" rest on the standard chronology and Hogg's "d. 435"; left as they are.
 - The etic fields remain above grade 10, as before.
+
+## Round 1 review fixes
+
+Finding 1 (blocking), `held_against[0]`: applied in other words.
+- OLD: "Gwynn, introducing Aphrahat, finds that Aphrahat already follows the Peshitto in the Old Testament, that his New Testament canon is apparently that of the Peshitto, and that he cites the separate Gospels as well as the Diatessaron."
+- NEW: "Gwynn, introducing Aphrahat, finds that Aphrahat follows the Peshitto rather than the Greek in the Old Testament, though not seldom he departs from both, and that his list of New Testament books is apparently that of the Peshitto. In the Gospels he sometimes follows the Diatessaron and sometimes the separate Gospels, and Gwynn says it cannot be claimed that he always or even usually follows the Peshitto text."
+- The Hogg sentence and the closing sentence ("On that reading Rabbula promoted a shift already under way rather than originating it.") are unchanged.
+- Passage: cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Gwynn's introduction, lines 13650-13651 ("He follows the Peshitto rather than the Greek, but not seldom departs from both"), 13653-13654 ("His New Testament Canon is apparently that of the Peshitto"), 13665-13671 ("he seems sometimes to follow the Diatessaron ... Sometimes, however, his references seem to be to the separate Gospels as commonly read. It cannot be claimed for the Peshitto that he always or even usually follows its text").
+- Why other words: the reviewer's "he does not usually follow the Peshitto text" is a little stronger than Gwynn's "It cannot be claimed ... that he always or even usually follows its text"; Gwynn's own measure is kept. The canon point is kept but named as a list of books, so it no longer reads as the Gospel text.
+- Locus of syr.source.aphrahat-select-demonstrations updated to carry "not seldom departs from both" and "cannot be claimed that he always or even usually follows the Peshitto text".

@@ -34,3 +34,7 @@ No body text.
 ## Not settled
 
 - Dates: "Our sage's letter of 344" (text, positions) rests on Aphrahat's own dating at the end of Demonstration XXII (npnf213 file, lines 28556-28561, "the six hundred and fifty-fifth year") and Parisot's preface; left as it is.
+
+## Round 1 review fixes
+
+No finding on this record in review part 2 (second read: every sentence holds, or all changes hold). No change.

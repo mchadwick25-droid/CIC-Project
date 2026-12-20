@@ -40,12 +40,12 @@ retrieval:
   retrieve_when: []
 text: >-
   Belonging could cost everything on the Persian side of our world. Later tellers say our bishop was charged with being a friend of Rome's Caesar. They tell how we were then taxed, then hunted. Priests and teachers were sought out most. Monks and holy virgins died too. Bishops died
-  among the first. On the Roman side the cost was lighter, though it was real. Our sage writes that in Diocletian's days the churches of our brothers in the West were torn down. Our city remembers its own martyrs too, like Habib the deacon in the days of Licinius. Carrying the name marked you out in a city of many religions. Rival teachers were at the door. And we knew distance. Our people were spread across two
+  among the first. On the Roman side the cost was lighter, though it was real. Our sage writes that in Diocletian's days the churches of our brothers in the West were torn down. Edessa remembers its own martyrs too, like Habib the deacon in the days of Licinius. Carrying the name marked you out in a city of many religions. Rival teachers were at the door. And we knew distance. Our people were spread across two
   empires, and what held them together was a
-  shared name and shared practice. We kept the same first-day assembly and the same fasts. We sang the same songs and wrote letters to one another. A believer arriving anywhere among us found the one name already there.
+  shared name and shared practice. We kept the same first-day assembly and the same fasts. Syrians sang our poet's songs. Our sage answered a friend's letter by writing his teaching. A believer arriving anywhere among us found the one name already there.
 positions:
 - the cost was real and uneven - many lives on the Persian side, and a lighter cost on the Roman side that still had its martyrs
-- shared practice and shared texts held a scattered people together across borders
+- shared practice and shared texts held our people together across borders
 tensions:
 - the inward cost to ordinary members is thinly told. What we hold is the leaders' and the martyrs'
   price, and we name the difference
