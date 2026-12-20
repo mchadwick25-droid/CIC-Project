@@ -292,7 +292,8 @@ def test_a_counted_number_or_a_reference_is_not_a_year(text):
 
 def test_alx_offers_the_bee_teacher_as_unnamed_by_clement_and_named_by_eusebius():
     means = load_world_records("alx")["alx.quote.clement-bee"]["use_note"]["means"]
-    assert "whom he does not name here and Eusebius names as Pantaenus" in means
+    assert "but not by name" in means
+    assert "Eusebius thinks it was Pantaenus" in means
 
 
 def test_desert_apophthegma_guard_carries_no_modern_word_the_voice_can_echo():
