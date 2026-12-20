@@ -40,3 +40,9 @@ not a final version.
 
 ## Not settled
 - Not settled: dates. use_note.years 180 to 373 left as it is.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part5_2026-12-20.md. Dates to restore: none listed.
+
+- Finding 3, senses.evidential. Old: "Athanasius says such a fast prepares the saints and lifts them above the earth." New: "Athanasius says that a fast kept with the soul as well as the body prepares the saints and lifts them above the earth." Applied as worded. Passage: Festal Letter I.5, cic/texts/npnf204_athanasius-select-works-letters.xml, lines 64696-64697: "It is required that not only with the body should we fast, but with the soul"; lines 64717-64719: "For not only does such a fast as this obtain pardon for souls, but being kept holy, it prepares the saints, and raises them above the earth." The existing locus (Letter I.4-7, lines 64661-64752) already covers it.

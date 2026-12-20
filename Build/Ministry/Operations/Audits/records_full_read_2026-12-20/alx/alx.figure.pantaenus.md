@@ -35,3 +35,11 @@ reported tradition, not verified event.
 
 ## Not settled
 - Dates: `died` "before c. 215" and `floruit` "c. 180-200" and "(193-217)" rest on succession inference and standard chronology. Left under the dates rule.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part9_2026-12-20.md.
+
+- Finding 2 (non-blocking, over-shrink), `bridge_line` sentence 2. Applied as worded. Old: "He had been trained among the Stoic philosophers." New: "Jerome calls him a philosopher of the Stoic school." Passage: Jerome, On Illustrious Men 36 (div v.iii.xxxviii, chapter headed "Pantaenus the philosopher"), cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, line 40208: "a philosopher of the stoic school". The words before "a philosopher" on that line are the editor's endnote (dates "about 179 ... about 216") and are not used. No conversion claim is restored. Whole line scores FK 6.0, FRE 70.6. The Jerome `sources` locus now names the passage and full path with the line.
+- Rulings on `died`/`floruit` years: dates rule; unchanged.
+- Dates restored: none listed for this record.

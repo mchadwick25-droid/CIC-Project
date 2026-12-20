@@ -28,7 +28,7 @@ sources:
   locus: "(whole)"
   license: public-domain
 - source_id: alx.source.socrates-historia-ecclesiastica
-  locus: IV.25 (Didymus praised for his learning and as a bulwark of the faith, with no word of a school; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 13797-13850)
+  locus: IV.23 (Socrates quotes Evagrius's The Gnostic naming the great and enlightened teacher Didymus; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 13636-13672); IV.25 (Didymus praised for his learning and as a bulwark of the faith, with no word of a school; lines 13797-13850)
   license: public-domain
 - source_id: alx.source.palladius-lausiac-history
   locus: "IV (Didymus the blind author, who interpreted the Old and New Testament; cic/texts/palladius_lausiac-history_clarke1918.txt, line 211)"
@@ -56,9 +56,9 @@ false_friend:
 - an official position with named, dated office-holders
 senses:
   informational: "The community remembered a line of teachers. It ran from Pantaenus to Clement and Origen, then to Heraclas and Dionysius. The community valued that handing-on enough to keep the names. Was there a formal school, with an office and a line of heads, behind that memory? The community did not stop to settle that."
-  evidential: "Eusebius wrote generations later. He is the main witness for a line of heads, and for its start he leans on what he was told. Clement and Gregory Thaumaturgus show the bond of teacher and student itself, apart from any claim about a school. Eusebius does not place Didymus in the line. Socrates, Palladius and Jerome praise Didymus for his learning. None of the three names him head of the school."
+  evidential: "Eusebius wrote generations later. He is the main witness for a line of heads, and for its start he leans on what he was told. Clement and Gregory Thaumaturgus show the bond of teacher and student itself, apart from any claim about a school. Eusebius does not place Didymus in the line. Socrates, Palladius and Jerome praise Didymus for his learning. Evagrius, in words Socrates gives, calls him a great and enlightened teacher. None of the three names him head of the school."
   personal: "A student who found a teacher with visible wisdom, and read Scripture beside that teacher, was truly being taught. This held whatever the answer to the question of a formal school."
-  translational: "Wasn't the \"Catechetical School\" a real university, with a founding date and a faculty? The sources show less. They show teachers, students, and a remembered line of names. Whether a formal school stood behind them is still argued."
+  translational: "Wasn't the \"Catechetical School\" a real university, with a founding date and a faculty? Our writings show less. They show teachers, students, and a remembered line of names. Whether a formal school stood behind them is still argued."
 quick_meaning: Real teachers and real students. That it was a formal school rests almost entirely on Eusebius.
 distortion_risk: high
 use_note:

@@ -31,3 +31,9 @@ Imported from the old system's richer lexicon (alexlex028, "Prayer").
 ## Not settled
 - Not settled: dates. use_note.years 180 to 215 rests on the standard chronology; left as it is. With Origen now cited, the project lead may want the range widened; I did not touch it.
 - cic/texts/origen_de-oratione-grc_koetschau1899.txt (Origen, On Prayer, Greek, Koetschau 1899) is vendored but has no source record in this world. A possible new source record for the project lead; no sentence here rests on it.
+
+
+## Round 1 review fixes
+
+- Finding 3 (applied as worded). Field senses.evidential. Old: "Origen says the same of the common believer in Against Celsus VII.44. Wherever he is, the believer prays, and rises in thought above the visible world to God." New: "Origen says something close of the common believer in Against Celsus VII.44. Every place is God's temple. Wherever he is, the believer prays, and rises in thought above the visible world to God." Passage: cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 59455-59464: "a Christian, even of the common people, is assured that every place forms part of the universe, and that the whole universe is God's temple. In whatever part of the world he is, he prays". Locus already gave lines 59455-59467.
+- Ruling on years range and a De Oratione source record: for the project lead; not acted on.

@@ -73,6 +73,6 @@ reading_card:
     contributes: alx.term.allegoria; alx.term.interpretation
     whose_view: alx.quote.no-sun-no-moon-no-sky, use_note.not_for; alx.contested.allegory-from-within,
       held_against
-    open: alx.source.origen-de-principiis, De Principiis IV.1.19, anf04 line 33869; work field (Rufinus)
+    open: alx.source.origen-de-principiis, De Principiis IV.1.19, anf04 line 33869
     reads_differently_today: alx.quote.no-sun-no-moon-no-sky, modern_lens_note
 ---

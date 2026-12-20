@@ -43,3 +43,20 @@ one, it is under strain).
 ## Not settled
 - Dates: use_note.years {from: 180, to: 373}; left.
 - The npnf204 "~line 68714" in manifestations[3] is left as it is (not a claim).
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part8_2026-12-20.md.
+
+Ruling on manifestations[3] (non-blocking), applied.
+- Old: "Festal Letter 39's canon list - which books the church receives (npnf204 ~line 68714)". New: "Festal Letter 39's canon list - which books the church receives".
+- The pointer moved to sources: the athanasius-festal-letters entry, old locus "Letter 39", new locus "Letter 39 (of the particular books and their number, which are accepted by the Church; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 68714-68831)". Line 68714 opens the excerpt; the next division starts at 68832.
+
+Same matter from another reviewer (the "non-literate" framing), applied in part.
+- Checked: Paedagogus III.11, anf02 lines 26367-26371 ("It is said, I have not learned letters; but if thou hast not learned to read, thou canst not excuse thyself in the case of hearing ... it is taught without letters"). Contra Celsum I.9, anf04 lines 36326-36380 ("only a very few individuals devote themselves earnestly to study"; the "great multitude of believers" reformed by believing). Also Life of Antony 1-2, npnf204 lines 31214-31248 (Antony "could not endure to learn letters", was "attentive to what was read", and when "the Gospel was being read" he gave away his possessions).
+- Fault found: description "We can show this for those who could read." is a false limit. Our own writings show Scripture forming a hearer who could not read.
+- description. Old: "We can show this for those who could read. For all of Egypt, we leave the question open." New: "This reached more than those who could read. Clement said that faith is taught without letters. Antony never learned letters, yet he heard the Gospel read in church and gave up all he had. How far it shaped all of Egypt, we leave open."
+- use_note.means. Old: "Our teachers read Scripture at depth to build people up, each as they could receive it, shown for those who could read, with the wider claim held open." New: "Our teachers read Scripture deeply to build up each hearer, even one who could not read, and how far it went in Egypt we leave open."
+- sources added: alx.source.clement-paidagogos III.11 (lines 26367-26371); alx.source.athanasius-vita-antonii 1-2 (lines 31214-31248).
+- Left as it is: not_for[0] "asserting that it shaped the non-literate rural majority". It guards a claim about a majority. One case (Antony) and Clement's teaching do not show a majority, so the guard is still true. The name's "literate-attested ecology" is a name field and is left for the project lead.
+- Readability: description FK 5.2, FRE 78.1; means FK 9.5, FRE 73.1.

@@ -37,3 +37,8 @@ cell and this note are the whole edit.
 ## Not settled
 - Not settled: dates. use_note.years 203 to 254 rests on the standard chronology; left as it is.
 - The preface is Rufinus's Latin rendering; the record already marks it "Rufinus-mediated".
+
+
+## Round 1 review fixes
+
+- Review found the record clean. No change.

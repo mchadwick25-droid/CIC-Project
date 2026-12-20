@@ -35,3 +35,16 @@ Verified verbatim.
 
 ## 6. Not settled
 None.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part17_2026-12-20.md.
+
+### Finding 4 (non-blocking): applied as worded
+- reading_card.reads_differently_today. Old: "'Sicilian bee' is high praise: a bee gathers from many flowers, an old image for wide reading made one's own." New: "'Sicilian bee' is high praise. Clement's own bee feeds on the whole meadow: wide reading made one's own."
+- Passage: cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Stromateis I.6, lines 28052-28053: "Or go to the bee, and learn how laborious she is; for she, feeding on the whole meadow, produces one honey-comb." The "old image" claim was the same claim held from modern_lens_note.
+
+### Finding 5 (non-blocking): applied in other words
+- use_note.means. Old: "Clement praises his last teacher as a bee who fed his hearers' souls, but he gives no name, and Eusebius thinks it was Pantaenus." New: "Clement calls his last teacher a bee who fed souls from the prophets and apostles, but not by name; Eusebius thinks it was Pantaenus."
+- Why other words: the reviewer's sentence scores FK 13.4, FRE 52.3, over the readability ceiling; the new one sentence scores FK 10.0, FRE 66.2 and keeps the prophets and apostles.
+- Passages: Stromateis I.1, anf02 lines 27493-27495: "gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge." Eusebius HE V.11.2, npnf201 lines 28697-28699 ("It seems to me that he alludes to the same person"), already in sources.

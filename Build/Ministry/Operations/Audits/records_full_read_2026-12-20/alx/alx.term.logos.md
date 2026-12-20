@@ -36,3 +36,14 @@ Father"), cited via alx.source.nicene-creed-325.
 
 ## Not settled
 - Not settled, dates: translational "at Nicaea in 325" rests on the standard chronology; left as it is.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/alx_full_read_review_round1_part7_2026-12-20.md. Dates to restore: none listed for this record.
+
+Finding 5 (non-blocking): applied in other words.
+- senses.informational. Old: "Origen warns that Word is one title of Christ among many, to be searched out like the rest." New: "Origen warns that the title Word must be searched out like his other titles. He is not a mere spoken word of the Father, but a being with his own essence."
+- Passage: Comm. John I.23, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 21319-21330 ("they are not consistent, and do not, as in the case of the other titles, search out what is behind the meaning of the term") and lines 21463-21476 ("they imagine the Son of God to be the utterance of the Father deposited, as it were, in syllables ... let them say that God the Word is a separate being and has an essence of His own").
+- Why other words: the reviewer pointed to the chapter heading (lines 21313-21315), which is the editor's and is not voiced. Origen's own words at 21463-21476 carry the point, so the new sentence stands on them. Locus extended with lines 21460-21476.
+Ruling on translational "at Nicaea in 325": dates rule; left as is, for the project lead.

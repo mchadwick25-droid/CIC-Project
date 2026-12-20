@@ -31,3 +31,15 @@ material is not repeated here to avoid duplicating a contest already stated at i
 
 ## Not settled
 - None.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/alx_full_read_review_round1_part7_2026-12-20.md. Dates to restore: none listed for this record.
+
+Finding 2 (non-blocking): applied as worded.
+- senses.informational. Old: "Later tellers such as Eusebius call him the only high priest, the only King, and the chief prophet of the Father." New: "Eusebius, a later teller, calls him the only high priest, the only King, and the chief prophet of the Father."
+- Passage: Eusebius HE I.3.8, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 7489-7494: "who is the only high priest of all, and the only King of every creature, and the Father's only supreme prophet of prophets".
+Finding 2, optional consistency fix: applied as worded.
+- senses.evidential. Old: "Origen reads the Christ as the Logos incarnate, meeting each soul according to its need;" New: "Origen reads the Christ as the Logos made man, Christ in his human soul and King by the divine in him, meeting each soul according to its need;"
+- Passage: Comm. John I.30, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 21735-21738: "it is as a man that He is Christ, in respect of His soul, which was human ... but that He is conceived as king in respect of the divine in Him."

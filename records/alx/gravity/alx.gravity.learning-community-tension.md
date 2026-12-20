@@ -26,7 +26,7 @@ sources:
   locus: "I.1 (if knowledge belong not to all, yet written compositions are for the many; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 27294-27295)"
   license: public-domain
 - source_id: alx.source.clement-paidagogos
-  locus: "I.6 (some dare call themselves perfect and gnostics, while Paul owned he was not yet perfect; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 19907-19911)"
+  locus: "I.6 (being baptized, we are illuminated, made sons, made perfect; all who have abandoned the desires of the flesh are equal and spiritual before the Lord; some dare call themselves perfect and gnostics, while Paul owned he was not yet perfect; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 19292-19293, 19417-19420, 19907-19911)"
   license: public-domain
 relations:
 - type: associated-with
@@ -41,8 +41,9 @@ relations:
 name: Learning-Community (School-Breadth) Tension [TENSIONAL]
 description: 'One pole is the depth-formation the school could give the few. The other is the breadth-formation owed to the whole worshipping community. The poles are separated by population. Both are real. Neither is given up. We held the tension ourselves. What we have makes it hard to see from the community side. The school side is well told. The community side is thin.'
 manifestations:
-- Clement's true gnostic set against those who boast they are perfect and gnostics; he says knowledge
-  is not in all but given to few, yet his writings are for the many
+- Clement holds both sides. All the baptized are lit up and made perfect, equal before the Lord, and
+  he faults those who boast that they are perfect and gnostics. Yet knowledge is not in all but given
+  to few, and his writings are for the many.
 - 'the two formation channels: school (teacher-student depth) and whole-community (baptism, Eucharist,
   the calendar)'
 - the Festal Letters as the bishop's whole-community formation instrument

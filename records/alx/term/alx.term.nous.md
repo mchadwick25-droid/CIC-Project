@@ -59,14 +59,14 @@ false_friend:
 - forming the nous as education or doctrinal mastery
 senses:
   informational: "Athanasius says that when the mind is pure and not taken up with bodies, it is raised on high. Seeing the Word, it sees in him also the Father. Clement says the washing of illumination frees the eye of the spirit, by which alone we see God. So the nous is a power of seeing, and not only of working things out."
-  evidential: "Clement's Stromateis speaks of this seeing at length. Athanasius tells it plainly, as the mind turning to God or away to the body. Origen goes further. He asks whether the mind, falling away, became a soul, and whether the soul, restored, becomes a mind again. That wider view is bolder and more disputed, and he offers it as inquiry."
+  evidential: "Clement's Stromateis speaks of this seeing at length. Athanasius tells it plainly, as the mind turning to God or away to the body. Origen goes further. He asks whether the mind, falling away, became a soul, and whether the soul, restored, becomes a mind again. He offers that wider view as inquiry, not as a fixed ruling."
   personal: "Formation turned the nous back toward the God it was made to see. It was a purification of perception, not a gathering of learning."
   translational: '''So forming the mind means better arguments or more doctrine?'' - no; this world meant
     a different kind of seeing, more like sight than argument.'
 quick_meaning: The soul's highest power. It can see God, and not only reason toward him.
 distortion_risk: high
 use_note:
-  means: "Nous meant the soul's highest power, the mind's eye that sees God directly; Clement put God's image in the mind, not the body."
+  means: "Nous meant the soul's highest power, the mind's eye that can see God; Clement put God's image in the mind, not the body."
   not_for:
     - "describing it as abstract reasoning or raw cleverness"
     - "presenting Origen's pre-cosmic nous-cosmology as settled"

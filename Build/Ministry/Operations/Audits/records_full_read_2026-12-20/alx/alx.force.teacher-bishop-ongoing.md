@@ -42,3 +42,11 @@ at the analytical layer, never in the world's-own-experience layer.
 ## Not settled
 
 None.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part2_2026-12-20.md.
+
+- Finding 6b (non-blocking), `description`, sentence 4. Applied as worded. OLD: "They met in calmer years too, not only in the sharp quarrel." NEW: "Bishop and teacher also worked together in calmer years, not only in the sharp quarrel." Passages: Eusebius VI.3.8, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 32796-32798, and VI.8.3, lines 33210-33214 (Demetrius gives Origen the school and urges him to go on), as the next sentence already cites.
+- Checked for agreement with the Clement shape: "The depth given to the few was not how most of the community was being formed" agrees with Stromata IV.15 (anf02 lines 39234-39238, knowledge "communicated to few") and Contra Celsum I.9. Left as it is.
+- Body: already empty.

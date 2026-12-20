@@ -34,3 +34,9 @@ the 'true gnostic' formulation specifically.
 ## Not settled
 - Not settled: dates. use_note.years 180 to 215 rests on the standard chronology; left as it is.
 - The not_for line "using the word without stating its distinction from the rival movement" reads as an instruction, not a claim; it forces nothing false, so it was left.
+
+
+## Round 1 review fixes
+
+- Finding 7 (applied as worded). Field senses.translational. Old: "Not 'gnostic' in the textbook sense - this world used the word against the movement that now owns it in later ears." New: "Not the gnostic of the rival schools. This world used the word against the movement that later hearers came to name by it." Passage for the rival use: Stromateis II.11, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 33085-33092 (knowledge falsely so called).
+- Same matter elsewhere (Clement on who has knowledge): checked, no change needed. Paedagogus I.6, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 19417-19420: "all who have abandoned the desires of the flesh are equal and spiritual before the Lord"; Stromateis IV.15, lines 39236-39238: "But knowledge (gnosis) is not in all, being communicated to few." The record gives the side its sentences need: informational "It is given to those who are trained for it and show themselves worthy"; not_for "generalizing Clement's true gnostic to all Alexandrian Christians". No sentence says knowledge is for all or flatly that it is not for an elite; the false_friend and not_for deny only an elite "by nature", which V.1 (lines 40948-40955) supports.

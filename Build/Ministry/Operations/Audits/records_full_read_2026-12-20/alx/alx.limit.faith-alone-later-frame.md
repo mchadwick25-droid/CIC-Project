@@ -40,3 +40,7 @@ Cell F1-T: what must a person do to be saved and to inherit eternal life.
 - The sentence "What we have of that commentary is not his exact wording" rests on Rufinus's own Preface to his Latin of Origen on Romans, which sits in cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml (lines 58844-58885). That file's only source record in this world is alx.source.jerome-de-viris (Jerome's Lives of Illustrious Men). The preface has no source record of its own; the project lead may want one. The source record alx.source.origen-comm-romans already states the same fact in its divergence_note.
 - The divergence_note's "standard scholarly account" is not voiced and was left.
 - Origen on Romans books VI-X (cic/texts/origen_commentarii-in-epistolam-ad-romanos-libri-6-10-lat_lommatzsch1837.txt) is vendored but has no source record in this world; it was not searched for this record.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part16_2026-12-20.md. The review passed this record with no finding. No change made. Its V.6 reading (believers below the Gnostic) now agrees with alx.voice.craft characteristic_concerns[2] after finding 1.

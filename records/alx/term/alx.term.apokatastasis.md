@@ -49,9 +49,7 @@ senses:
   informational: 'Origen''s furthest hope: that God''s healing punishment might, in the end, restore every
     rational creature - offered as inquiry into what Scripture leaves open, within his own stated rule
     that the apostles'' plain teaching stands.'
-  evidential: The texts carry it through interested filters (Rufinus softened, Jerome sharpened); the
-    Greek-preserved chapters show the remedial-punishment ground ('never inflicted to injure... but always
-    to do them good'). What dogmatic weight Origen gave it cannot be securely fixed.
+  evidential: "The texts carry it through filters with their own leanings. Rufinus softened it, and Jerome sharpened it. The chapters we have in Greek show the ground of healing punishment ('never inflicted to injure... but always to do them good'). What dogmatic weight Origen gave it cannot be fixed for sure."
   personal: 'The hope rests on God''s goodness: no pain from God''s hand is meaningless, and no one is beyond
     his reach - spoken as hope, not promise.'
   translational: "'Universalism?' That word implies settled teaching. This world had one teacher's hope, still disputed. Later tellers say his books were condemned, long after his time."

@@ -42,3 +42,24 @@ turn an argument into an assertion.
 
 ## Not settled
 - Dates: use_note.years 248 to 248 and the reading_card source note "c. 248" left as they are. They rest on the source record's body and the McGiffert endnote in npnf201 (line 34797, "written between 246 and 250"); Eusebius VI.36 gives only "over sixty years old".
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part13_2026-12-20.md. Base 6a47f10f, reviewed ef6f6dd8.
+
+Finding 1 (use_note.not_for line 2), applied as worded.
+- Old: "the argument as settling the rising beyond doubt, when Origen gives it as a proof he holds against a critic"
+- New: "the argument as proof for everyone, when Origen gives it as his own judgment ('I hold') against a critic"
+- Passage: cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 41593-41594 (Contra Celsum II.56): "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples". The old "when" clause set "beyond doubt" against Origen's own "unmistakeable".
+
+Finding 2 (reading_card.reads_differently_today), applied in other words (object restored; trimmed elsewhere in the same field to keep the card at or under 120 words).
+- Old: "Nobody dies for a story they made up. That shows they believed it, not that it happened; Origen calls it clear proof."
+- New: "Nobody dies for a made-up story. That shows belief, not that it happened. Origen calls it clear proof of the rising."
+- Passage: same lines 41593-41597: "a clear and unmistakeable proof of the fact ... a doctrine which they would not have taught with such courage had they invented the resurrection of Jesus from the dead".
+
+Finding 6 (reading_card.whose_view, record-talk "the record"), applied in other words.
+- Old: "Origen's own case, made outside Alexandria. His writings dominate the record, so it is not automatically the community's."
+- New: "Origen's case, made outside Alexandria. Much of what we have is his, so it is not automatically the community's."
+- Why other words: the reviewer's "Most of the writings we have are his" is a ranking over the world's files that I did not count; "much" is the milder, safe form. "own" dropped only to fit the 120-word card. Support for "outside Alexandria": the card's own setting locus (Contra Celsum written at Caesarea, c. 248, source record body).
+
+Card length: after these fixes the card ran 125 words; trimmed by "answering" for "replying to" in historians_conclude.text and the two word-savings above. No claim dropped. reading-card gate: clean.

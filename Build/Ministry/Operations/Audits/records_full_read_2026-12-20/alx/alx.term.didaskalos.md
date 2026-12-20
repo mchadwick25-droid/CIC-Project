@@ -36,3 +36,10 @@ for its own governed entry, not yet imported, rather than asserted here.
 - Not settled: dates. use_note.years 180 to 238 rests on the standard chronology; left as it is.
 - senses.evidential is above the readability ceiling (FK 18.8, FRE 28). Its claims are sound, so I left it; a later pass may split it.
 - false_friend line "an appointed office, like a modern faculty position" carries the word "modern"; false_friend is a label list and the gates pass on it, so it was left.
+
+
+## Round 1 review fixes
+
+- Finding 6 (applied as worded). Field false_friend line 2. Old: "an appointed office, like a modern faculty position". New: "a teaching post held by appointment alone, like a faculty position today". Passage: Eusebius VI.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 32796-32798 ("entrusted to him alone by Demetrius"). Now agrees with use_note.means ("not on appointment or title alone").
+- Ruling on evidential readability (applied as worded). Old: "Gregory Thaumaturgus describes, from the student's own side, what a genuine teacher gave him - not opinions to memorize but a way of perceiving; Clement's account of the mature believer as teacher rests on the same visible-wisdom ground." New: "Gregory says his teacher gave him not opinions to memorize but a way of seeing. Clement says the mature believer teaches by the rightness of his life." (FK 7.2, FRE 67.8.) Passages: Gregory, Address to Origen, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml, lines 3202-3209: "by teaching us to search into things within us, and to put them all individually to the test ... he trained us to give our assent to outward things only then"; lines 3295-3296: "Nor was it only by words, but also by deeds"; Clement, Stromateis VII.12, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 51961-51963: "makes up for the absence of the apostles, by the rectitude of his life". Loci added to both sources entries with these lines.
+- Ruling on "modern" in false_friend: the word is now gone; whether it is barred there stays for the project lead.

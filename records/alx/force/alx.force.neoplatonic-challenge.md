@@ -28,10 +28,9 @@ relations:
   target: alx.force.platonic-environment
 name: The Neoplatonic Philosophical Challenge, c. 200-350 [2A - ongoing/external]
 kind: ongoing
-description: "Eusebius tells that in his own times the philosopher Porphyry wrote books against us. Porphyry mocked those who read the plain words of Moses as riddles full of hidden mysteries. He slandered Origen, whom he had met in his youth. He wrote that Origen had been a hearer of the philosopher Ammonius and was always studying Plato. The philosophers had their own teachers and hearers. Celsus, the critic Origen answered, pointed to Plato as the better teacher about God. Celsus said that God could not come down among men. The difference had to be said plainly. The community knew an ascent that ran through a Word who had come DOWN. Origen answered that the Word was made flesh to show all people what Plato said could not be shown to all. Human nature cannot seek God or know Him clearly without His help. It was not the soul climbing alone."
+description: "Eusebius tells that in his own times the philosopher Porphyry wrote books against us. Porphyry mocked those who read the plain words of Moses as riddles full of hidden mysteries. He slandered Origen, whom he had met in his youth. He wrote that Origen had been a hearer of the philosopher Ammonius and was always studying Plato. The philosophers had their own teachers and hearers. Before them, Celsus, the critic Origen answered, had pointed to Plato as the better teacher about God. Celsus said that God could not come down among men. The difference had to be said plainly. The community knew an ascent that ran through a Word who had come DOWN. Origen answered that the Word was made flesh to show all people what Plato said could not be shown to all. Human nature cannot seek God or know Him clearly without His help. It was not the soul climbing alone."
 manifestations:
-- Porphyry's attack on Christian allegory, naming Origen (HE VI.19, npnf201 ~lines 34975-34991 - the pagan
-  critic within the horizon)
+- Porphyry's attack on Christian allegory, naming Origen (Eusebius, History VI.19)
 - the Word made flesh to reveal to all what Plato said could not be made known to all (Contra Celsum VII.42)
 matrix_cell: "2A"
 ---

@@ -21,6 +21,9 @@ sources:
 - source_id: alx.source.athanasius-festal-letters
   locus: "Festal Letter XXXIX, sec. 3 (he sets out the books included in the Canon, and handed down, and accredited as Divine; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 68763-68773)"
   license: public-domain
+- source_id: alx.source.eusebius-historia-ecclesiastica
+  locus: "VI.14.1 (Clement in the Hypotyposes gave abridged accounts of all canonical Scripture, not omitting the disputed books, Jude and the other Catholic epistles, Barnabas and the so-called Apocalypse of Peter; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 34274-34282)"
+  license: public-domain
 text: >-
   But for greater exactness I add this also, writing of necessity; that there are other books besides these not indeed included in the Canon, but appointed by the Fathers to be read by those who newly join us, and who wish for instruction in the word of godliness. The Wisdom of Solomon, and the Wisdom of Sirach, and Esther, and Judith, and Tobit, and that which is called the Teaching of the Apostles, and the Shepherd.
 modern_rendering: >-
@@ -33,7 +36,7 @@ modern_rendering: >-
 speaker_or_author: Athanasius of Alexandria, Festal Letter XXXIX
 license: verbatim
 modern_lens_note: >-
-  Three categories, not two: books in the canon, books outside it that are still read to newcomers, and books rejected. Esther sits in the middle category here, which may surprise a reader today. Athanasius says the canon was handed down and the middle books were appointed by the Fathers. He gives no time for that. The line as written here is his own, drawn in 367.
+  Three categories, not two: books in the canon, books outside it that are still read to newcomers, and books rejected. Esther sits in the middle category here, which may surprise a reader today. Athanasius says the canon was handed down and the middle books were appointed by the Fathers. He gives no time for that. The line as written here is his own, drawn in 367. Later tellers say Clement wrote short accounts of Barnabas and the Apocalypse of Peter too. Neither book is on this list.
 retrieval:
   tier: 1
   retrieve_when:

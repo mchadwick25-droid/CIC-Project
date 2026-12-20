@@ -35,3 +35,13 @@ No body text.
 ## Not settled
 - Possible new source record: cic/texts/origen_commentarii-in-evangelium-matthaei-tomus3-grc-lat_lommatzsch1834.txt (Commentary on Matthew XV.1, Greek and Latin). With it, the held claim could return.
 - `narrative_tier_justification` (unvoiced) says "from Alexandrian church memory"; Eusebius does not say that. Left.
+
+## Round 1 review fixes
+
+Review file: alx_full_read_review_round1_part10_2026-12-20.md.
+
+- Finding 5 (applied as worded). Field `telling`. Moved the sentence "He meant to keep the Savior's word, and also to give unbelievers no cause for scandal." from before "It speaks of those who ..." to after the quoted verse, so "It" again follows "a hard verse from Matthew". Passage: Eusebius HE VI.8.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 33196-33200: "in order to fulfill the Saviour's word, and at the same time to take away from the unbelievers all opportunity for scandal". Word count unchanged (173).
+- Finding 6 (applied in other words). Field `text`. Old: "He taught men and women together, day and night, and wanted no one to accuse him of wrongdoing because of it." New: "He taught men and women together, day and night. He wanted to keep the Savior's word, and to give unbelievers no cause for scandal." Same passage, lines 33196-33201 ("for, although young, he met for the study of divine things with women as well as men"). The reviewer's "since he taught men and women together" would repeat the sentence just before it, so I kept that sentence and gave the two aims in a second one.
+- Finding 7 (applied as worded). Field `reading_card.sources.open`. Old: "alx.story.origen-daring-deed, absent_detail; McGiffert's note, npnf201 lines 33180-33190". New: "alx.story.origen-daring-deed, absent_detail". The note (lines 33186-33189) is on Origen's later repentance, which the card no longer uses.
+- Ruling 10 (applied as worded). Field `narrative_tier_justification`. Old: "written decades after the event from Alexandrian church memory, not a first-person account." New: "written decades after the event; Eusebius does not say here where he learned it. Not a first-person account." Checked: Eusebius VI.8 (npnf201 lines 33135-33240) names no informant; the hits for "report", "learn" and "say" there are McGiffert's endnote or Demetrius learning of the deed (line ~33211).
+- Ruling 9: for the lead. No change.

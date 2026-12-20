@@ -37,7 +37,7 @@ kind: initiating
 description: |-
   When our teaching began, Plato was much read in the philosophy around it. As Porphyry tells it, Origen was always studying Plato and the writings of Numenius. He was a hearer of Ammonius, a teacher of philosophy. Celsus held up Plato's way. Wise men seek the Maker by careful steps, he said, though he cannot be made known to all. The school formed itself alongside that account and against it.
 
-  Later tellers speak of teachers who explained Plato and Plotinus together. Porphyry met Origen when he was young, and he later wrote books against us.
+  Later tellers speak of teachers who explained Plato and Plotinus together. Porphyry met Origen when Porphyry was young, and he later wrote books against us.
 
   Here were others who took the soul's ascent with full seriousness. They were close enough to be fellow-seekers. Yet their ascent had no Word made flesh at its end.
 manifestations:

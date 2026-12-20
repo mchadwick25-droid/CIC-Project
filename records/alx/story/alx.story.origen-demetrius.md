@@ -45,13 +45,13 @@ relations:
   target: alx.story.origen-daring-deed
 narrative_tier: 2
 narrative_tier_justification: Tier 2 (collected traditional material) for the structural facts (the departure,
-  the condemnation, the disruption - Widely Accepted); the particulars are Eusebius-mediated at HIGH author-gravity
+  the bitter accusation, the disruption - Widely Accepted); the particulars are Eusebius-mediated at HIGH author-gravity
   risk and are told here at structural level only, per the standing screen.
-tellable_as: the remembered rupture between the city's greatest teacher and its bishop
+tellable_as: the remembered rupture between the city's renowned teacher and its bishop
 text: >-
   For years the teacher and the bishop held together. Demetrius governed the
   church, Origen taught, and the school's fame filled the city. The break came
-  with an ordination. Traveling through Palestine, Origen was ordained a
+  into the open with an ordination. Traveling through Palestine, Origen was ordained a
   presbyter by the bishops there, and this offended Demetrius. Demetrius
   accused him bitterly, and those who had ordained him too. Origen left
   Alexandria for Caesarea, around his forty-sixth year, and left the school in
@@ -59,7 +59,7 @@ text: >-
   be honored, and the teacher. Origen later wrote of a storm in Alexandria,
   and of being brought out of Egypt. Demetrius we hear only through others.
   What remains is the wound itself.
-telling: "For years the teacher and the bishop held together. Demetrius governed our church and Origen taught, and the fame of the school filled the city.\n\nMost of what we know of what came next comes from Eusebius. He admired Origen, and he was hostile to the memory of Demetrius.\n\nThe break came with an ordination. On a journey through Palestine, Origen was ordained a presbyter by the bishops there. This offended his own bishop. Demetrius accused him bitterly, and those who had ordained him too.\n\nAround his forty-sixth year, Origen left Alexandria for Caesarea. He left the school in the city to Heraclas.\n\nThe church kept both memories, the office that had to be honored and the teacher. Origen wrote later of a storm in Alexandria that drove him out of Egypt. Demetrius we hear only through others. Eusebius says church leaders gave rulings on the matter, but he wrote of them in another book."
+telling: "For years the teacher and the bishop held together. Demetrius governed our church and Origen taught, and the fame of the school filled the city.\n\nMost of what we know of what came next comes from Eusebius. He admired Origen, and he was hostile to the memory of Demetrius.\n\nThe break came into the open with an ordination. On a journey through Palestine, Origen was ordained a presbyter by the bishops there. This offended his own bishop. Demetrius accused him bitterly, and those who had ordained him too.\n\nAround his forty-sixth year, Origen left Alexandria for Caesarea. He left the school in the city to Heraclas.\n\nThe church kept both memories, the office that had to be honored and the teacher. Origen wrote later of a storm in Alexandria, and of being brought out of Egypt. Demetrius we hear only through others. Eusebius says church leaders gave rulings on the matter, but he wrote of them in another book."
 absent_detail: We have most particulars through Eusebius's selection, and he is an interested
   narrator (an admirer of Origen, hostile to Demetrius's memory). Eusebius blames Demetrius's human weakness,
   and Jerome his rage; both take Origen's side, and this telling deliberately does not settle either man's
@@ -67,7 +67,7 @@ absent_detail: We have most particulars through Eusebius's selection, and he is 
 modern_contrast: >
   A modern reader may reach for a 'persecuted genius vs. jealous institution'
   frame, or its mirror image, 'rogue teacher rightly reined in by legitimate
-  authority.' This world's own record (see alx.gravity.teacher-bishop-tension)
+  authority.' This world's own telling (see alx.gravity.teacher-bishop-tension)
   holds both authorities as real and the wound as real on both sides - not a
   hero/villain story, a held and unresolved tension the world never settled.
 use_note:

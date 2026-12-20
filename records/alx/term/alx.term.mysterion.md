@@ -19,7 +19,7 @@ sources:
   locus: I, V
   license: public-domain
 - source_id: alx.source.origen-de-principiis
-  locus: IV
+  locus: "IV; IV.1.26 (no created mind can attain full comprehension; having found some objects of its search, it sees others still to be sought out; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 34250-34256)"
   license: public-domain
 - source_id: alx.source.clement-stromateis
   locus: "I.1 (he did not disclose to the many what did not belong to the many, but to the few capable of receiving and being moulded according to them; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 27526-27531) and VI.15 (the mysteries veiled in parables, kept for those selected to knowledge in consequence of their faith; lines 48374-48378)"
@@ -45,7 +45,7 @@ senses:
   evidential: Clement treats mystery as the movement from surface to depth in both Scripture and
     formation; Origen reads Scripture's depths as genuinely present but received only as far as the
     reader's formation allows.
-  personal: "The most formed person was not the one who had explained everything. It was the one most aware of how much of God still lay beyond what they had received."
+  personal: "A person who had gone further had not explained everything. However far they came, they still saw more of God beyond what they had received."
   translational: >-
     Isn't a mystery just something not yet explained, a gap waiting to be filled in? This world meant
     something that does not dissolve when explained - a depth entered further, not a problem solved once.

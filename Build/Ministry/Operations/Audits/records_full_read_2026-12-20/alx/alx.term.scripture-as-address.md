@@ -29,3 +29,9 @@ No body text.
 ## Not settled
 - senses.evidential uses "attests", a record-talk word under the wording rules; the gate passes it and the claim is fair, so I left it.
 - Not settled: dates. use_note.years 180 to 254 left as it is.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part5_2026-12-20.md. Dates to restore: none listed.
+
+- Finding 7, senses.evidential. Old: "...placed to drive the reader deeper; Clement attests multilevel meaning independently, in the Stromateis's own reading of the text." New: "...placed to drive the reader deeper. Clement, on his own, reads the text on more than one level in the Stromateis." Applied as worded (the semicolon became a full stop). The claim was ruled fair by the reviewer; no new passage claim.

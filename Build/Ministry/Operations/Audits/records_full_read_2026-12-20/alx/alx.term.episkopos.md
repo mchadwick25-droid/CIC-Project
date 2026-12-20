@@ -44,3 +44,11 @@ in the Church" matches alx.quote.the-grades-here-in-the-church.
 ## Not settled
 - `senses.evidential` and `senses.personal` were not changed; `senses.evidential` still fails the readability floor (FK 23.0). No content fault.
 - Dates: `use_note.not_for[2]` says "fourth-century"; it rests on the standard chronology. Left as it is.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part4_2026-12-20.md.
+
+- Finding 5 (consistency), `senses.informational`. Old: "He also saw to who served as presbyter, and to gifts for the poor, such as the corn given for widows." New: "In Athanasius's day the bishop also saw to who served as presbyter, and to gifts for the poor, such as the corn given for widows." Applied as worded. Passages: cic/texts/npnf204_athanasius-select-works-letters.xml, Apologia contra Arianos 11, lines 22506-22510 "when Alexander admitted the Presbyters that had been ordained by Meletius"; 18, lines 22753-22757 "Athanasius getting nothing therefrom, but the trouble of assisting them". Reason: the record's own `not_for` forbids projecting the fourth-century role onto Clement's time.
+- Same fault repeated, `senses.translational`. Old: "He also cared for its clergy and its poor, but he was more than the manager of an institution." New: "In Athanasius's day he also cared for its clergy and its poor, but he was more than the manager of an institution." Same passages.
+- Readability: informational FK 8.4, FRE 60.8; translational FK 7.5, FRE 62.5.

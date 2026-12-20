@@ -30,3 +30,9 @@ limit, together.
 
 ## Not settled
 - Dates: `use_note.not_for` "Athanasius's list of 367" rests on the editor's dating of Festal Letter 39; left as it is.
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/alx_full_read_review_round1_part1_2026-12-20.md.
+
+- Finding 1 (applied as worded). `text`. OLD: "Baptism, the eucharistia of bread and cup, and the scriptures read aloud were our practice, kept by custom." NEW: "Baptism, the eucharistia of bread and cup, and the scriptures read aloud were our practice." Passage: Clement, Stromata I.1, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 27352-27356: "as also some in the dispensation of the Eucharist, according to custom enjoin that each one of the people individually should take his part." The custom there is one way of giving out the Eucharist that some follow; it does not cover baptism or the reading of scripture. The `sources` locus for I.1 still describes that passage truly and stays.

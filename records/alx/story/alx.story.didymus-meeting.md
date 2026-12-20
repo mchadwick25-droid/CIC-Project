@@ -64,7 +64,7 @@ reading_card:
   whose_view: An outsider's late memory; what Palladius saw himself is firmest.
   open: Palladius does not record his lessons, and his own books are not quoted here.
   reads_differently_today: This is not a tale of overcoming a handicap. Didymus never learned to read.
-    He learned by hearing, and he could explain the Bible word by word.
+    Later tellers say he learned by hearing. He could explain the Bible word by word.
   sources:
     setting: alx.source.palladius-lausiac-history, author field; Lausiac History IV, file line 211
     source_says: alx.source.palladius-lausiac-history, Lausiac History IV.1-2, file line 211

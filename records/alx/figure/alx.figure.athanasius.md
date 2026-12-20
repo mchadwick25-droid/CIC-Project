@@ -27,7 +27,9 @@ sources:
     64351-64370, 64421-64434, 64445-64452)
   license: public-domain
 - source_id: alx.source.socrates-historia-ecclesiastica
-  locus: IV.20 (npnf202 lines 13310-13322)
+  locus: >-
+    IV.20 (he died having governed that church amidst the greatest perils forty-six years;
+    cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 13310-13322)
   license: public-domain
 names:
 - name: Athanasius
@@ -39,5 +41,5 @@ dates:
   died: '373 (widely accepted). Socrates writes that he died ''in the second consulate of Gratian and Probus... having governed that church amidst the greatest perils forty-six years''. One modern editor reads that consulate as 371, and Jerome''s Chronicle differs too. The difference is stated here, not settled.'
   floruit: bishop 328-373, five times sent away or made to flee; the dominant late-horizon voice
 narratable: true
-bridge_line: the bishop who held the line drawn at Nicaea through some forty-six embattled years, and wrote the treatise on the Word made flesh
+bridge_line: the bishop who held the line drawn at Nicaea through what later tellers count as forty-six hard years, and wrote the treatise on the Word made flesh
 ---

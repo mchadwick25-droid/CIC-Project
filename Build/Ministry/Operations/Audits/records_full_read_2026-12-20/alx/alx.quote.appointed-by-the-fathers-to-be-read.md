@@ -36,3 +36,13 @@ in-tradition, and the divergence notes differ accordingly rather than being copi
 
 ## 6. Not settled
 Dates: `modern_lens_note`, `reading_card.reads_differently_today`, `use_note.means` and `use_note.years` say 367; this rests on the edition's heading "(For 367.)" (lines 68714-68716), a modern editor's dating. Left as it is per addendum item 1.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part17_2026-12-20.md.
+
+### Finding 6 (non-blocking, over-shrink): applied as worded
+- modern_lens_note. Old ending: "The line as written here is his own, drawn in 367." New ending: "The line as written here is his own, drawn in 367. Later tellers say Clement wrote short accounts of Barnabas and the Apocalypse of Peter too. Neither book is on this list." ("Short accounts" follows Eusebius's "abridged accounts" in place of the reviewer's "notes".)
+- sources: added alx.source.eusebius-historia-ecclesiastica, VI.14.1, npnf201 lines 34274-34282.
+- Passages: cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, HE VI.14.1, lines 34274-34282: "he has given in the Hypotyposes abridged accounts of all canonical Scripture, not omitting the disputed books,—I refer to Jude and the other Catholic epistles, and Barnabas and the so-called Apocalypse of Peter." Athanasius, Letter XXXIX sec. 2-7, npnf204 lines 68745-68830: searched for "Barnabas", "Peter", "Apocal"; the only hit is "of Peter, two" (the epistles), so neither book is on either list.
+- The removed 367-contrast sentence is not put back as it stood; the new sentences carry the supported contrast without saying what Alexandria "had always held".

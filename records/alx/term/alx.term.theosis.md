@@ -22,7 +22,7 @@ sources:
   locus: "I (the Word of God became man, that thou mayest learn from man how man may become God; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 15349-15351)"
   license: public-domain
 - source_id: alx.source.origen-comm-john
-  locus: "II.2 (all beyond the Very God is made God by participation in his divinity; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 22543-22546)"
+  locus: "II.2-3 (it was by the offices of the first-born that they became gods; other beings besides the true God, who have become gods by having a share of God; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 22550-22551, 22566-22568)"
   license: public-domain
 retrieval:
   tier: 1
@@ -41,7 +41,7 @@ false_friend:
 - losing your self in God
 senses:
   informational: "The goal of the whole path: real participation in God's life. 'He was made man that we might be made God' says it plainly."
-  evidential: "Athanasius's De incarnatione 54 states it plainly. Clement says it before him: the Word became man so that we might learn from man how man may become God. Origen says that all beyond the Very God is made God by sharing in his divinity."
+  evidential: "Athanasius's De incarnatione 54 states it plainly. Clement says it before him: the Word became man so that we might learn from man how man may become God. Origen says that others become gods by having a share of God, through the Word."
   personal: "The promise was not self-improvement but transformation. It was God's own life shared with you."
   translational: '''Saved'' in this world means more than pardoned - it means made alive with God''s own
     life.'

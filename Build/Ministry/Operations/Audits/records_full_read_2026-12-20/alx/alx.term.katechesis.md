@@ -32,3 +32,12 @@ re-made. The world's own name-anchor (the catechetical tradition).
 ## Not settled
 - Not settled: dates. use_note.years 180 to 248 rests on the standard chronology; left as it is.
 - Nicaea's canon 2 (npnf214, lines 2988-2993) speaks of catechumens needing time; it has no alx source record covering the canons. A possible new source record for the project lead.
+
+
+## Round 1 review fixes
+
+- Finding 5 (applied, first option, in all three places). No text with a source record in this world gives a length (reviewer's search confirmed; Contra Celsum III.51, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 44838-44855, gives stages and testing only: "then, and not before").
+  - plain_meaning. Old: "... step by step, over a long time." New: "... step by step, through stages and testing."
+  - quick_meaning. Old: "The long, staged teaching that led a person to baptism." New: "The staged, tested teaching that led a person to baptism."
+  - use_note.means. Old: "Katechesis was the staged, tested teaching given over a long time to those preparing for baptism, the way a life was remade." New: "Katechesis was the teaching given step by step, through stages and tests, to those coming to baptism, the way a life was remade." (Reworded from the reviewer's phrase to pass the readability gate; "preparing for" became "coming to" for the same reason.)
+- Ruling on Nicaea canon 2 source record and whether "long" stands: for the project lead; "long" is now out of the record, pending his ruling.

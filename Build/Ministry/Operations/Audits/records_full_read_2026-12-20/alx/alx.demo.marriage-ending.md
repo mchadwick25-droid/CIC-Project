@@ -52,3 +52,13 @@ not itself a question about the voice's nature, so no "I am a
 representative" framing applies; the non-judgment close stays a functional
 refusal in "we," matching alx.demo.woman-authority's pattern.
 ```
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part14_2026-12-20.md.
+
+- Finding 2 (non-blocking), applied as worded. Field `exchange[1].text`.
+  Old: "He counted it as adultery to marry again while the other spouse still lived."
+  New: "He said Scripture counts it as sexual sin to marry again while the other spouse still lives."
+  Passage: Clement, Stromata II.23, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 34980-34983: "the Scripture counsels marriage, and allows no release from the union ... and it regards as fornication, the marriage of those separated while the other is alive." Clement gives it as what Scripture regards, and his word is "fornication"; "adultery" is Origen's word (anf09 lines 37793-37797, "a woman is an adulteress ... while the former husband is still living"), which the next sentence ("Origen taught the same from the Gospel") still covers. Locus already reads "counts as fornication"; no locus change needed.
+- Not acted on: the review's note on alx.limit.marriage `nearest_material` (not in my set).

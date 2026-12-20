@@ -47,25 +47,25 @@ use_note:
   years: {from: 367, to: 367}
   status: provisional
 reading_card:
-  setting: Athanasius, our bishop, in his Easter letter of 367 to his brethren.
+  setting: Athanasius led the church of Alexandria. He sent this Easter letter in 367 to the churches of Egypt.
   source_says: He lists the Old and New Testament books, ending with Revelation. These alone proclaim
     godliness; nothing may be added or removed.
   historians_conclude:
     text: "The edition heads this letter 'For 367'. Athanasius calls the books he lists 'fountains of salvation'. He names other books the Fathers appointed for newcomers."
     confidence: Documented
   contributes: It shows Scripture as the deep text by which this world formed people.
-  whose_view: A bishop drawing the line for his brethren. It does not speak for Clement's or Origen's day.
+  whose_view: A bishop drawing the line for Egypt's churches, not for Clement's or Origen's day.
   open: He adds books read to newcomers, so 'these alone' has a middle shelf beside it.
-  reads_differently_today: "The fountain and living-water image still reads plainly; it stays familiar from the Bible."
+  reads_differently_today: "The fountain and living-water image is still familiar from the Bible."
   complicated_by:
   - alx.quote.appointed-by-the-fathers-to-be-read
   - alx.quote.dionysius-too-high-for-me-to-grasp
   sources:
-    setting: alx.source.athanasius-festal-letters; Letter XXXIX heading (For 367), npnf204 lines 68714-68721; 'my brethren' at Letter XXXIX §7, npnf204 line 68823
+    setting: alx.source.athanasius-festal-letters; Letter XXXIX heading (For 367; 'Bishop of Alexandria, on the Paschal festival'), npnf204 lines 68714-68721; Letter XII to Serapion ('I have written this to each one', 'we who are in Egypt'), npnf204 lines 67502-67505; Letter XIX (new bishops in Syene, Latopolis, Coptos, 'that ye may know to whom to write'), npnf204 lines 68395-68399
     source_says: alx.source.athanasius-festal-letters, Letter XXXIX §§4-6, npnf204 lines 68780-68815
-    historians_conclude: "npnf204 Festal Letter XXXIX heading '(For 367.)' (lines 68711-68718); sections 6-7 (lines 68808-68823)"
+    historians_conclude: "npnf204 Festal Letter XXXIX heading '(For 367.)' (lines 68714-68721); sections 6-7 (lines 68808-68823)"
     contributes: alx.gravity.scripture-formative; alx.force.scripture-ongoing
-    whose_view: alx.source.athanasius-festal-letters, Letter XXXIX §§3, 7, npnf204 lines 68765-68772, 68823; alx.quote.athanasius-fountains, use_note.not_for
+    whose_view: alx.source.athanasius-festal-letters, Letter XXXIX §§3, 7, npnf204 lines 68765-68772, 68823; Letter XII to Serapion, npnf204 lines 67502-67505; Letter XIX, npnf204 lines 68395-68399; alx.quote.athanasius-fountains, use_note.not_for
     open: alx.source.athanasius-festal-letters, Letter XXXIX §7, npnf204 lines 68816-68822
     reads_differently_today: alx.quote.athanasius-fountains, modern_lens_note
 ---

@@ -56,3 +56,10 @@ the other brethren" per the vendored text.
 ## Not settled
 - Dates: `use_note.years` 248 to 265 rests on the standard chronology of Dionysius's episcopate, not on a sentence in the record; left as it is.
 - `modern_contrast` says "This world's own record frames it"; "record" there is close to record-talk. Not changed, since it states no false claim and the gates pass.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part11_2026-12-20.md.
+
+- Finding 5 / ruling, `modern_contrast`. Old: "This world's own record frames it as neither". New: "This world's own telling frames it as neither". Record-talk word; claim unchanged. Applied as worded.
+- `use_note.years` 248 to 265: left for the project lead. Dates restored: none. Body: already empty.

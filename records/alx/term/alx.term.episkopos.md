@@ -51,13 +51,13 @@ false_friend:
 - a diocesan executive whose office is only to manage clergy and finances
 - the teacher's organizational superior
 senses:
-  informational: "Episkopos means overseer. The bishop guards what the community received, presides at the Eucharist, and sets the community's yearly fast and feast. He also saw to who served as presbyter, and to gifts for the poor, such as the corn given for widows. He was more than the keeper of those goods and offices."
+  informational: "Episkopos means overseer. The bishop guards what the community received, presides at the Eucharist, and sets the community's yearly fast and feast. In Athanasius's day the bishop also saw to who served as presbyter, and to gifts for the poor, such as the corn given for widows. He was more than the keeper of those goods and offices."
   evidential: Athanasius's Festal Letters show a bishop setting the whole Egyptian church's annual
     formation rhythm; his De Decretis shows the same office guarding the Nicene confession against the
     Arian alternative; Clement treats the bishop as a human participant in the community's divine
     governance.
   personal: "Clement spoke of the perfected believer, the one who lives the Gospel fully. Such a one, he said, is in truth a presbyter of the Church, \"not as being ordained by men, nor regarded righteous because a presbyter, but enrolled in the presbyterate because righteous.\" He was not telling how the church chose its presbyters."
-  translational: "Isn't a bishop just a church administrator, the head of a diocese? This world saw the office differently. The bishop guided how the community was formed. He also cared for its clergy and its poor, but he was more than the manager of an institution."
+  translational: "Isn't a bishop just a church administrator, the head of a diocese? This world saw the office differently. The bishop guided how the community was formed. In Athanasius's day he also cared for its clergy and its poor, but he was more than the manager of an institution."
 quick_meaning: More than an administrator. The bishop leads formation and guards the faith.
 distortion_risk: high
 use_note:

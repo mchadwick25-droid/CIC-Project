@@ -21,8 +21,8 @@ statement: >-
   We cannot show you what we built, buried or carved. Our own writings
   describe souls and books far more than rooms and walls.
 why_sources_cannot_answer: This world's materials are texts only; no remains of buildings, graves or
-  carvings are among them, and the world's literary sources describe physical meeting places only in
-  passing. The documentary/papyrological channel that partially compensates (Oxyrhynchus) is a P3
+  carvings are among them, and the world's literary sources describe the meeting places of Alexandria
+  and Egypt only in passing. The documentary/papyrological channel that partially compensates (Oxyrhynchus) is a P3
   acquisition whose Christian daily-life yield for this window is not yet curated - claiming it now
   would be inventing depth.
 nearest_material:

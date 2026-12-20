@@ -43,15 +43,14 @@ modern_lens_note: >
 use_note:
   means: "The Address to Origen, ascribed to Gregory Thaumaturgus, describes love kindled at once for the Holy Word and for Origen, his teacher."
   not_for:
-    - "the Address's authorship and dating as settled, given the caveat that goes with it"
+    - "c. 238 as a year the Address itself gives, when later editors supply it"
     - "a plain factual report, when the Address is epideictic praise"
     - "one student's experience generalized as how every pupil came to faith"
     - "taking it as showing the school at Alexandria, when Gregory studied under Origen at Caesarea"
   years: {from: 238, to: 238}
   status: provisional
 reading_card:
-  setting: Gregory, a law student from Pontus, in his farewell thanks to Origen at Caesarea, usually dated
-    c. 238.
+  setting: "Gregory, a young law student who later became a bishop in Pontus, in his farewell thanks to Origen at Caesarea, usually dated c. 238."
   source_says: Origen held there is no true piety without philosophy, and won him by argument and friendship.
     Gregory gave up law, homeland and friends.
   historians_conclude:
@@ -61,7 +60,7 @@ reading_card:
   whose_view: "One gifted pupil's praise, not the ordinary student's experience."
   reads_differently_today: "Little modern-lens risk: a spark and a kindled flame for a love newly lit still read plainly."
   sources:
-    setting: alx.source.gregory-address-to-origen, work field; anf06 editor's introduction, lines 631-632
+    setting: "alx.source.gregory-address-to-origen, work field; Address V on his study of the laws (anf06 lines 2805-2830); Eusebius HE VI.30, bishops in the churches of Pontus (npnf201 lines 36568-36570, 36681-36684); Jerome, De Viris 65, bishop of Neocaesarea in Pontus (npnf203 lines 40776-40778); anf06 editor's heading, c. 238 (line 2297)"
     source_says: alx.source.gregory-address-to-origen, Address VI, anf06 lines 2985-3025
     historians_conclude: "anf06 editor's introduction (lines 763-772); Gregory's own words in the Address (lines 4208-4212)"
     contributes: alx.gravity.learning-formation; alx.term.didaskalos

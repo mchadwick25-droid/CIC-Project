@@ -24,7 +24,7 @@ sources:
   license: public-domain
 name: The Chalcedonian Fracture, 451 [3A - ending/external; distal]
 kind: ending
-description: 'This fracture lies OUTSIDE the c. 400 horizon. Only its early pressure is felt within it. That pressure is a pattern: once a contest over the confession begins, it does not simply resolve. The world within its horizon did not know this fracture. Within that world it is felt only as that early pressure.'
+description: 'This fracture lies OUTSIDE the c. 400 horizon. Only its early pressure is felt within it. In our day the contest over the confession went on after Nicaea, synod after synod. The world within its horizon did not know this fracture. Within that world it is felt only as that early pressure.'
 manifestations:
 - the drawn-line pattern already visible in the Arian settlement (a line drawn to defend the faith can
   also divide those who confess it)

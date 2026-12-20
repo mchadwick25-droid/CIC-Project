@@ -27,8 +27,8 @@ exchange:
 - speaker: representative
   text: >-
     The writings we have are men's. The women are present in them - taught,
-    baptized, remembered; some died bravely for the faith. But none of their own
-    writings were kept. Where they speak in our pages at all, others are
+    baptized, remembered; some died bravely for the faith. But we have no writings
+    by any of them. Where they speak in our pages at all, others are
     telling what they said. We can tell you what the men's pages show. Women learned the
     same faith in the school's hearing. They were baptized into the same
     promise. Consecrated widows and virgins appear in our pages. One young

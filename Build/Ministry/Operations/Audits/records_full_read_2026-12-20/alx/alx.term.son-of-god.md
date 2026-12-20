@@ -38,3 +38,10 @@ Father"), cited via alx.source.nicene-creed-325.
 ## Not settled
 - Not settled: dates. use_note.years 203 to 373 rests on the standard chronology; left as it is.
 - On First Principles I.2 is in sources; I did not need it for any changed sentence and did not re-check its locus.
+
+
+## Round 1 review fixes
+
+- Finding 4 (applied as worded). Field senses.evidential. Old ended: "... and that there never was a time when he was not." New adds: "Athanasius adds that some of what Origen wrote was inquiry, not his own settled view." Passage: De Decretis 27, cic/texts/npnf204_athanasius-select-works-letters.xml, lines 28650-28655: "For what he has written as if inquiring and by way of exercise, that let no one take as expressive of his own sentiments". Locus for alx.source.athanasius-de-decretis now names this caveat (lines 28647-28700 unchanged).
+- Finding 8 (applied in other words, close). Field senses.informational. Old: "One early view - now called Arian - held the Son as God's first and greatest creation, the highest of all creatures." New: "One early view, held by Arius and his party, made the Son God's first and greatest creation, the highest of all creatures." Passages: Against the Arians I.37, cic/texts/npnf204_athanasius-select-works-letters.xml, lines 43563-43566: "This is what Eusebius and Arius have dared to say, nay to write; while their partizans do not shrink from conversing about it in full market-place"; II.19, lines 46730-46733: "He is a creature, but not as one of the creatures". Added I.37 and lines 43563-43566 to the contra-arianos locus. Only change from the reviewer's wording: "creation," followed by the record's existing clause.
+- Ruling on De Principiis I.2 locus: sound; left.

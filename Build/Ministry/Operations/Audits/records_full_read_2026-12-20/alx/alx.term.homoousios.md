@@ -27,3 +27,18 @@ No body text.
 ## Not settled
 - Not settled, dates: senses.informational "The Nicene word (325)" and translational "writing decades later" rest on the standard chronology (the npnf214 heading), not on an ancient text; left as they are per the dates rule.
 - senses.personal rests on Contra Arianos II.70, which has no sources entry in this record.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/alx_full_read_review_round1_part7_2026-12-20.md. Dates to restore: none listed for this record.
+
+Finding 8 and ruling on senses.personal ("only God can join us to God"): applied. Sentence kept (SUPPORTED). Added a sources entry for Contra Arianos II.70, cic/texts/npnf204_athanasius-select-works-letters.xml, lines 49711-49730: "For man had not been deified if joined to a creature, or unless the Son were very God" (line 49730).
+
+Same fault elsewhere (raised by another reviewer; alx.force.arian-controversy now follows the Arian formula): applied.
+- senses.informational. Old: "fully God, not the highest creature." New: "fully God, not a creature. The Arians had called him a creature, but not as one of the creatures."
+- Passage: Contra Arianos II.19, cic/texts/npnf204_athanasius-select-works-letters.xml, lines 46728-46733: "And first let us see the answers, which they returned to Alexander of blessed memory ... They wrote thus: 'He is a creature, but not as one of the creatures; a work, but not as one of the works'". Also Arius's letter in De Synodis 16, same file, line 57108, "perfect creature of God, but not as one of the creatures".
+- Search: "highest creature", "first of creatures", "chief of creatures", "most excellent creature" in npnf204 found no such phrase for the Arian view; "highest" is a ranking the passages do not give. The sentence names "the Arians" as II.19 does ("they ... wrote"), not Arius alone. The same II.19 entry is in the new sources line.
+- Body: the record had no body text; nothing removed.
+- Same phrase also appears in alx.dw.was-jesus-god (line 64) and alx.term.son-of-god (lines 52, 68), which are outside this set; not touched.
+Rulings on "The Nicene word (325)" and "writing decades later": dates rule; left as is, for the project lead.

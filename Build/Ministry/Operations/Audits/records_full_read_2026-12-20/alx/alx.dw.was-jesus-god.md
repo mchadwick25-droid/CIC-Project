@@ -25,3 +25,11 @@ No body text.
 
 ## Not settled
 - Dates: `use_note.years` {from: 180, to: 369}; left as it is.
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/alx_full_read_review_round1_part1_2026-12-20.md.
+
+- Finding 4 (applied as worded). `tensions[1]`. OLD: "the translational gap: 'Trinity' as a participant today means it is a later, fuller account that this window only begins". NEW: "the translational gap: when a participant today says 'Trinity', they mean a later, fuller account that this window only begins". Wording fix; the item is now one double-quoted YAML line.
+- Same fault elsewhere (b), first part (applied in other words). `text`. OLD: "When Arius taught that the Son was the first and highest creature, the council at Nicaea answered with homoousios". NEW: "When Arius taught that the Son was a creature, though not as one of the creatures, the council at Nicaea answered with homoousios". Reason: "highest" ranks beyond the Arian formula as Athanasius reports it; the new words follow that formula and match alx.force.arian-controversy `description`. Passage: Contra Arianos II.19 (Discourse II, Chapter XVI), cic/texts/npnf204_athanasius-select-works-letters.xml, lines 46728-46733: "They wrote thus: 'He is a creature, but not as one of the creatures; a work, but not as one of the works". ("first" is also in II.24, lines 47151-47155, "makes and creates first and alone one only"; dropped to keep the formula plain and the two records the same.)
+- Same fault elsewhere (b), second part (applied). `sources`: added alx.source.athanasius-contra-arianos with locus II.19 (lines 46728-46733) and II.69-70 (lines 49673-49675, 49729-49730). II.69: "if the Son were a creature, man had remained mortal as before, not being joined to God"; II.70 (Chapter heading at line 48935, section 70 opens line 49711): "man had not been deified if joined to a creature, or unless the Son were very God". This carries "only God can join us to God", which stays as it is.

@@ -59,3 +59,11 @@ epithet's citation is discussed in absent_detail.
 - cic/texts/didymus-alexandria_de-trinitate-lat-grc_mingarelli1769.txt is vendored but has no source record; `absent_detail` and `reading_card.open` say his books are not quoted here, which stays true only while that holds.
 - `confidence.divergence_note` (unvoiced) still discusses the seer epithet; left as it is.
 - `reading_card.contributes` scores above grade 10 but was not changed (sound content; reading_card fields are not gated).
+
+## Round 1 review fixes
+
+Review file: alx_full_read_review_round1_part10_2026-12-20.md.
+
+- Finding 1 (applied as worded). Field `reading_card.reads_differently_today`. Old: "He learned by hearing, and he could explain the Bible word by word." New: "Later tellers say he learned by hearing. He could explain the Bible word by word." Passage: Socrates HE IV.25, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 13814-13815: "For what he could not learn by seeing, he was enabled to acquire through the sense of hearing". Palladius IV (line 211) does not say it, so the card now matches `text`, `telling` and `modern_contrast`.
+- Same fault elsewhere (from another reviewer): "Theodoret's editor" on Didymus heading the school. Declined: it sits in `reading_card.historians_conclude.text` (line 61 of the record), the one place it is allowed, and in no other spoken field. Passage: npnf203 Theodoret HE IV.26, editor's endnote, lines 15045-15047: "was placed by Athanasius at the head of the catechetical school of Alexandria". No change.
+- Rulings 1-4: no spoken fault found by the reviewer; ruling 1 is for the lead. No change.

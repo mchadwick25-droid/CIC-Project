@@ -37,8 +37,8 @@ senses:
     Creator, and he does not vilify the body.
   personal: 'Knowing God here is closer to knowing a person than knowing a subject: it deepens, and it
     changes you.'
-  translational: Not 'gnostic' in the textbook sense - this world used the word against the movement that
-    now owns it in later ears.
+  translational: Not the gnostic of the rival schools. This world used the word against the movement that
+    later hearers came to name by it.
 quick_meaning: Knowing God in a way that changes the knower.
 distortion_risk: high
 use_note:

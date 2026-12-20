@@ -28,7 +28,7 @@ sources:
   locus: "I (we the rational creatures of the Word of God, on whose account we date from the beginning; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 15273-15276)"
   license: public-domain
 - source_id: alx.source.origen-de-principiis
-  locus: "I.6.1 (these subjects treated with great solicitude and caution, as investigation and discussion rather than fixed and certain decision; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 24234-24236); Prologue of Rufinus (Origen's books corrupted in numerous places by heretics and malevolent persons; lines 22326-22329)"
+  locus: "I.6.1 (these subjects treated with great solicitude and caution, as investigation and discussion rather than fixed and certain decision; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 24234-24236); Prologue of Rufinus (he took care not to reproduce expressions in Origen's works inconsistent with and opposed to each other; Origen's books corrupted in numerous places by heretics and malevolent persons; lines 22318-22329)"
   license: public-domain
 retrieval:
   tier: 2
@@ -58,7 +58,7 @@ senses:
     being able to know God, something answers to the Word the way an eye answers to light. That much is
     close to the confessed center. One teacher extended it further, into a whole cosmology of rational
     natures, their descent, and their hoped-for restoration.
-  evidential: "Clement calls us the rational creatures of the Word, with no wider scheme of the world. Origen's De Principiis builds the wider view. He says he treats those things as inquiry and talk, not as fixed rulings. Later tellers, such as Rufinus, who put his book into Latin, say others spoiled his books in many places."
+  evidential: "Clement calls us the rational creatures of the Word. Origen's De Principiis builds a wider view of rational natures. He says he treats those things as inquiry and talk, not as fixed rulings. Later tellers, such as Rufinus, who put his book into Latin, say others spoiled his books in many places. Rufinus also says he left out words of Origen's that he judged out of line with the rest."
   personal: "A person could hold that they were made for God and able to know him. They did not have to settle Origen's further guesses about where rational natures came from or where they were headed."
   translational: "Isn't \"rational\" just IQ or skill at argument? This world meant kinship with the Word. To know God was a creature's native calling. Behind that core stood one teacher's bolder, contested cosmology of rational natures."
 quick_meaning: "Made for the Word and able to know God. A wider view built on this is contested, and so is whether it was one teacher's own."

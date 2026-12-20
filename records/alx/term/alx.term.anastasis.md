@@ -22,6 +22,9 @@ sources:
   locus: "4.5, 8.4 and 20-21 (men turned back to what was not would be bereft even of being; he took a body so that, as men had turned toward corruption, he might turn them again toward incorruption and quicken them from death; his body rose incorruptible as first-fruits of the resurrection of all, and this corruptible must put on incorruption; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 16232-16237, 16438-16441, 17017-17020, 17066-17073)"
   license: public-domain
 - source_id: alx.source.athanasius-de-incarnatione
+  locus: "44.4-6 and 31.4 (death was wound closely to the body, so life also had to be wound closely to it, that the body, putting on life, should cast off corruption; the body died as mortal and came to life again by reason of the Life in it; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 18270-18292, 17575-17577)"
+  license: public-domain
+- source_id: alx.source.athanasius-de-incarnatione
   locus: "27.1-2 (all Christ's disciples despise death and tread it down as dead, and no longer fear it; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 17359-17371)"
   license: public-domain
 retrieval:

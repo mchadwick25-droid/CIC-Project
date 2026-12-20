@@ -36,3 +36,13 @@ the voice narrating Alexandria's failure is Eusebius's own.
 
 ## Not settled
 - Dates: use_note.years 231 to 232 left as it is; it rests on McGiffert's endnote ({E}, line 37234: "they were held in 231 or 232"). "writing decades later" in reading_card.setting left as it is.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part13_2026-12-20.md.
+
+Finding 3 (use_note.not_for line 3), applied as worded.
+- Old: "a claim that this passage tells of persecution from outside, when it tells of his own bishop's charges"
+- New: "a claim that outside persecution drove Origen from Alexandria, when he himself speaks of a storm in Alexandria and an enemy's hostile writings"
+- Passage: cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, Commentary on John Book VI (div3 at line 24667), lines 24727-24735: "We proceeded as far as the fifth volume in spite of the obstacles presented by the storm in Alexandria ... We emerged from the storm, we were brought out of Egypt ... Then, when the enemy assailed us with all bitterness by his new writings, so directly hostile to the Gospel, and stirred up against us all the winds of wickedness in Egypt". Origen does not name the enemy or the bishop, so the guard does not say Demetrius drove him out. alx.source.origen-comm-john names this file (kind: vendored).
+- Locus added: a second sources entry, alx.source.origen-comm-john, "Commentary on John VI.1 (...; cic/texts/anf09_..., lines 24727-24735)", license public-domain.

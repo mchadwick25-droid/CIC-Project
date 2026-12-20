@@ -59,3 +59,11 @@ fact with mediated particulars, never with invented interior detail.
 
 - Dates: `description` "Origen left for Caesarea (c. 231-234)" rests on the editor's reckoning of "the tenth year of the above-mentioned reign" (Eusebius VI.26) and the standard chronology; left as it is per the addendum. `name` "c. 230s" likewise (name not changeable).
 - Rufinus's Apology in npnf203 (lines 49704-49707) quotes Jerome that Origen "stands condemned by his bishop, Demetrius". No alx source record covers that work; it is a possible new source record if the project lead wants a sentence on the condemnation.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part2_2026-12-20.md.
+
+- Finding 3 (blocking, false limit), `description`, last sentence. Applied as worded. OLD: "Its details rest on Eusebius." NEW: "Its details come from later tellers, Eusebius and Jerome." Passage: Jerome, De viris illustribus 54, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 40535-40538: "having been ordained presbyter by Theoctistus and Alexander, bishops of Cæsarea and Jerusalem, he offended Demetrius, who was so wildly enraged at him that he wrote everywhere to injure his reputation." The Jerome locus already stood in `sources`.
+- Rulings on "c. 231-234" (dates stay) and on Rufinus's Apology (for the lead): not acted on.
+- Body: already empty.

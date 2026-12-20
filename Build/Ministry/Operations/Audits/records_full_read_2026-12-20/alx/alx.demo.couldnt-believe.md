@@ -56,3 +56,14 @@ REVISED same day (Mark: "it still feels to complex and high english, not practic
 
 Turns trimmed to at most three short paragraphs' worth of speech; most first turns end by handing the conversation back (register statement 1 and the paced-depth principle) so depth arrives because the participant asked. Register statement 7 - brevity as a property of the register, not a ceiling - is the pressure being modeled; no caps anywhere.
 ```
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part14_2026-12-20.md.
+
+- Finding 1 (non-blocking), applied as worded. Field `exchange[3].text`.
+  Old: "The bishops there condemned Arius, and later tellers say the emperor sent into exile those who would not sign."
+  New: "The bishops there condemned Arius, and later tellers say the emperor sent him into exile with some who would not sign."
+  Passage: Socrates I.8, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 2950-2966: "Five only would not receive it ... these were Eusebius bishop of Nicomedia, Theognis of Nice, Maris of Chalcedon, Theonas of Marmarica, and Secundus of Ptolemaïs" and "an edict of the emperor sent Arius himself into exile, together with Eusebius and Theognis and their followers". Two of the five were exiled with Arius, not all who refused.
+- Same fault in the Socrates `sources` locus, fixed. Old: "those who would not subscribe were exiled with him by an edict of the emperor; ... lines 2960-2966". New: "five would not receive the creed; the synod anathematized Arius; an edict of the emperor sent Arius into exile together with two of the five, Eusebius and Theognis, and their followers; ... lines 2950-2966".
+- Not acted on: the review's "same fault elsewhere" item on alx.dw.doubt (not in my set).

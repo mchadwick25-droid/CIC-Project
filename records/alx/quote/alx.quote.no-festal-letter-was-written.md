@@ -51,7 +51,7 @@ relations:
 - type: associated-with
   target: alx.dw.empire
 use_note:
-  means: "The Festal Index for 356-7 says George came in with force, our bishop fled and was hunted, and so no Festal Letter was written."
+  means: "The Festal Index for 356-7 says George came in with force, our bishop had fled and was hunted, and so no Festal Letter was written."
   not_for:
     - "Athanasius's own words, when the Index is a headnote series"
     - "pagan persecution, when this happened under a Christian emperor"
@@ -61,7 +61,7 @@ use_note:
 reading_card:
   setting: The Festal Index, yearly headnotes to Athanasius's Easter letters kept in Syriac; entry for
     356-7.
-  source_says: George entered with violence; Athanasius fled and was hunted in the city, so no letter
+  source_says: George entered with violence; Athanasius had fled and was hunted, so no letter
     was written.
   historians_conclude:
     text: Robertson treats the Index as the accepted Alexandrian chronology and accepts its date for George's
@@ -71,13 +71,13 @@ reading_card:
   whose_view: A later Alexandrian church headnote, not Athanasius's own words.
   open: The edition prints fragments of a Letter 29 for 357; if genuine, the Index is wrong.
   reads_differently_today: Read the last sentence as a plain note. The yearly letter fixed Easter and
-    taught all Egypt. This year the bishop fled and was hunted in his own city, under a Christian emperor.
+    taught all Egypt. This year the bishop had fled and was hunted in his own city, under a Christian emperor.
   sources:
     setting: alx.source.athanasius-festal-letters; Festal Index XXIX, npnf204 lines 64360-64370
-    source_says: alx.source.athanasius-festal-letters, Festal Index XXIX-XXX, npnf204 lines 64362-64376
+    source_says: alx.source.athanasius-festal-letters, Festal Index XXVIII-XXX (escape in XXVIII; had fled, in XXIX), npnf204 lines 64351-64376
     historians_conclude: Robertson, NPNF2 vol. 4 Prolegomena, npnf204 lines 6028-6036
     contributes: alx.term.episkopos; alx.force.post-nicene-authority-shift; alx.force.arian-controversy
     whose_view: alx.quote.no-festal-letter-was-written, use_note.not_for
     open: Editor's note to Letter XXIX, npnf204 line 68615
-    reads_differently_today: alx.quote.no-festal-letter-was-written, modern_lens_note; Festal Index XXIX (had fled, and was sought for in the city), npnf204 lines 64366-64369
+    reads_differently_today: alx.quote.no-festal-letter-was-written, modern_lens_note; Festal Index XXVIII (he escaped, lines 64357-64360) and XXIX (had fled, and was sought for in the city, lines 64366-64369), npnf204
 ---

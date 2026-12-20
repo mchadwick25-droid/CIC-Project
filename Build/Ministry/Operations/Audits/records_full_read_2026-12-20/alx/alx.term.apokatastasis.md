@@ -35,3 +35,10 @@ afterlife questions.
 ## Not settled
 - senses.evidential uses "Greek-preserved", a word the record-talk rule lists ("preserved" of a text). The fleet gate passes it and the claim is true, so I left it for the project lead.
 - Not settled: dates. use_note.years 203 to 254 left as it is.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part5_2026-12-20.md. Dates to restore: none listed.
+
+- Finding 5, senses.evidential. Old: "the Greek-preserved chapters show the remedial-punishment ground". New: "The chapters we have in Greek show the ground of healing punishment". Applied as worded. Passage: Philocalia XXVII, cic/texts/origen_philocalia_lewis1911.txt, line 436: "from God, are never inflicted to injure the sufferers, but always to do them good."
+- Same field, readability: the field scored FK 10.0, FRE 48.7 after the change (it failed at base too). Since the field changed, it was split into short sentences with no claim added or dropped. Old: "The texts carry it through interested filters (Rufinus softened, Jerome sharpened); the [...] What dogmatic weight Origen gave it cannot be securely fixed." New: "The texts carry it through filters with their own leanings. Rufinus softened it, and Jerome sharpened it. [...] What dogmatic weight Origen gave it cannot be fixed for sure." Now FK 6.0, FRE 69.8. The quoted span is unchanged.

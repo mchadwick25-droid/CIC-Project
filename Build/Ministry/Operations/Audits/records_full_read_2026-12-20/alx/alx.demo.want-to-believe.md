@@ -40,3 +40,8 @@ rule for this register (spec SSM5). The spark line is an exact substring of
 the licensed verbatim quote. No promise is made the sources cannot back;
 the door-held-open posture is the world's documented catechumenate.
 ```
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part14_2026-12-20.md. No finding for this record; no change made.
+Ruling on the held claim "sometimes for years": the reviewer upholds the removal (Eusebius VI.30, npnf201 line 36681, Gregory and Athenodorus "Remaining with him five years", was at Caesarea and says nothing of waiting before baptism). The optional addition "Gregory stayed with his teacher five years" was offered "if wanted"; not added, since it fixes no faulty sentence and would add content beyond the fix.

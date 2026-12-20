@@ -62,9 +62,9 @@ name: 'Learning-Formation Integration [SUPPORTING - temporally qualified: the sc
 description: >-
   In the school tradition, learning was formation. Study, inquiry and the bond between teacher
   and student were a path of the soul's change. Later tellers say that Demetrius, our bishop,
-  turned against Origen, and Origen left for Caesarea. Heraclas, who then had charge of the
-  school, became our bishop after Demetrius. Dionysius, who led the school after him, became
-  bishop in his turn.
+  turned against Origen. In time, Origen went to Caesarea and left the school to Heraclas.
+  Heraclas, who then had charge of it, became our bishop after Demetrius. Dionysius, who led
+  the school after him, became bishop in his turn.
 manifestations:
 - the curriculum Gregory describes (logic, physics, geometry, astronomy, ethics - Address VII-IX; theology
   - Address XIII)
@@ -75,7 +75,7 @@ use_note:
   means: "In the school, learning was itself formation, carried by the bond of teacher and student."
   not_for:
     - "presenting it as at work across all Egypt beyond those who could read"
-    - "describing it as undiminished in our last years"
+    - "describing how it stood in our last years beyond what our writings tell"
     - "treating it as independent of Clement's and Origen's weight"
   years: {from: 150, to: 373}
   status: provisional

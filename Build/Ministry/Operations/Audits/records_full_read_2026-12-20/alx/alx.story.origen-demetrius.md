@@ -44,3 +44,15 @@ the sources, not from filling.
 ## Not settled
 - Dates: `text` and `telling` "around his forty-sixth year" rests on the standard chronology (Origen about seventeen at Leonides' death, the removal in the tenth year of Alexander); no ancient vendored text gives the age. `reading_card.source_says` "About 231" rests on McGiffert's note to HE VI.26 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, line 36330). `use_note.years` 231 to 234. All left as they are.
 - `reading_card.sources.open` cites Build/worlds/alx/Doc_05_Ecological_Reconstruction.md, a build document; left, since it is an unvoiced locus.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part11_2026-12-20.md. Each passage reopened before applying.
+
+- Finding 1 (blocking), `telling`. Old: "Origen wrote later of a storm in Alexandria that drove him out of Egypt." New: "Origen wrote later of a storm in Alexandria, and of being brought out of Egypt." Passage: Origen, Commentary on John VI.1, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 24727-24732: "We emerged from the storm, we were brought out of Egypt, that God delivering us who led His people forth from there." The storm is not the agent; the telling now matches `text`. Applied as worded.
+- Finding 2 (non-blocking), `text` and `telling`. Old: "The break came with an ordination." New: "The break came into the open with an ordination." Passage: HE VI.8.4-5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 33217-33233: Demetrius "wrote of his deed as most foolish to the bishops throughout the world" before the ordination, and after it "accused him bitterly". Applied as worded in both fields.
+- Finding 3 (non-blocking), `narrative_tier_justification`. Old: "the departure, the condemnation, the disruption". New: "the departure, the bitter accusation, the disruption". Passage: HE VI.8.5, npnf201 lines 33228-33233, "accused him bitterly". Applied as worded.
+- Finding 5 (non-blocking), `modern_contrast`. Old: "This world's own record (see alx.gravity.teacher-bishop-tension)". New: "This world's own telling (see alx.gravity.teacher-bishop-tension)". Record-talk word. Applied as worded.
+- Same fault elsewhere (other reviewers), `tellable_as`. Old: "the remembered rupture between the city's greatest teacher and its bishop". New: "the remembered rupture between the city's renowned teacher and its bishop". Passage: HE VI.8.5, npnf201 lines 33226-33227: "his fame increased greatly, and his name became renowned everywhere". No vendored passage ranks him the city's greatest; matches alx.figure.origen ("renowned") and alx.figure.demetrius ("famed"). Applied.
+- Rulings: "around his forty-sixth year" left as is (fair, dates question); `use_note.years`, `reading_card.source_says` "About 231", and `reading_card.sources.open` citing Doc_05 left for the project lead.
+- Dates restored: none listed. Body: already empty.

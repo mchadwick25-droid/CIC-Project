@@ -37,7 +37,8 @@ false_friend:
 - a discipline of willpower, forcing loving acts
 senses:
   informational: Love here is not a passing feeling. Our teacher Clement says love is not desire. The
-    one who loves is joined to God by free choice and by the habit that training builds. Love is what
+    one who loves God is joined to him by free choice. By the habit that training builds, he draws closer
+    still. Love is what
     such a changed soul freely gives, the overflow of a life turned toward God and others.
   evidential: 'Clement ties knowing God and loving God closely. He writes "to faith, knowledge; and to
     knowledge, love". In his account, a soul that truly knows God goes on to love, as the fruit of that

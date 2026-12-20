@@ -32,3 +32,12 @@ alx.term.apokatastasis, and is not repeated here.
 ## Not settled
 - "not backward to an earlier state" (informational) and the not_for line on a return to a golden age stand on Clement and Athanasius. Origen also writes "the end is always like the beginning" (De Principiis I.6.2, anf04 lines 24255-24257). The record hands that strand to alx.term.apokatastasis, so I left the wording; the project lead may want the two records to name the tension.
 - Not settled: dates. use_note.years 180 to 373 left as it is.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part5_2026-12-20.md. Dates to restore: none listed.
+
+- Finding 4, senses.translational. Old: "But Clement says the first man was made fit to grow in virtue, and the likeness comes later, when a person is made perfect." New: "But Clement says the first man was made fit to grow in virtue. He also agrees with some of our writers, who say the likeness comes later, when a person is made perfect." Applied in other words: the reviewer's "our writers" became "some of our writers", which is what the passage says. Passages: Stromata II.22, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 34672-34675: "For is it not thus that some of our writers have understood that man straightway on his creation received what is “according to the image,” but that what is according “to the likeness” he will receive afterwards on his perfection?"; VI.12, lines 47634-47636: "he was not perfect in his creation, but adapted to the reception of virtue." Clement stromateis locus for II.22 now says "some of our writers have understood".
+- Finding 9, use_note.not_for. Old: "equating it with Origen's universalist apokatastasis". New: "equating it with Origen's hope of apokatastasis, the restoration of all". Applied as worded; it now matches alx.term.apokatastasis (plain_meaning "Origen's hope that in the end all may be brought back to God"; false_friend "a settled doctrine of universal salvation").
+- Ruling "not backward to an earlier state": ruled fair; no change.
+- Not changed, noted: senses.evidential (unchanged by the pass and by this round) scores FK 17.7, FRE 18.3. No finding names it; the regate does not flag it. Left for a later readability pass.

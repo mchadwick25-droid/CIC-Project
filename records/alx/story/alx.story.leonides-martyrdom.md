@@ -28,8 +28,7 @@ relations:
   target: alx.gravity.martyrdom-contemplative-tension
 narrative_tier: 2
 narrative_tier_justification: 'Tier 2 (collected traditional material): Eusebius''s narrative (HE VI.1-2),
-  written a century later from Alexandrian community memory and, he says, from Origen''s own letters and
-  reports about him. Not first-person; not hagiographic-conventional either. The mother-and-clothes detail
+  written a century later from certain letters and from people still living who knew Origen, as he says. Not first-person; not hagiographic-conventional either. The mother-and-clothes detail
   is Eusebius''s own report.'
 tellable_as: the remembered account of how the persecution entered Origen's boyhood house
 text: 'Under the emperor Severus, about the year 202, the persecution struck Alexandria. Leonides, father

@@ -30,3 +30,13 @@ No body text.
 
 ## Not settled
 - The record now cites Origen beside Clement while `use_note.years` stays 180-215; the project lead may want the span widened to Origen's years. Not changed (dates stay).
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part4_2026-12-20.md.
+
+- Finding 2 (over-removal), `senses.translational`. Old ended: "Clement says our characters are not the same as they were before our washing." New adds: "A writing kept with Clement's works says that in baptism we cleanse not the body only, but the soul." Applied as worded. Passage: cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml, Eclogae VII-VIII, lines 3927, 3934-3935: "Now, regeneration is by water and spirit ... Thus it is not the body only, but the soul, that we cleanse"; lines 3945-3947: "the earthly water cleanses the body; but the heavenly water ... is an emblem of the Holy Spirit, who is the purifier of what is invisible". Not voiced as Clement, since alx.source.excerpts-of-theodotus records the authorship as uncertain. New `sources` entry added for alx.source.excerpts-of-theodotus with locus lines 3927-3947. With this, `plain_meaning`, `quick_meaning` and `use_note.means` ("in the body") now stand on a passage; left as they are.
+- Finding 3, `senses.informational`. Old: "The name given to baptism is illumination." New: "One name given to baptism is illumination." Applied as worded. Passage: cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Paedagogus I.6, lines 19296-19297: "This work is variously called grace, and illumination, and perfection, and washing".
+- Finding 4, `senses.informational`. Old: "Clement repeats the Shepherd's word that the seal was given by going down into the water and coming up again, alive." New: "Clement repeats the Shepherd's word about those who had died before Christ came. The apostles gave them the seal in the water, and they went down dead and came up alive." Applied in other words: the reviewer's form still read as a plain account of the rite; the passage is about the dead preached to. Passage: same file, Stromateis II.9, lines 32900-32911: "recognises certain righteous ... before the appearance of Christ"; "preached to those that had fallen asleep before"; "they gave them the seal of preaching. They descended, therefore, with them into the water, and again ascended ... those, who had fallen asleep before, descended dead, but ascended alive". The II.9 locus was rewritten to say this, lines 32900-32911.
+- Ruling on `use_note.years` 180-215 with Origen cited: left for the project lead.
+- Readability: informational FK 5.5, FRE 82.0; translational FK 5.6, FRE 74.6.

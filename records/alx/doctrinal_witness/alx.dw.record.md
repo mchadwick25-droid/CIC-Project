@@ -53,7 +53,7 @@ text: >-
 positions:
 - The tradition's core texts are public and early, so its claims can be checked.
 - our teachers weighed authorship, manuscript readings and the weight of testimony
-- The answer names the known flaws in what we have. Much of Dionysius comes through one historian. It favors the educated. What we have was filtered.
+- The answer names the known flaws in what we have. Much of Dionysius comes through one historian. What we have favors the educated, and it was filtered.
 tensions:
 - the world's confidence in its testimony vs later, stricter tests - a gap we state and never bluff across
 relations:

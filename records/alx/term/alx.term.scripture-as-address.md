@@ -47,7 +47,7 @@ senses:
     depths were placed there by the Logos, and formed perception begins to see them - the interpreter's
     task is to help a reader perceive what is already there, not to impose a meaning.
   evidential: Origen names the levels of Scripture and the "stumbling blocks" placed to drive the reader
-    deeper; Clement attests multilevel meaning independently, in the Stromateis's own reading of the text.
+    deeper. Clement, on his own, reads the text on more than one level in the Stromateis.
   personal: "Scripture reached people through more than one channel: the teachers' depth-reading, the Scriptures expounded in public, and the psalm sung in thanks at table. All of them were the same Word speaking to whoever it reached."
   translational: "'Isn't reading the Bible just interpreting an old text correctly?' - this world did not see it that way. The task was never correct interpretation alone. It was meeting someone who was speaking now."
 quick_meaning: Scripture as the Logos speaking now, not only a history of what God once said.

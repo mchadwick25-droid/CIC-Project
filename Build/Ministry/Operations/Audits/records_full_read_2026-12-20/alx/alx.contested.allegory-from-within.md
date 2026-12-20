@@ -32,3 +32,9 @@ Dionysius conference is a step-4 story lead (F3/F6 material).
 
 ## Not settled
 - Dates: `use_note.years` 248-265 rests on the standard chronology of Dionysius's episcopate, not on an ancient text read here. Left as it is.
+
+## Round 1 review fixes
+- Finding 7(a) (non-blocking, optional), applied as worded. `concedes` OLD ending: "Then Coracion, who led the teaching, said he would no longer hold it." NEW ending: "Then Coracion, who led the teaching, said he would no longer hold it. Some of the others said they were glad of the meeting." Passage: npnf201 lines 41377-41381, HE VII.24.9: "And some of the other brethren expressed their gratification at the conference, and at the spirit of conciliation and harmony which all had manifested."
+- Finding 7(b) (non-blocking, optional), applied as worded. `held_against[0]` OLD: "Nepos of Arsinoe, an Egyptian bishop, wrote". NEW: "Nepos, a bishop in Egypt whose teaching held the Arsinoite district, wrote". Passages: npnf201 lines 41288-41289, HE VII.24.1: "Nepos, a bishop in Egypt"; lines 41344-41348, VII.24.6: "When I was in the district of Arsinoë, where, as you know, this doctrine has prevailed for a long time". Source locus extended to lines 41288-41289 and to the closing gladness.
+- Dates: none to restore. `use_note.years` 248-265 left for the lead.
+- Gates: records alx PASS; regate alx PASS; other checks name nothing in this record.

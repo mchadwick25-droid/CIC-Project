@@ -25,3 +25,6 @@ No body text removed (record unchanged).
 
 ## Not settled
 - The record's `sources` name other records (a gravity and two terms), not vendored texts. The passages above carry its sentences; no locus change made since nothing was changed.
+
+## Round 1 review fixes
+- No finding against this record in review part 15. Record not edited. Items in this record passed to the project lead are listed in the review (dates policy; demonstration sources that name records).

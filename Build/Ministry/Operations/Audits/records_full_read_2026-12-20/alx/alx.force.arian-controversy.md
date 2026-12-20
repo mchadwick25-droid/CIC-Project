@@ -50,3 +50,7 @@ No body text.
 - Dates: `description` "Nicaea (325)" and "Athanasius's decades of Nicene defense" rest on the standard chronology (the creed's source record and the edition's apparatus), left as they are per the addendum.
 - Dates and ranking in `name`: "c. 318-381" and "highest formation impact". The name field may not be changed; "highest" is a ranking no passage gives, and 318 and 381 rest on the standard chronology.
 - Source locus for alx.source.athanasius-de-decretis remains "whole work" alongside the new exact locus.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part2_2026-12-20.md. Result PASS; no finding for this record. Rulings: "Nicaea (325)" and "decades" stay; "highest formation impact" in `name` is for the lead. No change made.

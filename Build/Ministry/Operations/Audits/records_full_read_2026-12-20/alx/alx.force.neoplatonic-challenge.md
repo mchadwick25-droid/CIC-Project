@@ -39,3 +39,11 @@ intensifies logos-unity's christological specificity (associated-with).
 ## 6. Not settled
 
 - Dates: `name` "c. 200-350" rests on the standard chronology; left as it is.
+
+## Round 1 review fixes
+
+- F6 (non-blocking). Field `description`. Old: "Celsus, the critic Origen answered, pointed to Plato as the better teacher about God." New: "Before them, Celsus, the critic Origen answered, had pointed to Plato as the better teacher about God." Applied as worded. Passages: cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 59328-59329 (Contra Celsum VII.42): "Celsus next refers us to Plato as to a more effective teacher of theological truth"; line 47905: "this Epicurean Celsus". Celsus wrote before Origen answered; Porphyry met Origen in his youth and wrote later (npnf201, lines 34958-35050).
+- F9 (non-blocking, optional wording). Declined. The reviewer's line rests on Socrates II.35, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 8362 and 8376: "the Ephectic academicians, ... who expound the writings of Plato and Plotinus, censure". Socrates speaks in the present tense of philosophers of his own day, and he writes after the horizon. "The philosophers of the time" would place that teaching inside this force's span without a passage. The hold leaves nothing false.
+- F13 (non-blocking). Field `manifestations[0]`. Old: "Porphyry's attack on Christian allegory, naming Origen (HE VI.19, npnf201 ~lines 34975-34991 - the pagan critic within the horizon)". New: "Porphyry's attack on Christian allegory, naming Origen (Eusebius, History VI.19)". Applied as worded. Lines checked inside npnf201 34958-35050; the exact lines stay in the Eusebius locus.
+- Dates in `name` ("c. 200-350") and the scholars' label in `name`: left for the project lead.
+- Body: already empty.

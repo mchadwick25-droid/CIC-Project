@@ -28,3 +28,9 @@ heals and story plague-nursing carry it in voice and narrative.
 
 ## Not settled
 - Dates: `use_note.years` {from: 203, to: 263}; left as it is.
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/alx_full_read_review_round1_part1_2026-12-20.md.
+
+- Finding 5 (applied as worded). `text`. OLD: "Origen insists," NEW: "Origen says,". Passage: Philocalia XXVII.7, cic/texts/origen_philocalia_lewis1911.txt, line 436: "And so we think that every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good." Origen's verb is "we think"; "insists" added force. The rest of the sentence is unchanged.

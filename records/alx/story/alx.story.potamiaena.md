@@ -46,7 +46,7 @@ text: 'The church remembered Potamiaena, a young woman martyred under Severus, a
   Basilides, asked by his fellow soldiers to swear an oath, refused: he was a Christian, he said. His
   comrades thought he joked; he did not. In prison, he is reported to have said that Potamiaena had come
   to him in the night and set a crown on his head. He was beheaded. The church baptized him in prison before the end.'
-telling: "When Eusebius wrote, Potamiaena was still famous among the people of the country for all she had endured. Her story reached him already shaped by devotion.\n\nShe was a young woman put to death under the emperor Severus, and her mother Marcella died with her. The judge, they say, threatened to hand her over to the gladiators to be abused, and she stood fast. The tradition says the judge sentenced her to die by burning pitch, poured slowly.\n\nA soldier named Basilides led her out. The tradition says he held back the crowd's abuse with such gentleness that she told him to take courage. She promised, it says, to ask her Lord for him when she was gone.\n\nNot long after, his fellow soldiers asked Basilides to swear an oath. He refused, because he was a Christian. At first they thought he was joking, but he was not. In prison, brothers in the faith asked him the reason for his sudden resolve. The tradition says he told them that Potamiaena had come to him in the night and set a crown on his head.\n\nOur church baptized him in prison. Then he was beheaded."
+telling: "When Eusebius wrote, Potamiaena was still famous among the people of the country for all she had endured. Her story reached him already shaped by devotion.\n\nShe was a young woman put to death under the emperor Severus, and her mother Marcella died with her. The judge, they say, threatened to hand her over to the gladiators to be abused, and she stood fast. They say she was sentenced, and burning pitch was poured on her slowly.\n\nA soldier named Basilides led her out. The tradition says he held back the crowd's abuse with such gentleness that she told him to take courage. She promised, it says, to ask her Lord for him when she was gone.\n\nNot long after, his fellow soldiers asked Basilides to swear an oath. He refused, because he was a Christian. At first they thought he was joking, but he was not. In prison, brothers in the faith asked him the reason for his sudden resolve. The tradition says he told them that Potamiaena had come to him in the night and set a crown on his head.\n\nOur church baptized him in prison. Then he was beheaded."
 absent_detail: Everything specific - the pitch, the promise, the vision, the crown - comes through tradition
   already devotionally shaped when Eusebius received it; the vision especially is the tradition's own
   testimony, not an event we can check, and the telling must keep 'the tradition says' audible. We hold none of Potamiaena's
@@ -54,7 +54,7 @@ absent_detail: Everything specific - the pitch, the promise, the vision, the cro
 modern_contrast: >
   A modern reader may read the torture-execution account either as violence
   presented for its own sake or dismiss it outright as invented hagiography.
-  This world's own record (Tier 3, devotionally shaped tradition - see the
+  This world's own telling (Tier 3, devotionally shaped tradition - see the
   story's own tier justification) centers neither: its point is that witness
   under extremity converted the very soldier who led her out, not the
   suffering as spectacle nor a claim to be taken as unmediated biography.

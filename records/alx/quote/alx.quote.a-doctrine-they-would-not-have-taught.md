@@ -46,7 +46,7 @@ use_note:
   means: "Origen, answering Celsus in Contra Celsum II.56, argues that the disciples' dangerous, courageous preaching proves they did not invent the resurrection."
   not_for:
     - "a claim that Origen offers eyewitness or independent testimony to the resurrection rather than an inference from the disciples' conduct"
-    - "the argument as settling the rising beyond doubt, when Origen gives it as a proof he holds against a critic"
+    - "the argument as proof for everyone, when Origen gives it as his own judgment ('I hold') against a critic"
     - "Athanasius's argument from Christians' fearlessness of death"
   years: {from: 248, to: 248}
   status: provisional
@@ -55,13 +55,12 @@ reading_card:
     trick.
   source_says: "Jesus died in public, so he could not slip away like legendary heroes. The disciples' dangerous preaching shows they did not invent the rising."
   historians_conclude:
-    text: "Origen wrote Against Celsus at Ambrose's request, replying to Celsus's A True Discourse. He answers one charge from the disciples' conduct."
+    text: "Origen wrote Against Celsus at Ambrose's request, answering Celsus's A True Discourse. He answers one charge from the disciples' conduct."
     confidence: Documented
   contributes: It shows the resurrection defended by public reasoning against an outsider.
-  whose_view: Origen's own case, made outside Alexandria. His writings dominate the record, so it is not
-    automatically the community's.
+  whose_view: "Origen's case, made outside Alexandria. Much of what we have is his, so it is not automatically the community's."
   open: "It argues from conduct, not eyewitness testimony."
-  reads_differently_today: "Nobody dies for a story they made up. That shows they believed it, not that it happened; Origen calls it clear proof."
+  reads_differently_today: "Nobody dies for a made-up story. That shows belief, not that it happened. Origen calls it clear proof of the rising."
   sources:
     setting: alx.source.origen-contra-celsum, record body (written in Caesarea, c. 248); Contra Celsum
       II.55-56, anf04 lines 41560-41593

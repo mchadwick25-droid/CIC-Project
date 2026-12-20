@@ -44,3 +44,11 @@ this record's.
 - Possible new source record for the project lead: the Chalcedon acts in cic/texts/npnf214_seven-ecumenical-councils.xml. Session V (div "Session V.", lines 20166-20178) has the judges say Dioscorus accepted "of two natures" but not that there were two natures, and the council add two natures "unchangeably, inseparably, unconfusedly" to the definition. Canon XXX (lines 22516-22525) has the bishops of Egypt postpone signing Leo's letter until a new archbishop of Alexandria is ordained. With such a source record, a milder first sentence could say this; the lasting Chalcedonian/Coptic split would still need another text.
 - Dates: "c. 400" horizon in `description`, and "451" in `name` (name may not be changed), rest on the standard chronology; left as they are per the addendum.
 - The source locus "I (the pattern's in-horizon form ...)" for Contra Arianos is vague; no sentence now leans on it alone.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part2_2026-12-20.md.
+
+- Finding 6a (non-blocking), `description`, pattern sentence. Applied as worded. OLD: "That pressure is a pattern: once a contest over the confession begins, it does not simply resolve." NEW: "In our day the contest over the confession went on after Nicaea, synod after synod." Passage: Ad Afros 2, cic/texts/npnf204_athanasius-select-works-letters.xml, lines 60556-60563: "already the men we refer to have held ten or more synods ... so far they have gained nothing ... But the word of the Lord which came through the ecumenical Synod at Nicæa, abides for ever". The Ad Afros locus already stood in `sources`.
+- Finding 6a's other point (the spoken text does not say what the fracture was): this waits on the lead's ruling on a Chalcedon source record. Not acted on.
+- Body: already empty.

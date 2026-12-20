@@ -37,3 +37,9 @@ bridge), with its interior honestly thin.
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part4_2026-12-20.md.
+
+- Finding 7 (Peter's memory outside `use_note.years` 180-215): not changed. The sentence is true (cic/texts/npnf202, Socrates I.15, lines 4006-4007, "on the day in which the memory of the martyr and bishop Peter was celebrated"); the fix the reviewer offers is widening `use_note.years` or a choice to drop it, which the reviewer sends to the project lead. Left for the lead.

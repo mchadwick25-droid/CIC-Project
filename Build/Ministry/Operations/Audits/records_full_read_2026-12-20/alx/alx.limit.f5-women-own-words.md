@@ -41,3 +41,10 @@ the Absent-Stories answer (see world_core body).
 
 - `why_sources_cannot_answer` uses "survives" (record-talk); the field is stripped at compile and the gates pass, so it was left.
 - The Paedagogus locus ("the household instruction - women addressed, not authoring") gives no lines; the passage that carries "taught" is Paedagogus I.4, anf02 lines 18897-18905. Left as it is because the sentence did not change.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part16_2026-12-20.md. No body text; no spoken field changed.
+
+- Finding 5 (sources, Timothy Question VI locus), applied in other words. OLD lines: "44120-44122" (Question II). NEW lines: "44137-44141". Passage: npnf214 lines 44137-44141: "Question VI. The day appointed for the baptism of a woman; on that day it happened that the custom of women was upon her; ought she then to be baptized? Answer. No, not till she be clean." The reviewer gave 44137-44140; I added line 44141 because the answer sits there. The earlier notes above repeat the wrong lines; this entry supersedes them.
+- Same fault elsewhere (a): the world core now agrees with this record (women's words come as men tell them); this record itself unchanged.

@@ -44,8 +44,8 @@ senses:
   evidential: 'Clement describes the one advanced in formation as praying always - by a steady orientation
     of the soul, not constant speech (Strom. VII.12: "His whole life is prayer and converse with God";
     VII.7: "not in a specified place... but during his whole life"). Origen says
-    the same of the common believer in Against Celsus VII.44. Wherever he is, the believer prays, and rises
-    in thought above the visible world to God.'
+    something close of the common believer in Against Celsus VII.44. Every place is God''s temple. Wherever
+    he is, the believer prays, and rises in thought above the visible world to God.'
   personal: "Someone new to prayer and someone who had prayed for decades were doing the same thing, turning toward God. They differed in how deeply they received as formation deepened."
   translational: "Isn't prayer just asking God for things? Clement called prayer converse with God, and held that it can be silent, as the soul turns toward God without distraction. Asking was part of it, but not the whole."
 quick_meaning: "Converse with God: the soul turning toward him, aloud or in silence."

@@ -56,3 +56,12 @@ mother, the women's-stories purpose this record serves) intact.
 ## Not settled
 - Dates: `use_note.years` 203 to 211 rests on the standard chronology for the persecution under Severus; left as it is.
 - Palladius places her "in the time of Maximianus", which differs from Eusebius; the record does not voice either date beyond "under Severus", so nothing was changed.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part11_2026-12-20.md.
+
+- Finding 4 (non-blocking), `telling`. Old: "The tradition says the judge sentenced her to die by burning pitch, poured slowly." New: "They say she was sentenced, and burning pitch was poured on her slowly." Passage: HE VI.5.3-4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 32969-32980: "Thereupon she received sentence immediately ... burning pitch being poured little by little, over various parts of her body". Eusebius does not say what the sentence was; the telling now matches `text`. Applied as worded.
+- Finding 5 (non-blocking), `modern_contrast`. Old: "This world's own record (Tier 3, ..." New: "This world's own telling (Tier 3, ...". Record-talk word. Applied as worded.
+- Ruling on Palladius "in the time of Maximianus": fair as is; the optional `reading_card.open` addition was not made (not required).
+- `use_note.years` 203 to 211: left for the project lead. Dates restored: none. Body: already empty.

@@ -33,3 +33,13 @@ horizon and does not exist for this world's voice.
 
 ## Not settled
 - Dates: use_note.years {from: 203, to: 400}; left.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part8_2026-12-20.md.
+
+Finding 5 (non-blocking), applied in other words.
+- description. Old: "Origen himself took as truth only what differs in nothing from the teaching handed down from the apostles." New: "In his On First Principles, as a later teller put it into Latin, Origen took as truth only what differs in nothing from the teaching handed down from the apostles."
+- Why other words: the reviewer's "as we have it in Latin" would have our Alexandrian "we" hold a Latin copy; Rufinus is a later teller to us. The support is not the modern editor's note (anf04 line 21999) but Rufinus's own Prologue, which is in the same vendored edition: anf04 lines 22273-22330, he follows one who "so smoothed and corrected them in his translation, that a Latin reader would meet with nothing which could appear discordant with our belief", "taking care not to reproduce those expressions ... inconsistent with and opposed to each other".
+- Passage for the claim itself: anf04, De Principiis praef. 2, lines 22436-22438 ("that alone is to be accepted as truth which differs in no respect from ecclesiastical and apostolical tradition").
+- sources: the first De Principiis locus now names the Prologue lines. Readability: FK 7.8, FRE 62.2.

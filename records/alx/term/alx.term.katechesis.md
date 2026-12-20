@@ -28,7 +28,7 @@ retrieval:
 relations:
 - type: associated-with
   target: alx.gravity.soul-transformation
-plain_meaning: 'The teaching given to people preparing for baptism: step by step, over a long time.'
+plain_meaning: 'The teaching given to people preparing for baptism: step by step, through stages and testing.'
 world_word: katechesis
 false_friend:
 - Sunday school
@@ -46,10 +46,10 @@ senses:
   personal: "Becoming a Christian was a road walked with a teacher, not a moment."
   translational: '''How did a person become one of you?'' - through this: taught, tested, changed, then
     baptized.'
-quick_meaning: The long, staged teaching that led a person to baptism.
+quick_meaning: The staged, tested teaching that led a person to baptism.
 distortion_risk: low
 use_note:
-  means: "Katechesis was the staged, tested teaching given over a long time to those preparing for baptism, the way a life was remade."
+  means: "Katechesis was the teaching given step by step, through stages and tests, to those coming to baptism, the way a life was remade."
   not_for:
     - "describing it as Sunday school or a short membership class"
     - "treating Clement's Paedagogus as pre-baptismal catechesis, since it addresses the already baptized"

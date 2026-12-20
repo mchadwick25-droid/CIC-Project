@@ -19,7 +19,7 @@ sources:
   locus: "I.6 (the bread: \"the bread which I will give is My flesh\"; the bread of heaven nourishing up to immortality; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 19760-19777) and II.2 (the cup; the mixture of water and the Word is called Eucharist, and they who by faith partake of it are sanctified both in body and soul; lines 21708-21717)"
   license: public-domain
 - source_id: alx.source.clement-stromateis
-  locus: "I.1 (some in the dispensation of the Eucharist, according to custom, enjoin that each one of the people individually should take his part; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 27353-27357)"
+  locus: "I.1 (some in the dispensation of the Eucharist, according to custom, enjoin that each one of the people individually should take his part; one's own conscience is best for choosing accurately or shunning; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 27350-27358)"
   license: public-domain
 retrieval:
   tier: 1
@@ -32,7 +32,7 @@ false_friend:
 - transubstantiation (a term from a much later century)
 - a mere symbol or memorial
 senses:
-  informational: "Bread and cup received with thanksgiving as a real sharing in Christ. Clement says those who partake in faith are made holy in body and soul. He notes the custom, kept by some, that each one of the people takes a part."
+  informational: "Bread and cup received with thanksgiving as a real sharing in Christ. Clement says those who partake in faith are made holy in body and soul. He notes the custom, kept by some, of letting each one take his own part, as his conscience judges."
   evidential: "Clement speaks of the bread as the Word's flesh, nourishing believers toward immortality. He says the mixing of water and the Word is called Eucharist, and those who share it in faith are made holy in body and soul."
   personal: "This was theirs to share: the same bread, the same cup, the same Lord."
   translational: "'Is that what we call transubstantiation?' - this world had no such term and no such theory. Clement read the bread as the Word's flesh, nourishing believers toward immortality, and gave no account of how."

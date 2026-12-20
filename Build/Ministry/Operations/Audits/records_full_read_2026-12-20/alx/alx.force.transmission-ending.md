@@ -43,3 +43,10 @@ past c. 400 is context for builders, never voice material.
 
 - npnf203 Theodoret (line 23578, "salvation and deification") is vendored but has no source record in alx; a possible new source record if the project lead wants the theosis sentence back.
 - Dates: "c. 399-400" in `manifestations[2]` left as it is.
+
+## Round 1 review fixes
+
+- F4 (non-blocking, consistency). Field `description`. Old: "This force covers what passed beyond the horizon, what was lost, and what was transformed." New: "This force covers what passed beyond the horizon, what could be lost, and what was transformed." Applied as worded; matches the record's own second part ("Second, what could be lost.").
+- F5 (non-blocking, comparison no text makes). Field `manifestations[0]`. Old: "the robust sacramental/creedal inheritance surviving". New: "the sacramental and creedal inheritance carried on". Applied as worded. No passage compares how well the mechanisms held up (same ground as the removal of "more robust" and "precise and brittle" in alx.force.transmission-ongoing).
+- Ruling on Theodoret (npnf203) as a new source record and dates "c. 399-400": left for the project lead.
+- Body: already empty.

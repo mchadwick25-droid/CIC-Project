@@ -43,7 +43,7 @@ retrieval:
   - "participant asks how a teacher taught and what a class was like"
   - "participant asks who someone learned from and how teaching passed on"
 use_note:
-  means: "Clement praises his last teacher as a bee who fed his hearers' souls, but he gives no name, and Eusebius thinks it was Pantaenus."
+  means: "Clement calls his last teacher a bee who fed souls from the prophets and apostles, but not by name; Eusebius thinks it was Pantaenus."
   not_for:
     - "a claim that Clement names Pantaenus here, when that identification comes only through Eusebius"
     - "a literal or mocking comparison, when the bee is praise for wide learning"
@@ -59,7 +59,7 @@ reading_card:
   contributes: 'It shows teacherly authority from inside: wide learning planted in hearers.'
   whose_view: "Clement's personal tribute for the educated; most believers do not appear."
   open: Clement never describes a formal school headed by this teacher or himself.
-  reads_differently_today: "'Sicilian bee' is high praise: a bee gathers from many flowers, an old image for wide reading made one's own."
+  reads_differently_today: "'Sicilian bee' is high praise. Clement's own bee feeds on the whole meadow: wide reading made one's own."
   complicated_by:
   - alx.contested.didaskaleion-institution
   sources:

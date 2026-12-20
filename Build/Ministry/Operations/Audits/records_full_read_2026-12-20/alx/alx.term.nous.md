@@ -28,3 +28,12 @@ No body text.
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part4_2026-12-20.md.
+
+- Finding 9, `use_note.means`. Old: "Nous meant the soul's highest power, the mind's eye that sees God directly; Clement put God's image in the mind, not the body." New: "Nous meant the soul's highest power, the mind's eye that can see God; Clement put God's image in the mind, not the body." Applied as worded. Passage: cic/texts/npnf204_athanasius-select-works-letters.xml, Contra Gentes 2.3, lines 12840-12841: "seeing the Word, it sees in Him also the Father of the Word". Now consistent with `plain_meaning` and `quick_meaning`.
+- Finding 9 (second part), `senses.evidential`. Old: "That wider view is bolder and more disputed, and he offers it as inquiry." New: "He offers that wider view as inquiry, not as a fixed ruling." Applied in other words: "bolder" is still a comparison no passage makes, and the inquiry point is what the passage carries. Passage: cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, De Principiis I.6.1, lines 24234-24236: "in the manner rather of an investigation and discussion, than in that of fixed and certain decision".
+- The "no wider scheme" limit (finding 1, same fault elsewhere): searched this record; it does not occur.
+- Readability: evidential FK 6.7, FRE 67.6; means FK 7.7, FRE 80.5.

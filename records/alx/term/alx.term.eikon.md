@@ -25,7 +25,7 @@ sources:
   locus: "11.3 (God gives men a share in his own Image, so that perceiving the Image, the Word, they may get an idea of the Father; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 16581-16586)"
   license: public-domain
 - source_id: alx.source.athanasius-de-incarnatione
-  locus: 3-5
+  locus: "3-5; 3.3 (God gave men a further gift: he did not barely create man, as the irrational creatures, but made them after his own image, giving them a portion even of the power of his own Word, being made rational; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 16169-16175)"
   license: public-domain
 - source_id: alx.source.athanasius-de-incarnatione
   locus: "6.1 and 14.1-2 (the rational man made in God's image was disappearing; as a portrait effaced by stains is renewed on the same wood, the Son came to renew man made in his likeness; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 16305-16308, 16718-16730)"
@@ -51,7 +51,7 @@ false_friend:
 - dignity or rights language alone ("we bear God's image" as a moral claim)
 - a status conferred rather than a capacity given
 senses:
-  informational: "We are made in the image of the Logos. Clement says the image of God is the Word, and the image of the Word is the mind in us, which is why we are rational. Athanasius says God gave us a share in his own Image, so that we might know the Word and, through him, the Father. So reason and the power to know God are not extras added onto human nature. They are what the Logos's image looks like in a creature."
+  informational: "We are made in the image of the Logos. Clement says the image of God is the Word, and the image of the Word is the mind in us, which is why we are rational. Athanasius says God gave us a share in his own Image, so that we might know the Word and, through him, the Father. So reason and the power to know God belong to the image itself. Athanasius calls that image a further gift. God did not merely create us, as he did the beasts. He gave us a share in the power of his Word, so that we are rational."
   evidential: Genesis 1:26-27 is the foundational text; Clement reads the image as the soul's constitution
     in the likeness of the Logos, and Athanasius as given in creation and restored from within by the
     incarnate Logos.

@@ -32,3 +32,9 @@ records.
 
 ## Not settled
 - Dates: `use_note.years` 270-362 rests on the standard chronology (Antony's withdrawal, the Life's writing), not on an ancient text read here. Left as it is.
+
+## Round 1 review fixes
+- Finding 5 (non-blocking), applied in other words. `held_against[0]` OLD: "and from good men nearby." NEW: "and from other good men he went out to find." The source locus phrase "and from good men nearby" became "and from good men he went forth to seek". Passage: npnf204 lines 31280-31283, Vita 3: "there was then in the next village an old man who had lived the life of a hermit from his youth up ... then if he heard of a good man anywhere, like the prudent bee, he went forth and sought him".
+- Finding 6 (non-blocking), applied as worded. `held_against[1]` OLD: "The Life itself is uneven on Antony's learning. It says he had not learned letters, yet it also says he wrote an answer to the emperors." NEW: "The Life says Antony had not learned letters. It also says he wrote an answer to the emperors. It does not say how he wrote it." Passages: npnf204 lines 32982-32984, Vita 72: "although he had not learned letters"; lines 33196-33201, Vita 81: "saying that he did not know how to write an answer ... and wrote an answer approving them". Same words now in alx.contested.ecology-wide-primacy.
+- Dates: none to restore. `use_note.years` 270-362 left for the lead.
+- Gates: records alx PASS; regate alx PASS; other checks name nothing in this record.

@@ -43,3 +43,7 @@ Serapion is omitted here since no corresponding source record exists yet in the 
 ## Not settled
 - Origen's On Prayer is vendored in Greek (cic/texts/origen_de-oratione-grc_koetschau1899.txt) with no source record in this world; a possible new source record for the project lead if the Spirit's part in prayer is to rest on more than De Principiis II.8.2.
 - Not settled: dates. use_note.years 180 to 254 left as it is.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part5_2026-12-20.md. No finding names this record; the reviewer passed it. No change. Dates to restore: none.

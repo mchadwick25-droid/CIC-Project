@@ -51,9 +51,9 @@ relations:
   target: alx.gravity.learning-formation
 name: The Apostolic Formation Tradition [1B - initiating/internal]
 kind: initiating
-description: 'The community received the teaching of the church as handed down in order from the apostles. The church received from the apostles the baptism of little children too. The community received these as the deposit. It did not invent them in Alexandria. With them came the washing that made new, the shared bread, and the teaching of those coming in. Scripture was read aloud and explained, to lead people to God. This was the faith received. It was to be kept and passed on whole. It is the initiating ground of the whole-community formation channel. A person can be a believer without learning. So the washing, the bread and the shared life form people before any school, and apart from one.'
+description: 'The community received the teaching of the church as handed down in order from the apostles. The church received from the apostles the baptism of little children too. The community received these as the deposit. It did not invent them in Alexandria. With them came the washing that made new, the shared bread, and the teaching of those coming in. Scripture was read aloud and explained, to lead people to God. This was the faith received. It was to be kept and passed on whole. It is the initiating ground of the whole-community formation channel. Clement says a person can be a believer without learning. Yet without learning, he says, one cannot grasp what the faith declares. Origen says the great multitude of believers were made better through a simple faith. The shared bread was for each one of the people.'
 manifestations:
 - the catechumenate as a staged, tested path (Origen, Contra Celsum III.51)
-- the whole church's shared life, which reaches the many who cannot give time to study
+- the whole church's shared life, which reaches the many who do not give themselves to study
 matrix_cell: "1B"
 ---

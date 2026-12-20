@@ -26,3 +26,17 @@ No change to the record, so the body was left in place.
 ## Not settled
 - Not settled: dates. use_note.years 180 to 254 rests on the standard chronology; left as it is.
 - Gregory's Address carries the "teacher's questions" sentence but is not in this record's sources; the sentence was not changed, so no locus was added.
+
+
+## Round 1 review fixes
+
+- Finding 9 (applied as worded). Field senses.translational. Old: "'Why does God allow suffering?' - this world's first answer is a teacher's answer: to heal and to train, never to destroy." New: "'Why does God allow suffering?' - this world gave a teacher's answer: to heal and to train, never to destroy." Passage: Philocalia XXVII.7, cic/texts/origen_philocalia_lewis1911.txt, line 436: "every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good". "First" was a ranking no passage gives.
+- use_note.status was reviewed; a spoken field changed, so it is now provisional.
+- The pass left this record unchanged; now that it is edited, its body was cut.
+
+Removed body (verbatim):
+```
+Modern hearing: 'pedagogy' as classroom technique. World hearing: the
+shape of providence. Ties the divine-pedagogy gravity to the F6
+suffering cells.
+```

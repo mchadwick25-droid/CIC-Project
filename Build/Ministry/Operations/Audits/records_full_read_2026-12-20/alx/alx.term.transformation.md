@@ -30,3 +30,12 @@ is left to alx.term.apokatastasis, per the old record's own note.
 
 ## Not settled
 - None.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/alx_full_read_review_round1_part7_2026-12-20.md. Dates to restore: none listed for this record.
+
+Finding 7 (non-blocking): applied as worded.
+- senses.informational sentence 3. Old: "So the soul responds and is changed by its meeting with God, below behavior, in what it actually wants." New: "The soul responds and is changed by its meeting with God, below behavior, in what it actually wants."
+- Passage: Stromateis VII.7, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 51070-51073 (the physician image) says nothing of the level of wanting, so the "So" link was dropped.

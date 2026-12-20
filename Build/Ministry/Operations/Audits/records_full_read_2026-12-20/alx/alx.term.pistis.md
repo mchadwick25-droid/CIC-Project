@@ -31,3 +31,8 @@ draft, not a final version.
 
 ## Not settled
 - Not settled: dates. use_note.years 180 to 248 rests on the standard chronology; left as it is.
+
+
+## Round 1 review fixes
+
+- Review found the record clean. No change.

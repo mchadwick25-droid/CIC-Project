@@ -16,7 +16,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.origen-comm-john
-  locus: "I-II; I.23 (the title Word is to be searched out like the countless other titles of the Saviour, not taken as if Christ alone is the Word; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 21319-21330)"
+  locus: "I-II; I.23 (the title Word is to be searched out like the countless other titles of the Saviour, not taken as if Christ alone is the Word; lines 21319-21330; some imagine the Son to be the utterance of the Father deposited in syllables, but God the Word is a separate being and has an essence of his own; lines 21460-21476; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml)"
   license: public-domain
 - source_id: alx.source.clement-protrepticus
   locus: I
@@ -36,7 +36,7 @@ false_friend:
 - logic (it is not a method of argument)
 - a mere word or saying
 senses:
-  informational: "The Word of God: the one through whom God made and orders all things, who became flesh in Jesus. Origen warns that Word is one title of Christ among many, to be searched out like the rest."
+  informational: "The Word of God: the one through whom God made and orders all things, who became flesh in Jesus. Origen warns that the title Word must be searched out like his other titles. He is not a mere spoken word of the Father, but a being with his own essence."
   evidential: "The term is John's (John 1:1-14). This tradition built its account of God, Scripture, and the world on it."
   personal: The Word is not an idea to master but a person to love - the New Song that re-makes the one
     who listens.

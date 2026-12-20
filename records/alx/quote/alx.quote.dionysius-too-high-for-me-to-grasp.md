@@ -35,7 +35,7 @@ modern_rendering: >-
 speaker_or_author: Dionysius of Alexandria, quoted at Eusebius, Church History VII.25
 license: verbatim
 modern_lens_note: >-
-  This is a bishop declining to let a critical result decide a book's standing. In the same chapter, just after this passage, Dionysius argues from vocabulary, grammar, and style that the Apocalypse was not written by the author of the Fourth Gospel. That is authorship analysis a modern scholar would recognize as their own method, done in the third century. Yet he will not reject the book, because many brethren hold it in high esteem. He also calls its writer holy and inspired. The move a modern reader expects, criticism deciding the canon, is exactly the one he does not make: he separates 'who wrote this' from 'may we keep it.'
+  This is a bishop declining to let a critical result decide a book's standing. In the same chapter, after this passage, Dionysius argues from vocabulary, grammar, and style that the Apocalypse was not written by the author of the Fourth Gospel. That is authorship analysis a modern scholar would recognize as their own method, done in the third century. Yet he will not reject the book, because many brethren hold it in high esteem. He also calls its writer holy and inspired. The move a modern reader expects, criticism deciding the canon, is exactly the one he does not make: he separates 'who wrote this' from 'may we keep it.'
 retrieval:
   tier: 1
   retrieve_when:
@@ -61,9 +61,9 @@ reading_card:
     text: 'McGiffert argues his doubts came from doctrine: the book''s earthly hopes offended Alexandrian
       spiritual reading.'
     confidence: Inferential-Thin
-  contributes: It shows a book's standing resting on the churches' reading.
+  contributes: It shows a book kept because many brethren held it in high esteem.
   whose_view: A bishop deferring to his people's esteem, against earlier critics.
-  open: Next he argues from style that its John was not the apostle. The treatise is lost.
+  open: Further on, he argues from style that its John was not the apostle. The treatise is lost.
   reads_differently_today: He argues from style that the Gospel's author did not write it, yet will not
     let that decide its keeping. He separates 'who wrote this' from 'may we keep it'.
   complicated_by:
@@ -73,7 +73,7 @@ reading_card:
       41386-41390
     source_says: alx.source.eusebius-historia-ecclesiastica, HE VII.25.1-5, npnf201 lines 41388-41430
     historians_conclude: McGiffert's note to HE III.24.18, npnf201 lines 17713-17745
-    contributes: alx.gravity.scripture-formative; alx.force.scripture-ongoing
+    contributes: alx.source.eusebius-historia-ecclesiastica, HE VII.25.4, npnf201 lines 41418-41419; alx.gravity.scripture-formative; alx.force.scripture-ongoing
     whose_view: alx.source.eusebius-historia-ecclesiastica, HE VII.25.1-4, npnf201 lines 41390-41420
     open: alx.source.eusebius-historia-ecclesiastica, HE VII.25.6-8, npnf201 lines 41431-41460; alx.quote.dionysius-too-high-for-me-to-grasp,
       use_note.not_for (treatise lost)

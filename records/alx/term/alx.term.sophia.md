@@ -28,7 +28,7 @@ retrieval:
   - whether intellectual depth and holiness go together
   prefer_instead:
   - wisdom meant only as practical prudence or good decision-making
-  - the conversation is specifically about the knowledge/gnosis stage that precedes wisdom
+  - the conversation is specifically about gnosis, the knowledge of God, rather than wisdom as a whole
 relations: []
 plain_meaning: "What a lifetime of formation grows in a soul. Not knowledge only held in the mind, but a settled habit seen in how a person perceives, loves, and lives."
 world_word: sophia (wisdom)

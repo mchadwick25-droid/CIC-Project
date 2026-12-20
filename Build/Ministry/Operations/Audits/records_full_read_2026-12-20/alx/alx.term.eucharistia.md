@@ -39,3 +39,13 @@ lines 19760-19777) supports the bread. Both loci are in sources so
 
 ## Not settled
 - None.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/alx_full_read_review_round1_part7_2026-12-20.md. Dates to restore: none listed for this record.
+
+Finding 3 (non-blocking): applied as worded.
+- senses.informational. Old: "He notes the custom, kept by some, that each one of the people takes a part." New: "He notes the custom, kept by some, of letting each one take his own part, as his conscience judges."
+- Passage: Stromateis I.1, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 27350-27358: "Both must therefore test themselves ... as also some in the dispensation of the Eucharist, according to custom enjoin that each one of the people individually should take his part. One's own conscience is best for choosing accurately or shunning." The bracketed editor's note at line 27355 is not voiced.
+- Locus widened to lines 27350-27358 to cover the conscience sentence.

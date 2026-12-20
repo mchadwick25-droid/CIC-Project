@@ -21,6 +21,9 @@ sources:
 - source_id: alx.source.athanasius-de-decretis
   locus: "25 (they who met at Nicaea did not invent the expressions but spoke what they had received from their predecessors; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 28363-28367)"
   license: public-domain
+- source_id: alx.source.athanasius-contra-arianos
+  locus: "II.19 and II.70 (the Arians answered Alexander that he is a creature, but not as one of the creatures; man had not been deified if joined to a creature, or unless the Son were very God; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 46728-46733, 49711-49730)"
+  license: public-domain
 - source_id: alx.source.nicene-creed-325
   locus: line 2412 (the creed's own "of one substance" wording, for plain_meaning)
   license: public-domain
@@ -45,9 +48,7 @@ false_friend:
 - a Bible word (it is not in Scripture, which was the objection)
 - the council voting Jesus into being God
 senses:
-  informational: 'The Nicene word (325): the Son is of one substance with the Father - fully God, not
-    the highest creature. Later tellers say Athanasius led our church for forty-six years. He defended
-    this word.'
+  informational: "The Nicene word (325): the Son is of one substance with the Father - fully God, not a creature. The Arians had called him a creature, but not as one of the creatures. Later tellers say Athanasius led our church for forty-six years. He defended this word."
   evidential: 'De Decretis is the world''s own account of why the council reached for a non-scriptural
     word: every scriptural phrase offered had been accepted by the Arians with a private meaning; the
     word closed the loophole.'

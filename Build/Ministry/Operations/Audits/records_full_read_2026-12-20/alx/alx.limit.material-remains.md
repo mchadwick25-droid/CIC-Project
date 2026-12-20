@@ -36,3 +36,9 @@ the build at step 6, never by silent edit.
 ## Not settled
 
 - Athanasius's Historia Arianorum (56), Apologia de Fuga (24) and Apologia ad Constantium (14-18) are vendored in cic/texts/npnf204_athanasius-select-works-letters.xml but have no source record in this world. They describe the great church and its furniture. Possible new source records for the project lead; if added, the voice could say a little of how the great church looked.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part16_2026-12-20.md. No body text; no spoken field changed.
+
+- Finding 6 (why_sources_cannot_answer), applied as worded. OLD: "the world's literary sources describe physical meeting places only in passing". NEW: "the world's literary sources describe the meeting places of Alexandria and Egypt only in passing". Passage that broke the old: npnf201 line 49815, HE X.4.38: "he raised and spread out a great and lofty vestibule toward the rays of the rising sun"; lines 49839-49842: "four transverse cloisters, making a quadrangular space with pillars rising on every side"; lines 49882-49884: "lofty thrones in honor of those who preside". That church is not in Egypt (the editors' note at line 49796 names it the church of Tyre).

@@ -26,3 +26,12 @@ No body text (already empty).
 ## Not settled
 - Dates: `born` "c. 296-298 (traditional date)" and `floruit` "bishop 328-373" rest on the standard chronology. Left under the dates rule.
 - `dates.floruit` "the dominant late-horizon voice" is a ranking (stretch). It sits in a dates field, which this assignment does not let me change. The lead may wish to soften it.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part9_2026-12-20.md.
+
+- Finding 1 (non-blocking), `bridge_line`. Applied in other words. Old: "the bishop who held the line drawn at Nicaea through some forty-six embattled years, and wrote the treatise on the Word made flesh". Reviewer's wording ("through what later tellers count as forty-six embattled years") scored Flesch-Kincaid 10.5, over the grade 10 ceiling. New: "the bishop who held the line drawn at Nicaea through what later tellers count as forty-six hard years, and wrote the treatise on the Word made flesh" (FK 9.7, FRE 75.7). "Hard" stands on the same passage's "amidst the greatest perils". Passage: Socrates, Ecclesiastical History IV.20, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 13310-13322: "departed this life in the second consulate ... of Gratian and Probus, having governed that church amidst the greatest perils forty-six years." Socrates writes after the window, so "later tellers" is right. The Socrates `sources` locus was given its words and full path in the record's own long-locus style.
+- Ruling on `dates.floruit` "the dominant late-horizon voice" (STRETCH, ranking): a `dates` field. Not applied; left for the lead.
+- Rulings on `born` and `floruit` years: dates rule; unchanged.
+- Dates restored: none listed for this record.

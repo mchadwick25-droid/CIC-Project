@@ -29,8 +29,8 @@ modern_lens_note: >
   Real risk: 'first fruits' is an Old Testament offering term. Origen himself
   says first fruits are not the same as the first growth. They are offered
   after all the fruits are ripe. A modern reader is likely to hear it loosely
-  as 'earliest' or 'best example' and miss the offering sense, which Origen
-  uses to rank the books, not to date them.
+  as 'earliest' or 'best example' and miss the offering sense. In his image
+  the first fruits come last, and he uses them to rank the books.
 retrieval:
   tier: 2
   retrieve_when:
@@ -39,7 +39,7 @@ retrieval:
 use_note:
   means: "Origen, in his Commentary on John I.6, calls the Gospels the firstfruits of all Scripture and John's Gospel the firstfruits of the Gospels."
   not_for:
-    - "'firstfruits' as earliest written, when it is an offering term of consecration"
+    - "'firstfruits' as earliest written, when it is an offering term"
     - "a formal church ranking of the canon rather than one teacher's judgment"
   years: {from: 203, to: 254}
   status: provisional

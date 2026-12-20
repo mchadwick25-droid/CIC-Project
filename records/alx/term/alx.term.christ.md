@@ -49,9 +49,10 @@ false_friend:
 - Christ used as Jesus's last name
 - a vague title of general holiness
 senses:
-  informational: "In Israel the high priests were anointed, and so were those chosen to be kings and prophets. Origen calls anointing a sign of entering on kingship, and sometimes on priesthood. He says Jesus is the Christ as a man, in his human soul, and King by the divine in him. Later tellers such as Eusebius call him the only high priest, the only King, and the chief prophet of the Father."
+  informational: "In Israel the high priests were anointed, and so were those chosen to be kings and prophets. Origen calls anointing a sign of entering on kingship, and sometimes on priesthood. He says Jesus is the Christ as a man, in his human soul, and King by the divine in him. Eusebius, a later teller, calls him the only high priest, the only King, and the chief prophet of the Father."
   evidential: Clement reads Christ as the one the whole scriptural and philosophical inquiry was moving
-    toward; Origen reads the Christ as the Logos incarnate, meeting each soul according to its need;
+    toward; Origen reads the Christ as the Logos made man,
+    Christ in his human soul and King by the divine in him, meeting each soul according to its need;
     Athanasius reads Christ's death and resurrection as what actually reverses sin and death.
   personal: "The catechumen was formed toward a person, not an idea. That person was confessed as the Anointed One. Clement calls Jesus our Instructor. He is the Word who guides all people."
   translational: "Isn't \"Christ\" just how Jesus's name is usually said in full? This world heard a confession staked on a claim: that this is the Anointed One, sent by God, and that a life is now organized around him, not merely informed about him."

@@ -40,7 +40,7 @@ retrieval:
 text: >-
   We received our practices, and we kept the receiving visible.
   Baptism, the eucharistia of bread and cup, and the scriptures read
-  aloud were our practice, kept by custom. Eucharistia means the
+  aloud were our practice. Eucharistia means the
   thanksgiving. The rule of faith is the one our teachers named outright
   as the apostles' deposit, handed down. Origen says plainly that the
   church's teaching comes down in orderly succession from the apostles

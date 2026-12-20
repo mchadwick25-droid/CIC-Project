@@ -39,7 +39,7 @@ narrative_tier_justification: 'Tier 1 (documented historical narrative) at the n
   testimony by the student himself, in a dated oration (c. 238, Nautin caveat carried on the source record).
   The epideictic genre idealizes but does not fabricate events.'
 tellable_as: The student Gregory's own account of how Origen taught him. He gave it at his farewell.
-text: 'Gregory set out to study law, and was brought instead to Origen. Later tellers say this was at Caesarea,
+text: 'Gregory set out to study law, and was brought instead to Origen. He tells of a journey to Palestine. Later tellers say it was Caesarea,
   that he stayed five years, and that he later became a bishop in Pontus. He tells it himself: the teacher did not begin with doctrines. He began like a farmer testing soil - questioning,
   digging, watching what the young man''s mind did under pressure. Logic first, to make thinking honest.
   Then the natural world, geometry, the stars - until the students'' wonder was trained. Then ethics,
@@ -48,7 +48,7 @@ text: 'Gregory set out to study law, and was brought instead to Origen. Later te
   And under all of it, Gregory says, something else was happening: like a spark falling on his inmost
   soul, love was kindled - for the Word, and for this man who was the Word''s friend. He gave up law.
   When he finally had to leave, he called it being driven out of paradise.'
-telling: "Origen did not begin with doctrines, Gregory says. He began like a farmer testing soil. He questioned young Gregory and dug into his mind to see what it did under pressure.\n\nGregory had set out to study law, and was brought instead to Origen. Later tellers say this was at Caesarea, and that he stayed five years. He tells how he was taught in a farewell speech of praise, given as he left, with Origen there to hear.\n\nLogic came first, to make thinking honest. Next came the natural world, geometry and the stars, until the students' sense of wonder was trained. Then came ethics, formed as habits, with the teacher's own life teaching as well. Only then came theology. They read everything the philosophers and poets had said of God, with Scripture at the center.\n\nUnder all of it, Gregory says, something else was happening. Love was kindled in his inmost soul, like a spark falling there. It was love for the holy Word, and for this man who was the Word's friend. Gregory gave up the law. When at last he had to leave, he called it being driven out of paradise."
+telling: "Origen did not begin with doctrines, Gregory says. He began like a farmer testing soil. He questioned young Gregory and dug into his mind to see what it did under pressure.\n\nGregory had set out to study law, and was brought instead to Origen. He tells of a journey to Palestine. Later tellers say it was Caesarea, and that he stayed five years. He tells how he was taught in a farewell speech of praise, given as he left, with Origen there to hear.\n\nLogic came first, to make thinking honest. Next came the natural world, geometry and the stars, until the students' sense of wonder was trained. Then came ethics, formed as habits, with the teacher's own life teaching as well. Only then came theology. They read everything the philosophers and poets had said of God, with Scripture at the center.\n\nUnder all of it, Gregory says, something else was happening. Love was kindled in his inmost soul, like a spark falling there. It was love for the holy Word, and for this man who was the Word's friend. Gregory gave up the law. When at last he had to leave, he called it being driven out of paradise."
 absent_detail: Gregory describes the curriculum and the relationship, not daily logistics (fees, rooms,
   other students' names are absent). This is one gifted pupil's experience at Caesarea after the Alexandrian
   rupture - not the ordinary Alexandrian catechumen's, and a telling must not relocate it to Alexandria.
@@ -88,7 +88,6 @@ reading_card:
     contributes: alx.gravity.learning-formation; alx.term.didaskalos
     whose_view: alx.story.gregory-formation, absent_detail; Build/worlds/alx/Doc_02_Source_Ecology.md
       §3.6
-    open: alx.source.gregory-address-to-origen, confidence.divergence_note; alx.story.gregory-formation,
-      absent_detail
+    open: alx.story.gregory-formation, absent_detail
     reads_differently_today: alx.story.gregory-formation, modern_contrast
 ---

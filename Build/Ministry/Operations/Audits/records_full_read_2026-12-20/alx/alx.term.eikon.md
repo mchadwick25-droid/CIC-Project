@@ -24,3 +24,15 @@ No body text.
 
 ## Not settled
 - None.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/alx_full_read_review_round1_part7_2026-12-20.md. Dates to restore: none listed for this record.
+
+Finding 1 (blocking): applied in other words. Field senses.informational, sentences 4 and 5.
+- Old: "So reason and the power to know God are not extras added onto human nature. They are what the Logos's image looks like in a creature."
+- New: "So reason and the power to know God belong to the image itself. Athanasius calls that image a further gift. God did not merely create us, as he did the beasts. He gave us a share in the power of his Word, so that we are rational."
+- Passage: De Incarnatione 3.3, cic/texts/npnf204_athanasius-select-works-letters.xml, lines 16169-16175: "He gave them a further gift, and He did not barely create man, as He did all the irrational creatures on the earth, but made them after His own image, giving them a portion even of the power of His own Word; so that having as it were a kind of reflexion of the Word, and being made rational". Also 11.3, lines 16581-16583, "by such grace".
+- Why other words: the reviewer's "God did not make us bare, like the beasts" misreads "barely create" (that is, merely create); I wrote "did not merely create us, as he did the beasts".
+- Locus: the bare "3-5" entry now names 3.3 with lines 16169-16175.

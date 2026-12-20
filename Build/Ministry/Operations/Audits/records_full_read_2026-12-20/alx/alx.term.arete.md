@@ -28,3 +28,10 @@ No body text.
 
 ## Not settled
 - The Vita Antonii locus is still "(whole)"; sentences kept on it rest on sections 14 and 20 (lines 31601-31616, 31736-31762).
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/alx_full_read_review_round1_part7_2026-12-20.md. Dates to restore: none listed for this record.
+
+Finding 8 and ruling on the Vita Antonii locus: applied. Locus "(whole)" replaced with section 14, cic/texts/npnf204_athanasius-select-works-letters.xml, lines 31601-31616 ("for nearly twenty years he continued training himself in solitude ... his soul was free from blemish ... altogether even as being guided by reason, and abiding in a natural state"). Spoken sentence unchanged (FAIR).

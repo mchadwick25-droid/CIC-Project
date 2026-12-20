@@ -36,7 +36,7 @@ false_friend:
 - self-help or personal development
 - better behavior without a changed direction
 senses:
-  informational: "The soul is not changed by its own effort alone. Clement says God gives salvation to those who work with him, as a doctor gives health to patients who work with him. So the soul responds and is changed by its meeting with God, below behavior, in what it actually wants."
+  informational: "The soul is not changed by its own effort alone. Clement says God gives salvation to those who work with him, as a doctor gives health to patients who work with him. The soul responds and is changed by its meeting with God, below behavior, in what it actually wants."
   evidential: "Clement says the change comes as God works with those who work with him. Athanasius says the Son came to renew us, as a stained portrait is painted anew on the same wood. The soul is born and made anew in the likeness of God's image."
   personal: "Someone could improve their conduct and still want the same lesser things. That was not transformation, only better behavior with the same direction."
   translational: "Isn't spiritual growth just becoming a better version of yourself? This world placed the change elsewhere, in a soul reordered by an encounter it did not produce on its own."

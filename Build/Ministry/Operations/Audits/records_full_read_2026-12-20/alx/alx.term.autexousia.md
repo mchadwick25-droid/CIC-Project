@@ -37,3 +37,8 @@ alx.source.clement-quis-dives at that locus.
 
 ## Not settled
 - Not settled: dates. use_note.years 180 to 254 rests on the standard chronology; left as it is.
+
+
+## Round 1 review fixes
+
+- Review found the record clean. No change.

@@ -43,7 +43,7 @@ text: >-
   own years include plagues that emptied streets and persecutions that
   took the father of our teacher Origen. First, the teacher's answer: God's hand in
   pain is a physician's. Every threat and pain and punishment that comes
-  from him, Origen insists, is never inflicted to injure the sufferers
+  from him, Origen says, is never inflicted to injure the sufferers
   but always to do them good; suffering is the school's hardest
   classroom, not proof of abandonment. Second, the witness's answer: in
   the plague, God was in the brothers and sisters who did not run. The

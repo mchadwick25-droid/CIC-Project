@@ -24,3 +24,10 @@ No body text.
 
 ## Not settled
 - senses.informational stands on De Inc 31 and 44, which the record's loci (8-10, 20-32 and the exact 4.5/8.4/20-21 entry) cover only in part (31 yes, 44 no). The sentence was not changed, so no locus was added.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/alx_full_read_review_round1_part7_2026-12-20.md. Dates to restore: none listed for this record.
+
+Finding 8 and ruling on informational ("What was dying starts to live, because Life has entered it"): applied. Sentence kept (FAIR). Added a sources entry: De Incarnatione 44.4-6 and 31.4, cic/texts/npnf204_athanasius-select-works-letters.xml, lines 18270-18292 ("it was required that life also should be wound closely to the body, that so the body, by putting on life in its stead, should cast off corruption") and 17575-17577 ("while it died as mortal, it came to life again by reason of the Life in it").

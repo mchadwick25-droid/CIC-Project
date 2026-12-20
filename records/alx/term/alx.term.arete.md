@@ -19,7 +19,7 @@ sources:
   locus: "I.20 (virtue is one in power, called prudence, temperance, manliness or righteousness as it shows; lines 29626-29628); VI.11 (by nature adapted for virtue, not possessed of it from birth; lines 47621-47622); VII.7 (by gnostic training virtue acquired, habit becomes nature, through the exercise of will; lines 51031-51036); VII.10 (to faith, knowledge; to knowledge, love; lines 51307-51316); VII.11 (the soul adorned with perfect virtue is the earthly image of the divine power, the joint result of nature, training and reason; lines 51548-51551); cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml; also II, IV, VI, VII passim"
   license: public-domain
 - source_id: alx.source.athanasius-vita-antonii
-  locus: "(whole)"
+  locus: "14 (after nearly twenty years training himself in solitude, Antony came forth with his soul free from blemish, altogether guided by reason and abiding in a natural state; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 31601-31616)"
   license: public-domain
 retrieval:
   tier: 1

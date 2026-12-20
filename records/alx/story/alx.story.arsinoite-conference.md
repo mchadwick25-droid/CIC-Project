@@ -64,7 +64,7 @@ modern_contrast: >
   A modern reader may hear three days of a bishop examining a beloved local
   teacher's book as either an inquisition (a trial aimed at punishing dissent)
   or, at the other extreme, as a modern pluralist 'agree to disagree' session
-  that leaves the disagreement open. This world's own record frames it as
+  that leaves the disagreement open. This world's own telling frames it as
   neither: authority here worked by open, patient argument aimed at restored
   shared truth (see alx.dw.councils) - not suppression, and not an
   agreement to remain divided.

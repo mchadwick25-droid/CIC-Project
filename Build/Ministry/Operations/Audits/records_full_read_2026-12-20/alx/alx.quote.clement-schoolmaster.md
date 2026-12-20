@@ -38,3 +38,10 @@ is that God was already at work among the nations). Verified verbatim.
 
 ## Not settled
 - Dates: use_note.years 180-215 rest on the standard chronology. Left as is.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part12_2026-12-20.md.
+
+- Finding 7 (non-blocking), applied as worded (loci only; no spoken words changed). sources[1] (alx.source.clement-paidagogos) locus OLD "I.7 (...; lines 19938-19990)" NEW adds "; I.1 (the Instructor's aim is to improve the soul, not to teach; same file, lines 18691-18692)". reading_card.sources.reads_differently_today OLD "alx.source.clement-paidagogos, Paedagogus I.7, anf02 lines 19938-19990" NEW adds "; Paedagogus I.1, anf02 lines 18691-18692". Passage: cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Paedagogus I.1, lines 18691-18692: "The Instructor being practical, not theoretical, His aim is thus to improve the soul, not to teach". I also read I.7, line 19956 ("that of him who leads and teaches"); the reads_differently_today line "not a teacher" stands on I.1.
+- Rulings: dates (180-215) left as they are.

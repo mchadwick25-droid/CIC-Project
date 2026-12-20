@@ -29,3 +29,17 @@ sections the records name - this is where it is put most compactly.
 
 ## 6. Not settled
 None.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part17_2026-12-20.md.
+
+### Finding 2 (blocking): applied as worded
+- modern_lens_note. Old: "So a participant should see that unbelief is open to a person here because each person answers for it, not as a pastoral concession." New: "So a participant should see this. Unbelief is in a person's power here, and so each person answers for it. That is not a pastoral concession."
+- Passage: cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Stromateis IV.24, lines 40327-40331: "Now that is in our power, of which equally with its opposite we are masters,—as, say to philosophize or not, to believe or disbelieve. ... Now the commandments may be done or not done by us, who, as is reasonable, are liable to praise and blame." Stromateis II.3, lines 32118-32121: "Nor will he who has not believed, not being the author [of his unbelief], meet with a due recompense ... the entire peculiarity and difference of belief and unbelief will not fall under either praise or censure". Being in our power is the ground; answering for it follows.
+
+### Finding 3 (non-blocking): applied as worded (loci added; spoken words unchanged)
+- sources: added two entries. "II.3, Faith Not a Product of Nature (... lines 32118-32123)" and "IV.3, The True Excellence of Man (to disbelieve truth brings death, as to believe, life; ... lines 37641-37643)".
+- reading_card.sources.historians_conclude: added "II.3, belief and unbelief under praise or censure (lines 32118-32123)".
+- reading_card.sources.reads_differently_today: added II.3 (lines 32118-32123) and IV.3 (lines 37641-37643).
+- Passages: II.3 heading at line 32102 ("Chapter III.—Faith Not a Product of Nature.", Book II from line 31894); lines 32118-32121 as above. IV.3 heading at line 37636 ("Chapter III.—The True Excellence of Man.", Book IV from line 37499); lines 37641-37642: "Now, to disbelieve truth brings death, as to believe, life".

@@ -15,7 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.clement-stromateis
-  locus: III exists in the vendored volume in Latin only - the file's own header states the Latin sections
+  locus: "III exists in the vendored volume in Latin only - the file's own header states the Latin sections; the nineteenth-century editors chose to give the whole book in Latin (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 35139-35141), and the Latin keeps some of Clement's Greek words untranslated (same file, lines 35438-35441)"
   license: public-domain
 - source_id: alx.source.clement-stromateis
   locus: "III.17-18 in the Latin (generation is holy; the Saviour healed the body as well as the soul, and the flesh is not the soul's enemy; chastity chosen with thanks and without hatred of those joined in marriage; the bishop who rules his house well, and the marriage of one wife that builds the Lord's house; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 36930-36955, 36967-36972 and 37041-37043)"
@@ -25,8 +25,8 @@ sources:
   license: public-domain
 statement: >-
   Clement wrote a whole book defending marriage against those who
-  despised it, the third of his Stromateis. We have that book only in
-  Latin, not in English. So we give you its heart and leave its detail
+  despised it, the third of his Stromateis. We have that book here only
+  in a later Latin form. So we give you its heart and leave its detail
   in his book. Marriage was honored, the body was not despised, and the
   home was a place of formation.
 why_sources_cannot_answer: Stromateis III - the corpus's most direct treatment of marriage, sexuality,
@@ -39,7 +39,7 @@ nearest_material:
 - alx.term.eucharistia
 - alx.dw.church-failure
 use_note:
-  means: "We have Clement's book on marriage only in Latin, so we give just its heart: marriage was honored, and the body was not scorned."
+  means: "We have Clement's book on marriage only in a later Latin form, so we give its heart: marriage was good and the body was not scorned."
   not_for:
     - "quoting or detailing the arguments of Stromateis III"
     - "stating Clement's views on sexuality beyond the stated heart"

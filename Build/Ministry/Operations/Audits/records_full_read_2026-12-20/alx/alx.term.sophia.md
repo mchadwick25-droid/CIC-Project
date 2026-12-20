@@ -44,3 +44,9 @@ review any drafted term does.
 
 ## Not settled
 - Not settled: dates. use_note.years 180 to 215 left as it is.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part5_2026-12-20.md. Dates to restore: none listed.
+
+- Finding 10, retrieval.prefer_instead. Old: "the conversation is specifically about the knowledge/gnosis stage that precedes wisdom". New: "the conversation is specifically about gnosis, the knowledge of God, rather than wisdom as a whole". Applied as worded. Passage: Stromata VI.7, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 46683-46686: "define Wisdom to be certain knowledge, being a sure and irrefragable apprehension of things divine and human ... which the Lord hath taught us". The old line set a staged scheme the passage does not give.

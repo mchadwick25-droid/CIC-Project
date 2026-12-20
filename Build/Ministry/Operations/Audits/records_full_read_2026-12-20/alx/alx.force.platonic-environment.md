@@ -63,3 +63,11 @@ Neoplatonism is the maturation that becomes the ONGOING challenge.
 
 - `name` reads "The Middle Platonist Philosophical Environment"; "Middle Platonist" is a later scholars' category. Name may not be changed.
 - The relation precondition-for alx.force.neoplatonic-challenge stays (relations out of scope); the description no longer itself calls Neoplatonism the school's rival.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part2_2026-12-20.md.
+
+- Finding 7 (non-blocking), `description`, paragraph 2. Applied as worded (first clause). OLD: "Porphyry met Origen when he was young, and he later wrote books against us." NEW: "Porphyry met Origen when Porphyry was young, and he later wrote books against us." Passage: Eusebius VI.19.5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 34984-34985: "a man whom I met when I was young".
+- Rulings on "Middle Platonist" in `name` and the relation to neoplatonic-challenge: for the lead; not acted on.
+- Body: already empty.

@@ -38,3 +38,17 @@ relations record both).
 
 ## Not settled
 - Dates: name "the school period, c. 150-254" and use_note.years {from: 150, to: 373} rest on the standard chronology; left as they are. The name field is not changed under the rules.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part8_2026-12-20.md.
+
+Finding 3 (non-blocking), applied as worded for not_for[1].
+- Old: "describing it as undiminished in our last years". New: "describing how it stood in our last years beyond what our writings tell".
+- Why: the decline it presupposed was held in the pass; I found no passage that says formation moved to the bishop (the reviewer's check of npnf202 Socrates IV.25 and the Lausiac History shows Didymus teaching in Athanasius's day).
+- The name "c. 150-254" is left for the project lead (code-like field and a date).
+
+Finding 4 (non-blocking), applied in other words.
+- description. Old: "Later tellers say that Demetrius, our bishop, turned against Origen, and Origen left for Caesarea. Heraclas, who then had charge of the school, became our bishop after Demetrius." New: "Later tellers say that Demetrius, our bishop, turned against Origen. In time, Origen went to Caesarea and left the school to Heraclas. Heraclas, who then had charge of it, became our bishop after Demetrius."
+- Why other words: the reviewer's sentences put the paragraph at FRE 57.9, below the floor of 60; this form scores FK 7.2, FRE 64.0 and keeps the same claims with no causal link.
+- Passages: npnf201, HE VI.8.4, lines 33215-33217 (Demetrius "overcome by human weakness" wrote against Origen); HE VI.26, lines 36328-36331 ("Origen removed from Alexandria to Cæsarea, leaving the charge of the catechetical school in that city to Heraclas").

@@ -40,7 +40,8 @@ senses:
     genuinely human, took on real mortality, and reversed what was dying from inside the very nature that
     was dying - not by giving instructions from outside it.
   evidential: 'Athanasius states the aim directly: "For He was made man that we might be made God". Origen
-    says that those who bear fruit in the Spirit must be made to share in the Word. This is the Word who
+    says that those who are perfected in the spirit, and bear fruit in it, must be given a share in that
+    Word. This is the Word who
     was made flesh and then rose again to what he was in the beginning, with God.'
   personal: "We held that the Logos came into the very condition he healed. A teacher or example works from outside. So formation could claim more than imitation gives."
   translational: "Wasn't the Incarnation mainly about giving people a good example, or new facts about God? This world meant more. The Logos entered human nature to heal it from within, and not only to teach it from outside."

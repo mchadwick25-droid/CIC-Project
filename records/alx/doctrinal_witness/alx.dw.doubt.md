@@ -30,7 +30,7 @@ sources:
   locus: "Preface 3 and I.6.1 (the apostles spoke clearly on some points and on others stated only that things were so, leaving the manner or origin to lovers of wisdom; Origen treats his inquiries as investigation and discussion, not fixed and certain decision; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 22439-22453, 24234-24236)"
   license: public-domain
 - source_id: alx.source.eusebius-historia-ecclesiastica
-  locus: VII.24
+  locus: "VII.24 (in the Arsinoite district, where schisms of entire churches had followed Nepos's teaching, Dionysius called together the presbyters and teachers of the villages for a public examination and sat with them from morning till evening for three days; Dionysius also opposed the teaching in his books on the Promises; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 41301-41303, 41343-41359)"
   license: public-domain
 retrieval:
   tier: 1
@@ -42,13 +42,14 @@ text: >-
   sit idle and alone. It must go with searching. Origen drew a careful
   line. On some points the apostles spoke plainly, and those stand fixed.
   On others they said only that a thing is so. They left the how and the
-  where from for lovers of wisdom to search out. Origen marked his own
-  searching as discussion, not fixed teaching. Clement quoted the words
+  where from for lovers of wisdom to search out. On some hard questions,
+  Origen marked his searching as discussion, not fixed teaching. Clement quoted the words
   spoken to Hermas about people of double mind, who doubt in their hearts.
   He said teaching and proofs steady a wavering mind. Our teachers
   questioned inside the rule of faith. And when churches in the Arsinoite
-  villages split over Nepos's reading of the promises, the bishop's answer
-  was three days of open argument, not a condemnation.
+  villages split over Nepos's reading of the promises, the bishop called
+  their elders and teachers together. He sat with them for three days,
+  from morning till evening, and they looked into the question in the open.
 positions:
 - faith is the foundation for understanding, not its substitute
 - where the apostles left the how unsaid, lovers of wisdom may search

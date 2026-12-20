@@ -33,3 +33,8 @@ governing record.
 
 ## Not settled
 - Not settled: dates. use_note.years 203 to 373 rests on the standard chronology; left as it is.
+
+
+## Round 1 review fixes
+
+- Finding 2 (applied as worded, first sentence). Field senses.evidential. Old: "Origen says that those who bear fruit in the Spirit must be made to share in the Word." New: "Origen says that those who are perfected in the spirit, and bear fruit in it, must be given a share in that Word." The following sentence ("This is the Word who was made flesh ...") was already as the reviewer gives it. Passage: Commentary on John I.9, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 20748-20751: "But should we find those who are perfected in the spirit, and bear fruit in it, and are enamoured of the heavenly wisdom, these must be made to partake of that Word which, after it was made flesh, rose again to what it was in the beginning, with God." Locus already gave these lines.

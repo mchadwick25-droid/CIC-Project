@@ -33,3 +33,9 @@ draft, not a final version.
 
 ## Not settled
 - Not settled: dates. use_note.years 180 to 373 rests on the standard chronology; left as it is.
+
+
+## Round 1 review fixes
+
+- Finding 1 (applied as worded). Field senses.informational. Old: "The one who loves is joined to God by free choice and by the habit that training builds." New: "The one who loves God is joined to him by free choice. By the habit that training builds, he draws closer still." Passage: Stromateis VI.9, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 47059-47061: "now that he associates through love with the Beloved One, to whom he is allied by free choice, and by the habit which results from training, approaches closer to Him". Not_for line 2 ("apart from the habit that training builds") still agrees and was left.
+- Clement on who has knowledge: this record speaks of love, not of who has knowledge; nothing to align.

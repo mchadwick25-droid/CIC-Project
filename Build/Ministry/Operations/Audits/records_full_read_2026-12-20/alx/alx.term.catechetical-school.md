@@ -55,3 +55,11 @@ source registry carries only primary texts.
 - senses.translational says "The sources show less", a record-talk word under the wording rules; the gate passes it and the claim is fair, so I left it.
 - retrieval.retrieve_when still names "the succession of teachers from Pantaenus through Clement, Origen, and Didymus" as a question trigger; it is a question a participant may ask, not a claim, so I left it.
 - Not settled: dates. use_note.years 180 to 398 left as it is.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part5_2026-12-20.md. Dates to restore: none listed.
+
+- Finding 6, senses.translational. Old: "The sources show less." New: "Our writings show less." Applied as worded (matches plain_meaning "What our writings show well").
+- Finding 8 (optional), senses.evidential. Added after "Socrates, Palladius and Jerome praise Didymus for his learning.": "Evagrius, in words Socrates gives, calls him a great and enlightened teacher." Applied in other words: the reviewer's "Socrates calls him" is not exact; the words are Evagrius's, from The Gnostic, quoted by Socrates. Passage: Socrates, Church History IV.23, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 13628-13636 ("Thus wrote Evagrius in his book entitled Practice. And in that which he called The Gnostic he says") and lines 13671-13672: "said the great and enlightened teacher Didymus". Socrates locus now adds IV.23 (lines 13636-13672). The following sentence "None of the three names him head of the school" stays true: "teacher" names no school.
+- Ruling, Didymus in retrieval.retrieve_when: left as is. Ruling, Sozomen source record: for the lead.

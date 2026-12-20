@@ -31,3 +31,14 @@ community-breadth/office pole (post-nicene-authority-shift).
 
 ## Not settled
 - Dates: use_note.years {from: 180, to: 373}; standard chronology; left.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part8_2026-12-20.md.
+
+Finding 1 (blocking), applied in other words.
+- manifestations[0]. Old: "Clement's true gnostic set against those who boast they are perfect and gnostics; he says knowledge is not in all but given to few, yet his writings are for the many". New: "Clement holds both sides. All the baptized are lit up and made perfect, equal before the Lord, and he faults those who boast that they are perfect and gnostics. Yet knowledge is not in all but given to few, and his writings are for the many."
+- Why not the reviewer's words: the reviewer's "no one is a gnostic above the rest" reads as a flat "not an elite", which the brief bars for this matter. The new item gives both sides instead.
+- Passages: anf02, Paedagogus I.6, lines 19292-19293 ("Being baptized, we are illuminated; illuminated, we become sons; being made sons, we are made perfect"); lines 19417-19420 ("all who have abandoned the desires of the flesh are equal and spiritual before the Lord"); lines 19907-19909 ("how some dare call themselves perfect and gnostics"). Stromateis IV.15, lines 39236-39237 ("But knowledge (*gnosis*) is not in all," being communicated to few). Stromateis I.1, lines 27294-27295 ("yet written compositions are for the many").
+- sources: the existing Paedagogus I.6 entry's locus now also names lines 19292-19293 and 19417-19420 (one entry, not a duplicate).
+- Other fields: description and means speak of the school's depth for "the few" and breadth for the whole community; that agrees with both sides and was left as it is.

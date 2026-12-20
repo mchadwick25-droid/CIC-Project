@@ -18,6 +18,9 @@ sources:
 - source_id: alx.source.eusebius-historia-ecclesiastica
   locus: "Church History VI.8.4-5 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 33217-33233)"
   license: public-domain
+- source_id: alx.source.origen-comm-john
+  locus: "Commentary on John VI.1 (Origen speaks of the storm in Alexandria, of being brought out of Egypt, and of an enemy's hostile new writings; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 24727-24735)"
+  license: public-domain
 text: >-
   But soon afterward, seeing that he was prospering, and becoming great and distinguished among all men, the same Demetrius, overcome by human weakness, wrote of his deed as most foolish to the bishops throughout the world. But the bishops of Cesarea and Jerusalem, who were especially notable and distinguished among the bishops of Palestine, considering Origen worthy in the highest degree of the honor, ordained him a presbyter. Thereupon his fame increased greatly, and his name became renowned everywhere, and he obtained no small reputation for virtue and wisdom. But Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly, and dared to include with him in these accusations those who had raised him to the presbyterate.
 modern_rendering: >-
@@ -49,7 +52,7 @@ use_note:
   not_for:
     - "Demetrius's motive of 'human weakness' as fact rather than the partisan Eusebius's reading"
     - "Alexandria's own voice, when the narrator is Eusebius of Caesarea"
-    - "a claim that this passage tells of persecution from outside, when it tells of his own bishop's charges"
+    - "a claim that outside persecution drove Origen from Alexandria, when he himself speaks of a storm in Alexandria and an enemy's hostile writings"
   years: {from: 231, to: 232}
   status: provisional
 reading_card:

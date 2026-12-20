@@ -23,6 +23,9 @@ sources:
 - source_id: alx.source.eusebius-historia-ecclesiastica
   locus: "VI.8 (Demetrius, having nothing else to say against him, accused him bitterly; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 33217-33233); VI.43 (Novatus at Rome held there was no longer a hope of salvation for the fallen; lines 38265-38270)"
   license: public-domain
+- source_id: alx.source.origen-comm-john
+  locus: "VI.1 (Origen wrote on in spite of the storm in Alexandria; we emerged from the storm, we were brought out of Egypt; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 24727-24731)"
+  license: public-domain
 - source_id: alx.source.nicene-creed-325
   locus: the closing anathemas (npnf214 lines 2418-2429)
   license: public-domain
@@ -46,6 +49,7 @@ retrieval:
 text: >-
   You ask about our failures. We do not hide them, and we leave the wounds in view.
   Our teacher Origen was bitterly accused by his own bishop, not by pagans.
+  Origen wrote of a storm in Alexandria that brought him out of Egypt.
   The church remembered both men rather than erasing either. Under
   persecution, many gave way. Some sacrificed to the gods. Afterward
   the churches fought hard over them. A strict party at Rome, led by

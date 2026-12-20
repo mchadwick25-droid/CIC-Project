@@ -32,3 +32,8 @@ source record exists yet in the new registry.
 ## Not settled
 - Not settled: dates. use_note.years 180 to 373 rests on the standard chronology; left as it is.
 - The Stromateis locus "IV, VI" names books where I found no passage on the economy; the economy passage I found is Stromateis II.6 (lines 32555-32560). I did not change that locus because no sentence now rests on it alone.
+
+
+## Round 1 review fixes
+
+- Review found the record clean. Ruling on the Stromateis IV, VI locus: the reviewer found economy passages in Book VI (anf02 lines 46522, 48283) and Book IV (line 39072), so the locus stands; my earlier doubt is withdrawn. Adding II.6 is optional and was not done, since no spoken sentence changed.

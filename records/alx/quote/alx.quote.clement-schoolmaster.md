@@ -19,7 +19,7 @@ sources:
   locus: "I.5 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 27890-27895)"
   license: public-domain
 - source_id: alx.source.clement-paidagogos
-  locus: "I.7 (the Instructor who leads the children; tutors named as a bought slave and a lazy domestic; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 19938-19990)"
+  locus: "I.7 (the Instructor who leads the children; tutors named as a bought slave and a lazy domestic; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 19938-19990); I.1 (the Instructor's aim is to improve the soul, not to teach; same file, lines 18691-18692)"
   license: public-domain
 retrieval:
   tier: 2
@@ -77,5 +77,5 @@ reading_card:
     whose_view: alx.source.clement-stromateis, Stromateis I.9, anf02 lines 28313-28315; Stromateis VI.10,
       anf02 lines 47240-47242
     open: anf02 editor's note at line 27873
-    reads_differently_today: alx.source.clement-paidagogos, Paedagogus I.7, anf02 lines 19938-19990
+    reads_differently_today: alx.source.clement-paidagogos, Paedagogus I.7, anf02 lines 19938-19990; Paedagogus I.1, anf02 lines 18691-18692
 ---

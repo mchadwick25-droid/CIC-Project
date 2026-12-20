@@ -33,3 +33,11 @@ firstfruits, John the firstfruits of the Gospels. Verified verbatim.
 
 ## Not settled
 - Dates: use_note.years 203-254 rest on the standard chronology. Left as is.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part12_2026-12-20.md.
+
+- Finding 6 (non-blocking), applied as worded. modern_lens_note OLD "miss the offering sense, which Origen uses to rank the books, not to date them." NEW "miss the offering sense. In his image the first fruits come last, and he uses them to rank the books." Passages: cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, Commentary on John I.4, lines 20465-20475: "the first fruits are not the same as the first growth. For the first fruits ... are offered after all the fruits (are ripe), but the first growth ... before them all ... For it was after all the fruits of the prophets who prophesied till the Lord Jesus, that the perfect word shot forth."; I.5, lines 20482-20486: "the notion just put forward of the unfolding of the first fruits last".
+- Finding 6, second part, applied as worded. use_note.not_for OLD "'firstfruits' as earliest written, when it is an offering term of consecration" NEW "'firstfruits' as earliest written, when it is an offering term". No vendored line in Origen's passage gives "consecration".
+- Rulings: dates (203-254) left as they are.

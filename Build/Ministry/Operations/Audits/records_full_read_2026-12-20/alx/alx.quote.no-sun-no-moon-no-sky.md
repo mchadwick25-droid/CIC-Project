@@ -38,3 +38,12 @@ argument runs the other way round from what the question assumes.
 ## Not settled
 - Dates: "Third century" in modern_lens_note and use_note.years 203 to 254 left as they are; no ancient passage read gives them.
 - reading_card.sources.open still points to the source record's work field ("Rufinus"); that pointer is not voiced and was left. The source record alx.source.origen-de-principiis (work field: "English of Rufinus's Latin translation") does not say that ANF Book IV ch. 1 is translated from the Greek; the project lead may want that field to say so.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part13_2026-12-20.md.
+
+Finding 5 (reading_card.sources.open, unvoiced pointer), applied as worded.
+- Old: "alx.source.origen-de-principiis, De Principiis IV.1.19, anf04 line 33869; work field (Rufinus)"
+- New: "alx.source.origen-de-principiis, De Principiis IV.1.19, anf04 line 33869"
+- Passage: cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, line 33010 (Book IV ch. 1 heading, "Sections 1-23 translated from the Greek") to line 34120 ("Sections 24-End translated from the Latin"); IV.1.19 at line 33869 falls inside the Greek division, so "(Rufinus)" disagreed with the record's divergence_note and historians_conclude. The source record's work field is left for the lead, as the review says.

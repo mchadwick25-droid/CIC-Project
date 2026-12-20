@@ -43,7 +43,7 @@ false_friend:
 - earning merit by bodily hardship alone
 senses:
   informational: "We fast with the soul as well as with the body. Athanasius says the soul feeds on virtues or on vices, and by its own will it leans toward one or the other. Clement says that the one who knows God fasts in his life from greed and from the love of pleasure, from which all the vices grow. So the body's going without food goes together with the soul's turning away from what it wrongly wants."
-  evidential: "Clement says fasting means holding back from every evil, in deed, in word and in thought, and he teaches that we eat to live, not live to eat. In the Festal Letters the fast of forty days leads into the Paschal feast. Athanasius says such a fast prepares the saints and lifts them above the earth."
+  evidential: "Clement says fasting means holding back from every evil, in deed, in word and in thought, and he teaches that we eat to live, not live to eat. In the Festal Letters the fast of forty days leads into the Paschal feast. Athanasius says that a fast kept with the soul as well as the body prepares the saints and lifts them above the earth."
   personal: "A person who fasted was not proving anything or losing weight. They practiced, in a hungry body, the same turn toward God that all their formation aimed at."
   translational: >-
     Isn't fasting just a diet, or a hard discipline for the spiritually serious? This world located the

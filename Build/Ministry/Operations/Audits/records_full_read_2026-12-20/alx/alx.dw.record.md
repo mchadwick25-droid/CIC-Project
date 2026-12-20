@@ -32,3 +32,9 @@ practices plus the build's honesty about its record.
 
 ## Not settled
 - Dates: `use_note.years` {from: 180, to: 264}; left as it is.
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/alx_full_read_review_round1_part1_2026-12-20.md.
+
+- Finding 3 (applied as worded). `positions[2]`. OLD: "The answer names the known flaws in what we have. Much of Dionysius comes through one historian. It favors the educated. What we have was filtered." NEW: "The answer names the known flaws in what we have. Much of Dionysius comes through one historian. What we have favors the educated, and it was filtered." Reason: after the narrowing to Dionysius, "It" pointed to Dionysius's writings; the record's own `text` ("The majority who could not write left almost nothing") shows the point is the whole body of writings. No new claim.

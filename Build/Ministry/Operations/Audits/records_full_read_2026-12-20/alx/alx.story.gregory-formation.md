@@ -68,3 +68,13 @@ Companion quote: alx.quote.gregory-spark.
 ## Not settled
 - `narrative_tier_justification` (unvoiced) still names Nautin; left.
 - `reading_card.setting` scores above grade 10 (it did before the change too); reading_card fields are not gated.
+
+## Round 1 review fixes
+
+Review file: alx_full_read_review_round1_part10_2026-12-20.md.
+
+- Finding 2 (applied as worded). Fields `text` and `telling`. Old (`text`): "Later tellers say this was at Caesarea, that he stayed five years, and that he later became a bishop in Pontus." New: "He tells of a journey to Palestine. Later tellers say it was Caesarea, that he stayed five years, and that he later became a bishop in Pontus." Old (`telling`): "Later tellers say this was at Caesarea, and that he stayed five years." New: "He tells of a journey to Palestine. Later tellers say it was Caesarea, and that he stayed five years." Passage: Address V, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml, lines 2815-2817: "cause and occasion for my journeying to these parts arose from the city Berytus, which is a city not far distant ... from this territory"; lines 2845-2847: "The then governor of Palestine suddenly took possession of a friend of mine, namely my sister's husband ... and carried him off here".
+- Finding 3: left for the lead (Nautin caveat), as the task message says. No change.
+- Finding 7 (applied as worded). Field `reading_card.sources.open`. Old: "alx.source.gregory-address-to-origen, confidence.divergence_note; alx.story.gregory-formation, absent_detail". New: "alx.story.gregory-formation, absent_detail". The card's `open` no longer uses the divergence note. If the lead restores the Nautin caveat, this citation returns with it.
+- Rulings 5 (lead) and 6 (sound): no change.
+- `telling` now runs 200 words; `python -m engine.m10.cli records alx` passes.

@@ -38,3 +38,10 @@ Doc_08 1A-1, re-derived not copied.
 
 - Dates: "(c. 20 BCE-50 CE)" rests on the standard chronology; left as it is.
 - `manifestations[0]` names a modern scholar (van den Hoek 1988) as the finding; the field is not voiced and the claim itself stands on Strom. I.5, so I left it for the project lead.
+
+## Round 1 review fixes
+
+- F7 (non-blocking, over-removal). Field `description`. Old: "It joined Jewish Scripture and Greek philosophy. It read the law of Moses as allegory." New: "It joined Jewish Scripture and Greek philosophy. Eusebius tells that Philo gave himself above all to the teaching of Plato and Pythagoras. It read the law of Moses as allegory." Applied in other words. The reviewer's "above all the teaching of Plato" ranks Plato above Pythagoras, which the passage does not; Eusebius names both together. Passage: cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 10537-10540 (HE II.4): "he is reported to have surpassed all his contemporaries in the study of Platonic and Pythagorean philosophy, to which he particularly devoted his attention." Voiced as Eusebius's telling. Eusebius locus extended with "to which he particularly devoted his attention". Jerome, De viris XI (npnf203, lines 39679-39682, "Either Plato philonized, or Philo platonized") also bears on it; not added, as the Eusebius line carries the sentence.
+- F8 (blocking, gate). Field `manifestations[0]`. Old: "Clement's demonstrated dependence on and reshaping of Philo (the specialist finding: van den Hoek 1988, consult-only)". New: "Clement's use of Philo's readings, and his reshaping of them (Stromata I.5)". Applied as worded. Passage: cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 27975-27986 (Strom. I.5): "And Philo interprets Hagar to mean 'sojourning.' ... Sarah he interprets to mean 'my princedom.' ... And Isaac is shown to mean 'self-taught;' wherefore also he is discovered to be a type of Christ." The modern scholar's name and year are out of the reader field.
+- Dates ("c. 20 BCE-50 CE"): left for the project lead.
+- Body: already empty.

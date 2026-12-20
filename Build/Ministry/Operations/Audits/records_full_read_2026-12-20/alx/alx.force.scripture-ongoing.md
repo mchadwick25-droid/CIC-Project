@@ -41,3 +41,7 @@ at DMR (Origen-concentrated).
 
 - The Philocalia, named as an "anthology" in manifestation 1, was compiled after this world's horizon; the word describes the corpus, not an in-world event. Left as it is.
 - Existing loci "I (the Gospel as first fruits)" and "I-X" are loose; exact loci were added beside them.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part2_2026-12-20.md. Result PASS; no finding. The ruling on "anthology" says leave the manifestation as it is (the Philocalia's own source record, alx.source.origen-philocalia, says it was compiled in-horizon by Basil and Gregory Nazianzen); my earlier "Not settled" note that it was compiled after the horizon was wrong. No change made.

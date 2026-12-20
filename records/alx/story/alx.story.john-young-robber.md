@@ -50,7 +50,7 @@ absent_detail: "Clement does not name the city himself. He writes only of one of
 modern_contrast: >
   A modern reader may hear this as a simple crime-and-redemption arc (a
   reformed bandit chief, a feel-good ending) that skips past the harm the
-  young man caused as a robber. This world's own record centers something
+  young man caused as a robber. This world's own telling centers something
   else: the bishop's own 'relaxed watch' is named as the cause of the fall,
   and John's pursuit and shared fasting are the cost of restoration - the
   story is about the weight of an unbroken formation relationship and what

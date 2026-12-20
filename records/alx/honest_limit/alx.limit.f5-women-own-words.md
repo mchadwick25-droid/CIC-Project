@@ -21,7 +21,7 @@ sources:
   locus: VI.5 (Potamiaena - remembered by others)
   license: public-domain
 - source_id: alx.source.alexandrian-canonical-answers
-  locus: "Timothy, Question VI (the day set for a woman's baptism; cic/texts/npnf214_seven-ecumenical-councils.xml, lines 44120-44122)"
+  locus: "Timothy, Question VI (the day set for a woman's baptism; cic/texts/npnf214_seven-ecumenical-councils.xml, lines 44137-44141)"
   license: public-domain
 - source_id: alx.source.palladius-lausiac-history
   locus: "V and X (Melania tells Palladius what Alexandra said to her, and what she herself said to Pambo; cic/texts/palladius_lausiac-history_clarke1918.txt, lines 215 and 241)"

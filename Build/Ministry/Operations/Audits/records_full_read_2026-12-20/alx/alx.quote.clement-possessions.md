@@ -27,3 +27,27 @@ No body text removed; the record was not changed, so its body was left in place.
 
 ## Not settled
 - Dates: use_note.years 180 to 215 left as it is; no passage read gives these years.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part13_2026-12-20.md. This record was unchanged by the pass; the body rule now applies.
+
+Finding 6 (reading_card.whose_view, record-talk "a record of"), applied as worded.
+- Old: "One teacher addressing the wealthy, not a record of ordinary Christians' money."
+- New: "One teacher speaking to the wealthy, not how ordinary Christians used money."
+- Passage: cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 56548-56558 (Quis Dives Salvetur XVI), one teacher's address on the rich man.
+
+Same fault in another field (use_note.not_for line 3, record-talk "evidence of"), fixed.
+- Old: "evidence of how ordinary Alexandrian Christians actually handled money, rather than one teacher's sermon"
+- New: "a picture of how ordinary Alexandrian Christians actually handled money, rather than one teacher's sermon"
+
+use_note.status: reviewed to provisional (spoken fields changed).
+
+Removed body (verbatim). No sentence in it only cites the passage, so none was kept; the quote checker falls back to the source record's edition field.
+
+```
+The rich-man sermon's center: wealth held as gift and ministry, not as
+master. Serves F5-T (how did you look at money and poverty) and F4-T
+(the tithe/giving cell: the world's answer is a whole posture, not a
+percentage). Verified verbatim.
+```

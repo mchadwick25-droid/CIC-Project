@@ -54,3 +54,9 @@ versus what is traditional/editorial.
 - Possible new source record for the lead: Sozomen, Ecclesiastical History, in cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml (III.15 at line 31946 calls Didymus "president of the school of sacred learning in Alexandria"). With it, the held clause could return as later tellers' word.
 - `dates.floruit` still says "remembered by later tradition as heading the catechetical school in its final line" and "until his death in 398". It is a dates field, so not changed; the same Sozomen source would carry the headship.
 - Dates: `born` "c. 309-313" and `died` "c. 398" rest on arithmetic from Jerome's writing date and Palladius's age; left under the dates rule.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part9_2026-12-20.md.
+
+- Finding 3 (non-blocking): the headship clause in `dates.floruit` rests on Sozomen III.15 (npnf202 lines 31953-31954), which has no alx source record. The fix is a `dates` field change or a new source record; both are the lead's. Not applied; record unchanged in this round.

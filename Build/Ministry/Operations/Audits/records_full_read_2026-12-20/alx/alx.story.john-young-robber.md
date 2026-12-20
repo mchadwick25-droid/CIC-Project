@@ -51,3 +51,10 @@ cell and this note are the whole edit.
 
 ## Not settled
 - Dates: `use_note.years` 180 to 215 (Clement's span) rests on the standard chronology; left as it is.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part11_2026-12-20.md.
+
+- Finding 5 (same fault, applied here too): the review names three records and says the template phrase likely repeats elsewhere; it repeats in this record's `modern_contrast`. Old: "This world's own record centers something else". New: "This world's own telling centers something else". Record-talk word; claim unchanged.
+- `use_note.years` 180 to 215: left for the project lead. `narrative_tier_justification` "The chain before Clement is unrecoverable" is unspoken and the review does not ask for a change; left. Dates restored: none. Body: already empty.

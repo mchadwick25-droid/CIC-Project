@@ -44,3 +44,8 @@ consequence for later steps: the Representative may speak of teachers
 and the teaching tradition freely, but never of 'the School' as a
 documented continuous institution.
 ```
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part14_2026-12-20.md. No finding for this record; no change made.
+The ruling on the `held_against` sentence "Modern scholarship divides on whether any formal institution predates c. 215-230" is left for the project lead, as the review directs.

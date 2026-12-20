@@ -45,3 +45,12 @@ voice's testimony - the honest limit is the voice's own, in-world, never
 intercepted, never a system apology (spec principle 8 and SSM5). What CAN
 be said is said concretely; what cannot is refused by name.
 ```
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part14_2026-12-20.md.
+
+- Finding 3 (non-blocking), applied as worded. Field `exchange[1].text`.
+  Old: "But none of their own writings were kept."
+  New: "But we have no writings by any of them."
+  Why: "were kept" implies writings that existed and were lost; no passage says so. The limit stays true: no writing by an Alexandrian woman is among the world's vendored files (the review searched the Palladius files and anf08 for "Amma", "Syncletica", "Syncletice": none). The sentence before it names no work, so the "we have no" form does not follow a named work. It now agrees with alx.limit.f5-women-own-words ("The writings we have are men's").

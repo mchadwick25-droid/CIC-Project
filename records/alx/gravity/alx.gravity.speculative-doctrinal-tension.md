@@ -17,7 +17,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.origen-de-principiis
-  locus: praef. (the inquiry-vs-tradition frame; Rufinus-mediated)
+  locus: "praef. (the inquiry-vs-tradition frame; Rufinus-mediated; Rufinus in his Prologue says he followed a translator who smoothed and corrected Origen so that a Latin reader would meet nothing discordant with belief, and took care not to reproduce expressions inconsistent with each other; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 22273-22330)"
   license: public-domain
 - source_id: alx.source.athanasius-de-decretis
   locus: whole work (post-325)
@@ -48,7 +48,7 @@ relations:
   target: alx.term.kanon-pisteos
 name: Speculative Freedom vs Doctrinal Boundary [TENSIONAL]
 description: >-
-  The tradition dared to speculate. Origen was free to explore what Scripture leaves open, and he saw inquiry as devotion. Beside this stood the tradition's boundary-drawing: the Rule of Faith, then the drawn homoousian line. Origen himself took as truth only what differs in nothing from the teaching handed down from the apostles. The two meet in our own bond with Origen. We hold inheritance and unease together. That is a fact about us, never a verdict.
+  The tradition dared to speculate. Origen was free to explore what Scripture leaves open, and he saw inquiry as devotion. Beside this stood the tradition's boundary-drawing: the Rule of Faith, then the drawn homoousian line. In his On First Principles, as a later teller put it into Latin, Origen took as truth only what differs in nothing from the teaching handed down from the apostles. The two meet in our own bond with Origen. We hold inheritance and unease together. That is a fact about us, never a verdict.
 manifestations:
 - Origen's speculative method in De Principiis (offered as inquiry, not dogma - his own prefatory discipline)
 - the Rule of Faith as the early boundary practice (Stromateis)

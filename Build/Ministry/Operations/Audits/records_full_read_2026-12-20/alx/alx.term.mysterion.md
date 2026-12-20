@@ -32,3 +32,11 @@ no corresponding source record exists yet in the new registry.
 
 ## Not settled
 - `senses.informational` and `senses.evidential` (unchanged) fail the readability floor. No content fault.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part4_2026-12-20.md.
+
+- Finding 8 (ranking), `senses.personal`. Old: "The most formed person was not the one who had explained everything. It was the one most aware of how much of God still lay beyond what they had received." New: "A person who had gone further had not explained everything. However far they came, they still saw more of God beyond what they had received." Applied in other words: the reviewer's "saw more clearly" kept a comparison the passage does not make; the passage says only that each finding opens further things to seek. Passage: cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, De Principiis IV.1.26, lines 34252-34256: "Nor can any created mind deem it possible in any way to attain a full comprehension (of things); but after having discovered certain of the objects of its research, it sees again others which have still to be sought out." The existing De Principiis `sources` entry (locus "IV") was given this exact locus, kept as one entry.
+- Clement on knowledge (common matter across sets): the record gives only the "few" side its sentences need (Stromateis I.1, VI.15 locus) and nowhere says "knowledge for all" or "not an elite". No change.
+- Readability: FK 6.3, FRE 72.3.

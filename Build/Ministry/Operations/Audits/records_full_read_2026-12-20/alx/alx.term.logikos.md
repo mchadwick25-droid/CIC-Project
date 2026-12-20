@@ -49,3 +49,12 @@ pending a real Stromateis locus.
 ## Not settled
 - `divergence_note` (not a spoken field) still speaks of a "later systematization"; left as it is.
 - `senses.informational` (unchanged) fails the readability floor (FK 10.4, FRE 57.6). No content fault.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part4_2026-12-20.md.
+
+- Finding 1 (blocking), `senses.evidential`. Old: "Clement calls us the rational creatures of the Word, with no wider scheme of the world. Origen's De Principiis builds the wider view." New: "Clement calls us the rational creatures of the Word. Origen's De Principiis builds a wider view of rational natures." Applied in other words: the reviewer's "builds a wider view on this" could be heard as Origen building on Clement, which no passage says; "of rational natures" names what De Principiis I.5 treats. Passage confirming the limit was false: cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, Stromateis VII.2, lines 49753-49755 "the best thing in heaven, the nearer in place and purer, is an angel"; line 49768 "To Him is placed in subjection all the host of angels and gods"; lines 49793-49794 "by an ancient and divine order the angels are distributed among the nations"; Stromateis VII.10, line 51362 "through the holy septenniad [of heavenly abodes] to the Lord's own mansion". Kept half: Protrepticus I, lines 15274-15276 "we the rational creatures of the Word of God". The fault does not repeat in other fields of this record.
+- Finding 6, `senses.evidential`. Added: "Rufinus also says he left out words of Origen's that he judged out of line with the rest." Applied as worded. Passage: cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, Prologue of Rufinus, lines 22318-22324: "smoothed and corrected them in his translation ... taking care not to reproduce those expressions occurring in the works of Origen which are inconsistent with and opposed to each other". Locus of the existing De Principiis entry widened to lines 22318-22329 with these words.
+- Ruling on `divergence_note` ("later systematization"): left for the project lead (code-like field).
+- Readability of the new field: FK 7.4, FRE 66.9.

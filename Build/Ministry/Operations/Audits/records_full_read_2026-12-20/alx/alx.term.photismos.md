@@ -37,3 +37,7 @@ communal, sacramental gift with a changed life attached.
 
 ## Not settled
 - Not settled: dates. use_note.years 180 to 215 left as it is.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part5_2026-12-20.md. No finding names this record; the reviewer passed it. No change. Dates to restore: none.

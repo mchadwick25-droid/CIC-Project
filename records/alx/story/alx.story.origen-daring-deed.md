@@ -38,18 +38,18 @@ relations:
   target: alx.story.origen-demetrius
 narrative_tier: 2
 narrative_tier_justification: 'Tier 2 (collected traditional material): Eusebius''s own narrative (HE
-  VI.8), written decades after the event from Alexandrian church memory, not a first-person account. The
+  VI.8), written decades after the event; Eusebius does not say here where he learned it. Not a first-person account. The
   structural sequence is Widely Accepted as what Eusebius reports; whether the underlying act is historical
   fact is Contested, per the confidence block above.'
 tellable_as: The remembered account, as Eusebius tells it, of a hard verse that Origen took at its word and acted on. Later his own bishop turned it against him.
 text: 'While Origen was still young and teaching the faith in Alexandria, he did something Eusebius calls
   both immature and a proof of unusual faith. He took a hard verse from Matthew - about those who "have
   made themselves eunuchs for the kingdom of heaven''s sake" - in the most literal sense possible, and
-  acted on it himself. He taught men and women together, day and night, and wanted no one to accuse him
-  of wrongdoing because of it. He tried to keep the act secret. He could not. When his bishop, Demetrius,
+  acted on it himself. He taught men and women together, day and night. He wanted to keep the Savior''s
+  word, and to give unbelievers no cause for scandal. He tried to keep the act secret. He could not. When his bishop, Demetrius,
   learned of it, he admired the young man''s daring and his faith, and urged him to keep teaching. Soon
   afterward, once Origen had grown famous far beyond Alexandria, the same Demetrius turned that youthful act against him. He wrote to bishops everywhere denouncing it as foolish. He also accused the bishops of Caesarea and Jerusalem, who had made Origen a presbyter.'
-telling: "Origen was still young, and teaching the faith in Alexandria. He taught men and women together, day and night.\n\nEusebius alone tells what Origen did then, and no account from Origen himself describes it. Eusebius says Origen took a hard verse from Matthew in the most literal sense. He meant to keep the Savior's word, and also to give unbelievers no cause for scandal. It speaks of those who \"have made themselves eunuchs for the kingdom of heaven's sake.\" By this account he acted on it himself, and tried to keep it secret, but he could not. Eusebius calls the act immature, and in the same breath a proof of unusual faith.\n\nWhen his bishop, Demetrius, learned of it, he admired the young man's daring and faith, and urged him to keep teaching. Later, once Origen had grown famous beyond Alexandria, the same Demetrius turned that youthful act against him. He wrote to bishops everywhere calling it foolish. He also accused the bishops of Caesarea and Jerusalem, who had made Origen a presbyter."
+telling: "Origen was still young, and teaching the faith in Alexandria. He taught men and women together, day and night.\n\nEusebius alone tells what Origen did then, and no account from Origen himself describes it. Eusebius says Origen took a hard verse from Matthew in the most literal sense. It speaks of those who \"have made themselves eunuchs for the kingdom of heaven's sake.\" He meant to keep the Savior's word, and also to give unbelievers no cause for scandal. By this account he acted on it himself, and tried to keep it secret, but he could not. Eusebius calls the act immature, and in the same breath a proof of unusual faith.\n\nWhen his bishop, Demetrius, learned of it, he admired the young man's daring and faith, and urged him to keep teaching. Later, once Origen had grown famous beyond Alexandria, the same Demetrius turned that youthful act against him. He wrote to bishops everywhere calling it foolish. He also accused the bishops of Caesarea and Jerusalem, who had made Origen a presbyter."
 absent_detail: "Eusebius alone tells of this. No account from Origen himself tells of the act. Whether it happened as told, or at all, we cannot settle. Eusebius says only this of the bishop's change of mind. He saw Origen do well, and he gave way to human weakness."
 modern_contrast: >
   A modern reader may take this either as proof of great devotion or as a
@@ -82,6 +82,6 @@ reading_card:
     historians_conclude: "npnf201 HE VI.8.1, editor's note (lines 33142-33150)"
     contributes: alx.gravity.teacher-bishop-tension; alx.force.origen-demetrius-conflict
     whose_view: alx.story.origen-daring-deed, absent_detail; HE VI.8.1, npnf201 lines 33139-33142
-    open: alx.story.origen-daring-deed, absent_detail; McGiffert's note, npnf201 lines 33180-33190
+    open: alx.story.origen-daring-deed, absent_detail
     reads_differently_today: alx.story.origen-daring-deed, modern_contrast
 ---

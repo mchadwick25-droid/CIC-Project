@@ -36,3 +36,19 @@ source record. Verified verbatim.
 
 ## Not settled
 - Dates: "usually dated c. 238" in reading_card.setting and use_note.years 238 to 238 left as they are; they rest on the source record and the editor's introduction, not on an ancient text.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part13_2026-12-20.md, plus one "same fault elsewhere" item from another reviewer.
+
+Finding 4 (use_note.not_for line 1), applied in other words.
+- Old: "the Address's authorship and dating as settled, given the caveat that goes with it"
+- New: "c. 238 as a year the Address itself gives, when later editors supply it"
+- Why other words: the reviewer's "when the source record marks them contested" is record-talk in a spoken guard, and no vendored text disputes the authorship: Jerome, De Viris 65 (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 40784-40786) says Theodorus "wrote a panegyric of thanks to Origen, and delivered it before a large assembly, Origen himself being present". The date is the editor's: cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml, lines 2290-2297, heading "Delivered by Gregory Thaumaturgus in the Palestinian Caesareia ... [Circa a.d. 238.]" (bracket is the editor's). Whether the authorship caveat (Nautin, in alx.source.gregory-address-to-origen) stands is left to the project lead, as the review asks; if he keeps it, this guard may take an authorship clause back.
+
+Same fault elsewhere (reading_card.setting, "a law student from Pontus"), fixed in other words.
+- Passages opened: Jerome, De Viris 65 (npnf203 lines 40775-40779): "Theodorus, afterwards called Gregory, bishop of Neocaesarea in Pontus, while yet a very young man, in company with his brother Athenodorus, went from Cappadocia to Berytus, and thence to Caesarea in Palestine". Eusebius HE VI.30 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 36568-36570, 36676-36684): "many pupils came to him not only from the vicinity, but also from other countries. Among these Theodorus ... both of them were honored with a bishopric in the churches of Pontus." Eusebius gives no homeland. "Native of Neo-Caesarea ... Pontus" is only the editors' (anf06 lines 631-632, 796-797; McGiffert's note, npnf201 lines 36585-36586, "according to Gregory Nyssa"). Law study: Gregory's own Address V (anf06 lines 2805-2830: "my education in the laws", "my purpose to learn our laws").
+- Old: "Gregory, a law student from Pontus, in his farewell thanks to Origen at Caesarea, usually dated c. 238."
+- New: "Gregory, a young law student who later became a bishop in Pontus, in his farewell thanks to Origen at Caesarea, usually dated c. 238."
+- Why: Jerome's "went from Cappadocia" sits uneasily with "from Pontus", and only editors give Pontus as his home. Both ancient writers agree he later held a bishopric in Pontus, and both call him very young. Date c. 238 kept as it stood (dates stay).
+- sources.setting locus rewritten to name these passages.

@@ -39,3 +39,11 @@ criticism - it is what it did with the result.
 ## Not settled
 - Dates: use_note.years 248-264 and "done in the third century" in modern_lens_note rest on the standard chronology. Left as is.
 - historians_conclude names McGiffert; the gates pass it.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part12_2026-12-20.md.
+
+- Finding 4 (non-blocking), applied as worded. modern_lens_note OLD "In the same chapter, just after this passage, Dionysius argues" NEW "In the same chapter, after this passage, Dionysius argues". Passage: cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, HE VII.25.6, lines 41431-41433: "After this he examines the entire Book of Revelation, and having proved that it is impossible to understand it according to the literal sense, proceeds as follows". Same fault in reading_card.open, fixed: OLD "Next he argues from style that its John was not the apostle. The treatise is lost." NEW "Further on, he argues from style that its John was not the apostle. The treatise is lost." (the same lines put a whole examination of the book between the two).
+- Finding 5 (non-blocking), applied as worded. reading_card.contributes OLD "It shows a book's standing resting on the churches' reading." NEW "It shows a book kept because many brethren held it in high esteem." Passage: same file, HE VII.25.4, lines 41418-41419: "But I could not venture to reject the book, as many brethren hold it in high esteem." Locus added to reading_card.sources.contributes.
+- Rulings: McGiffert in historians_conclude allowed; dates (248-264, "third century") left as they are.

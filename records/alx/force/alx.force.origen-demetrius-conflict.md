@@ -38,7 +38,7 @@ relations:
   target: alx.story.origen-daring-deed
 name: The Origen-Demetrius Conflict and Its Aftermath, c. 230s [3B - ending/internal]
 kind: ending
-description: 'The teacher-bishop tension reached sharp institutional form. Origen left for Caesarea (c. 231-234). Demetrius turned on Origen and accused him after the Palestinian bishops ordained him. Origen''s long teaching in Alexandria came to an end. He left the school in Heraclas''s charge. Teacher and office came into open conflict. The teacher the school prized for his seeing was gone from it. This was a wound within the household. It was not an attack from outside. The break itself is clear. Its details rest on Eusebius.'
+description: 'The teacher-bishop tension reached sharp institutional form. Origen left for Caesarea (c. 231-234). Demetrius turned on Origen and accused him after the Palestinian bishops ordained him. Origen''s long teaching in Alexandria came to an end. He left the school in Heraclas''s charge. Teacher and office came into open conflict. The teacher the school prized for his seeing was gone from it. This was a wound within the household. It was not an attack from outside. The break itself is clear. Its details come from later tellers, Eusebius and Jerome.'
 manifestations:
 - Origen's Caesarean period after the break (Contra Celsum written there)
 - the charge of the school passing to Heraclas (Eusebius VI.26)

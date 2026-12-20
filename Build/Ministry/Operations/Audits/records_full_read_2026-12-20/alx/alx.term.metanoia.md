@@ -39,3 +39,7 @@ as a draft, not a final version.
 
 ## Not settled
 - Not settled: dates. use_note.years 180 to 254 left as it is.
+
+## Round 1 review fixes
+
+Review: alx_full_read_review_round1_part5_2026-12-20.md. No finding names this record; the reviewer passed it. No change. Dates to restore: none.

@@ -40,3 +40,10 @@ mother is called out in absent_detail, not silently narrated.
 ## Not settled
 - `narrative_tier_justification` (unvoiced) still says Eusebius wrote "from Alexandrian community memory and, he says, from Origen's own letters"; Eusebius says only "certain letters" and living witnesses. Left, since the field is not spoken.
 - `reading_card.setting` says Eusebius wrote "at Caesarea"; Socrates calls him "Eusebius of Caesarea" (npnf202 line 3346), which supports his see, not where he wrote. Left.
+
+## Round 1 review fixes
+
+Review file: alx_full_read_review_round1_part10_2026-12-20.md.
+
+- Finding 4 and ruling 7 (applied as worded). Field `narrative_tier_justification` (cited by `reading_card.sources.setting`). Old: "written a century later from Alexandrian community memory and, he says, from Origen's own letters and reports about him." New: "written a century later from certain letters and from people still living who knew Origen, as he says." Passage: Eusebius HE VI.2.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 32516-32518: "gathering them from certain letters, and from the statement of persons still living who were acquainted with him." "Origen's own letters" is McGiffert's endnote (line 32473), and Eusebius names no "community memory" here, so both went, as the reviewer's wording does.
+- Ruling 8: sound. No change.
