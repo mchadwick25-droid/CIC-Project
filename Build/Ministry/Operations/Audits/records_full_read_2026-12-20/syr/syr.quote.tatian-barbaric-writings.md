@@ -60,3 +60,10 @@ Review: syr_full_read_review_round1_part13_2026-12-20.md.
   NEW body: "Address to the Greeks, ch. XXIX (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 6964-6978): the quotation begins partway through the edition's sentence, at line 6970, where the edition has a dash and a lower-case "retiring"."
   Passage: anf02, line 6970: "evil,—retiring by myself, I sought how I might be able to discover"; the sentence opens at line 6964 with the list of rites Tatian had examined. The record's `text` reads "Retiring by myself". No other field changed.
 - Dates: none to restore; "before 200" and years 160-180 stay (dates rule).
+
+
+## Round 2 recheck fixes
+
+Applied from the round 2 recheck (the reviewer's minimal fix, checked against the lines the reviewer cites), by the build thread:
+- OLD: "lines 6964-6978)"
+  NEW: "lines 6962-6978)"

@@ -51,3 +51,11 @@ Review: syr_full_read_review_round1_part12_2026-12-20.md.
 - Same fault elsewhere (other reviewer). formation_logic. OLD: "The Gospel is met as one continuous story, the Diatessaron harmony, not as four separate books." NEW: "The Gospel is heard read in our gatherings as one woven story, the Diatessaron harmony." Class: stretch (added exclusion, widening), fixed the same way as syr.gravity.diatessaron-normative. Passage: cic/texts/addai_doctrine-of-addai.txt, line 65: "a large multitude of people assembled day by day and came to the prayer of the service, and to the reading of the Old and New Testament, of the Diatessaron". No vendored text of this world says the four Gospels were not also read. Added a Doctrine of Addai `sources` entry.
 - Ruling, held claim on the docetic charge: hold upheld; nothing put back.
 - Dates: none to restore. records/worlds/syr.yaml not touched.
+
+
+## Round 2 recheck fixes
+
+Applied from the round 2 recheck (blocking finding 1: the Addai legend was stated as plain fact and widened past Edessa), by the build thread:
+- OLD: "The Gospel is heard read in our gatherings as one woven story, the Diatessaron harmony."
+  NEW: "Our own story of Addai tells that the people of Edessa came day by day to hear the Scriptures read. With them they heard the Diatessaron, the Gospel as one woven story."
+  Passage: cic/texts/addai_doctrine-of-addai.txt, line 65.

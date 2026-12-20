@@ -51,3 +51,10 @@ Finding 4 (non-blocking). Applied as worded. `text`: OLD "Our city remembers its
 Gate fix: `positions[1]` failed readability (FK 10.7, FRE 39.6). OLD "shared practice and shared texts held a scattered people together across borders" NEW "shared practice and shared texts held our people together across borders" (under 12 words; same claim; `text` keeps "spread across two empires").
 
 Ruling (Aphrahat VI.4 entry): no change needed, per the reviewer. No body text. `use_note.status` already provisional.
+
+
+## Round 2 recheck fixes
+
+Applied from the round 2 recheck (the reviewer's minimal fix, checked against the lines the reviewer cites), by the build thread:
+- OLD: "shared practice and shared texts held our people together across borders"
+  NEW: "shared practice and one name held our people together across borders"

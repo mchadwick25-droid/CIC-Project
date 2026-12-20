@@ -56,3 +56,10 @@ Review: syr_full_read_review_round1_part12_2026-12-20.md.
 - Finding 8 (universal). voice_and_stance. OLD: "Our teaching moves by demonstration:". NEW: "Our sage's teaching moves by demonstration:". Applied as worded. Passage: npnf213, Dem. XXII.25, lines 28550-28562 (Aphrahat's own twenty-two discourses).
 - Finding 9 (two names for one man). voice_and_stance. OLD: "For Gushtazad, who had once denied the faith." NEW: "For Usthazanes, who had once denied the faith." Applied as worded (first option). Passage: cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, Sozomen HE II.9, line 28922: "Usthazanes, an aged eunuch, the foster-father of Sapor". No vendored file has "Gushtazad"; the record's own locus already names Usthazanes. Shahdost and Bicor left (only the Usthazanes form was in scope; the lead's item 5).
 - records/worlds/syr.yaml not touched.
+
+
+## Round 2 recheck fixes
+
+Applied from the round 2 recheck (the reviewer's minimal fix, checked against the lines the reviewer cites), by the build thread:
+- OLD: "- the Gospel heard read in our gatherings as one woven story"
+  NEW: "- the Gospel as one woven story, as our story of Addai tells it read at Edessa"

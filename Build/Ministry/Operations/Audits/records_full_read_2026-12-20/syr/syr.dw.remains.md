@@ -47,3 +47,12 @@ Finding 6 (non-blocking). Applied in other words. `text`, added after the first 
 
 Not acted on (for the lead): Nisibis baptistery on a consultation-only source; `years`.
 No body text. `use_note.status` already provisional.
+
+
+## Round 2 recheck fixes
+
+Applied from the round 2 recheck (the reviewer's minimal fix, checked against the lines the reviewer cites), by the build thread:
+- OLD: "A later city chronicle does date some of them: the church Bishop Conon founded"
+  NEW: "That same chronicle does date some others: the church Bishop Conon founded"
+- OLD: "A short city chronicle was drawn out of real archives."
+  NEW: "That short city chronicle was drawn out of real archives."

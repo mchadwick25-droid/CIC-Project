@@ -19,10 +19,7 @@ sources:
   locus: X; the Demonstration 14 synodal-letter tradition
   license: public-domain
 - source_id: syr.source.aphrahat-demonstrations-parisot
-  locus: Demonstration XIV.1 (the letter written by bishops, presbyters, deacons and the whole church, gathered together, to Seleucia and Ctesiphon; cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt, lines 33095-33111)
-  license: public-domain
-- source_id: syr.source.aphrahat-demonstrations-parisot
-  locus: Demonstration XIV.25 (men receive the holy laying on of hands from us; men ask who is senior in ordination, not who fears God; brothers proud of their titles; cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt, lines 36235-36290)
+  locus: Demonstration XIV.1 (the letter written by bishops, presbyters, deacons and the whole church, gathered together, to Seleucia and Ctesiphon; cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt, lines 33095-33111); Demonstration XIV.25 (men receive the holy laying on of hands from us; men ask who is senior in ordination, not who fears God; brothers proud of their titles; cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt, lines 36235-36290)
   license: public-domain
 - source_id: syr.source.bar-hebraeus-chronicon-ecclesiasticum
   locus: vol. III, entries 10-13 (eastern bishops bring complaints against Papa nine years after Nicaea; after Barba'shmin is killed the bishops set no head over themselves, since all they had set up had been killed; cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt, lines 1864-1884 and 2474-2489)

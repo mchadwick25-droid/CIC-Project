@@ -61,3 +61,10 @@ Same fault elsewhere (other reviewer), `exchange[1].text`: applied.
 - Passages: cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, Dem. I, lines 24960-24972 ("when in respect of his faith he doubted, and began to sink ... Doubt ye not, lest ye sink down in the midst of the world, even as Simon when he doubted began to sink"); The Pearl, Hymn I.3, lines 21833-21838 ("Search thou out the sea, but search not out the Lord of the sea! ... Who would linger and be searching on into the depths of the Godhead?"); Hymn IV.1, lines 21990-21992 ("much more doth that prying blind. the faith"); Hymn IV.3, lines 22011-22014 ("if a man would break thee to take a part from thee, thou art like the faith which with the heretics perishes, seeing they have broken it in pieces and spoiled it").
 - Added a `sources` entry for syr.source.ephrem-hymns-on-faith-pearl with these loci.
 - Still open for the holder of syr.dw.doubt: its "only prying scrutiny ... was warned against" frame (finding 2).
+
+
+## Round 2 recheck fixes
+
+Applied from the round 2 recheck (the reviewer's minimal fix, checked against the lines the reviewer cites), by the build thread:
+- OLD: "thou art like the faith which the heretics have broken in pieces;"
+  NEW: "thou art like the faith which with the heretics perishes, seeing they have broken it in pieces;"

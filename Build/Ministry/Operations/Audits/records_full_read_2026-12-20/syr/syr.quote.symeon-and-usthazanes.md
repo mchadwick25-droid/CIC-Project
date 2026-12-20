@@ -39,3 +39,10 @@ Review: syr_full_read_review_round1_part13_2026-12-20.md, second read of unchang
   Class fixed: stretch (one cause narrowed from several: "being organized was itself the danger"; growth in number dropped; "churches being built" for "began to form churches") and an added contrast no passage makes ("the opposite of the imperial-church story").
   Passage: cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, Sozomen, Ecclesiastical History II.9, lines 28873-28877: "When, in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons, the Magi ... became deeply incensed against them." Lines 28885-28891: "The Jews ... were likewise offended. They therefore brought accusations before Sapor ... against Symeon ... and charged him with being a friend of the Cæsar of the Romans ... Sapor believed these accusations".
   Both sources entries already cover these lines; no locus change. Body: the record had no body text (the body rule needed no cut). use_note.status already provisional. No spoken field changed.
+
+
+## Round 2 recheck fixes
+
+Applied from the round 2 recheck (the reviewer's minimal fix, checked against the lines the reviewer cites), by the build thread:
+- OLD: "lines 28883-28890)"
+  NEW: "lines 28883-28891)"

@@ -44,3 +44,10 @@ Written in short sentences, at the approved register level, with all claims and 
 - Locus for XXI extended: "and were chastised because they did not amend ... as Jacob and Joseph" (lines 27604-27640, unchanged range).
 - Ruling on `tensions` "techniques for quieting the mind": fair; no change.
 - Gate readability (m1_world): `positions[0]` OLD "penitence is medicine, confession is showing the wound, and the healer is bound to mercy and confidence" NEW "penitence is medicine; to confess is to show the wound; the healer must not refuse healing or tell what he sees" (Hallock VII.4, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 41, "you should not withhold healing ... when he has revealed to you do not publish it"). `positions[1]` OLD "'restoration is real: the healed return to the community''s full life and struggle'" NEW "'healing is real: the healed go back to the full life and struggle of the church'" (VII.3, line 40, "he who is not ashamed has his wound healed, and again returns to go down into the conflict").
+
+
+## Round 2 recheck fixes
+
+Applied from the round 2 recheck (the reviewer's minimal fix, checked against the lines the reviewer cites), by the build thread:
+- OLD: "XXI.1 and XXI.7-8 ("
+  NEW: "XXI.1 and XXI.7-9 ("

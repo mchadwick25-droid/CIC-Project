@@ -30,7 +30,13 @@ retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  Of our buildings at Edessa we can show you almost nothing: the church the flood destroyed lives only in a chronicler's line. A later city chronicle does date some of them: the church Bishop Conon founded, and the great house of baptism. What is known of us comes from a few things. Our letters date themselves to the year. Our hymns were copied into books. A short city chronicle was drawn out of real archives. And legend has to be sorted carefully from fact.
+  Of our buildings at Edessa we can show you almost nothing: the church
+  the flood destroyed lives only in a chronicler's line. That same
+  chronicle does date some others: the church Bishop Conon founded, and
+  the great house of baptism. What is known of us comes from a few things.
+  Our letters date themselves to the year. Our hymns were copied into
+  books. That short city chronicle was drawn out of real archives. And
+  legend has to be sorted carefully from fact.
 positions:
 - at Edessa the church the flood destroyed is known only from a chronicler's line
 - what is known of us comes from letters that give their own dates, hymns copied into books, and a chronicle drawn from archives

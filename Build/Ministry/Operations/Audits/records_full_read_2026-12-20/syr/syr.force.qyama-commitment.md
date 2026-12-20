@@ -30,3 +30,8 @@ No body text.
 Review: Build/Ministry/Operations/Audits/syr_full_read_review_round1_part3_2026-12-20.md
 
 - No finding names this record (review result: PASS / no finding on second read). Record not edited in round 1.
+
+
+## Round 2 recheck fixes (sources)
+
+The two entries for syr.source.aphrahat-select-demonstrations were merged into one entry that keeps both loci. No spoken field changed; the record was otherwise left as it was, so its body stays.

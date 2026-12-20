@@ -22,7 +22,7 @@ sources:
   locus: McGiffert's note on IV.29 (Theodoret, Haer. Fab. I.20, found a great many copies in circulation in his diocese and replaced it by the four Gospels; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 26436-26441)
   license: public-domain
 - source_id: syr.source.jerome-de-viris
-  locus: De viris illustribus 115 (Ephraim, deacon of the church at Edessa; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 41541-41544), written up to the fourteenth year of the Emperor Theodosius (preface, line 38785)
+  locus: De viris illustribus 115 (Ephraim, deacon of the church at Edessa; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 41540-41543), written up to the fourteenth year of the Emperor Theodosius (chapter 135, lines 41788-41789)
   license: public-domain
 - source_id: syr.source.chronicle-of-edessa
   locus: entry 51 (in the year 723 Rabula became bishop in Edessa; cic/texts/chronicle-of-edessa_cowper.txt, line 145)

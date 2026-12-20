@@ -47,3 +47,14 @@ No body text.
 - Checked: the limit "These tellers do not say ..." stays true. Sozomen III.16 (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 32083-32103) gives the choirs to Harmonius ("these verses he delivered to the choirs"); Theodoret IV.26 (lines 15050-15066) names no choirs or women.
 - Readability of new strings: text FK 5.7 / FRE 80.2; telling end FK 4.8 / FRE 81.1; absent_detail FK 7.6 / FRE 67.0; modern_contrast FK 7.1 / FRE 68.7; means FK 10.0 / FRE 66.2.
 - Left for the lead: whether Tier 3 still fits and whether the record id fits (task note (c), review "For the project lead" 2); whether an unvendored source may be voiced as later memory (review "For the project lead" 1; applied here on the task message's instruction).
+
+
+## Round 2 recheck fixes
+
+Applied from the round 2 recheck (the reviewer's minimal fix, checked against the lines the reviewer cites), by the build thread:
+- OLD: "which only Jacob of Serug''s still later memory makes."
+  NEW: "which only later memory makes, as in Jacob of Serug''s homily."
+- OLD: "only a still later one says he led the women's choirs."
+  NEW: "only still later memory says he led the women's choirs."
+- OLD: "Only a still later memory, Jacob of Serug's homily, says he founded the women's choirs."
+  NEW: "Only still later memory, such as Jacob of Serug's homily, says he founded the women's choirs."

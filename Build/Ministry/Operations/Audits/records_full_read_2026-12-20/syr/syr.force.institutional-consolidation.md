@@ -40,3 +40,10 @@ Review: Build/Ministry/Operations/Audits/syr_full_read_review_round1_part3_2026-
 - Finding 9 (non-blocking), applied. The "Held claims" line above is corrected (Chabot's notes at lines 17049 and 17109, canon at lines 17088-17090). Notes only; nothing spoken changed for it.
 - "Resolved Only From Without" in `name`: left for the project lead. "410": dates rule, left.
 - Whole description after edit: FK 6.0, FRE 71.1. Gates: records syr PASS, regate PASS, m1_world horizon/narratability/quote-verbatim/readability name no line for this record. Front matter parses.
+
+
+## Round 2 recheck fixes
+
+Applied from the round 2 recheck (the reviewer's minimal fix, checked against the lines the reviewer cites), by the build thread:
+- OLD: "They also say the persecution killed our heads."
+  NEW: "Later tellers also say the persecution killed our heads."

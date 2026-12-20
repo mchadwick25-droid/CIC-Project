@@ -51,3 +51,10 @@ Review: syr_full_read_review_round1_part4_2026-12-20.md. Base for dates: aeb86dc
 - Finding 4, manifestations[2]. OLD: "the sixth-century legend layer around Ephrem - excluded from this world's own attested practice, told only as what later ages made of him". NEW: "the sixth-century legends about Ephrem, told only as what later ages made of him, not as what our years show". Applied in other words: the reviewer's wording scored FK 10.4 (ceiling 10). Date kept. Removes "attested" and "this world's".
 - Finding 7, description. OLD: "Soon after, Rabbula, bishop of Edessa, ruled that the Distinct Gospel be provided and read in all the churches." NEW: "After our years, Rabbula became bishop of Edessa. He ruled that the Distinct Gospel be provided and read in all the churches." Applied as worded. Passages: Chronicle of Edessa entry 51, cic/texts/chronicle-of-edessa_cowper.txt, line 145: "The year 723, Rabula became bishop in Edessa"; anf09 lines 1914-1919 (Rabbula's words). No vendored text dates the rule itself.
 - Rulings: none found another spoken sentence faulty beyond findings 2 and 4.
+
+
+## Round 2 recheck fixes
+
+Applied from the round 2 recheck (the reviewer's minimal fix, checked against the lines the reviewer cites), by the build thread:
+- OLD: "lines 41541-41544), written up to the fourteenth year of the Emperor Theodosius (preface, line 38785)"
+  NEW: "lines 41540-41543), written up to the fourteenth year of the Emperor Theodosius (chapter 135, lines 41788-41789)"

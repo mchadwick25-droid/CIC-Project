@@ -37,7 +37,7 @@ sources:
   locus: "Homily On Our Lord 32 (Paul's ears had been closed by Jewish contentiousness; signs shown to the Jews profited them not; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 23115-23121 and 23150-23156)"
   license: public-domain
 - source_id: syr.source.ephrem-epiphany-hymns
-  locus: "Hymn III.4 and III.25 (the people once set apart by the seal of circumcision, the peoples now by the seal of anointing; the steel circumcised the gainsayers and the sons of Hagar alike, so if circumcision is the sign of the sheep, the goats are signed by it too; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 20335-20339 and 20451-20456)"
+  locus: "Hymn III.4 and III.25 (the people once set apart by the seal of circumcision, the peoples now by the seal of anointing; the steel circumcised the gainsayers and the sons of Hagar alike, so if circumcision is the sign of the sheep, the goats are signed by it too; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 20335-20339 and 20450-20455)"
   license: public-domain
 - source_id: syr.source.koltun-fromm-dialogue
   locus: "(the reconstructed-conversation framing and the scope claim)"

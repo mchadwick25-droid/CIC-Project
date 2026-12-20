@@ -33,7 +33,7 @@ relations:
   target: syr.force.synod-410
 name: 'Consolidation: the Ambiguity Resolved Only From Without [3B-1 - ending/internal]'
 kind: ending
-description: Rank among our bishops was long unsettled. Later tellers say the bishops quarreled over Papa's election as head. In time they brought charges against him. They also say the persecution killed our heads. After that, for a while, the bishops set no head over themselves. What settled the order came in 410, and it came with help from outside. Marutha, a bishop sent by the Roman emperor, brought a letter from the western bishops. The King of Kings ordered our bishops to gather and hear it. The synod then set the seat of Seleucia and Ctesiphon first. Our bishops said that new things were done in their generation.
+description: Rank among our bishops was long unsettled. Later tellers say the bishops quarreled over Papa's election as head. In time they brought charges against him. Later tellers also say the persecution killed our heads. After that, for a while, the bishops set no head over themselves. What settled the order came in 410, and it came with help from outside. Marutha, a bishop sent by the Roman emperor, brought a letter from the western bishops. The King of Kings ordered our bishops to gather and hear it. The synod then set the seat of Seleucia and Ctesiphon first. Our bishops said that new things were done in their generation.
 manifestations:
 - bishops who fought over the choice of their head, and later brought charges against him, as later tellers say
 - a synod that met at the king's order, after Marutha brought the western bishops' letter

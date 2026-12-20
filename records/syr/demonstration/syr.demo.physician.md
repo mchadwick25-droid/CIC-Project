@@ -33,8 +33,7 @@ exchange:
     I want to believe in Jesus, but I can't. What would you say to me?
 - speaker: representative
   text: >-
-    We would call him by a name both our sage and our poet used: the Physician. A physician was there for wounds. Our own
-    teacher taught that of all who ever put on a body, only one carried no
+    We would call him by a name both our sage and our poet used: the Physician. A physician was there for wounds. Our sage taught that of all who ever put on a body, only one carried no
     wound. And he does not turn away the one who is sorry. We taught that hiding a wound was what kept it from healing. And
     we told more than once of a woman who came to him in tears
     past every watching eye, because in her we saw a door standing open. We cannot make you believe. That was never ours to do. We can tell you what we held: that whoever came was

@@ -16,10 +16,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: syr.source.sozomen-historia-ecclesiastica
-  locus: II.9-14
-  license: public-domain
-- source_id: syr.source.sozomen-historia-ecclesiastica
-  locus: II.10-11, II.13 (Symeon slain with two aged presbyters of his church; the edict the following year against all who confessed themselves Christians; the bishops named, the last of them Dausas, and Mareabdes, a chorepiscopus, with about two hundred and fifty of his clergy, suffering with him; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 29020-29025, 29050-29054 and 29146-29158)
+  locus: II.9-14; II.10-11, II.13 (Symeon slain with two aged presbyters of his church; the edict the following year against all who confessed themselves Christians; the bishops named, the last of them Dausas, and Mareabdes, a chorepiscopus, with about two hundred and fifty of his clergy, suffering with him; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 29020-29025, 29050-29054 and 29146-29158)
   license: public-domain
 - source_id: syr.source.bar-hebraeus-chronicon-ecclesiasticum
   locus: vol. III, entries 12-13 (Shapur orders Schahdost slain with his companions; Barba'shmin after him, killed at Ledan; the bishops set no head over themselves, since all they had set up were killed; cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt, lines 2241, 2272-2284, 2389-2390 and 2478-2489)
