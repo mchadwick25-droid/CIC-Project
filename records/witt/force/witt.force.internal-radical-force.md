@@ -71,7 +71,7 @@ name: 'The internal-radical force: Karlstadt and Zwilling''s pace (1522); the "n
 kind: ongoing
 matrix_cell: 2B
 description: 'In 1522, while the founder was away at the Wartburg, changes ran ahead in Wittenberg.
-  They touched the mass, communion in both kinds, images, and monks and nuns leaving. Our founder wrote that the way they went about it was wrong, "no matter how many Carlstadts approve of it." The founder then returned and preached the Eight Sermons, on 9 March and the
+  They touched the mass, communion in both kinds, images, and monks and nuns leaving. Our founder wrote to the Wittenbergers that the way they went about it was wrong, "no matter how many Carlstadts approve of it." The founder then returned and preached the Eight Sermons, on 9 March and the
   seven days after, and we hold these sermons. In them the founder names Dr. Carlstadt and Gabriel among the preachers whose example no one may plead, and tells every hearer to stand on a clear text of Scripture. Then, in 1529-31, the Large Catechism speaks of "enthusiasts," "new spirits," and "fanatics," and the
   Augsburg Confession condemns the Anabaptists by name five times. Our texts show this force
   reaching directly into a congregation''s shared life.

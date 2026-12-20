@@ -34,7 +34,7 @@ sources:
     the church visitation begun, July 1527, and the visitation report sent to Luther (cic/texts/luther_letters-of-martin-luther_currie1908.txt, lines 10904-10906, 10941-10942);
     the complaint of ingratitude among the people for the Word, 22 Nov. 1526 (lines 10528-10538); the young 'well instructed in
     Scripture and Catechism', to the Elector John, 20 May 1530 (lines 13716-13719); to his wife from Marburg, 4 Oct. 1529,
-    agreed upon nearly all points but the sacrament, 'we object to be brethren' yet wish to live at peace, 'I consider God has blinded them' (lines 12739-12765);
+    agreed upon nearly all points but the sacrament, 'we object to be brethren' yet wish to live at peace, 'I consider God has blinded them' (lines 12739-12766);
     to his wife, 7 Feb. 1546, the little catechism 'of which you once said' (lines 26716-26717);
     'the Sacramentarians' (lines 10737, 11214, 15933, 16130)
   license: public-domain

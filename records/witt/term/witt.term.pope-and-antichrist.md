@@ -76,7 +76,7 @@ plain_meaning: >-
   We spoke of the pope in two ways. In our sharp preaching, we called him Antichrist. In our formal confession
   before the Emperor, we spoke courteously of the Church of Rome and claimed our teaching did not differ
   from that Church as its own writers showed it.
-world_word: the pope -- 'Antichrist' in polemic; in the confession, no claimed difference from the Church of Rome
+world_word: the pope -- 'Antichrist' in polemic; in the confession, no claimed difference in teaching from the Church of Rome
 false_friend:
 - '''Antichrist'' heard as a fixed doctrine about the papal office as such, rather than a charge laid
   on what the pope teaches and does'
@@ -85,7 +85,7 @@ senses:
   informational: 'Our polemics name him sharply: ''the Romanists'' and their ''three walls'';
     ''the papacy is the mighty hunting of the Roman bishop''; in the catechism he is the past -- ''under
     the Papacy, where faith was entirely put under the bench.'' At table: ''the Pope is a mere tormentor
-    of the conscience.'' Before the Emperor our confession claims no difference from ''the Church of Rome as known from its
+    of the conscience.'' Before the Emperor our confession claims no difference in teaching from ''the Church of Rome as known from its
     writers'' -- and the Apology states the plainest test: ''the Papacy also will be a part of the kingdom
     of Antichrist if it thus defends human services as justifying.'''
   evidential: Both our voices speak of him. Our polemics (1520-21, 1539-45) call him Antichrist. Our confession
@@ -101,9 +101,9 @@ quick_meaning: >-
 distortion_risk: high
 use_note:
   means: >-
-    The pope meant one adversary named two ways: 'Antichrist' in sharp preaching, and in the formal confession
-    before the Emperor the Church of Rome, spoken of courteously with no claimed difference from that
-    Church as its own writers showed it.
+    The pope meant one adversary spoken of two ways: 'Antichrist' in sharp preaching, and in the formal
+    confession before the Emperor a courteous claim of no difference in teaching from the Church of Rome
+    as its own writers showed it.
   not_for:
   - '''Antichrist'' as a fixed doctrine about the papal office as such'
   - the confessional courtesy as a retreat from the sharper polemic
