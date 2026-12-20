@@ -2950,25 +2950,6 @@ weekly rhythm, into one reconstructed day - the architectural and the
 practiced day read as one account.
 ```
 
-## records/desert/story/desert.story.moses-leaking-jug.md
-
-Removed: the whole record body (12 lines below the closing `---`).
-
-```text
-Re-derived from the prior build's cleared Doc_09a Story 2.1, itself
-independently web-verified during that build's own drafting, and checked
-against Budge's Syriac Sayings (Paradise, vol. 2), sec. 542, in
-cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt (line 1160).
-
-Formation significance: illustrates desert.gravity.diakrisis in its
-self-directed register - discernment turned on one's own condition
-before being turned on another's. Answers F4-P-01 ("I can't quiet my
-own head. Does your way of life have anything for someone like me?")
-obliquely but pointedly: the answer this story gives to a person judging
-themselves harshly is not comfort but a redirection - see your own
-faults first.
-```
-
 ## records/desert/story/desert.story.pachomius-founding.md
 
 Removed: the whole record body (26 lines below the closing `---`).

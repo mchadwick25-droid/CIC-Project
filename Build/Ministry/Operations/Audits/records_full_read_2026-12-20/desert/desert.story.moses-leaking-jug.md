@@ -48,3 +48,6 @@ obliquely but pointedly: the answer this story gives to a person judging
 themselves harshly is not comfort but a redirection - see your own
 faults first.
 ```
+
+## Put back by the lead after round 3
+- The whole record is back as it stood at the base (`d958f510`). Round 1, part 10, finding 8 was non-blocking: it asked to make the modernized speech in `telling` indirect, and the fix round did. An engine test (`engine/m4/tests/test_story_placement.py`, the speech inside a placed telling) pins this telling's words, and it failed. The modernized speech is a fair rendering of Budge, sec. 542 (line 1160), and the reviewer found the record's content sound. So the earlier wording stands, the record counts as read and left unchanged, and its body is where it was.
