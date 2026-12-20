@@ -90,3 +90,15 @@ Scope: `git diff 0c7ddcc7 a1d43e03 -- records/syr` (same as the syr part of `/ho
 - YAML: the adam-grace and catholicos front matter were loaded with PyYAML (adam-grace `not_for` has 4 items).
 
 Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-19. This was the third and last round the process allows. Two blocking findings, both in `use_note.means` lines that the build thread had joined into one sentence for the use-note gate; the joins, not the sources, caused them.
+
+- Finding 1 (syr.dw.outsiders-empire): the line went back to the three statements round 2 cleared, word for word, joined by semicolons: "We say a later chronicle of our city tells of a church lost in the great flood; Christians met on the first day of the week in many lands; and in Persia our bishop Symeon was charged with being a friend of Rome's Caesar." The reviewer's own fix, which names Bardaisan and the later tellers, was not used, because it adds attributions to this line that no round has read.
+- Finding 2 (syr.gravity.covenant-life): the reviewer's semicolon wording was applied as worded. It is the round 2 wording with a semicolon.
+- Findings 3, 4, 5, 6 and 7 (non-blocking) were applied as the reviewer worded them: the catholicos guard line, the gospel-harmony guard line, "the clergy" for "our clergy" in syr.dw.unsettled, the divergence note of the Chabot source record, the covenant-life manifestation, and the stray blank line. The `shelf_row` the reviewer mentions under finding 6 was not added: no syr source record carries one yet (that migration is waived as `m9:shelf-row/syr`), and adding one row alone would start it here.
+
+No fourth round was run; the process does not allow one. The two blocking lines now carry wording a reviewer has read: round 2's for the first, round 3's for the second. Whether that closes them is the project lead's call, and the draft PR says so. The other syr records stand at Cleared review.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

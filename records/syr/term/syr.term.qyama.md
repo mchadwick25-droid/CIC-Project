@@ -69,8 +69,7 @@ relations:
   target: syr.term.tahwyata
 - type: associated-with
   target: syr.contested.qyama-structure
-plain_meaning: 'The covenant. Our teacher Aphrahat writes of those who "choose to become solitaries, sons
-  of a covenant, and religious." The men took no wives, and the virgins did not marry. They were bound
+plain_meaning: 'The covenant. Our teacher Aphrahat writes of those who choose to become solitaries, "sons of a covenant," and religious. The men took no wives, and the virgins did not marry. They were bound
   by a vow. They fasted, kept watch, sang psalms and prayed.'
 world_word: qyama (bnay qyama)
 false_friend:

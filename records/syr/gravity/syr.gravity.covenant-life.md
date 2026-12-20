@@ -60,8 +60,7 @@ relations:
 - type: illustrated-by
   target: syr.story.ephrem-famine-death
 name: Covenanted Ascetic Life (qyama / ihidaya) [PRIMARY - C2]
-description: 'The covenant is a vowed way of life within our church. Aphrahat writes to "my beloved solitaries,
-  who do not take wives," and to "the virgins who do not marry." He calls them sons of a covenant. They
+description: 'The covenant is a vowed way of life within our church. Aphrahat writes to his beloved solitaries, who do not take wives, and to "the virgins who do not marry." He calls them sons of a covenant. They
   fasted, kept watch, sang psalms and prayed. Aphrahat writes that the Only Begotten "shall cause all
   the solitaries to rejoice." Ephrem calls the lone pearl a "solitary one" and a "type exact of the Only-Begotten."
   That hymn speaks of Christ, not of the vowed. Ephrem also asks our bishop to be "a wall to the consecrated

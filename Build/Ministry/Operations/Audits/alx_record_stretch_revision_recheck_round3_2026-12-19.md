@@ -42,3 +42,9 @@ Scope: `git diff 0c7ddcc7 a1d43e03 -- records/alx` (same as the alx part of `/ho
 - Joined sentences: compared each with its 0c7ddcc7 form for antecedent, attribution and scope.
 
 Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-19. No blocking finding. Finding 1 is about the round 2 paperwork, not a record: the round 2 disposition has been corrected to say that the alx.dw.councils note was applied in different words, and why. The record is unchanged. The six alx records and the source record stand at Cleared review.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

@@ -105,3 +105,37 @@ Record-note history moved here from the record body under the standing
 rule that a PR editing a live file also removes its commentary: the
 record's F6-T cell was assigned 2026-08-27, when it had none and sat
 outside coverage.
+
+---
+
+## Stretch revision of nine records — 2026-12-19
+
+Nine records were rewritten whole to what their vendored sources say:
+`syr.term.qyama`, `syr.gravity.covenant-life`, `syr.term.catholicos`, and
+the witnesses `authority-lived`, `unsettled`, `god`, `adam-grace`,
+`gospel-harmony` and `outsiders-empire`. The work order was Mark's, given
+on 2026-12-19 after the Ergo readability trial traced most Stretch-graded
+sentences to the built records. `Open_Gaps_Tracking.md` item 68 carries
+the full account and what stays open.
+
+- Sources: every entry now names exact lines in `cic/texts/`. The
+  citations of five unvendored modern books came off these records and
+  the claims that rested only on them are held. One source record was
+  added for a text already in the Library:
+  `syr.source.synodicon-orientale-chabot`.
+- Bodies: emptied. The old text is kept word for word in
+  `Build/Ministry/Operations/Audits/Live_Commentary_Relocated_Notes_2026-12-19.md`.
+- Confidence: `formation_confidence` unchanged on all nine;
+  `use_note.status` set to provisional.
+- Evidence and notes per record:
+  `Build/Ministry/Operations/Audits/records_stretch_revision_2026-12-19/evidence/`.
+- Reviews: Opus, three rounds (the cap); files in
+  `Build/Ministry/Operations/Audits/syr_record_stretch_revision_*_2026-12-19.md`.
+  Round 3 found two blocking guard lines; both went back to wording a
+  reviewer had read, and no fourth round was run.
+- Package rebuilt and repinned; site page data recompiled; waiver counts
+  for `m1:readability/syr`, `m9:emic-vendored-only/syr` and
+  `m9:shelf-row/syr` matched to the run.
+
+Disposition: not self-assigned past Cleared review. The draft PR waits on
+Mark.

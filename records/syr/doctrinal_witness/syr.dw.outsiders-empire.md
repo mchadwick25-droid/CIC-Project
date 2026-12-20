@@ -38,22 +38,22 @@ retrieval:
 text: >-
   We were not a hidden people. A later chronicle of our city tells of the
   great flood in the year 513. The water broke the western wall and
-  overthrew the king's great palace. In the same telling it says, "And
-  they destroyed the temple of the church of the Christians." In a
-  dialogue his pupils tell, Bardaisan speaks of Christians in every land.
-  He says they gather on the first day of the week, and that the brethren
-  in Persia keep the law of Christ there too. Across the border in Persia,
-  the story turns hard. Later tellers say the Magi and the Jews accused
-  Symeon, archbishop of Seleucia and Ctesiphon, before King Shapur. They
-  said he was a friend of the Roman Caesar and passed him the affairs of
-  the Persians. The king believed them. He laid heavy taxes on the
-  Christians, killed priests, and pulled down churches. Later tellers also
-  say that Rome's emperor, who said he came to power by faith in Christ,
-  wrote to Shapur for the Christians of Persia. When Shapur's edict came,
-  some of us hid, and the Magi searched the towns for them. Many others
-  gave themselves up rather than seem to deny Christ. Our sage gave his
-  own reason for that time. He said it came upon us for our sins, and so
-  that what is written would be fulfilled.
+  overthrew the king's great palace. The same telling says the waters
+  destroyed the temple of the church of the Christians. In a dialogue his
+  pupils tell, Bardaisan speaks of Christians in every land. He says they
+  gather on the first day of the week, and that the brethren in Persia
+  keep the law of Christ there too. Across the border in Persia, the story
+  turns hard. Later tellers say the Magi and the Jews accused Symeon,
+  archbishop of Seleucia and Ctesiphon, before King Shapur. They said he
+  was a friend of the Roman Caesar and passed him the affairs of the
+  Persians. The king believed them. He laid heavy taxes on the Christians,
+  killed priests, and pulled down churches. Later tellers also say that
+  Rome's emperor, who said he came to power by faith in Christ, wrote to
+  Shapur for the Christians of Persia. When Shapur's edict came, some of
+  us hid, and the Magi searched the towns for them. Many others gave
+  themselves up rather than seem to deny Christ. Our sage gave his own
+  reason for that time. He said it came upon us for our sins, and so that
+  what is written would be fulfilled.
 positions:
 - "in Edessa our worship had a building of its own. A later chronicle of our city tells of our church in the same story as the king's palace"
 - "in a dialogue his pupils tell, Bardaisan speaks of Christians in every land. They gather on the first day of the week, and the brethren in Persia keep Christ's law too"
