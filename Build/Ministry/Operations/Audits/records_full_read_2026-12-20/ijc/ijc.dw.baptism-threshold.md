@@ -65,4 +65,8 @@ Review: `Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part1_2026
 
 ## Round 2 recheck
 
-- Round 2 recheck, part 1 finding 1 (non-blocking), applied by the build thread. Field `tensions[0]`: "Paulinus tells of baptized children coming from the font at Easter, who pointed Ambrose out to their parents." became "Paulinus tells of baptized children coming from the font at the Easter vigil." Paulinus 48 (lines 5759-5766) has Ambrose just dead, only some of the children pointing, and the parents unable to see him; the clause is cut and the locus narrowed to lines 5759-5762.
+- Round 2 recheck, part 1 finding 1 (non-blocking), applied by the build thread. Field `tensions[0]`: "Paulinus tells of baptized children coming from the font at Easter, who pointed Ambrose out to their parents." became "Paulinus tells of baptized children coming from the font at the Easter vigil." Paulinus 48 (lines 5759-5766) has Ambrose just dead, only some of the children pointing, and the parents unable to see him; the clause is cut and the locus narrowed.
+
+## Round 3 recheck
+
+- Round 3 finding 1 (blocking, a citation and not a spoken sentence), applied by the build thread. The Vita 48 locus read "lines 5759-5762"; chapter 48 opens at line 5761 and the cited words stand at lines 5763-5764. It now reads "lines 5761-5764". Checked against the file by the build thread. There is no fourth review round.

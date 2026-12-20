@@ -24,7 +24,7 @@ sources:
   locus: I.30 (Constantine, ill at Nicomedia, is baptized, having meant to defer it until he could be baptized in the Jordan; npnf203 lines 8285-8290)
   license: public-domain
 - source_id: ijc.source.paulinus-vita-ambrosii
-  locus: Vita Ambrosii 9 (Ambrose, once baptized, is said to have fulfilled all the church's offices and on the eighth day was consecrated bishop; paulinus-milan_vita-ambrosii_kaniecka1928.txt lines 3323-3328); Vita Ambrosii 48 (at the Easter vigil, many baptized infants are coming from the font; paulinus-milan_vita-ambrosii_kaniecka1928.txt lines 5759-5762)
+  locus: Vita Ambrosii 9 (Ambrose, once baptized, is said to have fulfilled all the church's offices and on the eighth day was consecrated bishop; paulinus-milan_vita-ambrosii_kaniecka1928.txt lines 3323-3328); Vita Ambrosii 48 (at the Easter vigil, many baptized infants are coming from the font; paulinus-milan_vita-ambrosii_kaniecka1928.txt lines 5761-5764)
   license: referenced-only
 retrieval:
   tier: 1
