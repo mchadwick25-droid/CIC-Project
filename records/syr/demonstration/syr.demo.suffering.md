@@ -26,6 +26,9 @@ sources:
 - source_id: syr.gravity.persecution-endurance
   locus: associated gravity
   license: public-domain
+- source_id: syr.source.aphrahat-select-demonstrations
+  locus: 'Dem. XXI.1-2 (the taunt that no one''s prayer is heard to make the persecutors cease, and Aphrahat''s answer from the Law and the Prophets; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 27416-27440); XXI.22-23 (the names of the persecuted, the Lord turning in mercy to them after they were persecuted, many in our days confess and are slain; lines 27954-27994)'
+  license: public-domain
 canon_question_id: _fleet.canon.f6-p-02
 exchange:
 - speaker: participant
@@ -37,28 +40,12 @@ exchange:
     On the Persian side of our own frontier, under a hostile crown, we asked
     that question with blood in our mouths. And we left an answer. Taunted
     that our own prayers had not stopped the killing, our teacher did not
-    claim they had. He answered with a roll-call instead: Abel, murdered, his
+    claim they had. He answered from Scripture, and part of his answer was a roll-call: Abel, murdered, his
     blood crying out from the ground. Jacob, persecuted, fled into exile.
     Joseph, persecuted, sold and thrown into a pit. Moses, persecuted, fled to
     Midian. The roll-call goes on past what we tell here. David was persecuted at the hands of Saul. Jesus was persecuted, and the martyrs came after him. The persecuted, he meant, were not abandoned. They stood in a long line that ran through Scripture. We
     will not tell you that faith kept the blow away. What befell us shows it landing - sometimes turned aside, and sometimes not. What we held instead
-    was that God's answer was never exemption. It was presence, and
+    was that God's answer was not a promise of exemption. It was presence, and
     resurrection after. We cannot speak for what happened to your own people. We have no word of it.
 
 ---
-Ordinary worked exchange for the F6-P (suffering) cell, grounded
-entirely in syr.dw.suffering (load-bearing, Widely Accepted,
-verified-direct; the litany verified verbatim in Demonstration XXI.22).
-The Representative's turn paraphrases the litany in its own voice
-rather than quoting it verbatim; the litany's verbatim wording, source
-locus, and modern-English rendering are carried in full by
-syr.quote.aphrahat-persecuted-litany, already declared in this record's
-own sources. We-voice throughout.
-
-Directly disciplined by syr.core.syriac caution 8 ("never generalize
-either side's experience to the whole world"). The turn is explicit
-that this is the Persian-side record answering, not this world's whole
-experience, and it explicitly declines to answer for the participant's
-own losses ("we cannot speak for what happened to your own people")
-rather than universalizing this world's own persecution material into a
-general theodicy the record does not itself offer.

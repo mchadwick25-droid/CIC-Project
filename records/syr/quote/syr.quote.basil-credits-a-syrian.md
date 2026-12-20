@@ -19,7 +19,7 @@ confidence:
     resolve this from the passage, which supplies no name.
 sources:
 - source_id: syr.source.basil-hexaemeron
-  locus: "Hexaemeron, Homily II, on Genesis 1:2 (cic/texts/npnf208_basil-letters-select-works.xml, lines 16726-16796)"
+  locus: "Hexaemeron, Homily II, on Genesis 1:2 (cic/texts/npnf208_basil-letters-select-works.xml, lines 16726-16796); Homily I and Homily III, Basil weighing the philosophers of Greece and the wisdom of this world (cic/texts/npnf208_basil-letters-select-works.xml, lines 15270-15271 and 17576-17577)"
   license: public-domain
 text: >-
   How then did the Spirit of God move upon the waters? The explanation that I am about to give you
@@ -44,8 +44,8 @@ modern_lens_note: >-
   "Ignorant in the wisdom of this world" is not an insult and is not condescension exactly: Greek
   paideia is the wisdom meant, and Basil, who had it in full, is saying the man without it read the
   verse better. A modern reader may hear a backhanded compliment. What his hearers would have heard
-  is a bishop conceding a point of exegesis, in public, to someone outside the educational system
-  that qualified him to preach. The ground he gives is narrow: the Syrian said this one Syriac word
+  is a bishop conceding a point of exegesis, in public, to someone without the learning he himself
+  had. The ground he gives is narrow: the Syrian said this one Syriac word
   sat closer to the Hebrew. "It cherished" renders a verb of brooding, as a bird over eggs.
 retrieval:
   tier: 2
@@ -68,26 +68,5 @@ use_note:
     - "anything showing that Basil himself read Syriac"
     - "a claim that Ephrem and Basil met, or that Basil made Ephrem a deacon"
   years: {from: 370, to: 378}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim against the vendored file at line 16729. DISCLOSED:
-the NPNF prints an endnote marker after "Syrian," carrying the
-Tillemont and Benedictine identifications; excised here and its content
-carried in divergence_note rather than dropped.
-
-The quote runs through the sentence's own natural end at "her own
-warmth": what follows "cherished" is not scripture-reference markup,
-but Basil's own sentence continuing past that verb to its direct object
-and the bird-and-eggs image ("cherished the nature of the waters as one
-sees a bird cover the eggs..."). This is the exact bird-brooding image
-modern_lens_note below describes ("renders a verb of brooding, as a
-bird over eggs"). The following sentence ("Such is, as nearly as
-possible, the meaning of these words...") is Basil's own restatement of
-the same point and is not included.
-
-Registered against syr.gravity.raza-shrara-method because the passage is
-an outsider testifying to what that gravity claims from inside: that this
-world's language was held to reach the truth of a text by a route Greek
-did not have. Basil is not making that claim about Syriac in general. He
-is making it about one verb, once, and this record must not be stretched
-past that.

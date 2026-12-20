@@ -50,8 +50,8 @@ text: >-
   had fallen went ahead, restored, into the martyrs' company. Simeon himself
   was offered gifts, then threatened with the destruction of all the
   Christians. Each time he refused to worship the sun or betray his faith,
-  saying he stood now in defense of godliness. He was put to death with his
-  clergy, last of all, after he had urged them on.
+  saying he stood now in defense of godliness. He was put to death last of
+  all, after a hundred others whom he had urged on.
 telling: "The tradition tells that as the Christians grew in number, they began to form churches and appoint priests and deacons. The Magi, the priestly guardians of the Persian religion, grew deeply angry.\n\nSimeon was bishop of Seleucia and Ctesiphon, the royal cities of Persia, and he was accused of being a friend of the Roman emperor. King Shapur laid heavy taxes on the Christians, hoping poverty would force them to give up their faith.\n\nThe tradition tells that Simeon was brought before the king in chains and would not bow down. He said he stood there now in defense of godliness and of our faith. Shapur offered him gifts, then threatened to destroy him and all the Christians. Each time Simeon refused to worship the sun or betray his religion.\n\nAs Simeon was led to prison, Usthazanes, the king's aged foster-father, rose to honor him. Usthazanes had been a Christian, but he had given way and worshipped the sun. The bishop rebuked him and turned his face away. Usthazanes then confessed himself a Christian before the king, and Shapur had him beheaded.\n\nThe next day Simeon again refused to worship the king or the sun. A hundred other prisoners were put to death that day while he watched. Simeon was killed last of all, with two aged priests of his own church."
 absent_detail: The exact words of the royal audiences, the precise sequence, and the companions' speeches
   are the tradition's own shaping, not facts we can vouch for - and the year is not
@@ -65,7 +65,7 @@ use_note:
   means: "The Persian church remembered Bishop Simeon of Seleucia-Ctesiphon, charged as a friend of Rome's emperor, refusing to worship the sun before his execution."
   not_for:
     - "a claim that the scene-by-scene narrative is history we can vouch for"
-    - "a claim that comparable narratives exist for the other named martyrs"
+    - "a claim of scenes for the other martyrs beyond what the tradition tells"
     - "a claim that the martyrdom's date is settled"
   years: {from: 341, to: 344}
   status: provisional

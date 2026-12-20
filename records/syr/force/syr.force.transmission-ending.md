@@ -16,7 +16,13 @@ confidence:
   divergence_note: null
 sources:
 - source_id: syr.source.diatessaron-arabic-harmony
-  locus: the indirect survival itself
+  locus: the Borgian heading (the Diatessaron translated from Syriac into Arabic by Ibn-at-Tayyib) and the introduction's quotations of Rabbula (in all the churches a copy of the Distinct Gospel to be provided and read) and Theodoret (more than two hundred copies held in respect in the churches); cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 2106-2116 and 1914-1923
+  license: public-domain
+- source_id: syr.source.chronicle-of-edessa
+  locus: entry 51 (in the year 723 Rabula became bishop in Edessa; cic/texts/chronicle-of-edessa_cowper.txt, line 145)
+  license: public-domain
+- source_id: syr.source.palladius-paradise-syriac
+  locus: Chapter lviij (Ephraim, deacon of the Church of Edessa, long living in chastity and contemplation in his cell; the youthful dream of a vine growing out of his tongue; cic/texts/palladius_paradise-v1-syriac_budge1907.txt, lines 1289-1295)
   license: public-domain
 - source_id: syr.source.petersen-diatessaron
   locus: the displacement and loss
@@ -37,18 +43,11 @@ relations:
 name: 'Transmission in Ending: the Harmony Displaced, the Poet Legendized [3B-2 - ending/internal, the
   required transmission force]'
 kind: ending
-description: 'At the close of the period, the way the Gospel was handed on changed. The harmony, read for two centuries, gave way to the four separate Gospels. Tradition links this to Rabbula, but his own part in it is disputed. The Syriac harmony fell out of church use. In time its Syriac copies were lost, so it now survives only in pieces and in later versions. In the next century, the church that came after reshaped Ephrem''s memory. The later Life shows him leading choirs as a full monk. That picture belongs to later memory, not to this period.'
+description: "At the close of the period, the way the Gospel was handed on began to change. The harmony had been read for two centuries. Soon after, Rabbula, bishop of Edessa, ruled that the Distinct Gospel be provided and read in all the churches. How far his own part went beyond that rule is disputed. Later, Theodoret still found more than two hundred copies of the harmony held in respect in the churches. It lives on now in later versions, such as an Arabic one made from the Syriac. In the next century, later tellers reshaped Ephrem's memory. A teller of that century shows him as the deacon of Edessa who long lived the quiet life in his cell. He tells too of a dream in which a vine grew out of Ephrem's tongue. That picture belongs to later memory, not to this period."
 manifestations:
-- the Peshitta's arrival and the harmony's end as lectionary text
-- the transmission loss that makes C5's own textual anchor indirectly recoverable only
+- Rabbula's rule that the Distinct Gospel be read in all the churches
+- C5's own text, the harmony, known now through later versions such as the Arabic made from the Syriac
 - the sixth-century legend layer around Ephrem - excluded from this world's own attested practice, told
   only as what later ages made of him
 matrix_cell: 3B
 ---
-Re-derived from Doc_08 3B-2 (the required Cell-3B transmission
-entry). Rabbula's causal role: Contested (Voobus) -
-syr.contested.rabbula-peshitta. The Ephrem-legend layer: Documented
-6th-century dating (Jacob of Serug; Vita Ephraemi), excluded from C2
-per Doc_04, carried to the story step as later-reception tier
-material only. Layer 2 honored: no in-window anxiety about the
-coming displacement exists, and none is invented.

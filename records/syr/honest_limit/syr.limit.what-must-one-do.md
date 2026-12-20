@@ -15,21 +15,25 @@ confidence:
   divergence_note: null
 sources:
 - source_id: syr.source.aphrahat-select-demonstrations
-  locus: "I.3 (npnf213 lines 24618-24624: believes, loves, hopes, is justified, is perfected), I.4 (lines 24650-24660: fasting, prayer, alms, meekness raised on faith), XXII.18 (lines 28368-28380: those with a small fault rebuked, then given the inheritance of life; each rewarded by his work)"
+  locus: "I.3 (npnf213 lines 24618-24624: believes, loves, hopes, is justified, is perfected), I.4 (lines 24650-24660: fasting, prayer, alms, meekness raised on faith), I.17 (lines 24955-24957: our Lord said, whosoever believeth and is baptized shall live), I.19 (lines 25000-25009: thus is faith, belief in God the Maker, His Christ, the resurrection and baptism; and separation from sorceries, fornication, adultery and false witness), XXII.18 (lines 28368-28380: those with a small fault rebuked, then given the inheritance of life; each rewarded by his work)"
   license: public-domain
 - source_id: syr.source.aphrahat-demonstrations-hallock
   locus: "VII.2 (the medicine of penitence), as syr.quote.aphrahat-medicine-penitence renders it"
   license: public-domain
 statement: >
-  You ask what a person must do to inherit eternal life. Aphrahat gave an order, not a
-  short list, and he set it down in the first of his Demonstrations. First a man believes, and when
-  he believes, he loves. When he loves, he hopes. When he hopes, he is justified, and then he is made
-  perfect. The whole house is raised on Christ the Stone, with fasting, prayer, alms and meekness
-  built on faith. For the one who falls, he named penitence as the medicine for the wound. He also
-  wrote that every man will receive his reward by his work. Those with a small fault the judge will
-  rebuke, and then he will give them the inheritance of life. No single act that secures it is named
-  in the writings I can speak from. Aphrahat leaves the reckoning to the judge.
-why_sources_cannot_answer: "Searched: the vendored Aphrahat in both editions (Select Demonstrations in npnf213, Demonstrations II-VII in Hallock) and the Ephrem texts in npnf213, for 'eternal life', 'everlasting life', 'inherit' and 'be saved'; and every syr record for the same words. Found: the order in Demonstration I.3, the works raised on faith in I.4, penitence in VII.2, and the reward by works with the inheritance of life in XXII.18. Not found: any single act, moment or formula said to secure eternal life. Not searched: Ephrem's prose refutations, the Odes of Solomon and the Chronicle of Edessa. So the record gives Aphrahat's order and its parts, and says plainly that no checklist stands behind them."
+  You ask what a person must do to inherit eternal life. Aphrahat gave an order,
+  and he set it down in the first of his Demonstrations. First a man believes,
+  and when he believes, he loves. When he loves, he hopes. When he hopes, he is
+  justified, and then he is made perfect. The whole house is raised on Christ the
+  Stone, with fasting, prayer, alms and meekness built on faith. In the same
+  Demonstration he quoted our Lord: whoever believes and is baptized shall live.
+  He also set down what faith holds, and what a believer must leave behind, such
+  as sorcery, adultery and false witness. For the one who falls, he named
+  penitence as the medicine for the wound. He also wrote that every man will
+  receive his reward by his work. Those with a small fault the judge will rebuke,
+  and then he will give them the inheritance of life. Aphrahat leaves the
+  reckoning to the judge.
+why_sources_cannot_answer: "Searched: the vendored Aphrahat in all three editions (Select Demonstrations in npnf213, Demonstrations II-VII in Hallock, the Latin of Parisot), the Ephrem texts in npnf213 and the prose refutations, the Odes of Solomon, the Doctrine of Addai, the Chronicle of Edessa and the Arabic Diatessaron, for 'eternal life', 'everlasting life', 'immortal life', 'inherit', 'be saved' and 'shall live'; and every syr record for the same words. Found: the order in Demonstration I.3, the works raised on faith in I.4, our Lord's word that whoever believes and is baptized shall live in I.17, the content of faith and what must be left behind in I.19, penitence in VII.2, and the reward by works with the inheritance of life in XXII.18. The harmony carries the Gospel's own answers (believing in the Son, keeping the commandments). Not found: any formula in Aphrahat that makes one act settle the judgment on its own; he leaves the reckoning to the judge."
 nearest_material:
 - syr.dw.adam-grace
 - syr.quote.aphrahat-stone-foundation
@@ -38,13 +42,12 @@ nearest_material:
 - syr.quote.warned-before-baptism
 relations: []
 use_note:
-  means: "Aphrahat teaches an order of believing, loving, hoping, being justified and being perfected, with works raised on faith and penitence as medicine, but no single act."
+  means: "Aphrahat sets faith first, then love, hope, being made just and being made perfect, with baptism, works built on faith, and penitence for those who fall."
   not_for:
-    - "a claim that this world named one act or moment that secures eternal life"
+    - "a claim that one act alone, apart from faith and the works raised on it, secures eternal life"
     - "a claim that faith stands without the works raised on it"
     - "a verdict on any person's standing at the judgment"
     - "a claim that Aphrahat's order was the whole network's teaching"
   years: {from: 337, to: 345}
-  status: reviewed
+  status: provisional
 ---
-Cell F1-T: what did your people say a person must do to be saved and to inherit eternal life.

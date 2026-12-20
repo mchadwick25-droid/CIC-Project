@@ -20,6 +20,9 @@ sources:
 - source_id: syr.source.gedsh
   locus: the synod's institutional outcome (per the legacy Doc_02 SS11 apparatus)
   license: in-copyright-consultation
+- source_id: syr.source.synodicon-orientale-chabot
+  locus: Synod of Mar Isaac, heading and canons X and XII (the canons set in the West, in the land of the Romans, to which the bishops of Persia adhered; what they defined on the rank of bishops and metropolitans; each metropolitan over three, four or five bishops; obedience to the catholicos of Seleucia and Ctesiphon by order of Yezdegerd; cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 16088-16093, 17160-17165 and 17188-17191)
+  license: public-domain
 relations:
 - type: enabled-by
   target: syr.force.yazdegerd-toleration
@@ -35,12 +38,6 @@ description: 'The Persian state recognized the church in 410. Marutha, a bishop 
 manifestations:
 - Marutha's embassies opening the royal door
 - metropolitan provinces and a recognized head where a seat once stood empty for about twenty years, some say longer
-- the later tradition that the church was organized along Roman metropolitan lines - a single-chronicle
-  claim, held lightly
+- in the synod's own acts, our bishops take up the West's canons and set the rank of bishops and metropolitans
 matrix_cell: 3A
 ---
-Re-derived from Doc_08 3A-2. The Bar Hebraeus organizational-template
-claim stays at DMR (single later chronicle source). Layer 2 honored:
-no participant's reflection on the change survives - stated absence,
-not filled. This force is why the world ends at 410 and not 373 or
-424 (Doc_01 SS2).

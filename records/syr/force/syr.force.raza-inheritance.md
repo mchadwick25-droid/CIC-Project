@@ -18,7 +18,19 @@ sources:
   locus: the raza/shrara account
   license: in-copyright-consultation
 - source_id: syr.source.ephrem-hymns-on-faith-pearl
-  locus: the method in practice
+  locus: The Pearl, Hymn I.1-2 (in the pearl the singer sees mysteries of the Kingdom, semblances and types of the Majesty, and in its undividedness the Truth; a daughter of light; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 21794-21816)
+  license: public-domain
+- source_id: syr.source.aphrahat-select-demonstrations
+  locus: Demonstration XXI.9 (Joseph who was persecuted was a type of the persecuted Jesus; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 27639-27648)
+  license: public-domain
+- source_id: syr.source.ephrem-epiphany-hymns
+  locus: Epiphany hymns (mercy mingled in the water and the oil, so that weak mankind may stand before Him; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 20878-20881)
+  license: public-domain
+- source_id: syr.source.ephrem-nisibene-hymns
+  locus: Nisibene Hymn III.9 (the earth, the vine and the olive need chastisement; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 14038-14041)
+  license: public-domain
+- source_id: syr.source.sozomen-historia-ecclesiastica
+  locus: III.16 (Ephraim composes poems in Harmonius's meters in accord with the doctrines of the Church, and the Syrians sing his odes; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 32093-32101)
   license: public-domain
 relations:
 - type: precondition-for
@@ -27,16 +39,10 @@ relations:
   target: syr.force.rival-movements
 name: Inherited Symbolic-Typological Disposition (raza/shrara) [1B-1 - initiating/internal]
 kind: initiating
-description: "From the earliest voices we hold, this world does theology in symbol and song, not in Greek categorical argument. The raza, the hidden sign, is bound to the shrara, the truth it discloses. The disposition precedes and seeds the mature method. The world did not adopt poetry for lack of philosophy. It held that the world itself is woven with real connections that a formed eye can perceive."
+description: "Much of our theology is done in symbol and song. The raza, the hidden sign, is bound to the shrara, the truth it discloses. Aphrahat in plain prose and Ephrem in song both work this way. It held that the world itself is woven with real connections that a formed eye can perceive."
 manifestations:
 - Ephrem's hymns as the native vehicle of doctrine
 - Aphrahat's plainer typology working the same underlying conviction
-- creation's own furniture - light, water, oil, the vine - read as raza, putting truth within reach of the
-  unlettered
+- creation's own furniture - light, water, oil, the vine - read as raza
 matrix_cell: 1B
 ---
-Re-derived from Doc_08 1B-1: Documented for Ephrem's practice, DMR
-for the 'inherited disposition present from the earliest period'
-synthesis - that split carried in the confidence block
-(formation_confidence DMR is the conservative, whole-claim value).
-Seed of C1 (precondition-for); intensifies under 2A-2 (Connection 4).

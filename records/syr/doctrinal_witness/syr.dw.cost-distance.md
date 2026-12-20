@@ -26,23 +26,31 @@ sources:
 - source_id: syr.source.aphrahat-select-demonstrations
   locus: VI.4 (counsel to the solitaries who take no wives and the virgins who do not marry; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 25835-25853)
   license: public-domain
+- source_id: syr.source.aphrahat-select-demonstrations
+  locus: XXI.23 (in the days of Diocletian great persecution came on our brethren in the West, and the churches were overthrown; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 27983-27988); I.1 (the sage answers his beloved's letter in writing; lines 24590-24600)
+  license: public-domain
+- source_id: syr.source.ancient-syriac-documents
+  locus: Martyrdom of Habib the Deacon (in the days of Cona, bishop of Edessa, Licinius made a persecution against the Church; Habib the deacon ministered in secret; cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml, lines 64828-64850)
+  license: public-domain
+- source_id: syr.source.sozomen-historia-ecclesiastica
+  locus: III.16 (Harmonius's songs charmed the Syrians, and from then on the Syrians sang the odes of Ephraim; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 32085-32102)
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when: []
 text: >-
   Belonging could cost everything on the Persian side of our world. Later tellers say our bishop was charged with being a friend of Rome's Caesar. They tell how we were then taxed, then hunted. Priests and teachers were sought out most. Monks and holy virgins died too. Bishops died
-  among the first, and we learned what our promises were worth. On the Roman side the
-  cost was quieter. Carrying the name marked you out in a city of many religions. Rival teachers were at the door. And we knew distance. Our people were spread across two
-  empires, often far from those they loved, and what held them together was a
-  shared name and shared practice. We kept the same first-day assembly and the same fasts. The same songs and letters traveled the roads. A believer arriving anywhere among us found the one name already there.
+  among the first. On the Roman side the cost was lighter, though it was real. Our sage writes that in Diocletian's days the churches of our brothers in the West were torn down. Our city remembers its own martyrs too, like Habib the deacon in the days of Licinius. Carrying the name marked you out in a city of many religions. Rival teachers were at the door. And we knew distance. Our people were spread across two
+  empires, and what held them together was a
+  shared name and shared practice. We kept the same first-day assembly and the same fasts. We sang the same songs and wrote letters to one another. A believer arriving anywhere among us found the one name already there.
 positions:
-- the cost was real and unevenly distributed - Persian-side lives, Roman-side standing
+- the cost was real and uneven - many lives on the Persian side, and a lighter cost on the Roman side that still had its martyrs
 - shared practice and shared texts held a scattered people together across borders
 tensions:
 - the inward cost to ordinary members is thinly told. What we hold is the leaders' and the martyrs'
   price, and we name the difference
 use_note:
-  means: "We say belonging could cost Persian-side Christians their lives and Roman-side Christians their standing, while a shared name and practice held a scattered people together."
+  means: "We say belonging cost many lives in Persia and less on the Roman side, and one name and one practice held us together."
   not_for:
     - "a claim that ordinary members' inward costs are well told, since leaders' and martyrs' dominate"
     - "a claim that Roman-side Christians faced the same persecution as Persian-side ones"

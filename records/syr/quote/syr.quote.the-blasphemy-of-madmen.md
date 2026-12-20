@@ -29,7 +29,7 @@ modern_rendering: >-
 speaker_or_author: Ephrem the Syrian, Prose Refutations, First Discourse to Hypatius
 license: verbatim
 modern_lens_note: >-
-  The failure this shows is not violence but erasure by argument. Ephrem is unusually self-aware here - to reach a man who has walked off the road you have to step off it yourself, and he knows the step is risky - but the men he is walking out to fetch are 'madmen', and what happened to Marcion's and Bardaisan's own books in this language is that they did not survive. This world met disagreement with refutation rather than with courts or force, which reads better than the alternative until you notice the result: the losers are now reconstructed from the sentences their opponent chose to quote.
+  Ephrem knows how this sounds. To reach a man who has walked off the road, he says, you must go a little way off it after him. Yet in the same breath he calls the men he goes out to fetch madmen. In these discourses, Mani, Marcion and Bardaisan speak only in the lines Ephrem chose to quote. Bardaisan's teaching can also be heard in a dialogue that his disciple Philip wrote down.
 retrieval:
   tier: 1
   retrieve_when:
@@ -46,13 +46,5 @@ use_note:
     - "anything showing that opponents were met with courts or force"
     - "a claim that the refutations were charitable because the method sounds gentle"
   years: {from: 340, to: 373}
-  status: reviewed
+  status: provisional
 ---
-This quote serves F3-P; syr.dw.failures alone grounds that cell, and its one vendored locus reads
-'the polemic's own harshness' - a body of text that needed direct reading rather than citation alone.
-
-Chosen over the harsher lines nearby ('their Will is more hateful than Satan') because the cell asks
-what this world DID with failure, and a sentence in which Ephrem states his method and calls his
-opponents madmen in the same breath shows the thing whole.
-
-modern_rendering is a modern-English translation of this record's own text field, not a summary; nothing is added from the source beyond it. It keeps short sentences, everyday words, and translation fidelity, with the original wording staying as this record's text and shown at Level 3.

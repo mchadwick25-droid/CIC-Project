@@ -20,6 +20,9 @@ sources:
 - source_id: syr.source.sozomen-historia-ecclesiastica
   locus: III.16 (the famine account)
   license: public-domain
+- source_id: syr.source.palladius-paradise-syriac
+  locus: 'Chapter lviij: Ephraim fences off places in the streets, sets three hundred beds for the dying and for those who would live, brings in the famine-stricken from the villages and serves them every day (cic/texts/palladius_paradise-v1-syriac_budge1907.txt, lines 1293-1294)'
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -52,8 +55,8 @@ text: >-
   and townsfolk alike, and buried those who died, until the year turned and
   the famine broke. Then he went back to his cell, and within a month he died.
 telling: "In the last year of Ephrem's life, famine struck Edessa. The tradition tells of that year. Its count of beds and the words it reports come from memory.\n\nFor many years Ephrem had lived quietly in his cell, but now he left it and went to the rich of the city. He asked them why they had no pity on people dying around them, while their wealth spoiled into the condemnation of their own souls.\n\nThe rich answered that they had no one they could trust with the giving, because everyone was dishonest in such business. Ephrem asked what they thought of him, and they said they knew him to be a man of God. \"Then trust me,\" he said. \"See, on your behalf I appoint myself to take in and care for the needy.\"\n\nHe took their money and set up some three hundred beds in the public porches. There he nursed the starving and the sick, strangers and local people alike, and he buried those who died. When the year was over and good times returned, he went back to his cell. He died soon after, a month later by one account and a few days later by another."
-absent_detail: The operational particulars beyond the early notices (what exactly was distributed, how
-  the work was organized day to day) are not told and are not supplied. The count of three hundred
+absent_detail: Beyond what the early notices tell of the beds, the sick, the dying and the daily care,
+  no further details of the work are supplied. The count of three hundred
   beds and the dialogue with the rich are the early accounts' own telling. They are remembered tradition, and we do not claim them as plain fact.
 modern_contrast: 'A modern reader might picture this as the founding of a hospital in
   anything like the modern institutional sense. This world''s own record describes
@@ -68,15 +71,5 @@ use_note:
     - "a claim that the three hundred beds and the dialogue with the rich are plain fact"
     - "a claim that Ephrem founded a lasting hospital or charitable institution"
   years: {from: 372, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from syrstory001 (Tier 2 after the reviewed
-reclassification), re-anchored to the two VENDORED early witnesses
-(Palladius; Sozomen III.16 - both verified verbatim this session)
-rather than the legacy chunk's unvendored Gennadius notice, which
-the body of the legacy chunk cites and which is noted here as the
-third convergent witness. Serves F5-I (care of the sick and dying;
-the rich and the poor) - the rare story where this world's life
-touches the destitute directly.
-
-The text is at the approved register level: short sentences, everyday words; every claim, name, quote, and hedge is kept.

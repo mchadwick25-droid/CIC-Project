@@ -48,7 +48,7 @@ relations:
 - type: illustrated-by
   target: syr.quote.tatian-barbaric-writings
 name: The Diatessaron as Normative Harmonized Gospel [SUPPORTING - C5]
-description: 'In our church the Gospel was read as one continuous story, with the Gospels woven into one. Our own story of Addai tells how the people of Edessa came day by day to the prayer of the service. There they heard the reading of the Old and New Testament, of the Diatessaron. A Greek history says Tatian made this weaving of the Gospels and called it the Diatessaron. So the Gospel as we lived it in devotion is one story, not four witnesses side by side.'
+description: 'In our church the Gospel was read as one continuous story, with the Gospels woven into one. Our own story of Addai tells how the people of Edessa came day by day to the prayer of the service. There they heard the reading of the Old and New Testament, of the Diatessaron. A Greek history says Tatian made this weaving of the Gospels and called it the Diatessaron. So the Gospel we heard read in our gatherings was one woven story.'
 manifestations:
 - the people of Edessa coming day by day to hear the Diatessaron read, as our own story of Addai tells
 - a harmony that opens with John's word on the Word and runs straight on into Luke's priest Zacharias

@@ -17,6 +17,12 @@ sources:
 - source_id: syr.source.theodoret-historia-ecclesiastica
   locus: II.26 (the siege chapter)
   license: public-domain
+- source_id: syr.source.theodoret-historia-ecclesiastica
+  locus: 'II.26: Sapor dams the Mygdonius and looses it on the wall; Ephraim begs the divine Jacobus to mount the wall and curse the barbarians; he climbs a tower and asks for mosquitoes and gnats (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 11125-11185)'
+  license: public-domain
+- source_id: syr.source.ephrem-nisibene-hymns
+  locus: 'Hymns I-III: the city delivered from the siege and the flood, with no gnats (cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 13722-14066)'
+  license: public-domain
 - source_id: syr.source.ephrem-nisibene-hymns
   locus: the siege hymns (the deliverance commemorated)
   license: public-domain
@@ -41,10 +47,10 @@ narrative_tier_justification: 'Tier 3 (attributed/hagiographic tradition): Theod
 tellable_as: the city's remembered deliverance - Jacob's prayer on the wall, as the church told it
 text: >-
   Shapur's army lay against the walls of Nisibis, and the river had been
-  turned against the city. The tradition tells that Ephrem begged the aged bishop Jacob to climb the wall, look at the enemy, and curse them. The old man agreed and went up into a tower. Looking out over the
+  turned against the city. The tradition tells that Ephrem begged Bishop Jacob to climb the wall, look at the enemy, and curse them. Jacob agreed and went up into a tower. Looking out over the
   numberless camp, he called down no other curse than the smallest of plagues: mosquitoes and gnats. The clouds of them came. They
   maddened the elephants and the horses. The Persians left their camp and fled. The city sang of its rescue afterward.
-telling: "Ephrem's hymns sing that Nisibis was saved when Shapur, king of Persia, laid siege to it. They say nothing of gnats. The story of Jacob's prayer is a tale told of the siege, and Ephrem does not sing it. We cannot say which siege it belongs to, whether that of 338, 346 or 350.\n\nShapur's army lay against the walls, and the river had been turned against the city. In the tale, Ephrem begged the aged bishop Jacob to go up on the wall and curse the enemy. The old man agreed and climbed into a tower, where he looked out over the numberless camp.\n\nThen, as the tale has it, he called down no other curse on them than mosquitoes and gnats. Clouds of them came after his prayer and drove the elephants and the horses wild, until the Persians left their camp and fled."
+telling: "Ephrem's hymns sing that Nisibis was saved when it was besieged. They say nothing of gnats. The story of Jacob's prayer is a tale told of the siege, and Ephrem does not sing it. We cannot say which siege it belongs to, whether that of 338, 346 or 350.\n\nIn the tale, the army of Shapur, king of Persia, lay against the walls, and the river had been turned against the city. Ephrem begged Bishop Jacob to go up on the wall and curse the enemy. Jacob agreed and climbed into a tower, where he looked out over the numberless camp.\n\nThen, as the tale has it, he called down no other curse on them than mosquitoes and gnats. Clouds of them came after his prayer and drove the elephants and the horses wild, until the Persians left their camp and fled."
 absent_detail: 'The miracle is the tradition''s own telling, not an event we can vouch for; even which siege it belongs
   to (338, 346, or 350) is unsettled. The roles must never be reversed: the tradition credits Jacob''s
   prayer, with Ephrem as the one who urges and sings - crediting the miracle to Ephrem is a misattribution we reject.'
@@ -61,14 +67,5 @@ use_note:
     - "a claim that the siege year is known, as 338, 346 and 350 are candidates"
     - "a claim that Ephrem's hymns attest the miracle's particulars"
   years: {from: 338, to: 350}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from syrstory006 (Tier 3), with both legacy corrections
-carried: the force-connection points to the frontier condition
-(1A-2, syr.force.two-empires-frontier), not the Persian persecution
-force; and 'teacher' language without the unattested malpana title.
-The gnats line verified verbatim in vendored Theodoret II.26 ('he
-discharged no other curse than to that mosquitoes and gnats might
-be sent forth upon them').
-
-The text is at the approved register level: short sentences, everyday words; every claim, name, quote, and hedge is kept.

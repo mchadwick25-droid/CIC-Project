@@ -29,7 +29,7 @@ modern_rendering: >-
 speaker_or_author: Ephrem the Syrian, The Pearl, Hymn I.1
 license: verbatim
 modern_lens_note: >-
-  He holds one pearl and looks at it from one side, and it shows faces on every side. Reading here means staying with one thing until it shows what you had not seen. Later in the same hymn he says the pearl does "fill me in the place of books, and the reading thereof, and the explanations thereof". He is saying that close attention to one thing can teach more than commentary on many.
+  He holds one pearl and looks at it from one side, and it shows faces on every side. Reading here means staying with one thing until it shows what you had not seen. Later in the same hymn he says the pearl does "fill me in the place of books, and the reading thereof, and the explanations thereof". He is saying that one thing, looked at closely, can fill him in place of books and their explanations.
 retrieval:
   tier: 1
   retrieve_when:
@@ -46,11 +46,5 @@ use_note:
     - "a claim that this excerpt states the hymn's conclusion about the Son, which comes after these lines"
     - "a claim that a translation reproduces Ephrem's Syriac verse exactly"
   years: {from: 340, to: 373}
-  status: reviewed
+  status: provisional
 ---
-This quote serves F2-P; syr.term.raza-shrara grounds that cell, and its one vendored locus is 'The Pearl
-I-VII (the method performed)'.
-
-The pearl is examined on the palm before the hymn reaches its conclusion about the Son. The quote
-keeps that looking and stops before the doctrine, because cutting to the memorable phrase loses the
-seeing that produced it.

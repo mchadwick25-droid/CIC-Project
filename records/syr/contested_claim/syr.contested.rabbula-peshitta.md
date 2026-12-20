@@ -17,6 +17,12 @@ sources:
 - source_id: syr.source.petersen-diatessaron
   locus: the displacement discussion
   license: in-copyright-consultation
+- source_id: syr.source.diatessaron-arabic-harmony
+  locus: 'Hogg''s introduction, section 16 (Rabbula, Bishop of Edessa, d. 435, orders presbyters and deacons to provide and read in all the churches a copy of the Distinct Gospel; Theodoret found more than two hundred copies held in respect in the churches; the harmony could not be suppressed; the Peshitta from the fourth century onwards more and more exclusively used; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 1910-1945)'
+  license: public-domain
+- source_id: syr.source.aphrahat-select-demonstrations
+  locus: 'Gwynn''s introduction on Aphrahat''s Scriptures (follows the Peshitto in the Old Testament; New Testament canon apparently that of the Peshitto; sometimes follows the Diatessaron, which circulated largely in the East until far on in the following century, sometimes the separate Gospels; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 13645-13676)'
+  license: public-domain
 relations:
 - type: associated-with
   target: syr.figure.rabbula
@@ -25,13 +31,18 @@ relations:
 claim: Bishop Rabbula of Edessa, at the close of our years or just after, was the one who set the harmony aside. By his own act, the
   four separate gospels of the Peshitta took its place.
 held_against:
-- Arthur Voobus argued the Peshitta's own composition predates Rabbula's episcopate, which would make
-  him a promoter rather than the originator of the shift
-- the traditional attribution is exactly that - traditional - and the transition's mechanics across the
-  Syriac churches are not documented in contemporary sources
+- 'Gwynn, introducing Aphrahat, finds that Aphrahat already follows the Peshitto in the Old Testament, that
+  his New Testament canon is apparently that of the Peshitto, and that he cites the separate Gospels as well
+  as the Diatessaron. Hogg writes that the Peshitta came into more and more exclusive use from the fourth
+  century onwards. On that reading Rabbula promoted a shift already under way rather than originating it.'
+- 'What the texts give of Rabbula''s own act is his canon, as Hogg quotes it: presbyters and deacons are to
+  provide and read a copy of the Distinct Gospel in all the churches. It does not name the Peshitta, and
+  how the change ran across the Syriac churches is not set out beyond the efforts of Rabbula and Theodoret.'
 concedes: 'The displacement itself is real and well-dated at the level that matters here: the harmony''s
-  two-century normative run ends in the early fifth century, at or just past this world''s own boundary,
-  and Rabbula''s episcopate is when the shift becomes visible. Only the personal causal claim is contested.'
+  two-century normative run gives way in the early fifth century, at or just past this world''s own boundary,
+  and Rabbula''s episcopate is when the shift becomes visible. It was not quick or complete: Theodoret, after
+  Rabbula, still found more than two hundred copies held in respect in the churches, and Hogg judges that the
+  harmony could not be suppressed. Only the personal causal claim is contested.'
 divergence_partners: []
 use_note:
   means: "Bishop Rabbula is said to have put the four gospels in place of the one made from them, but he may have spread the Peshitta, not made it."
@@ -40,10 +51,5 @@ use_note:
     - "a claim that the harmony displacement did not happen"
     - "a claim that this transition occurred inside the world's own window"
   years: {from: 400, to: 410}
-  status: reviewed
+  status: provisional
 ---
-Rabbula's role is Contested, not settled. canon_cells is deliberately
-empty: this claim concerns what happens after this world's own horizon
-closes - no participant-facing canon question is grounded by it (the
-in-window scriptural culture is served by the term and gravity
-records). Leaving it cell-less is correct, not a gap.

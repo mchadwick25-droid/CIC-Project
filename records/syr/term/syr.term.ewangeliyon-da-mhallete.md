@@ -61,10 +61,10 @@ senses:
   evidential: An Arabic copy keeps the harmony's shape. It opens with John's word on the Word and runs
     straight on into Luke. It cannot give you our own Syriac words. Of our own writings, only our story
     of Addai names the harmony, and it calls it the Diatessaron.
-  personal: To hear the Gospel here was to hear one unbroken story of Jesus from beginning to end - a
-    different formation than weighing four witnesses against each other.
+  personal: To hear the Gospel here was to hear one woven story of Jesus, read day by day to the people
+    who gathered.
   translational: '''Was your Bible the same as ours?'' The Scriptures largely yes, but the Gospel came
-    to us as one woven story, not four books.'
+    to us as one woven story.'
 quick_meaning: The one woven Gospel story. The four accounts were joined into a single telling, and
   our story of Addai tells of it read before the people.
 distortion_risk: medium

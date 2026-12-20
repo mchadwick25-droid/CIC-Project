@@ -23,7 +23,7 @@ confidence:
     world's material settles.
 sources:
 - source_id: syr.source.palladius-paradise-syriac
-  locus: "Book I, ch. lviij - the opening dream of the roll, and the closing vision of the vine"
+  locus: "Book I, ch. lviij - the opening dream of the roll, and the closing vision of the vine (cic/texts/palladius_paradise-v1-syriac_budge1907.txt, lines 1289-1294)"
   license: public-domain
 - source_id: syr.source.palladius-lausiac-history
   locus: "ch. XL, the corresponding Greek-based chapter, which has neither vision - cited for the absence"
@@ -65,8 +65,8 @@ text: >-
   The same chapter closes with a second vision, from Ephraim's own youth. A
   vine grew out of his tongue. It grew and filled the whole space beneath the
   heavens, loaded with clusters of grapes. All the birds of heaven came and
-  ate from it, and the more they ate, the more the clusters grew, in number
-  and in size.
+  ate from it, and all the time they ate, the clusters grew in number and
+  in size.
 telling: "The Paradise is the Syriac version of a book by Palladius of Galatia. Its chapter on Ephrem opens with one dream and closes with another. The Greek-based text of the same chapter has neither, and the chapter does not name the first dreamer.\n\nThe Paradise says one of the holy fathers saw a dream in which the holy angels came down from heaven at God's command. One of them held a roll written on the inside and on the outside. The angels asked each other who was fit to be trusted with it.\n\nSome angels named one man, some another. Each time the answer was that these were holy and righteous, but not enough for this. They counted up many names of saints. At last they said that no one was fit for it except Ephrem, and they gave him the roll.\n\nWhen the dreamer got up in the morning, he heard people saying that Ephrem was teaching. His words, they said, flowed from his mouth like water from a fountain. Then, it says, the old man knew within himself that the words coming from Ephrem's lips were of the Holy Spirit.\n\nThe second dream is one Ephrem himself is said to have had as a youth. A vine grew out of his tongue and filled the whole space beneath the heavens, loaded with clusters of grapes. All the birds of heaven came and ate from it. The whole time they ate, the clusters grew in number and in size."
 absent_detail: >-
   Neither vision is in the Greek-based text of the same chapter. Nobody is named as the dreamer of
@@ -77,29 +77,16 @@ modern_contrast: >-
   that happened. That is a reasonable instinct and it loses the actual evidence. What is being
   claimed by the first vision is that a Syriac deacon, not a bishop and not a Greek, held a
   teaching authority the angels could find no one else fit for - a claim about standing, made in
-  the language of dreams because the institutional language was not available for it. And the vine
+  the language of dreams. And the vine
   says something a modern reader is likely to miss entirely: the birds eat and the clusters GROW.
   A tradition describing its own poet chose an image in which being consumed increases the supply.
-  That is a claim about what his hymns were for.
+  That is a claim about what his words were for.
 use_note:
-  means: "Two dreams about Ephrem, a roll entrusted to him by angels and a vine from his tongue, appear only in the Syriac Paradise recension and are uncorroborated tradition, not events."
+  means: "The Syriac Paradise tells two dreams about Ephrem, a roll from the angels and a vine from his tongue, that the Greek Palladius does not have."
   not_for:
     - "a claim that the visions happened or are corroborated"
     - "a claim that the Greek Palladius text carries them"
     - "a claim that Palladius and the Syriac recension portray Ephrem the same way"
   years: {from: 306, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Registered on this world's opening of
-cic/texts/palladius_paradise-v1-syriac_budge1907.txt.
-
-THE RECORD IS AS MUCH ABOUT THE ABSENCE AS THE PRESENCE, which is why
-sources[] cites the Greek-based Clarke text too, for what it does not
-have. A Greek reader of Palladius met a competent ascetic who organized
-famine relief and left some writings worth studying. A Syriac reader of
-the same chapter met a man the angels selected over every other saint by
-name. The two readerships are the two halves of this world's problem
-about how it was seen and how it saw itself, and here they are in one
-chapter.
-
-The text is at the approved register level: short sentences, everyday words; every claim, name, quote, and hedge is kept.

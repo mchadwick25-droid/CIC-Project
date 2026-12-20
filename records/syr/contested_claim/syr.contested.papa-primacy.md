@@ -36,6 +36,9 @@ sources:
 - source_id: syr.source.synodicon-orientale-chabot
   locus: "Synod of Isaac, 410, preamble and Canon XXI (Isaac called catholicos; the seat of Seleucia and Ctesiphon set first; cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 16155-16172 and 17716-17720)"
   license: public-domain
+- source_id: syr.source.bar-hebraeus-chronicon-ecclesiasticum
+  locus: "vol. III, editors' note to entry 13 (they set Bar Hebraeus beside the Acts of the eastern martyrs, which add that the see stood empty about twenty years; cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt, lines 2504-2516)"
+  license: public-domain
 relations:
 - type: associated-with
   target: syr.figure.papa-bar-aggai
@@ -49,8 +52,8 @@ held_against:
   nine years after Nicaea, and that tellers differ on whether he was deposed. He also reports a story that Simeon was
   ordained, while Papa still lived, by bishops who had withdrawn from him. The synod of Dadisho (424),
   outside this window and on Papa's side, names Mar Miles among the bishops who judged and deposed him.
-- the succession narratives are chronicle-derived and hagiographically inflected (Chronicle of Seert,
-  Bar Hebraeus tradition), not contemporary attestation
+- the succession narratives come from much later writers, the synod acts of 424 and chronicles such as
+  Bar Hebraeus's, whose editors set them beside the Acts of the martyrs; none comes from Papa's own time
 - the title 'Catholicos' first appears in the window's writings in the acts of the synod of 410, for
   Isaac; for Papa it is the later chroniclers' word
 - the succession's own anchor date (Simeon bar Sabbae's martyrdom, 341) is actively disputed (c. 344 argued),

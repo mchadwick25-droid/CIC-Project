@@ -18,8 +18,14 @@ sources:
 - source_id: syr.source.theodoret-historia-ecclesiastica
   locus: the Jacobus notices
   license: public-domain
+- source_id: syr.source.theodoret-historia-ecclesiastica
+  locus: 'I.6, General Council of Nicaea (James, bishop of Antioch in Mygdonia, called Nisibis, named among the wonder-working bishops of the council; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 6226-6262); II.26 (Jacobus at once bishop, guardian, and commander in chief of Nisibis; same file, lines 11065-11071)'
+  license: public-domain
 - source_id: syr.source.ephrem-nisibene-hymns
   locus: the bishops' cycle (Jacob remembered)
+  license: public-domain
+- source_id: syr.source.ephrem-nisibene-hymns
+  locus: 'Nisibene Hymn XIII (three priests set in the three seasons of siege, Mar Jacob the first; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 14690-14717); Hymn XVII (to Abraham, "a wall as Jacob"; same file, lines 15116-15196)'
   license: public-domain
 retrieval:
   tier: 2
@@ -42,9 +48,10 @@ text: >-
   In the year 325, the bishops of the whole world gathered at Nicaea to answer
   Arius. The tradition remembers that Jacob, bishop of Nisibis, was among
   them: one voice from the Syriac-speaking frontier, standing with those who
-  confessed the Son as true God. The lists that record the council's signers were pieced together by later hands. They carry his name among the assembled bishops.
-  His own city remembered him afterward as its father and guardian, and
-  Ephrem's hymns for Nisibis sing of Jacob first among its bishops. Theodoret, writing after our years, calls him a champion of the faithful there.
+  confessed the Son as true God. Ephrem's hymns for Nisibis name Jacob
+  first of the three bishops who led the city through its sieges, and they
+  call him its wall. Theodoret, writing after our years, calls him the
+  city's bishop, guardian, and commander in chief.
 telling: "Jacob, bishop of Nisibis, is remembered among the bishops at the great council of Nicaea. In the year 325, bishops from the whole world gathered there to answer Arius. Our tradition holds Jacob to be one voice from our Syriac-speaking frontier. He stood with those who confessed the Son as true God.\n\nNo speech of Jacob's at the council is told here. No document from the fourth century itself confirms that he was there.\n\nAt home in Nisibis, Ephrem praised Jacob as the city's wall."
 absent_detail: No speech of Jacob's at the council is told here - only the memory of his presence and his stand. The telling keeps 'the tradition
   remembers' audible rather than claiming a contemporary document.
@@ -52,8 +59,8 @@ modern_contrast: 'A modern reader might assume a bishop''s attendance at so famo
   council is as firmly documented as the council''s more famous participants. This
   world''s own record is more cautious: no contemporary fourth-century source confirms
   it directly - this is the community''s own later, collected memory of its own
-  bishop''s place at Nicaea, reasonably secure but resting on later sources and
-  reconstructed lists, not eyewitness record.'
+  bishop''s place at Nicaea, reasonably secure but resting on later tellers,
+  not eyewitness record.'
 use_note:
   means: "Our tradition places Jacob of Nisibis among the bishops at Nicaea in 325, a tradition that no document from that time backs."
   not_for:
@@ -61,14 +68,5 @@ use_note:
     - "a claim that blends the Nicaea tradition with the siege miracle legend"
     - "a claim that Jacob's Nicaea attendance speaks for all Syriac Christianity"
   years: {from: 325, to: 325}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from syrstory003 (Tier 2; kept deliberately distinct
-from the Tier 3 siege legend so a well-attested institutional fact
-and a miracle account are never blended - the legacy chunk's own
-standing rule, enforced in the do_not_retrieve_when). Serves F1-I
-(the councils question) beside syr.dw.decides.
-
-The text is at the approved register level: short sentences, everyday words; every claim, name, quote, and hedge is kept.
-
-canon_cells includes C-T: "Was Jesus God?" - the tradition's memory of its own bishop standing at Nicaea with those who confessed the Son as true God grounds this world's yes.

@@ -30,25 +30,22 @@ retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  At Nisibis we built a baptistery where we worshipped. Its own inscription dates it to the years of our bishop and the siege. It is the only building of ours that we can date for you. At Edessa we can show you almost nothing: the church the flood destroyed lives only in a chronicler's line. What is known of us comes from a few things. Our letters date themselves to the year. Our hymns were copied into books. A short city chronicle was drawn out of real archives. And legend has to be sorted carefully from fact.
+  Of our buildings at Edessa we can show you almost nothing: the church the flood destroyed lives only in a chronicler's line. What is known of us comes from a few things. Our letters date themselves to the year. Our hymns were copied into books. A short city chronicle was drawn out of real archives. And legend has to be sorted carefully from fact.
 positions:
-- our baptistery at Nisibis names its own date
 - at Edessa the church the flood destroyed is known only from a chronicler's line
 - what is known of us comes from letters that give their own dates, hymns copied into books, and a chronicle drawn from archives
 tensions:
-- the wider Nisibis cathedral plan is a scholar's reconstruction from partial remains, not a confirmed
-  structure - only the baptistery is cited without qualification
+- the church the flood destroyed at Edessa is told in one chronicle line only, and legend must be sorted from fact
 relations:
 - type: associated-with
   target: syr.quote.the-scribes-and-the-prefects-over-the-archives
 - type: associated-with
   target: syr.quote.the-temple-of-the-church-of-the-christians
 use_note:
-  means: "We say our baptistery at Nisibis is dated by its own inscription, that Edessa's church is known only from a chronicler's line, and that our texts are what we can show."
+  means: "We say Edessa's church is known only from a chronicler's line, and that our texts are what we can show."
   not_for:
     - "a claim that the full Nisibis cathedral plan is a sure structure"
     - "a claim that the Edessa church destroyed in the flood has been excavated"
   years: {from: 201, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Kayaalp discipline from Doc_02 SS6: the baptistery is secure; the five-aisled plan is hypothetical. Carried in tensions as a standing bound.

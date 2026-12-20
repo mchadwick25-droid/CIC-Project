@@ -23,6 +23,9 @@ sources:
 - source_id: syr.source.aphrahat-select-demonstrations
   locus: XXI (the outsider's hard questions engaged)
   license: public-domain
+- source_id: syr.source.ephrem-three-homilies
+  locus: On Admonition and Repentance 7 (the prayer, plant thou truth in our minds that we perish not among doubts; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 23929-23940)
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when: []
@@ -32,8 +35,8 @@ text: >-
   believer. It was the prying scrutinizer, the one who would take the Godhead
   apart like a problem to be solved. Our own poet sang against that scrutiny
   while asking questions of his own, hymn after hymn. And we did not run from
-  hard challenges. The sage records a debater's taunt: if your faith were true, would your prayers not have stopped the persecution? He says the taunt troubled him, and he answered it from Scripture. A
-  private inner crisis of doubt is not something we wrote about. Our faith was questioned, and it kept growing.
+  hard challenges. The sage records a debater's taunt: if your faith were true, would your prayers not have stopped the persecution? He says the taunt troubled him, and he answered it from Scripture. We prayed
+  that we would not perish among doubts. But a private inner crisis of doubt is not a story our writers tell. Our faith was questioned, and it kept growing.
 positions:
 - faith is a structure that grows over a life - incompleteness is its normal condition
 - hard questions were engaged in the open, including the hardest, why God does not stop this
@@ -51,6 +54,5 @@ use_note:
     - "a claim that all questioning was discouraged"
     - "a claim that open-ended uncertainty was valued as an end in itself"
   years: {from: 337, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Faith-as-building teaching: Dem I. Anti-scrutiny strand: the Pearl. No account of private inner doubt survives.

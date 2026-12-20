@@ -17,6 +17,12 @@ sources:
   locus: the manuscript colophon tradition ('Mar Jacob, the Persian sage', a manuscript dated 512 - per the edition's
     introduction)
   license: public-domain
+- source_id: syr.source.synodicon-orientale-chabot
+  locus: 'Synod of Isaac, 410, acts (our father Mar Isaac, catholicos of the East; the honorable bishop Mar Marouta; our holy fathers Mar Isaac and Mar Marouta speak to the king; cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 16501-16503, 16571 and 16686-16687)'
+  license: public-domain
+- source_id: syr.source.chronicle-of-edessa
+  locus: 'entries 17, 30, 34, 38 and 48 (Mar Jacob, bishop of Nisibis, died; Mar Ephraim the wise departed from the world; the house of Mar Daniel; the coffin of Mar Thomas the Apostle in the days of Mar Cyrus the bishop; the house of Mar Barlaha; cic/texts/chronicle-of-edessa_cowper.txt, lines 77, 103, 111, 119 and 139)'
+  license: public-domain
 retrieval:
   tier: 3
   retrieve_when:
@@ -24,31 +30,31 @@ retrieval:
   prefer_instead:
   - participant asks about a formal office or title of authority (see the Catholicos record for that anachronism
     risk)
-plain_meaning: Mar means 'my lord'. It is the Syriac title of honor set before the names of bishops, saints,
-  and revered teachers - roughly the way 'Saint' works in English.
+plain_meaning: Mar is the Syriac title of honor set before the names of bishops, saints, and revered
+  teachers. Our synod of 410 sets it before the names of living bishops, such as Mar Isaac and Mar Marutha.
 world_word: Mar
 false_friend:
 - Saint (a formal canonization category)
 - Mister (a mere everyday courtesy)
 senses:
-  informational: An honorific prefix, 'my lord', used across Syriac Christianity for bishops, saints,
-    and revered teachers.
-  evidential: Broadly attested in the Syriac tradition; a manuscript dated 512 calls the author of the Demonstrations
-    'Mar Jacob, the Persian sage'. Whether 'Mar Ephrem' was said in Ephrem's own lifetime is not confirmed
-    - it may be later veneration's convention.
-  personal: 'A word of affection as much as rank: ''my lord'' said of a teacher the community loves.'
-  translational: Roughly 'Saint' - but bestowed by usage and reverence, not by a formal process.
-quick_meaning: 'Mar means ''my lord'': the Syriac title of honor for bishops, saints, and revered teachers.'
+  informational: A title of honor set before a name. Our bishops at the synod of 410 use it for their own
+    catholicos and bishops. Later tellers in Edessa set it before the names of bishops, of Ephrem, and of
+    Thomas the Apostle.
+  evidential: Our synod of 410 calls its leaders Mar Isaac and Mar Marutha while they live. Later tellers
+    in Edessa write of Mar Jacob, bishop of Nisibis, and of Mar Ephraim when they tell of their deaths.
+    Our writings do not say whether Ephrem was called Mar while he lived.
+  personal: A word of honor said with warmth. Our synod speaks of our father Mar Isaac and of the honorable
+    bishop Mar Marutha.
+  translational: Saint is only a rough match, for our synod gives the title to living bishops.
+quick_meaning: Mar is the Syriac title of honor set before the names of bishops, saints, and revered
+  teachers.
 distortion_risk: medium
 use_note:
-  means: "Mar means 'my lord' and is a Syriac honorific before the names of bishops, saints and revered teachers, bestowed by usage and reverence rather than formal process."
+  means: "Mar is a title of honor for bishops, saints and revered teachers, given to the living as well as the dead."
   not_for:
     - "a claim that Mar is a formally canonized sainthood"
     - "a claim that 'Mar Ephrem' was certainly said in Ephrem's own lifetime"
     - "a claim that Mar names a formal office of authority"
   years: {from: 200, to: 410}
-  status: reviewed
+  status: provisional
 ---
-A Tier 3 entry. No relations by design: a general honorific, not
-structurally tied to another entry - a future link may be added if a
-genuine structural connection surfaces.

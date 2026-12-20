@@ -14,10 +14,19 @@ confidence:
   divergence_note: null
 sources:
 - source_id: syr.source.theodoret-historia-ecclesiastica
-  locus: II.26 (Jacob alive at the 350 siege in this tradition)
+  locus: "II.26 (Jacob, bishop, prays while Sapor breaches the wall with the dammed river and Constantius is at Antioch; no year given; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 11065-11187)"
   license: public-domain
 - source_id: syr.source.chronicle-of-edessa
   locus: 'entry 17: "died Mar Jacob, bishop of Nisibis," year 649 of the Greeks (337/338 CE)'
+  license: public-domain
+- source_id: syr.source.ephrem-nisibene-hymns
+  locus: "Nisibene Hymn XIII.1-2 (three priests handed on the See, the Hand and the Flock, set in the three dark seasons of siege; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 14690-14704)"
+  license: public-domain
+- source_id: syr.source.ephrem-nisibene-hymns
+  locus: "the edition's introduction (three sieges under Constantius; Jacob's siege 338 and his death that year; the river breaching belongs to the siege of 350; Theodoret confused them; the Paschal Chronicle and the hymns make Valgesh bishop in 350; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 11980-12000, 12095-12110 and 12185-12199)"
+  license: public-domain
+- source_id: syr.source.theodoret-historia-ecclesiastica
+  locus: "the editor's introduction (the charge that Theodoret confounds the siege of 350 with that of 359; Valesius: Volagesus, not Jacobus, bishop in 350; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 4027-4035)"
   license: public-domain
 relations:
 - type: associated-with
@@ -25,30 +34,30 @@ relations:
 claim: The question of Jacob of Nisibis's death year is settled - either cleanly at 338, during the first
   Persian siege, or cleanly at 350, defending the city again against a later siege.
 held_against:
-- the Chronicle of Edessa itself independently records his death at year 649 of the Greeks (337/338 CE)
-  - a real, vendored witness for the 338 pole, distinct from the unvendored Martyrologium Hieronymianum
-- the Chronicon Paschale records him defending Nisibis again in 350, incompatible with a 338 death - a
-  real, vendored-adjacent witness for the 350 pole
+- the Chronicle of Edessa itself records his death at year 649 of the Greeks (337/338 CE) - a real, vendored
+  witness for the 338 pole, distinct from the unvendored Martyrologium Hieronymianum
+- Ephrem's Nisibene Hymn XIII sets three bishops in 'the three dark seasons of siege', and Gwynn names
+  them Jacob, Babu and Valgesh; on that reading Jacob kept only the first siege, which also tells for the
+  338 pole
+- Theodoret's Ecclesiastical History sets Jacob, still bishop, at a siege under Constantius in which Sapor
+  breached the wall with the dammed river. Gwynn dates that breaching to the siege of 350, so Theodoret
+  is the witness for the 350 pole; Gwynn, and the charge reported by Theodoret's own editor, hold that
+  he confused the sieges
 - the siege's own hagiographic tradition (Theodoret) resists clean dating, and even which siege its story
   belongs to is open (338, 346 and 350 are candidate years), so neither pole can be waved through
   on narrative grounds alone
 concedes: Jacob's episcopate from c. 309, his presence at Nicaea in 325, and his standing as the city's
-  remembered intercessor are solid. Two named primary witnesses (the Chronicle of Edessa for 338; the
-  Chronicon Paschale for 350) directly conflict, and the question stays open on that ground alone - neither
-  date is to be silently adopted.
+  remembered intercessor are solid. The witnesses conflict - Theodoret's story against the Chronicle of
+  Edessa and Ephrem's hymns - and the later editors of both volumes side with 338. Neither date is to be
+  silently adopted.
 divergence_partners: []
 use_note:
-  means: "The claim that Jacob of Nisibis's death year is settled is contested, since one account gives 338 and another gives 350."
+  means: "The claim that Jacob of Nisibis's death year is settled is contested, since one account gives his death in 338 while another sets him at a later siege that editors date to 350."
   not_for:
     - "a claim that Jacob died in 338"
     - "a claim that Jacob died in 350"
     - "a claim that the tale of the siege fixes the date"
     - "a claim that all of the city's sieges fell in Jacob's lifetime"
   years: {from: 338, to: 350}
-  status: reviewed
+  status: provisional
 ---
-This date stays genuinely open (a closer critical-edition pass on
-Theodoret's Historia Religiosa is the path to resolution if it ever
-becomes load-bearing). canon_cells is empty: a dating question with no
-participant-facing cell; the figure and story records carry the honest
-hedge.

@@ -26,6 +26,9 @@ sources:
 - source_id: syr.source.ephrem-prose-refutations
   locus: whole work (the boundary-drawing itself)
   license: public-domain
+- source_id: syr.source.ephrem-prose-refutations
+  locus: 'Discourses to Hypatius (one inquiry directed against Mani, Marcion and Bardaisan; they are preachers of Error; cic/texts/ephraim_prose-refutations_mitchell1912-1921.txt, lines 991 and 1045)'
+  license: public-domain
 - source_id: syr.dw.failures
   locus: 'the anti-Jewish material: real, face to face, their words given only as our own writers set them down'
   license: public-domain
@@ -45,7 +48,7 @@ exchange:
 - speaker: representative
   text: >-
     I am a representative of Edessa and Nisibis, not here to judge you - only
-    to tell you honestly what we held. When a teacher preached what we judged a false gospel in our own cities, we answered him by name: Bardaisan, Marcion, Mani. Our poet answered all three in one argument, and he said they preached Error. That was more polemic than a fair portrait. It was drawn against rival teachers claiming Christ's
+    to tell you honestly what we held. When teachers preached what we judged a false gospel, we answered them by name: Bardaisan, Marcion, Mani. Our poet answered all three in one argument, and he said they preached Error. That was more polemic than a fair portrait. It was drawn against rival teachers claiming Christ's
     own truth for themselves. But you asked what we would have made of someone like you, so there is more to say. Our argument with the Jews was real and face to face, and it was bitter. In our writings, we have their words only as our own writers set them down. We will not invent a voice of our own that objected. If you came to us believing something else entirely, as
     the Jews we argued with did, we cannot promise you what we wrote was even-handed about that difference. In that direction, plainly, it was not.
     What we cannot honestly tell you is how any one of our own towns would

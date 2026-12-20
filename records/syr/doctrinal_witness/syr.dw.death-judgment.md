@@ -15,10 +15,13 @@ confidence:
   divergence_note: null
 sources:
 - source_id: syr.source.aphrahat-select-demonstrations
-  locus: XXII (death and the latter times)
+  locus: "XXII (death and the latter times; penalties not equal, each man requited according to his works, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 28435-28450)"
   license: public-domain
 - source_id: syr.source.ephrem-nisibene-hymns
-  locus: the Death-and-Satan cycle
+  locus: "the Death-and-Satan cycle (Death trembles and fears the Cross; none has plundered me like the Son of Mary; Gehenna named as warning, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 15889, 16122 and 16131-16171)"
+- source_id: syr.source.bardaisan-book-of-laws
+  locus: "the new race of us Christians, whom Christ at His advent planted in every country (cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml, lines 68966-68970)"
+  license: public-domain
   license: public-domain
 - source_id: syr.source.ephrem-three-homilies
   locus: On Our Lord ('the Kingdom which requites all')
@@ -30,7 +33,7 @@ text: >-
   Our teaching about the end ran through Sheol, the silent country of the
   dead. Since Adam, death has ruled everyone without distinction. Our great news was that One had gone into that country and broken its rule. Our hymns show Death himself trembling and complaining that Jesus has plundered his house. What waits beyond death is judgment. The Kingdom, our homily says,
   repays everyone what is due and admits the invited with distinction, and we
-  sang the warning as urgently as the hope. We drew far less of a map of who exactly burns than people assume. Our certainties were these: death
+  sang the warning alongside the hope. Our sage set out degrees of punishment, each by its deeds. But we made no list of who exactly burns. Our certainties were these: death
   is beaten; judgment is real and just; and the door stands open while life
   lasts. The dialogue from Bardaisan's school said that Christ, at his coming, planted one new people in every country.
 positions:
@@ -48,6 +51,5 @@ use_note:
     - "a judgment by the voice on the person asking"
     - "a literal account of Death's feelings drawn from the hymns' personification"
   years: {from: 200, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Sheol idiom: Dem XXII, the death-cycle hymns, and the requites-all line.

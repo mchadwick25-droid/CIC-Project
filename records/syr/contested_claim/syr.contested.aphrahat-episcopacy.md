@@ -15,7 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: syr.source.aphrahat-select-demonstrations
-  locus: the Demonstration 14 synodal-letter tradition (per the edition's introduction)
+  locus: "the editor's introduction on George of the Arabs, the 1364 heading and Demonstration 14 (George does not know the author's name and finds him a monk and a cleric; the heading names him Bishop of Mar Mathai; the opening of Demonstration 14 can be read two ways; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 13114-13136, 13225-13230, 13305-13322 and 13392-13405)"
   license: public-domain
 relations:
 - type: associated-with
@@ -24,15 +24,17 @@ relations:
   target: syr.gravity.authority-ambiguity
 claim: Aphrahat, the Persian sage, was himself a bishop.
 held_against:
-- 'the argument rests on a narrow, largely nineteenth-century citation web: Wright''s inference from Demonstration
-  14 (a circular letter drafted on behalf of a synod of bishops and clergy)'
-- George of the Arabs, the tradition's own early witness, expressly disclaims certainty
-- the fourteenth-century marginal note calling him 'bishop of Mar Mattai' is almost certainly anachronistic
-- no sustained twenty-first-century scholarly debate on the question was located - claims of a 'live current
-  debate' are themselves an overstatement
-concedes: 'Demonstration 14 is real: someone whose community received his teaching as authoritative drafted
-  a synodal circular in the bishops'' name. The question is genuinely open in both directions, and this
-  world''s records never resolve it - any statement of his office beyond ''unknown'' outruns the evidence.'
+- 'the argument rests on a narrow, largely nineteenth-century citation web: Wright''s reading of Demonstration
+  14, followed by the edition''s editor Gwynn. That letter speaks for a body gathered in council, and its
+  opening can be read with the bishops either as the writers or as the people written to'
+- George of the Arabs, the tradition's own early witness, says he does not know the author's name; from
+  the treatises he infers only that the writer was a monk and a cleric
+- 'the only text that names his see is a heading in a manuscript dated 1364, calling him ''Bishop of Mar
+  Mathai''. It is very late. Gwynn, who accepts it, can only guess that it came from a collection made by Bar Hebraeus'
+concedes: 'Demonstration 14 is real: Aphrahat wrote it for a body gathered in council, to the bishops,
+  priests, deacons and people of Seleucia and Ctesiphon. Gwynn argues from it, and from the 1364 heading,
+  that he was a bishop; George of the Arabs drew only that he was a cleric. The question stays open, and
+  any statement that he was, or was not, a bishop outruns the texts.'
 divergence_partners: []
 use_note:
   means: "The claim that Aphrahat was a bishop is contested, resting on an inference from Demonstration 14's synodal circular, and his own writings do not give his office."
@@ -41,8 +43,5 @@ use_note:
     - "a claim that he was certainly not a bishop"
     - "a claim that the question was argued out among us"
   years: {from: 336, to: 345}
-  status: reviewed
+  status: provisional
 ---
-This claim rests on a thin citation web (see `held_against` above).
-Every later record treats it as genuinely open, never settled either
-way.

@@ -28,7 +28,7 @@ modern_rendering: >-
 speaker_or_author: Socrates Scholasticus, Ecclesiastical History VII.8
 license: verbatim
 modern_lens_note: >-
-  The door was opened by a SHAH, not by a synod. Permission to build churches is a royal grant, revocable, and the settled order the Persian church finally received came a few years later at a council that met under that same protection with this same Maruthas present. Note also what the sentence costs: the grant follows a mass execution of Zoroastrian priests, reported without comment. 'The magi' here are not the wise men of the nativity but the Persian priestly caste, and 'decimated' is the translator's word for a punishment by fixed proportion.
+  The door was opened by a SHAH, not by a synod. Permission to build churches is a royal grant, revocable, and the settled order the Persian church finally received came a few years later at a council that met under that same protection with this same Maruthas present. Note also what the sentence costs: the grant follows a mass execution of the magi, the Persian priestly tribe, reported without comment. 'The magi' here are not the wise men of the nativity but the Persian priestly caste, and 'decimated' is the translator's word for a punishment by fixed proportion.
 retrieval:
   tier: 1
   retrieve_when:
@@ -46,12 +46,5 @@ use_note:
     - "the Persian church's own account of how it was settled"
     - "a permanent right rather than a revocable royal grant"
   years: {from: 399, to: 410}
-  status: reviewed
+  status: provisional
 ---
-This quote serves F1-E; syr.dw.decides alone grounds that cell, citing "VII.8 (the synod's door opened
-at the close)" for its central admission - that no settled machinery stood over the whole world until
-the very end. This quote shows that passage directly.
-
-Registered ETIC to match syr.source.socrates-historia-ecclesiastica: this is a Greek historian's notice
-about a Persian church, and the world's own voice is not in it. That is part of what the cell has to
-say - where the authority question gets answered, the answer survives in someone else's history.

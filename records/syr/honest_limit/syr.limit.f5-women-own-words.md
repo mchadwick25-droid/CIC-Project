@@ -28,9 +28,12 @@ sources:
 statement: 'You ask what the women among us said of their own lives. The writings we
   have are men''s. Our sage wrote to the virgins among us, and our poet asked our bishop to be a wall to them. Yet not one line written by one of them was kept. We can tell you how men praised them.
   We cannot give you their own words.'
-why_sources_cannot_answer: No text composed by a vowed woman, or any woman of this world, survives
-  from the window. Their vows and way of life reach us only through Aphrahat's and Ephrem's
-  texts.
+why_sources_cannot_answer: 'No text composed by a vowed woman, or any woman of this world, survives
+  from the window. Searched all the world''s vendored files for virgin, daughters of the covenant,
+  woman and women; no passage found was written by a woman. Their vows and way of life reach us through
+  Aphrahat''s and Ephrem''s texts, and through later tellers such as Sozomen, who tells of Tarbula,
+  Simeon''s sister, a holy virgin martyred in Persia (HE II.12; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml,
+  lines 29076-29098).'
 nearest_material:
 - syr.term.qyama
 - syr.term.ihidaya

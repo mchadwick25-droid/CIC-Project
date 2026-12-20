@@ -19,6 +19,12 @@ sources:
 - source_id: syr.source.aphrahat-demonstrations-hallock
   locus: Demonstrations II and VII
   license: public-domain
+- source_id: syr.source.aphrahat-select-demonstrations
+  locus: "I.1, VI (end), X (end) and XXII.25-26 (he answers his friend's letter; he calls one piece this epistle; ten little books from Olaph to Yud, each letter after its fellow; these memorials written for the brethren of the Church in various places, twenty-two discourses after the twenty-two letters of the alphabet, the first ten and the last twelve dated; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 24590, 26369-26373, 27076-27081 and 28516-28561)"
+  license: public-domain
+- source_id: syr.source.aphrahat-demonstrations-parisot
+  locus: "Demonstrations I-XXII in Parisot's Latin, from De Fide to De Morte et Novissimis Temporibus (cic/texts/aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt, lines 4435 and 56692)"
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -33,7 +39,7 @@ relations:
   target: syr.term.ihidaya
 plain_meaning: 'Aphrahat''s own name for his writings: the Demonstrations. Each one works through its
   subject step by step, as a reasoned showing of a point. He also called them letters. Many follow the
-  Syriac alphabet, one letter per piece, so the alphabet holds the argument in memory.'
+  Syriac alphabet, one letter per piece.'
 world_word: tahwyata (sing. tahwitha)
 false_friend:
 - demonstration (a protest march or a product demo)
@@ -43,10 +49,11 @@ senses:
     in English - a reasoned, sustained showing of a point (like the Greek apodeixis); he also called them
     'Letters', and the first twenty-two follow the twenty-two-letter Syriac alphabetic acrostic.
   evidential: Composed in two dated phases (1-10 in 336/337; 11-22 in 344; 23 in August 345) - the rare
-    early Christian corpus that dates itself. Ten of the twenty-three exist in public-domain English;
-    the rest are quotable only through modern copyrighted translations, consulted but never voiced verbatim.
-  personal: Aphrahat wrote these for his own community under pressure - practical teaching on faith, love,
-    penance, and endurance, sent as letters to people he knew.
+    early Christian corpus that dates itself. Ten of the twenty-three exist in public-domain English,
+    and the first twenty-two can all be read in Parisot's public-domain Latin; beyond these, modern copyrighted
+    translations are consulted but never voiced verbatim.
+  personal: 'Aphrahat wrote these for his own community under pressure: practical teaching on faith, love,
+    penance, and endurance. He wrote them for a friend and for the brethren of the Church in many places.'
   translational: '''Demonstrations'' here means reasoned showings, not protests: structured teaching documents,
     each on one subject.'
 quick_meaning: Tahwyata means Demonstrations. It is Aphrahat's own name for his teaching
@@ -59,11 +66,5 @@ use_note:
     - "a claim that tahwyata names Ephrem's writings"
     - "a claim that all twenty-three can be quoted verbatim from public-domain translations"
   years: {from: 336, to: 345}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from syrlex003 (Tier 2). The Valavanolickal edition-date
-open flag (2005 vs 2011) is carried in the legacy chunk and does not
-enter any compiled field here. Canon cells deliberately empty: the
-term names a corpus rather than answering a participant-facing canon
-question; the Demonstrations themselves serve cells through quote,
-doctrinal_witness, and story records.

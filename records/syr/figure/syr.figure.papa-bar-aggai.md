@@ -21,7 +21,7 @@ sources:
   locus: "vol. III, entry 10 on Papa (ordained in the Greek year 577; eastern bishops bring complaints against him nine years after Nicaea; tellers differ whether he was deposed; he dies a year later, after sixty-nine years in office, though others count otherwise; cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt, lines 1668-1680, 1864-1884 and 1966-1972)"
   license: public-domain
 - source_id: syr.source.synodicon-orientale-chabot
-  locus: "Synod of Dadisho, 424, outside the window (Mar Miles among the bishops who sat as judges and deposed Papa; cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 18951-18960)"
+  locus: "Synod of Dadisho, 424, outside the window (Mar Miles among the bishops who sat as judges and deposed Papa; cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 18951-18960; the same synod tells of rebel bishops who would have no head and were rebuked by Mar Papa, lines 18885-18900)"
   license: public-domain
 relations:
 - type: associated-with
@@ -39,6 +39,5 @@ dates:
     The synod of 424, after our years, names Miles among the bishops who judged him.
   died: unknown (chronicle-derived tradition only)
 narratable: false
-bridge_line: the bishop whose claim to lead all Persia's bishops was fought in his own lifetime - proof
-  the hierarchy was real, and unsettled
+bridge_line: the bishop whose headship other bishops of the East fought in his own lifetime, as later tellers say. It is a sign our order of bishops was real, and not yet settled.
 ---

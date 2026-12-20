@@ -18,7 +18,16 @@ sources:
   locus: the Vita's Basil episode
   license: in-copyright-consultation
 - source_id: syr.source.sozomen-historia-ecclesiastica
-  locus: III.16 (Basil's admiration of Ephrem - the genuine kernel)
+  locus: III.16 (Basil's admiration of Ephrem - the genuine kernel; Ephrem's works translated into Greek in his life, Basil 'a great admirer of Ephraim', no meeting told; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 32040-32068)
+  license: public-domain
+- source_id: syr.source.basil-hexaemeron
+  locus: 'Hexaemeron II.6 (Basil credits the explanation of Gen. 1:2 to an unnamed Syrian, ignorant of worldly wisdom and versed in the knowledge of the Truth; cic/texts/npnf208_basil-letters-select-works.xml, lines 16726-16737)'
+  license: public-domain
+- source_id: syr.source.jerome-de-viris
+  locus: 'De viris illustribus 115 (Ephraim, deacon of the church at Edessa; no journey told; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 41536-41552)'
+  license: public-domain
+- source_id: syr.source.palladius-lausiac-history
+  locus: 'ch. XL (Ephraim, the deacon of the Church of Edessa; famine relief; no journey told; cic/texts/palladius_lausiac-history_clarke1918.txt, line 471)'
   license: public-domain
 retrieval:
   tier: 2
@@ -49,35 +58,28 @@ text: >-
   to Caesarea to see the great Basil. The two holy men had no common language,
   but they recognized each other in the Spirit. And Basil himself, the story
   says, ordained Ephrem a deacon. It is a story told with love for both men.
-  But it does not hold up. The praise of a 'Syrian' in Basil's own writings,
-  which the tradition built on, may well be about another man entirely.
-  The meeting is judged legend. What is true beneath it is this. Ephrem's fame
-  did reach the Greek church in his own century - the historians record
-  Basil's admiration of him. And his service as a deacon is attested on its
-  own, without any journey.
-telling: "Ephrem's fame reached the Greek church in his own century. Sozomen, a Greek historian of the next century, writes that Basil greatly admired him and was astonished at his learning. Basil later became bishop of Caesarea in Cappadocia. Palladius of Galatia and Jerome both name Ephrem a deacon of the church at Edessa.\n\nA later age built a meeting on a passage in Basil's own writings. There Basil credits an explanation of Scripture to an unnamed Syrian. He says the Syrian knew little of worldly wisdom but much of the knowledge of the Truth.\n\nLater tradition took that Syrian to be Ephrem. Basil never names him, and he may well be another man, Eusebius of Emesa. The meeting itself is a later legend.\n\nThe later Life of Ephrem tells the story with love for both men. A vision prompted the poet to travel to Caesarea to see the great Basil. The two holy men had no common language, yet they recognized each other in the Spirit. And Basil himself, the Life says, ordained Ephrem a deacon."
+  But Basil's own writings never name Ephrem. They praise only an unnamed
+  Syrian. Jerome, Palladius and Sozomen write of Ephrem, but none of them
+  tells of a meeting. What is true beneath it is this. Ephrem's fame did
+  reach the Greek church in his own century. A Greek historian tells of
+  Basil's admiration of him. And Jerome and Palladius both call him a
+  deacon of the church at Edessa, with no journey told.
+telling: "Ephrem's fame reached the Greek church in his own century. Sozomen, a Greek historian of the next century, writes that Basil greatly admired him and was astonished at his learning. Basil later became bishop of Caesarea in Cappadocia. Palladius of Galatia and Jerome both name Ephrem a deacon of the church at Edessa.\n\nIn his own writings, Basil credits an explanation of Scripture to an unnamed Syrian. He says the Syrian knew little of worldly wisdom but much of the knowledge of the Truth.\n\nBasil never names him. Jerome, Palladius and Sozomen write of Ephrem, but none of them tells of a meeting. The meeting is a story of later tellers.\n\nThe later Life of Ephrem tells the story with love for both men. A vision prompted the poet to travel to Caesarea to see the great Basil. The two holy men had no common language, yet they recognized each other in the Spirit. And Basil himself, the Life says, ordained Ephrem a deacon."
 absent_detail: The vision, the journey, the wordless recognition, and the ordination-by-Basil are the
   legend's own furniture. The genuine kernel (Basil's recorded admiration; the diaconate attested by Jerome
   and Palladius) stands apart from it.
 modern_contrast: 'A modern reader might take this story either as literal biographical
   fact - an actual meeting between Basil and Ephrem - or dismiss the whole tradition
-  once told the identification is mistaken. This world''s own record does neither: it
-  keeps the legend precisely because it names its own error, and reads the story instead
-  as evidence of how the later community wanted to bind its own teacher to the wider
-  church''s most honored bishop.'
+  once told that Basil never names his Syrian. This world''s own record does neither: it
+  keeps the legend with its correction attached, and reads the story instead
+  as evidence of how the later community wanted to bind its own teacher to a great
+  bishop of the wider church.'
 use_note:
-  means: "A later Life tells that Basil ordained Ephrem deacon, a legend resting on mistaken identity; only Basil's admiration and Ephrem's diaconate are independently attested."
+  means: "A later Life says Basil made Ephrem a deacon, but Jerome and Sozomen tell of no such meeting."
   not_for:
     - "a claim that Ephrem and Basil met"
     - "a claim that Basil ordained Ephrem a deacon"
     - "an unprompted telling of this legend without its correction"
   years: {from: 340, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from syrstory008 (Tier 3, mistaken-identity finding
-carried at the legacy review's verified confidence). Sozomen III.16's
-Basil-admiration notice is the vendored kernel. Never offered
-unprompted (retrieval discipline below); canon_cells empty by the
-same logic.
-
-The text is at the approved register level: short sentences, everyday words; every claim, name, quote, and hedge is kept.

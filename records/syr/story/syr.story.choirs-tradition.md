@@ -17,6 +17,12 @@ sources:
 - source_id: syr.source.ephrem-vita-tradition
   locus: Jacob of Serug's memra on Ephrem
   license: in-copyright-consultation
+- source_id: syr.source.sozomen-historia-ecclesiastica
+  locus: 'III.16: Harmonius son of Bardasanes first put Syriac into meters and tunes; the Syrians were charmed; Ephraim learned his meters and composed poems in accord with the church''s doctrines, and the Syrians sang them to those tunes (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 32083-32103)'
+  license: public-domain
+- source_id: syr.source.theodoret-historia-ecclesiastica
+  locus: 'IV.26: Harmonius son of Bardesanes beguiled hearers with sweet songs; Ephraim adopted the music and set it to piety; the songs enliven the festivals of the martyrs (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 15050-15066)'
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -34,26 +40,25 @@ narrative_tier_justification: 'Tier 3 (later-tradition/legendary accretion): the
   world''s own attestation.'
 tellable_as: what later people said about how the hymns reached the whole church, told as later memory and not as fact from our own time
 text: >-
-  A century and more after Ephrem died, the next age told this story about
-  him. The people of Edessa were charmed by the songs of Bardaisan and of
-  Mani. So Ephrem gathered the daughters of the covenant and taught them to
-  sing true teaching in the same sweet forms. The very music that had carried
-  error became the carrier of the faith. And his teaching reached the whole
-  city, women and men alike, through the women's voices. That is the later
-  tradition's telling. Whether Ephrem himself founded and led
-  their choirs, only the later memory says.
-telling: "How the daughters of the covenant came to sing is a story from the next age. Jacob of Serug told it in a verse homily around the year 500, more than a century after Ephrem died. Only that later memory says Ephrem himself founded and led the choirs.\n\nIn Jacob's telling, the people of Edessa were charmed by the songs of Bardaisan. They were charmed as well by the songs of Mani, who founded a new religion. So Ephrem gathered the daughters of the covenant and taught them to sing true teaching in the same sweet forms. Through the women's voices, his teaching reached the whole city, women and men alike."
-absent_detail: 'The two evidentiary layers must never be blended: later accounts of the choirs'' singing
-  and the later memory that Ephrem personally organized them. The later tradition''s own formation
-  interest - a successor community wanting its greatest teacher at the origin of its beloved institution
-  - is part of what this story shows.'
+  Later tellers tell how Ephrem came to write his songs. Bardaisan's son
+  Harmonius had set his teaching to meters and tunes. The Syrians were
+  charmed by the sweet words and the rhythm, but some of his father's errors
+  were in the songs. So Ephrem learned those meters and wrote songs of the same
+  kind, true to the church's teaching. From then on the Syrians sang Ephrem's
+  songs to those tunes, and they were still sung at the feasts of the martyrs.
+  These tellers do not say that Ephrem gathered the daughters of the covenant
+  into choirs, or that he founded and led them.
+telling: "How Ephrem's songs came to be sung is a story later tellers tell.\n\nIn their telling, Bardaisan's son Harmonius was the first to put the Syriac tongue into meters and tunes. His songs charmed the Syrians, but they carried some of his father's errors. Ephrem feared that the people would take in those errors with the tunes. So he learned the meters of Harmonius and wrote songs like them, true to the church's teaching.\n\nFrom then on, the tellers say, the Syrians sang Ephrem's songs to the old tunes. They were still sung at the feasts of the martyrs. These tellers do not say that Ephrem founded or led choirs of women."
+absent_detail: 'Two things must never be blended: what later tellers say of Ephrem taking up the tunes
+  of Harmonius, and the claim that Ephrem himself founded and led choirs of women, which these tellers
+  do not make.'
 modern_contrast: 'A modern reader is likely to take this as an in-window biographical
   fact about Ephrem personally founding the women''s choirs. This world''s own record
-  marks it plainly as later memory instead - composed over a century after Ephrem''s
-  death, telling what the next generation wanted to believe about how the hymns reached
-  the people, not what this world''s own contemporary record attests.'
+  marks it plainly as later memory instead: later tellers say Ephrem took up the tunes
+  of Harmonius for true teaching, and they do not say that he founded the women''s
+  choirs.'
 use_note:
-  means: "Only later memory, told by Jacob of Serug in a homily about the year 500, says Ephrem founded and led the women's choirs."
+  means: "Later tellers say Ephrem set the church's teaching to the tunes of Harmonius, son of Bardaisan, and they do not say he founded choirs of women."
   not_for:
     - "a claim that Ephrem founded or led the women's choirs as in-window fact"
     - "a claim that the later tradition is this world's own testimony"

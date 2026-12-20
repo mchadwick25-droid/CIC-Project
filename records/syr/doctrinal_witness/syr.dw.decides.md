@@ -68,8 +68,7 @@ positions:
 - no settled way of deciding disputes stood over the whole church; in 410 a synod set one seat first
 - refutation and communal boundary, not trial, were how false teaching was actually met
 tensions:
-- the sage's own writings never name his rank, and the Persian hierarchy's early shape is knowable
-  only through later tradition - both stay open
+- the sage never names his own office; we know the first shape of our bishops in Persia mostly from later tellers - both stay open
 - '''how do we know how that worked'' - thinly: we have teaching and letters, not
   minutes'
 use_note:
