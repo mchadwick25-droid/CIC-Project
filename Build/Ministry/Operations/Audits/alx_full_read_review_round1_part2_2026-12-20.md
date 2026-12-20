@@ -162,3 +162,9 @@ The unchanged list for this set (`alx_R2_unchanged.txt`) is empty. No second rea
 - anf02 greps for Marcion, Valentinus and Basilides with body, flesh, matter or creation.
 - Greps across `records/alx` for "Saccas", "highest creature", "Albinus", "most fruitful", "non-literate" and "knowledge for all".
 - YAML parse, body length, confidence fields and record-talk words checked by script over the eight files.
+
+## Disposition
+
+Written by the build thread after the review, 2026-12-20. Every blocking finding, every non-blocking finding with a concrete fix, and every ruling that found a sentence faulty was applied in the fix round (commit 310dbeba), except findings that ask to change a `name`, `names`, `dates`, `years` or `divergence_note` field, which are left for the project lead, and the few the fixer declined with reasons. Round 1 listed no dates to restore in any part; whether years that rest only on an editor's dating may be voiced is the project lead's open question, carried in this world's Open Gaps entry OG-63. Each record's notes file in `records_full_read_2026-12-20/alx/` has a section "Round 1 review fixes" saying what was applied as worded, applied in other words, or declined, and why. "Same fault elsewhere" items were passed to the fixer holding that record. Items under "For the project lead" were left as they are and are carried in OG-63. The fix round went to a round 2 recheck.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

@@ -102,3 +102,9 @@ Fix: "the Latin keeps some Greek words of Clement's text in Greek (same file, li
 - `records/alx`: grep "homil" in every record (for caution 2); list of source records.
 - Greek and Latin: the Greek words in the Stromateis III Latin were read in place; no Greek Clement or readable Greek Didymus is vendored.
 - Not checked: the text of the Mingarelli Didymus file and the corpus-mapped homily files beyond their map rows.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix (commit 59a98735), with one choice noted: in `alx.term.theosis` the reviewer offered two fixes and the second was taken (the `not_for` guard now reads "by nature or in their own right"). Parts 6 and 16 held one blocking finding each, so the round 2 fixes across all parts went to one round 3 recheck, the last the three-round cap allows: `alx_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

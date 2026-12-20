@@ -159,3 +159,9 @@ The fixers' notes name no other record with the same fault. A search of `records
 - Greek: the Greek spans in npnf201 were read where they fell inside the passages above. No vendored Greek Clement or Greek Didymus is in the world's files (the Mingarelli file's Greek is unrecoverable OCR, per its registry entry). Latin was searched in the Romans file and read in Stromateis III.
 - Engine code read only to see which fields reach the voice: `engine/m2/builders.py` (lines 280-300, 434, 456-458, 536-550, 765).
 - Not checked: the Latin of the corpus-mapped homily files beyond their headers and map rows; Budge's Paradise for slaves' own words.
+
+## Disposition
+
+Written by the build thread after the review, 2026-12-20. Every blocking finding, every non-blocking finding with a concrete fix, and every ruling that found a sentence faulty was applied in the fix round (commit 310dbeba), except findings that ask to change a `name`, `names`, `dates`, `years` or `divergence_note` field, which are left for the project lead, and the few the fixer declined with reasons. Round 1 listed no dates to restore in any part; whether years that rest only on an editor's dating may be voiced is the project lead's open question, carried in this world's Open Gaps entry OG-63. Each record's notes file in `records_full_read_2026-12-20/alx/` has a section "Round 1 review fixes" saying what was applied as worded, applied in other words, or declined, and why. "Same fault elsewhere" items were passed to the fixer holding that record. Items under "For the project lead" were left as they are and are carried in OG-63. The fix round went to a round 2 recheck.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

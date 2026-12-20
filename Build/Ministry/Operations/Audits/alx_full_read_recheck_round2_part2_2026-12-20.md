@@ -64,3 +64,9 @@ Minimal fix: "The followers of Valentinus claimed knowledge as their own, as a c
 - Passages read at the stated lines: anf02 (Stromata I.1, I.6, I.12, II.3 including the Basilides lines 32112-32117, IV.13, IV.15, IV.26, V.3; Paedagogus I.6), anf04 (Contra Celsum I.9), npnf201 (Eusebius VI.3.8, VI.8.3, VI.19.5), npnf203 (Jerome 54), npnf204 (Ad Afros 2).
 - Greps in anf02 for "is not in all" and "untrained hearers" to fix line numbers.
 - YAML parse, body length and `sources` key and duplicate checks by script over the eight files.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix (commit 59a98735), with one choice noted: in `alx.term.theosis` the reviewer offered two fixes and the second was taken (the `not_for` guard now reads "by nature or in their own right"). Parts 6 and 16 held one blocking finding each, so the round 2 fixes across all parts went to one round 3 recheck, the last the three-round cap allows: `alx_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

@@ -45,3 +45,9 @@ Doc_08 1A-1, re-derived not copied.
 - F8 (blocking, gate). Field `manifestations[0]`. Old: "Clement's demonstrated dependence on and reshaping of Philo (the specialist finding: van den Hoek 1988, consult-only)". New: "Clement's use of Philo's readings, and his reshaping of them (Stromata I.5)". Applied as worded. Passage: cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 27975-27986 (Strom. I.5): "And Philo interprets Hagar to mean 'sojourning.' ... Sarah he interprets to mean 'my princedom.' ... And Isaac is shown to mean 'self-taught;' wherefore also he is discovered to be a type of Christ." The modern scholar's name and year are out of the reader field.
 - Dates ("c. 20 BCE-50 CE"): left for the project lead.
 - Body: already empty.
+
+## Round 2 and round 3 recheck fixes
+
+Applied by the build thread, 2026-12-20.
+
+- Round 2 part 3, non-blocking: "gave himself above all to the teaching of Plato and Pythagoras" could rank philosophy over Scripture. New words: "Eusebius tells that among the Greek teachings, Philo gave himself most to those of Plato and Pythagoras." (HE II.4, npnf201 lines 10535-10541).

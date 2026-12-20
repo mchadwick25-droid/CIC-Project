@@ -50,3 +50,9 @@ Review: alx_full_read_review_round1_part16_2026-12-20.md. No body text in the re
 - Finding 2 (use_note.means), applied in other words. OLD: "We have Clement's book on marriage only in Latin, so we give just its heart: marriage was honored, and the body was not scorned." NEW: "We have Clement's book on marriage only in a later Latin form, so we give its heart: marriage was good and the body was not scorned." Why: the reviewer's wording scored FK 11.98 / FRE 57.2, failing the gate; this scores FK 9.98 / FRE 69.8. "good" rests on III.17, anf02 line 36950: "Potest ergo honestum ac moderatum matrimonium illius quoque ligni esse particeps".
 - Same fault elsewhere (b), nearest_material: declined. The field lists record ids. The only record carrying Stromateis II.23 and Origen's Commentary on Matthew XIV.23-24 is alx.demo.marriage-ending, a demonstration that itself cites this limit as a source; and this record's sources do not name Origen's Commentary on Matthew. The reviewer marked it "not a fault". not_for line 3 already guards against presenting the gap as absence of any teaching on marriage.
 - Left for the lead: whether the voice may draw detail from the ANF Latin of Stromateis III.
+
+## Round 2 and round 3 recheck fixes
+
+Applied by the build thread, 2026-12-20.
+
+- Round 2 part 16, non-blocking: `use_note.means` gained "here" ("We have Clement's book on marriage here only in a later Latin form"); the locus note on Greek words was reworded. Round 3: the locus now says the Latin "keeps some Greek words of Clement's text in Greek" (anf02 lines 35438-35441).

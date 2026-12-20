@@ -54,3 +54,9 @@ The theosis fixer's note and the homoousios note say "highest creature" also sto
 - Source records: `ls records/alx/source` for athanasius-contra-arianos, de-incarnatione, vita-antonii (all present); head of alx.source.athanasius-contra-arianos.
 - grep "highest creature" over records/alx.
 - Dates: round 1 listed none; the round's diff over these ten records changes no year or span.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix (commit 59a98735), with one choice noted: in `alx.term.theosis` the reviewer offered two fixes and the second was taken (the `not_for` guard now reads "by nature or in their own right"). Parts 6 and 16 held one blocking finding each, so the round 2 fixes across all parts went to one round 3 recheck, the last the three-round cap allows: `alx_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

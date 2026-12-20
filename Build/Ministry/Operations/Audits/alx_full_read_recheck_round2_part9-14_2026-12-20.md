@@ -63,3 +63,9 @@ Both round 1 "same fault elsewhere" items in the build thread look handled at HE
 - The "Round 1 review fixes" section of each of the sixteen notes files in records_full_read_2026-12-20/alx/.
 - Vendored texts: npnf202 lines 2948-2968 and 13310-13322 (grep "perils forty-six"); npnf203 lines 40200-40212 (grep "philosopher of the stoic school"); anf02 lines 34974-34986 (grep "regards as fornication").
 - Whole text of the five changed records and of alx.limit.f5-women-own-words; grep of want-to-believe for "for years" and "five years"; grep of didymus and athanasius for the held floruit words; grep of alx.story.origen-demetrius and alx.dw.doubt for the round 1 build-thread words; grep of records/alx for "perpetua", "egeria", "macrina" (none).
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix (commit 59a98735), with one choice noted: in `alx.term.theosis` the reviewer offered two fixes and the second was taken (the `not_for` guard now reads "by nature or in their own right"). Parts 6 and 16 held one blocking finding each, so the round 2 fixes across all parts went to one round 3 recheck, the last the three-round cap allows: `alx_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

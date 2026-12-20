@@ -30,3 +30,9 @@ No body text.
 Review: Build/Ministry/Operations/Audits/alx_full_read_review_round1_part1_2026-12-20.md.
 
 - Finding 2 (applied as worded). `text`. OLD: "Our teacher Origen was bitterly accused by his own bishop, not by pagans." NEW: the same sentence, followed by "Origen wrote of a storm in Alexandria that brought him out of Egypt." Passage: Origen, Commentary on John VI.1 (Book VI, Chapter I, "The Work is Taken Up After a Violent Interruption"), cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 24727-24731: "in spite of the obstacles presented by the storm in Alexandria ... We emerged from the storm, we were brought out of Egypt". Also read: Eusebius VI.26, npnf201 lines 36330-36331 ("Origen removed from Alexandria to Cæsarea"); Jerome, Lives 54, npnf203 lines 40537-40538. No cause is added: the sentence says what Origen says. Consistent with alx.story.origen-demetrius. `sources`: added alx.source.origen-comm-john with locus VI.1, lines 24727-24731.
+
+## Round 2 and round 3 recheck fixes
+
+Applied by the build thread, 2026-12-20.
+
+- Round 2 part 1, non-blocking: "a storm in Alexandria that brought him out of Egypt" made the storm the agent. New words: "Origen wrote of a storm in Alexandria. He said God brought him out of Egypt." (Comm. John VI.1, anf09 lines 24726-24731).

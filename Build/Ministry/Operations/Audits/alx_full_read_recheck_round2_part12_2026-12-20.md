@@ -54,3 +54,9 @@ Each of the five changed records read whole once. No field now contradicts anoth
 - anf09: lines 20464-20487 (Commentary on John I.4-I.5).
 - Whole text of the five changed records; YAML parse of their `sources` keys and reading-card word counts.
 - Not reopened: the four unchanged records beyond confirming they are outside this round's diff.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix (commit 59a98735), with one choice noted: in `alx.term.theosis` the reviewer offered two fixes and the second was taken (the `not_for` guard now reads "by nature or in their own right"). Parts 6 and 16 held one blocking finding each, so the round 2 fixes across all parts went to one round 3 recheck, the last the three-round cap allows: `alx_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

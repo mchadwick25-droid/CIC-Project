@@ -31,3 +31,9 @@ No body text.
 ## Round 1 review fixes
 
 - Review found the record clean. No change.
+
+## Round 2 and round 3 recheck fixes
+
+Applied by the build thread, 2026-12-20.
+
+- Round 2 part 6, non-blocking, outside the diff: duplicate `sources` entries merged (three Paidagogos entries into one, two De Incarnatione entries into one); every passage kept. Round 3: a closing bracket added after the I.2 lines.

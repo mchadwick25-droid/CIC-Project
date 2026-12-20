@@ -48,3 +48,9 @@ Review: alx_full_read_review_round1_part17_2026-12-20.md.
 - use_note.means. Old: "Clement praises his last teacher as a bee who fed his hearers' souls, but he gives no name, and Eusebius thinks it was Pantaenus." New: "Clement calls his last teacher a bee who fed souls from the prophets and apostles, but not by name; Eusebius thinks it was Pantaenus."
 - Why other words: the reviewer's sentence scores FK 13.4, FRE 52.3, over the readability ceiling; the new one sentence scores FK 10.0, FRE 66.2 and keeps the prophets and apostles.
 - Passages: Stromateis I.1, anf02 lines 27493-27495: "gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge." Eusebius HE V.11.2, npnf201 lines 28697-28699 ("It seems to me that he alludes to the same person"), already in sources.
+
+## Round 2 and round 3 recheck fixes
+
+Applied by the build thread, 2026-12-20.
+
+- Round 2 part 17, non-blocking: `use_note.means` "a bee who fed souls" now reads "a bee who planted knowledge in souls" (Stromateis I.1, anf02 lines 27493-27495, "engendered in the souls of his hearers a deathless element of knowledge").

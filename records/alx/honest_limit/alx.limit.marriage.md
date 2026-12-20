@@ -15,7 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.clement-stromateis
-  locus: "III exists in the vendored volume in Latin only - the file's own header states the Latin sections; the nineteenth-century editors chose to give the whole book in Latin (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 35139-35141), and the Latin leaves some Greek words of Clement's text untranslated (same file, lines 35438-35441)"
+  locus: "III exists in the vendored volume in Latin only - the file's own header states the Latin sections; the nineteenth-century editors chose to give the whole book in Latin (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 35139-35141), and the Latin keeps some Greek words of Clement's text in Greek (same file, lines 35438-35441)"
   license: public-domain
 - source_id: alx.source.clement-stromateis
   locus: "III.17-18 in the Latin (generation is holy; the Saviour healed the body as well as the soul, and the flesh is not the soul's enemy; chastity chosen with thanks and without hatred of those joined in marriage; the bishop who rules his house well, and the marriage of one wife that builds the Lord's house; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 36930-36955, 36967-36972 and 37041-37043)"

@@ -69,3 +69,9 @@ Review: alx_full_read_review_round1_part2_2026-12-20.md.
 - Finding 5 (non-blocking), `manifestations` line 1. Applied as worded (the plainer option). OLD: "not a gift of nature to a race saved by birth". NEW: "not a gift to a class saved by nature". Passages: II.3 lines 32107-32108 and IV.13 lines 39095-39096 as above.
 - Dates: none in this set. `name` "c. 150-300" for the lead.
 - Body: already empty.
+
+## Round 2 and round 3 recheck fixes
+
+Applied by the build thread, 2026-12-20.
+
+- Round 2 part 2, non-blocking: "They kept knowledge for themselves, as a class saved by nature" covered both movements. New words: "The followers of Valentinus claimed knowledge as their own, as a class saved by nature. Basilides too spoke of a class saved by nature." (Stromata II.3, anf02 lines 32103-32117; IV.13, lines 39094-39096).

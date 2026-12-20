@@ -107,3 +107,9 @@ The UNCHANGED list for this part (`alx_R11_unchanged.txt`) is empty. No second r
 - grep for "Demetrius" across npnf201, npnf202, npnf203, anf04 and anf09; for "tenth year" and "seventeen" in npnf201.
 - grep across `records/alx/` for the phrases listed above, and for "ordain", "condemn", "accused", "Heraclas" and "storm" in the related force, figure, quote and gravity records.
 - Not checked: Dionysius's own fragments in anf06 line by line (I relied on the fixer's search for "Nepos" and on HE VII.24); Rufinus's version of Potamiaena (not vendored for this world).
+
+## Disposition
+
+Written by the build thread after the review, 2026-12-20. Every blocking finding, every non-blocking finding with a concrete fix, and every ruling that found a sentence faulty was applied in the fix round (commit 310dbeba), except findings that ask to change a `name`, `names`, `dates`, `years` or `divergence_note` field, which are left for the project lead, and the few the fixer declined with reasons. Round 1 listed no dates to restore in any part; whether years that rest only on an editor's dating may be voiced is the project lead's open question, carried in this world's Open Gaps entry OG-63. Each record's notes file in `records_full_read_2026-12-20/alx/` has a section "Round 1 review fixes" saying what was applied as worded, applied in other words, or declined, and why. "Same fault elsewhere" items were passed to the fixer holding that record. Items under "For the project lead" were left as they are and are carried in OG-63. The fix round went to a round 2 recheck.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

@@ -59,3 +59,9 @@ Minimal fix (one sentence, same length band): "Clement calls his last teacher a 
 - anf02: Stromateis I.1 (27488-27497), I.6 (28048-28055), II.3 (32101-32125, Book II heading checked), IV.3 (37630-37645, Book IV heading checked), IV.24 (40322-40335).
 - Card word counts and `sources` key shape checked by a read-only script on the four changed records.
 - Considered and not raised: "Later tellers" (plural) in appointed's new sentence rests on Eusebius alone. It is the wording round 1 proposed and the set's usual phrase for a later historian; nothing in it is untrue.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix (commit 59a98735), with one choice noted: in `alx.term.theosis` the reviewer offered two fixes and the second was taken (the `not_for` guard now reads "by nature or in their own right"). Parts 6 and 16 held one blocking finding each, so the round 2 fixes across all parts went to one round 3 recheck, the last the three-round cap allows: `alx_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

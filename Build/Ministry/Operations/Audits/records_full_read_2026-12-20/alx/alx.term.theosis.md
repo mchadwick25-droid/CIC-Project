@@ -40,3 +40,9 @@ Finding 6 (non-blocking): applied as worded.
 - senses.evidential sentence 3. Old: "Origen says that all beyond the Very God is made God by sharing in his divinity." New: "Origen says that others become gods by having a share of God, through the Word."
 - Passage: Comm. John II.2-3, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 22550-22551 ("It was by the offices of the first-born that they became gods") and lines 22566-22568 ("other beings besides the true God, who have become gods by having a share of God"). Confirmed that the old line's "all beyond the Very God" includes the first-born (lines 22546-22558), so the old line could place the Son among those made God by sharing.
 - Locus changed from II.2 lines 22543-22546 to II.2-3 lines 22550-22551, 22566-22568.
+
+## Round 2 and round 3 recheck fixes
+
+Applied by the build thread, 2026-12-20.
+
+- Round 2 part 7, non-blocking: the evidential line on Origen used words the first `not_for` guard barred. The guard now reads "saying that humans become gods by nature or in their own right" (the reviewer's second option; Comm. John II.2-3, anf09 lines 22550-22551, 22566-22568). Round 3 confirmed the outcome.

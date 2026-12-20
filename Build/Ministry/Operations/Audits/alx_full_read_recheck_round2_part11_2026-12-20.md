@@ -51,3 +51,9 @@ None.
 - "Round 1 review fixes" sections in the four notes files under `records_full_read_2026-12-20/alx/`.
 - npnf201 HE VI.5.3-4 (lines 32966-32982) and VI.8.2-6 (lines 33205-33240). anf09 Comm. John VI.1 (lines 24725-24733).
 - origen-demetrius read whole at HEAD; grep of all four records for "greatest", "condemn", "drove", "record ", "modern", "sentenced".
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix (commit 59a98735), with one choice noted: in `alx.term.theosis` the reviewer offered two fixes and the second was taken (the `not_for` guard now reads "by nature or in their own right"). Parts 6 and 16 held one blocking finding each, so the round 2 fixes across all parts went to one round 3 recheck, the last the three-round cap allows: `alx_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

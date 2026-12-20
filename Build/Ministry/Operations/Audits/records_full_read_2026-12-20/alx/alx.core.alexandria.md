@@ -58,3 +58,9 @@ Review: alx_full_read_review_round1_part16_2026-12-20.md. No body text in the re
 - Loci added: clement-paidagogos III.11 (lines 26362-26373); new entry origen-contra-celsum I.27 (anf04 lines 37153-37158); Palladius IV entry now names line 211 and the never-learned-to-read words.
 - Readability of new wording: thin_topics[1] FK 7.7 / FRE 73.1; thin_topics[4] FK 4.5 / FRE 86.6; thin_topics[5] FK 5.8 / FRE 82.2; cautions 1-2 FK 4.7 / FRE 83.6.
 - Left for the lead: whether corpus-mapped files without source records count as "our books" (findings 3, 4); caution 4 versus Palladius and Socrates (finding 9).
+
+## Round 2 and round 3 recheck fixes
+
+Applied by the build thread, 2026-12-20.
+
+- Round 2 part 16, blocking: `thin_topics[1].note` gave "as Palladius tells the words of blind Didymus, who never learned to read" as its example. Jerome, De Viris 109 (npnf203 lines 41452-41462) and Socrates IV.25 (npnf202 lines 13806-13836) say Didymus wrote many works. The example clause was deleted; the sentence now ends "But their own words come only as others tell them."

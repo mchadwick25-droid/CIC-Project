@@ -16,7 +16,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.athanasius-contra-arianos
-  locus: "I-III (Eusebius and Arius have dared to say it, and their partisans talk of it in the market-place, I.37; Arian formula, a creature but not as one of the creatures, II.19; God makes and creates first and alone one only, that through him as a medium all things might be brought to be, II.24; man had not been deified if joined to a creature, or unless the Son were very God, II.70; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 43563-43566, 46730-46733, 47151-47156, 49729-49731)"
+  locus: "I-III (Eusebius and Arius have dared to say it, and their partisans talk of it in the market-place, I.37; Arian formula, a creature but not as one of the creatures, II.19; the Arians say God makes and creates first and alone one only, that through him as a medium all things might be brought to be, II.24; man had not been deified if joined to a creature, or unless the Son were very God, II.70; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 43563-43566, 46730-46733, 47151-47156, 49729-49731)"
   license: public-domain
 - source_id: alx.source.athanasius-de-incarnatione
   locus: 1-10

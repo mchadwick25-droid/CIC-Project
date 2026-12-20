@@ -285,3 +285,28 @@ stays open.
   index regenerated.
 
 Disposition: Cleared review. The draft PR waits on Mark.
+
+## Full read of the remaining records — 2026-12-20
+
+Mark's word on the stretch-revision report was "Fix". This pass read every
+voiced alx record the first fifteen did not cover, 149 in all, sentence by
+sentence against the vendored texts, and fixed what was faulty. 141 changed;
+8 were read and left as they stood. With the six of the stretch revision,
+all 155 voiced alx records have been read. Source records were not in scope.
+
+- What was fixed: false limits the texts contradict, sentences that ran
+  against the teacher they voice, rankings and universals, and editors' words
+  voiced as the ancient author's. Open Gaps OG-63 lists the main ones.
+- Dates that rest only on an editor's dating were left as they stood; whether
+  the voice may say them is Mark's to rule (OG-63).
+- Notes per record: `Build/Ministry/Operations/Audits/records_full_read_2026-12-20/alx/`.
+- Bodies of the changed records: emptied (119), and kept word for word in
+  `Build/Ministry/Operations/Audits/Live_Commentary_Relocated_Notes_2026-12-20_alx_full_read.md`.
+- Reviews: Opus, three rounds (the cap); round 3 passed with nothing blocking.
+  Files in `Build/Ministry/Operations/Audits/alx_full_read_*_2026-12-20.md`.
+- Waiver `m1:readability/alx` tightened 4 to 2. Embedded-quotation baseline
+  for alx 7 to 6.
+- Package rebuilt and repinned; site page data recompiled; the Library index
+  regenerated.
+
+Disposition: Cleared review. The draft PR waits on Mark.

@@ -60,3 +60,9 @@ Same matter from another reviewer (the "non-literate" framing), applied in part.
 - sources added: alx.source.clement-paidagogos III.11 (lines 26367-26371); alx.source.athanasius-vita-antonii 1-2 (lines 31214-31248).
 - Left as it is: not_for[0] "asserting that it shaped the non-literate rural majority". It guards a claim about a majority. One case (Antony) and Clement's teaching do not show a majority, so the guard is still true. The name's "literate-attested ecology" is a name field and is left for the project lead.
 - Readability: description FK 5.2, FRE 78.1; means FK 9.5, FRE 73.1.
+
+## Round 2 and round 3 recheck fixes
+
+Applied by the build thread, 2026-12-20.
+
+- Round 2 part 8, non-blocking: the Life of Antony locus widened to "1-3, 72", npnf204 lines 31214-31266 and 32983, which carry "gave those things also to the poor" and "had not learned letters".

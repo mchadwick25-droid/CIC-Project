@@ -65,3 +65,9 @@ Each changed record was read whole. Apart from finding 1 (son-of-god information
 - Section checks in npnf204: I.37 opens at line 43542; II.19 at 46728; II.24 runs from line 47084 through 47156; De Synodis 15-16 at lines 56997 and 57091.
 - The phrases listed in finding 1 across npnf201, npnf202, npnf203, npnf204, npnf214, anf02, anf04 and anf09; also "first and alone", "one of the creatures", "first-born of all creation" in npnf204.
 - A structure check of every `sources` entry in the thirteen records for keys and repeated `source_id`.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix (commit 59a98735), with one choice noted: in `alx.term.theosis` the reviewer offered two fixes and the second was taken (the `not_for` guard now reads "by nature or in their own right"). Parts 6 and 16 held one blocking finding each, so the round 2 fixes across all parts went to one round 3 recheck, the last the three-round cap allows: `alx_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

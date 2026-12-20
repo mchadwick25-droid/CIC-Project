@@ -67,3 +67,9 @@ Each changed record was read whole after the fixes. ecology-wide-primacy: `held_
 - Passages opened: anf02 lines 19412-19423, 26360-26374, 27350-27357; anf04 36362-36376; npnf201 32966-33006, 41286-41290, 41342-41350, 41374-41382; npnf204 31276-31287; Palladius lines 209-212, 353-357. Line numbers confirmed by grep.
 - `records/alx/source/` for the cited source records and for any vendored Didymus text (none).
 - YAML parse of all seven front matters.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix (commit 59a98735), with one choice noted: in `alx.term.theosis` the reviewer offered two fixes and the second was taken (the `not_for` guard now reads "by nature or in their own right"). Parts 6 and 16 held one blocking finding each, so the round 2 fixes across all parts went to one round 3 recheck, the last the three-round cap allows: `alx_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

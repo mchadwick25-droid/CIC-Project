@@ -40,3 +40,9 @@ Review: alx_full_read_review_round1_part4_2026-12-20.md.
 - Finding 4, `senses.informational`. Old: "Clement repeats the Shepherd's word that the seal was given by going down into the water and coming up again, alive." New: "Clement repeats the Shepherd's word about those who had died before Christ came. The apostles gave them the seal in the water, and they went down dead and came up alive." Applied in other words: the reviewer's form still read as a plain account of the rite; the passage is about the dead preached to. Passage: same file, Stromateis II.9, lines 32900-32911: "recognises certain righteous ... before the appearance of Christ"; "preached to those that had fallen asleep before"; "they gave them the seal of preaching. They descended, therefore, with them into the water, and again ascended ... those, who had fallen asleep before, descended dead, but ascended alive". The II.9 locus was rewritten to say this, lines 32900-32911.
 - Ruling on `use_note.years` 180-215 with Origen cited: left for the project lead.
 - Readability: informational FK 5.5, FRE 82.0; translational FK 5.6, FRE 74.6.
+
+## Round 2 and round 3 recheck fixes
+
+Applied by the build thread, 2026-12-20.
+
+- Round 2 part 4, non-blocking: an unclear "He says it" now reads "Clement says baptism sheds light around the mind and frees the eye of the spirit to see God."

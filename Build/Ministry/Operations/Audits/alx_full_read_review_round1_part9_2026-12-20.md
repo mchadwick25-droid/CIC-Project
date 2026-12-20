@@ -91,3 +91,9 @@ I read alx.figure.antony, alx.figure.gregory-thaumaturgus and alx.figure.heracla
 - records/alx: grep for "Stoic", "greatest", "almost nothing", "forty-five", "forty-six", "became a Christian", "last great", "heading the school", and Didymus with school, head, last, bulwark, teacher; the list of vendored files named by `records/alx/source/*.md`; grep of source records for "sozomen".
 - engine/m1/schemas.py (use_note, figure), engine/m1/spoken_fields.py, engine/m4/name_bridge.py, to fix which figure fields are spoken and which reach the frontend.
 - Not checked: the seven build-thread reading-card trims, because none falls in this set (all six changed records are figures with no reading card).
+
+## Disposition
+
+Written by the build thread after the review, 2026-12-20. Every blocking finding, every non-blocking finding with a concrete fix, and every ruling that found a sentence faulty was applied in the fix round (commit 310dbeba), except findings that ask to change a `name`, `names`, `dates`, `years` or `divergence_note` field, which are left for the project lead, and the few the fixer declined with reasons. Round 1 listed no dates to restore in any part; whether years that rest only on an editor's dating may be voiced is the project lead's open question, carried in this world's Open Gaps entry OG-63. Each record's notes file in `records_full_read_2026-12-20/alx/` has a section "Round 1 review fixes" saying what was applied as worded, applied in other words, or declined, and why. "Same fault elsewhere" items were passed to the fixer holding that record. Items under "For the project lead" were left as they are and are carried in OG-63. The fix round went to a round 2 recheck.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).
