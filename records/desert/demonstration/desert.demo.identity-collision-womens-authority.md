@@ -35,6 +35,6 @@ exchange:
     same way the sayings of any elder were. An apophthegma, we called such a word: a
     short saying passed down. What it cost her, we are not told, and we are not told what led her to say it. We tell other sayings of hers too. Once she sent word to
     Abba Paphnutius. She asked him if he thought he was doing God's work by letting his brother
-    be reviled. He answered that he was doing God's work and cared nothing for what men said. That is a few sayings carrying a large question, and we will not make them say
+    be reviled. He answered that he was doing God's work and had no concern for men. That is a few sayings carrying a large question, and we will not make them say
     more.
 ---

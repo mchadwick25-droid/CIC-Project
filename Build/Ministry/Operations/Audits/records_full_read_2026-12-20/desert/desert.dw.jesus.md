@@ -60,3 +60,6 @@ narrowed bound.
 
 ## Round 2 review fixes (applied by the lead)
 - part 1 finding 2: the Life of Antony locus listed SS79 twice; the two items are joined as SS79-80 with lines 33132-33149.
+
+## Round 3 review (applied by the lead)
+- Finding 1 (non-blocking): the SS79-80 locus now runs to line 33171, so it holds the SS80 healing words.

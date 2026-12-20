@@ -69,3 +69,6 @@ Review: desert_full_read_review_round1_part7_2026-12-20.md (findings 2, 12, 13).
 
 ## Round 2 review fixes (applied by the lead)
 - part 7 findings 1-3: Ethiopic locus now lines 200-204; Institutes IV.1 lines now 18530-18531; description adds "Here the Abbot gave the elder his charge. So the bond sat inside the Rule's order."
+
+## Round 3 review (applied by the lead)
+- Finding 3 (non-blocking), not applied: it asked to narrow the guard `use_note.not_for[1]` to "a conferred office outside the Rule". Narrowing a guard changes its scope, and no review round is left to check it. The guard stands as it did; the point is logged for the project lead in the desert Open Gaps entry for this read.

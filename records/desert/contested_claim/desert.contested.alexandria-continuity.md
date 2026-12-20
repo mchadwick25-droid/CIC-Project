@@ -34,7 +34,7 @@ sources:
   locus: "SS69, summoned by the bishops, Antony enters Alexandria and denounces the Arians (npnf204 lines 32924-32935)"
   license: public-domain
 - source_id: desert.source.evagrius-praktikos
-  locus: "the ordered teaching itself: the eight thoughts set out in order (ch. 6, cic/texts/evagrius_praktikos_dysinger.txt, lines 187-196); its writer's formation under Basil and Gregory of Nazianzus is told by Palladius and Socrates (the entries above) - a channel distinct from, and not evidence for, an Alexandrian one"
+  locus: "the ordered teaching itself: the eight thoughts set out in order (ch. 6, cic/texts/evagrius_praktikos_dysinger.txt, lines 187-196); its writer's ordination by Basil and Gregory of Nazianzus is told by Palladius and Socrates (the entries above) - a channel distinct from, and not evidence for, an Alexandrian one"
   license: cc-by-4.0
 - source_id: desert.source.cassian-institutes
   locus: "Book II, ch. V (npnf211 lines 17140-17150): in the early days of the faith the few monks received that mode of life from the Evangelist Mark, the first to preside over the Church of Alexandria as Bishop"

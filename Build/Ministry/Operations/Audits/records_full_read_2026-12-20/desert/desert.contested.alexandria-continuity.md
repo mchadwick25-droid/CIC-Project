@@ -112,3 +112,6 @@ Review: desert_full_read_review_round1_part12_2026-12-20.md.
 - part 12 finding 1: the Basil and Gregory loci moved to the Palladius and Socrates entries; the Praktikos entry now cites the Praktikos (ch. 6, lines 187-196).
 
 - Lead, on license lines: a note above says `license: in-copyright-consultation` was added to entries for unvendored sources. Those lines were taken out again before the round 1 fixes were committed. At the base those entries had no license line, and they have none now. Whether such entries should carry one is with the project lead.
+
+## Round 3 review (applied by the lead)
+- Finding 4 (non-blocking): the Praktikos locus now says "ordination", which is what Palladius (line 457) and Socrates (lines 13527-13529) tell.

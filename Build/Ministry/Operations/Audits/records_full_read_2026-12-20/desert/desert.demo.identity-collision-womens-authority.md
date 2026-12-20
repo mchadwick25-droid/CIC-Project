@@ -72,3 +72,6 @@ Review: desert_full_read_review_round1_part11_2026-12-20.md.
 
 ## Round 2 review fixes (applied by the lead)
 - part 11 finding 1: exchange[1].text adds Paphnutius's answer (Budge vol. 2, line 620); the locus names it too.
+
+## Round 3 review (applied by the lead)
+- Finding 2 (non-blocking): the answer now reads "had no concern for men" (Budge vol. 2, line 620: "I have no concern whatsoever about man").
