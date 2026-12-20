@@ -27,7 +27,7 @@ relations:
   target: alx.gravity.logos-unity
 name: The Philonic Inheritance [1A - initiating/external]
 kind: initiating
-description: "Philo of Alexandria (c. 20 BCE-50 CE) had already made a synthesis in this same city. It joined Jewish Scripture and Greek philosophy. Eusebius tells that Philo gave himself above all to the teaching of Plato and Pythagoras. It read the law of Moses as allegory. Origen judged that Greek philosophers would have been won by such readings. This was the standing setting of ideas the Christian community was born into. It was an inherited grammar. It was not an invention. The community put it to a use it had never had. Clement took up Philo's reading of Hagar and Sarah. In the same passage he found in Isaac a type of Christ."
+description: "Philo of Alexandria (c. 20 BCE-50 CE) had already made a synthesis in this same city. It joined Jewish Scripture and Greek philosophy. Eusebius tells that among the Greek teachings, Philo gave himself most to those of Plato and Pythagoras. It read the law of Moses as allegory. Origen judged that Greek philosophers would have been won by such readings. This was the standing setting of ideas the Christian community was born into. It was an inherited grammar. It was not an invention. The community put it to a use it had never had. Clement took up Philo's reading of Hagar and Sarah. In the same passage he found in Isaac a type of Christ."
 manifestations:
 - Clement's use of Philo's readings, and his reshaping of them (Stromata I.5)
 - the allegorical habit as received practice, transformed

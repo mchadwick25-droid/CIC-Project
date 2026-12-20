@@ -15,23 +15,14 @@ confidence:
   formation_confidence: Widely Accepted
   divergence_note: null
 sources:
-- source_id: alx.source.clement-paidagogos
-  locus: I
-  license: public-domain
 - source_id: alx.source.athanasius-de-incarnatione
-  locus: 3-6
-  license: public-domain
-- source_id: alx.source.athanasius-de-incarnatione
-  locus: "5, 7, 9 and 20 (men turned to the things of corruption and caused their own corruption in death; were it a mere misdemeanour and not a consequent corruption, repentance were well enough; the Word satisfied the debt by his death; the debt owing from all had to be paid; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 16252-16258, 16376-16380, 16467-16469, 17012-17013)"
+  locus: "3-6; 5, 7, 9 and 20 (men turned to the things of corruption and caused their own corruption in death; were it a mere misdemeanour and not a consequent corruption, repentance were well enough; the Word satisfied the debt by his death; the debt owing from all had to be paid; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 16252-16258, 16376-16380, 16467-16469, 17012-17013)"
   license: public-domain
 - source_id: alx.source.clement-paidagogos
-  locus: "I.2 (the Word alone is judge because he alone is sinless; the Word is the only physician of human infirmities and the holy charmer of the sick soul; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 18744-18745, 18788-18790)"
+  locus: "I; I.2 (the Word alone is judge because he alone is sinless; the Word is the only physician of human infirmities and the holy charmer of the sick soul; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 18744-18745, 18788-18790; I.13 (everything contrary to right reason is sin; obedience to reason, the Word, is faith; same file, lines 21135-21148)"
   license: public-domain
 - source_id: alx.source.athanasius-contra-gentes
   locus: "3-5 (men, making light of better things, began to seek things nearer to themselves; sin of the soul has no cause but the rejection of better things; like a charioteer who passes wide of the goal, the soul turning from the way toward God sins; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 12858-12969)"
-  license: public-domain
-- source_id: alx.source.clement-paidagogos
-  locus: "I.13 (everything contrary to right reason is sin; obedience to reason, the Word, is faith; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 21135-21148)"
   license: public-domain
 retrieval:
   tier: 1

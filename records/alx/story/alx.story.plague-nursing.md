@@ -16,7 +16,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.eusebius-historia-ecclesiastica
-  locus: 'VII.22 (npnf201 lines 41084-41127, reaching the bodies of the saints taken up in open hands at lines 41111-41112
+  locus: 'VII.22 (npnf201 lines 41084-41127, reaching the bodies of the saints taken up in open hands at lines 41112-41113
     (§9) and the pagan contrast, ''deserted those who began to be sick, and fled from their dearest
     friends,'' at lines ~41120-41122 (§10)); VII.22.7-8 for serving the sick in Christ and a death that seemed to lack nothing of martyrdom (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 41084-41110)'
   license: public-domain

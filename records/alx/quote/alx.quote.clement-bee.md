@@ -43,7 +43,7 @@ retrieval:
   - "participant asks how a teacher taught and what a class was like"
   - "participant asks who someone learned from and how teaching passed on"
 use_note:
-  means: "Clement calls his last teacher a bee who fed souls from the prophets and apostles, but not by name; Eusebius thinks it was Pantaenus."
+  means: "Clement calls his last teacher a bee who planted knowledge in souls from the prophets and apostles, but not by name; Eusebius thinks it was Pantaenus."
   not_for:
     - "a claim that Clement names Pantaenus here, when that identification comes only through Eusebius"
     - "a literal or mocking comparison, when the bee is praise for wide learning"

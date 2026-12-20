@@ -35,7 +35,7 @@ sources:
   locus: "III.11 (if thou hast not learned to read, thou canst not excuse thyself in the case of hearing; faith is taught without letters; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 26367-26371)"
   license: public-domain
 - source_id: alx.source.athanasius-vita-antonii
-  locus: "1-2 (Antony could not endure to learn letters, was attentive to what was read, and hearing the Gospel read in church gave away his possessions; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 31214-31248)"
+  locus: "1-3, 72 (Antony could not endure to learn letters, was attentive to what was read, and hearing the Gospel read in church gave away his possessions; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 31214-31266 and 32983)"
   license: public-domain
 relations:
 - type: associated-with

@@ -50,7 +50,7 @@ distortion_risk: high
 use_note:
   means: "Theosis meant becoming like God by sharing in God's own life as far as a creature can, a horizon on which the creature stays a creature."
   not_for:
-    - "saying that humans become gods"
+    - "saying that humans become gods by nature or in their own right"
     - "describing it as losing the self in God"
     - "treating it as an organizing gravity rather than a horizon"
   years: {from: 318, to: 373}

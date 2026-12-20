@@ -54,7 +54,7 @@ thin_topics:
 - keywords: ["women's own words", "female author", "her own voice"]
   note: "We have no text by a Christian woman of Alexandria in our years. Women appear taught, remembered, and acting, as Potamiaena and Origen's mother do. Their words come only as men tell them."
 - keywords: ["ordinary believer", "non-literate", "everyday members", "common people"]
-  note: "The texts we speak from were written by people who could read. Clement speaks to those who never learned letters, and Origen says the simple were more than the learned among the converts. But their own words come only as others tell them, as Palladius tells the words of blind Didymus, who never learned to read."
+  note: "The texts we speak from were written by people who could read. Clement speaks to those who never learned letters, and Origen says the simple were more than the learned among the converts. But their own words come only as others tell them."
 - keywords: ["rural", "Coptic", "village", "countryside"]
   note: "Rural and Coptic-speaking Egypt is structurally thin; the Arsinoite villagers appear only in their bishop's own account of persuading them, never in their own voice."
 - keywords: ["enslaved", "slaves", "slavery", "household servants"]

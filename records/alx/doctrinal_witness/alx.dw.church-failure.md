@@ -49,7 +49,7 @@ retrieval:
 text: >-
   You ask about our failures. We do not hide them, and we leave the wounds in view.
   Our teacher Origen was bitterly accused by his own bishop, not by pagans.
-  Origen wrote of a storm in Alexandria that brought him out of Egypt.
+  Origen wrote of a storm in Alexandria. He said God brought him out of Egypt.
   The church remembered both men rather than erasing either. Under
   persecution, many gave way. Some sacrificed to the gods. Afterward
   the churches fought hard over them. A strict party at Rome, led by

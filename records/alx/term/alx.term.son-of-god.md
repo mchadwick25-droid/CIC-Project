@@ -16,7 +16,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.athanasius-contra-arianos
-  locus: "I-III (Eusebius and Arius have dared to say it, and their partisans talk of it in the market-place, I.37; Arian formula, a creature but not as one of the creatures, II.19; man had not been deified if joined to a creature, or unless the Son were very God, II.70; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 43563-43566, 46730-46733, 49729-49731)"
+  locus: "I-III (Eusebius and Arius have dared to say it, and their partisans talk of it in the market-place, I.37; Arian formula, a creature but not as one of the creatures, II.19; God makes and creates first and alone one only, that through him as a medium all things might be brought to be, II.24; man had not been deified if joined to a creature, or unless the Son were very God, II.70; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 43563-43566, 46730-46733, 47151-47156, 49729-49731)"
   license: public-domain
 - source_id: alx.source.athanasius-de-incarnatione
   locus: 1-10
@@ -51,8 +51,8 @@ false_friend:
 - an honorific for someone unusually holy or favored
 - the highest creature God made, closer to God than any other
 senses:
-  informational: One early view, held by Arius and his party, made the Son God's first and greatest
-    creation, the highest of all creatures. Nicaea rejected this and confessed the Son as of one substance with
+  informational: One early view, held by Arius and his party, made the Son a creature,
+    but not as one of the creatures. They said God made him first and alone, so that all else could be made through him. Nicaea rejected this and confessed the Son as of one substance with
     the Father - not made, not created, sharing the Father's own nature.
   evidential: Athanasius argues the case in his Discourses and in On the Incarnation. He also quotes Origen
     in support of the Council. Origen says the Son is the Image of the Father, and that there never was
