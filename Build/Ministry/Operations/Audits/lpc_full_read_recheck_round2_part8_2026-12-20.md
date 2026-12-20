@@ -67,3 +67,10 @@ I read all eight changed records whole after the fixes. Each one agrees with its
 - cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml: lines 27815-27838 (Pontius, Life 5); 32340-32376 (Ep. XXXIX); 36005-36013 and 36070-36090 (Ep. LIX); 37992-38016 (Ep. LXIX); 38294-38297 and 38347-38353 (Ep. LXXI); 42283-42292 (De Unitate 5).
 - cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt: line 14357-14360, and a search for "numid".
 - Not rechecked: sentences this round did not touch, beyond reading each changed record whole.
+
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix or in closer words (commit e6c9df51); each record's notes file has a section "Round 2 recheck fixes". Parts 2 and 9 held one blocking finding each, so the round 2 fixes across all nine parts went to one round 3 recheck, the last the three-round cap allows: `lpc_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

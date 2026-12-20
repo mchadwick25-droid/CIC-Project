@@ -115,3 +115,10 @@ I read five, chosen for limits, dates and causal claims. I read each sentence of
 - cic/texts/npnf105_augustine-anti-pelagian-writings.xml: lines 13920-13936. cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml: lines 9396-9398. cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml: lines 11296-11308. cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml: lines 22280-22310.
 - records/lpc: a search for "Numidian" and for "256".
 - Not checked: the Latin of Augustine's sermons (Migne PL 38) for apart-in-heart and pardon-through-a-wicked-clergyman. The changes there rest on the English and touch no Latin claim. I did not reread the Gebhardt Acta lines beyond the record's own citation.
+
+
+## Disposition
+
+Written by the build thread after the review, 2026-12-20. Every blocking finding, every non-blocking finding with a concrete fix, and every ruling that found a sentence faulty was applied in the fix round (commit 6e31db8d), except findings that ask to change a `name`, `names`, `dates`, `years` or `divergence_note` field, which are left for the project lead. Each year or span under "Dates to restore" was put back as it stood before the pass; whether such dates may be voiced is the project lead's open question and is carried in the world's Open Gaps entry OG-181. Each record's notes file in `records_full_read_2026-12-20/lpc/` has a section "Round 1 review fixes" saying what was applied as worded, applied in other words, or declined, and why. Items under "For the project lead" were left as they are and are carried in OG-181. The fix round went to a round 2 recheck.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

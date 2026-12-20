@@ -161,3 +161,10 @@ The unchanged list for this part (/home/claude/work/p2/assign/lpc_R5_unchanged.t
 - records/lpc: grep for "plead"; records/lpc/source for npnf203 or Jerome's Lives (none); lpc.figure.pontius names and bridge_line.
 - engine/m1/spoken_fields.py: roles of term fields.
 - Front-matter checks by a local script (status, body, means sentence count, not_for count, record-talk words).
+
+
+## Disposition
+
+Written by the build thread after the review, 2026-12-20. Every blocking finding, every non-blocking finding with a concrete fix, and every ruling that found a sentence faulty was applied in the fix round (commit 6e31db8d), except findings that ask to change a `name`, `names`, `dates`, `years` or `divergence_note` field, which are left for the project lead. Each year or span under "Dates to restore" was put back as it stood before the pass; whether such dates may be voiced is the project lead's open question and is carried in the world's Open Gaps entry OG-181. Each record's notes file in `records_full_read_2026-12-20/lpc/` has a section "Round 1 review fixes" saying what was applied as worded, applied in other words, or declined, and why. Items under "For the project lead" were left as they are and are carried in OG-181. The fix round went to a round 2 recheck.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

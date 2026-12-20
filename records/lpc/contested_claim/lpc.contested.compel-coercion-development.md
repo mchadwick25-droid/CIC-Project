@@ -47,8 +47,7 @@ sources:
   locus: Book II, Chapter 17, §38, Petilian's charge of persecution under the name of peace and unity,
     as Augustine quotes it (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, line 16106);
     the 1887 English edition's Preface to the anti-Donatist writings, on his principles of coercion finding
-    their natural development in the intolerance of the Papacy and the horrors of the Inquisition (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
-    line 10741)
+    their natural development in the intolerance of the Papacy and the horrors of the Inquisition (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, line 10741; the volume's editor calls it the translator's historical preface, line 557, and it is signed by the translator, lines 10750-10752)
   license: public-domain
 - source_id: lpc.source.lancel-actes-de-la-conference-de-carthage-411
   locus: the Gesta of the 411 Conference, read against the Migne printing -- the Donatist mandate's heading,

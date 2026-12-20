@@ -67,3 +67,10 @@ Minimal fix: add a comma after "(Fussala, forty miles from Hippo, and the search
 - Whole reads after the fixes: lpc.limit.the-lapsed-own-account, lpc.limit.womens-own-voice, the positions, tensions, text and not_for of lpc.witness.blamed-for-the-worlds-troubles, the statement of lpc.limit.the-outsiders-own-view, and the means and status of the changed honest_limit records.
 - Consistency greps over records/lpc for "strangeness", "absence", "outsider", "strangest", "every account" and "bishop's account". No other record still claims an outsider's own words are missing, or that every account of the lapsed is a bishop's.
 - cic/texts listing, grepped for "Perpetua", to see whether a vendored text could date the account. Several vendored files name her, but none has an lpc source record, so dating is left with the project lead.
+
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix or in closer words (commit e6c9df51); each record's notes file has a section "Round 2 recheck fixes". Parts 2 and 9 held one blocking finding each, so the round 2 fixes across all nine parts went to one round 3 recheck, the last the three-round cap allows: `lpc_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

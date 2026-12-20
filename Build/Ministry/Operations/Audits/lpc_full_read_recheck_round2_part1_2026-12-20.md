@@ -73,3 +73,10 @@ Fix: "The controversy over it ran through the 410s and 420s. Possidius says Augu
 - Full HEAD text of all eight changed records; the "Round 1 review fixes" section of all nine notes files.
 - Source lines read: anf05 lines 27700-27712 (Pontius 2), 30221-30228 (Epistle XIV 3), 33681-33687 (Epistle LI 13); Possidius lines 1805-1822 (ch. IV), 2054-2068 (ch. VII), 2130-2145 (ch. VIII), 2990-3010 (ch. XVIII); Optatus lines 137-140 (I.9); npnf104 lines 5569-5572 (Reply to Faustus XIII.4); npnf102 lines 37343-37349 (City of God XVIII.52).
 - grep for "large multitude" and "gaining strength" in the Possidius file.
+
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix or in closer words (commit e6c9df51); each record's notes file has a section "Round 2 recheck fixes". Parts 2 and 9 held one blocking finding each, so the round 2 fixes across all nine parts went to one round 3 recheck, the last the three-round cap allows: `lpc_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

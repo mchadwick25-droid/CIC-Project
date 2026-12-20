@@ -66,3 +66,10 @@ Minimal fix: add to the On Baptism locus "ch. 6 sec. 9, the charge against those
 - Passages opened: anf05 lines 29705-29835 (Epistle IX), 47024-47058 (On the Mortality 15-16); npnf104 lines 11350-11380 (On Baptism II ch. 6); Optatus lines 148-192 (Book I chs. X-XV), line 99, lines 1055-1062 (Book II); Possidius lines 1808-1818 as cited by round 1.
 - Part 5 review finding 1 read in full for the extra item.
 - Not checked again: sentences that round 1 found sound and this round did not touch.
+
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix or in closer words (commit e6c9df51); each record's notes file has a section "Round 2 recheck fixes". Parts 2 and 9 held one blocking finding each, so the round 2 fixes across all nine parts went to one round 3 recheck, the last the three-round cap allows: `lpc_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

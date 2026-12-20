@@ -85,3 +85,10 @@ The unchanged list for this part (/home/claude/work/p2/assign/lpc_R4_unchanged.t
 - cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml: City of God XVIII.52 (lines 37382-37386).
 - cic/texts/npnf105_augustine-anti-pelagian-writings.xml: lines 6929-6932, 6992, 7677, 9740, 9963, 9979, 9996, 10078, 10082, 20975.
 - records/lpc/source: confirmed source records exist for On Baptism, Correction of the Donatists, Confessions, creedal works, Catechising, Enchiridion, and Cyprian's minor treatises.
+
+
+## Disposition
+
+Written by the build thread after the review, 2026-12-20. Every blocking finding, every non-blocking finding with a concrete fix, and every ruling that found a sentence faulty was applied in the fix round (commit 6e31db8d), except findings that ask to change a `name`, `names`, `dates`, `years` or `divergence_note` field, which are left for the project lead. Each year or span under "Dates to restore" was put back as it stood before the pass; whether such dates may be voiced is the project lead's open question and is carried in the world's Open Gaps entry OG-181. Each record's notes file in `records_full_read_2026-12-20/lpc/` has a section "Round 1 review fixes" saying what was applied as worded, applied in other words, or declined, and why. Items under "For the project lead" were left as they are and are carried in OG-181. The fix round went to a round 2 recheck.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

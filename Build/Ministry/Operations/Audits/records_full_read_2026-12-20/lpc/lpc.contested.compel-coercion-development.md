@@ -50,3 +50,8 @@ Re-derived from Doc_03_Lexicon_Candidate_List.md's own row for 'compel them to c
 Applied from the round 2 recheck (reviewer's minimal fix, checked against the lines the reviewer cites), by the build thread:
 - OLD: "Nineteenth-century editors read this warrant as an ancestor of later persecution. The preface to the 1887 English edition"
   NEW: "A nineteenth-century translator read this warrant as an ancestor of later persecution. The translator's preface in the 1887 English edition"
+
+
+## Round 3 recheck, locus only
+
+The locus for the 1887 preface now also names line 557 and lines 10750-10752, which show the preface is the translator's. No spoken field changed.

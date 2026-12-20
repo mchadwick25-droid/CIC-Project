@@ -183,3 +183,10 @@ There are three unchanged records, so I read all three sentence by sentence: lpc
 - cic/texts listing for Pelagius, Optatus, Tyconius, Donatist and Gesta files. records/lpc/source for which vendored files have source records in this world.
 - All cic/texts files for "hundred and fifty", "hundred and forty" and "century and a half": no primary text gives the span between the two bishops.
 - Not checked: the 1,798 count in the grace record; Morin 1917 and PL 38, which have no source record here; the full 411 acts beyond the lines cited.
+
+
+## Disposition
+
+Written by the build thread after the review, 2026-12-20. Every blocking finding, every non-blocking finding with a concrete fix, and every ruling that found a sentence faulty was applied in the fix round (commit 6e31db8d), except findings that ask to change a `name`, `names`, `dates`, `years` or `divergence_note` field, which are left for the project lead. Each year or span under "Dates to restore" was put back as it stood before the pass; whether such dates may be voiced is the project lead's open question and is carried in the world's Open Gaps entry OG-181. Each record's notes file in `records_full_read_2026-12-20/lpc/` has a section "Round 1 review fixes" saying what was applied as worded, applied in other words, or declined, and why. Items under "For the project lead" were left as they are and are carried in OG-181. The fix round went to a round 2 recheck.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

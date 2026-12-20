@@ -55,3 +55,10 @@ Dates: the restored spans agree with each other. "A century and a half" (heresy)
 - cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml lines 19660-19666 and the chapter headings above line 19664.
 - cic/texts/npnf105_augustine-anti-pelagian-writings.xml line 9996.
 - records/lpc/source: confirmed lpc.source.augustine-correction-of-the-donatists exists.
+
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix or in closer words (commit e6c9df51); each record's notes file has a section "Round 2 recheck fixes". Parts 2 and 9 held one blocking finding each, so the round 2 fixes across all nine parts went to one round 3 recheck, the last the three-round cap allows: `lpc_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

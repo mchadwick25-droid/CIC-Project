@@ -71,3 +71,10 @@ A script compared `text`, `speaker_or_author` and `license` in all 52 records at
 - Passages opened: anf05 lines 43724-43733, 44356-44365, 33600-33707 (section breaks), 33696-33707; npnf104 lines 11860-11917 (chapter breaks 17, 18, 19); npnf108 lines 26690-26751 (Psalm 133 sections); Weiskotten lines 4880-4887, 4919-4926.
 - Existence of records/lpc/source/ files for lpc.source.augustine-on-baptism-against-the-donatists, lpc.source.augustine-expositions-on-the-psalms, lpc.source.cyprian-epistles, lpc.source.cyprian-de-lapsis.
 - Not rechecked: passages round 1 already confirmed for sentences this round did not touch; the readability scores the fixer reports.
+
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix or in closer words (commit e6c9df51); each record's notes file has a section "Round 2 recheck fixes". Parts 2 and 9 held one blocking finding each, so the round 2 fixes across all nine parts went to one round 3 recheck, the last the three-round cap allows: `lpc_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

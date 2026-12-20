@@ -118,3 +118,10 @@ The unchanged list for this part (`lpc_R1_unchanged.txt`) is empty. No unchanged
 - "Decius" and "Decian" in `anf05` and `npnf102`. "256" and "258" in the lpc records and in `npnf104`. "proconsul" and "magistrate" across the Cyprian section of `anf05` (lines 27500-57000), to test the held limit that Cyprian never asked the magistrate for anything; no request by Cyprian found, so holding it was sound.
 - "Apprehensus" in `augustine_sermones-341-396-et-appendix-lat_migne-pl39.txt`; "341-396", "pl39" and "355" in `records/lpc/source`.
 - Record-talk words in the spoken fields of all nine records. Existence of every `source_id` in `records/lpc/source`.
+
+
+## Disposition
+
+Written by the build thread after the review, 2026-12-20. Every blocking finding, every non-blocking finding with a concrete fix, and every ruling that found a sentence faulty was applied in the fix round (commit 6e31db8d), except findings that ask to change a `name`, `names`, `dates`, `years` or `divergence_note` field, which are left for the project lead. Each year or span under "Dates to restore" was put back as it stood before the pass; whether such dates may be voiced is the project lead's open question and is carried in the world's Open Gaps entry OG-181. Each record's notes file in `records_full_read_2026-12-20/lpc/` has a section "Round 1 review fixes" saying what was applied as worded, applied in other words, or declined, and why. Items under "For the project lead" were left as they are and are carried in OG-181. The fix round went to a round 2 recheck.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

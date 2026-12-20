@@ -134,3 +134,10 @@ The three I read sentence by sentence: lpc.figure.celerinus, lpc.figure.augustin
 - Searches: "Decius" in anf05, Hartel CSEL 3 pars 1-2 and npnf102; "Curubis" in anf05; "Pontius" across cic/texts (file list) and in the Jerome file; "Glorius" and "Januarius" in npnf101; record-talk words in every added diff line of the nine records; "own body text" in all eighteen records; spoken-field registry in engine/m1/spoken_fields.py.
 - Gate: `python -m engine.m10.cli records lpc` (PASS). Readability of three new gravity passages with `engine.m1.gates.grade_text` (FK 7.6 to 9.7, FRE 62.6 to 66.4).
 - Not checked: the four Augustine catechetical and sermon loci of the preaching record (their sentences did not change); the full Latin Augustine corpus for the "no confessor authority in Augustine's years" limit (the fixer's search of the English volumes stands, and the sentence is hedged "that we have read").
+
+
+## Disposition
+
+Written by the build thread after the review, 2026-12-20. Every blocking finding, every non-blocking finding with a concrete fix, and every ruling that found a sentence faulty was applied in the fix round (commit 6e31db8d), except findings that ask to change a `name`, `names`, `dates`, `years` or `divergence_note` field, which are left for the project lead. Each year or span under "Dates to restore" was put back as it stood before the pass; whether such dates may be voiced is the project lead's open question and is carried in the world's Open Gaps entry OG-181. Each record's notes file in `records_full_read_2026-12-20/lpc/` has a section "Round 1 review fixes" saying what was applied as worded, applied in other words, or declined, and why. Items under "For the project lead" were left as they are and are carried in OG-181. The fix round went to a round 2 recheck.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

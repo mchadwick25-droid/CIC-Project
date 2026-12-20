@@ -142,3 +142,10 @@ Read all three, since the set had three: lpc.limit.womens-own-voice, lpc.ambient
 - Consistency: grep of records/lpc for "largest Latin", "outside Rome", "largest single gathering", "bishop's account", "one real exception", "falls silent", "no pastor", "catacomb", "Punic". Read the related tensions and retrieval lines in lpc.witness.blamed-for-the-worlds-troubles and lpc.witness.constantine-did-not-corrupt. Read the pass diff of lpc.term.the-lapsed.
 - Front matter: parsed each changed record's YAML for status, means, not_for count and barred words in spoken fields. Checked each file's ending for an empty body.
 - Not checked: the Gesta acts in full (pl11), and the Bruns councils of Gratus and Genethlius beyond the fixer's line references. Both are outside what these records now voice.
+
+
+## Disposition
+
+Written by the build thread after the review, 2026-12-20. Every blocking finding, every non-blocking finding with a concrete fix, and every ruling that found a sentence faulty was applied in the fix round (commit 6e31db8d), except findings that ask to change a `name`, `names`, `dates`, `years` or `divergence_note` field, which are left for the project lead. Each year or span under "Dates to restore" was put back as it stood before the pass; whether such dates may be voiced is the project lead's open question and is carried in the world's Open Gaps entry OG-181. Each record's notes file in `records_full_read_2026-12-20/lpc/` has a section "Round 1 review fixes" saying what was applied as worded, applied in other words, or declined, and why. Items under "For the project lead" were left as they are and are carried in OG-181. The fix round went to a round 2 recheck.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

@@ -40,3 +40,8 @@ Derived from Doc_06 §2.1 and Lexicon-Chunks/lpclex002_the-lapsed.md. citation_s
 Applied from the round 2 recheck (reviewer's minimal fix, checked against the lines the reviewer cites), by the build thread:
 - OLD: "Our brethren rejoice when the less guilty come back. They murmur when the violent come back, or those stained by sacrifices who are still proud."
   NEW: "When men come back from the schism, our brethren rejoice at the less guilty. They murmur when the violent come back, or those stained by sacrifices who are proud as well."
+
+
+## Round 3 recheck, wording only
+
+"from the schism" became "from schism", the passage's own words (anf05 line 35065). No claim changed.

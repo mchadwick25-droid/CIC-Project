@@ -75,3 +75,10 @@ Each of the six changed records was read whole at HEAD. No sentence now contradi
 - cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml: Epistle XI whole (29954-30030) with section marks; Epistle XXXIX (32360-32378); Epistle LI 24 (33971-34017); Epistle LIV 15-16 (35040-35085); Epistle LXVII 5 (37552-37572); Pontius 5 (27815-27845); grep for each quoted span to fix its line.
 - Grep of records/lpc/term for the old faulty words ("plead", "murmur", "cannot stop", "for the episcopate is one", "nearby bishops").
 - records/lpc/source for lpc.source.cyprian-epistles (exists).
+
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix or in closer words (commit e6c9df51); each record's notes file has a section "Round 2 recheck fixes". Parts 2 and 9 held one blocking finding each, so the round 2 fixes across all nine parts went to one round 3 recheck, the last the three-round cap allows: `lpc_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

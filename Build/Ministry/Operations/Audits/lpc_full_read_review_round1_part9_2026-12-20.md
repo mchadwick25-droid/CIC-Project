@@ -107,3 +107,10 @@ Five read sentence by sentence against their sources: lpc.quote.the-trees-and-th
 - Limits searched across the 53 vendored files that lpc records cite: "Deo gratias" in all; "thanks be to God" in npnf101-108; "Deo laudes"; "brightness" in all lpc records; "Pentecost" in npnf108; "deci" (Decius, Decian) in Hartel's epistles, Hartel De Lapsis, Pontius and Acta (Hartel pars 3), Augustine's City of God (Latin and English) and Prosper; "Donat" and "rebapti" in Sermon 21 (npnf106 lines 12415-13022) and PL 38 Sermon 71; "certificat" in anf05; "libell" and "wicked certificate" in all lpc records.
 - Front matter checked by script on all 13 changed records: body length after the closing `---`, `use_note.status`, `not_for` count, diff lines touching `text`, `speaker_or_author`, `license` or confidence, and record-talk words in `modern_lens_note` and `modern_rendering`.
 - Not checked: Hartel's Latin for Epistle LI section 14 and De Lapsis 27 line by line (the English was read); the readability scores the fixer reports.
+
+
+## Disposition
+
+Written by the build thread after the review, 2026-12-20. Every blocking finding, every non-blocking finding with a concrete fix, and every ruling that found a sentence faulty was applied in the fix round (commit 6e31db8d), except findings that ask to change a `name`, `names`, `dates`, `years` or `divergence_note` field, which are left for the project lead. Each year or span under "Dates to restore" was put back as it stood before the pass; whether such dates may be voiced is the project lead's open question and is carried in the world's Open Gaps entry OG-181. Each record's notes file in `records_full_read_2026-12-20/lpc/` has a section "Round 1 review fixes" saying what was applied as worded, applied in other words, or declined, and why. Items under "For the project lead" were left as they are and are carried in OG-181. The fix round went to a round 2 recheck.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).
