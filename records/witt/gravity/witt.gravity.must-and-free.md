@@ -23,6 +23,10 @@ sources:
     preaching of ''Dr. Carlstadt, or Gabriel'' named; Karlstadt''s 1521-22 theses, per Steimle''s editorial
     account in the same volume (context only)'
   license: public-domain
+- source_id: witt.source.luther-letters-currie
+  locus: 'Currie 7147-7206: letter LXXI to the Wittenbergers, ''We cannot all be so learned as Carlstadt, therefore
+    we must give in to the weak''; ''You began without me'''
+  license: public-domain
 - source_id: witt.source.luther-large-catechism
   locus: 'LC 78-97, 4244-4299: the 1529 reversal, ''carnal liberty'' rebuked'
   license: public-domain
@@ -99,8 +103,9 @@ description: '''A Christian man is a perfectly free lord of all, subject to none
   It does not organize the world broadly, but this world cannot be reduced to justification by faith, the Word,
   and promise and sign without it.
 
-  In 1522 the reform''s own radicals brought it to the fore. Karlstadt and Gabriel pushed reform fast while the
-  founder was away. That pace is the occasion of the 1522 sermons on "must" and "free."
+  In 1522 the reform''s own radicals brought it to the fore. Karlstadt pushed reform fast while the founder was away.
+  That pace is the occasion of the 1522 sermons on "must" and "free." In them the founder warns that no one
+  may lean on the preaching of Carlstadt or Gabriel.
 
   The parishes'' state, as the founder reported it, then reversed its direction: by 1529 the danger is not haste
   but "carnal liberty."

@@ -68,10 +68,11 @@ senses:
     justify, but in order to curb the flesh.'' At the table the line is drawn by the neighbor: if it
     would harm you or you are sick, eat what you like, ''and if any one takes offence, let him be offended''
     -- but toward the weak, ''we must bear patiently with them and not use our liberty.'''
-  evidential: Attested at both catechisms, the confession's own defense of the practice, and the Apology,
-    read this pass.
-  personal: Fasting stays with us as a free bodily discipline to curb the flesh, its calendar of required
-    meats refused as a 'must,' and its actual use governed by the weak neighbor.
+  evidential: Both of our catechisms say this. So does our confession, where it defends the practice,
+    and so does the Apology.
+  personal: Fasting stays with us as a free bodily discipline to curb the flesh, so we do not grow secure
+    and careless. Its calendar of required meats is refused as a 'must,' and its actual use is governed
+    by the weak neighbor.
   translational: 'Do not assume we abolished fasting or made eating meat a badge: we mean fasting kept
     as a free bodily discipline, the calendar of required meats refused, and the freedom to eat governed
     by the weak neighbor.'

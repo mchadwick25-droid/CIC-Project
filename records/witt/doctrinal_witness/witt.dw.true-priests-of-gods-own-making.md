@@ -28,8 +28,7 @@ sources:
 - source_id: witt.term.martyr
   locus: >-
     'Two Christian Martyrs burnt at Brussels by the Sophists of Louvain' (hymn heading); 'two youths,
-    highly gifted' (stanza 1); 'a single hymn, a single register... the weakest evidentiary base of any
-    term we hold'
+    highly gifted' (stanza 1); 'the two youths,' our martyr-song, 'true priests of God's own making'
   license: public-domain
 - source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
   locus: >-
@@ -63,13 +62,13 @@ retrieval:
   - "participant wants the martyrs' own reported last words treated as verified reportage rather than a ballad's own commemorative voice"
   - "the participant asks about the event itself as told (retrieve witt.story.brussels-martyrs)"
 text: >-
-  The nearest outside account of our worship in our own years is Rome's reply to our confession, the Confutation. It mostly answers what we confessed. But it does say a little about our worship from outside. It complains that we held the church's rites in German, against the custom of the whole Roman church. It notes that even we did not say the whole Mass in German. And it claims that Germans who once heard the Mass in Latin showed more devotion than those who now hear it in German. Our own Apology quotes it and answers it.
+  The nearest outside account of our worship in our own years is Rome's reply to our confession, the Confutation. It mostly answers what we confessed. But it does say a little about our worship from outside. It complains that we held the church's rites in German, against the custom of the whole Roman church. It notes that even we did not say the whole Mass in German. And it claims that Germans who did not understand Latin were once more devout at Mass than those who now hear it in German. Our own Apology quotes it and answers it.
 
   We do not have a whole cult of martyrdom. So we cannot answer broadly whether wanting to die as a martyr,
   and calling it faithfulness, is a death wish in religious language. Our one martyr-song tells of one case.
-  Two young monks, John and Henry, were burned at Brussels after theologians from
+  On the first of July, 1523, as later editors date it, two young monks, John and Henry, were burned at Brussels after theologians from
   Louvain pressed them to take back a teaching they had come to hold, and they refused. The song's own
-  heading sets it in the year 1522. Our founder wrote a ballad about it within the year -- our only
+  heading gives the year as 1522. Our founder wrote a ballad about it within the year -- our only
   martyr-song. The ballad says that, stripped of their monks' habits, they were by the power of grace
   true priests of God's own making. Our founder's letters name a few others who died for the teaching,
   such as Henry von Zutphen and Leonhardt Kaiser. We would not call that a death wish. We would call it a
@@ -78,8 +77,8 @@ text: >-
 positions:
 - "the nearest outside account of our worship in our own years is Rome's reply, the Confutation. It mostly answers our confession, but it also complains that we held the rites in German"
 - "John and Henry, two named men, were burned at Brussels for refusing to recant. Luther's ballad is for these two; he later named others who died for the teaching, but this witness tells only this martyr story"
-- "the ballad our founder wrote of their deaths names its own point plainly: by that refusal, they became true priests of God's own making, no ordination needed"
-- "we would not call that faithfulness a death wish -- we would call it a promise held at its real cost, though we do not claim our one ballad can settle the question for someone who doubts it"
+- "the ballad our founder wrote of their deaths says its point plainly. By that refusal they became true priests of God's own making. No ordination was needed"
+- "we would not call that faithfulness a death wish. We would call it a promise held at its real cost. Yet we do not claim our one ballad can settle the question for someone who doubts it"
 tensions:
 - "the outside-account question has only a thin answer. Rome's reply says a little about our worship, but no outsider of our own years describes one of our services from his own eyes"
 - "we know the martyrdom from our founder's own ballad and his letters, which name the two men. The martyrs' reported cheerfulness and exact words are the ballad's own voice of praise, not a separate witness beside it, and we do not blur the two"

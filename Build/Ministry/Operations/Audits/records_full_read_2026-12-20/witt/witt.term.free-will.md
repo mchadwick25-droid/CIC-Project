@@ -28,3 +28,11 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 - Quoted spans from the Bondage of the Will ('mutually militating against each other', 'in the other kingdom Christ reigns', 'the Holy Spirit is not a sceptic') cannot match the OCR-degraded vendored file character for character (it reads "miUtatingagainst", "Christ rei^s", "Spiri t is not a sceptic ,"). Quotations were not changed; the fleet gates pass.
 - Dates: `use_note.years` 1520-1545 rests on the standard chronology. Left.
 - `senses.evidential` carries record-talk or build talk (for example "Attested", "read this pass"). The field is not in the spoken-field registry (engine/m1/spoken_fields.py) and was left as it is, as in the earlier worlds.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part6_2026-12-20.md. Cross-set grep of parts 1-17 found no other finding for this record beyond the general evidential note in part 8. Dates restored: none listed for this record.
+
+- F7 (`senses.evidential`), applied as worded. Old: "The one sustained argument in our library, weighted to a single OCR-degraded work; the confession's own statement is the cleaner witness." New: "Our founder argues this at length in his book against Erasmus. Our confession states it briefly in its article on free will." Passages: cic/texts/luther_bondage-of-the-will_cole1823.txt (names Erasmus 59 times; lines 754-757 and 14747-14758 as quoted); cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, lines 450-454, "Article XVIII: Of Free Will. ... no power, without the Holy Ghost, to work the righteousness of God". Dropped: the ranking "The one sustained argument" and "the cleaner witness" (no passage sets such a ranking; build talk). R3 noted: quoted spans supported.
+- Left for the lead: R4 (`use_note.years` on standard dating).

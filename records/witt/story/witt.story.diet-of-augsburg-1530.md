@@ -36,6 +36,12 @@ sources:
     (cic/texts/corpus-reformatorum_v27-confutatio-et-apologia-confessionis-augustanae-lat-deu_bindseil1859.txt,
     lines 3655-3666 and 3721-3722)
   license: public-domain
+- source_id: witt.source.luther-selections-from-the-table-talk
+  locus: >-
+    "Of the Confession and Apology which at Augsburg was exhibited to the emperor": the Emperor "censured
+    understandingly and discreetly" and found the Confession "far otherwise than the Papists had informed
+    him" (cic/texts/luther_table-talk_bell1886.txt, lines 3644-3654)
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -80,7 +86,7 @@ text: >-
   The signers offer it to the Emperor as a summary of their teaching. They add that they are ready, God
   willing, to say more from the Scriptures.
 telling: "\"Most Invincible Emperor, Caesar Augustus, Most Clement Lord.\" With that greeting opens the confession Melanchthon wrote for the Diet at Augsburg in 1530.\n\nThe Emperor had called the Diet to deal with \"measures against the Turk,\" the ancient enemy of the Christian name. It was also to hear the quarrels over religion in the Empire.\n\nAt the close of the confession stands a list of names. It begins with John, Duke of Saxony and Elector. George, Margrave of Brandenburg, follows, then Ernest, Duke of Lueneburg. Philip, Landgrave of Hesse, is there, with John Frederick, Duke of Saxony, and Francis, Duke of Lueneburg. Wolfgang, Prince of Anhalt, is named next. Two city councils close the list, the Senate and Magistracy of Nuremberg and the Senate of Reutlingen. Luther's name is not among them.\n\nPrinces and city councils stand together and call themselves \"Your Imperial Majesty's faithful subjects.\" They offer the Emperor a summary of their teaching, and they are ready, God willing, to say more from the Scriptures."
-absent_detail: "We hold the Confession's preface and signatures directly. Of its reading before the Diet we have Luther's letters, which pass on what Jonas wrote to him. It was read before the Emperor and the princes and bishops in the Emperor's palace. The answer written against it in the Emperor's name says that he read the confession himself and gave it to learned men to examine. Luther is not among the signatories. The Prince, he wrote, ordered him to remain at Coburg while the others went to the Diet."
+absent_detail: "We hold the Confession's preface and signatures directly. Of its reading before the Diet we have Luther's letters, which pass on what Jonas wrote to him. It was read before the Emperor and the princes and bishops in the Emperor's palace. The answer written against it in the Emperor's name says that he read the confession himself and gave it to learned men to examine. Luther is not among the signatories. The Prince, he wrote, ordered him to remain at Coburg while the others went to the Diet. At his table Luther later said the Emperor judged the Confession with care and found it far from what he had been told."
 modern_contrast: 'A modern reader may picture a reform movement''s central confession as one bold man''s
   own manifesto. By its own words, this is a common act. Princes and city councils put their own names
   to a shared statement of belief. They address it with care to the same Emperor who had condemned Luther

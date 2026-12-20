@@ -34,3 +34,10 @@ Re-derived from the approved Doc_04 (§2.1 candidate G2 -> §3 G2 -> §7 row G2;
 ## Not settled
 - Karsthans quotation ("the divine truth in our language", and the manifestation line): it stands in the vendored v3 only inside Lambert's introduction to the Earnest Exhortation (cic/texts/luther_works-v3-selected_various1930.txt, lines 10554-10558), quoting a 1521 pamphlet; the source record witt.source.karsthans is unvendored. It is a 1521 text, not the editor's own words, and the record labels it; left for the lead to rule whether an in-window pamphlet quoted inside an editor's introduction may be voiced.
 - Not settled: dates. "the prefaces of 1539 and 1543": the prefaces source record names 1539 and 1545; 1543 matches the print-history record's "Luther's 1543 complaint about corrupted reprints". Left as is. "1517 to 1531", "1522", "1529-31", "1525": standard chronology; left as is.
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part12_2026-12-20.md.
+- Finding 5, applied as worded. description. Old: "And the founder tells Wittenberg's own congregation that it has \"the pure Word of God\" (v2 14744-14745)." New: "The founder, for his part, tells Wittenberg's own congregation that it has \"the pure Word of God\" (v2 14744-14745)." Passage: cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt lines 14744-14745 "I am sure that you have the pure Word of God". The old wording placed the founder among the "voices from outside the founders".
+- Finding 6 ("the prefaces of 1539 and 1543" against v1 line 250 "1539 and 1545" and line 351 "EDITION OF 1545"): a date; not changed; left for the lead.
+- Karsthans ruling: fair, goes to the lead; not changed.
+- Dates restored: none. Body: already empty.

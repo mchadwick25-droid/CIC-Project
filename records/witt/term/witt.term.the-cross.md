@@ -57,7 +57,7 @@ senses:
     a Christian is enrolled under ''our Captain, under Whose banner (i. e., the Holy Cross) we continually
     fight against sin.'' Our confession says that to bear afflictions is the ''true, earnest, and unfeigned''
     mortification. It keeps bodily discipline too, but never as a way to merit grace.'
-  evidential: Attested from the founding Theses through both confessional documents.
+  evidential: We speak of it from our Ninety-Five Theses through our confession and its Apology.
   personal: We do not choose the cross as a discipline; it is sent, and it is the banner under which our
     baptism enrolls us for the whole of the fight against sin.
   translational: Do not hear 'the cross' as a system or a method we teach; we mean affliction sent, not

@@ -31,3 +31,13 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 None.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part10_2026-12-20.md.
+
+Finding 4 (blocking). Applied in other words.
+- `senses.evidential`. Old: "Weighted to Luther for the exact formula 'we are all priests'; the Apology attests the same substance in its own sacrifice argument." New: "The words 'we are all priests' are our founder's. Our Apology says the same when it speaks of 'an holy priesthood' that offers spiritual sacrifices."
+- Passages: luther_works-v2-selected_jacobs-spaeth1916.txt 2412 ("if we are all priests"); melanchthon_apology-augsburg-confession_bente-dau1921.txt 8720-8721 ("An holy priesthood, to offer up spiritual sacrifices"). Why other words: the reviewer's wording adds an 8-word quoted span to a spoken field, which the rules forbid; I quote 3 words and paraphrase the rest.
+- Part 18 "same fault elsewhere" ("A father is a priest in his own home"): checked; the record already reads "the father teaches the faith in his own house" / "A father teaches the faith in his own home" (LC 241-244). No change needed. The locus in witt.demo.who-held-authority is not my record.

@@ -28,3 +28,13 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - Dates: `use_note.years` 1517-1531 rests on the standard chronology. Left.
 - `senses.evidential` carries record-talk or build talk (for example "Attested", "read this pass"). The field is not in the spoken-field registry (engine/m1/spoken_fields.py) and was left as it is, as in the earlier worlds.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part6_2026-12-20.md. Cross-set grep of parts 1-17 found no other finding for this record beyond the general evidential note in part 8. Dates restored: none listed for this record.
+
+- F4 (`senses.evidential`), applied in other words (reviewer's one sentence scored FRE 55.2). Old: "Attested at the treatise's own title and the Apology's defense of Article XV, read entire this pass." New: "Our founder's treatise says it in its title. The Apology says it too, in its defense of Article XV." Passages: the treatise title and Apology XV quoted in `senses.informational`.
+- F12 (`quick_meaning`), applied as worded. Old: "Human rules bound on the conscience. Rejected only when they claim to earn grace." New: "Human rules bound on the conscience. Rejected only when they claim to earn grace or make a free thing a must." Passage: cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 15979-15982, "it is wicked to make a necessity and a commandment of that which is free". Now matches `plain_meaning`, `world_word` and `use_note.means`.
+- F16 (`senses.personal`), applied as worded. Old: "against those who would refuse all order". New: "against those who would force changes on others". Passages: same file, lines 14796-14797, "Now do not make a "must" out of what is "free," as you have done"; lines 15067-15071, "both were wrong ... They wished to make a "must" out of that which is free". Neither speaks of refusing all order.
+- Left for the lead: R4 (`use_note.years` on standard dating).

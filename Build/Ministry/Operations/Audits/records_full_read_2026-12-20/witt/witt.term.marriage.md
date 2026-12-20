@@ -33,3 +33,10 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - Not settled: dates. `use_note.years` 1519 to 1546 left as is.
 - `senses.evidential` keeps the word "Attested"; the content is true and the gates pass.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part7_2026-12-20.md. No dates removed; none to restore. Body already empty.
+
+- Finding 1 (blocking), `senses.evidential`. Old: "Attested at every register we use -- catechesis, exhortation, table, confession; documented only from the father's side, no woman's own voice on this term is in our library." New: "We speak of it in our catechisms, our exhortations, at table, and in our confession. We speak of it only from the husband's side. We give no woman's own words on marriage." Applied as worded. Limit tested: Table Talk women's words (cic/texts/luther_table-talk_bell1886.txt, lines 2831-2841 matron on faith; 3142-3150 Katharina on prayer) and Katharina's saying in Currie, lines 26716-26717 ("This book tells all about me", of the little catechism); none is on marriage.

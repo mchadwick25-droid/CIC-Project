@@ -21,10 +21,12 @@ sources:
     and the appeal to a Council, the signatories
   license: public-domain
 - source_id: witt.source.luther-letters-currie
-  locus: 'Currie 6171-6230 (from the Wartburg, dated by Currie May 12, 1521: "a terrible Edict" issued against us)'
+  locus: 'Currie 6171-6230 (from the Wartburg, dated by Currie May 12, 1521: "a terrible Edict" issued against us);
+    6243-6273 (to Amsdorf, the same day: "a terrible Edict has been issued against us")'
   license: public-domain
 - source_id: witt.source.peace-of-augsburg-1555
-  locus: 'Kidd No. 149, file lines 20568-20592: sections 15-17 (no violence or harm to any estate of the Empire
+  locus: 'Kidd No. 149, file lines 20568-20592: sections 15-17 (the Estates to enjoy "their estates and other
+    rights and privileges in peace"; no violence or harm to any estate of the Empire
     on account of the Augsburg Confession; the estates of the old religion likewise left in peace)'
   license: public-domain
 - source_id: witt.source.luther-open-letter-to-the-christian-nobility
@@ -51,7 +53,7 @@ name: 'The imperial frame: an empire of semi-autonomous princes under a conteste
 kind: initiating
 matrix_cell: 1A
 description: >-
-  The empire was made up of many semi-autonomous princes and cities. This world's eventual legal shape
+  The empire was made up of many princes and cities, each with its own rights and privileges. This world's eventual legal shape
   was territorial. The peace made at Augsburg in 1555 shielded each estate of the Empire that held the
   Augsburg Confession.
 
@@ -72,8 +74,9 @@ description: >-
   of bread instead of a lion." The text argues for this as a wish rather than describing an existing practice
   (LC 3471-3484).
 
-  This force gave rise to the teaching on the two governments. When the founder asks in 1522 for "the aid
-  of the authorities," he means the rulers of this frame (v2 14764-14766). With it came
+  This force gave rise to the teaching on the two governments. When the founder says in 1522 that they
+  should have "obtained the aid of the authorities," he means the rulers of this frame (v2 14764-14766).
+  With it came
   the whole habit, in the treatises, of addressing princes. The papal force was then in its initiating
   phase. The frame gave it a space where refusing the papacy could be put into practice, not just argued.
   It also gave the two-governments teaching its image from inside the world's own life, the loaf. With

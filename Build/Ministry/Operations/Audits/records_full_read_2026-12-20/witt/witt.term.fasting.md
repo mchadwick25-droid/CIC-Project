@@ -26,3 +26,12 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - Dates: `use_note.years` 1522-1531 rests on the standard chronology. Left.
 - `senses.evidential` carries record-talk or build talk (for example "Attested", "read this pass"). The field is not in the spoken-field registry (engine/m1/spoken_fields.py) and was left as it is, as in the earlier worlds.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part6_2026-12-20.md. Cross-set grep of parts 1-17 found no other finding for this record beyond the general evidential note in part 8. Dates restored: none listed for this record.
+
+- F5 (`senses.evidential`), applied in other words (reviewer's line scored FRE 53.6). Old: "Attested at both catechisms, the confession's own defense of the practice, and the Apology, read this pass." New: "Both of our catechisms say this. So does our confession, where it defends the practice, and so does the Apology." Passages: cic/texts/luther_small-catechism_smith1994.txt, line 536, "fasting and other physical preparations are excellent"; cic/texts/luther_large-catechism_bente-dau1921.txt, line 4221, "Fasting and prayer, etc., may indeed be an"; AC XXVI and Apology as quoted in `senses.informational`.
+- F14 (`senses.personal`), applied as worded, split into short sentences. Old: "Fasting stays with us as a free bodily discipline to curb the flesh, its calendar of required meats refused as a 'must,' and its actual use governed by the weak neighbor." New: "Fasting stays with us as a free bodily discipline to curb the flesh, so we do not grow secure and careless. Its calendar of required meats is refused as a 'must,' and its actual use is governed by the weak neighbor." Passage: cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt, lines 6950-6952, "in order to curb the flesh, lest satiety may overpower us, and render us secure and indifferent". Correction to the pass notes above: the old word "complacency" was supported by this passage, not unsupported.
+- Left for the lead: R4 (`use_note.years` on standard dating).

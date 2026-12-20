@@ -29,3 +29,19 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - Dates: none voiced.
 - The Small Catechism locus keeps the quoted heading 'what hearers owe their pastors' in lower case; locus only, not voiced.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part8_2026-12-20.md. Base 538bd05a, reviewed 7cca0c00.
+
+- Finding 1 (evidential). The brief for this round treats `senses.evidential` as read by the answering model (engine/m3/v7_read.py), so build talk there is fixed. Old: "Attested at the catechism's own address and rebuke, and the confession's account of clerical marriage." New: "We say it in the catechism's own plea and rebuke, and in the confession's account of why our priests married." Applied as worded. Passages: cic/texts/luther_large-catechism_bente-dau1921.txt, lines 42-68; cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, lines 710-712: "our priests were desirous to avoid these open scandals, they married wives, and taught that it was lawful for them to contract matrimony."
+- Finding 9 (translational "rebuked by name"). Confirmed: the preface rebukes "many pastors and preachers" (Large Catechism lines 49-52) and names none. Old: "... told daily to read a page and rebuked by name for not doing so." New: "... rebuked in print for not doing so." Applied as worded; the sentence was also split for readability (see next item).
+- Cross-set item, part 18 ("usually married", frequency stretch). Confirmed: the confession says only that our priests married and taught it was lawful (lines 710-712); no passage says how many pastors were married. Fixed in every field:
+  - plain_meaning. Old: "A pastor is called to the work and is usually married." New: "A pastor is called to the work and is free to marry, as our priests did."
+  - quick_meaning. Old: "A called, married leader." New: "A called leader, free to marry."
+  - use_note.means. Old: "Pastor meant a called and usually married office-holder ..." New: "Pastor meant a called office-holder, free to marry, ..."
+  - false_friend. Old: "... rather than a called, married, often-underpaid office-holder we ourselves rebuke in print". New: "... rather than a called office-holder, free to marry and often underpaid, whom we ourselves rebuke in print".
+  - senses.informational. Old: "They are married: 'our priests ...'" New: "Our priests took wives: 'our priests ...'"
+  - senses.translational. Old: "we mean a called, married office-holder, often poor, told daily to read a page and rebuked by name for not doing so." New: "we mean a called office-holder, free to marry and often poor. He is told daily to read a page, and rebuked in print for not doing so." ("a page or two", Large Catechism line 73.)
+- use_note.means still scores above the readability ceiling, as it did before this round; it must stay one sentence. regate passes.

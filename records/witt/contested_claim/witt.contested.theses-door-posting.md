@@ -29,7 +29,9 @@ sources:
   license: public-domain
 - source_id: witt.source.luther-letters-currie
   locus: 'Currie''s own headnotes, 3109-3112 and 3400-3402 ("On this day Luther nailed the ninety-five theses
-    on the door") - a later editor''s telling, with no period account'
+    on the door") - a later editor''s telling, with no period account; Luther to Christoph Scheurl, 5 March
+    1518, 3683-3690: "I did not wish to have them widely circulated" and "now they are being spread abroad
+    and translated everywhere"'
   license: public-domain
 - source_id: witt.source.erwin-theses-were-not-posted-luther-between
   locus: 'Existence and general argument (title only) verified by search at Doc_02''s drafting; not read.
@@ -61,14 +63,18 @@ held_against:
   Vigil of All Saints, MDXVII" (31 October 1517), is directly attested, signed, and complete in this
   library's own text - and it is a private letter, addressed upward through the church's own channels to an
   ecclesiastical superior, enclosing the Theses for his own reading and for university debate. It mentions
-  no door, no hammer, and no public act of any kind (Doc_09 witt-S01).
+  no door, no hammer, and no public act of any kind (Doc_09 witt-S01). Luther's own later words on how
+  the Theses first went out name no door either. To Leo X he wrote that the Disputation was made public at
+  his university and for it only (v1 1892-1894). To Christoph Scheurl, on 5 March 1518, he wrote that he had
+  meant to submit the theses only to a few learned men, but that they were now "spread abroad and
+  translated everywhere" (Currie 3683-3690).
 - >-
   The modern historiographical argument this library's "Contested" tag ultimately rests on is itself unread
   by this build. Erwin Iserloh's The Theses Were Not Posted: Luther between Reform and Reformation, which
   argues the posting is legend, is recorded in the Source Registry only as verified to exist, at confidence
   B, by a search of its reviews and citations - not as an argument this library has actually read (Source
   Registry row 76). "Contested" here therefore means, precisely: an unread secondary source is understood to
-  dispute a modern editor's own unsourced narrative claim, not that two primary accounts stand in tension.
+  dispute what later editors tell, a telling that gives no period account, not that two primary accounts stand in tension.
   That is a materially thinner evidentiary situation than "a documented scholarly dispute over a specific
   event" can sound like on its own, and this record states it directly rather than leaving a reader to infer
   it.

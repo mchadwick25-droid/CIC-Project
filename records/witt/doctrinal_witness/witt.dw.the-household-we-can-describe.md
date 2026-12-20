@@ -53,7 +53,7 @@ text: >-
   own diary. It is the instruction manual.
 
   Every piece of the household's day can be pointed to in the instruction itself. A father would question his children and servants on the words, and hold them to it until they could say them. But that is the program, not a single evening any of us actually saw. Whether households kept the
-  program the way the book asks is a separate question. We have only a few glimpses. In 1530 our founder wrote that young people in the Elector's land were well taught in Scripture and catechism. He said he saw boys and girls praying and talking of God. That same year he praised his own small son for being diligent and praying. At his table he said he prayed the Lord's Prayer when he lay down at night. Later tellers who gathered his table talk say he taught the catechism to his own family at home. But no other household speaks for itself.
+  program the way the book asks is a separate question. We have only a few glimpses. In 1530 our founder wrote that young people in the Elector's land were well taught in Scripture and catechism. He said he saw boys and girls praying and talking of God. That same year he praised his own small son for being diligent and praying. At his table he said he prayed the Lord's Prayer when he lay down at night. Those who gathered his table talk headed one part with the words that he taught the catechism to his own family at home. But no other household speaks for itself.
 positions:
 - "we tell of no digging at the places where we met"
 - "what we can say of our daily life comes mostly from the catechism's own program for the home, at morning, at table, and at night"

@@ -56,7 +56,7 @@ exchange:
     held them inside by full knowledge. The promise itself could not be forced on a conscience. Even what was needful, like faith in Christ,
     love never pressed by force. And no one was to turn a free thing into a must. We would have asked what you know,
     to help you toward what you do not yet hold sure. What any one household or pastor actually made of
-    a stranger at that gate, we do not know. We hold the program every household was told to
+    a stranger at the door, we do not know. We hold the program every household was told to
     follow, not a report of any single door. By that program, you would have been examined, with patience, on
     the three parts. Whether any one household welcomed you warmly or turned you away
     coldly, we do not know.

@@ -23,7 +23,7 @@ sources:
   locus: "The Second Article, On Redemption, and its own explanation: the creed's own confession and the household's own 'I believe that Jesus Christ is truly God... and also truly man' (cic/texts/luther_small-catechism_smith1994.txt, lines 195-211)"
   license: public-domain
 - source_id: witt.source.luther-large-catechism
-  locus: "Article II of the Creed: no help or comfort until the eternal Son came; he became man, suffered and died to pay what I owe, not with silver nor gold (cic/texts/luther_large-catechism_bente-dau1921.txt, lines 2711-2737)"
+  locus: "Article II of the Creed: no help or comfort until the eternal Son came; he became man, suffered and died to pay what I owe, not with silver nor gold (cic/texts/luther_large-catechism_bente-dau1921.txt, lines 2709-2737)"
   license: public-domain
 retrieval:
   tier: 1

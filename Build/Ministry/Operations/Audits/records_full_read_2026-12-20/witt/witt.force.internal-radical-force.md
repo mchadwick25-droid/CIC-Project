@@ -38,3 +38,10 @@ Re-derived from the approved Doc_08 (Cell 2B, Force 2B-1). Cross-cell connection
 ## Not settled
 - Dates: "9 March" and "1522", "1529-31" left under the dates rule.
 - witt.source.andreas-theses-and-sermons-of-1521-as is marked unvendored though its text sits inside a vendored file (v2 editor's introduction); for the project lead.
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part3_2026-12-20.md.
+
+- Finding 8, applied in other words (placement). Field: description, first paragraph. Added after "They touched the mass, communion in both kinds, images, and monks and nuns leaving.": "Our founder wrote that what was done was wrong, \"no matter how many Carlstadts approve of it.\"" I put it after the list of changes rather than straight after "changes ran ahead in Wittenberg" so that "what was done" has a clear referent. Passage: cic/texts/luther_letters-of-martin-luther_currie1908.txt 7147-7215, letter LXXI to the Wittenbergers, a fragment dated by Currie perhaps December 1521: "These innovations have been accompanied by attacks on the mass, pictures, and the sacrament" (7172-7174); "You began without me, so carry it on without me. What you have done is wrong, no matter how many Carlstadts approve of it." (7203-7206). Added source witt.source.luther-letters-currie with that locus. Quoted span is 7 words.
+- Cross-set item (part 12): "Zwilling" (name) and "the Wartburg" (description): left as they stand; editor-only names are for the project lead. Body already empty.

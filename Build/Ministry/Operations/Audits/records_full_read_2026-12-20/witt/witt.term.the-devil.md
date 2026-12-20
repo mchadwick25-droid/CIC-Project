@@ -38,3 +38,13 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - Not settled, dates: senses.informational, "of the 1522 disorder" and "Our 1529 hymn": the years rest on the source records' edition dating (Eight Wittenberg Sermons, March 1522; Ein feste Burg, 1529); left as they are.
 - confidence.divergence_note (unvoiced) still calls the apocalyptic reading "a modern reconstruction, unread"; the passages in change 1 show our founder did expect the judgment day soon. Not a spoken field, so not changed here; the project lead may want it reworded.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part9_2026-12-20.md. Dates to restore: none listed for this set. No cross-set item from other review parts names this record.
+
+Finding 4 (evidential): applied as worded. OLD: "Attested at every register we speak in -- sermon, catechism, hymn, table and confession -- with no register missing." NEW: "We name him in sermon, catechism, hymn, table talk and confession." Passages: cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 14697-14698 (sermon); cic/texts/luther_large-catechism_bente-dau1921.txt, line 129 ("the devil is called the master of a thousand arts"); cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, line 594 ("devil who impels men to divers sins"); hymn and Table Talk loci already in the record.
+Finding 4 (translational): applied in other words. OLD: "We mean a literal, daily, personal adversary named in every register we speak." NEW: "We mean a literal, daily, personal adversary, named in sermon, catechism, hymn and confession." The reviewer's "every way we speak" is a universal I did not test; named the kinds of writing instead.
+Finding 8 (divergence_note): left for the lead by rule.
+"1522" and "1529" stay (dates rule).

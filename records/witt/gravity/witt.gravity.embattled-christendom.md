@@ -24,7 +24,8 @@ sources:
   locus: 'v2 2507: ''the power of the devil and of Antichrist'' (1520)'
   license: public-domain
 - source_id: witt.source.luther-small-catechism
-  locus: 'SC 547-580: morning and evening devotions, ''so that the evil enemy will not gain power over me'''
+  locus: 'SC 543-580 (Appendix I, How a Father Should Teach His Household): morning and evening devotions, each
+    with a prayer offered ''If you wish'' (555, 573) that asks ''so that the evil enemy will not gain power over me'''
   license: public-domain
 - source_id: witt.source.luther-selections-from-the-table-talk
   locus: 'TT 3141-3150: Kate asks why ''we are very cold and careless in praying''; Luther answers ''the devil driveth
@@ -34,15 +35,15 @@ sources:
   locus: the hymn itself, "Ein' feste Burg," 'the old evil foe,' 'one little word can fell him'
   license: public-domain
 - source_id: witt.source.luther-large-catechism
-  locus: 'LC 130-154, 450-455: the Word as help against the devil, ''the true holy water and holy sign''; the saints
-    once called on as helpers in need'
+  locus: 'LC 130-138: the Word as help against the devil, ''the true holy water and holy sign'''
   license: public-domain
 - source_id: witt.source.luther-selections-from-luthers-prefaces-to-his
   locus: 'v1 404-409: the 1545 preface''s ''Antichrist in Rome,'' ''his time is short'''
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
-  locus: 'AC 49-58: the Diet''s own agenda, ''measures against the Turk''; 594: the devil impels men to sins; 633:
-    ''the Church of Rome as known from its writers'''
+  locus: 'AC 49-58: the Diet''s own agenda, ''measures against the Turk''; 594: the devil impels men to sins; 620-624
+    (Article XXI): the Scripture teaches not ''to ask help of saints''; 631-634: no variance ''from the Church of
+    Rome as known from its writers''; no ''Antichrist'' in the file'
   license: public-domain
 relations:
 - type: associated-with
@@ -91,14 +92,13 @@ description: '''here we battle not against pope or bishop, but against the devil
   terrified and comforted conscience finds its assurance "against the devil," and the warning of a "flank attack"
   in "must" and "free" rests on it too.
 
-  It shaped people, since the catechism has each house pray morning and evening against "the evil enemy."
-  Even a table talk with Kate is framed by it. She asks why we are "very cold and careless in praying", and
+  The catechism gives each house a prayer for morning and evening. It asks that "the evil enemy" may not gain
+  power over us. Even a table talk with Kate is framed by it. She asks why we are "very cold and careless in praying", and
   Luther answers that "the devil driveth on his servants continually".
 
-  Much in this world shows it: the fierceness of the polemical writing, the shift in naming from "Antichrist"
-  to "the Church of Rome," the Confession''s opening on the Turk, and the reading of the 1522 crisis as the devil''s
-  scheme. It holds from 1520 to 1545, in Luther''s voice and in the Confession''s, in sermon, hymn, catechism,
-  preface and confession.
+  Much in this world shows it: the fierceness of the polemical writing, the Confession''s opening on the Turk,
+  and the reading of the 1522 crisis as the devil''s scheme. It holds from 1520 to 1545, in Luther''s voice and in
+  the Confession''s, in sermon, hymn, catechism and preface.
 
   What it organizes is this world''s emotional and adversarial frame, the world''s own inner experience of the forces
   acting on it. And the Word it wields belongs to the Word: "One little word can fell him."
@@ -107,10 +107,10 @@ description: '''here we battle not against pope or bishop, but against the devil
   is "Antichrist in Rome." The Turk is "that most atrocious, hereditary, and ancient enemy." The reform''s own radicals
   are the devil''s "flank attack," the "new spirits."
 
-  In the confession written for the Emperor, its naming shifted: "Antichrist" in the polemical writing became "the
-  Church of Rome" in the confessional writing. The names changed, but the frame did not. It also refuses the help
-  once sought from the saints, and against the devil it puts the Word, "the true holy water and holy sign".
-  The 1529 hymn packs it into a few lines.'
+  The confession written for the Emperor speaks in another way. It does not call the pope "Antichrist." It says
+  our teaching does not vary from "the Church of Rome," as its own writers make it known. Yet it still names the devil
+  and the Turk. It also says the Scripture does not teach us to "ask help of saints." Against the devil, our catechism puts the Word,
+  "the true holy water and holy sign". The 1529 hymn packs it into a few lines.'
 manifestations:
 - '"here we battle not against pope or bishop, but against the devil, and do you imagine he is asleep?
   He sleeps not... he would make a flank attack" (v2 14752-14756)'

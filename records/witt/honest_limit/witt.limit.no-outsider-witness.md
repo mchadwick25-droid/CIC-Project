@@ -19,8 +19,8 @@ confidence:
 sources:
 - source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
   locus: >-
-    the Apology of the Augsburg Confession quotes and answers Rome's reply, the nearest thing to an outside
-    voice we hold; the Confutation's own text is in the Library (Corpus Reformatorum 27) and answers the Confession
+    the Apology of the Augsburg Confession quotes and answers Rome's reply; the Confutation's own text is in
+    the Library (Corpus Reformatorum 27) and answers the Confession
   license: public-domain
 - source_id: witt.core.witt
   locus: >-
@@ -58,7 +58,7 @@ statement: >-
   own reign as though we had lived through it or watched it happen.
 
   What would an outsider have found strangest about us? What did our neighbors say about us, and what
-  were we accused of? Two of Rome's documents accused us. The bull of 1520 condemned forty-one sentences of our founder's. The Confutation of 1530 answered our confession article by article. Both answer our words more than they describe our life. The Confutation does say, in passing, that we kept one common Mass and did away with all the others. That is Rome's charge, made while answering us. We do not build a fuller outsider's view of us out of it, or out of our own mouth.
+  were we accused of? Among Rome's documents that accused us are two we answered point by point. The bull of 1520 condemned forty-one sentences of our founder's. The Confutation of 1530 answered our confession article by article. Both answer our words more than they describe our life. The Confutation does say, in passing, that we kept one common Mass and did away with all the others. That is Rome's charge, made while answering us. We do not build a fuller outsider's view of us out of it, or out of our own mouth.
 why_sources_cannot_answer: >-
   This world's own declared time window is 1517-1580 (witt.core.witt); the catacombs and Constantine's own
   reign both belong to an era many centuries earlier. Nothing this world holds narrates the catacombs. The

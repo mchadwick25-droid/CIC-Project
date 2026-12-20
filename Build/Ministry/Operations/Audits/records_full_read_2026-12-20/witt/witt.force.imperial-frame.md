@@ -35,3 +35,12 @@ Re-derived from the approved Doc_08 (Cell 1A, Force 1A-1). Cross-cell connection
 
 ## Not settled
 - Dates: "1555" (new in this record, from Kidd's heading "The Peace of Augsburg, 25 Sept. 1555", line 20568, an editor's heading) and "1522", "1517" left under the dates rule.
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part3_2026-12-20.md.
+
+- Finding 4, applied in other words (same sense, line wrap only differs). Field: description, last paragraph. Old: "When the founder asks in 1522 for \"the aid of the authorities,\" he means the rulers of this frame (v2 14764-14766)." New: "When the founder says in 1522 that they should have \"obtained the aid of the authorities,\" he means the rulers of this frame (v2 14764-14766)." Passage: cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt 14764-14766, Eight Sermons: "If, beforehand, you had called upon God in earnest prayer, and had obtained the aid of the authorities, one could be certain that it had come from God."
+- Finding 5, applied in other words. Field: sources, Currie locus. Added "6243-6273 (to Amsdorf, the same day: \"a terrible Edict has been issued against us\")". I start the span at 6243, where letter LX opens ("LX / To Nicolas Amsdorf", dated by Currie May 12, 1521), not 6260 as the reviewer gave. Passage: Currie 6272-6273 "For a terrible Edict has been issued against us"; 6206 (letter LIX) "Spalatin writes that a terrible Edict has been issued".
+- Cross-set item (part 12, "same fault elsewhere"): "semi-autonomous princes". Searched every vendored file named by witt source records for "semi-autonom" and "autonomous": no hit. Applied in a milder supported form. Field: description, first sentence. Old: "The empire was made up of many semi-autonomous princes and cities." New: "The empire was made up of many princes and cities, each with its own rights and privileges." Passage: Kidd No. 149, cic/texts/kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt 20570-20577, section 15: "the Electors, Princes, and Estates ... let them enjoy their religious belief, liturgy and ceremonies as well as their estates and other rights and privileges in peace". Cities: AC 1557-1567 signatories include two city senates (already in the record). Added those Kidd words to the Kidd locus. The same word in `name` is a code-like field: left for the project lead.
+- Finding 11 (divergence_note): left for the project lead. The 1555 year (from Kidd's heading only): for the project lead. Body already empty.

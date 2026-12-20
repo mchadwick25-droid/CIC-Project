@@ -68,7 +68,7 @@ exchange:
     it. We never forced it, and we never demanded a full list of every sin. None of this was owed to a
     person, or earned by them. It was the promise, carried to the ears where it could be heard. We can
     tell you the whole shape of that program, morning, table, and night. We cannot tell you whether any one household
-    walked through it exactly this way. No visitation report is among what we hold. Later tellers say our founder taught his own family at home by short
+    walked through it exactly this way. The visitors' written protocols are not among what we hold. Those who gathered his table talk say our founder taught his own family at home by short
     sayings of the catechism, but they do not walk us through any one day. What we hold is the program every household was told to follow. That
     is the program we have just walked you through, and not any one person's path through it.
 ---

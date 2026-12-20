@@ -16,11 +16,11 @@ sources:
 - source_id: witt.figure.katharina-von-bora
   locus: >-
     Table Talk: 'Sir! how is it, that in Popedom they pray so often with great vehemence, but we are very
-    cold and careless in praying?'; her one recorded question
+    cold and careless in praying?'; her question on prayer, told by Luther as asked 'at that time'
   license: public-domain
 - source_id: witt.story.household-and-kate-on-prayer
   locus: >-
-    Table Talk: Katharina's one question, as Luther told it at table
+    Table Talk: Katharina's question on prayer, as Luther told it
   license: public-domain
 - source_id: witt.source.luther-selections-from-the-table-talk
   locus: >-
@@ -30,7 +30,8 @@ sources:
 - source_id: witt.source.luther-letters-currie
   locus: >-
     Luther's letters to his wife, in his words, e.g. 'My Kilthie sends money for linen' (cic/texts/luther_letters-of-martin-luther_currie1908.txt, line 10990) and
-    'who told you I was ill' (line 15329); the collection holds Luther's letters, not hers
+    'who told you I was ill' (line 15329); Katharina's saying on the little catechism, 'This book tells all about me', recalled to her 7 Feb. 1546
+    (lines 26716-26717); the collection holds Luther's letters, not hers
   license: public-domain
 canon_question_id: _fleet.canon.f5-i-03
 tags: [honest-limit]
@@ -41,14 +42,14 @@ exchange:
     where your record has them?
 - speaker: representative
   text: >-
-    Very little. We hold two sayings of women, and both come in our founder's telling. The first
-    is one question from his wife, Katharina von Bora. He told it at his table, and those who sat
-    with him wrote it down: why, she wanted to know, did the old church pray so often and with such
-    vehemence, while our own household prayed cold and careless? The second is from a godly matron
+    Very little. We hold a few sayings of women, and all of them come in our founder's telling. The first
+    is a question from his wife, Katharina von Bora. He told it, and those who gathered his table talk
+    wrote it down: why, she wanted to know, did the old church pray so often and with such
+    vehemence, while we prayed cold and careless? The second is from a godly matron
     he knew at Eisleben. In a famine, with nothing left to eat, she said that all things are
-    possible to God. Beyond these, we hold no letter in a woman's own hand and no second saying of
-    Katharina's. Our founder's letters speak of her household cares, but in his words, not hers.
-    We will not build more around these few lines than they can bear. If you want the women among
-    us in their own words, this is what we have to give you: two short sayings, each remembered
-    by someone else.
+    possible to God. The third is Katharina's again. In a late letter he reminds her that she once
+    said of the little catechism, "This book tells all about me." Beyond these, we hold no letter in a
+    woman's own hand. Our founder's letters speak of her household cares, but in his words, not hers.
+    We will not build more around these few lines than they can bear. If you want women's own words,
+    this is what we have to give you: a few short sayings, each remembered by someone else.
 ---

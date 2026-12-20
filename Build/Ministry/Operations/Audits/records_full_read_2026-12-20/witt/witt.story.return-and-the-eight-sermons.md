@@ -34,3 +34,8 @@ Quotations are from cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, li
 ## Not settled
 - Kessler's eyewitness words rest on witt.source.johann-eyewitness-report-of-luthers-first-invocavit, whose kind is "unvendored", though the words themselves stand in the vendored Philadelphia vol. II introduction (lines 14507-14510). I kept them as an eyewitness's words; the project lead may want the source record's kind reviewed.
 - Dates: "In March of 1522", use_note.years 1522. Luther's letter is dated "March 5, 1522" in Currie (line 7505, translator's heading) and the sermons' heading reads "Preached at Wittenberg in Lent, 1522" (line 14628, editor's heading). Left as is.
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part15_2026-12-20.md.
+- Finding 5, `sources[1].locus`: applied as worded, with the line range widened to take in the heading. Old: "Luther's letter to the Wittenberg congregation from the Wartburg on the attacks on the mass and pictures, ... lines 7173-7215". New: "Luther's fragment to the Wittenbergers (LXXI; the translator dates it perhaps December 1521) on the attacks on the mass and pictures, ... lines 7147-7215". Passage: cic/texts/luther_letters-of-martin-luther_currie1908.txt, lines 7147-7153, "LXXI To THE WITTENBERGERS A fragment. Probably written after Luther had been in Wittenberg. ... Perhaps December 1521."; the quoted words stand at line 7206, "no matter how many Carlstadts approve of it", inside LXXI (LXXII begins at line 7281).
+- Cross-set item (part 12, line 76): this record voices "the Wartburg" (no "Zwilling"). Left as it stands, by the brief's rule; listed for the lead.

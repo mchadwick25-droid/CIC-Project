@@ -35,3 +35,13 @@ The imperial force of the world's ongoing cell (2A, Force 2A-2 of Doc_08). Relat
 
 ## Not settled
 - Dates: "from 4 May 1521 to 6 March 1522" rests on the standard chronology. Currie's editorial year-note says "Luther returned to Wittenberg, March 7" (Currie 7400); no ancient vendored text gives either day. "1521", "1530", "1555" left.
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part3_2026-12-20.md.
+
+- Finding 2, applied as worded. Field: description, fifth paragraph. Old: "It also gave embattled Christendom a milder voice." New: "In the Confession, embattled Christendom spoke in a milder voice." Passages: AC 631-633 ("nothing that varies from the Scriptures, or from the Church Catholic, or from the Church of Rome as known from its writers"); Apology, cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt 6729-6731 ("the Papacy also will be a part of the kingdom of Antichrist"); v1 408-409 (1545, "the Antichrist in Rome").
+- Finding 5, applied in other words. Field: sources, Currie locus. Added "6243-6273 (to Amsdorf, the same day: \"a terrible Edict has been issued against us\")"; span starts at the head of letter LX (6243), not 6260. Passage: Currie 6272-6273.
+- Finding 6, applied as worded. Field: sources, Christian Nobility locus. Old: "v2 2507-2536: the pope as \"Antichrist\" in the 1520 treatise". New: "v2 2507-2536, 4253-4254, 4295: the pope as \"Antichrist\" in the 1520 treatise (\"to prove the pope the true Antichrist\"; \"if he is not Antichrist, then let some one else tell who he can be\")". Passage: v2 4253-4254 "to prove the pope the true Antichrist"; 4295 "if he is not Antichrist, then let some one else tell who he can be!"
+- Finding 7, applied in other words. Field: description, first paragraph. Old: "Our Apology says the authors of the Confutation condemned our teaching \"in this assembly.\"" New: "Our Apology says our opponents pressed the Confutation on the Emperor, and that its authors condemned our teaching \"in this assembly.\"" Why other words: the Apology's subject is "they" (the opponents), not named as the Confutation's authors. Passage: Apology 5866-5868 "the Confutation which they had the presumption to obtrude upon His Imperial Majesty"; 4145-4146 "now, in this assembly, the authors of the _Confutation_ have in clear words condemned this". Added Ap 5866-5868 to the Apology locus.
+- "the Wartburg" (description, first sentence) left as it stands: editor-only names are for the project lead. Body already empty.

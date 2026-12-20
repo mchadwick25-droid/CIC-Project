@@ -31,3 +31,11 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - Dates: senses.evidential "(1530)", "(1520-21, 1539-45)" rest on the editors' datings; left as they are.
 - Quoted span "the papacy is the mighty hunting of the Roman bishop" in senses.informational: the vendored text is in capitals. Left; listed for the quote checker.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part8_2026-12-20.md. Base 538bd05a, reviewed 7cca0c00.
+
+- Finding 1 (evidential). The brief for this round treats `senses.evidential` as read by the answering model (engine/m3/v7_read.py), so build talk there is fixed. Old: "Attested at every register, both voices -- the confessional register (1530) and the polemical (1520-21, 1539-45) demonstrably differing on the adversary's own name." New: "Both our voices speak of him. Our polemics (1520-21, 1539-45) call him Antichrist. Our confession (1530) speaks instead of the Church of Rome as its writers show it." Applied in other words: the reviewer's "plainly name him differently" could be heard as the confession renaming Antichrist "the Church of Rome", which the brief bars; the confession speaks of the Church of Rome (cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, lines 629-634), it does not give the pope a new name. Years kept exactly as they stood. Antichrist in the polemics: cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 4294-4296 and 15022-15024.
+- divergence_note still says "'the Church of Rome' (1530, confessional) against 'Antichrist'"; left for the lead (divergence_note rule).

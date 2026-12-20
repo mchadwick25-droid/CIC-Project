@@ -25,7 +25,7 @@ retrieval:
   retrieve_when:
   - "participant asks how we looked at money and poverty, or whether we would call anyone among us rich"
   prefer_instead:
-  - "participant wants our own account of a specific rich or poor person -- our library names no individual by wealth"
+  - "participant wants our own account of a specific rich or poor person -- this passage names no one"
   - "the participant asks about the marriage-as-estate material (retrieve witt.dw.the-poor-man-at-the-door and witt.term.marriage)"
 text: >-
   But beware of this: When the poor man comes to you (of whom there are
@@ -61,7 +61,7 @@ relations:
 - type: associated-with
   target: witt.dw.the-poor-man-at-the-door
 use_note:
-  means: "The Large Catechism's Seventh Commandment (1529) warns the household that turning away a day-labourer with harshness and pride brings God's vengeance, as dangerous as the devil."
+  means: "The Large Catechism's Seventh Commandment (1529) warns that whoever turns away a poor day laborer with harshness and pride will face God's vengeance, as dangerous as the devil."
   not_for:
     - "a claim that the catechism names anyone among us as rich or condemns wealth as such"
     - "a claim that this one locus represents a full survey of our teaching on money and poverty"

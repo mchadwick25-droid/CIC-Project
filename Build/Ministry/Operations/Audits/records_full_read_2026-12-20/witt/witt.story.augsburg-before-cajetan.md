@@ -41,3 +41,14 @@ FEC / GRAVITY LINKAGE (closed at B-5): the connection this record's own Doc_09 e
 ## Not settled
 - Dates: `text`, `telling`, `tellable_as`, `use_note.means` and `use_note.years` keep "1518"; the Table Talk gives "the 9th of July" (line 3438) and Luther's letters are dated October 14 and 17, 1518 (Currie 4241, 4323). Whether those date lines are the letters' own or Currie's headings is not shown in the vendored file.
 - The world's pattern of calling the Table Talk hearers "students" appears in other records too; whether that wording is acceptable is for the project lead.
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part14_2026-12-20.md.
+
+- Date restored, `text`: old "how it had gone at Augsburg in 1518, when the Pope's own legate tried"; new "how it had gone at Augsburg, in the summer of 1518, when the Pope's own legate tried". Restores the base words "in the summer of 1518" (git diff 538bd05a) and keeps the pass's sound change of "the first time Rome tried, in person" to "when the Pope's own legate tried, face to face". Passage for the year: cic/texts/luther_table-talk_bell1886.txt, line 3438, "In the year 1518, the 9th of July, when I, said Luther, was cited and summoned, I came and appeared". The reviewer notes that the standard dating puts the meeting in October; the season is for the project lead to rule on.
+- Date restored, `telling`: old "In 1518 Luther was summoned to Augsburg"; new "In the summer of 1518 Luther was summoned to Augsburg" (base words). Same passage and same note for the lead.
+- `confidence.divergence_note` ("in Augsburg in July 1518" at base): not touched; left for the lead.
+- Finding 3, `use_note.not_for[3]`: applied in other words. Old "a precise date for the meeting, since the story says 'the 9th of July' but his letters from Augsburg date from October"; new "a precise date for the meeting, since the story gives 'the 9th of July' and later editors date his letters from Augsburg to October". "Later editors" in place of the reviewer's "the editor", by the brief's rule for naming editors. Passage: cic/texts/luther_letters-of-martin-luther_currie1908.txt, lines 4234-4242 ("October 14, 1518." stands below the editor's italic note on Carlstadt) and 4316-4322 ("October 17, 15 18." below the editor's note on Staupitz and Link); letter XXVIII closes "Martin Luther, Augustinian." with no date (lines 4312-4313).
+- Finding 4, `retrieval.retrieve_when[1]`: applied as worded. Old "a participant asks what happened when Rome first tried to make Luther recant in person"; new "a participant asks what happened when the Pope's legate tried to make Luther recant in person". Passage: cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 11417-11433 (the legate began "to order me to recant").
+- No body text to remove (body already empty).

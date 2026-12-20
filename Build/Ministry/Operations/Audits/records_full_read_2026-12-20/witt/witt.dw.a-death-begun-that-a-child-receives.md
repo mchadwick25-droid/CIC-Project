@@ -39,3 +39,7 @@ The record cannot say how, or whether, any household tithed. Its one locus is th
 ## Not settled
 - Luther's Treatise on Usury (vol. IV, lines 3517-3535) praises the tithe as "the best of all fixed charges"; that work has no source record in this world, so it carries nothing here.
 - Dates: none in the spoken fields.
+
+## Round 1 review fixes
+
+- Finding 5 (non-blocking, optional: add the founder's praise of the tithe from the Treatise on Usury). Not applied. Nothing in the record is wrong (reviewer agrees); whether the volume-level record witt.source.philadelphia-edition-vols-iv lets a record cite the Treatise on Usury is a question the reviewer sends to the project lead. Record unchanged this round.

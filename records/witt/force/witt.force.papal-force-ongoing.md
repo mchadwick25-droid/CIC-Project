@@ -63,7 +63,7 @@ description: 'After the bull, the papal force continues in three forms our own t
   fast, and the seven hours, which the world remembers as compulsions it had left behind. The Confutation also speaks in its own Latin and German words.
 
   Inside this world, the name for this force changes with the kind of writing. The sermons call it "the pope...
-  the Antichrist," the catechism calls it "the old way under the Pope" (LC 4327), and the confession, claiming agreement, speaks of
+  the Antichrist," the catechism calls it "the old way under the Pope" (LC 4327). The confession, by contrast, claims agreement with
   "the Church of Rome as known from its writers" (AC 631-633). The body remembers it as a command with a graveyard
   attached: "he who does not go [to the sacrament at Eastertide] shall not be buried in consecrated ground" (v2
   15468-15470). The conscience remembers it as its tormentor: "The Pope is a mere tormentor of the conscience" (TT

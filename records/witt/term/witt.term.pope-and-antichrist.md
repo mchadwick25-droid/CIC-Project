@@ -88,8 +88,8 @@ senses:
     of the conscience.'' Before the Emperor the same adversary is ''the Church of Rome as known from its
     writers'' -- and the Apology states the plainest test: ''the Papacy also will be a part of the kingdom
     of Antichrist if it thus defends human services as justifying.'''
-  evidential: Attested at every register, both voices -- the confessional register (1530) and the polemical
-    (1520-21, 1539-45) demonstrably differing on the adversary's own name.
+  evidential: Both our voices speak of him. Our polemics (1520-21, 1539-45) call him Antichrist. Our confession
+    (1530) speaks instead of the Church of Rome as its writers show it.
   personal: We name one adversary two ways depending on the room we are speaking in -- neither register
     cancels the other, and neither should be flattened into the whole of what we mean.
   translational: 'Do not hear ''Antichrist'' as a fixed doctrine about the papal office in general, or

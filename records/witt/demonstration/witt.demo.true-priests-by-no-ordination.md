@@ -23,13 +23,13 @@ sources:
   license: public-domain
 - source_id: witt.term.martyr
   locus: >-
-    'the two youths... burnt at Brussels by the Sophists of Louvain'; 'a single hymn, a single register...
-    the weakest evidentiary base of any term we hold'
+    'the two youths... burnt at Brussels by the Sophists of Louvain'
   license: public-domain
 - source_id: witt.source.luther-ein-neues-lied-wir-heben
   locus: >-
     Hymn V: the two youths John and Henry; Sophists from Louvain bid them abjure; monkish garb and 'gown of ordination'
-    taken; 'True priests of God's own making' (cic/texts/luther_hymns_bacon-allen.txt, lines 1741-1808)
+    taken; 'True priests of God's own making' (cic/texts/luther_hymns_bacon-allen.txt, lines 1741-1808); the heading's
+    'in the year MDXXII' beside the editor's '[July 1, 1523]' (lines 1741-1742)
   license: public-domain
 - source_id: witt.source.luther-letters-currie
   locus: >-
@@ -47,8 +47,8 @@ exchange:
   text: >-
     We do not hold a cult built from many deaths. Our founder's letters do name others who were
     killed for the Gospel, such as Henry of Zutphen and Leonhard Kaiser. But we hold one martyr-song,
-    and it tells of two men. On the first of July,
-    1523, two young monks, John and Henry, were burned at Brussels. Theologians from Louvain had pressed
+    and it tells of two men. Two young monks, John and Henry, were burned at Brussels. Later editors date it
+    the first of July, 1523, though the song's own heading gives 1522. Theologians from Louvain had pressed
     them to take back a teaching they had come to hold, and they refused. Word reached our founder within
     months, and he wrote a ballad about it. The ballad does not read like a
     report, and we do not pretend it does. It says the two stood firm and were glad to be free of their

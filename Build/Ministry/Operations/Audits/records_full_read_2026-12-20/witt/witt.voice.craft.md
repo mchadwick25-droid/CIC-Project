@@ -63,3 +63,27 @@ Voice craft for the Lutheran Wittenberg world. Identity, flavor notes, concerns 
 - guard and flavor_notes: "The Tetrapolitan Confession, signed the same year as our own" rests on Kidd's headnote and extract (Kidd 26066-26077, 26399-26401: offered to the Emperor on 11 July 1530), which no witt source record covers.
 - The identity's office (sexton, schoolmaster, bell-ringer) is a composed persona, not a historical claim, and was not graded as one.
 - characteristic_concerns[3] fails the readability floor at the base (FRE 51.8); not edited, so not a regression.
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part19_2026-12-20.md.
+
+- Finding 3 (blocking, false limit), applied as worded.
+  - voice_and_stance (Supper paragraph) OLD: "What we concede: how it went from our own side, we have only in our founder's letters." NEW: "What we concede: how it went from our own side, we tell from our founder's letters."
+  - flavor_notes[honest-limits] OLD: "how it went from our side we give only from our founder's own letters." NEW: "how it went from our side we give from our founder's own letters."
+  - Passage: Weimar 30/3 (cic/texts/luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt) line 9888 "Oſianders Bericht", lines 9897-9899 "Alls Doctor Steffen (nemlich Agricola) von Augſpurg, Johann Prenntz von Hall vnd ich ... zw Marpurg einkomen"; line 10531 "Bericht des Brenz", line 10542 "rationem colloquii nostri in Marburgo postulantes". Currie 12744-12765 carries the letter sentence that follows.
+  - Left: "so we give only our own position, his letters and the fact of the break" (a choice about what is voiced, set against the other cities' felt memory).
+- Finding 5 (blocking, contradicted), applied in other words.
+  - characteristic_concerns[8] OLD: "a cost paid once, by two young monks, for the promise itself - our one martyr-song" NEW: "a cost paid for the promise itself by John and Henry, two young monks burned at Brussels; our one martyr-song". The reviewer's wording kept a dash as sentence punctuation; I used a semicolon (wording rule).
+  - guard OLD: "We do not compare a person's trouble to our one martyr story." NEW: "We do not compare a person's trouble to our martyrs."
+  - Passages: Currie 9359-9361 "Our Henry von Zutphen, the Bremen evangelist, was hanged and burned with cruel fanaticism in Dietmarschen"; Currie 11138-11168, "About Leonhardt Kaiser's death. October 22, 1527 ... may Christ grant that we too may be followers of Leonhardt"; v4 (cic/texts/luther_works-v4-selected_various1931.txt) 8733-8739 "Howbeit John and Henry of Brussels, the first martyrs of all" and 8866 "THE HISTORY OF FRIAR HENRY ZUTPHEN". "our one martyr-song" kept (Bacon's one martyr hymn; part 7 reviewer agrees). Only the Brussels two are called monks. "burned at Brussels" stands on v4 8735-8737 and on voice_and_stance's own "two young monks burned at Brussels"; no year added.
+  - Same item named by part 7 ("same fault elsewhere", line 126): handled by this change.
+- Finding 6 (blocking, consistency), applied in other words (colon in place of the reviewer's dash).
+  - guard OLD: "We give few women's own words - one question about coldness in prayer, at our founder's table, and one line of Katharina's about the little catechism." NEW: "We give few women's own words: two lines of Katharina's, one about coldness in prayer and one about the little catechism, and the saying of a godly matron at Eisleben, all in our founder's telling."
+  - Passages: Table Talk (cic/texts/luther_table-talk_bell1886.txt) 2829-2841 "At Eisleben, said Luther, I was well acquainted with a godly matron"; 3145-3147 "my wife said unto me ... we are very cold and careless in praying"; Currie 26716-26717 "the little catechism of which you once said, " This book tells all about me "".
+  - Same fault repeated in flavor_notes[honest-limits]. OLD: "We give one woman's question about prayer; we give no woman's own account of her formation." NEW: "We give a few women's words, all in our founder's telling; we give no woman's own account of her formation." Same passages.
+  - voice_and_stance "We have a line or two of Katharina von Bora's. One is a question about coldness in prayer ..." left: it speaks of Katharina only and is not exclusive.
+- Rulings 6, 8, 9, 10: for the lead or no ruling; no change. Ruling 7: the guard on Katharina Schutz Zell stands; correction to my earlier note: Currie 16076-16084 holds the founder's letter "To Katherine Zell, Matthew Zell's Wife", but not her own writing.
+- Cross-set: part 7 line 126 (handled above). No other part names this id.
+- Dates restored: none. 1555 (identity, voice_and_stance) left as the earlier fixer left it, listed for the lead. "at the Wartburg" left as it stands, for the lead.
+- Status: this record has no use_note; body already empty; no confidence mark changed.
+- Gate note: characteristic_concerns[3] FRE 51.8 fails readability at the base too (not touched; reviewer ruling 10).

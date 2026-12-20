@@ -22,7 +22,8 @@ confidence:
 sources:
 - source_id: witt.source.luther-ein-neues-lied-wir-heben
   locus: Hymn V's own heading and stanzas 1-6, naming "one of these youths... called John, and Henry was
-    the other," their burning at Brussels, and the ballad's own commemorative account of their end
+    the other," their burning at Brussels, and the ballad's own commemorative account of their end; the
+    heading's own year, "in the year MDXXII" (cic/texts/luther_hymns_bacon-allen.txt, lines 1744-1745)
   license: public-domain
 - source_id: witt.source.luther-letters-currie
   locus: 'Currie 9334-9362 (to John Brismann, 11 January 1525: "Our Henry von Zutphen, the Bremen evangelist,
@@ -47,7 +48,7 @@ dates:
     source gives either man's birth date or age.
 narratable: true
 bridge_line: >-
-  Two young monks, John and Henry, were burned at Brussels in 1523 for refusing to recant. Luther wrote his only martyr-ballad for them. In a later letter he told of another who died. Henry von Zutphen, the Bremen evangelist, was hanged and burned in Dietmarschen in 1524.
+  Two young monks, John and Henry, were burned at Brussels in 1523, as later editors date it, for refusing to recant. The song's own heading gives the year as 1522. Luther wrote his only martyr-ballad for them. In a later letter he told of another who died. Henry von Zutphen, the Bremen evangelist, was hanged and burned in Dietmarschen in 1524.
 relations:
 - type: associated-with
   target: witt.story.brussels-martyrs

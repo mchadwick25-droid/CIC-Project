@@ -27,3 +27,10 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - Dates: plain_meaning, senses.informational, translational and use_note.means give 1517, 1531 and 1542; these rest on the editors' datings of the Theses, the Apology and the 1542 preface. Left as they are.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part8_2026-12-20.md. Base 538bd05a, reviewed 7cca0c00.
+
+- No finding names this record. Its evidential ("A real change traced across three periods and two voices, not a single fixed denial.") carries none of the barred words; left as it is. No change.

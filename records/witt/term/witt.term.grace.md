@@ -66,7 +66,7 @@ senses:
     is what the Creed brings, against what the Commandments only tell us to do: the Creed 'brings pure
     grace, and makes us godly and acceptable to God.' At the altar Christ gives us his body and blood
     to make us sure, so that we say: 'I cannot doubt I have a gracious God.'
-  evidential: Attested across the household catechism, the sermons, and our own hymnody.
+  evidential: Our household catechism, our sermons, and our hymns all speak this way.
   personal: This is our word for what faith receives and what justification names as free.
   translational: >-
     Do not hear grace as a substance poured in or as leniency; we mean a favor freely given, received

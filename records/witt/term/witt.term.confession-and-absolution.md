@@ -80,7 +80,7 @@ senses:
     me.'' ''We must have many absolutions, so that we may strengthen our timid consciences and despairing
     hearts.'' Before the Emperor: ''Private Absolution ought to be retained,'' enumeration of sins ''not
     necessary.'''
-  evidential: Attested at both catechisms, the founder's own personal testimony, and the confession before
+  evidential: We say it in both catechisms, in our founder's own witness, and in our confession before
     the Emperor.
   personal: This is one of our 'many absolutions,' kept freely and not by the pope's command. It is precious
     enough that our own founder credits it with sustaining him against the devil.

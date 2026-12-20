@@ -36,3 +36,7 @@ FEC / GRAVITY LINKAGE (closed at B-5): the connection this record's own Doc_09 e
 ## Not settled
 - `dates.display` ("Documented in this library only as the Augsburg Confession's own drafter, 1530; no vendored source held here gives any other date for him") is contradicted by the Apology (1531) and dated Currie letters to him; it is a `dates` key I may not change. For the lead.
 - Dates: `bridge_line` "in 1530" rests on the Confession's own title ("At the Diet of Augsburg in the Year 1530"). Left.
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part13_2026-12-20.md.
+- N2, `dates.display` ("no vendored source held here gives any other date for him"): contradicted by the Apology (cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt, line 97) and the Confession's title page (cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, line 35). Left for the lead (dates field). No change to the record.

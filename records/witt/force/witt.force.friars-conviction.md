@@ -24,7 +24,9 @@ sources:
   locus: 'v1 365-397: the 1545 preface''s own retrospect'
   license: public-domain
 - source_id: witt.source.luther-large-catechism
-  locus: 'LC 3805-3807: indulgences remembered only as a defunct practice'
+  locus: 'LC 1316-1319, 3805-3807: indulgences remembered only as a defunct practice ("everybody ran in the devil''s
+    name, into convents or to pilgrimages and indulgences"; "when the Pope with his letters and bulls dispensed
+    indulgences")'
   license: public-domain
 relations:
 - type: precondition-for
@@ -58,7 +60,7 @@ description: 'This conviction was argued first over the bounded question of indu
   of faith. They set the Gospel against pardons as "the true treasure of the Church" (Th. 62). Through the same
   disputation, this force also gave rise to the founding case of the terrified and comforted conscience, which
   lies in the theses on fear and despair, fourteen theses before Th. 30. Once refused, indulgences come back in
-  our catechism only as a thing of the past (LC 3805-3807).'
+  our catechism only as a thing of the past (LC 1316-1319, 3805-3807).'
 manifestations:
 - '"Such a Saul was I at that time" (v1 365); "fell, quite unexpectedly, into this wrangling and contention"
   (v1 390-391)'

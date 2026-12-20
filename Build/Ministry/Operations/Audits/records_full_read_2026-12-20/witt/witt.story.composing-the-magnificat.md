@@ -39,3 +39,12 @@ FEC / GRAVITY LINKAGE (closed at B-5): the connection this record's own Doc_09 e
 ## Not settled
 - Dates: "seventeen-year-old" (`text`, `tellable_as`, `use_note.means`), "30 October 1520", "the last day of December", "late February", "Easter Sunday, three days before he left Wittenberg", "10 March 1521", "10 June" and `use_note.years` rest on the editor's introduction and on Currie's date lines. Left as they are.
 - `text` keeps "When the papal bull Exsurge Domine appeared against Luther" as the time frame; it rests on the editor's introduction (line 6302).
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part14_2026-12-20.md.
+
+- Finding 2 (blocking), `modern_contrast`: applied as worded. Old "He kept at it while he did not know if he would come home safe from the Diet."; new "When he was summoned to the Diet, he had to lay it down. He promised the prince the rest if God granted him a safe homecoming." Passage: cic/texts/luther_works-v3-selected_various1930.txt, lines 6357-6362: "The fourth quire is still in press and I must defer it until my return. Your Grace will understand that, being summoned to the Diet, I must let everything lie. If God grant me a safe home-coming, your Grace shall have it without delay."
+- Finding 5, `text`: applied as worded. Old "Then he was summoned to the Diet at Worms. He wrote to the prince that, being summoned, he must let everything lie until he came home. / Before he left, he sent on what he had. On Easter Sunday, three days before he left Wittenberg for Worms, Luther sent his young prince three quires of the exposition. A quire is a gathering of printed pages. The letter of dedication went with them."; new "Then he was summoned to the Diet at Worms. / On Easter Sunday, three days before he left Wittenberg, he sent his young prince three quires of the exposition. A quire is a gathering of printed pages. The letter of dedication went with them. Being summoned, he wrote, he must let everything lie until he came home." Passage: same file, lines 6332-6362 ("On Easter Sunday, March 31, three days before his departure from Wittenberg, he sends his princely patron the three quires ... With them he sends a letter ... being summoned to the Diet, I must let everything lie").
+- Ruling on "When the papal bull Exsurge Domine appeared": marked for the lead; not touched.
+- No body text to remove (body already empty).

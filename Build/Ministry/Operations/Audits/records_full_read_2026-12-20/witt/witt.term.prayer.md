@@ -31,3 +31,13 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - The confidence divergence_note still says "the one non-founder voice in our library"; it is a confidence field, not voiced, and I did not edit it. It carries the same false limit fixed in senses.evidential.
 - Dates: none voiced.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part8_2026-12-20.md. Base 538bd05a, reviewed 7cca0c00.
+
+- Finding 1 and finding 4 together (evidential). The brief for this round treats `senses.evidential` as read by the answering model (engine/m3/v7_read.py), so build talk there is fixed. Old: "Attested at both voices, and in a question the founder's wife put about this very practice, as he told it at table." New: "Both our voices speak of it. At table our founder was said to tell of a question his wife put about this very practice." Reviewer's two wordings joined.
+- Finding 4 (informational). Old: "And at table our founder told of his wife's question about it:" New: "And at table our founder was said to tell of his wife's question about it:" Applied as worded. Passage: cic/texts/luther_table-talk_bell1886.txt, lines 3141-3147: "At that time my wife said unto me, Sir! how is it ...". The question itself is placed "at that time" (her sickness), not at table; only the telling is given as table talk.
+- Same matter, brief's consistency rule (the question not placed at the table): retrieval.prefer_instead line and use_note.not_for line said "the exchange about cold prayer at Luther's table"; now "the exchange about cold prayer that Luther told of at table". Same passage.
+- Finding 7 (divergence_note "the one non-founder voice in our library"): left for the lead by rule. It is false: lines 2831-2840 give the Eisleben matron's words.

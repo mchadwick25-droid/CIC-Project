@@ -69,29 +69,30 @@ relations:
 - type: associated-with
   target: witt.term.obedience
 plain_meaning: >-
-  A pastor is called to the work and is usually married. Our catechism rebukes lazy pastors. The people
+  A pastor is called to the work and is free to marry, as our priests did. Our catechism rebukes lazy pastors. The people
   owe him honor and a living.
 world_word: pastor / preacher -- the office the catechism addresses and rebukes
 false_friend:
-- the pastor heard as a settled professional clergyman rather than a called, married, often-underpaid
-  office-holder we ourselves rebuke in print
+- the pastor heard as a settled professional clergyman rather than a called office-holder, free to marry
+  and often underpaid, whom we ourselves rebuke in print
 senses:
   informational: 'Our Large Catechism opens with a plea to all Christians, and most of all to pastors and
     preachers, to work daily in the catechism. It rebukes them: ''very negligent... some from great and
     high art... but others from sheer laziness''; ''shameful gluttons... who ought to be more properly
     swineherds and dog-tenders than care-takers of souls and pastors.'' They are owed honor and a living,
     as our household chart teaches under what hearers owe their pastors. They starve where nobles let
-    parishes decay. They are
-    married: ''our priests were desirous to avoid these open scandals, they married wives.'''
-  evidential: Attested at the catechism's own address and rebuke, and the confession's account of clerical
-    marriage.
+    parishes decay. Our priests
+    took wives: ''our priests were desirous to avoid these open scandals, they married wives.'''
+  evidential: We say it in the catechism's own plea and rebuke, and in the confession's account of why
+    our priests married.
   personal: This is an office we rebuke in print, in our own catechism, and do not merely praise.
-  translational: 'Do not hear ''pastor'' as a settled professional clergyman: we mean a called, married
-    office-holder, often poor, told daily to read a page and rebuked by name for not doing so.'
-quick_meaning: A called, married leader. We honor him. We also rebuke him, in print, when lazy.
+  translational: 'Do not hear ''pastor'' as a settled professional clergyman: we mean a called
+    office-holder, free to marry and often poor. He is told daily to read a page, and rebuked in print for
+    not doing so.'
+quick_meaning: A called leader, free to marry. We honor him. We also rebuke him, in print, when lazy.
 distortion_risk: high
 use_note:
-  means: "Pastor meant a called and usually married office-holder whom the catechism both addresses and rebukes, owed honor and a decent living by the congregation."
+  means: "Pastor meant a called office-holder, free to marry, whom the catechism both addresses and rebukes, owed honor and a decent living by the congregation."
   not_for:
     - "the pastor as a settled professional clergyman"
     - "calling as a general concept"

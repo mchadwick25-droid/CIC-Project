@@ -46,3 +46,10 @@ associated-with declared on both.
 
 ## Not settled
 - Dates: use_note.means "(1530)" and speaker_or_author "the 1530 Diet of Augsburg" rest on the confession's setting; left as they are.
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part16-17_2026-12-20.md.
+
+- Finding 5, applied in other words. Field `modern_lens_note`. Old: "no fear of God, no trust in God, and a disordered desire instead." New: "no fear of God, no trust in God, and a desire that, as our Apology explains, seeks fleshly things against God's Word and trusts in them instead of God." Why other words: Article II itself says only "with concupiscence" (cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, lines 194-196); the fuller gloss is the Apology's, so the sentence names the Apology rather than putting it in the article's mouth. Passage: cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt, Article II (heading line 150), lines 347-350, "the having concupiscence, which seeks carnal things contrary to God's Word, i.e., seeks not only the pleasure of the body, but also carnal wisdom and righteousness, and, contemning God, trusts in these as god things". Added `sources` entry: witt.source.melanchthon-apology-of-the-augsburg-confession, locus lines 344-350, license public-domain.
+- Ruling (dates "(1530)", "the 1530 Diet of Augsburg"): policy, left for the lead; unchanged.

@@ -24,3 +24,7 @@ Re-derived from the approved Doc_08 (Cell 2B, Force 2B-4). Cross-cell connection
 
 ## Not settled
 - Dates: "In 1543", "1529-1543" (name), left.
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part4_2026-12-20.md. No finding names this record (Pass). Cross-set greps over parts 1-19: no item names it. No change.

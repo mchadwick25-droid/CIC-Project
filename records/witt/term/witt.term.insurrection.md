@@ -61,7 +61,7 @@ relations:
   target: witt.quote.the-time-of-the-sword
 - type: associated-with
   target: witt.quote.neither-court-nor-mercy
-plain_meaning: In 1522, common people were angry, and we understood their anger. Still, we refused violence and
+plain_meaning: In 1522, common people were angry, and we understood their anger. Still, we refused to rise by force and
   trusted God to watch over his own Word. Here we speak of that one year alone.
 world_word: insurrection -- 'the common man,' 1522's own vocabulary, bound to that year
 false_friend:
@@ -74,17 +74,17 @@ senses:
     will be an insurrection'' because ''God will watch over His Word.'' In the sermons: ''I could have
     brought great bloodshed upon Germany... but what would it have been? A fool''s play. I did nothing;
     I left it to the Word.'''
-  evidential: Luther-only, cross-register, period-bound to 1521-22 -- confirmed; the 1531 Apology retrospect
-    names Muentzer but is not this vocabulary.
+  evidential: Only our founder speaks this way, in 1521 and 1522. Our 1531 Apology names Muentzer, but
+    it does not use this language.
   personal: This is our own sympathy for common grievance held together with our refusal to rise by force.
     Here we speak of it for this one narrow window.
   translational: Do not read the later 1525 writings back onto this 1522 vocabulary. We mean sympathy
     for common grievance and a refusal to rise by force, as we spoke of it in 1521-22. The 1525 lines are
     a different text.
-quick_meaning: 'Our 1522 stance: sympathy for real grievance, but a refusal of violence.'
+quick_meaning: 'Our 1522 stance: sympathy for real grievance, but no rising by force.'
 distortion_risk: high
 use_note:
-  means: "Insurrection meant the vocabulary of 1522, in which the angry common man was restrained by refusing violence and trusting God to guard his Word, bound to that year."
+  means: "Insurrection meant the vocabulary of 1522, in which the angry common man was restrained by refusing to rise by force and trusting God to guard his Word, bound to that year."
   not_for:
     - "the 1525 Peasants' War writings projected back onto 1522, which is a different text"
     - "this 1522 word as a name for resistance in any other year"

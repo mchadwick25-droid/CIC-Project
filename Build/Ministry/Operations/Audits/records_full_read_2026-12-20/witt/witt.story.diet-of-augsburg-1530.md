@@ -39,3 +39,11 @@ FEC / GRAVITY LINKAGE (closed at B-5): the connection this record's own Doc_09 e
 ## Not settled
 - Dates: "In 1530" (`text`, `telling`, `tellable_as`, `use_note`) rests on the edition's title page (PG275 lines 37-40) and Luther's dated letters; "nine years before" (`modern_contrast`) rests on the dated letters of 1521 and 1530. Left as they are.
 - `retrieval.prefer_instead[1]` says "no such account survives"; not a spoken field and not touched.
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part14_2026-12-20.md.
+
+- Finding 7, `absent_detail`: applied as worded. Added at the end: "At his table Luther later said the Emperor judged the Confession with care and found it far from what he had been told." Passage: cic/texts/luther_table-talk_bell1886.txt, lines 3644-3654, "Of the Confession and Apology which at Augsburg was exhibited to the emperor": "The Emperor, said Luther, censured understandingly and discreetly ... he found our Confession to be far otherwise than the Papists had informed him". Added a `sources` entry under witt.source.luther-selections-from-the-table-talk with that locus.
+- Ruling on `retrieval.prefer_instead[1]` ("no such account survives"): found fair by the reviewer; not touched.
+- No body text to remove (body already empty).

@@ -32,13 +32,15 @@ sources:
   license: public-domain
 - source_id: witt.source.luther-letters-currie
   locus: 'Currie 10077-10097: Luther asks the Elector to have all the churches visited (1525); 10725-10730,
-    10904, 10941: the visitation begun and its report'
+    10904, 10941: the visitation begun and its report; 13716-13717 (to the Elector, May 20, 1530): the young people
+    ''so well instructed in Scripture and Catechism'''
   license: public-domain
 - source_id: witt.source.luther-four-hymnal-prefaces-to-walters-gesangb
   locus: 'Hy 1065-1087: the 1543 hymnal preface, print corrupted, names required'
   license: public-domain
 - source_id: witt.source.luther-selections-from-the-table-talk
-  locus: 'TT 3147-3150: Katharina von Bora''s one question and its answer. The Saxon visitation protocols
+  locus: 'TT 3145-3150: Katharina von Bora''s question on prayer and Luther''s answer, told by Luther ''At that
+    time''; another saying of hers stands in Currie 26716-26717. The Saxon visitation protocols
     (Doc_04 §3 G13) are not independently vendored anywhere in this library; disclosed here rather than
     cited as a source'
   license: public-domain
@@ -104,7 +106,7 @@ description: '''Let us beware lest Wittenberg become Capernaum. I notice that yo
   In the founder''s own testimony, much of what we teach was taught more than it was held. He urged the Elector to
   have all the churches visited, and he served as a visitor himself.
 
-  The visitors'' own reports on the parishes are not told here. What we have is the founder''s word on what he found
+  The visitors'' written protocols on the parishes are not told here. What we have is the founder''s word on what he found
   when he served as a visitor.
 
   Its target differs from text to text: in 1522 it is one congregation''s conduct, in 1529 the parishes'' pastors,
@@ -116,7 +118,8 @@ description: '''Let us beware lest Wittenberg become Capernaum. I notice that yo
   founder reports this as the reason some now go years without the Sacrament.
 
   One text gives this gravity an institutional form rather than a preaching form: the Small Catechism''s 1529 preface. In it our founder tells what he found on a visit to the congregations. This world keeps teaching as if its program works, while its own founder keeps saying,
-  in his own voice, that it does not yet land.'
+  in his own voice, that it does not yet land. Yet in May 1530 he also wrote to the Elector that the young people
+  were "so well instructed in Scripture and Catechism."'
 manifestations:
 - '"Let us beware lest Wittenberg become Capernaum... God does not want hearers and repeaters of words,
   but doers and followers" (v2 14676-14688)'

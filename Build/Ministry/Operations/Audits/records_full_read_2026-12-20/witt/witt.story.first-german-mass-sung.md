@@ -41,3 +41,7 @@ FEC / GRAVITY LINKAGE (closed at B-5): the connection this record's own Doc_09 e
 ## Not settled
 - Dates: `use_note.years` 1526 to 1526 rests on the standard chronology and the v6 title (1526); "some forty years" is Walter's own. Left as is.
 - `divergence_note` still quotes "in his old age" (Bacon's words); unvoiced, left as is.
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part14_2026-12-20.md. The reviewer found this record clean. No cross-set item in other review parts names it. No change made.

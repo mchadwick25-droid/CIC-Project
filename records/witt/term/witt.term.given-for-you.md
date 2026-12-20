@@ -57,8 +57,8 @@ senses:
     words has what they say.'' ''These words... are not preached to wood and stone, but to me and you...
     put yourself into this YOU, that He may not speak to you in vain.'' In the testament argument, the
     ''you'' is the heir who accepts and believes the promise.'
-  evidential: Attested as quotation of the institution words in the Apology, and developed at length in
-    the Large Catechism.
+  evidential: The Apology quotes these words of the Supper. The Large Catechism comes back to them more
+    than once.
   personal: This is the moment the promise becomes mine, personally -- the whole benefit of the sacrament
     gathered into a few words.
   translational: Do not hear 'for you' as a liturgical formula; we mean the moment the promise becomes

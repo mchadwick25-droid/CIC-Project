@@ -34,3 +34,10 @@ Re-derived from the approved Doc_08 (Cell 3A, Force 3A-1). Cross-cell connection
 - Dates: "1580" went out with the held Book of Concord sentence (the claim, not the year, was the fault). The project lead may restore the year if a vendored Book of Concord gains a source record.
 - cic/texts/book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt is vendored but has no source record in this world; a possible new source record for the project lead.
 - The Augsburg Confession source locus still carries a sentence about the unvendored 1580 Book of Concord; it is an unvoiced locus and was left.
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part3_2026-12-20.md.
+
+- Finding 6, applied as worded. Fields: sources (Christian Nobility locus) and manifestations[3] citation. Added v2 4253-4254 and 4295. Passage: cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt 4253-4254 "to prove the pope the true Antichrist"; 4295 "if he is not Antichrist, then let some one else tell who he can be!" The spoken sentence ("The fighting writings of 1520 call the pope \"Antichrist.\"") is unchanged.
+- The 1580 Book of Concord sentence: stays out; for the project lead (borderline year removal, and the source record points to an unvendored edition). Body already empty.

@@ -27,3 +27,15 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - Dates: `use_note.years` 1529-1530 rests on the standard chronology. Left.
 - `senses.evidential` carries record-talk or build talk (for example "Attested", "read this pass"). The field is not in the spoken-field registry (engine/m1/spoken_fields.py) and was left as it is, as in the earlier worlds.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part6_2026-12-20.md. Cross-set grep of parts 1-17 found no other finding for this record beyond the general evidential note in part 8. Dates restored: none listed for this record.
+
+- F6 (`senses.evidential`), applied as worded. Old: "Attested throughout the Small Catechism's own repeated structure." New: "Our Small Catechism repeats these words at the head of each commandment after the first." Passage: cic/texts/luther_small-catechism_smith1994.txt, lines 67-149 (nine lines "We must fear and love God, so that"); line 59 for the First Commandment "We must fear, love, and trust God more than anything else."
+- F13 (`world_word`), applied as worded. Old: "the formula opening every commandment's explanation". New: "the formula opening the explanation of each commandment after the first".
+- F13 (`quick_meaning`), applied as worded. Old: "The words that open each explanation: fear and love God. They lead back to trust." New: "The words that open each explanation after the first: fear and love God. They lead back to trust."
+- Same fault in the Small Catechism `sources` locus: "opens every commandment" changed to "opens each commandment after the first (cic/texts/luther_small-catechism_smith1994.txt, lines 59-149)".
+- `senses.personal` and `senses.translational` left as they are, as the reviewer allows: cic/texts/luther_large-catechism_bente-dau1921.txt, lines 2492-2494, "let this declaration run through all the commandments, like a hoop in a wreath".
+- Left for the lead: R4 (`use_note.years` on standard dating).

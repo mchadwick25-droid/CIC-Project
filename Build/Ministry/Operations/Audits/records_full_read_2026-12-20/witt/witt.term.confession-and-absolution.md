@@ -29,3 +29,10 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - The SC quotation in `senses.informational` ("first, a person admits his sin; second, a person") differs in case and punctuation from the vendored lines 420-421 ("First, a person admits his sin Second, a person"). Not changed.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part5_2026-12-20.md.
+
+- Finding 1 (`senses.evidential`). Applied as worded. OLD: "Attested at both catechisms, the founder's own personal testimony, and the confession before the Emperor." NEW: "We say it in both catechisms, in our founder's own witness, and in our confession before the Emperor." Passages: v2 lines 15670-15705 (Eighth Sermon, "I will let no man take private confession away from me"); SC lines 420-421; LC line 2877 ("the holy Sacraments and Absolution"); melanchthon_augsburg-confession_anon-pg275.txt, line 45 ("PREFACE TO THE EMPEROR CHARLES V."), lines 904-908.

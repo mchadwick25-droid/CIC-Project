@@ -81,8 +81,8 @@ senses:
     unless he be regularly called,' which our founder says of himself -- 'I was regularly called by the
     Council to preach in this place.'
   evidential: >-
-    Weighted to the confessional register; the founder's own texts more often say 'office' or 'estate'
-    for this same ground.
+    Our confession speaks of it often. Our founder's own writings more often say 'office' or 'estate'
+    for the same ground.
   personal: >-
     For us this word covered every station God commanded, the pulpit included. God gave the station; we
     did not choose it. None was holier than another.

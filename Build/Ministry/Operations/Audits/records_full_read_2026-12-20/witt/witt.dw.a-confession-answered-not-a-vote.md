@@ -34,3 +34,9 @@ The early ecumenical councils fall before this world's 1517 floor and are not na
 ## Not settled
 - Dates: text "In 1530" (Confession preface title, cic/texts/melanchthon_augsburg-confession_anon-pg275.txt line 34, an edition heading, and Currie's letter dates); text "centuries before our founder was born" (rests on standard chronology of Nicaea; the Confession names the council but gives no date). Left as they are.
 - not_for[0] still bars "the Emperor's reaction"; Luther's letter passes on one remark on the Emperor's kindness (Currie 14486-14488). Left, since the line bars an eyewitness account, which we still do not have.
+
+## Round 1 review fixes
+
+- Finding 3 (non-blocking), positions[0]. Applied as worded. Old: "We argued it from Scripture before the Emperor and Rome's own theologians." New: "We argued it from Scripture, and we addressed it to the Emperor and to Rome's own theologians." Passages: cic/texts/luther_letters-of-martin-luther_currie1908.txt lines 14461-14465 ("read by Dr. Christian Beyer before his Imperial Majesty and the Princes and Bishops"); cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt line 155 ("His Imperial Majesty will discover that the writers of the Confutation") and line 4914 ("We therefore beseech thee, O Charles most invincible Emperor"). The Apology is a written answer, not spoken before the theologians.
+- Finding 4 (non-blocking, optional). Declined: it needs a locus in Kidd No. 122, which no witt source record names; the reviewer sends that to the project lead.
+- Dates restored: none listed.

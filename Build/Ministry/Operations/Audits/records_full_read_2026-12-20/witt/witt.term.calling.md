@@ -27,3 +27,10 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - The quoted span 'callings are personal' has a small c where the vendored text, line 10016, has a capital ("Callings are personal"). Not changed.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part5_2026-12-20.md.
+
+- Finding 5 (`senses.evidential`, build talk). Applied in other words. OLD: "Weighted to the confessional register; the founder's own texts more often say 'office' or 'estate' for this same ground." NEW: "Our confession speaks of it often. Our founder's own writings more often say 'office' or 'estate' for the same ground." Not "most in our confession" (the reviewer's wording), because by raw count Luther's files hold more uses of "calling" (v1 19, v2 8, v3 13, v4 7, LC 4, letters 11, Table Talk 4) than the AC (9) and Apology (20); only by density does the confession lead, so no rank is voiced. Second sentence recounted: office 36/48/35/151/18 and estate 33/39/54/40/26 against calling 19/8/13/7/4 in v1, v2, v3, v4, LC (grep -oi whole word). Holds.

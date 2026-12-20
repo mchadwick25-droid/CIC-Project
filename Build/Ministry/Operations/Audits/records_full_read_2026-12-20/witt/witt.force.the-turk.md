@@ -24,3 +24,10 @@ No body text.
 
 ## Not settled
 - Dates: the letter dates as Currie gives them; "The Diet of 1530" (left).
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part4_2026-12-20.md.
+
+- Finding 9 (non-blocking), applied as worded. Field `description`. Old: "He also set a war on the Diet's agenda". New: "The Turk also set a war on the Diet's agenda". The preceding sentence's subject is a hymn (cic/texts/luther_hymns_bacon-allen.txt, lines 480-481, "A children's song, to be sung against the two arch-enemies of Christ and his Holy Church, the Pope and the Turks"), so "He" could be heard as the founder. AC 49-53 names the Turk on the Diet's agenda.
+- Dates restored: none listed.

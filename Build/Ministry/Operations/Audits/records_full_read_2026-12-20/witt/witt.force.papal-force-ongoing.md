@@ -35,3 +35,11 @@ Re-derived from the approved Doc_08 (Cell 2A, Force 2A-1). Cross-cell connection
 - Dates: "1522-1531" in name; "Roman Confutation of 1530" (date rests on the source record and editors; left as it is).
 - The record's sources list has no entry for the Large Catechism or the Table Talk though the description cites LC and TT lines; not added for unchanged sentences.
 - confidence.divergence_note still says "Widely Accepted as to the practice the marriage defense presupposes"; unvoiced, left.
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part4_2026-12-20.md.
+
+- Finding 8 (non-blocking), applied as worded. Field `description`. Old: 'the catechism calls it "the old way under the Pope" (LC 4327), and the confession, claiming agreement, speaks of "the Church of Rome as known from its writers" (AC 631-633).' New: 'the catechism calls it "the old way under the Pope" (LC 4327). The confession, by contrast, claims agreement with "the Church of Rome as known from its writers" (AC 631-633).' Passage: cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, lines 631-633, "there is nothing that varies from the Scriptures, or from the Church Catholic, or from the Church of Rome as known from its writers." The phrase names the church the confession claims agreement with, not the force.
+- Dates restored: none listed.
+- Left for the lead: "1522-1531" in `name`; "Roman Confutation of 1530" (editor's dating; dates rule). Build thread: LC and TT cited but not in `sources`.

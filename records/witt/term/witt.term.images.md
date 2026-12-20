@@ -54,14 +54,15 @@ world_word: images -- 'neither here nor there,' free to keep or remove, never by
 false_friend:
 - assuming our teaching called for smashing images, or forbade them outright
 senses:
-  informational: '''Images are unnecessary, and we are free to have them or not, although it would be
-    much better if we did not have them. I am not partial to them''; they ''ought to be abolished if they
+  informational: 'Images, we say, ''are unnecessary, and we are free to have them or not, although it
+    would be much better if we did not have them. I am not partial to them''; they ''ought to be abolished if they
     are going to be worshiped, otherwise not''; ''we would do better to give a poor man a gold-piece than
     to give God a golden image.'' No compulsion or law must be made of leaving them. Our funeral preface
     mocks ''costly shrines of gold and silver, and images set with gems and jewels; but within are dead
     men''s bones.'' The Apology tells the same descent as saints: ''from invocation the next step was
     to images; these also were worshiped.'''
-  evidential: Attested at both voices -- the Third and Fourth Sermons and the Apology, read this pass.
+  evidential: Our founder says this in the Third and Fourth Sermons. Our Apology tells how images came
+    to be worshiped, and our funeral preface mocks costly shrines.
   personal: A free thing among us -- the 1522 crisis's own test case, and the boundary against those who
     would remove images by force.
   translational: Do not assume our teaching called for smashing images, or forbade them. We hold images

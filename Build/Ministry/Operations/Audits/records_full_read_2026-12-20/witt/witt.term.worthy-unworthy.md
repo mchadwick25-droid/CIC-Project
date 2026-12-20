@@ -26,3 +26,21 @@ No body text removed (record unchanged).
 
 ## Not settled
 None.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part10_2026-12-20.md.
+
+Same fault elsewhere (review part 10, "Seen in passing"). Applied in other words.
+- `senses.evidential`. Old: "Attested at both catechisms and the confession's own statement of practice before the Emperor." New: "Our two catechisms teach it, and our confession tells the Emperor how we keep it."
+- Passages: the record's Large and Small Catechism loci ("those alone are called unworthy who neither feel their infirmities"; "is really worthy and well prepared"); Augsburg Confession XXIV, melanchthon_augsburg-confession_anon-pg275.txt 797 ("none are admitted except they be first examined"), a confession offered to the Emperor (its preface, line 48, addresses "Most Invincible Emperor").
+- Record unchanged by the pass: body cut (below), status reviewed to provisional.
+
+### Removed body (verbatim)
+
+```
+Built from Doc_06 §5 entry 5.11 (worthy / unworthy, Tier 2, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][DR][RT]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
+
+Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.
+```

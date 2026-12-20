@@ -39,3 +39,10 @@ Re-derived from the approved Doc_04 (§2.1 candidate G10 -> §3 G10 -> §7 row G
 ## Not settled
 - Dates: description "(1520)", "(1529)", "(1530)", and "1519" (kept from the old "1519/1520"); 1519 and 1520 stand in the Philadelphia editors' headings (v2 83, v2 61), 1529/1530 in the standard chronology. Left as they are.
 - divergence_note (unvoiced) still says the Doc_01 boundary weight is untagged; not changed.
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part11_2026-12-20.md.
+
+- Finding 3 (non-blocking), applied in other words. description P4 old: "The internal radical force also pressed on it. The catechism answers the "new spirits" who "mock at Baptism". When it teaches the Supper, it answers the "fanatical spirits" and the "wise spirits" too." New: "The internal radical force also pressed on it. When our catechism teaches the Supper, it answers the "fanatical spirits" and the "wise spirits"." Passage: cic/texts/luther_large-catechism_bente-dau1921.txt 3840-3841 "our new spirits, to mock at Baptism" (Baptism part, not the Supper); 4069-4070 "the prating of nearly all the fanatical spirits can be repelled"; 4165 "But here our wise spirits contort themselves". "too" dropped since the Baptism sentence it pointed back to is gone. LC locus: 3840-3843 removed, "fanatical spirits" (4069-4070) named.
+- Finding 3 minor: manifestation "(Currie 10737; Cole 16090-16092)" changed to "(Currie 10737; Co 16090-16092)" to match the locus form "Co" used in this record and other witt records. Passage: luther_bondage-of-the-will_cole1823.txt 16090 "Sacramentarians".
+- Dates restored: none listed.

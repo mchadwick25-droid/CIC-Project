@@ -36,3 +36,10 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - years {from: 1529, to: 1530} is a code-like field and was left as it is.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part9_2026-12-20.md. Dates to restore: none listed for this set. No cross-set item from other review parts names this record.
+
+No edit. Finding 7 (divergence_note "the Apology's own Article II (150-541) remains unread by this build" now contradicted by the record's own Apology loci): left for the lead by rule (divergence_note). evidential ("Our confession gives the definition. The Apology defends it at length.") carries no build talk; left as it is.

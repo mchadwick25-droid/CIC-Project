@@ -31,3 +31,12 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - Kidd's Grebel and Hubmaier material (No. 197, No. 210) and the Marburg reports have no source record of their own in this world for that use; they were used only to test the limit, not to carry a sentence. Possible new source records for the project lead.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part9_2026-12-20.md. Dates to restore: none listed for this set. No cross-set item from other review parts names this record.
+
+Finding 2 (blocking, false limit in retrieval.prefer_instead): applied as worded. OLD: "the participant wants the radicals' own account of themselves -- our library does not carry it". NEW: "the participant wants the radicals' own account of themselves -- this entry gives only our charge". Passage: cic/texts/kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt, line 24433 ("Grebelius. Spiritum Dei tempori mihi alligare videntur qui"), lines 25212-25214 ("No. 210. The opinions of Grebel and Hubmaier ... From a letter of Grebel to Munzer, 5 Sept. 1524").
+Finding 4 (evidential): applied as worded. OLD: "Attested at the founder's own generic polemics and the confession's specific, named condemnation." NEW: "Our founder names them in general. Our confession names them and condemns them." Passages: cic/texts/luther_large-catechism_bente-dau1921.txt, line 3841 ("Our new spirits"); cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, lines 253-255 ("the Anabaptists and others who think").
+Left for the lead: Kidd Nos. 197 and 210 and the Weimar 30/3 Marburg reports as possible source records.

@@ -31,7 +31,7 @@ retrieval:
   - "participant asks whether we believed outsiders were going to hell"
   - "participant asks whether we thought Christianity was too narrow -- one way, out of all the world's ways"
   prefer_instead:
-  - "participant asks specifically about divorce and remarriage -- our library was not independently verified on this question by this authoring pass, and this record does not answer it"
+  - "participant asks specifically about divorce and remarriage -- this answer declines it and leaves it for its own"
   - "the participant asks about the resurrection-and-end-of-the-world answer (retrieve witt.dw.a-death-begun-that-a-child-receives)"
 text: >-
   On who is condemned at the end, our confession states the claim plainly, and we will not soften it for
@@ -44,7 +44,7 @@ text: >-
   to the same place. Christ alone is named our one Mediator, and our confession's own judgment doctrine
   draws one line, not several. Our founder's Large Catechism says it outright. The Creed, it says, divides
   us Christians from all other people on earth. All outside of Christianity, whether heathen, Turks, Jews,
-  or false Christians, abide in eternal wrath and damnation. Even those who worship the one true God do
+  or false Christians, abide in eternal wrath and damnation. Though they worship one true God, it says, they do
   not know his mind toward them, for they have not the Lord Christ. Our confession sets no gentler doctrine
   beside this harder one. This is the doctrine we confessed.
 positions:
@@ -52,7 +52,7 @@ positions:
 - "by our own account, we held one way, not several among many. Christ alone is our Mediator, and one line is drawn at judgment. All outside of Christianity abide in wrath. We hold no gentler doctrine beside it"
 tensions:
 - "our confession's own judgment article names a doctrine, not a census. It does not itself tell us who counts as 'ungodly.' Our catechism goes further and names all outside of Christianity as abiding in wrath"
-- "the divorce-and-remarriage question this cell can also ask is not answered here -- our library was not independently verified on that specific question by this authoring pass, and we decline it directly rather than answer from an unchecked guess"
+- "the divorce-and-remarriage question this cell can also ask is not answered here. We decline it in this answer and leave it for its own"
 relations:
 - type: associated-with
   target: witt.quote.christs-return-to-judgment

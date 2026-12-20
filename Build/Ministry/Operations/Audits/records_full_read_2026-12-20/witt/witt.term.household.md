@@ -37,3 +37,13 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - The informational quotation 'the simple way a father should present them to his household' is lower case; the vendored heading is title case ("The Simple Way a Father Should Present Them to His Household", line 51). Left as it stands; the quote gate passes.
 - Not settled: dates. `use_note.years` 1529 to 1546 left as is.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part7_2026-12-20.md. No dates removed; none to restore. Body already empty.
+
+- Finding 2 (blocking), `senses.translational`. Old: "Do not hear 'household' as the modern nuclear family, and do not hear the father's weekly examination as abuse: we mean a stratified house of kin and servants under one head answerable to God, prescribed as the place where every Christian is formed -- stated as a duty, unattested as any actual house's practice." New: "Do not hear 'household' as parents and children alone, and do not hear the father's weekly examination as abuse. We mean a house of kin and servants under one head, who answers to God. Our books set it down as the place where every Christian is formed. We say it as a duty, not as what every house did." Applied as worded by the reviewer. Gate words "modern" and "unattested" gone. Passages: cic/texts/luther_small-catechism_smith1994.txt, line 51 ("the simple way a father should present them to his household"); the Large Catechism weekly examination already cited in the record.
+- Finding 2 (blocking), `false_friend` first line. Old: "'household' heard as the modern nuclear family". New: "'household' heard as parents and children alone, without servants". Applied as worded; matches the record's own `not_for` line.
+- Finding 4 (non-blocking), Augsburg Confession locus. Old: "lines 419-422". New: "lines 423-425". Passage: cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, lines 423-425: "Meanwhile, it does not / destroy the State or the family, but very much requires that they be / preserved as ordinances of God". Lines 419-422 are the condemnations. Applied as worded.
+- `senses.evidential` checked under the brief's evidential item: no build or record talk ("Only Luther sets down this weekly teaching in the house; our confession does not..."). Left as it is.

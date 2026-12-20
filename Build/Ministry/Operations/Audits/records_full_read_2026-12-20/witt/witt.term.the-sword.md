@@ -26,3 +26,21 @@ No body text removed (record unchanged).
 
 ## Not settled
 None.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part10_2026-12-20.md.
+
+Same fault elsewhere (review part 10, "Seen in passing"). Applied in other words.
+- `senses.evidential`. Old: "Attested in the founder's own treatises and the confession's own list of what Christians may lawfully do." New: "Our founder teaches it in his letter to the nobility and in his book on secular authority. Our confession teaches it too. It lists what Christians may rightly do."
+- Passages: Christian Nobility, luther_works-v2-selected_jacobs-spaeth1916.txt 2250 ("they bear sword and rod"); Secular Authority, luther_works-v3-selected_various1930.txt 12071, 12188 ("secular sword"); Augsburg Confession XVI, melanchthon_augsburg-confession_anon-pg275.txt 410-415 ("it is right for Christians to bear civil office ... to serve as soldiers"). "Rightly" chosen for readability (FRE) and because the text says "it is right for Christians".
+- Record unchanged by the pass: body cut (below), status reviewed to provisional.
+
+### Removed body (verbatim)
+
+```
+Built from Doc_06 §5 entry 7.2 (the sword / secular authority, Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [SC][TC][DR][RT]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
+
+Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.
+```

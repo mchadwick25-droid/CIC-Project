@@ -25,15 +25,16 @@ sources:
   license: public-domain
 - source_id: witt.source.luther-eight-wittenberg-sermons
   locus: 'v2 15694-15727: ''many absolutions,'' the Sermons'' own confessional practice; v2 14760-14765: the
-    mass abolished ''in wantonness,'' and the need for prayer and ''the aid of the authorities'''
+    mass abolished ''in wantonness,'' and certainty that it came from God had there been prayer and ''the aid of the authorities'' (v2 14763-14766)'
   license: public-domain
 - source_id: witt.source.luther-large-catechism
-  locus: 'LC 3861-3864, 4075-4154, 4250-4256: the Word joined to the element; ''for you''; examination; LC
+  locus: 'LC 3861-3864, 4075-4154, 4250-4256: the Word joined to the element; ''for you''; none to be coerced to the Sacrament; LC
     4240-4248: some go one, two, three years without the Sacrament; LC 3760-4033: Baptism and the Sacrament
     of the Altar as the fourth and fifth parts'
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
-  locus: 'AC 787-799: the Mass retained, examined, defended before the Emperor'
+  locus: 'AC 787-799: the Mass retained; AC 796-797: ''none are admitted except they be first examined''; defended
+    before the Emperor'
   license: public-domain
 relations:
 - type: enabled-by
@@ -86,8 +87,8 @@ description: 'The sacrament is God''s own promise joined to an element and recei
   is ''for you.'' And there are ''many absolutions, so that we may strengthen our timid consciences'' (v2 15694-15724).
   The seven sacraments are cut to three, and then to two (v2 6695-6701; 10362-10364).
 
-  Much else rests on it. The household catechism gives its last two parts to Baptism and the Supper, and none
-  come to the Supper unless they are first examined. The world''s public defense at Augsburg, in Article XXIV of the
+  Much else rests on it. The household catechism gives its last two parts to Baptism and the Supper. The Confession
+  says that none come to the Supper unless they are first examined. The world''s public defense at Augsburg, in Article XXIV of the
   Augsburg Confession, rests on it too.
 
   It shaped practice, at least as the movement itself described that practice: Sunday Mass, examination, absolution,
@@ -105,7 +106,7 @@ description: 'The sacrament is God''s own promise joined to an element and recei
   It grew from the refusal of the inherited system of seven sacraments and of the mass as a sacrifice. Papal pressure
   intensified it once the Babylonian Captivity was written, in the year of the bull. The movement''s own radicals
   fractured it in 1522, when the mass was abolished "in wantonness, with no regard to proper order." The founder
-  answered that this needed earnest prayer first, and "the aid of the authorities." Under the Emperor''s
+  said that with earnest prayer first, and "the aid of the authorities," one could be sure it came from God. Under the Emperor''s
   ongoing pressure, by 1530 it had become a defense of a retained Mass, with examination and German hymns. Those who read the Supper differently pressed on it from outside.'
 manifestations:
 - '"a testament... is a promise made by one about to die... If the mass is a promise... it is to be approached,

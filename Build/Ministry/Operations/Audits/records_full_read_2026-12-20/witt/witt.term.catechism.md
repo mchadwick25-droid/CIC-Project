@@ -33,3 +33,11 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - Dates: `senses.evidential` "1529"; `use_note.years` from 1520. Left as they are.
 - `confidence.divergence_note` (not a spoken field) still calls household practice "Inferential/Thin"; the two letters make it thin rather than absent. Not changed (confidence block); flagged for the project lead.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part5_2026-12-20.md.
+
+- Finding 4 (`sources` locus, witt.source.luther-letters-currie). Applied in other words. OLD: "Currie 13704-13711 (to the Elector John, the young 'so well instructed in Scripture and Catechism'), 26712-26717 (to Katherine Luther, the little catechism, 'This book tells all about me')". NEW: "luther_letters-of-martin-luther_currie1908.txt, to the Elector John, May 20, 1530, the young 'so well instructed in Scripture and Catechism' (lines 13716-13719); to Katherine Luther, February 7, 1546, the little catechism, 'This book tells all about me' (lines 26705-26717)". Passages: Currie line 13684 ("May 20, 1530."), lines 13716-13717 ("The young people, too, are so well instructed in / Scripture and Catechism"); line 26705 ("February 7, 1546."), lines 26716-26717 ("This book tells all about me"). Katherine span starts at the letter's date line (26705), not 26713, so the date is inside it.
+- `senses.evidential` checked against the brief's list of build talk: none present; left as it is.

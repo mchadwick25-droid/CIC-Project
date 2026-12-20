@@ -41,3 +41,11 @@ Re-derived from the approved Doc_04 (§2.1 candidate G13 -> §3 G13 -> §7 row G
 - Kidd No. 97 (the Small Catechism's 1529 preface, Kidd's English) now carries two sentences under the existing witt.source.luther-small-catechism record, whose `edition` names only the Smith file. The project lead may want a source record, or an edition note, that names Kidd No. 97.
 - The Table Talk locus (unvoiced) still calls Kate's words her "one question"; not changed.
 - Dates: 1522, 1529, 1543 in description: left.
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part11_2026-12-20.md; "for the build thread" item on Katharina's "one question".
+
+- Finding 8 (non-blocking), applied as worded. description P9: added "Yet in May 1530 he also wrote to the Elector that the young people were "so well instructed in Scripture and Catechism."" Passage: cic/texts/luther_letters-of-martin-luther_currie1908.txt 13684 "May 20, 1530."; 13716-13717 "The young people, too, are so well instructed in Scripture and Catechism that I feel quite touched". Currie locus extended with 13716-13717.
+- Build-thread item, applied. Table Talk sources locus old: "TT 3147-3150: Katharina von Bora's one question and its answer." New: "TT 3145-3150: Katharina von Bora's question on prayer and Luther's answer, told by Luther 'At that time'; another saying of hers stands in Currie 26716-26717." Passages: luther_table-talk_bell1886.txt 3145-3148 "At that time my wife said unto me, Sir! how is it ..."; Currie 26715-26716 "the little catechism of which you once said, "This book tells all about me"". "one question" was a false limit.
+- Brief consistency (visitation), applied. description P6 old: "The visitors' own reports on the parishes are not told here." New: "The visitors' written protocols on the parishes are not told here." Currie 10941 "The Prince sent me the report of the visitation" mentions a report, so the brief's wording "written protocols" is used; the protocols' source records say not vendored.
+- Dates restored: none listed.

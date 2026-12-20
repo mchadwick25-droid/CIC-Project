@@ -76,12 +76,12 @@ tellable_as: >-
 text: >-
   On the last day of October, 1517, a friar of the Augustinian order named Martin Luther, who taught theology
   at the university in Wittenberg, sat down to write to a man very far above him in rank: Albrecht, Archbishop
-  of Magdeburg and Mainz, Primate of the Church. He addressed him with every mark of deference - "Most Reverend Father in Christ and Most Illustrious Prince" - and named himself, in the
+  of Magdeburg and Mainz, Primate of the Church. He addressed him with deep deference, as "Most Reverend Father in Christ and Most Illustrious Prince," and named himself, in the
   same breath, "the dregs of humanity," astonished at his own boldness in writing at all.
 
   The reason he gave was plain. Indulgences for the building of St. Peter's in Rome were being preached
-  under the Archbishop's own name. Luther did not attack the preaching itself, which he said he had not
-  heard. He grieved over what the people who heard it now believed. They believed, he wrote, that a letter
+  under the Archbishop's own name. He said he was not so much accusing the preachers, whom he had not
+  heard, as grieving over what the people who heard them now believed. They believed, he wrote, that a letter
   of indulgence made their salvation sure once it was bought. They believed that souls flew out of purgatory
   as soon as people put their gifts into the money-box. They believed that no sin was too great to be
   absolved this way, "even, as they say - though the thing is impossible - if one had violated the Mother
@@ -96,7 +96,9 @@ text: >-
 
   The letter shows this act directly, dated and in Luther's own words. It is a formal protest, addressed
   upward through the church's own channels to a superior, asking for correction rather than announcing
-  a break. Whether the Theses were also nailed, that same day or another, to the door of Wittenberg's
+  a break. By March of the next year he wrote to a friend, Christoph Scheurl, that his propositions were
+  being spread abroad and translated everywhere. He said he never could have believed it. He had meant
+  them only for a few learned men. Whether the Theses were also nailed, that same day or another, to the door of Wittenberg's
   Castle Church is a separate and much less certain question. Later editors tell it so, and many people
   know that story today. Luther's own words do not tell it. The letter to Albrecht is certain. The
   door-posting is not.

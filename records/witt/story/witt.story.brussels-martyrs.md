@@ -33,6 +33,11 @@ sources:
     esteemed worthy" of such an offering (cic/texts/luther_letters-of-martin-luther_currie1908.txt,
     lines 8292-8331)
   license: public-domain
+- source_id: witt.source.philadelphia-edition-vols-iv
+  locus: >-
+    The Burning of Friar Henry in Dithmarschen: John and Henry of Brussels, "the first martyrs of all,"
+    named beside Henry Zutphen (cic/texts/luther_works-v4-selected_various1931.txt, lines 8730-8739)
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -73,7 +78,8 @@ tellable_as: >-
   Two young monks named John and Henry were burned at Brussels for refusing to take back
   what they had come to believe. Within months, Luther wrote a ballad about them in Wittenberg.
 text: >-
-  On the first of July, 1523, two young monks - one named John, the other Henry - were burned at Brussels.
+  On the first of July, 1523, as later editors date it, two young monks - one named John, the other Henry
+  - were burned at Brussels. The song's own heading gives the year as 1522.
   They had been examined by theologians from Louvain, pressed to give up the evangelical teaching they
   had come to hold, and had refused. Word of their deaths reached Wittenberg quickly. Within months, Luther
   wrote a ballad about them. It is the only martyr-song among his hymns. He also wrote to the Christians
@@ -95,15 +101,15 @@ text: >-
   the exact words at the stake, the precise sequence of the Louvain proceedings, the martyrs' own cheerfulness
   in the moment of death - is the ballad's own telling, in its own commemorative voice, not an independent
   eyewitness report.
-telling: "Luther's ballad opens by calling itself \"a new and wondrous story,\" sung \"to his great praise and glory,\" the glory of God.\n\nOn the first of July, 1523, two young monks named John and Henry were burned at Brussels. Theologians from Louvain had examined them and pressed them to give up the evangelical teaching, and they refused. Word reached Wittenberg quickly, and within months Luther had written his song.\n\nIt calls them \"two youths, highly gifted with rich and heavenly graces.\" In the song, the Louvain theologians try every device to make them recant, and the two stand firm \"like rocks.\" In its words, \"for God's dear Word they shed their blood,\" and \"they won the crown of martyrs.\"\n\nThe ballad says their monks' habits were stripped from them before the burning. They answered, it says, with \"a cheerful Amen,\" glad to be free of \"Satan's mock and masquerade.\""
+telling: "Luther's ballad opens by calling itself \"a new and wondrous story,\" sung \"to his great praise and glory,\" the glory of God.\n\nOn the first of July, 1523, as later editors date it, two young monks named John and Henry were burned at Brussels. The song's own heading gives the year as 1522. Theologians from Louvain had examined them and pressed them to give up the evangelical teaching, and they refused. Word reached Wittenberg quickly, and within months Luther had written his song.\n\nIt calls them \"two youths, highly gifted with rich and heavenly graces.\" In the song, the Louvain theologians try every device to make them recant, and the two stand firm \"like rocks.\" In its words, \"for God's dear Word they shed their blood,\" and \"they won the crown of martyrs.\"\n\nThe ballad says their monks' habits were stripped from them before the burning. They answered, it says, with \"a cheerful Amen,\" glad to be free of \"Satan's mock and masquerade.\""
 absent_detail: The ballad does not give either man's family name, age, or any biographical detail beyond "John" and "Henry," and does not call them "Augustinian" anywhere in its own wording. We tell it as Luther told it. We cannot check his details against a second witness.
 modern_contrast: A modern reader may expect a martyr story to read as reportage - names, dates, an account
-  of legal proceedings written by an observer. What we have from Luther's hand is a song and a letter,
-  written by a man who was not there. The song is built for singing and memory rather than for reporting.
+  of legal proceedings written by an observer. What we have from Luther's hand is a song, a letter, and a few words
+  in a later writing, all by a man who was not there. The song is built for singing and memory rather than for reporting.
   That does not make the deaths themselves less real. But the vivid details most likely to move a reader
   today are the details the ballad supplies, not details an independent witness confirms.
 use_note:
-  means: "Two young monks named John and Henry were burned at Brussels on 1 July 1523, and Luther wrote both a ballad and a letter about them."
+  means: "Two young monks named John and Henry were burned at Brussels on 1 July 1523, as later editors date it, and Luther wrote both a ballad and a letter about them."
   not_for:
     - "the stake-side dialogue or last words as reported fact rather than the ballad's commemorative voice"
     - "the two men as named Augustinians, which the ballad's own text never says"

@@ -25,3 +25,11 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - Dates: `use_note.years` 1520-1531 rests on the standard chronology. Left.
 - `senses.evidential` carries record-talk or build talk (for example "Attested", "read this pass"). The field is not in the spoken-field registry (engine/m1/spoken_fields.py) and was left as it is, as in the earlier worlds. Its "developed at length in the Large Catechism" overstates a single paragraph; not a spoken field, left.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part6_2026-12-20.md. Cross-set grep of parts 1-17 found no other finding for this record beyond the general evidential note in part 8. Dates restored: none listed for this record.
+
+- F8 (`senses.evidential`), applied in other words (reviewer's one sentence scored FRE 57.0). Old: "Attested as quotation of the institution words in the Apology, and developed at length in the Large Catechism." New: "The Apology quotes these words of the Supper. The Large Catechism comes back to them more than once." Passages: cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt, lines 5161 and 9182, "This is My body, which is given for you"; cic/texts/luther_large-catechism_bente-dau1921.txt, line 4136 "given and shed FOR YOU", line 4207 "Given and shed for you. As if", lines 4372-4377 "put yourself into this YOU". R2 (fair) applied through this wording.
+- Left for the lead: R4 (`use_note.years` on standard dating).

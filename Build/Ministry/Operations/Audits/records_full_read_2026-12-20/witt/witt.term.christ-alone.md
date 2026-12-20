@@ -25,3 +25,10 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - The quotation in `senses.informational` has "He did not say, Hear ye" where the vendored text (line 16026) reads "He did not say. Hear ye" (an OCR stop). Not changed.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part5_2026-12-20.md.
+
+- No finding. `senses.evidential` checked for build talk: none. No change.

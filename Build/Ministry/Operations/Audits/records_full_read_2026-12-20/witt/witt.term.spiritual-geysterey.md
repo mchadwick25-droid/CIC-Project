@@ -34,3 +34,17 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - The German word Geysterey (world_word, informational, use_note.means, evidential, the record's id) rests only on the translator's footnote in cic/texts/luther_works-v3-selected_various1930.txt, line 21027; no vendored German text of To the Knights of the Teutonic Order was found. Left in place because the record is built on it; the project lead may want a German source or a ruling.
 - senses.evidential still names the translator's note as where the word comes from; it is accurate and was left.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part9_2026-12-20.md. Dates to restore: none listed for this set. No cross-set item from other review parts names this record.
+
+Finding 3 (blocking, "scare-quotes"): applied, partly in other words. Passage: cic/texts/luther_works-v3-selected_various1930.txt, lines 20993-20995 ("few people will become monks and "'spiritual,'' because the Gospel is beginning to shine, and it reveals that "spirituality""), footnote line 21027 ("Geysterey."). No vendored German text of To the Knights of the Teutonic Order shows how the word was printed, so no field now says we or our founder put it in quotation marks; the vendored English shows only the hope that few will become "spiritual" and that the Gospel reveals that "spirituality".
+- senses.personal. OLD: "We mock this claimed status openly, in scare-quotes, and hold that every calling can please God." NEW: "We mock this claimed status openly, and hold that every calling can please God." (as worded)
+- use_note.means. OLD: "'Spiritual' as Geysterey meant a status claimed by monks and clergy and mocked in scare-quotes, since every calling can please God." NEW: "'Spiritual' as Geysterey meant a rank that monks and clergy claimed and we mock, since each calling can please God." (other words: reviewer's form scored FRE 56.6)
+- world_word. OLD: "'spiritual' -- Geysterey, a claimed status mocked in our own scare-quotes". NEW: "'spiritual' -- Geysterey, a claimed status we mock". (as worded)
+- senses.translational. OLD: "Do not hear 'spiritual' as inward devotion or non-materiality; we mean a claimed status over other Christians, mocked by us in scare-quotes." NEW: "Do not hear 'spiritual' as inward devotion or as something not bodily. We mean a status some claimed over other Christians, and we mock it." (other words: reviewer's form scored FK 12.3, FRE 44.5)
+- divergence_note: does not contain "scare-quotes"; nothing to do there.
+Finding 4 (evidential): applied as worded. OLD: "Attested at the founder's own text, whose translator supplies the German lemma directly from what the text itself carries." NEW: "Our founder mocks the claim in his own letter, and our confession names it." Passages: lines 20993-20995 above; cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, lines 974-984 ("the exalted title of being the spiritual life and the perfect life").
+Left for the lead: whether the translator's footnote (line 21027) may carry "in our founder's German, Geysterey" (informational, unchanged); divergence_note naming the translator's footnote (unvoiced).

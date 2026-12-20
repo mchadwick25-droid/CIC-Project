@@ -84,9 +84,9 @@ senses:
     and is of the spiritual estate, though its work is of a temporal nature.'' Then we reuse the word
     for what remains: marriage is ''not a peculiar estate, but the most common and noblest estate, which
     pervades all Christendom.'' The Apology mocks the claim that vows make ''holier and higher states
-    than the rest,'' such as marriage and rulership.'
-  evidential: Luther-only, cross-register, for this exact pairing; the confession's own vocabulary differs
-    slightly ('states,' 'estates of life').
+    than the rest.'' The rest are lives such as marriage and rulership.'
+  evidential: Our founder makes this pairing. Our confession speaks instead of 'estates of life,' and its
+    Apology of 'states.'
   personal: A station, not a rank. Clergy do not hold a higher one. The word is kept for marriage, parenthood,
     rule and trade, holy stations none lower than the clergy.
   translational: 'Do not hear ''estate'' as property, or ''spiritual'' as inward piety. We mean a station,

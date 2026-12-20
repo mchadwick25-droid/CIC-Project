@@ -79,3 +79,19 @@ here as an open field with nothing in it, rather than left silent or invented.
 - living_traditions: the sentences on churches that live on today, still teach a catechism and still sing hymns in the people's language describe the present day. No witt source record carries them (later Lutheran hymnals and catechisms are in cic/texts, e.g. the Danish, Norwegian and Sverdrup files, with no witt source record). It is a fleet-standard field; I left it for the lead.
 - cautions: "Katharina Schutz Zell's" writings and Strasbourg: no vendored file names her. A guard against borrowing; not held. "The Tetrapolitan Confession, which the South-German cities signed at Augsburg the same year": Kidd headnote and extract (26066-26077, 26399-26401), not covered by a witt source record.
 - Kidd Nos. 96-97 (Instructions for the Visitors with the founder's preface; the Small Catechism preface on what he found as a visitor, lines 12051-12260) have no witt source record. A new one would let thin_topics[visitation] give the founder's own word on what was found.
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part19_2026-12-20.md.
+
+- Finding 4 (blocking, false limit), applied as worded.
+  - thinness OLD: "How it went from our own side, we have only in our founder's letters." NEW: "How it went from our own side, we tell from our founder's letters."
+  - thin_topics[Zwingli].note, same OLD and NEW. The following sentence "We give our own stated position and his letters, nothing more." left as a choice about what is voiced.
+  - Passage: Weimar 30/3 line 9888 "Oſianders Bericht", 9897-9899, 10531 "Bericht des Brenz", 10542 "rationem colloquii nostri in Marburgo postulantes"; Currie 12744-12765.
+- Finding 9 (non-blocking), applied as worded. formation_logic OLD: "A father examines his household once a week." NEW: "A father is to examine his household once a week." Passage: cic/texts/luther_large-catechism_bente-dau1921.txt lines 241-242, "examine his children and servants at least once a week", given as a duty.
+- Finding 10 (non-blocking, consistency), applied as worded. thin_topics[women].note OLD: "and one woman's own question about prayer is kept among us still" NEW: "and a few women's own words, Katharina's question about prayer among them, are kept among us still". Passages: Table Talk 2829-2841, 3145-3147; Currie 26716-26717.
+- Cross-set, part 2 line 133 (felt experience of Marburg from our side said not held): the current core no longer says that; the only Marburg limit left was the "only" of finding 4, now fixed.
+- Cross-set, part 2 line 134 (thinness: household practice told "only through our founder's word"): declined. The 1530 letter to the Elector (Currie 13716-13719, "young boys and girls praying") is the founder's word, so the sentence holds for it. The Apology (cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt 6890-6899, "With us the pastors and ministers of the churches are compelled publicly [and privately] to instruct and hear the youth") speaks of parish catechizing, not of what households did. The sentence is about households, so it is not made false.
+- Cross-set, part 15 line 111 (Worms): agreement only, no change.
+- Rulings 11, 12: for the lead; no change.
+- Dates restored: none. 1555 (horizon, thinness, thin_topics) left as the earlier fixer left it, listed for the lead.
+- Status: this record has no use_note; body already empty; no confidence mark changed.

@@ -66,7 +66,7 @@ description: 'The Diet of 1530 was called "concerning measures against the Turk,
 
   This force came to us as a summons, a petition, a rumor and a tax. Its mark on how this world was formed
   lies in prayer and in the naming of enemies. A children''s hymn of ours names the pope and the Turk
-  together as the two arch-enemies of Christ and his Church. He also set a war on the Diet''s agenda, beside the quarrel over
+  together as the two arch-enemies of Christ and his Church. The Turk also set a war on the Diet''s agenda, beside the quarrel over
   religion, at the hour our princes confessed.'
 manifestations:
 - the Diet summoned "concerning measures against the Turk, that most atrocious, hereditary, and ancient

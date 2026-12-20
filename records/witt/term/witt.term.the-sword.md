@@ -60,8 +60,8 @@ senses:
     nuns or anybody else.'' The spiritual estate''s own ''sword is not to be of iron, but the sword of
     the Spirit.'' Our confession: ''lawful civil ordinances are good works of God,'' and Christians may
     serve as soldiers, swear oaths, and marry.'
-  evidential: Attested in the founder's own treatises and the confession's own list of what Christians
-    may lawfully do.
+  evidential: Our founder teaches it in his letter to the nobility and in his book on secular authority.
+    Our confession teaches it too. It lists what Christians may rightly do.
   personal: This power is God's own ordinance for peace, held by the ruler and by no cleric -- honored
     and prayed for, never the Church's own instrument.
   translational: 'Do not hear ''the sword'' as violence blessed by religion, or ''secular'' as non-religious:
@@ -74,8 +74,5 @@ use_note:
     - "the sword as religiously sanctioned violence, or 'secular' as non-religious"
     - "the two governments' whole doctrine"
   years: {from: 1520, to: 1530}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 7.2 (the sword / secular authority, Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [SC][TC][DR][RT]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

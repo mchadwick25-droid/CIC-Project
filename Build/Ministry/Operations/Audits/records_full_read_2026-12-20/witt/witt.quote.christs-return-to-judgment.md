@@ -42,3 +42,10 @@ baptism). Reciprocal associated-with declared on both.
 
 ## Not settled
 - Dates: use_note.means "(1530)" left as it is.
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part16-17_2026-12-20.md.
+
+- Finding 3, applied as worded. Field `modern_lens_note`. Old: "It names the Anabaptists and those who spread the second rejected view, and no other group." New: "It names the Anabaptists. It also names others who spread what it calls certain Jewish opinions. It names no other group." Passage: cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, lines 440-446, "They condemn the Anabaptists ..." and "They condemn also others who are now spreading certain Jewish opinions". Text, speaker and license unchanged.
+- Ruling (date "(1530)"): policy, left for the lead; unchanged.

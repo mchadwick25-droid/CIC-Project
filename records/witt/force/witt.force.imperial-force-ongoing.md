@@ -25,15 +25,18 @@ sources:
   license: public-domain
 - source_id: witt.source.luther-letters-currie
   locus: 'Currie 6171-6230 (from the Wartburg, dated by Currie May 12, 1521: his "enforced seclusion"; "a terrible
-    Edict" issued against us), 7681-7706 (dated by Currie March 28, 1522: he will not travel to Erfurt, "being
+    Edict" issued against us); 6243-6273 (to Amsdorf, the same day: "a terrible Edict has been issued against
+    us"); 7681-7706 (dated by Currie March 28, 1522: he will not travel to Erfurt, "being
     attacked through the Papal and Imperial Edict")'
   license: public-domain
 - source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
   locus: 'Ap 4141-4148: "now, in this assembly, the authors of the Confutation have in clear words condemned" our
-    article on repentance; Ap 8506-8514: Latin retained for those who understand Latin, with German hymns'
+    article on repentance; Ap 5866-5868: "the Confutation which they had the presumption to obtrude upon His
+    Imperial Majesty"; Ap 8506-8514: Latin retained for those who understand Latin, with German hymns'
   license: public-domain
 - source_id: witt.source.luther-open-letter-to-the-christian-nobility
-  locus: 'v2 2507-2536: the pope as "Antichrist" in the 1520 treatise; v2 3846-3856, 4179: anniversary and
+  locus: 'v2 2507-2536, 4253-4254, 4295: the pope as "Antichrist" in the 1520 treatise ("to prove the pope the
+    true Antichrist"; "if he is not Antichrist, then let some one else tell who he can be"); v2 3846-3856, 4179: anniversary and
     endowed masses to be abolished'
   license: public-domain
 relations:
@@ -68,8 +71,8 @@ matrix_cell: 2A
 description: 'After Worms came the Wartburg absence, from 4 May 1521 to 6 March 1522. From there our founder wrote
   that "a terrible Edict" had been issued against us. The Diets of Speyer and the appeal to "a general,
   free Christian Council" are told in our own texts (AC 116-161). The Diet of Augsburg met in 1530, where nine signatories
-  submitted the Confession in German and Latin. Our Apology says the authors of the Confutation condemned our
-  teaching "in this assembly." Our own texts tell these Augsburg events too.
+  submitted the Confession in German and Latin. Our Apology says our opponents pressed the Confutation on
+  the Emperor, and that its authors condemned our teaching "in this assembly." Our own texts tell these Augsburg events too.
 
   One piece is not told here: this force''s legal settlement of 1555.
 
@@ -88,7 +91,7 @@ description: 'After Worms came the Wartburg absence, from 4 May 1521 to 6 March 
   and reworded "calling," part of the teaching on estate, office, and calling.
 
   It settled the teaching on "must" and "free" as the Confession''s doctrine of adiaphora, and it moved "German
-  for the people" into the Apology''s two-tier rule. It also gave embattled Christendom a milder voice.
+  for the people" into the Apology''s two-tier rule. In the Confession, embattled Christendom spoke in a milder voice.
   The fighting writings had said "Antichrist." The Confession says our doctrine does not vary "from the Church of
   Rome."
 

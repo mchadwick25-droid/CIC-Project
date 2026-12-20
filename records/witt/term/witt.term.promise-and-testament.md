@@ -88,12 +88,12 @@ senses:
     testament, as every one knows, is a promise made by one about to die, in which he designates his bequest
     and appoints his heirs'; 'what we call the mass is the promise of remission of sins made to us by
     God.' A testament is received, not offered -- the whole difference between our mass and the sacrifice
-    we refused. Our confession binds the two together: wherever there is a promise, faith is required,
+    we refused. Our confession, following Paul, binds the two together: wherever there is a promise, faith is required,
     and the other way round. Our catechism grounds even prayer the same way, on God's 'commandment and
     promise.'
   evidential: >-
-    Attested across the founder's treatise on the New Testament, the sacramental treatises, and the
-    confessional documents alike.
+    We say it in the founder's treatise on the New Testament and in his treatises on the sacraments. We
+    say it in our confession and its Apology too.
   personal: >-
     Our sacraments and our prayer are grounded the same way. A promise comes first, and faith takes hold
     of it second.

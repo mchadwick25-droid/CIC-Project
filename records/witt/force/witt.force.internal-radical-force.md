@@ -28,6 +28,11 @@ sources:
   locus: 'AC V, IX, XII, XVI, XVII: the five condemnations of the Anabaptists by name (AC 253-254, 314, 351,
     418, 440)'
   license: public-domain
+- source_id: witt.source.luther-letters-currie
+  locus: 'Currie 7147-7215 (letter LXXI, to the Wittenbergers, a fragment dated by Currie perhaps December 1521:
+    "attacks on the mass, pictures, and the sacrament," 7172-7174; "What you have done is wrong, no matter how
+    many Carlstadts approve of it," 7204-7206)'
+  license: public-domain
 relations:
 - type: enabled-by
   target: witt.force.imperial-force-ongoing
@@ -66,7 +71,7 @@ name: 'The internal-radical force: Karlstadt and Zwilling''s pace (1522); the "n
 kind: ongoing
 matrix_cell: 2B
 description: 'In 1522, while the founder was away at the Wartburg, changes ran ahead in Wittenberg.
-  They touched the mass, communion in both kinds, images, and monks and nuns leaving. The founder then returned and preached the Eight Sermons, on 9 March and the
+  They touched the mass, communion in both kinds, images, and monks and nuns leaving. Our founder wrote that what was done was wrong, "no matter how many Carlstadts approve of it." The founder then returned and preached the Eight Sermons, on 9 March and the
   seven days after, and we hold these sermons. In them the founder names Dr. Carlstadt and Gabriel among the preachers whose example no one may plead, and tells every hearer to stand on a clear text of Scripture. Then, in 1529-31, the Large Catechism speaks of "enthusiasts," "new spirits," and "fanatics," and the
   Augsburg Confession condemns the Anabaptists by name five times. Our texts show this force
   reaching directly into a congregation''s shared life.

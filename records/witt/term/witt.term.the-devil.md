@@ -105,13 +105,12 @@ senses:
     but against the devil.'' The defense is daily and bodily -- the morning prayer ''so that the evil
     enemy will not gain power over me''; speaking, singing or thinking the commandments as ''the true
     holy water and holy sign from which he flees.'''
-  evidential: Attested at every register we speak in -- sermon, catechism, hymn, table and confession
-    -- with no register missing.
+  evidential: We name him in sermon, catechism, hymn, table talk and confession.
   personal: This foe never sleeps. So our daily life with the Word is a kind of arming, and he is the one
     we arm against.
   translational: Do not hear 'the devil' as a metaphor for evil in general. Our founder did believe the
     judgment day was at the door. Yet this word names a foe we meet daily. We mean a literal, daily, personal
-    adversary named in every register we speak.
+    adversary, named in sermon, catechism, hymn and confession.
 quick_meaning: >-
   A real, personal enemy. We fight him daily with the Word, the sacraments, and the catechism.
 distortion_risk: high

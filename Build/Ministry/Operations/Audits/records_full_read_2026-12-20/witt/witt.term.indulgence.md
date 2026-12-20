@@ -31,3 +31,10 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - Not settled: dates. 1517 (`plain_meaning`, `quick_meaning`, `use_note.means`), 1520, 1529 and 1530 (`senses.informational`), 1529 (`false_friend`, `quick_meaning`), and `use_note.years` 1517 to 1531 left as they are. They rest on the editors' dating of the Theses, the Babylonian Captivity, the Large Catechism and the Apology. Note that the Apology's own heading in the Triglotta dates it 1531; "by 1530" is not contradicted by an ancient text, so it was left.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part7_2026-12-20.md. No dates removed; none to restore. Body already empty.
+
+- Brief's evidential item (not named by this review), `senses.evidential`. Old: "The founding argument is the Ninety-Five Theses' own; our later confession, in the Apology, gives the word's own history in its own voice, one register answering the other rather than repeating it." New: "Our founding argument is in the Ninety-Five Theses. Later, our Apology tells the word's own history in its own voice. It answers the Theses and does not repeat them." Removes "register"; keeps every claim. Support: the record's own informational field and its Apology locus (unchanged).

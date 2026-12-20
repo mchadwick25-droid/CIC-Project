@@ -35,6 +35,10 @@ sources:
 - source_id: witt.source.luther-large-catechism
   locus: 'LC 87-89: the catechism as a book read once and thrown into a corner'
   license: public-domain
+- source_id: witt.source.luther-small-catechism
+  locus: 'SC 51: "The Simple Way a Father Should Present Them to His Household" (cic/texts/luther_small-catechism_smith1994.txt,
+    line 51)'
+  license: public-domain
 relations:
 - type: precondition-for
   target: witt.force.print-turned-inward
@@ -63,7 +67,7 @@ description: 'Later editors give these numbers. The Theses appeared in three edi
 
   Together with the laity''s own need for assurance, print gave rise to the gravity of German for the people. The
   press was its medium, and the laity were its audience. Print carries the Word whose authority the world upholds,
-  and it makes the catechism a book in the household (LC 87-89). Its later turn against the world is a separate, internal force, print turned inward,
+  and it makes the catechism a book in the household (SC 51). Its later turn against the world is a separate, internal force, print turned inward,
   because by 1529-43 the pressure comes from the world''s own output.'
 manifestations:
 - the Theses in three editions within two months -- Wittenberg, Nürnberg, and Basel (v1 488-491)

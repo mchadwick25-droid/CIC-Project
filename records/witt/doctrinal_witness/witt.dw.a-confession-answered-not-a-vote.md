@@ -58,7 +58,7 @@ text: >-
   decide the confession that Christ is truly God. We received it already settled, centuries before our
   founder was born. We confessed it as inherited teaching, not as a question we ourselves put to a vote.
 positions:
-- "our 1530 belief dispute was carried by a written confession, a written reply, and a written defense. We argued it from Scripture before the Emperor and Rome's own theologians. It was not settled by a vote"
+- "our 1530 belief dispute was carried by a written confession, a written reply, and a written defense. We argued it from Scripture, and we addressed it to the Emperor and to Rome's own theologians. It was not settled by a vote"
 - "the 1530 Confession was signed corporately, by princes and city councils together, not by one preacher claiming authority to decide alone"
 - "whether Christ is God was never a question our own history had to settle -- we received that confession already made, and confessed it, rather than deciding it ourselves"
 tensions:

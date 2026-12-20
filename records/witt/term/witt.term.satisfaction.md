@@ -56,8 +56,7 @@ senses:
     'by His death, has made satisfaction for our sins,' and 'there has been only one propitiatory sacrifice
     in the world, namely, the death of Christ.'
   evidential: >-
-    Both senses attested in the confession itself, side by side -- the same word refusing one claim and
-    resting on another.
+    Our confession uses the word both ways. It refuses our own satisfaction and rests on Christ's.
   personal: >-
     What we cannot make, Christ has made. We keep the two apart by asking whose satisfaction it is.
   translational: >-

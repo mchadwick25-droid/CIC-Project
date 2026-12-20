@@ -43,3 +43,9 @@ FEC / GRAVITY LINKAGE (closed at B-5): the connection this record's own Doc_09 e
 ## Not settled
 - The whole story rests on nineteenth-century editors (Bacon and Allen, 1883, citing Merle d'Aubigne). The record now voices them as later tellers. Whether a story resting only on later editors belongs in the voice at all is for the project lead.
 - Dates: "printed in 1524" (lines 685-688, editor) and use_note.years 1524 to 1546. Left as is.
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part15_2026-12-20.md.
+- Finding 4, `narrative_tier_justification`: applied as worded. Old: "Bacon's own language marks the anecdote as related, not documented from his own witness or from a dated primary source - attributed". New: "Bacon's tune-note calls the anecdote "related"; his Introduction states it outright and cites Merle d'Aubigne. No one tells it from his own witness, and no dated text of the time tells it. It is attributed". Passage: cic/texts/luther_hymns_bacon-allen.txt, lines 105-107 (tune-note), "is related to have made so deep an impression on the Reformer"; lines 689-692 (Introduction), "the hymn _Es ist das Heil_, which caused Luther such delight when sung beneath his window by a wanderer from Prussia.4"; line 872, "4 Merle d'Aubigne, History of the Reformation, Vol. III."
+- Finding 4, `confidence.divergence_note` ("the anecdote is "related" (twice, at both loci read)"): the same fault, left for the lead by rule.
+- Cross-set item (part 13, line 158): checked whether this story says nothing else is known of Speratus. It does not. `text` says only that "the account" names him as the hymn's author, which is true of Bacon lines 683-692; `tellable_as` "We do not know who the singer was" is about the singer. Declined; no change.

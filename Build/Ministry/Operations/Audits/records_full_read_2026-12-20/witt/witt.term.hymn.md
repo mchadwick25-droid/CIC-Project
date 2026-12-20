@@ -34,3 +34,10 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - Not settled: dates. `use_note.years` 1523 to 1545 left as is.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part7_2026-12-20.md. No dates removed; none to restore. Body already empty.
+
+- Review result PASS. `senses.evidential` checked under the brief's evidential item: no build or record talk. No change.

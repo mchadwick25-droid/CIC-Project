@@ -47,3 +47,13 @@ illustrative weight and single-work citation_specificity rather than claimed as 
 grep pass into one commandment's explanation can support. Reciprocal associated-with declared on
 witt.dw.the-poor-man-at-the-door.
 ```
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part16-17_2026-12-20.md.
+
+- Finding 1, applied as worded. Field `use_note.means`. Old: "The Large Catechism's Seventh Commandment (1529) warns the household that turning away a day-labourer with harshness and pride brings God's vengeance, as dangerous as the devil." New: "The Large Catechism's Seventh Commandment (1529) warns that whoever turns away a poor day laborer with harshness and pride will face God's vengeance, as dangerous as the devil." Passage: cic/texts/luther_large-catechism_bente-dau1921.txt, lines 1946-1956, "When the poor man comes to you ... who must buy with the penny of his daily wages ... with pride and haughtiness turn him off ... will not allow them to go unavenged"; the paragraph before (lines 1904-1906) speaks to sellers "where the poor are daily overcharged", so the warning is to whoever turns him away, not to "the household". American spelling "laborer". The year 1529 is kept (dates stay). The sentence scores FK 12.9 (the old one scored 13.6); `means` must stay one sentence, and the gates do not flag it.
+- Finding 2, applied as worded. Field `retrieval.prefer_instead[0]`. Old: "participant wants our own account of a specific rich or poor person -- our library names no individual by wealth". New: "participant wants our own account of a specific rich or poor person -- this passage names no one". The old limit is contradicted by cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 4912-4915 (Open Letter to the Christian Nobility, source record witt.source.luther-open-letter-to-the-christian-nobility): "we must put a bit in the mouth of the Fuggers and similar corporations. How is it possible that in the lifetime of a single man such great possessions, worthy of a king, can be piled up". The passage at lines 1946-1956 names no person.
+- Ruling (date "(1529)"): policy, left for the lead; unchanged.
+- Divergence_note: not touched (left for the lead).
+- Cross-set: witt.dw.the-poor-man-at-the-door (not in my set) still frames the warning as aimed at "the household"; this record now does not. Left for the build thread to settle one reading.

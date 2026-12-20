@@ -34,3 +34,11 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - Not settled: dates. 1522 and 1529 in `false_friend`, `senses.informational`, `senses.evidential`, `senses.translational`, and `use_note.years` 1520 to 1531, left as they are; they rest on the editors' dating of the Sermons and the Large Catechism. `confidence.divergence_note` names "our editor's own account" of the 1522 outcome (unvoiced; left).
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part7_2026-12-20.md. No dates removed; none to restore. Body already empty.
+
+- Finding 1 (blocking), `senses.evidential`. Old: "Attested at all eight of the 1522 sermons and both confessional documents; the pairing's exact phrasing is single-register (the Sermons), the underlying liberty both voices." New: "We say this in the 1522 sermons and in both our confessional writings. The words 'must' and 'free' as a pair come from the sermons. The liberty behind them belongs to both our voices." Applied as worded ("all eight" dropped as untested). Passages: cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 14790-14792; the AC and Apology lines in the informational field.
+- Finding 3 (blocking), `plain_meaning`. Old: "Some things are a 'must' that never bends, and faith is the first of them." New: "Some things are a 'must' that never bends, such as faith." Applied as worded. Passage: luther_works-v2, lines 14790-14792: "The 'must' is that which necessity requires, and which must ever be unyielding; as, for instance, the faith".

@@ -32,3 +32,10 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 None.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part9_2026-12-20.md. Dates to restore: none listed for this set. No cross-set item from other review parts names this record.
+
+Finding 4 (evidential): applied as worded. OLD: "Attested at both catechisms, the founder's own original-language gloss for this word, and the Apology." NEW: "Both catechisms teach it. Our founder gives the old Saxon word, and the Apology speaks of it too." Passages: cic/texts/luther_small-catechism_smith1994.txt, lines 333-337 ("And lead us not into temptation"); cic/texts/luther_large-catechism_bente-dau1921.txt, lines 3632-3634 ("as our Saxons in olden times used to call it) Bekoerunge"); cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt, line 5155 ("nourished in a manifold way in temptations").

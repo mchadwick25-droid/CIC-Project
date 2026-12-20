@@ -33,3 +33,10 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - Not settled: dates. `senses.evidential` "1520 through 1531" and `use_note.years` 1520 to 1531 left as they are.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part7_2026-12-20.md. No dates removed; none to restore. Body already empty.
+
+- Finding 1 (blocking), `senses.evidential`. Old: "Attested at every register we speak in, 1520 through 1531, from the founder's own treatises through the household catechism to the confession's own rule of reading." New: "We say this from 1520 through 1531. Our founder says it in his treatises, our household catechism keeps it, and our confession makes it its rule of reading." Applied in other words: the reviewer's "every kind of writing we have" is an untested universal. Years kept. Support: the record's informational field and loci (treatises, catechism, Apology's "two chief topics"), unchanged.

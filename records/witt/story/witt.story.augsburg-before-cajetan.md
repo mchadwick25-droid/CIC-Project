@@ -41,7 +41,7 @@ retrieval:
   tier: 2
   retrieve_when:
   - a participant asks about Luther facing church authority before Worms
-  - a participant asks what happened when Rome first tried to make Luther recant in person
+  - a participant asks what happened when the Pope's legate tried to make Luther recant in person
   prefer_instead:
   - a participant wants a verbatim transcript of 1518 - this is Luther's own later memory of it, not a
     contemporary record
@@ -66,7 +66,7 @@ tellable_as: >-
   He goes to Cardinal Cajetan, kneels, and then lies flat on the ground. The next day the Cardinal asks
   where he can hope to find safety. Luther answers, "Under Heaven."
 text: >-
-  Years later, at his own table, Luther told those who sat with him how it had gone at Augsburg in
+  Years later, at his own table, Luther told those who sat with him how it had gone at Augsburg, in the summer of
   1518, when the Pope's own legate tried, face to face, to make him take his words back.
 
   He had been summoned, he said, and Frederick, the Elector of Saxony, had arranged him a strong escort
@@ -82,7 +82,7 @@ text: >-
   for Germany? or dost thou think that the Princes will raise arms and armies to maintain and defend thee?
   Oh, no; where wilt thou remain in safety?" the Cardinal said to him. And Luther told them what
   he had answered: "Under Heaven."
-telling: "In 1518 Luther was summoned to Augsburg, as he told those at his own table years later. Frederick, the Elector of Saxony, gave him a strong escort and a safe-conduct. He was warned not to trust the Italians.\n\nHe waited three days for the Emperor's own safe-conduct. In that time an Italian led him to Cardinal Cajetan, urging him the whole way to say one word, Revoco, which means I recant. Say it, the man promised, and the Cardinal would send him home to his Elector in honor.\n\nBefore the Cardinal, Luther said, he knelt on his knees and then went all the way down to the ground. He stayed there until Cajetan three times told him to rise. The Cardinal was pleased, and he hoped, Luther said, that Luther would think better of things.\n\nThe next day Luther came again and would not recant anything. In Luther's memory, the Cardinal asked whether he thought the Pope cared for Germany, or that princes would raise armies to defend him. Where, Cajetan asked, would he be safe then?\n\n\"Under Heaven,\" Luther answered."
+telling: "In the summer of 1518 Luther was summoned to Augsburg, as he told those at his own table years later. Frederick, the Elector of Saxony, gave him a strong escort and a safe-conduct. He was warned not to trust the Italians.\n\nHe waited three days for the Emperor's own safe-conduct. In that time an Italian led him to Cardinal Cajetan, urging him the whole way to say one word, Revoco, which means I recant. Say it, the man promised, and the Cardinal would send him home to his Elector in honor.\n\nBefore the Cardinal, Luther said, he knelt on his knees and then went all the way down to the ground. He stayed there until Cajetan three times told him to rise. The Cardinal was pleased, and he hoped, Luther said, that Luther would think better of things.\n\nThe next day Luther came again and would not recant anything. In Luther's memory, the Cardinal asked whether he thought the Pope cared for Germany, or that princes would raise armies to defend him. Where, Cajetan asked, would he be safe then?\n\n\"Under Heaven,\" Luther answered."
 absent_detail: "This account is Luther's own later memory. He told it at his table, and those who heard it wrote it down. It is not a transcript taken at Augsburg in 1518. It gives no exact date beyond 'the 9th of July.' It names no other teller of the words exchanged. It gives Cajetan's side only as Luther chose to remember and repeat it."
 modern_contrast: A modern reader may expect a formal hearing with written proceedings, the way a trial
   would be kept today. What we have instead is Luther's own word. He wrote of the Legate in letters
@@ -95,7 +95,7 @@ use_note:
     - "a verbatim transcript of 1518, since this is Luther's own later memory collected in Table Talk"
     - "Cajetan's side of the exchange, which is given only as Luther remembered it"
     - "the later confrontation at Worms"
-    - "a precise date for the meeting, since the story says 'the 9th of July' but his letters from Augsburg date from October"
+    - "a precise date for the meeting, since the story gives 'the 9th of July' and later editors date his letters from Augsburg to October"
   years: {from: 1518, to: 1546}
   status: provisional
 ---

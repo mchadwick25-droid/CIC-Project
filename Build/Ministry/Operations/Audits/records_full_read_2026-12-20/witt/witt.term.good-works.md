@@ -26,3 +26,11 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 - Dates: `use_note.years` 1517-1531 rests on the standard chronology. Left.
 - Good Works source locus says the treatise's Decalogue exposition was not read; no kept sentence rests on it.
 - `senses.evidential` carries record-talk or build talk (for example "Attested", "read this pass"). The field is not in the spoken-field registry (engine/m1/spoken_fields.py) and was left as it is, as in the earlier worlds.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part6_2026-12-20.md. Cross-set grep of parts 1-17 found no other finding for this record beyond the general evidential note in part 8. Dates restored: none listed for this record.
+
+- F9 (`senses.evidential`), applied as worded. Old: "Attested in the founder's own treatise and the confession's answer to the standing accusation against us." New: "Our founder's treatise on good works says this, and so does our confession where it answers the charge against us." Passage: cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, lines 494-496, "Article XX: Of Good Works. Our teachers are falsely accused of forbidding good Works"; the treatise as quoted in `senses.informational`. R5 is a policy note; nothing changed for it.
+- Left for the lead: R4 (`use_note.years` on standard dating).

@@ -27,3 +27,9 @@ No body text.
 
 ## Not settled
 - Dates: "1525", "1529", "1530", "1555", "May 1525" stand on the texts' own dates or Currie's and Kidd's datings; left under the dates rule.
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part3_2026-12-20.md.
+
+- Finding 11 (divergence_note still says "Inferential-Thin for this world's own placing of 1525 as the hardest test"): left for the project lead by rule. No other finding names this record. No change.

@@ -94,7 +94,7 @@ relations:
   target: witt.contested.household-catechism-reception
 name: The household catechism as this world's prescribed formation mechanism [PRIMARY]
 classification: primary
-description: 'The three parts every Christian must know are to be taught by the father, examined weekly, and recited and prayed morning and evening. ''the ordinary Christian, who cannot read the Scriptures, is required to learn and know the Ten Commandments, the Creed, and the Lord''s Prayer... these three contain fully and completely everything that is in the Scriptures'' (v2 13182-13186). ''it is the duty of every father of a family to question and examine his children and servants at least once a week'' (LC 241-243). ''The Simple Way a Father Should Present Them to His Household'' (SC 45).
+description: 'The three parts every Christian must know are to be taught by the father, examined weekly, and recited and prayed morning and evening. ''the ordinary Christian, who cannot read the Scriptures, is required to learn and know the Ten Commandments, the Creed, and the Lord''s Prayer... these three contain fully and completely everything that is in the Scriptures'' (v2 13182-13186). ''it is the duty of every father of a family to question and examine his children and servants at least once a week'' (LC 241-243). ''The Simple Way a Father Should Present Them to His Household'' (SC 51).
 
   This is a claim about the program only. It never claims that any household actually held to it.
 
@@ -104,7 +104,7 @@ description: 'The three parts every Christian must know are to be taught by the 
 
   The mechanism of the father in the household is Luther''s alone. Reports of how it was received are few. Luther''s letter to the Elector of May 1530 is one, and the Apology says that teaching the youth "produces the best fruits."
 
-  It answers a lack the founder names. The old bishops pressed their own laws but never asked whether the people knew the Lord''s Prayer, the Creed or the Commandments. Between 1520 and 1529 its audience shifted from "the ordinary Christian, who cannot read" to the negligent pastor and the father of the household. That shift came from the territorial church''s own need to inspect.
+  It answers a lack the founder names. The bishops pressed their own laws but never asked whether the people knew the Lord''s Prayer, the Creed or the Commandments. Between 1520 and 1529 its audience shifted from "the ordinary Christian, who cannot read" to the negligent pastor and the father of the household. That shift came from the territorial church''s own need to inspect.
 
   The state of the parishes, as the founder reported it, intensified it. By its own account, the Large Catechism preface exists because pastors are negligent. Because it is the printed object in the household, print as a medium carried it. It was held within the confessional writings and entered the Book of Concord in 1580. It also carries the household''s own daily prayer for the prince, which ties it to the imperial frame.'
 manifestations:
@@ -114,8 +114,8 @@ manifestations:
 - '"it is the duty of every father of a family to question and examine his children and servants at least
   once a week" (LC 241-243); "until they repeat them, they should be given neither food nor drink" (LC
   333-336)'
-- '"The Simple Way a Father Should Present Them to His Household" (SC 45)'
-- '"perhaps sing a song inspired by the Ten Commandments" (SC 557-558)'
+- '"The Simple Way a Father Should Present Them to His Household" (SC 51)'
+- '"perhaps sing a song inspired by the Ten Commandments" (SC 563-564)'
 - '"With the adversaries there is no catechization of the children whatever... With us the pastors and
   ministers of the churches are compelled publicly [and privately] to instruct and hear the youth" (Ap
   6893-6901)'

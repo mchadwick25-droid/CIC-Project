@@ -25,3 +25,7 @@ Authority exchange that holds two claims apart: the priesthood of all the baptiz
 
 ## Not settled
 - witt.term.we-are-all-priests (not my record) carries "A father is a priest in his own home" in its spoken fields with the same lack of a passage; witt.term.pastor carries "usually married".
+
+## Round 1 review fixes
+
+- F6 (and part 10 line 151, same item), applied as worded. `sources` locus for witt.term.we-are-all-priests. Old: "'through baptism all of us are consecrated to the priesthood'; the father a priest in his house; the public office fenced - 'unless he be regularly called'". New: "'through baptism all of us are consecrated to the priesthood'; the public office fenced - 'unless he be regularly called'". Why: the father-priest title is in no vendored file (reviewer's search of all sixteen files; the brief's shared rule). Body: none.

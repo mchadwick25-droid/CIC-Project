@@ -30,3 +30,9 @@ The same Second Article is drawn on in witt.dw.truly-god-and-truly-man, which an
 
 ## Not settled
 - Dates: text "More than fourteen hundred years lie between his days and ours"; positions[2] and the divergence_note "more than fourteen centuries". Rests on standard chronology; no vendored ancient text contradicts it. Left as they are.
+
+## Round 1 review fixes
+
+- Finding 1 (blocking), positions[3]. Applied in other words. Old: "The household's own creed, said morning and evening, states it as a settled 'Yes, this is true.'" New: "The household's catechism states it and ends with a settled 'Yes, this is true.' Our catechism had each household say the Creed itself morning and evening." Passages: cic/texts/luther_small-catechism_smith1994.txt, lines 201-211 (Second Article, "What does this mean? ... just as He is risen from death, lives and reigns forever. Yes, this is true."), and lines 543-554 ("How a Father Should Teach His Household to Conduct Morning and Evening Devotions ... Then, kneeling or standing, say the creed and pray the Lord's Prayer."). Wording "had each household say" in place of "The household said" because the appendix gives instruction, not a report of practice. Locus of witt.source.luther-small-catechism extended to name lines 201-211.
+- Finding 8 (non-blocking), tensions[0]. Applied as worded. Old: "on our own record, unanswerable". New: "by what we hold, unanswerable".
+- Dates restored: none listed. Status already provisional; body already empty.

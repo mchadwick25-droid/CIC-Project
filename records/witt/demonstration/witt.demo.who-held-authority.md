@@ -13,7 +13,7 @@ confidence:
   formation_confidence: Documented
   divergence_note: "Documented for the doctrine and court-level institutions of the two governments (witt.gravity.two-governments); a COVERAGE divergence, not a confidence one, applies to the gravity's own organizing strength across the whole window, not drawn on in this turn."
 sources:
-  - {source_id: witt.term.we-are-all-priests, locus: "'through baptism all of us are consecrated to the priesthood'; the father a priest in his house; the public office fenced - 'unless he be regularly called'", license: public-domain}
+  - {source_id: witt.term.we-are-all-priests, locus: "'through baptism all of us are consecrated to the priesthood'; the public office fenced - 'unless he be regularly called'", license: public-domain}
   - {source_id: witt.term.pastor, locus: "the catechism 'addressed to all pastors and preachers,' its own rebuke of negligence; pastors owed honour and a living; married, 'to avoid these open scandals'", license: public-domain}
   - {source_id: witt.term.calling, locus: "'no one should publicly teach in the Church or administer the Sacraments unless he be regularly called'; 'I was regularly called by the Council to preach in this place'", license: public-domain}
   - {source_id: witt.gravity.two-governments, locus: "'these people need no secular sword or law... no prince, king, lord, sword, or law would be needed'; 'lawful civil ordinances are good works of God'", license: public-domain}

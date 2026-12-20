@@ -29,3 +29,10 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - Dates: none voiced.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part8_2026-12-20.md. Base 538bd05a, reviewed 7cca0c00.
+
+- Not named by the review (it passed), but the brief has every term record's evidential cleared of build talk. Old: "Weighted to the confessional voice -- the Augsburg Confession and the Apology XXVII." ("weighted to" is barred, and the line says nothing of the founder's own treatise, which this record cites.) New: "We say it in our confession and in the Apology's twenty-seventh part. Our founder says it too, in his book on how far rulers are to be obeyed." Passages: cic/texts/melanchthon_augsburg-confession_anon-pg275.txt (Christian perfection, quoted in the sources locus); Apology XXVII as cited; cic/texts/luther_works-v3-selected_various1930.txt, lines 12076-12087 and 12133-12134, Secular Authority: "they who believe and love the most are the perfect ones". Readability FK 5.9, FRE 78.3.

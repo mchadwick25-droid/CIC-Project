@@ -58,8 +58,8 @@ text: >-
   Some things about our own community we never settled, and we will not pretend anything we wrote settles them.
 
   Here is what we never settled. The first is the household program we prescribed: the catechism said
-  morning, table, and night, with the father's weekly question. Our own voices say it bore fruit. Our
-  Apology says pastors among us must teach and hear the youth, and that this brings the best fruits. In
+  morning, table, and night, with the father's weekly question. Our own voices say the teaching of the
+  young bore fruit. Our Apology says pastors among us must teach and hear the youth, and that this brings the best fruits. In
   1530 our founder wrote that he saw boys and girls praying and talking of God. Yet he also complained that
   the common people held the Gospel far too lightly. None of these is one village's own report of itself.
   From them we cannot settle how far households kept the program, or let it slide.
@@ -81,8 +81,8 @@ text: >-
   Two real parts of our own history are harder still. In 1525 our founder wrote against a rising of the
   common people. We hold those writings and can say what they argued from their own lines. In 1543 he wrote a treatise against the Jews. We name that treatise. We do not quote it, and we do not describe its argument. We do not soften either fact by silence.
 positions:
-- "we cannot say how far ordinary households took in the catechism program. Our own voices say it bore fruit, and our founder also complained that people held the Gospel too lightly. Neither is a village's own report of itself"
-- "our confession states two wordings for justification together, on purpose, without ranking them -- which one is fundamental is not something our own texts settle"
+- "we cannot say how far ordinary households took in the catechism program. Our own voices say the teaching of the young bore fruit, and our founder also complained that people held the Gospel too lightly. Neither is a village's own report of itself"
+- "our confession puts two ways of saying justification side by side, on purpose. It does not rank them. Our own texts do not settle which one comes first"
 - "even our founder's most famous act is not named in his own dated letter from those same days. That act is nailing his theses to a church door. The letter asks his archbishop to correct the preachers of pardons and offers him the theses for debate"
 - "two hard parts of our own history are named honestly. We quote the 1525 writing against the rising. We name the 1543 treatise against the Jews and do not quote it"
 tensions:

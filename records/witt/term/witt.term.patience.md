@@ -57,10 +57,10 @@ senses:
     weakness and help him bear it.'' Our confession lists it among the fruits of the Spirit. At table our founder
     was said to name it the whole of a life: ''the patiences are so many, that my whole life
     is nothing but patience.'''
-  evidential: Attested at the 1522 sermons, the Apology's own list of the Spirit's fruits, and the household
-    saying that later tellers give the founder at table.
-  personal: This word carries the whole of a formed life for us -- persecution borne, pace kept with the
-    weak, and patience at home, even with one's own wife.
+  evidential: We say it in the 1522 sermons and in the Apology's list of the Spirit's fruits. Later tellers
+    also give the founder a saying on it at table.
+  personal: This word carries the whole of a formed life for us. It means persecution borne, pace kept
+    with the weak, and patience at home, as our founder had with his own wife.
   translational: Do not hear 'patience' as mere temperament; we mean the whole shape of a formed life
     -- persecution, pace with the weak, and marriage -- named 'nothing but patience.'
 quick_meaning: >-

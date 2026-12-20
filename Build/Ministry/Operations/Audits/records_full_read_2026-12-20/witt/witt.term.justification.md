@@ -39,3 +39,12 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 - Not settled: dates. `use_note.years` 1520 to 1531 left as is.
 - `false_friend` first line keeps the scare-quoted words 'declared righteous but not changed', which match no vendored text; the gates pass, so it was left.
 - The Bondage of the Will locus ("the 'grand hinge' remark") is about free will, not justification; a better locus would name a passage on justification in that file.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part7_2026-12-20.md. No dates removed; none to restore. Body already empty.
+
+- Finding 1 (blocking), `senses.evidential`. Old: "Attested throughout the confessional voice's own Article IV, and in the founder's own words to Erasmus -- both voices, weighted toward the Apology's technical development." New: "Our confession says this in its Article IV, and our Apology says it all through its own Article IV. Our founder says it to Erasmus." Applied in other words: dropped the reviewer's "works it out most fully", an untested ranking. Passages: Apology Article IV heading, cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt, line 552; Bondage of the Will, cic/texts/luther_bondage-of-the-will_cole1823.txt, lines 13622-13628 and 13666-13668 ("justified freely", "excluding all works in the matter of justification").
+- Finding 5 (non-blocking), `senses.translational`. Old: "Our Apology ties the two together. To be made just is to receive the remission of sins, and so to be accounted just." New: "Our Apology holds the two together. It says that to be justified means that unjust men are made just, and also that they are counted just, for Scripture speaks in both ways." Applied in other words: the Apology's words put in our own words, not as a new quoted span of 8+ words (the brief bars adding one). Passage: Apology, lines 1082-1085: "because \"to be justified\" means that out of unjust men just men are made, or born again, it means also that they are pronounced or accounted just. For Scripture speaks in both ways." No order between the two wordings is stated, matching witt.contested.justification-accounted-and-made.
+- Left for the lead: the Bondage of the Will locus.

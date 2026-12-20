@@ -33,3 +33,18 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - senses.evidential still says "the treatise's own main part on the limits of obedience remains unread by this build"; a statement about the build process, not about the texts. Left as other passes left such sentences.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part10_2026-12-20.md.
+
+Finding 2 (blocking) and ruling on "remains unread by this build" (CONTRADICTED). Applied in other words.
+- `senses.evidential`. Old: "Attested at both voices; the treatise's own main part on the limits of obedience remains unread by this build, disclosed as a real gap." New: "Our founder teaches it in his book on secular authority. The main part of that book shows how far the ruler's power reaches. Our confession teaches it too, before the Emperor."
+- Passages: luther_works-v3-selected_various1930.txt 12319 ("the two governments"), 13133-13141 ("PART TWO / How Far Secular Authority Extends ... We come now to the main part of this treatise ... how far its arm extends"); melanchthon_augsburg-confession_anon-pg275.txt 1283 ("the power of the Church and the power of the sword"). I kept the true part of the old line (the main part concerns how far obedience and authority reach), now as a positive statement.
+- `sources` locus for Secular Authority. Old: "Secular Authority, Part One only -- 'God has ordained the two governments'". New: adds Part Two and the exact lines (12319; 13133-13141). The "Part One only" locus encoded the false limit.
+Finding 7 (non-blocking). Applied as worded.
+- `senses.informational`. Old: "The Word has its own limit as well:" New: "Our preaching has its own limit as well:". Passage: luther_works-v2-selected_jacobs-spaeth1916.txt 14856-14857 ("His word should do the work alone, without our work"), 14864-14866 ("We have the _jus verbi_, but not the _executio_; we should preach the Word, but the consequences must be let to God's own good pleasure"). Now consistent with witt.term.the-word.
+Finding 8 (non-blocking). Applied as worded.
+- `senses.informational`. Old: "Our founder also says a right reform should first have obtained the aid of the authorities." New: "Our founder also says the change in the mass should first have come with earnest prayer and the aid of the authorities." Passage: same file 14759-14766 ("all those have erred who have consented and helped to abolish the mass ... If, beforehand, you had called upon God in earnest prayer, and had obtained the aid of the authorities"). Locus for the Eight Wittenberg Sermons changed to match.
+- Left for the lead: "as moderns do" in `senses.translational`.

@@ -28,9 +28,9 @@ sources:
   license: public-domain
 - source_id: witt.source.luther-letters-currie
   locus: >-
-    Luther's letter to the Wittenberg congregation from the Wartburg on the attacks on the mass and
-    pictures, "no matter how many Carlstadts approve of it" (cic/texts/luther_letters-of-martin-luther_currie1908.txt,
-    lines 7173-7215); letter LXXVI to Elector Frederick, Borna, 5 March 1522, "seeing I decline to follow
+    Luther's fragment to the Wittenbergers (LXXI; the translator dates it perhaps December 1521) on the
+    attacks on the mass and pictures, "no matter how many Carlstadts approve of it" (cic/texts/luther_letters-of-martin-luther_currie1908.txt,
+    lines 7147-7215); letter LXXVI to Elector Frederick, Borna, 5 March 1522, "seeing I decline to follow
     your Grace" (lines 7505-7600)
   license: public-domain
 retrieval:

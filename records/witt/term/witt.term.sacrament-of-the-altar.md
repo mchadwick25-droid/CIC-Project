@@ -95,8 +95,8 @@ senses:
     ''a food of souls, which nourishes and strengthens the new man,'' ''a daily pasture and sustenance.''
     Its gate and its freedom are stated together: ''none are admitted except they be first examined,''
     yet ''no one should by any means be coerced or compelled, lest we institute a new murdering of souls.'''
-  evidential: Attested at both catechisms, the confession, and the founder's own sacramental treatises,
-    entire in the Large Catechism.
+  evidential: Both catechisms, our confession and our founder's own treatises on the sacrament teach it.
+    The Large Catechism gives it a whole part.
   personal: Christ's body and blood are truly there for us, taken on his word with no theory of
     the how required -- a testament received, not a work offered, food for the daily battle.
   translational: 'Do not hear the Supper as a memorial meal, or its presence-doctrine as a rival theory

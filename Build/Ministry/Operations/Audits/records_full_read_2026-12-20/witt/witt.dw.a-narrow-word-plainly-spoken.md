@@ -36,3 +36,11 @@ The divorce-and-remarriage question is not answered by this record.
 - tensions[1] and retrieval.prefer_instead[0] speak of "this authoring pass" and of the library "not independently verified": process talk in a spoken field. Not a claim about the texts, so not changed here. Note that the library does treat divorce (for example the Babylonian Captivity on marriage, vol. II); the decline stands as the record's own choice.
 - use_note.years stays {1530, 1530}; the Large Catechism now cited is of 1529. Code-like field, not changed.
 - Dates: none in the spoken fields.
+
+## Round 1 review fixes
+
+- Finding 6 (non-blocking), text paragraph 2. Applied as worded. Old: "Even those who worship the one true God do not know his mind toward them, for they have not the Lord Christ." New: "Though they worship one true God, it says, they do not know his mind toward them, for they have not the Lord Christ." Passage: cic/texts/luther_large-catechism_bente-dau1921.txt lines 2958-2965 ("For all outside of Christianity, whether heathen, Turks, Jews, or false Christians and hypocrites, although they believe in, and worship, only one true God, yet know not what His mind towards them is ... For they have not the Lord Christ").
+- Finding 8 (non-blocking), tensions[1]. Applied as worded. Old: "is not answered here -- our library was not independently verified on that specific question by this authoring pass, and we decline it directly rather than answer from an unchecked guess". New: "is not answered here. We decline it in this answer and leave it for its own".
+- Finding 8, retrieval.prefer_instead[0] (same fault, no wording given). Applied in my own words. Old: "-- our library was not independently verified on this question by this authoring pass, and this record does not answer it". New: "-- this answer declines it and leaves it for its own". The library does treat divorce (cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt lines 9647-9688), so no limit about the library is kept.
+- The same process talk stands in confidence.divergence_note; not touched (left for the lead).
+- Dates restored: none listed.

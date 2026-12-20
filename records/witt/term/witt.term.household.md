@@ -30,7 +30,7 @@ sources:
   locus: A Brief Explanation of the Ten Commandments, the Creed, and the Lord's Prayer (1520), Preface -- 'The ordinary Christian, who cannot read the Scriptures' (luther_works-v2, lines 13180-13184)
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
-  locus: Augsburg Confession, Article XVI -- the Gospel 'does not destroy the State or the family' (melanchthon_augsburg-confession, lines 419-422)
+  locus: Augsburg Confession, Article XVI -- the Gospel 'does not destroy the State or the family' (melanchthon_augsburg-confession, lines 423-425)
   license: public-domain
 - source_id: witt.source.luther-selections-from-the-table-talk
   locus: the Table Talk -- 'we are very cold and careless in praying' (Contested as verbatim)
@@ -77,7 +77,7 @@ plain_meaning: >-
   how ordinary people were meant to learn the faith.
 world_word: the household -- father, wife, children, servants; the catechism's own site
 false_friend:
-- '''household'' heard as the modern nuclear family'
+- '''household'' heard as parents and children alone, without servants'
 - the father's examination and food-withholding heard as domestic abuse rather than a formation duty commanded
   of him
 - the program described here heard as a fact about how any actual house lived
@@ -95,10 +95,10 @@ senses:
     God. Teaching the catechism in general belongs to both voices.
   personal: 'This is our own chosen site of formation: the place where the Word is recited, the Sacrament
     prepared for, the conscience examined, the prince prayed for, the devil driven off.'
-  translational: 'Do not hear ''household'' as the modern nuclear family, and do not hear the father''s
-    weekly examination as abuse: we mean a stratified house of kin and servants under one head answerable
-    to God, prescribed as the place where every Christian is formed -- stated as a duty, unattested as
-    any actual house''s practice.'
+  translational: 'Do not hear ''household'' as parents and children alone, and do not hear the father''s
+    weekly examination as abuse. We mean a house of kin and servants under one head, who answers to God.
+    Our books set it down as the place where every Christian is formed. We say it as a duty, not as what
+    every house did.'
 quick_meaning: >-
   Where the catechism was to be taught. The father was to question his family and servants each week.
 distortion_risk: high

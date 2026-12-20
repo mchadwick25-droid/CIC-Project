@@ -34,3 +34,12 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - Dates: senses.informational "By 1530" rests on the editor's dating of the Augsburg Confession; left.
 - senses.evidential "every register we use" was left as fair (Theses, catechism, confession all carry the word); flagged in case the lead reads it as a universal.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part8_2026-12-20.md. Base 538bd05a, reviewed 7cca0c00.
+
+- Finding 2 (blocking, false_friend). Confirmed: cic/texts/luther_works-v1-selected_jacobs-spaeth1915.txt, lines 1674-1681: "they had derived their idea from the Latin words _poenitentiam agere_, which indicate an action, rather than a change of heart, and are in no way an equivalent for the Greek _metanoia_." Old: "... our founder had to argue that the Latin words name an action rather than a change of heart". New: "... our founder had to argue that the Latin words point to an outward act, and so do not match the Greek word, which means a change of heart". Applied as worded. Sources locus for the Staupitz letter brought in line: "'poenitentiam agere' points to an action and does not match the Greek word for a change of heart (same file, lines 1674-1681)".
+- Finding 8 (informational). Confirmed: cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 8942-8956 ("this Babylon of ours"; "Three parts have they made of penance"). Old: "The old teachers made three parts of penance". New: "The teachers under the pope made three parts of penance". Applied as worded.
+- Finding 1 (evidential) with the ruling that "every register we use" is fair. The brief for this round treats `senses.evidential` as read by the answering model (engine/m3/v7_read.py), so build talk there is fixed. Old: "Attested in every register we use, from the founding Theses through the household catechism to the confession signed before the Emperor; the Apology names the founder by name as the one who cleared the word's confusion." New: "We use the word in every way we speak. It stands in the founding Theses, in the household catechism, and in the confession signed before the Emperor. The Apology names our founder as the one who cleared the word's confusion." Reviewer's opening; rest split for readability (old FK 18.1; new FK 7.9, FRE 62.2). Passages as the ruling lists, and Apology "before the writings of Luther appeared, the doctrine of repentance was very much confused" (sources locus).

@@ -40,3 +40,12 @@ Re-derived from the approved Doc_08 (Cell 3B, Force 3B-2). Cross-cell connection
 - Dates: "1539", "1545", "1543" (left). Years after the window (1917, 1921, 1823) were taken out of spoken fields only because the horizon gate forbids them there (addendum item 4); they remain in sources loci and in these notes.
 - The name field still says "the editorial lineages that made this library"; name not changed.
 - confidence.divergence_note mentions Bell's suppression story and "Bondage's English emphasis"; unvoiced, left.
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part4_2026-12-20.md.
+
+- Finding 3 (blocking), applied as worded. Field `description`. Old: "Other later editors gathered our confessions and catechisms in one English book." New: "Other later editors gathered our confessions and catechisms in one book." Passages: cic/texts/luther_small-catechism_smith1994.txt, lines 39-41, "Translation by Robert E. Smith From the German text, printed in: Triglot Concordia"; lines 5-6, "Translated from the German text as printed in Concordia Triglotta (1921)". The book holds the German text, so "English" was wrong.
+- Finding 12 (non-blocking), applied as worded. Field `description`. Old: "We do not quote his 1543 treatise." New: "We do not quote one treatise he wrote in 1543 against the Jews." The limit is true: no file the witt source records name holds the treatise (reviewer's search, and the pass's own); the change only stops the hearer taking it for the 1543 hymnal.
+- Dates restored: none (1917, 1921, 1823 were removed under the horizon gate; the review rules they are not to be restored).
+- Left for the lead: `name` ("the editorial lineages that made this library"); `divergence_note`.

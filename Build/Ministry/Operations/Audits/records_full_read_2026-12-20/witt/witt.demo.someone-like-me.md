@@ -46,3 +46,7 @@ words. We-voice throughout except the one sanctioned sentence.
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+
+- F5, applied as worded. Old: "a stranger at that gate, we do not know." New: "a stranger at the door, we do not know." The turn already names "the church door before the Supper" and "any single door"; Large Catechism, luther_large-catechism_bente-dau1921.txt, lines 229-242 (examination before the Sacrament; weekly examination at home). Body: none.

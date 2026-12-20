@@ -59,7 +59,7 @@ text: >-
 
   On Genesis read as a question of science, we have no answer to give. None of our texts argues about the age of the earth. But our founder did speak at his table of the first book of Moses, as his table companions wrote it down. He said it tells how all things in the world were made. As God made and created them, he said, so they were, and so they still stand.
 positions:
-- "Scripture judges every other voice among us, including popes, councils, and church fathers -- stated sharply by our founder and more gently, alongside the wider Church, by our own confession"
+- "Scripture judges every other voice among us. That takes in popes, councils, and church fathers. Our founder said it sharply. Our own confession said it more gently, with the wider Church"
 - "we hold both the sharp and the gentle statement of this same rule, rather than smoothing them into a single tone"
 - "we give no answer on reading Genesis as science, and none of our texts argues the age of the earth. Our founder did say at his table that the first book of Moses tells how all things were made"
 tensions:

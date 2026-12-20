@@ -24,7 +24,9 @@ sources:
     Concerning the Blessed Sacrament (1519) -- the sign, its significance, and the faith required
   license: public-domain
 - source_id: witt.source.luther-babylonian-captivity-of-the-church
-  locus: Babylonian Captivity -- 'I must deny that there are seven sacraments'
+  locus: >-
+    Babylonian Captivity -- 'I must deny that there are seven sacraments'; strictly two, baptism and bread,
+    with penance added (cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 10360-10365)
   license: public-domain
 - source_id: witt.source.luther-large-catechism
   locus: the Large Catechism -- 'accedat verbum ad elementum et fit sacramentum'
@@ -75,8 +77,8 @@ relations:
 - type: associated-with
   target: witt.term.catechism
 plain_meaning: A sacrament is God's promise joined to a visible sign, like water or bread. We refused the
-  fixed count of seven. Baptism, the Supper and absolution are truly sacraments, and we do not quarrel
-  over the number. None of them work for us without faith.
+  fixed count of seven. Our founder said that, strictly, there are two, baptism and the bread. The Apology
+  adds absolution and calls all three truly sacraments. We do not quarrel over the number. None of them work for us without faith.
 world_word: sacrament -- 'when the Word is joined to the element, it becomes a Sacrament'
 false_friend:
 - '''sacrament'' heard as a ritual that works simply by being performed'
@@ -93,8 +95,8 @@ senses:
     and to which the promise of grace has been added'' -- and so ''Baptism, the Lord''s Supper, and Absolution,
     which is the Sacrament of Repentance, are truly Sacraments.'' How a sacrament is used is by faith,
     and only by faith: ''faith clings to the water, and believes that it is Baptism.'''
-  evidential: Attested at both voices, from the 1519 treatises through the confession and the Apology
-    XIII.
+  evidential: Both our voices say it. It runs from the 1519 treatises through the confession and the Apology's
+    thirteenth article.
   personal: 'This is our doctrine of promise again: God''s promise made visible in an
     element, useless to us apart from the faith that takes it.'
   translational: 'Do not hear ''sacrament'' as a ritual that works on its own, or as a mere symbol: we

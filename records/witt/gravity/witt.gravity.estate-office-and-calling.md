@@ -19,7 +19,8 @@ sources:
     consent and election'''
   license: public-domain
 - source_id: witt.source.luther-eight-wittenberg-sermons
-  locus: 'v2 14778-14779: ''regularly called by the Council to preach in this place'' (1522)'
+  locus: 'v2 14770-14782: against those who began this affair, ''I have not sent them, yet they ran''; ''regularly
+    called by the Council to preach in this place'' (1522)'
   license: public-domain
 - source_id: witt.source.luther-treatise-on-good-works
   locus: 'v1 6863-6874: work at a trade, eat, drink, sleep, God served by all things done ''in faith'''
@@ -108,7 +109,7 @@ description: '''It is pure invention that pope, bishops, priests and monks are t
   faith," as justified by faith alone holds; the office is defined by the Word; and the priest administers the sacraments,
   as promise and sign holds.
 
-  By 1530 its 1520 form is also fenced by the rule of a regular call. It bends to those convictions
+  By 1530 the rule of a regular call is written into the Confession. It bends to those convictions
   and to the forces acting on it rather than organizing them.
 
   It began as the refusal of the first wall, the clergy''s claim to be "spiritual" over against the "temporal."
@@ -116,9 +117,9 @@ description: '''It is pure invention that pope, bishops, priests and monks are t
   monastic form, which the inheritance refused also shaped, as with the Teutonic knights and the martyrs'' "monkish
   garb."
 
-  Then the reform''s own inner pressure fenced it in. The universal priesthood of 1520 already asked for
-  the community''s consent. The Sermons of 1522 and Article XIV of 1530 name this a regular call. That change came as the reform''s
-  own radicals pressed ahead. In the confessional writing it was reworded as "calling," and it held.'
+  The universal priesthood of 1520 already asked for the community''s consent. The Sermons of 1522 and Article XIV
+  of 1530 speak of a regular call. In 1522 our founder said it against those who began the changes without being
+  sent. In the confessional writing it was reworded as "calling," and it held.'
 manifestations:
 - '"It is pure invention that pope, bishops, priests and monks are to be called the ''spiritual estate''...
   all Christians are truly of the ''spiritual estate,'' and there is among them no difference at all but

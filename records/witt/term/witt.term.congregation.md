@@ -87,12 +87,14 @@ senses:
     ''is the mother that begets and bears every Christian through the Word of God.'' Our confession defines
     it by its marks: ''the congregation of saints, in which the Gospel is rightly taught and the Sacraments
     are rightly administered'' -- located where those marks are, not by hierarchy.'
-  evidential: Attested at both voices, with the German glosses given by the founder himself, in the text.
-  personal: We define ourselves by marks -- Word and sacrament rightly held -- not by building or office;
-    membership is knowing the three parts and coming to the table.
-  translational: 'Do not hear ''church'' as a building or institution, or ''communion'' as a private act:
-    we mean an assembly of people under Christ, known by Word and sacrament, entered by knowing three
-    parts, kept by coming to the table together.'
+  evidential: We say it in our founder's voice and in our confession's. The German words are our founder's
+    own.
+  personal: We define ourselves by marks, Word and sacrament rightly held, not by building or office.
+    We are received into the church by baptism. One who does not know the three parts is not counted
+    among Christians or let come to the Sacrament.
+  translational: 'Do not hear ''church'' as a building or institution, or ''communion'' as a private act.
+    We mean an assembly of people under Christ. It is known by Word and sacrament, and entered by baptism.
+    It is kept by knowing the three parts and coming to the table together.'
 quick_meaning: An assembly, not a building. Known by the Word and the sacraments rightly held.
 distortion_risk: high
 use_note:
@@ -101,8 +103,5 @@ use_note:
     - "'church' as a building, a denomination or an institution with officers"
     - "Christendom's wider, inclusive extent"
   years: {from: 1519, to: 1530}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 5.8 (fellowship / congregation of saints, Tier 1, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][DR][TC][RT]. Author Gravity: none -- both voices; the German glosses are the founder's own, in the text. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

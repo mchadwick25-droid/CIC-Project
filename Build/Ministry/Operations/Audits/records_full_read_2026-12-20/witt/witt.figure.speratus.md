@@ -38,3 +38,13 @@ FEC / GRAVITY LINKAGE (closed at B-5): the connection this record's own Doc_09 e
 ## Not settled
 - Dates: "in 1524" rests on Bacon (lines 685-688). Left.
 - `dates.display` and `retrieval.prefer_instead` untouched.
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part13_2026-12-20.md.
+
+- B1 (applied in other words: sentence removed). `bridge_line` s2. Old: "We know almost nothing else about him." New: sentence removed; the field now reads "Later tellers name Paul Speratus as the writer of at least three of the eight hymns in the first Wittenberg hymn-book, in 1524. One of his hymns is said to have delighted Luther when a traveler from Prussia sang it beneath his window." Passages that break the limit, all editors' words: cic/texts/luther_works-v6-selected_various1932.txt, lines 3527-3531, "Luther commissioned I'aul Speratus to translate it. This translation appeared in the course of a few months"; cic/texts/kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt, lines 10069-10070, "Speratus in Wittenberg, 1523, and in Konigsberg with Amandus, 1524", and lines 11206-11207, "Speratus, now 'bishop' of Pomesania". Because these are editors' notes, the reviewer's wording ("Later tellers add that Luther asked him ...") would voice an editor's fact; per the task message the limit sentence was dropped instead. Readability of the new field: FK 8.7, FRE 70.9.
+- N5, `retrieval.prefer_instead[1]` (applied in other words). Old: "narrating any biographical detail about Speratus beyond his authorship of these hymns - none is attested in this library". New: "narrating any biographical detail about Speratus beyond his authorship of these hymns as our own knowledge - only later editors tell more of him, such as his German version of Luther's order of the Mass and his later office in Prussia". Passages as for B1.
+- N5, `confidence.divergence_note` and `dates.display`: same false limit ("No biographical detail about Speratus survives in this library beyond his authorship of the hymns themselves"; "no other biographical detail, is given by any vendored source held here"). Left for the lead (divergence_note and dates fields).
+- N7: accepted. The search report above (v6 and Kidd) corrects the earlier notes.
+
+Body: already empty. No date changed ("1524" stands, Bacon hymns lines 685-688).

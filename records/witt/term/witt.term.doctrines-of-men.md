@@ -78,13 +78,14 @@ senses:
     was instituted by the holy Fathers with the design that it should merit the remission of sins...'' but ''for
     the sake of good order in the Church''; we ''cheerfully maintain the old traditions'' and observe
     them ''without superstition as civil customs.'''
-  evidential: Attested at the treatise's own title and the Apology's defense of Article XV, read entire
-    this pass.
+  evidential: Our founder's treatise says it in its title. The Apology says it too, in its defense of
+    Article XV.
   personal: 'This is where we draw our boundary against the papacy and, from the other side, against those
-    who would refuse all order: kept for order, refused only as a merit or a ''must.'''
+    who would force changes on others: kept for order, refused only as a merit or a ''must.'''
   translational: Do not assume we rejected all tradition and ceremony; we mean tradition kept for order
     and cheerfully, refused only where it is made a mediator, a merit, or a 'must' on the conscience.
-quick_meaning: Human rules bound on the conscience. Rejected only when they claim to earn grace.
+quick_meaning: Human rules bound on the conscience. Rejected only when they claim to earn grace or make
+  a free thing a must.
 distortion_risk: high
 use_note:
   means: "Doctrines of men meant human traditions bound on the conscience, rejected only where they claimed to earn grace or made a free thing binding as necessary."

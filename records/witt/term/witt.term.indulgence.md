@@ -79,9 +79,8 @@ senses:
     already a memory in our own household book: the day 'the Pope with his letters and bulls
     dispensed indulgences.' By 1530 our own confession could explain what the word had once meant.
     It told how the word came to be misread as freeing souls from purgatory.
-  evidential: The founding argument is the Ninety-Five Theses' own; our later confession, in the Apology,
-    gives the word's own history in its own voice, one register answering the other rather than repeating
-    it.
+  evidential: Our founding argument is in the Ninety-Five Theses. Later, our Apology tells the word's
+    own history in its own voice. It answers the Theses and does not repeat them.
   personal: >-
     We do not hold indulgences as a doctrine we still reject in the abstract. We remember them as
     the occasion -- the transaction and the false assurance it sold -- against which our first

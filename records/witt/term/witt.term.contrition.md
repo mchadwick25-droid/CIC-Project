@@ -55,8 +55,8 @@ senses:
     there is a lively faith in the promises and the threats of God.'' Our confession defines it as ''terrors
     smiting the conscience through the knowledge of sin,'' produced when sin is censured by God''s own
     Word -- a terror human nature cannot endure unsustained.'
-  evidential: Attested in the founding Theses, the Babylonian Captivity, and the confession and Apology
-    alike.
+  evidential: Our founding Theses say this, and so does our founder's book on the Babylonian Captivity.
+    Our confession and its Apology say it too.
   personal: Contrition never stands alone for us; it is the first half of repentance, and its worth is
     decided entirely by whether faith is added to it.
   translational: Do not hear contrition as a feeling that earns forgiveness by its own intensity; we hold

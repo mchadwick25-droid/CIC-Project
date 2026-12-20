@@ -28,7 +28,7 @@ sources:
   locus: Christian Liberty's own paradox
   license: public-domain
 - source_id: witt.source.luther-eight-wittenberg-sermons
-  locus: the Eight Wittenberg Sermons -- faith as the instance of a 'must' (first sermon, 'Must' and 'Free'); 'a faith without love is not enough' (first sermon, after the sidenote Love)
+  locus: the Eight Wittenberg Sermons -- faith given as an example of a 'must' (first sermon, 'Must' and 'Free'); 'a faith without love is not enough' (first sermon, after the sidenote Love)
   license: public-domain
 - source_id: witt.source.luther-large-catechism
   locus: >-
@@ -107,7 +107,7 @@ senses:
     from outside -- ''faith is conceived from the Word''; ''faith cometh by hearing'' -- and its object
     is always a promise. In the parish we preach it as received: ''whosoever will put his trust in Him,
     should be free from sin and a child of God,'' with the warning, later in the same sermon, that ''a faith without love
-    is not enough--rather it is not faith at all.'' In the sermons faith is the instance of a ''must'': ''that which
+    is not enough--rather it is not faith at all.'' In the sermons faith is given as an example of a ''must'': ''that which
     necessity requires, and which must ever be unyielding.'' And in our own household catechism we state
     our own caveat against our own formula: our radicals ''assert that faith alone saves, and that works
     and external things avail nothing'' -- but ''faith must have something which it believes... upon which

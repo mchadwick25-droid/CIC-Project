@@ -36,3 +36,12 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - Dates: senses.informational "In 1519", "In 1520" rest on the editors' datings; left.
 - Quoted span "accedat verbum ad elementum" begins in lower case where the vendored text has "Accedat"; left for the quote checker.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part8_2026-12-20.md. Base 538bd05a, reviewed 7cca0c00.
+
+- Finding 5 (strict count of two dropped). Confirmed: cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 10360-10365, Babylonian Captivity: "there are, strictly speaking, but two sacraments in the Church of God--baptism and bread ... The sacrament of penance, which I added to these two"; Apology lines 6423-6432 (number not fought over). plain_meaning old: "... We refused the fixed count of seven. Baptism, the Supper and absolution are truly sacraments, and we do not quarrel over the number. ..." New: "... We refused the fixed count of seven. Our founder said that, strictly, there are two, baptism and the bread. The Apology adds absolution and calls all three truly sacraments. We do not quarrel over the number. ..." Applied as worded. Babylonian Captivity locus extended with "strictly two, baptism and bread, with penance added (cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 10360-10365)".
+- Finding 1 (evidential). The brief for this round treats `senses.evidential` as read by the answering model (engine/m3/v7_read.py), so build talk there is fixed. Old: "Attested at both voices, from the 1519 treatises through the confession and the Apology XIII." New: "Both our voices say it. It runs from the 1519 treatises through the confession and the Apology's thirteenth article." Reviewer's wording split for readability.
+- Ruling on "accedat verbum ad elementum": case only; left for the quote checker (quote-verbatim passes).

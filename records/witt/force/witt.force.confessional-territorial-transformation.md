@@ -19,7 +19,8 @@ confidence:
 sources:
 - source_id: witt.source.luther-open-letter-to-the-christian-nobility
   locus: 'the 1520 treatise''s own address to ''the Christian Nobility of the German Nation'' (v2 2015-2061);
-    ''Antichrist'' in the same treatise (v2 2507-2536)'
+    ''Antichrist'' in the same treatise (v2 2507-2536; v2 4253-4254, 4295: ''to prove the pope the true Antichrist'',
+    ''if he is not Antichrist, then let some one else tell who he can be'')'
   license: public-domain
 - source_id: witt.source.luther-eight-wittenberg-sermons
   locus: 'v2 14676: the 1522 preacher''s own ''dear friends'''
@@ -86,6 +87,6 @@ manifestations:
   1530: "the undersigned Elector and Princes" (AC 66) before Imperial Majesty, speaking of "our churches"
   (AC 787) and a Mass "retained among us" (AC 787-788)
 - >-
-  "Antichrist" in the fighting writings of 1520 (v2 2507-2536); "the Church of Rome," from which our
+  "Antichrist" in the fighting writings of 1520 (v2 2507-2536, 4253-4254, 4295); "the Church of Rome," from which our
   doctrine does not vary, in the confession (AC 631-633)
 ---

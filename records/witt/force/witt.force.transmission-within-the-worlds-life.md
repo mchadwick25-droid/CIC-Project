@@ -48,7 +48,7 @@ description: 'Many hands passed on our writings in our own years. The printers o
   can do it better" (Hy 909-912). By 1543 it was also ours to guard. If others changed it without leave, it was
   "not our book published at Wittenberg" (Hy 1093-1094).
 
-  What we hold is chiefly our founder''s argued teaching, from Wittenberg. We give no book of the parish''s own life. The visitors wrote down what they found in the parishes, but their reports are not told here.'
+  What we hold is chiefly our founder''s argued teaching, from Wittenberg. We give no book of the parish''s own life. We do not tell here the visitors'' written protocols from the parishes.'
 manifestations:
 - '"I would gladly have seen all my books forgotten and destroyed... if only for the reason that I am
   afraid of the example" (v1 260-261)'

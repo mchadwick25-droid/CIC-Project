@@ -28,8 +28,8 @@ retrieval:
   tier: 3
   retrieve_when:
   - a participant asks about the whole congregation, communal prayer, or this world's anxiety about complacency
-  - a participant asks whether ordinary people, not just Luther and his students, ever appear together
-    in this library
+  - a participant asks whether ordinary people, not just Luther and those who sat with him at table, ever
+    appear together in this library
   prefer_instead:
   - presenting the rain's timing as independently verified meteorological fact
   - a participant wants a story of a village's own ordinary Sunday - this is a documented public event,
@@ -43,7 +43,7 @@ relations:
   target: witt.gravity.hearers-and-repeaters-of-words
 narrative_tier: 2
 narrative_tier_justification: 'Tier 2, Collected and Traditional Material, the same evidentiary class
-  as witt-S02, witt-S03, and witt-S08: a later, collected, student-recorded account, not a contemporaneous
+  as witt-S02, witt-S03, and witt-S08: a later, collected account noted by those at his table, not a contemporaneous
   document of 9 June 1532 itself. The passage''s own unusual internal precision of date does not, by CF
   V7.4''s own standard, convert Table Talk''s collection history into direct documentation - the account
   still reaches this library through the compilers, not through a record made on the day (Doc_09 witt-S12).'
@@ -73,7 +73,7 @@ text: >-
   an hour of the people leaving the church, it began to rain. The rain was gentle, the account says, and
   it lasted a whole fortnight, so that the grounds were "changed and refreshed in a most miraculous manner."
 
-  In this story the people being formed are not Luther alone, and not his students, but the gathered
+  In this story the people being formed are not Luther alone, and not those who sat with him at table, but the gathered
   congregation itself, called together and addressed. Even so, we hear only Luther's own prayer, not any
   one congregant's voice.
 absent_detail: Nothing else of ours tells the drought's severity, the prayer's exact wording, or the rain's precise timing beyond this one Table Talk account - no other teller and no weather log backs any of it. The account does not name a single member of the congregation

@@ -72,7 +72,7 @@ description: 'Within our own years, this world acted on its own writings. In his
   Our founder''s last prefaces are dated 1545. After our years, the works passed through lines of later editors,
   each with its own stated aims. One set of later editors worked toward "the approaching jubilee of the
   Reformation." They chose treatises "of most permanent value," and they left the Treatise on Monastic Vows out
-  of one volume "because of its size." Other later editors gathered our confessions and catechisms in one English
+  of one volume "because of its size." Other later editors gathered our confessions and catechisms in one
   book. One later English Small Catechism leaves out its own 1529 preface. A later English translator took up On
   the Bondage of the Will at the request of friends. Those friends were moved by a churchman''s high praise of it.
 
@@ -81,8 +81,8 @@ description: 'Within our own years, this world acted on its own writings. In his
   260-300). The communities after 1545 had their own sense of what to keep, and we do not tell it here.
 
   The way these writings were handed down shapes what we can tell. Our founder''s argued teaching is told in
-  full measure. We say less of the parish''s own life and of women''s own voices. We do not quote his 1543
-  treatise. The later editors chose by size, by worth, and by their own aims.'
+  full measure. We say less of the parish''s own life and of women''s own voices. We do not quote one treatise he wrote in 1543
+  against the Jews. The later editors chose by size, by worth, and by their own aims.'
 manifestations:
 - '"I would gladly have seen all my books forgotten and destroyed... I comfort myself with the thought that my
   books will yet be forgotten in the dust" (v1 260-300)'

@@ -16,7 +16,7 @@ confidence:
     a genuinely thin entry Doc_06 itself folds under the catechism proper.
 sources:
 - source_id: witt.source.luther-large-catechism
-  locus: the Large Catechism -- the father's staged question ('My dear, what sort of a God have you?',
+  locus: the Large Catechism -- the question put as if to a little child ('My dear, what sort of a God have you?',
     Creed, cic/texts/luther_large-catechism_bente-dau1921.txt, lines 2605-2609; not only to recite but
     'to understand what every part contains', Short Preface, lines 383-387)
   license: public-domain
@@ -51,7 +51,7 @@ senses:
     our small catechism, which a father is to put to his household. The large catechism uses the same
     kind of question, as if one asked a little child, ''My dear, what sort of a God have you?'' It is a
     form, not a separate doctrine.'
-  evidential: 'Our small catechism asks it again and again. Our German order of service already asks
+  evidential: 'Our small catechism asks it again and again. Our German order of service also asks
     it of children and servants at home: what each part means and how they understand it.'
   personal: This is how a child, or 'the simple-minded,' among us is expected to hold doctrine -- by answering,
     not merely reciting.

@@ -33,3 +33,14 @@ Re-derived from the approved Doc_08 (Cell 2B, Force 2B-3). Cross-cell connection
 - Dates: "the visitation of 1527-28" (Currie letters give 1527 and the second visitation from October 1527 into 1528; left as it is). "across two decades" (span; left).
 - Kidd No. 96 (Melanchthon's Instructions for the Visitors with Luther's preface, Latin via Seckendorf, kidd file lines 12051-12120) is vendored but has no source record in witt: a possible new source record for the project lead.
 - The record's name field still reads "the internal force G13 documents"; name is not changed under the rules.
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part4_2026-12-20.md.
+
+- Finding 1 (blocking), applied as worded. Field `description`. Old: "It does not show that our congregations were ignorant, cold, or negligent." New: "It is not a count of each parish, and we do not use it to judge any one congregation." Passages: cic/texts/luther_large-catechism_bente-dau1921.txt, lines 50-51, "we see to our sorrow that many pastors and preachers are very negligent in this"; cic/texts/luther_table-talk_bell1886.txt, lines 3150-3151, "but we, indeed, are ice cold therein, and negligent." The old sentence denied what the founder says.
+- Cross-world rule on women's words ("no record says 'one question'"), applied. Field `description`. Old: "Katharina von Bora asks one question about coldness in prayer (TT 3147-3150), though whether this is her exact wording is contested." New: "Our founder tells that his wife, Katharina von Bora, once asked him why we are so cold in prayer (TT 3145-3150). Whether these are her exact words is contested." Field `sources[3].locus`. Old: "TT 3147-3150: Katharina von Bora's one question and its answer". New: "TT 3145-3151: Katharina von Bora's question on prayer, as Luther tells it (\"At that time my wife said unto me\"), and his answer". Passage: cic/texts/luther_table-talk_bell1886.txt, lines 3145-3151, "At that time my wife said unto me, Sir! how is it, that in Popedom they pray so often with great vehemence, but we are very cold and careless in praying?" Told by Luther "at that time", not placed at the table.
+- Ruling "across two decades": left as it stands (dates rule; for the lead).
+- Dates restored: none listed.
+- Left for the lead: `name` ("the internal force G13 documents"); `divergence_note` (names Strauss, calls the visitation records unvendored).
+- Readability of changed sentences: FK 7.0 and 5.9.

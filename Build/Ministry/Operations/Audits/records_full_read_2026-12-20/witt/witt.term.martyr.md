@@ -36,3 +36,11 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - Not settled: dates. `use_note.years` 1523 to 1523 left as is. Note the hymn's own heading says "in the year 1522" while Bacon's bracket gives July 1, 1523 (lines 149-151); the record states no year in a spoken field.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part7_2026-12-20.md. No dates removed; none to restore. Body already empty.
+
+- Cross-set item (part 18, build thread): "says the Brussels two are the only people shown to have died for the teaching". Checked the record: no spoken field says so; `senses.evidential` already names Henry of Zutphen (Currie 9358-9361). One unspoken line carried the fault: `retrieval.prefer_instead` old "the participant wants a broader account of persecution among us -- our library holds only this one ballad"; new "the participant wants a broader account of persecution among us -- this term holds the Brussels ballad and a few lines from our founder's letters". Removes "library" and the limit the letters break (Currie 9358-9361 Henry von Zutphen; 11138-11170 Leonhard Kaiser).
+- `senses.evidential` checked under the brief's evidential item: no banned words; left as it is.

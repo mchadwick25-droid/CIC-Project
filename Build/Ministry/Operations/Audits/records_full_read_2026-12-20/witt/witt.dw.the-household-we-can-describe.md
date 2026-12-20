@@ -35,3 +35,8 @@ The record holds no archaeology and cannot say what households actually did.
 ## Not settled
 - Dates: "In 1530 our founder wrote" rests on Currie's dating of the letters (May 20 and June 19, 1530); left as it is.
 - witt.core.witt's thinness locus ("whether any household actually carried it out ... is not something our own record speaks to from inside") is quoted in this record's sources; the 1530 letters and Table Talk show a little. witt.core.witt is not mine to edit.
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part2_2026-12-20.md.
+- Finding 7, `text`. Old: "Later tellers who gathered his table talk say he taught the catechism to his own family at home." New: "Those who gathered his table talk headed one part with the words that he taught the catechism to his own family at home." Applied as worded. Passage: cic/texts/luther_table-talk_bell1886.txt, lines 2394-2395 ("BRIEF SENTENCES OF THE CATECHISM, ACCORDING AS LUTHER USED TO TEACH AND INSTRUCT HIS FAMILY AT HOME.").
+- Same-fault item (witt.core.witt thinness, quoted in this record's `sources` locus): the locus quotes witt.core.witt accurately; the fault lies in witt.core.witt, outside my set. Left.

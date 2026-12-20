@@ -45,3 +45,11 @@ Re-derived from the approved Doc_04 (§2.1 candidate G4 -> §3 G4 -> §7 row G4;
 - Dates: "from 1520 to 1543", "May 1530", "Between 1520 and 1529", "in 1580": left. "1580" is past the world's own years; it rests on the standard chronology, and no vendored ancient text gives it.
 - manifestation loci (SC 45, SC 557-558) are a few lines off, as noted above.
 - Kidd No. 97 is cited under witt.source.luther-small-catechism, whose `edition` names only the Smith file; a source record or edition note for Kidd No. 97 may be wanted.
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part11_2026-12-20.md.
+
+- Finding 7 (non-blocking), applied as worded. description P6 old: "The old bishops pressed their own laws" New: "The bishops pressed their own laws". Passage: cic/texts/kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt (No. 97) 12225-12231 "O ye bishops, how will ye ever answer for it to Christ ... Ye forbid the taking of the Sacrament in one kind, and insist on your human laws, but never inquire whether they know the Lord's Prayer, the Belief, the Ten Commandments" (present tense, bishops of his day).
+- Finding 7 loci: "(SC 45)" to "(SC 51)" in description and manifestations[2] (luther_small-catechism_smith1994.txt 51 "The Simple Way a Father Should Present Them to His Household"); manifestations[3] "(SC 557-558)" to "(SC 563-564)" (563-564 "perhaps sing a song inspired by the Ten Commandments or your own thoughts").
+- Checked and left: description P3 "No visitation report, parish register, or lay witness tells that any household did it." The visitation texts this world holds (Currie 10904-10907, 10941, 11529-11533; Kidd No. 97, 12201-12231) tell of the visitation and of ignorance found, not of a household keeping the program; Currie 13716-13720 speaks of young people, not of a household. The limit is true as narrowly worded, so it stays.
+- Dates restored: none listed.

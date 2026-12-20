@@ -32,3 +32,12 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - Not settled: dates. `senses.personal` "the 1522 crisis's own test case" and `use_note.years` 1522 to 1545 left as they are; the year 1522 rests on the editor's introduction (luther_works-v2, lines 14481-14489).
 - `senses.evidential` keeps the words "Attested" and "read this pass"; the content is true and the gates pass, so it was left.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part7_2026-12-20.md. No dates removed; none to restore. Body already empty.
+
+- Finding 1 (blocking), `senses.evidential`. Old: "Attested at both voices -- the Third and Fourth Sermons and the Apology, read this pass." New: "Our founder says this in the Third and Fourth Sermons. Our Apology tells how images came to be worshiped, and our funeral preface mocks costly shrines." Applied in other words: the reviewer's "Both our voices say this" would make the Apology say images are free, which it does not; it tells the descent to image worship. Passages: cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 15062-15065 ("they are unnecessary, and we are free to have them or not"); cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt, lines 7610-7611 ("From invocation the next step was to images; these also were worshiped"); cic/texts/luther_hymns_bacon-allen.txt, line 1027 ("costly shrines of gold and silver").
+- Finding 7 (non-blocking), `senses.informational`. Old: "'Images are unnecessary, and we are free to have them or not, although it would be much better if we did not have them. I am not partial to them'". New: "Images, we say, 'are unnecessary, and we are free to have them or not, although it would be much better if we did not have them. I am not partial to them'". Applied as worded. Passage: luther_works-v2, lines 15062-15065, verbatim as above ("...that they are unnecessary, and we are free to have them or not, although it would be much better if we did not have them. I am not partial to them.").
+- Ruling on "the 1522 crisis's own test case": date item, left for the project lead; not changed.

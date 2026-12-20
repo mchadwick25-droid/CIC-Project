@@ -57,3 +57,12 @@ matching this world's gravity and force records and the fleet's own precedent fo
 - `concedes` quotes "loyal correction, not rebellion" from Doc_09 (a project document, not a vendored text). Left; flagged.
 - Luther's own words to Leo X that the Disputation "was made public at our University and for our University only" bear on the posting question but do not name a door; not added beyond the concedes fix.
 - Dates: "31 October 1517" rests on the letter's own date ("the Vigil of All Saints, MDXVII"). Left.
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part13_2026-12-20.md.
+
+- B3, `held_against[2]` (applied as worded). Old: "an unread secondary source is understood to dispute a modern editor's own unsourced narrative claim, not that two primary accounts stand in tension." New: "an unread secondary source is understood to dispute what later editors tell, a telling that gives no period account, not that two primary accounts stand in tension." Passages: cic/texts/luther_works-v1-selected_jacobs-spaeth1915.txt, lines 473-474 ("It was not night, but mid-day") and 853 ("[3] Cf. _Weimar Ed._, I, 229."); cic/texts/luther_table-talk_bell1886.txt, lines 100-103; Currie lines 3109-3112, 3400-3402. Now agrees with held_against[0].
+- N4, `held_against[1]` (applied in other words; the reviewer gave evidence, not wording). Added: "Luther's own later words on how the Theses first went out name no door either. To Leo X he wrote that the Disputation was made public at his university and for it only (v1 1892-1894). To Christoph Scheurl, on 5 March 1518, he wrote that he had meant to submit the theses only to a few learned men, but that they were now \"spread abroad and translated everywhere\" (Currie 3683-3690)." Passages: v1 lines 1892-1894, "It was made public at our University and for our University only"; cic/texts/luther_letters-of-martin-luther_currie1908.txt, lines 3683-3690, "I did not wish to have them widely circulated. I only intended sub- mitting them to a few learned men for examination ... But now they are being spread abroad and translated everywhere". Leo X words paraphrased to stay under the 8-word quote limit. Scheurl locus added to the Currie source entry.
+- Left for the lead: `claim` readability (FK 23.5, unchanged, policy); `concedes` quoting Doc_09's "loyal correction, not rebellion".
+
+Body: already empty.

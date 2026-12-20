@@ -33,3 +33,11 @@ Re-derived from the approved Doc_04 (§2.1 candidate G3 -> §3 G3 -> §7 row G3;
 
 ## Not settled
 - Not settled: dates. "1519 to 1531", "1520", "1522", "1530", "1526" (German Mass): standard chronology or editors' headings; left as is.
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part12_2026-12-20.md.
+- Finding 2, applied (one word changed: "come" kept from the old sentence in place of the reviewer's "admitted", for readability). description. Old: "The household catechism gives its last two parts to Baptism and the Supper, and none come to the Supper unless they are first examined." New: "The household catechism gives its last two parts to Baptism and the Supper. The Confession says that none come to the Supper unless they are first examined." Passages: cic/texts/luther_large-catechism_bente-dau1921.txt lines 3760-3762 "Part Fourth. ... OF BAPTISM.", 4031-4033 "OF THE SACRAMENT OF THE ALTAR."; cic/texts/melanchthon_augsburg-confession_anon-pg275.txt lines 796-797 "For none are admitted except they be first examined."; LC 4250-4251 "no one should by any means be coerced or compelled".
+- Same fault as finding 3, applied for consistency with witt.gravity.two-governments. description. Old: "The founder answered that this needed earnest prayer first, and \"the aid of the authorities.\"" New: "The founder said that with earnest prayer first, and \"the aid of the authorities,\" one could be sure it came from God." Passage: luther_works-v2-selected_jacobs-spaeth1916.txt lines 14763-14766 "If, beforehand, you had called upon God in earnest prayer, and had obtained the aid of the authorities, one could be certain that it had come from God." The text gives a condition for certainty, not a requirement.
+- Loci: LC locus "4250-4256: ... examination" relabeled "none to be coerced to the Sacrament" (those lines say so; LC has no examination rule there). AC locus adds "AC 796-797: 'none are admitted except they be first examined'". Sermons locus relabeled to the certainty wording, v2 14763-14766.
+- Cross-set item (part 8, "cut to three, and then to two"): checked, left as is; part 8 itself cites v2 10360-10365 for two plus penance, and the record's own locus v2 6695-6701 holds the three.
+- Dates restored: none. Body: already empty.

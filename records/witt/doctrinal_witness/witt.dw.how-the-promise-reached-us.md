@@ -31,7 +31,7 @@ sources:
   locus: "'I simply taught, preached, wrote God's Word; otherwise I did nothing ... I did nothing; the Word did it all' (cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 14924-14931)"
   license: public-domain
 - source_id: witt.source.luther-small-catechism
-  locus: "Appendix I, morning and evening devotions: 'say the creed and pray the Lord's Prayer' (cic/texts/luther_small-catechism_smith1994.txt, lines 543-572)"
+  locus: "the Second Article's explanation, ending 'just as He is risen from death, lives and reigns forever. Yes, this is true' (cic/texts/luther_small-catechism_smith1994.txt, lines 201-211); Appendix I, morning and evening devotions: 'say the creed and pray the Lord's Prayer' (cic/texts/luther_small-catechism_smith1994.txt, lines 543-572)"
   license: public-domain
 retrieval:
   tier: 1
@@ -63,9 +63,9 @@ positions:
 - "what we have of Jesus is the Word itself -- Scripture, the good news of Christ -- received through preaching, print, and catechism, not discovered fresh by any of our own investigation"
 - "our founder's own account of reform is that he only taught, preached, and wrote God's Word. The Word did the rest: 'I did nothing; the Word did it all'"
 - "we hold no eyewitness chain and do not claim one -- more than fourteen centuries lie between Christ's own days and our own"
-- "the resurrection is confessed, not argued. The household's own creed, said morning and evening, states it as a settled 'Yes, this is true.' It is not a case built to convince a doubter"
+- "the resurrection is confessed, not argued. The household's catechism states it and ends with a settled 'Yes, this is true.' Our catechism had each household say the Creed itself morning and evening. It is not a case built to convince a doubter"
 tensions:
-- "this cell's own evidentiary questions -- who saw him, how do we know -- are, on our own record, unanswerable in the register a historian would ask them; what we give instead is confession, a different kind of answer, and we name that difference rather than blur it"
+- "this cell's own evidentiary questions -- who saw him, how do we know -- are, by what we hold, unanswerable in the register a historian would ask them; what we give instead is confession, a different kind of answer, and we name that difference rather than blur it"
 - "our own library holds no argued case for the resurrection addressed to someone who doubts it; the creed states the claim, and does not defend it against a skeptic's own questions"
 relations:
 - type: associated-with

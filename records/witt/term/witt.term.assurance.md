@@ -91,8 +91,8 @@ senses:
     we would have sufficient merit.'' The old way is remembered as doubt: ''we always prayed in Popedom
     conditionaliter, conditionally, and therefore uncertainly.'' The antonym is despair -- ''grief drove
     me to despair,'' our own hymn sings.'
-  evidential: Attested at the founding Theses, both catechisms, the confession's own logic, and the founder's
-    own hymn.
+  evidential: We speak of it in our founder's Theses, in both catechisms, in our confession's own reasoning,
+    and in our founder's own hymn.
   personal: 'For us this is a certainty grounded outside ourselves, in a promise that ''cannot fail or
     deceive me.'''
   translational: Do not hear 'assurance' as self-confidence or presumption; we mean a certainty grounded

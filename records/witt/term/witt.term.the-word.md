@@ -117,8 +117,8 @@ senses:
     our reform: ''his word should do the work alone, without our work... we have the jus verbi, but not
     the executio''; ''the Word must do this thing, and not we poor sinners''; ''I did nothing; the Word
     did it all.'''
-  evidential: The best-attested word in our whole lexicon, in six of eight registers we speak in; the
-    two absent are named rather than papered over.
+  evidential: Our founder speaks of it in his treatises, his sermons, his catechisms and his hymns, and
+    our confession speaks of it too.
   personal: The Word is the one who acts among us. We see it at work in our sacraments, our catechism,
     our office, our liberty and our song.
   translational: 'Do not hear ''the Word'' as a book we read alone, or ''the Word did it all'' as modesty:

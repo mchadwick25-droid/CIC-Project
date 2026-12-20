@@ -91,8 +91,8 @@ senses:
     is any longer forbidden... men, and that, priests, are cruelly put to death, contrary to the intent
     of the Canons, for no other cause than marriage.'' Our own founder names his wife among the patiences of his life:
     ''I must have patience with Kate my wife... my whole life is nothing but patience.'''
-  evidential: Attested at every register we use -- catechesis, exhortation, table, confession; documented
-    only from the father's side, no woman's own voice on this term is in our library.
+  evidential: We speak of it in our catechisms, our exhortations, at table, and in our confession. We
+    speak of it only from the husband's side. We give no woman's own words on marriage.
   personal: It is the noblest estate of all. Even the clerical and civil estates bow before it. And it
     is the household where our catechism is meant to be taught.
   translational: 'Do not hear marriage as a private romantic bond, or our teaching as merely permitting

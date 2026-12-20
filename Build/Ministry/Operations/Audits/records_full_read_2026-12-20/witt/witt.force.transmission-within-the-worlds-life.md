@@ -26,3 +26,10 @@ Re-derived from the approved Doc_08 (Cell 2B, Force 2B-2). Cross-cell connection
 ## Not settled
 - Dates: "Walter in 1525, Klug in 1535 and 1543, and Bapst in 1545" (Klug 1535 rests on Bacon's editorial note, Hy 710-711; left). "By 1543" left.
 - confidence.divergence_note still cites "the survivorship finding"; unvoiced, left.
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part4_2026-12-20.md (record passed; no finding).
+
+- Cross-set rule on the visitation ("say 'not the visitors' written protocols'"), applied. Field `description`. Old: "The visitors wrote down what they found in the parishes, but their reports are not told here." New: "We do not tell here the visitors' written protocols from the parishes." The old sentence leaned toward "no visitor's report", which Luther's own Small Catechism preface breaks (cic/texts/kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt, lines 12211-12214, "which I discovered lately when I acted as inspector. Merciful God, what misery I have seen"; Kidd has no source record for No. 97, so it is not cited). Record body was already empty; no provisional mark applies (force records carry no use_note).
+- Left for the lead: `divergence_note` ("the survivorship finding"); "Klug in 1535" (dates rule).

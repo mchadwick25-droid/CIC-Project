@@ -73,7 +73,7 @@ senses:
     not find the least blemish in us... one week trails another.'' ''Those alone are called unworthy who
     neither feel their infirmities nor wish to be considered sinners.'' The gate is kept -- ''none are
     admitted except they be first examined'' -- yet ''no one should by any means be coerced or compelled.'''
-  evidential: Attested at both catechisms and the confession's own statement of practice before the Emperor.
+  evidential: Our two catechisms teach it, and our confession tells the Emperor how we keep it.
   personal: 'This closes the household''s weekly examination and the parish''s own gate into one thing:
     what the three parts teach us to believe, tested before the table.'
   translational: 'Do not hear worthiness as moral fitness or examination as a purity test: we mean worthiness
@@ -87,8 +87,5 @@ use_note:
     - "worthiness as moral fitness, or examination as a test of purity"
     - "the household's weekly examination apart from the Sacrament"
   years: {from: 1529, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 5.11 (worthy / unworthy, Tier 2, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][DR][RT]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

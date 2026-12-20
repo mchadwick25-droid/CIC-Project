@@ -44,8 +44,9 @@ sources:
   license: public-domain
 - source_id: witt.source.luther-letters-currie
   locus: >-
-    Currie 13704-13711 (to the Elector John, the young 'so well instructed in Scripture and Catechism'),
-    26712-26717 (to Katherine Luther, the little catechism, 'This book tells all about me')
+    luther_letters-of-martin-luther_currie1908.txt, to the Elector John, May 20, 1530, the young 'so well
+    instructed in Scripture and Catechism' (lines 13716-13719); to Katherine Luther, February 7, 1546,
+    the little catechism, 'This book tells all about me' (lines 26705-26717)
   license: public-domain
 retrieval:
   tier: 1

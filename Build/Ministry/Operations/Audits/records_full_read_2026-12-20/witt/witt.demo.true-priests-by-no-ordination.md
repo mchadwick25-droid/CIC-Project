@@ -43,3 +43,9 @@ self-naming.
 ## Not settled
 - Dates: "On the first of July, 1523" rests on Bacon's editorial bracket (cic/texts/luther_hymns_bacon-allen.txt, lines 150-151, 1745); the hymn's own heading says 1522. Left as it is per the addendum.
 - witt.figure.brussels-martyrs-john-and-henry and witt.term.martyr (not my records) may carry the same false limit (only two people shown to have died for the teaching); cic/texts/luther_letters-of-martin-luther_currie1908.txt lines 9359-9361 and 11138-11170 contradict it.
+
+## Round 1 review fixes
+
+- F8 and the brief's shared Brussels rule, applied in other words. Old: "On the first of July, 1523, two young monks, John and Henry, were burned at Brussels." New: "Two young monks, John and Henry, were burned at Brussels. Later editors date it the first of July, 1523, though the song's own heading gives 1522." Passages: luther_hymns_bacon-allen.txt, lines 1741-1742 ("burnt at Brussels by the Sophists of Louvain in the year MDXXII [July 1, 1523]") and lines 147-149 ("Which took place in the year 1522." [The real date of the event was July 1, 1523"). The year 1523 and day stand as the editor gives them (dates rule); the heading's 1522 is set beside it. A hymn-locus clause naming both was added.
+- Part 7 item (stale words in a `sources` locus), applied. witt.term.martyr locus. Old: "'the two youths... burnt at Brussels by the Sophists of Louvain'; 'a single hymn, a single register... the weakest evidentiary base of any term we hold'". New: "'the two youths... burnt at Brussels by the Sophists of Louvain'". Why: those words were removed from witt.term.martyr as a false limit and ranking (Currie 9359-9361, 11138-11170 name other martyrs).
+- Checked and left: "But we hold one martyr-song" (the brief allows "our one martyr-song"); the Brussels two alone called monks. Left for the lead: divergence_note "on 1 July 1523". Body: none.

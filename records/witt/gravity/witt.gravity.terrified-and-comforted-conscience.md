@@ -40,7 +40,7 @@ sources:
   locus: 'Bacon 1258-1289: hymn I, Nun freut euch (melody Wittenberg 1524), sin and despair before God''s grace'
   license: public-domain
 - source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
-  locus: 'Ap 566-567, 698-699: ''terrified consciences,'' counted 29 times'
+  locus: 'Ap 566-567, 698-699, 3197, 3387, 5375, 6228: ''terrified consciences,'' spoken of again and again'
   license: public-domain
 relations:
 - type: enabled-by
@@ -98,7 +98,7 @@ description: 'Assurance against despair is what the doctrine is for. ''If you sh
   the sacramental system for assurance. Papal pressure intensified it, as the pope is named "a mere tormentor of
   the conscience" and monastic life is treated as bondage. It intensified again in 1522. The reform''s own radicals
   moved so fast that the founder warned of weak consciences troubled on the deathbed. Under the Emperor''s ongoing
-  pressure, it runs through the Confession and the Apology. The Apology says "terrified" 29 times.
+  pressure, it runs through the Confession and the Apology. The Apology speaks of terrified consciences again and again.
   It held, and in what was read it never broke.'
 manifestations:
 - '"if you should ask them whether they are sure that what they do pleases God, they say, ''No''; they

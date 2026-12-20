@@ -31,3 +31,9 @@ Re-derived from the approved Doc_08 (Cell 1B, Force 1B-1). Cross-cell connection
 
 ## Not settled
 - None beyond the above.
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part3_2026-12-20.md.
+
+- Finding 10, applied as worded. Fields: sources (LC locus) and description, last sentence citation. Old: "(LC 3805-3807)". New: "(LC 1316-1319, 3805-3807)". Passage: cic/texts/luther_large-catechism_bente-dau1921.txt 1314-1319 ("a matter which has hitherto been neglected and despised, when, instead, everybody ran in the devil's name, into convents or to pilgrimages and indulgences") and 3806-3807 ("when the Pope with his letters and bulls dispensed indulgences"). grep -i "indulgen" in that file gives only lines 1318 and 3807, so the limit sentence is true. Body already empty.

@@ -28,3 +28,12 @@ The 1522 vocabulary of the common man and the refusal of force, register emic, b
 ## Not settled
 - Not settled: dates. 1522 and 1521-22 in `plain_meaning`, `world_word`, `senses.*`, `quick_meaning`, `use_note.means`, and 1525 in `false_friend` and `not_for`, and `use_note.years` 1520 to 1522, left as they are; the years rest on the editors' dating of the Exhortation and the Sermons.
 - The record's scope keeps the Admonition to Peace out, though it holds the same sympathy and refusal; whether to name that in the record is a scope question for the project lead.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part7_2026-12-20.md. No dates removed; none to restore. Body already empty.
+
+- Finding 1 (blocking), `senses.evidential`. Old: "Luther-only, cross-register, period-bound to 1521-22 -- confirmed; the 1531 Apology retrospect names Muentzer but is not this vocabulary." New: "Only our founder speaks this way, in 1521 and 1522. Our 1531 Apology names Muentzer, but it does not use this language." Applied in other words: the reviewer's wording dropped the year 1531; kept under the dates rule. Passage: cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt, lines 10004-10006 ("through such commendations Muentzer was deceived, and thereby many Anabaptists were led astray").
+- Finding 6 (non-blocking). `plain_meaning` old "Still, we refused violence and trusted God" -> new "Still, we refused to rise by force and trusted God"; `quick_meaning` old "but a refusal of violence." -> new "but no rising by force."; `use_note.means` old "restrained by refusing violence" -> new "restrained by refusing to rise by force". Applied as worded. Passage: cic/texts/luther_works-v3-selected_various1930.txt, lines 10958-10959 ("oppose the evil / with all the power of their sword") and 10976-10977 ("no insurrection / is ever right, no matter how good the cause").
+- Left for the lead: whether to name the 1525 Admonition to Peace.

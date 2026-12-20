@@ -20,8 +20,8 @@ sources:
   locus: 'v2 7143-7224: the 1520 treatise''s own ''simple faith,'' reason taken captive'
   license: public-domain
 - source_id: witt.source.luther-large-catechism
-  locus: 'LC 4069-4079: ''in and under''; 3840-3843: ''new spirits, to mock at Baptism''; 4165-4175: ''wise spirits'',
-    the body and blood with the words ''Given and shed for you'''
+  locus: 'LC 4069-4079: ''in and under'', ''fanatical spirits'' (4069-4070); 4165-4175: ''wise spirits'', the body
+    and blood with the words ''Given and shed for you'''
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: 'AC 322-324: ''truly present... reject those that teach otherwise'''
@@ -73,8 +73,8 @@ description: '''It is the true body and blood of our Lord Jesus Christ, in and u
   Through these years we kept saying that the body and blood are truly there: "truly contained" (1520), "in and under" (1529),
   "truly present" (1530).
 
-  The internal radical force also pressed on it. The catechism answers the "new spirits" who "mock at Baptism". When it
-  teaches the Supper, it answers the "fanatical spirits" and the "wise spirits" too.'
+  The internal radical force also pressed on it. When our catechism teaches the Supper, it answers the "fanatical
+  spirits" and the "wise spirits".'
 manifestations:
 - '"It is the true body and blood of our Lord Jesus Christ, in and under the bread and wine" (LC 4075-4077)'
 - '"the Body and Blood of Christ are truly present, and are distributed to those who eat the Supper of
@@ -83,7 +83,7 @@ manifestations:
   common people" (v2 7143-7148)'
 - '"I will take my reason captive to the obedience of Christ, and clinging simply to His word, firmly
   believe... the bread is the body of Christ" (v2 7185-7188)'
-- '"Sacramentarians," Luther''s word in letters and on Erasmus (Currie 10737; Cole 16090-16092)'
+- '"Sacramentarians," Luther''s word in letters and on Erasmus (Currie 10737; Co 16090-16092)'
 use_note:
   means: "The bodily presence names the teaching that Christ's body and blood are truly present in and under the bread and wine, stated in texts of 1520 to 1530 and held against those who read the Supper differently."
   not_for:

@@ -37,3 +37,10 @@ FEC / GRAVITY LINKAGE (closed at B-5): the connection this record's own Doc_09 e
 
 ## Not settled
 - Dates: "In 1532", "On the ninth of June that year", use_note.years 1532: these stand in the Table Talk text itself (lines 3157-3158, 3192). Left as is.
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part15_2026-12-20.md (no finding names this record), and the part 14 "same fault elsewhere" item (line 127) on "students".
+- Applied. The Table Talk passage (cic/texts/luther_table-talk_bell1886.txt, lines 3154-3192) names no students, and Aurifaber's preface (lines 129-146) speaks of what was noted from Luther's mouth at his table, not of students. Changes:
+  - `text`, last paragraph. Old: "not Luther alone, and not his students, but the gathered congregation". New: "not Luther alone, and not those who sat with him at table, but the gathered congregation".
+  - `retrieval.retrieve_when[1]`. Old: "not just Luther and his students". New: "not just Luther and those who sat with him at table".
+  - `narrative_tier_justification`. Old: "a later, collected, student-recorded account". New: "a later, collected account noted by those at his table".

@@ -41,3 +41,10 @@ Re-derived from the approved Doc_04 (§2.1 candidate G11 -> §3 G11 -> §7 row G
 - Karsthans: kept (description P3 and manifestations[2]). The words reach this world only as quoted in Lambert's introduction to the Earnest Exhortation (v3 10553-10558); the source record witt.source.karsthans is unvendored. The quoted words are the 1521 dialogue's, not the editor's, so I kept them; the project lead may want them voiced as what later tellers report.
 - Dates: "from 1520 to 1545", "By 1543", "by 1526" (new; v6 8562 heading "1526"): editors' dating, left.
 - confidence divergence_note says evidence exceeds risk "more comfortably than for any other candidate" (unvoiced ranking); not changed.
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part11_2026-12-20.md.
+
+- Finding 6 (non-blocking), applied in other words. description P2 old: "The Word reaches "the ordinary Christian," who "cannot read the Scriptures," through what he learns and sings in German." New: "The ordinary Christian "cannot read the Scriptures." Yet he must learn the Ten Commandments, the Creed and the Lord's Prayer, and he learns them in German." "sings" dropped. Split in two for readability (the reviewer's one sentence graded FK 10.9). Passage: cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt 13181-13183 "The ordinary Christian, who cannot read the Scriptures, is required to learn and know the Ten Commandments, the Creed, and the Lord's Prayer". Locus updated to 13181-13183 with those words.
+- Karsthans ruling: fair, no change; the editor-quotation question is left for the lead.
+- Dates restored: none listed.

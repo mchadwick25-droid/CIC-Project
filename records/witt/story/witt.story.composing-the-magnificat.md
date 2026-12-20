@@ -73,18 +73,17 @@ text: >-
   that Luther "has also begun to expound the Magnificat and to dedicate it to the young lord." By late
   February, Luther himself wrote to Spalatin that he was busy on it, "as an answer, though a tardy one"
   to the prince's gracious letter. He said the work kept being interrupted by "the troublesome quarrels
-  of many adversaries." Then he was summoned to the Diet at Worms. He wrote to the
-  prince that, being summoned, he must let everything lie until he came home.
+  of many adversaries." Then he was summoned to the Diet at Worms.
 
-  Before he left, he sent on what he had. On Easter Sunday, three days before he left Wittenberg for Worms,
-  Luther sent his young prince three quires of the exposition. A quire is a gathering of printed pages.
-  The letter of dedication went with them.
+  On Easter Sunday, three days before he left Wittenberg, he sent his young prince three quires of the
+  exposition. A quire is a gathering of printed pages. The letter of dedication went with them. Being
+  summoned, he wrote, he must let everything lie until he came home.
 absent_detail: The dedication letter is dated 10 March 1521. The rest of the composition history is worked out from Luther's letters. Three printed quires went to the young prince before Luther left for Worms. By 10 June he had finished the remainder and sent it to Spalatin.
 modern_contrast: A modern reader might expect a work written "under danger" to be about danger, or written
   in a register of crisis. What Luther actually produced, in these same weeks, was patient devotional
   teaching for a young prince. He wrote that he would make no more excuses, lest the prince's youthful
-  spirit, which inclined to love of Holy Writ, be held back. He kept at it while he did not know if he
-  would come home safe from the Diet.
+  spirit, which inclined to love of Holy Writ, be held back. When he was summoned to the Diet, he had
+  to lay it down. He promised the prince the rest if God granted him a safe homecoming.
 use_note:
   means: "Before Worms, Luther kept a promise to a seventeen-year-old prince by working on his Magnificat exposition, sending three quires three days before leaving Wittenberg."
   not_for:

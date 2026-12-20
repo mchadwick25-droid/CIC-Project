@@ -24,3 +24,11 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - Dates: `use_note.years` 1517-1545 rests on the standard chronology. Left.
 - `senses.evidential` carries record-talk or build talk (for example "Attested", "read this pass"). The field is not in the spoken-field registry (engine/m1/spoken_fields.py) and was left as it is, as in the earlier worlds.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part6_2026-12-20.md. Cross-set grep of parts 1-17 found no other finding for this record beyond the general evidential note in part 8. Dates restored: none listed for this record.
+
+- F10 (`senses.evidential`), applied as worded. Old: "Attested from the founding Theses through the confession's own definition of the Church." New: "We say this from our founding Theses to our confession's definition of the Church." Passages: Thesis 62 and AC VII as quoted in `senses.informational`. A spoken field changed, so `use_note.status` set from reviewed to provisional. Body was already empty.
+- Left for the lead: R4 (`use_note.years` on standard dating).

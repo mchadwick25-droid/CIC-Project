@@ -60,7 +60,8 @@ senses:
     and to serve our calling.'' ''They who believe and love the most are the perfect ones, whether outwardly
     they be male or female, prince or peasant, monk or layman.'' The Apology adds the story of Anthony
     sent to a shoemaker who ''prayed in a few words for the entire state, and then attended to his trade.'''
-  evidential: Weighted to the confessional voice -- the Augsburg Confession and the Apology XXVII.
+  evidential: We say it in our confession and in the Apology's twenty-seventh part. Our founder says it
+    too, in his book on how far rulers are to be obeyed.
   personal: Perfection for us is not an elite's achievement but growth in fear, faith and one's own calling
     -- the farmer's as much as any monk's.
   translational: 'Do not hear ''perfection'' as moral flawlessness or an elite''s own rank: we mean growth

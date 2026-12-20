@@ -34,6 +34,11 @@ sources:
     (cic/texts/luther_table-talk_bell1886.txt, lines 3141-3149); one line of hers on the little catechism is
     quoted in a letter of the founder's (Currie, lines 26716-26717)
   license: public-domain
+- source_id: witt.source.luther-selections-from-the-table-talk
+  locus: >-
+    the founder tells of a godly matron at Eisleben who, in a time of dearth, said all things are possible
+    to God (cic/texts/luther_table-talk_bell1886.txt, lines 2829-2841)
+  license: public-domain
 - source_id: witt.gravity.hearers-and-repeaters-of-words
   locus: >-
     the founder's own repeated testimony, Contested and Inferential-Thin as a description of any actual
@@ -53,10 +58,10 @@ retrieval:
   retrieve_when:
   - "participant asks where our own record is thinnest"
   prefer_instead:
-  - "participant wants a claim about what the visitation protocols actually show -- the protocols are not in the Library, so state only the absence; for how the Marburg argument went from our side, give only the founder's own letters"
+  - "participant wants a claim about what the visitation protocols actually show -- the protocols are not in the Library, so state only the absence; for how the Marburg argument went from our side, give the founder's own letters"
   - "the participant asks about Luther's testimony that people held the Gospel lightly as a report from any actual parish (retrieve witt.gravity.hearers-and-repeaters-of-words)"
   - "the participant asks about the failure of the household program as established (retrieve witt.contested.household-catechism-reception)"
-  - "the participant asks about Katharina's one remembered question as a woman's voice generally (retrieve witt.story.household-and-kate-on-prayer)"
+  - "the participant asks about Katharina's remembered words as a woman's voice generally (retrieve witt.story.household-and-kate-on-prayer)"
 statement: >-
   Where is what we hold thinnest? On what any actual household or parish did with what it was given.
   We can tell you exactly what a household was to do -- morning, table, and night. We can tell you exactly
@@ -68,7 +73,7 @@ statement: >-
 
   Two other places are thin as well. Our fellowship broke plainly with the cities who read the Supper differently.
   We can state our own position: Christ is truly present, in and under the bread and wine.
-  In 1529 our founder met Zwingli and the others at Marburg. They signed fifteen articles. On the fifteenth, whether Christ's body is bodily in the bread and wine, they did not agree. How it went from our own side, we have only in our founder's letters. He wrote to his wife that they agreed on nearly every point but the bread and wine. We would not call them brothers, he wrote, but we wished to live at peace with them. Our founder's word for that side was "Sacramentarians", and it is in more than one of his letters. And of women's own words we give only a line or two. One is a question about coldness in prayer, which our founder told at his own table. The other is a line of Katharina's about the little catechism, which he quotes in a letter. Others set both down, and she wrote neither.
+  In 1529 our founder met Zwingli and the others at Marburg. They signed fifteen articles. On the fifteenth, whether Christ's body is bodily in the bread and wine, they did not agree. How it went from our own side, we tell from our founder's letters. He wrote to his wife that they agreed on nearly every point but the bread and wine. We would not call them brothers, he wrote, but we wished to live at peace with them. Our founder's word for that side was "Sacramentarians", and it is in more than one of his letters. And of women's own words we give only a few lines, all in our founder's telling. Two are Katharina's. One is a question about coldness in prayer, which he told at his table. The other is a line about the little catechism, which he quotes in a letter. He also told of a godly matron at Eisleben who said in a famine that all things are possible to God. No woman wrote these down herself.
 
   That is where we are thinnest: what real people made of what they were told to believe and do. For that
   we have little beyond our founder's own testimony about them.
@@ -88,9 +93,9 @@ why_sources_cannot_answer: >-
   and in the founder's own letters: the Marburg reports and the Marburg Articles are in the Library (Weimar
   edition 30/3, from file line 7649), and Currie's selection holds his letter to his wife from Marburg and
   later letters on the Sacramentarians (witt.force.reformed-rival-by-absence). And no woman's own account of
-  her own formation stands in this library: it holds Katharina von Bora's recorded question on prayer and
-  one line of hers on the little catechism, quoted in a letter of the founder's, and this record does not
-  stretch them into more than they are.
+  her own formation stands in this library: it holds Katharina von Bora's recorded question on prayer,
+  one line of hers on the little catechism, quoted in a letter of the founder's, and the founder's telling
+  of a godly matron's word at Eisleben, and this record does not stretch them into more than they are.
 nearest_material:
 - witt.force.parishes-state-as-reported
 - witt.force.reformed-rival-by-absence
@@ -100,12 +105,12 @@ nearest_material:
 - witt.contested.household-catechism-reception
 relations: []
 use_note:
-  means: "The household catechism program is given in full, but not the visitation reports or any woman's own writing, and the Marburg break only from our founder's letters, so actual practice and reception are not told."
+  means: "The household catechism program is given in full, but not the visitation reports or any woman's own writing, and the Marburg break from our founder's letters, so actual practice and reception are not told."
   not_for:
     - "a claim about what the Saxon visitation protocols show, or about how the congregations lived the Marburg argument beyond the founder's letters"
     - "Luther's testimony that people held the Gospel lightly as a report from any actual parish"
     - "the failure of the household program as established, which is contested"
-    - "Katharina's one remembered question as a woman's voice generally"
+    - "Katharina's remembered words as a woman's voice generally"
   years: {from: 1527, to: 1546}
   status: provisional
 ---

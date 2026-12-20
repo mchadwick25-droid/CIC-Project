@@ -29,3 +29,10 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - The Worms words "neither safe nor prudent to do aught against conscience" stand only in Bacon's introduction to the hymns (luther_hymns_bacon-allen.txt, lines 644-650), a later teller; not used.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part5_2026-12-20.md.
+
+- No finding. `senses.evidential` checked: no build words. Its count ("used 29 times in all") is a word count the reviewer recounted (terrified 29; anxious 2, troubled 5, timid 3, afflicted 4, alarmed 4), not a count of registers; left as it is.

@@ -82,17 +82,18 @@ senses:
     and I heartily wish it would be abolished everywhere and only the evangelical mass for all the people
     be retained'' -- but ''the Word must do this thing, and not we poor sinners,'' so ''I let it live
     in God''s name.'' By 1530: ''the Mass is retained among us, and celebrated with the highest reverence.
-    Nearly all the usual ceremonies are also preserved''; ''private Masses were discontinued.'' The Apology
+    Nearly all the usual ceremonies are also preserved''; ''Private Masses were discontinued.'' The Apology
     draws the argument''s own division: a sacrament is what God gives us; a sacrifice is what we render
     God -- ''there has been only one propitiatory sacrifice in the world, namely, the death of Christ.'''
-  evidential: Attested across three periods and, where the pace differs, both voices -- the doctrine unchanged,
-    its public form documented as changing.
+  evidential: Our founder speaks of it in his book on the captivity of the Church and in his Wittenberg
+    sermons. Our confession and its Apology speak of it too. The teaching stays the same. The way we hold
+    the service in public changes.
   personal: 'This word carries our own history of restraint: refusing to force a right reform ahead of
     the Word, even against our own impatience.'
   translational: 'Do not assume we abolished the mass, or that our earlier and later statements contradict
     each other: we mean the mass kept as a testament and refused as a sacrifice, its private form abolished
-    and its public form retained ''with the highest reverence'' -- one doctrine, a documented change of
-    public form.'
+    and its public form retained ''with the highest reverence'' -- one doctrine, and a change in how we
+    held it in public.'
 quick_meaning: Kept as God's promise, never as a sacrifice. Private masses ended; public worship stays.
 distortion_risk: high
 use_note:
@@ -102,8 +103,5 @@ use_note:
     - "the 1520 and 1530 statements as contradicting each other"
     - "the doctrine of Christ's presence"
   years: {from: 1520, to: 1545}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 5.6 (the mass, Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [SC][DR][TC][RT][PV]. Author Gravity: none; the Apology XXIV's sacrifice argument read this pass. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

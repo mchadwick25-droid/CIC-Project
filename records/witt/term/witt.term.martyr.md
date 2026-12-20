@@ -27,8 +27,8 @@ retrieval:
   retrieve_when:
   - martyrs, or the two youths burnt at Brussels
   prefer_instead:
-  - the participant wants a broader account of persecution among us -- our library holds only this one
-    ballad
+  - the participant wants a broader account of persecution among us -- this term holds the Brussels ballad
+    and a few lines from our founder's letters
   - "the participant asks about the account of the burning itself (retrieve witt.story.brussels-martyrs)"
 relations:
 - type: associated-with

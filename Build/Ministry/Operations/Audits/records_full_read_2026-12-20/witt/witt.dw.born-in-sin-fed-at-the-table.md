@@ -31,3 +31,17 @@ No body text removed (record unchanged).
 ## Not settled
 - Kidd, cic/texts/kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt, No. 127, The Concord of Wittenberg (29 May 1536), lines 18197-18212, says in Latin that the signers deny transubstantiation ("quanquam negant fieri transubstantiationem") yet teach that the body is truly and substantially present with the bread. The Concord has no source record in this world. A possible new source record for the project lead; with it, tensions[0]'s "a single work" would need a second look.
 - Dates: none in the spoken fields.
+
+## Round 1 review fixes
+
+- Finding 7 (non-blocking), text paragraph 1. Applied as worded. Old: "bringing death to those not born again through baptism and the Spirit." New: "bringing eternal death to those not born again through baptism and the Spirit." Passage: cic/texts/melanchthon_augsburg-confession_anon-pg275.txt lines 196-197 ("truly sin, even now condemning and bringing eternal death upon those not born again through Baptism and the Holy Ghost").
+- The pass left this record unchanged, so the body rule and provisional mark apply now: use_note.status reviewed to provisional; body cut and saved below.
+- tensions[0] ("our library's own coverage ... a single work") and the Concord of Wittenberg (Kidd No. 127) question: left for the project lead, as the review says.
+- Dates restored: none listed.
+
+### Removed body (verbatim)
+```
+Sources: witt.quote.article-ii-of-original-sin (cic/texts/melanchthon_augsburg-confession_anon-pg275.txt lines 192-201), witt.term.faith, witt.term.sacrament-of-the-altar, and witt.term.transubstantiation. Cited term, story and force records were not re-read for this record.
+
+Related demonstration turns on the same cell: witt.demo.faith-alone and witt.demo.bread-and-cup.
+```

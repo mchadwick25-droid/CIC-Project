@@ -29,3 +29,11 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - Dates: none voiced.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part8_2026-12-20.md. Base 538bd05a, reviewed 7cca0c00.
+
+- Finding 1 (evidential). The brief for this round treats `senses.evidential` as read by the answering model (engine/m3/v7_read.py), so build talk there is fixed. Old: "Attested across the founder's treatise on the New Testament, the sacramental treatises, and the confessional documents alike." New: "We say it in the founder's treatise on the New Testament and in his treatises on the sacraments. We say it in our confession and its Apology too." Reviewer's wording split for readability (one-sentence form scored FK 12.0, FRE 52.1; new FK 7.1, FRE 68.7).
+- Finding 6 (informational). Old: "Our confession binds the two together:" New: "Our confession, following Paul, binds the two together:" Applied as worded. Passage: cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt, lines 928-935: "Wherefore he puts them together ... [There Paul fastens and binds together these two ...]".

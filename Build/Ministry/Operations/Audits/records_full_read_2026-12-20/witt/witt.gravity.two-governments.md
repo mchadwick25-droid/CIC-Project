@@ -42,3 +42,10 @@ The gravity of the two governments (Supporting). Its contested historical scope 
 
 ## Not settled
 - Not settled: dates. "1520 to 1531", "1521-22", "1523", "1525", "1530", "1555": standard chronology and editors' dating; left as is. The 1555 date is confirmed by the Kidd heading (an editor's heading), not by an ancient text in this record.
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part12_2026-12-20.md.
+- Finding 3, applied in other words (shorter, to keep the field under grade 10, and to match promise-and-sign). description. Old: "The founder says the mass should have been changed only after earnest prayer and with \"the aid of the authorities.\"" New: "The founder says that with earnest prayer first, and with \"the aid of the authorities,\" one could be sure the change came from God." Passage: cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt lines 14759-14766 "all those have erred who have consented and helped to abolish the mass ... If, beforehand, you had called upon God in earnest prayer, and had obtained the aid of the authorities, one could be certain that it had come from God."
+- Finding 4, applied as worded. description. Old: "Two later moments bear on it, 1525 and 1555." New: "Two moments bear on it, 1525 and, after this span, 1555." Reason: 1525 lies inside the 1520 to 1531 span the sentence before names.
+- Cross-set item (part 10, line 85): names this record as already telling the moment with the prayer; no fault for this record.
+- Dates restored: none. Body: already empty.

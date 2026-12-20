@@ -29,3 +29,7 @@ Drawn from witt.term.the-word and witt.term.scripture-against-tradition. The rec
 
 ## Not settled
 - The Table Talk passage is the compilers' record of table speech (Bell's 1646 translation); it is voiced as "as his table companions wrote it down".
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part2_2026-12-20.md. No finding against this record; rulings found the Table Talk saying and the age-of-earth limit supported.
+- Gate fix (m1_world readability, pre-existing): `positions[0]` old "Scripture judges every other voice among us, including popes, councils, and church fathers -- stated sharply by our founder and more gently, alongside the wider Church, by our own confession"; new "Scripture judges every other voice among us. That takes in popes, councils, and church fathers. Our founder said it sharply. Our own confession said it more gently, with the wider Church". Sentence split only. Body already empty; status already provisional.

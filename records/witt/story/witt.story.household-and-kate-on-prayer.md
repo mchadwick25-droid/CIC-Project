@@ -86,22 +86,22 @@ text: >-
   answer, as it was written down, was that the devil drives on his own servants continually. They
   are diligent in their false worship, "but we, indeed, are ice cold therein, and negligent."
 
-  Katharina von Bora's own words are few. Here is one question, written down by one who heard it and
-  passed through later hands. One of Luther's letters also quotes what she once said of the little
+  Katharina von Bora's own words are few. Here is one question. Luther told it at his table, and one who heard him
+  wrote it down. It passed through later hands. One of Luther's letters also quotes what she once said of the little
   catechism, "This book tells all about me." Beyond these, his letters tell only in passing what she
   said or wrote. Together they tell us little about her.
 telling: "Those at his table wrote down what Luther said one day about patience. \"I must have patience with the Pope,\" he told them. He went on to heretics and seducers, to the roaring courtiers, and to his own servants. \"I must have patience with Kate my wife; to conclude, the patiences are so many, that my whole life is nothing but patience.\"\n\nIn another conversation, Luther told how his wife had been sick, and how he had prayed for her to recover. He believed God answered that prayer, and gave the household a good farm and a fruitful year besides.\n\nAt that time, Katharina herself is remembered asking him a question. She asked him why, under the Pope, people prayed so often and so hard, while their own people were cold and careless in prayer.\n\nLuther answered, as it was written down, that the devil drives his own servants on continually. They are diligent in their false worship, while we are ice cold and negligent in prayer."
-absent_detail: One line of a letter of Luther's quotes her on the little catechism ("This book tells all about me"). Beyond that and this one question, we give no word of hers and no second conversation. The exchange's exact date is not
-  given. We have it through several hands, first the notes of one who heard it, then Aurifaber's collection. None of them can be checked against Katharina's own account of the moment.
+absent_detail: One line of a letter of Luther's quotes her on the little catechism ("This book tells all about me"). Beyond that and this question, this story gives no word of hers and no second conversation. The exchange's exact date is not
+  given. We have it through several hands, first the notes of one who heard Luther tell it, then Aurifaber's collection. None of them can be checked against Katharina's own account of the moment.
 modern_contrast: A modern reader might expect a founder's household to be either fully known or entirely
-  silent. What we hold of her own voice is very little. There is this one question about their own side's
-  coldness in prayer, written down by someone who heard it, and one line that Luther quotes in a letter.
+  silent. What we hold of her own voice is very little. There is this question about their own side's
+  coldness in prayer, written down by one who heard Luther tell it, and one line that Luther quotes in a letter.
   It is real, and it is nearly all we have of her own words. We should not build more around it than it
   can bear.
 use_note:
-  means: "At table Luther said his whole life was patience, and his wife Kate asked why the old church prayed hard while their own people prayed cold."
+  means: "At table Luther said his whole life was patience, and he told how his wife Kate once asked why the old church prayed hard while their own people prayed cold."
   not_for:
-    - "Katharina's one remembered question as evidence of women's voices or prayer practice generally"
+    - "Katharina's remembered question as evidence of women's voices or prayer practice generally"
     - "a dated, word-for-word transcript, since we have the exchange through several hands"
     - "typical household practice"
     - "the doctrine of prayer"

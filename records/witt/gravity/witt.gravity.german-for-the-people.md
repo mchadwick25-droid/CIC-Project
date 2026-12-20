@@ -30,7 +30,8 @@ sources:
     examined; 76-88: opinions set forth in German and Latin'
   license: public-domain
 - source_id: witt.source.luther-brief-explanation-of-the-ten-commandments
-  locus: 'v2 13182-13183: ''The ordinary Christian, who cannot read the Scriptures'' (1520 preface)'
+  locus: 'v2 13181-13183: ''The ordinary Christian, who cannot read the Scriptures, is required to learn and know
+    the Ten Commandments, the Creed, and the Lord''s Prayer'' (1520 preface)'
   license: public-domain
 - source_id: witt.source.luther-secular-authority-to-what-extent-it
   locus: 'v3 13519-13521: in Meissen, Bavaria and the Mark the tyrants order the New Testaments delivered to the courts'
@@ -95,7 +96,7 @@ name: 'German for the people: vernacular teaching and singing, Latin retained fo
 classification: supporting
 description: '''the parts sung in Latin are interspersed here and there with German hymns, which have been added to teach the people'' (AC 789-794). ''we retain the Latin language on account of those who are learning and understand Latin, and we mingle with it German hymns, in order that the people also may have something to learn'' (Ap 8512-8515).
 
-  The household catechism exists in this medium. Promise and sign depends on it for its examined communicants and German hymns. The Word reaches "the ordinary Christian," who "cannot read the Scriptures," through what he learns and sings in German. It shaped people, as the movement claimed. Johann Walter tells how he helped set the notes until "the first German Mass was sung" in the parish church.
+  The household catechism exists in this medium. Promise and sign depends on it for its examined communicants and German hymns. The ordinary Christian "cannot read the Scriptures." Yet he must learn the Ten Commandments, the Creed and the Lord''s Prayer, and he learns them in German. It shaped people, as the movement claimed. Johann Walter tells how he helped set the notes until "the first German Mass was sung" in the parish church.
 
   It shows in many places. The Confession is set out in German and in Latin. There is the body of hymns. A popular dialogue has a peasant ask Luther to write "in our language, in German." Rulers in Meissen, Bavaria and the Mark order our New Testaments handed in. It lasts from 1520 to 1545, across registers and in both voices. It did not stay in Wittenberg: by 1526 Luther writes of a "clamor for German masses and services everywhere."
 

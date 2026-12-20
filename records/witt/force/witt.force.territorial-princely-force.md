@@ -69,8 +69,8 @@ description: >-
   the church visitation had begun in earnest, and in March 1528 the book on the visitation was in the press. We
   do not tell here what the visitors found, parish by parish.
 
-  This world met the force in several roles.  First, earnest prayer and "the aid of the authorities" would have made
-  sure that a change came "from God" (v2 14764-14765).
+  This world met the force in several roles.  First, with earnest prayer and "the aid of the authorities," one could
+  have been certain that the change had come "from God" (v2 14763-14765).
   Second, they were the sword God had ordained: "lawful civil ordinances are good works of God" (AC 411-428).
   Third, the prince was the one who keeps the bread (LC 3471-3484). Yet the catechism's preface names the hunger
   this force could cause. That is the case when nobles "let the parishes decay... and pastors and preachers
@@ -85,14 +85,15 @@ description: >-
   and banned the teaching of the two governments. The
   Order's secularization strengthened the teaching on vows, chastity, and marriage. The ban on the German
   Testament strengthened the push for German for the people. The force also stands behind this world's
-  hearers and repeaters of words, as the "inspecting arm," which Luther's 1527 letters on the visitation show at work.
+  hearers and repeaters of words, as its inspecting arm, which Luther's 1527 letters on the visitation show at work.
 manifestations:
-- abolishing the mass rightly would have required "the aid of the authorities" (v2 14764-14765)
+- had the mass been abolished with earnest prayer and "the aid of the authorities," one could be certain
+  it had come from God (v2 14763-14766)
 - '"lawful civil ordinances are good works of God... Christians are necessarily bound to obey their own
   magistrates" (AC 411-428)'
 - the prince as the one by whom God preserves daily bread; nobles who "let the parishes decay... and pastors
   and preachers to suffer distress and hunger a plenty" (LC 92-97, 3471-3484)
 - '"how much trouble there is now in the world only on account of bad coin... daily oppression and
   raising of prices" (LC 3535-3541)'
-- '"the Gospel hastens to Prussia" (v3 20802-20803, Luther as quoted by Lambert, editorial)'
+- '"the Gospel hastens to Prussia" (v3 20802-20803, Luther''s letter as later editors quote it)'
 ---

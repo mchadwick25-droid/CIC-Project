@@ -69,8 +69,8 @@ description: 'It began with the sale of indulgences. The protest came in a lette
   the first wall came estate, office and calling. It made justification by faith alone more intense. The bull''s
   condemned articles and the Leipzig polemic turned an argument into the movement''s identity. This force also
   produced the polemical register itself, the pitch of the fighting writings. The Confession of 1530 speaks in a
-  milder voice. Yet in 1545 the founder still names "the Antichrist in Rome." That later stage belongs to the papal force in its ongoing form (1522-1531)
-  and to the ongoing imperial force.'
+  milder voice. That stage belongs to the papal force in its ongoing form (1522-1531) and to the ongoing
+  imperial force. Yet in 1545 the founder still names "the Antichrist in Rome."'
 manifestations:
 - the Theses, enclosed with the letter to Albrecht of Mainz, subscribed "From Wittenberg on the Vigil
   of All Saints, MDXVII"

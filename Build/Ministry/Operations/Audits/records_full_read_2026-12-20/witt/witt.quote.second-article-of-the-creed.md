@@ -62,3 +62,11 @@ them up is Contested (witt.contested.household-catechism-reception) -- the house
 own "I" is deliberately corporate, not an invented individual's biography, matching this world's own
 guard against any invented personal history.
 ```
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part16-17_2026-12-20.md.
+
+- Finding 6, applied as worded. Field `sources[1].locus`. Old: "lines 2711-2737". New: "lines 2709-2737". Passage: cic/texts/luther_large-catechism_bente-dau1921.txt, line 2709 opens the sentence "For when we had been created by God the Father"; line 2711 starts mid-sentence.
+- Ruling on `divergence_note` "the household's weekly confession": LEFT FOR THE LEAD (not changed). The reviewer's proposed wording: "the household's daily confession, which the father was to examine at least once a week" (Large Catechism lines 241-242, "at least once a week"; lines 330-332, recite daily).
+- Ruling (date "(1529)"): policy, left for the lead; unchanged.

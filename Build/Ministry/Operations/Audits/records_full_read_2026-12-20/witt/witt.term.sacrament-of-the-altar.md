@@ -34,3 +34,11 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - confidence.divergence_note (unvoiced) is left as it is; it already says the Marburg material is in the library.
 - senses.evidential uses "Attested" (record-talk); the sentence is true and was left as it is.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part9_2026-12-20.md. Dates to restore: none listed for this set. No cross-set item from other review parts names this record.
+
+Finding 4 (evidential): applied as worded. OLD: "Attested at both catechisms, the confession, and the founder's own sacramental treatises, entire in the Large Catechism." NEW: "Both catechisms, our confession and our founder's own treatises on the sacrament teach it. The Large Catechism gives it a whole part." Passage: cic/texts/luther_large-catechism_bente-dau1921.txt, line 4033 ("OF THE SACRAMENT OF THE ALTAR."), line 4073; the record's other loci (Small Catechism, AC X, Concerning the Blessed Sacrament, Babylonian Captivity) unchanged.
+Ruling on divergence_note: leave (unvoiced, already true).

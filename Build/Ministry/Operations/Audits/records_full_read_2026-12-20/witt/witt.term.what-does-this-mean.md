@@ -32,3 +32,14 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - Dates: use_note.years 1529 to 1529 left as it is per the dates rule. The German Mass (dated 1526 by its editor's heading, v6 line 8562) shows the question form before 1529; whether the years should widen is for the project lead.
 - confidence.divergence_note (not spoken) still says "Luther-only, single register (catechesis)"; the German Mass is liturgical. Left, not a spoken field.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part10_2026-12-20.md.
+
+Finding 9 (non-blocking). Applied as worded.
+- `senses.evidential`. Old: "Our German order of service already asks it". New: "Our German order of service also asks it". Passage: luther_works-v6-selected_various1932.txt 8775-8780; the order rests only on the editor's heading (line 8562).
+Finding 10 (non-blocking). Locus applied as worded; divergence note left for the lead.
+- `sources` Large Catechism locus. Old: "the father's staged question ('My dear, ...". New: "the question put as if to a little child ('My dear, ...". Passage: luther_large-catechism_bente-dau1921.txt 2605-2606 ("As if you were to ask a little child: My dear, what sort of a God have you?").
+- Left for the lead: `confidence.divergence_note` "single register (catechesis)"; `use_note.years` 1529.

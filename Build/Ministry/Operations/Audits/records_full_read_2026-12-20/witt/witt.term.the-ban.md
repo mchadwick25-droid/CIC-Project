@@ -33,3 +33,12 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - Not settled, dates: senses.informational, "In 1522 the pastor is to ...": the year rests on the edition's dating of the Eight Wittenberg Sermons (source record edition "(March 1522)"); left as it is.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part9_2026-12-20.md. Dates to restore: none listed for this set. No cross-set item from other review parts names this record.
+
+Finding 6 (non-blocking): applied in other words. quick_meaning OLD: "Exclusion from the table, for correction, by the Word alone, never by force." NEW: "Kept from the table and the visible fellowship, to correct, by the Word alone and never by force." Reviewer's form scored FK 10.5, FRE 50.2. Passages: cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 1150-1152 ("to deprive guilty Christians of the holy sacrament"), lines 1189-1191 ("forbids even burial, selling, trading, all association and fellowship with men").
+Finding 4 (evidential): applied as worded. OLD: "Attested at the founder's own treatise and the confession's condemnation of its abuse." NEW: "Our founder wrote a treatise on it, and our confession condemns its abuse." Passages: same file, line 1140 ("A TREATISE CONCERNING THE BAN"); the AC condemnation of "ruthless excommunications" already cited in the record.
+"In 1522" stays (dates rule).

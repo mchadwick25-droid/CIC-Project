@@ -32,3 +32,13 @@ Re-derived from the approved Doc_08 (Cell 1B, Force 1B-3). Cross-cell connection
 ## Not settled
 - Dates: "1526" went out with the held editorial sentence (the claim was the fault, not the year).
 - The record quotes the Brussels hymn (Hy 1789-1800) without a hymn source in its sources list; not changed (no sentence of mine depends on it).
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part3_2026-12-20.md.
+
+- Finding 1 (blocking), applied as worded. Field: description, last paragraph. Old: "since the founder was a friar and the world's martyrs were monks." New: "since the founder was a friar and the Brussels martyrs were monks." Passage: cic/texts/luther_hymns_bacon-allen.txt, lines 1789-1790, hymn V: "Their monkish garb from them they take, / And gown of ordination". The letters tell of other martyrs not called monks: Currie 9359-9361 ("Our Henry von Zutphen, the Bremen evangelist, was hanged and burned") and 11138-11170 (Leonhard Kaiser, "not only a priest, but a true bishop").
+- Finding 9, applied as worded. Field: sources. Added witt.source.luther-ein-neues-lied-wir-heben (kind vendored), locus "Hy 1789-1800", license public-domain. Passage: hymns file 1789-1800, "Their monkish garb from them they take" and "True priests of God's own making".
+- Finding 11 (divergence_note still names the Order's secularization): left for the project lead by rule.
+- Borderline year removal (Albert's marriage in 1526, with the Order's secularization): stays out; for the project lead.
+- No other field repeats "the world's martyrs"; manifestations already say "the Brussels martyrs". Body already empty.

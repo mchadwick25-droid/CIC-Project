@@ -29,3 +29,10 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 None.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part9_2026-12-20.md. Dates to restore: none listed for this set. No cross-set item from other review parts names this record.
+
+Finding 4 (evidential): applied in other words. OLD: "Attested from the founding Theses through both confessional documents." NEW: "We speak of it from our Ninety-Five Theses through our confession and its Apology." "Both our confessions" replaced by naming the Confession and its Apology, the two documents the record cites (cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, lines 1041-1046; cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt, lines 5303-5305).

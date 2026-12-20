@@ -34,3 +34,10 @@ Re-derived from the approved Doc_04 (§2.1 candidate G8 -> §3 G8 -> §7 row G8;
 ## Not settled
 - Not settled: dates. description "Wittenberg in March 1522" and "in 1522": the month rests on the editor's dating of the Invocavit sermons (v2 14625-14636 gives only "Invocavit Sunday"); left as is.
 - "1529" for the Large Catechism and "1520" to "1530" span: standard chronology, left as is.
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part12_2026-12-20.md.
+- Finding 1, applied in other words. description. Old: "Karlstadt and Gabriel pushed reform fast while the founder was away." New: "Karlstadt pushed reform fast while the founder was away. That pace is the occasion of the 1522 sermons on \"must\" and \"free.\" In them the founder warns that no one may lean on the preaching of Carlstadt or Gabriel." Passages: cic/texts/luther_letters-of-martin-luther_currie1908.txt, letter LXXI "To THE WITTENBERGERS" (heading line 7148), lines 7186-7189 "We cannot all be so learned as Carlstadt, therefore we must give in to the weak, else those who are strong will run into all excesses, and the weak who cannot keep up with you will perish", line 7203 "You began without me", line 7206 "no matter how many Carlstadts approve of it"; cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 14995-14999 "It is not enough to say: This man or that has done the same, I followed the example of the crowd, according to the preaching of the provost or Dr. Carlstadt, or Gabriel ... Not so, but every one must stand on his own feet". The reviewer's "many followed the preaching" was not used: the sermon gives that as an excuse it rejects, not a count of followers.
+- Added sources entry witt.source.luther-letters-currie, locus "Currie 7147-7206: letter LXXI to the Wittenbergers, 'We cannot all be so learned as Carlstadt, therefore we must give in to the weak'; 'You began without me'".
+- "the Wartburg" / "Zwilling": not touched (left for the lead).
+- Dates restored: none listed. Body: already empty.

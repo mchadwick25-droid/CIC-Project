@@ -45,3 +45,9 @@ about the world's own content, not the voice's own nature).
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+
+- F2, applied in other words. Old: "No visitation report is among what we hold." New: "The visitors' written protocols are not among what we hold." Why: the brief's shared wording for this matter across sets. Passages: kidd ...1911.txt, lines 12127-12131 ("decrevi omnia quae visitatores egerunt et Serenissimo Electori in scriptis exhibuerunt ... typis publicare"); luther_letters-of-martin-luther_currie1908.txt, lines 10941-10942 ("The Prince sent me the report of the visitation to see if it was worth printing"). So "no visitation report" was false; the protocols themselves are not vendored.
+- F3, applied as worded. Old: "Later tellers say our founder taught his own family at home by short sayings of the catechism, but they do not walk us through any one day." New: "Those who gathered his table talk say our founder taught ...". Passage: luther_table-talk_bell1886.txt, lines 2394-2395 (heading "Brief Sentences of the Catechism, according as Luther used to teach and instruct his family at home"); lines 134-140 (Lauterbach "out of the holy mouth of Luther"; Aurifaber "in the years 1545 and 1546 ... was much with and about him").
+- Body: none.

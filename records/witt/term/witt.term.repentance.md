@@ -20,8 +20,8 @@ sources:
 - source_id: witt.source.luther-disputation-on-the-power-and-efficacy
   locus: >-
     the Ninety-Five Theses, Theses 1-2 (cic/texts/luther_works-v1-selected_jacobs-spaeth1915.txt, lines
-    1154-1160); the explanatory letter to Staupitz on 'poenitentiam agere' as an action, not a change of
-    heart (same file, lines 1674-1681)
+    1154-1160); the explanatory letter to Staupitz: 'poenitentiam agere' points to an action and does not
+    match the Greek word for a change of heart (same file, lines 1674-1681)
   license: public-domain
 - source_id: witt.source.luther-babylonian-captivity-of-the-church
   locus: >-
@@ -81,21 +81,21 @@ false_friend:
 - '''penance'' heard as a punishment or penalty a priest hands down'
 - '''repentance'' heard as a single feeling of regret or a one-time conversion'
 - the Latin left untranslated as though the meaning were self-evident -- our founder had to argue that the
-  Latin words name an action rather than a change of heart
+  Latin words point to an outward act, and so do not match the Greek word, which means a change of heart
 senses:
   informational: 'The first of our founder''s Ninety-Five Theses was a sentence about this word: ''Our Lord and Master
     Jesus Christ, when He said Poenitentiam agite, willed that the whole life of believers should be repentance''
     -- and the second said this word cannot mean ''sacramental penance,'' that is, confession and satisfaction
-    administered by the priests. The old teachers made three parts of penance, contrition, confession
+    administered by the priests. The teachers under the pope made three parts of penance, contrition, confession
     and satisfaction; we re-founded each one. By 1530 we held to two parts only: ''one is contrition,
     that is, terrors smiting the conscience through the knowledge of sin; the other is faith, which is
     born of the Gospel, or of absolution.'' We even say the word had been dark before us: ''before the
     writings of Luther appeared, the doctrine of repentance was very much confused.'' In the household
     it is daily -- baptism means ''the old Adam in us should be drowned by daily sorrow and
     repentance, and die with all sins and evil lusts, and, in turn, a new person daily come forth.'''
-  evidential: Attested in every register we use, from the founding Theses through the household catechism
-    to the confession signed before the Emperor; the Apology names the founder by name as the one who
-    cleared the word's confusion.
+  evidential: We use the word in every way we speak. It stands in the founding Theses, in the household
+    catechism, and in the confession signed before the Emperor. The Apology names our founder as the one
+    who cleared the word's confusion.
   personal: This word explains, in one breath, why we kept private confession and refused the sale of
     pardons at the same time -- both answer to the same two-part shape, terror then
     comfort.

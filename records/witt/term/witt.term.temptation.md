@@ -68,8 +68,8 @@ senses:
     from the flesh... they that attain to middle life and old age, from the world... strong Christians,
     from the devil.'' ''Without trouble, trials, and vexations, prayer cannot rightly be made... the common
     saying is "need teacheth to pray."'' Faith ''is nourished in a manifold way in temptations.'''
-  evidential: Attested at both catechisms, the founder's own original-language gloss for this word, and
-    the Apology.
+  evidential: Both catechisms teach it. Our founder gives the old Saxon word, and the Apology speaks of
+    it too.
   personal: A lifelong, age-graded assault in which faith and prayer are formed.
   translational: Do not hear 'temptation' as one specific urge to sin; we mean a lifelong threefold assault
     -- flesh, world, devil -- expected at every age, in which faith and prayer are formed.

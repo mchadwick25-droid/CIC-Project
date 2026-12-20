@@ -57,7 +57,7 @@ senses:
     sons 'is the sense accepted by Christ, God the Holy Spirit, and all the angels and saints,' and
     'in this way we must interpret all the Scriptures, even the ancient types.' A clear text is what
     a Christian must stand on alone.
-  evidential: Attested at a single work, a single register -- disclosed rather than claimed broader.
+  evidential: Our founder says this in one work only, his answer to Emser.
   personal: >-
     For us the letter is the law that leaves a man dead, and the spirit is grace that sets him free
     and gives him life. The plain sense of Scripture is no lesser sense to be left behind.
@@ -71,7 +71,7 @@ use_note:
   means: "The letter and the spirit meant God's law that commands and kills and God's grace that gives life, two kinds of preaching, not two senses of Scripture."
   not_for:
     - "'the letter and the spirit' as a plain sense against a hidden spiritual sense"
-    - "Law and Gospel as two kinds of speech"
+    - "the Law and Gospel distinction in general, rather than this reading of Paul's words"
   years: {from: 1521, to: 1521}
   status: provisional
 ---

@@ -72,8 +72,8 @@ senses:
     own merits, but only confidence in the promise.' For forgiveness, merit is Christ's alone, 'the
     merits of another, namely, of Christ.' Yet we teach that good works do merit other rewards,
     though never grace. Our own hymn sings, 'Naught building on my merit.'
-  evidential: Attested in the founding Theses, the confession, the Apology's own naming of the schools'
-    Latin, and our hymnody.
+  evidential: We say this in the Theses, in our confession, in the Apology where it names the schools'
+    Latin, and in our hymns.
   personal: We refuse this word in its own technical Latin so plainly that even our hymns confess we build
     nothing on it.
   translational: Do not hear 'merit' as deserving in general; we mean a technical claim that works earn

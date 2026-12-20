@@ -24,3 +24,19 @@ No body text removed (record unchanged; its body was left in place).
 
 ## Not settled
 - Dates: none voiced.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part8_2026-12-20.md. Base 538bd05a, reviewed 7cca0c00.
+
+- Finding 1 (evidential). The brief for this round treats `senses.evidential` as read by the answering model (engine/m3/v7_read.py), so build talk there is fixed. Old: "Attested at the founder's own argument and the confession's continued use of the word for the two governments' distinct powers." New: "We say it in our founder's own argument. Our confession also uses the word for the separate powers of the two governments." Reviewer's wording split in two for readability (FK 6.9, FRE 64.9). Passages: cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 2163-2164, 2221-2231 (Christian Nobility, "nothing else than an office-holder"); cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, line 1330 ("another office than the ministry of the Gospel").
+- Body cut (record unchanged by the pass) and `use_note.status` set from reviewed to provisional.
+
+### Removed body (verbatim)
+
+```
+Built from Doc_06 §5 entry 6.3 (office / office-holder, Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [SC][DR][TC][RT]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
+
+Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.
+```

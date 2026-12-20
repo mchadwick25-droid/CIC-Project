@@ -57,8 +57,7 @@ senses:
     itself is set: the sign of the cross at rising, folded hands at table, the mirror of the morning at
     night -- the three parts ''when they arise in the morning when they sit down to their meals, and when
     they retire at night.'''
-  evidential: Luther-only, single-register (catechesis) -- disclosed rather than claimed as confessional
-    too.
+  evidential: This is our founder's word, taught in his catechisms.
   personal: 'This is a form our formation was meant to take: not an occasional practice but a daily
     rhythm kept by rule of the house. Our catechism calls the old canonical hours ''babbling'' and asks
     pastors to read and pray morning, noon, and evening instead.'

@@ -27,3 +27,10 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - The hymn quotation is in small letters ('his precious word assureth me; my solace') where the vendored lines 1675-1676 begin with capitals. Not changed.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part5_2026-12-20.md.
+
+- No finding. `senses.evidential` checked for build talk: none ("the Apology's own chief article" stands on the Apology's "chief topic", melanchthon_apology-augsburg-confession_bente-dau1921.txt, lines 561-562). No change.

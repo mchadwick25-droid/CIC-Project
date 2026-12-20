@@ -43,3 +43,12 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - Not settled: dates. `use_note.years` 1521 to 1521 left as is.
 - The Philadelphia general introduction source carries no sentence of this record now; it was left in `sources`.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part7_2026-12-20.md. No dates removed; none to restore. Body already empty.
+
+- Finding 1 (blocking), `senses.evidential`. Old: "Attested at a single work, a single register -- disclosed rather than claimed broader." New: "Our founder says this in one work only, his answer to Emser." Applied in other words (names the speaker). Limit tested: grep for "letter kill", "letter and (the) spirit", "Buchstab... tod", "litera occidit" over every cic/texts file named by records/witt/source; only luther_works-v3-selected_various1930.txt hits, at lines 16368-16432 and 17752-18518, all inside Martin Luther's Answer to Emser of Leipzig (running heads at 15959-17747).
+- Finding 8 (non-blocking), `use_note.not_for`. Old: "Law and Gospel as two kinds of speech". New: "the Law and Gospel distinction in general, rather than this reading of Paul's words". Applied as worded. Passage: luther_works-v3, lines 18143-18147 (two kinds of preaching).
+- Left for the lead: the Philadelphia general introduction in `sources`.

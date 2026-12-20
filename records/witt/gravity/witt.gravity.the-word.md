@@ -111,8 +111,8 @@ description: 'Scripture''s authority stands against pope, councils and "doctrine
 
   Voices from outside the founders take it up too. Karsthans''s fictional peasant demands "the divine truth in our
   language." The peasants'' Twelve Articles of 1525 ask for a pastor who will preach "the Holy Gospel purely and
-  clearly" (v4 9958-9963). And the founder tells Wittenberg''s own congregation that it has "the pure Word of God"
-  (v2 14744-14745).
+  clearly" (v4 9958-9963). The founder, for his part, tells Wittenberg''s own congregation that it has "the pure Word
+  of God" (v2 14744-14745).
 
   It began as a refusal: the papacy claimed the authority to bind conscience apart from Scripture, and this world
   refused that claim, then turned the refusal into a positive teaching. It grew from the early papal pressure, inside

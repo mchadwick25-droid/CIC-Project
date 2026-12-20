@@ -66,8 +66,8 @@ senses:
     perhaps better Christians than we are.' It cannot be reduced 'to one man.' The Creed's article, in
     our own German, is best rendered 'holy Christendom (eine heilige Christenheit).' Our confession says,
     once, 'this cause, which is not only ours, but that of all Christendom.'
-  evidential: Weighted to Luther as our preferred word over 'Kirche'; the confessional voice attests it
-    once, in bracketed German text.
+  evidential: Our founder names it as the best German word for the church. Our confession uses the word
+    once, where it calls our cause the cause of all Christendom.
   personal: This word refuses to let us collapse the whole body of Christians into our own movement, or
     into any one man's confirmation of it.
   translational: Do not hear 'Christendom' as a political order or civilization; we mean the whole assembly
@@ -80,8 +80,5 @@ use_note:
     - "'Christendom' as a political order or a civilization"
     - "the local congregation"
   years: {from: 1520, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 6.6 (Christendom, Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [SC][DR][TC][RT]. Author Gravity: none, weighted to Luther. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

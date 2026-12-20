@@ -28,3 +28,13 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - Dates: world_word "the 1522 sermon" and senses.evidential "the 1522 sermons" rest on the editor's dating; left as they are.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part8_2026-12-20.md. Base 538bd05a, reviewed 7cca0c00.
+
+- Finding 1 (evidential). The brief for this round treats `senses.evidential` as read by the answering model (engine/m3/v7_read.py), so build talk there is fixed. Old: "Attested at the 1522 sermons, the Apology's own list of the Spirit's fruits, and the household saying that later tellers give the founder at table." New: "We say it in the 1522 sermons and in the Apology's list of the Spirit's fruits. Later tellers also give the founder a saying on it at table." Applied as worded. Passage: cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt, lines 2545-2546: "[and fruits of the Spirit: obedience, patience, chastity, love]".
+- Finding 9 (personal "even with one's own wife"). Confirmed: cic/texts/luther_table-talk_bell1886.txt, line 3012: "I must have patience with Kate my wife". Old: "This word carries the whole of a formed life for us -- persecution borne, pace kept with the weak, and patience at home, even with one's own wife." New: "This word carries the whole of a formed life for us. It means persecution borne, pace kept with the weak, and patience at home, as our founder had with his own wife." Reviewer's words; split into two sentences for readability (old FK 11.1; new FK 5.4).
+- Finding 4 (consistency): patience already hedges ("was said to"); prayer brought in line (see that record).
+- Finding 7 (divergence_note): left for the lead by rule.

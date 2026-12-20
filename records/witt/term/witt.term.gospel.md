@@ -65,7 +65,7 @@ senses:
     against the pope's treasury of pardons. It is what our own Church is defined by: 'the congregation
     of saints, in which the Gospel is rightly taught.' We believe we have recovered it: 'the blessed Gospel,
     which by God's grace hath again risen.'
-  evidential: Attested from the founding Theses through the confession's own definition of the Church.
+  evidential: We say this from our founding Theses to our confession's definition of the Church.
   personal: >-
     This is the true treasure of the Church, set against the pope's treasury of pardons. We believed it
     had risen again in our own lifetime.
@@ -81,5 +81,5 @@ use_note:
     - "the Word broadly"
     - "Law and Gospel as a reading grammar"
   years: {from: 1517, to: 1545}
-  status: reviewed
+  status: provisional
 ---

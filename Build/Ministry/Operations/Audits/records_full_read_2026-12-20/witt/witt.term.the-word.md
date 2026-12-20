@@ -35,3 +35,13 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - senses.evidential and confidence.divergence_note ("six of eight registers", "best-attested word in our whole lexicon") are process claims about the project's coding, not about the texts; not checkable against a vendored file; left.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part10_2026-12-20.md.
+
+Finding 3 (blocking) and ruling ("six of eight registers", UNSUPPORTED). Applied as worded.
+- `senses.evidential`. Old: "The best-attested word in our whole lexicon, in six of eight registers we speak in; the two absent are named rather than papered over." New: "Our founder speaks of it in his treatises, his sermons, his catechisms and his hymns, and our confession speaks of it too."
+- Passages: Christian Liberty, luther_works-v2-selected_jacobs-spaeth1916.txt 11678-11680; Second Wittenberg Sermon, same file 14917-14918; Large Catechism, luther_large-catechism_bente-dau1921.txt 3861-3864; Hymn XXVI, luther_hymns_bacon-allen.txt 3695 ("One little word can fell him"); Augsburg Confession XXVIII, melanchthon_augsburg-confession_anon-pg275.txt 1287-1290. The ranking ("best-attested") and the count of registers are dropped as build talk with no passage behind them.
+- Left for the lead: divergence note carries the same words (not spoken).

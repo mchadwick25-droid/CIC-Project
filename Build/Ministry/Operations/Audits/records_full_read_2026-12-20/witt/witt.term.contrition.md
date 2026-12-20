@@ -30,3 +30,11 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - Dates: `use_note.years` 1517-1531 rests on the standard chronology of the Theses and the Apology. Left.
 - `senses.evidential` carries record-talk or build talk (for example "Attested", "read this pass"). The field is not in the spoken-field registry (engine/m1/spoken_fields.py) and was left as it is, as in the earlier worlds.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part6_2026-12-20.md. Cross-set grep of parts 1-17 found no other finding for this record beyond the general evidential note in part 8. Dates restored: none listed for this record.
+
+- F1 (`senses.evidential`), applied in other words (reviewer's line scored FK 12.6 / FRE 29.5). Old: "Attested in the founding Theses, the Babylonian Captivity, and the confession and Apology alike." New: "Our founding Theses say this, and so does our founder's book on the Babylonian Captivity. Our confession and its Apology say it too." Passages: the record's own quoted spans in `senses.informational` (Theses: "No one is sure that his own contrition is sincere"; Babylonian Captivity: "is found only where there is a lively faith in the promises and the threats of God"; AC XII: "terrors smiting the conscience through the knowledge of sin"; Apology XII: "the true terror of conscience"). Every claim of the old line kept; only the gate word removed.
+- Left for the lead: R4 (`use_note.years` on standard dating).

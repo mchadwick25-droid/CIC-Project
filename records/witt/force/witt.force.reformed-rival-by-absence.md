@@ -47,8 +47,9 @@ kind: ongoing
 matrix_cell: 2A
 description: 'The Reformed rival met our side at Marburg in 1529. In June of that year our founder wrote that he had
   little hope of agreement. If the other side did not yield, he said, they would part without fruit (Currie
-  12499-12526). On 4 October he wrote to Katharina from Marburg. We had agreed on nearly all points, he told her,
-  except that the other side held that only the bread and wine are present in the sacrament. The Landgrave pressed
+  12499-12526). On 4 October he wrote to Katharina from Marburg. We had agreed on nearly all points, he told her.
+  The other side held that only the bread and wine are present in the sacrament, though they granted that
+  Christ is present in spirit. The Landgrave pressed
   both sides to call each other brethren. We would not, but we wished to live at peace and on good terms (Currie
   12746-12756).
 
@@ -68,13 +69,13 @@ description: 'The Reformed rival met our side at Marburg in 1529. In June of tha
 
   This force intensified the teaching on the bodily presence in the Supper. It also drew that teaching''s line
   outward: the two sides signed shared articles and still parted on the bodily presence. The force pressed on
-  the teaching of promise and sign as well. The same fifteenth article says that God gave the use of the
-  sacrament, like the word, to move weak consciences to faith through the Holy Spirit.'
+  the teaching of promise and sign as well. Yet both sides signed that God gave the use of the sacrament,
+  like the word, to move weak consciences to faith through the Holy Spirit.'
 manifestations:
 - "the fifteenth Marburg article, signed on both sides: no agreement yet on the bodily presence, but Christian
   love on each side (WA 30/3 12462-12493, 12628-12640)"
-- our founder to Katharina from Marburg, agreed upon "nearly all points" except the bread and wine (Currie
-  12748-12752, 4 October 1529)
+- our founder to Katharina from Marburg, agreed upon "nearly all points," though the other side held that only
+  the bread and wine are present while granting Christ's spiritual presence (Currie 12748-12752, 4 October 1529)
 - '"they reject those that teach otherwise" (AC 322-324)'
 - '"Sacramentarians, Donatists, Arians, Anabaptists, Epicureans, &c." among the tares (Co 16090-16092,
   OCR-recovered)'

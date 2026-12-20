@@ -31,3 +31,10 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - Not settled: dates. `use_note.years` 1517 to 1545 left as is.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part7_2026-12-20.md. No dates removed; none to restore. Body already empty.
+
+- Finding 1 (blocking), `senses.evidential`. Old: "Attested in the founding Theses, the confession, the Apology's own naming of the schools' Latin, and our hymnody." New: "We say this in the Theses, in our confession, in the Apology where it names the schools' Latin, and in our hymns." Applied as worded. Support: the record's informational field and loci, unchanged.

@@ -31,3 +31,12 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - Dates: `use_note.years` 1520-1531 and "by 1529" in `senses.translational` rest on the standard date of the Large Catechism. Left.
 - `senses.evidential` carries record-talk or build talk (for example "Attested", "read this pass"). The field is not in the spoken-field registry (engine/m1/spoken_fields.py) and was left as it is, as in the earlier worlds.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part6_2026-12-20.md. Cross-set grep of parts 1-17 found no other finding for this record beyond the general evidential note in part 8. Dates restored: none listed for this record.
+
+- `senses.evidential` checked: "Found in the founder's treatises, sermons, household catechism, and both confessional documents." carries no build or record talk; left as it is (reviewer agrees).
+- F15 (`senses.informational`), applied as worded. Old: "In the sermons faith is the instance of a ''must''". New: "In the sermons faith is given as an example of a ''must''". Passage: cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 14790-14793, "as, for instance, the faith". The Eight Sermons `sources` locus said "faith as the instance of a 'must'"; changed to "faith given as an example of a 'must'" to match.
+- Left for the lead: R4 (`use_note.years` on standard dating).

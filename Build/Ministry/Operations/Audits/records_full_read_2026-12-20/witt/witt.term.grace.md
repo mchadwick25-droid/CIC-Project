@@ -26,3 +26,11 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - Dates: `use_note.years` 1520-1545 rests on the standard chronology. Left.
 - `senses.evidential` carries record-talk or build talk (for example "Attested", "read this pass"). The field is not in the spoken-field registry (engine/m1/spoken_fields.py) and was left as it is, as in the earlier worlds.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part6_2026-12-20.md. Cross-set grep of parts 1-17 found no other finding for this record beyond the general evidential note in part 8. Dates restored: none listed for this record.
+
+- F11 (`senses.evidential`), applied as worded. Old: "Attested across the household catechism, the sermons, and our own hymnody." New: "Our household catechism, our sermons, and our hymns all speak this way." Passages: Small and Large Catechism and Eighth Sermon as quoted in `senses.informational`; cic/texts/luther_hymns_bacon-allen.txt, line 1292, "God saw, in his eternal grace,".
+- Left for the lead: R4 (`use_note.years` on standard dating).

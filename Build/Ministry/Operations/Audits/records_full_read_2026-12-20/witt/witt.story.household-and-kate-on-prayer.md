@@ -41,3 +41,16 @@ FEC / GRAVITY LINKAGE (closed at B-5): the connection this record's own Doc_09 e
 ## Not settled
 - Dates: `use_note.years` 1531 to 1546 rests on the standard chronology of the Table Talk notes. Left as is.
 - `divergence_note` still calls this "the only household scene in this library with a named, speaking participant on the household's own side"; unvoiced and not tested against every letter; left as is.
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part14_2026-12-20.md; also part 1 (line 98) and part 18 (line 106) items naming this record.
+
+- Finding 6, `text`: applied as worded. Old "Here is one question, written down by one who heard it and passed through later hands."; new "Here is one question. Luther told it at his table, and one who heard him wrote it down. It passed through later hands." Passage: cic/texts/luther_table-talk_bell1886.txt, lines 3141-3147 ("When my wife, said Luther, was sick ... At that time my wife said unto me, Sir! how is it ..."); Aurifaber's testimony, lines 132-145 (Lauterbach "wrote out of the holy mouth of Luther").
+- Finding 6, `absent_detail`: old "first the notes of one who heard it"; new "first the notes of one who heard Luther tell it". Same passage.
+- Finding 6, `modern_contrast`: old "There is this one question about their own side's coldness in prayer, written down by someone who heard it,"; new "There is this question about their own side's coldness in prayer, written down by one who heard Luther tell it,". "one" dropped by the world rule that no record counts her words as "one question"; she has a second saying, Currie lines 26712-26713 ("of which you once said, 'This book tells all about me'").
+- Same rule, `absent_detail`: old "Beyond that and this one question, we give no word of hers and no second conversation."; new "Beyond that and this question, this story gives no word of hers and no second conversation." The old "we give no word of hers" could be heard as a limit on all our texts, while the letters report her words in passing (Currie 13877, "My wife writes").
+- Same rule, `use_note.not_for[0]`: old "Katharina's one remembered question as evidence ..."; new "Katharina's remembered question as evidence ...".
+- Part 1 item, `use_note.means`: old "At table Luther said his whole life was patience, and his wife Kate asked why ..."; new "At table Luther said his whole life was patience, and he told how his wife Kate once asked why ...". The text places her question "At that time" (line 3144), not at the table; Luther tells it.
+- Part 18 item ("may say hers is the only trace of a woman's voice"): checked every spoken field; none says so. "Katharina von Bora's own words are few" and "nearly all we have of her own words" are about her words only. No change.
+- No body text to remove (body already empty).

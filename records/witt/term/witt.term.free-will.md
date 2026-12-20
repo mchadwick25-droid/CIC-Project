@@ -62,8 +62,8 @@ senses:
     other... Satan reigns in the one... in the other kingdom Christ reigns.'' The argument''s own manner
     is part of its content: ''allow us to be assertors, and to study and delight in assertions... the
     Holy Spirit is not a sceptic.'''
-  evidential: The one sustained argument in our library, weighted to a single OCR-degraded work; the confession's
-    own statement is the cleaner witness.
+  evidential: Our founder argues this at length in his book against Erasmus. Our confession states it briefly
+    in its article on free will.
   personal: This is one ground of our refusal of merit -- what cannot even begin toward God cannot earn
     anything from God.
   translational: 'Do not hear ''free will'' denied as denying every human choice: we mean a will free

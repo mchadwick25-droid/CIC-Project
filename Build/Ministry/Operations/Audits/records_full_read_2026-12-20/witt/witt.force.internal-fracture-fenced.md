@@ -32,3 +32,9 @@ Re-derived from the approved Doc_08 (Cell 3B, Force 3B-1). Cross-cell connection
 ## Not settled
 - Dates: "out of Saxony by 1524" and "in Switzerland from 1529" rest on the unvendored Karlstadt sources (Britannica, GAMEO, the Kritische Gesamtausgabe essay); left under the dates rule. No ancient vendored text contradicts them; the 1526 Kemberg letter shows he came back between those years.
 - The divergence_note still says "Karlstadt's own exit and chronology, editorial and independently confirmed"; unvoiced, left.
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part3_2026-12-20.md.
+
+- Finding 11 (divergence_note on Karlstadt's chronology): left for the project lead by rule. No other finding names this record. No change.

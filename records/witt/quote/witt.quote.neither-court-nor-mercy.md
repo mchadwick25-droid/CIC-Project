@@ -108,6 +108,5 @@ use_note:
 ---
 Verbatim from cic/texts/luther_works-v4-selected_various1931.txt, lines 13440-13462 (Philadelphia Ed.
 vol. IV p. 278, page header at 13432), in the Open Letter whose text opens at line 12370.
-The
-earlier tract's offer of terms is at lines 12107-12109 and its plea for mercy on those the peasants forced
-to join is at lines 12218-12230; the word "surrender" does not occur in that tract (lines 11802-12266).
+The earlier tract's offer of terms is at lines 12107-12109, and its plea for mercy on those the peasants
+forced to join is at lines 12218-12230.

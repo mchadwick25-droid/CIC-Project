@@ -27,3 +27,24 @@ No body text removed (record unchanged).
 
 ## Not settled
 - senses.evidential ("the confession echoes the same logic once, but not this definition") is a process statement; not tested further.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part10_2026-12-20.md.
+
+Finding 6 (blocking). Applied in other words.
+- `senses.evidential`. Old: "Luther-only, cross-register, confirmed -- the confession echoes the same logic once, but not this definition." New: "Our founder gives this definition in our large catechism, where he explains the first commandment. Our confession follows the same thought when it says that without faith we expect nothing from God and trust in man's help. It does not give the definition itself."
+- Passages: Large Catechism, luther_large-catechism_bente-dau1921.txt 405-416 ("What does it mean to have a god? ... to have a God is nothing else than to trust and believe Him"); Augsburg Confession XX, melanchthon_augsburg-confession_anon-pg275.txt 602-607 ("without faith human nature can in no wise do the works of the First or of the Second Commandment. Without faith it does not call upon God, nor expect anything from God ... but seeks, and trusts in, man's help"). The reviewer could not tie "the confession echoes the same logic" to a passage; AC XX carries it, so the claim is kept. "Once" is dropped (count not tested).
+Finding 11 (non-blocking). Applied as worded.
+- `plain_meaning`. Old: "Whatever the heart clings to for help, that is its true god." New: "Whatever the heart clings to for help, that is really its god." Passage: same LC file 412-416 ("you have not the true God ... is properly your god").
+- Left for the lead: divergence note "Luther-only, cross-register, confirmed".
+- Record unchanged by the pass: body cut (below), status reviewed to provisional.
+
+### Removed body (verbatim)
+
+```
+Built from Doc_06 §5 entry 4.4 ('to have a god is to trust', Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [AS][DR][RT]. Author Gravity: Luther-only, cross-register -- confirmed. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
+
+Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.
+```

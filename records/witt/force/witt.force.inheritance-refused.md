@@ -33,6 +33,10 @@ sources:
   locus: 'v1 1612-1622: the 1518 letter to "John Staupitz, Professor of Sacred Theology, Vicar of the Augustinian
     Order," from "Brother Martin Luther, his pupil"'
   license: public-domain
+- source_id: witt.source.luther-ein-neues-lied-wir-heben
+  locus: 'Hy 1789-1800: the Brussels martyrs'' hymn, "Their monkish garb from them they take" and "True
+    priests of God''s own making"'
+  license: public-domain
 relations:
 - type: precondition-for
   target: witt.force.papal-force-ongoing
@@ -52,7 +56,7 @@ description: 'Our founder was a brother of the Augustinian Order, and its vicar,
 
   Inside this world, the refusal was felt in the body, as a person''s own former vow and cowl: "wearing a cowl will not kill him" (v2 15026). Pastors were "delivered from the unprofitable and burdensome babbling of the Seven Canonical Hours" (LC 71-72). Under the Papacy each person chose his own saint, St. Lawrence against fire and St. Sebastian against pestilence. Our catechism says such people place their trust elsewhere than in the true God (LC 449-461). The Word of God is what the devil flees, "the true holy water and holy sign" (LC 130-138). The confession gives its own list of what is no longer counted holy: "particular holy-days, particular fasts, brotherhoods, pilgrimages, services in honor of saints, the use of rosaries, monasticism" (AC 501-504).
 
-  This force gave rise to the gravity of promise and sign, the sacraments, because the old system of seven sacraments and the mass as sacrifice is exactly the space its refusal fills. From the refusal of the clerical estate came estate, office and calling. From the same refusal came vows, chastity and marriage, since the founder was a friar and the world''s martyrs were monks. It gave embattled Christendom the protections it replaced, the saints. And it left the world a martyr story in song: the Brussels monks stripped of "monkish garb... True priests of God''s own making" (Hy 1789-1800).'
+  This force gave rise to the gravity of promise and sign, the sacraments, because the old system of seven sacraments and the mass as sacrifice is exactly the space its refusal fills. From the refusal of the clerical estate came estate, office and calling. From the same refusal came vows, chastity and marriage, since the founder was a friar and the Brussels martyrs were monks. It gave embattled Christendom the protections it replaced, the saints. And it left the world a martyr story in song: the Brussels monks stripped of "monkish garb... True priests of God''s own making" (Hy 1789-1800).'
 manifestations:
 - >-
   the reduction from seven sacraments "to but three" and then "but two" (v2 6695-6701; 10362-10364)

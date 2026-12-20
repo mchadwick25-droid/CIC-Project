@@ -84,7 +84,7 @@ senses:
     lest we doubt that Baptism is divine''; ''faith clings to the water, and believes that it is Baptism.''
     It consecrates: ''through baptism all of us are consecrated to the priesthood.'' And it comforts,
     counted among our ''many absolutions.'''
-  evidential: Attested at the founder's own baptism treatise and both catechisms.
+  evidential: We say it in our founder's own treatise on baptism and in both catechisms.
   personal: This is a death begun once and renewed every day. It is the ground of every one of us being
     a priest. It is a comfort we hold to when our sins and our conscience press on us.
   translational: Do not hear baptism as a one-time naming rite. We mean a death begun once and renewed

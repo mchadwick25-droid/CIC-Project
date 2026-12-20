@@ -58,13 +58,14 @@ senses:
     put him under the ban before the whole assembly... for the sake of the congregation, until he comes
     to himself and is received back again.' Our confession condemns 'ruthless excommunications' and keeps
     the power 'without human force, simply by the Word.'
-  evidential: Attested at the founder's own treatise and the confession's condemnation of its abuse.
+  evidential: Our founder wrote a treatise on it, and our confession condemns its abuse.
   personal: This fences only the visible fellowship. It is for correction and restoration, never for death
     and never by force.
   translational: Do not hear excommunication as damnation or a political weapon; we mean a fence around
     the visible fellowship only, for correction, without force -- and a practice our founder himself said was
     no longer being kept.
-quick_meaning: Exclusion from the table, for correction, by the Word alone, never by force.
+quick_meaning: Kept from the table and the visible fellowship, to correct, by the Word alone and never
+  by force.
 distortion_risk: high
 use_note:
   means: "The ban meant exclusion from the visible fellowship only, never from God's mercy, used to correct by speaking the Word and without force."

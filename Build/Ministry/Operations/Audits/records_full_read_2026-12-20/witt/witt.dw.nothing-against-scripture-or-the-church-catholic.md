@@ -29,3 +29,7 @@ The marriage passage is paraphrased in the text, not quoted, and has no quote re
 
 ## Not settled
 - Dates: text "only four hundred years before our own founder's day" and positions[2] "four centuries": the Confession itself says "four hundred years ago" (line 732), counted from 1530, not from the founder's day; the difference is a matter of a few decades and the span is the ancient text's own. Left.
+
+## Round 1 review fixes
+
+- No finding names this record. Ruling: "four hundred years before our own founder's day" / "four centuries before our own founder" ruled fair; the reviewer's truer form for positions[2] ("four centuries before our confession was written") is marked not blocking and touches a span, which stays under the dates rule until the project lead rules. Record unchanged this round.

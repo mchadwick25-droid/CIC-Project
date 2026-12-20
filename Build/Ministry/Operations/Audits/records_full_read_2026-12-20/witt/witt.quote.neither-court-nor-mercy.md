@@ -34,3 +34,10 @@ No change within the quoted span.
 
 ## Not settled
 - Dates: use_note.means "(1525)" left as it is.
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part16-17_2026-12-20.md.
+
+- Finding 4, applied as worded (optional form). Record body. Old: "The\nearlier tract's offer of terms is at lines 12107-12109 and its plea for mercy on those the peasants forced\nto join is at lines 12218-12230; the word \"surrender\" does not occur in that tract (lines 11802-12266)." New: "The earlier tract's offer of terms is at lines 12107-12109, and its plea for mercy on those the peasants\nforced to join is at lines 12218-12230." The search claim was not a citation sentence, so it is cut from the body; it stays true (no "surrend" in cic/texts/luther_works-v4-selected_various1931.txt lines 11802-12266) and is recorded here. Loci confirmed: lines 12107-12108 "offer the mad peasants an opportunity to come to terms"; lines 12218-12219 "Now the rulers ought to have mercy on these prisoners of the peasants".
+- Ruling (date "(1525)"; held "the common word then", "of the Ottoman Empire"): date left for the lead; the hold stands per the reviewer.

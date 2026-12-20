@@ -67,8 +67,8 @@ senses:
     the coffin no other than the bosom of our Lord Christ.'' ''No dirges nor lamentations, but comforting
     songs''; our churches no longer houses of mourning but ''Cemeteries,'' ''resting and sleeping places'' -- yet ''it is meet and
     right to give care and honor to the burial of the dead.'''
-  evidential: Attested for death as the terror faith overcomes at both voices; the sleep and burial register
-    is specifically the founder's own.
+  evidential: Both our founder and our Apology speak of death as a terror that faith overcomes. The words
+    of sleep and burial are our founder's own.
   personal: The last battle, faced alone, on a text -- and a burial we sing, honor, and strip of masses
     for the soul.
   translational: 'Do not hear death as faced by private inner resolve, or burial as private grief: we

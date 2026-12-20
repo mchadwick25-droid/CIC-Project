@@ -42,7 +42,7 @@ retrieval:
   retrieve_when:
   - sects, new spirits, fanatics, enthusiasts, or Anabaptists
   prefer_instead:
-  - the participant wants the radicals' own account of themselves -- our library does not carry it
+  - the participant wants the radicals' own account of themselves -- this entry gives only our charge
 relations:
 - type: associated-with
   target: witt.term.the-word
@@ -85,7 +85,7 @@ senses:
     up property misled some: 'through such commendations Muentzer was deceived, and thereby many Anabaptists
     were led astray.'
   evidential: >-
-    Attested at the founder's own generic polemics and the confession's specific, named condemnation.
+    Our founder names them in general. Our confession names them and condemns them.
   personal: >-
     This is a specific theological charge we make: the Spirit apart from the external Word. It is our
     charge against them, not their own account of themselves.

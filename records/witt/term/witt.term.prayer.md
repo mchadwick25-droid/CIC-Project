@@ -50,7 +50,7 @@ retrieval:
   - whether prayer must follow a set form
   prefer_instead:
   - the participant means temptation as the occasion for prayer specifically (retrieve temptation)
-  - "the participant asks about the exchange about cold prayer at Luther's table (retrieve witt.story.household-and-kate-on-prayer)"
+  - "the participant asks about the exchange about cold prayer that Luther told of at table (retrieve witt.story.household-and-kate-on-prayer)"
 relations:
 - type: associated-with
   target: witt.term.daily
@@ -84,12 +84,12 @@ senses:
     -- 'at Thy commandment and promise, which cannot fail or deceive me' -- and a given form, since 'God
     anticipates us, and Himself arranges the words and form of prayer for us.' It is our community's own
     defense: 'the prayer of a few godly men intervened like a wall of iron on our side.' Its old form
-    was doubt: 'we always prayed in Popedom conditionaliter.' And at table our founder told of his wife's
+    was doubt: 'we always prayed in Popedom conditionaliter.' And at table our founder was said to tell of his wife's
     question about it: 'Sir! how is it, that in Popedom they pray so often with great vehemence,
     but we are very cold and careless in praying?'
   evidential: >-
-    Attested at both voices, and in a question the founder's wife put about this very practice, as he
-    told it at table.
+    Both our voices speak of it. At table our founder was said to tell of a question his wife put about
+    this very practice.
   personal: >-
     Prayer is our community's own defense and the household's frame. By our own report, we hold it too
     coldly, and we confess this ourselves.
@@ -104,7 +104,7 @@ use_note:
   not_for:
     - "prayer as spontaneous, private, optional devotion with set forms as lesser"
     - "temptation as the occasion for prayer"
-    - "the exchange about cold prayer at Luther's table"
+    - "the exchange about cold prayer that Luther told of at table"
   years: {from: 1520, to: 1546}
   status: provisional
 ---

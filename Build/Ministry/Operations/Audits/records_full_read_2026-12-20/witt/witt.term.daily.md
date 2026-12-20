@@ -28,3 +28,11 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 ## Not settled
 - Dates: `use_note.years` 1529 rests on the catechisms' standard date. Left.
 - `senses.evidential` carries record-talk or build talk (for example "Attested", "read this pass"). The field is not in the spoken-field registry (engine/m1/spoken_fields.py) and was left as it is, as in the earlier worlds.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part6_2026-12-20.md. Cross-set grep of parts 1-17 found no other finding for this record beyond the general evidential note in part 8. Dates restored: none listed for this record.
+
+- F2 (`senses.evidential`), applied as worded. Old: "Luther-only, single-register (catechesis) -- disclosed rather than claimed as confessional too." New: "This is our founder's word, taught in his catechisms." Passages: the Large and Small Catechism loci this record already cites (daily bread, daily drowning, daily forgiveness, three daily prayers). The old line's "disclosed rather than claimed as confessional" was build talk about the record, not a claim about the teaching; nothing true about the teaching was dropped.
+- Left for the lead: R4 (`use_note.years` on standard dating).

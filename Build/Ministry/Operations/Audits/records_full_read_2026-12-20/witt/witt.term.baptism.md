@@ -28,3 +28,10 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - The SC quotation in `senses.informational` uses "..." across "and die with all sins and evil lusts, and, in turn,"; an elision, not changed.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part5_2026-12-20.md.
+
+- Finding 1 (`senses.evidential`). Applied as worded. OLD: "Attested at the founder's own baptism treatise and both catechisms." NEW: "We say it in our founder's own treatise on baptism and in both catechisms." Passages: luther_works-v1-selected_jacobs-spaeth1915.txt, lines 2318-2321 (Concerning Baptism, "the life of a Christian, from baptism to the grave"); LC lines 3919-3922; SC lines 404-406 (as in the record's loci).

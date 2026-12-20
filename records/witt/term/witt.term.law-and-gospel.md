@@ -85,8 +85,8 @@ senses:
     confession sets this down first, before it treats justification: all Scripture is to be divided
     into two chief topics, the Law and the promises. It is also the grammar in which faith, the
     Word, the catechism and the conscience are each spoken.
-  evidential: Attested at every register we speak in, 1520 through 1531, from the founder's own treatises
-    through the household catechism to the confession's own rule of reading.
+  evidential: We say this from 1520 through 1531. Our founder says it in his treatises, our household
+    catechism keeps it, and our confession makes it its rule of reading.
   personal: >-
     Much else we hold runs on this grammar. Repentance has two parts, contrition and faith. The
     catechism keeps the same order. The conscience is first made afraid, then comforted.

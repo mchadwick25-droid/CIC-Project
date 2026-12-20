@@ -54,10 +54,10 @@ retrieval:
   - "participant asks whether our church was 'Catholic,' or whether there is a church today they could visit that's ours"
   - "participant asks whether we had denominations, or how we handled other communities who called on Christ differently"
   prefer_instead:
-  - "participant wants a full account of the argument at Marburg from our own side -- we hold the articles and a few lines in our founder's letters, not a full account"
+  - "participant wants a point-by-point account of the argument at Marburg -- this witness tells the meeting from its articles and our founder's letters"
   - "the participant asks about our teaching's agreement with Scripture and the Fathers (retrieve witt.dw.nothing-against-scripture-or-the-church-catholic)"
 text: >-
-  When you say "Catholic," you likely mean the church seated at Rome. We were not Catholic in that sense.
+  When you say "Catholic," you likely mean the church seated at Rome. We were not Catholic in that sense, under Rome's rule.
   But in our own sense, we were, and we claimed it plainly. The defense of our confession says why the
   creed calls the Church catholic. The Church is not an outward government bound to certain nations. It is
   people scattered through the whole world who agree about the Gospel and share the same Christ and the
@@ -73,12 +73,12 @@ text: >-
   We had a real boundary, plainly stated, with the cities who read the Lord's Supper differently than
   we did. Of the Supper, our confession says that we "reject those that teach otherwise." In 1529 our founder met Zwingli and the others at Marburg. They signed fifteen articles. On the fifteenth, whether Christ's body is bodily in the bread and wine, they did not agree. Our founder wrote to his wife from Marburg as the talks ended. They had agreed on nearly all points, he said, but the bread and wine. He would not call the other side brothers, but he wished to live at peace with them. Our founder's word for that side was "Sacramentarians", and it is in more than one of his letters.
 positions:
-- "'Catholic,' in our own mouths, names the whole universal community of the faithful wherever the Gospel is rightly taught and the sacraments rightly given -- not the institution at Rome specifically"
-- "we understood ourselves as the true, universal Church continuing, not as a new sect breaking away from it"
-- "we held a real, plainly stated boundary against communities who read the Lord's Supper differently than we did"
+- "'Catholic,' in our own mouths, names the whole community of the faithful in all the world. It is wherever the Gospel is rightly taught and the sacraments rightly given. It is not the church at Rome"
+- "we saw ourselves as the true, universal Church going on. We were not a new sect breaking away from it"
+- "we held a real boundary, and we stated it plainly. It stood against those who read the Lord's Supper differently than we did"
 tensions:
 - "we cannot say what became of our churches after our years -- what we hold does not reach past the confessional book gathered by 1580"
-- "we state our boundary against the cities who read the Supper differently, and we state it with full confidence. Of the meeting at Marburg we hold the articles and a few lines in our founder's letters. We do not hold a full account of the argument from our side"
+- "we state our boundary against the cities who read the Supper differently, and we state it with full confidence. We tell the meeting at Marburg from its articles and from our founder's letters"
 relations:
 - type: associated-with
   target: witt.quote.congregation-of-saints
@@ -86,7 +86,7 @@ use_note:
   means: "This witness holds we were the one Church of all the world, not Rome's, with a firm line against those who read the Supper another way."
   not_for:
     - "'Catholic' in our mouths as a name for the church of Rome"
-    - "a full account of the Marburg argument beyond the articles and a few lines in our founder's letters"
+    - "a point-by-point account of the whole Marburg argument"
     - "a claim about any church beyond our own years"
   years: {from: 1529, to: 1530}
   status: provisional

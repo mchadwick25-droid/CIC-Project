@@ -27,3 +27,11 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - Quotation spans keep small case differences from the vendored text ('the assurance of salvation' vs 'The assurance'; 'grief drove me' vs 'Grief drove me'). Not changed.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part5_2026-12-20.md.
+
+- Finding 1 (`senses.evidential`, gate word). Applied in other words. OLD: "Attested at the founding Theses, both catechisms, the confession's own logic, and the founder's own hymn." NEW: "We speak of it in our founder's Theses, in both catechisms, in our confession's own reasoning, and in our founder's own hymn." "founding" dropped (a rank no passage gives). Passages: luther_works-v1-selected_jacobs-spaeth1915.txt, line 1348 ("The assurance of salvation by letters of pardon is vain"); luther_small-catechism_smith1994.txt, line 357 ("That I should be certain that such prayers are acceptable to the Father"); luther_large-catechism_bente-dau1921.txt, line 3123 ("which cannot fail or deceive me"); melanchthon_apology-augsburg-confession_bente-dau1921.txt, line 1191 ("the promise would be uncertain"); luther_hymns_bacon-allen.txt, line 1288 ("Grief drove me to despair").
+- Cross-set (part 8, line 107: "Attested" in this record's evidential): same fix as Finding 1.

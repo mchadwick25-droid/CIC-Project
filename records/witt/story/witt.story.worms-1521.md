@@ -40,7 +40,7 @@ retrieval:
   - a participant asks about Worms, conscience, or standing against authority
   - a participant asks what Luther actually said at Worms, or whether he really said "Here I stand"
   prefer_instead:
-  - using "Here I stand" without disclosing its separate, weaker Carlyle-transmitted provenance
+  - using "Here I stand" as words from Luther's own Table Talk retelling, which does not contain them, or without saying who reports them
   - the participant wants the earlier, smaller Augsburg confrontation (retrieve witt.story.augsburg-before-cajetan
     instead)
 relations:
@@ -53,7 +53,7 @@ relations:
 narrative_tier: 2
 narrative_tier_justification: 'Tier 2, Collected and Traditional Material, on identical grounds to witt-S02:
   a collected, later reminiscence of a documented event, not a contemporaneous record of the event''s
-  own words. Table Talk''s compilation history - students'' notes, gathered and edited after Luther''s
+  own words. Table Talk''s compilation history - notes taken by those at his table, gathered and edited after Luther''s
   death by named hands - is the collection tradition CF V7.4''s Tier 2 definition names directly. The
   event''s general shape (the summons, the Diet, the refusal to recant) is Widely Accepted; the specific
   wording, including the sentence popular memory most associates with this story, is Contested (Doc_09
@@ -65,14 +65,14 @@ tellable_as: >-
   The next day, before the Bishops, he says he will accept instruction in everything except what touches
   the Holy Scriptures.
 text: >-
-  This is how Luther himself told the story of Worms, years afterward, to the students gathered at his
+  This is how Luther himself told the story of Worms, years afterward, to those who sat with him at his
   table.
 
   He had been cited to appear before the Diet, he said, carrying an imperial safe-conduct - and that safe-conduct
   was broken the very next day at Worms, where he was condemned and his books were burned, before he
   had even arrived. By the time he reached Erfurt, on the road, word had already spread that he was
   condemned; the herald asked whether he still meant to go on. "Although I was somewhat astonished at
-  the news," Luther told his students, "yet I answered the herald, and said, although in Worms there were
+  the news," Luther told those who sat with him, "yet I answered the herald, and said, although in Worms there were
   as many devils as there are tiles on the houses, yet, God willing, I will go thither."
 
   Near Worms, at Oppenheim, Martin Bucer came to warn him off the city entirely - the Emperor's own confessor,
@@ -105,7 +105,7 @@ text: >-
   the Table Talk, at this moment or any other. One later writer, quoted by a hymn-book editor, gives it
   as "Here I stand - I cannot do otherwise - God be my help, Amen." We do not give it as his words from
   the table.
-telling: "At Erfurt, on the road to Worms, a herald asked Luther whether he still meant to go on. Word had spread that he was condemned.\n\nSo Luther told it, years later, to the students at his table. He had been summoned to the Diet under an imperial safe-conduct, and the very next day, he said, it was broken. His books were burned at Worms before he arrived. He answered the herald that he would go, \"although in Worms there were as many devils as there are tiles on the houses.\"\n\nBefore the Emperor and Electors, Dr. Eck asked whether the books on the table were his. He said they were his. Some were books of doctrine, and those he could not recant. He asked for time to consider, and was given one day and one night.\n\nThe next day the Bishops pressed him. God's Word, he told them, was not his word, so he did not know how to give it away. In whatever did not touch the Holy Scriptures, he would obey.\n\nWord reached the Emperor, wrongly, that he had recanted. A Bishop came to ask if he had left his cause to the Emperor. He had not, Luther said, and never meant to."
+telling: "At Erfurt, on the road to Worms, a herald asked Luther whether he still meant to go on. Word had spread that he was condemned.\n\nSo Luther told it, years later, to those who sat with him at his table. He had been summoned to the Diet under an imperial safe-conduct, and the very next day, he said, it was broken. His books were burned at Worms before he arrived. He answered the herald that he would go, \"although in Worms there were as many devils as there are tiles on the houses.\"\n\nBefore the Emperor and Electors, Dr. Eck asked whether the books on the table were his. He said they were his. Some were books of doctrine, and those he could not recant. He asked for time to consider, and was given one day and one night.\n\nThe next day the Bishops pressed him. God's Word, he told them, was not his word, so he did not know how to give it away. In whatever did not touch the Holy Scriptures, he would obey.\n\nWord reached the Emperor, wrongly, that he had recanted. A Bishop came to ask if he had left his cause to the Emperor. He had not, Luther said, and never meant to."
 absent_detail: Our text of Luther's retelling does not include the words "Here I stand,
   I cannot do otherwise" in any form, at the moment of his final refusal or anywhere else - it does go on
   to quote his actual answer the next day at length ("God's Word is not my word..." and the exchange that

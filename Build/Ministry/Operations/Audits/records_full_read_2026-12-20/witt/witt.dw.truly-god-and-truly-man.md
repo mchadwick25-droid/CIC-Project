@@ -31,3 +31,8 @@ Related cells: witt.dw.how-the-promise-reached-us answers how we knew of Christ 
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part2_2026-12-20.md.
+- Finding 3 (over-removal), `text`. Old: "-- no saint beside him." New: "-- no saint and no priest beside him." Applied as worded. Added a `sources` entry for witt.source.melanchthon-apology-of-the-augsburg-confession with the locus. Passage: cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt, Article XXIV (heading line 8488), lines 9064-9074 ("instead of Christ makes for us other mediators and propitiators out of the priests and sacrificers ... if any one would thus infer that in the New Testament a priest is needed to make offering for sins, this must be conceded only of Christ ... this would be nothing more than to make other mediators in addition to Christ").
+- Gate fix (m1_world readability, pre-existing): `positions[0]` old "Jesus Christ is truly God, born of the Father in eternity, and truly man, born of the Virgin Mary -- both held together in one confession, not argued as a puzzle to be solved"; new "Jesus Christ is truly God, born of the Father in eternity. He is also truly man, born of the Virgin Mary. We hold both in one confession. We do not argue it as a puzzle to be solved". `positions[3]` old "we do not say 'personal Lord and Savior,' but our own confession has each believer say 'He is my Lord' and 'I am His very own,' in a household's shared voice rather than a private one"; new "we do not say 'personal Lord and Savior.' But our own confession has each believer say 'He is my Lord' and 'I am His very own.' It is said in a household's shared voice, not a private one". Sentence splits only.

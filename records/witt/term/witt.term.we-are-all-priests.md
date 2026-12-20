@@ -89,8 +89,8 @@ senses:
     and bishops.'' But the public office has a fence, in our own voice:
     ''no one must put himself forward... without our consent and election''; ''no one should publicly
     teach in the Church or administer the Sacraments unless he be regularly called.'''
-  evidential: Weighted to Luther for the exact formula 'we are all priests'; the Apology attests the same
-    substance in its own sacrifice argument.
+  evidential: The words 'we are all priests' are our founder's. Our Apology says the same when it speaks
+    of 'an holy priesthood' that offers spiritual sacrifices.
   personal: This is the claim from which every station of office, calling and estate draws for us. It
     is one priesthood, used where we stand, and fenced only where one would teach in public or give the
     sacraments.

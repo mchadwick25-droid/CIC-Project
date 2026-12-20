@@ -37,3 +37,14 @@ Re-derived from the approved Doc_08 (Cell 2A, Force 2A-3). Cross-cell connection
 - Dates: "In 1522", "In March 1523", "1527-28", "July 1527", "March 1528", "After 1522", "Between 1520 and 1529" (left).
 - confidence.divergence_note: "the visitation itself is an absent input, known only by reference": now out of date; unvoiced, left.
 - Kidd No. 96 as a possible new source record (see witt.force.parishes-state-as-reported notes).
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part4_2026-12-20.md.
+
+- Finding 4 (blocking), applied as worded. Field `manifestations[4]`. Old: '"the Gospel hastens to Prussia" (v3 20802-20803, Luther as quoted by Lambert, editorial)'. New: '"the Gospel hastens to Prussia" (v3 20802-20803, Luther's letter as later editors quote it)'. Passages: cic/texts/luther_works-v3-selected_various1930.txt, line 7, "W. A. Lambert, C. J. Schindel (Translators/Introducers"; line 20863, "W. A. LAMBERT."; lines 20800-20803, "In 1525 he wrote to the Bishop of Samland, Georg von Polentz: 'Behold the wonder! In rapid course, with full sails, the Gospel hastens to Prussia". The editor's name is out of the spoken field; the claim stays only as the letter the editors quote.
+- Finding 5 (non-blocking), applied as worded. Field `description`. Old: 'First, earnest prayer and "the aid of the authorities" would have made sure that a change came "from God" (v2 14764-14765).' New: 'First, with earnest prayer and "the aid of the authorities," one could have been certain that the change had come "from God" (v2 14763-14765).' Passage: cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 14763-14766, "If, beforehand, you had called upon God in earnest prayer, and had obtained the aid of the authorities, one could be certain that it had come from God."
+- Part 12 "same fault elsewhere" item (manifestations line 90), applied in my own words. Field `manifestations[0]`. Old: 'abolishing the mass rightly would have required "the aid of the authorities" (v2 14764-14765)'. New: 'had the mass been abolished with earnest prayer and "the aid of the authorities," one could be certain it had come from God (v2 14763-14766)'. Same passage as finding 5: the text gives a condition for certainty, not a requirement.
+- Finding 6 (non-blocking), applied as worded. Field `description`. Old: 'as the "inspecting arm," which Luther's 1527 letters'. New: "as its inspecting arm, which Luther's 1527 letters". grep -ril "inspecting arm" over cic/texts: 0 hits, so the quotation marks claimed a quotation that is not there.
+- Dates restored: none listed.
+- Left for the lead: `name` ("the inspecting arm"); `divergence_note` ("the visitation itself is an absent input, known only by reference"); Kidd No. 96 as a possible source record.

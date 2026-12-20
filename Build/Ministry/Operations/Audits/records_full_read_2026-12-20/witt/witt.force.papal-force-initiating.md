@@ -30,3 +30,10 @@ Re-derived from the approved Doc_08 (Cell 1A, Force 1A-2). Cross-cell connection
 ## Not settled
 - Dates: "15 June 1520" for Exsurge Domine, "MDXVII", "1520-21", "1545" left under the dates rule.
 - The Argument in Defense source locus says the bull's own text "is never independently vendored", while witt.source.leo-bull-exsurge-domine is marked vendored ("full English"); unvoiced locus, left for the project lead.
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part3_2026-12-20.md.
+
+- Finding 3, applied as worded. Field: description, last paragraph. Old: "The Confession of 1530 speaks in a milder voice. Yet in 1545 the founder still names \"the Antichrist in Rome.\" That later stage belongs to the papal force in its ongoing form (1522-1531) and to the ongoing imperial force." New: "The Confession of 1530 speaks in a milder voice. That stage belongs to the papal force in its ongoing form (1522-1531) and to the ongoing imperial force. Yet in 1545 the founder still names \"the Antichrist in Rome.\"" Passages: cic/texts/melanchthon_augsburg-confession_anon-pg275.txt 631-633 ("from the Church of Rome as known from its writers"); cic/texts/luther_works-v1-selected_jacobs-spaeth1915.txt 408-409 ("the Antichrist in Rome"). Reason: "That later stage" had come to point at 1545, outside 1522-1531.
+- "Later tellers" vs "later editors" for the twelve editions: for the project lead (review list). Body already empty.

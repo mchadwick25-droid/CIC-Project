@@ -22,6 +22,9 @@ sources:
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: "Article II: Of Original Sin: 'all men begotten in the natural way are born with sin... bringing eternal death upon those not born again through Baptism and the Holy Ghost' through 'argue that man can be justified before God by his own strength and reason' (cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, lines 194-203)"
   license: public-domain
+- source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
+  locus: "Apology, Article II, Of Original Sin: concupiscence 'seeks carnal things contrary to God's Word' and, contemning God, trusts in these (cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt, lines 344-350)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -46,7 +49,8 @@ modern_lens_note: >-
   A modern reader may hear "born already guilty" as a claim about a baby's own moral blame -- something a
   newborn has personally done wrong. We do not mean that. The condition named here is not an act; it is a
   state we are born into, described by what is missing rather than what is done: no fear of God, no trust
-  in God, and a disordered desire instead. It is named a "disease" and a "vice of
+  in God, and a desire that, as our Apology explains, seeks fleshly things against God's Word and trusts
+  in them instead of God. It is named a "disease" and a "vice of
   origin" -- something we are born carrying, not something any infant has chosen. And the remedy named in
   the same breath is not effort but a new birth, through baptism and the Holy Spirit -- the same claim
   witt.quote.article-ix-of-baptism states from baptism's own side.

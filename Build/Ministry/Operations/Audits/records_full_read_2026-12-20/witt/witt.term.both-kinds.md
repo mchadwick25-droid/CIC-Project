@@ -29,3 +29,11 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 - Dates: `senses.informational` "In 1522", "By 1530"; `senses.evidential` "1519, 1522, 1530". They rest on the works' standard dates as the edition gives them; left as they are under the addendum.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part5_2026-12-20.md.
+
+- Finding 1 (`senses.evidential`). Applied in other words. OLD: "Attested across three distinct periods of our own history -- 1519, 1522, 1530." NEW: "We said it more than once in our own history: in 1519, in 1522 and in 1530." Years kept as they stood. Not "at three times", because Babylonian Captivity (1520) says it too: luther_works-v2-selected_jacobs-spaeth1916.txt, line 6963 ("it is wicked and despotic to deny both kinds to"); Blessed Sacrament, v2 lines 246, 259; Eighth Sermons, v2 lines 15373-15390. The AC's "commandment of the Lord" is cited in the record's locus.
+- Finding 3 (`use_note.not_for[2]`). Applied as worded. OLD: "a claim that our preachers taught the cup should be forced by law". NEW: "a claim that our founder taught the cup should be forced by law". Passages: v2 lines 15385-15388 ("You should have allowed it to remain thus and not have forced it into a law"); v2 line 6995 ("Therefore I do not urge that both kinds be seized by force"); against the old wording, v2 lines 14446-14447 (Karlstadt, quoted inside the editor's introduction: "he who partakes only of the bread, sins").

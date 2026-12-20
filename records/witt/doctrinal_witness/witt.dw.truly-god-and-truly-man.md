@@ -53,6 +53,12 @@ sources:
     the scripture simply confesses the trinity of God and the humanity of Christ; how these things are, the
     scripture does not say (cic/texts/luther_bondage-of-the-will_cole1823.txt, lines 974-980)
   license: public-domain
+- source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
+  locus: >-
+    Article XXIV, of the Mass: making priests and sacrificers into mediators in place of Christ; a priest
+    to make offering for sins is conceded only of Christ, and other satisfaction would make other mediators
+    in addition to Christ (cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt, lines 9064-9074)
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -74,7 +80,7 @@ text: >-
   people -- and bought us back from sin, from death, and from the devil's own power. It did not cost him
   gold or silver. It cost him his own holy, precious blood, his own innocent body, his own death. Christ
   alone is named our one Mediator, our one High Priest, the one who stands between us and God on our behalf
-  -- no saint beside him.
+  -- no saint and no priest beside him.
 
   We do not call him our personal Lord and Savior; that phrase is not ours. But the same confession says
   in the same explanation, in each believer's own voice: He is my Lord! I am his very own. That claim
@@ -82,10 +88,10 @@ text: >-
   same words on every tongue -- but it is not distant either. Each of us says "my Lord," not only "our
   Lord."
 positions:
-- "Jesus Christ is truly God, born of the Father in eternity, and truly man, born of the Virgin Mary -- both held together in one confession, not argued as a puzzle to be solved"
+- "Jesus Christ is truly God, born of the Father in eternity. He is also truly man, born of the Virgin Mary. We hold both in one confession. We do not argue it as a puzzle to be solved"
 - "he redeemed us at the cost of his own blood and death, not gold or silver -- bought us back from sin, from death, and from the devil's power"
 - "Christ alone is named our one Mediator and High Priest -- no other stands beside him on our behalf"
-- "we do not say 'personal Lord and Savior,' but our own confession has each believer say 'He is my Lord' and 'I am His very own,' in a household's shared voice rather than a private one"
+- "we do not say 'personal Lord and Savior.' But our own confession has each believer say 'He is my Lord' and 'I am His very own.' It is said in a household's shared voice, not a private one"
 tensions:
 - "we use the word Trinity, and our confession holds to the council of Nicaea: one divine essence and three Persons, of the same essence and power. It even says what person means. What we do not do is argue out how this can be. Our founder said Scripture confesses it but does not say how"
 - "'personal Lord and Savior' is not our own vocabulary, and risks being heard as an individualism our own household confession does not quite share -- we name the gap rather than answer as though the phrase were ours"

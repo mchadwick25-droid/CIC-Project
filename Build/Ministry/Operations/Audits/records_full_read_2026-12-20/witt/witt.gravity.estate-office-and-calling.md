@@ -37,3 +37,10 @@ Re-derived from the approved Doc_04 (§2.1 candidate G7 -> §3 G7 -> §7 row G7;
 
 ## Not settled
 - Dates: "by 1522-30", "1520", "1530", "of 1522", "Article XIV of 1530" in description: left as they are (editors' and standard dating).
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part11_2026-12-20.md.
+
+- Finding 5 (non-blocking), P6 applied as worded. Old: "By 1530 its 1520 form is also fenced by the rule of a regular call." New: "By 1530 the rule of a regular call is written into the Confession." Passage: cic/texts/melanchthon_augsburg-confession_anon-pg275.txt 383-384 "no one should publicly teach in the Church or administer the Sacraments unless he be regularly called".
+- Finding 5, P8 applied in other words. Old: "Then the reform's own inner pressure fenced it in. The universal priesthood of 1520 already asked for the community's consent. The Sermons of 1522 and Article XIV of 1530 name this a regular call. That change came as the reform's own radicals pressed ahead." New: "The universal priesthood of 1520 already asked for the community's consent. The Sermons of 1522 and Article XIV of 1530 speak of a regular call. In 1522 our founder said it against those who began the changes without being sent." The reviewer's "acted without order" was made closer to the passage. Passages: luther_works-v2-selected_jacobs-spaeth1916.txt 2217-2219 "no one must put himself forward and undertake, without our consent and election, to do what is in the power of all of us"; 14773-14779 "if on their deathbeds the devil reminds those who began this affair of texts like these ... "I have not sent them, yet they ran," ... I was regularly called by the Council to preach in this place." Sermons locus widened to 14770-14782.
+- Dates restored: none listed.

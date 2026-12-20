@@ -65,8 +65,8 @@ senses:
     to do good works, not that we should trust to merit grace by them, but because it is the will of God.''
     Love and works ''must follow faith''; they are not excluded from following, only confidence in their
     merit is excluded.'
-  evidential: Attested in the founder's own treatise and the confession's answer to the standing accusation
-    against us.
+  evidential: Our founder's treatise on good works says this, and so does our confession where it answers
+    the charge against us.
   personal: 'This is our answer to the charge that we forbid good works: the whole of ordinary life, commanded and
     therefore good in faith, worth nothing as a price.'
   translational: 'Do not hear ''works'' as charity or ritual alone, and do not hear ''faith alone'' as

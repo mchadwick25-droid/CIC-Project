@@ -49,3 +49,8 @@ FEC / GRAVITY LINKAGE (closed at B-5): the connection this record's own Doc_09 e
 ## Not settled
 - Dates: use_note.years 1529 to 1529 rests on the source records' own dating of both catechisms (editor and translator data, not a line of the catechism text). Left as is.
 - Currie's letter to Hans (cic/texts/luther_letters-of-martin-luther_currie1908.txt, lines 14036-14075) is named in absent_detail but witt.source.luther-letters-currie is not among this record's sources. I did not add it, since no sentence I changed rests on it.
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part15_2026-12-20.md. No finding names this record.
+- Ruling on the letter to Hans: the reviewer ruled it supported and advised adding the source. Applied: added to `sources` an entry for witt.source.luther-letters-currie, locus "Letter CCXXII, to his son Hans, 19 June 1530: "I am very pleased to see you so diligent, and also praying"; "learn your lessons and pray, and tell Lippus and Jost to do so too" (cic/texts/luther_letters-of-martin-luther_currie1908.txt, lines 14032-14072)". Passage: those lines, heading "CCXXII To HIS Son Hans 'June 19, 1530." (translator's). No spoken field changed.
+- `use_note.years` 1529: left for the lead (dates rule).

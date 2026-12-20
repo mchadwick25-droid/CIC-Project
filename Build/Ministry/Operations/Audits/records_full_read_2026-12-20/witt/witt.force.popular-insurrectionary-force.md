@@ -31,3 +31,11 @@ The popular-insurrectionary force of the world's ongoing cell (2A): the 1521-22 
 ## Not settled
 - Dates: "December 1521 or January 1522" (the Earnest Exhortation); "In 1525" (left as they are).
 - confidence.divergence_note still calls the Karsthans pamphlet "Widely Accepted"; unvoiced, left.
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part4_2026-12-20.md.
+
+- Finding 11 (non-blocking), applied in other words (readability: the reviewer's wording joined to the quotation scored FK 13.2). Field `description`. Old: "By 1529 the catechism remembers an unnamed riot, and a tragedy averted by prayer:" New: 'By 1529 the catechism remembers the "murder, and riot of our enemies," and how prayer checked it:' (the full sentence with the following quotation scores FK 8.9, FRE 68.7). Passage: cic/texts/luther_large-catechism_bente-dau1921.txt, lines 3191-3194, "has checked or quelled the counsels, purposes, murder, and riot of our enemies, whereby the devil thought to crush us, together with the Gospel, except that the prayer of a few godly men intervened like a wall of iron on our side?" The riot belongs to the enemies; the new words no longer invite the hearer to supply 1525.
+- Dates restored: none listed.
+- Left for the lead: "December 1521 or January 1522", "In 1525" (dates rule).

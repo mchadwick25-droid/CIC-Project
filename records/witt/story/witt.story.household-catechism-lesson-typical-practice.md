@@ -37,6 +37,12 @@ sources:
     The chapter "Brief Sentences of the Catechism, according as Luther used to teach and instruct his
     family at home"
   license: public-domain
+- source_id: witt.source.luther-letters-currie
+  locus: >-
+    Letter CCXXII, to his son Hans, 19 June 1530: "I am very pleased to see you so diligent, and also
+    praying"; "learn your lessons and pray, and tell Lippus and Jost to do so too"
+    (cic/texts/luther_letters-of-martin-luther_currie1908.txt, lines 14032-14072)
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:

@@ -35,3 +35,6 @@ Re-derived from the approved Doc_04 (§2.1 candidate G9 -> §3 G9 -> §7 row G9;
 ## Not settled
 - Not settled: dates. "1520 to 1531", "the Table Talk of the 1530s and 1540s", years 1520-1546 in use_note: standard chronology; left as is.
 - The record still cites witt.source.philadelphia-vols-i-iii-general-introduction for the absence of On Monastic Vows; that is an editor's note and is cited only for the acknowledged absence, not voiced.
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part12_2026-12-20.md. No finding names this record; no other part's cross-set item names it (grep of parts 1-12). No change. Dates (1520 to 1546) and the general-introduction citation left for the lead.

@@ -62,7 +62,7 @@ relations:
   target: witt.term.marriage
 plain_meaning: We mock the old claim that monks and clergy hold a special 'spiritual' status. Every calling,
   we say, can please God.
-world_word: '''spiritual'' -- Geysterey, a claimed status mocked in our own scare-quotes'
+world_word: '''spiritual'' -- Geysterey, a claimed status we mock'
 false_friend:
 - '''spiritual'' heard as inward, devout, or non-material, rather than a claimed status we mock'
 senses:
@@ -71,16 +71,14 @@ senses:
     Our confession names the claim: ''the exalted title of being the spiritual life and the perfect life''
     -- and the works such a life produces, we say, are not ''as noble and good as if God should pick up
     a straw.'''
-  evidential: Attested at the founder's own text, whose translator supplies the German lemma directly
-    from what the text itself carries.
-  personal: We mock this claimed status openly, in scare-quotes, and hold that every calling can please
-    God.
-  translational: Do not hear 'spiritual' as inward devotion or non-materiality; we mean a claimed status
-    over other Christians, mocked by us in scare-quotes.
+  evidential: Our founder mocks the claim in his own letter, and our confession names it.
+  personal: We mock this claimed status openly, and hold that every calling can please God.
+  translational: Do not hear 'spiritual' as inward devotion or as something not bodily. We mean a status
+    some claimed over other Christians, and we mock it.
 quick_meaning: A claimed clergy status we mock. Every calling can please God.
 distortion_risk: high
 use_note:
-  means: "'Spiritual' as Geysterey meant a status claimed by monks and clergy and mocked in scare-quotes, since every calling can please God."
+  means: "'Spiritual' as Geysterey meant a rank that monks and clergy claimed and we mock, since each calling can please God."
   not_for:
     - "'spiritual' as inward, devout or non-material"
     - "the structural pairing of estates"

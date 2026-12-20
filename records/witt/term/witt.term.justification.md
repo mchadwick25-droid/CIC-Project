@@ -90,16 +90,16 @@ senses:
     What we exclude is not works but confidence in works. The word's whole purpose, for us, is certainty:
     'sure and firm consolation against the terrors of sin.'
   evidential: >-
-    Attested throughout the confessional voice's own Article IV, and in the founder's own words to Erasmus
-    -- both voices, weighted toward the Apology's technical development.
+    Our confession says this in its Article IV, and our Apology says it all through its own Article IV.
+    Our founder says it to Erasmus.
   personal: >-
     Our whole doctrine turns on this word being able to give a terrified conscience something sure --
     'how will such persons sustain themselves in death who have heard nothing of this faith?'
   translational: >-
     Do not resolve this word into a legal fiction or into a moral improvement. We hold the two descriptions
     together on purpose: accounted and made righteous, received by faith alone, for Christ's sake. Our
-    Apology ties the two together. To be made just is to receive the remission of sins, and so to be
-    accounted just.
+    Apology holds the two together. It says that to be justified means that unjust men are made just,
+    and also that they are counted just, for Scripture speaks in both ways.
 quick_meaning: God's act of naming us righteous, and of making us so, through faith, for Christ's sake.
 distortion_risk: high
 use_note:

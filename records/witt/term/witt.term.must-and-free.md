@@ -87,7 +87,7 @@ relations:
 - type: associated-with
   target: witt.term.patience
 plain_meaning: >-
-  Some things are a 'must' that never bends, and faith is the first of them. Other things are
+  Some things are a 'must' that never bends, such as faith. Other things are
   'free,' ours to use or not. We measure our freedom by love for the weaker believer beside us.
   Freedom, for us, is never simply doing as we please.
 world_word: '''must'' and ''free'' -- Christian liberty measured by love for the weak brother'
@@ -108,8 +108,8 @@ senses:
     the liberty to be no Christian.'' Our confession settles the free things as liberty in rites, ''consciences
     are not to be burdened, as though such observance was necessary to salvation''; the Apology: ''the
     use of liberty is to be so controlled that the inexperienced may not be offended.'''
-  evidential: Attested at all eight of the 1522 sermons and both confessional documents; the pairing's
-    exact phrasing is single-register (the Sermons), the underlying liberty both voices.
+  evidential: We say this in the 1522 sermons and in both our confessional writings. The words 'must'
+    and 'free' as a pair come from the sermons. The liberty behind them belongs to both our voices.
   personal: >-
     This is a tension we carry. The Word sets us free, and love holds us back for the sake of the
     weak. Later, when some used liberty as a pretext to stay away from the Sacrament, the same word

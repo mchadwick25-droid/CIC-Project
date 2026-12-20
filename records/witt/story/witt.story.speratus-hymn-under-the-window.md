@@ -52,8 +52,9 @@ relations:
 - type: associated-with
   target: witt.gravity.german-for-the-people
 narrative_tier: 3
-narrative_tier_justification: 'Tier 3, Attributed Tradition: Bacon''s own language marks the anecdote
-  as related, not documented from his own witness or from a dated primary source - attributed to a specific
+narrative_tier_justification: 'Tier 3, Attributed Tradition: Bacon''s tune-note calls the anecdote
+  "related"; his Introduction states it outright and cites Merle d''Aubigne. No one tells it from his own
+  witness, and no dated text of the time tells it. It is attributed to a specific
   hymn and moment but resting on collected/traditional transmission rather than direct documentation,
   exactly CF V7.4''s Tier 3 definition. It is not hagiographic in witt-S04''s specific sense (no miracle
   sequence, no death-as- completion structure), but Doc_09 correctly places it in Tier 3 for a different

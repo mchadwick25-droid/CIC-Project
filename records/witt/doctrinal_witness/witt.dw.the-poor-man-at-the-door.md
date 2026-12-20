@@ -52,22 +52,22 @@ text: >-
   as he proposed it. It also says that wedding customs differed from place
   to place. Some led the bride to church twice, evening and morning, and
   some only once. Some read the banns from the pulpit two or three weeks
-  ahead. Our founder's letters tell a little of his own wedding. There was a
+  ahead. Our founder's letters tell a little of his own wedding. There was to be a
   great banquet at midday. He asked a friend to send game in time for it,
   and he wished the whole feast to be over in one day. We hold no full
   account of one wedding day from start to end.
 
   On money and poverty, our own catechism does not name any of us by
-  wealth. What it does is warn the household sharply against
-  harshness toward the poor. A poor man may come to your door, someone
+  wealth. What it does is warn sharply against
+  harshness toward the poor. A poor man may come to you, someone
   who lives on his day's wage and nothing more. If you treat him with
   contempt, and turn him away when you owed him help for nothing, our own
   book says: beware, as of the devil himself. That is not gentle language.
   His own cry, unheard by any person, reaches the one who cares for the
   poor and the sorrowful, and will not go unavenged.
 positions:
-- "marriage was named our noblest and most common estate, ordained by God at creation, before which even church and civil authority had to bow"
-- "we do not name any of us as rich, but we hold a real, sharply worded warning against harshness toward the poor, aimed at the household's own conscience"
+- "marriage was named our noblest and most common estate. God ordained it at creation. Even church and civil rulers had to bow before it"
+- "we do not name any of us as rich. But we hold a real, sharply worded warning against harshness toward the poor. It is aimed at the conscience of whoever turns the poor man away"
 - "a poor man turned away with contempt, when he was owed help for nothing, is answered, in our own words, 'beware... as of the devil himself'"
 tensions:
 - "Luther's Marriage Booklet of 1529 gives the rite as he proposed it and names customs that differed from place to place. Our founder's letters tell a little of his own wedding feast. We hold no full account of one wedding day"
@@ -76,7 +76,7 @@ relations:
 - type: associated-with
   target: witt.quote.the-poor-man-who-comes-to-you
 use_note:
-  means: "This witness holds that marriage was our noblest estate, ordained at creation, and that our catechism sharply warned households against harshness toward the poor, while naming no one rich."
+  means: "This witness holds that marriage was our noblest estate, ordained at creation, and that our catechism sharply warned against harshness toward the poor, while naming no one rich."
   not_for:
     - "a full account of one wedding day among us, beyond the customs the Marriage Booklet names and our founder's notes on his own wedding feast"
     - "a claim that this is the sharpest warning in the household book"

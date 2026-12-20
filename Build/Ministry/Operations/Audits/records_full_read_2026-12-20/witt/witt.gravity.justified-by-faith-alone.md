@@ -45,3 +45,6 @@ Re-derived from the approved Doc_04 (§2.1 candidate G1 -> §3 G1 -> §7 row G1;
 ## Not settled
 - Dates: "1517", "1520", "in 1522", "1530", "1531", "by 1529", and the new "as late as 1546" (Currie's page heading): left as they are.
 - use_note.years (1517 to 1531) and use_note.means ("traced ... to 1531") are narrower than the corrected description; code-like years not changed, means not false as worded.
+
+## Round 1 review fixes
+Review: witt_full_read_review_round1_part11_2026-12-20.md. Result PASS; no finding, ruling or date names this record. No change.

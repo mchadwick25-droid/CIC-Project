@@ -29,3 +29,10 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 None.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part9_2026-12-20.md. Dates to restore: none listed for this set. No cross-set item from other review parts names this record.
+
+Finding 4 (evidential): applied in other words. OLD: "Both senses attested in the confession itself, side by side -- the same word refusing one claim and resting on another." NEW: "Our confession uses the word both ways. It refuses our own satisfaction and rests on Christ's." "Side by side" dropped: the two uses stand in different articles. Passage: cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, line 238 ("made satisfaction for our sins", of Christ) and lines 401-404 ("to make satisfaction for sins, are opposed to the Gospel").

@@ -52,8 +52,8 @@ modern_lens_note: >-
   further positions -- that the punishment eventually ends, and that the godly will rule this present world
   before any resurrection -- and rejects both. What this article does NOT do, on its own words, is name
   which people count as "the ungodly," beyond the general contrast with "the godly and elect"; it is a
-  judgment doctrine, not a census of who is outside. It names the Anabaptists and those who spread the
-  second rejected view, and no other group. Nothing here should be read as this world's own answer to who specifically is saved -- that is a
+  judgment doctrine, not a census of who is outside. It names the Anabaptists. It also names others who
+  spread what it calls certain Jewish opinions. It names no other group. Nothing here should be read as this world's own answer to who specifically is saved -- that is a
   different question, argued elsewhere (witt.term.justification, witt.term.faith), not settled by this
   article's own words.
 modern_rendering: >-

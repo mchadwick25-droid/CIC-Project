@@ -57,7 +57,7 @@ senses:
     withholding the cup was the sacrament''s first captivity. In 1522 the cup is ''necessary... nevertheless
     it must not be made compulsory nor a general law'' -- our own congregation had forced into a law what
     should have waited on the Word. By 1530 it is simply ''the commandment of the Lord.'''
-  evidential: Attested across three distinct periods of our own history -- 1519, 1522, 1530.
+  evidential: 'We said it more than once in our own history: in 1519, in 1522 and in 1530.'
   personal: 'For us this is a test case for how a right thing must be done: by the Word, not by a law
     forced ahead of it.'
   translational: Do not hear this as a minor liturgical detail. We mean Christ's own command to the laity,
@@ -69,7 +69,7 @@ use_note:
   not_for:
     - "the cup as a minor liturgical detail rather than a test of how a right thing must be done"
     - "the Supper's whole doctrine"
-    - "a claim that our preachers taught the cup should be forced by law"
+    - "a claim that our founder taught the cup should be forced by law"
   years: {from: 1519, to: 1530}
   status: provisional
 ---

@@ -34,3 +34,12 @@ Relations above are this batch's own reading of Doc_06's own Related Terms line 
 
 ## Not settled
 None.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/witt_full_read_review_round1_part9_2026-12-20.md. Dates to restore: none listed for this set. No cross-set item from other review parts names this record.
+
+Finding 5 (non-blocking): applied as worded. senses.informational OLD: "The Apology mocks the claim that vows make ''holier and higher states than the rest,'' such as marriage and rulership." NEW: "The Apology mocks the claim that vows make ''holier and higher states than the rest.'' The rest are lives such as marriage and rulership." Passage: cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt, lines 9762-9767 ("than do other kinds of life [that they are states of perfection, i.e., holier and higher states than the rest, such as marriage, rulership]").
+Finding 4 (evidential, build talk): applied in other words. OLD: "Luther-only, cross-register, for this exact pairing; the confession's own vocabulary differs slightly ('states,' 'estates of life')." NEW: "Our founder makes this pairing. Our confession speaks instead of 'estates of life,' and its Apology of 'states.'" Why other words: "estates of life" is the Confession's (cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, line 499, "as to what estates of life"); "states" is the Apology's (lines 9766 above), not in the Confession. Pairing: cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 2159-2161 ("called the 'spiritual estate'; princes, lords, artisans, and farmers the temporal estate").
+Left for the lead: divergence_note still carries "Luther-only, cross-register" (unvoiced; code-like field by rule).

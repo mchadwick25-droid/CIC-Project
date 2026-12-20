@@ -30,3 +30,11 @@ Re-derived from the approved Doc_08 (Cell 1A, Force 1A-3). Cross-cell connection
 ## Not settled
 - Dates: "in 1539" (preface heading, editor), "1529-43" (left).
 - confidence.divergence_note says "no primary-voice claim about print itself"; the description now cites Luther's own words on printers. Unvoiced; left.
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part4_2026-12-20.md.
+
+- Finding 7 (non-blocking), applied (first option). Field `description`. Old: "and it makes the catechism a book in the household (LC 87-89)." New: "and it makes the catechism a book in the household (SC 51)." Added to `sources`: witt.source.luther-small-catechism, locus 'SC 51: "The Simple Way a Father Should Present Them to His Household" (cic/texts/luther_small-catechism_smith1994.txt, line 51)', license public-domain. Passages: cic/texts/luther_small-catechism_smith1994.txt, line 51, "The Simple Way a Father Should Present Them to His Household"; LC lines 85-88 concern a book read once and thrown "into a corner", not the household. The LC 87-89 sources entry is left as it was.
+- Dates restored: none listed.
+- Left for the lead: `divergence_note` (build thread item).

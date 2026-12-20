@@ -27,3 +27,11 @@ The Turk (Doc_06 §5 entry 6.9, Tier 3). Register emic. Doc_06 tags: [SC][RT]. A
 
 ## Not settled
 - The remaining not_for line still keeps the record from voicing the Turk as the devil's tool for whole peoples. Whether the voice should say, when asked, that our founder set the Turk beside the devil (lines above) is a scope question for the project lead; nothing was added.
+
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part10_2026-12-20.md.
+
+No finding for this record. `senses.evidential` checked under the brief's rule: it carries no record or build talk ("Met in the confession's preface, a household petition and the Table Talk ..."). No change.
+- Left for the lead: whether the voice may say the founder set the Turk beside the devil; "in the modern sense" in `senses.translational`.

@@ -28,3 +28,13 @@ Quotations are from cic/texts/luther_hymns_bacon-allen.txt, lines 1741-1805 (Hym
 
 ## Not settled
 - Dates: `text`, `telling`, `use_note.means` and `divergence_note` give "1 July 1523" / "the first of July, 1523"; this rests on the editor's bracket in Bacon's heading (line 1745, "[July 1, 1523]") and Bacon's introduction (line 697); the hymn's own heading says "in the year MDXXII" (line 1744). "Word ... reached Wittenberg quickly", "Within months" (`text`, `telling`, `tellable_as`) and "within the year" (`text`) rest on the same editors' dating and on Currie's heading "July 1523" for letter XCIII (line 8298). Left as they are.
+
+## Round 1 review fixes
+
+Review: witt_full_read_review_round1_part14_2026-12-20.md.
+
+- Finding 1 (blocking), `modern_contrast`: applied as worded. Old "What we have from Luther's hand is a song and a letter, written by a man who was not there."; new "What we have from Luther's hand is a song, a letter, and a few words in a later writing, all by a man who was not there." Passage: cic/texts/luther_works-v4-selected_various1931.txt, The Burning of Friar Henry in Dithmarschen, lines 8730-8739: "Howbeit John and Henry of Brussels,* the first martyrs of all, became likewise two bright and shining lights through their good death". Added a `sources` entry for it under witt.source.philadelphia-edition-vols-iv, which names that vendored volume.
+- Brussels date (world rule: where a record voices the date, give 1523 as later editors date it and the heading's 1522 beside it). `text`: old "On the first of July, 1523, two young monks - one named John, the other Henry - were burned at Brussels."; new "On the first of July, 1523, as later editors date it, two young monks - one named John, the other Henry - were burned at Brussels. The song's own heading gives the year as 1522." `telling`: same addition. `use_note.means`: old "on 1 July 1523, and Luther"; new "on 1 July 1523, as later editors date it, and Luther". The date itself is unchanged. Passage: cic/texts/luther_hymns_bacon-allen.txt, lines 1744-1745, "in the year MDXXII [July 1, 1523]" (the bracket is the editor's).
+- Same fault elsewhere (part 2): checked; this record already voiced 1523 and now carries both years, so it agrees with the rule given for the world.
+- "Within months" and "within the year" stand on the editors' dating; left for the lead with the dates rule.
+- No body text to remove (body already empty).
