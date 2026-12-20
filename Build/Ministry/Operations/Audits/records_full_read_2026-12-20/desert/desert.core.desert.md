@@ -121,3 +121,12 @@ Review: desert_full_read_review_round1_part13_2026-12-20.md. Also read parts 2 a
 - part 13 finding 1: cautions 1) adds "Where he gives a teaching as the elders' own words, such as the steps from faith to love, say that he does." (Praktikos prologue 8-9, lines 158-164).
 
 - Lead, on license lines: a note above says `license: in-copyright-consultation` was added to entries for unvendored sources. Those lines were taken out again before the round 1 fixes were committed. At the base those entries had no license line, and they have none now. Whether such entries should carry one is with the project lead.
+
+## Source entry taken out by the lead (fleet gate)
+- The fix rounds added a `sources` entry for `desert.source.bell-jews-christians-egypt`. Its shelf row has role `context` and no `voice_of`, so the fleet gate (`m9:voicing-pair`) does not let an emic record cite it, and this world has no waiver for that gate. The entry was taken out and is kept here word for word. The sentences that rest on it are true to the passage and stand; the entry can go back when the row is ruled on.
+
+```text
+- source_id: desert.source.bell-jews-christians-egypt
+  locus: "the letter of Callistus, a Melitian monk, to Apa Paieou and Patabeit (cic/texts/bell_jews-christians-egypt-meletian-papyri_1924.txt, lines 4686-4763), with the Hathor contracts and letters of Part II"
+  license: public-domain
+```

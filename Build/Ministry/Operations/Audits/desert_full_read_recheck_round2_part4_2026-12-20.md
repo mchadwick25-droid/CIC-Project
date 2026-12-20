@@ -59,3 +59,10 @@ Minimal fix: "Palladius counts some seven thousand men under its rule in his day
 - `git diff e9c840b9 2cec904c` and `git diff d958f510 2cec904c` for the nine records; each record read whole at HEAD; each notes file's "Round 1 review fixes" section; the round 1 part 4 review; round 1 parts 7, 10, 16 and 18 for lines naming these records.
 - Passages opened: Palladius (clarke) lines 225, 227, 397-409; Ethiopic rules lines 20-55, 170-186, 196-212, 220-224, 248-251; Sozomen npnf202 lines 31700-31760, 39700-39718; Socrates npnf202 lines 13626-13640; npnf211 lines 17105-17136, 17390-17398, 17724-17732, 17779-17783, 17794-17816, 17847-17851, 19704-19722, 20048-20076, 30916; Praktikos lines 195-198; Budge vol. 2 lines 164, 226, 262, 822, 1392, 1500.
 - Source record `kind` and `edition` for pachomian-corpus and apophthegmata-patrum; license lines of every `sources` entry in the nine records.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Round 2 was a targeted recheck of the round 1 findings and the fix diff. Across the 19 files it returned 18 pass (10 with non-blocking findings) and 1 revise, with 1 blocking finding: `desert.quote.composed-by-bishop-palladius-for-the-prefect-lausus` (part 14), where a rewritten lens note dated the sayings to the fourth century though the Syriac sayings carry Arsenius past it. The build thread applied that correction and every non-blocking finding that gave a concrete fix, in parts 1, 3, 4, 7, 10, 11, 12, 13, 14, 15 and 16 (commit 214f4d66); each changed record's notes file has a section "Round 2 review fixes (applied by the lead)". Notes that were not findings (out-of-date notes files, uneven license lines, `divergence_note` and `name` fields that now disagree with a corrected field) were either set right in the notes files or are carried in this world's Open Gaps entry for this read. The round 2 corrections went to round 3, the last round, as one recheck of that diff.
+
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

@@ -90,3 +90,10 @@ VERDICT: PASS WITH NON-BLOCKING. 0 blocking, 1 non-blocking. All 4 round 1 block
 - `cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml`: lines 13524-13530 (Socrates IV.23), 39697-39705 (Sozomen VI.31).
 - Source records' `kind` for cassian-institutes, sozomen, palladius, macarian-homilies, evagrius-praktikos (all vendored).
 - New lines in all ten diffs scanned for "modern", archivist wording and scholars' names.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Round 2 was a targeted recheck of the round 1 findings and the fix diff. Across the 19 files it returned 18 pass (10 with non-blocking findings) and 1 revise, with 1 blocking finding: `desert.quote.composed-by-bishop-palladius-for-the-prefect-lausus` (part 14), where a rewritten lens note dated the sayings to the fourth century though the Syriac sayings carry Arsenius past it. The build thread applied that correction and every non-blocking finding that gave a concrete fix, in parts 1, 3, 4, 7, 10, 11, 12, 13, 14, 15 and 16 (commit 214f4d66); each changed record's notes file has a section "Round 2 review fixes (applied by the lead)". Notes that were not findings (out-of-date notes files, uneven license lines, `divergence_note` and `name` fields that now disagree with a corrected field) were either set right in the notes files or are carried in this world's Open Gaps entry for this read. The round 2 corrections went to round 3, the last round, as one recheck of that diff.
+
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

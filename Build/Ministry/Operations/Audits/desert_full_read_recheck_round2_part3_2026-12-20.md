@@ -66,3 +66,10 @@ Minimal fix: "In Cassian's Conference, Abbot Isaac passes on a short verse the o
 - All nine records' `sources` blocks for license lines, duplicates and missing keys. Source records for pachomian-corpus, apophthegmata-patrum, evagrius-praktikos, cassian-conferences and cassian-institutes (kind and vendored file).
 - Passages read at their lines: Praktikos prologue 8-9 (lines 155-166). Cassian, Conference X heading (line 35878) and X.10 (lines 36316-36345); Institutes IV.1 (18518-18531), IV.3 (18570-18592), X.22 (24150-24195), all in npnf211. Schodde's Ethiopic rules, header (lines 40-55) and Part II end to Part III (lines 200-230). Budge vol. II lines 52 to 1350 (chapter headings), 232, 260, 966, 1436.
 - Not run: no model calls, no engine CLI, no network, no installs, no other agents, no repo change other than this file.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Round 2 was a targeted recheck of the round 1 findings and the fix diff. Across the 19 files it returned 18 pass (10 with non-blocking findings) and 1 revise, with 1 blocking finding: `desert.quote.composed-by-bishop-palladius-for-the-prefect-lausus` (part 14), where a rewritten lens note dated the sayings to the fourth century though the Syriac sayings carry Arsenius past it. The build thread applied that correction and every non-blocking finding that gave a concrete fix, in parts 1, 3, 4, 7, 10, 11, 12, 13, 14, 15 and 16 (commit 214f4d66); each changed record's notes file has a section "Round 2 review fixes (applied by the lead)". Notes that were not findings (out-of-date notes files, uneven license lines, `divergence_note` and `name` fields that now disagree with a corrected field) were either set right in the notes files or are carried in this world's Open Gaps entry for this read. The round 2 corrections went to round 3, the last round, as one recheck of that diff.
+
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

@@ -521,3 +521,9 @@ Still open, for Mark (each round 1 file lists its own under "For the project lea
 - Several records list one source twice with different loci; three were merged, the rest left.
 
 Status: OPEN. Owner: this world's build thread; the items above wait on Mark.
+
+## 71. A note on item 70: the tested voice-and-stance passage, 2026-12-20
+
+Item 70 did not say this, and it should have. The full read of this world's records (draft pull request 2050) corrected `syr.voice.craft` `voice_and_stance` in twelve places against the vendored texts, through the same review rounds as the rest of that record. That field is the text the blind test measured. The tested passage files (`Build/worlds/syr/syr_Voice_and_Stance.md`; `Build/Ministry/Features/Voice-and-Stance/passages/syr.txt`) were not edited, so the live field now differs from the tested text in those places. Whether that calls for a retest is Mark's to rule; a retest spends. The same matter is recorded for witt in its OG-113 (six sentences). This note changes no record.
+
+Status: OPEN. Owner: this world's build thread; waits on Mark.

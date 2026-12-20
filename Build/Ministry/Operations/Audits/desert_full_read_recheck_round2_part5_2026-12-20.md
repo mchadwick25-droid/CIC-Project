@@ -74,3 +74,10 @@ The `license` line is not added the same way across the world. In this set, the 
 - Opened and read: Sozomen III.14 (npnf202 lines 31750-31765); Cassian, Institutes IV.1 (npnf211 lines 18530-18546); Socrates VI.7 (npnf202 lines 17598-17612) and VI.10 (lines 17880-17900); Budge vol. 2 sayings 316-320 (lines 700-708), 416 and 422 (lines 902, 914), the Chapter VIII, IX, XII, XIII, XIV and Questions and Answers headings (lines 562, 854, 1280, 1314, 1350, 1362), and nos. 278-281 (lines 1940-1946); Praktikos, Dysinger (lines 168-175).
 - Read the `kind` and `rights_status` of the source records for evagrius-praktikos, bell-jews-christians-egypt, apophthegmata-patrum and pachomian-corpus.
 - Listed every `sources` entry in the six records. Found no duplicate entry, no entry missing `source_id` or `locus`, no `license` line on the wrong entry, no Praktikos entry marked public-domain, and no new entry citing an unvendored-kind source record.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Round 2 was a targeted recheck of the round 1 findings and the fix diff. Across the 19 files it returned 18 pass (10 with non-blocking findings) and 1 revise, with 1 blocking finding: `desert.quote.composed-by-bishop-palladius-for-the-prefect-lausus` (part 14), where a rewritten lens note dated the sayings to the fourth century though the Syriac sayings carry Arsenius past it. The build thread applied that correction and every non-blocking finding that gave a concrete fix, in parts 1, 3, 4, 7, 10, 11, 12, 13, 14, 15 and 16 (commit 214f4d66); each changed record's notes file has a section "Round 2 review fixes (applied by the lead)". Notes that were not findings (out-of-date notes files, uneven license lines, `divergence_note` and `name` fields that now disagree with a corrected field) were either set right in the notes files or are carried in this world's Open Gaps entry for this read. The round 2 corrections went to round 3, the last round, as one recheck of that diff.
+
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

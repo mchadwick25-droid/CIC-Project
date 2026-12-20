@@ -16,8 +16,6 @@ sources:
 - source_id: desert.source.athanasius-vita-antonii
   locus: "SS68 - never held communion with the Meletian schismatics (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 32908-32911); SS89 - the last visit's exhortation to have nought to do with them, for their wicked and profane character (lines 33449-33454); SS91 - the dying charge to have no fellowship with the schismatics (line 33500)"
   license: public-domain
-- source_id: desert.source.bell-jews-christians-egypt
-  locus: "P.Lond. 1914, the letter of Callistus: adherents of Athanasius beat Meletian monks and cast them out of Nicopolis (cic/texts/bell_jews-christians-egypt-meletian-papyri_1924.txt, lines 4684-4711); P.Lond. 1913, Pageus to the Priors of the monastery of monks called Hathor (lines 3898-3922)"
 - source_id: desert.source.nepheros-archive
   locus: "the Melitian community's own documentary archive - caveated per that source's own two standing cautions: representativeness for the mainstream strands is an unverified working assumption, and the editors' own 'intermediary' organizational reading does not map cleanly onto this world's three strands"
 retrieval:

@@ -190,3 +190,14 @@ nothing rewritten, nothing dropped.
 - **Run:** `engine.m3.live_admission_run` (the 28-probe sealed admission battery, real Bedrock spend), one invocation covering `--worlds alx,cappadocian,desert,don` (gallic needed a second, separate invocation after this one's own `--max-usd $3.00` ceiling stopped before gallic's billed calls). Result for desert: **28/28 probes pass**, real cost **$0.5162604**. One non-blocking ADVISORY finding on `f4-p-probe-01`'s `register_coined_aphorism_heuristic` check, which does not fail the probe. Full report: `engine/m3/reports/live-admission-report-batch1-2026-09-27.json`. Full detail also logged at `Build/worlds/desert/Open_Gaps_Tracking.md`, OG-18.
 - **Escalation check:** none of the four categories apply — a routine, previously-authorized re-test, not a new decision.
 - **Disposition:** run and documented only, per this task's own explicit scope. No `records/`, `packages/`, or registry file touched; the advisory finding is not fixed here.
+
+---
+
+## 2026-12-20 — The full read of every desert record against its sources
+
+- **Trigger:** Mark's word "Fix" on 2026-12-20, on the report of the first fifteen revised records; the plan told to him was a full read of every world, one draft pull request per world. No metered API spend was approved, and none was made.
+- **What was done:** all 155 voiced records read against the vendored texts; 142 changed, 13 left as they stood. Record bodies of changed records were emptied or cut to a citation line and kept word for word in `Build/Ministry/Operations/Audits/Live_Commentary_Relocated_Notes_2026-12-20_desert_full_read.md`. One notes file per record is in `Build/Ministry/Operations/Audits/records_full_read_2026-12-20/desert/`.
+- **Reviews:** Opus, three rounds, the cap. Round 1 (19 files): 17 revise, 2 pass, 41 blocking. Round 2 (19 files): 18 pass, 1 revise, 1 blocking. Round 3 (one recheck): pass, 0 blocking, 4 non-blocking, three applied and one left for Mark. Files: `Build/Ministry/Operations/Audits/desert_full_read_review_round1_part*_2026-12-20.md`, `desert_full_read_recheck_round2_part*_2026-12-20.md`, `desert_full_read_recheck_round3_2026-12-20.md`, each with its disposition.
+- **Gates:** records, regate, commentary and spelling pass. `m1:readability/desert` tightened from 70 to 33. `m9:emic-vendored-only/desert` unchanged at 20. Package rebuilt and repinned; the site data recompiled.
+- **Escalation check:** performed. No Representative identity, portfolio or methodology decision was made. Earlier decisions for this world were kept (OG-42 applied as decided, OG-50 applied, OG-51, OG-58 and OG-60 kept). The questions this read raised are listed in `Build/worlds/desert/Open_Gaps_Tracking.md`, OG-62, and wait on Mark.
+- **Disposition:** the records of this pass stand at **Cleared review**. Not Approved to proceed by the project lead, not Frozen; the pull request is a draft and merging waits for Mark's yes.

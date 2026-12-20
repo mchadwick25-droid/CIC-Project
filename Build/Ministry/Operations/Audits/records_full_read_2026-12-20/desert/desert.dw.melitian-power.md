@@ -47,3 +47,11 @@ Review: desert_full_read_review_round1_part2_2026-12-20.md (finding 5). No dates
 - Finding 5 (non-blocking), applied as worded. Field `sources`. Old: `license: public-domain` stood under the new desert.source.bell-jews-christians-egypt entry, and the desert.source.athanasius-vita-antonii entry had none. New: `license: public-domain` moved back under the Vita entry (source record rights_status: public-domain); the Bell entry has no license line, as the pass-1 notes intended. Passage: records/desert/source/desert.source.bell-jews-christians-egypt.md, rights_status: "public domain in the United States by publication date ... NOT yet public domain in a life+70 jurisdiction", so a bare public-domain overstates it.
 - desert.source.nepheros-archive entry (kind unvendored) left as it stood, under the waiver.
 - No spoken field changed in this round.
+
+## Source entry taken out by the lead (fleet gate)
+- The fix rounds added a `sources` entry for `desert.source.bell-jews-christians-egypt`. Its shelf row has role `context` and no `voice_of`, so the fleet gate (`m9:voicing-pair`) does not let an emic record cite it, and this world has no waiver for that gate. The entry was taken out and is kept here word for word. The sentences that rest on it are true to the passage and stand; the entry can go back when the row is ruled on.
+
+```text
+- source_id: desert.source.bell-jews-christians-egypt
+  locus: "P.Lond. 1914, the letter of Callistus: adherents of Athanasius beat Meletian monks and cast them out of Nicopolis (cic/texts/bell_jews-christians-egypt-meletian-papyri_1924.txt, lines 4684-4711); P.Lond. 1913, Pageus to the Priors of the monastery of monks called Hathor (lines 3898-3922)"
+```

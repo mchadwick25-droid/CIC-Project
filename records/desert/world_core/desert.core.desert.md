@@ -42,9 +42,6 @@ sources:
 - source_id: desert.source.jerome-de-viris
   locus: "ch. LXXXVIII (Antony sent seven letters in Coptic to various monasteries; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 41173-41182)"
   license: public-domain
-- source_id: desert.source.bell-jews-christians-egypt
-  locus: "the letter of Callistus, a Melitian monk, to Apa Paieou and Patabeit (cic/texts/bell_jews-christians-egypt-meletian-papyri_1924.txt, lines 4686-4763), with the Hathor contracts and letters of Part II"
-  license: public-domain
 - source_id: desert.source.socrates-historia-ecclesiastica
   locus: "VI.7 (Theophilus and the Tall Monks, the quarrel over Origen's books; Dioscorus and his brothers escape; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 17563-17690)"
   license: public-domain
