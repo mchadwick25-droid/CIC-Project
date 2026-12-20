@@ -14,7 +14,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: don.source.augustine-on-baptism-against-the-donatists
-  locus: 'seven books answering this practice: the practice attested directly rather than merely described (Book I.1.1, the aim to show that Cyprian''s authority tells against the Donatists; I.1.2 and I.5.7, those Felicianus baptized in schism not baptized again, said to settle the whole question; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 10811-10824, 10826-10838 and 10906-10911)'
+  locus: 'seven books answering this practice: the practice attested directly rather than merely described (Book I.1.1, the aim to show that Cyprian''s authority tells against the Donatists; I.1.2 and I.5.7, those Felicianus baptized in schism not baptized again, said to settle the whole question; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 10811-10824, 10826-10838 and 10906-10912)'
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
   locus: 'Petilian''s own quoted argument for the practice'
@@ -71,7 +71,7 @@ concedes: >-
   The bare practice is not in dispute and this record does not pretend it is contested ground: it is
   attested directly and repeatedly, argued for in a Donatist voice, legislated against by name, and still named as a live practice in Africa a century and a half after this world's window closes. What this communion's own record concedes
   is narrower and harder. This communion did not repeat the baptism of those the Maximianist clergy had
-  baptized in schism, without saying why, and nothing of that reasoning survives. And the claim that Cyprian's Carthage of 256 is simply this
+  baptized in schism. Its own reasoning cannot be shown, beyond what Augustine reports it held: that the baptism was real but did them no good until they were received back. And the claim that Cyprian's Carthage of 256 is simply this
   rite's own earlier self is a claim about continuity that the rival communion contested from inside the
   same texts - the African bishops of 256 held the position without making it a ground of separation, which
   is precisely the step taken here and not there.
@@ -103,7 +103,7 @@ use_note:
   not_for:
     - "a claim that Cyprian's Carthage of 256 is simply this rite's earlier self"
     - "a claim that the rite was held without exception, since those the Maximianist clergy baptized in schism were not baptized again"
-    - "a claim that anyone can show the reasoning for not baptizing again those the Maximianist clergy had baptized"
+    - "a claim that anyone can show, in the communion's own words, its reasoning for not baptizing again those the Maximianist clergy had baptized"
   years: {from: 311, to: 439}
   status: provisional
 ---

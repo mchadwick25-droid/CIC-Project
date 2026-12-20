@@ -47,3 +47,10 @@ Review: don_full_read_review_round1_part15_2026-12-20.md (also parts 1, 3, 13, 1
 - Part 17's lead ("condemned him for it"): searched this record; it does not say the rules caused the condemnation; the condemnation stays "reported". No change.
 - Left for the lead: `divergence_note` "no account from our own side survives" (not edited by the pass, so not edited now); scope of Contra ep. Parm. for Parmenian's letter.
 - Dates restored: none listed.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "had broken away from something real." NEW "would then have broken away from something real."
+- OLD "warning him not to dare do it again." NEW "warning him not to dare do it."
+- OLD "He warned him never to dare do it again." NEW "He warned him not to dare do it."
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

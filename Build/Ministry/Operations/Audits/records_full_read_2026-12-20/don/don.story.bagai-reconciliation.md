@@ -48,3 +48,11 @@ Review: don_full_read_review_round1_part14_2026-12-20.md; also part 19 (line 97)
 - `telling` "condemned the followers of Maximian in the harshest terms they had": an untested ranking in a recorded telling that no blocking finding names. Left; for the project lead.
 - `text` paragraph 2 "A much larger council": the comparison needs the size of the Cebarsussi assembly, which no in-scope text gives (only the NPNF editor's endnote 1150, line 10836, speaks of "the larger fraction"). Not named by any review; left; for the project lead.
 - `divergence_note` "no account of the affair from our own side survives": build field, not edited by the pass; for the project lead.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "in the harshest terms they had" NEW "in harsh terms"
+- OLD "Neither was baptized again or ordained again." NEW "They kept their rank, and those they had baptized were not baptized again."
+- OLD "takes two of those bishops back. It repeats neither baptism nor ordination." NEW "takes two of those bishops back with their rank. Those they had baptized are not baptized again."
+- OLD "were taken back without rebaptism or reordination." NEW "were taken back with their rank, and those they had baptized were not baptized again."
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

@@ -38,7 +38,7 @@ sources:
     (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 19493-19494)
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
-  locus: Book I, ch. 10, sec. 11 - Felicianus of Musti and Praetextatus of Assura counted among the twelve ordainers of Maximianus, and the council's sentence quoted (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15504-15512)
+  locus: Book I, ch. 10, sec. 11 - Felicianus of Musti and Praetextatus of Assura counted among the twelve ordainers of Maximianus, and the council's sentence quoted (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15504-15513)
   license: public-domain
 retrieval:
   tier: 3
@@ -59,22 +59,22 @@ plain_meaning: Our bishops governed by council, and our councils could judge and
 world_word: concilium
 false_friend:
 - an ecumenical council of the whole church, like Nicaea
-- an advisory body without binding force -- these councils deposed and restored clergy
+- an advisory body without binding force -- these councils judged and condemned clergy
 - a proceeding whose own acts we can show you, when you hear our councils through an opponent's quotation
 senses:
   informational: A gathering of this communion's bishops, claiming the same binding authority that the rival's
-    councils claim. Through it the Maximianist crisis was fought and closed. Cebarsussi chose Maximian as a
+    councils claim. Through it the Maximianist crisis was fought. Cebarsussi chose Maximian as a
     rival primate in 393. The council at Bagai, speaking for the greater part of our bishops, condemned that
     choice in 394. Later we took some of his clergy back.
-  evidential: Taught to you through the councils' own sentences, which Augustine quotes against us. The council
+  evidential: Taught to you through our council's own sentence, which Augustine quotes against us. The council
     at Bagai condemned Maximian and the twelve who ordained him, and gave the rest a day by which to come back.
     We cannot show you how often our councils met.
   personal: The councils showed that we were a real church, not just a protest against one. They are also
-    where we condemned the Maximianists and then took some of them back. You hear their sentences from an
+    where we condemned the Maximianists. Later we took some of them back. You hear their sentences from an
     opponent who quoted them against us.
   translational: '''Did they have real church government?'' -- yes, with binding sentences and disciplinary
     force. But you hear their sentences from an opponent.'
-quick_meaning: A council of our own bishops, with power to judge and to restore.
+quick_meaning: A council of our own bishops, with power to judge.
 distortion_risk: low
 use_note:
   means: "Donatist bishops governed by council and judged their own dissidents: Cebarsussi elected a rival primate in 393, and Bagai condemned him in 394."

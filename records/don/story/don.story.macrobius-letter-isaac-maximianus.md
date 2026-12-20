@@ -21,7 +21,7 @@ sources:
     Vetera ad Donatistarum historiam pertinentia (Migne, Patrologia Latina 8); Isaac's cry among the
     brothers and his being handed over to be flogged in turn (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt,
     lines 1547-1548, 1586-1588, 1636-1649); his death in prison and his dream of the emperor and the crown
-    (lines 1624-1630, 1654-1692, 1752-1765); the cup and the crown the day before (lines 1463-1467);
+    (lines 1624-1630, 1654-1692, 1752-1765); the cup and the crown the day before (lines 1463-1473);
     the living Maximianus sunk with the dead Isaac (lines 1741-1744, 1762-1765); the bodies given back
     to the brothers (lines 1858-1864); the letter's close naming Macrobius (lines 1930-1931)
   license: public-domain
@@ -89,7 +89,7 @@ text: >-
   Macrobius closes his letter by turning to his readers directly. The two
   martyrs, he tells them, are waiting with their arms stretched out from
   heaven, and he urges the living to hurry after them.
-absent_detail: 'The wine-cup omen and Isaac''s combat-vision are Macrobius''s own reported interpretation of these events, not events anyone else tells of. Isaac''s own cry to the traditores is given as reported speech, not as his exact words.'
+absent_detail: 'The wine-cup omen and Isaac''s combat-vision are Macrobius''s own reported interpretation of these events, not events anyone else tells of. The letter gives Isaac''s cry to the traditores in his own words, but its copies differ, so we cannot be sure of the exact words.'
 modern_contrast: 'A modern reader may assume a man writing to comfort a grieving congregation would
   soften what happened. Macrobius''s letter does the opposite: it closes by telling the living that the
   two are waiting for them and that they should hurry after them -- using a specific, recent death as a direct formation instrument

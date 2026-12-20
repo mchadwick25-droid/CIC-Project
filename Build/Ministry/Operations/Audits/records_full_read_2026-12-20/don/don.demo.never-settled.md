@@ -67,3 +67,10 @@ stated as something anyone among us said.
 - Finding 4 (non-blocking), applied. `sources` locus of `don.source.augustine-answer-to-petilian`: OLD "Book I, chs. 1-2, the doctrine in Petilian's own clause" NEW "Book I, ch. 1 (section 2), the doctrine in Petilian's own clause". Passage: lines 15367-15368 lie in Chapter 1, section 2.
 - Finding 7 (non-blocking), applied in other words. `exchange[1].text`. OLD: "We can show you no line from anyone on our side explaining how those two acts fit together, and we were not hiding it: the exception is told in the same writings that give the doctrine at its most absolute." NEW: "We can show you no line from anyone on our side explaining how those two acts fit together. It was not done in secret: our bishop came with soldiers, and Augustine tells it in the same book that gives our doctrine at its most absolute." Why other words: the sentence before already names Optatus Gildonianus coming with soldiers, so "our bishop" points back to him in place of the reviewer's "one of our bishops brought soldiers". Passage: Answer to Petilian Book I (Book II opens at line 15751): ch. 1, Petilian's clause, "What we look for is the conscience of the giver" (line 15367); ch. 10, "Optatus Gildonianus advancing with a military force" (line 15514) (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml). Grade of the whole turn: FK 7.5, FRE 70.1.
 - Ruling on "We can show you no line from anyone on our side ...": fair; left. Rulings on "310", "Bagai" and De Doctrina III.30: for the lead; no change.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "that a sacrament from a broken line" NEW "that a baptism from a broken line"
+- OLD "without baptizing or ordaining either one again. One of" NEW "without a new ordination, and the people they had baptized were not baptized again. One of"
+- OLD "lines 15367-15368, 15511-15514, 15547-15548" NEW "lines 15367-15368, 15511-15514, 15521, 15547-15548"
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

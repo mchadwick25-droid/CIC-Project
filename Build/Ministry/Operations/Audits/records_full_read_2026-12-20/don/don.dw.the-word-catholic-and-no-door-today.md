@@ -59,3 +59,8 @@ Part 1 reviewer ("would not stop preaching") and matter 2, applied. `text` para 
 Non-blocking 7, applied. New `sources` entry `don.source.augustine-answer-to-petilian`, locus "III.39.45, the followers of Maximianus condemned by a council of 310 bishops, driven from the basilicas, and later received back with those they had baptized (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 18842-18844)", license `public-domain` (copied from the other don entries for this source). Source record kind: vendored; not on the world file's barred list.
 Matter 8 checked: the text has "we" condemn in council and "then took two of its bishops back"; it does not make the council receive them. Left.
 `divergence_note` on the pun ("rests on a modern editor's annotation"): against OG-34; not edited by the pass; left for the lead.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "lines 18842-18844" NEW "lines 18842-18845" Passage: npnf104 line 18845 holds "were yet again received with all honor by you, together with those whom they had baptized ... without any question respecting their baptism".
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

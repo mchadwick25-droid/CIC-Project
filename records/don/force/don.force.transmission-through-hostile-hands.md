@@ -54,7 +54,7 @@ description: >-
   people seldom speak of it. Petilian did charge Augustine with leaving out two words when he quoted
   him. No Donatist chronicle of Arles
   survives. No Donatist administrative account of the Macarian repression survives either. What
-  survives is only the martyr cult's narrative response to that repression.
+  survives is mostly the martyr cult's narrative response to that repression.
 
   This is a genuine absence, not a silence we have filled. Yet the acts of the Abitinian martyrs do say
   why they were written, though we cannot be sure their teller was one of us. They were written down

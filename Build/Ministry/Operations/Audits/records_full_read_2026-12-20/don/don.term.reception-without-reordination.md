@@ -75,3 +75,8 @@ Review: don_full_read_review_round1_part6_2026-12-20.md.
   hard rule" left as the review ruled it fair (Optatus II.21). No sentence says our rule was to ordain again.
   "Cebarsussi", "Bagai", "Maximian, a deacon" left (project lead's question). use_note.years 393-398 left (lead).
 - Readability of the changed field: FK 4.8, FRE 85.2.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "was real, but did them no good until they came back. We" NEW "was real. But it did those baptized no good until they came back to us. We"
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

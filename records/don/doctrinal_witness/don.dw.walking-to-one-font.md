@@ -24,7 +24,7 @@ sources:
   locus: Book II, ch. 3 - Petilian's own clause, that what we look to is the conscience of the giver, to
     cleanse that of the recipient; I.10.11, the plenary council's decree against Felicianus and Praetextatus
     (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15502-15512); III.39.45, the
-    condemned received back with no question about their baptism (lines 18842-18844)
+    condemned received back with no question about their baptism (lines 18842-18845)
   license: public-domain
 - source_id: don.source.petilian-of-constantina-letters
   locus: the letters, surviving only as quoted clause by clause inside the refutation
@@ -64,8 +64,8 @@ text: >-
 
 
   Who Christ was to a person, and not to the church, we have to be
-  straight about. None of us left a page of that. Not one ordinary
-  member of ours wrote down what he felt at the water, or what he prayed
+  straight about. We cannot show you a page of that. We cannot show you what any ordinary
+  member of ours felt at the water, or prayed
   at night. Much of what is told of our inner life comes from
   people who were arguing with us, and a man arguing with you does not
   trouble to record what moved you.
@@ -92,7 +92,7 @@ positions:
   is the one time we know of when the door was wider than the rule sounds
 tensions:
 - we cannot tell you what undergoing that washing was like, from anyone who underwent it
-- no ordinary member of ours left a word of personal devotion. Much of what is told of our inner life comes
+- we cannot show you a word of personal devotion from an ordinary member of ours. Much of what is told of our inner life comes
   from what opponents chose to argue against
 relations:
 - type: associated-with

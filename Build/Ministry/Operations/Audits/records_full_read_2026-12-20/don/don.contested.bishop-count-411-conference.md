@@ -38,3 +38,8 @@ Re-derived from Doc_02_Source_Ecology.md SS1's own 'Bishop-count correction at t
 - Finding 4 (Breviculus scope): no change; the reviewer (and part 9) judged the entry inside the source record's work line. Whether the Breviculus is licensed for claims is for the project lead.
 - Ruling 3: the claim's own "seated" is the position held against; it stands. Other records that still say "seated" are listed in the return message.
 - Matter 5: this record tells the 279 as names on the Donatist mandate and 286 as Catholics present (Petschenig lines 63415-63420, 63463-63465). Consistent. No edit made, body untouched.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "means: "Two counts give 279 Donatist and 286 Catholic bishops at the meeting of 411, but" NEW "means: "By one count, 279 Donatist and 286 Catholic bishops were at the meeting of 411, but"
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

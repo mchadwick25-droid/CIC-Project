@@ -59,7 +59,7 @@ description: >-
 
   Two works, On Baptism and Answer to the Letters of Petilian, deal largely with this practice. Rebaptism marks who truly belongs.
 
-  Much depended on it. A person's membership did. So did the canons on taking in our clergy. They were gathered in the African code of 419. So did the Maximianist precedent, when clergy were taken back without rebaptism. That precedent matters only because the rite was the normal rule it broke.
+  Much depended on it. A person's membership did. So did the canons on taking in our clergy. They were gathered in the African code of 419. So did the Maximianist precedent. Clergy were taken back, and those they had baptized were not baptized again.
 
   A person entered through this act of worship, so it formed people directly and strongly. It was a plainly enacted mark of belonging.
 

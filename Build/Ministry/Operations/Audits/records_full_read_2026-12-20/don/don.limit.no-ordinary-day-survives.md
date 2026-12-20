@@ -68,3 +68,8 @@ more specific, bounded exception named rather than implied.
 - Rulings: "Of our women you have one name, Lucilla" and "No child of ours speaks" FAIR as they stand, left; whether the Abitinians are "ours" is the project lead's. "we stood at the grave and heard the account of that death read out again" FAIR, left.
 - Left for the lead (review): the "twelfth of March" taken out of a Passio Donati locus by the pass (a locus, rests on the heading "4. Idus Martii", line 229, and Monceaux).
 - Not settled: `divergence_note` still says "What survives on women" and "The passage survives only in raw ... OCR"; not a spoken field and no new edits to divergence notes are allowed; left.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "No letter of ours describes a meal," NEW "We can show you no letter of ours that tells of a meal,"
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

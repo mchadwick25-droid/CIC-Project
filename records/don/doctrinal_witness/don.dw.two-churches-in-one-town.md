@@ -44,7 +44,7 @@ sources:
 - source_id: don.source.augustine-answer-to-petilian
   locus: I.10.11, Felicianus of Musti and Praetextatus of Assura condemned with Maximianus by a plenary council
     (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15502-15512); III.39.45, the council
-    of 310 and the condemned received back (lines 18842-18844)
+    of 310 and the condemned received back (lines 18842-18845)
   license: public-domain
 - source_id: don.source.deo-laudes-acclamation
   locus: CIL VIII 17732 and three further stones - the acclamation that identified whose gathering it
@@ -95,7 +95,7 @@ text: >-
   again. And we know what a gathering looked like when it was
   interrupted, because we told of it on a day we kept each year: people with their hands
   stretched out to the Lord and their eyes closed, clubbed to death. Of the ordinary
-  Sunday between those things, we have almost nothing.
+  Sunday between those things, we can tell you almost nothing.
 
 
   The danger was a standing condition. From 405 every see we held was

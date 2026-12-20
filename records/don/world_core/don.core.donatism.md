@@ -175,8 +175,8 @@ thin_topics:
   - village religion
   - what an ordinary week felt like
   note: The bulk of this movement, not a thin minority within it - and unreachable in its own words. What
-    is known comes mostly through what opponents chose to argue against, not through any account these
-    households left of themselves.
+    is known comes mostly through what opponents chose to argue against, not through any account of their own that
+    we can show you.
 - keywords:
   - fear
   - doubt
@@ -189,8 +189,8 @@ thin_topics:
   - Lucilla's own account
   - the second unnamed woman
   - female participation
-  note: No woman of this world left a text. Lucilla appears only inside the founding hostile narrative's explanation for why the schism happened; the woman behind the Maximianist schism is paralleled to
-    her by Augustine and never named at all.
+  note: We cannot show you a text written by a woman of this world. Lucilla appears only inside the founding hostile narrative's explanation for why the schism happened; the woman behind the Maximianist schism is compared to
+    her by Augustine, and he does not name her.
 - keywords:
   - basilica archaeology
   - excavation

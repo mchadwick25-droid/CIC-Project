@@ -34,3 +34,8 @@ None.
 
 - The part 12 review found no fault in this record's spoken fields and named no concrete fix. No change made; body left as it was.
 - Ruling on the round-0 unsettled item: the review shows Novapetra IS in the vendored Passio (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, line 990 "statim eum secum ad castellum", lines 1010-1011 "Novz-Petrz, quod ardui montis przecipitio ei nomine et vicinitate conjunctum est"); I printed these lines and confirm. So the round-0 note that Novapetra rests only on editors' notes is wrong. dates.display "killed at a cliff called Novapetra" (truer: "at the cliff beside the fort of Nova Petra") and "seized at Vegesela" (in no vendored text) are in the `dates` field: left for the project lead (also raised by the part 15 review).
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "It tells that he was shown a cup, a crown and a palm shortly before he was thrown from a cliff." NEW "He told the brothers of a vision of a cup, a crown and a palm. Soon after, he was thrown from a cliff."
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

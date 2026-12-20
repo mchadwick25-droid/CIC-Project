@@ -41,3 +41,13 @@ Built from Doc_06 SS1 entry 017 (Tier 3, 'No change'). Development is modest by 
 - N7 and the ruling on Cebarsussi and Bagai: left for the lead; names left as they stood.
 - Left for the lead: `confidence.divergence_note`.
 - Gates: records don PASS; regate don PASS; m1_world checks 0 findings. YAML parses.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "these councils deposed and restored clergy" NEW "these councils judged and condemned clergy"
+- OLD "was fought and closed." NEW "was fought."
+- OLD "Taught to you through the councils' own sentences, which Augustine quotes against us." NEW "Taught to you through our council's own sentence, which Augustine quotes against us."
+- OLD "where we condemned the Maximianists and then took some of them back." NEW "where we condemned the Maximianists. Later we took some of them back."
+- OLD "with power to judge and to restore." NEW "with power to judge."
+- OLD "lines 15504-15512" NEW "lines 15504-15513" Passage: npnf104 line 15513 holds the end of the quoted sentence ("they fail to find so much as burial").
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

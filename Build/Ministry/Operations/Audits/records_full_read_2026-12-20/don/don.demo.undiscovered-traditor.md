@@ -39,3 +39,9 @@ This exchange answers the scenario of communion from an undiscovered-traditor bi
 
 - Finding 10 ("years before" against Optatus I.15 "It was not long after this", line 187): marked for the project lead under the dates rule; not acted on.
 - Matters 7 and 14 read: "Optatus, who wrote against us, says" (not "only through Optatus"); Silvanus found a betrayer by the court (line 6228). No change in this round.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "No text of ours says what we did about the" NEW "We cannot show you what we did about the"
+- OLD "No text of ours says how we fitted those two things together." NEW "We cannot show you how we fitted those two things together."
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

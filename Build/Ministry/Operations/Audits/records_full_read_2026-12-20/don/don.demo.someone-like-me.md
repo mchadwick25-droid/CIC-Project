@@ -68,3 +68,9 @@ stopping - the craft record's `thin-domains` discipline.
 
 - Finding 4 (non-blocking), applied. `sources` locus of `don.source.augustine-answer-to-petilian`: OLD "Book I, chs. 1-2 - Petilian's letter" NEW "Book I, ch. 1 (section 2) - Petilian's letter". Passage: lines 15367-15368 stand in Chapter 1, section 2 ("2. The first point, then, that he lays down in his letter"; "What we look for is the conscience of the giver to cleanse that of the recipient") (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml). No spoken field changed in this round.
 - Matters several records tell: read against 8 (Maximianists: "Afterwards our party took two of those same condemned bishops back", reception after the condemnation, no reordaining) and 18; no further change. "Three hundred and ten" and "Bagai" stay where they stood (for the lead).
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "without baptizing or ordaining either one again. Whatever" NEW "without a new ordination, and the people they had baptized were not baptized again. Whatever"
+- OLD "the conscience of the giver (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15367-15368)" NEW "the conscience of the giver; ch. 11 (section 12) - those Felicianus and Praetextatus had baptized kept without being baptized again (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15367-15368, 15521)"
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

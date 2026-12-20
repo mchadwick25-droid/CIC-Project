@@ -61,3 +61,9 @@ Non-blocking 5, applied in other words. `text` para 3. OLD: "three hundred and t
 Matter 11, applied. `text` para 4. OLD: "because we read that aloud too: people with their hands stretched out ..." NEW: "because we told of it on a day we kept each year: people with their hands stretched out ...". Passage: Passio Donati IX, pl8 lines 541-546. The sentence before ("heard the account of the death read out again") rests on ch. I, lines 247-249 ("anniversaria solemnitate leguntur"), and stays.
 Part 18 reviewer listed this record's 411 locus under "seated or sat"; the locus says "answering by name", which matches the acts ("Praesto sum"). No change.
 `divergence_note` ("seated counts", "survives"): not edited by the pass; left for the lead.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "lines 18842-18844" NEW "lines 18842-18845" Passage: npnf104 line 18845 holds "were yet again received with all honor by you, together with those whom they had baptized ... without any question respecting their baptism".
+- OLD "we have almost nothing" NEW "we can tell you almost nothing"
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

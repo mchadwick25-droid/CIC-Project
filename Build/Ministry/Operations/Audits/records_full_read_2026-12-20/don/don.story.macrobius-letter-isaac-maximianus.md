@@ -47,3 +47,9 @@ Review: don_full_read_review_round1_part15_2026-12-20.md (also parts 1 and 12, s
 - Matter 3, same fault in another field: `modern_contrast` OLD "A modern reader may assume a bishop writing to comfort" NEW "A modern reader may assume a man writing to comfort". Same passage.
 - Left for the lead: `narrative_tier_justification` still says Macrobius "identifies his own office (bishop)"; draft duplicate status (OG-33).
 - Dates restored: none listed.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "(lines 1463-1467)" NEW "(lines 1463-1473)" Passage: pl8 lines 1468-1469 hold the crown ("ecce protinus se corona descendens intra calicis oras infudit").
+- OLD "Isaac''s own cry to the traditores is given as reported speech, not as his exact words." NEW "The letter gives Isaac''s cry to the traditores in his own words, but its copies differ, so we cannot be sure of the exact words."
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

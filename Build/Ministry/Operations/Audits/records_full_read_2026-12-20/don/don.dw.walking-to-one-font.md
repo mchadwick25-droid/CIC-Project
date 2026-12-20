@@ -57,3 +57,10 @@ B2 (blocking), applied as worded.
 - `positions[3]`. OLD: "our own council received clergy it had condemned without repeating either baptism or ordination." NEW: "we received clergy our own council had condemned, without repeating either baptism or ordination." The ordination part rests on On Baptism I.1 (reviewer's ruling, lines 10830-10838).
 - `sources` Petilian locus: "(line 18842)" corrected to "(lines 18842-18844)"; "received again ... without any question respecting their baptism" stands at line 18844.
 `confidence.divergence_note` ("no account survives"): not edited by the pass; left for the lead.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "lines 18842-18844" NEW "lines 18842-18845" Passage: npnf104 line 18845 holds "were yet again received with all honor by you, together with those whom they had baptized ... without any question respecting their baptism".
+- OLD "None of us left a page of that. Not one ordinary member of ours wrote down what he felt at the water, or what he prayed at night." NEW "We cannot show you a page of that. We cannot show you what any ordinary member of ours felt at the water, or prayed at night."
+- OLD "- no ordinary member of ours left a word of personal devotion." NEW "- we cannot show you a word of personal devotion from an ordinary member of ours."
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

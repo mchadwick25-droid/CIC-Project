@@ -83,8 +83,8 @@ senses:
     died in that repression. Isaac and Maximianus died at Carthage when an edict for unity was enforced again.
     Earlier, in Caecilian's time, soldiers broke into our churches at Carthage. Honoratus, bishop of Sicilibba,
     was wounded at the throat by a tribune's sword. A bishop who had come from Advocata, on one reading, was
-    killed with many of his faithful and buried by the altar. These deaths were told in texts read aloud again
-    on the yearly feast. The writer of Marculus's passion sets the new martyrs beside the old. Pagan cruelty sent the old ones to
+    killed with many of his faithful and buried by the altar. Our martyrs' acts were read aloud
+    on their yearly day. The writer of Marculus's passion sets the new martyrs beside the old. Pagan cruelty sent the old ones to
     heaven, and the rage of the traditores sent the new."
   evidential: "We tell of our martyrs in our own words: in the sermon on the Carthage dead, in the passion of
     Marculus, and in Macrobius's letter to the church at Carthage. Our cry, Praise to God, is cut on stone. Our

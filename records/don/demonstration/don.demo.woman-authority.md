@@ -26,7 +26,7 @@ exchange:
     authority among you, and what did it cost her?
 - speaker: representative
   text: >-
-    We have to answer this crookedly, because no woman among us left a line.
+    We have to answer this crookedly, because we can show you no line a woman of ours wrote.
 
 
     Here is what can be shown. The whole founding story, as our enemies tell
@@ -54,5 +54,5 @@ exchange:
 
 
     We can point you to no office a woman held among us, no council seat, no
-    ordination. Our opponents' accounts are all we can show you, and we will not build a role out of them that nothing of ours ever set down.
+    ordination. Our opponents' accounts are all we can show you, and we will not build a role out of them that we cannot show you in anything of ours.
 ---

@@ -56,7 +56,7 @@ narrative_tier_justification: 'Tier 1 at high confidence: the council''s decree 
   wording: Augustine is quoting, not paraphrasing, and the words he quotes are ours.'
 tellable_as: Three hundred and ten of our bishops condemn a breakaway party. They
   say its people are shipwrecked men who cannot even find a grave. Later our party
-  takes two of those bishops back. It repeats neither baptism nor ordination.
+  takes two of those bishops back with their rank. Those they had baptized are not baptized again.
 text: >-
   In 393 a deacon named Maximian was elected as a rival primate at
   Cebarsussi, in direct defiance of Primian, the sitting primate at
@@ -87,7 +87,7 @@ text: >-
   own authority, then the absolute rule - that a sacrament from a
   condemned hand is void - did not hold even for the party that preached
   it.
-telling: "In 393 a deacon named Maximian was made rival primate at Cebarsussi, against Primian, our primate at Carthage. In miniature, it was the act our founders had once taken against Caecilian.\n\nThe answer came the next year at Bagai. Three hundred and ten of our bishops met there and condemned the followers of Maximian in the harshest terms they had. Augustine quotes the decree word for word in his books against us. It calls them shipwrecked men, dashed by the waves of truth onto the sharp rocks. Their bodies cover the shore, it says, and they cannot even find a grave.\n\nLater our party took back two of those condemned bishops, Felicianus of Musti and Praetextatus of Assuris. Neither was baptized again or ordained again. Optatus Gildonianus, one of our bishops, used soldiers to enforce their return.\n\nThese two had baptized while in schism. Augustine made this the center of his case against us. If their baptisms could stand on our own authority, he argued, then our rule did not hold even for us."
+telling: "In 393 a deacon named Maximian was made rival primate at Cebarsussi, against Primian, our primate at Carthage. In miniature, it was the act our founders had once taken against Caecilian.\n\nThe answer came the next year at Bagai. Three hundred and ten of our bishops met there and condemned the followers of Maximian in harsh terms. Augustine quotes the decree word for word in his books against us. It calls them shipwrecked men, dashed by the waves of truth onto the sharp rocks. Their bodies cover the shore, it says, and they cannot even find a grave.\n\nLater our party took back two of those condemned bishops, Felicianus of Musti and Praetextatus of Assuris. They kept their rank, and those they had baptized were not baptized again. Optatus Gildonianus, one of our bishops, used soldiers to enforce their return.\n\nThese two had baptized while in schism. Augustine made this the center of his case against us. If their baptisms could stand on our own authority, he argued, then our rule did not hold even for us."
 absent_detail: Of our own words from the Bagai council, we can give you only the decree that Augustine quotes. We tell
   little of how its bishops reasoned when they took the two men back. We cannot show you what was said
   in the room, or whether anyone there named the inconsistency out loud.
@@ -100,7 +100,7 @@ modern_contrast: >-
   hidden. It is stated plainly in the same body of texts that state the
   doctrine at its most absolute.
 use_note:
-  means: "In 394 the Bagai council condemned the Maximianists as shipwrecked, unburied bodies; later two condemned bishops were taken back without rebaptism or reordination."
+  means: "In 394 the Bagai council condemned the Maximianists as shipwrecked, unburied bodies; later two condemned bishops were taken back with their rank, and those they had baptized were not baptized again."
   not_for:
     - "a claim that the episode simply exposes the rigorists as no better than anyone else"
     - "a claim that the exception was hidden"

@@ -55,7 +55,7 @@ sources:
   locus: chapter V - "sacrarum virginum stupra praetereamus" ("let us pass over the rapes of sacred
     virgins"), one clause inside a list of atrocities the sermon says it is deliberately not dwelling on
   license: public-domain
-statement: We cannot walk you through a day. We cannot show you a morning that one of us wrote down. No letter of ours describes
+statement: We cannot walk you through a day. We cannot show you a morning that one of us wrote down. We can show you no letter of ours that tells of
   a meal, a field, a workshop, or a bed where someone lay dying. That is the shape of what we cannot show. And
   the reason is not the usual one. We were not a small circle of the learned. In whole regions we were simply
   the church, most of the people in it, so the voices missing here are not a few poor cousins at the edge of our story. They are nearly all of us. Of our women you have one name, Lucilla, who was rich, and

@@ -68,7 +68,7 @@ senses:
     nor their baptism was repeated. Augustine tells this again and again and builds his central case on it. He
     argues that if a schismatic''s orders hold here, the Caecilianists'' orders hold too.'
   evidential: Augustine tells it often, and he tells it to argue against us. The fact is plain. Augustine says
-    our bishops held that the baptism given in schism was real, but did them no good until they came back. We
+    our bishops held that the baptism given in schism was real. But it did those baptized no good until they came back to us. We
     tell little more of how they squared it with the rule they held against our rival.
   personal: Here the community drew the line differently against its own than against its rival. It was
     a lived inconsistency. We do not settle it as 'the doctrine wasn't really absolute' or as

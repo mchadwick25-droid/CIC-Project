@@ -41,19 +41,19 @@ exchange:
     Now the emperor. We petitioned him ourselves, in the first year, through
     his own governor. He gave us a hearing at Rome and then a council at
     Arles, and both ruled against us, and we would not accept either. After
-    the ruling at Rome we appealed again, to the emperor himself. Our own
+    each ruling we appealed again, to the emperor himself. Our own
     bishop is remembered putting it to the men the emperor sent with alms,
     in one short question: What has the Emperor to do with the Church? You should know
-    that the only man who wrote that sentence down was one of our enemies,
+    that the one place we can show you that sentence is in the book of one of our enemies,
     and he set it in a paragraph about our bishop's pride and his fits of
     temper. We keep the sentence and drop the paragraph. He would say we are
     being selective. We would say he was there to make us look mad.
 
 
     And we will not pretend we were clean about this. More than once we used
-    the same machinery we denied had standing: when we asked for judges at
-    the start and appealed again after the ruling, when we asked a later
-    emperor for our confiscated basilicas back, and when we turned the law
+    the same machinery we denied had standing. Among those times, we asked for judges at
+    the start and appealed again after the ruling, we asked a later
+    emperor for our confiscated basilicas back, and we turned the law
     against heretics onto our own breakaway party. Our opponents set these
     down beside our hardest words against kings.
 ---

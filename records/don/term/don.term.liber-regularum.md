@@ -57,13 +57,11 @@ false_friend:
 senses:
   informational: A substantially complete hermeneutical treatise by a Donatist whom Monceaux calls a layman, setting out seven rules
     for reading scripture, later influential on Augustine's own De doctrina christiana III. Monceaux characterizes
-    Tyconius as a layman writing theology where only the primate normally spoke in the party's name, a polemicist
-    who pursued an argument even against his own side's interest, and the author of a system original enough to
-    impose itself on both rival churches.
+    Tyconius as a layman writing theology where only the primate normally spoke in the party's name.
   evidential: "We can show Tyconius's own book of seven rules, in his own words. Augustine, our rival's bishop,
     sets out the seven rules and commends them as keys to the secrets of scripture. We cannot show that others
     among us read by his rules."
-  personal: "A people shows what it is by how it treats a thinker it produced and did not accept. Here the
+  personal: "A people shows what it is by how it treats a thinker of its own. Here the
     answer was a reported condemnation. Yet Augustine, our rival's bishop, took up his book."
   translational: '''So there was a Donatist theology of interpretation?'' There is one book of interpretation
     that we can show, by one man. His own side is reported to have condemned him. To present it as the movement''s

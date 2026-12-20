@@ -58,7 +58,7 @@ exchange:
 - speaker: participant
   text: Give me the specific case. What actually happened?
 - speaker: representative
-  'text': 'In 393 a man named Maximian was made a rival primate, the same act
+  'text': 'In 393 a deacon named Maximian was made a rival primate, the same act
     our own founders once took against Caecilian. Our council met the next year
     at Bagai, three hundred and ten bishops strong, and it did not speak gently.
     The decree calls the men who followed him shipwrecked, dashed by the waves of

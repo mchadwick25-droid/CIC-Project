@@ -61,3 +61,9 @@ teaching about suffering, which is exactly what this world never produced.
 - Finding 5 (non-blocking), applied. `sources` locus of `don.source.passio-marculi`: OLD "lines 895-904, 1010-1015," NEW "lines 895-904, 990, 1010-1015,". Passage: line 990, "statim eum secum ad castellum"; lines 1010-1011, "Novae-Petrae, quod ardui montis praecipitio" (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt).
 - Finding 6 (non-blocking), applied as worded. `exchange[1].text`. OLD: "His last four days he was held at a fort beside the cliff." NEW: "His last four days he was held at a fort beside a cliff." Passage: lines 1010-1011, "ardui montis praecipitio". No verdict, comfort or framing added (suicide-question record; correction against the passage only).
 - Ruling on "our bishop" for Macrobius in `don.story.macrobius-letter`: outside my set; this record says "one of ours", which matter 3 requires. No change here.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "with a fast, and that night he was shown a cup, a crown and a palm." NEW "with a fast. That night, he told the brothers, he was shown a cup, a crown and a palm."
+- OLD "1074-1086, 1108-1123" NEW "1074-1086, 1105, 1108-1123"
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

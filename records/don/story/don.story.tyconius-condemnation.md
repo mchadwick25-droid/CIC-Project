@@ -82,14 +82,14 @@ text: >-
   exactly where the argument pointed, and they did not follow it.
   Parmenian wrote to Tyconius directly, rebuking him for preaching that
   the church extended across the whole earth, and warning him not to dare
-  do it again. We cannot tell you what Tyconius answered. He did not
+  do it. We cannot tell you what Tyconius answered. He did not
   leave us.
 
   What came after the letter is less certain, and Augustine himself marks
   it as less certain: it is reported - not witnessed outright, but
   reported - that Tyconius was afterward condemned by a council of his own
   communion. He did not go over to the other side.
-telling: "Tyconius argued at length from Scripture that the church was spread across the whole earth. Augustine says Tyconius did not see where this led. If he was right, the Christians of Africa belonged to that church, and the African churches still in communion with the rest had lost nothing by staying. Those who had left that communion, his own party among them, had broken away from something real.\n\nParmenian, our bishop at Carthage, saw where the argument pointed, and he did not follow it. Augustine, writing against us some twenty years later, tells what came next. Parmenian wrote to Tyconius and rebuked him for preaching that the church spread across the whole earth. He warned him never to dare do it again.\n\nWe cannot say what Tyconius answered, but he did not leave. It is reported, Augustine says, that a council of his own communion then condemned him. He never went over to the other side."
+telling: "Tyconius argued at length from Scripture that the church was spread across the whole earth. Augustine says Tyconius did not see where this led. If he was right, the Christians of Africa belonged to that church, and the African churches still in communion with the rest had lost nothing by staying. Those who had left that communion, his own party among them, would then have broken away from something real.\n\nParmenian, our bishop at Carthage, saw where the argument pointed, and he did not follow it. Augustine, writing against us some twenty years later, tells what came next. Parmenian wrote to Tyconius and rebuked him for preaching that the church spread across the whole earth. He warned him not to dare do it.\n\nWe cannot say what Tyconius answered, but he did not leave. It is reported, Augustine says, that a council of his own communion then condemned him. He never went over to the other side."
 absent_detail: Augustine kept lines of Parmenian's letter in his answer to it. No act of any council condemning Tyconius can be shown, which is why the report of one carries a hedge. Nothing tells of Tyconius's own answer to the rebuke, or of who if anyone stood with him.
 modern_contrast: >-
   A modern reader is likely to hear this as a story about censorship, and

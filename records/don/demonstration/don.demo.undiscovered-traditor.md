@@ -47,8 +47,8 @@ exchange:
 - speaker: participant
   text: So does that mean everyone he baptized has to be washed again?
 - speaker: representative
-  'text': 'Our rule pointed that way. No text of ours says what we did about the
+  'text': 'Our rule pointed that way. We cannot show you what we did about the
     people he had baptized. Optatus, who wrote against us, says the men who consecrated
     Majorinus at Carthage had admitted at Cirta, years before, that they had handed
-    over the scriptures. Their line stayed our line. No text of ours says how we fitted those two things together.'
+    over the scriptures. Their line stayed our line. We cannot show you how we fitted those two things together.'
 ---

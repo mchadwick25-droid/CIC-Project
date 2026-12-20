@@ -69,3 +69,9 @@ Matter 11, applied in my own words. `text` para 2. OLD: "We read the account of 
 Matter 13 (part 11 reviewer), applied. `text` para 4. OLD: "We asked a later emperor for our confiscated basilicas back." NEW: "We asked a later emperor to let us return and to give back our churches." `positions[3]`. OLD: "We did so again for our confiscated basilicas." NEW: "We did so again when we asked to return and to have our churches given back." Passages: Optatus II.16, cic/texts/optatus_against-the-donatists.txt line 1065 ("this was the man whom you entreated to be allowed to return"); Answer to Petilian II.98, npnf104 line 17873 ("you sought from the emperor that the basilicas should be restored to you"). Loci added to the existing Optatus and Petilian entries (no new entry).
 Matter 1: the record already says "more than once"; the three listed acts follow "more than once" as instances, not a count. `divergence_note` "three exceptions": left for the lead (not edited by the pass).
 Part 16 and part 4 reviewers cite this record as already telling appeals "more than once"; nothing to change.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "more than once ourselves. We did so in 313." NEW "more than once ourselves. Here are three of those times. We did so in 313."
+- OLD "The only man who wrote that sentence down was one of our enemies, and he set it" NEW "The one place we can show you that sentence is in the book of one of our enemies, and he set it"
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

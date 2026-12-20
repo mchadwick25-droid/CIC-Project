@@ -33,3 +33,8 @@ Celled to F6-P ('You've told me what women's days were like -- but could a woman
 ## Round 1 review fixes
 
 - Rulings 1 and 2 (Doc_02 quotation against Victoria in the Acta Saturnini; the waived unvendored citation): policy, left for the project lead. The spoken statement was found true. No change; the waived citation stays (waiver count unchanged).
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "We have neither woman''s own words." NEW "We cannot show you either woman''s own words."
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

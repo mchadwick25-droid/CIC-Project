@@ -38,7 +38,7 @@ dates:
     the 347-348 dating comes from the standard field literature
 narratable: true
 bridge_line: A man who, the Passio says, had given up worldly advancement before the persecution
-  found him. It tells that he was shown a cup, a crown and a palm shortly before he was thrown from a
+  found him. He told the brothers of a vision of a cup, a crown and a palm. Soon after, he was thrown from a
   cliff.
 relations:
 - type: associated-with

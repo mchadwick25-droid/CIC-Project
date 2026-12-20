@@ -28,7 +28,7 @@ sources:
     brothers and his being handed over to be flogged in turn (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt,
     lines 1547-1548, 1586-1588, 1636-1649); his death in prison and his dream of the emperor and the crown,
     seen alone by night (lines 1624-1630, 1654-1692, 1752-1765); the cup and the crown the day before
-    (lines 1463-1467); the bodies given back to the brothers (lines 1858-1864); the letter's close naming
+    (lines 1463-1473); the bodies given back to the brothers (lines 1858-1864); the letter's close naming
     Macrobius (lines 1930-1931)
   license: public-domain
 retrieval:

@@ -36,3 +36,9 @@ Built from Doc_06 SS1 entry 021 (Tier 2; Tyconius's hermeneutics tested at Doc_0
 - Finding 4 (non-blocking), applied as worded. `senses.personal`. OLD: "Yet his book was taken up by the very church we stood against." NEW: "Yet Augustine, our rival's bishop, took up his book." Passage: cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, De Doctrina III ch. 30 (42), lines 53014-53045: "wrote a book which he called the Book of Rules ... these rules ... afford considerable assistance in penetrating the secrets of the sacred writings". Within the De Doctrina source record's scope (Tyconius's influence on Augustine).
 - Finding 5 (non-blocking, `senses.informational`, Monceaux named in an emic field): declined here and left for the project lead. The reviewer lists it under "For the project lead", and the world's OG-31 decision lets "layman" stand only as Monceaux's; the suggested rewording would reverse that decision.
 - Rulings (false_friend "attested"; divergence_note "condemned him c. 380"; Contra ep. Parm. I.1 widening): left for the project lead.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "in the party's name, a polemicist who pursued an argument even against his own side's interest, and the author of a system original enough to impose itself on both rival churches." NEW "in the party's name."
+- OLD "a thinker it produced and did not accept." NEW "a thinker of its own."
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

@@ -45,3 +45,8 @@ Review: don_full_read_review_round1_part14_2026-12-20.md.
 - Finding 10 (non-blocking): the `telling` still states the kissing of the bone as fact where Optatus says "It was said" (line 199). Under the telling rule and the review's own ruling it is the project lead's; not changed.
 - Finding 3 consistency: don.story.gesta-apud-zenophilum now agrees with this record that Nundinarius's charge is an account from our own side.
 - Not acted on: `divergence_note` "No account ... survives"; dates. For the project lead.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "Lucilla left no text and no one asked her what she thought she was doing. What we can tell of her comes from those who blamed her for the schism; her own account of the rebuke, of the money, and of Majorinus does not exist." NEW "We cannot give you Lucilla's own words. What we can tell of her comes from those who blamed her for the schism. We cannot show you her own account of the rebuke, of the money, or of Majorinus."
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

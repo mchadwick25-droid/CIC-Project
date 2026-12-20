@@ -47,3 +47,8 @@ Review: don_full_read_review_round1_part15_2026-12-20.md (also parts 1, 11, 12, 
 
 - Left for the lead: `narrative_tier_justification` ("he identifies himself as bishop") and `divergence_note` ("Macrobius names himself"; only the letter's closing line names him, line 1930). Not edited.
 - Dates restored: none listed.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "(lines 1463-1467)" NEW "(lines 1463-1473)" Passage: pl8 lines 1468-1469 hold the crown ("ecce protinus se corona descendens intra calicis oras infudit").
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

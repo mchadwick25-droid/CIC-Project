@@ -75,9 +75,9 @@ text: >-
   one person's end, and it would be dishonest to make him do so.
 
 
-  Divorce and remarriage we cannot speak to at all. There is nothing.
+  Divorce and remarriage we cannot speak to at all.
   Whether someone divorced could belong among us, or marry again, and on
-  what terms - we have not a line, and we would rather leave the space
+  what terms - we cannot show you a line, and we would rather leave the space
   empty than fill it with a plausible answer.
 positions:
 - our exclusivity was directed at a rival Christian communion holding the same creed, not at people outside

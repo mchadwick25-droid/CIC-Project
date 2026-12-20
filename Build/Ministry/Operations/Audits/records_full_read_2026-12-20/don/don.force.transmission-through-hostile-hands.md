@@ -65,3 +65,8 @@ force records generally.
 - manifestations (same item). OLD: "Petilian visible only to the extent his opponent chose to quote him - preservation selecting for refutability, not fairness". NEW: "Petilian's letter to his clergy, answered by Augustine clause by clause inside its own refutation".
 - sources, entry don.source.augustine-answer-to-petilian: locus gained "Book II ch. 1 (Petilian's letter to his fellow priests and deacons, set down under his name and answered point by point)". No entry added or removed.
 - Left for the project lead (ruling 3): this emic record still speaks from outside in sentences the pass did not change ("this world", "survives", "reached us", "reaches us", "transmission"); divergence_note at odds with corrected fields ("does not show its own actors reflecting on this condition at all", against Answer to Petilian III ch. 40).
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "What survives is only the martyr cult's" NEW "What survives is mostly the martyr cult's"
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

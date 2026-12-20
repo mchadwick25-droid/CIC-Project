@@ -80,8 +80,8 @@ text: >-
   bishop, and out of which the schism came. Victor the fuller, it added,
   had paid twenty pieces to be made a priest.
 
-  Letters were read into the record, and the letters are what a modern
-  reader will find hardest. Purpurius, a bishop, had written to Silvanus
+  Letters were read into the record, and the letters are the hardest
+  part to hear. Purpurius, a bishop, had written to Silvanus
   urging him to settle with the deacon quietly, before the flame burst out
   that could not afterward be put out without spiritual bloodshed - and
   adding, in the same letter, that he knew the things written in the bill

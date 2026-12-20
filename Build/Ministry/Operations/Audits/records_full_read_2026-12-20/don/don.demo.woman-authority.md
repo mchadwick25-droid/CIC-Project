@@ -66,3 +66,9 @@ the record is silent as a subject in itself, and does not apologize.
 - Ruling on held "Cebarsussi": removal warranted; left out.
 - Matter 20 (limits as what we can show), representative turn, last paragraph: not named by the review. OLD: "Our opponents' accounts are the whole of what we have, and we will not build a role out of them that nothing of ours ever set down." NEW: "Our opponents' accounts are all we can show you, and we will not build a role out of them that nothing of ours ever set down." Same claim (Optatus I.16 and Letter 43 sec. 26 are opponents' texts), said as what we can show.
 - Matter 4: "four hundred pieces" (spoken) and "four hundred pieces of money" (locus) checked against cic/texts/optatus_against-the-donatists.txt line 6198; consistent.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "because no woman among us left a line." NEW "because we can show you no line a woman of ours wrote."
+- OLD "that nothing of ours ever set down." NEW "that we cannot show you in anything of ours."
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

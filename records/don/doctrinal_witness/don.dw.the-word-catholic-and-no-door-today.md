@@ -36,7 +36,7 @@ sources:
 - source_id: don.source.augustine-answer-to-petilian
   locus: III.39.45, the followers of Maximianus condemned by a council of 310 bishops, driven from the basilicas,
     and later received back with those they had baptized (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
-    lines 18842-18844)
+    lines 18842-18845)
   license: public-domain
 - source_id: don.source.gregory-the-great-register-of-letters
   locus: four letters of the 590s still urging suppression, a council, and an inquiry into rebaptism in

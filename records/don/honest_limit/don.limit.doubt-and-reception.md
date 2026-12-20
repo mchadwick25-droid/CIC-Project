@@ -26,9 +26,9 @@ sources:
 relations: []
 statement: Was there room among us for doubt? I will not pretend anything of ours can answer that from the inside. What we can show you is the voice of those who held firm -- the martyrs, the councils, the bishops who argued
   the case. What a believer felt who wavered, who feared, or who quietly drifted back to the rival church
-  -- none of that is in our own words anywhere. Nor can I tell you in our own words how our own people
+  -- none of that can I show you in our own words. Nor can I tell you in our own words how our own people
   received the ruling against us at Carthage in 411, or the day the Vandals took Carthage from the empire that had so long
-  ruled against us. Those days happened. What they felt like from inside, no word of ours says.
+  ruled against us. Those days happened. What they felt like from inside, I cannot show you in any word of ours.
 why_sources_cannot_answer: 'Doc_08_Forces_Document.md''s own governing-principles synthesis (SS8) states
   the community''s reception of the 411 verdict, the Vandal conquest, and this world''s own later institutional
   attrition ''is not recoverable from surviving sources'' at Forces 3A-1, 3A-2, 3B-1, and 3B-2 -- each

@@ -122,3 +122,10 @@ To be formed here was to hold an absolute conviction and a named, undenied excep
 - Readability (whole fields): formation_logic FK 7.0 / FRE 70.8; cautions FK 7.0 / FRE 61.6; thin_topics Circumcellion note FRE 47.5 (was 47.2 at the pass; already below 60 at base, not a regression).
 - Left for the lead (as the review rules): dates (c. 311/312, 313, 347-348, 361, the 390s, 393, 439); caution 7 "The deposed deacon (393)" (Contra Cresconium IV presence-only); caution 9 "one movement, not several" (Letter 87 sect. 10 outside scope); Byzacena; widening Contra epistulam Parmeniani for the Tyconius council report.
 - No `sources` entry added or removed; no license line touched.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "note: No woman of this world left a text." NEW "note: We cannot show you a text written by a woman of this world."
+- OLD "is paralleled to her by Augustine and never named at all." NEW "is compared to her by Augustine, and he does not name her."
+- OLD "not through any account these households left of themselves." NEW "not through any account of their own that we can show you."
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

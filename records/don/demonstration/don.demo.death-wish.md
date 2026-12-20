@@ -15,7 +15,7 @@ confidence:
 sources:
   - {source_id: don.dw.not-a-death-wish, locus: "the whole witness - readiness not appetite, and the refusal to win the argument about our own country members", license: public-domain}
   - {source_id: don.story.passio-marculi, locus: "worldly learning and the courts spurned at the start of his faith, the four days at the fort beside the cliff, the fast that ended them, the cup, crown and palm", license: public-domain}
-  - {source_id: don.source.passio-marculi, locus: "the opening praise; worldly letters and the courts spurned; the four days at the fort of Nova Petra beside the cliff; the last day ended with a fast; the night vision of a silver cup, a gold crown and a palm, read as confidence of coming glory (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 895-904, 990, 1010-1015, 1048-1050, 1074-1086, 1108-1123)", license: public-domain}
+  - {source_id: don.source.passio-marculi, locus: "the opening praise; worldly letters and the courts spurned; the four days at the fort of Nova Petra beside the cliff; the last day ended with a fast; the night vision of a silver cup, a gold crown and a palm, read as confidence of coming glory (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 895-904, 990, 1010-1015, 1048-1050, 1074-1086, 1105, 1108-1123)", license: public-domain}
   - {source_id: don.source.passio-isaac-et-maximiani, locus: "Macrobius to the people of Carthage, the two martyrs of the church at Carthage; the close, arms stretched out from heaven and the call to hurry (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 1420-1421, 1916-1931)", license: public-domain}
   - {source_id: don.story.macrobius-letter, locus: "Macrobius's closing, where the two wait with arms stretched out from heaven and the readers are urged to hurry after them", license: public-domain}
   - {source_id: don.term.martyr-martyrdom, locus: "the martyr proved true by what was suffered", license: public-domain}
@@ -33,7 +33,7 @@ exchange:
 
 
     One of ours had turned his back on worldly learning and the law courts long before persecution came near him. The account says his virtues are too many
-    to tell, but a few must be told. His last four days he was held at a fort beside a cliff. He ended the last of those days with a fast, and that night he was shown a cup, a crown and a palm. The
+    to tell, but a few must be told. His last four days he was held at a fort beside a cliff. He ended the last of those days with a fast. That night, he told the brothers, he was shown a cup, a crown and a palm. The
     account calls them gifts that gave him confidence of coming glory: the
     cup he would drink in his passion, the crown owed him when the
     martyrdom was done, and the palm of victory. We read in them what

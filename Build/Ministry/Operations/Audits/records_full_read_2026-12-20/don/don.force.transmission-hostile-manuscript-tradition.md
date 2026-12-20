@@ -39,3 +39,8 @@ Re-derived from the approved Doc_08 Force 2B-2 (Cell 2B, Ongoing/Internal; Trans
 - manifestations (same item). OLD: "Petilian's own words, surviving only because Augustine needed them in front of a reader in order to refute them, clause by clause". NEW: "Petilian's letter to his clergy, answered by Augustine clause by clause".
 - sources, entry don.source.augustine-answer-to-letters-of-petilian: locus gained "Book II ch. 1 (Petilian's letter to his fellow priests and deacons, set down under his name and answered point by point)" before the existing Book III ch. 40 clause. No entry added or removed.
 - Left for the project lead: divergence_note "central evidentiary problem" (not edited by the pass).
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "What survives is only the martyr cult's" NEW "What survives is mostly the martyr cult's"
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

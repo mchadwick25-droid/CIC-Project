@@ -63,3 +63,10 @@ opponent who recorded the retort.
 - Matter 1, loci (not spoken): `don.dw.the-emperor-and-the-church` locus "the three exceptions named" became "the turns to the emperor named"; `don.term.refusal-of-imperial-legitimacy` locus "the refusal and its three named exceptions" became "the refusal and its named exceptions". Both cited records now say "more than once".
 - Grade of the whole turn after the change: FK 7.0, FRE 73.2.
 - Dates: "in the first year" stays (dates rule). No sources entry added or removed.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "After the ruling at Rome we appealed again" NEW "After each ruling we appealed again"
+- OLD "that the only man who wrote that sentence down was one of our enemies," NEW "that the one place we can show you that sentence is in the book of one of our enemies,"
+- OLD "we denied had standing: when we asked for judges at the start and appealed again after the ruling, when we asked a later emperor for our confiscated basilicas back, and when we turned the law" NEW "we denied had standing. Among those times, we asked for judges at the start and appealed again after the ruling, we asked a later emperor for our confiscated basilicas back, and we turned the law"
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

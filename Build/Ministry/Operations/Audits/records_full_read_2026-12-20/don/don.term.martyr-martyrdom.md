@@ -45,3 +45,8 @@ Built from Doc_06 SS1 entry 010 (Tier 1, confirmed at Doc_04 SS7) and `Lexicon-C
 - Finding 6 (non-blocking), applied as worded. `senses.informational`. OLD: "Our writers set the new martyrs beside the old." NEW: "The writer of Marculus's passion sets the new martyrs beside the old." Passage: cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, Passio Marculi, lines 886-893: "ut antiquorum testium laudibus recentium ... quoque martyrum virtus adjuncta glutinetur. Sicut enim illos gentilis saevitia ... destinavit ad regnum; sic et hos traditorum rabies ... misit ad caelum". One writer, so the plural came out.
 - Part 4 review ("Same fault elsewhere", Advocata unhedged), applied. `sources`, monceaux tome 5 locus (unvoiced). OLD: "the bishop of Advocata killed with many faithful". NEW: "the bishop of Advocata (on one reading) killed with many faithful". Matches senses.informational ("on one reading") and OG-35. Monceaux himself names the see "Avioccala" (monceaux tome 5, lines 3314-3315, "l'evêque d'Avioccala a été tué devant l'autel").
 - Rulings ("347-348" kept; personal self-name OG-63): no change; self-name left for the project lead.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "These deaths were told in texts read aloud again on the yearly feast." NEW "Our martyrs' acts were read aloud on their yearly day."
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

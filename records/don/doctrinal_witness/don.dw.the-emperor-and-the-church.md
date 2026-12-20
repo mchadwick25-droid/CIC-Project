@@ -75,8 +75,8 @@ text: >-
   us, and we refused both. After each ruling we appealed again, to the
   emperor himself. Our own bishop is remembered putting it to the men
   the emperor sent with alms, in one line: what
-  has the Emperor to do with the Church? The only man who wrote that
-  sentence down was one of our enemies, and he set it in a paragraph
+  has the Emperor to do with the Church? The one place we can show you that
+  sentence is in the book of one of our enemies, and he set it in a paragraph
   about our bishop's pride and his fits of temper. We would keep the
   sentence and drop the paragraph. He would say we are being selective.
   We would say he was there to make us look mad.
@@ -102,7 +102,7 @@ positions:
 - the persecution we tell of meant troops entering our buildings under orders to enforce unity. It did not
   send us into hiding in tunnels
 - we rejected the Rome and Arles rulings. After each one we went back to the emperor himself
-- "we used the emperor's machinery more than once ourselves. We did so in 313. We did so again when we asked to return and to have our churches given back. We did so against our own breakaway party. Our opponents set these beside our hardest words against kings."
+- "we used the emperor's machinery more than once ourselves. Here are three of those times. We did so in 313. We did so again when we asked to return and to have our churches given back. We did so against our own breakaway party. Our opponents set these beside our hardest words against kings."
 - what outsiders saw was two bishops and two altars in many towns. There was no difference of creed between
   them
 tensions:

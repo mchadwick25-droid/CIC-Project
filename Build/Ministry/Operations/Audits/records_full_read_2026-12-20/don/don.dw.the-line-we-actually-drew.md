@@ -60,3 +60,9 @@ B1 (blocking), applied in other words close to the reviewer's.
 
 Left as it is: `not_for[0]` ("a claim that the Donatists said where each person baptized by the other party would end") stays true. `confidence.divergence_note` still says "no text of ours says what became of a person baptized by the other party" and "On divorce and remarriage nothing survives at all": the pass did not edit it; left for the lead.
 Readability: all changed spoken fields pass (gates run).
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "cannot speak to at all. There is nothing." NEW "cannot speak to at all."
+- OLD "we have not a line" NEW "we cannot show you a line"
+- Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.

@@ -52,7 +52,7 @@ held_against:
   the decree's own wording, which he is quoting, but does mean the affair arrives already inside an argument
   against it
 - Little is told of the reasoning by which the communion whose council wrote those words received the
-  two bishops back unrepeated. Augustine reports only what they held of those Felicianus had baptized in
+  two bishops back unrepeated. Augustine reports what they held of those Felicianus had baptized in
   schism - that the baptism was real but did them no good until they were received back. It is not known what was said in the room, or whether anyone present named the
   inconsistency out loud (don.story.bagai-reconciliation, absent_detail)
 concedes: >-
