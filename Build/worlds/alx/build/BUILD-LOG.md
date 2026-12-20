@@ -266,3 +266,22 @@ full account and what stays open.
   `m9:voicing-pair/alx` matched to the run (41 to 46).
 
 Disposition: Cleared review. The draft PR waits on Mark.
+
+---
+
+## Stretch fix pass — 2026-12-20
+
+19 records were changed in the fix pass that followed Mark's "Fix" of
+2026-12-20. `Open_Gaps_Tracking.md` OG-62 carries the account and what
+stays open.
+
+- Notes per record (old words, new words, passage):
+  `Build/Ministry/Operations/Audits/records_stretch_fix_2026-12-20/`.
+- Bodies of the changed records: emptied, and kept word for word in
+  `Build/Ministry/Operations/Audits/Live_Commentary_Relocated_Notes_2026-12-20.md`.
+- Reviews: Opus, three rounds (the cap); files in
+  `Build/Ministry/Operations/Audits/alx_stretch_fix_*_2026-12-20.md`.
+- Package rebuilt and repinned; site page data recompiled; the Library
+  index regenerated.
+
+Disposition: Cleared review. The draft PR waits on Mark.

@@ -1100,3 +1100,23 @@ Still open:
 - Whether any of the six should now read Documented.
 
 Status: OPEN. Owner: this world's build thread; the first, second and last items wait on Mark.
+
+### OG-62. The sibling records brought into line with the six revised records, 2026-12-20.
+
+OG-61 left open that sibling records still carried claims the six revised records no longer make. Mark's word on the report of that work, on 2026-12-20, was "Fix". This pass fixed the alx siblings: 17 records changed. It was a targeted pass: each sentence that repeated a removed, corrected or held claim was rewritten to the passage the revised record cites, or taken out, and the reviewer then ruled on further sentences the fixers had left unsettled.
+
+The main corrections. "Exiled five times" is now "five times sent away or made to flee". Exile is no longer an instrument of the bishop's authority. The Festal Letter no longer "went out every year"; the Index says no letter went out in years VIII-IX and XXX-XXXIII. The whole-community channel no longer "reached the non-literate majority" in the core record or the festal-letters source record. The soul as "the whole person", the wound-over-debt ranking in `alx.term.hamartia`, the five-step scheme of the soul's transformation, and "the soul reunited with God" in `alx.term.anastasis` are gone or reworded to the passages. `alx.term.eikon` lost a false limit (the image "never erased"; Athanasius says the man made in God's image was disappearing) and now quotes Athanasius, not the editor's summary. `alx.dw.doubt` lost a false limit (no language for a private crisis of faith; Clement quotes the words on those who doubt in their hearts).
+
+One correction reaches back into OG-61: the revised `alx.force.post-nicene-authority-shift` cited Festal Index years for which the edition holds a letter (XII-XIV, XXIX). Its loci now cite only VIII-IX and XXX-XXXIII. `alx.dw.god` now says "the how and the where from" for Origen's "manner or origin".
+
+Each changed record's body is empty; the old bodies are kept word for word in `Build/Ministry/Operations/Audits/Live_Commentary_Relocated_Notes_2026-12-20.md`. No confidence mark was raised. One notes file per record is in `Build/Ministry/Operations/Audits/records_stretch_fix_2026-12-20/`.
+
+Reviews. Opus, three rounds, the cap. Round 1: revise, 5 blocking, with rulings on the unsettled items; all applied. Round 2: 1 blocking (the editor's summary quoted as Athanasius in `alx.term.eikon`), fixed. Round 3: no blocking. The files are `Build/Ministry/Operations/Audits/alx_stretch_fix_review_round1_2026-12-20.md`, `alx_stretch_fix_recheck_round2_2026-12-20.md` and `alx_stretch_fix_recheck_round3_2026-12-20.md`, each with its disposition. The changed records stand at Cleared review.
+
+Still open:
+
+- Two faults the reviewers saw outside this pass: `alx.term.homoiosis` quotes the editor's summaries of De Incarnatione 3, 6 and 7 as Athanasius's words, and `alx.force.apostolic-tradition` still says the whole-community channel "reaches the non-literate majority".
+- For Mark (listed in the round 1 file under "For the project lead"): whether the Festal Index gets its own source record; where the cut build facts of the festal-letters source record should live, the Syriac-mediation note above all; the F1-P tag; where a force record's analytic frame lives.
+- The rest of this world's records have had no sentence-by-sentence read.
+
+Status: OPEN. Owner: this world's build thread; the Mark items wait on him.

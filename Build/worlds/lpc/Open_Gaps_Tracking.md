@@ -2925,3 +2925,23 @@ After the Ergo trial traced most Stretch-graded sentences to the built records, 
 What it found. About nine sentences in ten are supported or fair synthesis; the quotations are word-exact and the witness loci resolve. In the witness records: 35 stretches, 5 unsupported specifics, 8 false limits or contradicted sentences, 3 that could not be checked. The faults are concentrated: `lpc.witness.confessor-claim-vs-regulated-peace` (3 false limits against De Lapsis 18), `answerability-as-ground` (13 stretches), `baptism-as-new-birth` (a false limit that one of its own claim guards forces), `tradition-tested-by-apostolic-warrant` and `scripture-above-councils` (both say Cyprian and Augustine wrote on different disputes; it is the same baptism dispute), and `the-pattern-we-are-modelled-on` (a false limit). The 8 gravity and term records carry 24 stretches, and their loci are vague under A and verified marks.
 
 Status: OPEN. The findings are reported, not fixed; the approved rewrite covered fifteen syr and alx records. Owner: this world's build thread, on Mark's word.
+
+## OG-180. The faulty sentences found by the read of 2026-12-19, fixed, 2026-12-20.
+
+OG-179 reported the read and left its findings unfixed. Mark's word on that report, on 2026-12-20, was "Fix". This pass fixed the 25 records the read found faulty: 17 witness records, the 4 gravity records and the 4 term records. Every sentence the read graded as stretch, unsupported, contradicted or false limit was checked again against its passage and rewritten, in every field where it stood; sentences the read found sound were left alone.
+
+The main corrections. All the false limits are gone: `confessor-claim-vs-regulated-peace` now gives De Lapsis 18; `baptism-as-new-birth` no longer denies the laying on of hands that Epistle LXXI joins to baptism, and the claim guard that forced the denial is fixed; `the-pattern-we-are-modelled-on` states what Augustine does say; `blamed-for-the-worlds-troubles` is narrowed to what Cyprian says. `scripture-above-councils` and `tradition-tested-by-apostolic-warrant` now both say Cyprian and Augustine stand on opposite sides of one baptism dispute. `answerability-as-ground` keeps only the two links Cyprian himself states and limits the 256 ruling to the baptism question. Rankings and causal links came out of the gravity records, and their loci and the term records' loci now give exact lines.
+
+Each changed record's body is empty; the old bodies are kept word for word in `Build/Ministry/Operations/Audits/Live_Commentary_Relocated_Notes_2026-12-20.md`. No confidence mark was raised. Each changed record's `use_note.status` is provisional. One notes file per record is in `Build/Ministry/Operations/Audits/records_stretch_fix_2026-12-20/`.
+
+Reviews. Opus, two rounds. Round 1: revise, 7 blocking across the two files; all applied. Round 2: no blocking. The files are `Build/Ministry/Operations/Audits/lpc_stretch_fix_review_round1_part1_2026-12-20.md`, `..._part2_...`, and `lpc_stretch_fix_recheck_round2_part1_2026-12-20.md`, `..._part2_...`, each with its disposition. The 25 records stand at Cleared review.
+
+Still open, for Mark (the round 1 files list each under "For the project lead"):
+
+- "A century and a half" between Cyprian and Augustine still stands in at least nine other records; no passage read dates On Baptism. One ruling should cover them all.
+- "The council of 256" rests on an editor's date.
+- The divergence notes of `answerability-as-ground` and `confessor-claim-vs-regulated-peace` no longer match their spoken fields.
+- Whether gravity descriptions should speak of how one concern leans on another, and whether `senses.evidential` is a voiced field.
+- The read covered the witness records and 8 gravity and term records; the other record types have had no sentence-by-sentence read.
+
+Status: OPEN. Owner: this world's build thread; the items above wait on Mark.

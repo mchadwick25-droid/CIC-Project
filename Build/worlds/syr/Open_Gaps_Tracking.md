@@ -466,3 +466,24 @@ Still open:
 - Whether any of the nine should now read Documented.
 
 Status: OPEN. Owner: this world's build thread; the first and last items wait on Mark.
+
+## 69. The sibling records brought into line with the nine revised records, 2026-12-20
+
+Item 68 left open that sibling records still carried claims the nine revised records no longer make. Mark's word on the report of that work, on 2026-12-20, was "Fix". This pass fixed the syr siblings: 32 records changed, among them `syr.voice.craft`, `syr.core.syriac`, `syr.dw.failures`, the covenant and choirs cluster, the authority and catholicos cluster, and the Bardaisan and gospel-harmony cluster. It was a targeted pass: each sentence that repeated a removed, corrected or held claim was rewritten to the passage the revised record cites, or taken out. It was not a full read of each sibling.
+
+The main corrections. The women's choirs, town and kin, the lifelong vow, the name "bnat qyama" as a name from our years, and one word naming both the vowed and Christ are gone wherever they stood. The three-paths scheme of authority is gone from the demos, `syr.dw.decides`, and the authority-ambiguity gravity and force. Aqib-Alaha, the synod of about 315 and the dating by the Acts of Mari are out of the Papa records. The catholicos line starts at 410 and names the synod as the Persian church's. Aphrahat quoting the harmony, Ephrem's commentary on it and "around 172" are out. `syr.dw.failures` no longer says the polemic is "preserved with no other side". Figures and dates that stood only in a modern editor's note, or only in Braun's Persian martyr acts (vendored, but with no source record in this world), are held: the "about twenty years" without a head, the "Great Massacre" and its years, the double tax, and the year of Simeon's death. The 676 canon on women singing was taken out of the choirs story: no source record covers it.
+
+Each changed record's body is empty; the old bodies are kept word for word in `Build/Ministry/Operations/Audits/Live_Commentary_Relocated_Notes_2026-12-20.md`. No confidence mark was raised. Each changed record's `use_note.status` is provisional. One notes file per record, with old words, new words and the passage, is in `Build/Ministry/Operations/Audits/records_stretch_fix_2026-12-20/`.
+
+Reviews. Opus, two rounds. Round 1: revise, 13 blocking across the two files, with rulings on the items the fixers had left unsettled; all applied. Round 2: no blocking. The files are `Build/Ministry/Operations/Audits/syr_stretch_fix_review_round1_part1_2026-12-20.md`, `..._part2_...`, and `syr_stretch_fix_recheck_round2_part1_2026-12-20.md`, `..._part2_...`, each with its disposition. The changed records stand at Cleared review.
+
+Still open, for Mark (the round 1 files list each under "For the project lead"):
+
+- Whether Braun's Persian martyr acts get a source record here. That one decision settles the vacancy figure, the massacre years, the double tax and the year of Simeon's death.
+- Whether the Persian church's synod of 410 is this world's own voice. The siblings now name it as the Persian church's synod; the revised `syr.term.catholicos` says "the writings we keep".
+- Whether the emic voice may call the Addai story a legend.
+- The `name` fields of `syr.force.qyama-commitment` and of the authority-ambiguity gravity and force, which still carry frames the spoken fields dropped; whether `syr.term.ihidaya` keeps cell C-I; the `bnat qyama` aliases in `records/worlds/syr.yaml`; whether `syr.term.ewangeliyon-da-mhallete` stays, now that it says no writing of ours from our years uses the name.
+- The Valens sentences in `syr.gravity.persecution-endurance` are true to Theodoret but fall after that record's own years.
+- The rest of this world's records have had no sentence-by-sentence read.
+
+Status: OPEN. Owner: this world's build thread; the items above wait on Mark.

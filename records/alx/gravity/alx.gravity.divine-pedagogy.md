@@ -50,7 +50,7 @@ manifestations:
 - the Instructor (Paidagogos) as a whole - Christ the pedagogue of souls
 - 'scriptural difficulty read as intentional teaching (Philocalia I-X: solecisms, stumbling-blocks, the
   sealed book)'
-- persecution met as training to endure: Clement says the Lord did not want it, but told of it first, to train us to endure
+- "persecution met as training to endure: Clement says the Lord did not want it, but told of it first, to train us to endure"
 classification: supporting
 use_note:
   means: "Our teachers said God teaches by his Word, by hard places in Scripture, and by foretelling trials so we could endure them."
