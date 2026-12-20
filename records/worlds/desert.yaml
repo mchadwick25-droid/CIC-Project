@@ -21,8 +21,8 @@ state: admitted
 census_id: "desert-monasticism"
 public_open: true
 package:
-  manifest_hash: "sha256:2c6f55301618bb69310a3d39362212e38935939626f92cc26c6c394359c75b4e"
-  location: "packages/desert/2026-12-17T05-00-26Z"
+  manifest_hash: "sha256:fb12146ee436a4a82935e4e385b8e74998584dda3aba14b7e62d8b953c202533"
+  location: "packages/desert/2026-12-20T10-45-15Z"
 thinness_statement: "Richest in the Apophthegmata's own elder-and-disciple sayings tradition and Antony's own Vita; thinner on ordinary participants outside the collected-sayings tradition, on the Pachomian federation's own interior life beyond its founding, and on women's own voices (a small number of amma sayings, not a fuller corpus)."
 living_tradition_flag: true
 story_placement: true
