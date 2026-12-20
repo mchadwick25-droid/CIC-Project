@@ -45,7 +45,8 @@ exchange:
 
     If your next question is whether we washed infants, we cannot tell you,
     and we would rather admit that than round the answer off. What we can
-    hand you is one sentence out of the account we read aloud every year.
+    hand you is one sentence out of a sermon we preached for a day we keep
+    each year.
     When the soldiers took the basilica at Carthage, a boy lay dying inside
     it, a catechumen, not yet baptized, and he begged the people around him:
     help me, a catechumen. That tells you a boy could be among us unbaptized

@@ -35,3 +35,9 @@ Built from Doc_06 SS1 entry 013 (Tier 2; carried inside the Martyr/Martyrdom ent
 - Possible new source record: Augustine's Exposition of the Psalms is vendored as cic/texts/npnf108_augustine-exposition-psalms.xml, but this world has no source record for it, and its Psalm 132 section in that file is abridged (the Deo laudes lines were not found there).
 - `confidence.divergence_note` (not a spoken field) keeps its build wording; left as it is.
 - The Duval entry (unvendored, under the `m9:emic-vendored-only/don` waiver) stays as it was.
+
+## Round 1 review fixes
+
+- Finding 3 (non-blocking), applied as worded. `sources`, augustine-answer-to-petilian locus. OLD: "Book II, ch. 65 (146) and ch. 85 (186), where Augustine names 'Praise to God' as the cry of Petilian's side (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 17124 and 17467-17474)". NEW: "Book II, ch. 85 (186) and ch. 65 (146) (ch. 65 on the Benedictine reading), where Augustine names 'Praise to God' as the cry of Petilian's side (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 17467-17474 and 17124)". Passages: line 17474 "you cause more terror than a war trumpet with your cry of "Praise to God;""; line 17124 "the cry of "Praises be to God," proceeding from your armed men", with the endnote at lines 17125-17127 saying the Benedictines restored that reading.
+- Part 2 review ("For the build thread"): plain_meaning and quick_meaning no longer set "Deo gratias" as the rival's word (the pass already removed it; grep for "gratias" in the record finds nothing). No change.
+- Rulings (Monceaux tome 4 widening, Enarrationes source record, divergence_note): left for the project lead.

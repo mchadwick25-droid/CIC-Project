@@ -27,8 +27,9 @@ sources:
     Vetera ad Donatistarum historiam pertinentia (Migne, Patrologia Latina 8); Isaac's cry among the
     brothers and his being handed over to be flogged in turn (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt,
     lines 1547-1548, 1586-1588, 1636-1649); his death in prison and his dream of the emperor and the crown,
-    seen alone by night (lines 1624-1630, 1654-1692, 1752-1765); the bodies given back to the brothers
-    (lines 1858-1864)
+    seen alone by night (lines 1624-1630, 1654-1692, 1752-1765); the cup and the crown the day before
+    (lines 1463-1467); the bodies given back to the brothers (lines 1858-1864); the letter's close naming
+    Macrobius (lines 1930-1931)
   license: public-domain
 retrieval:
   tier: 1
@@ -60,16 +61,16 @@ narrative_tier_justification: 'Tier 1, and worth saying plainly why this account
   alone carries a named author writing in his own voice to an identified audience, a distinction a grouping-level
   treatment had no occasion to weigh. The omen and the vision do not pull the whole account down a tier;
   they carry the author''s own perspective, appropriately caveated, exactly as Tier 1 provides for.'
-tellable_as: A bishop writes to the people of Carthage about two of their number,
+tellable_as: Macrobius, one of ours, writes to the people of Carthage about two of their number,
   Isaac and Maximianus. The proconsul had them sunk in the sea so no one could honor
   them, and the sea gave them back.
 text: >-
-  Macrobius, a bishop of ours, wrote to the people of Carthage to tell
+  Macrobius, one of ours, wrote to the people of Carthage to tell
   them what had been done to two of their own.
 
   Maximianus - a soldier of Christ, in the letter's own description,
   robust and unflinching - was chosen to face the Roman proconsul first.
-  The night before, at a shared meal, the wine in his cup seemed to take
+  The day before, at a shared meal, the wine in his cup seemed to take
   the shape of a crown, shining with the mingled colors of blood and
   light: an omen, Macrobius wrote, of what the next day would ask of him.
   He was beaten with leaded whips, then with rods. Isaac, standing among
@@ -100,11 +101,11 @@ text: >-
   Macrobius closes by turning to his readers directly. The two martyrs, he
   tells them, are waiting with their arms stretched out from heaven, and
   he urges the living to hurry after them.
-telling: "Maximianus, a soldier of Christ in the letter's words, was chosen to face the Roman proconsul first. The night before, at a shared meal, the wine in his cup seemed to take the shape of a crown. It shone with the colors of blood and light. Our bishop Macrobius told the story in a letter to the people of Carthage. He took it as an omen of what the next day would ask.\n\nMaximianus was beaten with leaded whips and then with rods. Isaac, among the brothers watching, called the traditores, men who had handed over the scriptures, to come and heal their madness of unity. He was handed over and flogged in his turn. Both men were sentenced to exile and shut in prison, and there Isaac died.\n\nIsaac, Macrobius writes, had dreamed beforehand that he fought the emperor's officials and then the emperor himself, and struck out his eye. Then a bright youth crowned him. The proconsul wanted neither man honored as a relic. He had both bodies weighted with jars of sand and thrown into the sea. By the letter's account, Maximianus was still alive.\n\nThe sea would not keep them. For six days, Macrobius says, the bodies were driven back toward the shore, until they came up to the people waiting. Macrobius closes by telling his readers that the two martyrs wait for them with arms stretched out from heaven. He urges the living to hurry after them."
+telling: "Maximianus, a soldier of Christ in the letter's words, was chosen to face the Roman proconsul first. The day before, at a shared meal, the wine in his cup seemed to take the shape of a crown. It shone with the colors of blood and light. Our Macrobius told the story in a letter to the people of Carthage. He took it as an omen of what the next day would ask.\n\nMaximianus was beaten with leaded whips and then with rods. Isaac, among the brothers watching, called the traditores, men who had handed over the scriptures, to come and heal their madness of unity. He was handed over and flogged in his turn. Both men were sentenced to exile and shut in prison, and there Isaac died.\n\nIsaac, Macrobius writes, had dreamed beforehand that he fought the emperor's officials and then the emperor himself, and struck out his eye. Then a bright youth crowned him. The proconsul wanted neither man honored as a relic. He had both bodies weighted with jars of sand and thrown into the sea. By the letter's account, Maximianus was still alive.\n\nThe sea would not keep them. For six days, Macrobius says, the bodies were driven back toward the shore, until they came up to the people waiting. Macrobius closes by telling his readers that the two martyrs wait for them with arms stretched out from heaven. He urges the living to hurry after them."
 absent_detail: We have nothing from the proconsul's side, or from anyone who was not already ours - no
   court record of the interrogation, no independent notice of the deaths. The dream was Isaac's own, seen
-  alone at night, and the letter does not report what either man said in his own words at
-  the end.
+  alone at night, and the letter gives no words of either man at the hour of his
+  death.
 modern_contrast: >-
   A modern reader may take the omen and the dream as the parts of the
   letter that need explaining away, and the beatings and the sea as the

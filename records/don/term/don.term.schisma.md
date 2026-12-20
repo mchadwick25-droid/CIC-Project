@@ -24,7 +24,7 @@ sources:
     of schism, not heresy'
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
-  locus: 'Book II, ch. 36 (83): you are heretics, who on account of charges against certain men will not keep
+  locus: 'Book II, ch. 36 (84): you are heretics, who on account of charges against certain men will not keep
     Christian charity'
   license: public-domain
 - source_id: don.source.cyprian-de-unitate

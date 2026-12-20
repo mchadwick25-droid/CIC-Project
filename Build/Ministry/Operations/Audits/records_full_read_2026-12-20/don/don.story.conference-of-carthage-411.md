@@ -42,3 +42,10 @@ No body text.
 - `divergence_note` (build field) says "The verdict is NOT part of what was read: the numbered acts in this printing break off before it." The sentence is printed at lines 130444-130560. Not changed; for the project lead.
 - `retrieval.prefer_instead` line "the numbered acts read for this record break off before any sentence is pronounced" is true of the numbered acts; left (retrieval is not edited).
 - The Monceaux tome 6 entry is cited for "the two principal Donatist voices"; the world file limits tome 6 to chapter headings. Existing entry, left.
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part14_2026-12-20.md (PASS); also part 19, line 97.
+
+- No change. Part 19 says the record "still says the two counts 'do not agree'": those words stand only in `divergence_note`, a build field the pass did not edit, so it is not edited now; for the project lead (with the part 14 ruling on the verdict wording in the same note).
+- Matter 5 checked: `use_note.means` says "by one count 279 ... faced 286 rivals"; no "seated". Matter 1: no count of appeals in this record.

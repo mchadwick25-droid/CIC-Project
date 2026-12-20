@@ -27,7 +27,7 @@ sources:
   locus: 'the practice attested directly rather than merely described, across seven books'
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
-  locus: 'Petilian''s own quoted argument for the practice: Book I ch. 1, that they confer what was wanting rather than repeat baptism (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15354-15368); Crispinus of Calama baptizing eighty again, Book II ch. 84 (lines 17440-17447)'
+  locus: 'Petilian''s own quoted argument for the practice: Book I ch. 1, that they confer what was wanting rather than repeat baptism (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15354-15368); and Augustine''s charge that Crispinus of Calama baptized eighty again, Book II ch. 84 (lines 17440-17447)'
   license: public-domain
 - source_id: don.source.codex-theodosianus-book-16
   locus: successive edicts naming rebaptism of Catholics specifically as a legal offence
@@ -68,7 +68,7 @@ description: >-
 
   Two works, On Baptism and Answer to the Letters of Petilian, are given largely to this practice.
 
-  Much depended on it. A person's membership depended on it. The Catholics' canon on taking in those we baptized, and our clergy, turned on it too. That canon was later gathered at Carthage in 419. So did the Maximianist precedent. Those baptized in that split were taken back without being baptized again. That precedent matters only because rebaptism was the normal rule.
+  Much depended on it. A person's membership depended on it. The Catholics' canon on taking in those we baptized, and our clergy, turned on it too. That canon was later gathered at Carthage in 419. The Maximianist precedent turned on it too. Those baptized in that split were taken back without being baptized again. That precedent matters only because rebaptism was the normal rule.
 
   It was an act of worship by which a person entered our church. It formed people directly and strongly.
 

@@ -39,7 +39,7 @@ sources:
   locus: 'Against Cresconius: the affair pressed again, its consequences still live in Augustine''s writing around 405 to 406'
   license: public-domain
 - source_id: don.source.petschenig-scripta-contra-donatistas-csel51-53
-  locus: 'Augustine, Breviculus collationis, third day, ch. IX.18 to X.19 (augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt,
+  locus: 'Augustine, Breviculus collationis, third day, ch. IX.18 (augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt,
     lines 64407-64413): the case of the Maximianists, so often put to them already, raised again at the conference'
   license: public-domain
 relations:
@@ -63,17 +63,17 @@ matrix_cell: 2B
 description: >-
   In 393 the deacon Maximian broke from our main body. He set himself against Primian, bishop of Carthage. A council at Cebarsussi condemned Primian and ordained Maximian as a rival bishop. In 394 our party held its own, much larger council at Bagai and condemned the Maximianists. From 394 to 398 we put them down. To do it, we turned the emperor's and the proconsul's laws against heretics on our own dissidents.
 
-  Afterward we received the Maximianist clergy back, and we repeated neither their ordination nor their baptism.
+  Later we took Felicianus and Praetextatus back with their rank. We did not ordain them again, and those they had baptized were not baptized again.
 
-  Our own councils judged our own dissidents, with the same authority that governed the rest of our life. Yet in taking those clergy back, they did not repeat the rebaptism we otherwise insisted on. Augustine quotes our council's sentence at Bagai again and again, and sets it beside this return.
+  Our own councils judged our own dissidents, with the same authority that governed the rest of our life. Yet when we took those men back, we did not repeat the rebaptism we otherwise insisted on. Augustine quotes our council's sentence at Bagai again and again, and sets it beside this return.
 
-  This affair is one of the deep strains in our life, between strict purity and taking people back. It bent the purity doctrine but did not break it. It was also another time we turned to the state's power, this time against our own. The conference of 411 pressed the affair against us once more.
+  This affair is one of the deep strains in our life, between strict purity and taking people back. It bent the purity doctrine. It was also another time we turned to the state's power, this time against our own. The conference of 411 pressed the affair against us once more.
 manifestations:
 - the deacon Maximian's break from Primian of Carthage in 393
 - the council at Cebarsussi ordaining Maximian a rival bishop, and the much larger council at Bagai (394)
   condemning them
 - the invocation of existing imperial and proconsular anti-heretical legislation against this communion's
   own dissidents
-- the Maximianist clergy received back into office and communion without repeating either ordination or baptism
+- Felicianus and Praetextatus received back with their rank, not ordained again, and those they had baptized not baptized again
 - the affair still live in Augustine's writing c. 405-406 and pressed again at the 411 Conference
 ---

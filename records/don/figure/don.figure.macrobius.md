@@ -11,8 +11,8 @@ confidence:
   verification_state: verified-direct
   evidentiary_weight: load-bearing
   formation_confidence: Documented
-  divergence_note: Documented as author and audience - the letter's own heading and close name him and
-    the congregation he is writing to, and he writes close in time to what he describes. His office is
+  divergence_note: Documented as author and audience. The letter's close names him and the congregation
+    he is writing to, and he writes close in time to what he describes. His office is
     not stated in the letter. Beyond the letter itself almost nothing
     of his career is recorded here. The supernatural elements in his account are his own interpretation
     of the events and are marked as his throughout. The letter survives only in raw uncorrected Latin OCR

@@ -45,7 +45,7 @@ matrix_cell: 1B
 description: >-
   In the third century Cyprian of Carthage taught that baptism outside the true church is no baptism at all. He held this against Stephen, bishop of Rome. This was our inheritance, in teaching and in the shape of our church. We did not invent it in 311 or 312.
 
-  Cyprian came before the split and was not ours alone: he was the authority both sides argued from. Augustine names him again and again in his books On Baptism.
+  Cyprian came before the split and was not ours alone: he was the authority both sides argued from. In On Baptism, Augustine names him as the authority our side leaned on.
 
   As we saw it, this was no new teaching made up to justify anything. It was what the African bishops had already decided, again and again: a baptism given outside the one true church washes nothing. What changed was the pressure, as persecution sharpened the old conviction to answer a new case. What happens when the minister who baptizes has himself handed over the scriptures?
 
@@ -56,5 +56,5 @@ manifestations:
 - the Seventh Council of Carthage (256) as the conciliar precedent for that position
 - the founders' own reading of themselves as continuous with the North African inheritance, not departing
   from it
-- Cyprian named again and again in Augustine's On Baptism, the authority both sides argued from
+- Cyprian named by Augustine in On Baptism as the authority our side leaned on, the authority both sides argued from
 ---

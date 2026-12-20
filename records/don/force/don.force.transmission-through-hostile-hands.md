@@ -28,7 +28,7 @@ sources:
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
   locus: Petilian's words surviving only because Augustine needed them in front of a reader to refute them;
-    Book III ch. 40 (Petilian's charge that Augustine had left out two words in quoting him)
+    Book II ch. 1 (Petilian's letter to his fellow priests and deacons, set down under his name and answered point by point); Book III ch. 40 (Petilian's charge that Augustine had left out two words in quoting him)
   license: public-domain
 - source_id: don.source.acta-saturnini-abitinian-martyrs
   locus: the opening of the acts of Saturninus and his companions (the acts written down so they would not
@@ -50,29 +50,28 @@ description: >-
 
   This condition is a real problem for anyone who would know this world.
 
-  How this world lived with this condition is hard to recover from the sources that survive. Its own
+  How we lived with this is hard for you to see now. Our own
   people seldom speak of it. Petilian did charge Augustine with leaving out two words when he quoted
   him. No Donatist chronicle of Arles
   survives. No Donatist administrative account of the Macarian repression survives either. What
   survives is only the martyr cult's narrative response to that repression.
 
-  This is a genuine absence, not a silence we have filled. Yet some of this world's writers did say
-  why they wrote. The teller of the Abitinian martyrs' acts says they were written down so that they
-  would not fade as the ages passed. He bids readers who would tell holy communion from profane to
-  read them.
+  This is a genuine absence, not a silence we have filled. Yet the acts of the Abitinian martyrs do say
+  why they were written, though we cannot be sure their teller was one of us. They were written down
+  so that they would not fade as the ages passed. Readers who would tell holy communion from profane
+  are bidden to read them.
 
   This pattern of transmission is the specific reason so much of this world reaches us through one
-  hostile author's concerns. Petilian's own quoted words survive only because Augustine needed
-  them in front of a reader in order to refute them. That way of preserving a text selects for
+  hostile author's concerns. Petilian wrote a letter to his clergy, and Augustine
+  answered that letter clause by clause. That way of keeping a text selects for
   what can be refuted, not for fairness.
 
   The same pattern gives the small remainder that survives on its own its value. That remainder is
-  Tyconius's Liber Regularum, the martyr texts, and the inscriptions. Together they are a rare and
-  valuable kind of evidence.
+  Tyconius's Liber Regularum, the martyr texts, and the inscriptions. Together they are rare and of
+  great worth to us.
 manifestations:
 - Donatist literature surviving almost entirely as quotation embedded inside its own refutations
-- Petilian visible only to the extent his opponent chose to quote him - preservation selecting for refutability,
-  not fairness
+- Petilian's letter to his clergy, answered by Augustine clause by clause inside its own refutation
 - no Donatist chronicle of Arles and no Donatist administrative account of the Macarian repression at any
   point
 - the small independently-surviving remainder made disproportionately valuable by exactly this pattern

@@ -26,7 +26,7 @@ sources:
     dispute that it happened
   license: public-domain
 - source_id: don.source.migne-pl11-collatio-carthaginiensis
-  locus: 'the acts of the 411 Conference and their bishop counts; the one tally gives 286 against 279 (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, line 73364)'
+  locus: 'the acts of the 411 Conference and their bishop counts; the tally gives 286 against 279 (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, line 73364)'
   license: public-domain
 - source_id: don.source.augustine-on-baptism-against-the-donatists
   locus: Book I, chapter 5, section 7 - the party of Maximianus condemned and restored, in the language of

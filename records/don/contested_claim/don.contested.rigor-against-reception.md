@@ -14,7 +14,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: don.source.augustine-on-baptism-against-the-donatists
-  locus: 'On Baptism, Against the Donatists I.1.2 and I.5.7: the Bagai and Cebarsussi sentences quoted rather than paraphrased (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 10826-10838 and 10906-10911)'
+  locus: 'On Baptism, Against the Donatists I.1.2 and I.5.7: Felicianus not held to have lost his orders, and the reception of those he baptized in schism, in the words of their own council ''sacrilegiously'' baptized, with what Augustine says they thought they gave them (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 10826-10838 and 10906-10912)'
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
   locus: 'Answer to the Letters of Petilian: the Bagai decree quoted again and turned into the central argument against Donatist rebaptism logic (I.10.11, the shipwreck decree and Optatus Gildonianus advancing with a military force to take back Felicianus and Praetextatus; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15504-15514)'
@@ -26,18 +26,18 @@ sources:
   locus: 'Letter 185.17: some of the condemned were received back without degradation from their orders, and those they had baptized outside were not baptized again (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 19493-19495)'
   license: public-domain
 claim: >-
-  Receiving Felicianus of Musti and Praetextatus of Assuris back into office without rebaptism and without
-  reordination did not overturn our purity doctrine. The exception was never hidden: it stands in the same
-  body of texts that state the doctrine at its most absolute, and a communion may hold an absolute conviction
-  and a named, undenied exception to it in the same breath without experiencing that as a contradiction
-  requiring resolution.
+  We took Felicianus of Musti and Praetextatus of Assuris back later with their rank. We did not baptize
+  again those they had baptized in schism. That did not overturn our purity doctrine. The exception was
+  never hidden. It stands in the same texts that state the doctrine at its most absolute. A communion may
+  hold an absolute conviction and a named exception it does not deny, both at once. It need not feel that
+  as a contradiction to be resolved.
 held_against:
 - Augustine made this precise episode the center of his case against the whole rebaptism logic, and pressed
-  it across three separate works - if reordination could be waived here, on the mainstream party's own authority,
-  then the absolute rule - that invalidly ordained clergy must always be rebaptized and reordained, without
-  exception - did not hold even for the party that preached it
+  it across three separate works - if the mainstream party, on its own authority, took back those Felicianus
+  had baptized in schism, then the rule that baptism given outside the true church is no baptism did not
+  hold even for the party that preached it, since those Felicianus baptized in schism were not baptized again
   (don.story.bagai-reconciliation; don.gravity.rigor-against-reception)
-- The gap between the decree's language and the council's act is not a subtle one. The Bagai decree of 394
+- The gap between the decree's language and the later reception is not a subtle one. The Bagai decree of 394
   describes the schismatics as shipwrecked men dashed on the rocks, their bodies covering the shore, unable
   to find so much as burial - and the same communion afterwards took two of those men, Felicianus and Praetextatus,
   back with their orders intact, though they had helped ordain the rival bishop whose schism it had condemned
@@ -51,13 +51,14 @@ held_against:
   build the argument above. His selection and framing serve that purpose - which does not cast doubt on
   the decree's own wording, which he is quoting, but does mean the affair arrives already inside an argument
   against it
-- Nothing survives of the reasoning by which the communion whose council wrote those words received the
-  two bishops back unrepeated. It is not known what was said in the room, or whether anyone present named the
+- Little is told of the reasoning by which the communion whose council wrote those words received the
+  two bishops back unrepeated. Augustine reports only what they held of those Felicianus had baptized in
+  schism - that the baptism was real but did them no good until they were received back. It is not known what was said in the room, or whether anyone present named the
   inconsistency out loud (don.story.bagai-reconciliation, absent_detail)
 concedes: >-
   The facts are conceded whole, and this internal tension is quoted directly and pressed repeatedly -
   the decree quoted rather than paraphrased, corroborated across three works, the reception real and unrepeated. No account of the Bagai council from this communion's
-  own side survives beyond the decree Augustine quotes, so the claim above describes how the two things
+  own side can be shown beyond the decree Augustine quotes and what he reports of their view, so the claim above describes how the two things
   were held together without being able to show anyone in the room holding them. The most a reading in
   this communion's favor can honestly say is that the exception was stated openly rather than concealed
   - which is a fact about the record, not an argument that the doctrine survives the exception.

@@ -66,7 +66,7 @@ text: >-
   us, and the law itself is there to read.
 
 
-  And now and then it cost everything. A bishop of ours wrote to the
+  And now and then it cost everything. Macrobius, one of ours, wrote to the
   church at Carthage about two of their number who had been tortured and put to death, one in prison and one drowned alive, and whose bodies the proconsul had weighted and sunk in the sea so that nobody could venerate them. He ended it by turning
   to the people reading it. The two were waiting for them, he wrote, and
   they should hurry to follow.
@@ -75,22 +75,21 @@ text: >-
   What we cannot give you is the smaller ledger: what belonging cost
   inside one family or one street. Whether a man lost his brother over
   which font he walked to. Whether a household split. Whether the
-  neighbors stopped speaking. That much nobody among us wrote down.
+  neighbors stopped speaking.
 
 
-  One piece of it we can give you, because we wrote it ourselves and
-  still read it aloud. After soldiers took a basilica at Carthage and
+  One piece of it we can give you, because we wrote it ourselves. After soldiers took a basilica at Carthage and
   killed people at prayer inside it, our own sermon does not stop at the
   killing. It says that afterward, running among the bodies of the
   slain, family devotion hastened to make out each dead face - and that
   children found their parents lying there, and parents their children.
   Nobody is named. We do not know how many, or which families, or what
   became of them after that day. But that is not the same gap as the one
-  above: this is family grief we set down in our own voice and kept
-  reading every year, not silence.
+  above: this is family grief we set down in our own voice, in a sermon
+  for a day we kept every year, not silence.
 
 
-  No text of ours says what held us together across distance. We can name three ordinary, physical things. We met: three hundred and ten
+  We cannot show you words of ours on what held us together across distance. We can name three ordinary, physical things. We met: three hundred and ten
   of our bishops in one place in one year, and by one count two hundred and
   seventy-nine of our bishops in another room seventeen years later,
   gathered from across the African provinces. We wrote: bishop to
@@ -101,7 +100,7 @@ text: >-
   everyone they love, that was a fixed day, kept every year.
 positions:
 - "the institutional cost is told from the state's own side. It lists confiscated buildings, exiled clergy and an edict of unity. Fines were graded by rank. Our own country members were assessed at ten pounds of silver."
-- at times the cost was death. Our own bishop's letter about it ends by urging the readers to follow the two, who waited for them
+- at times the cost was death. The letter of Macrobius, one of ours, ends by urging the readers to follow the two, who waited for them
 - "our own commemorative sermon speaks of grief within families. Kin search the dead for each other after the Carthage massacre. It names no one. It gives no number."
 - what held us together across distance was ordinary. We met in large councils. Our bishops wrote to each other. We kept a fixed day each year for our dead.
 tensions:

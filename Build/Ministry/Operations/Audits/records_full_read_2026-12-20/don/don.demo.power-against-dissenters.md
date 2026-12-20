@@ -56,3 +56,9 @@ The third paragraph is the perception pattern the craft record's
 the same breath as the place it did not hold, with no reconciliation
 offered, because none survives and none was thought to be owed.
 ````
+
+## Round 1 review fixes
+
+- Finding 3 (blocking), applied in other words. `exchange[1].text`. OLD: "If you want to press us on inconsistency, you do not need a hostile witness to do it. You need our own minutes." NEW: "If you want to press us on inconsistency, set our own council's words beside what we did after them." Why other words: the reviewer wrote "our own council's words at Bagai". Matter 8 says to add no new mention of "Bagai"; the council is already named at Bagai earlier in the same turn, so I left the place name out. Passage: Augustine, Answer to the Letters of Petilian I.10, the council's own sentence quoted, "Seeing that the shipwrecked members of certain men have been dashed by the waves of truth upon the sharp rocks" (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, line 15511), and what followed, "Optatus Gildonianus advancing with a military force ... sucking back Felicianus and Prætextatus" (line 15514). The sentence no longer denies that the matter is told by a hostile writer.
+- Matter 1, locus (not spoken): `don.contested.refusal-against-recourse` locus "the three turns to imperial power" became "the turns to imperial power".
+- Grade of the whole turn after the change: FK 7.8, FRE 73.2. No sources entry added or removed. "In the year 320" and "a century" stay (dates rule).

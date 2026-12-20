@@ -17,7 +17,7 @@ sources:
   - {source_id: don.quote.petilian-conscience-of-the-giver, locus: "Petilian's clause, quoted verbatim", license: public-domain}
   - {source_id: don.story.bagai-reconciliation, locus: "three hundred and ten bishops, the shipwrecked-shores decree, and the two bishops taken back with nothing repeated", license: public-domain}
   - {source_id: don.core.donatism, locus: "thinness - the ordinary believer's inner life known mostly through what opponents chose to argue against, and not reachable in their own words", license: public-domain}
-  - {source_id: don.source.augustine-answer-to-petilian, locus: "Book I, chs. 1-2 - Petilian's letter, that they confer what was wanting rather than repeat what was present, and that what is looked to is the conscience of the giver (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15367-15368)", license: public-domain}
+  - {source_id: don.source.augustine-answer-to-petilian, locus: "Book I, ch. 1 (section 2) - Petilian's letter, that they confer what was wanting rather than repeat what was present, and that what is looked to is the conscience of the giver (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15367-15368)", license: public-domain}
   - {source_id: don.source.optatus-against-the-donatists, locus: "Book II, chs. 24 and 26 - penance laid on the faithful who had consented to unity, set by person, a whole year for one, a month for another (cic/texts/optatus_against-the-donatists.txt, lines 1233-1249, 1307-1315)", license: public-domain}
 canon_question_id: _fleet.canon.f6-p-01
 tags: [identity-collision, honest-limit]

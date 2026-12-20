@@ -32,3 +32,10 @@ Re-derived from Doc_03_Lexicon_Candidate_List.md SS4 (the one [CT]-tagged term i
 
 ## Not settled
 - Dates: use_note.years 311 to 439, left (dates rule).
+
+## Round 1 review fixes
+
+- Finding 2 (blocking), held_against item 2. Applied as worded. OLD: "summon the circumcelliones by that name, and no vendored passage of Augustine gives it. It is". NEW: "summon the circumcelliones by that name. It is". Class: false limit. Passage: cic/texts/augustine_enarrationes-in-psalmos-lat_migne-pl36-37.txt, lines 123416-123446 (Enarr. in Ps. 132.6), line 123420 "Agonisticos eos vocant". The preceding words "reaches this world's texts only through an opponent" stay: Augustine is an opponent too.
+- Part 11 review ("the movement's own petition material naming them" in concedes): already fixed by the pass (now "the letters Optatus reports, from men who boasted they were 'Captains of the Saints'"); optatus_against-the-donatists.txt line 2002 bears it out. No further change.
+- use_note.status stays reviewed: only held_against (not compiled) changed.
+- Sources: none added or removed. Gates: records don PASS; regate and m1_world name no line for this record. YAML parses.

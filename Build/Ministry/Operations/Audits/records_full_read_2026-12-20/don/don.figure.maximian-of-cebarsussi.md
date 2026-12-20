@@ -29,3 +29,8 @@ No body text removed (record unchanged).
 
 ## Possible widening for the project lead
 None.
+
+## Round 1 review fixes
+
+- The part 12 review found no fault in this record's spoken fields and named no concrete fix. No change made; body left as it was.
+- Ruling: dates.display "a deacon deposed by Primian" rests only on the NPNF endnote (npnf104 line 10836); Augustine says he "could not brook the control of his own diocesan" (line 19493). `dates` field: left for the project lead. "393" and Cebarsussi: dates rule and matter 8; left as they stood.

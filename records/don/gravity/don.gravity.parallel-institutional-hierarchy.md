@@ -25,7 +25,7 @@ sources:
   locus: 'the documents Optatus added to his work on the rival hierarchies'
   license: public-domain
 - source_id: don.source.gesta-collationis-carthaginiensis
-  locus: 'the acts of the 411 Conference and their bishop counts; the one tally gives 286 against 279 (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, line 73364)'
+  locus: 'the acts of the 411 Conference and their bishop counts; the tally gives 286 against 279 (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, line 73364)'
   license: public-domain
 relations:
 - type: associated-with

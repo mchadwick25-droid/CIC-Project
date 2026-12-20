@@ -47,3 +47,8 @@ bishops, condemnation, later reception). The refusal of Rome and Arles is
 ## Possible widening for the project lead
 - Contra Cresconium IV, cic/texts/augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt line 55754 and nearby: the sentence against Primian at Cebarsussi. Presence-only scope.
 - NPNF prolegomena (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml line 10354, editor): Cresconius cited the Sardican council's letter to Donatus.
+
+## Round 1 review fixes
+- N1 (text, paragraph 2): OLD "where imperial notaries took down every word" NEW "where notaries took down every word". Applied as worded. Passage: cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt lines 73365-73366 (OCR column-interleaved), "quae dicebantur a Notariis ex utraque parte". Locus of migne-pl11 extended: "; the summary of the acts, notaries from both sides taking down what was said".
+- Matter 1 (no count of recourses): use_note.not_for OLD "a claim about persecution, petitions to the emperor or the three recourses" NEW "a claim about persecution, petitions to the emperor or the recourses to imperial judgment".
+- Rulings: divergence_note naming the Cebarsussi sentence left by rule (for the lead); augustine-on-baptism locus out of scope, not spoken, for the lead.

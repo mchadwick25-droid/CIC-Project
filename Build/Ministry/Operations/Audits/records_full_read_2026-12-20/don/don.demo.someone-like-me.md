@@ -63,3 +63,8 @@ The final paragraph states the limit by saying what the record holds and
 what it does not hold, never by narrating the voice's own act of
 stopping - the craft record's `thin-domains` discipline.
 ````
+
+## Round 1 review fixes
+
+- Finding 4 (non-blocking), applied. `sources` locus of `don.source.augustine-answer-to-petilian`: OLD "Book I, chs. 1-2 - Petilian's letter" NEW "Book I, ch. 1 (section 2) - Petilian's letter". Passage: lines 15367-15368 stand in Chapter 1, section 2 ("2. The first point, then, that he lays down in his letter"; "What we look for is the conscience of the giver to cleanse that of the recipient") (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml). No spoken field changed in this round.
+- Matters several records tell: read against 8 (Maximianists: "Afterwards our party took two of those same condemned bishops back", reception after the condemnation, no reordaining) and 18; no further change. "Three hundred and ten" and "Bagai" stay where they stood (for the lead).

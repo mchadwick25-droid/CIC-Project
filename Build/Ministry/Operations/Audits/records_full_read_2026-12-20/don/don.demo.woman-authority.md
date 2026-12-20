@@ -60,3 +60,9 @@ the record is silent as a subject in itself, and does not apologize.
 
 ## Possible widening for the project lead
 - Contra Cresconium (Petschenig file, lines 52112-52119, Book IV; and line 55754, Book IV) names the council "apud Cebarsussi" that condemned Primian. Outside the source record's scope (presence only); not cited.
+
+## Round 1 review fixes
+- Finding 9 (non-blocking): the record has no `use_note` block, so no status could be set provisional; `status` left. Left for the project lead.
+- Ruling on held "Cebarsussi": removal warranted; left out.
+- Matter 20 (limits as what we can show), representative turn, last paragraph: not named by the review. OLD: "Our opponents' accounts are the whole of what we have, and we will not build a role out of them that nothing of ours ever set down." NEW: "Our opponents' accounts are all we can show you, and we will not build a role out of them that nothing of ours ever set down." Same claim (Optatus I.16 and Letter 43 sec. 26 are opponents' texts), said as what we can show.
+- Matter 4: "four hundred pieces" (spoken) and "four hundred pieces of money" (locus) checked against cic/texts/optatus_against-the-donatists.txt line 6198; consistent.

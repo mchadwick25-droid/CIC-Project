@@ -55,3 +55,9 @@ The martyr material is given in the second of this voice's two registers
 than grief, kept concrete and named rather than abstracted into a general
 teaching about suffering, which is exactly what this world never produced.
 ````
+
+## Round 1 review fixes
+
+- Finding 5 (non-blocking), applied. `sources` locus of `don.source.passio-marculi`: OLD "lines 895-904, 1010-1015," NEW "lines 895-904, 990, 1010-1015,". Passage: line 990, "statim eum secum ad castellum"; lines 1010-1011, "Novae-Petrae, quod ardui montis praecipitio" (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt).
+- Finding 6 (non-blocking), applied as worded. `exchange[1].text`. OLD: "His last four days he was held at a fort beside the cliff." NEW: "His last four days he was held at a fort beside a cliff." Passage: lines 1010-1011, "ardui montis praecipitio". No verdict, comfort or framing added (suicide-question record; correction against the passage only).
+- Ruling on "our bishop" for Macrobius in `don.story.macrobius-letter`: outside my set; this record says "one of ours", which matter 3 requires. No change here.

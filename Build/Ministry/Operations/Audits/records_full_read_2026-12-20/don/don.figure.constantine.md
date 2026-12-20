@@ -46,3 +46,11 @@ is told by the side he decided for.
 ## Not settled
 - Dates: `bridge_line` "in 313": the vendored ancient text gives the Rome hearing by consuls ("Constantine for the fourth, and Licinius for the third time", Optatus I.23, line 273); the AD year is the standard chronology. Left under the dates rule. `dates.display` and `names[1]` (306-337, 313, 314, "314 or 315") likewise.
 - `divergence_note` still says "no Donatist chronicle of Arles or of the imperial rulings survives at all" (archivist wording; not spoken). Left for the lead.
+
+## Round 1 review fixes
+- Finding 1 (blocking), `bridge_line`. Applied as worded.
+  - OLD: "The emperor our side petitioned in 313. When the bishops he named ruled against us, Donatus appealed to him again. Years later he asked what the emperor had to do with the church."
+  - NEW: "The emperor our side petitioned in 313. When the bishops he named ruled against us, our side appealed to him again. Years later Donatus, our bishop at Carthage, asked what the emperor had to do with the church."
+  - Why: "he" made the man who appealed after Rome and Donatus of Carthage one man. Optatus I.24-25 names the appellant only as "Donatus" (cic/texts/optatus_against-the-donatists.txt, line 279 "the case of Donatus and that of Caecilian were brought forward"; line 285 "Yet Donatus thought well to appeal"). The retort is III.3, "Donatus of Carthage" (line 1896), "'What has the Emperor to do with the Church?'" (line 1904). Our bishops at 411 said the Donatus of the Miltiades hearing was another man (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, lines 116293-116297, "Prosecutio Donatistarum, qua dicunt alium ... fuisse Donatum"). Matter 19 wording "our side appealed again".
+  - Grade: FK 7.4, FRE 64.0. "in 313" kept (dates rule).
+- `divergence_note` "Donatus appealed to him again": left as it is; the reviewer found it makes no identity link and named it for the lead.

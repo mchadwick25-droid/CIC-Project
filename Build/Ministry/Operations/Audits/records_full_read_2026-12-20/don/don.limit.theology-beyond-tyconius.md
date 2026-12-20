@@ -31,3 +31,6 @@ Celled to F2-I ('How did you read your scriptures? What did you look for in them
 - `why_sources_cannot_answer` quotes build documents that state the condemnation without a hedge ("a figure his own party ultimately condemned"; "his own party's council condemned him"). I did not alter text inside quotation marks of a document; the project lead may want the field rewritten.
 - Contra Epistulam Parmeniani is listed in the world file as presence-only ("licensed passages unread"), yet the world's standing decision OG-31 rests the reported condemnation on I.1. I added no `sources` entry for it here.
 - `don.figure.tyconius` and `don.story.tyconius-condemnation` carry the Tyconius condemnation; I did not check them (outside my set).
+
+## Round 1 review fixes
+- No finding on this record. Matter 2 (Tyconius) checked: "It is reported that a council of ours condemned him" agrees; no praise, ranking or "did not recant". No change. Left for the lead (review): the why field quotes build documents that state the condemnation unhedged.

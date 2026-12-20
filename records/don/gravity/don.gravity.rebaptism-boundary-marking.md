@@ -23,7 +23,7 @@ sources:
   locus: 'On Baptism, Against the Donatists: seven books on the practice (Book I, chapter 1, section 2: those who come back are not baptized a second time; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 10809-10844)'
   license: public-domain
 - source_id: don.source.augustine-answer-to-letters-of-petilian
-  locus: 'Answer to the Letters of Petilian, largely given to the practice'
+  locus: 'Answer to the Letters of Petilian, largely given to the practice (Book II, chapter 1, sections 1-2: Petilian''s letter to his fellow priests and deacons, answered point by point; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15761-15768)'
   license: public-domain
 - source_id: don.source.petilian-of-constantina-letters-quoted
   locus: 'Petilian''s letters as Augustine quotes them in his reply'
@@ -65,7 +65,7 @@ description: >-
 
   Imperial law paid it sustained attention. Rebaptizing Catholics was itself a targeted offense. It also shaped the concerns of the 411 Conference. It held from our beginning through 411.
 
-  Petilian argues for the practice in his own words, as Augustine quotes them. We have his letters only inside a hostile text. Augustine's own writing speaks of the practice directly and repeatedly.
+  Petilian argues for the practice in his own words, as Augustine quotes them. He wrote them in a letter to his clergy, and Augustine answered that letter clause by clause. Augustine's own writing speaks of the practice directly and repeatedly.
 
   Its roots lie in the rebaptism theology of Cyprian of Carthage.
 manifestations:

@@ -29,7 +29,7 @@ sources:
     233-249, 532-544'
   license: public-domain
 - source_id: don.source.optatus-against-donatists
-  locus: Book III, Donatus's own reported retort
+  locus: Book III, Donatus's own reported retort; also Book I, chs. XXII, XXV-XXVI, our first bishops' petition to Constantine, the appeal from the Roman judgment, and the request to return (cic/texts/optatus_against-the-donatists.txt, lines 255-265, 283-291)
   license: public-domain
 - source_id: don.source.augustine-correction-of-the-donatists
   locus: Letter 185, ch. 4, sec. 17 - some of the twelve condemned with Maximianus, and others, received back
@@ -49,9 +49,9 @@ relations:
   target: don.gravity.martyr-cult-identity
 positions:
 - "A minister's tainted hand gives nothing valid, so we are washed again by a hand that is clean, and that washing is our first true entry into this body, not a repeat of one that never took. We keep our dead by name, in the basilica where they lie, and we honor them on their yearly day. Their deeds are read aloud again, to honor the martyrs and to build up those who believe. And we refuse the state's own standing to say which church is the true one. You can hear these as one conviction seen from four sides: we are the pure and persecuted church, the true one, marked by what we will not give up and by what we have suffered for it."
-- "Our bishops washed those who came over to us, and they preached on our martyrs' yearly day where our dead lay. Our primate also stood before the emperor's officers and denied the emperor any standing in the church. You can read these as one way of life rather than three separate acts. Held together, they show what we took ourselves to be."
+- "Our bishops washed those who came over to us, and on our martyrs' yearly day we preached where our dead lay. Our primate is reported to have told the emperor's officers that the emperor had no standing in the church. You can read these as one way of life rather than three separate acts. Held together, they show what we took ourselves to be."
 tensions:
-- "We do not claim that we lived this conviction without strain. Our rule was that a washing given outside us gave nothing, yet we took back some Maximianist clergy in their rank, and we did not wash again those they had baptized outside us. The same refusal that says the emperor has no standing to judge us turned to the emperor's own power three times, when it served our case. We do not treat either fact as proof that the doctrine was hollow, and we do not smooth it away. It is held openly, inside the same conviction that states its rule at full strength."
+- "We do not claim that we lived this conviction without strain. Our rule was that a washing given outside us gave nothing, yet we took back some Maximianist clergy in their rank, and we did not wash again those they had baptized outside us. The same refusal that says the emperor has no standing to judge us turned to the emperor's own power more than once, when it served our case. We do not treat either fact as proof that the doctrine was hollow, and we do not smooth it away. It is held openly, inside the same conviction that states its rule at full strength."
 text: >-
   You could read our life as one conviction seen from four sides, and not four separate beliefs. No text of ours that we can show puts it that way. A tainted hand gave nothing, so we were
   washed again, and that washing was our true entry, not a second
@@ -62,7 +62,7 @@ text: >-
   state went together. The conviction did not hold without strain. The
   rule we stated absolutely did not hold everywhere: we
   received some Maximianist clergy back in their rank, and did not
-  wash again those they had baptized outside us. The refusal we held as principle, we set aside three times
+  wash again those they had baptized outside us. The refusal we held as principle, we set aside more than once
   when it served us. How we explained this to ourselves, you hear only from the books of our opponents.
 use_note:
   means: "Purity, rebaptism, martyr memory and refusal of the state are presented together as one Donatist conviction seen from four sides, with its two unresolved strains named alongside it."

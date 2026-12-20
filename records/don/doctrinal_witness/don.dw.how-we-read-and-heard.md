@@ -99,7 +99,7 @@ tensions:
 - we cannot state which books we treated as scripture. Nothing of ours that we can show settles it, and no
   canon list of ours is asserted here
 - the verses our bishop gave at Carthage are given as a sequence, not as quotable wording
-- the yearly reading is known from the sermon's own words and from later editors' notes on it
+- the yearly reading is told in the sermon's own words
 relations: []
 use_note:
   means: "Scripture was first a surrendered object, then read combatively with the one systematic interpreter we know of, Tyconius, told to stop preaching that the church spans the earth, its canon unknown, and heard aloud at martyrs' feasts."

@@ -63,3 +63,11 @@ and Doc_08 declines to let the hostile record's account of the verdict stand in 
 makes no claim about how this world received the verdict. Canon_cells left empty, matching this
 world's gravity and force records generally.
 ```
+
+## Round 1 review fixes
+
+Review: part 8, finding 3. No other review file names this record.
+
+- Finding 3 (non-blocking), declined. The review asks for a new `sources` entry for `don.source.boyd-ecclesiastical-edicts-theodosian-code` (lines 6765-6812) to carry the unchanged sentence "After the Edict of Unity in 405 the laws pressed us again, up to the conference of 411." The passage bears the sentence out (cic/texts/boyd_ecclesiastical-edicts-theodosian-code_1905.txt, line 6768: "In 405 Honorius ... declared the Donatists to be heretics, confiscated their places of assembly"; lines 6790-6792: Marcellinus appointed to convoke the conference, "This occurred in June, 411"). But this assignment's world rules say to add no new citation of a source the record does not already cite unless a blocking finding requires it. This finding is non-blocking. The sentence stays as it is; the Boyd entry is left for the lead.
+- Matters several records tell: 1 ("as in 313, in 361 and in the 390s") and 13 (Julian) checked; the record agrees. No change.
+- Sources added or removed: none.

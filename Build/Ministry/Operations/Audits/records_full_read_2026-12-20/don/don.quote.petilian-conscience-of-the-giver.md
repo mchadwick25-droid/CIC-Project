@@ -29,3 +29,6 @@ No sentence of the body only cites the passage, so none was kept; the quote chec
 
 ## Not settled
 - Dates: `use_note.years` 395 to 401 rests on the NPNF editor's dating; left as it is.
+
+## Round 1 review fixes
+- Part 20 review: Pass, no finding on this record. No other part names it. Checked against the "matters several records tell" list; nothing to change. No edit made in round 1.

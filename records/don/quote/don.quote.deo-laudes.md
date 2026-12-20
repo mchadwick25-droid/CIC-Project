@@ -34,16 +34,12 @@ speaker_or_author: Anonymous inscribers of this communion, on two pillars near B
   with three further stones carrying the same words
 license: verbatim
 modern_lens_note: >-
-  Two words, and almost nothing separates them in meaning from what the
-  other church said. They said Deo gratias, thanks to God. We said Deo
-  laudes, praise to God. No doctrine divides those phrases. What divided
-  them was everything else: say one of them out loud in a fourth-century
-  African town and you had just announced which of two rival churches you
-  belonged to, in a dispute that ran for a century and got people killed.
-  A modern reader should resist hearing it as a devotional preference or
-  a liturgical style. It worked as a badge - the nineteenth-century
-  editors of the inscription call it exactly that, the sign and token of
-  the party. And there is one more thing worth knowing about these two
+  Two words: Deo laudes, praise to God. A modern reader should resist
+  hearing them as a devotional preference or a liturgical style. In a
+  fourth-century African town, in a dispute that ran for a century and
+  got people killed, they worked as a badge - the nineteenth-century
+  editors of the inscription call them exactly that, the sign and token
+  of the party. And there is one more thing worth knowing about these two
   words: no opponent copied, edited or chose them. Much of what we said
   you hear only as our opponents quoted it. These words were cut into
   stone.
@@ -59,15 +55,15 @@ relations:
 modern_rendering: >-
   Praise to God.
 use_note:
-  means: "Deo laudes, 'praise to God', was cut on two pillars near Bagai, our cry set against the rival's Deo gratias."
+  means: "Deo laudes, 'praise to God', our cry, was cut on two pillars near Bagai and on three further stones."
   not_for:
-    - "a claim that Deo laudes and the Catholic Deo gratias differed in doctrine"
+    - "a claim that Deo laudes carried a doctrine of its own"
     - "a claim about when in a service, by whom, or how often the acclamation was said"
     - "a claim that the acclamation was a devotional preference or liturgical style rather than a party badge"
     - "a claim that the inscriptions carry a known date"
   years: {from: 311, to: 439}
   status: provisional
 ---
-The other three are no. 20482
+Further witnesses: no. 20482
 ("DEO LAVDES SVPER AQVAS..."), no. 17368 ("DEO LAVDES") and no. 18669
 ("DEO LAVDES DICAMVS").

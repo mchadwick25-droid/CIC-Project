@@ -58,3 +58,13 @@ empty, matching this world's gravity and force records generally.
 ## Not settled
 - Dates: `description` "From 303 to 305", `name` "(303-305)", `description` "the Acta Purgationis Felicis of 314", `manifestations` "(314)": these rest on the standard chronology and on the translator's introduction (optatus_against-the-donatists.txt, line 5471). Left as they are.
 - The Acta Saturnini's source record marks its transmission as contested; it already stood as a source here and is now given lines.
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part9_2026-12-20.md.
+
+- Finding 2 (blocking), applied as worded. `description` paragraph 5. OLD: "Our teaching on a pure ministry was first pressed through that charge." NEW: "When we parted from Caecilian, we pressed our teaching on a pure ministry through that charge." Passages: Cyprian, Epistle 67, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 37509-37513 ("ought to separate themselves from a sinful prelate"); Optatus I.19, cic/texts/optatus_against-the-donatists.txt, lines 213-217 ("so that his Consecration might be declared void").
+- Finding 5 (blocking), applied as worded. `sources`, passio-marculi locus. OLD: "lines 956-961". NEW: "lines 957-962". Printed: line 957 "eodem ) scilicet Macario et Paulo, execrandum pror-"; line 962 "cogeretur. Sed Macarius".
+- Finding 6 (non-blocking), applied in other words. `description` paragraph 5. OLD: "It also taught us to see persecution as a war declared on the church." NEW: "The acts of the Abitinian martyrs tell this persecution as a war declared on Christians. We cannot be sure their teller was one of us." Why: matter 17 (the Acta Saturnini's transmission is contested; the voice says so and does not call the text ours); the Acta say "Christianis", not the church. Passage: cic/texts/monumenta-vetera-donatistarum-303-340_migne-pl8.txt, lines 1290-1291 ("bellum diabolus Christianis indixit"). The manifestation "persecution read as a war declared on the church, the way our account of Marculus later tells the Macarian repression" is unspoken for a force record and makes no "taught us" claim; left.
+- Rulings: dates 303-305 and 314 stay. Acta Saturnini voiced in an emic record: left for the project lead.
+- Gates: records don PASS; regate and m1_world checks name no record of mine. YAML parses. Body already empty.

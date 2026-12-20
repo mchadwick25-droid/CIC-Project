@@ -47,8 +47,8 @@ held_against:
 - The self-designation itself is not independently attested. The name agonistici is confirmed ABSENT from
   the Theodosian Code. In the texts this world holds it stands in Optatus's Latin (Against the Donatists
   III.4), where Donatus, bishop of Bagai, sends heralds to the fairs and summons the circumcelliones, naming
-  them agonistici; no vendored passage of Augustine gives the name. So even the claim that they called
-  themselves this rests on single-channel reportage from an opponent, though that report puts the name
+  them agonistici. So even the claim that they called
+  themselves this rests on reportage from opponents, though that report puts the name
   in a Donatist bishop's summons (don.term.agonistici; don.core.donatism caution 4)
 - Character, scale and typical conduct survive only in hostile polemic. Doc_04 SS5 names this the one candidate
   in this world's entire gravity discovery that clearly FAILS a strict cross-voice standard for anything
@@ -92,7 +92,7 @@ relations:
 use_note:
   means: "On the Donatist claim, the agonistici were their own contenders under a self-chosen name rather than lawless brigands, though only that they existed is told outside the books written against them: an imperial law names the Circumcellions and fines them."
   not_for:
-    - "a claim that any text this world holds gives agonistici as the group's own name for itself"
+    - "a claim that any text gives agonistici as the group's own name for itself"
     - "a claim that the group's character, scale or conduct is known from anyone outside those who wrote against them"
     - "a claim that the hostile portrait is established fact"
   years: {from: 311, to: 439}

@@ -64,3 +64,11 @@ before Mabillon are likewise unrecovered. Doc_08 names both as honest limits on 
 than filling them with a confident-sounding account the evidence does not support. Canon_cells left
 empty, matching this world's gravity and force records generally.
 ```
+
+## Round 1 review fixes
+
+Review: part 8, finding 5. No other review file names this record.
+
+- Finding 5 (non-blocking), applied as worded. Field `sources`, Deo laudes locus. Old: "the material record that survived largely because it was never textual to begin with". New: "the carved acclamation, which stood outside the copying of books". Same correction the pass made in `description` and `manifestations`: an inscription is written, and the old words added a cause. The new words repeat the description's own sentence.
+- Left for the lead (review rulings): "That victory decided what got copied." (the review calls it fair and offers "shaped" only as optional); "Mabillon's 17th-century apparatus" (dates rule); Contra Gaudentium.
+- Sources added or removed: none.

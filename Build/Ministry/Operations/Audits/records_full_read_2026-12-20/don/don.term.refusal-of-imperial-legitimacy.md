@@ -40,3 +40,34 @@ Built from Doc_06 SS1 entry 019 -- the roster's one tier change, promoted from D
 - Dates: "313", "361", "the 390s", "In 439 the Vandals took Carthage" (the year and the event rest on the standard chronology; no vendored ancient text with a source record in this world tells the fall of Carthage), `use_note.years` 311-439. Left.
 - The existing `contra-cresconium` entry ("the 390s invocation of anti-heretical law against the Maximianists") stays as it is; its source record's scope is presence or dating only.
 - Possible widening for the project lead: Contra Cresconium III-IV on the Maximianists before the proconsuls (Petschenig file, from line 46280, Book III) would carry the "anti-heretical law" wording; not used.
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part6_2026-12-20.md.
+
+- Blocking finding 4 (applied as worded). Field `senses.informational`.
+  OLD: "In 361 we asked Julian to let us return."
+  NEW: "In 361 we asked Julian to let us return and to give back our churches."
+  Class: over-removal put back (Matter 13). Passages: cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+  line 17873, Answer to Petilian Book II, ch. 98 (224) (heading line 17862 area, "224. Augustin answered"): "you
+  sought from the emperor that the basilicas should be restored to you"; line 17874, Julian's words "on the petition
+  of Rogatianus, Pontius, Cassianus, and other bishops ... everything should be restored to its former position";
+  Book II, ch. 93, line 17753: "Julian, who gave you back the basilicas". The year 361 stood and stays (dates rule).
+- Matter 1 (applied; not named by the review). Field `senses.informational`. Inserted after "Yet we turned to the
+  emperor's power more than once.": NEW sentence "Here are three of those times." so the three cases read as examples,
+  not a count. Passages: Optatus I.22, I.25-26, II.16 (cic/texts/optatus_against-the-donatists.txt lines 255-265,
+  287, 291, 1065), as the review read them.
+- Non-blocking finding 3 (applied as worded). Field `senses.evidential`.
+  OLD: "That together they make one steady refusal is our own way of reading them."
+  NEW: "That together they make one stance is our own way of reading them."
+  Class: stretch (internal contradiction with "more than once" and "held on balance under repeated pressure").
+- Non-blocking finding 4 (applied as worded). Field `senses.personal`.
+  OLD: "on why our martyrs fell to the emperor's soldiers"
+  NEW: "on why martyrs of ours fell to the emperor's soldiers"
+  Class: stretch (universal). Passage: cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt lines 500-522 (Passio
+  Donati, "militum manus", "cohors militum"); Isaac died in prison (OG-32).
+- Sources: no entry added or removed. `don.source.augustine-answer-to-petilian` locus gained "Book II, ch. 98 (224):
+  the petition to Julian that the basilicas be restored".
+- Matter 19: the spoken fields do not say which Donatus appealed. The Optatus locus (unvoiced) says "his appeal";
+  left as a locus.
+- Readability: informational FK 6.0 / FRE 70.2; evidential FK 5.9 / FRE 77.4; personal FK 6.7 / FRE 75.4.

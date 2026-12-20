@@ -57,3 +57,7 @@ note against building lists of named individuals doing named tasks; the
 records behind them (`don.figure.optatus-of-milevis`,
 `don.figure.augustine`) carry the names.
 ````
+
+## Round 1 review fixes
+
+- Matter 18 (Petilian; not named by the review, applied under "Matters several records tell"). `exchange[1].text`. OLD: "We have the letters of one of our most learned bishops only chopped into clauses inside the book built to demolish them." NEW: "One of our most learned bishops wrote a letter to his clergy, and Augustine answered that letter clause by clause, in a book built to demolish it." Class: false limit ("only ... inside the book"; matter 18 bars "we hear his letter only as Augustine quotes it"). Passage: Answer to the Letters of Petilian I.1, "a letter, which they said that a bishop of the said schism had addressed to his presbyters" and "especially conspicuous among them for learning and eloquence" (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15364-15365); Book II answers it clause by clause (line 15788). The `sources` locus of `don.source.augustine-answer-to-petilian` now reads "Book I, ch. 1 - the letter a bishop of the schism addressed to his presbyters, and Augustine on its author, known among them for learning and eloquence; Book II, the letter answered clause by clause (... lines 15364-15365 and 15788)". No entry added or removed. Grade of the whole turn: FK 6.3, FRE 79.0.

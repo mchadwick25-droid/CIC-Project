@@ -25,3 +25,6 @@ Named, by name, as the source through which four of the nine built stories survi
 - Dates: `names` scholarly "fl. c. 366-393" and `dates.floruit` ("a first edition c. 366-367, revised c. 385") rest on the standard chronology. Left. The twin `don.figure.optatus-of-milevis` says "fl. c. 366-385".
 - `dates.floruit` also says "this movement's own earliest substantial narrative source": not voiced, a code-like dates key; left.
 - Draft duplicate of `don.figure.optatus-of-milevis` (OG-33); the project lead's.
+
+## Round 1 review fixes
+- Part 13 review: no finding on this record; nothing changed in this round. Checked against the matters several records tell (2, 7, 8, 14, 18): no disagreement in its spoken fields.

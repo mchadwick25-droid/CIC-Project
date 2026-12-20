@@ -47,7 +47,7 @@ statement: 'We cannot show you the room where we met. We do not describe a churc
   to show we were there and what we shouted. It is not enough to show you a font, an altar, a doorway,
   or a room. We know our own shout better than the place we shouted it in. And if you ask how anyone knows
   our daily life at all, the answer is that mostly they do not. What they have is our enemies'' books,
-  a few court records, three martyr texts, one book on reading scripture, and the emperor''s law. Every
+  the written acts of a few court hearings, three martyr texts, one book on reading scripture, and the emperor''s law. Every
   one of those is paper. None of it is a room.'
 why_sources_cannot_answer: >-
   This is a disclosed absence in the evidentiary base this compilation

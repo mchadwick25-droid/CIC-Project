@@ -20,8 +20,9 @@ sources:
     consecration might be declared void
   license: public-domain
 - source_id: don.source.passio-donati-sermon
-  locus: the preacher's own turn of 'catholic' into a sarcastic pun on impunity, per Mabillon's annotation;
-    the persecution named for Caecilian (Caecilianensis) in chapter VIII
+  locus: the preacher's own turn of 'catholic' into a sarcastic pun on impunity, in the sermon's own
+    words, not an editor's note; the persecution named for Caecilian
+    (Caecilianensis) in chapter VIII
   license: public-domain
 retrieval:
   tier: 2
@@ -47,8 +48,8 @@ positions:
 tensions:
 - The boundary we draw against our rival is not a boundary we have kept perfectly settled even among ourselves.
   The same purity logic that tells us who is outside the true church did not, in practice, hold against
-  our own returning Maximianist clergy, received back without repeating the washing or the ordination
-  it otherwise requires. We name this rather than pretend the line has never wavered on our own side of
+  our own returning Maximianist clergy. They were received back with their rank, and those they had
+  baptized outside were not washed again. We name this rather than pretend the line has never wavered on our own side of
   it.
 text: >-
   You called yourselves Catholic, and we would not grant it to you. You

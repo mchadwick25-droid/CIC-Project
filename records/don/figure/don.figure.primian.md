@@ -19,7 +19,9 @@ confidence:
     a finding.
 sources:
 - source_id: don.source.augustine-on-baptism-against-the-donatists
-  locus: the Maximianist affair - the rival primate at Cebarsussi against him, and the reception afterward
+  locus: On Baptism I.5.7 - the condemnation of the party of Maximianus, in the words of their own council,
+    and their restoration afterward (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines
+    10906-10910)
   license: public-domain
 - source_id: don.source.augustine-donatist-correspondence
   locus: Letter 43, section 26 - a faction of bishops pronounced sentence against Primian in his absence

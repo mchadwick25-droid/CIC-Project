@@ -42,3 +42,10 @@ in it. Canon_cells left empty, matching this world's gravity and force records g
 
 ## Not settled
 - The `sources` entry for don.source.numidian-basilica-archaeology (unvendored) stands under the world's waiver count of 16; it was left as it is and not removed.
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part9_2026-12-20.md.
+
+- The review passes this record with no finding. Re-read against the matters several records tell (items 11, 12, 20): no change. Record unchanged in this round.
+- Pre-existing, unchanged by the pass and unspoken for a force record: `manifestations` item 2 puts "with devout observance" in quotation marks, but that English is not in the vendored Latin (line 541: "anniversalis dies religiosa devotione non immerito celebratur"; the parenthesis also drops "non immerito"). Not edited; noted for the lead.

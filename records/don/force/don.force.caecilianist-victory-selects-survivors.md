@@ -29,7 +29,7 @@ sources:
   locus: 'part of the small remainder that survives on its own, known through Mabillon''s edition'
   license: public-domain
 - source_id: don.source.deo-laudes-acclamation
-  locus: the material record that survived largely because it was never textual to begin with
+  locus: the carved acclamation, which stood outside the copying of books
   license: public-domain
 - source_id: don.source.liber-genealogus
   locus: 'an anonymous African chronicle appendix of the early fifth century; its Donatist origin is assumed, not shown by the text'

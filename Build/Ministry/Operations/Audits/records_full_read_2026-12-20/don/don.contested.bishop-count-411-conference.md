@@ -32,3 +32,9 @@ Re-derived from Doc_02_Source_Ecology.md SS1's own 'Bishop-count correction at t
 - The record's claim and several records outside this set say "279 Donatist ... bishops seated" (see return message). Augustine's Breviculus I.14 counts 279 names on the Donatist mandate, including absent bishops whose names others signed and one said to have died on the road; the Donatists present were fewer. One telling for the world is the project lead's to set.
 - Dates: use_note.years 411 rests on the acts' own year; left as it is.
 - held_against item 1 names build documents (Step0, Doc_01 to Doc_09, donlex015); not checked against the texts, since it makes no claim about them.
+
+## Round 1 review fixes
+
+- Finding 4 (Breviculus scope): no change; the reviewer (and part 9) judged the entry inside the source record's work line. Whether the Breviculus is licensed for claims is for the project lead.
+- Ruling 3: the claim's own "seated" is the position held against; it stands. Other records that still say "seated" are listed in the return message.
+- Matter 5: this record tells the 279 as names on the Donatist mandate and 286 as Catholics present (Petschenig lines 63415-63420, 63463-63465). Consistent. No edit made, body untouched.

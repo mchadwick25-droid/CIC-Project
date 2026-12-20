@@ -23,3 +23,6 @@ No body text removed (record unchanged; body left in place).
 ## Not settled
 - Record not edited; body stays.
 - Dates: `dates.display` ("311 or 312", "314 or 315") and `names[1]` (fl. c. 303-315): left under the dates rule.
+
+## Round 1 review fixes
+- Review part 11 raised no finding that asks a change to this record; no other part's review names it. Record not changed in this round. Matters several records tell (1, 3, 6, 19) checked against its spoken fields: they agree.

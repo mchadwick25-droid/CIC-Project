@@ -29,3 +29,7 @@ Celled to F6-P ('You've told me what women's days were like -- but could a woman
 ## Not settled
 - why_sources_cannot_answer quotes Doc_02 SS6: "No comparably individually-attested Caecilianist-side or ordinary-believer woman has been identified this pass". The Acta Saturnini (vendored, with a source record in this world) names the martyr Victoria and gives her answers before the proconsul (lines 1615-1622, 3174-3175). She is pre-schism (304) and the Acta's party is contested, so the build document's sentence may stand as a report of what Doc_02 says, but the project lead may want Doc_02 checked against it.
 - The record cites only don.source.lucilla-and-second-woman-maximianist (kind unvendored; one of the sixteen emic citations under the m9:emic-vendored-only/don waiver). Left as it is; not removed. The vendored twin is don.source.lucilla-and-the-second-unnamed-woman.
+
+## Round 1 review fixes
+
+- Rulings 1 and 2 (Doc_02 quotation against Victoria in the Acta Saturnini; the waived unvendored citation): policy, left for the project lead. The spoken statement was found true. No change; the waived citation stays (waiver count unchanged).

@@ -46,3 +46,8 @@ honest_limit claims F5-E; no substantive record carries it.
 ## Not settled
 - "We do not describe a church building of ours in Numidia": a horizon sentence (FULL_ADD, fourth world). Vendored texts do describe a basilica held by our people in Numidia: Letter 185 sec. 27, npnf104 lines 19638-19645 (the basilica of the Calvianensian estate near Bagai, its altar and a tower), and Contra Cresconium III.43 (Petschenig file, lines 48674-48700). Both are hostile accounts of a single attack, not a plan or a floor. Left as it is for the project lead.
 - `don.source.numidian-basilica-archaeology` and `don.source.duval-loca-sanctorum-africae` (unvendored) entries stand under the world's waiver count; left as they are.
+
+## Round 1 review fixes
+- Finding 4 (non-blocking), `statement`: applied as worded. OLD: "a few court records" NEW: "the written acts of a few court hearings". Passage: cic/texts/optatus_against-the-donatists.txt line 5468 "ACTA PURGATIONIS FELICIS" and lines 5943-5946 (the proceedings before Zenophilus). The change removes "records" used as evidence. Statement grades FK 3.7 / FRE 90.0.
+- Ruling "We do not describe a church building of ours in Numidia": FAIR; left.
+- Finding 8 concerns this record's "three martyr texts" only as the reference point; the fix was made in don.limit.no-ordinary-day-survives.

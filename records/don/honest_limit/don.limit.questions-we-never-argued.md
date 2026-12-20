@@ -42,14 +42,15 @@ sources:
 - source_id: don.source.tyconius-liber-regularum
   locus: Rule III, De promissis et lege, opening - no one could ever be justified by the works of the law;
     the promise given by faith to those who believe (cic/texts/tyconius_liber-regularum_burkitt1894.txt,
-    lines 7371-7387)
+    lines 7371-7387); the law never stood against the promise, and law and faith hold each other up (lines 7504-7512)
   license: public-domain
 statement: You have asked us three questions we never argued. That may sound like dodging. We held one
   creed with the church we fought, and the split was never about God or grace or the bread. It was about
   one thing. Whose hand may give what the church gives. That is where we put our strength. So we wrote
   no book on whether a baby is born guilty. We wrote none on what the bread becomes. On faith and works
-  there is one thing of ours. Tyconius wrote a rule on the promises and the law. With Paul, he taught that
-  no one was ever made right by the works of the law, and that the promise is given to those who believe.
+  there is one thing of ours we can show you. Tyconius wrote a rule on the promises and the law. With Paul,
+  he taught that no one was ever made right by the works of the law, and that the promise is given to those
+  who believe. He also held that the law and faith never worked against each other.
   On the bread, the nearest we can bring you is small. Our opponents tell of a rich woman who was said
   to have kissed a martyr's bone before she took the cup, and of the archdeacon Caecilian who told her
   off for it. Our own bishop said what matters is the conscience of the giver. That is a claim about the
@@ -70,7 +71,8 @@ why_sources_cannot_answer: >-
   legitimacy and schism at enormous length and never once have to correct
   a Donatist position on original sin or on the eucharistic elements.
   On justification the one Donatist text is Tyconius's third rule, De
-  promissis et lege, which sets the law against faith with Paul. Original sin in
+  promissis et lege. With Paul it says no one is justified by works of the
+  law. It also says the law and faith never worked against each other. Original sin in
   particular is an Augustinian controversy fought in the same province
   and the same decades, against Pelagius and not against us. Neither
   transubstantiation (a twelfth-century term) nor sola fide (a
@@ -86,7 +88,7 @@ nearest_material:
 - don.term.liber-regularum
 - don.core.donatism
 use_note:
-  means: "Sharing their rivals' creed, Donatists argued over who may give the sacraments; nothing of theirs on inherited guilt or the bread can be shown, and on faith and works only Tyconius's rule."
+  means: "Sharing their rivals' creed, Donatists argued over who may give the sacraments; nothing of theirs on inherited guilt or the bread can be shown, and on faith and works we can show Tyconius's rule."
   not_for:
     - "a claim that Donatists held a distinctive position on inherited guilt, the eucharistic bread, or faith against works"
     - "a claim that the Donatist creed differed from the rival church's"

@@ -64,7 +64,7 @@ classification: supporting
 description: >-
   In Numidia there were the Circumcellions. Optatus tells that Donatus, our bishop at Bagai, called them agonistici, the contestants. Imperial law shows that they existed: it fined them ten pounds of silver.
 
-  Beyond that bare fact and their own name, all we have comes from those who wrote against us, Optatus and Augustine, and from the law. Their portrait of what the Circumcellions were like, and how many they were, is contested, and no writing we hold backs it.
+  Beyond that bare fact and that name, all we have comes from those who wrote against us, Optatus and Augustine, and from the law. Their portrait of what the Circumcellions were like, and how many they were, is contested, and no writing we hold backs it.
 
   Optatus tells of them around Bagai, and Numidia is where they mattered. Nothing we hold carries them to Carthage or Cirta. The purity doctrine, rebaptism, the memory of the martyrs and our line of bishops all stand without them.
 
@@ -72,11 +72,11 @@ description: >-
 manifestations:
 - CTh 16.5.52 fining circumcelliones ten pounds of silver - the only rank of ten fined in silver rather than
   gold
-- the name agonistici, which Optatus says our bishop at Bagai gave them, and which the emperor's law that fined them does not use
+- the name agonistici, which Optatus says our bishop at Bagai called them, and which the emperor's law that fined them does not use
 - Numidia, around Bagai, as the region where Optatus tells of them, with no told reach to Carthage or Cirta
 - the character-and-conduct portrait itself, which only those who wrote against us tell, and which is left contested
 use_note:
-  means: "Within Numidia only, the agonistici matter: imperial law shows only that they existed, Optatus says our bishop at Bagai gave them that name, and their character and scale come from those who wrote against them."
+  means: "Within Numidia only, the agonistici matter: imperial law shows only that they existed, Optatus says our bishop at Bagai called them by that name, and their character and scale come from those who wrote against them."
   not_for:
     - "a claim that the agonistici shaped our whole church, beyond Numidia"
     - "a claim that anyone but those who wrote against them tells the group's character and scale"

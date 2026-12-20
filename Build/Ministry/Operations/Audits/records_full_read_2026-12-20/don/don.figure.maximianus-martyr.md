@@ -61,3 +61,9 @@ PAIRED, ALWAYS, WITH don.figure.isaac.
 
 ## Possible widening for the project lead
 None.
+
+## Round 1 review fixes
+
+- Finding 3 (non-blocking), sources locus. Applied as worded. OLD: "Isaac's death in prison and the vision that is his (lines 1626-1630, 1654-1692, 1762-1765)". NEW: "Isaac's death in prison and the vision that is his (lines 1626-1630, 1654-1692, 1762-1765, and line 2349)". Passage: cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, line 2349 (second version): "rem trusis, Isaac statim martyrii consummavit effec-"; the first version at line 1628 reads "trusis, 1522c statim martyrii consummavit effectum" with no legible name.
+- Ruling (dates.display "a layman of the Carthage congregation"; the 347-348 dates): `dates` field; left for the project lead, not changed.
+- Body: already empty; no change.

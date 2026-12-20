@@ -14,7 +14,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: don.source.optatus-appendix-of-documents
-  locus: Anulinus's relatio - the 313 petition to Constantine, the earliest of the three instances (cic/texts/optatus_against-the-donatists.txt,
+  locus: Anulinus's relatio - the 313 petition to Constantine, the earliest instance (cic/texts/optatus_against-the-donatists.txt,
     lines 7330-7338)
   license: public-domain
 - source_id: don.source.optatus-against-the-donatists
@@ -22,7 +22,7 @@ sources:
   license: public-domain
 - source_id: don.source.augustine-on-baptism-against-the-donatists
   locus: the 390s invocation of existing imperial and proconsular anti-heretical legislation against the
-    Maximianists, the third instance
+    Maximianists, another instance
   license: public-domain
 - source_id: don.source.augustine-correction-of-the-donatists
   locus: Letter 185 - the argument that legal compulsion of schismatics is licit, made after the Conference
@@ -36,7 +36,7 @@ sources:
     lines 17024-17029 and 17719-17725)'
   license: public-domain
 claim: >-
-  We turned to imperial and proconsular machinery three times. In 313 we petitioned Constantine. In 361 we petitioned Julian to give back our seized church buildings. In the 390s we used laws against heretics that already existed. We aimed them at our own Maximianist dissidents. We name these three turns. We do not deny them. They are exceptions inside a principled refusal. They do not show that the refusal was opportunism all along. We held the gap in the open, inside the same conviction. Naming it was never thought to require closing it.
+  We turned to imperial and proconsular machinery more than once. In 313 we petitioned Constantine, and after Rome and Arles we appealed to him again. In 361 we petitioned Julian to give back our seized church buildings. In the 390s we used laws against heretics that already existed. We aimed them at our own Maximianist dissidents. We name these turns. We do not deny them. They are exceptions inside a principled refusal. They do not show that the refusal was opportunism all along. We held the gap in the open, inside the same conviction. Naming it was never thought to require closing it.
 held_against:
 - The characterization is the build's, not this communion's. Doc_04 SS3.6 states it plainly - calling this
   "principled refusal against pragmatic exception" rather than simple incoherence is that document's own
@@ -44,7 +44,7 @@ held_against:
   own self-description of the tension. The two poles are Documented; the name given to the space between
   them is not (don.gravity.refusal-against-recourse's own divergence_note)
 - The instances track advantage exactly, which is what an unsympathetic reading needs. Doc_07 SS4's own
-  forces analysis finds that each of the three falls at precisely the moment the external power briefly
+  forces analysis finds that each of the turns it names falls at precisely the moment the external power briefly
   offered something to gain - a hearing before Constantine, Julian's toleration, legal leverage against
   an internal rival. A pattern that fits opportunism without remainder is not evidence against opportunism
 - The earliest instance is the founding moment itself. The 313 petition arises alongside the rigorist rupture
@@ -52,7 +52,7 @@ held_against:
   so the turn to the emperor is on record from the start, not as a principle later compromised under pressure
   (Doc_08 Cell 1B; don.gravity.refusal-against-recourse)
 - The 390s instance turns the machinery on this communion's own dissidents - the identical use it condemns
-  when the machinery is turned on itself. Whatever else the three instances are, they are not symmetrical
+  when the machinery is turned on itself. Whatever else these instances are, they are not symmetrical
   with the refusal in what they ask the state to do
 - No account of the tension from this side survives. There is no Donatist chronicle, administrative record,
   or written self-defense of any of these acts in this communion's own words. Augustine reports only that
@@ -60,7 +60,7 @@ held_against:
   nothing in the record shows this communion reasoning about the gap between refusal and recourse (don.core.donatism
   thin_topics)
 concedes: >-
-  Every one of the three instances is Documented on its own historical terms and none of them is disputed,
+  Every one of these instances is Documented on its own historical terms and none of them is disputed,
   minimized or explained away here: Anulinus's relatio sits inside Optatus's own vendored appendix, and
   the Maximianist-era legal invocation is corroborated in Augustine's own primary text. What this
   communion's record cannot supply is the thing that would settle the contest - any evidence that the
@@ -69,7 +69,7 @@ concedes: >-
   tension existed and was never hidden, and stops there.
 divergence_partners:
 - ijc.gravity.church-state-alliance (world imperial-juridical) - the divergence here is one of status,
-  not of behavior, and it is exactly what a table would need to see. What this claim carries as three
+  not of behavior, and it is exactly what a table would need to see. What this claim carries as
   dated exceptions inside a refusal is, in the Imperial and Juridical world, the ordinary standing
   condition of church office - patronized, consulted, legislated for, and never again simply private.
   The same act, a bishop petitioning an emperor, is an anomaly requiring an account in one world and
@@ -84,11 +84,11 @@ relations:
 - type: associated-with
   target: don.gravity.refusal-against-recourse
 use_note:
-  means: "On a contested reading, the three turns to imperial machinery were exceptions within a principled refusal, not opportunism; no Donatist account of them can be shown."
+  means: "On a contested reading, the turns to imperial machinery were exceptions within a principled refusal, not opportunism; no Donatist account of them can be shown."
   not_for:
     - "a claim that the label 'principled refusal against pragmatic exception' comes from the Donatists"
-    - "a claim that the three turns were opportunism all along"
-    - "a claim that the Donatists experienced the three instances as exceptions to a principle"
+    - "a claim that these turns were opportunism all along"
+    - "a claim that the Donatists experienced these instances as exceptions to a principle"
   years: {from: 313, to: 399}
   status: provisional
 ---

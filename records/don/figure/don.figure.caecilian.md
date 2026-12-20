@@ -25,7 +25,7 @@ sources:
   license: public-domain
 - source_id: don.source.passio-donati-sermon
   locus: the sermon's own naming of him behind the seizure of the basilica (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt,
-    lines 326-349)
+    lines 326-350)
   license: public-domain
 names:
 - name: Caecilian, the bishop we would not receive

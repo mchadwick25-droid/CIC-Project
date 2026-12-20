@@ -14,7 +14,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: don.source.migne-pl11-collatio-carthaginiensis
-  locus: 'the 411 Conference acts: the mandate roll-call and bishop counts, the naming contest, and Marcellinus''s own statement that the rescript had already assigned the name (acts 91-95, Petilian asks the acts to record them as Catholics, the catholic Church''s challenge, Marcellinus bound by the rescript, Petilian''s empty name; the Catholic tally of 266 with twenty more not yet subscribed; act 258, the Donatist bishops'' letter headed as from bishops of the catholic truth that suffers persecution; cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, lines 127485-127530, 124985-125001 and 129600-129602)'
+  locus: 'the 411 Conference acts: the mandate roll-call and bishop counts, the naming contest, and Marcellinus''s own statement that the rescript had already assigned the name (acts 91-95, Petilian asks the acts to record them as Catholics, the catholic Church''s challenge, Marcellinus bound by the rescript, Petilian''s empty name; the Catholic tally of 266 with twenty more not yet subscribed; act 251 in this printing, the Donatist bishops'' letter headed as from bishops of the catholic truth that suffers persecution; cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, lines 127485-127530, 124985-125001 and 129600-129602)'
   license: public-domain
 - source_id: don.source.optatus-against-the-donatists
   locus: Book III - the petition signed by bishops "of the party of Donatus", turned into the charge that
@@ -25,7 +25,7 @@ sources:
   license: public-domain
 - source_id: don.source.passio-donati-sermon
   locus: the preacher's counter-wordplay on catholicus, in the sermon's own Latin at the close of ch. XI
-    (the enemy had the church commonly called catholica, where whatever public law condemns is done unpunished;
+    (the enemy had that apostasy commonly called catholica, where whatever public law condemns is done unpunished;
     cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 645-651)
   license: public-domain
 - source_id: don.source.codex-theodosianus-book-16
@@ -56,8 +56,8 @@ held_against:
   behind it (don.story.conference-of-carthage-411)
 - The state had already answered the naming question before the hearing opened. Marcellinus conceded the
   principle and then said he was bound to follow the imperial rescript, which had been pleased to call the
-  other side catholic; this communion's own counter to the word stands not as an argument but as a pun
-  in one of its own martyr sermons - the enemy had the church commonly called catholica, a place where
+  other side catholic; this communion's counters to the word include Petilian's argument from its meaning and a pun
+  in one of its own martyr sermons - the enemy had that apostasy commonly called catholica, a place where
   whatever public law condemns is done without punishment (don.term.catholicus)
 - Individual bishops' conduct and motives - as against the bare institutional fact - reach this record hostile-mediated
   throughout, Optatus Gildonianus's characterization being this world's own named example

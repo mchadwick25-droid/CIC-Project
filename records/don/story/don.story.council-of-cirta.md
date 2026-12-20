@@ -23,7 +23,7 @@ confidence:
 sources:
 - source_id: don.source.optatus-appendix-of-documents
   locus: the acts of the Council of Cirta, in the appendix dossier (Appendix XI, the minutes as the
-    opponents' dossier gives them - Secundus questions each bishop, Purpurius turns on him, all sit down)
+    opponents' dossier gives them - Secundus questions each bishop, Purpurius turns on him, Secundus bids them sit)
   license: public-domain
 - source_id: don.source.optatus-against-the-donatists
   locus: Optatus, Against the Donatists I.14
@@ -84,9 +84,9 @@ text: >-
   started.
 telling: "Before the quarrel over Caecilian began, the bishops of Numidia met at Cirta to make a bishop of their own. The year is disputed, 305 or 307 or later. Optatus tells the story of that meeting in his books against us.\n\nSecundus of Tigisis presided. He asked whether any of them had handed over the scriptures in the persecution. One by one, several said they had. It was the same charge we would soon bring against Felix, the bishop who made Caecilian.\n\nThen Purpurius turned the question back on Secundus. He taunted him for being let go only after a long time among the soldiers. The room began to mutter that Secundus too had given up the sacred books to buy his release.\n\nSecundus asked advice from his brother's son, called Secundus the Less, who told him to leave the whole affair to God. Secundus then asked the three bishops who had not been accused for their judgment. They were Victor of Garba, Felix of Rotarium and Nabor of Centurio. They said a case like this should be reserved to the Lord.\n\n\"Sit down, all,\" Secundus said. \"Thanks be to God,\" the assembly answered, and sat. No one was found guilty, and no one was cleared."
 absent_detail: Our opponents set out the minutes of this council to shame our founders, and we tell little
-  of how our side answered them. Those minutes give the words that were spoken. They do not tell what the
-  men who said "reserved to the Lord" meant by it, or what the assembly thought it was doing when it sat
-  down.
+  of how our side answered them. Those minutes set down what was said there. They do not tell what the
+  three bishops meant when they left the case to God, or what the assembly thought it was doing when it
+  sat down.
 modern_contrast: >-
   A modern reader may expect founding figures either to be consistent or
   to be exposed. This scene is neither. The same men who would soon

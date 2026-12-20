@@ -51,3 +51,8 @@ record for the referential gate.
 - Dates: "a century", "By about 400", "law of 405", "in 417", `use_note.years`. Left.
 - `positions[4]` still fails readability at base; unchanged.
 - `confidence.divergence_note` (not spoken) still says no creed "survives" and that "no writing of ours argues substitutionary atonement"; build field, left for the lead.
+
+## Round 1 review fixes
+
+Non-blocking 6, applied. The second `sources` entry for `don.source.augustine-answer-to-petilian` (locus "three books of argument on validity, and no argument about the creed") removed and its locus words appended to the first entry's locus. Its license line went with it; the first entry keeps its own `public-domain` line unchanged.
+Ruling on "The emperor's law of 405 then placed us beside the Manichaeans": left for the lead (possible widening: CTh 16.5.38).

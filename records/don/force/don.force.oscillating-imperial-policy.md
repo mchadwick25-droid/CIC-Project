@@ -58,7 +58,7 @@ description: >-
 
   Coercion, then toleration, then suppression. Through all of it we held one conviction: what has the emperor to do with the church? The state could grant us recognition or take it away. Neither settled who the true church was, and it was a condition to live inside, whichever way it turned.
 
-  Yet we too turned to that same power when its swing offered something: in 313 and the years just after, in 361 and in the 390s. The laws also struck at our rebaptism, and edict after edict named it an offense. They named the Circumcellions too, in the law that fined them in silver.
+  Yet we too turned to that same power more than once when its swing offered something. Among those times were 313 and the years just after, 361, and the 390s. The laws also struck at our rebaptism, and edict after edict named it an offense. They named the Circumcellions too, in the law that fined them in silver.
 manifestations:
 - the Council of Rome (313) and the Council of Arles (314), both ruling against the Donatist party
 - Constantine's coercive measures of 316-321, which failed in practice and were reversed

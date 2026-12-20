@@ -58,3 +58,11 @@ exists to make.
 
 ## Possible widening for the project lead
 - Contra epistulam Parmeniani, cic/texts/augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt lines 3766-3776: the plenary council of 310 met "ex uniuersis prouinciis Africae". Presence-only scope; not cited.
+
+## Round 1 review fixes
+- B1 (text, paragraph 3): OLD "neighbors stopped speaking. That much nobody among us wrote down." NEW "neighbors stopped speaking." Applied as worded (sentence deleted). OG-65 and OG-73: a gap in what we can show is not voiced as the tradition's own absence; the paragraph already opens "What we cannot give you is the smaller ledger".
+- B2 (text, paragraph 4): OLD "One piece of it we can give you, because we wrote it ourselves and still read it aloud." NEW "One piece of it we can give you, because we wrote it ourselves." OLD "this is family grief we set down in our own voice and kept reading every year, not silence." NEW "this is family grief we set down in our own voice, in a sermon for a day we kept every year, not silence." Applied as worded. Passage: cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt lines 541-542 (sermon ch. IX), "Nam et anniversalis dies religiosa devotione non immerito celebratur". No line says the sermon itself was read every year.
+- N4 (text, paragraph 5): OLD "No text of ours says what held us together across distance." NEW "We cannot show you words of ours on what held us together across distance." Applied as worded (OG-65 class).
+- Matter 3 (Macrobius; also raised in review part 1, consistency): OLD (text) "A bishop of ours wrote to the church at Carthage" NEW "Macrobius, one of ours, wrote to the church at Carthage". OLD (positions[1]) "Our own bishop's letter about it ends" NEW "The letter of Macrobius, one of ours, ends". Passage: same file lines 1930-1931, "Explicit epistola beatissimi martyris Macrobi ad plebem Karthaginis"; "Episcopus" stands only in the editors' note, lines 1496-1497.
+- Rulings: "from across the African provinces", the dates "the twelfth of March" and "seventeen years later", and the augustine-on-baptism locus for 310 at Bagai: left (fair, dates rule, or for the lead).
+- Not changed: divergence_note still says the sermon is "read every twelfth of March" and uses "survives", "documented"; the pass did not edit it, so it is left for the lead.

@@ -36,7 +36,7 @@ sources:
   locus: Macrobius's own letter to the Carthage congregation on the deaths of Isaac and Maximianus
   license: public-domain
 - source_id: don.source.deo-laudes-acclamation
-  locus: CIL VIII 17732, with 20482, 17368, 18669 - independent epigraphic attestation at Bagai and elsewhere,
+  locus: CIL VIII 17732, with 20482, 17368, 18669 - independent epigraphic attestation near Bagai and elsewhere,
     never textual to begin with
   license: public-domain
 - source_id: don.source.cil-viii-supplementum-numidiae
@@ -64,7 +64,7 @@ classification: primary
 description: >-
   We held ourselves to be the pure, persecuted, true church, proved true by what we suffered. This ran through our life.
 
-  Texts of ours carry it, these three among them. One is the Passio Marculi. One is Macrobius's letter to the church at Carthage on Isaac and Maximianus. One is the Passio Donati sermon. Words cut in stone at Bagai and elsewhere carry the Deo laudes acclamation.
+  Texts of ours carry it, these three among them. One is the Passio Marculi. One is Macrobius's letter to the church at Carthage on Isaac and Maximianus. One is the Passio Donati sermon. Words cut in stone near Bagai and elsewhere carry the Deo laudes acclamation.
 
   Other things lean on it. Our claim to be the true church draws on it: a persecuted church is, for that reason, a true one. Our worship kept our martyrs' days. And because people really suffered, the purity doctrine was lived, not only stated.
 
@@ -77,7 +77,7 @@ manifestations:
 - the annual commemoration at the grave on the appointed day, the account read aloud - the anniversary day the Passio Donati sermon describes, kept with devotion
 - the Passio Marculi and the Passio Isaac et Maximiani, following the Macarian repression of 347-348
 - Macrobius's own letter to the Carthage congregation on the deaths of Isaac and Maximianus
-- the Deo laudes acclamation cut in stone at Bagai and elsewhere
+- the Deo laudes acclamation cut in stone near Bagai and elsewhere
 - the named clergy who suffered - a bishop of Sicilibba wounded and, on one reading, a bishop of Advocata killed
 - new texts of remembrance after more than one persecution, rather than a single founding memory
 use_note:

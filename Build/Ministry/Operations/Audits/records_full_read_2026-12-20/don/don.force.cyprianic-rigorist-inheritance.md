@@ -43,3 +43,15 @@ practicing rebaptism. Novatianism arose independently and earlier over a differe
 it on this force would assert exactly what the Registry row exists to deny. Canon_cells left empty,
 matching this world's gravity and force records generally.
 ```
+
+## Round 1 review fixes
+
+Review: part 8, finding 7. No other review file names this record.
+
+- Finding 7 (non-blocking), applied. The source record `don.source.augustine-on-baptism-against-the-donatists` licenses Book I chs. 1 and 5 only, where Cyprian is named three times, so "again and again" outruns the licensed text.
+  - Field `manifestations`, applied as worded. Old: "Cyprian named again and again in Augustine's On Baptism, the authority both sides argued from". New: "Cyprian named by Augustine in On Baptism as the authority our side leaned on, the authority both sides argued from".
+  - Field `description` (same claim, unchanged by the pass), applied in my own words. Old: "Augustine names him again and again in his books On Baptism." New: "In On Baptism, Augustine names him as the authority our side leaned on."
+  - Passage: cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 10809-10824, On Baptism Book I ch. 1: "the authority of the blessed martyr Cyprian, which they endeavor to use as a prop". The existing locus already cites these lines.
+- Possible widening for the project lead: On Baptism Books II-VII, where Cyprian is named many more times.
+- Left for the lead: `divergence_note` "306 times" (build field; dates rule for the years).
+- Sources added or removed: none.

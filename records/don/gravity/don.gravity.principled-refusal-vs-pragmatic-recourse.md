@@ -44,7 +44,7 @@ description: >-
 
   The principle is that the state has no standing to say who the true church is. Donatus voiced it in his reported retort: Quid est imperatori cum ecclesia? Optatus gives the words in Against the Donatists, Book III.
 
-  Yet at three points we also turned to that same imperial power for our own gain. In 313 we petitioned Constantine, through Anulinus's report, called a relatio. In 361 we asked Julian to give back basilicas that had been seized. In the 390s we used the laws against heretics on our own Maximianist dissidents. Those laws were the emperors', and we pressed them before the proconsuls.
+  Yet we also turned to that same imperial power for our own gain. Here are three of those times. In 313 we petitioned Constantine, through Anulinus's report, called a relatio. In 361 we asked Julian to give back basilicas that had been seized. In the 390s we used the laws against heretics on our own Maximianist dissidents. Those laws were the emperors', and we pressed them before the proconsuls.
 
   These are three separate acts that can be shown. Each came at a separate moment. Anulinus's report sits in the Appendix of Documents in Optatus's work. Augustine's own writing tells of the legal moves of the Maximianist years.
 
@@ -57,7 +57,7 @@ manifestations:
   the movement's own Maximianist dissidents
 classification: tensional
 use_note:
-  means: "The movement denied the state could judge the true church yet turned to imperial machinery at three dated points, 313, 361 and the 390s, a tension read from three acts that can be shown."
+  means: "The movement denied the state could judge the true church yet turned to imperial machinery more than once, as at 313, 361 and the 390s, a tension read from three acts that can be shown."
   not_for:
     - "a claim about the standing refusal on its own, such as the rejection of the Rome and Arles rulings"
     - "a claim that the Donatists themselves described this as a tension"

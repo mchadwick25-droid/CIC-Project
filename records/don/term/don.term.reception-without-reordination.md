@@ -24,7 +24,9 @@ sources:
 - source_id: don.source.augustine-on-baptism-against-the-donatists
   locus: 'the Maximianist reception turned into the central argument; Book I, ch. 1 (2): Felicianus not held to
     have lost baptism or the power to confer it, and the ordained who return are not ordained again; Book I, ch.
-    5 (7): the party of Maximianus condemned by their own council and then restored with those they baptized'
+    5 (7): the party of Maximianus condemned by their own council and then restored with those they baptized, and what our bishops held they gave
+    those Felicianus baptized: not a baptism they lacked, but profit from the one they had received to no advantage
+    in schism'
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
   locus: 'Felicianus ''not held by the Donatists themselves to have lost either sacrament''; Book I, chs. 10-12
@@ -65,9 +67,9 @@ senses:
     suppressed the group. Later some Maximianist clergy came back to office and to communion. Neither their ordination
     nor their baptism was repeated. Augustine tells this again and again and builds his central case on it. He
     argues that if a schismatic''s orders hold here, the Caecilianists'' orders hold too.'
-  evidential: Augustine tells it often, and he tells it to argue against us. We tell little of how our bishops
-    squared the reception with the rule they held against our rival. The fact is plain. The reasoning behind it
-    we cannot give you.
+  evidential: Augustine tells it often, and he tells it to argue against us. The fact is plain. Augustine says
+    our bishops held that the baptism given in schism was real, but did them no good until they came back. We
+    tell little more of how they squared it with the rule they held against our rival.
   personal: Here the community drew the line differently against its own than against its rival. It was
     a lived inconsistency. We do not settle it as 'the doctrine wasn't really absolute' or as
     'the reception was a lapse'.

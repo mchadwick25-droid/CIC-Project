@@ -30,3 +30,6 @@ The body held no sentence that only cites the passage (no `cic/texts/` path), so
 ## Not settled
 - Dates: `use_note.years` 411 and "the 411 Carthage conference" rest on the Gesta's own consular dating and the standard chronology; left as they are.
 - The corrected Latin of `text` does not match the OCR at lines 126834-126837 (see above); the record already says so in `divergence_note`.
+
+## Round 1 review fixes
+- Part 20 review: Pass, no finding on this record. No other part names it. Checked against the "matters several records tell" list; nothing to change. No edit made in round 1.

@@ -60,3 +60,20 @@ reviewed and disposed.
 ## Not settled
 - Dates: `text` "Every year, on the twelfth of March - the fourth of the Ides of March, in the sermon's own reckoning" (the date stands in Mabillon's admonitio and the sermon's heading, lines 124 and 229); `use_note.years` 317-340 (Monceaux and Mabillon). Left as they are.
 - "A bishop arriving from Advocata": whether he is Honoratus (Mabillon) or a second bishop (Monceaux) is contested; the text keeps "A bishop", which takes neither side.
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part15_2026-12-20.md, and matter 11 of FIX_FULL_DON.md.
+
+- Finding 4 (blocking), `sources[0].locus`: applied as worded. OLD "(ch. VII, lines 524-530)" NEW "(ch. VII, lines 526-529)". Line 524 "dabantur." ends ch. VI; line 526 begins "VM. Quamquam Honoratum sanctissimi Scilibensis".
+- Finding 11 (non-blocking), `text`: applied as worded. OLD "A bishop arriving from Advocata to see what was happening was killed" NEW "A bishop arriving at Carthage as a guest from Advocata was killed". Passage: ch. XII, cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 621-622, "memoratus episcopus ex Abvocatensi oppido Carthaginem hospes adveniens". Locus added (ch. XII, lines 621-624).
+- Matter 11 (brief; the reviewer called "read aloud every year" true, but the brief says not to say this sermon itself was read aloud every year). Applied in these fields:
+  - `tellable_as` OLD "Every twelfth of March we read aloud the story of a day when soldiers took a basilica" NEW "Every twelfth of March we keep the day when soldiers took a basilica".
+  - `text` OLD "The account we read does not hide what was done," NEW "The sermon we preached does not hide what was done,".
+  - `text` OLD "This is what is read aloud to us every twelfth of March. The sermon says such accounts" NEW "We preached this sermon for that day, which we keep every twelfth of March. The sermon says such accounts".
+  - `modern_contrast` OLD "preached at an anniversary, written to be read aloud again the following year and the year after that." NEW "preached for a day kept each year." Also OLD "That is a different kind of evidence, and a real one - but it is not" NEW "That is a different kind of witness, and a real one, but it is not" ("evidence" is record-talk).
+  - `use_note.means` OLD "Every twelfth of March the community heard the sermon's account of soldiers seizing a Carthage basilica in the name of unity and killing worshippers inside." NEW "The sermon, preached for our day each twelfth of March, tells how soldiers took a church at Carthage and killed people at prayer."
+  - `narrative_tier_justification` (so the claim does not stand only there) OLD "however often it was read aloud." NEW "however often its day was kept."
+  Passages: ch. I, lines 247-248, "in honorem martyrum et aedificationem credentium anniversaria solemnitate leguntur" (acts read on the yearly feast); ch. IX, lines 541-543, "Nam et anniversalis dies religiosa devotione non immerito celebratur" (the day kept each year). Locus for ch. IX added.
+- The twelfth of March stays everywhere it stood (dates rule).
+- Dates restored: none listed.

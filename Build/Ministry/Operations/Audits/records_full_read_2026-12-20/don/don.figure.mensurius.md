@@ -47,3 +47,9 @@ Searched records/don for "exile" beside Mensurius: none.
 
 ## Possible widening for the project lead
 None.
+
+## Round 1 review fixes
+
+- Finding 1 (blocking), sources locus of the Optatus entry. Applied as worded. OLD: "(cic/texts/optatus_against-the-donatists.txt, lines 200-202)". NEW: "(cic/texts/optatus_against-the-donatists.txt, lines 201-203)". Passage printed: line 200 is empty; line 201 is the heading "XVII. Mensurius when summoned to the court entrusted the ornaments of the Church to certain seniors."; line 203 holds "he should be himself sent to the palace", "he is said to have given to a certain old woman" and "was not able to reach Carthage". The round-0 notes above cite "lines 200-202" and "line 202" for this text; both should read lines 201-203 and line 203. Line 207 for I.18 should read line 205 (the heading "XVIII. The Consecration of Caecilian as Bishop of Carthage").
+- Finding 5 and rulings (dates.display "left the city expecting exile", "dead by 311 or 312", scholarly "died away from his see", "through the Diocletianic persecution"): `dates` and `names` fields; left for the project lead, not changed.
+- Body: already empty; no change.

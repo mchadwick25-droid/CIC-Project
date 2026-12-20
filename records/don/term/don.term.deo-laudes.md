@@ -28,8 +28,9 @@ sources:
   locus: the Numidian epigraphic corpus these readings come from
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
-  locus: Book II, ch. 65 (146) and ch. 85 (186), where Augustine names 'Praise to God' as the cry of Petilian's
-    side (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 17124 and 17467-17474)
+  locus: Book II, ch. 85 (186) and ch. 65 (146) (ch. 65 on the Benedictine reading), where Augustine names 'Praise
+    to God' as the cry of Petilian's side (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines
+    17467-17474 and 17124)
   license: public-domain
 - source_id: don.source.duval-loca-sanctorum-africae
   locus: the African martyr-site epigraphy

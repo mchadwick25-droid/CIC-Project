@@ -51,3 +51,11 @@ gravity and force records generally.
 - Source scope: the `don.source.codex-theodosianus-book-16` entry's locus names the 405 Edict and the suppression that followed, but the world file says only 16.5.52 is read. CTh 16.11.2 (line 91406) does carry "Edictum, quod de unitate" for 405. Possible widening for the project lead: CTh 16.11.2 as the 405 edict's own text.
 - The `divergence_note` says no Donatist account of the policy swings survives; it is a build field and was not graded.
 - The same count, "three times", stands in records outside this set (listed in the return message).
+
+
+## Round 1 review fixes
+
+Review part 10 found this record sound; one consistency fix under "Matters several records tell", item 1 (appeals to imperial power: never a count; listed cases are examples).
+- description. OLD: "Yet we too turned to that same power when its swing offered something: in 313 and the years just after, in 361 and in the 390s." NEW: "Yet we too turned to that same power more than once when its swing offered something. Among those times were 313 and the years just after, 361, and the 390s." Passages: Optatus I.22-25 (cic/texts/optatus_against-the-donatists.txt, lines 263-287, "Yet Donatus thought well to appeal"); Optatus Appendix V (lines 7133-7137, "How often have they been crushed already by myself in a reply, which, by their most shameless approaches to me"); Augustine, Answer to Petilian II ch. 93 sec. 205 (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 17720-17722, "why was it ... that you offered a petition to Julian"). The years are unchanged.
+- Ruling 1 (Edict of Unity, 405): reviewer found it supported on Boyd (cic/texts/boyd_ecclesiastical-edicts-theodosian-code_1905.txt, lines 6768-6772). No change. CTh 16.11.2 as the edict's own text is a possible widening for the project lead.
+- Dates: none to restore.

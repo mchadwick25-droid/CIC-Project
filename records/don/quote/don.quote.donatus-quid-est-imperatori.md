@@ -59,7 +59,7 @@ modern_lens_note: 'A modern reader may hear this as a general church-state-separ
   any modern secular democracy might affirm. Donatus''s own setting was narrower. Optatus says he said it
   when the emperor''s men, Paul and Macarius, came to him. Optatus says they were first sent to give alms
   to the poor of the churches, not to bring about unity. And this same movement turned to imperial power
-  for its own gain at three other named points in its history. This record does not smooth that away.'
+  for its own gain more than once.'
 modern_rendering: What business does the emperor have with the church?
 use_note:
   means: "Donatus, as reported by his opponent Optatus, denied the emperor any business in the church when imperial almoners came to Carthage."

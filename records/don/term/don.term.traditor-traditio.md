@@ -27,12 +27,13 @@ sources:
   locus: the Acta Purgationis Felicis (314) -- the founding accusation against Felix of Aptungi
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
-  locus: 'Petilian''s own quoted proposition on the conscience of the giver; Book II, ch. 8 (17): the traditor
+  locus: 'Petilian''s own quoted proposition on the conscience of the giver; Book I, ch. 1 (1): the letter a
+    bishop of the schism addressed to his presbyters; Book II, ch. 8 (17): the traditor
     accounted dead while yet in life; Book II, ch. 36 (83): the water of the traditor does but work pollution'
   license: public-domain
 - source_id: don.source.optatus-against-the-donatists
-  locus: 'Books I-II on the 311/312 consecration of Caecilian; Book I, ch. 14: the documents set in the Appendix
-    to these books; Book I, chs. 18-20: the Numidian bishops against Felix, the consecrator of Caecilian'
+  locus: 'Books I-II on the 311/312 consecration of Caecilian; Book I, ch. 27: the clearing of Felix and the volume
+    of acts; Book I, chs. 18-20: the Numidian bishops against Felix, the consecrator of Caecilian'
   license: public-domain
 - source_id: don.source.cyprian-epistles
   locus: the third-century North African purity theology this doctrine sharpens
@@ -72,8 +73,8 @@ senses:
     the man who consecrated him, Felix of Aptungi, had been a traditor. So the whole line that ran out of that consecration
     was held faulty at its root. Felix's own hearing on the charge, in 314, is told in the Acta Purgationis Felicis.
   evidential: Petilian of Constantina argues the doctrine in his own words. He says the traditor is dead while
-    yet alive, and that his water works pollution. We hear his letter mostly as Augustine quotes it in order to
-    answer it. The papers on Felix are the ones Optatus set in the appendix to his books.
+    yet alive, and that his water works pollution. Augustine answered his letter clause by clause. Optatus, who
+    wrote against us, tells of Felix's hearing and says its acts were kept.
   personal: 'We were not vindictive toward one long-dead man. The question was the ordinary believer''s
     own at the font, asked in public: whose hands are these, and what stands behind them? A man who gave
     up the scriptures had shown, in the one moment that tested him, what his hand was worth.'

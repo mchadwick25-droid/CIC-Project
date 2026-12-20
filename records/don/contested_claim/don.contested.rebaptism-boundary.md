@@ -37,7 +37,7 @@ sources:
   locus: 'Boyd''s account of the edicts forbidding repetition of baptism: Valentinian, Gratian, and three edicts of Honorius against the rebaptizers (cic/texts/boyd_ecclesiastical-edicts-theodosian-code_1905.txt, lines 6999-7027)'
   license: public-domain
 - source_id: don.source.migne-pl11-collatio-carthaginiensis
-  locus: 'the 411 Conference acts, act 258: the Donatist bishops'' letter read into the record, which rejects the baptism of heretics and appeals to the decrees of the holy martyrs (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, lines 129600-129602, 129931-129934 and 129994-129998)'
+  locus: 'the 411 Conference acts, act 251 in this printing: the Donatist bishops'' letter read into the record, which rejects the baptism of heretics and appeals to the decrees of the holy martyrs (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, lines 129600-129602, 129931-129934 and 129994-129998)'
   license: public-domain
 claim: >-
   Baptism given outside the true church is no baptism at all. A person who comes over to us is not
@@ -52,7 +52,8 @@ held_against:
   claimed here does not license separation over the question (don.source.augustine-on-baptism-against-the-donatists;
   don.source.seventh-council-of-carthage-256-anf05)
 - The practice's own boundary was not held at its own boundary case. The Maximianist clergy condemned at
-  Bagai in 394 were received back into office without repeated baptism - the exception that presupposes
+  Bagai in 394 were later received back into office, and those they had baptized in schism were not
+  baptized again - the exception that presupposes
   the norm, and the exception Augustine said settles the whole question (don.story.bagai-reconciliation)
 - Successive imperial edicts made the repetition of baptism a legal offense, Honorius issuing three against
   the rebaptizers, so the rival communion's reading of the rite became the law that this communion then
@@ -101,8 +102,8 @@ use_note:
   means: "On the Donatist claim, baptism outside the true church is no baptism, so converts receive their first true baptism, as Cyprian's bishops held in 256."
   not_for:
     - "a claim that Cyprian's Carthage of 256 is simply this rite's earlier self"
-    - "a claim that the rite was held without exception, since Maximianist clergy were received without repeated baptism"
-    - "a claim that anyone can show the reasoning for suspending the rite for Maximianist clergy"
+    - "a claim that the rite was held without exception, since those the Maximianist clergy baptized in schism were not baptized again"
+    - "a claim that anyone can show the reasoning for not baptizing again those the Maximianist clergy had baptized"
   years: {from: 311, to: 439}
   status: provisional
 ---

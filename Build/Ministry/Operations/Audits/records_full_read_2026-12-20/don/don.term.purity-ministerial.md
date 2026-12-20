@@ -35,3 +35,20 @@ Built from Doc_06 SS1 entry 004 (Tier 2 -- doctrinal ground shared with Traditor
 
 - Dates: `senses.informational` "311/312"; `false_friend` "311". Standard chronology; left.
 - `false_friend` first line and `senses.translational` use the word "modern" ("modern devotional sense"); the horizon gate passes them; left.
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part6_2026-12-20.md.
+
+- Blocking finding 1 (applied as worded, second sentence; first sentence unchanged). Field `senses.evidential`.
+  OLD: "We hear most of his letter as Augustine quotes it, clause by clause, in order to answer it."
+  NEW: "He wrote it in a letter to his clergy, and Augustine answered that letter clause by clause."
+  Class: false limit (the voice said it lacked what it held; OG-65, OG-73; set wording of Matter 18).
+  Passage: cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, line 15364, Answer to Petilian Book I,
+  ch. 1 (1): "the brethren brought before my notice a letter, which they said that a bishop of the said schism had
+  addressed to his presbyters". Heading confirmed at line 15356 ("Chapter 1.").
+- Sources: no entry added or removed. The existing `don.source.augustine-answer-to-petilian` locus gained
+  "Book I, ch. 1 (1): the letter a bishop of the schism addressed to his presbyters".
+- Readability of the changed field: FK 7.6, FRE 64.7.
+- Matters several records tell: Matter 18 now agrees. Nothing else in this record touches the list.
+- Left for the project lead: "modern" in `false_friend` (open question named by the review).

@@ -77,3 +77,13 @@ and force records generally.
 - cic/texts/augustine_enarrationes-in-psalmos-lat_migne-pl36-37.txt, lines 123417-123447 (Enarr. in Ps. 132.6): Donatists explain the name agonistici themselves ("Sic eos, inquiunt, appellamus propter agonem"). No don source record covers this file.
 - cic/texts/augustine_epistulae-1-123-lat_goldbacher-csel34.txt, line 40546 (Letter 108): "agonisticis confessoribus uestris". No don source record.
 - cic/texts/npnf101_augustine-confessions-letters.xml, lines 36491-36520 (Letter 88, Catholic clergy of the district of Hippo to Januarius): circumcellions in the Hippo district. Source record exists but is scoped out.
+
+## Round 1 review fixes
+
+- N1 (applied as worded). Passage for all three: Optatus III.4, Ziwsa (cic/texts/optatus_libri-vii-critical_ziwsa1893.txt, lines 7033-7037): "praecones per ... loca et per omnes nundinas misit, circumcelliones agonisticos nuncupans"; English (cic/texts/optatus_against-the-donatists.txt, line 2000). The passage says he called them so, not that he first gave the name or that it was their own.
+  - `description` paragraph 2. OLD: "Beyond that bare fact and their own name," NEW: "Beyond that bare fact and that name,"
+  - `manifestations[1]`. OLD: "which Optatus says our bishop at Bagai gave them," NEW: "which Optatus says our bishop at Bagai called them,"
+  - `use_note.means`. OLD: "Optatus says our bishop at Bagai gave them that name," NEW: "Optatus says our bishop at Bagai called them by that name,"
+- Part 18 lead and ruling: `divergence_note` still says the name "reaches this record only through Augustine's own report", which Optatus III.4 contradicts. The pass did not edit that field, so by rule it is left for the project lead.
+- N6 (`relations` still carry `don.force.maximianist-fracture` and `don.gravity.rigor-against-reception`): left for the lead.
+- Ruling "Bagai, in Numidia" rests on editors' notes: left for the lead.

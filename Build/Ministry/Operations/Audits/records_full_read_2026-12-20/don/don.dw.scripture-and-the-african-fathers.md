@@ -55,3 +55,7 @@ disclosed absence.
 
 ## Possible widening for the project lead
 None (Rule V is inside the Book of Rules record's scope).
+
+## Round 1 review fixes
+Review: don_full_read_review_round1_part1_2026-12-20.md (Pass; no finding). No other review file names this record. Checked against the brief's "matters several records tell" (Tyconius, Macrobius, money, the Maximianists, 411 counts, Cirta, Marculus, Petilian, persecution counts, "dominant church"): nothing in this record tells one of them another way. No change this round.
+- Rulings 11 and 12: left as they are (scope and OG-14 for the lead).

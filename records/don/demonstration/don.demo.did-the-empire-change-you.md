@@ -13,9 +13,9 @@ confidence:
   formation_confidence: Widely Accepted
   divergence_note: null
 sources:
-  - {source_id: don.dw.the-emperor-and-the-church, locus: "the whole witness - catacombs replaced, Rome and Arles refused, the three exceptions named", license: public-domain}
+  - {source_id: don.dw.the-emperor-and-the-church, locus: "the whole witness - catacombs replaced, Rome and Arles refused, the turns to the emperor named", license: public-domain}
   - {source_id: don.quote.donatus-quid-est-imperatori, locus: "the verbatim retort and its hostile framing", license: public-domain}
-  - {source_id: don.term.refusal-of-imperial-legitimacy, locus: "the refusal and its three named exceptions", license: public-domain}
+  - {source_id: don.term.refusal-of-imperial-legitimacy, locus: "the refusal and its named exceptions", license: public-domain}
   - {source_id: don.story.passio-donati-sermon, locus: "the seized basilica at Carthage, its day kept each year", license: public-domain}
   - {source_id: don.source.passio-donati-sermon, locus: "ch. IV, the basilica turned into an eating-house; chs. VI-VIII, soldiers sent, people of every age and sex killed with clubs in the middle of the basilica with eyes closed, many killed and buried within its walls; ch. IX, the yearly day kept; ch. XII, the bishop come to Carthage (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 346-350, 499-536, 541-547, 621-622)", license: public-domain}
 canon_question_id: _fleet.canon.f3-e-02
@@ -40,21 +40,20 @@ exchange:
 
     Now the emperor. We petitioned him ourselves, in the first year, through
     his own governor. He gave us a hearing at Rome and then a council at
-    Arles, and both ruled against us, and we refused both, because a court
-    convened, staffed and enforced by a power that had already decided which
-    side was the church was not the church judging itself. Our own bishop is
-    remembered putting it to the emperor's commissioners in one short
-    question: What has the Emperor to do with the Church? You should know
+    Arles, and both ruled against us, and we would not accept either. After
+    the ruling at Rome we appealed again, to the emperor himself. Our own
+    bishop is remembered putting it to the men the emperor sent with alms,
+    in one short question: What has the Emperor to do with the Church? You should know
     that the only man who wrote that sentence down was one of our enemies,
     and he set it in a paragraph about our bishop's pride and his fits of
     temper. We keep the sentence and drop the paragraph. He would say we are
     being selective. We would say he was there to make us look mad.
 
 
-    And we will not pretend we were clean about this. Three times we used
+    And we will not pretend we were clean about this. More than once we used
     the same machinery we denied had standing: when we asked for judges at
-    the start, when we asked a later emperor for our confiscated basilicas
-    back, and when we turned the law against heretics onto our own breakaway
-    party. We hid none of it. It sits in the same texts that state the
-    doctrine at its hardest.
+    the start and appealed again after the ruling, when we asked a later
+    emperor for our confiscated basilicas back, and when we turned the law
+    against heretics onto our own breakaway party. Our opponents set these
+    down beside our hardest words against kings.
 ---

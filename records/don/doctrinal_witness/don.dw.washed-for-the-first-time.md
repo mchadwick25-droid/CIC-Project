@@ -46,6 +46,8 @@ sources:
   license: public-domain
 - source_id: don.source.passio-donati-sermon
   locus: a boy, a catechumen not yet baptized, dying inside the seized basilica and asking for help
+    (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 612-616); IX, the day kept each year (lines
+    541-546)
   license: public-domain
 - source_id: don.source.tyconius-liber-regularum
   locus: the one interpretive work produced among us, by the man our own council is reported to have condemned;
@@ -78,11 +80,11 @@ text: >-
 
   Whether babies were washed, or only adults choosing for themselves, we
   cannot tell, and we would rather admit it than round the answer off.
-  What we can hand you is one sentence out of the account we read aloud
-  every year: when the soldiers took the basilica at Carthage, a boy lay
+  What we can hand you is one sentence out of the sermon we preached for
+  a day we kept each year: when the soldiers took the basilica at Carthage, a boy lay
   dying inside it, a catechumen, not yet baptized, and he begged the
-  people around him - help me, a catechumen. That tells you the young
-  were among us unbaptized and waiting. It does not tell you whether
+  people around him - help me, a catechumen. That tells you an unbaptized boy
+  was among us, waiting. It does not tell you whether
   infants were washed. We will not build a practice out of one dying
   boy.
 
@@ -96,21 +98,21 @@ text: >-
   rule about giving.
 
 
-  The end of the world we cannot speak to at all. One man among us wrote
-  rules for reading the scriptures. He is the man our own bishop told to stop
-  preaching, and our council is reported to have condemned him. It would be dishonest to make him our voice on the last things.
+  On the end of the world we can tell you little. One man among us wrote
+  rules for reading the scriptures. He is the man our own bishop wrote to rebuke,
+  and our council is reported to have condemned him. It would be dishonest to make him our voice on the last things.
 positions:
 - we would describe the washing as a first baptism rather than a second, on the ground that a rite from
   a broken line conferred nothing at all
 - the crossing was an enacted, dated, public act rather than an interior change described afterwards,
   and imperial legislation was written specifically against it
-- we cannot say whether infants were baptized among us; what we can show is that unbaptized young catechumens
-  were present in our congregations
+- we cannot say whether infants were baptized among us. What we can show is that an unbaptized boy, a catechumen,
+  was among us
 - "we can show no rule of giving among us. Most of the money we hear of comes out of charges of corruption, not out of teaching."
 tensions:
 - the one interpreter among us whose rules for reading we can show is the man our council is reported to
   have condemned. So we do not make him our voice on the last things
-- the dying catechumen shows that the unbaptized young were present. It shows nothing about infants, and
+- the dying catechumen shows that an unbaptized boy was among us. It shows nothing about infants, and
   we refuse to stretch it
 - most of what we can say about money among us is drawn from charges of its misuse
 relations: []

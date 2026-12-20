@@ -23,3 +23,6 @@ No body text removed (record unchanged; body left in place).
 ## Not settled
 - Record not edited; body stays. Its "NOT YET DONE" note on the Gesta cum Emerito (418) is build talk.
 - Dates: `names[1]` and `dates.display` (b. c. 350, Bagai 394, 418) rest on Monceaux tome 6's chapter; left under the dates rule.
+
+## Round 1 review fixes
+- Review part 11 raised no finding that asks a change to this record; no other part's review names it. Record not changed in this round. Matters several records tell (1, 3, 6, 19) checked against its spoken fields: they agree.

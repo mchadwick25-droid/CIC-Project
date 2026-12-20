@@ -29,3 +29,12 @@ No body text.
 ## Not settled
 - Dates: `use_note.years` 347-348 and `retrieval` "Macarian persecution of 347-348" rest on the standard chronology (the Passio gives no year); left.
 - `don.figure.marculus` `dates.display` still says "killed at a cliff called Novapetra" (a code-like field outside this set).
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part15_2026-12-20.md: PASS, no finding. Matter 16 of FIX_FULL_DON.md applied (the vision is his own report, never told as fact):
+- `tellable_as` OLD "Marculus is shown a cup, a crown and a palm." NEW "Marculus tells the brothers of a vision of a cup, a crown and a palm."
+- `text` OLD "In that waiting, the account says, he fasted, and was given a vision: a cup, a crown and a palm," NEW "In that waiting, the account says, he fasted. Then our martyr told the brothers of a vision: a cup, a crown and a palm,".
+- Passage: cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 1084-1086 ("ad orandum Deui gaudio recentis visionis incensus") and 1103-1112 ("quid ei divinitus esset ostensum, In gaudium ... praesentium fratrum fideli sermone patefecit. Vidcbam, inquit, ... poculum ... coronam ... palmam"). Locus added to the existing Passio entry.
+- `telling` not changed (no blocking finding; it already says "the account says"). `use_note.means` already says "In the Passio". Not settled: `text` "Before dawn he was thrown" and the telling stay as reviewed.
+- Dates restored: none listed.

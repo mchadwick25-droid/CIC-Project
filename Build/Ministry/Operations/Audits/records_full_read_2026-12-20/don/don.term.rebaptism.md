@@ -37,3 +37,10 @@ Built from Doc_06 SS1 entry 002 (Tier 1, confirmed) and `Lexicon-Chunks/donlex00
 - Possible widening for the project lead: the texts of the laws under Codex Theodosianus XVI.6 (cic/texts/codex-theodosianus_latinlibrary.txt, lines 7283-7297: "rebaptizantium non patimur devios errores", "nullus rebaptizandi scelus adripiat"; Mommsen-Meyer from line 88761) and Boyd's account (boyd file, lines 7000-7027: "the edicts which forbid repetition of sacred baptism", "three edicts against the rebaptizers") lie outside the read scope of `don.source.codex-theodosianus-book-16` (16.5.52 and the heading structure only) and of `don.source.boyd-ecclesiastical-edicts-theodosian-code` (Title 5). I built no new sentence on them. The latinlibrary file has no source record in this world.
 - Dates: `prior_sense` "after 312"; `use_note.years` 311-439. Left.
 - The existing `cyprian-de-unitate` locus ("the third-century North African rebaptism position") was not re-read for this pass; the claims it backs also stand on the Cyprian Epistles and the Seventh Council lines above.
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part6_2026-12-20.md. Result: Pass; no finding names this record. No change.
+- Matter 18 checked: `senses.evidential` says "Augustine quotes him clause by clause in order to answer him"; it
+  claims no lack ("only" or "mostly") and agrees in substance with the set wording; left.
+- Matter 8 checked: "some Maximianist clergy ... taken back without repeating either rite"; agrees.

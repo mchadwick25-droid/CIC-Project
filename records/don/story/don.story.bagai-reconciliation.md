@@ -77,20 +77,18 @@ text: >-
   Praetextatus of Assuris, two of the condemned Maximianist bishops, were
   brought back into the fold, it was done without rebaptism and without
   reordination. Optatus Gildonianus, a bishop of ours, enforced the
-  reconciliation with military force. The very men whose ordination the
-  council had just described in the imagery of shipwreck and unburied
-  death were received back into full office, exactly as they had been
-  ordained under the schism the council had just condemned in the harshest
-  terms it had.
+  reconciliation with military force. The very men the council had
+  described in the imagery of shipwreck and unburied death were later
+  received back into full office.
 
   Augustine, no friend to any argument of ours, seized on the
   contradiction and made it the center of his own case: if the baptisms
   these bishops had given in schism could stand, on the mainstream party's
   own authority, then the absolute rule - that a sacrament from a
   condemned hand is void - did not hold even for the party that preached
-  it most fiercely.
+  it.
 telling: "In 393 a deacon named Maximian was made rival primate at Cebarsussi, against Primian, our primate at Carthage. In miniature, it was the act our founders had once taken against Caecilian.\n\nThe answer came the next year at Bagai. Three hundred and ten of our bishops met there and condemned the followers of Maximian in the harshest terms they had. Augustine quotes the decree word for word in his books against us. It calls them shipwrecked men, dashed by the waves of truth onto the sharp rocks. Their bodies cover the shore, it says, and they cannot even find a grave.\n\nLater our party took back two of those condemned bishops, Felicianus of Musti and Praetextatus of Assuris. Neither was baptized again or ordained again. Optatus Gildonianus, one of our bishops, used soldiers to enforce their return.\n\nThese two had baptized while in schism. Augustine made this the center of his case against us. If their baptisms could stand on our own authority, he argued, then our rule did not hold even for us."
-absent_detail: We tell of the Bagai council only through the decree that Augustine quotes. We tell
+absent_detail: Of our own words from the Bagai council, we can give you only the decree that Augustine quotes. We tell
   little of how its bishops reasoned when they took the two men back. We cannot show you what was said
   in the room, or whether anyone there named the inconsistency out loud.
 modern_contrast: >-

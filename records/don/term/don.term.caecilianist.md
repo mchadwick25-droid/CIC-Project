@@ -56,7 +56,7 @@ senses:
     the consecration held to be defective, and withholds from it the unqualified titles ''Catholic'' and ''the
     Church''. It is a boundary act rather than a description, and it answers a legal fact: the state consistently
     recognized the rival as the catholic church.'
-  evidential: Our sermon for the dead of Carthage teaches it. It names the attack on us after Caecilian.
+  evidential: Our sermon for the dead of Carthage shows it. It names the attack on us after Caecilian.
     It also says the rival is called catholic only because the enemy made that the common word.
   personal: Each time either side spoke the other's name, the old argument began again. Neither side had
     a neutral word for the other.

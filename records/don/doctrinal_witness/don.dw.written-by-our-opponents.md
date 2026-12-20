@@ -28,11 +28,11 @@ sources:
   locus: seven books written against us, and the largest single narrative of our founding decade
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
-  locus: our own bishop's letters surviving only as clauses inside their refutation; Book II, ch. 84,
+  locus: our own bishop's letters, answered clause by clause in their refutation; Book II, ch. 84,
     §184 - the scanty numbers of the Catholics at Hippo
   license: public-domain
 - source_id: don.source.passio-donati-sermon
-  locus: the sermon preached on the yearly day in the basilica where the slain lay buried (chapters VIII-IX)
+  locus: the sermon for the yearly day; the basilica where the slain lay buried (chapters VIII-IX)
   license: public-domain
 - source_id: don.source.passio-isaac-et-maximiani
   locus: Macrobius's closing turn to the brothers at Carthage, Ad vos nunc, fratres
@@ -61,16 +61,16 @@ retrieval:
 text: >-
   Almost everything we have said was written down by our enemies, and you are right to ask who wrote it down. Two men - a Catholic
   bishop of Milevis and the bishop of Hippo - are the hand almost every
-  page of our own history passes through. We have the letters of one of our bishops, Petilian, only chopped into clauses inside the book
-  written to demolish them. The fullest account of our founding decade
+  page of our own history passes through. One of our bishops, Petilian, wrote letters, and the bishop of Hippo answered them clause by clause
+  in a book written to demolish them. The fullest account of our founding decade
   is a polemic aimed at proving us wrong. When you hear us tell a story
   with rich detail, ask first whether the detail is ours or the detail
   of a man who needed it to land a blow.
 
 
   Four things escape that, and each is short. A sermon
-  preached at a martyr's grave. A passion of one of our clergy. One
-  bishop's own letter to the church at Carthage. And one book of
+  for our martyrs' yearly day. A passion of one of our clergy. The
+  letter of Macrobius, one of ours, to the church at Carthage. And one book of
   interpretation by a man our own council is reported to have condemned.
   Add to that the transcript of the great conference, where a notary
   took our bishops down verbatim with no adversary choosing which words to keep.

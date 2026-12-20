@@ -50,10 +50,10 @@ held_against:
   Donatist words that reach this record inside hostile works - Donatus's retort inside Optatus's narrative,
   and Petilian's question, what the other side had to do with the kings of this world, inside Augustine's
   answer (don.gravity.refusal-of-imperial-legitimacy's own divergence_note)
-- This communion turned to the same imperial machinery three times - the 313 petition to Constantine forwarded
-  through Anulinus's relatio, the 361 petition to Julian for restoration of confiscated basilicas, and
+- This communion turned to the same imperial machinery more than once - the 313 petition to Constantine forwarded
+  through Anulinus's relatio, the appeals to him after Rome and Arles, the 361 petition to Julian for restoration of confiscated basilicas, and
   the 390s invocation of existing imperial and proconsular anti-heretical legislation against its own Maximianist
-  dissidents. The earliest of the three is not a late drift but the founding moment itself
+  dissidents. The earliest of these is not a late drift but the founding moment itself
   (don.gravity.refusal-against-recourse)
 - Augustine answered the refusal in his own first-person voice and won the argument institutionally. In
   Letter 185, written to the imperial tribune Boniface around 417, he defends compelling schismatics into
@@ -73,8 +73,8 @@ held_against:
   don.gravity.refusal-of-imperial-legitimacy)
 concedes: >-
   The refusal is dominant, not absolute, and this communion's own record says so in the same texts that
-  state it at its most absolute. Three documented turns to imperial or proconsular machinery stand on the
-  record - 313, 361, and the 390s against this communion's own dissidents - and each falls at a moment
+  state it at its most absolute. Documented turns to imperial or proconsular machinery stand on the
+  record - 313 and the appeals after it, 361, and the 390s against this communion's own dissidents - and each falls at a moment
   the external power briefly offered something to gain by engaging it. They are not embarrassments quietly
   managed. What cannot be settled from this record is whether this communion itself experienced them as
   exceptions to a principle or simply did not think of them as bearing on the principle at all, because
@@ -106,7 +106,7 @@ relations:
 - type: associated-with
   target: don.gravity.refusal-of-imperial-legitimacy
 use_note:
-  means: "On the Donatist claim, the state cannot judge which church is true, though three turns to imperial power that can be shown make the refusal dominant, not absolute."
+  means: "On the Donatist claim, the state cannot judge which church is true, though turns to imperial power that can be shown make the refusal dominant, not absolute."
   not_for:
     - "a claim that the refusal was absolute"
     - "a claim that the Donatists themselves gave the unifying frame of principled refusal"

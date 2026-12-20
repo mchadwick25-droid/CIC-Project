@@ -32,7 +32,8 @@ sources:
 - source_id: don.source.augustine-answer-to-petilian
   locus: Book II, dated A.D. 400 - "you are heretics"; "it is dissension and division that make you heretics";
     II.88.192, Petilian on Christ consenting to be slain for us (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
-    line 17530); III.51.63, Petilian on following the form of the Trinity in baptism (lines 19101-19108)
+    line 17530); III.51.63, Petilian on following the form of the Trinity in baptism (lines 19101-19108);
+    three books of argument on validity, and no argument about the creed
   license: public-domain
 - source_id: don.source.codex-theodosianus-book-16
   locus: 16.5.38, 405 February 12 - the law names Donatists beside Manichaeans
@@ -42,9 +43,6 @@ sources:
   license: public-domain
 - source_id: don.source.augustine-correction-of-donatists-letter-185
   locus: Letter 185, ch. 1 - most of them held the same belief on the Trinity, and this was not the question in dispute; ch. 7 - the Donatists "denied that they were heretics"; ch. 7 - Augustine's own phrase "the heresy of the Donatists" for the law that followed
-  license: public-domain
-- source_id: don.source.augustine-answer-to-petilian
-  locus: three books of argument on validity, and no argument about the creed
   license: public-domain
 - source_id: don.source.cyprian-de-unitate
   locus: the African tradition of unity we inherited the vocabulary from

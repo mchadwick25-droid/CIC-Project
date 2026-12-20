@@ -55,3 +55,23 @@ what the commentary contained is made here.
 - Dates: `use_note.years`. Left.
 - `positions[0]`-`positions[2]` fail readability at base; unchanged.
 - `confidence.divergence_note` (not spoken) still carries the Apocalypse notice; build field, left for the lead.
+
+## Round 1 review fixes
+
+B3 (blocking), applied as worded.
+- `text` para 5. OLD: "The end of the world we cannot speak to at all." NEW: "On the end of the world we can tell you little." False limit. Passages: Tyconius, Liber Regularum, cic/texts/tyconius_liber-regularum_burkitt1894.txt line 8948-8949 ("nam de nouissima carnis resurrectione neminem Christianum credimus dubitare"), line 9740 ("Discessio, ut reueletur homo peccati"); Answer to Petilian II.91.198, npnf104 line 17584 ("burned together with them at the last judgment").
+
+Matter 2 (Tyconius told one way), applied in my own words.
+- `text` para 5. OLD: "He is the man our own bishop told to stop preaching, and our council is reported to have condemned him." NEW: "He is the man our own bishop wrote to rebuke, and our council is reported to have condemned him." Passage: Contra ep. Parm. I.1, cic/texts/augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt lines 2182-2187 ("Parmenianus quidem primo eum per epistulam uelut corrigendum putauit; postea uero etiam concilio eorum perhibent esse damnatum. epistulae itaque Parmeniani quam scripsit ad Tychonium reprehendens eum ... et ammonens ne facere auderet"). The source record licenses Parmenian's own position. No `sources` entry added (no blocking finding requires it); the sentence stood before without one.
+
+Matter 11 (the Passio Donati sermon is not "read aloud every year"), applied.
+- `text` para 3. OLD: "one sentence out of the account we read aloud every year". NEW: "one sentence out of the sermon we preached for a day we kept each year". Passage: Passio Donati IX, cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt lines 541-546 ("anniversalis dies religiosa devotione non immerito celebratur").
+
+Plural for one case (part 15 reviewer, "same fault elsewhere": "the young" for the one catechumen), applied.
+- `text` para 3. OLD: "That tells you the young were among us unbaptized and waiting." NEW: "That tells you an unbaptized boy was among us, waiting."
+- `positions[2]`. OLD: "...; what we can show is that unbaptized young catechumens were present in our congregations". NEW: "... . What we can show is that an unbaptized boy, a catechumen, was among us" (split into two sentences for readability).
+- `tensions[1]`. OLD: "the dying catechumen shows that the unbaptized young were present." NEW: "the dying catechumen shows that an unbaptized boy was among us."
+- Passage: Passio Donati, pl8 lines 612-616 ("cum catechumenus puer expers disciplinae sacramentorum pene exanimis gratiam lavacri salutaris sitientissime postularet: Subvenite, ait, catechumeno mihi"; OCR spelling varies). Passio locus extended with these lines and ch. IX lines 541-546.
+
+Part 15 also named "an enacted, dated, public act" (`positions[1]`). Checked and left: it restates `text` para 2 ("on a day you could name, in front of people who could see which building you had walked into"), a fair description of a rite performed once in a named church; "the state understood perfectly well..." was already removed by the pass.
+`confidence.divergence_note` (Apocalypse notice, "nothing whatever survives from us"): not edited by the pass; left for the lead.

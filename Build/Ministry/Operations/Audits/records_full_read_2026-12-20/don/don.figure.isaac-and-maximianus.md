@@ -25,3 +25,9 @@ Paired figure, following this project's own precedent for two people the vendore
 ## Not settled
 - `dates.floruit` (dates field) says "tortured and killed ..., their bodies thrown into the sea". Maximianus was sunk alive: "vivum pariter cum defuncto, marinis fluctibus mergi" (lines 1742-1743; OG-32). "347/348" and "after six days" ("post bis ternos dies") left under the dates rule. For the project lead.
 - Whether this draft duplicate is retired is the project lead's (OG-33).
+
+## Round 1 review fixes
+- Finding 2 (non-blocking), `sources[0].locus`. Applied as worded.
+  - OLD: "lines 1380-1935"  NEW: "lines 1380-1932"
+  - Passage: cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, line 1380 "Incipit Passio SS, Martyrum Isaac et Maximiani"; lines 1930-1932 "Explicit (8) epistola beatissimi martyris Macrobi ad plebem. Karthaginis de passione martyrum Isaac. et Mazimiani. Deo gratias, amen."; line 1935 "ANNO ΒΟΜΙΝῚ 348 avt 249." belongs to the next item (line 1936 "EX CONCILIO CARTHAGINENSI").
+- Matter 3 checked: bridge_line gives the crown in the cup to Maximianus and calls no one bishop; agrees.

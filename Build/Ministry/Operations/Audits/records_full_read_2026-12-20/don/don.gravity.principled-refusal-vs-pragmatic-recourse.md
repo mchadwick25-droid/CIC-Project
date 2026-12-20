@@ -29,3 +29,11 @@ Re-derived from the approved Doc_04 SS3.6 (T1), tested surfacing G5's own Persis
 ## Not settled
 - Dates "313", "361", "the 390s", use_note.years 313-399: standard chronology (313 also in the Anulinus report's consular date); left.
 - This record is register etic but its description speaks as "we". Left.
+
+## Round 1 review fixes
+
+- B1 (applied as worded). Field `description` paragraph 3. OLD: "Yet at three points we also turned to that same imperial power for our own gain." NEW: "Yet we also turned to that same imperial power for our own gain. Here are three of those times." Class: stretch (count read as the whole). Passage: Optatus, Against the Donatists, Book I, chs. XXV-XXVI (cic/texts/optatus_against-the-donatists.txt, lines 283-289): "Yet Donatus thought well to appeal. To this appeal the Emperor Constantine replied" and "At the same time Donatus also asked that he might be allowed to return"; Book III, ch. IV (line 2005): the bishops of your party "are said to have written to Taurinus ... they requested that they should be punished". Agrees with brief matter 1 and with the twin `don.gravity.refusal-against-recourse`. "These are three separate acts that can be shown." stays, as the reviewer allowed: it now names the three listed examples.
+- B1, `use_note.means`. OLD: "turned to imperial machinery at three dated points, 313, 361 and the 390s, a tension read from three acts that can be shown." NEW: "turned to imperial machinery more than once, as at 313, 361 and the 390s, a tension read from three acts that can be shown." Same passages.
+- N4 (no change needed). "Those laws were the emperors', and we pressed them before the proconsuls." left as the pass made it; Answer to Petilian II.58.132 (npnf104 lines 17028-17035) bears it out.
+- Brief matter 13 (Julian), checked: "In 361 we asked Julian to give back basilicas that had been seized." Answer to Petilian II.92 (npnf104 line 17670): "when you were begging that the basilicas should be restored to you"; line 17723: "Constantine ordered that the basilicas should be taken from you, Julian that they should be restored." True and not in conflict with the matter's fuller form; left as it is, adding no new claim.
+- Left for the lead: `divergence_note` still says "Each of the three named instances" (build field, not edited by the pass).

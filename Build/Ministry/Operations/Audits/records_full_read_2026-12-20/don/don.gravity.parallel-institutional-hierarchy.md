@@ -30,3 +30,8 @@ Re-derived from the approved Doc_04 SS3.4 (G4), with the Dependency-not-Formatio
 ## Not settled
 - Dates: "311/312 to 439", "from 311/312 to 439", "in 439"; and the Vandal capture sentence (see the notes for don.gravity.parallel-hierarchy: Gallic Chronicle line 71308, outside scope). Left.
 - This record is register etic but its description speaks as "we". Left.
+
+## Round 1 review fixes
+
+- Part 18 lead ("the one tally"). Field `sources` locus for `don.source.gesta-collationis-carthaginiensis` (unvoiced). OLD: "the one tally gives 286 against 279". NEW: "the tally gives 286 against 279". Passage: pl11 (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, line 73364): "...licis 286, et ex Donatistarum parte 279". No new citation added.
+- Rulings on "to 439" and the Vandal capture: dates rule; stay.

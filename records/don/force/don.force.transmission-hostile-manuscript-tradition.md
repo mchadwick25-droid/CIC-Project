@@ -18,7 +18,7 @@ confidence:
     finding (Doc_02 SS6).
 sources:
 - source_id: don.source.augustine-answer-to-letters-of-petilian
-  locus: 'Petilian''s letters, which survive only as Augustine quotes them in his reply; Book III ch. 40 (Petilian''s charge that Augustine had left out two words in quoting him)'
+  locus: 'Petilian''s letters, which survive only as Augustine quotes them in his reply; Book II ch. 1 (Petilian''s letter to his fellow priests and deacons, set down under his name and answered point by point); Book III ch. 40 (Petilian''s charge that Augustine had left out two words in quoting him)'
   license: public-domain
 - source_id: don.source.acta-saturnini-abitinian-martyrs
   locus: 'the opening of the acts of Saturninus and his companions (the acts written down so they would not fade with the passing ages, and readers who would tell holy communion from profane bidden to read them)'
@@ -41,14 +41,14 @@ description: >-
   repression survives either. What survives is only the martyr cult's narrative response to that
   repression.
 
-  This is a genuine absence, not a silence we have filled. Yet some of this world's writers did say
-  why they wrote. The teller of the Abitinian martyrs' acts says they were written down so that they
-  would not fade as the ages passed. He bids readers who would tell holy communion from profane to
-  read them.
+  This is a genuine absence, not a silence we have filled. Yet the acts of the Abitinian martyrs do say
+  why they were written, though their teller may not have been of this world. They were written down
+  so that they would not fade as the ages passed. Readers who would tell holy communion from profane
+  are bidden to read them.
 
   This pattern of transmission is the specific reason so much of this world reaches us through one
-  hostile author's concerns. Petilian's words survive only because Augustine needed them in front
-  of a reader in order to refute them. That way of preserving a text selects for what can be
+  hostile author's concerns. Petilian wrote a letter to his clergy, and Augustine
+  answered that letter clause by clause. That way of preserving a text selects for what can be
   refuted, not for fairness.
 
   The same pattern gives the small remainder that survives on its own its value. That remainder is
@@ -64,8 +64,7 @@ description: >-
   Caecilianist victory was complete. The same mechanism ran through the whole period. At the end, it fixed exactly
   which small remainder of this world's own voice survives apart from it.
 manifestations:
-- Petilian's own words, surviving only because Augustine needed them in front of a reader in order to
-  refute them, clause by clause
+- Petilian's letter to his clergy, answered by Augustine clause by clause
 - the absence of any surviving Donatist chronicle of Arles or Donatist administrative account of the Macarian
   repression
 matrix_cell: 2B

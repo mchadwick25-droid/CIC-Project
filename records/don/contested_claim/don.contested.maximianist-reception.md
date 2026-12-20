@@ -23,14 +23,16 @@ sources:
   license: public-domain
 - source_id: don.source.augustine-contra-cresconium
   locus: the Cresconius-account Donatist apologia -- 'the Synod had granted a season of delay during which
-    all who returned should be held innocent'
+    all who returned should be held innocent' (the NPNF editor's summary of Book III, npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    line 10353)
   license: public-domain
 - source_id: don.source.augustine-letter-51-to-crispinus
   locus: '''you restored some of them without re-ordination, and accepted their baptism as valid'''
   license: public-domain
 - source_id: don.source.augustine-psalmus-contra-partem-donati
   locus: '''Why rebaptize us... when you do not repeat the rite upon your once expelled but now restored
-    Maximianists?'''
+    Maximianists?'' (the NPNF editor''s summary, in the prolegomena, npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    line 10180)'
   license: public-domain
 relations:
 - type: associated-with

@@ -48,3 +48,7 @@ sentence about the shape of our own knowledge.
 
 ## Not settled
 - `don.dw.washed-for-the-first-time` (outside this set) still carries "the state understood perfectly well that it was our plainest refusal of the peace it wanted" and "the young" (plural) for the one catechumen.
+
+## Round 1 review fixes
+
+- Review part 15: PASS, no finding. Matter 11 of FIX_FULL_DON.md applied: turn 2 OLD "hand you is one sentence out of the account we read aloud every year." NEW "hand you is one sentence out of a sermon we preached for a day we keep each year." Passage: Passio Donati ch. IX, cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 541-543 ("Nam et anniversalis dies religiosa devotione non immerito celebratur"); ch. I, lines 247-248, speaks of acts read at the yearly feast, not of this sermon read each year.

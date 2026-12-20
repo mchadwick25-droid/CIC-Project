@@ -61,3 +61,6 @@ distinction the evidence does not make.
 - `dates.display` (a dates field this pass does not change) still says "named in a Donatist petition reproduced in Optatus's appendix material, alongside the Octavensis killings and a priest named Clarius". The passage is Optatus's own III.4 narrative and the priest is Clarus (cic/texts/optatus_against-the-donatists.txt, lines 1996-2016). For the project lead.
 - `names[1]` scholarly form "(fl. c. 340s, Numidia)": rests on Optatus placing them before the Macarian mission and on Monceaux tome 6 ("vers 340", line 21687). Dates rule: left.
 - Records outside my set that still speak of Axido and Fasir "petition" material: `don.contested.circumcellion-character` (line 54, "the movement's own petition material naming them") and the body of `don.figure.donatus` (unchanged, so its body stays).
+
+## Round 1 review fixes
+- Review part 11 raised no finding that asks a change to this record; no other part's review names it. Record not changed in this round. Matters several records tell (1, 3, 6, 19) checked against its spoken fields: they agree.

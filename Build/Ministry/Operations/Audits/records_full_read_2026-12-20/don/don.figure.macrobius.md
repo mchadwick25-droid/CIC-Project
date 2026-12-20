@@ -52,3 +52,10 @@ world's own documents, and no identification is asserted here.
 
 ## Possible widening for the project lead
 None.
+
+## Round 1 review fixes
+
+- Finding 2 (blocking), confidence.divergence_note. Applied as worded. OLD: "Documented as author and audience - the letter's own heading and close name him and the congregation he is writing to, and he writes close in time to what he describes." NEW: "Documented as author and audience. The letter's close names him and the congregation he is writing to, and he writes close in time to what he describes." Passage: cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt. The heading naming him (lines 1368-1371, "PASSIO MAXIMIANI ET ISAAC DONATiSTARUM AUCTORE ... MACROBIO.") is the printed editor's title; the manuscript's own heading, lines 1380-1381, reads "Incipit Passio SS, Martyrum Isaac et Maximiani, quie est 7 kal. septembris." and names neither. Mabillon's note, lines 1509-1511: "Scripserat autem Macrobius banc epistolam ad plebem Cartliaginis , ut ex fine hujus iustrumenti constat." The close, lines 1930-1932: "Explicit (8) epistola beatissimi martyris Macrobi ad plebem. Karthaginis de passione martyrum Isaac. et Mazimiani."
+- Finding 4 (non-blocking): the homonym guard against the Macrobius Augustine mentions went with the body by rule. A figure record has no guard field, and adding one elsewhere would be new content. Left for the project lead.
+- Finding 5 and ruling: in-world name "Macrobius, our bishop, writing to his own people", scholarly "Donatist bishop", dates.display "bishop over the Carthage congregation he addresses", and the 347-348 dates. `names` and `dates` fields; left for the project lead, not changed.
+- Body: already empty; no change.

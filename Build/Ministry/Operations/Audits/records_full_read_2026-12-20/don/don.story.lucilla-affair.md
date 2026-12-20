@@ -35,3 +35,13 @@ No body text.
 ## Not settled
 - Not settled: dates. `telling` "Optatus wrote against us about fifty years later" and `use_note.years` 311 to 312 rest on the standard chronology. Left under the dates rule.
 - `divergence_note` (build field) still says "No account of these events by anyone on our own side survives". Not changed.
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part14_2026-12-20.md.
+
+## Telling changed (round 1)
+- Finding 4 (blocking), `telling` paragraph 4. OLD (the pass's words): "From a crowded meeting in the basilica, Caecilian demanded that his accusers state their charge." NEW (restored to the words before the pass): "At a crowded meeting in the basilica, Caecilian demanded that his accusers state their charge." The old sentence was true. Passage: cic/texts/optatus_against-the-donatists.txt, Optatus I.19, line 213: "Not one of them went to the Basilica, where all the people of Carthage had assembled with Caecilian. Then Caecilian demanded: 'If there is anything to be proved against me, let the accuser come out and prove it.'" Caecilian made the demand at that assembly; the old words did not place the accusers in the room. The `text` keeps "From a crowded assembly in the Carthage basilica" (the review rules it harmless).
+- Finding 10 (non-blocking): the `telling` still states the kissing of the bone as fact where Optatus says "It was said" (line 199). Under the telling rule and the review's own ruling it is the project lead's; not changed.
+- Finding 3 consistency: don.story.gesta-apud-zenophilum now agrees with this record that Nundinarius's charge is an account from our own side.
+- Not acted on: `divergence_note` "No account ... survives"; dates. For the project lead.

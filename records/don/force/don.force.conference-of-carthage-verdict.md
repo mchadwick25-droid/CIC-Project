@@ -42,7 +42,7 @@ relations:
 name: The 411 Conference of Carthage's Verdict and the Penal Legislation That Followed
 kind: ending
 description: >-
-  In 411 the emperor convened a conference at Carthage, with Marcellinus presiding. By one count, it seated 279 Donatist bishops against 286 Catholic bishops. It ruled against the Donatist party.
+  In 411 the emperor convened a conference at Carthage, with Marcellinus presiding. By one count, 279 Donatist bishops were listed against 286 Catholic bishops. It ruled against the Donatist party.
 
   Sustained penal legislation followed the verdict.
 
@@ -54,7 +54,7 @@ description: >-
 
   The split's effects were still live as late as about 405-406. The verdict and its laws pressed on our institutions for nearly three decades. The conflict went on until the Vandals came into Africa. Our institutions wore down under this pressure.
 manifestations:
-- 279 Donatist against 286 Catholic bishops seated, by one count
+- 279 Donatist against 286 Catholic bishops listed, by one count
 - Emeritus of Caesarea speaking at length on the Donatist side of the exchange (don.figure.emeritus, don.quote.emeritus-magno-argumento)
 matrix_cell: 3A
 ---

@@ -22,7 +22,8 @@ confidence:
     as a reading and not as a term of art we defined.
 sources:
 - source_id: don.source.augustine-on-baptism-against-the-donatists
-  locus: the Maximianist affair and the Bagai decree, quoted repeatedly
+  locus: the Maximianist affair and the Bagai decree, quoted repeatedly; Book I, ch. 1 - Felicianus
+    received back with those he baptized outside, who were not baptized again
   license: public-domain
 - source_id: don.source.augustine-contra-epistulam-parmeniani
   locus: I.1 - Parmenian's rebuke of Tyconius and the reported council condemnation
@@ -52,19 +53,18 @@ text: >-
   our founders had once performed against Caecilian. A council of three
   hundred and ten of ours met at Bagai and condemned his party in
   language about shipwrecked bodies that could not so much as find
-  burial. Then we took two of the condemned bishops back into office
-  without baptizing or ordaining either one again. We enforced our hard
+  burial. Later we took two of the condemned bishops back with their
+  rank, and those they had baptized were not baptized again. We enforced our hard
   rule outward and suspended it inward, and we can show you no
   explanation from anyone who was in that room.
 
 
   The second was a book. Tyconius, a man of ours, argued from
-  Scripture, at length and with many texts, that the church
+  Scripture, at length, that the church
   is spread across the whole earth. Our own bishop at Carthage saw
   exactly where that led, wrote to him, and warned him not to dare
-  preach it. Tyconius did not recant and did not leave. He went on saying it
-  from inside the party that had told him to stop. It is reported that
-  he was cut off.
+  preach it. Tyconius did not leave. It is reported that a council of
+  ours condemned him.
 
 
   On what we believed about God, we are poorer than you would expect. We can show you no school, no system, no
@@ -79,8 +79,8 @@ text: >-
   the recipient. So the conscience we looked to first was the
   minister's.
 positions:
-- "we can show two internal quarrels of ours. One was the Maximianist rival election, closed by the Bagai council. The other was the silencing of Tyconius over the extent of the church."
-- at Bagai we condemned a breakaway party in the harshest terms we owned. Then we took two of its bishops back. We did not repeat their baptism or their ordination. We can show no explanation of the difference
+- "we can show two internal quarrels of ours. One was the Maximianist rival election, closed by the Bagai council. The other was our bishop's rebuke of Tyconius over the extent of the church."
+- at Bagai we condemned a breakaway party in the harshest terms we owned. Later we took two of its bishops back with their rank. Those they had baptized were not baptized again. We can show no explanation of the difference
 - we can show one work of interpretation of ours, by Tyconius. Our bishop warned him not to preach that the church spans the earth. Our councils ruled on standing, not on the Godhead
 - the inner word our doctrine turns on is conscientia. The conscience it looks to first is the minister's
 tensions:
@@ -92,7 +92,7 @@ tensions:
   of how the word works in one clause, not a definition we ourselves set out
 relations: []
 use_note:
-  means: "The two internal quarrels of the Donatists that can be shown were Maximian's rival election of 393, closed at Bagai by condemnation and later reception, and Tyconius's silenced case that the church spans the earth."
+  means: "The two internal quarrels of the Donatists that can be shown were Maximian's rival election of 393, closed at Bagai by condemnation and later reception, and the rebuke of Tyconius's case that the church spans the earth."
   not_for:
     - "a claim that anyone can show a Donatist account of either internal quarrel"
     - "a claim that the Donatists defined conscientia as the heart"

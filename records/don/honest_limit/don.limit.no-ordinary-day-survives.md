@@ -44,7 +44,8 @@ sources:
   license: public-domain
 - source_id: don.source.passio-donati-sermon
   locus: chapter I - the acts of the persecutions are read in honor of the martyrs at the yearly solemnity
-    (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 229-249)
+    (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 229-249); chapter IX - the yearly day is
+    kept with devotion (lines 541-543)
   license: public-domain
 - source_id: don.source.tilley-donatist-martyr-stories
   locus: the standard modern translations of our own martyr texts - in copyright and not read into this
@@ -55,11 +56,11 @@ sources:
     virgins"), one clause inside a list of atrocities the sermon says it is deliberately not dwelling on
   license: public-domain
 statement: We cannot walk you through a day. We cannot show you a morning that one of us wrote down. No letter of ours describes
-  a meal, a field, a workshop, or a bed where someone lay dying. That is the shape of what was lost. And
-  the loss is not the usual one. We were not a small circle of the learned. In whole regions we were simply
+  a meal, a field, a workshop, or a bed where someone lay dying. That is the shape of what we cannot show. And
+  the reason is not the usual one. We were not a small circle of the learned. In whole regions we were simply
   the church, most of the people in it, so the voices missing here are not a few poor cousins at the edge of our story. They are nearly all of us. Of our women you have one name, Lucilla, who was rich, and
   one more woman nobody troubled to name at all. We know both of them only from our opponents' pages,
-  which tie them to a split. Our own sermon, the one we read every year, mentions virgins among
+  which tie them to a split. Our own sermon, preached for a day we kept each year, mentions virgins among
   us who were raped, in a single clause of things it says it will not dwell on - no name, no number, nothing
   more. No child of ours speaks. No one enslaved among us speaks. What we can hand you instead is one
   kind of day. Every year, on the day one of our own was killed, we stood at the grave and heard the account
@@ -76,8 +77,8 @@ why_sources_cannot_answer: >-
   thin population but the bulk of the movement itself, unreachable in
   their own words for reasons of institutional loss rather than social
   marginality." The corpus that survived is adversarial and doctrinal:
-  polemic, court and conciliar documents, imperial legislation, and four
-  short martyr texts written to be read at a graveside. None of those
+  polemic, court and conciliar documents, imperial legislation, three
+  short martyr texts of ours, and the contested Acts of the Abitinian martyrs. None of those
   genres records food, households, children, work, sickness or the
   treatment of the enslaved. On women specifically, don.source.lucilla-and-the-second-unnamed-woman
   is the whole of the material: Optatus I.16 on Lucilla, and Augustine

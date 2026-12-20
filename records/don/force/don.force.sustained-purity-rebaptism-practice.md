@@ -19,7 +19,7 @@ sources:
   locus: 'On Baptism, Against the Donatists: seven books on the doctrine and the rite'
   license: public-domain
 - source_id: don.source.petilian-of-constantina-letters-quoted
-  locus: 'Petilian''s letters as Augustine quotes them in his reply; Book II ch. 2 (the reproach of baptizing twice) and Book I ch. 11 (those whom Felicianus and Praetextatus baptized with Maximianus kept in communion without being baptized again)'
+  locus: 'Petilian''s letters as Augustine quotes them in his reply; Book II ch. 2 (the reproach of baptizing twice); and Augustine''s answer, Book I ch. 11 (those whom Felicianus and Praetextatus baptized with Maximianus kept in communion without being baptized again)'
   license: public-domain
 relations:
 - type: associated-with

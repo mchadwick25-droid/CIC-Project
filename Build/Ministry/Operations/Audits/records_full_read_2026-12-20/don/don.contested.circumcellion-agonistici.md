@@ -67,3 +67,12 @@ does not choose. canon_cells left empty, matching this world's records generally
 ## Not settled
 - Dates: use_note.years 311 to 439 and "Boyd (1905)": left (dates rule).
 - The frend and shaw sources entries keep loci that describe their readings ("the standard corrective reading", "the older native-social-protest reading"); loci are not spoken, and removing entries changes waiver-tracked citation counts elsewhere, so they were left.
+
+## Round 1 review fixes
+
+- Finding 1 (blocking), held_against item 2. Applied as worded. OLD: "naming them agonistici; no vendored passage of Augustine gives the name. So even the claim that they called themselves this rests on single-channel reportage from an opponent, though". NEW: "naming them agonistici. So even the claim that they called themselves this rests on reportage from opponents, though". Class: false limit. Passage: cic/texts/augustine_enarrationes-in-psalmos-lat_migne-pl36-37.txt, lines 123416-123446 (Enarr. in Ps. 132.6), line 123420 "Agonisticos eos vocant", lines 123425-123427 "Sic eos, inquiunt, appellamus propter agonem ... milites Christi agonistici appellantur". The file is vendored but no don source record names it, so no sentence rests on it and no entry was added. Optatus III.4 still carries the name: optatus_libri-vii-critical_ziwsa1893.txt, lines 7025-7039, "circumcelliones agonisticos nuncupans".
+- Finding 3 (non-blocking), use_note.not_for line 1. Applied as worded. OLD: "a claim that any text this world holds gives agonistici as the group's own name for itself". NEW: "a claim that any text gives agonistici as the group's own name for itself". Passage: Enarr. 132.6 has the Donatist party say "Sic eos ... appellamus" (the party's name for the men, lines 123425-123426), not the men's name for themselves. use_note.status was already provisional.
+- Finding 3, concedes "single-channel": left for the project lead, as the reviewer rules (build wording).
+- Possible widening for the project lead: Enarr. in Ps. 132.6 (augustine_enarrationes-in-psalmos-lat_migne-pl36-37.txt, lines 123416-123446), Donatists give and explain the name agonistici.
+- Ruling 5 (Frend and Shaw loci describe readings): for the lead; no change.
+- Sources: none added or removed. Gates: records don PASS; regate names no record of this set; m1_world checks show no line for this record. YAML parses.

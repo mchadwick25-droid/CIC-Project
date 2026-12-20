@@ -28,7 +28,7 @@ sources:
   license: public-domain
 - source_id: don.source.passio-donati-sermon
   locus: the preacher speaks of his own body as the Church, a loving mother (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt,
-    lines 320-322 and 633-635)
+    lines 320-322 and 631-635)
   license: public-domain
 - source_id: don.source.augustine-psalmus-contra-partem-donati
   locus: the rival's own naming of the group in a popular song

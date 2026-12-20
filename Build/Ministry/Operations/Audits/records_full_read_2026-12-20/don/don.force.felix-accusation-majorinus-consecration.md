@@ -59,3 +59,12 @@ through. Canon_cells left empty, matching this world's gravity and force records
 ## Not settled
 - Dates: `description` "In 311 or 312", "From about 313"; `name` "(311/312)"; `manifestations` "(311/312)" and "c. 313". Left under the dates rule; they rest on the standard chronology.
 - "Felix of Aptungi": the place form "Aptunga" appears in the translator's heading of Appendix I (line 5485) and "Autumna" in Optatus's text (line 207); "Aptungi" is the world's form. Left as it is.
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part9_2026-12-20.md.
+
+- Finding 7 (non-blocking), applied in other words. `description` paragraph 4. OLD: "whose claim over the church we came to refuse." NEW: "whose claim over the church our bishop Donatus came to refuse." The reviewer's wording ("Donatus would later refuse") failed the m1 horizon/voice-perspective check ("speaks from outside its own time", relative_time "would later"), so the refusal is tied to Donatus by name instead, which removes the reading of a settled refusal ever after. Passage: Optatus III.3, cic/texts/optatus_against-the-donatists.txt, lines 1898-1904 ("set in motion by Donatus of Carthage"; "'What has the Emperor to do with the Church?'"). Donatus of Carthage is the Donatus of paragraph 1, so matter 19 is not touched.
+- Rulings: 311/312 and c. 313 stay; "Aptungi" stays as the world's name form.
+- Matters: item 1 (no count of appeals) checked; agrees.
+- Gates: records don PASS; m1_world horizon and voice-perspective 0 after the rewording. YAML parses. Body already empty.

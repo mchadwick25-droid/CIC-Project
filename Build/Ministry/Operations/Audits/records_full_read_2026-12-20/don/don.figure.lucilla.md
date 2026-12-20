@@ -55,3 +55,8 @@ None (figure record).
 
 ## Possible widening for the project lead
 None.
+
+## Round 1 review fixes
+
+- The part 12 review found no fault in this record's spoken fields and named no concrete fix. No change made; body left as it was.
+- Dates "c. 305-320", "the 320 proceedings", "a court six years later": dates rule; left for the project lead.

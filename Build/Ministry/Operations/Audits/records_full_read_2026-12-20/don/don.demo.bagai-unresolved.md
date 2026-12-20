@@ -29,3 +29,9 @@ This exchange's own first representative turn carries only the conciliar facts, 
 ## Not settled
 - Dates: "In 393" and "the next year" rest on the standard chronology (the year 394 is an NPNF endnote); left.
 - Possible widening for the project lead: On Baptism II.12.17 (npnf104 lines 11520-11527) gives the Donatist defenses of the reception ("They were received for the sake of peace"), outside the On Baptism scope (Book I chs. 1 and 5 only). Not used.
+
+## Round 1 review fixes
+
+- Finding 9 (non-blocking): declined. The reviewer found nothing wrong ("so nothing is wrong"); the turn 2 sentence "It did not wash again the people they had washed while they were cut off" stands on Letter 51.4, cic/texts/npnf101_augustine-confessions-letters.xml, lines 29567-29569 ("in the case of none of them has the rite of baptism been repeated"), inside the source record's scope. The offered rewording would voice Augustine's pressing as our own telling and adds nothing true.
+- Matter 8 of FIX_FULL_DON.md (make turn 4 agree with turn 2): turn 4 OLD "It did this without washing them again and without a new ordination." NEW "It did this without a new ordination, and the people they had washed were not washed again." Passage: Letter 51.4, lines 29583-29586 ("they returned with the same standing as bishops ... without any repetition of their baptism, all those whom they had baptized in the schism of Maximianus"). The entry for Letter 51 already cites lines 29553-29617.
+- "Bagai", "In 393", "the next year" stand as they were (names rule; dates rule).

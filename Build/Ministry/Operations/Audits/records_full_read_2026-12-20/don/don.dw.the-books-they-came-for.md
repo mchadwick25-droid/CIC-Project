@@ -49,3 +49,11 @@ provenance is disputed - not a thesis about it.
 - Dates: `text` "half a century before the persecution"; "Three hundred years stood between us and that"; `use_note.years` {from: 311, to: 411}. Left as they are.
 - `positions[0]` and `positions[1]` still fail the readability floor at the base; unchanged.
 - `confidence.divergence_note` (not spoken) still says the founding narrative "reaches us"; build field, left.
+
+## Round 1 review fixes
+
+No finding in my review. Matter 11 (several records tell it one way), applied because this record touches it.
+- `text` para 4. OLD: "kept the day they died, and read the account of each death aloud again every year." NEW: "kept the day they died each year, and read the acts of our martyrs aloud on their yearly day." Passages: Passio Donati I, cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt lines 247-249 ("in honorem martyrum et aedificationem credentium anniversaria solemnitate leguntur"); IX, lines 541-546 (the yearly day kept); burial within the walls, lines 533-535 ("intra cujus parietes et occisa et sepulta sunt corpora numerosa"). "each death" was more than the passages give.
+- `sources` Passio Donati locus. OLD: "the dead buried inside the basilica walls where they fell, and the account read aloud each year". NEW: "the dead buried inside the basilica walls where they fell; I, the deeds of the persecutions read at the yearly feast; IX, the day kept each year (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 247-249, 533-535, 541-546)".
+Part 10 reviewer: license on the Acta Saturnini entry is `public-domain`; nothing to change. Matter 17 checked: `tensions[1]` already says we cannot say whose church first told those acts.
+`divergence_note` ("reaches us", "survives"): left for the lead.

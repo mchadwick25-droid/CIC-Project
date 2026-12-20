@@ -54,3 +54,7 @@ on it in any form.
 
 ## Possible widening for the project lead
 None.
+
+## Round 1 review fixes
+Review: don_full_read_review_round1_part1_2026-12-20.md (Pass; no finding). No other review file names this record. Checked against the brief's "matters several records tell" (Tyconius, Macrobius, money, the Maximianists, 411 counts, Cirta, Marculus, Petilian, persecution counts, "dominant church"): nothing in this record tells one of them another way. No change this round.
+- Ruling 13: the hold of "in Numidia we were the dominant church" stands (matter 15).

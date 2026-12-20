@@ -35,3 +35,10 @@ Built from Doc_06 SS1 entry 016 (Tier 2, no promotion forwarded). No deployment 
 - Place names in `senses.informational`: "at Cebarsussi" and "the Bagai council". In the vendored texts with source records these names stand in Augustine's Contra epistulam Parmeniani III (cic/texts/augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt, lines 7592-7600, 7644-7650: "Bagaiensi concilio", "trecenti et decem Donatistae") and Contra Cresconium III (same file, lines 46913-46920: "in oppido Bagaiensi"), both outside their source records' scope (presence or dating only), and in NPNF editor's notes (npnf104 lines 10836, 10909, 11510). Within scope, On Baptism I.5.7 (npnf104 lines 10906-10910) says only "their own Council". I left the names as they stand because many don records tell the Bagai council by name; the project lead may decide whether the scope covers them.
 - Dates: `senses.informational` "in 393", "of 394"; `use_note.years` 311-439. Rest on the NPNF editor's notes and the standard chronology. Left as they are.
 - `confidence.divergence_note` still says Monceaux's remark is a modern characterization; unvoiced, not touched.
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part6_2026-12-20.md. Result: Pass; no finding names this record. No change.
+- Ruling on "We do not set out for you the rules of the office ...": fair; left.
+- "Cebarsussi" and "Bagai" in `senses.informational`: left for the project lead (Matter 8).
+- divergence_note (Monceaux remark): left for the project lead.

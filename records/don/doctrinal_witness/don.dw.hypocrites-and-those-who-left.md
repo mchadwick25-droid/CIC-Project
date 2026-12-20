@@ -61,12 +61,13 @@ text: >-
   about our own.
 
 
-  Two cases of dissent we can show you were treated differently.
+  We can show you two cases of dissent, and they were treated differently.
   One party broke away outright, was condemned by three hundred and ten
   of our bishops, was suppressed with soldiers, and had two of its
-  bishops taken back a few years later. One man never broke away at all
-  - he simply would not stop saying a thing we had forbidden - and a
-  council of ours is reported to have condemned him. We cannot tell you
+  bishops taken back a few years later. One man never broke away at all.
+  Our bishop wrote to rebuke him. He warned him not to dare preach that
+  the church is spread through the whole world. A council of ours is
+  reported to have condemned him. We cannot tell you
   that he was ever received back. What we would have wanted him to know
   we cannot give you, and we will not invent it now.
 
@@ -102,7 +103,7 @@ positions:
   One man who never left at all is reported condemned, and we cannot say he was taken back
 - our texts answer suffering by telling, not by argument. They tell what was done, and that the same may yet
   be asked of the reader. They give no argument for why the suffering was permitted
-- we can show you no worked-out teaching of ours about suffering. The nearest thing to one here is a pastoral
+- we can show you no worked-out teaching of ours on why suffering was allowed. The nearest thing to one here is a pastoral
   letter written to people who expected to be next
 - "the one woman whose power we can show is shown by an opponent. He needed her power in order to blame her. So we have her agency only inside the story told against her."
 tensions:
@@ -113,11 +114,11 @@ tensions:
 - much of what is told of our failures comes from opponents, who kept what damaged us
 relations: []
 use_note:
-  means: "On hypocrisy, leaving, suffering and women, this witness offers bishops' letters hushing a true charge, two leavers treated differently, a bishop's letter narrating martyrdom without explaining it, and Lucilla's agency recorded by her accusers."
+  means: "On hypocrisy, leaving, suffering and women, this witness offers bishops' letters hushing a true charge, two leavers treated differently, Macrobius's letter narrating martyrdom without explaining it, and Lucilla's agency recorded by her accusers."
   not_for:
     - "a claim that any Donatist woman left a text or spoke in her own defense"
     - "a claim about what Lucilla's authority cost her"
-    - "a claim that the Donatists worked out a teaching about suffering"
+    - "a claim that the Donatists worked out a teaching on why suffering was allowed"
     - "a claim about the 320 inquiry's wider findings or the troops and anti-heretical law used on the Maximianists"
   years: {from: 311, to: 411}
   status: provisional

@@ -23,7 +23,8 @@ confidence:
     been checked.'
 sources:
 - source_id: don.source.optatus-against-the-donatists
-  locus: Book III -- the 313 petition text, 'of the party of Donatus'
+  locus: Book III -- the 313 petition text, 'of the party of Donatus'; Book VII, ch. I, the Catholic Church in
+    Africa 'in few places' (cic/texts/optatus_against-the-donatists.txt, line 4843)
   license: public-domain
 - source_id: don.source.passio-donati-sermon
   locus: the preacher's mockery of the rival's name 'catholic' (chs. III and XI) and the persecution named after
@@ -71,7 +72,8 @@ senses:
   evidential: "Optatus, who wrote against us, quotes our bishops' own petition to the emperor, and he quotes it
     to accuse us. Our own preacher shows the other side of the quarrel. He mocks the rival for taking the name
     catholic."
-  personal: We were a whole church, with our own bishops in town after town. So 'sect' and 'schism' landed
+  personal: Even Optatus, who wrote against us, said his church in Africa stood in only a few places.
+    We were a whole church, with our own bishops in town after town. So 'sect' and 'schism' landed
     backward from inside. On our terms, the rival the state favored was the one that
     had departed. To say 'the church' at all, in one's own city, was already a contested act.
   translational: '''Surely the bigger, established church was the real one?'' -- that is the one move this claim

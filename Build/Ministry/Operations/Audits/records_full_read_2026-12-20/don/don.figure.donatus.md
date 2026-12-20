@@ -24,3 +24,6 @@ No body text removed (record unchanged; body left in place).
 ## Not settled
 - Record not edited, so its body (build notes) stays. The body names "the Circumcellion petition material" (see the axido-and-fasir notes: that locus is Optatus's own narrative).
 - Dates: `names[1]` and `dates.display` (c. 313 to c. 347, died in exile) rest on the standard chronology; left.
+
+## Round 1 review fixes
+- Review part 11 raised no finding that asks a change to this record; no other part's review names it. Record not changed in this round. Matters several records tell (1, 3, 6, 19) checked against its spoken fields: they agree.

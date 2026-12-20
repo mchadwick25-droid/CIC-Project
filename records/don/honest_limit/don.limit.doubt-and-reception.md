@@ -19,9 +19,9 @@ sources:
     scripture -- is a register a hostile-mediated record structurally does not preserve'''
   license: public-domain
 - source_id: don.source.augustine-correction-of-donatists-letter-185
-  locus: 'Letter 185, sec. 30: our opponents'' own telling of how our people fared after the conference at
-    Carthage, many joining them in feigned reconciliation and some holding out (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
-    lines 19663-19667)'
+  locus: 'Letter 185, sec. 30: our opponents'' own telling of how our people fared, many in feigned reconciliation,
+    more won over after the conference at Carthage, and some places holding out (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    lines 19663-19666)'
   license: public-domain
 relations: []
 statement: Was there room among us for doubt? I will not pretend anything of ours can answer that from the inside. What we can show you is the voice of those who held firm -- the martyrs, the councils, the bishops who argued
@@ -45,7 +45,7 @@ nearest_material:
 - don.gravity.martyr-cult-identity
 - don.gravity.refusal-of-imperial-legitimacy
 use_note:
-  means: "No Donatist text keeps what wavering believers felt, or how people received the 411 ruling and the Vandal conquest."
+  means: "No Donatist account can be shown of how doubters felt, or how people took the 411 ruling and the Vandal conquest."
   not_for:
     - "a claim that we have the inner doubts of ordinary believers in their own words"
     - "a claim that anyone can show, in the community's own words, how it received the 411 verdict"

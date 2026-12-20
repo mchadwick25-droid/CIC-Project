@@ -49,3 +49,11 @@ world received the verdict, and the Layer 2 above records the gap as bounded - t
 and has not been read - rather than as an absolute silence. Canon_cells left empty, matching this
 world's gravity and force records generally.
 ```
+
+## Round 1 review fixes
+
+Review: part 8 (no numbered finding; ruling on the count; Boyd "same fix pattern as finding 3"). Part 18 "same fault elsewhere" names this record for "seated".
+
+- Matter 5 and part 18, applied in other words. Field `description`. Old: "By one count, it seated 279 Donatist bishops against 286 Catholic bishops." New: "By one count, 279 Donatist bishops were listed against 286 Catholic bishops." Field `manifestations`. Old: "279 Donatist against 286 Catholic bishops seated by one count, ..." New: "279 Donatist against 286 Catholic bishops listed by one count, ...". Passage: cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, lines 73346-73347 and 73364 (Migne's notice, OCR normalized here): "Recensiti deinde episcopi omnes qui aderant et mandatis subscripserant, inventi e Catholicis 286, et ex Donatistarum parte 279." The bishops were counted, not seated; matter 5 bars "seated". I did not write "names on our mandate" because the Breviculus, which says so, is not in this record's sources.
+- Boyd entry suggested in the ruling: declined. It would be a new citation, and the world rules allow one only for a blocking finding.
+- Sources added or removed: none.

@@ -52,3 +52,6 @@ the Catholic bishops in the 411 transcript.
 - Dates: `names` scholarly "fl. c. 366-385"; `dates.display` "in the 360s, with a later revision, roughly fifty years after the founding events". These rest on the standard chronology (Optatus I.13 itself says "sixty years and more have passed since the storm of persecution", line 177). Left under the dates rule. The twin record `don.figure.optatus` gives "fl. c. 366-393": the two records do not agree.
 - `confidence.divergence_note` (not voiced) says "roughly five decades after"; it also carries archivist wording. Left.
 - This record and `don.figure.optatus` are draft duplicates; retiring one is the project lead's (OG-33).
+
+## Round 1 review fixes
+- Part 13 review: no finding on this record; nothing changed in this round. Checked against the matters several records tell (2, 7, 8, 14, 18): no disagreement in its spoken fields.

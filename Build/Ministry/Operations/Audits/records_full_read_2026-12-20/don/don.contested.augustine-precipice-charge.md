@@ -30,3 +30,7 @@ No body text.
 
 ## Not settled
 - Dates: use_note.years {from: 366, to: 417} rest on the standard dating of Optatus and Augustine, not on a passage. Left as it is (dates rule).
+
+## Round 1 review fixes
+
+- Second read by the reviewer: sound, no faulty sentence. No change (suicide-question record; no new framing).

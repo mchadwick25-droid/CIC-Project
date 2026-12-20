@@ -52,3 +52,7 @@ requires - the sentence's subject is what our people did or did not
 write down, never the voice's own act of declining. There is no line
 saying that something is not ours to narrate.
 ````
+
+## Round 1 review fixes
+
+- Finding 4 (non-blocking), applied. `sources` locus of `don.source.augustine-answer-to-petilian`: OLD "Book I, chs. 1-2 - Petilian's letter" NEW "Book I, ch. 1 (section 2) - Petilian's letter". Passage: lines 15367-15368 stand in Chapter 1, section 2 ("2. The first point, then, that he lays down in his letter"; "What we look for is the conscience of the giver to cleanse that of the recipient") (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml). No spoken field changed in this round.

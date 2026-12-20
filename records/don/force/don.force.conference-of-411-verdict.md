@@ -45,7 +45,7 @@ name: The 411 Conference of Carthage's verdict and the penal legislation that fo
 kind: ending
 matrix_cell: 3A
 description: >-
-  In 411 the emperor called a conference at Carthage, with Marcellinus presiding. By one count, it seated 279 Donatist bishops against 286 Catholic bishops. It ruled against the Donatist party. Sustained penal laws followed the verdict.
+  In 411 the emperor called a conference at Carthage, with Marcellinus presiding. By one count, 279 Donatist bishops were listed against 286 Catholic bishops. It ruled against the Donatist party. Sustained penal laws followed the verdict.
 
   The acts of the conference show Emeritus of Caesarea and our other bishops speaking at length for our side. Their own words in that exchange can be read. We cannot say how our people at home received it.
 
@@ -53,7 +53,7 @@ description: >-
 
   The verdict struck at our refusal to grant the state authority in religion. It also struck at our clergy and our churches, which now bore its legal weight. At the conference, the Catholics also pressed the Maximianist affair against us once more.
 manifestations:
-- 279 Donatist against 286 Catholic bishops seated by one count, Marcellinus presiding, at an imperially-convened conference
+- 279 Donatist against 286 Catholic bishops listed by one count, Marcellinus presiding, at an imperially-convened conference
 - the verdict against the Donatist party and the sustained penal legislation that followed it
 - Emeritus of Caesarea and the other Donatist bishops speaking at length on their own side of the exchange
 - the Maximianist affair pressed against us again at the conference

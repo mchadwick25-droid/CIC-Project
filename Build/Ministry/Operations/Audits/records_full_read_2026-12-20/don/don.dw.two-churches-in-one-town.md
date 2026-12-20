@@ -53,3 +53,11 @@ reciprocal relation declared there.
 - Dates: "summer of 411", "From 405", `use_note.years`. Left.
 - `positions[1]` and `positions[3]` fail readability at base; unchanged.
 - `confidence.divergence_note` (not spoken) still says no liturgical text "survives"; build field, left.
+
+## Round 1 review fixes
+
+Non-blocking 2, applied. Passio Donati locus "VII-IX" to "VI-IX" (hands at pl8 line 521 in ch. VI).
+Non-blocking 5, applied in other words. `text` para 3. OLD: "three hundred and ten bishops met at Bagai in one year, condemned a rival bishop, and later received two of his bishops back." NEW: "three hundred and ten bishops met at Bagai in one year and condemned a rival bishop. Later we received two of his bishops back." Passages: Answer to Petilian III.39.45, npnf104 lines 18842-18844; I.10.11, lines 15502-15514. "Bagai" stays (matter 8; the lead's question). Petilian locus "(line 18842)" corrected to "(lines 18842-18844)".
+Matter 11, applied. `text` para 4. OLD: "because we read that aloud too: people with their hands stretched out ..." NEW: "because we told of it on a day we kept each year: people with their hands stretched out ...". Passage: Passio Donati IX, pl8 lines 541-546. The sentence before ("heard the account of the death read out again") rests on ch. I, lines 247-249 ("anniversaria solemnitate leguntur"), and stays.
+Part 18 reviewer listed this record's 411 locus under "seated or sat"; the locus says "answering by name", which matches the acts ("Praesto sum"). No change.
+`divergence_note` ("seated counts", "survives"): not edited by the pass; left for the lead.

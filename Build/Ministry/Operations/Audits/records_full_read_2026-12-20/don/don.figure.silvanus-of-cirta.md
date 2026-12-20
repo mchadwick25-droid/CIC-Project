@@ -46,3 +46,6 @@ world's own evidentiary discipline exists to prevent.
 ## Not settled
 - Dates: `names` scholarly "(... bishop of Cirta by c. 305; deposed after the 320 proceedings before Zenophilus)" and `dates.display` ("the subject of the 320 inquiry"). "Deposed" rests only on the editor's introduction (cic/texts/optatus_against-the-donatists.txt, line 5941: "the judgement is wanting. It is, however, certain that Silvanus was banished"). The `names` field is not mine to change; listed for the project lead.
 - `confidence.divergence_note` (not voiced) uses archivist wording ("in what survives"). Left.
+
+## Round 1 review fixes
+- Part 13 review: no finding on this record; nothing changed in this round. Checked against the matters several records tell (2, 7, 8, 14, 18): no disagreement in its spoken fields.

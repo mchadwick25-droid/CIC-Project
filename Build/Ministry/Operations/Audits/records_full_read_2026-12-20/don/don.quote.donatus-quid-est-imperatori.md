@@ -34,3 +34,9 @@ Named directly in the Permanent Prompt's own Approved Source paragraph ('The ret
 
 - Dates: `use_note.years` 346-348.
 - The TEI file has no source record in this world; a possible new source record (or an edition line on `don.source.ziwsa-critical-edition-optatus`) would let this quote move to verified-direct.
+
+## Round 1 review fixes
+
+- B3 (applied as worded; MATTER 1). `modern_lens_note`: OLD "And this same movement turned to imperial power for its own gain at three other named points in its history." NEW "And this same movement turned to imperial power for its own gain more than once." Passages: Optatus I.25 (optatus_against-the-donatists.txt line 285), Answer to Petilian II.93.205 (npnf104 lines 17719-17725), Letter 185.6 (npnf104 lines 19376-19381).
+- B4 (applied: sentence deleted, the review's first option). `modern_lens_note`: OLD "This record does not smooth that away." NEW (removed). Record talk in a spoken field (OG-65, OG-73). "We do not hide that." was not used because the field speaks of "this same movement" in the third person. Field after the change: FK 8.3, FRE 62.3.
+- Not changed: `text`, `speaker_or_author`, `license`, `modern_rendering`. The source record for the Ziwsa TEI file is left for the lead.

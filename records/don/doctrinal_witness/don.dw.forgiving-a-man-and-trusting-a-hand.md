@@ -24,13 +24,8 @@ sources:
   locus: the argument turning throughout on the standing of the giver and never on his repentance
   license: public-domain
 - source_id: don.source.augustine-on-baptism-against-the-donatists
-  locus: the Bagai reception - two condemned bishops restored with nothing repeated and no conditions
+  locus: the reception of two bishops condemned at Bagai - restored with nothing repeated and no conditions
     recorded
-  license: public-domain
-- source_id: don.source.augustine-correction-of-the-donatists
-  locus: ch. 4, section 17 - Bagai condemns Maximianus with twelve, gives the rest an appointed day, and later
-    receives some of the twelve without loss of their orders (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
-    lines 19493-19495)
   license: public-domain
 - source_id: don.source.optatus-against-the-donatists
   locus: Book I, ch. 14 - the bishops at Cirta, whom Optatus calls the first leaders of the schism, confess
@@ -71,8 +66,8 @@ text: >-
   thing he broke.
 
 
-  We were not steady about it. Our own council at Bagai took back two
-  bishops it had condemned in violent words, and did not ask them to
+  We were not steady about it. Our own council at Bagai condemned two
+  bishops in violent words. Later we took them back, and did not ask them to
   redo anything. We cannot show you any condition set for those two. The
   bishops at Cirta, among them the first leaders of our side, sat in a room where
   several admitted handing over the scriptures, and instead of finishing
@@ -91,11 +86,11 @@ positions:
   turns on the second rather than the first
 - on that account a man could be genuinely forgiven and still be a man whose hands could no longer give
   what the church gives
-- we were not consistent about it in practice. A council of ours restored two condemned bishops with no condition
+- we were not consistent about it in practice. We restored two bishops a council of ours had condemned, with no condition
   we can show. The bishops at Cirta, among them our first leaders, left to God a charge they could not settle
 tensions:
 - the distinction between pardon and trust is a reading of how our doctrine works rather than a pastoral
-  saying anyone among us preserved
+  saying of ours
 - we cannot give you words of ours about interior struggle, unanswered prayer, or a mind that will not settle.
   None is supplied here
 - we can show no rule for when a charge should stop being pressed, only two occasions on which it stopped

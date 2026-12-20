@@ -42,6 +42,9 @@ sources:
 - source_id: don.source.frend-the-donatist-church
   locus: the older native-social-protest reading
   license: in-copyright-consultation
+- source_id: don.source.optatus-against-donatists
+  locus: Book III, ch. IV -- Donatus, bishop of Bagai, calls his men to a set place; the translator's note 115 gives the Latin 'circumcelliones agonisticos' (cic/texts/optatus_against-the-donatists.txt, lines 1996-2000, 2578)
+  license: public-domain
 - source_id: don.source.boyd-ecclesiastical-edicts-theodosian-code
   locus: restates the hostile characterisation uncritically; not licensed for it
   license: public-domain
@@ -59,7 +62,7 @@ relations:
   target: don.term.refusal-of-imperial-legitimacy
 - type: associated-with
   target: don.term.persecutio
-plain_meaning: Augustine says our side called some of our country folk agonistici. It means contestants.
+plain_meaning: Optatus tells that one of our bishops called some of our country folk agonistici. It means contestants.
   Our opponents called us Circumcellions and said we were violent wanderers. That we existed is beyond
   doubt. What we were like, our opponents' books tell, not our own.
 world_word: agonistici
@@ -69,12 +72,12 @@ false_friend:
 - a proxy for what ordinary members of this communion were like
 - a revolutionary or class-war movement of later times read back into a fourth-century countryside
 senses:
-  informational: A rural group. Augustine reports that our side called it agonistici, and its opponents
+  informational: A rural group. Optatus tells that one of our bishops called its men agonistici, and its opponents
     called it Circumcellions. The hostile portrait is itinerancy, social marginality, attacks on rival clergy
     and forced rebaptisms. Imperial legislation takes legal notice of the group by name.
   evidential: What is taught about this group must be kept in three parts. That the group existed is set
     down in the emperor's own law, which names it and fines it in silver. The name agonistici you hear from
-    Augustine, who reports why our side used it. What the group was like, and how large it was, you hear
+    our opponents. Optatus tells that Donatus, our bishop at Bagai, called the men by that name. What the group was like, and how large it was, you hear
     almost only from our opponents, so it stays open. Do not let this one group stand for the whole of our
     communion.
   personal: The open question is narrower than it looks. It is whether the violent character our opponents
@@ -85,12 +88,12 @@ senses:
     comes from people with every reason to make them look dangerous. The one independent witness, an imperial
     law, shows only that they existed and were legislated against. A fair account leaves the question open
     and does not repeat the portrait as fact.'
-quick_meaning: Contestants. Augustine says our side called the country folk this, and their foes had another name.
+quick_meaning: Contestants. Optatus tells that one of our bishops called the country folk this, and their foes had another name.
 distortion_risk: high
 prior_sense: 'Agonistes is a contender at the games, and agonistici carries that sense of one who strives
   in a contest. The opponents'' word runs the other way: circum cellas, around the cellae.'
 use_note:
-  means: "Agonistici, 'contestants', is the name Augustine reports for the rural group opponents called Circumcellions; its existence is certain, its character unsettled."
+  means: "Agonistici, 'contestants', is the name Optatus says a Donatist bishop used for the rural group opponents called Circumcellions; its existence is certain, its character unsettled."
   not_for:
     - "a claim that 'Circumcellion' was an accepted self-description rather than the opponents' own label"
     - "a claim that the vivid hostile portrait is reliable because it is detailed"

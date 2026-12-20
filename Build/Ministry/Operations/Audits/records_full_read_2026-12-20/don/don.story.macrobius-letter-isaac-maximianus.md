@@ -36,3 +36,14 @@ Mapped directly from Story-Chunks/donstory003_macrobius-letter-isaac-maximianus.
 ## Not settled
 - Dates: `narrative_tier_justification` "close in time (347-348)" and `use_note.years` 347-348 rest on the standard chronology (the source record says so); left as they are.
 - This record is one of the draft duplicates (OG-33) whose retirement waits on the project lead.
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part15_2026-12-20.md (also parts 1 and 12, same faults).
+
+- Finding 1 (blocking), `text`: applied as worded. OLD: "ordered both bodies thrown into the sea, weighted down with jars filled with sand." NEW: "ordered both men thrown into the sea. Isaac was dead, and Maximianus was still alive. They were weighted down with jars filled with sand." Passage: cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 1741-1744, "jussit expelli, et vivum pa- riter cum defuncto, marinis fluctibus mergi"; lines 1762-1765, "Maximianum ... superstes est modice tempore reser- vatus". Locus added to the existing entry.
+- Finding 2 (blocking), `text`: applied as worded. OLD: "The night before, at a shared meal," NEW: "The day before, at a shared meal,". Passage: lines 1463-1467, "ante diem passionis osten- dere. Nam fuerat ei pridie cum quibusdam frauibus ... con- viviui". Locus added.
+- Finding 3 (blocking), `text`: OLD "Macrobius, a bishop of ours, wrote" NEW "Macrobius, one of ours, wrote". `tellable_as`: OLD "A bishop named Macrobius writes to the people of Carthage." NEW "Macrobius, one of ours, writes to the people of Carthage." (other words than the reviewer's "A man named Macrobius", to match matter 3 of the brief). Passage: lines 1930-1931, "Explicit epistola beatissimi martyris Macrobi ad plebem Karthaginis"; the office stands only in the editors' note, lines 1496-1497.
+- Matter 3, same fault in another field: `modern_contrast` OLD "A modern reader may assume a bishop writing to comfort" NEW "A modern reader may assume a man writing to comfort". Same passage.
+- Left for the lead: `narrative_tier_justification` still says Macrobius "identifies his own office (bishop)"; draft duplicate status (OG-33).
+- Dates restored: none listed.

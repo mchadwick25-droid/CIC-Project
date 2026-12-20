@@ -64,3 +64,11 @@ world's records generally.
 
 - Dates: "313", "314", "361", "the 390s", "c. 417", "411", "405", `use_note.years`.
 - The Codex Theodosianus entry's locus names the 405 Edict of Unity, outside that source record's scope (16.5.52 only); no spoken sentence of mine rests on it. Left as it is.
+
+## Round 1 review fixes
+
+B2 (applied as worded; MATTER 1). Passages as for don.contested.refusal-against-recourse: Optatus I.25 (optatus_against-the-donatists.txt line 285), Answer to Petilian II.93.205 (npnf104 lines 17719-17725, "from the other you appealed to him"), Letter 185.6 (npnf104 lines 19376-19381).
+- `held_against[1]`: OLD "This communion turned to the same imperial machinery three times - the 313 petition to Constantine forwarded through Anulinus's relatio, the 361 petition" NEW "This communion turned to the same imperial machinery more than once - the 313 petition to Constantine forwarded through Anulinus's relatio, the appeals to him after Rome and Arles, the 361 petition". OLD "The earliest of the three is not a late drift" NEW "The earliest of these is not a late drift".
+- `concedes`: OLD "Three documented turns to imperial or proconsular machinery stand on the record - 313, 361, and the 390s" NEW "Documented turns to imperial or proconsular machinery stand on the record - 313 and the appeals after it, 361, and the 390s".
+- `use_note.means`: OLD "though three turns to imperial power that can be shown" NEW "though turns to imperial power that can be shown".
+No sources entry added or removed. The Codex Theodosianus locus (405 edict, out of scope) is left for the lead per the review's ruling.

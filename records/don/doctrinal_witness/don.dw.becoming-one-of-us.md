@@ -36,13 +36,11 @@ sources:
   locus: Book II, ch. 3 - what we look to is the conscience of the giver, to cleanse that of the recipient
   license: public-domain
 - source_id: don.source.augustine-on-baptism-against-the-donatists
-  locus: seven books on the washing, and the Bagai reception of Felicianus and Praetextatus
-  license: public-domain
-- source_id: don.source.augustine-on-baptism-against-the-donatists
-  locus: Book V, ch. 5, section 6 - Donatist laity's own reluctance to be rebaptized, and secret efforts to be spared it
+  locus: seven books on the washing, and the Bagai reception of Felicianus and Praetextatus; Book V, ch. 5,
+    section 6 - Donatist laity's own reluctance to be rebaptized, and secret efforts to be spared it
   license: public-domain
 - source_id: don.source.migne-pl11-collatio-carthaginiensis
-  locus: first cognitio, act 154 - the Donatist bishop Adeodatus of Milevis, asked at Carthage in 411 whether
+  locus: first cognitio, acts 153-154 - the Donatist bishop Adeodatus of Milevis, asked at Carthage in 411 whether
     Ceramussa, a town he claimed for his flock, now had a bishop (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt,
     lines 121373-121386)
   license: public-domain
@@ -114,8 +112,8 @@ text: >-
   included the first leaders of our side asked its own members whether any of them had handed over the scriptures,
   several said yes, the room could not settle it, and they reserved the
   matter to the Lord and sat down. Nobody condemned, nobody cleared. Our
-  council at Bagai condemned a breakaway party in fierce language - shipwrecked bodies that cannot find burial - and then took
-  two of the condemned bishops back into office without baptizing or
+  council at Bagai condemned a breakaway party in fierce language, as shipwrecked bodies that cannot find burial.
+  Later we took two of the condemned bishops back into office without baptizing or
   ordaining either one again. And Tyconius is reported to have been
   condemned by a council of his own communion. We cannot tell you that
   he was ever received back.
@@ -140,9 +138,9 @@ positions:
 - the rite was named in imperial edicts that forbade repeating baptism
 - entry was not always chosen. Specific, dated charges say that a leader of ours forced it. We say that such charges exist and go no further
 - our laity's dislike of rebaptizing, and one bishop's words naming fear of him as what made the people of a town
-  give way, tell a little of how entry was felt and won. Both are told through an opponent's argument or a hostile court
+  give way, tell a little of how entry was felt, and of how a town was held. Both are told through an opponent's argument or a hostile court
 - our handling of wrongdoing does not resolve into a rule. One council left to God a charge it could not settle.
-  Another condemned a party and then took two of its bishops back with nothing repeated. A man who dissented
+  Another condemned a party, and later we took two of its bishops back with nothing repeated. A man who dissented
   is reported condemned, and we cannot say he was ever taken back
 tensions:
 - we cannot show you an order of service of ours; we can give prayer, the chalice and fasting only in brief glimpses
@@ -153,7 +151,7 @@ tensions:
 - Adeodatus's words at the 411 Conference are his own, not an enemy's report. The English given here is our
   own rendering of his Latin
 - we can show no rule in our own words for why one condemned party was received back. We cannot say the
-  condemned man ever was. One reason of ours for the Bagai reception comes from a writer named Cresconius. We
+  condemned man ever was. One reason of ours for taking those two back comes from a writer named Cresconius. We
   have it only through Augustine's answer to him
 relations:
 - type: associated-with

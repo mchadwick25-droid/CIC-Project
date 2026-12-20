@@ -29,3 +29,9 @@ Re-derived from the approved Doc_08 Force 2B-3 (Cell 2B, Ongoing/Internal). rela
 
 ## Not settled
 - Dates: `manifestations` "the twelfth of March" rests on Mabillon's admonitio (lines 124-125), an editor's note; the world file records Passio Donati dating as contested (Mabillon c. 340, Monceaux 12 March 317). The day is kept and now named as Mabillon's.
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part9_2026-12-20.md.
+
+- The review passes this record with no finding. Re-read against the matters several records tell (items 11, 12, 20): no change. Record unchanged in this round.

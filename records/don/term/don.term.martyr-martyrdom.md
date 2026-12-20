@@ -42,7 +42,7 @@ sources:
   license: public-domain
 - source_id: don.source.monceaux-histoire-litteraire-tome5
   locus: the dating, authorship and title analysis of the commemorative sermon; the fighting in the Carthage
-    basilicas, the bishop of Sicilibba wounded, the bishop of Advocata killed with many faithful and laid near
+    basilicas, the bishop of Sicilibba wounded, the bishop of Advocata (on one reading) killed with many faithful and laid near
     the altar (cic/texts/monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt, lines 3179-3199 and 3313-3316)
   license: public-domain
 - source_id: don.source.tilley-donatist-martyr-stories
@@ -84,7 +84,7 @@ senses:
     Earlier, in Caecilian's time, soldiers broke into our churches at Carthage. Honoratus, bishop of Sicilibba,
     was wounded at the throat by a tribune's sword. A bishop who had come from Advocata, on one reading, was
     killed with many of his faithful and buried by the altar. These deaths were told in texts read aloud again
-    on the yearly feast. Our writers set the new martyrs beside the old. Pagan cruelty sent the old ones to
+    on the yearly feast. The writer of Marculus's passion sets the new martyrs beside the old. Pagan cruelty sent the old ones to
     heaven, and the rage of the traditores sent the new."
   evidential: "We tell of our martyrs in our own words: in the sermon on the Carthage dead, in the passion of
     Marculus, and in Macrobius's letter to the church at Carthage. Our cry, Praise to God, is cut on stone. Our

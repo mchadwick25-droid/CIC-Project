@@ -40,8 +40,7 @@ held_against:
   held, so its reading of the hostile portrait is not set out here.'
 - The name *agonistici* ('contestants'), which this world's build treats as the group's own self-designation,
   reaches this world's texts only through an opponent. Optatus (Against the Donatists III.4) has Donatus,
-  bishop of Bagai, summon the circumcelliones by that name, and no vendored passage of Augustine gives
-  it. It is reliable reportage per this world's own build documents (Doc_02 SS6), but not evidentially
+  bishop of Bagai, summon the circumcelliones by that name. It is reliable reportage per this world's own build documents (Doc_02 SS6), but not evidentially
   on par with the independently-attested bare-existence claim, and confirms nothing on its own about the
   group's typical conduct.
 - No Donatist-voiced or non-mediated text in this world's own vendored corpus corroborates the group's

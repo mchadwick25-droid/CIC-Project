@@ -27,3 +27,9 @@ Built from Doc_06 SS1 entry 006 (Tier 3, 'No change'). FLAGGED AS THIN: Doc_03 C
 
 ## Not settled
 - confidence.divergence_note still says "No vendored passage is cited anywhere in the build for the naming practice itself"; unvoiced build field, now outdated. Left for the project lead.
+
+## Round 1 review fixes
+
+- N5 (applied as worded). `senses.evidential`: OLD "Our sermon for the dead of Carthage teaches it." NEW "Our sermon for the dead of Carthage shows it." Passage: cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, ch. VIII, line 536 ("persecutionis etiam Czcilianensis"), ch. XI, lines 645-651; the sermon never calls the rival's people Caecilianists.
+- Left for the lead: `confidence.divergence_note` ("No vendored passage").
+- Gates: records don PASS; regate don PASS; m1_world checks 0 findings. YAML parses.

@@ -22,9 +22,9 @@ confidence:
     279 figure.'
 sources:
 - source_id: don.source.gesta-collationis-carthaginiensis-411
-  locus: the 411 Conference -- 279 Donatist against 286 Catholic bishops seated; in the roll call a bishop answers
-    that his town has no rival bishop, only unity (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt,
-    lines 118963-118969)
+  locus: the 411 Conference -- by one count, 279 Donatist against 286 Catholic bishops present and signed to the
+    mandates (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, lines 73346-73364); in the roll call
+    a bishop answers that his town has no rival bishop, only unity (lines 118963-118969)
   license: public-domain
 - source_id: don.source.augustine-on-baptism-against-the-donatists
   locus: the Cebarsussi (393) and Bagai (394) council sentences, quoted directly
@@ -56,7 +56,7 @@ relations:
   target: don.term.concilium
 plain_meaning: "In town after town, where our rival had a bishop, so did we. Two men claimed one office over one
   city. It was a whole church order across Roman North Africa. At the great Conference at Carthage, by one
-  count, 279 of our bishops sat facing 286 of theirs."
+  count, 279 of our bishops faced 286 of theirs."
 world_word: episcopus
 false_friend:
 - a loose protest movement or a breakaway current without real institutional structure
@@ -66,8 +66,9 @@ senses:
   informational: "Often a see had two bishops, not one, from Carthage down to small towns. At Carthage our
     bishops were Majorinus, then Donatus, Parmenian and Primian, facing the rival line of Caecilian. Cirta was
     Petilian's. Our church was run through councils. A council at Cebarsussi in 393 made Maximian a rival
-    primate. The council at Bagai in 394 condemned him. Later his clergy were taken back without being ordained
-    or baptized again."
+    primate. The council at Bagai in 394 condemned him. Later some who had ordained
+    him, such as Felicianus, were taken back. They were not ordained again, and those they had baptized were not
+    baptized again."
   evidential: "Even our rival's writers grant that we had our own bishops, councils and primate. Augustine
     quotes the words of one of our councils against Maximian. We tell little of how our bishops were chosen, or
     what a bishop's life was like in a small town."

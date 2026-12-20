@@ -64,3 +64,17 @@ the same stated reason. canon_cells left empty, matching this world's records ge
 ## Possible widening for the project lead
 
 - On Baptism II.12.17, npnf104 lines 11519-11527: "we cite the records of the proconsular province, where more than once they quoted the same Council to justify the exclusion of the followers of Maximianus from the basilicas". Outside scope.
+
+## Round 1 review fixes
+
+B1 (applied as worded, carried into every field; MATTER 1). Passages: Optatus I.25, cic/texts/optatus_against-the-donatists.txt line 285, "Yet Donatus thought well to appeal. To this appeal the Emperor Constantine replied"; Answer to Petilian II.93.205, npnf104 lines 17719-17725, "on your ancestors making their petition, Constantine had given an episcopal judgment both at Rome and at Arles; and yet the first of them you accused before him, from the other you appealed to him"; Letter 185.6, npnf104 lines 19376-19381, "even after the bishops had pronounced their judgment ... they brought him in person before the above-named emperor for trial".
+- `claim`: OLD "We turned to imperial and proconsular machinery three times. In 313 we petitioned Constantine." NEW "We turned to imperial and proconsular machinery more than once. In 313 we petitioned Constantine, and after Rome and Arles we appealed to him again." OLD "We name these three turns." NEW "We name these turns."
+- `held_against[1]`: OLD "finds that each of the three falls at precisely" NEW "finds that each of the turns it names falls at precisely" (the count is Doc_07's; kept attributed to it without a number).
+- `held_against[3]`: OLD "Whatever else the three instances are," NEW "Whatever else these instances are,".
+- `concedes`: OLD "Every one of the three instances is Documented" NEW "Every one of these instances is Documented".
+- `divergence_partners[0]`: OLD "What this claim carries as three dated exceptions" NEW "What this claim carries as dated exceptions" (MATTER 1 consistency; the pass had edited divergence_partners[1] of this record, this is the count only).
+- `use_note.means`: OLD "the three turns to imperial machinery" NEW "the turns to imperial machinery".
+- `use_note.not_for[1]`: OLD "a claim that the three turns were opportunism all along" NEW "a claim that these turns were opportunism all along". `not_for[2]`: OLD "experienced the three instances as exceptions" NEW "experienced these instances as exceptions".
+- `sources[0].locus` (Optatus appendix): OLD "the earliest of the three instances" NEW "the earliest instance".
+- `sources[2].locus` (On Baptism): OLD "the third instance" NEW "another instance" (count word only; whether the entry, which rests on Book II outside scope, stays is the project lead's).
+No sources entry added or removed. Readability of `claim` after the change: FK 6.9, FRE 61.8.

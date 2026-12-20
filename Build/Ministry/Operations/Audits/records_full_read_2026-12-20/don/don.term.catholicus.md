@@ -25,3 +25,11 @@ Built from Doc_06 SS1 entry 007 (Tier 2, no promotion forwarded). No deployment 
 
 ## Not settled
 - confidence.divergence_note still says the pun reaches the record "through Jean Mabillon's seventeenth-century annotation ... not from the sermon's own Latin read directly"; unvoiced and now wrong (OG-34). Left for the project lead.
+
+## Round 1 review fixes
+
+- Part 4 review: PASS; no finding on spoken fields.
+- Consistency with the part 19 review (B5 on don.contested.parallel-hierarchy: our counters to the word include Petilian's argument from its meaning, Answer to Petilian II.38.90, npnf104 line 16657, "the word 'catholic' is merely the Greek equivalent for entire or whole"). Applied in my words. `senses.personal`: OLD "The pun was how we refused when the legal fact could not be changed." NEW "The pun was one way we refused when the legal fact could not be changed." The old words made the pun our only refusal. `senses.informational` ("One answer of ours was a pun, not an argument") already says "one answer" and stays.
+- Part 19 also lists this record's `senses.evidential` as saying the pun reaches us through Mabillon. Checked: the spoken field says "Our sermon for the dead of Carthage teaches it" (ch. XI, lines 645-651); only `confidence.divergence_note` names Mabillon. That note is an unvoiced build field; left for the lead.
+- Build-thread note from part 4 (context-row gate on the new optatus-appendix-of-documents entry): the entry is needed for the Majorinus sentence (Appendix XII, line 7338) and stays.
+- Gates: records don PASS; regate don PASS; m1_world checks 0 findings. YAML parses.

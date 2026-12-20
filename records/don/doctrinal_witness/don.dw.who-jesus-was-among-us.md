@@ -45,7 +45,8 @@ sources:
   locus: Maximianus as a soldier of Christ; the crowning by a bright youth; the closing turn to the congregation
   license: public-domain
 - source_id: don.source.passio-marculi
-  locus: the cup, the crown and the palm shown on the last night before the cliff
+  locus: the cup, the crown and the palm Marculus told the brothers he saw on the last night before
+    the cliff, and the teller's reading of them
   license: public-domain
 - source_id: don.core.donatism
   locus: the confession here is standard North African Latin Trinitarian and Christological orthodoxy,
@@ -89,10 +90,11 @@ text: >-
   the church, our bishop said, then the church did not know God.
 
 
-  We left no treatise on what his death meant. What our martyr texts
-  show is how we read a faithful death. Our own martyr was shown a cup,
-  a crown and a palm on the last night before he was thrown from a cliff -
-  shown, in advance, what finishing looked like. And a bishop writing to
+  We can show you no treatise of ours on what his death meant. What our
+  martyr texts show is how we read a faithful death. Our own martyr told
+  of a cup, a crown and a palm he saw on the last night before he was
+  thrown from a cliff. The one who told his story read them as what
+  finishing looked like. And Macrobius, one of ours, writing to
   the people of Carthage about two of their number put to death closed by urging them to hurry after the two, who were waiting for
   them. In those texts the end of a faithful life is not an interruption
   of it.
@@ -101,7 +103,7 @@ positions:
 - "in the speech of ours we can show, the Christ we reach for stands condemned before lawful authority. Our own bishop invoked him to refuse a judge's offered chair."
 - we read the church's own rejection by the world as a test a true church should expect to pass, and applied
   that test directly against a rival enjoying imperial favor
-- we left no teaching on what his death meant. Our martyr texts read a faithful death as completion rather than interruption. The martyr is shown in advance what finishing looks like
+- we can show no treatise of ours on what his death meant. Our martyr texts read a faithful death as completion rather than interruption. Our martyr told of a vision, and his teller read it as what finishing looks like
 tensions:
 - we left no treatise on Christ or on his saving work; everything here is drawn from a court
   transcript and from martyr narratives, which is not the same as a doctrine of Christ stated in our own

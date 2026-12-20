@@ -45,3 +45,33 @@ Built from Doc_06 SS1 entry 003 (Tier 2, no promotion forwarded) with content fr
 - Possible widening: Letter 185 (`don.source.augustine-correction-of-the-donatists`) is licensed for the imperial-coercion defense. Its ch. 4, section 17 (npnf104 lines 19493-19496) tells the Maximianist case in full. I used it only to confirm "deacon", which already stood.
 - Dates: "(393)", "(394)", `use_note.years` 393-398. Left.
 - `register: emic-unavailable` and `false_friend` "modern ecumenical recognition": unchanged.
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part6_2026-12-20.md.
+
+- Blocking finding 3 (applied in slightly other words; the review's two sentences kept, order adjusted so the kept
+  sentence "The fact is plain." still stands). Field `senses.evidential`.
+  OLD: "Augustine tells it often, and he tells it to argue against us. We tell little of how our bishops squared the
+  reception with the rule they held against our rival. The fact is plain. The reasoning behind it we cannot give you."
+  NEW: "Augustine tells it often, and he tells it to argue against us. The fact is plain. Augustine says our bishops
+  held that the baptism given in schism was real, but did them no good until they came back. We tell little more of
+  how they squared it with the rule they held against our rival."
+  Class: false limit. Passage: cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 10909-10912,
+  On Baptism Book I, ch. 5 (7) (in scope: Book I chs. 1 and 5): "And what they themselves think that they conferred
+  on those persons whom Felicianus baptized in schism, when they admitted them to reconcilation with themselves,
+  viz., not that they should receive that which they did not as yet possess, but that what they had received to no
+  advantage in schism, and were already in possession of, should be of profit to them". Voiced as Augustine's report.
+- `senses.translational` "We tell little of why it was set aside." checked and left: a soft limit, true beside the
+  one reason Augustine reports.
+- Sources: no entry added or removed. `don.source.augustine-on-baptism-against-the-donatists` locus, Book I ch. 5 (7)
+  clause, gained "and what our bishops held they gave those Felicianus baptized: not a baptism they lacked, but profit
+  from the one they had received to no advantage in schism".
+- Part 19 review (same fault elsewhere): "the most rigorously and repeatedly directly-quoted internal tension" stands
+  only in `divergence_note`, which this pass did not edit; no new divergence_note edits are allowed. Left for the
+  project lead, with the review's note that the divergence_note's "No Donatist statement of why the Bagai council
+  decided as it did survives at all" is now out of step with On Baptism I.5.7.
+- Matter 8: checked. "Later we took some of them back" (not the council); "We did not ordain them again" against "a
+  hard rule" left as the review ruled it fair (Optatus II.21). No sentence says our rule was to ordain again.
+  "Cebarsussi", "Bagai", "Maximian, a deacon" left (project lead's question). use_note.years 393-398 left (lead).
+- Readability of the changed field: FK 4.8, FRE 85.2.

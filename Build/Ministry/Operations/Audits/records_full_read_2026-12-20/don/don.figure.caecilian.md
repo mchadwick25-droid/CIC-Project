@@ -47,3 +47,9 @@ names stand within a few lines of each other in the transcript.
 ## Not settled
 - Dates: `names[1]` and `dates.display` ("311 or 312", "died shortly after 325", "still alive and polemicized against in the 320s"): rest on the standard chronology and editors; left under the dates rule.
 - Possible widening for the project lead: cic/texts/monumenta-vetera-donatistarum-303-340_migne-pl8.txt, lines 2101-2147 (Acta Saturnini appendix, "Accusatio Donatistarum in Mensurium et Caecilianum": Mensurius chose his deacon Caecilian, who set whips and armed men before the prison door to keep food from the confessors). Source record don.source.acta-saturnini-abitinian-martyrs exists but is marked contested and named-not-rechecked; I added nothing from it.
+
+## Round 1 review fixes
+- Finding 3 (non-blocking), `sources[2].locus`. Applied as worded.
+  - OLD: "lines 326-349"  NEW: "lines 326-350"
+  - Passage: cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 326-327 "Res apud Carthaginem gesta est Czeciliano Eu- dinepiso tunc instante"; lines 341-344 the houses surrounded, "profanantur sacramenta", "conventicula sacra fiunt, luculenta convivia"; lines 349-350 "Basilica in / popinam, ne turpius dicam, cunversa ost."
+  - Correction to these notes above: the basilica turned into an eating house stands at lines 349-350, not "344-347".

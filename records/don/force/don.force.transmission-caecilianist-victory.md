@@ -40,8 +40,8 @@ relations:
 name: Transmission -- the Caecilianist Party's Own Institutional Victory Determines What Survives
 kind: ending
 description: >-
-  In the end, the Caecilianist party won the contest for the institution. That victory decided
-  what got copied.
+  In the end, the Caecilianist party won the contest for the institution. Nearly all the writings
+  that came down from this world passed through that party's hands.
 
   Donatist writing survives almost entirely as quotation. Optatus and Augustine wrote works to
   refute it. It is embedded inside those works. A small remainder survives on its own. It includes

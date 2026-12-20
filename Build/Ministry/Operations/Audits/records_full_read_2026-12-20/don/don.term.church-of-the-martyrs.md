@@ -31,3 +31,9 @@ Built from Doc_06 SS1 entry 012 (Tier 2; full depth deliberately carried inside 
 - The Acta Saturnini source record marks the text's transmission as contested (Donatist or Catholic); the evidential sentence does not call these acts ours. The project lead may wish to confirm the new citation at that record's confidence.
 - confidence.divergence_note still says "no vendored passage in this build quotes a fixed Latin title"; unvoiced build field, now outdated.
 - The Frend entry stays (waiver count unchanged).
+
+## Round 1 review fixes
+
+- Part 4 review: PASS. Applied matter 17 of the brief (Acts of Saturninus marked Contested in its source record, lines 12-13 and 30-32: "whether the surviving text is a Donatist or a Catholic transmission is not settled"). `senses.evidential`: OLD "The acts of the Abitina martyrs teach it." NEW "The acts of the Abitina martyrs teach it, though we cannot be sure their teller was one of us." Passage for the rest of the sentence unchanged: cic/texts/monumenta-vetera-donatistarum-303-340_migne-pl8.txt, ch. XIX, lines 2282-2283 ("Ecclesiam martyrum et conventicula traditorum").
+- Left for the lead: whether a Contested, named-not-rechecked source may carry an emic `evidential` line; `confidence.divergence_note`.
+- Gates: records don PASS; regate don PASS; m1_world checks 0 findings. YAML parses.

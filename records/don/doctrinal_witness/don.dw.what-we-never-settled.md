@@ -39,7 +39,7 @@ sources:
   locus: Book I, ch. 10, §11 - the plenary council's decree on the shipwrecked, and Optatus Gildonianus
     with a military force drawing back Felicianus and Praetextatus; Book I, ch. 18, §20 - the proconsul's
     orders against the followers of Maximianus procured by the followers of Primianus; Book II, ch. 20,
-    §45 - the records of the proconsular province read back to them; Book III, ch. 36, §42 - Petilian,
+    §45 - the offer to read them the records of the proconsular province if they deny the deeds; Book III, ch. 36, §42 - Petilian,
     pressed on the reception, says he will show the difference in his second book
   license: public-domain
 - source_id: don.core.donatism
@@ -55,14 +55,14 @@ text: >-
 
 
   The first is that we never settled our own rule against ourselves. We
-  said, for a century, that a sacrament from a
+  said, for a century, that baptism from a
   broken line is nothing and must be given again. Then three hundred and
   ten of our bishops condemned a breakaway party at Bagai in language
   about shipwrecked men whose bodies cover the shore and cannot find so
   much as burial - and afterwards took two of those same condemned
-  bishops back into office without baptizing or ordaining either one
-  again. One of our own bishops came with soldiers to see it done. We can show you no line from anyone on our side explaining how those two acts fit together. We were not hiding it: our opponents read the proconsul's orders back
-  to us, beside our council's own hardest sentence. When one of our
+  bishops back with their rank, and those they had baptized were not
+  baptized again. One of our own bishops came with soldiers to see it done. We can show you no line from anyone on our side explaining how those two acts fit together. We were not hiding it: our opponents quote our council's own hardest
+  sentence back to us, beside the two we took back. When one of our
   bishops was pressed on it, he said there was a difference and promised
   to show it. We cannot show you that he did. That is
   the hardest true thing about us, and we would rather say it plainly
@@ -89,8 +89,8 @@ text: >-
 
   And underneath all three: a man among us argued from Scripture that
   the church is spread across the whole earth. Our bishop warned him not
-  to dare preach it. He did not recant and he did not leave. It is
-  reported that we cut him off.
+  to dare preach it. He did not leave. It is reported that a council
+  of ours condemned him.
 positions:
 - "our own absolute rule was suspended inward, after Bagai. We can show no reasoning for the suspension from our side."
 - "the exception was never concealed. Our opponents read it back to us beside our council's own hardest sentence. Pressed on it, one of our bishops said there was a difference and promised to show it."
@@ -98,7 +98,7 @@ positions:
   than finish it
 - our own bishops are shown, in letters read out in court, telling each other to keep a true
   accusation out of public view
-- Tyconius was warned not to preach his view. It is reported he was cut off
+- Tyconius was warned not to preach his view. It is reported that a council of ours condemned him
 tensions:
 - every one of these is well attested precisely because an opponent preserved what damaged us, so our
   failures are better documented than anything else about us

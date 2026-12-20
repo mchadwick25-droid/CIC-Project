@@ -59,3 +59,11 @@ existence/characterisation split in the voice.
 
 ## Possible widening for the project lead
 None beyond what other notes list (the Passio Isaac vigil, monumenta lines 1700-1708, is inside this record's own source).
+
+## Round 1 review fixes
+Review: don_full_read_review_round1_part1_2026-12-20.md (Pass; no finding).
+
+- Matter 16 (brief), applied in my own words. `text` paragraph 2. OLD: "While he fasted there, he was shown a cup, a crown and a palm." NEW: "While he fasted there, he told the brothers he was shown a cup, a crown and a palm." Passage: Passio Marculi, cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt lines 1105-1108 ("In gaudium praesentium fratrum fideli sermone patefecit. Videbam, inquit, tria haec mihi munera"). OG-42: his vision is his own report, not fact. Correction against the passage only; no verdict or framing added (OG-50 to OG-54).
+- Checked against the other matters: Macrobius named, not "bishop" (matter 3); the close urges readers to hurry (lines 1918-1920); CTh 16.5.52 fines circumcellions in silver (cic/texts/theodosianus-16_mommsen-meyer1905.txt line 87882). Left.
+- Ruling 14 (OG-54, `retrieve_when[0]`): left for the lead.
+- Body: already empty. Confidence: none changed.

@@ -59,3 +59,13 @@ row 54). Doc_02 SS7's own current, narrower hedge is the operative restraint on 
 letters may be used to claim. Canon_cells left empty, matching this world's gravity and force
 records generally.
 ```
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part8_2026-12-20.md. Other review files checked with grep: only part 6 and part 7 name `don.gravity.rebaptism-boundary-marking`, a different record; nothing applies here.
+
+- Finding 1 (non-blocking), applied as worded. Field `description`, paragraph 3. Old: "That canon was later gathered at Carthage in 419. So did the Maximianist precedent." New: "That canon was later gathered at Carthage in 419. The Maximianist precedent turned on it too." No claim changes; the fix keeps the precedent from reading as gathered at Carthage. Passage as before: On Baptism I.1 (npnf104 line 10838) and I.5 (lines 10909-10911).
+- Finding 2 (non-blocking), applied as worded. Field `sources`, Answer to Petilian locus. Old: "...; Crispinus of Calama baptizing eighty again, Book II ch. 84 (lines 17440-17447)". New: "...; and Augustine's charge that Crispinus of Calama baptized eighty again, Book II ch. 84 (lines 17440-17447)". Passage: cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, line 17446, Answer to Petilian II.84, Augustine's own words: "did not Crispinus of Calama, one of your party ... immerse in the waters of a second baptism no less than eighty souls". Printed lines 17440-17447; the range stands inside ch. 84.
+- Matters several records tell: 8 (Maximianists) and 18 (Petilian) checked; the record agrees. "Cebarsussi", "Bagai" and "the deacon" are not in this record. No change.
+- Left for the lead (review rulings): the years 419, 592 and 594 (dates rule; the world file expects "the 590s" in the Gregory manifestation, which still reads "(592)" and "(594)"); the CTh 16.6 locus and the On Baptism "across seven books" locus as possible widenings.
+- Sources added or removed in this round: none. Telling changed: none (gravity record).

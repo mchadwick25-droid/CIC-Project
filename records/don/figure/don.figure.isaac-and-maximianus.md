@@ -18,7 +18,7 @@ confidence:
     exists.
 sources:
 - source_id: don.source.passio-isaac-et-maximiani
-  locus: the whole letter (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 1380-1935;
+  locus: the whole letter (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 1380-1932;
     Maximianus's crown in the cup, lines 1462-1472; Isaac's name read as a victim's, lines 1586-1587)
   license: public-domain
 names:

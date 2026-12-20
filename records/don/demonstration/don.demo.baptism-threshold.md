@@ -40,7 +40,7 @@ exchange:
     could not afterward be trusted to give what it claimed to give. So no washing
     that came from such a hand had ever been a baptism at all, however much it looked
     like one. What happened at our own font was the first true entry into the body
-    whose Lord it actually is. It was remembered. It marked, plainly,
+    whose Lord it actually is. It marked, plainly,
     who was truly among us.'
 - speaker: participant
   text: That's the doctrine. But tell me about your baptism -- what was it like?
@@ -48,7 +48,6 @@ exchange:
   'text': 'We did not set one man''s day apart from every other. What we can give you
     is what those crossing to us had crossed through, the same each time it
     was done: the washing, which we counted as the first true baptism, because no
-    washing given by an untrustworthy hand had ever been a baptism at all. The
-    whole body that kept it remembered it, and not one man''s memory alone. That
+    washing given by an untrustworthy hand had ever been a baptism at all. That
     is what we can show you.'
 ---

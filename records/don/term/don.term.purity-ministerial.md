@@ -21,7 +21,8 @@ confidence:
     the doctrine and defers the founding accusation''s own depth to that term.'
 sources:
 - source_id: don.source.augustine-answer-to-petilian
-  locus: '''Conscientia namque dantis attenditur, quae abluat accipientis''; Book II, ch. 3 (6): Petilianus
+  locus: '''Conscientia namque dantis attenditur, quae abluat accipientis''; Book I, ch. 1 (1): the letter
+    a bishop of the schism addressed to his presbyters; Book II, ch. 3 (6): Petilianus
     said the conscience of the giver is what we look to, and Augustine answers each statement of the letter in
     turn; Book III, ch. 34 (39): Augustine, the baptism of Christ is His whether an unrighteous or a righteous
     man gives it'
@@ -67,8 +68,8 @@ senses:
     from traditio and from ordination by a traditor. Petilian of Constantina puts it in one clause: what is looked
     to is the conscience of the giver, to cleanse that of the recipient. This sharpens Cyprian''s African teaching
     of the mid-third century. It was not a new thing in 311/312, and those who held it leaned on Cyprian''s authority.'
-  evidential: Petilian, bishop of Constantina, teaches it in his own words. We hear most of his letter as Augustine
-    quotes it, clause by clause, in order to answer it.
+  evidential: Petilian, bishop of Constantina, teaches it in his own words. He wrote it in a letter to his clergy,
+    and Augustine answered that letter clause by clause.
   personal: An ordinary believer faced this choice when deciding whose hands to be baptized by. The doctrine
     did not belong to theologians alone. It was the reason a person walked to one font and not another.
   translational: '''Doesn''t a sacrament work regardless of the priest?'' That is the answer our opponents gave,

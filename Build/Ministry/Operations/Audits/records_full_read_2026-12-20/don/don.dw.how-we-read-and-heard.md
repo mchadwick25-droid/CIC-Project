@@ -62,3 +62,11 @@ the absence rather than presented as our method.
 ## Possible widening for the project lead
 - cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 513-516 (Passio Donati VI): at the house of prayer "fides sacris lectionibus pascitur" (faith fed by sacred readings) with commanded fasts and continual prayer. Would let the voice say scripture was read at our ordinary gatherings, not only on feasts. Not used.
 - Same file, lines 876-881 (Passio Marculi prologue): the passions of martyrs "Ecclesiae semper auribus recitantur" (are always read aloud to the church). The Marculi source record carries no scope limit, but this record does not cite it; not added (would add a claim).
+
+## Round 1 review fixes
+Review: don_full_read_review_round1_part1_2026-12-20.md (part 19 also names this record).
+
+- B2, applied as worded. `tensions[2]`. OLD: "the yearly reading is known from the sermon's own words and from later editors' notes on it". NEW: "the yearly reading is told in the sermon's own words". Passage: Passio Donati ch. I, cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt lines 247-249 ("in honorem martyrum et aedificationem credentium anniversaria solemnitate leguntur"), ch. IX lines 541-542 ("anniversalis dies religiosa devotione non immerito celebratur").
+- Part 19 says this record still says the "catholica" pun reaches us through Mabillon. Declined: I searched the record and its notes for "Mabillon", "pun" and "catholica" and found none. The only editor mention is in `divergence_note`, which names "a seventeenth-century editor's note" for the yearly reading, not the pun; that field is not edited (rule).
+- Day date in the passio-donati-sermon locus ("the twelfth of March"): the review leaves it to the lead. Not restored.
+- Body: already empty. Confidence: none changed.

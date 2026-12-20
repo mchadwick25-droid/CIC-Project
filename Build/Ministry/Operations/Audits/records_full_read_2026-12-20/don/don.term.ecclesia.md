@@ -28,3 +28,9 @@ Built from Doc_06 SS1 entry 008 (Tier 1, confirmed at Doc_04 SS7) and `Lexicon-C
 ## Not settled
 - Possible widening for the project lead: Augustine, Breviculus Collationis III (Petschenig file, lines 63755-63760), names a quarrel at the 411 Conference over the names "Donatists" and "Caecilianists".
 - `confidence.divergence_note` (not a spoken field) keeps its build wording.
+
+## Round 1 review fixes
+
+- Finding 2 (blocking, over-removal), applied as worded. `senses.personal`. OLD: "We were a whole church, with our own bishops in town after town." NEW: "Even Optatus, who wrote against us, said his church in Africa stood in only a few places. We were a whole church, with our own bishops in town after town." Passage: cic/texts/optatus_against-the-donatists.txt, Book VII ch. I (heading "BOOK THE SEVENTH", line 4836), line 4843: "she was sufficient for herself also in Africa, although here she is but in few places". The Optatus source record covers Books I-VII. This is the wording the world brief's matter 15 allows.
+- `sources`, Optatus locus. OLD: "Book III -- the 313 petition text, 'of the party of Donatus'". NEW: "Book III -- the 313 petition text, 'of the party of Donatus'; Book VII, ch. I, the Catholic Church in Africa 'in few places' (cic/texts/optatus_against-the-donatists.txt, line 4843)". No new entry; license line untouched.
+- Rulings (Breviculus widening; divergence_note): left for the project lead.

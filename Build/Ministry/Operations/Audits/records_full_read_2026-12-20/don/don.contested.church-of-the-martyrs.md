@@ -61,3 +61,11 @@ records generally.
 ## Not settled
 - Dates: "347-348" (held_against items 3 and 5), Mabillon's c. 340 and Monceaux's 12 March 317 with composition c. 320 (item 5), use_note.years 317 to 348: left as they are (dates rule; neither Passio Donati date adopted).
 - Several records outside this set still say the Macarian repression alone came at the rival's urging or was "the second" persecution (see return message); the world file lists "347 as 'the second' persecution" in don.core.donatism as an open item.
+
+## Round 1 review fixes
+
+- Finding 6 (non-blocking), held_against item 3. Applied as worded. OLD: "which it says soldiers carried out to serve the traditores" ... "(Passio Donati ch. VI; Doc_07". NEW: "which it says Caecilian pressed and soldiers carried out to serve the traditores" ... "(Passio Donati chs. II and VI; Doc_07". Passage: cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 326-327 (ch. II) "Res apud Carthaginem gesta est Czeciliano Eu-/dinepiso tunc instante"; lines 499-520 (ch. VI) "militum manus traditorum furiis ministrantes".
+- Sources: the existing don.source.passio-donati-sermon locus extended (no new entry). OLD locus start: "the sermon on the anniversary day kept for the dead; ch. VI, the soldiers". NEW: "the sermon on the anniversary day kept for the dead; ch. II, the deed at Carthage done with Caecilian then pressing it (monumenta-vetera-donatistarum_migne-pl8.txt, lines 326-327); ch. VI, the soldiers". Lines printed and checked.
+- Ruling 4 (dates, "second persecution" elsewhere): dates left; this record says no "second". No change here.
+- Matter 20: concedes "What the surviving texts establish" is etic build wording in an unspoken field; left, listed in the return message.
+- use_note.status stays reviewed (held_against is not compiled). Gates pass for this record. YAML parses.

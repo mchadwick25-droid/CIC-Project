@@ -32,3 +32,8 @@ Re-derived from the approved Doc_08 Force 2B-1 (Cell 2B, Ongoing/Internal). rela
 ## Not settled
 - Dates: "From 311/312 through the Conference of 411" rests on the standard chronology; left under the dates rule.
 - This record and `don.force.sustained-purity-and-rebaptism` are twins; retiring one is the project lead's (OG-33). Both now read the same on every point corrected.
+
+
+## Round 1 review fixes
+
+- Finding 6 (non-blocking), applied as worded in substance. sources, entry don.source.petilian-of-constantina-letters-quoted. OLD locus: "...; Book II ch. 2 (the reproach of baptizing twice) and Book I ch. 11 (those whom Felicianus and Praetextatus baptized ...)". NEW: "...; Book II ch. 2 (the reproach of baptizing twice); and Augustine's answer, Book I ch. 11 (those whom Felicianus and Praetextatus baptized ...)". Passage: npnf104, Answer to Petilian I ch. 11 (heading line 15518), lines 15520-15521, Augustine's own words: "For those whom Prætextatus and Felicianus baptized while they were yet in communion with Maximianus are now retained among them, sharing in their communion, without being again baptized". No spoken field changed.

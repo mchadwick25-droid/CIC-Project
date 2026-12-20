@@ -22,7 +22,7 @@ confidence:
     than the wording that was voted.
 sources:
 - source_id: don.source.augustine-answer-to-letters-of-petilian
-  locus: "Book I, chapter 10 (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15508-15514; the decree said to have called forth shouts of applause when it was recited to be decreed, the Bagai decree quoted, followed immediately by Optatus Gildonianus advancing with a military force to bring Felicianus and Praetextatus back)"
+  locus: "Book I, chapter 10 (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15508-15514; the decree said to have called forth shouts of applause when it was recited to be decreed, the Bagai decree quoted, followed immediately by Optatus Gildonianus advancing with a military force to bring Felicianus and Praetextatus back); chapter 11 (line 15521; those Praetextatus and Felicianus baptized kept in communion without being again baptized); chapter 13 (lines 15538-15541; no one rebaptizes them, and the condemned are restored again to their position)"
   license: public-domain
 - source_id: don.source.augustine-contra-cresconium
   locus: the same decree quoted again in the later work, pressing the same contradiction
@@ -49,7 +49,7 @@ modern_lens_note: >-
   communion - with neither their baptism nor their ordination repeated,
   and with troops that came with a bishop enforcing the reconciliation. The
   fierce words and the later return stand side by side, unreconciled.
-  Augustine quotes the decree to press that gap against us. Hearing it
+  Augustine quotes the decree to press that gap against this communion. Hearing it
   read aloud, remember also that it was cheered when it was read out to
   be decreed. Augustine says it "formerly called forth shouts of
   unreserved applause."

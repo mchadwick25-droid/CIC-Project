@@ -20,7 +20,7 @@ sources:
 - source_id: don.source.passio-isaac-et-maximiani
   locus: Macrobius's own letter to the Carthage congregation; Maximianus chosen first and the crown in his
     cup the day before (monumenta-vetera-donatistarum_migne-pl8.txt, lines 1437-1440, 1465-1474); Isaac's
-    death in prison and the vision that is his (lines 1626-1630, 1654-1692, 1762-1765); Maximianus sunk
+    death in prison and the vision that is his (lines 1626-1630, 1654-1692, 1762-1765, and line 2349); Maximianus sunk
     alive (lines 1740-1744)
   license: public-domain
 names:

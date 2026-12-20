@@ -33,7 +33,7 @@ sources:
   locus: the Bagai council of 394 and its three hundred and ten bishops
   license: public-domain
 - source_id: don.source.passio-donati-sermon
-  locus: VII-IX, people at prayer with hands stretched out and eyes closed, clubbed to death and buried within
+  locus: VI-IX, people at prayer with hands stretched out and eyes closed, clubbed to death and buried within
     the basilica, and the yearly day kept for them (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt,
     lines 520-545)
   license: public-domain
@@ -44,7 +44,7 @@ sources:
 - source_id: don.source.augustine-answer-to-petilian
   locus: I.10.11, Felicianus of Musti and Praetextatus of Assura condemned with Maximianus by a plenary council
     (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15502-15512); III.39.45, the council
-    of 310 and the condemned received back (line 18842)
+    of 310 and the condemned received back (lines 18842-18844)
   license: public-domain
 - source_id: don.source.deo-laudes-acclamation
   locus: CIL VIII 17732 and three further stones - the acclamation that identified whose gathering it
@@ -84,7 +84,7 @@ text: >-
   already there. In much of Africa we were not the minority meeting
   quietly; in many places we were simply the church of the village. Our own councils were large
   enough to be governments: three hundred and ten bishops met at Bagai
-  in one year, condemned a rival bishop, and later received two of his
+  in one year and condemned a rival bishop. Later we received two of his
   bishops back.
 
 
@@ -93,7 +93,7 @@ text: >-
   could read them. We know one day of the year in detail - the day we
   stood at a martyr's grave and heard the account of the death read out
   again. And we know what a gathering looked like when it was
-  interrupted, because we read that aloud too: people with their hands
+  interrupted, because we told of it on a day we kept each year: people with their hands
   stretched out to the Lord and their eyes closed, clubbed to death. Of the ordinary
   Sunday between those things, we have almost nothing.
 

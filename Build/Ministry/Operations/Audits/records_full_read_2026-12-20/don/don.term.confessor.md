@@ -28,3 +28,8 @@ Built from Doc_06 SS1 entry 011 (Tier 3, 'No change'). FLAGGED AS THIN -- the th
 ## Not settled
 - `confidence.divergence_note` (not a spoken field) still names a Doc_03 tension claim; left as it is.
 - The Acts of the Abitinian martyrs carry a contested provenance (source record); `senses.evidential` names them without calling them ours.
+
+## Round 1 review fixes
+
+- Finding 9 (non-blocking), applied in other words, joining the reviewer's "which we read" with the brief's matter 17 wording. `senses.evidential`. OLD: "The Acts of the Abitinian martyrs call the faithful held in prison confessors." NEW: "The Acts of the Abitinian martyrs, which we read, call the faithful held in prison confessors, though we cannot be sure their teller was one of us." Passages: cic/texts/monumenta-vetera-donatistarum-303-340_migne-pl8.txt, lines 1725-1726 "confessores Domini, invicti martyres Christi, tanquam ex uno ore dixerunt : Christiani sumus"; lines 2040-2044 "confessores qui priores illic detrusi fuerant ... plurimi confessores". Source record don.source.acta-saturnini-abitinian-martyrs marks evidentiary_weight contested. FK 6.6, FRE 75.7.
+- Ruling (divergence_note Doc_03 tension): left for the project lead.

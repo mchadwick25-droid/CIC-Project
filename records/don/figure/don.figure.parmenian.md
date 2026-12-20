@@ -17,8 +17,7 @@ confidence:
     it. What Parmenian actually argued, in his own order and his own words, is Inferential-Thin.
 sources:
 - source_id: don.source.augustine-contra-epistulam-parmeniani
-  locus: Contra Epistulam Parmeniani I.1 - the letter to Tyconius and its warning; Tyconius a man of keen
-    mind and rich speech, warned not to dare preach the church spread through the whole world
+  locus: Contra Epistulam Parmeniani I.1 - the letter to Tyconius and its warning
     (cic/texts/augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt, lines 2126-2187)
   license: public-domain
 - source_id: don.source.optatus-against-the-donatists
@@ -34,7 +33,7 @@ dates:
     exile, until about 391 or 392, when Primian followed him; the interlocutor Optatus wrote his seven
     books against, and the recipient of a further refutation by Augustine a decade after his death
 narratable: true
-bridge_line: The bishop of Carthage whose writings Optatus and Augustine wrote books to answer. He wrote to Tyconius, a man of keen mind on our side, and warned him not to dare preach that the church is spread through the whole world.
+bridge_line: The bishop of Carthage whose writings Optatus and Augustine wrote books to answer. He wrote to Tyconius, one of ours, and warned him not to dare preach that the church is spread through the whole world.
 relations:
 - type: associated-with
   target: don.story.tyconius-condemnation

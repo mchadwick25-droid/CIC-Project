@@ -37,3 +37,9 @@ Re-derived from the approved Doc_04 SS3.6 (T2), tested surfacing G1's own intern
 
 ## Possible widening for the project lead
 - Cebarsussi sentence: cic/texts/augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt, line 55754 (Contra Cresconium IV, scoped to presence and dating), and cic/texts/augustine_enarrationes-in-psalmos-lat_migne-pl36-37.txt, lines 28049-28065 (Enarr. 36, s. 2; no don source record).
+
+## Round 1 review fixes
+
+- B2 (applied as worded). Field `description` paragraph 5. OLD: "Its own document is the sentence of Bagai." NEW: "Its own documents include the sentence of Bagai." Class: false limit (narrowed to one document). Passage: Augustine, Letter 51.2 (cic/texts/npnf101_augustine-confessions-letters.xml, lines 29510-29511): "Your own Council is witness. We have also the proconsular Acts, in which you have not once, but often, affirmed this."; Letter 51.4 (lines 29561-29562): "as the Acts testify". Agrees with the twin `don.gravity.rigor-against-reception`.
+- N2 (Bagai name in manifestations[1] and the On Baptism locus): rests on editors' notes; brief matter 8 keeps the name where it stood; left for the project lead.
+- Part 19 note (`divergence_note` "the most rigorously and repeatedly directly-quoted internal tension"): build field the pass did not edit; left for the lead.

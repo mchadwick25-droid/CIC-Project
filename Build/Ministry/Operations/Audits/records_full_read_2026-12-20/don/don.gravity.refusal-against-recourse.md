@@ -60,3 +60,11 @@ did not make as visible: each instance occurs exactly when the external force br
 something to gain. Canon_cells left empty, matching this world's gravity and force records
 generally.
 ```
+
+## Round 1 review fixes
+
+Review: part 8 (no finding on this record). Other reviews: part 7 B1 (twin record; agrees with this record's "Here are three of those times") and part 19 "same fault elsewhere" (search match on "three"). Opened Optatus I.25 (cic/texts/optatus_against-the-donatists.txt, lines 283-287: "Yet Donatus thought well to appeal") and Appendix V (lines 7123-7140): there were more appeals than the three named, so the three are examples (matter 1).
+
+- Matter 1, applied in my own words. Field `manifestations`, last item. Old: "three dated acts at three distinct moments, standing beside the refusal itself". New: "the three dated acts named here, each at its own moment, standing beside the refusal itself". The old line could be heard as a full count of our turns to imperial power.
+- Checked and left: description "Here are three of those times" and "These are three separate acts that can be shown" (true of the three named; part 7 B1 says the second may stay). Julian line agrees with matter 13 (Answer to Petilian II.93, npnf104 line 17723). `divergence_note` ("each of the three named instances") is a build field; left.
+- Sources added or removed: none.

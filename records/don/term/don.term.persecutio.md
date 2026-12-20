@@ -67,12 +67,13 @@ senses:
     Caecilian's time, soldiers seized our churches at Carthage. Our preacher names that persecution after
     Caecilian. Then Paul and Macarius came in 347-348 to force unity. That blow fell on us, and our rival urged
     it on. The law pressed on us again from the Edict of Unity in 405, through the Conference of 411 and after."
-  evidential: "Our writers set the two kinds side by side. Pagan cruelty sent the old martyrs to heaven, and the
+  evidential: "The writer of Marculus's passion sets the two kinds side by side. Pagan cruelty sent the old martyrs to heaven, and the
     rage of the traditores sent the new ones."
   personal: "The difference between the two kinds is the whole case in small. We suffered once alongside the
     rival, and later because of the rival. Blurring them would remove the point."
   translational: "'The Romans persecuted the Christians' is true of the first. What came later was Christians
-    using imperial force against Christians, and that is what our martyr accounts tell."
+    using imperial force against Christians. That is what our sermon on the Carthage dead tells, and so do
+    Marculus's passion and Macrobius's letter."
 quick_meaning: "Two kinds, kept apart: the old one from the empire, and later ones our rival urged on."
 distortion_risk: medium
 use_note:

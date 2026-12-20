@@ -31,7 +31,7 @@ sources:
     reconstructs it in order to refute it
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
-  locus: 'Petilian''s own quoted arguments for rebaptism: the doctrine argued for in a Donatist voice, not merely described (Book I, chapter 1, sections 1-2: his letter to his presbyters, quoted on the giver''s conscience cleansing the receiver; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15356-15370)'
+  locus: 'Petilian''s own quoted arguments for rebaptism: the doctrine argued for in a Donatist voice, not merely described (Book I, chapter 1, sections 1-2: his letter to his presbyters, quoted on the giver''s conscience cleansing the receiver; Book II, chapter 1, sections 1-2: the letter to his fellow priests and deacons, answered point by point; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15356-15370 and 15761-15768)'
   license: public-domain
 - source_id: don.source.optatus-appendix-of-documents
   locus: the Acta Purgationis Felicis (314) - the founding traditio accusation against Felix of Aptungi in
@@ -67,7 +67,7 @@ classification: primary
 description: >-
   A sacrament stands or falls on the purity of the hand that gives it, and that conviction stood at the center of our life. A hand that gave up the scriptures under persecution cannot afterwards give what the church gives. The charge that Felix of Aptungi had handed over the scriptures made this the founding question of the split in 311 or 312.
 
-  Petilian, one of our bishops, states the doctrine in his own words. We have his letters stating it only inside Augustine's answer to him, and most of the detailed argument for it only the same way, inside Augustine's refutation. Augustine gave seven books, On Baptism, to arguing against it.
+  Petilian, one of our bishops, states the doctrine in his own words. He wrote it in a letter to his clergy, and Augustine answered that letter clause by clause. Augustine gave seven books, On Baptism, to arguing against it.
 
   Much rests on it. Rebaptism is this doctrine put into practice. Our own line of bishops exists because a tainted line had to be replaced with a clean one. It is why we would not reunite, even under the emperor's pressure, since to accept the rival's sacraments as valid would give the whole doctrine away.
 
@@ -83,12 +83,11 @@ manifestations:
 - the Maximianist reception-without-reordination precedent, which tests the doctrine's own internal consistency
 - 'the words this doctrine turns on: traditor/traditio, ministerial purity'
 use_note:
-  means: "The doctrine that a sacrament stands or falls on the giver's unbroken purity, which the traditio charge against Felix of Aptungi made the schism's founding question, was central to our church's life; Petilian's words state it, but the argument for it comes mostly via Augustine."
+  means: "The doctrine that a sacrament stands or falls on the giver's unbroken purity, which the traditio charge against Felix of Aptungi made the schism's founding question, was central to our church's life; Petilian states it in his own words, in a letter that Augustine answered clause by clause."
   not_for:
     - "a claim about the enacted rite of washing those who came over"
     - "a claim about the Maximianist clergy received back without reordination"
     - "a claim that the doctrine's existence depends only on Optatus or Augustine"
-    - "a claim that its detailed argument is told by anyone but Augustine, in his refutation"
   years: {from: 311, to: 439}
   status: provisional
 ---

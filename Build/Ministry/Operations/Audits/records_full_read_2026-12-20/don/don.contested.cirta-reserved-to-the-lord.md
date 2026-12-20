@@ -32,3 +32,10 @@ Re-derived from Story-Chunks/donstory007_council-of-cirta.md, read in full this 
 
 ## Not settled
 - Dates: the claim's "(305)" and use_note "305": the Acts as printed open "When Diocletian was Consul for the eighth and Maximinian for the seventh time, on March 4" (line 7238), and Optatus I.14 says "the thirteenth of May"; the world file keeps the Cirta date disputed. Left as it is (dates rule).
+
+## Round 1 review fixes
+
+- Finding 5 (non-blocking), held_against item 3. Applied as worded. OLD: "Every account of this council in this world's texts comes from the movement's later opponents." NEW: "Every account of this council in this world's texts is brought forward by the movement's later opponents." Reason: the Acts are the council's own minutes, which Optatus says he subjoined (optatus_against-the-donatists.txt line 183, I.14, "in the Appendix to these books I have subjoined"); Augustine retells in Letter 43.3 and 43.10-11 (npnf101_augustine-confessions-letters.xml, lines 27601-27626 and 27823-27886).
+- Part 13 review (matter 7, "only through Optatus"): this record already names Optatus and Letter 43; nothing says "only through Optatus". No change.
+- Matter 20: concedes "no surviving Donatist-authored account" is etic build wording in an unspoken field; not rewritten into the voice's "we cannot show you" form (etic fields stay etic). Listed in the return message.
+- Sources: none added or removed. Gates pass for this record. YAML parses.

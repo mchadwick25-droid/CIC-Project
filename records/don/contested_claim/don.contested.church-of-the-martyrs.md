@@ -27,7 +27,8 @@ sources:
     lines 16209-16210 and 16889-16891)
   license: public-domain
 - source_id: don.source.passio-donati-sermon
-  locus: 'the sermon on the anniversary day kept for the dead; ch. VI, the soldiers serving the traditores''
+  locus: 'the sermon on the anniversary day kept for the dead; ch. II, the deed at Carthage done with Caecilian
+    then pressing it (monumenta-vetera-donatistarum_migne-pl8.txt, lines 326-327); ch. VI, the soldiers serving the traditores''
     frenzy and the cohort sent to kill Christians (monumenta-vetera-donatistarum_migne-pl8.txt, lines 499-520)'
   license: public-domain
 - source_id: don.source.passio-isaac-et-maximiani
@@ -55,10 +56,10 @@ held_against:
 - Suffering under persecution does not by itself distinguish the two African parties, because for the persecution
   the founding accusation rests on - the empire-wide Diocletianic persecution - the eventual rival suffered
   alongside this communion, before the schism existed at all. The persecutions this communion lays at the
-  rival's own door came after the schism. They are the attack the Passio Donati sermon tells, which it says soldiers
+  rival's own door came after the schism. They are the attack the Passio Donati sermon tells, which it says Caecilian pressed and soldiers
   carried out to serve the traditores (its date disputed), and the Macarian repression of 347-348. Those
   later persecutions, not the first, supply the martyrs the claim above names and the sermon commemorates
-  (Passio Donati ch. VI; Doc_07 SS3A, carried in don.core.donatism's own formation_logic)
+  (Passio Donati chs. II and VI; Doc_07 SS3A, carried in don.core.donatism's own formation_logic)
 - The Passiones are hagiographic in form and this world's own record grades them accordingly - the Passio
   Marculi is Tier 3, its general portrait Contested and corroborated by hostile witnesses only for the
   bare fact of the killing, its visionary and miraculous details carried at Inferential-Thin confidence

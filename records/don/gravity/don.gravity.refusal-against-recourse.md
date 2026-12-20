@@ -65,7 +65,7 @@ manifestations:
 - the 313 petition to Constantine forwarded through the governor Anulinus's relatio
 - the 361 petition to Julian for restoration of confiscated basilicas
 - the 390s invocation of existing imperial and proconsular anti-heretical legislation against the Maximianists
-- three dated acts at three distinct moments, standing beside the refusal itself
+- the three dated acts named here, each at its own moment, standing beside the refusal itself
 use_note:
   means: "The movement denied the state could judge the true church yet turned to imperial machinery at dated points such as 313, 361 and the 390s, a tension read from acts that can be shown."
   not_for:

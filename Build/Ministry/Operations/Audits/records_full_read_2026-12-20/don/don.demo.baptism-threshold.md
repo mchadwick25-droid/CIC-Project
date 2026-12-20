@@ -25,3 +25,7 @@ This exchange's own opening turn uses `_fleet.canon.f4-i-01`'s exact wording (th
 
 ## Not settled
 - `don.dw.washed-for-the-first-time` (outside this set) still carries "an enacted, dated, public act".
+
+## Round 1 review fixes
+
+- Finding 10 (non-blocking): applied. Turn 2 OLD "whose Lord it actually is. It was remembered. It marked, plainly," NEW "whose Lord it actually is. It marked, plainly,". Turn 4 OLD "had ever been a baptism at all. The whole body that kept it remembered it, and not one man's memory alone. That is what we can show you." NEW "had ever been a baptism at all. That is what we can show you." No vendored passage says a baptism was remembered or recorded (same kind of claim as the held "It was dated").

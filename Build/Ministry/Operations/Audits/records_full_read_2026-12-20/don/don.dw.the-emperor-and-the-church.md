@@ -60,3 +60,12 @@ would otherwise be misled about how it reaches us.
 ## Not settled
 - Dates: "in the first year"; positions[3] "in 313"; `use_note.years`. Left.
 - `confidence.divergence_note` (not spoken) still speaks of "three exceptions" and of the utterance surviving "only"; build field, left for the lead.
+
+## Round 1 review fixes
+
+Non-blocking 1, applied. Optatus locus "(lines 255-297)" to "(lines 255-293)": ch. XXVI ends at line 293; line 297 is ch. XXVII.
+Non-blocking 2, applied. Passio Donati locus "VII-VIII hands stretched out, eyes closed" to "VI-VII ...": "Manus contra innocuas ad Dominum extensas armantur fustibus" stands in ch. VI (pl8 line 521, after "VI." at line 499); ch. VII begins at line 526; "clausis admodum oculis" at line 533.
+Matter 11, applied in my own words. `text` para 2. OLD: "We read the account of one such day aloud every year: a basilica at Carthage seized, ..." NEW: "We preached on one such day, and kept it each year: a basilica at Carthage seized, ...". Passage: Passio Donati IX, pl8 lines 541-546 (the day kept each year). The sermon itself is not said to be read yearly.
+Matter 13 (part 11 reviewer), applied. `text` para 4. OLD: "We asked a later emperor for our confiscated basilicas back." NEW: "We asked a later emperor to let us return and to give back our churches." `positions[3]`. OLD: "We did so again for our confiscated basilicas." NEW: "We did so again when we asked to return and to have our churches given back." Passages: Optatus II.16, cic/texts/optatus_against-the-donatists.txt line 1065 ("this was the man whom you entreated to be allowed to return"); Answer to Petilian II.98, npnf104 line 17873 ("you sought from the emperor that the basilicas should be restored to you"). Loci added to the existing Optatus and Petilian entries (no new entry).
+Matter 1: the record already says "more than once"; the three listed acts follow "more than once" as instances, not a count. `divergence_note` "three exceptions": left for the lead (not edited by the pass).
+Part 16 and part 4 reviewers cite this record as already telling appeals "more than once"; nothing to change.

@@ -54,5 +54,5 @@ exchange:
 
 
     We can point you to no office a woman held among us, no council seat, no
-    ordination. Our opponents' accounts are the whole of what we have, and we will not build a role out of them that nothing of ours ever set down.
+    ordination. Our opponents' accounts are all we can show you, and we will not build a role out of them that nothing of ours ever set down.
 ---

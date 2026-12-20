@@ -34,7 +34,7 @@ sources:
   license: public-domain
 - source_id: don.source.migne-pl11-collatio-carthaginiensis
   locus: the 411 acts - Emeritus holding the court to the order of the day, the mandate, the persons,
-    the cause
+    the cause; the summary of the acts, notaries from both sides taking down what was said
   license: public-domain
 - source_id: don.source.code-of-canons-african-church-419
   locus: the African conciliar canon tradition both communions worked inside
@@ -60,7 +60,7 @@ text: >-
 
   You can check a good deal of it, which is rarer than you think. Some of the proceedings are in our hands, though only as our opponents quoted or kept them. We cannot show you a single council's minutes as our own side kept them. What we can show you are the acts of the council at Cirta, the sentence from
   Bagai, and above all the transcript of the great
-  conference at Carthage, where imperial notaries took down every word
+  conference at Carthage, where notaries took down every word
   for three days. Read that one and you will see how we thought a case
   ought to be handled: our own bishop of Caesarea would not let the
   court touch the merits until it had settled, in order, the day, the
@@ -108,7 +108,7 @@ use_note:
     - "a claim that anyone can show Donatist conciliar acta on their own terms"
     - "a claim that any Donatist council ruled on who Christ is"
     - "a claim that the council documents we can show are free of opponents' selection"
-    - "a claim about persecution, petitions to the emperor or the three recourses"
+    - "a claim about persecution, petitions to the emperor or the recourses to imperial judgment"
   years: {from: 313, to: 411}
   status: provisional
 ---

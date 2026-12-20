@@ -68,3 +68,12 @@ IN VIEW (world_core caution 7): the Maximian of this schism, a deposed deacon of
 person from the martyr Maximian of the Passio Isaac et Maximiani. Canon_cells left empty, matching
 this world's gravity and force records generally.
 ```
+
+## Round 1 review fixes
+
+Review: part 8, finding 4. Other reviews: part 7 B2 (twin record, to be made to match this record's "the sentence of the Bagai council"; nothing to change here), part 7 For the lead (Cebarsussi), part 19 "same fault elsewhere" ("reordained" search match).
+
+- Finding 4 (non-blocking), not applied: the review makes it conditional on the project lead's ruling on editor-only names ("the deacon", "Cebarsussi", "Bagai"). Matter 8 also says those names stay wherever they stood before this pass, and they did (git diff bf700a7e: the old manifestation already read "the deacon Maximian's break ... and the Cebarsussi council", and the old description named Bagai). Left for the lead.
+- Part 19 "reordained" match, declined after reading. The record no longer states a reordination rule. `use_note.means` says the mainstream received the bishops "without reordination", which is the practice, not a rule: Letter 51.4 (cic/texts/npnf101_augustine-confessions-letters.xml, lines 29581-29585): "they returned with the same standing as bishops". Matter 8 agrees.
+- `divergence_note` ("no account of the affair from the Donatist side survives") is a build field; left for the lead by rule.
+- Sources added or removed: none.

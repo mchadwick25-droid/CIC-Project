@@ -41,3 +41,8 @@ Re-derived from the approved Doc_04 SS3.2 (G2). relations[] carries the gravity<
 
 ## Possible widening for the project lead
 - cic/texts/theodosianus-16_mommsen-meyer1905.txt, lines 88872-89200: CTh 16.6 laws against rebaptizers.
+
+## Round 1 review fixes
+
+- Part 6 lead and brief matter 18. Field `description` paragraph 6. OLD: "We have his letters only inside a hostile text." NEW: "He wrote them in a letter to his clergy, and Augustine answered that letter clause by clause." ("them" = his own words, from the sentence before.) Class: false limit (OG-73). Passage: Answer to Petilian II.1.1-2 (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15763-15768): "I will set down the words of his epistle under his name" ... "answering them point by point"; "Petilianus, a bishop, to his well-beloved brethren, fellow-priests, and deacons". Locus of `don.source.augustine-answer-to-letters-of-petilian` extended: "(Book II, chapter 1, sections 1-2: Petilian's letter to his fellow priests and deacons, answered point by point; ... lines 15761-15768)".
+- Rulings: "(592)" and the Gregory exception stay (dates rule, world file); "Imperial law paid it sustained attention ..." fair on Boyd; no sources entry added (lead's call).

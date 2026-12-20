@@ -42,7 +42,7 @@ held_against:
   judgment and specifically the ones who recommended reservation -- a structural detail at least as consistent
   with a considered judicial choice (no untainted judge present felt able to rule on an unverifiable charge)
   as with collective evasion by the interested parties themselves.'
-- Every account of this council in this world's texts comes from the movement's later opponents. They are Optatus's
+- Every account of this council in this world's texts is brought forward by the movement's later opponents. They are Optatus's
   narration (Against the Donatists I.14), the Acts he says he subjoined as proof (printed in his Appendix),
   and Augustine's retelling in Letter 43 (sections 3, 10-11), each brought forward to argue that the movement's
   founders were traditores absolving one another. No Donatist-authored or Donatist-voiced account of this

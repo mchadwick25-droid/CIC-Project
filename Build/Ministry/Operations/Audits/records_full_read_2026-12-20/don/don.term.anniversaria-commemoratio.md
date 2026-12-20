@@ -30,3 +30,11 @@ Built from Doc_06 SS1 entry 014 (Tier 3, 'No change'). register is emic-unavaila
 - world_word "(the phrase is Mabillon's editorial note, not the sermon's own words)" is true of the exact phrase; the sermon's own words are "anniversaria solemnitate" (ch. I) and "anniversalis dies" (ch. IX). Treated as a label field and left.
 - confidence.divergence_note says the text "most plausibly documents the practice's invention rather than a deeper root"; the sermon's exordium (ch. I) contradicts this for the reading of martyrs' deeds in general. Unvoiced build field; left for the project lead.
 - register emic-unavailable: spoken fields still name Mabillon and Monceaux as before.
+
+## Round 1 review fixes
+
+- B5 (applied as worded). `senses.informational`: OLD "The sermon on the bishop of Advocata is one such sermon, preached on the yearly day itself." NEW "The sermon for the dead of Carthage is one such sermon, preached on the yearly day itself." Passage: cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, Mabillon's note, lines 127-135 ("At in ipso sermone neutrius nomen habetur ... Honorati episcopi ... qui ex Abvocatensi oppido Carthaginem venerat ... adversus aliquot Donatistas Carthagini gesta"); ch. VIII, lines 532-536 (the dead killed and buried in the basilica). Now agrees with this record's own false_friend[2] and OG-35.
+- B6 (applied as worded). `senses.evidential`: OLD "The Latin name used here comes from the heading Mabillon gave the sermon." NEW "The Latin name used here comes from the note Mabillon set before the sermon." Passage: same file, line 103 (heading "IN REQUENTEM SERMONEM ADMONITIO"), lines 124-125 ("Sermo est habitus 4 Idus Martii in solemni et anniversaria commemoratione").
+- Locus of the existing passio-donati-sermon entry: range widened from lines 103-126 to 103-135, with "and its word that the sermon tells of the soldiers' action at Carthage" (no new entry).
+- Left for the lead: `confidence.divergence_note` ("the practice's invention"); world_word ruled supported.
+- Gates: records don PASS; regate don PASS; m1_world checks 0 findings. YAML parses.

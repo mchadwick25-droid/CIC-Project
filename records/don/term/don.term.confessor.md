@@ -52,8 +52,8 @@ senses:
   informational: One who suffered for the faith and survived. This matters here. Some of our martyr accounts
     turn on the very moment a confessor is made, when a person stands firm under questioning. And a people who
     know themselves by what they suffered have living witnesses as well as dead ones.
-  evidential: We teach it from our martyr accounts. The Acts of the Abitinian martyrs call the faithful held
-    in prison confessors. They show them answering the proconsul with one voice that they are Christians.
+  evidential: We teach it from our martyr accounts. The Acts of the Abitinian martyrs, which we read, call the
+    faithful held in prison confessors, though we cannot be sure their teller was one of us. They show them answering the proconsul with one voice that they are Christians.
   personal: A confessor was a living witness of the suffering we told at the grave.
   translational: '''A confessor is a priest you confess to'' -- a different word. Here it names someone
     who was tested and did not yield, and who then lived on inside the community his steadfastness helped

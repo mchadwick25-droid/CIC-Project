@@ -61,3 +61,10 @@ declared there.
 
 ## Possible widening for the project lead
 - Letter 93.43, cic/texts/npnf101_augustine-confessions-letters.xml lines 39045-39075 (Tyconius on the council of 270 and the Mauritanian bishops). Outside scope; contradicts "without qualification" and "once".
+
+## Round 1 review fixes
+- B7 (text, paragraph 2): OLD "our opponents read the proconsul's orders back to us, beside our council's own hardest sentence." NEW "our opponents quote our council's own hardest sentence back to us, beside the two we took back." Applied as worded. Passage as for B6: Answer to Petilian I.10.11, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml lines 15512-15514. positions[1] left as fair (reviewer).
+- B8 (text, paragraph 5): OLD "He did not recant and he did not leave. It is reported that we cut him off." NEW "He did not leave. It is reported that a council of ours condemned him." Applied, with the last sentence brought to matter 2. positions[4]: OLD "It is reported he was cut off" NEW "It is reported that a council of ours condemned him". Passage: cic/texts/augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt lines 2183-2184, "postea uero etiam concilio eorum perhibent esse damnatum".
+- Matter 8 (Maximianists): OLD "afterwards took two of those same condemned bishops back into office without baptizing or ordaining either one again." NEW "afterwards took two of those same condemned bishops back with their rank, and those they had baptized were not baptized again." OLD "a sacrament from a broken line is nothing and must be given again" NEW "baptism from a broken line is nothing and must be given again" (our rule was about baptism; reordination as our rule rests on no in-scope text). Passages: On Baptism I.1.2, npnf104 lines 10834-10840; Answer to Petilian I.11.12, line 15521, "without being again baptized".
+- Locus of answer-to-petilian, §45: OLD "the records of the proconsular province read back to them" NEW "the offer to read them the records of the proconsular province if they deny the deeds".
+- Not changed: divergence_note ("survive", "reach us"); not edited by the pass, left for the lead.

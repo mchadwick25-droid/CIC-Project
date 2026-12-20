@@ -63,7 +63,7 @@ narrative_tier_justification: Tier 1 of the strongest kind available in this cor
 tellable_as: The emperor orders an inquiry. Felix, who made Caecilian a bishop,
   is said to have given up the scriptures. A town councilor admits, under threat of torture, that he added false lines to a letter against him. The inquiry clears Felix.
 text: >-
-  Our case against Caecilian turns, at its root, on a single accusation: that Felix,
+  At the root of our case against Caecilian lay an accusation: that Felix,
   the bishop of Aptungi who consecrated Caecilian as bishop of Carthage,
   had himself been a traditor - that he had handed over the scriptures
   during the persecution, and so had no standing to consecrate anyone,

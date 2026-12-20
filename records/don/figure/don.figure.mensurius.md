@@ -20,7 +20,7 @@ sources:
 - source_id: don.source.optatus-against-the-donatists
   locus: Against the Donatists I.16-20 - the hidden deacon, the treasury, the inventory, the vacancy; the
     summons to the palace and the failure to reach Carthage (cic/texts/optatus_against-the-donatists.txt,
-    lines 200-202)
+    lines 201-203)
   license: public-domain
 names:
 - name: Mensurius, the bishop before the division

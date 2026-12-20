@@ -16,8 +16,9 @@ sources:
 - source_id: don.source.augustine-on-baptism-against-the-donatists
   locus: seven books written to answer this doctrine - the traditor/ordination/sacrament chain as Augustine
     reconstructs it in order to refute it, and the Bagai reception turned against it (Book I.1.2, Felicianus
-    kept his orders; I.5.7, the reception said to settle the whole question; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
-    lines 10826-10838 and 10906-10911)
+    kept his orders; I.5.7, the reception said to settle the whole question, and what Augustine says they thought they gave
+    those Felicianus baptized; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    lines 10826-10838 and 10906-10912)
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
   locus: Petilian's own quoted rebaptism-theology arguments, the fullest surviving Donatist voice for this
@@ -54,10 +55,11 @@ held_against:
   under threat is a real reason to hold the finding loosely; it is not a reason to say the inquiry found
   in this communion's favor, which it did not (don.story.acta-purgationis-felicis)
 - The doctrine's own party did not apply it to its own. At Bagai in 394 its council condemned the Maximianists
-  in the imagery of shipwrecked corpses, and the same communion afterwards received Felicianus of Musti
-  and Praetextatus of Assuris back into office without rebaptism and without reordination, and Augustine
-  made exactly that the center of his case - if reordination could be waived there, on the mainstream party's
-  own authority, the absolute rule did not hold even for the party that preached it
+  in the imagery of shipwrecked corpses, and the same communion afterwards took Felicianus of Musti
+  and Praetextatus of Assuris back with their rank and did not baptize again those they had baptized in
+  schism, and Augustine made exactly that the center of his case - if baptism given in schism could be
+  accepted there, on the mainstream party's own authority, the rule that baptism given outside the true
+  church is no baptism did not hold even for the party that preached it
   (don.story.bagai-reconciliation; don.gravity.rigor-against-reception)
 - Augustine's counter-ecclesiology is a serious scriptural argument, not a debating move, and it was answered
   as such. At the 411 Conference he argued from the wheat and the tares that the church holds good and
@@ -69,8 +71,8 @@ held_against:
   of it. Its existence and centrality are Documented independently, corroborated by the Maximianist affair's
   own presupposing logic and by Petilian's quoted words; its texture is not
   (don.gravity.ministerial-purity's own divergence_note)
-- Even Petilian's arguments, a Donatist bishop's own words on the doctrine, survive because Augustine
-  quoted them clause by clause in order to answer them. Augustine says he set down every point and passed
+- Petilian's letter on the doctrine survives because Augustine quoted it clause by clause in order to
+  answer it. Augustine says he set down every point and passed
   nothing over, but no copy outside his answer tests that; the clauses stand as material for a refutation,
   not as a Donatist statement of the doctrine made for its own sake (don.figure.augustine;
   don.source.augustine-answer-to-petilian)
@@ -80,8 +82,8 @@ concedes: >-
   lines added to it, and the town councilor who added them confessed. Second, the doctrine's own institutional
   practice contains a named exception - the Maximianist clergy taken back unrepeated - stated plainly in
   the same body of texts that state the doctrine at its most absolute. What this record cannot supply
-  is any reasoning of this communion's own for holding the two together, because none survives; what
-  it can say is that the gap was not hidden.
+  is any reasoning of this communion's own for holding the two together, beyond what Augustine reports
+  they held of those baptized in schism; what it can say is that the gap was not hidden.
 divergence_partners:
 - ijc.gravity.sacramental-institutional-tension (world imperial-juridical) - the closest comparable position
   in the fleet, and a genuine divergence rather than a thematic echo. That world holds two grounds of authority
@@ -104,7 +106,7 @@ use_note:
   means: "On the Donatist claim, a sacrament depends on the giver's purity, so Felix's ordination of Caecilian conveyed nothing and the rival's sacraments are void."
   not_for:
     - "a claim that the Acta Purgationis Felicis proved Felix guilty of handing over the scriptures"
-    - "a claim that the doctrine was applied without exception, since Bagai received Maximianist clergy back without rebaptism"
+    - "a claim that the doctrine was applied without exception, since those the Maximianist clergy baptized in schism were not baptized again"
     - "a claim that Augustine's counter-ecclesiology was only a debating move"
   years: {from: 311, to: 439}
   status: provisional

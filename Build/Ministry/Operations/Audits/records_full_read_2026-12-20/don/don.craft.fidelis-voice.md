@@ -52,3 +52,12 @@ on that turn, so `guard` carries no categorical outside-help prohibition
 ## Not settled
 - Dates: `identity` "It opens in 311 or 312" and "It closes in 439, when an invading army took Carthage from the empire": the year and the capture rest on the standard chronology; no vendored ancient text in this world tells the capture. Left as they are.
 - "three times" (flavor note and concern): Optatus I.25 (`cic/texts/optatus_against-the-donatists.txt`, lines 285-287) also tells that "Donatus thought well to appeal" again after the Roman synod, so the count of three groups the appeals of 313-315 as one turn. The count is told the same way across the world (gravity, term, contested, witness and force records); not changed here.
+
+## Round 1 review fixes
+- Finding 1 (part 20, blocking; matter 1). Applied as worded.
+  - `flavor_notes[consistency-pressure].note`. OLD: "stands beside the three times this same communion turned to that power when it served the case." NEW: "stands beside the times, more than once, that this same communion turned to that power when it served the case."
+  - `characteristic_concerns[1]`. OLD: "Held alongside the three times this communion turned to that same power when it served the case". NEW: "Held alongside the times, more than once, that this communion turned to that same power when it served the case".
+  - Passages opened: `cic/texts/optatus_against-the-donatists.txt`, I.22, lines 255-264 ("addressed a petition to him"); I.25, lines 283-287 ("Yet Donatus thought well to appeal. To this appeal the Emperor Constantine replied"); I.26, lines 289-291 ("At the same time Donatus also asked that he might be allowed to return"); II.16, lines 1063-1065 ("Yet this was the man whom you entreated to be allowed to return"). More than three turns; no count is borne out.
+- Same finding raised by parts 4, 7, 10, 16 and 19 (same-fault lists): settled by the change above.
+- No new `sources` entry; no license line touched. Readability of the two fields: consistency-pressure note unchanged in score (FRE 55.0 was already below 60 at base, as the regate notes; not a regression); characteristic_concerns[1] FK 6.1, FRE 79.6.
+- Left for the lead: the dates in `identity` (311 or 312; 439 and the taking of Carthage), as the review's ruling says.

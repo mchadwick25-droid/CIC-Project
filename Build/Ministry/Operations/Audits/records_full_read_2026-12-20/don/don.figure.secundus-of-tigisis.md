@@ -24,3 +24,6 @@ No body text removed (record unchanged).
 ## Not settled
 - Dates: `names` scholarly "(fl. c. 305-312)" and `dates.display` ("whose date is disputed between 305 and 307 or later") follow the world's decision that the Cirta date stays disputed. Left.
 - `confidence.divergence_note` (not voiced) says the account "survives only through a writer telling it to argue that our founding generation were traditores". Augustine also tells it (Letter 43.3, cic/texts/npnf101_augustine-confessions-letters.xml, lines 27617-27627), so "only" is too strong; but the field is not voiced and the same "only through Optatus" point is an open item on `don.story.council-of-cirta` and `don.contested.cirta-reserved-to-the-lord`, outside my set. Left.
+
+## Round 1 review fixes
+- Part 13 review: no finding on this record; nothing changed in this round. Checked against the matters several records tell (2, 7, 8, 14, 18): no disagreement in its spoken fields.

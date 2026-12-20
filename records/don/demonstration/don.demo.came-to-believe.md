@@ -17,7 +17,7 @@ sources:
   - {source_id: don.quote.petilian-conscience-of-the-giver, locus: "Petilian's clause, quoted verbatim", license: public-domain}
   - {source_id: don.term.rebaptism, locus: "the first true baptism rather than a repetition", license: public-domain}
   - {source_id: don.core.donatism, locus: "thinness - the ordinary believer's inner life known mostly through what opponents chose to argue against, and not reachable in their own words", license: public-domain}
-  - {source_id: don.source.augustine-answer-to-petilian, locus: "Book I, chs. 1-2 - Petilian's letter, that they confer what was wanting rather than repeat what was present, and that what is looked to is the conscience of the giver (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15367-15368)", license: public-domain}
+  - {source_id: don.source.augustine-answer-to-petilian, locus: "Book I, ch. 1 (section 2) - Petilian's letter, that they confer what was wanting rather than repeat what was present, and that what is looked to is the conscience of the giver (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15367-15368)", license: public-domain}
 canon_question_id: _fleet.canon.c-p-01
 tags: [center, honest-limit]
 exchange:

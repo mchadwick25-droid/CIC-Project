@@ -30,3 +30,9 @@ Built from Doc_06 SS1 entry 021 (Tier 2; Tyconius's hermeneutics tested at Doc_0
 - `false_friend` line 2 keeps "attested" (the set wording "no following is attested", OG-31), though the horizon list treats "attested" as record talk; the gate does not read `false_friend`.
 - `confidence.divergence_note` (not a spoken field) still says "his own party condemned him c. 380" unhedged and quotes Monceaux's "perhaps its only member"; left as it is.
 - Possible widening for the project lead: Contra epistulam Parmeniani I.1 (Petschenig file, around line 2184) carries the "perhibent" report itself; the world licenses that work for presence only.
+
+## Round 1 review fixes
+
+- Finding 4 (non-blocking), applied as worded. `senses.personal`. OLD: "Yet his book was taken up by the very church we stood against." NEW: "Yet Augustine, our rival's bishop, took up his book." Passage: cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, De Doctrina III ch. 30 (42), lines 53014-53045: "wrote a book which he called the Book of Rules ... these rules ... afford considerable assistance in penetrating the secrets of the sacred writings". Within the De Doctrina source record's scope (Tyconius's influence on Augustine).
+- Finding 5 (non-blocking, `senses.informational`, Monceaux named in an emic field): declined here and left for the project lead. The reviewer lists it under "For the project lead", and the world's OG-31 decision lets "layman" stand only as Monceaux's; the suggested rewording would reverse that decision.
+- Rulings (false_friend "attested"; divergence_note "condemned him c. 380"; Contra ep. Parm. I.1 widening): left for the project lead.

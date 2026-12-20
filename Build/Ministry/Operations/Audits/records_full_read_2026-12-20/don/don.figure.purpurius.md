@@ -43,3 +43,6 @@ don.story.council-of-cirta as simple vindication.
 - Dates: `names` scholarly "(fl. c. 305-320)" and `dates.display` ("before the 320 proceedings") rest on the appendix's dating headings and the standard chronology. Left.
 - `confidence.divergence_note` (not voiced) still says that in his letters "he writes that the accusation against a fellow bishop is true and urges that no one be allowed to find out"; true of the two letters together. Left.
 - The Acts of Cirta printed in the appendix are the editor's translation "as it is to be found almost in its entirety in con. Cresc. iii, 27" (cic/texts/optatus_against-the-donatists.txt, lines 7231-7235). Sentence 1 rests on Optatus I.14 itself, so nothing hangs on that.
+
+## Round 1 review fixes
+- Part 13 review: no finding on this record; nothing changed in this round. Checked against the matters several records tell (2, 7, 8, 14, 18): no disagreement in its spoken fields.

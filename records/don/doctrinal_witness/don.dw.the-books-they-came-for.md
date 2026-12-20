@@ -38,7 +38,9 @@ sources:
   locus: the eighty-seven African bishops of 256 - the conciliar precedent we claimed as ours
   license: public-domain
 - source_id: don.source.passio-donati-sermon
-  locus: the dead buried inside the basilica walls where they fell, and the account read aloud each year
+  locus: the dead buried inside the basilica walls where they fell; I, the deeds of the persecutions read at
+    the yearly feast; IX, the day kept each year (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines
+    247-249, 533-535, 541-546)
   license: public-domain
 - source_id: don.source.acta-saturnini-abitinian-martyrs
   locus: the 304 martyr acts - named, and carried as a contested transmission rather than as cleanly ours
@@ -77,8 +79,8 @@ text: >-
 
   On how we knew the resurrection happened, we will not manufacture an
   answer. We can show no writing of ours arguing that case. What we can show is what we did with it. We buried our dead inside the walls
-  of the basilica where they were killed, kept the day they died, and
-  read the account of each death aloud again every year. That is an
+  of the basilica where they were killed, kept the day they died each
+  year, and read the acts of our martyrs aloud on their yearly day. That is an
   answer of a kind. It is not an argument.
 positions:
 - what we held of Christ was the scriptures as physical books, and the demand that those books be surrendered

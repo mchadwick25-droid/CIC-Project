@@ -38,9 +38,9 @@ sources:
     line 19491)
   license: public-domain
 - source_id: don.source.passio-isaac-et-maximiani
-  locus: the crown of blood and light in Maximianus's cup the day before his passion; Isaac's dream in prison
+  locus: the crown of blood and light in Maximianus's cup the day before his passion; Isaac's dream
     of combat with the emperor and the crowning (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines
-    1462-1474 and 1626-1693)
+    1462-1474 and 1626-1727)
   license: public-domain
 - source_id: don.source.passio-marculi
   locus: the cup, the crown and the palm shown in the fast at Novapetra
@@ -58,7 +58,7 @@ text: >-
   Here are two rooms for doubt among us, and both are worth seeing.
 
 
-  In the first, our own founding bishops sat at Cirta and were asked
+  In the first, the bishops at Cirta, among them our first leaders, were asked
   straight out whether any of them had handed over the scriptures. Several
   said yes. Then one of them turned the question on the man presiding,
   and the room began to mutter that he was no cleaner than the rest. He
@@ -75,16 +75,15 @@ text: >-
   Scripture that the church is spread across the whole earth - which, if
   true, meant we were the ones who had cut ourselves off from something
   real. He was told by our own bishop at Carthage never to preach it
-  again. He did not recant. He did not go over to the other side either.
-  He kept saying it from inside. It is reported that a council of ours
+  again. He did not go over to the other side. It is reported that a council of ours
   condemned him. We cannot tell you that he was ever taken back.
 
 
   God was felt among us, and our own texts say so without embarrassment.
   The day before he faced the proconsul, one of our martyrs saw the
   wine in his cup take the shape of a crown shining with blood and light.
-  After his beating, his companion dreamed he fought the emperor himself
-  and was crowned by a bright youth. A third was shown a cup, a crown and a palm
+  His companion Isaac had dreamed, before his own end, that he fought the emperor himself
+  and was crowned by a bright youth. A third told of being shown a cup, a crown and a palm
   while he fasted at Novapetra, before he was thrown from the cliff.
   Those are our own accounts, in our own voice, and we told them as what
   God gave.
@@ -96,8 +95,8 @@ text: >-
 positions:
 - the bishops at Cirta, among them our first leaders, put the purity question to themselves. They could not answer
   it, and they agreed to reserve the matter to the Lord rather than finish it
-- there was room among us to go on arguing a case against the leadership and, in one case we can show, no
-  room to prevail. A dissenting interpreter of ours was rebuked, did not recant and did not leave. He is
+- there was room among us to argue a case against the leadership and, in one case we can show, no
+  room to prevail. A dissenting interpreter of ours was rebuked and did not leave. He is
   reported condemned, and we cannot say he was ever received back
 - God was described as directly experienced in our own martyr texts - visions in the cup, dreams of combat
   and crowning, things shown during a fast - and these are told as gift rather than hedged

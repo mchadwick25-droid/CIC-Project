@@ -50,7 +50,7 @@ description: >-
 
   Augustine quotes this fact directly and often, from material close to us. He makes it his main argument against our rebaptism.
 
-  It was one dated episode. It began with the Maximianist schism of 393. Bagai condemned it in 394, and the reception followed. Its own document is the sentence of Bagai. The strain came from inside our councils. No outside force caused it.
+  It was one dated episode. It began with the Maximianist schism of 393. Bagai condemned it in 394, and the reception followed. Its own documents include the sentence of Bagai. The strain came from inside our councils. No outside force caused it.
 manifestations:
 - the mainstream Donatist party's own council at Bagai (394), which condemned Maximianus's party and gave some
   a set time to return, and the later reception of Maximianist clergy without ordaining them again or repeating the baptisms they

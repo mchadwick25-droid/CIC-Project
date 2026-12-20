@@ -33,3 +33,27 @@ Built from Doc_06 SS1 entry 001 (Tier 1, confirmed) and the deployment chunk `Le
 - Dates: "303", "311/312", "314", "a whole century". Left.
 - `senses.translational` opens "A modern hearer asks"; the horizon gate passes it; left.
 - The OG-72/73 decision (the charge falls on Felix, not on Caecilian) is kept; the record already says so.
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part6_2026-12-20.md.
+
+- Blocking finding 2 (applied as worded). Field `senses.evidential`.
+  OLD: "We hear his letter mostly as Augustine quotes it in order to answer it."
+  NEW: "Augustine answered his letter clause by clause."
+  Class: false limit (OG-65, OG-73; Matter 18). Passage: cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+  line 15364, Answer to Petilian I.1.1: "a letter, which they said that a bishop of the said schism had addressed
+  to his presbyters".
+- Non-blocking finding 2 (applied as worded). Field `senses.evidential`.
+  OLD: "The papers on Felix are the ones Optatus set in the appendix to his books."
+  NEW: "Optatus, who wrote against us, tells of Felix's hearing and says its acts were kept."
+  Class: unsupported specific (Optatus I.14 speaks of the Cirta papers, not Felix's). Passage:
+  cic/texts/optatus_against-the-donatists.txt, lines 295-301, Book I, ch. XXVII "The clearing of Felix, the
+  Consecrator of Caecilian": "The Volume of Acts is in existence in which are recorded the names of those who had
+  been present at the trial". Optatus I.14 at lines 181-183 checked: it names the Cirta documents.
+- Sources: no entry added or removed. `don.source.optatus-against-the-donatists` locus: "Book I, ch. 14: the
+  documents set in the Appendix to these books" replaced by "Book I, ch. 27: the clearing of Felix and the volume
+  of acts". `don.source.augustine-answer-to-petilian` locus gained "Book I, ch. 1 (1): the letter a bishop of the
+  schism addressed to his presbyters".
+- Readability of the changed field: FK 6.8, FRE 67.1.
+- Left for the project lead: "A modern hearer asks" in `senses.translational` (open question named by the review).

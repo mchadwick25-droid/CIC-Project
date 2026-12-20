@@ -83,3 +83,24 @@ gravity and force records generally.
 - "Words cut in stone at Bagai": the vendored file's provenance header says 17732 was found on two pillars near Bagai; other don records say "near Bagai". Left as it is.
 - `confidence.divergence_note` is a build field; it keeps its ranking ("escapes the hostile-mediation problem"). Unvoiced; left.
 - Possible widening for the project lead: none.
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part6_2026-12-20.md.
+
+- Ruling "Words cut in stone at Bagai" (applied as worded). Fields `description` and `manifestations[3]`.
+  OLD: "Words cut in stone at Bagai and elsewhere carry the Deo laudes acclamation." / "the Deo laudes acclamation
+  cut in stone at Bagai and elsewhere"
+  NEW: "Words cut in stone near Bagai and elsewhere carry the Deo laudes acclamation." / "the Deo laudes acclamation
+  cut in stone near Bagai and elsewhere"
+  Class: small stretch (place). Passage: cic/texts/cil8-supplementum-numidiae_cagnat-schmidt1894.txt line 43, the
+  vendored file's header: "no. 17732, found on two pillars near Bagai itself".
+- Sources: no entry added or removed. `don.source.deo-laudes-acclamation` locus "at Bagai and elsewhere" changed to
+  "near Bagai and elsewhere" to match.
+- Part 7 review N3 (twin consistency, "the annual commemoration at the grave"): that review found it defensible
+  (Passio Donati ch. VIII, pl8 lines 534-537); no change.
+- Matters 3, 10, 11, 12 checked against the current text: Macrobius not called bishop; no Deo laudes/Deo gratias
+  contrast; no "read aloud every year" for the sermon itself; no count of persecutions. Agree.
+- Left for the project lead: `divergence_note` ranking ("escapes the hostile-mediation problem") and
+  use_note.years 317-348. `manifestations[0,1,2,4,5]` fail readability at FK 10.7-15.9 but are unchanged and not
+  named by any gate run here.

@@ -34,3 +34,12 @@ None. (citation_specificity A kept; the count now carries its hedge.)
 ```
 Re-derived from the approved Doc_08 Force 3A-1 (Cell 3A, Ending/External). relations[] carries the gravity<->force edges (G4, G5) and the force<->force edges (2B-4, Connection 6; 3B-1, Connection 7a) named above.
 ```
+
+## Round 1 review fixes
+
+Review: part 8, finding 6. Part 18 "same fault elsewhere" names this record for "seated".
+
+- Matter 5 and part 18, applied in other words. Field `description`. Old: "By one count, it seated 279 Donatist bishops against 286 Catholic bishops." New: "By one count, 279 Donatist bishops were listed against 286 Catholic bishops." Field `manifestations`. Old: "279 Donatist against 286 Catholic bishops seated, by one count". New: "279 Donatist against 286 Catholic bishops listed, by one count". Passage: pl11 lines 73346-73347 and 73364 (Migne's notice, OCR normalized here), "Recensiti deinde episcopi omnes qui aderant et mandatis subscripserant, inventi e Catholicis 286, et ex Donatistarum parte 279." Same wording as the twin `don.force.conference-of-411-verdict`.
+- Finding 6 (non-blocking), declined. The review's wording would add a new claim ("their persecution ended our quarrel with the Catholics", Boyd lines 6816-6818). It does not settle the mismatch it names: "nearly three decades" from 411 still does not fit the Vandals' coming into Africa (Boyd line 6816: "The conflict continued until the invasion of Africa by the Vandals"). The span stays under the dates rule; the review itself offers to leave it for the lead. Left for the lead.
+- Left for the lead: "as late as about 405-406" (dates rule, no in-scope passage found by the reviewer).
+- Sources added or removed: none.

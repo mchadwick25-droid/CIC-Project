@@ -64,7 +64,7 @@ senses:
     catholic, though there whatever the law condemns goes unpunished. Our first party, under Majorinus, also
     sent its charge to the emperor in the name of the Catholic Church.
   personal: Losing a word to one's opponents is a real loss when the state enforces the usage. The pun was
-    how we refused when the legal fact could not be changed.
+    one way we refused when the legal fact could not be changed.
   translational: '''Catholic just means the Roman Catholic Church, doesn''t it?'' -- not here, and not yet. In
     fourth-century Africa it is a contested adjective meaning universal, claimed by two rival bodies, with the
     law backing one of them.'

@@ -24,7 +24,8 @@ sources:
 - source_id: don.source.optatus-against-the-donatists
   locus: Book III.3 - Donatus answering the imperial commissioners, reported as his own fury; the emperor's
     almoners and Donatus's rage (cic/texts/optatus_against-the-donatists.txt, lines 1900-1904); I.22-26, Parmenian's
-    question about kings beside our bishops' petition for judges, and the appeal after Rome (lines 255-297)
+    question about kings beside our bishops' petition for judges, and the appeal after Rome (lines 255-293);
+    II.16, our entreaty to a later emperor to be allowed to return (line 1065)
   license: public-domain
 - source_id: don.source.optatus-appendix-of-documents
   locus: Constantine's letters; Anulinus's relatio of 313; the Council of Arles' 314 letter to Silvester;
@@ -36,14 +37,14 @@ sources:
   license: public-domain
 - source_id: don.source.passio-donati-sermon
   locus: soldiers taking a basilica at Carthage in the name of unity, and killing people at prayer inside
-    it; III-IV the house of prayer made a place of feasting, VII-VIII hands stretched out, eyes closed, the
+    it; III-IV the house of prayer made a place of feasting, VI-VII hands stretched out, eyes closed, the
     dead buried within its walls (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 336-350,
     520-537)
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
   locus: II.58, our law against heretics turned on the Maximianists (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
     lines 17020-17035); II.93, Petilian's question about kings beside the petition to Julian for our basilicas
-    (lines 17608-17672)
+    (lines 17608-17672); II.98, the basilicas sought back from the emperor (line 17873)
   license: public-domain
 - source_id: don.source.augustine-correction-of-the-donatists
   locus: the defence of using the state's force against Christians who disagreed
@@ -61,8 +62,8 @@ text: >-
 
   Catacombs first, because it is the wrong picture for us. The persecution
   we tell of did not send us into tunnels. It sent soldiers into our
-  buildings, under orders, to enforce a single church. We read the account of one
-  such day aloud every year: a basilica at Carthage seized, a house of
+  buildings, under orders, to enforce a single church. We preached on one
+  such day, and kept it each year: a basilica at Carthage seized, a house of
   prayer turned into a place of feasting and license, people clubbed to
   death with their hands stretched out to the Lord and their eyes shut,
   and buried inside its walls. That is what persecution looked like for us.
@@ -83,8 +84,8 @@ text: >-
 
   We will not pretend we were clean about this. More than once we used
   the same machinery we denied had standing. We asked Constantine for
-  judges, and we appealed to him again. We asked a later emperor for our
-  confiscated basilicas back. We turned the emperor's law against heretics
+  judges, and we appealed to him again. We asked a later emperor to let us
+  return and to give back our churches. We turned the emperor's law against heretics
   on our own breakaway party. Our opponents set these down beside our
   hardest words against kings.
 
@@ -101,7 +102,7 @@ positions:
 - the persecution we tell of meant troops entering our buildings under orders to enforce unity. It did not
   send us into hiding in tunnels
 - we rejected the Rome and Arles rulings. After each one we went back to the emperor himself
-- "we used the emperor's machinery more than once ourselves. We did so in 313. We did so again for our confiscated basilicas. We did so against our own breakaway party. Our opponents set these beside our hardest words against kings."
+- "we used the emperor's machinery more than once ourselves. We did so in 313. We did so again when we asked to return and to have our churches given back. We did so against our own breakaway party. Our opponents set these beside our hardest words against kings."
 - what outsiders saw was two bishops and two altars in many towns. There was no difference of creed between
   them
 tensions:

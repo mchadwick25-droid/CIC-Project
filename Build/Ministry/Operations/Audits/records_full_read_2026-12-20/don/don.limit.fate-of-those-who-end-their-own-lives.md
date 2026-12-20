@@ -26,3 +26,6 @@ No body text removed (record unchanged; its one-line body stays).
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+- Second read by the reviewer: no finding. Not changed this round (suicide-question record; OG-50 to OG-53).

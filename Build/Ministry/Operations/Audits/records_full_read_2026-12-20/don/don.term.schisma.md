@@ -33,3 +33,18 @@ Built from Doc_06 SS1 entry 009 (Tier 3, 'No change'). FLAGGED AS THIN: developm
 
 - "By about 400" is a dating (Answer to Petilian, Book II, c. 401 on the NPNF prolegomena's dating, npnf104 line 10280 area). Left under the dates rule; it follows the set wording of OG-25.
 - `confidence.divergence_note` (see Confidence).
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part6_2026-12-20.md.
+
+- Non-blocking finding 1 (applied as worded). Sources, `don.source.augustine-answer-to-petilian` locus.
+  OLD: "Book II, ch. 36 (83): you are heretics, ..."
+  NEW: "Book II, ch. 36 (84): you are heretics, ..."
+  Passage: cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, line 16569 opens section 83 (Petilian
+  said); line 16572 opens section 84 ("Augustin answered"); line 16579: "but you are heretics, who, on account of
+  charges, whether true or false, which you have brought against certain men, are unwilling to maintain Christian
+  charity". No spoken field changed.
+- World file open item ("neither can call the other heretical"): the current informational sense no longer carries
+  it; checked, nothing to change.
+- divergence_note out of step (review, For the project lead): left by rule.

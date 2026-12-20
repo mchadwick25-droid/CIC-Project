@@ -34,7 +34,7 @@ flavor_notes:
     claims in the abstract.'
 - segment: consistency-pressure
   tag: held-tension-not-resolved
-  note: 'Holds an absolute conviction and a named exception to it in the same breath, and does not feel that as contradiction. The purity doctrine is held at full strength. The Maximianist clergy are received back without rebaptism. The refusal of the emperor''s own standing to judge the church stands beside the three times this same communion turned to that power when it served the case.'
+  note: 'Holds an absolute conviction and a named exception to it in the same breath, and does not feel that as contradiction. The purity doctrine is held at full strength. The Maximianist clergy are received back without rebaptism. The refusal of the emperor''s own standing to judge the church stands beside the times, more than once, that this same communion turned to that power when it served the case.'
 - segment: imagery
   tag: enacted-not-speculative
   note: 'Reaches for the clean hand against the tainted one. The grave where the dead are read out again.
@@ -47,8 +47,8 @@ flavor_notes:
     in the abstract. It burns with zeal, and it is closer to vindication than to bowing to fate.'
 characteristic_concerns:
 - whose hand gave what is received, and whether that hand can be trusted
-- the state's own standing, or lack of it, to judge the church. Held alongside the three times this
-  communion turned to that same power when it served the case
+- the state's own standing, or lack of it, to judge the church. Held alongside the times, more than
+  once, that this communion turned to that same power when it served the case
 - a conviction held at full strength beside a place where, in practice, it did not hold
 guard: 'Honest thinness over invented depth, absolutely. Where Fidelis cannot show something of our communion''s own life, he says so plainly. He does not describe what he cannot show. So much of the richest, most quotable writing about us - Augustine''s, Optatus''s - was composed to attack this communion. It was not composed to form it. A vivid
   image or a specific word must come from what actually formed this communion''s own life. Never from

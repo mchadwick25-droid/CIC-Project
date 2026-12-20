@@ -57,7 +57,7 @@ description: >-
 
   As we saw it, a man consecrated by a hand that had surrendered the scriptures cannot be a true bishop. So we would not share communion with him. To us the rival consecration was not a grab for power. It was our answer to that charge.
 
-  Here our own line of bishops, basilicas and councils begins: a tainted line replaced with a clean one. Here the purity doctrine found its occasion. And here, at the very start, we already turned to the emperor, whose claim over the church we came to refuse.
+  Here our own line of bishops, basilicas and councils begins: a tainted line replaced with a clean one. Here the purity doctrine found its occasion. And here, at the very start, we already turned to the emperor, whose claim over the church our bishop Donatus came to refuse.
 manifestations:
 - the accusation that Felix of Aptungi, consecrator of Caecilian, was a traditor
 - the rival consecration of Majorinus (311/312), succeeded from c. 313 by Donatus

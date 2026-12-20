@@ -49,3 +49,11 @@ verbatim; reciprocal relation declared there.
 - Dates: `use_note.years`. Left.
 - `positions[0]`-`positions[2]` fail readability at base; unchanged.
 - `confidence.divergence_note` (not spoken) still uses "survives"; build field, left.
+
+## Round 1 review fixes
+
+B2 (blocking), applied as worded.
+- `text` para 4. OLD: "And when a council of ours took back clergy it had condemned in harsh words, it took them back without repeating anything". NEW: "And when we took back clergy that a council of ours had condemned in harsh words, we took them back without repeating anything". Matter 8 told the wrong way. Passages: Answer to Petilian III.39.45, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml lines 18842-18844 ("after being condemned by the sentence of a Council of 310 bishops ... were yet again received with all honor by you, together with those whom they had baptized outside the pale of your communion, without any question respecting their baptism"); I.10.11, lines 15502-15514 (the decree, then Optatus Gildonianus "sucking back Felicianus and Praetextatus once again within their pale"). No passage has the condemning council receive them.
+- `positions[3]`. OLD: "our own council received clergy it had condemned without repeating either baptism or ordination." NEW: "we received clergy our own council had condemned, without repeating either baptism or ordination." The ordination part rests on On Baptism I.1 (reviewer's ruling, lines 10830-10838).
+- `sources` Petilian locus: "(line 18842)" corrected to "(lines 18842-18844)"; "received again ... without any question respecting their baptism" stands at line 18844.
+`confidence.divergence_note` ("no account survives"): not edited by the pass; left for the lead.

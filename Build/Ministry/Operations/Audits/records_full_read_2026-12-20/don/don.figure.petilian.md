@@ -23,3 +23,6 @@ No body text removed (record unchanged).
 ## Not settled
 - Dates: `names` scholarly "(fl. c. 395-411 and after)" and `dates.display` ("from the 390s", "around 400-403") rest on the standard chronology. Left.
 - `confidence.divergence_note` and the body (not voiced) say Monceaux's chapter on Petilian is vendored and unread; tome 6 is in scope for chapter headings only. Left.
+
+## Round 1 review fixes
+- Part 13 review: no finding on this record; nothing changed in this round. Checked against the matters several records tell (2, 7, 8, 14, 18): no disagreement in its spoken fields.

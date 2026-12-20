@@ -49,8 +49,9 @@ sources:
     who carried it out against his own landlord, and in the same section Optatus compelling Felicianus
     to return; Book I, ch. 10, §11 - the Bagai decree, and Optatus Gildonianus with a military force
     drawing back Felicianus and Praetextatus; Book I, ch. 18, §20 - the proconsul's orders against the
-    followers of Maximianus procured by the followers of Primianus; Book II, ch. 20, §45 - the records
-    of the proconsular province read back to them
+    followers of Maximianus procured by the followers of Primianus; Book II, ch. 20, §45 - the offer to
+    read them the records of the proconsular province if they deny the deeds; Book II, ch. 93, §205 -
+    our ancestors' petition to Constantine and appeal to him, and the petition to Julian
   license: public-domain
 retrieval:
   tier: 1
@@ -80,9 +81,10 @@ text: >-
   not be dislodged, we went to the imperial and proconsular authorities
   and used the law against heretics on them - the very law and the very
   machinery we spent a century saying had no standing to judge the
-  church. We can show you not one page from anyone on our side explaining how those two things go together. We are not going to invent the page.
-  What we will not accept is being told this was hidden: it was not. Our opponents read the proconsul's orders back to us,
-  beside our council's own hardest sentence.
+  church. Yet we had asked emperors to judge for us too, more than once.
+  We can show you not one page from anyone on our side explaining how those two things go together. We are not going to invent the page.
+  What we will not accept is being told this was hidden: it was not. Our opponents quote our council's own hardest sentence
+  back to us, beside the two we took back.
 
 
   It reached further down than councils and soldiers, too. The same
@@ -117,9 +119,9 @@ text: >-
 positions:
 - "a court transcript shows our founding generation advising each other in writing. They said to keep an accusation quiet because it was true."
 - we used force and imperial law against fellow Christians who broke from us. Troops that came with a bishop enforced the Bagai reconciliation. Laws against heretics were used against our own dissidents. We can show no defense of this from our own side
-- "none of this was concealed. Our opponents read the proconsul's orders back to us, beside our council's own hardest sentence."
+- "none of this was concealed. Our opponents quote our council's own hardest sentence back to us, beside the two we took back."
 - a bread boycott ordered by a leader of ours reached an ordinary baker. Through him it reached a Catholic deacon's own household. The fight was not fought only by bishops and soldiers
-- "we never held the kind of power the question about the temples assumes. Nothing tells of what we did about the old religion where we were locally dominant."
+- "we never held the kind of power the question about the temples assumes. Nothing tells of what we did about the old religion in the places we held."
 tensions:
 - the reasoning behind the Bagai decision and behind the appeal to anti-heretical law is a genuine blank,
   and we will not supply one
@@ -136,7 +138,7 @@ use_note:
     - "a claim about the Donatists' own reasoning for the Bagai reception or the appeal to anti-heretical law"
     - "a claim that the polemical portrait of Circumcellion conduct is established fact"
     - "a claim about the baker's name, motive or fate, or about what the Donatists did to pagan temples"
-    - "a claim about the stance of refusing imperial judgment and its three recourses as a whole"
+    - "a claim about the stance of refusing imperial judgment and the recourses to it as a whole"
   years: {from: 320, to: 403}
   status: provisional
 ---

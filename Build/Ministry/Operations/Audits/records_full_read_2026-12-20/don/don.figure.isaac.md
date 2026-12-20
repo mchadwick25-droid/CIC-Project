@@ -39,3 +39,6 @@ letter never treats either alone.
 
 ## Not settled
 - `dates.display` (dates field) still says "flogged alongside Maximianus" and "dead of the beating". The letter says he died in prison right after sentence ("quibus in carcerem trusis, Isaac statim martyrii consummavit effectum", line 1628; OG-32 "Isaac died in prison"), and the flogging was in turn (lines above). "A layman" rests on Monceaux tome 5 (line 4202, "deux laïques"), a source this record does not cite. "347-348" left under the dates rule. For the project lead.
+
+## Round 1 review fixes
+- Review part 11 raised no finding that asks a change to this record; no other part's review names it. Record not changed in this round. Matters several records tell (1, 3, 6, 19) checked against its spoken fields: they agree.

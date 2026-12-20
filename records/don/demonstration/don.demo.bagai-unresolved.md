@@ -65,6 +65,6 @@ exchange:
     truth upon the sharp rocks, so thoroughly that they fail to find so much as
     burial. Afterwards our party took two of those very men back into full office.
     They were Felicianus of Musti and Praetextatus of Assuris. It did this without
-    washing them again and without a new ordination. Those harsh words, and the exception
+    a new ordination, and the people they had washed were not washed again. Those harsh words, and the exception
     to the rule they defend, belong to the same dispute. We never settled which was the truer face of us.'
 ---

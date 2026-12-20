@@ -33,6 +33,11 @@ sources:
 - source_id: don.source.augustine-on-baptism-against-the-donatists
   locus: the Maximianist party condemned, suppressed, and received back without repetition
   license: public-domain
+- source_id: don.source.augustine-answer-to-petilian
+  locus: III.39.45, the followers of Maximianus condemned by a council of 310 bishops, driven from the basilicas,
+    and later received back with those they had baptized (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    lines 18842-18844)
+  license: public-domain
 - source_id: don.source.gregory-the-great-register-of-letters
   locus: four letters of the 590s still urging suppression, a council, and an inquiry into rebaptism in
     Numidia
@@ -66,9 +71,10 @@ text: >-
   only question was which building held it. When a party broke from us,
   we did not treat it as another body agreeing to differ. We condemned it in a
   council of three hundred and ten bishops, suppressed it, and then took
-  two of its bishops back without redoing anything. When one man among
-  us would not stop preaching that the church was spread over the whole
-  earth, it is reported that we cut him off. That is how we treated people who called on Christ differently
+  two of its bishops back without redoing anything. One man among
+  us preached that the church was spread over the whole earth. Our bishop
+  wrote to rebuke him and warned him not to dare. A council of ours is
+  reported to have condemned him. That is how we treated people who called on Christ differently
   from us. We did not live beside them as equals, and we were not always
   consistent.
 positions:
@@ -78,7 +84,7 @@ positions:
   withholding the title was a boundary act rather than a description
 - we held there was one church, and the only question was which building held it
 - we had no idea of parallel bodies agreeing to differ. A party that broke from us was condemned and
-  suppressed. Our one dissenting interpreter is reported to have been cut off
+  suppressed. A man among us who dissented is reported to have been condemned by our council
 tensions:
 - the turn on the word catholica is one preacher's line in a single sermon, not a teaching we set down
 - how we handled our own dissidents was not consistent. We condemned a party in harsh terms, then took two

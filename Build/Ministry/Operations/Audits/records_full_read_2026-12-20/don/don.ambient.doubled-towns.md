@@ -23,3 +23,6 @@ Doc_05_Ecological_Reconstruction.md SS4 ('not one bishop per see but two, contes
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+- Part 20 review: Pass, no finding on this record. No other part names it. Checked against the "matters several records tell" list; nothing to change. No edit made in round 1.

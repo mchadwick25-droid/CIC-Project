@@ -36,3 +36,11 @@ No body text.
   - Augustine, Contra Cresconium III.80, cic/texts/augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt, lines 50448-50456: the Donatist Cresconius said Felix of Aptunga was convicted of betrayal in the proconsul's court ("Felicem Aptugnensem commemorasti in iudicio proconsulis ab Ingentio nescio quo de traditione conuictum"). Contra Cresconium is presence-only in this world.
   - Augustine, Letter 88.4, cic/texts/npnf101_augustine-confessions-letters.xml, lines 36600-36630: the Donatist Maximus alleged Ingentius was racked for claiming to be a decurion, and the Donatists "day after day persist in their complaints". Letter 88 is outside the correspondence source's read letters (43, 87).
   - Augustine, Breviculus collationis III, Petschenig volume, lines 65915-65932: at 411 our bishops read Constantine's letter to Probianus to argue that Caecilian's case was still open after this inquiry. No source record in this world covers the Breviculus.
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part14_2026-12-20.md.
+
+- Finding 1 (blocking), `text`, first sentence. OLD: "Our case against Caecilian turns, at its root, on a single accusation: that Felix," NEW: "At the root of our case against Caecilian lay an accusation: that Felix," Applied as worded. Passage: cic/texts/monumenta-vetera-donatistarum-303-340_migne-pl8.txt, lines 2144-2148 (Acta Saturnini): "idoneum sceleris sui ministrum diaconum suum elegit Caecilianum; idemque lora et flagra cum armatis ante fores carceris posuit" (a second charge against Caecilian himself, in a text with a source record here, marked contested); Optatus I.19, cic/texts/optatus_against-the-donatists.txt line 217: "Nothing could at that time be got up against him ... they imagined, however, that he might be blackened by his Consecrator being falsely alleged to have been a Betrayer" (the consecrator charge as the one raised at that hour). No new sentence rests on the Acta Saturnini; it only removes the universal "a single".
+- `retrieval.retrieve_when` still says "the root of the whole dispute"; retrieval is not edited; for the project lead.
+- Dates to restore: none. `divergence_note` "is preserved inside Optatus's own appendix": build field, for the project lead.

@@ -42,7 +42,8 @@ sources:
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
   locus: 'Book III, ch. 39 (45): the followers of Maximianus, condemned by the council, driven from their basilicas
-    by order of the judges, as quoted in the records of many proconsuls'
+    by order of the judges, as quoted in the records of many proconsuls; Book II, ch. 98 (224): the petition to
+    Julian that the basilicas be restored'
   license: public-domain
 retrieval:
   tier: 1
@@ -70,14 +71,14 @@ false_friend:
 - an absolute rule broken by exceptions, rather than a dominant stance held under pressure
 senses:
   informational: 'Constantine''s council at Rome ruled against us, and so did the Council of Arles. We rejected
-    both rulings. Yet we turned to the emperor''s power more than once. In 313 we sent a petition to Constantine
-    through Anulinus, his governor. In 361 we asked Julian to let us return. In the 390s we went to the proconsuls''
+    both rulings. Yet we turned to the emperor''s power more than once. Here are three of those times. In 313 we sent a petition to Constantine
+    through Anulinus, his governor. In 361 we asked Julian to let us return and to give back our churches. In the 390s we went to the proconsuls''
     courts against the Maximianists.'
   evidential: Each ruling we refused, and each turn we took toward the emperor, is told at its own time. That
-    together they make one steady refusal is our own way of reading them. Donatus's question is told by Optatus,
+    together they make one stance is our own way of reading them. Donatus's question is told by Optatus,
     who wrote against us.
   personal: This was a posture the communion turned outward. It bears on why the early rulings were rejected,
-    on why our martyrs fell to the emperor's soldiers, and on why our sees came to stand under the law's threat.
+    on why martyrs of ours fell to the emperor's soldiers, and on why our sees came to stand under the law's threat.
     In 439 the Vandals took Carthage, and the power the stance was defined against was removed. We do not tell
     how our people took that.
   translational: '''If they petitioned the emperor more than once, didn''t they give the game away?'' From inside,

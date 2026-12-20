@@ -25,7 +25,8 @@ sources:
 - source_id: don.source.passio-marculi
   locus: Passio Marculi, the whole text, in Monumenta Vetera ad Donatistarum historiam
     pertinentia (Migne, Patrologia Latina 8); bound to columns at Vegesela and beaten with clubs (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt,
-    lines 1001-1005, 945-946); held at the fort of Nova Petra beside the steep cliff (lines 990, 1010-1011)
+    lines 1001-1005, 945-946); held at the fort of Nova Petra beside the steep cliff (lines 990, 1010-1011); his telling the brothers
+    of the cup, the crown and the palm he was shown (lines 1084-1086, 1103-1112)
   license: public-domain
 - source_id: don.source.optatus-against-the-donatists
   locus: Optatus, Against the Donatists III.6, the argument against the alleged
@@ -65,7 +66,7 @@ narrative_tier_justification: 'Tier 3, and the closest thing in our corpus to th
   waived: the general portrait carries Contested confidence, corroborated even by hostile witnesses for
   the bare fact of the killing; the visionary and miraculous details carry Inferential-Thin confidence.
   The formation ideal is the evidence here. The cliff-top vision is not.'
-tellable_as: On the last night of his four days at Novapetra, after a day of fasting, Marculus is shown a cup, a
+tellable_as: On the last night of his four days at Novapetra, after a day of fasting, Marculus tells the brothers of a vision of a cup, a
   crown and a palm. Before dawn he is thrown from a cliff. The tradition says his
   body came down gently, and a bright cloud showed the brethren where he lay.
 text: >-
@@ -83,8 +84,8 @@ text: >-
   paraded through several Numidian towns as a spectacle, then held for
   four days at the fort of Novapetra, beside a steep cliff.
 
-  In that waiting, the account says, he fasted, and was given a vision: a
-  cup, a crown and a palm, shown to him together, the way we remember such
+  In that waiting, the account says, he fasted. Then our martyr told the
+  brothers of a vision: a cup, a crown and a palm, shown to him together, the way we remember such
   things being shown to those about to complete a formed life. Before dawn
   he was thrown from the cliff. The tradition holds that his body did not
   break on the fall - that it descended gently, as though something were

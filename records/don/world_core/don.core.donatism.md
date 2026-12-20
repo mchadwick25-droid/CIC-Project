@@ -87,7 +87,7 @@ formation_logic: >-
   give it.
 
   The mechanism is not speculative teaching. We are not formed by speculative doctrine. Apart from
-  Tyconius, we built no long tradition of how to read scripture. This world argues one question,
+  Tyconius, we cannot show you a long tradition of how to read scripture. This world argues one question,
   whether a sacrament is valid, with real rigor, and almost nothing else.
 
   Instead, formation runs through three things a person does and goes through. The first is a
@@ -108,16 +108,16 @@ formation_logic: >-
   Persecutions are held apart, not merged. The first is the empire-wide persecution under
   Diocletian. We suffered it alongside the later rival, before the split. It gives the charge of
   handing over the scriptures, on which the whole argument stands. Later repressions came at that
-  same rival's urging, among them the Macarian repression of 347-348. They give the named martyrs
-  we keep in memory. A formed member can say which persecution grounds the charge and which
+  same rival's urging, among them the Macarian repression of 347-348. They give most of the named
+  martyrs we keep in memory. A formed member can say which persecution grounds the charge and which
   grounds the grief.
 
   And this church lived under a state that swung back and forth. From its first years, the power
   above it moved from force to tolerance and back to suppression.
 
-  The refusal had three practical exceptions, so it was not a pure rule of principle. They are the
-  313 appeal to Constantine and the 361 petition to Julian. The third is the use of imperial and
-  proconsular power against the Maximianists in the 390s. Each came when turning to that power for
+  The refusal gave way in practice more than once, so it was not a pure rule of principle. Among
+  those times are the 313 appeal to Constantine and the 361 petition to Julian. Another is the use of
+  imperial and proconsular power against the Maximianists in the 390s. Each came when turning to that power for
   a while offered something to gain.
 
   To be formed here was to hold an absolute conviction and a named, undenied exception to it in
@@ -154,15 +154,15 @@ cautions: >-
 
   3) Whether our rural strength and the Circumcellions were a protest by the poor is contested, not settled. Never state it as fact.
 
-  4) The Circumcellion split must be held. A text outside hostile polemic shows that the group existed. Codex Theodosianus 16.5.52 fines circumcelliones ten pounds of silver. Of ten ranks, only that one is fined in silver rather than gold. But hostile polemic shapes much of how the group is described. Never merge the two. Their own name, agonistici, is not in the Theodosian Code.
+  4) The Circumcellion split must be held. A text outside hostile polemic shows that the group existed. Codex Theodosianus 16.5.52 fines circumcelliones ten pounds of silver. Of ten ranks, only that one is fined in silver rather than gold. But hostile polemic shapes much of how the group is described. Never merge the two. Optatus tells that Donatus, our bishop at Bagai, called them agonistici. That name is not in the imperial law.
 
   5) No one gives a settled date or author for the Passio Donati. Never cite one.
 
   6) The martyr passiones do not date themselves. The Passio Marculi's own heading gives a day and no year.
 
-  7) Names that match are easily confused. One is Maximian. The deposed deacon (393) behind the Maximianist schism is not the martyr Maximian. That martyr is in the Passio Isaac et Maximiani. The other is Optatus. The Donatist bishop of Thamugadi is not Optatus of Milevis. He was the Catholic writer against us.
+  7) Names that match are easily confused. One is Maximian. The deposed deacon (393) behind the Maximianist schism is not the martyr Maximian. That martyr is in the Passio Isaac et Maximiani. The other is Optatus. Optatus, called Gildonianus, a Donatist bishop, is not Optatus of Milevis. He was the Catholic writer against us.
 
-  8) The refusal is dominant, not absolute. This communion turned to the power of emperors and proconsuls at three points: 313, 361 and the 390s. The last turn was against its own Maximianist dissidents. Its bishops also took back Maximianist clergy. They did not reordain or rebaptize them. These are not embarrassments to manage. They are stated plainly in the same texts that state the doctrine at its most absolute.
+  8) The refusal is dominant, not absolute. This communion turned to the power of emperors and proconsuls more than once, among them in 313, in 361 and in the 390s. The last turn was against its own Maximianist dissidents. Its bishops also took back Maximianist clergy. They did not reordain or rebaptize them. These are not embarrassments to manage. They are stated plainly in the same texts that state the doctrine at its most absolute.
 
   9) This communion is one movement, not several. Tyconius was one voice of dissent, and it is said a council of ours condemned him. Nothing tells of a following or separate communal practice for him. The Maximianist dispute was over who should hold a see. It was not over a separate way of life. Tyconius's own formal place in the communion is left open.
 
@@ -210,7 +210,8 @@ thin_topics:
   - agonistici
   - what the circumcellions actually did
   note: Their existence is settled by imperial legislation; their character is told mostly through hostile
-    polemic. The imperial law does not use the name they gave themselves.
+    polemic. The imperial law does not use the name agonistici. Optatus tells that our bishop at Bagai
+    called them by it.
 - keywords:
   - Donatist chronicle
   - Donatist account of Arles

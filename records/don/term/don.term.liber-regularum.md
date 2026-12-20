@@ -64,7 +64,7 @@ senses:
     sets out the seven rules and commends them as keys to the secrets of scripture. We cannot show that others
     among us read by his rules."
   personal: "A people shows what it is by how it treats a thinker it produced and did not accept. Here the
-    answer was a reported condemnation. Yet his book was taken up by the very church we stood against."
+    answer was a reported condemnation. Yet Augustine, our rival's bishop, took up his book."
   translational: '''So there was a Donatist theology of interpretation?'' There is one book of interpretation
     that we can show, by one man. His own side is reported to have condemned him. To present it as the movement''s
     hermeneutic would misrepresent both the book and the movement.'

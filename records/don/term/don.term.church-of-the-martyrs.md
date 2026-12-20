@@ -65,7 +65,7 @@ senses:
     say what this communion will not concede, this says what it claims to be: the body proved true by having paid.
     It ties the martyr cult, the annual commemoration and the purity doctrine into one self-description -- suffering
     as the visible proof that the doctrine is held rather than merely stated.'
-  evidential: The acts of the Abitina martyrs teach it. They set the church of the martyrs against the gatherings
+  evidential: The acts of the Abitina martyrs teach it, though we cannot be sure their teller was one of us. They set the church of the martyrs against the gatherings
     of the traditores. Our sermon for the dead of Carthage teaches it too, and so do the passion of Marculus and
     Macrobius's letter on Isaac and Maximianus.
   personal: Set against the rival's case, this was an argument and not a boast. One side had the emperor's

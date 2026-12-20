@@ -33,3 +33,11 @@ Built from Doc_06 SS1 entry 017 (Tier 3, 'No change'). Development is modest by 
 ## Lead edit after the first pass
 
 - `plain_meaning`: "Our bishops ruled by council" became "Our bishops governed by council" (the base wording of those words), because the build-attribution gate reads "ruled by" as a build note.
+
+## Round 1 review fixes
+
+- B7 (applied as worded). `senses.evidential`: OLD "Beyond these sentences, we cannot show you how often our councils met or how they deliberated." NEW "We cannot show you how often our councils met." Passage: cic/texts/optatus_against-the-donatists.txt, Book I, ch. XIX, lines 209-229 (our first bishops meet at Carthage against Caecilian; Purpurius: "Let him stand forth as if he were to be consecrated Bishop, and let his head be well smacked in Penance."), which shows a council deliberating.
+- N6 (applied). New `sources` entry: `don.source.augustine-answer-to-petilian` (vendored), locus "Book I, ch. 10, sec. 11 - Felicianus of Musti and Praetextatus of Assura counted among the twelve ordainers of Maximianus, and the council's sentence quoted (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15504-15512)", license public-domain (the value every other don entry for this source carries). Passage, line 15508: "who are counted among the twelve ordainers of Maximianus".
+- N7 and the ruling on Cebarsussi and Bagai: left for the lead; names left as they stood.
+- Left for the lead: `confidence.divergence_note`.
+- Gates: records don PASS; regate don PASS; m1_world checks 0 findings. YAML parses.

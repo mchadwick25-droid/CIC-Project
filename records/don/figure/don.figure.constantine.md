@@ -41,7 +41,8 @@ dates:
     in 314 or 315; coercive measures follow
 narratable: true
 bridge_line: The emperor our side petitioned in 313. When the bishops he named ruled against us,
-  Donatus appealed to him again. Years later he asked what the emperor had to do with the church.
+  our side appealed to him again. Years later Donatus, our bishop at Carthage, asked what the emperor
+  had to do with the church.
 relations:
 - type: associated-with
   target: don.story.acta-purgationis-felicis

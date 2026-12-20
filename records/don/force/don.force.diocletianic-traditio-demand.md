@@ -39,7 +39,7 @@ sources:
   license: public-domain
 - source_id: don.source.passio-marculi
   locus: the Macarian persecution told as a dire contest declared on the Church, to force union with the traditores
-    (monumenta-vetera-donatistarum_migne-pl8.txt, lines 956-961)
+    (monumenta-vetera-donatistarum_migne-pl8.txt, lines 957-962)
   license: public-domain
 relations:
 - type: precondition-for
@@ -58,7 +58,7 @@ description: >-
 
   A hand that gave up what it was charged to guard cannot be trusted, later, to give what it claims to give. Our founders pressed this at the very start, when Caecilian was made bishop.
 
-  The persecution produced the charge of being a traditor, one who handed over the scriptures. Our teaching on a pure ministry was first pressed through that charge. It also taught us to see persecution as a war declared on the church. Our account of Marculus tells the Macarian repression the same way. Without this persecution, one question would never have come up: whether a hand that gave up the scriptures could still give a true sacrament.
+  The persecution produced the charge of being a traditor, one who handed over the scriptures. When we parted from Caecilian, we pressed our teaching on a pure ministry through that charge. The acts of the Abitinian martyrs tell this persecution as a war declared on Christians. We cannot be sure their teller was one of us. Our account of Marculus tells the Macarian repression the same way. Without this persecution, one question would never have come up: whether a hand that gave up the scriptures could still give a true sacrament.
 manifestations:
 - the specific demand that clergy surrender the scriptures for burning and the church's sacred vessels
 - the community's divided response - some surrendering, some refusing - before any schism existed

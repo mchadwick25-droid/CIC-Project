@@ -32,3 +32,18 @@ No body text.
 
 ## Not settled
 - Dates: `narrative_tier_justification` "datable to 347-348" and `use_note.years` 347-348 rest on the standard chronology; left.
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part15_2026-12-20.md (also parts 1, 11, 12, 16, same faults).
+
+- Finding 2 (blocking), `text` and `telling`: applied as worded. OLD "The night before, at a shared meal," NEW "The day before, at a shared meal," (one word in each). Passage: cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 1463-1467, "Nam fuerat ei pridie cum quibusdam frauibus ... con- viviui". Locus added to the existing entry.
+- Finding 3 (blocking): `text` OLD "Macrobius, a bishop of ours, wrote" NEW "Macrobius, one of ours, wrote" (as worded). `telling` OLD "Our bishop Macrobius told the story" NEW "Our Macrobius told the story" (as worded; one word cut). `tellable_as` OLD "A bishop writes to the people of Carthage about two of their number," NEW "Macrobius, one of ours, writes to the people of Carthage about two of their number," (other words, to match matter 3). Passage: lines 1930-1931, "Explicit epistola beatissimi martyris Macrobi ad plebem Karthaginis"; bishop only in the editors' note, lines 1496-1497.
+- Finding 12 (non-blocking), `absent_detail`: applied as worded. OLD "and the letter does not report what either man said in his own words at the end." NEW "and the letter gives no words of either man at the hour of his death." Passage: lines 1636-1642 (Isaac's cry in direct speech, before his flogging) and 1759-1761 ("Hoc solum plane de dictis ejus adhuc usque restitisse cognoscitur, quod mundo prophetavit interitum").
+
+### Telling changed
+- OLD "The night before, at a shared meal" NEW "The day before, at a shared meal" (lines 1465-1466, "pridie").
+- OLD "Our bishop Macrobius told the story" NEW "Our Macrobius told the story" (lines 1930-1931).
+
+- Left for the lead: `narrative_tier_justification` ("he identifies himself as bishop") and `divergence_note` ("Macrobius names himself"; only the letter's closing line names him, line 1930). Not edited.
+- Dates restored: none listed.

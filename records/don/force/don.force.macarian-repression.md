@@ -56,7 +56,7 @@ description: >-
 
   This was not persecution suffered side by side with the rival church, as under Diocletian. This time the suffering came at the rival's urging, through the emperor's commissioners. So its dead are not remembered as victims of a general disaster. They are our martyrs, and what the rival's favored power did to them proved them true.
 
-  This repression gave rise to those two writings. The Passio Marculi says such accounts, read aloud in church, spur us on to courage. It joins these new martyrs to the praise of the martyrs of old. An earlier persecution, under Leontius and Ursacius, had already brought a text of remembrance: the sermon on the Passio Donati.
+  This repression gave rise to those two writings. The Passio Marculi says such accounts, read aloud in church, spur us on to courage. It joins these new martyrs to the praise of the martyrs of old. An earlier persecution, under Leontius and Ursacius, also gave us a text of remembrance: the sermon on the Passio Donati.
 manifestations:
 - the imperial commissioners Paul and Macarius enforcing unification by direct, sometimes lethal coercion
 - the Passio Marculi and the Passio Isaac et Maximiani, written after it

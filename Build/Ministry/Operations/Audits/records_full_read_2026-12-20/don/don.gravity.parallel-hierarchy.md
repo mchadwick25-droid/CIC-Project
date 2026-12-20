@@ -58,3 +58,9 @@ world's gravity and force records generally.
 - cic/texts/augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt, line 55754 (Contra Cresconium IV): the sentence "quae apud Cebarsussi contra eum conscripta est". Contra Cresconium is scoped to presence and dating only.
 - cic/texts/augustine_enarrationes-in-psalmos-lat_migne-pl36-37.txt, lines 28049-28065 (Enarr. in Ps. 36, s. 2): Augustine reads out the Cebarsussi letter. No don source record covers the file.
 - cic/texts/chronica-minora-liber-genealogus_mommsen1892.txt, line 71308: Carthage taken by the Vandals. Outside the liber-genealogus scope.
+
+## Round 1 review fixes
+
+- Part 18 lead ("the one tally"). Field `sources` locus for `don.source.migne-pl11-collatio-carthaginiensis` (unvoiced). OLD: "the one tally gives 286 against 279". NEW: "the tally gives 286 against 279". Passage: pl11 (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, line 73364): "...licis 286, et ex Donatistarum parte 279". "One" implied no other tally; the part 18 review notes the Breviculus I.14 gives the same figures. No new citation added.
+- N2 (Bagai in the On Baptism locus): left for the lead (brief matter 8).
+- Rulings on "to 439" and the Vandal capture: dates rule; stay.

@@ -35,3 +35,9 @@ Built from Doc_06 SS1 entry 020 (Tier 2; the dual-persecution content is carried
 - `retrieval.retrieve_when` still says "the difference between the two persecutions"; this field is frozen for this world (waiver counts), so it was not changed.
 - `confidence.divergence_note` (not a spoken field) still describes the two-strata reading; left as it is.
 - `translational` keeps an existing quoted span, 'The Romans persecuted the Christians', which is a participant's sample phrase, not a quotation of any text.
+
+## Round 1 review fixes
+
+- Finding 6 (non-blocking), applied as worded. `senses.evidential`. OLD: "Our writers set the two kinds side by side." NEW: "The writer of Marculus's passion sets the two kinds side by side." Passage: cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 886-893 (as in martyr-martyrdom).
+- Finding 7 (non-blocking), applied in other words (the reviewer's wording scored FRE 57.0, below the floor). `senses.translational`. OLD: "What came later was Christians using imperial force against Christians, and that is what our martyr accounts tell." NEW: "What came later was Christians using imperial force against Christians. That is what our sermon on the Carthage dead tells, and so do Marculus's passion and Macrobius's letter." Passages: sermon, lines 326-328 and 532-539 (Caecilian pressing; "persecutionis etiam Caecilianensis"); Passio Marculi, lines 886-893 ("traditorum rabies"); Macrobius's letter, lines 1427-1431 (the proconsul's edicts "sacrilegae unitatis iterum foedus celebrari", "legem scilicet addens insuper traditorum"). FK 7.4, FRE 64.9.
+- Rulings (dates kept; frozen retrieve_when "two persecutions"; sample line): no change; retrieve_when left for the project lead.

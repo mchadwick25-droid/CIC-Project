@@ -48,3 +48,7 @@ non-scriptural form and is this world's one unmediated witness
 - The same gratias/laudes contrast stands in don.quote.deo-laudes (modern_rendering/use_note) and don.term.deo-laudes (plain_meaning, quick_meaning), outside my set.
 - `positions[1]` still fails readability at base; unchanged.
 - `confidence.divergence_note` (not spoken) still says nothing records what we thought of scriptural violence; build field, left.
+
+## Round 1 review fixes
+
+No finding in my review and none in the other parts. Matter 10 checked: the record says "We said praise to God, Deo laudes, and we cut it into stone" with no Deo gratias contrast. No change.

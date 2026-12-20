@@ -35,3 +35,8 @@ Celled to F3-P ('Did your churches ever fail to hold their own people accountabl
 ## Possible widening for the project lead
 - Letter LXXXVIII sec. 6, npnf101 lines 36669-36695: the presbyter's beating and Proculeianus's refusal to answer. Could be cited if the correspondence source's read scope is widened.
 - Letter LXVI, npnf101 lines 32092-32130 (to Crispinus, the Mappalians): no source record names this letter.
+
+## Round 1 review fixes
+- Finding 5 (non-blocking), `use_note.means`: applied as worded. OLD: "No Donatist answer can be shown to specific, dated charges of violence, ..." NEW: "No Donatist answer can be shown to specific charges of violence, ..." Passage: Letter 185 secs. 26-27, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml lines 19634-19645, which tell the attack on Maximianus of Bagai and give no year. The year 404 stays (dates rule); it rests on editors' chronology. Not settled: dates.
+- Finding 6 (non-blocking, optional; a removal), `statement`: applied as worded. OLD: "people on a farm said to have been made to take our washing a second time against their will." NEW: "people on a farm said to have been made to take our washing against their will." Passage: Answer to Petilian II.84 sec. 184, npnf104 lines 17444-17447: "immerse in the waters of a second baptism no less than eighty souls, murmuring with miserable groans under the sole influence of terror". "A second time" was our opponents' frame; the charge still stands as theirs.
+- Left for the lead (review): "a converted presbyter dragged from his house and beaten" rests on Letter LXXXVIII sec. 6 (npnf101 lines 36669-36695), outside the correspondence source record's read scope; Letter LXVI in the why field has no source record.

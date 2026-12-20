@@ -51,3 +51,12 @@ matching this world's gravity and force records generally.
 
 ## Not settled
 - Dates: `description` "In 347 and 348" and `name` "(347-348)": the record's own build note says the years rest on the standard literature, not the passions. Left under the dates rule.
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part9_2026-12-20.md.
+
+- Finding 3 (blocking), applied as worded. `description` paragraph 4. OLD: "An earlier persecution, under Leontius and Ursacius, had already brought a text of remembrance: the sermon on the Passio Donati." NEW: "An earlier persecution, under Leontius and Ursacius, also gave us a text of remembrance: the sermon on the Passio Donati." Passage: cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 326-328 ("Res apud Carthaginem gesta est Caeciliano ... assentiente Leontio comite, duce Ursatio"), which sets the events, not the date of writing; the sermon's dating stays Contested (world file).
+- Rulings: 347 and 348 stay (unchanged).
+- Matters: item 3 (Macrobius "one of ours", no "bishop" in the spoken field) and item 11 checked; agree.
+- Gates: records don PASS; regate and m1_world checks name no record of mine. YAML parses. Body already empty.

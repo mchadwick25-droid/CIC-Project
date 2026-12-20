@@ -37,6 +37,9 @@ sources:
     ordination, gave the rest an appointed day to return, and afterwards received some back in their orders
     (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 19493-19494)
   license: public-domain
+- source_id: don.source.augustine-answer-to-petilian
+  locus: Book I, ch. 10, sec. 11 - Felicianus of Musti and Praetextatus of Assura counted among the twelve ordainers of Maximianus, and the council's sentence quoted (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15504-15512)
+  license: public-domain
 retrieval:
   tier: 3
   retrieve_when:
@@ -65,7 +68,7 @@ senses:
     choice in 394. Later we took some of his clergy back.
   evidential: Taught to you through the councils' own sentences, which Augustine quotes against us. The council
     at Bagai condemned Maximian and the twelve who ordained him, and gave the rest a day by which to come back.
-    Beyond these sentences, we cannot show you how often our councils met or how they deliberated.
+    We cannot show you how often our councils met.
   personal: The councils showed that we were a real church, not just a protest against one. They are also
     where we condemned the Maximianists and then took some of them back. You hear their sentences from an
     opponent who quoted them against us.

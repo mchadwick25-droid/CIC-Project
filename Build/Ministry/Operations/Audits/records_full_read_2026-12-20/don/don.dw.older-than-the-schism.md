@@ -52,3 +52,7 @@ is disciplined against.
 
 ## Possible widening for the project lead
 - npnf104 lines 11301-11302 (On Baptism II.3.4): Augustine on the canon of scripture standing above Cyprian's letters. Would put the record's "seven books" paragraph inside scope.
+
+## Round 1 review fixes
+Review: don_full_read_review_round1_part1_2026-12-20.md (Pass; no finding). No other review file names this record. Checked against the brief's "matters several records tell" (Tyconius, Macrobius, money, the Maximianists, 411 counts, Cirta, Marculus, Petilian, persecution counts, "dominant church"): nothing in this record tells one of them another way. No change this round.
+- Ruling 9 (the "seven books" paragraph): supported in content; scope left for the lead.

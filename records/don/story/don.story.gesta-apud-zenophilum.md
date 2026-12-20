@@ -68,8 +68,8 @@ tellable_as: In 320 a Roman official hears a case against Silvanus, bishop of Ci
   that no one find out. The charge also names four hundred pieces of money from
   Lucilla as the price of our rival bishop.
 text: >-
-  In 320, before the consular official Zenophilus, a formal inquiry was
-  opened into what had caused the split among Christians.
+  In 320 the consular official Zenophilus held a formal hearing. Early in
+  it he asked what had caused the split among Christians.
 
   The complaint had been laid by Nundinarius, a deacon degraded by his own
   bishop, and it named names. Silvanus of Cirta, it charged, was a
@@ -85,9 +85,8 @@ text: >-
   urging him to settle with the deacon quietly, before the flame burst out
   that could not afterward be put out without spiritual bloodshed - and
   adding, in the same letter, that he knew the things written in the bill
-  of accusation were true. He wrote to the clergy and elders of Cirta in
-  the same terms, and warned them to see that no one learned the story of
-  this conspiracy. A bishop named Fortis wrote to Silvanus in the same
+  of accusation were true. He also wrote to the clergy and elders of Cirta,
+  and warned them to see that no one learned the story of this conspiracy. A bishop named Fortis wrote to Silvanus in the same
   vein: let us not come into a public court and be condemned by the
   gentiles. A bishop named Sabinus wrote as well. Several of the letters end
   the same way. Let no one know about it.
@@ -115,10 +114,9 @@ text: >-
   second, independent source.
 telling: "In 320 a Roman official named Zenophilus asked what had caused the split among Christians. The charge came from Nundinarius, a deacon whom his own bishop had demoted. Optatus, our opponent, kept the court record among his documents, because its findings tell against us.\n\nThe charge named Silvanus, bishop of Cirta, as a betrayer and a thief of the goods of the poor. It said the noble woman Lucilla had given four hundred pieces of money. For that money, it said, the clergy had plotted to make Majorinus bishop, and the split came out of it.\n\nThen letters were read aloud. Purpurius, a bishop, urged Silvanus to settle with the deacon quietly, before a flame broke out that could not be put out without spiritual bloodshed. In the same letter he said he knew the charges were true. A bishop named Fortis wrote that they should not go into a public court and be condemned by pagans. Several of the letters end the same way. Let no one know about it.\n\nThen a witness named Victor was questioned. Had Silvanus handed anything over? He had, Victor said, but not in his presence. Victor said he had fought against making Silvanus bishop. Pressed to confess what he knew, he said it plainly. \"He was a betrayer.\""
 absent_detail: Silvanus himself is questioned nowhere in the acts we have; the proceeding is about him
-  rather than with him. His own words come only secondhand, from a witness who heard him speak in the
-  basilica. Nor is there any account from
-  our own side of what the money was for, what the seniors thought they were doing with it, or what Lucilla
-  believed she was paying for.
+  rather than with him. In this hearing his words are heard only from the older acts read aloud and
+  from a witness who heard him speak in the basilica. We tell little, in our own words, of what the
+  seniors thought they were doing with the money, or what Lucilla believed she was paying for.
 modern_contrast: >-
   A modern reader may expect a founding document to be a creed. This one
   is a receipt - or an argument about a receipt. It can be checked
@@ -132,7 +130,7 @@ use_note:
   not_for:
     - "a claim that the document is a creed rather than an argument about a receipt"
     - "a claim that Silvanus answered the charges in this court"
-    - "a claim that anyone can show a Donatist account of what the money was for"
+    - "a claim about what the seniors or Lucilla meant the money for"
   years: {from: 320, to: 320}
   status: provisional
 ---

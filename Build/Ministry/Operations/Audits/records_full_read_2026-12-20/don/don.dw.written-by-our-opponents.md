@@ -35,3 +35,10 @@ The two court transcripts are named specifically (`don.story.acta-purgationis-fe
 - The Deo laudes stones' Donatist identification is the CIL editors' note (don.source.deo-laudes-acclamation, attribution_status); voiced as "our voice". Kept on Augustine's naming of the cry; flagged.
 - tensions[1] names "dedicated modern scholarship ... unread"; untouched.
 - "Two men ... the hand almost every page of our own history passes through" left as fair.
+
+## Round 1 review fixes
+- N3 (sources, passio-donati-sermon locus): OLD "the sermon preached on the yearly day in the basilica where the slain lay buried (chapters VIII-IX)" NEW "the sermon for the yearly day; the basilica where the slain lay buried (chapters VIII-IX)". Applied as worded. Passage: cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt lines 532-534 (ch. VIII), "Basilica, inquam, intra cujus parietes et occisa et sepulta sunt corpora numerosa"; lines 541-542 (ch. IX), the yearly day kept.
+- Same fault in text (matter 11, applied by me): OLD "A sermon preached at a martyr's grave." NEW "A sermon for our martyrs' yearly day." No line says where the sermon was preached.
+- Matter 3 (Macrobius): OLD "One bishop's own letter to the church at Carthage." NEW "The letter of Macrobius, one of ours, to the church at Carthage." Passage: pl8 lines 1930-1931.
+- Matter 18 (Petilian): OLD "We have the letters of one of our bishops, Petilian, only chopped into clauses inside the book written to demolish them." NEW "One of our bishops, Petilian, wrote letters, and the bishop of Hippo answered them clause by clause in a book written to demolish them." Passage: Answer to Petilian, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml line 15346 (Book I heading, the letter Petilian wrote to his adherents) and the clause-by-clause "Petilian said ... Augustin answered" form through Book II (e.g. line 16199). Locus of answer-to-petilian: OLD "our own bishop's letters surviving only as clauses inside their refutation" NEW "our own bishop's letters, answered clause by clause in their refutation".
+- Ruling on Deo laudes voiced as "our voice": for the lead; left.

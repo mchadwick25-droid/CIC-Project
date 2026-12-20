@@ -16,7 +16,7 @@ sources:
   - {source_id: don.dw.what-we-did-with-the-power-we-had, locus: "the whole witness - the transcript, the refusal to defend Bagai, the blank where our reasoning would be", license: public-domain}
   - {source_id: don.story.bagai-reconciliation, locus: "the council, the reception, and the bishop who enforced it with troops", license: public-domain}
   - {source_id: don.term.refusal-of-imperial-legitimacy, locus: "the machinery we denied had standing, used against our own dissidents", license: public-domain}
-  - {source_id: don.contested.refusal-against-recourse, locus: "what is held and what is conceded on the three turns to imperial power", license: public-domain}
+  - {source_id: don.contested.refusal-against-recourse, locus: "what is held and what is conceded on the turns to imperial power", license: public-domain}
   - {source_id: don.story.gesta-apud-zenophilum, locus: "the 320 inquiry, the four hundred pieces of money, and the letters ending let no one learn of it", license: public-domain}
   - {source_id: don.source.augustine-answer-to-petilian, locus: "Book I, chs. 10, 13 and 18, Optatus Gildonianus with soldiers bringing back Felicianus and Praetextatus, and the proconsul's orders against the followers of Maximianus procured by the followers of Primianus; Book II, chs. 20 and 58, the records of the proconsular province, and the followers of Maximianus expelled under laws passed against heretics (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15514, 15547-15548, 15600-15601, 16199-16201, 17035)", license: public-domain}
   - {source_id: don.source.optatus-appendix-of-documents, locus: "Gesta apud Zenophilum - the witness sworn; the accusation naming four hundred pieces of money from Lucilla; the letters of Purpurius, Fortis and Sabinus read out, the flame, the public court, let no one know (cic/texts/optatus_against-the-donatists.txt, lines 5946, 6198, 6204-6206, 6212, 6216, 6220, 6224)", license: public-domain}
@@ -38,7 +38,7 @@ exchange:
 
 
     What we will not accept is being told this was hidden. It was not. It was done in the proconsul's courts, and it is told in the same writings that give our doctrine at its hardest. If you want to press us on inconsistency,
-    you do not need a hostile witness to do it. You need our own minutes.
+    set our own council's words beside what we did after them.
 
 
     And you should have the other one too, since you are asking. In the year

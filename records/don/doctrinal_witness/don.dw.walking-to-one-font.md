@@ -24,7 +24,7 @@ sources:
   locus: Book II, ch. 3 - Petilian's own clause, that what we look to is the conscience of the giver, to
     cleanse that of the recipient; I.10.11, the plenary council's decree against Felicianus and Praetextatus
     (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15502-15512); III.39.45, the
-    condemned received back with no question about their baptism (line 18842)
+    condemned received back with no question about their baptism (lines 18842-18844)
   license: public-domain
 - source_id: don.source.petilian-of-constantina-letters
   locus: the letters, surviving only as quoted clause by clause inside the refutation
@@ -77,8 +77,8 @@ text: >-
   coming. It examined the hand. What we look to, our own bishop wrote,
   is the conscience of the giver, to cleanse that of the recipient.
   Whatever you have done, it was never your record that was on trial at
-  our font. It was ours. And when a council of ours took back clergy it
-  had condemned in harsh words, it took them back
+  our font. It was ours. And when we took back clergy that a council of
+  ours had condemned in harsh words, we took them back
   without repeating anything - so the door was not as narrow as our
   reputation.
 positions:
@@ -88,7 +88,7 @@ positions:
   from the rival communion was a first baptism and not a second
 - the purity our doctrine examined was the minister's and not the person coming forward; the conscience
   under scrutiny at our font was the giver's
-- our own council received clergy it had condemned without repeating either baptism or ordination. That
+- we received clergy our own council had condemned, without repeating either baptism or ordination. That
   is the one time we know of when the door was wider than the rule sounds
 tensions:
 - we cannot tell you what undergoing that washing was like, from anyone who underwent it

@@ -40,3 +40,11 @@ also to 1B-2. Canon_cells left empty, matching this world's gravity and force re
 - Source scope: the On Baptism entry's locus reads "across seven books", but the world file limits that work to Book I chs. 1 and 5. No sentence I changed rests on it.
 - The `divergence_note` (build field, not graded) says Petilian's words survive only in Augustine's reply; consistent with the source record.
 - Record outside this set: `don.force.maximianist-fracture` says the affair "bent the purity doctrine but did not break" it; not my record.
+
+
+## Round 1 review fixes
+
+Review part 10: passes; no finding against this record. Read again for the matters several records tell.
+- Item 8 (Maximianists): "Augustine says we took Felicianus and Praetextatus back. We did not baptize again the people they had baptized while they were with Maximian." Agrees with Answer to Petilian I ch. 11 (npnf104, lines 15520-15521, "those whom Praetextatus and Felicianus baptized while they were yet in communion with Maximianus are now retained among them ... without being again baptized"). Left as it is.
+- Item 18 (Petilian): spoken sentence "Petilian's own argument, quoted in Augustine's reply, speaks of it too" does not say we hear him only through Augustine. Left. The locus "surviving only inside their own refutation" and the divergence_note line "Petilian's words survive ONLY because Augustine needed them" are build fields; the divergence_note was not edited by the pass, so it is left (no new divergence_note edits). Noted: Petilian also speaks in the acts of 411 (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, line 117590, "Petilianus episcopus dixit"); the note's ONLY is outrun by that. For the project lead.
+- No change.

@@ -30,3 +30,8 @@ Built from Doc_06 SS1 entry 005 (Tier 2, no promotion forwarded; naming-contest 
 - Dates: none voiced.
 - The Psalmus contra partem Donati entry stays; its locus ("the rival's own naming of the group in a popular song") is presence only per the world scope.
 - Whether Augustine's own usage differs (Doc_03 SS6) remains unchecked; `confidence.divergence_note` (not a spoken field) keeps that build note.
+
+## Round 1 review fixes
+
+- Finding 1 (blocking), applied as worded. `sources`, passio-donati-sermon locus. OLD: "lines 320-322 and 633-635". NEW: "lines 320-322 and 631-635". Passage: cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, line 631, "Gaude et exulta pia mater Ecclesia, quz disciplinis"; lines 321-322 "pia / mater Ecclesia" confirmed.
+- Ruling (Psalmus entry presence only; Augustine's usage of "Donatist"): no spoken change; left for the project lead.

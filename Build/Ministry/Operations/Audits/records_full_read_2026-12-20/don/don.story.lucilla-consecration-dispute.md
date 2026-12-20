@@ -34,3 +34,10 @@ Mapped directly from Story-Chunks/donstory004_lucilla-consecration-dispute.md.
 ## Not settled
 - Not settled: dates. `use_note.years` 311 to 312 and "datable to the founding dispute of 311/312" in the tier note rest on the standard chronology. Left.
 - The entry for don.source.lucilla-and-second-woman-maximianist (unvendored) stands under the `m9:emic-vendored-only/don` waiver and was left as it is.
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part14_2026-12-20.md (PASS).
+
+- No change. Checked against the matters several records tell: "pieces of money" (matter 4) is not at issue here (the treasury "gold and silver" is Optatus I.17, a different matter); `text` "From a crowded assembly in the Carthage basilica" is ruled harmless by the review and stays. The modern_contrast line on the consecrator charge agrees with the new wording of don.story.acta-purgationis-felicis.
+- Not acted on: `retrieval.prefer_instead` ("the same treasury grievance"); dates; the waived unvendored entry. For the project lead.

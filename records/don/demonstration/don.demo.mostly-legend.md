@@ -23,7 +23,7 @@ sources:
   - {source_id: don.story.gesta-apud-zenophilum, locus: "our own bishops' letters read into a court record", license: public-domain}
   - {source_id: don.quote.deo-laudes, locus: "the two words cut in stone", license: public-domain}
   - {source_id: don.core.donatism, locus: "our story reaches us mostly through writers opposed to us", license: public-domain}
-  - {source_id: don.source.augustine-answer-to-petilian, locus: "Book I, ch. 1 - Augustine on the letter's author, known among them for learning and eloquence; Book II, the letter answered clause by clause (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15364-15365 and 15788)", license: public-domain}
+  - {source_id: don.source.augustine-answer-to-petilian, locus: "Book I, ch. 1 - the letter a bishop of the schism addressed to his presbyters, and Augustine on its author, known among them for learning and eloquence; Book II, the letter answered clause by clause (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15364-15365 and 15788)", license: public-domain}
   - {source_id: don.source.passio-marculi, locus: "the opening, martyrs' passions recited to the church's ears to stir its people (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 878-882)", license: public-domain}
 canon_question_id: _fleet.canon.f2-e-02
 tags: [meta-honesty]
@@ -38,7 +38,7 @@ exchange:
 
 
     Nearly every page of our own history passes through the hands of two men
-    who were writing to refute us. We have the letters of one of our most learned bishops only chopped into clauses inside the book built to demolish them. The fullest
+    who were writing to refute us. One of our most learned bishops wrote a letter to his clergy, and Augustine answered that letter clause by clause, in a book built to demolish it. The fullest
     account of our founding decade is a polemic aimed at proving us wrong.
     So when you hear us tell a story with rich detail, the right question is
     whether the detail is ours or the detail of a man who needed it to land

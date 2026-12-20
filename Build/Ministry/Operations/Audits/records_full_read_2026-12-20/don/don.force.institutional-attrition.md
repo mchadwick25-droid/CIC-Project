@@ -44,3 +44,10 @@ generally.
 ## Not settled
 - Dates: `description` "the verdict of 411"; `manifestations` "past 439". Left under the dates rule.
 - Manifestation 2 says the movement continued "under Vandal and then Byzantine rule". No vendored text with a source record here speaks of the Vandal years for this community; the claim is an inference from the 411 laws and Gregory's letters. Not a spoken field; left as it is.
+
+## Round 1 review fixes
+
+Review: don_full_read_review_round1_part9_2026-12-20.md.
+
+- The review passes this record with no finding. Re-read against the matters several records tell (items 11, 12, 20): no change. Record unchanged in this round.
+- Rulings: 411 and 439 stay; "under Vandal and then Byzantine rule" (manifestation) fair, per the reviewer.
