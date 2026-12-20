@@ -1486,8 +1486,12 @@ HAND_LABELS: list[tuple[str, int, str]] = [
     # logos-unity description was rewritten in plain language on
     # 2026-10-04 and no longer carries a hit (the intended outcome), so
     # this entry moved to a cappadocian force record whose Doc_08 cell
-    # tag is still unremediated.
-    ("records/alx/term/alx.term.agape.md", 57, "REWRITE"),
+    # tag is still unremediated. Re-pinned again 2026-12-20: the full read
+    # of the alx records emptied the body of alx.term.agape (kept word for
+    # word in the relocated-notes file), so its line 57 no longer carries
+    # a hit; this entry moved to a source record, which the full reads do
+    # not touch.
+    ("records/ijc/source/ijc.source.optatus-imperial-dossier.md", 28, "REWRITE"),
     ("engine/m4/reports/live-table-battery-seat-identity-guard-2026-09-22.json", 4464, "PROTECTED"),
     ("fixtures/seeded_defects.yaml", 300, "PROTECTED"),
     ("fixtures/seeded_defects.yaml", 162, "PROTECTED"),
