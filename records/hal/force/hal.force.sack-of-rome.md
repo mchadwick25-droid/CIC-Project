@@ -15,7 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep127
-  locus: secs. 12-14 (the sack; Marcella's treatment and death)
+  locus: "secs. 3, 7, 12-14 (her poverty and alms; recourse to her on scripture after Jerome left Rome, priests among those who questioned her; the sack; the soldiers in Marcella's house, her treatment, and her death after a few days) (cic/texts/npnf206_jerome-principal-works.xml, lines 26035-26038, 26177-26188, 26314-26327, 26349-26382)"
   license: public-domain
 relations:
 - type: associated-with
@@ -26,18 +26,11 @@ relations:
   target: hal.story.marcella-death
 name: The 410 Gothic sack of Rome [3A - ending/external]
 kind: ending
-description: "Alaric's forces took Rome in 410. Soldiers broke into Marcella's household on the Aventine and handled her roughly. They demanded treasure that the household had given away years before. She died soon after. This was the clearest ending in our years. It ended the Roman center of the circle. After it, our last decade centered on Bethlehem as our earlier decades had not."
+description: "Rome was taken in 410. Soldiers broke into Marcella's house and handled her roughly. They demanded treasure that the household had given away years before. She died soon after. It was an ending in our own years. With her death, Rome lost the woman to whom many there, priests among them, had turned on hard points of scripture."
 manifestations:
-- the soldiers in the house, and her reported calm (epitaph-genre detail, handled as such)
+- the soldiers in the house, and the calm she is said to have shown, as Jerome heard it
+  from holy men who were there
 - her death shortly after, with Principia beside her
 - the wider shock reaching Bethlehem - the world's own scholar mourning the city across the sea
 matrix_cell: 3A
 ---
-Re-derived from cleared Doc_08 cell 3A-1. Single-source (Ep. 127, no
-independent corroboration of her death's circumstances; the sack itself is
-independently documented history). This force FRACTURES the Tensional
-gravity - the only confirmed gravity that fractured rather than shifted -
-and terminates the internal initiating force (1B-1) directly, with no
-intervening mechanism. Canon_cells at authoring: F6-P (where was God when
-it happened to your people - the sack is this world's own suffering
-event, and its grief survives in its own words).

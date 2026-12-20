@@ -19,7 +19,7 @@ confidence:
     versus serving his own reputation is genuinely contested and cannot be independently corroborated.
 sources:
 - source_id: hal.source.jerome-ep127
-  locus: whole letter
+  locus: "whole letter; sec. 7, after Jerome left Rome 'recourse was had to her' on scripture, and men 'including sometimes priests' questioned her (cic/texts/npnf206_jerome-principal-works.xml, lines 26174-26189)"
   license: public-domain
 retrieval:
   tier: 2
@@ -35,13 +35,13 @@ false_friend:
 - authority equivalent to ordained clerical office
 - merely informal, socially unimportant influence
 senses:
-  informational: Being consulted on a hard scriptural question was itself a real form of authority here,
-    and it did not require ordination. After the scholar who had trained her left for the Holy Land, at
-    least one woman in his former household kept the standing his teaching had helped establish -
-    clergy came to her own house with questions they could no longer bring to him directly.
-  evidential: The sole source is Jerome's own letter about Marcella, written as her obituary after her
-    death. That he makes these claims is documented; how independent her standing actually was, versus
-    how much the letter serves his own later reputation, cannot be settled from this letter alone.
+  informational: Being asked a hard question about scripture was itself a real kind of authority here.
+    It did not need ordination. The scholar who had taught her left Rome for the Holy Land. After that,
+    at least one woman of his circle kept the standing his teaching had helped give her. When a dispute
+    arose over what scripture said, people turned to her, and some who questioned her were priests.
+  evidential: We tell this from Jerome's own letter about Marcella, written after her death. How far her
+    standing was her own, and how far the letter serves his own name, we cannot be sure from this letter
+    alone.
   personal: "Jerome says people with a hard question went to Marcella, though she held no title or office. That is his account, written after her death."
   translational: "Wouldn't real scriptural authority require ordination? On Jerome's account, it did not. Learning gave a kind of authority, used in person. It was not church office, and it was not just informal influence. His letter is the only witness, so the claim stays contested."
 quick_meaning: "Being asked about hard Bible questions because of what you knew, not an office. Only Jerome's letter on Marcella says so."
@@ -54,5 +54,5 @@ use_note:
     - "dismissing it as merely informal influence"
     - "generalizing from Marcella to women in this world at large"
   years: {from: 385, to: 410}
-  status: reviewed
+  status: provisional
 ---

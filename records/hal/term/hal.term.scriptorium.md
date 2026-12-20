@@ -19,7 +19,10 @@ confidence:
     presented as documented institutional fact.
 sources:
 - source_id: hal.source.jerome-ep108
-  locus: "(the community's daily discipline, described generally)"
+  locus: "(the community's daily discipline, described generally); sec. 20, the daily order of Paula's monastery (cic/texts/npnf206_jerome-principal-works.xml, lines 21691-21719)"
+  license: public-domain
+- source_id: hal.source.vulgate-prefaces
+  locus: "Preface to Proverbs, Ecclesiastes, and the Song of Songs, his secretaries and copyists supported by two bishops (cic/texts/npnf206_jerome-principal-works.xml, lines 47119-47125)"
   license: public-domain
 retrieval:
   tier: 3
@@ -34,17 +37,16 @@ false_friend:
 - a formally documented, named institution
 - certainty about a distinct building or office for this purpose
 senses:
-  informational: The volume of copying and translation the Bethlehem community produced implies some
-    organized practice or space for it existed - but no surviving source names such a space directly,
-    so this stays an inference from the work's own scale, not a documented fact.
-  evidential: Jerome's epitaph letter for Paula describes the community's daily discipline in general
-    terms; it does not name a scriptorium specifically, which is why this entry carries the old system's
-    own highest thin-evidence flag.
-  personal: "Picturing a purpose-built copying room at Bethlehem goes beyond the record. The amount of work suggests some plan for it. No surviving letter describes one."
+  informational: Jerome kept secretaries and copyists at work, and two bishop friends sent help for
+    their keep. No text of ours names a room or house where they worked, so a copying room at Bethlehem
+    stays a guess.
+  evidential: "Jerome's letter on Paula's death sets out the daily order of her monastery: psalms at
+    fixed hours, a portion of scripture learned each day, and garments made. It names no room for
+    copying books."
+  personal: "Picturing a purpose-built copying room at Bethlehem goes beyond what we tell. Jerome had secretaries and copyists at work for him. We do not say where they worked."
   translational: >-
-    Wasn't there obviously a scriptorium at a scholarly monastery like this? Probably something like one
-    existed, given the volume of text produced - but no surviving source names it, so this stays an
-    inference, not a documented fact.
+    Wasn't there obviously a scriptorium at a scholarly monastery like this? Jerome did keep secretaries
+    and copyists busy. But no text of ours names a room for them, so a scriptorium stays a guess.
 quick_meaning: A guessed space for copying books, never directly named.
 distortion_risk: high
 use_note:
@@ -53,5 +55,5 @@ use_note:
     - "presenting a scriptorium as an institution any text of ours names"
     - "describing a distinct building or office for copying"
   years: {from: 386, to: 420}
-  status: reviewed
+  status: provisional
 ---

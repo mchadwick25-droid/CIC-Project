@@ -16,47 +16,38 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep108
-  locus: secs. 14-15, 20 (Paula's funding of the foundations)
+  locus: secs. 14-15, 20, 31 (Paula's funding of the foundations; the cells, monastic buildings and guest house, sec. 14, npnf206 lines 21406-21410; her borrowing and debts, sec. 15, lines 21456-21483; the men's monastery she established, sec. 20, lines 21696-21697; debt and a crowd of brothers and sisters left to Eustochium, sec. 31, lines 22142-22146)
   license: public-domain
 - source_id: hal.source.jerome-ep45
-  locus: secs. 2-3 (what the loss of favor cost)
+  locus: secs. 2-3 (what the loss of favor cost; Rome judged him worthy of the episcopate and Damasus spoke his words, sec. 3, lines 8636-8641)
   license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
   - who held authority in this world and how
   - how the scholarship and the monasteries were paid for
-plain_meaning: The voluntary, wealth-based bond by which a patron sustains a scholar's work. Among
-  us it stood where church office stands elsewhere.
+plain_meaning: The voluntary, wealth-based bond by which a patron sustains a scholar's work. At
+  Bethlehem, Paula's fortune built our houses.
 world_word: patrocinium
 false_friend:
-- a minor financial detail behind the "real" spiritual authority (patronage WAS the authority structure
-  - not funding for authority, but close to its actual substance)
+- a minor financial detail behind the "real" spiritual authority (here the wealth that backed a teacher
+  was bound up with his standing, not a side matter)
 senses:
-  informational: 'Authority here did not come from a bishop''s seat. It came from being trusted,
-    and funded, by someone with the wealth to make the work possible: a presbyter''s travel, his
-    Hebrew teachers, the community he came to lead, all resting on whether a widow''s fortune continued
-    to back him.'
-  evidential: The interpretive frame is independently supported by modern scholarship on Jerome's
-    career; the specific financial mechanics rest on Jerome's own account.
+  informational: "Authority here did not come from a bishop's seat. It came from learning that others trusted, and from wealth that chose to back it. At Bethlehem, Paula built the cells, the monastic buildings and the guest house. When she died, she left her daughter in debt, with a crowd of brothers and sisters hard to support."
+  evidential: "Jerome tells of Paula's building and her debts in his letter on her death. He tells of his own standing at Rome in his letter on leaving it."
   personal: "This left even the most learned man exposed. When the pope who favored him died and rumor turned, he had no bishop's seat to fall back on. He had his reputation and the goodwill of those who still trusted him, and he left Rome within the year."
-  translational: '"Who held authority among you, and how did anyone come to have it?" - by demonstrated
-    learning, voluntarily recognized, and by the wealth that chose to sustain it. Never by office
-    or territory.'
-quick_meaning: The patron's funding bond. Among us it stood where church office stands elsewhere.
+  translational: "Who held authority among us, and how did anyone come to have it? It came by learning that others recognized freely, and by the wealth that chose to sustain it. Jerome held no bishop's seat."
+quick_meaning: The patron's funding bond. At Bethlehem, Paula's fortune built our houses.
 distortion_risk: high
 relations:
 - type: associated-with
   target: hal.gravity.patronage-authority
 use_note:
-  means: "The voluntary, wealth-based bond by which a patron sustained a scholar's work, standing where church office stands elsewhere."
+  means: "The bond by which a rich patron kept up a scholar's work, as Paula's fortune built and kept our houses at Bethlehem."
   not_for:
     - "treating patronage as a minor financial detail behind real authority"
-    - "attributing this world's authority to ordained office"
+    - "treating Jerome's standing as resting on a bishop's seat"
     - "presenting Jerome's account of the financial mechanics as backed by any other teller"
   years: {from: 382, to: 404}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from cleared Doc_06 entry 6 (hal_lex06). Anchors
-hal.gravity.patronage-authority (Primary). The Doc_01 section 8.1
-differentiation from episcopal-office worlds rests on this term's content.

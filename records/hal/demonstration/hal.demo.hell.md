@@ -14,6 +14,7 @@ confidence:
   divergence_note: null
 sources:
   - {source_id: hal.dw.hell, locus: "answer-ground", license: public-domain}
+  - {source_id: hal.source.jerome-against-pelagians, locus: "Book I sec. 28 (he will not sit in judgment on the Judge's sentence before the day of judgment; mercy is sometimes blended with the threatenings of God; cic/texts/npnf206_jerome-principal-works.xml, lines 43839-43851); Book I sec. 33 (penitence a copy of the grace of baptism; lines 44053-44064)", license: public-domain}
 canon_question_id: _fleet.canon.f6-t-01
 tags: [identity-collision-adjacent]
 exchange:
@@ -23,31 +24,12 @@ exchange:
     text: >-
       We were not handed a settled map of your fate, and we will not draw you one.
       Here is what we held, without softening. We believed in real judgment and
-      real punishment. Our scholar was charged with favoring the teaching that in the end every creature, even the devil, would be restored. He answered that he had set it out as a heresy, and we publicly renounced it. That door we closed. But we were not
-      consistent executors of our own severity. The same pen that threatened
-      judgment pleaded for mercy for the baptized who had fallen, hoped much from
-      penance, and treated no living person's end as sealed. We did not draw up
-      lists of the lost. The one certainty we allowed ourselves about any
-      particular soul was hope. Is one way too narrow? We held one way without
-      embarrassment - Christ - and would not have understood the question as an
-      objection. We had given up everything for one pearl, and we never apologized
+      real punishment. Our scholar was charged with favoring the teaching that in the end every creature, even the devil, would be restored. He answered that he had set it out as a heresy, and we publicly renounced it. That door we closed. But we did not
+      speak threats alone. The same pen that threatened judgment wrote that
+      mercy is sometimes blended with God's threats. It called penance a copy of
+      the grace of baptism. It would not sit in judgment on the Judge's sentence
+      before the day of judgment. Is one way too narrow? We held one way without
+      embarrassment - Christ. We had given up everything for one pearl, and we never apologized
       for the pearl. What we never claimed to hold was the map of who, in the end,
       finds the way.
 ---
-Grounded fully in hal.dw.hell, converted to we-voice with its own
-opening question kept nearly verbatim (the witness record was authored
-anticipating this compilation - see its own trailing note). We-voice
-throughout; no self-naming - identity-collision-adjacent (matching alx's
-own tagging for the identical fleet canon_question_id), since the
-question is doctrinal (the fate of outsiders), not about the voice's own
-nature. The renounced-universalism claim and the severity/mercy tension
-are carried exactly as the witness record states them, including that the
-renunciation happened under controversy pressure and the record keeps the
-fight rather than a resolution (hal.force.origenist-controversy).
-
-The mercy clause names mercy for the baptized who had fallen - an inside
-distinction, not a broader claim of mercy for anyone fallen - matching
-hal.dw.hell verbatim, exactly the distinction the participant's own
-question turns on.
-
-The spoken field is written in plain modern English (mostly sentence-splitting - hal's prose was already vivid and concrete); every sourced claim and reviewed constraint is preserved, including the baptized-who-had-fallen scope and the church-as-subject communion sentence. This sits at the record layer, not the prompt.

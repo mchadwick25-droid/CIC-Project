@@ -16,10 +16,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep127
-  locus: secs. 2-10
+  locus: 'secs. 2-10 (sec. 1, two years of silence, lines 25958-25959; sec. 7, her questions, her standing after his departure and her deference, lines 26157-26188)'
   license: public-domain
 - source_id: hal.source.jerome-marcella-letters
-  locus: the Rome-period series
+  locus: 'the Rome-period series (seventeen letters titled To Marcella, Epp. 23-29, 32, 34, 37-38, 40-44, 59; Ep. 42 sec. 1, "The question you send is short", line 8399)'
   license: public-domain
 retrieval:
   tier: 2
@@ -37,7 +37,7 @@ narrative_tier_justification: 'Tier 3 (attributed tradition): attributed to a sp
   spoken every time.'
 tellable_as: the standing Marcella held in Rome, as the one account of it tells it -
   named always as one man's memorial claim
-text: 'Long before the famous scholar came to Rome, there was a widow on the Aventine hill
+text: 'Long before the famous scholar came to Rome, there was a widow in Rome
   who had refused a rich old suitor. Had she wished to marry again, she told him, she would
   have sought a husband, not an inheritance. When the scholar arrived, she pressed him with
   scripture questions until his reluctance gave way. She never accepted an answer without
@@ -47,15 +47,15 @@ text: 'Long before the famous scholar came to Rome, there was a widow on the Ave
   to her, he adds, priests sometimes among them. She gave her opinions as if they came from
   him or from someone else, not from herself, mindful of the apostle''s rule. And later, in
   his telling, she was the one who set in motion the condemnation of the heretics in Rome.
-  All of this is one man''s memorial of her, written when she was two years dead. The letters
-  she wrote him are lost. That she asked hard questions we know from his own letters: more than a dozen of his answers were written to her. The rest is his word.'
-telling: "A widow on the Aventine hill in Rome once turned down a rich old suitor. If she had wished to marry again, she told him, she would have looked for a husband, not an inheritance.\n\nWe know her standing from one man's memorial. Jerome wrote it when she was two years dead. Her letters to him I cannot give you.\n\nWhen Jerome came to Rome, she pressed him with questions on scripture until his reluctance gave way. She never took an answer without disputing it, he wrote. Her aim, he said, was to learn what could be said against his answers. His own letters show that she asked hard questions. More than a dozen of his answers were written to her.\n\nAfter he left for Bethlehem, the memorial says, people turned to her when a dispute about scripture arose in Rome. She settled it. Many men brought her hard questions, he adds, and priests were sometimes among them. She gave her opinions as if they came from him or from someone else, not from herself. In this, he says, she was mindful of the apostle's rule.\n\nLater, in his telling, Marcella was the one who set in motion the condemnation of the heretics in Rome."
+  All of this is one man''s memorial of her, written when she was two years dead. Her letters
+  to him we cannot give you. That she asked hard questions we know from his own letters: more than a dozen of them were written to her. The rest is his word.'
+telling: "A widow in Rome once turned down a rich old suitor. If she had wished to marry again, she told him, she would have looked for a husband, not an inheritance.\n\nWe know her standing from one man's memorial. Jerome wrote it when she was two years dead. Her letters to him I cannot give you.\n\nWhen Jerome came to Rome, she pressed him with questions on scripture until his reluctance gave way. She never took an answer without disputing it, he wrote. Her aim, he said, was to learn what could be said against his answers. His own letters show that she asked hard questions. More than a dozen of his letters were written to her.\n\nAfter he left for Bethlehem, the memorial says, people turned to her when a dispute about scripture arose in Rome. She settled it. Many men brought her hard questions, he adds, and priests were sometimes among them. She gave her opinions as if they came from him or from someone else, not from herself. In this, he says, she was mindful of the apostle's rule.\n\nLater, in his telling, Marcella was the one who set in motion the condemnation of the heretics in Rome."
 absent_detail: 'The consultations, their frequency, the clergy''s deference, her role
   against the heretics - all rest on Ep. 127 alone, post-mortem, in a letter partly
   serving its author''s own vindication; her deference-form (opinions given as from a
   teacher) may be her prudence, the age''s constraint on women teaching, or his framing.
   Her own letters and her own exegesis we cannot give you. We tell this only as our remembered account of her, with its frame named, and never as settled fact about the extent of her authority.'
-modern_contrast: 'A modern reader often hears "clergy brought her their disputes" as documented institutional authority close to an ordained role. This world''s own record frames it differently: it is one man''s post-mortem memorial, and in his own account she gave her opinions "not as her own but as from me or some one else" - real standing, exercised inside a deference-form this telling does not resolve as her own choice, the age''s constraint, or his framing.'
+modern_contrast: 'A modern reader often hears that men, priests among them, brought her their questions, and takes it for authority close to an ordained role. We tell it differently. It is one man''s memorial, written after her death. In his own account she gave her opinions "not as her own but as from me or some one else". Her standing was real, but she used it in that humble form. This telling does not settle whether the form was her own choice, the rule of the age, or his framing.'
 use_note:
   means: "Marcella's reported standing as an arbiter of scriptural disputes in Rome, a contested claim resting on Jerome's post-mortem memorial alone."
   not_for:
@@ -63,10 +63,5 @@ use_note:
     - "equating it with an ordained or institutional role"
     - "resolving her deference-form as her own choice"
   years: {from: 382, to: 410}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from cleared Doc_09a S7. The refusal-of-Cerealis line is Ep.
-127 sec. 2's reported speech (verified in the vendored text: had she
-wished to marry she 'would have sought a husband, not an inheritance' -
-paraphrase-adjacent; quote records carry the exact wording where quoted).
-Serves F6-P (woman-authority) and F3-I. The Tensional gravity's telling.

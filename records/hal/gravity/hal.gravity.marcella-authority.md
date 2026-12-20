@@ -19,10 +19,10 @@ confidence:
     it classifies Tensional, not Primary.'
 sources:
 - source_id: hal.source.jerome-ep127
-  locus: secs. 2-8 (the consultations; disputing his answers 'to learn')
+  locus: "secs. 2-8 (the consultations; disputing his answers 'to learn'); sec. 3 (her money given to the poor; the needs of a large house) (cic/texts/npnf206_jerome-principal-works.xml, lines 26035-26041); sec. 7 (her questions; after his departure recourse had to her; answers given as from him or another; the apostle's rule on a woman teaching; priests among her questioners) (lines 26157-26188)"
   license: public-domain
 - source_id: hal.source.jerome-marcella-letters
-  locus: the Rome-period series (her learning in action)
+  locus: "the Rome-period series (her learning in action); Letter XLII sec. 1 (the question you send is short) (cic/texts/npnf206_jerome-principal-works.xml, lines 8399-8400)"
   license: public-domain
 relations:
 - type: associated-with
@@ -44,41 +44,20 @@ relations:
 - type: illustrated-by
   target: hal.story.marcella-standing
 name: Independent female exegetical authority - Marcella [TENSIONAL]
-description: "A woman was recognized, in her own right and in her own house, as the one to whom Roman clergy brought disputed questions of scripture after 385. She held the same standing Jerome held: learning in scripture, freely recognized, outside any office. She held it from a position that did not depend on him. This runs against the system of patronage and reputation around Jerome, and our story is not honest without it. It was based in Rome, only one writer tells it, and it ended with the sack of 410."
+description: "After Jerome left Rome, people there brought disputed questions of scripture to a woman, Marcella, to settle. Some of those who questioned her were priests. Her standing was of the kind Jerome had held in Rome, a name for learning in scripture. She held it without any church office. Jerome says she learned what he had learned and made it her own. When she answered, she gave her view as from him or from others, not as her own. She kept in mind that the apostle did not let a woman teach. Her standing, held without a patron, sits in tension with the patronage around Jerome, and our story is not honest without it. It was based in Rome, only one writer tells it, and it ended with the sack of 410."
 manifestations:
-- clergy, sometimes priests, bringing disputed scriptural questions to her house for resolution (Ep.
-  127's claim - the sole attestation)
+- people, sometimes priests, who brought hard questions of scripture to her to settle. Only Jerome tells of it.
 - her disputing Jerome's own exegetical answers while he was still in Rome - by his own account,
   not for argument's sake but to learn
-- the dozen-plus surviving letters answering her scriptural questions - the volume evidence of her
-  seriousness
+- the letters that answer her questions on scripture. They show how hard she studied.
 - her materially independent position - her own settled wealth, needing no patron
 classification: tensional
 use_note:
-  means: "Marcella's reported independent standing as a scriptural authority runs against the patronage around Jerome, yet only one writer, in a text written after her death, tells of it."
+  means: "Marcella's skill in scripture, with no office or patron, sits at odds with the patrons around Jerome, and only he tells of it."
   not_for:
     - "presenting it as independent female authority that more than one writer tells of"
     - "treating it as a rival pole to the patronage system"
     - "claiming it outlived the 410 sack"
   years: {from: 385, to: 410}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the cleared Doc_04 (G5-Marcella, Tensional). TENSION-WITH
-COVERAGE, considered explicitly and NOT forced: the reviewed Interaction
-Matrix maps this gravity's relationships as reinforcing (G1, G2, G4) and
-reshaping (G3, G6) - never 'competing'. Its tension is evidential and
-positional (a counter-current inside ONE shared authority logic), not an
-opposing-pole conflict the matrix ever mapped; a fabricated tension-with
-relation would misstate the twice-reviewed strand-singular finding (same
-currency, different position - Doc_01 section 4, retested and upheld at
-Doc_04). So no tension-with relation is declared, on the same ground as
-Alexandria's teacher-bishop-tension - the experimental tension-coverage
-gate should flag this for human eyes, and this note is the answer it
-should find. The Cross-Check divergence is in the confidence block's
-divergence_note. Forces: seeded by her own pre-Jerome household (1B-1,
-enabled-by); its post-385 space created by Jerome's departure (2A-4);
-FRACTURED by the sack (3A-1) - the only confirmed gravity that fractured
-rather than shifted, and the same single-pole fact explains both its
-classification and its end. Canon_cells at authoring: F6-P (the
-woman-authority identity-collision question is this record's near-exact
-subject), F3-I (who held authority).

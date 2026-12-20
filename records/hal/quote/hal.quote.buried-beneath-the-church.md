@@ -28,7 +28,7 @@ modern_rendering: >-
 speaker_or_author: Jerome, Letter CVIII, the memorial of Paula
 license: verbatim
 modern_lens_note: >-
-  Three languages in one funeral is the most concrete surviving detail about what this community physically was, and it is dropped in passing rather than argued. 'Beneath the church and close to the cave' is a location a person could stand in - which is what an evidential question about material remains is actually reaching for.
+  Psalms in three languages at one funeral is a plain detail of this community's world, and Jerome drops it in passing rather than arguing it. 'Beneath the church and close to the cave' is a place a person could stand in. That is what a question about what lies in the ground is really reaching for.
 retrieval:
   tier: 1
   retrieve_when:
@@ -45,11 +45,5 @@ use_note:
     - "a claim that the community's ordinary daily worship was trilingual"
     - "a neutral eyewitness report free of the memorial's persuasive shaping"
   years: {from: 404, to: 404}
-  status: reviewed
+  status: provisional
 ---
-Opened for F5-E, which hal.limit.f5-material-remains served alone. The limit cites
-this letter for "the buildings named; the burial by the church" and had no quote.
-
-A limit record keeps its job here: what a dig would find is still not something this world can
-answer. But the limit is stronger for having the one concrete thing beside it, and the three
-languages are worth more to a participant than the absence is.

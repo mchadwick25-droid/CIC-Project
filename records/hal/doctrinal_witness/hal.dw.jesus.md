@@ -15,10 +15,16 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep108
-  locus: sec. 10 (Paula at the cave of the Nativity)
+  locus: "sec. 10 (Paula at the cave of the Nativity); sec. 15 (she followed the Lord in His poverty; cic/texts/npnf206_jerome-principal-works.xml, lines 21477-21480); sec. 24 (He rose again in the sex in which He died; lines 21930-21935)"
   license: public-domain
 - source_id: hal.source.jerome-ep22
-  locus: secs. 1, 25 (Christ the Bridegroom; the treasure of the heart)
+  locus: "secs. 1, 25 (Christ the Bridegroom; Do you read? He speaks to you; cic/texts/npnf206_jerome-principal-works.xml, lines 6222-6224); sec. 30 (where thy treasure is, there will thy heart be also; lines 6484-6486); sec. 39 (the manger and the poverty of his parents, redeemed by the blood of Christ; lines 6855-6872)"
+  license: public-domain
+- source_id: hal.source.vulgate-prefaces
+  locus: "Preface to the Four Gospels, to Damasus (the revision against the Greek, a labour of love; cic/texts/npnf206_jerome-principal-works.xml, lines 46631-46635)"
+  license: public-domain
+- source_id: hal.source.jerome-against-pelagians
+  locus: "Book III sec. 11 (we implore the help of the true physician, our Saviour; cic/texts/npnf206_jerome-principal-works.xml, lines 45712-45718)"
   license: public-domain
 retrieval:
   tier: 1
@@ -33,33 +39,27 @@ text: >-
   with the eyes of faith. She greeted Bethlehem as the house of bread,
   where the Bread come down from heaven was born. To the virgin, Jesus
   was the Bridegroom, whose love outweighed every earthly marriage. To
-  the scholar, he was the Word, worth a lifetime of labor  to translate truly. We held his
+  the scholar, the scriptures that tell of him were worth a lifetime of labor to translate truly. We held his
   death to be redemption. His resurrection was the promise we staked
   everything on: the treasure is in heaven, and the heart can follow it
   there.
 positions:
 - Jesus is God the Word made genuinely human, born at Bethlehem of the virgin Mary
 - his birth in poverty makes voluntary poverty a way of coming near him
-- he is Bridegroom to the consecrated, physician to the penitent, and the Word behind
-  every word of scripture
+- he is Bridegroom to the consecrated, the true physician sinners call on, and the one who
+  speaks to us when we read scripture
 - his death redeems and his resurrection grounds the hope the renounced life is staked on
 tensions:
-- the surviving articulation is overwhelmingly Jerome's, in exhortation and epitaph -
-  the whole community's inward devotion is glimpsed mainly through the scenes he chose to
-  record (Paula at the manger reaches us in his hearing, his telling)
-- this world's Christ-devotion is inseparable from place in a way other worlds' is not -
-  a strength of testimony and a limit of generality at once
+- nearly all we say of Christ is said in Jerome's words, in exhortation and epitaph. The
+  rest of us are seen mainly in the scenes he chose to tell, as when Paula spoke at the
+  manger in his hearing.
+- much of our devotion to Christ was bound to the places of his life, and that gives our
+  witness its strength. It also keeps our witness from speaking for all Christians.
 use_note:
   means: "This witness holds that Jesus was God the Word made flesh at Bethlehem, near whose cave the community lived, and that his poverty called them to renunciation."
   not_for:
     - "a claim that Jerome's exhortations and epitaphs show the whole community's inner devotion"
     - "a claim that this place-bound devotion was shared by all Christians of the period"
   years: {from: 384, to: 404}
-  status: reviewed
+  status: provisional
 ---
-Companion quotes: hal.quote.eyes-of-faith,
-hal.quote.hail-bethlehem (both Ep. 108 sec. 10, verified verbatim);
-hal.quote.dream-follower-of-cicero carries the treasure-of-the-heart verse
-in its own text. The manger scene's attribution discipline: Paula's words
-and vision reach us as Jerome's report ('in my hearing') - the quotes and
-the story record keep that audible.

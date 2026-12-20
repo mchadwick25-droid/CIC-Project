@@ -16,10 +16,13 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-marcella-letters
-  locus: the Rome-period question-and-answer series
+  locus: "the Rome-period question-and-answer series; for example Letter XLII, sec. 1, 'The question you send is short and the answer is clear' (cic/texts/npnf206_jerome-principal-works.xml, lines 8399-8400)"
   license: public-domain
 - source_id: hal.source.jerome-ep22
   locus: whole letter (direction delivered by letter)
+  license: public-domain
+- source_id: hal.source.jerome-ep127
+  locus: "sec. 8, the separation from Marcella 'bridged by a constant correspondence' (cic/texts/npnf206_jerome-principal-works.xml, lines 26203-26209)"
   license: public-domain
 retrieval:
   tier: 1
@@ -36,10 +39,8 @@ senses:
   informational: 'When the scholar and the households he served no longer shared a city, a letter
     became more than news: spiritual direction was delivered by letter, scriptural argument conducted
     by letter, a community physically split in two remained one project by letter.'
-  evidential: 'The medium''s centrality is partly an artifact of what survives - the record is almost
-    entirely letters because Jerome''s letters were kept. Its real formative role is independently
-    supported by what the letters DO: answer questions, direct discipline, hold the two poles together
-    for decades.'
+  evidential: We taught and held together by letter. Jerome wrote that his letters with Marcella bridged
+    their time apart. His letters answer questions on scripture and guide a life of discipline.
   personal: "After 385 the community lived far from many people it loved. Its answer was the next letter, the next dedication, the next question sent across the sea."
   translational: "A letter here was closer to spiritual direction and theological argument than to casual mail today. It could run as long as a treatise."
 quick_meaning: "The letter. It carried teaching, guidance, and belonging across the sea."
@@ -54,9 +55,5 @@ use_note:
     - "reading epistula as casual correspondence"
     - "treating a letter as mere secondary reporting on community life"
   years: {from: 385, to: 420}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from cleared Doc_06 entry 7 (hal_lex07). The
-evidentiary-circularity caution from Doc_04 (G4) is carried in the
-evidential sense: the sources being letters does not itself prove the
-medium organized formation; the dependency and explanatory evidence does.

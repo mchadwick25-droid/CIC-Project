@@ -28,7 +28,7 @@ modern_rendering: >-
 speaker_or_author: Innocent of Rome, Letter to John of Jerusalem (Jerome, Ep. CXXXVII)
 license: verbatim
 modern_lens_note: >-
-  This world's only violent deaths are in that sentence, and almost everything about them is missing. The killers were other Christians. The dead are not named. The man behind it is not named either - not because the record failed, but because the two women who reported it CHOSE not to name him, and a pope wrote down that they had chosen. Their own letter is lost; this survives because it was filed with Jerome's correspondence. So the martyr question does not land here: nobody in this world died at the hands of a hostile empire, and the deaths it did suffer arrive as one clause in someone else's rebuke to a third party.
+  The murders here fell on the district of our own church, and almost everything about them is missing. The killers were other Christians. The dead are not named. The man behind it is not named either. The two women who told the pope chose not to name him, and he wrote down that they had chosen. We cannot give you their own words. We have them only as he tells them. So the martyr question does not land here. Nobody in this world died at the hands of a hostile empire. The deaths it did suffer arrive in someone else's rebuke to a third party.
 retrieval:
   tier: 1
   retrieve_when:
@@ -45,11 +45,5 @@ use_note:
     - "a claim identifying the attackers or naming the dead"
     - "the women's own account, which is given only in Innocent's summary"
   years: {from: 416, to: 417}
-  status: reviewed
+  status: provisional
 ---
-Opened for F6-E, which the rewritten classifier moved out of LIMIT-ONLY: hal.limit.martyrdom
-is the cell's only serving record and cites Ep. 137 specifically, so the limit can be voiced by the
-passage it points at.
-
-The limit's hardest sentence - 'even their names were not kept' - had nothing standing behind it. This
-is the sentence it was describing.

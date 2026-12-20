@@ -15,7 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep108
-  locus: the journey and Bethlehem narrative (the men of the communities)
+  locus: "the journey and Bethlehem narrative (the men of the communities); sec. 14, 'among these thousands of monks' in Egypt (cic/texts/npnf206_jerome-principal-works.xml, lines 21400-21401); sec. 20, 'a monastery for men, the charge of which she left to men' (lines 21696-21697)"
   license: public-domain
 retrieval:
   tier: 3
@@ -27,9 +27,8 @@ false_friend: []
 senses:
   informational: 'The ordinary word for the men who filled the communities the founders
     visited on the journey east, and for the men of the Bethlehem household itself.'
-  evidential: 'Extensively attested throughout the corpus. What is NOT attested is any of
-    these men individually: the unnamed members of the Bethlehem men''s community are never
-    individuated in any surviving source.'
+  evidential: We use the word often, of the monks of the desert and of the men at Bethlehem. Besides
+    Jerome himself, we name few of the Bethlehem men, and we tell little of any one of them.
   personal: 'A simple, well-worn word - in contrast to how carefully this world worked out
     its vocabulary for its women: virgin, widow, each path named and ranked.'
   translational: 'Maps well onto the modern word "monk" - one of the few terms here that
@@ -37,16 +36,10 @@ senses:
 quick_meaning: A monk - the ordinary word for a male ascetic.
 distortion_risk: low
 use_note:
-  means: "The ordinary word for a male ascetic, a monk, used of the Bethlehem men's community, whose members no text of ours names."
+  means: "The ordinary word for a monk, used of our men at Bethlehem, few of whom we name besides Jerome."
   not_for:
-    - "supplying names or individual stories for the Bethlehem men"
+    - "supplying names or life stories for the Bethlehem men beyond what we tell"
     - "claiming we know the inner life of the men's community"
   years: {from: 385, to: 420}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from cleared Doc_06 entry 15 (hal_lex15). Retrieval tier 3
-(ambient vocabulary): low distortion risk, names the structurally present
-but never-individuated men - see hal.core.hieronymian's Absent Stories
-answer (item 1) and hal.force.monastic-template's Nitria notice. There is
-no dedicated honest_limit record for this specific absence - F5-I is
-already covered by these substantive records.

@@ -15,17 +15,18 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.rufinus-apology
-  locus: whole work
+  locus: "whole work; the three teachings charged, Book I ch. 10 (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 46795-46802); his charge that Jerome's attack is rivalry, malice and envy, Book II ch. 29 (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 50142-50147)"
   license: public-domain
 - source_id: hal.source.jerome-apology-rufinus
-  locus: whole work
+  locus: "whole work; the souls, the resurrection and the restitution named, Book I ch. 7 (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 51291-51296); his charge that Rufinus accuses him from malice and anger, Book I ch. 15 (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 51668-51676)"
   license: public-domain
-claim: The Origenist controversy that broke our community was, at bottom, a serious dispute about doctrine. It was about Origen's disputed teachings. One was that souls lived before birth. Another was what the risen body is like. A third was that all things would be restored.
+claim: The Origenist quarrel that broke the friendship of Jerome and Rufinus was, at bottom, a serious dispute about doctrine. It was about Origen's disputed teachings. One was that souls lived before birth. Another was what the risen body is like. A third was that all things would be restored.
 held_against:
-- 'a substantial modern scholarly line (Elizabeth Clark''s The Origenist Controversy
-  foremost) reads the dispute as largely a vehicle for personal, reputational, and
-  network-political conflict already underway - the doctrine as ammunition more than
-  cause'
+- 'each man''s own account reads the other''s part as personal: Rufinus says that
+  Jerome''s attack shows no care for faith or truth, only rivalry, malice and envy, and
+  Jerome says that Rufinus''s charges, after his earlier praise, come from malice and
+  anger - so the dispute can be read as largely personal and reputational conflict, the
+  doctrine as ammunition more than cause'
 - 'both primary accounts are adversarial polemic; each man''s characterization of what
   the fight was about serves his own defense'
 concedes: The rupture happened, the doctrinal positions were really named and really
@@ -45,12 +46,5 @@ use_note:
     - "treating either man's account as neutral"
     - "denying that the doctrinal positions were really named and renounced"
   years: {from: 393, to: 403}
-  status: reviewed
+  status: provisional
 ---
-The corpus's one CT-tagged contest (Doc_06 entry 8, Contest Type: Meaning),
-carried as a first-class record. Voice consequence: when this story is
-told, the contest is told with it - the voice must not resolve
-doctrinal-vs-political, because the world's own record cannot. Canon cell
-F1-E: 'when belief was disputed, who had the right to decide - and how do
-we know how that worked?' - this contest is exactly the how-do-we-know
-half of that cell for this world's central dispute.

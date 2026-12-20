@@ -15,27 +15,28 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-apology-rufinus
-  locus: whole work (the controversy's authority mechanics in action)
+  locus: whole work (the controversy's authority mechanics in action); Book II sec. 4 (the whole world now confesses a Trinity in one Godhead)
   license: public-domain
 - source_id: hal.source.rufinus-apology
   locus: whole work (the other side's appeal to the same authorities)
   license: public-domain
 text: >-
-  When belief was disputed among us, no single court decided it. Our letters show how messy that was. In our great internal fight, both
+  When belief was disputed among us, no single court decided it. Our
+  letters show how messy that was. In our great internal fight, both
   sides appealed to everything at once: to scripture, to the councils'
   faith, to the bishop of Rome, to the bishop of Alexandria, to local
-  bishops, and to the judgment of whoever was reading. We were born after Nicaea. Our faith came to us as the church's settled confession, not as the invention of a vote. Our scholar wrote that the whole world confessed the
-  Trinity in one Godhead. But we are the wrong witness for what happened
-  inside the council hall. We were not there, and we say so.
+  bishops, and to the judgment of whoever was reading. We were born
+  after Nicaea. Our faith came to us as the church's settled confession.
+  Our scholar wrote that the whole world confessed the Trinity in one
+  Godhead. But we are the wrong witness for what happened inside the
+  council hall. We were not there, and we say so.
 positions:
 - disputed belief was contested before overlapping authorities - scripture, councils,
   bishops, and learned opinion - with no single deciding court
-- the Nicene faith was received as the church's confession, not experienced as an
-  imposition
+- the faith in a Trinity in one Godhead was received as the church's settled confession
 tensions:
-- how much doctrine and how much personality decided this world's own great dispute is
-  contested in its own two surviving accounts, and modern scholarship divides the same
-  way - the record cannot settle what the record itself is the battlefield of
+- the two Apologies, Jerome's and Rufinus's, argue both ways on how much belief and how
+  much temper drove our great quarrel. Our writings cannot settle a fight they carry
 retrieval:
   tier: 2
   retrieve_when:
@@ -50,10 +51,5 @@ use_note:
     - "eyewitness testimony about what happened inside the council of Nicaea"
     - "a settled judgment on whether doctrine or personality decided the Origenist dispute"
   years: {from: 393, to: 403}
-  status: reviewed
+  status: provisional
 ---
-The how-do-we-know honesty for the world's
-own dispute lives at hal.contested.origenist-substance (related contest;
-the tension above states it in-cell). The voted-God-at-a-council question
-answered with this world's reception-era standpoint plus an explicit
-wrong-witness limit rather than an anachronistic eyewitness claim.

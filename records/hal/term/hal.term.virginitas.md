@@ -16,10 +16,13 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep22
-  locus: whole letter (De virginitate servanda)
+  locus: "whole letter (De virginitate servanda); sec. 19, virginity set before wedlock (cic/texts/npnf206_jerome-principal-works.xml, lines 5964-5968)"
   license: public-domain
 - source_id: hal.source.jerome-against-jovinianus
-  locus: Book I (the defense of virginity's superior standing)
+  locus: "Book I (the defense of virginity's superior standing); sec. 3, marriage honored and virginity preferred (cic/texts/npnf206_jerome-principal-works.xml, lines 34033-34056); sec. 36, what others will be in heaven virgins begin to be on earth (lines 36267-36274)"
+  license: public-domain
+- source_id: hal.source.rufinus-apology
+  locus: "Book II, sec. 38, Pammachius withdrew the books against Jovinian from sale at Rome after many readers took offense (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 50530-50540)"
   license: public-domain
 retrieval:
   tier: 1
@@ -30,31 +33,25 @@ plain_meaning: "Lifelong virginity given to God. We held it as the highest Chris
 world_word: virginitas
 false_friend:
 - gentle, uncontroversial praise of celibacy (the actual rhetoric was severe against marriage and
-  provoked real controversy, even among this world's own friends)
+  provoked real controversy, even at Rome, where a friend withdrew the copies from sale)
 senses:
   informational: Virginity here was not merely the absence of marriage; it was understood as a state
     nearer to what the redeemed life will finally be - a foretaste, kept now, of a condition not
     yet arrived for everyone else.
-  evidential: The theological argument survives in Jerome's own exhortation and polemic. That virginity
-    held superior standing in this world's self-understanding is widely accepted; that any one articulation's
-    severity speaks for the whole community is not - Jerome's own Roman friends tried to withdraw
-    his harshest book from circulation.
-  personal: To choose it was to choose against the whole expected shape of a senatorial daughter's
-    life - and the choice was defended with words sharp enough to wound.
+  evidential: Jerome teaches it in his letter to Eustochium and in his books against Jovinian. Rufinus,
+    who wrote against Jerome, tells how our friend Pammachius took those books off sale at Rome. So
+    many readers had taken offense at them.
+  personal: To choose it was to turn from the whole expected shape of a noble daughter's life. The
+    choice was defended with words sharp enough to wound.
   translational: '"What did marriage mean to your people?" - marriage was honored as good and virginity
-    as better, in an explicit ranking this world argued for publicly and was criticized for, then
-    and since.'
+    as better. We argued for that order in public and were blamed for it in our own day.'
 quick_meaning: "Lifelong virginity given to God. We held it as the highest calling for a woman."
 distortion_risk: high
 use_note:
-  means: "Lifelong consecrated virginity, ranked above marriage in an explicit hierarchy that Jerome argued severely and that drew criticism even from friends."
+  means: "Virginity kept for God for life, which Jerome set above marriage in hard words that upset many at Rome."
   not_for:
     - "treating Jerome's harshest rhetoric as the whole community's voice"
     - "presenting the praise of celibacy as gentle or uncontroversial"
   years: {from: 382, to: 420}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from cleared Doc_06 entry 4 (hal_lex04), with the
-Against-Jovinianus evidence (and the circulation-withdrawal episode, Epp.
-48-50) added from this branch's step-2 pass. The severity-vs-uniform-voice
-caution (Doc_05 section 9) is carried in the evidential sense.

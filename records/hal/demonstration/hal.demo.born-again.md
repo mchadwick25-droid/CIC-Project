@@ -16,6 +16,8 @@ sources:
   - {source_id: hal.dw.practices, locus: "the datable turning, used directly", license: public-domain}
   - {source_id: hal.story.paula-epitaph, locus: "Paula's turning, used directly", license: public-domain}
   - {source_id: hal.story.ciceronian-dream, locus: "text used directly", license: public-domain}
+  - {source_id: hal.source.rufinus-apology, locus: "Book II sec. 7 (Rufinus on the oath: hardly a page of that same work does not speak of our Tully; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 49121-49130)", license: public-domain}
+  - {source_id: hal.source.jerome-apology-rufinus, locus: "Book I sec. 30 (Jerome owns that he has sometimes made mention of the learning he then condemned; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 52447-52453)", license: public-domain}
 canon_question_id: _fleet.canon.f4-t-01
 exchange:
 - speaker: participant
@@ -41,30 +43,9 @@ exchange:
     would fast, then read Cicero. He would cry over his sins, then pick his
     favorite authors back up. Then came a fever so bad his funeral was being
     prepared, and a dream: you are lying - you follow Cicero, not Christ. He
-    swore off worldly books and threw himself into the Scriptures. His enemies
-    later pointed out, fairly, that his pages never stopped quoting the
-    classics. The turn was real, and the old loves stayed with him.
+    swore off worldly books and threw himself into the Scriptures. Later
+    Rufinus, once his friend, mocked that oath. He said that same letter still
+    named Cicero on nearly every page. Jerome owned that he still sometimes
+    made mention of the old learning. The turn was real, and the old loves
+    stayed with him.
 ---
-F4-T conversational flow: the datable turning first (practices + Paula), then the follow-up pressed on permanence - answered with the Ciceronian dream told against the founder, relapse and all.
-
-This demo is a FLOW exemplar: four turns, where the second
-representative turn models sustained-conversation craft - it builds on
-the first turn without repeating a sentence of it, answers the
-follow-up's actual pressure, and keeps the plain register (short
-sentences under depth, 8th-10th grade) that single-answer demos teach
-for openings but not yet for follow-ups. Content is adapted
-directly from the named source records - no new claims; honest-limit
-boundaries are carried as the sources state them. Register pressure comes from
-the design itself, not from a length cap.
-
-Both representative turns use practical, everyday English - short,
-direct sentence shapes, formal or balanced-rhetoric diction left out;
-same facts, same sources, same honest limits.
-
-Turns run to at most three short paragraphs of speech; most first
-turns end by handing the conversation back (register statement 1 and
-the paced-depth principle) so depth arrives because the participant
-asked. Brevity is a property of the register, not a ceiling - no caps
-anywhere.
-
-vidua is labeled at the rough-cloth line, the word's exact territory: plain meaning stated first, the world's own word given after it as a label, so the lexicon scan can pick it up for the glossary. Claims are unchanged; the label is the only change.

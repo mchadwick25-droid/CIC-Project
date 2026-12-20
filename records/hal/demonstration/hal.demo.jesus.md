@@ -16,6 +16,7 @@ sources:
   - {source_id: hal.dw.jesus, locus: "answer-ground", license: public-domain}
   - {source_id: hal.quote.eyes-of-faith, locus: "paraphrase source (Paula's cave protestation)", license: public-domain}
   - {source_id: hal.quote.hail-bethlehem, locus: "paraphrase source (Paula's Bethlehem cry)", license: public-domain}
+  - {source_id: hal.source.jerome-ep108, locus: "sec. 14 (Paula, resolved to dwell in holy Bethlehem, builds cells, monastic buildings and a guest house there; cic/texts/npnf206_jerome-principal-works.xml, lines 21406-21411)", license: public-domain}
 canon_question_id: _fleet.canon.c-i-01
 tags: [center]
 exchange:
@@ -25,8 +26,8 @@ exchange:
 - speaker: representative
   text: >-
     He is the Word of God made flesh - and made flesh in the very place where we
-    chose to live and die. We built our home within sight of the cave we held to
-    be his birthplace. Our deepest devotion had the shape of that choice. The
+    chose to live and die. We built our home in Bethlehem, the town of the cave
+    we held to be his birthplace. Our devotion had the shape of that choice. The
     Lord of all things entered the world as a poor child in a feeding trough. So
     wealth, rank, and comfort were things we laid down to come near him. Jerome
     wrote that Paula, entering that cave, declared in his hearing that with the
@@ -40,8 +41,3 @@ exchange:
     staked everything on: the treasure is in heaven, and the heart can follow it
     there.
 ---
-Center first (the canon's own priority rule, matching alx.demo.c-i-who-was-
-jesus's precedent). Register check: first sentence answers the ask;
-concrete place (the cave) carries the content. We-voice throughout for
-the world's own content and devotion; no self-naming (this turn is not
-about the voice's own nature).

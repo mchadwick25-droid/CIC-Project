@@ -29,7 +29,7 @@ modern_rendering: >-
 speaker_or_author: Jerome, Letter XXII to Eustochium
 license: verbatim
 modern_lens_note: >-
-  This is what 'who was Jesus to you' looks like in this world, and it is startling if you expect doctrine: Christ is addressed as the Bridegroom of the Song of Songs, and prayer and reading are the two halves of a conversation with him. 'Sport' translates a verb of play, not of sex; the erotic charge is real and is scriptural, taken wholesale from the Song. Written by a man in his forties to a girl in her teens, which is part of what a reader should see.
+  This is what 'who was Jesus to you' looks like in this world, and it is startling if you expect doctrine: Christ is addressed as the Bridegroom of the Song of Songs, and prayer and reading are the two halves of a conversation with him. The erotic charge is real and is scriptural, taken from the Song. Jerome wrote this as counsel to a young girl, which is part of what a reader should see.
 retrieval:
   tier: 1
   retrieve_when:
@@ -46,23 +46,5 @@ use_note:
     - "a doctrinal definition of Christ rather than devotional exhortation"
     - "a description of every member's prayer life rather than Jerome's counsel to one consecrated virgin"
   years: {from: 384, to: 384}
-  status: reviewed
+  status: provisional
 ---
-Opened for C-T, which hal.dw.was-jesus-god served alone with no quote. That witness
-cites this exact locus for "devotion to Christ as Lord and Bridegroom" and could not show it.
-
-Chosen over the Apology against Rufinus, which the same witness also cites, because the Apology is
-Jerome defending his orthodoxy under attack and this is Jerome saying what Christ was to the people
-he was forming. A cell asking who Jesus was should be voiced by devotion rather than by a
-disclaimer.
-
-The spoken form is a modern-English translation, not a summary; the original wording stays as text, shown at Level 3.
-
-No stray literal backslash character appears before the closing quote
-mark in `text`. The quote ends at "I am sick of love" marked with a
-trailing ellipsis: the source's sentence continues into an extended
-Song-of-Songs dialogue (the Bridegroom's own reply, then a further
-meditation on not seeking Him in the streets), a different, larger
-argument this record isn't citing for. The record's gloss is
-specifically about prayer and reading as the two halves of a
-conversation with Christ, complete at "I am sick of love".

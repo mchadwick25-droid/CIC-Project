@@ -16,10 +16,13 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.rufinus-apology
-  locus: whole work
+  locus: "whole work; Book I, sec. 16 (the charge his detractors had made against the reverend Bishop John) (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 47091-47097)"
   license: public-domain
 - source_id: hal.source.jerome-apology-rufinus
-  locus: whole work
+  locus: "whole work; Book I, sec. 1 (the Preface's praise as an enemy's snares under a friend's name), sec. 6 (the letters of Pammachius and his friends compelled him), Book III, sec. 9 (once zealous in praising Origen, now in condemning him; gone wrong in youth), sec. 33 (the restored friendship) (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 51048-51061, 51282-51283, 54887-54893, 55901-55903)"
+  license: public-domain
+- source_id: hal.source.jerome-ep127
+  locus: "secs. 9-10 (Marcella publicly withstood the teachers and brought on their condemnation at Rome) (cic/texts/npnf206_jerome-principal-works.xml, lines 26239-26247, 26273-26286)"
   license: public-domain
 relations:
 - type: associated-with
@@ -30,30 +33,13 @@ relations:
   target: hal.story.rufinus-rupture
 name: The Origenist controversy [2B - ongoing/internal]
 kind: ongoing
-description: "Origen's teaching had come to us along with his learning. Then we had to renounce parts of it, urgently and in public. The dispute over Origen (about 393 to 403) broke Jerome's oldest friendship, with Rufinus. It also set the community against its own bishop, John of Jerusalem. The break came from within. It ran through our own inheritance and our own friendships, not through an outside attack."
+description: "Origen's teaching had come to us along with his learning. Then we had to renounce parts of it, urgently and in public. The dispute over Origen (about 393 to 403) broke Jerome's old friendship with Rufinus. It also brought a quarrel with John, the bishop of Jerusalem. Rufinus says our side had brought a charge against him. The break came from within. It ran through our own inheritance and our own friendships, not through an outside attack."
 manifestations:
 - Rufinus's Peri Archon preface (397), describing without naming Jerome as Origen's
-  earlier translator - the spark
-- the exchange of Apologies, 401-403, both surviving
+  earlier translator; Jerome saw in it an enemy's snares under a friend's name
+- the exchange of Apologies, 401-403, Rufinus's and Jerome's
 - the maneuvering around Bishop John of Jerusalem, under whose parish Bethlehem lay
-- Pammachius and Marcella as named addressees of Jerome's polemic - the dispute conducted through
-  the patronage network itself
+- Pammachius and his friends, whose letters pressed Jerome to answer, and Marcella, who
+  withstood its teachers at Rome; the dispute carried on through our own circle
 matrix_cell: 2B
 ---
-Re-derived from cleared Doc_08 cell 2B-1. Confidence split: occurrence
-Documented; the relative doctrinal-vs-personal weight Contested
-(hal.contested.origenist-substance - the corpus's one CT-tagged contest).
-Gravity connection declared to G6 (its anchor); the reshaping of G1 and G3
-that Doc_08's index row also names is carried through G6's own relations
-to those gravities rather than duplicated here - noting honestly that the
-cleared Doc_08's main index row (G6, G1, G3) and its by-gravity view
-(2B-1 under G6 only) retain a small residual drift on exactly this point;
-this record set resolves it in the by-gravity view's favor as the more
-conservative reading. Parallel to 2A-4: relational rupture as the
-authority structure's characteristic failure mode. Canon_cells: F1-I
-(what you argued about), F6-I (what was never settled).
-
-The preface's 397 date and its description of Jerome without naming him
-are verified directly against
-cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, matching
-hal.figure.rufinus's own parallel entry.

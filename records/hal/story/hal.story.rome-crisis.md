@@ -16,10 +16,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep39
-  locus: sec. 6 (the funeral)
+  locus: 'sec. 6 (the funeral and the crowd''s whispers, lines 8109-8118); sec. 1 (her last words as she lay dying of a burning fever, lines 7800-7804)'
   license: public-domain
 - source_id: hal.source.jerome-ep45
-  locus: whole letter (the departure)
+  locus: 'whole letter (the departure; sec. 3, Damasus spoke no words but his, lines 8636-8641; sec. 6, written as he goes on board, lines 8695-8696)'
   license: public-domain
 retrieval:
   tier: 2
@@ -43,27 +43,25 @@ text: 'Blaesilla was Paula''s daughter, widowed young. She turned to the discipl
   fire, and within months she was dead, about twenty years old. At the funeral her mother collapsed
   and was carried fainting through the procession, and the crowd began to mutter: see what comes
   of their fasting; she weeps for a daughter killed by it; how long before we drive these detestable
-  monks out of Rome, stone them, throw them into the Tiber? That winter the old pope died, and
-  the protection that had sheltered the circle''s scholar died with him, and the whispers became
-  open slander. Within the year Jerome stood on a ship at Ostia, writing a last letter to a
+  monks out of Rome, stone them, throw them into the Tiber? That winter the old pope died.
+  Jerome says this pope had spoken no words but his. Now the whispers became
+  open slander. Within the year Jerome stood on a ship, writing a last letter to a
   friend; before he knew Paula''s house, he said, all Rome had praised him, and now he was called
   infamous. He sailed east, and Paula followed. The circle''s life went on at Bethlehem.'
-telling: "Blaesilla was Paula's daughter, widowed young, and she took up the ascetic discipline with a convert's fire. Within months she was dead, at about twenty years old.\n\nAt the funeral, Paula collapsed and was carried fainting through the procession. Jerome tells us what the crowd began to mutter. See what comes of their fasting, they said, and she weeps for a daughter killed by it. How long, they asked, before we drive these detestable monks out of Rome, stone them and throw them into the Tiber?\n\nThat winter the old pope, Damasus, died. In Jerome's telling, the pope had been his shelter, and with him gone the whispers became open slander.\n\nWithin the year, Jerome stood on a ship at Ostia, writing a last letter to a friend. Before he knew Paula's house, he wrote, all Rome had praised him, and now he was called infamous. He sailed east, and Paula followed."
+telling: "Blaesilla was Paula's daughter, widowed young, and she took up the ascetic discipline with a convert's fire. Within months she was dead, at about twenty years old.\n\nAt the funeral, Paula collapsed and was carried fainting through the procession. Jerome tells us what the crowd began to mutter. See what comes of their fasting, they said, and she weeps for a daughter killed by it. How long, they asked, before we drive these detestable monks out of Rome, stone them and throw them into the Tiber?\n\nThat winter the old pope, Damasus, died. Jerome says the pope had spoken no words but his. Now the whispers became open slander.\n\nWithin the year, Jerome stood on a ship, writing a last letter to a friend. Before he knew Paula's house, he wrote, all Rome had praised him, and now he was called infamous. He sailed east, and Paula followed."
 absent_detail: 'Every voice in this story is Jerome''s: the crowd''s words are his
   reconstruction of funeral murmur, the slander is known only from his rebuttal, and the
-  Roman clergy''s side of the quarrel we cannot give you, and we cannot say whether they ever wrote it down. No text of ours says whether any formal church process reviewed his conduct. Blaesilla herself -
-  her own choice, her own words - is entirely silent in our letters; even her death''s
-  cause is the crowd''s accusation and the circle''s grief, not a physician''s account.'
-modern_contrast: 'A modern reader often hears this as a straightforward disgrace-and-exile narrative - a man driven out for scandal. This world''s own record frames it differently: it preserves the crowd''s hostile murmur rather than omitting it, though only because Jerome himself recorded it in his own rebuttal - every voice in this telling is his, the Roman clergy''s own side was never written down or does not survive, and the departure becomes, in the community''s own later telling, the founding of Bethlehem rather than only a disgrace.'
+  Roman clergy''s side of the quarrel we cannot give you, and we cannot say whether they ever wrote it down. Jerome does not say whether any church court judged his conduct. Blaesilla herself
+  speaks only through Jerome, who gives her last words on her sickbed. He tells of a burning
+  fever; the crowd blamed her fasting. No physician''s account is given.'
+modern_contrast: 'A modern reader often hears this as a straightforward disgrace-and-exile narrative - a man driven out for scandal. We tell it differently. We keep the crowd''s hostile murmur rather than leaving it out, and we know it only because Jerome wrote it down in his letter to Paula on her grief. Every voice in this telling is his. The Roman clergy''s own side we cannot give you. In our later telling, the departure becomes the founding of Bethlehem and not only a disgrace.'
 use_note:
   means: "The crisis that drove Jerome from Rome in 385, told only in his own letters, which carry every voice in the story."
   not_for:
     - "asserting a formal church proceeding against Jerome"
     - "treating the crowd's words as written down by anyone but Jerome"
-    - "giving Blaesilla a voice or a certain cause of death"
+    - "giving Blaesilla words beyond the last words Jerome reports"
+    - "naming her fasting as the certain cause of her death"
   years: {from: 384, to: 385}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from cleared Doc_09a S2, told with the record's own hardest
-edge kept (the fasting-death accusation preserved by its target). Serves
-F5-P (cost) and F6-I (hardest true things).

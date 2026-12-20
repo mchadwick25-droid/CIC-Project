@@ -22,7 +22,7 @@ sources:
   locus: whole work
   license: public-domain
 - source_id: hal.source.attack-letters-416
-  locus: Epp. 135-139
+  locus: "Epp. 135-139; Ep. 137 (ravages, murders, fires; fire, sword and persecution) (cic/texts/npnf206_jerome-principal-works.xml, lines 28468-28482); Ep. 138 (he leaves his home rather than be summoned to support his opinions by the sword) (lines 28529-28533); Ep. 139 (our house, as to fleshly wealth, destroyed by the onslaughts of the heretics) (lines 28596-28600)"
   license: public-domain
 relations:
 - type: associated-with
@@ -40,29 +40,20 @@ relations:
 - type: associated-with
   target: hal.term.origenism
 name: Controversy as formation-shaping pressure [SUPPORTING]
-description: "Disputes over doctrine and text pressed on us through nearly all our years. They were the break over Origen (393 to 403), the running contest with Augustine over the Hebrew and the Septuagint, and the Pelagian quarrel that ended in the attack of 416. They were how we defended what we held most dear, not a practice of formation in themselves."
+description: "Disputes over doctrine and text pressed on us through nearly all our years. They were the break over Origen (393 to 403), the running contest with Augustine over the Hebrew and the Septuagint, and the Pelagian quarrel. In 416 heretics attacked us, and our house lost all its goods. These disputes were how we defended what we held, not a practice of formation in themselves."
 manifestations:
-- the exchange of Apologies with Rufinus - both sides surviving in their own words
+- the exchange of Apologies with Rufinus, each side in its own words
 - the community defining itself against Origen's contested conclusions after absorbing
   his methods
 - the 416 attack - argument arrived as fire
 - Jerome's combative self-presentation, formed by and forming the disputes
 classification: supporting
 use_note:
-  means: "Dispute, from the Origenist break to the 416 attack, pressed on what we held most dear and shaped us, without being a formation practice of its own."
+  means: "From the break over Origen to the attack of 416, dispute pressed on what we held and shaped us, yet it was no practice of its own."
   not_for:
     - "treating controversy as an independent formation practice"
     - "resolving the doctrinal-versus-political weight of the disputes"
     - "naming the 416 attackers"
   years: {from: 393, to: 416}
-  status: reviewed
+  status: provisional
 ---
-Derived from Doc_04 (G6, Supporting - classification settled there and
-not reopened by the forces notation). Confidence split carried: events Documented, the substance of
-the disputes Contested where sourcing is adversarial
-(hal.contested.origenist-substance). Forces-connection: absorbed both the
-Origenist controversy (2B-1) and the Pelagian attack (3A-2) as
-expressions of an already-organizing pattern - held/intensified.
-Canon_cells at authoring: F1-I ('what did you argue about among
-yourselves?' - near-exact), F6-I (what the world never settled / what
-troubled it).

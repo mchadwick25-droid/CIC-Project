@@ -18,19 +18,19 @@ sources:
   locus: secs. 4-13 (a life vowed and formed from infancy)
   license: public-domain
 - source_id: hal.source.jerome-ep127
-  locus: secs. 12-13 (the fall of Rome heard as judgment)
+  locus: "sec. 12 (the City which had taken the whole world was itself taken; In the night was Moab taken; O God, the heathen have come into thine inheritance; cic/texts/npnf206_jerome-principal-works.xml, lines 26320-26334)"
   license: public-domain
 - source_id: hal.source.vulgate-prefaces
-  locus: Preface to the Commentary on Ezekiel (the empire-decapitated image)
+  locus: "Preface to the Commentary on Ezekiel, Book i (the bright light of all the world put out, the Roman Empire decapitated; the work resumed; cic/texts/npnf206_jerome-principal-works.xml, lines 47982-48001); Book iii (study abandoned for the fugitives, then resumed at Eustochium's admonition; lines 48009-48024)"
   license: public-domain
 - source_id: hal.source.jerome-ep22
-  locus: sec. 30 (the oath against the old books)
+  locus: "sec. 30 (the oath against the old books; cic/texts/npnf206_jerome-principal-works.xml, lines 6496-6505)"
   license: public-domain
 - source_id: hal.source.jerome-ep77
-  locus: sec. 4 (the widow in sackcloth)
+  locus: "sec. 4 (the widow in sackcloth); sec. 6 (her property sold for the poor, a hospital for the sick, the same liberality towards the clergy and monks and virgins; cic/texts/npnf206_jerome-principal-works.xml, lines 17538-17544, 17573-17577)"
   license: public-domain
 - source_id: hal.source.jerome-against-pelagians
-  locus: Book III secs. 15, 19 (the newly baptized "born again"; John 3:5)
+  locus: "Book III sec. 15 (they rise from the baptismal font born again; cic/texts/npnf206_jerome-principal-works.xml, lines 45936-45937); sec. 19 (John 3:5 on being born again of water and of the Spirit; lines 46116-46121)"
   license: public-domain
 retrieval:
   tier: 1
@@ -38,39 +38,33 @@ retrieval:
 text: >-
   We spoke of being born again in baptism. Jerome wrote that people rise
   from the font born again, and he quoted the Lord's words on being born
-  of water and the Spirit. Conversion, for us, was a turn so sharp you
-  could name the day: the day the widow put on sackcloth, the day the
-  scholar swore off his beloved books. We did not tithe. Fortunes were
-  emptied toward the poor, the sick, and the scriptures, with the giver
-  deciding. No scheme for the end of the world is in our pages.
-  But we watched Rome itself fall within our own lifetime, and we read
-  that event with scripture in our mouths: the head of the empire cut
-  off, the light of all the world put out, judgment spoken in the
-  prophets' words. We did not calculate the end. We grieved what looked
+  of water and the Spirit. Some of our conversions were sharp turns: the
+  widow who put on sackcloth, the scholar who swore off his beloved
+  books. We did not ask for a tenth. Fortunes were emptied toward the
+  poor, the sick, and the monks, with the giver deciding. We set out no
+  scheme for the end of the world. But we watched Rome itself fall within
+  our own lifetime, and we read that event with scripture in our mouths:
+  the head of the empire cut off, the light of all the world put out,
+  and, in the prophet's words, a city taken in the night. We did not
+  calculate the end. We grieved what looked
   like the end arriving, and kept praying and writing anyway.
 positions:
-- baptism and a conversion we can date carry what "born again" carries, in our own words
-- giving was directional and total-tending, never a tithe system
-- no end-of-the-world scheme; the fall of Rome was read through the prophets as judgment, and
+- baptism, and conversion as a sharp turn, carry what "born again" carries, in our own words
+- giving was directed by the giver and tended toward the whole; we did not ask for a tenth
+- no end-of-the-world scheme; the fall of Rome was mourned in the prophets' words, and
   answered with continued work
 tensions:
-- reading Rome's fall as judgment sat uneasily beside mourning Rome as home - the same
-  letters do both without reconciling them
+- Rome's fall stopped our study for a time. The care of refugees crowded out the
+  scriptures, and the work was taken up again only when Eustochium pressed for it.
 relations:
 - type: associated-with
   target: hal.quote.the-city-which-had-taken-the-whole-world
 use_note:
-  means: "This witness holds that baptism and sharp conversion parallel being born again, that giving was total rather than tithed, and that Rome's fall was read as judgment."
+  means: "This witness holds that we spoke of being born again in baptism, gave without a set tenth, and mourned the fall of Rome in the prophets' words."
   not_for:
     - "a claim that this world practiced tithing"
     - "a claim that this world held a scheme for calculating the end of the world"
-    - "a claim that reading Rome's fall as judgment excluded mourning it"
+    - "a claim that this witness reads Rome's fall as God's judgment on the city"
   years: {from: 403, to: 412}
-  status: reviewed
+  status: provisional
 ---
-The no-tithe and no-rapture answers are
-honest negatives with this world's actual practices in their place. The
-"decapitated empire"/"light put out" image is from the preface to the
-Ezekiel commentary ('the bright light of all the world was put out, or,
-rather, when the Roman Empire was decapitated'), verified verbatim
-against the vendored text; its source is named in sources[].

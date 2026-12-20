@@ -16,10 +16,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep108
-  locus: secs. 5-6, 15 (Paula's widowed discipline)
+  locus: "secs. 5-6, 15 (Paula's widowed discipline); sec. 20, the order of the monastery she led (cic/texts/npnf206_jerome-principal-works.xml, lines 21691-21723)"
   license: public-domain
 - source_id: hal.source.jerome-ep127
-  locus: secs. 2-5 (Marcella's refusal of remarriage)
+  locus: "secs. 2-5 (Marcella's refusal of remarriage); sec. 3, the needs of her large house at Rome (cic/texts/npnf206_jerome-principal-works.xml, lines 26035-26041)"
   license: public-domain
 - source_id: hal.source.jerome-ep77
   locus: secs. 2-6 (Fabiola's penance and second widowhood)
@@ -39,24 +39,20 @@ senses:
     convention, sometimes a specific insistent suitor. To refuse, and take up fasting, plain dress,
     and scriptural study instead, was its own distinct renunciation: a life already lived once, deliberately
     not repeated.'
-  evidential: All three widows' accounts are Jerome's own epitaph genre; the category itself and
-    its social pressure are corroborated by the wider evidence for aristocratic Christian widowhood
-    in this period.
+  evidential: Jerome tells of it in his letters on the deaths of Paula, Marcella, and Fabiola. All
+    three tellings are his own praise of them.
   personal: The self-mastery this asked - continentia - was not practiced in the abstract. It was
     lived out one refusal at a time, against a family's plans and a suitor's persistence.
-  translational: 'Not a nun in the later sense: no vows to an order, no rule, no habit - a household
-    discipline, chosen and socially costly.'
+  translational: Not a nun in the later sense, with vows to an order. Marcella kept it as a household
+    discipline at Rome, chosen and socially costly. Paula at Bethlehem lived it inside the monastery
+    she led.
 quick_meaning: A widow who refuses to remarry and lives a plain, studious, praying life.
 distortion_risk: medium
 use_note:
   means: "A Christian widow who refused remarriage and took up a strict life, the path of Paula, Marcella, and Fabiola as Jerome reports it."
   not_for:
-    - "calling a vidua a nun with vows to an order or a rule"
+    - "calling a vidua a nun with vows to an order"
     - "treating widowhood as a merely negative state"
   years: {from: 382, to: 410}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from cleared Doc_06 entry 5 (hal_lex05), including the merge of
-continentia into this entry (Doc_03/Doc_06's reviewed decision: the
-abstract virtue and the status category are not evidenced as separable
-practices in this world's sources).

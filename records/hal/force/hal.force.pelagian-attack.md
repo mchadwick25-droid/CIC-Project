@@ -15,7 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.attack-letters-416
-  locus: Epp. 135-139
+  locus: "Epp. 135-139; Ep. 136 (constancy of faith in the face of danger), Ep. 137 (Eustochium and the younger Paula deplored ravages, murders, fires and outrages; they left untold the name of the man behind it), Ep. 139 (our house, as to fleshly wealth, completely destroyed by the onslaughts of the heretics) (cic/texts/npnf206_jerome-principal-works.xml, lines 28430-28434, 28468-28482, 28596-28601)"
   license: public-domain
 relations:
 - type: associated-with
@@ -26,27 +26,12 @@ relations:
   target: hal.story.attack-416
 name: The 416 attack on the Bethlehem monasteries [3A - ending/external]
 kind: ending
-description: "An argument over doctrine that had stayed on paper until then now came as fire at the community's door. The monasteries were attacked and partly burned. Deaths were reported, and the aging community was driven from its buildings. The attackers came from outside the community. Our own earlier stand in the argument is part of why they came to us."
+description: "An argument over doctrine that had stayed on paper until then now came as fire at the community's door. Eustochium and the younger Paula told Pope Innocent of ravages, murders and fires in the district of their church. Deaths were reported. Jerome wrote that our house, as to its goods, was completely destroyed by the heretics' onslaughts, though it kept its spiritual riches. The attackers came from outside the community. Our own earlier stand in the argument is part of why they came to us."
 manifestations:
-- the ravages, murders, and fires of Innocent's summary (Ep. 137, to John of Jerusalem) -
-  reported to him by Eustochium and the younger Paula, whose own letter is lost
-- Jerome's brief, vague notices (Epp. 138-139 - his own house 'completely destroyed... so
-  far as fleshly wealth is concerned')
-- no precision manufactured beyond what the sources hold (attackers' numbers and specific casualties
-  are not attested)
+- the ravages, murders and fires that Eustochium and the younger Paula deplored to Innocent
+  (Ep. 137, to John of Jerusalem); they left the name of the man behind it untold
+- "Jerome's brief notices (Epp. 138-139): our house, as to its fleshly wealth, 'completely destroyed by the onslaughts of the heretics'"
+- no numbers for the attackers and no count of the dead; Innocent's letters and Jerome's
+  give neither
 matrix_cell: 3A
 ---
-Re-derived from cleared Doc_08 cell 3A-2, in its Round-2-corrected
-placement (ending/EXTERNAL by actor-origin, reconciled with Doc_04 and
-Doc_06). Occurrence Documented (a pope's letters respond); details
-Inferential-Thin. Cross-connection: the desert-isolation template (2A-3)
-proved not to insulate against organized local violence. Canon_cells at
-authoring: F6-P (suffering arriving at this world's own door). NOT tagged
-to F3-I's is-it-dangerous question: that canon question asks about the
-danger of being a Christian in a hostile world, and this attack was
-Christian-on-Christian violence - tagging it there would misattribute the
-institution of persecution (the exact subtle-fabrication class the
-verification discipline names).
-
-The manifestations entry quotes the letters' own verbatim closing words;
-Ep. 137's addressee is John of Jerusalem, not the women.

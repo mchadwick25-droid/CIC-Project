@@ -17,7 +17,13 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep22
-  locus: sec. 30
+  locus: "sec. 30 (the dream, the oath, and the eyes drenched with tears) (cic/texts/npnf206_jerome-principal-works.xml, lines 6460-6511)"
+  license: public-domain
+- source_id: hal.source.rufinus-apology
+  locus: "Book II.6-7 (Rufinus quotes the dream and charges that his pages keep quoting Cicero, Horace and Virgil) (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 49076-49143)"
+  license: public-domain
+- source_id: hal.source.jerome-apology-rufinus
+  locus: "Book I, secs. 30-31 (Jerome owns he has sometimes named the learning he condemned, and calls the oath a promise made in a dream) (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 52447-52462, 52535-52557)"
   license: public-domain
 retrieval:
   tier: 2
@@ -29,9 +35,8 @@ relations:
   target: hal.gravity.hebraica-veritas
 narrative_tier: 3
 narrative_tier_justification: 'Tier 3 (attributed tradition): an autobiographical
-  dream-vision embedded in an exhortatory letter - a recognized rhetorical and spiritual
-  device of the age; the tension it dramatizes is widely accepted as a real, lived
-  formation tension, while the dream as a literally-reported event is thin.'
+  dream-vision told in an exhortatory letter, to teach; the tension it dramatizes is real
+  in Jerome''s own later writing, while the dream as a literally-reported event is thin.'
 tellable_as: Jerome's dream of the Judge - the war between the books he loved and the
   book he served, as he himself told it
 text: 'He told the story against himself, in a letter meant to teach. On the road to Jerusalem
@@ -44,13 +49,13 @@ text: 'He told the story against himself, in a letter meant to teach. On the roa
   said, and his conscience burned worse than the lash. He swore an oath that if he ever again
   possessed worldly books, he would have denied his Lord. He woke with his eyes drenched.
   From then on, he tells us, he read the divine books with more zeal than he had ever given
-  to the books of men. His enemies later pointed out that his pages never did stop quoting
+  to the books of men. His enemy Rufinus later pointed out that his pages never did stop quoting
   the classics.'
-telling: "On the road to Jerusalem, Jerome could give up everything except his library. So he said in a letter meant to teach. He told the story against himself.\n\nHe fasted, and then he read Cicero. He wept over his sins, and then he took up Plautus again. When he made himself go back to the prophets, their style seemed crude to him, and it repelled him.\n\nThen a fever took him, so deep that his funeral was being prepared. In spirit, he said, he was dragged before the judgment seat. Asked who he was, he answered that he was a Christian. The Judge told him that he lied. You are a follower of Cicero and not of Christ, the Judge said, for where your treasure is, there your heart will be also.\n\nJerome said he was flogged, and his conscience burned worse than the lash. He swore an oath that if he ever again owned worldly books, he would have denied his Lord. He woke with his eyes drenched. From then on, he tells us, he read the divine books with more zeal than he had ever given to the books of men.\n\nHis enemies, Rufinus among them, later mocked him over the dream and the oath. They pointed out that his pages never stopped quoting the classics."
-absent_detail: 'Whether the dream happened as told, or at all, cannot be established; Rufinus later mocked him with exactly that
-  question, and with the oath''s apparent breach. What the story reliably shows is the
-  tension it dramatizes: we loved the polish of pagan letters and the plainness of scripture with the same trained ear, and we never made the two loves easy together.'
-modern_contrast: 'A modern reader often hears this as either a literal supernatural event or a joke not to be taken seriously. This world''s own record frames it differently: a recognized rhetorical device of the age for dramatizing a real, lived tension - between a trained love of classical style and a duty to scripture''s plainer prose - that this world never resolved (his own pages never stopped quoting the classics he swore off).'
+telling: "On the road to Jerusalem, Jerome could give up everything except his library. So he said in a letter meant to teach. He told the story against himself.\n\nHe fasted, and then he read Cicero. He wept over his sins, and then he took up Plautus again. When he made himself go back to the prophets, their style seemed crude to him, and it repelled him.\n\nThen a fever took him, so deep that his funeral was being prepared. In spirit, he said, he was dragged before the judgment seat. Asked who he was, he answered that he was a Christian. The Judge told him that he lied. You are a follower of Cicero and not of Christ, the Judge said, for where your treasure is, there your heart will be also.\n\nJerome said he was flogged, and his conscience burned worse than the lash. He swore an oath that if he ever again owned worldly books, he would have denied his Lord. He woke with his eyes drenched. From then on, he tells us, he read the divine books with more zeal than he had ever given to the books of men.\n\nHis enemy Rufinus later mocked him over the dream and the oath. He pointed out that his pages never stopped quoting the classics."
+absent_detail: 'Whether the dream happened as told, or at all, cannot be established; Rufinus later mocked him
+  over the oath''s apparent breach. What the story reliably shows is the
+  tension it dramatizes: Jerome loved the polish of pagan letters, found the plain style of the prophets hard, and went on naming the classics after his oath.'
+modern_contrast: 'A modern reader often hears this as either a literal supernatural event or a joke not to be taken seriously. This world''s own record frames it differently: a story told to teach, dramatizing a real, lived tension - between a trained love of classical style and a duty to scripture''s plainer prose - that Jerome himself never resolved (his own pages never stopped quoting the classics he swore off).'
 use_note:
   means: "Jerome's self-told dream of the Judge, which shows a lived tension between classical style and scripture rather than a known event."
   not_for:
@@ -58,13 +63,5 @@ use_note:
     - "dismissing it as a joke"
     - "claiming Jerome kept the oath not to read the classics"
   years: {from: 384, to: 384}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from cleared Doc_09a S8. The rough-style confession is Ep. 22
-sec. 30's own content ('the style seemed rude and repellent' in the
-Fremantle rendering - collate at first verbatim use); the enemies' jibe is
-the Apology exchange's attested content. Serves F2-P (confused or bored by
-the Bible - this world's own scholar knew exactly that experience) and
-F1-P.
-
-C-P: "I want to believe in Jesus, but I can't" - the one story this world tells against itself about divided devotion before Christ, in its own teller's words.

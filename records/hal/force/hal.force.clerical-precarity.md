@@ -15,10 +15,16 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep45
-  locus: whole letter (the departure defense)
+  locus: "whole letter (the departure defense); secs. 2-3 (the slander, the accuser who took back his charge, the talk of Paula going to Jerusalem, all Rome's praise and Damasus's) (cic/texts/npnf206_jerome-principal-works.xml, lines 8605-8640)"
   license: public-domain
 - source_id: hal.source.jerome-ep39
-  locus: sec. 6 (the funeral hostility)
+  locus: "sec. 6 (the funeral hostility: killed with fasting, driving the monks out of Rome) (cic/texts/npnf206_jerome-principal-works.xml, lines 8109-8118)"
+  license: public-domain
+- source_id: hal.source.jerome-apology-rufinus
+  locus: "Book III sec. 22 (he sails from the port of Rome in August, choosing his own time; he dares Rufinus to show any record of the bishop of Rome or any church against him) (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 55428-55434, 55456-55462)"
+  license: public-domain
+- source_id: hal.source.jerome-ep108
+  locus: "sec. 14 (Paula builds cells, monastic buildings and a guest house at Bethlehem) (cic/texts/npnf206_jerome-principal-works.xml, lines 21406-21411); sec. 20 (a monastery for men and three companies of virgins) (lines 21696-21699)"
   license: public-domain
 relations:
 - type: associated-with
@@ -35,22 +41,11 @@ relations:
   target: hal.story.rome-crisis
 name: Clerical-reputational precarity of Rome standing - the 384-385 crisis [2A - ongoing/external]
 kind: ongoing
-description: "A standing danger. In Rome, Jerome's standing depended on the favor of one man, Pope Damasus. His protection was a different kind of patronage from Paula's money. The danger became sharp in 384. Blaesilla died after severe fasting, and her death brought public accusation against Jerome. Damasus died that December, and the shield was gone. Hostility among the clergy then drove Jerome out in August 385. His favor lasted only as long as that one man lived."
+description: "A standing danger. In Rome, Jerome stood high for a time. He says that all Rome praised him, and that Pope Damasus spoke no words but his. That favor was a different kind of support from Paula's money. The danger became sharp in 384. When Blaesilla died, the crowd at her funeral said fasting had killed her. They asked how long they must wait to drive the monks out of Rome. Damasus died that December. Slander gathered around Jerome, above all when there was talk of Paula going to Jerusalem. He left Rome in August 385, choosing his own time to sail, as he tells it. Praise had made his standing, and slander undid it."
 manifestations:
-- the accusation and slander after Blaesilla's death, in Jerome's own reports
-- the December 384 loss of Damasus - protection, not funding, was what failed
-- the August 385 departure (Documented); a formal synod reviewing his conduct is NOT asserted (Inferential-Thin)
-- Paula's material funding chain holding throughout - what carried the project into relocation rather
-  than destitution
+- the crowd's muttering against the monks at Blaesilla's funeral, and the slander Jerome answers as he leaves. He tells both himself.
+- the December 384 death of Damasus; it was his favor that was lost, not Paula's funding
+- the departure of August 385. Later Jerome dares Rufinus to show one church that wrote a finding against him.
+- Paula's wealth, which held through the crisis and built the houses at Bethlehem
 matrix_cell: 2A
 ---
-Derived from Doc_08 cell 2A-4 - the world's central transforming event -
-with its two carried distinctions intact: (1) clerical protection vs. material funding - only
-the first failed; (2) this force, not the pagan backlash, is what shifted
-patronage (G3) to a Bethlehem-centered form, intensified letter-writing
-(G4) by creating the separation, and opened the Rome space Marcella's
-standing (G5-M) filled. Structurally parallel to the Origenist rupture
-(2B-1): authority vulnerable through relationship and reputation, with no
-institutional buffer against relational rupture of either kind. Canon_cells
-at authoring: F3-I (who held authority and how - this force is the
-negative proof: what authority-without-office costs when favor fails).

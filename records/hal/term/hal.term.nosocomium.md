@@ -16,7 +16,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep77
-  locus: sec. 6 (the founding; the Greek word kept in Greek script in the Latin text)
+  locus: sec. 6 (the founding; she sold her property for the poor and was the first to found a hospital, gathering sufferers out of the streets; she carried the sick and washed wounds; npnf206 lines 17538-17556, and "Even Rome was not wide enough for her pity", line 17579)
   license: public-domain
 relations:
 - type: associated-with
@@ -32,37 +32,22 @@ plain_meaning: 'The hospital for the sick that Fabiola founded in Rome - gatheri
   in from the streets and caring for them under one roof.'
 world_word: nosocomium
 false_friend:
-- a modern hospital's institutional scale and staffing (the scale is not independently
-  attested)
+- a modern hospital's institutional scale and staffing (Jerome gives no size and no staff)
 - the travelers' hospice (xenodochium) - a distinct institution for a distinct need
 senses:
-  informational: 'Before this world''s scholar and his patrons built anything at Bethlehem,
-    one woman of the same network had already, in Rome, gathered the sick in from the
-    streets and cared for them under one roof - the first such foundation, in the telling
-    this world kept.'
-  evidential: 'Attested only through Jerome''s obituary for her; later tradition depends on
-    him. The word itself came into Latin from Greek and was left in Greek - by the very
-    scholar who elsewhere insisted on translation.'
+  informational: "One woman of our own circle, Fabiola, sold her large property and gave the money to the poor. In Rome she gathered the sick in from the streets and cared for them in a hospital she founded. Jerome calls her the first to found one."
+  evidential: "Jerome alone tells of it, in his letter on her death."
   personal: "She carried sick people on her own shoulders. She washed wounds that even men could not bear to look at. This is the picture of her that Jerome left."
   translational: "Closer to a charity house than to a modern hospital. It gave care and shelter to the sick poor, paid for from one renounced fortune."
 quick_meaning: Fabiola's hospital in Rome - the sick gathered in from the streets and cared
   for.
 distortion_risk: medium
 use_note:
-  means: "Fabiola's hospital for the sick in Rome, known only through Jerome's obituary for her."
+  means: "Fabiola's hospital for the sick in Rome, as Jerome tells of it in his letter on her death."
   not_for:
     - "confusing it with the travelers' hospice at Bethlehem"
     - "imagining a large hospital or a trained staff"
     - "treating the foundation as told by anyone but Jerome"
   years: {from: 382, to: 399}
-  status: reviewed
+  status: provisional
 ---
-Derived from Doc_06 entry 14 (hal_lex14). The Latin-text
-verification (Ep. 77.6: 'Et primo omnium nosokomeion instituit, in quo
-aegrotantes colligeret de plateis', with the Greek word in Greek script) is
-verified against the critical text. A fabricated version of this gloss
-circulates in AI-generated summaries online; any re-verification
-must go to the critical text or the vendored English, never to search
-summaries. English wording in the vendored file is to be re-collated at first
-quotation (hal.search.latin-critical-texts records why the Latin cannot be
-re-checked offline here).

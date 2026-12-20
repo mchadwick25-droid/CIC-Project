@@ -15,51 +15,52 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep22
-  locus: secs. 21, 36 (the scriptural precedents claimed for the ascetic life)
+  locus: secs. 21, 36 (the scriptural precedents claimed for the ascetic life; John the Baptist set the first example)
   license: public-domain
 - source_id: hal.source.jerome-against-jovinianus
-  locus: Book I (the argument from scripture for virginity)
+  locus: Book I (the argument from scripture for virginity); Book II (the counsel to the one who would be perfect)
   license: public-domain
 - source_id: hal.source.jerome-ep127
   locus: sec. 5 (the novelty admission)
+  license: public-domain
+- source_id: hal.source.jerome-marcella-letters
+  locus: Ep. 41 sec. 3 (one Lent a year kept by apostolic tradition, with the whole world at one with us)
+  license: public-domain
+- source_id: hal.source.rufinus-apology
+  locus: Book II secs. 38-39, 44 (readers at Rome offended by the books against Jovinian; a friend withdrew the copies and sent them back; Jerome wrote a defense)
   license: public-domain
 retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  Some of our practices went back to the apostles, and some were new.
-  Our baptism, our eucharist, and our scriptures came from the whole
-  church. But our own special way of life was new within living memory,
-  and we knew it. That way of life meant monasteries, vowed virgins,
-  widows in rough dress, and fortunes given away. People could remember
-  when no highborn lady in Rome dared call herself a nun. We did not
-  claim an unbroken line from the apostles. We argued from the patterns
-  in scripture: the prophets' hard simplicity, John the Baptist, the
-  advice to the rich young man, Paul on staying single. We said that
-  what the monks were doing was what scripture had always pointed
-  toward. Our own friends pushed back at the time. Some said we had set
-  virginity too far above marriage. We answered them at length, and the
-  argument was real on both sides.
+  Some of our practices we held to be apostolic, and some were new.
+  We kept one Lent fast a year by the tradition of the apostles, and the
+  whole world kept it with us. But our own special way of life was new
+  within living memory, and we knew it. That way of life meant
+  monasteries, vowed virgins, widows in rough dress, and fortunes given
+  away. People could remember when no highborn lady in Rome dared call
+  herself a nun. We did not claim an unbroken line from the apostles. We
+  argued from the patterns in scripture: the prophets' hard simplicity,
+  John the Baptist, the advice to the rich young man, Paul on staying
+  single. We said that scripture had set the first examples of the life
+  our monks lived. Our own friends pushed back at the time. Some said we
+  had set virginity too far above marriage. We answered them at length,
+  and the argument was real on both sides.
 positions:
-- the common sacraments and scriptures are received as apostolic inheritance
+- the one Lent fast a year was kept as the apostles' tradition, with the whole church
 - the ascetic way of life is defended as scriptural in pattern, not apostolic in
   institutional descent - and its novelty is admitted
 tensions:
-- contemporaries inside the church contested whether the ascetic ranking of life went
-  beyond scripture - the world's own allies flinched at its harshest defense
+- some readers in the church took offense at the books that set virginity above marriage.
+  Friends were among them. Our own allies flinched at our hardest defense
 relations:
 - type: associated-with
   target: hal.quote.i-gather-the-rose-from-the-thorns
 use_note:
-  means: "This witness holds that the community received its sacraments and scriptures as apostolic but defended its new ascetic life from scripture's patterns, admitting its novelty."
+  means: "This witness holds that we kept the Lent fast as the apostles' way, argued for our new life from scripture, and owned that it was new."
   not_for:
     - "a claim that monasticism descended institutionally from the apostles"
     - "a claim that the scriptural defense of the ascetic ranking went uncontested in its own day"
   years: {from: 384, to: 412}
-  status: reviewed
+  status: provisional
 ---
-The novelty admission is Ep. 127 sec. 5's own
-testimony ('In those days no highborn lady at Rome had made profession of
-the monastic life' - verified verbatim in the vendored text) - an
-unusually honest evidential asset: the world dates its own practice's
-newness. hal.source.jerome-ep127 is named in sources[] for this claim.

@@ -52,7 +52,7 @@ absent_detail: 'Everything scene-level - her exact words, the completeness of he
   poverty, the deathbed psalms - is the epitaph''s idealizing art; whether the totality
   of her self-impoverishment is fact or genre is contested, and the one other
   teller of her life read the whole relationship differently. The closing words of this telling say what we lack, and any telling of it should keep them.'
-modern_contrast: 'A modern reader often hears this as a straightforward biography of an admirable life. This world''s own record frames it differently: it is a memorial written to teach a formation ideal, in a genre that idealizes by design - the bare facts of her death and burial are better attested than any of the epitaph''s scene-level detail or quoted words.'
+modern_contrast: 'A modern reader often hears this as a straightforward biography of an admirable life. We tell it differently. It is a memorial written to teach the ideal of a formed life, and it praises by design. The bare facts of her death and burial stand firmer than its scenes or the words it gives her.'
 use_note:
   means: "The life of Paula as her community chose to remember it, an idealizing formation tradition and not scene-level biography."
   not_for:
@@ -60,10 +60,5 @@ use_note:
     - "asserting the completeness of her poverty as fact"
     - "telling it without the closing acknowledgment that her own voice was not kept"
   years: {from: 382, to: 404}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from cleared Doc_09a S6. Formation-ideal usage only: told AS
-the community's ideal, never as scene-level biography. The
-hal.contested.paula-renunciation-totality and
-hal.contested.paula-jerome-relationship contests apply in full. Serves
-F5-I.

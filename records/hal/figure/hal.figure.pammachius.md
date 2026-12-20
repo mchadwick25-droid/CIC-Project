@@ -14,13 +14,16 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep57
-  locus: whole letter (addressed to him)
+  locus: "secs. 1, 13 (Jerome sends him his defence and calls him one of his dearest friends) (cic/texts/npnf206_jerome-principal-works.xml, lines 13190-13200, 13770-13780)"
   license: public-domain
 - source_id: hal.source.jerome-ep77
-  locus: sec. 10 (the Portus hospice, founded with Fabiola)
+  locus: "sec. 10 (Christ's servant after Paulina's death; the Portus hospice, founded with Fabiola) (cic/texts/npnf206_jerome-principal-works.xml, lines 17691-17718)"
   license: public-domain
 - source_id: hal.source.jerome-apology-rufinus
-  locus: addressed to Pammachius and Marcella
+  locus: "Book I, secs. 3, 6 (Jerome answers Pammachius's letter in his own defence) (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 51135-51144, 51282-51286)"
+  license: public-domain
+- source_id: hal.source.rufinus-apology
+  locus: "Book I.1 and Book II.44 (a member of the Senate who counted his rank as nothing worth) (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 46470-46472, 50761-50763)"
   license: public-domain
 names:
 - name: Pammachius
@@ -35,14 +38,7 @@ dates:
     Jerome''s most consequential defenses (Ep. 57, the Apology)'
 narratable: true
 bridge_line: >-
-  the senator who became a monk. He was Paula's son-in-law, the Roman friend
-  to whom Jerome addressed his fiercest defenses, and Fabiola's partner in
-  founding the hospice at the harbor of Portus
+  the senator who set his rank aside to serve Christ. He was Paula's
+  son-in-law, the Roman friend to whom Jerome addressed his defenses, and
+  Fabiola's partner in founding the hospice at the harbor of Portus
 ---
-The network's chief MALE Roman node - useful as structural proof that the
-Rome pole was not only the women's households, while the record's weight
-stays where the evidence puts it (the women's households remain the
-pole's centers). His attempted withdrawal of Against Jovinianus from
-circulation (Ep. 48-50 context) is direct evidence the community's own
-allies balked at Jerome's severity. Dates are modern reconstruction;
-Paulina's death year is approximate (Jerome's Ep. 66 commemorates her).

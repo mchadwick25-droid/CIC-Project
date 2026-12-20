@@ -16,10 +16,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.vulgate-prefaces
-  locus: passim (the method described and defended)
+  locus: 'passim (the method described and defended; Job, a teacher from Lydda hired at no small cost, and his doubt that he profited, lines 47034-47038; Job, the barking critics, lines 47060-47062; Proverbs, Ecclesiastes and the Song, his secretaries and copyists, lines 47122-47124; Psalms, copies to be transcribed with care, lines 47371-47374)'
   license: public-domain
 - source_id: hal.source.jerome-ep57
-  locus: whole letter (the theory of the practice)
+  locus: 'whole letter (the theory of the practice; sec. 5, sense for sense except in scripture, lines 13312-13315)'
   license: public-domain
 retrieval:
   tier: 2
@@ -42,31 +42,27 @@ narrative_tier_justification: 'Tier 4 (historically grounded reconstruction) as 
 tellable_as: how a book of scripture went from Hebrew to Latin at Bethlehem. This is typical
   practice, pieced together from the prefaces, of work one man did.
 text: 'Reconstructed from the prefaces, the shape of the labor was this. A request arrives,
-  often from Rome, often from the women. The old texts are laid side by side: the Hebrew,
+  often from friends, often from the women. The old texts are laid side by side: the Hebrew,
   the Greek versions in their columns, the old Latin. Where the Hebrew is dark, a teacher
-  is consulted, a Jewish scholar, sometimes come by night, at great cost to the translator.
+  is hired, a Jew of high standing among his people, at no small cost to the translator.
   For other Greek works, he said, he rendered sense for sense. In scripture, he held, even
   the order of the words is a mystery. Then the defense is written: a short fierce preface,
   answering the barking critics before they bark. It is dedicated to the friends whose requests
-  commissioned the work. Then come copies, correction, and dispatch to Rome, to Gaul, to Africa.
-  There congregations would stumble on a changed word and write angry letters, and the answers
-  would be written too. Book by book, for more than a decade, that was the work.'
-absent_detail: 'No text of ours tells one actual instance of this process end to end; the
-  night-coming teacher belongs to Jerome''s own accounts of his study and is his
-  self-presentation; the depth of his unaided Hebrew is contested; and the labor was one
-  man''s - this is a picture of HIS typical practice, not a community''s, and the
-  copyists and correctors who must have existed are nowhere individuated.'
-modern_contrast: 'A modern reader often hears this as a documented account of one specific translation project, start to finish. This world''s own record frames it differently: it is a reconstruction of typical method, composite because no single source narrates any one instance beginning to end, and the very detail that most humanizes it - a teacher consulted in secret - is Jerome''s own self-presentation of a Hebrew fluency this world''s own sources separately contest.'
+  commissioned the work. Then the copies are made and corrected, and sent to the friends who
+  asked. Critics would find fault with a changed word, and the answers would be written too.
+  Book by book, for more than a decade, that was the work.'
+absent_detail: 'We cannot tell you one actual instance of this process end to end. The hired
+  teacher belongs to Jerome''s own prefaces and is his own account of himself. In that same
+  preface he says he does not know whether he profited from the teaching. The labor was one
+  man''s - this is a picture of HIS typical practice, not a community''s. Jerome speaks of his
+  secretaries and copyists, but this picture names none of them.'
+modern_contrast: 'A modern reader often hears this as a full account of one specific translation, start to finish. We tell it differently. It pieces together a typical method, because we cannot give you one translation told from beginning to end. The detail that makes it most human, a hired Jewish teacher, comes from Jerome''s own account of himself. In that same preface he doubts that he profited from the teaching.'
 use_note:
   means: "A picture of Jerome's typical method of rendering a book from Hebrew to Latin, with no single translation narrated start to finish."
   not_for:
     - "presenting it as a plain account of one translation"
     - "attributing the method to the whole community"
-    - "treating the secret Hebrew teacher, known from Jerome's own account, as showing how fluent his Hebrew was"
+    - "treating the hired Hebrew teacher, known from Jerome's own account, as showing how fluent his Hebrew was"
   years: {from: 386, to: 420}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from cleared Doc_09a S11, with its boundary-case tier reasoning
-carried whole. Serves F2-I (how they read and rendered) and F5-I (work).
-The sense-for-sense claim is Ep. 57's own stated theory. The
-Hebrew-fluency contest applies (hal.contested.hebrew-fluency).
