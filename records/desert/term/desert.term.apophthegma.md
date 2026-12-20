@@ -14,9 +14,12 @@ confidence:
   divergence_note: null
 sources:
 - source_id: desert.source.apophthegmata-patrum
-  locus: "the collections as a whole (Alphabetical and Systematic)"
+  locus: "the collections as a whole (Alphabetical and Systematic); in the vendored Syriac, fourteen chapters set in order by theme (cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, chapter headings from line 52), a week of rope-twisting given as a word (no. 89, line 234), and later brothers asking an old man to explain the sayings (Questions and Answers, from line 1362; no. 667, line 2870)"
 - source_id: desert.source.burton-christie-word
   locus: "the sayings' scriptural and formational function (consult-only)"
+- source_id: desert.source.athanasius-vita-antonii
+  locus: "SS16 (Antony speaks at length to the monks who asked to hear words from him; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 31643-31649)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -32,35 +35,24 @@ relations:
   target: desert.term.diakrisis
 - type: associated-with
   target: desert.gravity.scriptural-engagement
-plain_meaning: "The saying: a short word from an elder, given to one person for one moment of need. It was our main way of teaching."
+plain_meaning: "The saying: a short word from an elder, often given to one person for one moment of need. It was a common way of teaching among us."
 world_word: apophthegma
 false_friend:
 - a quotable aphorism
 - a soundbite
 senses:
-  informational: "The terse saying is how this world taught: an elder's word, given orally to a specific disciple's specific need, portable enough to be turned over in the mind through a week of solitary work. Outside Evagrius, this world produced almost no sustained treatise - teaching that could not travel as a saying largely did not survive in the world's own idiom."
-  evidential: "The collections that preserve the sayings were compiled in writing after this world's own close, by unnamed editors who selected and arranged material from all three strands - so every saying reaches us through a compiler's hands, and honesty about that layer is part of telling any of them. The sayings themselves were spoken and first passed on much earlier, while this way of life was still being lived."
+  informational: "The terse saying was a common way this world taught: an elder's word, given orally to a specific disciple's specific need, portable enough to be turned over in the mind through a week of solitary work. Longer teaching was given too, as when Antony spoke at length to the monks gathered round him, in his Life. But much of our teaching travels as sayings."
+  evidential: "Our elders spoke these words to their disciples while this way of life was still being lived, and others passed them on. After our own days, later tellers wrote them down and set them in order by theme. So each saying now stands where their hands placed it, and honesty about that is part of telling any of them."
   personal: "A saying was medicine measured for one patient. Asking an elder for a word was a real request with a real weight: what came back was meant to be lived with, not filed."
-  translational: Not a quote in the modern shareable sense. Its brevity was a way of forming a person, and it was first given to one person. The anthology form is the later editors' doing, and the teaching never had that shape.
+  translational: "Not a quote in the modern shareable sense. Its brevity was a way of forming a person, and it was often first given to one person. The anthology form is the later editors' doing, and the teaching never had that shape."
 quick_meaning: "A short word from an elder, made to be carried and lived with."
 distortion_risk: medium
 use_note:
-  means: "An apophthegma was a short word from an elder, given to one person for one moment of need, and it was this world's main way of teaching."
+  means: "An apophthegma was a short word from an elder, often given to one person in a time of need, and a common way we taught."
   not_for:
     - "Hearing it as a clever line made to be repeated to anyone, rather than a word given to one person"
     - "Presenting a saying as a transcript"
     - "Treating the anthology form as the shape the teaching originally had"
   years: {from: 320, to: 430}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from Doc_06 SS1.8 (Tier 1 as the dominant teaching-
-transmission genre; tags AS TC RT). Serves F2-E because the honest
-answer to "isn't this legend collected centuries later" runs straight
-through this term: yes the collections are later; here is what that
-does and does not mean (compiler screen, Doc_02 SS1.5/SS2.3).
-
-The personal sense's "asking an elder for a word" is a reported request,
-not a quoted formula, since no vendored text attests an exact phrase
-for it. The evidential sense states the timing plainly: the sayings
-were spoken and passed on while this way of life was still being
-lived.

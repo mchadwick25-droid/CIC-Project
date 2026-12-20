@@ -19,8 +19,18 @@ sources:
 - source_id: desert.source.palladius-lausiac-history
   locus: "the whole file, checked by full-text search: zero occurrences of 'tithe'; almsgiving appears throughout but never as a fixed, named proportion"
   license: public-domain
-statement: "How did we decide what to give as a tithe? We spoke of giving away everything, not a measured portion. Nothing we kept names a tithe, or any fixed share, at all."
-why_sources_cannot_answer: "No source in this corpus discusses proportional giving (tithing) as distinct from total renunciation, checked directly: zero occurrences of 'tithe' in either the Vita or Palladius, the corpus's two narrative sources. This world's own logic of total renunciation (desert.story.antony-call) structurally excludes the proportional-giving question the 'tithe' framing assumes."
+- source_id: desert.source.cassian-conferences
+  locus: "Conference XXI (First Conference of Abbot Theonas), chs. I-III (npnf211 lines 44521-44615): lay owners bring tithes and firstfruits to Abbot John, chosen to preside over the alms, who accepts them for the needy and says they fulfil the old law; ch. VII (lines 44757-44788): not tithes and firstfruits but sell all and give to the poor; ch. XXXIII (lines 45841-45903): sin is alive in one satisfied with merely paying his tithes, while over those who give all their property to the poor sin has no dominion"
+  license: public-domain
+statement: >-
+  How did we decide what to give as a tithe? Our way was to give away everything, not a measured
+  portion. Yet we did speak of the tithe. Lay people brought their tithes and firstfruits to Abbot
+  John, who was chosen to keep the alms for the needy. He accepted the gifts with thanks and told
+  the givers that they had fulfilled the righteousness of the old law. Then he called them higher,
+  to sell all they had and give to the poor. Abbot Theonas taught the same thing. He said that sin
+  still has a hold on the one who is satisfied with paying his tithes, but it has no rule over the
+  one who gives everything to the poor.
+why_sources_cannot_answer: "The Vita and Palladius do not use the word tithe. Cassian's Conference XXI does treat tithing at length: lay people bring tithes and firstfruits to Abbot John, he accepts them for the needy, and he and Abbot Theonas teach that the gospel calls beyond the tithe to giving everything away. The teaching for monks is total renunciation, with the tithe as the old law's lesser measure."
 nearest_material:
 - desert.story.antony-call
 - desert.gravity.manual-labor
@@ -29,25 +39,11 @@ relations:
 - type: associated-with
   target: desert.dw.born-again
 use_note:
-  means: "We have giving away everything but no tithe or fixed share, so we cannot say how proportional giving was decided."
+  means: "We taught giving away everything, and we spoke of tithes as the old law's measure that the gospel calls us to go past."
   not_for:
-    - "Narrating a rule or practice of tithing"
+    - "A rule that our monks paid a fixed tithe"
     - "Presenting almsgiving as a fixed proportion"
+    - "A claim that we never spoke of tithes"
   years: {from: 320, to: 430}
-  status: reviewed
+  status: provisional
 ---
-Named rather than filled: this world's own logic of total renunciation
-(desert.story.antony-call) structurally excludes the proportional-
-giving question the "tithe" framing assumes, which this record states
-plainly rather than forcing an answer the corpus's own logic does not
-support.
-
-This record's claim is narrowed to what a full-text search of both
-vendored files actually confirms is absent (tithing specifically), and
-states the search performed, matching the model
-desert.limit.f1-t-original-sin-eucharist-faith sets for this record
-set; "born again" does occur, once, in vendored Palladius ch. XLV (see
-desert.dw.born-again, built from that material). The compiled
-statement opens "We do not have a clear answer," matching the fleet's
-own we-voice for the tradition's perspective (fleet-voice/EXEMPLAR-TRANSCRIPT.md v4,
-restated in desert.voice.craft's own flavor_notes).

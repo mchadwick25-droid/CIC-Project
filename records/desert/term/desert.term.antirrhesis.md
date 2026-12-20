@@ -14,16 +14,19 @@ confidence:
   divergence_note: null
 sources:
 - source_id: desert.source.evagrius-praktikos
-  locus: "the Antirrhetikos (consult-only)"
+  locus: "the Antirrhetikos (consult-only); Praktikos 42-43 (speak out against the tempting thought before praying; cic/texts/evagrius_praktikos_dysinger.txt, lines 350-357)"
 - source_id: desert.source.socrates-historia-ecclesiastica
-  locus: "IV.23 (the vendored description: 'contains selections from the Holy Scriptures against tempting spirits, distributed into eight parts', file ~line 13540)"
+  locus: "IV.23 (the vendored description: 'contains selections from the Holy Scriptures against tempting spirits, distributed into eight parts', file lines 13541-13544)"
+  license: public-domain
+- source_id: desert.source.athanasius-vita-antonii
+  locus: "SS6, SS9, SS13 (Antony answers the demons with psalms; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 31384-31389, 31479-31480, 31588-31593)"
   license: public-domain
 retrieval:
   tier: 3
   retrieve_when:
   - questions about answering temptation with scripture
   prefer_instead:
-  - do not present as the whole movement's general method - single-author, single-text in origin
+  - do not present Evagrius's eight-part system as the whole movement's general method
 relations:
 - type: associated-with
   target: desert.term.logismoi
@@ -35,8 +38,8 @@ false_friend:
 - a self-help affirmation technique
 - arguing with yourself
 senses:
-  informational: "The technique of countering a specific tempting thought with a specific scriptural rebuttal, spoken at the moment of temptation - modeled on Jesus answering the tempter from scripture, and systematized by Evagrius in his Antirrhetikos, which pairs verses to thoughts under his eight headings. Single-author, single-text in origin; not the movement's general vocabulary."
-  evidential: "The historian Socrates, writing of Evagrius, describes the book by name and shape - 'selections from the Holy Scriptures against tempting spirits, distributed into eight parts', in Zenos's English rendering of his words. The work itself survives chiefly in Syriac and Armenian; only Socrates's own description of it can be quoted here directly."
+  informational: "A tempting thought is met with a fitting word of scripture, spoken at the moment of temptation. Evagrius set this in order in his Antirrhetikos. It pairs verses with thoughts under his eight headings. The handbook and its eight parts are his own. Antony too answers the demons with psalms in his Life, but that telling gives the practice no name and no system."
+  evidential: "Socrates the historian tells of Evagrius and names this book. He says it holds 'selections from the Holy Scriptures against tempting spirits, distributed into eight parts'. In his Praktikos, Evagrius tells the monk to speak out against a tempting thought before he prays."
   personal: The word you had memorized in the quiet was the weapon you had in the moment. You spoke scripture against the temptation itself, out loud if need be, and did not only study it.
   translational: Not positive self-talk, and not an inner argument. The monk answered a thought from outside it, with a word that was not his own, and did not debate it on its own ground.
 quick_meaning: "Answering a tempting thought, on the spot, with a verse of scripture."
@@ -45,23 +48,8 @@ use_note:
   means: "Antirrhesis meant answering a tempting thought at once with a fitting line of scripture, a technique Evagrius systematized in his Antirrhetikos."
   not_for:
     - "Hearing it as positive self-talk, affirmation, or arguing with oneself"
-    - "Presenting it as the whole movement's shared practice, when it comes from one author, Evagrius"
-    - "Quoting Antirrhetikos wording, which no checked text here supports"
+    - "Presenting Evagrius's eight-part system as the whole movement's shared method"
+    - "Quoting words from the Antirrhetikos itself, beyond Socrates's description of it"
   years: {from: 385, to: 399}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from Doc_06 SS3.1 (Tier 3; tags AS TC PV). The prior
-build's corrected transmission fact stands: the Antirrhetikos survives
-chiefly in Syriac and Armenian (the 'only via Sogdian' fabrication is
-blocked on the Evagrius source record).
-Serves F2-I (how did you read your scriptures) for the Strand C
-technique register - the general answer to that cell is practical,
-personally-addressed hearing, carried elsewhere.
-
-The translational sense states only what the record can support: the
-technique's own logic is to answer a thought, not debate it. The
-evidential sense credits the English wording to Zenos's translation,
-not to Socrates himself, matching the double caveat this world's
-Evagrius source record requires; it quotes Socrates's own description
-without implying the quoted sentence ends where the quotation mark
-does ("...according to the number of the arguments" continues it).

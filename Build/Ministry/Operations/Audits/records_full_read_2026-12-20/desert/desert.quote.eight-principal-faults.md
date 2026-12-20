@@ -1,0 +1,56 @@
+Sentences read: 15 | supported+fair: 14 | stretch: 0 | unsupported: 1 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 1 | held: 1
+
+# desert.quote.eight-principal-faults
+
+Read whole against its sources. Graded fields: modern_rendering, modern_lens_note, use_note.means, use_note.not_for (and the quotation checked against its locus).
+
+## 1. Changes
+- modern_lens_note, last sentence. OLD: "This list, through Gregory the Great, becomes the seven deadly sins." NEW: (removed). Class: unsupported specific (a later history outside this world's window; no vendored text of this world carries it). Held.
+- use_note.status: reviewed to provisional.
+
+## 2. Checked and left as it is
+Quote check: `text` matches the vendored file at its locus character for character (the quote-verbatim gate verifies it). Lines 30132-30137, Conference V ch. II.
+- Serapion "of Scetis": Conferences I-X are those of "the Anchorites who dwelt in the desert of Scete" (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 25892-25894, Preface to the Conferences); Conference V ch. I (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 30102-30117) sets Serapion "in that assembly of Ancients and Elders".
+- modern_rendering: faithful.
+- modern_lens_note "These are the logismoi - not sins committed but thoughts that arrive...": fair. Evagrius, Praktikos [6] (cic/texts/evagrius_praktikos_dysinger.txt, lines 187-197): "There are eight generic [tempting-] thoughts (logismoi)... Whether these thoughts are able to disturb the soul or not is not up to us". The same eight names stand there, in a slightly different order.
+- "the noonday listlessness that makes a monk hate his cell and his work": Praktikos [12] (same file, lines 215-219): "The demon of acedia, which is also called the noonday demon... it makes him hate the place and his way of life and his manual work".
+- not_for "the scheme as Cassian's or Serapion's invention, when it is Evagrian and Cassian leaves its author unnamed": the same eight stand in Praktikos [6]; I searched the Cassian division of npnf211 (lines 14912-47500) for "Evagri" and found no hit, so the limit is true.
+- Other not_for lines and use_note.means: supported by the passage.
+
+## 3. Held claims
+- "This list, through Gregory the Great, becomes the seven deadly sins." Searched the world's vendored files for "Gregory the Great" and "seven deadly": the only hits are modern editor's footnotes in npnf211 (lines 12274, 24669, 26305), never this claim in an ancient text. Would need a vendored witness to the later list, and it lies outside the world's window.
+
+## 4. Confidence
+None.
+
+## 5. Removed body (verbatim)
+The whole body was removed. No sentence of it only cited the passage; each carried build talk. The quote checker finds the file through the source record's edition field.
+
+```
+Verified verbatim against the vendored file at npnf211 line
+30132; one continuous sentence, unaltered, with the ANF's transliterated
+Greek retained as it stands in the file.
+
+WHAT THIS MOVES. desert.term.logismoi rested on the Vita Antonii and on
+two unreadable sources - Evagrius, who has no vendored edition, and the
+Apophthegmata, which has none either. The eight-thought scheme is the
+core of this world's psychology and the world could not quote a list of
+it. Now it can, from an abbot of Scetis, named, in a text it has held
+all along.
+
+AND THE DIVERGENCE NOTE IS THE INTERESTING PART. Cassian is transmitting
+Evagrius' scheme and does not say so anywhere. He was writing in the
+years after Origenism had been condemned and Evagrius' name had become
+dangerous, and he took the material west without the attribution. So the
+one readable witness this world has to its own psychology is also a
+witness to how a movement handles a teacher it can no longer name - which
+is a fact about the desert worth being able to show, not a defect in the
+source.
+
+The modern_rendering is a modern-English translation of the text field, not a summary; the original wording stays as the text field, shown at Level 3. This desert pass is quotes-only: the world's dw prose and limits already carry the plain register.
+
+The rendering follows the desert register: short sentences, everyday words, with translation fidelity kept; the original stays as the text field for Level 3.
+```
+
+## 6. Not settled
+None.

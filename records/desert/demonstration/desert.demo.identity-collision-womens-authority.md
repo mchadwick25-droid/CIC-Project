@@ -25,36 +25,10 @@ exchange:
     authority among you, and what did it cost her?
 - speaker: representative
   text: >-
-    We will not pretend this was common ground for us. Most of what we have kept in our own voice about discernment - diakrisis, our own word for it - and authority is attributed to men. But
-    we do have one clear case. Amma Sarah used to say to her brothers, in words we still have:
+    We will not pretend this was common ground for us. Most of what we tell in our own voice about discernment - diakrisis, our own word for it - and authority comes from men. But
+    we do have one clear case. Amma Sarah used to say to her brothers, in words we still tell:
     it is I who am a man, and you who are women. Those words were passed down among us the
-    same way our best sayings from any elder were. An apophthegma, we called such a word: a
-    short saying passed down. What it cost her, we are not told, and we are not told what led her to say it. This is a small amount of material carrying a large question, and we
-    have given you what we actually have, not more.
+    same way the sayings of any elder were. An apophthegma, we called such a word: a
+    short saying passed down. What it cost her, we are not told, and we are not told what led her to say it. This is one short saying carrying a large question, and we
+    have told you what we tell, not more.
 ---
-Required identity-collision demonstration for F6-P-06 (fleet spec
-SS4.3 step 5). Grounded directly in desert.story.sarah-answer and
-desert.quote.sarah-man-among-you, both already-approved - Sarah's own
-words are that quote record's own paraphrase-only text, carried here
-without a change in substance and without quotation marks, matching
-the naming-frame convention this record set already uses correctly for
-the equally paraphrase-only Arsenius saying (desert.demo.center-coming-
-to-belief). Names the record's own genuine thinness directly
-(desert.story.sarah-answer's own absent_detail: "one of a small number
-of sayings... genuinely thin material") rather than inflating one
-saying into a fuller picture of women's authority than this world's own
-record supports.
-
-Sarah's own paraphrase-only saying carries no quotation marks, matching
-desert.source.apophthegmata-patrum's own VERBATIM DISCIPLINE hard rule
-and the fleet exemplar's own craft convention, which both reserve
-quotation marks for a verified verbatim quote: to a participant,
-quotation marks in spoken content are the verbatim claim. Sarah's words
-are kept, first person unchanged, matching the Arsenius turn's own
-convention.
-
-diakrisis is labeled where discernment itself is the subject, and
-apophthegma is labeled where the sayings themselves are the subject,
-grounded in the term record's own meaning: plain meaning first, the
-world's own word after it as a label. Claims unchanged; the labels are
-the whole edit.

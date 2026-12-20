@@ -25,6 +25,9 @@ sources:
   locus: "commercial infrastructure at the settlements"
 - source_id: desert.source.goehring-ascetics
   locus: "the embeddedness thesis - settlements on marginal-but-not-remote land with real village trade ties; cited jointly with Kellia and Nepheros per this world's standing rule, not alone; his specific claims carry an open verification bound (Doc_01 SS11 item 6) that travels with every citation"
+- source_id: desert.source.apophthegmata-patrum
+  locus: "ch. I no. 89 (a week of plaiting palm leaves and twisting ropes; cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 234); ch. I (weaving baskets, line 66; weaving ropes, line 104); ch. IX nos. 394, 395, 422 (brothers go to the market or the city to sell their handiwork and buy what they need; lines 858, 860, 914)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -40,8 +43,8 @@ world_word: cheironaxia / ergocheiron
 false_friend:
 - a menial day-job kept separate from the spiritual life
 senses:
-  informational: "Hand-work - rope-twisting, basket-weaving, at Nitria linen-manufacture - sustained the ascetics, funded alms beyond the settlements, and was itself a discipline against idleness. It is one of this world's better-corroborated practices: text and archaeology agree directly, and a body of ordinary business letters from a Melitian community its own editors read as organizationally intermediary shows a similar pattern of self-supporting labor, though how far that likeness extends to this world's own strands is not settled."
-  evidential: "The Life of Antony has him working with his hands from the start; Palladius reports Nitria's linen-work and self-support in so many words; Kellia's excavated commercial buildings show the trade actually running. A further, kindred witness: letters of ordinary monastic business survive from a Melitian community far off in Middle Egypt, that kept to a different bishop than most of this world did - its own economic life looks the same, though whether that likeness held everywhere is not something this world's record can fully answer. That community's own organization has also been read as something between a settled house and a scatter of hermits, which does not sort cleanly into this world's own three strands either. The same pattern is corroborated by modern scholarship on the wider embeddedness thesis, whose specific claims stand unverified in themselves, corroborated here only by the textual and archaeological evidence already cited."
+  informational: "Hand-work sustained the ascetics: rope-twisting, basket-weaving, and at Nitria the making of linen. It paid for alms beyond the settlements, and it was itself a discipline against idleness. Brothers carried their handiwork to the city or the market to sell it and buy what they needed."
+  evidential: "The Life of Antony has him working with his hands from the start, spending part on bread and giving part to the needy. Palladius reports Nitria's linen-work and self-support in so many words. In our sayings, brothers go to the city to sell their handiwork and buy what they need. An elder tells a brother to spend the whole week plaiting palm leaves and twisting ropes."
   personal: The hands worked to feed the monk and to give to the needy. Work was also a discipline against idleness, and it belonged to the life itself.
   translational: Not a job, and not proof that the monks 'really' stayed worldly. The same weaving that fed a monk also tied the settlements into village markets.
 quick_meaning: "Hand-work - rope, baskets, linen - that fed the monks and trained them."
@@ -53,26 +56,5 @@ use_note:
     - "Presenting it as proof the monks were really worldly, or as proof they were cut off from village markets"
     - "Treating a rival community's business as describing practice at Nitria, Kellia, or Scetis"
   years: {from: 270, to: 430}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from Doc_06 SS1.7 (Tier 1; anchors gravity 4; tags AS TC
-RT). verified-direct because the two load-bearing textual anchors are
-vendored and were read at their loci this session (Vita SS3; Palladius
-ch. VII). The economic-embeddedness tension (gravity 8) is stated in
-the translational sense, per Doc_06's own feeding of that cluster.
-
-Nepheros's community sat far off, in the Heracleopolite nome, Middle
-Egypt, with no proximity to Nitria/Kellia/Scetis claimed either way.
-Both of that source's standing cautions travel with every use here: the
-community is Melitian, and its representativeness for this world's
-mainstream strands is an unverified working assumption; its own
-organization has also been read as intermediary, not a clean fit to
-this world's own three strands, a question left open at
-desert.contested.strand-porousness. Embeddedness claims cite Kellia,
-Nepheros, and Goehring jointly, never Goehring alone; his thesis is
-village trade ties from labor, not the labor-almsgiving cycle (this
-build's own synthesis, Doc_05 SS7), and his specific claims carry an
-open verification bound that travels with every citation. A
-standing-rule caveat travels with the sense field carrying the claim it
-qualifies, not only the locus - so these cautions sit in the
-informational and evidential senses above, not only in sources[].

@@ -13,39 +13,15 @@ confidence:
   evidentiary_weight: illustrative
   formation_confidence: Widely Accepted
   divergence_note: "Widely Accepted as a general historical trend (increasing conciliar and episcopal authority over monastic doctrine and practice through the 4th-5th centuries). The specific claim that this trend directly produces the more centrally governed federation model associated with Shenoute's White Monastery is Inferential/Thin - this record does not independently verify a direct causal chain from the 399-400 controversy to that later model, only notes the trend's general direction, matching Doc_01's own explicit exclusion of Shenoute from this world's core scope."
-sources: []
+sources:
+- source_id: desert.source.socrates-historia-ecclesiastica
+  locus: "VI.7, Theophilus of Alexandria, pressed by the monks, agreeing to anathematize Origen's books, and forcing Dioscorus into a bishopric by the exercise of his authority as bishop; VI.10, Epiphanius's synod in Cyprus forbidding the reading of Origen's works, and Theophilus assembling bishops to the same sentence (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 17563-17690, 17853-17900)"
+  license: public-domain
 name: "The longer imperial-ecclesiastical trend toward doctrinal and institutional centralization [3A - ending/external]"
 kind: ending
-description: "The broader trajectory of increasing conciliar and episcopal authority over monastic doctrine and practice continues well past this world's own c. 430 closing boundary, toward the Council of Chalcedon (451) and beyond, of which the Origenist controversy is one early instance. Not directly attested within this world's own closing boundary - this force names a trend this world's own participants could not themselves have recognized as a completed pattern, since it continues past their own world's own span, rather than constructing an experience they could not have had."
+description: "A broader trend ran on past this world's own c. 430 closing boundary, toward the Council of Chalcedon (451) and beyond. Bishops and their councils claimed more say over what monks held and how they lived. The Origenist controversy is one early instance of it. Later tellers say that Theophilus, bishop of Alexandria, condemned Origen's books when monks pressed him. They say he then had synods of bishops condemn the books as well. Within this world's own span only such instances can be seen, not the whole pattern. This force names a trend this world's own participants could not have recognized as complete, since it ran past their span. It does not build an experience they could not have had."
 matrix_cell: 3A
 manifestations:
 - "the Origenist controversy itself, as one early instance of a longer trend rather than an isolated event"
-- "the later, more centrally governed, civically assertive federation model associated with Shenoute's White Monastery, explicitly excluded from this world's own core scope"
 relations: []
 ---
-Re-derived from the prior build's cleared Doc_08 Cell 3A-ii. Named here
-as context for this world's own closing synthesis
-(desert.force.authority-tension-vulnerability), not claimed as having a
-directly traceable formation impact on any specific gravity within this
-corpus's own evidence base - no relations[] are declared for that
-reason, matching Doc_08's own Layer 3 treatment ("named here as
-context... not claimed as having a directly traceable formation
-impact"). No dedicated source record exists in this corpus for the
-general historical trend itself (as distinct from the Origenist
-controversy, which desert.force.origenist-controversy covers with its
-own registered source); this is general historical background, carried
-via Doc_01 SS2.3 rather than a desert-corpus source record, matching the
-Doc_01-routing discipline already applied at desert.force.martyrdom-unavailable's
-own Layer-1 background citation - that record registers
-desert.source.athanasius-vita-antonii for its own world's-own-experience
-half and routes only general historical background to Doc_01 SS7; the
-precedent being matched here is the routing, not an empty sources[],
-which that record does not have.
-
-kind: ending maps Doc_08's own Cell 3A (ending/external); the cell code
-is carried in this record's own name, per the convention established
-at desert.force.martyrdom-unavailable's own body note.
-
-The parallel with desert.force.martyrdom-unavailable is the Doc_01-routing
-of general background specifically, not an absent source registration -
-that record's own sources[] is not empty.

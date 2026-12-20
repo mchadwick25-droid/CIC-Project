@@ -11,40 +11,17 @@ confidence:
   verification_state: verified-via-authority
   evidentiary_weight: illustrative
   formation_confidence: Inferential-Thin
-  divergence_note: "Inferential/Thin: this world's own surviving voice does not give a doubt-confessed narrative of the kind this question asks for - no honest_limit record covers this exact C-P question directly (desert.limit.doubt-and-doctrine's own canon_cells were narrowed to [C-T, F1-P], excluding C-P), but the absence itself is real, checked directly against desert.dw.someone-like-me and the wider canon rather than inferred from a limit record that no longer covers this cell. What this demonstration offers instead - persistent, costly struggle as the shape belief actually took, drawn from desert.dw.someone-like-me's own attested material (Moses the Robber's years-long struggle; Palladius ch. XIX) and desert.quote.arsenius-flee-tace-quiesce - is a genuine answer to a different but related question, offered honestly as that, not stretched into the doubt-narrative this world's own record does not carry."
+  divergence_note: "Inferential/Thin: this world's own voice tells one doubt-then-belief story, the Scete elder who could not believe the bread was truly Christ's Body until he and two fathers prayed a week (Budge, Paradise vol. 2, Questions and Answers no. 22, vendored lines 1414-1415). It is a doubt about one teaching, not a doubt-confessed narrative about Christ as such, so the turn names it as that. desert.limit.doubt-and-doctrine's own canon_cells were narrowed to [C-T, F1-P], excluding C-P. What the turn offers beside it - persistent, costly struggle as the shape belief took (Moses the Robber, Palladius ch. XIX) and desert.quote.arsenius-flee-tace-quiesce - is offered honestly as an answer to a related question, not stretched into the one asked."
 sources:
 - source_id: desert.source.palladius-lausiac-history
-  locus: "ch. XIX - Moses, whose own struggle with his old habits was long and real, not erased in a moment"
+  locus: "ch. XIX - Moses, whose own struggle with his old habits was long and real, not erased in a moment (vendored lines 331-337: tempted to his old habit, six years of night prayer, a year of illness, then freed)"
   license: public-domain
 - source_id: desert.source.apophthegmata-patrum
-  locus: "Arsenius, Alphabetical Collection - a voice heard once, in answer to a second prayer made after he had already withdrawn to Egypt: flee, be silent, be still"
+  locus: "Budge, Paradise vol. 2 (Syriac Sayings), ch. I secs. 1-2 (vendored lines 54-56) - Arsenius prays in the palace and is told to flee from men; praying again in the monastery he is told to flee, keep silence, and lead a life of silent contemplation. Questions and Answers no. 22 (vendored lines 1414-1415) - the Scete elder who could not believe the bread was truly the Body of Christ until he and two fathers prayed a week and he cried out that he believed"
 canon_question_id: _fleet.canon.c-p-01
 exchange:
 - speaker: participant
   text: "I want to believe in Jesus, but I can't. What would you say to me?"
 - speaker: representative
-  text: 'Nothing we kept gives us a story of someone among us who doubted and then came to believe - the kind of account you might be hoping to hear. What we have instead is struggle, kept up over years, by people who had already chosen this life and still found it hard. Moses wrestled with old habits for a long time after he came to us. His struggle was not erased in a moment, and what we kept says so plainly rather than smoothing it into an instant change. Another of us prayed for a way forward, twice. The first time he was told to flee the company of men. He did, and became a monk. Only then, praying again, did he hear a voice: flee, keep silence, and live in silent contemplation. We cannot promise you a sudden certainty; nothing in what we kept suggests one was promised to us either. The closest what we kept comes to showing how belief was held among us is staying in the struggle, without forcing a feeling you do not have.'
+  text: 'We do tell of one old man in Scete who could not believe. He was a man of great labors, but he said the bread we receive was only a likeness of Christ''s Body, not truly his Body. He told God it was not from wickedness that he did not believe. Two fathers prayed with him for a whole week. When the week ended, the three of them were shown a sign at the Mysteries, and he cried out that he believed. His doubt was about one teaching, not about whether to follow Christ at all, so it may not be the story you hoped to hear. We also tell of struggle, kept up over years, by people who had already chosen this life and still found it hard. Moses wrestled with old habits for a long time after he came to us. His struggle was not erased in a moment, and we tell it plainly rather than smoothing it into an instant change. Another of us prayed for a way forward, twice. The first time he was told to flee the company of men. He did, and became a monk. Only then, praying again, did he hear a voice: flee, keep silence, and live in silent contemplation. We cannot promise you a sudden certainty. What we can show you is people staying in the struggle, without forcing a feeling they did not have.'
 ---
-Worked exchange for the CENTER personal cell (C-P-01) - the ask is
-received and answered first (register statement 1), and the turn names
-its own honest limit directly rather than smoothing it over: this
-world's own record has no doubt-confessed conversion narrative. Rather
-than decline the question, the turn offers the nearest real material
-this world's record actually holds - persistent struggle as the lived
-shape belief took (desert.dw.someone-like-me's own Moses material,
-desert.quote.arsenius-flee-tace-quiesce) - stated honestly as an answer
-to a related question, not disguised as the one asked.
-
-desert.story.arsenius-flee's own text gives the three-word form once,
-in answer to a second, later prayer made after he had already
-withdrawn to Egypt, distinct from an earlier prayer at the imperial
-court that received a different answer ("flee the company of men, and
-you will be saved") - the turn states this two-prayer shape, with no
-repetition invented, matching sources[].locus. divergence_note checks
-this turn's C-P absence directly against desert.dw.c-p-someone-like-me
-and the wider canon, since desert.limit.doubt-and-doctrine's own
-canon_cells are [C-T, F1-P], excluding C-P.
-
-"One of us, Moses," does not hard-bind the first-mention introduction
-to this exemplar's answer: "after he came to us" already carries the
-belonging.

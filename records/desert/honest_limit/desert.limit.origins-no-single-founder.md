@@ -17,12 +17,15 @@ sources:
 - source_id: desert.source.jerome-life-of-paulus
   locus: "prologue, section 1 (npnf206 lines 29742-29757): some reach back to Elias and John; the Elijah and John view goes back too far; the commonly received view makes Antony the originator, which Jerome calls partly true because the others took the necessary stimulus from him; Amathas and Macarius, disciples of Antony, name Paul of Thebes as the leader, and Jerome says this opinion has his approval also"
   license: public-domain
+- source_id: desert.source.athanasius-vita-antonii
+  locus: "SS93 (npnf204 lines 33566-33574): his fame has been blazoned everywhere, and he was heard of in Spain, Gaul, Rome and Africa"
+  license: public-domain
 - source_id: desert.source.cassian-conferences
   locus: "Conference XVIII (Abbot Piamun), chapters V-VI (npnf211 lines 42486-42556): the shared life began with the believers at Jerusalem in the days of the Apostles; the anchorites' originators were Paul and Antony"
   license: public-domain
 statement: >
-  You ask who started us. No single man did, and the tellings we have do not agree. Antony is the one
-  we remember best, and many call him the first. Jerome wrote about this from the Syrian desert. He
+  You ask who started us. No single man did, and the tellings we have do not agree. Antony's fame
+  spread everywhere, and many call him the first. Jerome wrote about this from the Syrian desert. He
   says some reach back too far, to Elijah and John. He calls the view for Antony partly true. Antony
   did not so much come first, he says, as give the others their stimulus. Two of Antony's disciples,
   Amathas and Macarius, named Paul of Thebes as the leader. Jerome says that opinion has his approval.
@@ -40,13 +43,12 @@ nearest_material:
 - desert.story.pachomius-founding
 relations: []
 use_note:
-  means: "Those who wrote disagree on who began the monastic life: Antony is best remembered, Jerome sides with a claim for Paul of Thebes, Cassian points to Jerusalem, and Pachomius stands for the shared life."
+  means: "Those who wrote disagree on who began the monastic life: many call Antony the first, Jerome sides with a claim for Paul of Thebes, Cassian points to Jerusalem, and Pachomius stands for life under a written rule."
   not_for:
     - "a single named founder of desert monasticism"
     - "a claim that Cassian credits Pachomius with the shared life, which his chapters V-VI do not"
     - "a claim that Paul of Thebes came first as historical fact, since it rests on what two disciples asserted and Jerome accepted"
     - "a claim that the unbroken line from Jerusalem that Piamun describes is historically established"
   years: {from: 374, to: 428}
-  status: reviewed
+  status: provisional
 ---
-Cell F3-I: how did your tradition start, who began it, and how did it get going.

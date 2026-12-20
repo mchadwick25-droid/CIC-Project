@@ -14,10 +14,10 @@ confidence:
   divergence_note: "Widely Accepted for both halves this witness draws on - the anti-Arian boundary-drawing (desert.quote.antony-arians-serpents) and the Evagrian contemplative vocabulary (desert.term.theoria, desert.term.apatheia) - each independently registered. This witness joins the two rather than claiming either alone answers the full question; the joining itself is this record's own synthesis, not a claim either source makes together."
 sources:
 - source_id: desert.source.athanasius-vita-antonii
-  locus: "SS68 - Antony's own rejection of Arian teaching at his own mountain; SS69 - Antony summoned to Alexandria, publicly teaching the Nicene position"
+  locus: "SS68 - Antony's own rejection of Meletian and Arian teaching at his own mountain (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 32908-32920); SS69 - Antony summoned to Alexandria, publicly teaching the Nicene position (lines 32924-32946); SS72-74 - Antony reasons with Greek philosophers who come to him at the outer mountain (lines 32980-33030)"
   license: public-domain
 - source_id: desert.source.evagrius-praktikos
-  locus: "the praktike-apatheia-theoria scheme - the stilled soul's own seeing of God, consult-only"
+  locus: "prologue 8 - the fathers' words: apatheia brings love, the door to knowledge of nature, which leads to theology; chs. 1-3 - practice, the contemplation of nature, theology, and the Kingdom of God as knowledge of the Holy Trinity (cic/texts/evagrius_praktikos_dysinger.txt, lines 158-177); ch. 64 - the nous beholds its own gentle radiance (lines 442-443)"
 retrieval:
   tier: 1
   retrieve_when:
@@ -29,20 +29,20 @@ text: >-
   Most of us did not argue about God for a living. We were formed to see him. But when it
   mattered, one of us was called on to say plainly what we held: the Son of God is not some
   lesser, created thing, not brought into being out of nothing, but the Eternal Word of the
-  Father's own being. There was never a time when he was not. Short of that kind of public
-  moment, Athanasius tells us, Antony's way was refusal. He would have nothing to do with those who
-  taught otherwise. Beyond that boundary, the deepest of us - and only a few went this deep -
-  held that God is known less by argument than by a long quieting of the passions that crowd the
-  mind - apatheia, our word for that freedom. Strip away what drives you, and in the quiet that
-  is left, something of God becomes visible that was not visible before. The most systematic
-  among us called that contemplation.
+  Father's own being. There was never a time when he was not. At his own mountain, Athanasius
+  tells us, Antony held no communion with those who taught otherwise. He drove off the Arians who
+  came to him there. Beyond that boundary, our fathers taught that God is known through a long
+  quieting of the passions that crowd the mind - apatheia, our word for that freedom. Strip away
+  what drives you, and in the quiet that is left, something of God becomes visible that was not
+  visible before. Evagrius set this teaching down in short chapters. He called that seeing
+  contemplation, rising to the knowledge of God.
 positions:
 - "the Son is not a lesser or created being but the Eternal Word of the Father's own being - stated plainly, in public, when called on"
-- "In the Life of Antony, as Athanasius reports it, Antony's own form of this boundary was refusal. It was not argument. But our own accounts show public argument more than once. Antony argued against the Arians. The bishops had summoned him. He also argued against pagan philosophers. That was at his own mountain."
-- "God known through stilling the passions (apatheia), not chiefly through argument"
-- "contemplation (theoria) as an earned seeing, available in full only to a few"
+- "In the Life of Antony, Athanasius shows Antony holding this line by refusal. He kept no fellowship with the Meletians, and he drove off the Arians. He also shows him arguing. Antony argued against the Arians when the bishops sent for him. He argued with pagan wise men who came to him at his mountain."
+- "God known through stilling the passions (apatheia), which gives birth to love, the door to knowledge"
+- "contemplation (theoria) as a seeing of God that comes after a long fight with the passions"
 tensions:
-- "a shared boundary held by nearly everyone against a contemplative depth reached by very few - the second was never our common experience"
+- "a line drawn plainly against the Arians, beside a seeing of God that comes only after long work against the passions"
 relations:
 - type: associated-with
   target: desert.dw.the-heart-and-the-spirit
@@ -55,28 +55,9 @@ relations:
 use_note:
   means: "This witness pairs Antony's public Nicene confession and refusal of the Arians with the Evagrian teaching that God is seen through stilled passions."
   not_for:
-    - "contemplative theoria as ordinary desert experience rather than that of a few"
+    - "contemplative theoria as every monk's ordinary experience"
     - "a claim either text makes, when the joining of the two is not theirs"
     - "the desert's only answer, beside the Macarian current"
   years: {from: 313, to: 399}
-  status: reviewed
+  status: provisional
 ---
-Joins desert.quote.antony-arians-serpents and desert.quote.antony-
-nicene-formula (the boundary-drawing and, now, the positive-formula
-halves) with desert.term.theoria and desert.term.apatheia (the
-contemplative half, Strand-C-concentrated per desert.gravity.evagrian-
-systematization's own scope). The tension field states plainly that the
-contemplative half is not generalized past its own registered scope.
-
-The text states both Antony's refusal and the one recorded public
-argument (SS69, at episcopal summons), and names
-desert.quote.antony-nicene-formula as this record's own source for the
-positive formula it quotes. positions[1] acknowledges the philosophical
-disputations (SS72-79, SS80) alongside the Arian confrontation, all
-inside the same Vita this record's own sources[] cites, matching
-desert.dw.councils's own scope for the identical claim.
-
-The text follows the desert register: short sentences, everyday words; every claim, name, quote, hedge, and reviewed constraint is kept.
-
-apatheia is labeled at the quieting-of-passions line: plain meaning
-first, the world's own word after it as a label.

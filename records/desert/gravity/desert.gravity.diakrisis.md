@@ -14,9 +14,15 @@ confidence:
   divergence_note: null
 sources:
 - source_id: desert.source.apophthegmata-patrum
-  locus: "recurring across named elders, regardless of settlement"
+  locus: "recurring across named elders, regardless of settlement; on measured fasting, Budge's Syriac recension, Book I, ch. II, sayings 88 (Agathon's two disciples) and 102 (cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, lines 232, 260)"
 - source_id: desert.source.cassian-conferences
-  locus: "Conference II (On Discretion) - Cassian's record of the teaching"
+  locus: "Conference II (On Discretion) - Cassian's record of the teaching; II.1 'the greatest prize of divine grace'; II.2 Antony on those not sufficiently instructed by their elders and the royal road; II.4 'the mother of all virtues, as well as their guardian and regulator'; II.17 excessive abstinence more injurious than careless satiety (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 27137-27347, 27942-27963)"
+  license: public-domain
+- source_id: desert.source.cassian-institutes
+  locus: "Preface - written for a new establishment in the West, in the parts of Gaul (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 16520-16525)"
+  license: public-domain
+- source_id: desert.source.athanasius-vita-antonii
+  locus: "chs. 16-43 - Antony's address to the monks, including prayer for the gift of discerning spirits (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 31643-32310)"
   license: public-domain
 relations:
 - type: associated-with
@@ -45,53 +51,30 @@ relations:
 name: "Diakrisis - discernment as master virtue [PRIMARY]"
 description: >-
   Diakrisis is the skill of judging rightly between thoughts, practices and
-  counsels, and it set the measure for every other discipline in this world.
-  This world had no fixed syllabus, so discernment did the work that a course
-  of study does elsewhere. It recurs across named elders and across
-  settlements in the sayings, but why it recurs is not settled. It may reflect the
-  settlements, or how the sayings were arranged, or some of both. Cassian wrote in Latin, for a Gallic audience. He
-  gives a whole Conference to it, and he says it was teaching he got in Egypt.
-  Other practices need discernment to stay in balance, and it shaped monks
-  directly. It explains why most of the teaching we keep fits a single case and not
-  a system. It runs through all the strands. It also curbed the zeal of
-  spiritual combat and of its Evagrian systematization, keeping both from
-  excess. It answered the end of martyrdom, and it grew stronger as martyrdom ended.
+  counsels. In Cassian's telling, Abbot Moses calls discretion "the mother of
+  all virtues," and their guardian and regulator too. He says no virtue can be
+  fully gained or last without it. It is learned under elders. Antony says that
+  those who fell had not been taught enough by their elders. It recurs across
+  named elders and across settlements in the sayings, but why it recurs is not
+  settled. It may reflect the settlements, or how the sayings were arranged, or
+  some of both. Cassian wrote for monks in Gaul. He gives a whole Conference to
+  it, and he says it was teaching he got in Egypt. Other practices need
+  discernment to stay in balance. It keeps a monk on the royal road, away from
+  too much zeal on one side and slackness on the other. Most of its teaching
+  comes as a word for one case, not as a system. It held ascetic zeal back from
+  excess. Cassian's Moses warns that too much fasting does more harm than eating
+  too much.
 classification: primary
 manifestations:
-- "the recurring narrative pattern: an eager newcomer asks an elder for an extreme practice and is redirected toward something more moderate"
+- "a recurring pattern in the sayings: a brother tells an elder of a hard fast, or asks about one, and is pointed to a more measured way (Agathon's two disciples; an elder who once fasted a week at a time and now prefers a little food each day)"
 - "Cassian's Conference II, devoted entirely to discretion as the teaching he received from the Egyptian elders"
-- "diakrisis, like most of this world's teaching outside Evagrius, was the subject of almost no sustained treatise - Cassian's Conference II is the one exception, a retrospective account written decades after the fact, not a systematic handbook in the register of the praktike-apatheia-theoria ladder or the eight-logismoi taxonomy"
+- "diakrisis was taught mostly in single sayings and stories, not in treatises - its sustained treatments are Cassian's Conference II, a retrospective account written decades after the fact, and Antony's long address to the monks in Athanasius's Life on the discerning of spirits; neither is a systematic handbook in the register of the praktike-apatheia-theoria ladder or the eight-logismoi taxonomy"
 use_note:
-  means: "Discernment, learned under elders, calibrated every other discipline in a world without a fixed syllabus, holding ascetic zeal back from excess."
+  means: "Discernment, learned under elders and called by Cassian's Abbot Moses the guardian and regulator of all virtues, held ascetic zeal back from excess."
   not_for:
     - "Presenting Cassian's Conference II as a transcript of Egyptian teaching"
-    - "Presenting a sustained treatise on discernment, since almost none exists"
+    - "Presenting discernment as taught in a systematic handbook"
     - "Presenting the cross-settlement pattern as settled"
   years: {from: 320, to: 430}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the prior build's cleared Doc_04 SS1 candidate 5, SS2
-row 5, SS3, SS4, SS5 row 5, SS6 (gravity 5). The fabricated "mother of
-all virtues"/Cassian attribution is deliberately not reintroduced here -
-Conference II is cited as Cassian's record of the teaching he received,
-no epithet claimed, matching desert.term.diakrisis's own standing
-discipline on this exact point.
-
-No manifestation here names a figure or episode outside this build's
-registered corpus. In particular, "Poemen" never appears: no elder by
-that name has any basis anywhere in this build's registered corpus or
-its vendored files (the only near-hits are "Poemenion," a place near
-Bethlehem, and "Poemenia," a woman pilgrim - neither is Abba Poemen),
-and this world's own live-testing history flags that name specifically
-as its documented fabrication-risk case
-(Build/worlds/desert/LiveTest_Scoring_Review.md; the
-standing Permanent Prompt guard names Poemen categorically). The
-manifestation instead names the
-absence of a named systematic text for diakrisis, contrasted with the
-Evagrian cluster's own registered texts (the praktike-apatheia-theoria
-ladder, in which apatheia is a middle rung, not the ladder's own name) -
-Cassian's Conference II is the one named exception, matching
-desert.term.apophthegma's own "almost no sustained treatise" outside
-Evagrius. Doc_04 SS2 row 3's own Explanatory cell treats this same
-absence as itself an attested pattern, not merely a gap in this
-record's own evidence.

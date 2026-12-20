@@ -16,6 +16,9 @@ sources:
 - source_id: desert.source.athanasius-vita-antonii
   locus: "SS41 - Antony, in his own reported first-person account to the monks, answering the devil who had complained of losing his power (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 32256-32259)"
   license: public-domain
+- source_id: desert.source.athanasius-vita-antonii
+  locus: "SS35 - Antony to the monks: the demons fear the sign of the Cross, since in it the Saviour stripped them (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 32099-32106)"
+  license: public-domain
 text: "Thou who art ever a liar and never speakest the truth, this at length, even against thy will, thou hast truly spoken. For the coming of Christ hath made thee weak, and He hath cast thee down and stripped thee."
 modern_rendering: >-
   You who are always a liar and never speak the truth - this, at last, even
@@ -23,7 +26,7 @@ modern_rendering: >-
   you weak. He has cast you down and stripped you.
 speaker_or_author: desert.figure.antony
 license: verbatim
-modern_lens_note: "\"Stripped\" is Colossians 2:15, the same verb the Vita uses at SS35 for what the Cross did to the powers. Not a metaphor for psychological relief - a claim that something changed in what the demons can actually do."
+modern_lens_note: "\"Stripped\" is the same verb the Vita uses at SS35, where the Saviour stripped the demons in the Cross and made an example of them. Not a metaphor for psychological relief - a claim that something changed in what the demons can actually do."
 retrieval:
   tier: 1
   retrieve_when:
@@ -43,13 +46,5 @@ use_note:
     - "a word-for-word account of Antony, when it is speech inside Athanasius's narrative"
     - "stripped as psychological relief rather than a claim about what demons can actually do"
   years: {from: 356, to: 362}
-  status: reviewed
+  status: provisional
 ---
-The Christological claim that actually organizes this world's daily practice. The whole
-discipline of watching and answering thoughts (desert.term.logismoi,
-desert.term.antirrhesis) rests on the enemy already having been beaten, not on the
-monk's own strength - and this is where the corpus says so in Antony's own reported
-voice. It sits inside SS16-43, the long discourse to the monks, which is the largest
-block of first-person teaching the Vita carries.
-
-The modern_rendering is a modern-English translation of the text field, not a summary; the original wording stays as the text field, shown at Level 3. This desert pass is quotes-only: the world's dw prose and limits already carry the plain register.

@@ -17,12 +17,17 @@ sources:
   locus: "ch. VII (Nitria: 'They occupy the church only on Saturday and Sunday', file line 225)"
   license: public-domain
 - source_id: desert.source.apophthegmata-patrum
-  locus: "the weekly gathering across the Strand C sayings"
+  locus: "the weekly gathering across the Strand C sayings; Budge, saying 103, the brethren of the Cells assembled in the evening and eating in the church (cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 262); saying 85, a congregation on the Sabbath or on Sunday (line 226); saying 55, the fathers in Scete gathered and the congregation dismissed (line 164); Rule of Life, saying 63, the service in the church at the Cells (line 1500); Rule of Life, saying 14, brethren in the desert singing twelve Psalms at evening and again in the night (line 1392)"
+- source_id: desert.source.sozomen-historia-ecclesiastica
+  locus: "VI.31 (the monks of Cellia assemble on the first and last days of each week, and except for such a cause seldom converse together; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 39708-39716)"
+  license: public-domain
 - source_id: desert.source.cassian-institutes
   locus: "Institutes II.5 (the twelve-Psalms angel legend, npnf211 line 17133), II.10 (naming and
     glossing 'synaxes' itself, npnf211 line 17396), and II.18 (not kneeling from Saturday evening to
-    Sunday evening, npnf211 line 17728) - flagged content, see this record's own trailing note on
-    strand-uniformity"
+    Sunday evening, npnf211 line 17728); also II.4 (throughout the whole of Egypt and the Thebaid, npnf211 lines 17105-17114),
+    III.2 (Vespers and Nocturns daily, the Saturday and Sunday Communion, npnf211 lines 17794-17816), III.9 (the
+    weekly Vigil as the Sabbath dawns throughout the East, npnf211 lines 18348-18366), and the Preface (customs
+    seen observed throughout Egypt, npnf211 line 16444). Cassian's claim that all Egypt kept one way is his own"
   license: public-domain
 retrieval:
   tier: 1
@@ -30,7 +35,7 @@ retrieval:
   - what actually happened when this world gathered
   - questions about worship, liturgy, or the shared meal
   prefer_instead:
-  - questions about Pachomian daily communal prayer - that runs on the Rule's own rhythm, not under this name
+  - questions about Pachomian daily communal prayer - that runs on the Rule's own daily rhythm
 relations:
 - type: associated-with
   target: desert.term.kellion
@@ -47,41 +52,18 @@ world_word: synaxis
 false_friend:
 - a church service in the generic weekly-routine sense
 senses:
-  informational: "In the semi-solitary settlements, the one fixed communal point of the week: ascetics who spent the days alone in their cells came together Saturday into Sunday for vigil, worship at the church, and a shared meal, under the priests who served it. Pachomian houses had daily common prayer on a different, rule-governed rhythm - not under this name."
-  evidential: "Palladius says it plainly of Nitria: the church was occupied only on Saturday and Sunday, with eight priests serving it - his own eyewitness account. The sayings tradition presupposes the same weekly shape across Nitria, Kellia, and Scetis alike. What was prayed beyond the Psalter was thin in the record until Cassian's Institutes (II.5, II.18) supplied specific content - a fixed twelve Psalms at the evening and night offices, sung seated with a closing Alleluia, and no kneeling from Saturday evening to Sunday evening - but Cassian is a single later voice writing for Gaul, generalizing to 'the whole of Egypt and the Thebaid,' not an eyewitness naming Nitria/Kellia/Scetis specifically the way Palladius does. This world treats the content as genuine but strand-uniformity as his own claim, not an independently confirmed fact."
-  personal: 'Its weight came from its rarity. After the days alone, there were faces, voices, and bread shared: the week''s whole communal life in one gathering.'
-  translational: Not 'going to church' as a routine among routines. For the semi-solitary majority it was the one fixed point of the week that gathered them.
+  informational: "In the semi-solitary settlements, this was the one fixed common point of the week. Monks who spent the days alone in their cells came together from Saturday into Sunday. They kept vigil, worshiped at the church, and shared a meal, under the priests who served it. Pachomian houses prayed together every day, on their own rule's rhythm."
+  evidential: "Palladius says it plainly of Nitria, where he lived: the church was used only on Saturday and Sunday, and eight priests served it. The later teller Sozomen says the monks of Kellia met on the first and last days of each week. Our sayings tell of the fathers of Scetis and of the Cells meeting at their church. Cassian, who saw Egypt himself, adds more: twelve Psalms at the evening and night offices, sung seated with a closing Alleluia, and no kneeling from Saturday evening to Sunday evening. He uses the word synaxis for those offices too. He says all Egypt and the Thebaid kept this one way, but he names no single settlement. One saying also tells of brothers in the desert who sang twelve Psalms at evening and again in the night."
+  personal: "After the days alone, there were faces, voices, and bread shared. Apart from it, the brothers of Kellia seldom spoke together."
+  translational: "Not 'going to church' as a routine among routines. For the monks who lived alone, it was the one fixed point of the week that gathered them."
 quick_meaning: 'The weekly meeting of monks who lived alone: vigil, worship, and a shared meal.'
 distortion_risk: medium
 use_note:
   means: "In the semi-solitary settlements, the synaxis was the weekly Saturday-to-Sunday gathering of monks who lived alone, for vigil, worship, and a shared meal."
   not_for:
     - "Hearing it as going to church as one routine among many"
-    - "Applying the name to Pachomian houses, whose common prayer ran daily on a different rhythm"
-    - "Presenting Cassian's liturgical details as backed by any other teller for Nitria, Kellia, and Scetis"
+    - "Treating the Pachomian houses' daily common prayer as this weekly gathering"
+    - "Presenting Cassian's account of the prayers as told of Nitria, Kellia, or Scetis by name"
   years: {from: 320, to: 430}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from Doc_06 SS2.6 (Tier 2; tags SC PV RT; retrieval tier 1
-here because the F3-I gathering question retrieves it directly).
-Strand attribution fenced both ways (Strand C's name; Strand B's
-different rhythm). Liturgical-content thinness (Doc_02 SS4/SS9)
-carried in the evidential sense.
-
-The evidential sense names the three settlements (Nitria, Kellia,
-Scetis) directly rather than this build's own lettered taxonomy. The
-informational sense names "the priests who served it," matching what
-Palladius actually names - eight priests, an office - and the
-evidential sense's own "eight priests" already on record.
-
-desert.source.cassian-institutes's Books II-III, the canonical-psalmody
-content, are drawn on here (Institutes II.5, II.10, II.18), closing the
-gap Doc_02 SS4 names ("what was actually prayed, beyond the Psalter and
-the Lord's Prayer") - alongside two illustrating quote records,
-including desert.quote.so-perfectly-silent (Institutes II.10, where
-Cassian himself names and glosses the word "synaxes"). This addition
-deepens the content this world can show but does not resolve
-strand-specific attestation: Cassian is one later, Gaul-facing,
-systematizing voice claiming pan-Egyptian uniformity, not a second
-Nitria/Kellia/Scetis eyewitness the way Palladius is, so
-formation_confidence and citation_specificity are unchanged by it.

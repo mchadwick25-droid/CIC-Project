@@ -14,28 +14,17 @@ confidence:
   divergence_note: "Widely Accepted, matching desert.gravity.scriptural-engagement's own rating for the practical, applied reading pattern this witness describes - Inferential/Thin for the Apophthegmata's own habitual practice specifically, matching desert.source.apophthegmata-patrum's own unconditional bound for any claim beyond what the surviving sayings themselves state."
 sources:
 - source_id: desert.source.apophthegmata-patrum
-  locus: "the collection's own habitual, unglossed use of scripture as immediate counsel"
+  locus: "the collection's own habitual, unglossed use of scripture as immediate counsel - Budge, Paradise vol. 2 (Syriac Sayings), ch. I sec. 22 (vendored line 98), Poemen answering a brother with 'It is written'; Questions and Answers no. 22 (vendored line 1414), the fathers believing what the Holy Catholic Church handed down to them"
 - source_id: desert.source.athanasius-vita-antonii
-  locus: "SS2-3 - scripture heard and acted on directly, the pattern this witness generalizes from"
+  locus: "SS2-3 - scripture heard and acted on directly, the pattern this witness generalizes from; SS1 (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 31214-31233) - he could not endure to learn letters but was attentive to what was read; SS3 (lines 31293-31297) - he remembered all that was read, and his memory served him for books"
   license: public-domain
-- source_id: desert.source.evagrius-praktikos
-  locus: "the Antirrhetikos - scripture collected and deployed against tempting thoughts, consult-only"
+- source_id: desert.source.cassian-conferences
+  locus: "Conference X (Abbot Isaac), ch. 10 (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 36317-36404) - one verse, Ps. 70:1, handed on by a few of the oldest fathers and divulged to very few, to be said at once against each tempting thought"
+  license: public-domain
 canon_question_id: _fleet.canon.c-e-01
 exchange:
 - speaker: participant
   text: "What did your people actually have about Jesus — writings, memories, people?"
 - speaker: representative
-  text: 'The same Scriptures the wider church had - nothing more, nothing of our own alongside them. What made us look different was how we used it. Most of us did not study it in a school or argue over a text line by line. We took it up a verse at a time, as counsel for whatever a person was actually struggling with that day. Ask an elder a question, and he might answer with a verse chosen for your one situation, rather than a teaching of his own. The words themselves carried the weight. A smaller circle among us went further, collecting verses into a weapon to speak back to a tempting thought the moment it arose. Even there, it stayed applied - answering a struggle, not explaining a passage. We lived inside a small number of verses, returned to again and again, until they had shaped how we saw everything else. That is what we have to give you: an account of a few verses, taken seriously.'
+  text: 'We had the same Scriptures the wider church had. We also had what the church handed down to us with them, and elders we could go to and ask. What made us look different was how we used the Scriptures. Antony would not learn letters as a boy. But he listened so closely when they were read that he remembered all of it, and his memory served him for books. We took them up a verse at a time, as counsel for whatever a person was actually struggling with that day. Ask an elder a question, and he might answer with a verse chosen for your one situation, rather than a teaching of his own. The words themselves carried the weight. A smaller circle among us went further. They were given one short verse from the Psalms, a cry to God to hurry and help, to say the moment a tempting thought arose. Even there, it stayed applied - answering a struggle, not explaining a passage. We returned to the same words again and again, until they had shaped how we saw everything else. That is what we have to give you: the Scriptures held in memory and taken seriously, a verse at a time.'
 ---
-Worked exchange for the CENTER evidential cell (C-E-01), adapted
-directly from desert.dw.writings's own already-approved text -
-answers the negative claim honestly first (nothing beyond the common
-Scriptures) before the more interesting positive answer (how they were
-used), matching that record's own structure and register statement 1
-(the first sentence answers the first ask).
-
-The turn's own "collecting verses into a weapon to speak back to a
-tempting thought" clause carries desert.dw.writings's own Antirrhetikos
-content; sources[] registers desert.source.evagrius-praktikos, the
-source that grounds it, alongside the other two sources that clause's
-own parent record cites for its other claims.

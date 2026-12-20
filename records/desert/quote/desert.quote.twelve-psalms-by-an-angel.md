@@ -22,7 +22,7 @@ confidence:
     already flags.
 sources:
 - source_id: desert.source.cassian-institutes
-  locus: "Institutes II.5 (the angel legend explaining the fixed number of twelve Psalms; cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 17184-17211)"
+  locus: "Institutes II.5 (the angel legend explaining the fixed number of twelve Psalms; cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 17184-17211); II.4 (twelve at Vespers and Nocturns, no appointment of man's invention but brought by an angel; lines 17112-17130); II.6 (the Fathers decree the number for evening and nocturnal services through the angel's direction; lines 17224-17228)"
   license: public-domain
 text: "And when each man in proportion to his own fervour—and unmindful of the weakness of
   others—thought that that should be appointed which he judged was quite easy by considering his own
@@ -55,12 +55,13 @@ modern_rendering: >-
 speaker_or_author: John Cassian, reporting a story told among the Egyptian elders
 license: verbatim
 modern_lens_note: >-
-  This explains why twelve psalms became the fixed number at both the evening and night offices
-  throughout the communities Cassian describes - not a rule handed down by a superior, but a
-  disagreement settled, in the story's own telling, by a vanishing chanter taken as an angel. Whether
-  read as literal event or as a foundation-legend for an already-settled practice, it is direct
-  evidence of specific liturgical content (a fixed number, sung with response, heard sitting down) -
-  not just of the fact that communities gathered to pray.
+  In the story's own telling, the number was no human invention. A chanter sang twelve psalms and
+  then vanished, and the fathers took this as an angel's direction. They then decreed that number
+  for both the evening and the night services, throughout the communities Cassian describes. Read
+  as an event, or as a founding story for a practice already settled, it gives Cassian's account of
+  what the office held. It had a fixed number of psalms, prayers between them, an Alleluia at the
+  close, and hearers sitting down. That is more than the bare fact that communities gathered to
+  pray.
 retrieval:
   tier: 2
   retrieve_when:
@@ -77,30 +78,10 @@ use_note:
     - "Cassian's claim of uniform practice across Egypt and the Thebaid as established"
     - "evidence of what the Pachomian rule itself prescribed for prayer"
   years: {from: 385, to: 429}
-  status: reviewed
+  status: provisional
 ---
-CiC_W3_Doc02 Source_Ecology names "this world's actual liturgical content beyond
-structure and rhythm" as genuinely thin (Section 4), carried into the
-live world_core record's own thin_topics entry for
-[liturgy, worship, psalter, prayer, synaxis]. desert.source.cassian-
-institutes is already compiled for this world (cited for Book IV's
-fear-of-the-Lord ladder); this record draws on Books II-III, the actual
-canonical-psalmody content. Text verified directly against
+Text verified directly against
 cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml at line
 17133, no elisions within the quoted span (Institutes II.5 is a single
 continuous paragraph; this quote takes its back half, from "And when
 each man" to the chapter's close).
-
-WHAT THIS DOES AND DOES NOT DO. It is genuine content about what was
-prayed (a fixed number of psalms, sung with a response, heard seated),
-which this world's own liturgical-evidence section names as its
-thinnest area. It does NOT settle that this content was strand-uniform:
-Cassian's own claim to "the whole of Egypt and the Thebaid" is a single
-later voice's systematizing report, filtered through the same Gallic-
-export lens his own source record already discloses. Added to
-desert.term.synaxis alongside desert.quote.never-kneel-saturday-to-
-sunday, with that caution carried in both records' own confidence
-blocks rather than left to be inferred.
-
-The text field carries the source's own space before the closing parenthesis ("Egypt )"), matching
-the source exactly.

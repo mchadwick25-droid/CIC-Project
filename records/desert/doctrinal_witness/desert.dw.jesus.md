@@ -14,8 +14,10 @@ confidence:
   divergence_note: "Widely Accepted for the narrated material (Antony's call, his own reported teaching) and its place in this world's own tradition. Contested for the SS72-80 disputation specifically: the Vita's own editor flags at that point how startling it is to find Antony 'reasoning with philosophers upon the doctrines of Neoplatonism', and the argument's vocabulary tracks Athanasius's own de Incarnatione - what is certain is that the tradition put these words in Antony's mouth, not that he spoke them. Each quote record carries that bound in its own divergence_note. This witness still does not claim a systematic Christology worked out as argument for its own sake; see desert.limit.doubt-and-doctrine for the narrowed bound."
 sources:
 - source_id: desert.source.athanasius-vita-antonii
-  locus: "SS2-3 - Matthew 19:21 heard as direct command; SS19 - Antony's own teaching on 1 Corinthians 15:31, living as though dying daily; SS41 - the coming of Christ having made the enemy weak; SS74-75 - the Word taking a human body for the salvation of man, and the deeds of Christ as proof; SS79-80 - what the Cross changed, and Christ as the one who works the healings; SS81 - Christ alone the true and Eternal King"
+  locus: "SS2-3 - Matthew 19:21 heard as direct command; SS19 - Antony's own teaching on 1 Corinthians 15:31, living as though dying daily; SS41 - the coming of Christ having made the enemy weak; SS74-75 - the Word taking a human body for the salvation of man, and the deeds of Christ as proof; SS79-80 - what the Cross changed, and Christ as the one who works the healings; SS81 - Christ alone the true and Eternal King; SS19 - live as though dying daily (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 31712-31729); SS41 and SS47 - the coming of Christ made the enemy weak, and after the persecution Antony is daily a martyr to his conscience (lines 32240-32262, 32395-32400); SS69 - the Alexandria sermon against the Arians (lines 32924-32946); SS72-74 - Antony had not learned letters and spoke through an interpreter (lines 32980-33020); SS79 - since the Cross arose the knowledge of God shines, self-control and virginity appear, and death is despised (lines 33132-33149)"
   license: public-domain
+- source_id: desert.source.evagrius-praktikos
+  locus: "prologue 6 - the sheepskin worn by those always carrying around in their bodies the death of Jesus (cic/texts/evagrius_praktikos_dysinger.txt, lines 149-152)"
 retrieval:
   tier: 1
   retrieve_when:
@@ -44,13 +46,13 @@ positions:
 - "Christ's own command (Matthew 19:21) heard as direct personal address, not general teaching"
 - "the Word unchanged took a human body for the salvation of man, so that man might share the divine nature - a stated reason for the incarnation, given in argument (Vita SS74)"
 - "the resurrection and the healings appealed to as what shows Christ to be God, not merely confessed (Vita SS75)"
-- "the Cross as what already broke the old powers and made death despicable - the hinge between this world's Christology and its discipline (Vita SS79)"
-- "his death lived as a pattern for daily self-renunciation as well as argued as doctrine"
-- "Athanasius on Antony: the old fight was against persecutors. Now it is against one's own thoughts. It is the same following, against a beaten foe (Vita 41, 47)"
+- "the Cross as what already broke the old powers and made death despicable. Antony ties it to the self-control and virginity of his own day (Vita SS79)"
+- "daily self-denial lived as well as argued. Antony taught living as though dying daily (Vita SS19). Evagrius says the monk's sheepskin marks those who carry the death of Jesus in their bodies"
+- "Athanasius tells this of Antony alone: once the persecution ceased, he was daily a martyr to his conscience in his cell. The foe he fought there was one the coming of Christ had made weak (Vita 41, 47)"
 - "Christ as presently working, the monk as means and not cause (Vita SS80, SS84)"
 tensions:
-- "a lived, imitative Christology against a stated, defended one - the argued material is real but concentrated almost entirely in one episode (the SS72-80 disputation), against a much larger body of narrative showing what following him cost"
-- "the argued Christology is also the material most open to the charge of being its author's own: SS72-80 reads closest to Athanasius's own theology, and is the passage the Vita's own editor flags as startling in Antony's mouth"
+- "a lived, imitative Christology against a stated, defended one. The argued part is real, but it stands mostly in the SS72-80 debate, with the Alexandria sermon against the Arians (SS69) beside it. Far more is told of what following him cost"
+- "the argued part is told by Athanasius. Antony had not learned letters, and he spoke to the Greek wise men through an interpreter"
 relations:
 - type: associated-with
   target: desert.quote.christ-worketh-them-not-we
@@ -71,27 +73,5 @@ use_note:
     - "a systematic desert Christology, drawn from one disputation episode"
     - "the healings as the monks' own works"
   years: {from: 269, to: 356}
-  status: reviewed
+  status: provisional
 ---
-Drawn from desert.story.antony-call and desert.quote.antony-dying-daily,
-both already verified, and from six quote records (desert.quote.the-word-took-a-human-body,
-.the-deeds-of-christ-prove-him, .when-the-cross-of-christ-arose,
-.christ-worketh-them-not-we, .he-healed-by-the-name, and
-.the-coming-of-christ-made-thee-weak).
-desert.gravity.scriptural-engagement and
-desert.force.martyrdom-unavailable are the two records this witness
-draws its own structure from most directly.
-
-A full-text search of the vendored Vita finds 23 occurrences of
-"Saviour", 36 of "the Word", 11 of "the Cross", and an entire division,
-SS72-80, in which Antony argues the incarnation, the resurrection, and
-the effect of the Cross with visiting philosophers. SS41 has him
-telling the devil to his face that the coming of Christ has made him
-weak. SS81 has him telling emperors that Christ alone is the true and
-Eternal King.
-
-The command really is the thing that reordered these lives, and the
-argued Christology really is concentrated in one episode against a much
-larger body of narrative - both stated as a shape in `tensions` rather
-than standing in for the whole. desert.limit.doubt-and-doctrine carries the
-narrowed bound.

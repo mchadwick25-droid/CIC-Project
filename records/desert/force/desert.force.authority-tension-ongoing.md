@@ -14,53 +14,32 @@ confidence:
   divergence_note: null
 sources:
 - source_id: desert.source.apophthegmata-patrum
-  locus: "the elder-mediated model's own recurring emphasis on personal obedience to a specific elder's specific counsel (compiler-mediated, per this source's own compiler screen)"
+  locus: "the elder-mediated model's own recurring emphasis on personal obedience to a specific elder's specific counsel (compiler-mediated, per this source's own compiler screen); Budge's Syriac, Chapter VII, Of Obedience Towards God, And Towards Our Fathers And Brethren, sayings 238-241 (cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, lines 540-548)"
 - source_id: desert.source.pachomian-corpus
-  locus: "the Rule's own emphasis on obedience to an office regardless of who currently holds it, and the office names themselves (housemaster, steward) - both as the Latin Rule tradition transmits them (Doc_02 SS1.2, SS3), via Rousseau's consult-only scholarship below; this source's own edition field carries NO VENDORED EDITION, so this record does not claim either clause is supplied directly by pachomian-corpus itself"
+  locus: "Ethiopic recension, Part II, in Schodde's English: the ordinance and command of the holy Abba Pachomius; no brother to put his hands to the table before him who is older; nothing kept but what his superiors give; nothing done without the knowledge of the prior (cic/texts/pachomius_rules-ethiopic_schodde1885.txt, lines 186-204)"
 - source_id: desert.source.rousseau-pachomius
   locus: "the named modern authority this build uses on top of the vendored one-remove witnesses (Palladius, Sozomen) for Rule-content and Lives-incident claims, per this source's own stated role - matching desert.gravity.authority-tension's own citation of this source for the identical claim; not itself the authority Doc_02 SS1.2/SS3 cite, which state the Latin-transmission claim and the office names (housemaster, steward) on their own authority"
+- source_id: desert.source.jerome-letter-22
+  locus: "Letter XXII.35, the Egyptian coenobites: the first principle of union is to obey superiors; deans over ten; the steward who accounts to their common father (cic/texts/npnf206_jerome-principal-works.xml, lines 6659-6702)"
+  license: public-domain
+- source_id: desert.source.cassian-institutes
+  locus: "Institutes IV.1, the monks of Tabenna under one Abbot and subject to one Elder; IV.6, the steward; IV.7, an Elder placed over ten juniors (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 18516-18545, 18671-18731)"
+  license: public-domain
+- source_id: desert.source.sozomen-historia-ecclesiastica
+  locus: "III.14, Pachomius and the Tabennesians flourishing at the same place and period as Antony and the Macarii; the federation regarding the rulers of the Tabenna house as their fathers and princes (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 31677-31683, 31758-31763)"
+  license: public-domain
 name: "The unresolved, ongoing tension between person-based and office-based authority [2B - ongoing/internal]"
 kind: ongoing
-description: "The Pachomian Rule had its own offices, such as housemaster and steward. They stood side by side with the authority of elder over disciple that the sayings describe. We know the offices as the tradition hands them down. Both models lived in the same decades and the same wider region. This was not an abstract question about how to run a group. It was two different ways of understanding what it means to obey a rightful spiritual authority.
+description: "The common houses had offices of their own. The Pachomian rule speaks of superiors and of a prior. A brother may do little without the prior's knowledge. Writers on the Egyptian houses also name deans set over ten men, and a steward. These offices stood side by side with the authority of elder over disciple that the sayings describe. We know the offices as the tradition hands them down. Both models lived in the same decades and the same wider region. This was not an abstract question about how to run a group. It was two different ways of understanding what it means to obey a rightful spiritual authority.
 
 
-  Even Pachomius, who founded the office-based model, is remembered in the language of elder authority. He is a father whose own example, and not only his Rule, forms his community. This suggests the people of this world did not feel the two models as clean opposites. They lived with both at once, only partly reconciled, as two answers to one question."
+  Even Pachomius, who founded the office-based model, is remembered in the language of elder authority. His rule is given as the command of the holy Abba Pachomius. It bids a brother not reach for food before the one who is older. Later tellers say the houses held the rulers of the mother house as their fathers. Cassian says the thousands at Tabenna obeyed one Elder. This suggests the people of this world did not feel the two models as clean opposites. They lived with both at once, only partly reconciled, as two answers to one question."
 matrix_cell: 2B
 manifestations:
 - "the sayings tradition's own vocabulary of submission to a named elder's own specific counsel - the compilers' own later arrangement, not a transcript of authority's shape in real time, per that source's own compiler screen"
-- "Pachomius himself remembered in father-elder terms even within the Rule's own formal structure (Doc_05 SS1; Doc_07 SS3, matching Doc_08's own Cell 2B-i Layer 2 citation for this exact claim)"
-- "the Rule's own offices, as the Latin Rule tradition transmits them (housemaster, steward; Doc_02 SS3), commanding obedience independent of who currently holds them"
+- "Pachomius himself remembered in father-elder terms even within the Rule's own formal structure. His rule is the command of the holy Abba Pachomius. Later tellers say the rulers of the mother house were held as fathers. Cassian says the thousands at Tabenna obey one Elder."
+- "the offices of the common houses. The Pachomian rule names the prior and the superiors. Jerome tells of deans over ten and a steward among the Egyptian coenobites, whose first bond is to obey superiors. Cassian tells of a steward and an Elder over ten juniors."
 relations:
 - type: associated-with
   target: desert.gravity.authority-tension
 ---
-Re-derived from the prior build's cleared Doc_08 Cell 2B-i. This is
-desert.gravity.authority-tension (Tensional) in its full forces-
-analysis, ongoing form. Per Cross-Cell Connection: this force does not
-originate in Cell 2B alone - it is the ongoing, unresolved expression
-of desert.force.formation-at-scale (Cell 1B-iii), meaning this world's
-central ongoing internal tension is itself a direct, traceable
-consequence of its own initiating forces, not an independent
-development. The relation is declared associated-with, not
-tension-with: gravity 10's own description states its Interaction is
-"by construction... with those two gravities specifically" (elder-
-authority and koinonia), and this record does not introduce a third,
-force-level tension-with edge that scoping statement does not
-contemplate - the force generates and sustains the gravity's own
-tension without itself being a second, parallel tension.
-
-kind: ongoing maps Doc_08's own Cell 2B (ongoing/internal); the cell
-code is carried in this record's own name, per the convention
-established at desert.force.martyrdom-unavailable's own body note.
-
-The office names ("housemaster," "steward") and the "obedience to an
-office" clause are routed to Doc_02 SS1.2/SS3 (the coordinates Doc_08's
-own Cell 2B-i Layer 2 cites for this exact claim) via
-desert.source.rousseau-pachomius's consult-only scholarship, with no
-claim of direct supply from desert.source.pachomian-corpus itself,
-matching desert.gravity.authority-tension's own citation of the same
-source for the identical claim. The Apophthegmata locus and the
-sayings-tradition manifestation carry that source's own compiler
-screen. The father-elder observation is Pachomian Lives-tradition
-content (Doc_05 SS1; Doc_07 SS3, per Doc_08's own Cell 2B-i Layer 2
-citation), not the Apophthegmata's, and is channeled accordingly.

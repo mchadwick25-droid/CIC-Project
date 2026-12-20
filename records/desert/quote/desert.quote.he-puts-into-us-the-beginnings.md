@@ -16,6 +16,9 @@ sources:
 - source_id: desert.source.cassian-conferences
   locus: "Conference XIII (Third Conference of Abbot Chaeremon, On the Protection of God), ch. XVIII (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 38582-38586)"
   license: public-domain
+- source_id: desert.source.jerome-de-viris
+  locus: "Gennadius, Lives of Illustrious Men, ch. LXXXV (Prosper): Prosper wrote against certain works of Cassian, and the two differed on the grace of God and free will (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 43662-43671)"
+  license: public-domain
 text: "...now He puts into us the very beginnings of salvation, and gives to each the zeal of his free will; and now grants the carrying out of the work, and the perfecting of goodness; and now saves men, even against their will and without their knowledge, from ruin that is close at hand, and a headlong fall..."
 modern_rendering: >-
   ... now he puts into us the very beginnings of salvation, and gives each person the zeal of their
@@ -24,7 +27,11 @@ modern_rendering: >-
   at hand, and a headlong fall...
 speaker_or_author: Abbot Chaeremon, as Cassian reports him in the Conferences
 license: verbatim
-modern_lens_note: "Not a doctrine of irresistible grace and not one of cooperation either - a list of different ways God was observed to act on different people, offered as description rather than system. That is how this world argued: from what was seen to happen, \"led not by chattering words but by experience.\""
+modern_lens_note: >-
+  Not a doctrine of irresistible grace: a list of different ways God was seen to act on
+  different people, offered as what experience showed rather than as a system. That is how
+  Chaeremon argues here: from what was seen to happen, "led not by chattering words but by
+  experience."
 retrieval:
   tier: 1
   retrieve_when:
@@ -40,11 +47,8 @@ use_note:
   means: "Cassian has Abbot Chaeremon list ways God acts: implanting salvation's beginnings, granting its completion, and sometimes saving people against their will."
   not_for:
     - "a systematic doctrine of irresistible grace"
-    - "an unmediated Egyptian teaching rather than Cassian's report shaped by his Gallic argument"
+    - "an unmediated Egyptian teaching rather than Cassian's own report, on a question where Prosper of Aquitaine differed from him"
     - "the statement that grace and free will are in harmony"
   years: {from: 426, to: 429}
-  status: reviewed
+  status: provisional
 ---
-Kept because it answers the pastoral version of the question, not the doctrinal one: a
-participant who cannot summon the wanting is told, from this world's own record, that
-the wanting is itself something given, and that people were rescued who were not trying.

@@ -16,16 +16,29 @@ confidence:
   divergence_note: >-
     CONTESTED, AND THE REASON IS IN THE TEXT ITSELF. Palladius says she hid him "for the whole
     period of thirty years, that is to say, until the death of Constantine", and Budge's own
-    bracketed gloss corrects the emperor to Constantius. Athanasius' hidden years under Constantius
-    were about six, not thirty, and no other source knows this story. Either Palladius is repeating
-    an Alexandrian tradition that had already grown, or the figure is corrupt, or both. A record
+    bracketed gloss corrects the emperor to Constantius. The Greek of the same book (Clarke, ch.
+    LXIII) says six years, as long as Constantius lived, and Sozomen (V.6) tells the same story,
+    by his editor's note after Palladius. Either the Syriac is repeating a tradition that had
+    already grown, or its figure is corrupt, or both. A record
     may tell this as something the tradition remembered. No record may date it, count the years, or
     present it as an established episode in Athanasius' life.
 sources:
 - source_id: desert.source.palladius-paradise-syriac
   locus: >-
     Book I, ch. xxxv, Of the Virgin of Alexandria who hid Athanasius, in Budge's English
-    (cic/texts/palladius_paradise-v1-syriac_budge1907.txt)
+    (cic/texts/palladius_paradise-v1-syriac_budge1907.txt, line 1119)
+  license: public-domain
+- source_id: desert.source.palladius-lausiac-history
+  locus: >-
+    ch. LXIII, The Virgin and Athanasius - the same story in Clarke's English from the Greek,
+    where she hides him six years, as long as Constantius lived
+    (cic/texts/palladius_lausiac-history_clarke1918.txt, lines 589-591)
+  license: public-domain
+- source_id: desert.source.sozomen-historia-ecclesiastica
+  locus: >-
+    V.6 - Athanasius hid in the house of a holy virgin of Alexandria until Constantius died, and
+    no one in the city knew (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml,
+    lines 35621-35666)
   license: public-domain
 retrieval:
   tier: 2
@@ -45,8 +58,9 @@ relations:
 narrative_tier: 2
 narrative_tier_justification: >-
   Tier 2 (Tradition's Own Telling). The people are historical and the conflict is documented, but
-  the episode is known from this text alone and its central figure - thirty years - cannot be
-  right. Not Tier 1, because nothing corroborates it and its own chronology fails; not Tier 3,
+  the episode is told only by Palladius and by Sozomen after him, and the Syriac's thirty years
+  disagrees with the Greek's six. Not Tier 1, because Athanasius' own writings do not tell it and
+  its tellings disagree on the years; not Tier 3,
   because it is not free-floating legend but a specific claim in a datable book by a named author
   who says he had it from the Alexandrian clergy.
 tellable_as: the archbishop of Alexandria on the run, hidden by a woman no one would suspect
@@ -73,26 +87,25 @@ telling: "Palladius tells of a virgin of Alexandria who hid Athanasius, the arch
 absent_detail: >-
   She is not named, here or anywhere. Nothing is said about what she thought of the arrangement
   beyond that she was astonished and then joyful, and nothing about what it cost her to keep a
-  wanted man in her house. Athanasius' own writings do not mention it, nor does any other
-  writing. The "thirty years" cannot be right, and the text is confused about which emperor's reign this was.
+  wanted man in her house. Athanasius' own writings do not mention it; Sozomen tells it later.
+  Our Syriac telling says thirty years, but the Greek telling of the same book says six years,
+  as long as Constantius lived. The Syriac also names the emperor Constantine where the Greek
+  has Constantius.
 modern_contrast: >-
   A modern reader will hear a story about a woman being useful to a great man, and will notice
   that she is the only person in it without a name. Both are fair. The story also takes things for
-  granted about her, and the assumptions are the evidence: that a woman living alone in Alexandria
+  granted about her, and the assumptions are the evidence: that a virgin in Alexandria
   could take in a fugitive bishop and not be found out for years; that she could get books; that
-  Athanasius' own explanation to his congregation is not an apology for the impropriety but a
+  Athanasius' own explanation to those who loved him is not an apology for the impropriety but a
   calculation of it - he says the reason she was safe is precisely the reason it looked bad. His
   closing line is one a modern reader is likely to read as self-serving and his hearers would have
   read as the point: he says he saved two lives, and puts hers second, but he puts it in.
 use_note:
-  means: "Palladius reports that an unnamed Alexandrian virgin hid Athanasius from his enemies, a story the tradition remembered but no other teller backs."
+  means: "Palladius reports that an unnamed Alexandrian virgin hid Athanasius from his enemies, a story Sozomen also tells."
   not_for:
     - "Dating it, counting its years, or presenting it as an established episode in Athanasius's life"
     - "Naming the woman, whom no text names"
-    - "Repeating the thirty years, which cannot be right"
+    - "Repeating the thirty years, which the Greek telling gives as six"
   years: {from: 388, to: 420}
-  status: reviewed
+  status: provisional
 ---
-This record draws on cic/texts/palladius_paradise-v1-syriac_budge1907.txt.
-
-The chronology is broken, and the record says so in three places.

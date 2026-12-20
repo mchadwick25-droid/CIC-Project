@@ -21,6 +21,9 @@ sources:
 - source_id: desert.source.pachomian-corpus
   locus: "Ethiopic recension, Part II (the second word of the holy Pachomius), pp. 684-685, in Schodde's English (cic/texts/pachomius_rules-ethiopic_schodde1885.txt, line 200)"
   license: public-domain
+- source_id: desert.source.pachomian-corpus
+  locus: "Ethiopic recension, Part III (monks who go out in the dark to the cloister of the nuns), pp. 686-687, in Schodde's English (cic/texts/pachomius_rules-ethiopic_schodde1885.txt, lines 224-228); Part I and Part II (three hundred men; three hundred and forty men), lines 182 and 206"
+  license: public-domain
 text: >-
   And let no one converse with his neighbor at the place where he sleeps. And let no one spread
   upon his couch anything except the mat alone. And let no one anoint or wash his whole body,
@@ -34,12 +37,11 @@ modern_rendering: >-
 speaker_or_author: a later part of the rule handed down under Pachomius's name
 license: verbatim
 modern_lens_note: >-
-  A modern reader meets these as a list of prohibitions and hears repression. Read what they are
-  actually regulating: darkness, touch, and being unobserved. The rule is not describing a body it
-  despises - it washes the sick, it gives every man a mat - it is describing the specific
-  conditions under which a house of several hundred unmarried men living at close quarters knew it
-  came apart. Part III of this same collection says outright what these clauses are guarding
-  against.
+  A modern reader meets these as a list of prohibitions and hears repression. Read what they
+  regulate: talk at the sleeping place and in the dark, and touch. The rule does not despise the
+  body. It allows washing in sickness, and it gives every man a mat. It guards the life of a house
+  of several hundred men living at close quarters. Part III of this same collection tells of monks
+  who fail at night, going out in the dark to the women's cloister.
 retrieval:
   tier: 2
   retrieve_when:
@@ -54,12 +56,3 @@ relations:
 - type: associated-with
   target: desert.quote.monks-like-hyenas
 ---
-Verified verbatim against the vendored file, Part II, pp.
-684-685.
-
-This is the horarium at its most concrete, and it earns its place here
-rather than as color because it is the direct textual companion to
-desert.quote.monks-like-hyenas: the same collection legislates the
-conditions and then, in Part III, describes the failure those conditions
-were meant to prevent. A world that can show a participant both halves is
-showing how a rule knows what it is for.

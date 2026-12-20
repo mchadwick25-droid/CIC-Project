@@ -14,7 +14,7 @@ confidence:
   divergence_note: "Contested for incident-level attribution, the same basis desert.quote.antony-nicene-formula carries for material from this Vita: reported speech inside a bishop-author's own constructed narrative, written for his own purposes. The words themselves are quoted verbatim from the vendored file."
 sources:
 - source_id: desert.source.athanasius-vita-antonii
-  locus: "SS74 - Antony answering Greek philosophers who had come to test him at the outer mountain, on why Christians confess the Cross (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 33023-33026)"
+  locus: "SS74 - Antony answering men deemed wise among the Greeks, who asked a reason for faith in Christ and meant to mock the Cross (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 33013-33026)"
   license: public-domain
 text: "...which is better, to say that the Word of God was not changed, but, being the same, He took a human body for the salvation and well-being of man, that having shared in human birth He might make man partake in the divine and spiritual nature..."
 modern_rendering: >-
@@ -24,7 +24,7 @@ modern_rendering: >-
   spiritual nature...
 speaker_or_author: desert.figure.antony
 license: verbatim
-modern_lens_note: "'partake in the divine and spiritual nature' is the exchange formula (2 Pet. 1:4, and Athanasius's own de Incarnatione 54.3, which the vendored edition's own footnote here cross-references). A modern reader may hear it as mysticism or as self-improvement; in this argument it is the reason the Incarnation happened at all."
+modern_lens_note: "A modern reader may hear 'partake in the divine and spiritual nature' as mysticism or as self-improvement. In this argument it is the purpose for which the Word took a human body."
 retrieval:
   tier: 1
   retrieve_when:
@@ -41,24 +41,8 @@ relations:
 use_note:
   means: "In the Life of Antony, Antony tells philosophers the unchanged Word took a human body for human salvation so humans might share the divine nature."
   not_for:
-    - "words Antony certainly said, when the argument tracks Athanasius's own On the Incarnation"
+    - "words Antony certainly said, when it is Athanasius's telling of the disputation"
     - "a developed desert Christology, drawn from this one disputation"
   years: {from: 313, to: 356}
-  status: reviewed
+  status: provisional
 ---
-The single fullest Christological statement this world's own corpus puts in a desert
-participant's own mouth. It matters for three reasons. It is an argument, not a
-gesture - Antony is answering a question and giving a reason. It states a purpose for
-the incarnation ("for the salvation and well-being of man") and a mechanism for it
-(shared human birth, so that man might share the divine nature), which is more than
-desert.limit.doubt-and-doctrine's own bound had allowed for. And it comes from SS72-80,
-the disputation with the philosophers - a division this corpus had drawn on for
-desert.dw.only-true-religion's boundary-claim without ever opening its Christological
-content.
-
-The Vita's own editor flags the oddity directly at this point ("It is certainly
-startling to find Antony, ignorant of Greek and of letters, reasoning with philosophers
-upon the doctrines of Neoplatonism"), and the argument's own vocabulary tracks
-Athanasius's de Incarnatione closely. That is exactly why the attribution here is
-Contested and the divergence_note says so: what is certain is that this is what the
-tradition put in Antony's mouth, not that Antony said it.

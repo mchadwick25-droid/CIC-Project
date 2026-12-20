@@ -14,7 +14,7 @@ confidence:
   divergence_note: "Contested for incident-level attribution, the same basis desert.quote.antony-nicene-formula carries for material from this Vita: reported speech inside a bishop-author's own constructed narrative, written for his own purposes. The words themselves are quoted verbatim from the vendored file."
 sources:
 - source_id: desert.source.athanasius-vita-antonii
-  locus: "SS79 - the same disputation, on what changed in the world when the Cross appeared (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 33134-33145)"
+  locus: "SS79 - the same disputation, on what changed in the world when the Cross appeared (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 33134-33148); SS47 - when the persecution ceased, Antony withdrew to his cell and was daily a martyr to his conscience (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 32396-32400)"
   license: public-domain
 text: "When did all these things cease and grow weak except when the Cross of Christ arose? ... For when has the knowledge of God so shone forth? or when has self-control and the excellence of virginity appeared as now? or when has death been so despised except when the Cross of Christ has appeared?"
 modern_rendering: >-
@@ -24,7 +24,7 @@ modern_rendering: >-
   despised, if not since the Cross of Christ appeared?
 speaker_or_author: desert.figure.antony
 license: verbatim
-modern_lens_note: "\"Death despised\" is not contempt for life. It names the martyr's own refusal to be coerced by the threat of death, and this world reads its own discipline as the same refusal carried on after persecution ended - see desert.force.martyrdom-unavailable."
+modern_lens_note: "\"Death despised\" is not contempt for life. In this passage it is the martyr despising death for the sake of Christ. Athanasius also tells that when the persecution ceased, Antony went back to his cell and was daily a martyr to his conscience. See desert.force.martyrdom-unavailable."
 retrieval:
   tier: 1
   retrieve_when:
@@ -45,14 +45,5 @@ use_note:
     - "certainly Antony's own words, when it is Athanasius's narrative"
     - "proof that pagan cults declined"
   years: {from: 313, to: 356}
-  status: reviewed
+  status: provisional
 ---
-This world's own account of what the Cross did, argued rather than asserted: the old
-oracles fell silent, the knowledge of God spread, celibacy became thinkable, and death
-stopped being the thing that could make a person do anything. The last of those is the
-hinge between this world's Christology and its practice, and nothing in the corpus
-carried it until now.
-
-The ellipsis marks omitted argument about the relative fortunes of the two religions,
-which is polemic rather than Christology; the sentences kept are consecutive with each
-other in SS79.

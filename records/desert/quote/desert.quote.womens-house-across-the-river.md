@@ -42,7 +42,7 @@ modern_rendering: >-
   ordained by Abba Pachomius and chosen ones on the fixed festival days of our Lord.
 
   When any one of these women went to her rest, they sang psalms, adorned her in holiness, and
-  wrapped her in linen. And the brothers received her on a raft and buried her in their own
+  wrapped her in linen. And the brothers received her on a raft and buried her in their
   place.
 
   But neither side saw the faces of the other. [The women] reached the number of one hundred and
@@ -53,11 +53,11 @@ license: verbatim
 modern_lens_note: >-
   The square brackets are Schodde's, supplying who is meant where the Ethiopic has only pronouns.
   "Went in to her rest" is death. A modern reader will hear the separation as exclusion, and part
-  of it is; but read the numbers, which are the least rhetorical thing in the passage - one hundred
-  and eighty women to three hundred and forty men by Schodde's brackets, a third of the federation at this house. And
-  read what the men do when a woman dies: they carry her body across the river and bury her among
-  their own. The rule that, on Schodde's reading, forbids them her face requires them her funeral. Neither half of that
-  can be dropped to make the passage read as one thing.
+  of it is. But read the numbers: one hundred and eighty women to three hundred and forty men, by
+  Schodde's brackets. About a third of all those the passage counts lived at this house. And read
+  what the brothers do when a woman dies: they receive her body on a raft and bury her in their
+  place. The passage that, on Schodde's reading, forbids them her face also tells of them burying
+  her. Neither half of that can be dropped to make the passage read as one thing.
 retrieval:
   tier: 2
   retrieve_when:
@@ -76,18 +76,6 @@ use_note:
     - "Pachomius's own legislation, when this part is tradition of uncertain date"
     - "the separation as only exclusion, leaving out the men's burial of the women"
   years: {from: 320, to: 346}
-  status: reviewed
+  status: provisional
 ---
 Verified verbatim against the vendored file, Part II, p. 685.
-
-THE FIRST PRIMARY TEXT ON WOMEN THIS WORLD HAS FOR STRAND B. Every prior
-claim about the women's houses here has run through Palladius, Sozomen or
-consult-only scholarship. This does not close the world's women's-own-
-words gap and must never be presented as doing so: it is legislation
-about women, by men, and no woman speaks in it. What it does close is
-narrower and real - the world can now quote a text of the federation's
-own about how the women's house stood to the men's, including the numbers
-and the burial, rather than reporting it at second hand.
-
-The sister is unnamed here. The tradition calls her Mary or Maria; this
-text does not, and neither should a record citing this text.

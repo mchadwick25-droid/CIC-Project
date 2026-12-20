@@ -14,7 +14,9 @@ confidence:
   divergence_note: "Flagged here, per Doc_04's own forward note, as the softest of the six Primary classifications: its Repetition test rated only moderate-strong, Strand B's evidence is explicitly thinner than the other five Primary gravities, and part of its case rests on an attention-absence argument (the contrast with systematic exegetical traditions elsewhere) rather than on direct positive attestation alone. Retained at Primary because its Widely Accepted positive evidence and performance on the other five tests still clear the bar; a future step revisiting this classification would not be a surprise."
 sources:
 - source_id: desert.source.apophthegmata-patrum
-  locus: "the sayings' own practical, applied use of scripture"
+  locus: "the sayings' own practical, applied use of scripture (for example Budge II, saying 128, a brother wearied at his labor answered with a psalm verse, cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 314)"
+- source_id: desert.source.cassian-conferences
+  locus: "Conf. XIV.2 and XIV.8 - Abbot Nesteros: practical knowledge must come first; theoretical knowledge has a historical and a threefold spiritual sense (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 38677-38681, 38874-38890)"
 - source_id: desert.source.burton-christie-word
   locus: "the oral/practical scripture-use thesis"
 relations:
@@ -32,39 +34,17 @@ relations:
   target: desert.quote.origen-to-gregory-handmaidens
 - {type: illustrated-by, target: desert.quote.three-renunciations-solomon}
 name: "Practical, non-systematized scriptural engagement [PRIMARY, softest]"
-description: "Here scripture is read for how it applies right now to a specific struggle or thought. It speaks in the terse idiom of the sayings tradition. It is not read through a systematic program of interpretation.\n\nIt feeds diakrisis, or discernment, and the content of elders' teaching. It forms people directly. It explains a great deal, especially our applied, non-systematic way of reading scripture. It holds across every part of this world, though what we have is thinner for the Pachomian federation."
+description: "Here scripture is read for how it applies right now to a specific struggle or thought. It speaks in the terse idiom of the sayings tradition. In the sayings it is not read through a systematic program of interpretation. Cassian's Abbot Nesteros does set out a fourfold way of reading scripture. But he teaches that practical knowledge must come first.\n\nIt feeds diakrisis, or discernment, and the content of elders' teaching. It forms people directly. It explains a great deal, especially our applied, non-systematic way of reading scripture. It holds across every part of this world, though we tell less of it for the Pachomian federation."
 classification: primary
 manifestations:
 - "a scriptural word given directly by an elder as counsel for one disciple's specific struggle, in the sayings tradition's own terse idiom, rather than expounded systematically"
-- "the absence, by documented contrast, of a systematic exegetical corpus comparable to World #2's Alexandrian tradition"
 - "the sayings tradition's own habitual, unglossed use of scripture as immediate counsel - itself the later compilers' own selection and arrangement, not a transcript of how often or where this happened while it was being lived"
 use_note:
-  means: "Scripture was read for how it applied to one struggle now, not through a systematic program."
+  means: "In the sayings, scripture was read for how it applied to one struggle now, not through a systematic program."
   not_for:
-    - "Presenting a systematic exegetical method as this world's own"
+    - "Presenting a systematic program of interpretation as the sayings' own way of reading"
     - "Presenting the case as equally strong for the Pachomian federation"
     - "Presenting the sayings' habitual use of scripture as a count of how often it happened, when it was selected"
   years: {from: 320, to: 430}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the prior build's cleared Doc_04 SS1 candidate 7
-(the World #2 comparison lives at Doc_01 SS4), SS2 row 7, SS3, SS4,
-SS5 row 7, SS6 (gravity 7, flagged as the softest Primary). The
-compiler-mediation caveat on the Apophthegmata (every citation of that
-source carries it, per its own source record) is a standing
-qualification on this gravity's evidence, stated in the third
-manifestation, not a settled matter.
-
-The first manifestation matches this gravity's own general,
-non-systematized scope: antirrhesis is Doc_04 SS1's applied technique
-for candidate 9 (Evagrian systematization) specifically, and
-desert.term.antirrhesis itself fences it as "not the movement's general
-vocabulary," so it does not illustrate this gravity.
-
-This record's own documented contrast with Alexandria's catechetical
-tradition is the generating evidence for the full contested_claim
-record desert.contested.alexandria-continuity, with a reciprocal
-associated-with relation. desert.force.scriptural-address - whose own
-content is the inherited interpretive posture of a verse heard as
-direct personal address - is declared as this gravity's own generating
-force, with a reciprocal relation.

@@ -11,12 +11,29 @@ confidence:
   verification_state: verified-via-authority
   evidentiary_weight: illustrative
   formation_confidence: Documented
-  divergence_note: "Documented that this content gap exists, matching desert.gravity.scriptural-engagement's own account of this world's practical, non-systematized reading mode - the gap itself, not a claim about what this world believed, is what this record documents. Inferential/Thin for the Apophthegmata half of this claim specifically: no vendored edition of that collection exists, so this record cannot itself verify a passage's absence there, per desert.source.apophthegmata-patrum's own unconditional Inferential/Thin bound for any claim beyond what the surviving sayings themselves state."
+  divergence_note: "The everyday reading mode is practical and applied, per desert.gravity.scriptural-engagement; Cassian's Conferences (V.16, VIII.20-21, XIV.8) and the Syriac sayings (Budge vol. II, ch. XIV, saying 39) also show abbots taking up hard passages and the senses of scripture. On authority, Antony's word in the Vita (SS16) is that the Scriptures are enough for instruction."
 sources:
 - source_id: desert.source.apophthegmata-patrum
-  locus: "the question-and-answer books, e.g. the run at 608-610. A vendored edition of this collection exists, and the ordinary case is quotable from it (desert.quote.whence-canst-thou-prove-to-us). The limit itself is narrower: it makes the claim that there is no independent check for engagement with difficult or troubling passages AS SUCH, and that holds - it draws on desert.gravity.scriptural-engagement's own already-registered account of the collection's habitual, unglossed use of scripture."
-statement: Do parts of the Bible confuse you, or bore you, or frighten you with their violence? Do you want to know if we thought it was the only authority? Or how we read Genesis? We did not write about scripture's own hard parts. We used the parts that spoke to one struggle at a time. Nothing we kept says what we made of the rest.
-why_sources_cannot_answer: "desert.gravity.scriptural-engagement's own registered evidence is entirely occasion-bound application (a verse given as counsel for one person's one situation); no source in this corpus records a desert participant discussing scriptural difficulty, textual violence, the relationship between scripture and other authority, or a reading of Genesis as such. This is a genuine content gap in what survives, not evidence that these questions did not occur to anyone."
+  locus: "the question-and-answer books, e.g. the run at 608-610. A vendored edition of this collection exists, and the ordinary case is quotable from it (desert.quote.whence-canst-thou-prove-to-us). Antony asked about a verse of the book of the Levites, cries to God to send Moses to teach him: Budge vol. II, ch. XIV, saying 39 (cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 1452)"
+- source_id: desert.source.athanasius-vita-antonii
+  locus: "SS16, Antony's address to the monks: the Scriptures are enough for instruction, but it is good to encourage one another in the faith (npnf204 lines 31642-31648)"
+  license: public-domain
+- source_id: desert.source.cassian-conferences
+  locus: "Conference V (Serapion), ch. XVI (npnf211 lines 30815-30860): the seven nations Israel was to destroy read as the faults; Conference VIII (Serenus), chs. XX-XXI (lines 34153-34250): the fallen angels and the daughters of men of Genesis, spiritual beings cannot have intercourse with women, the sons of God are the line of Seth; Conference XIV (Nesteros), ch. VIII (lines 38874-38950): historical, tropological, allegorical and anagogical senses, Jerusalem taken four ways"
+  license: public-domain
+statement: >-
+  Do parts of the Bible confuse you, or bore you, or frighten you with their violence? Do you want
+  to know if we thought it was the only authority? Or how we read Genesis? We used the parts that
+  spoke to one struggle at a time. But we also took up hard passages. Abbot Serenus was asked about
+  the sons of God who went in to the daughters of men in Genesis. He said that spirits cannot lie
+  with women, and he read the sons of God as the line of Seth. Abbot Serapion read the command to
+  destroy the seven nations of Canaan as a figure of the faults we must root out. Abbot Nesteros
+  taught that one text can be read in four ways. Jerusalem can be the city of the Jews, the Church,
+  the heavenly city, and the soul. Once some brethren asked Antony about a verse in the book of the
+  Levites. He went out into the desert and cried to God to send Moses to teach him. Antony also told
+  the monks that the Scriptures are enough for instruction, but that it is good to encourage one
+  another in the faith with words.
+why_sources_cannot_answer: "desert.gravity.scriptural-engagement's evidence is mostly occasion-bound application, a verse given as counsel for one person's one situation. But Cassian's Conferences do carry abbots treating hard passages as such: Serenus on the sons of God and the daughters of men in Genesis 6 (Conference VIII.20-21), Serapion on the command to destroy the seven nations (V.16), Nesteros on the four senses of scripture (XIV.8), and Joseph on Rahab and Jacob in the conference on lying (XVII). The Syriac sayings tell of brethren asking Antony about a verse of Leviticus (Budge vol. II, ch. XIV, saying 39). On authority, the Vita (SS16) has Antony say the Scriptures are enough for instruction, yet it is good to encourage one another with words."
 nearest_material:
 - desert.dw.writings
 - desert.gravity.scriptural-engagement
@@ -25,24 +42,11 @@ relations:
 - type: associated-with
   target: desert.quote.whence-canst-thou-prove-to-us
 use_note:
-  means: "Scripture was used as counsel for one struggle at a time, and we do not say how participants read hard passages, Genesis, or scripture's authority."
+  means: "We used a verse for one struggle at a time, but our abbots also took on hard passages and a riddle in Genesis."
   not_for:
-    - "Narrating how desert monks read violent or difficult passages or Genesis"
-    - "Presenting the silence as proof the questions never occurred to anyone"
-    - "Claiming whether they held scripture to be their only authority"
+    - "Readings of hard passages that go past the ones our abbots give"
+    - "Presenting these few readings as the habit of every monk"
+    - "A claim that scripture was our only authority"
   years: {from: 320, to: 430}
-  status: reviewed
+  status: provisional
 ---
-Named directly rather than filled: desert.gravity.scriptural-engagement's
-own description already states this world's reading mode was practical
-and applied rather than systematic or exegetical, which is exactly why
-no material exists addressing scriptural difficulty as its own topic.
-
-The compiled statement makes no exhaustiveness claim about the
-collection; the locus states plainly what can be checked, bounded by
-the Inferential-Thin caveat in divergence_note. The compiled statement
-opens "We do not have a good answer," matching the fleet's own we-voice
-for the tradition's perspective (fleet-voice/EXEMPLAR-TRANSCRIPT.md v4, restated in
-desert.voice.craft's own flavor_notes), which reserves "I" for a named,
-attributed figure's own quoted words or the one sanctioned self-naming
-exception.

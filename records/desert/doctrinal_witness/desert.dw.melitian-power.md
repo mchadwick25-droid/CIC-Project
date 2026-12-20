@@ -14,7 +14,9 @@ confidence:
   divergence_note: "Contested throughout, matching desert.force.melitian-rivalry's own basis - this witness does not resolve whether the Nicene-communion majority's own treatment of Melitian ascetics was justified or merely successful; it names the asymmetry honestly rather than defending it. The claim that Melitian daily practice resembled our own rests on desert.source.nepheros-archive's own UNVERIFIED working assumption, not on independent confirmation, and this record states that plainly rather than treating it as established."
 sources:
 - source_id: desert.source.athanasius-vita-antonii
-  locus: "SS68 - never held communion with the Meletian schismatics; SS89 - the deathbed exhortation to have nought to do with them"
+  locus: "SS68 - never held communion with the Meletian schismatics (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 32908-32911); SS89 - the last visit's exhortation to have nought to do with them, for their wicked and profane character (lines 33449-33454); SS91 - the dying charge to have no fellowship with the schismatics (line 33500)"
+- source_id: desert.source.bell-jews-christians-egypt
+  locus: "P.Lond. 1914, the letter of Callistus: adherents of Athanasius beat Meletian monks and cast them out of Nicopolis (cic/texts/bell_jews-christians-egypt-meletian-papyri_1924.txt, lines 4684-4711); P.Lond. 1913, Pageus to the Priors of the monastery of monks called Hathor (lines 3898-3922)"
   license: public-domain
 - source_id: desert.source.nepheros-archive
   locus: "the Melitian community's own documentary archive - caveated per that source's own two standing cautions: representativeness for the mainstream strands is an unverified working assumption, and the editors' own 'intermediary' organizational reading does not map cleanly onto this world's three strands"
@@ -25,17 +27,19 @@ retrieval:
   - "participant asks whether this world recognized other ascetic groups as fellow participants"
 text: >-
   There was another community near us, holding to a different bishop after an old dispute, and
-  we did not treat them as fellow ascetics. The one we remember as our founder never held
-  communion with them, from the beginning to his dying instruction. In practice, that meant
-  silence more than open conflict, at least in the writing we left. They are named only to be
-  refused, never engaged as fellow participants. That silence may itself have been a judgment. We cannot say whether their daily life looked like ours. So far as we can tell, we did not give them the recognition we gave
-  each other.
+  we did not treat them as fellow ascetics. Antony, whom we remember as our father, never held
+  communion with them. He warned against them to the end, even in his dying words. In what we
+  wrote, they are named only to be refused, as wicked and profane, never engaged as fellow
+  participants. Their own letters tell another side. One of them complains that men of
+  Athanasius's party beat their monks and drove them out. Their own papers show they too had
+  monks and a monastery with priors. We cannot say how far their daily life matched ours. So far
+  as we can tell, we did not give them the recognition we gave each other.
 positions:
 - "we refused Melitian ascetics recognition as fellow participants in the same formation logic"
-- "the refusal shows chiefly as near-silence and named non-recognition in what we wrote down. It does not show as active persecution in anything we wrote"
+- "in what we wrote, the refusal shows as naming them wicked and keeping apart from them. Nothing we wrote tells of active persecution, though a letter of theirs complains that men of Athanasius's party beat their monks"
 - "whether Melitian daily practice was like ours is still open. We cannot honestly call it settled"
 tensions:
-- "a claimed unity of the faith against a documented, unacknowledged parallel community practicing what looks like the same discipline - 'looks like' carrying real uncertainty, not confirmed resemblance"
+- "a claimed unity of the faith set against a real parallel community with monks of its own, which we did not own. How far its way of life matched ours stays unsure"
 relations:
 - type: associated-with
   target: desert.quote.never-held-communion-with-the-schismatics
@@ -46,16 +50,5 @@ use_note:
     - "a claim that Melitian practice matched the mainstream, which is an unverified assumption"
     - "a justification of the refusal as the right side of the schism"
   years: {from: 330, to: 360}
-  status: reviewed
+  status: provisional
 ---
-Drawn directly from desert.force.melitian-rivalry, whose own body
-states the corpus's honest position: silence read as informative rather
-than neutral, and the Nepheros archive as a documentary check on that
-silence, held at that source's own stated confidence rather than
-upgraded.
-
-When citing this witness elsewhere, "schismatics" is Athanasius's own
-narration in the Vita (SS68, SS89), not Antony's reported speech - the
-two passages this witness draws on.
-
-The text follows the desert register: short sentences, everyday words; every claim, name, quote, hedge, and reviewed constraint is kept.

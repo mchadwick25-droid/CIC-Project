@@ -38,12 +38,12 @@ speaker_or_author: the late Ethiopic homily on the ten associations, carried und
 license: verbatim
 modern_lens_note: >-
   The homily sorts monks into ten kinds by animal - five corrupt (hyenas, dogs, wolves, shakals,
-  goats) and five sound (sheep, doves, turtle-doves, bees, deer) - a form a modern reader is likely
-  to read as moralizing decoration. It is doing something harder than that. The charge against the
-  hyena is not laxity but a split between the daytime self and the night one: the fast is real and
-  is kept in company, and the failure happens where nobody is watching. "Abide with their brethren
-  as far as their names are concerned" is a community saying that its own membership roll has
-  stopped meaning anything.
+  goats) and five sound (sheep, doves, turtle-doves, bees, deer) - a form a modern reader is
+  likely to read as moralizing decoration. It is doing something harder than that. The charge
+  against the hyena is a split between the daytime self and the night one. The fast is real and is
+  kept in company, and the failure comes in the dark. When the homily calls some monks brothers
+  "as far as their names are concerned", a community is saying that for them its own roll means
+  nothing.
 retrieval:
   tier: 2
   retrieve_when:
@@ -58,19 +58,3 @@ relations:
 - type: associated-with
   target: desert.quote.no-one-seize-the-hand
 ---
-This record carries canon cell F6-I first, and F3-I as well, since F6-I's own canon questions are
-"Was there anything about your own community that troubled you?" and "What did your people never
-settle?" A federation's own homily about monks whose names are on the roll and whose nights are not
-is an F6-I record before it is anything else.
-
-Verified verbatim against the vendored file, Part III, pp.
-686-687. The quotation stops at "like a hyena" because the sentence
-continues across the p. 687 page break; what follows in the file is an
-explicit charge of fornication in the women's cloister, which is in the
-text and is not carried here.
-
-Registered because this world has been thin on Strand B's own
-self-criticism. It could say from Cassian and from the Apophthegmata that
-the desert argued with itself; it could not show a Pachomian document
-doing so. This one does, at length and in its own voice, and the fact
-that only the Ethiopic Church kept it is itself part of what it shows.

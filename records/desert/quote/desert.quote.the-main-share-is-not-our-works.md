@@ -22,7 +22,7 @@ modern_rendering: >-
   but to grace from heaven...
 speaker_or_author: Abbot Chaeremon, as Cassian reports him in the Conferences
 license: verbatim
-modern_lens_note: "\"Main share\" is doing real work in this sentence. It concedes a share to human effort, which is exactly why Prosper of Aquitaine extracted this Conference as erroneous and why later Western theology treated it as semi-Pelagian."
+modern_lens_note: "'Main share' is doing real work in this sentence. It leaves a part to us, and the same sentence names that part: when we do not always resist, everything is granted to us by God."
 retrieval:
   tier: 1
   retrieve_when:
@@ -36,18 +36,8 @@ use_note:
   means: "Cassian's Abbot Chaeremon says the main share in salvation belongs not to the merit of our works but to heavenly grace, leaving a share to effort."
   not_for:
     - "an unmediated Egyptian elder's voice, when it is Cassian's Latin reporting from Gaul"
-    - "an answer to whether faith or works saves, which the Conference does not address"
+    - "an answer to whether faith alone or works saves, when the Conference weighs grace against our own will"
     - "uncontested teaching"
   years: {from: 385, to: 429}
-  status: reviewed
+  status: provisional
 ---
-The nearest thing this world has to a direct answer to "are you saved by faith alone,
-not works", and it says neither of the things a modern participant expects. Not works,
-and not faith alone either: mainly grace, with a real share left to the person. The
-same chapter has God "assisting some who are already willing and running, while He
-draws others who are unwilling and resisting, and forces them to a good will."
-
-The text field marks its ending with a trailing ellipsis rather than a period: the source's sentence
-continues into Cassian's own framing clause introducing a separate scriptural quotation ("we are thus
-taught by the words of the Lord Himself: ..."), a separate citation this record isn't using. The
-record's own point is complete at "heavenly grace."

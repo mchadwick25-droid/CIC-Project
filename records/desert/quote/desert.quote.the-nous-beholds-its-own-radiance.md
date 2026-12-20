@@ -23,7 +23,7 @@ modern_rendering: >-
   stays tranquil in the presence of visions during sleep. And it looks at matters calmly.
 speaker_or_author: Evagrius Ponticus, in the Praktikos
 license: verbatim
-modern_lens_note: "A test, not a promise. Evagrius gives three checkable signs - the mind's own light, calm in dreams, calm before matters - because the state is easy to claim and hard to have. Dreams as diagnostic of the waking soul is his own idea and recurs at ch. 56."
+modern_lens_note: "A test, not a promise. Evagrius gives three signs that can be checked: the mind's own light, calm in dreams, and calm before matters. Dreams as a sign of the soul's health come back in ch. 56."
 retrieval:
   tier: 2
   retrieve_when:
@@ -40,12 +40,9 @@ relations:
 use_note:
   means: "Evagrius's Praktikos gives three signs of apatheia: the nous seeing its own gentle radiance, calm before dream visions, and calm toward matters."
   not_for:
-    - "the signs as a promise rather than a test against easy claims"
+    - "the signs as a promise rather than a test"
     - "the Macarian soul lit by Another"
     - "Evagrius's method as the whole desert's"
   years: {from: 385, to: 399}
-  status: reviewed
+  status: provisional
 ---
-Kept because it is evidence about method rather than doctrine: this world tested interior claims
-against observable signs, including what a person's sleep was like. That is a striking thing for a
-tradition often read as pure interiority, and nothing in the corpus carried it.
