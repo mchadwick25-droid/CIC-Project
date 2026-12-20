@@ -326,11 +326,7 @@ def test_a_withheld_sentence_is_shown_without_its_citation():
     # syr Q2: "Then he descended into Sheol and rose again" is a specific claim
     # its tagged records ground too thinly. A sentence withheld for a reason
     # other than a quotation is shown as written and only loses its citation;
-    # the quotation reasons alone remove a sentence. (Until the records stretch
-    # revision of 2026-12-19 this test used "He healed the sick and taught in
-    # parables", which shared no word with syr.dw.gospel-harmony; the revised
-    # record speaks of signs and healings in the story of Addai, so that
-    # sentence now shares a word with it and is no longer withheld.)
+    # the quotation reasons alone remove a sentence.
     sentence = "Then he descended into Sheol and rose again."
     result = _replayed("syr", 2)
     entry = next(e for e in result["net_result"]["sentences"] if e["sentence"] == sentence)

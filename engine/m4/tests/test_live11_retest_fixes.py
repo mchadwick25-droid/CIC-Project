@@ -208,10 +208,8 @@ def test_the_person_claim_flag_cuts_nothing():
 
 def test_the_person_claim_flags_over_both_runs():
     flagged = live11_replay.person_claim_flags_over_runs()
-    # 11 since the records stretch revision of 2026-12-19: the retest's syr Q4
-    # sentence on arguing against Bardaisan and Mani was flagged as crediting
-    # Bardaisan with something its tagged record, syr.dw.god, did not carry;
-    # the revised record carries it, so the flag no longer fires.
+    # the retest's syr Q4 sentence on Bardaisan and Mani is not among them:
+    # its tagged record, syr.dw.god, carries what it credits to Bardaisan
     assert len(flagged) == 11
     assert {(f["run"], f["world"], f["q"]) for f in flagged} >= {("retest", "pahc", 2), ("retest", "ijc", 5)}
 
