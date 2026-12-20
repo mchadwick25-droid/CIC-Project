@@ -323,11 +323,11 @@ def test_an_untagged_claim_that_names_no_one_is_still_read_as_framing_by_the_net
 
 
 def test_a_withheld_sentence_is_shown_without_its_citation():
-    # syr Q2: "He healed the sick and taught in parables" shares no word with
-    # syr.dw.gospel-harmony. A sentence withheld for a reason other than a
-    # quotation is shown as written and only loses its citation; the
-    # quotation reasons alone remove a sentence.
-    sentence = "He healed the sick and taught in parables."
+    # syr Q2: "Then he descended into Sheol and rose again" is a specific claim
+    # its tagged records ground too thinly. A sentence withheld for a reason
+    # other than a quotation is shown as written and only loses its citation;
+    # the quotation reasons alone remove a sentence.
+    sentence = "Then he descended into Sheol and rose again."
     result = _replayed("syr", 2)
     entry = next(e for e in result["net_result"]["sentences"] if e["sentence"] == sentence)
     assert entry["verdict"] == "withhold" and entry["why"] not in grounding_net.QUOTATION_DROP_REASONS
