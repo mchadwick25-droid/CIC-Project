@@ -75,8 +75,8 @@ text: >-
   And afterwards our party did something its own decree's language did
   nothing to prepare a listener for. When Felicianus of Musti and
   Praetextatus of Assuris, two of the condemned Maximianist bishops, were
-  brought back into the fold, it was done without rebaptism and without
-  reordination. Optatus Gildonianus, a bishop of ours, enforced the
+  brought back into the fold, it was done without a new ordination, and those they had
+  baptized were not baptized again. Optatus Gildonianus, a bishop of ours, enforced the
   reconciliation with military force. The very men the council had
   described in the imagery of shipwreck and unburied death were later
   received back into full office.
@@ -84,7 +84,7 @@ text: >-
   Augustine, no friend to any argument of ours, seized on the
   contradiction and made it the center of his own case: if the baptisms
   these bishops had given in schism could stand, on the mainstream party's
-  own authority, then the absolute rule - that a sacrament from a
+  own authority, then the absolute rule - that a baptism from a
   condemned hand is void - did not hold even for the party that preached
   it.
 telling: "In 393 a deacon named Maximian was made rival primate at Cebarsussi, against Primian, our primate at Carthage. In miniature, it was the act our founders had once taken against Caecilian.\n\nThe answer came the next year at Bagai. Three hundred and ten of our bishops met there and condemned the followers of Maximian in harsh terms. Augustine quotes the decree word for word in his books against us. It calls them shipwrecked men, dashed by the waves of truth onto the sharp rocks. Their bodies cover the shore, it says, and they cannot even find a grave.\n\nLater our party took back two of those condemned bishops, Felicianus of Musti and Praetextatus of Assuris. They kept their rank, and those they had baptized were not baptized again. Optatus Gildonianus, one of our bishops, used soldiers to enforce their return.\n\nThese two had baptized while in schism. Augustine made this the center of his case against us. If their baptisms could stand on our own authority, he argued, then our rule did not hold even for us."

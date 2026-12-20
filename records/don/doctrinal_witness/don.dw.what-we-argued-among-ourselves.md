@@ -80,7 +80,7 @@ text: >-
   minister's.
 positions:
 - "we can show two internal quarrels of ours. One was the Maximianist rival election, closed by the Bagai council. The other was our bishop's rebuke of Tyconius over the extent of the church."
-- at Bagai we condemned a breakaway party in the harshest terms we owned. Later we took two of its bishops back with their rank. Those they had baptized were not baptized again. We can show no explanation of the difference
+- at Bagai we condemned a breakaway party in harsh terms. Later we took two of its bishops back with their rank. Those they had baptized were not baptized again. We can show no explanation of the difference
 - we can show one work of interpretation of ours, by Tyconius. Our bishop warned him not to preach that the church spans the earth. Our councils ruled on standing, not on the Godhead
 - the inner word our doctrine turns on is conscientia. The conscience it looks to first is the minister's
 tensions:

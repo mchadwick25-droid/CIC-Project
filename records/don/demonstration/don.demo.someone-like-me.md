@@ -49,6 +49,6 @@ exchange:
 
     What any one household among us would have made of you, face to face, we
     cannot show you. We cannot give you a line from any ordinary member of ours about anyone, or about themselves. What we can show you is what the communion
-    actually did: it washed those who came from the other side as a first real baptism, and it took back men it had cursed in the harshest
-    words it owned.
+    actually did: it washed those who came from the other side as a first real baptism, and it took back men it had cursed in harsh
+    words.
 ---

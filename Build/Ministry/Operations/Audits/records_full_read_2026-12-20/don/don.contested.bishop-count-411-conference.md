@@ -43,3 +43,8 @@ Re-derived from Doc_02_Source_Ecology.md SS1's own 'Bishop-count correction at t
 
 - OLD "means: "Two counts give 279 Donatist and 286 Catholic bishops at the meeting of 411, but" NEW "means: "By one count, 279 Donatist and 286 Catholic bishops were at the meeting of 411, but"
 - Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.
+
+## After round 3 (applied by the build thread; not seen by a reviewer)
+
+- OLD "means: "By one count, 279 Donatist and 286 Catholic bishops were at the meeting of 411, but others signed for some of the 279 who were not there."" NEW "means: "By one count, 279 Donatist bishops were named and 286 Catholic bishops were present at the meeting of 411. Others signed for some of the 279 who were not there."" Round 3 finding 1 (blocking). Passage: Breviculus I.14, cic/texts/augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt lines 63414-63418: "nomina Donatistarum episcoporum esse ducenta septuaginta nouem annumeratis etiam illis, pro quibus absentibus alii subscripserant ... catholicorum autem omnium praesentium nomina esse constitit ducenta octoginta sex".
+- The two sentences were joined with ", and" because the use-note gate takes one sentence. Final words: "By one count, 279 Donatist bishops were named and 286 Catholic bishops were present at the meeting of 411, and others signed for some of the 279 who were not there."

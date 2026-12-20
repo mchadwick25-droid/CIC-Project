@@ -59,7 +59,7 @@ divergence_partners:
 - don.source.migne-pl11-collatio-carthaginiensis
 - don.source.gesta-collationis-carthaginiensis
 use_note:
-  means: "By one count, 279 Donatist and 286 Catholic bishops were at the meeting of 411, but others signed for some of the 279 who were not there."
+  means: "By one count, 279 Donatist bishops were named and 286 Catholic bishops were present at the meeting of 411, and others signed for some of the 279 who were not there."
   not_for:
     - "a claim that the earlier 284 Donatist figure is correct"
     - "a claim that 279 Donatist bishops were present in person"

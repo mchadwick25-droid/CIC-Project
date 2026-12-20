@@ -56,3 +56,8 @@ Review: don_full_read_review_round1_part14_2026-12-20.md; also part 19 (line 97)
 - OLD "takes two of those bishops back. It repeats neither baptism nor ordination." NEW "takes two of those bishops back with their rank. Those they had baptized are not baptized again."
 - OLD "were taken back without rebaptism or reordination." NEW "were taken back with their rank, and those they had baptized were not baptized again."
 - Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.
+
+## After round 3 (applied by the build thread; not seen by a reviewer)
+
+- OLD "it was done without rebaptism and without reordination." NEW "it was done without a new ordination, and those they had baptized were not baptized again." Round 3 finding 3 (non-blocking). Passage: npnf104 line 15521, "without being again baptized, together with the same men who baptized them".
+- OLD "that a sacrament from a condemned hand is void" NEW "that a baptism from a condemned hand is void" Round 3 finding 3 (non-blocking). The rule in scope is about baptism (npnf104 line 15521, "He who is baptized by the dead, of what profit is his baptism to him").

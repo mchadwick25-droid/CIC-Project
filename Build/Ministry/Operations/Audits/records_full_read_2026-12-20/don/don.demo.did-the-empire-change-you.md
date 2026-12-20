@@ -70,3 +70,7 @@ opponent who recorded the retort.
 - OLD "that the only man who wrote that sentence down was one of our enemies," NEW "that the one place we can show you that sentence is in the book of one of our enemies,"
 - OLD "we denied had standing: when we asked for judges at the start and appealed again after the ruling, when we asked a later emperor for our confiscated basilicas back, and when we turned the law" NEW "we denied had standing. Among those times, we asked for judges at the start and appealed again after the ruling, we asked a later emperor for our confiscated basilicas back, and we turned the law"
 - Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.
+
+## After round 3 (applied by the build thread; not seen by a reviewer)
+
+- OLD "appealed again after the ruling," NEW "appealed again after each ruling," Round 3 finding 4 (non-blocking). The same turn says "After each ruling we appealed again".

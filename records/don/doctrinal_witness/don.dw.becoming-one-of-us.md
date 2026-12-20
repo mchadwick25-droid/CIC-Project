@@ -113,8 +113,8 @@ text: >-
   several said yes, the room could not settle it, and they reserved the
   matter to the Lord and sat down. Nobody condemned, nobody cleared. Our
   council at Bagai condemned a breakaway party in fierce language, as shipwrecked bodies that cannot find burial.
-  Later we took two of the condemned bishops back into office without baptizing or
-  ordaining either one again. And Tyconius is reported to have been
+  Later we took two of the condemned bishops back into office without a new ordination, and those they had
+  baptized were not baptized again. And Tyconius is reported to have been
   condemned by a council of his own communion. We cannot tell you that
   he was ever received back.
   So a wrongdoer could come back to us. It depended on who the wrongdoer

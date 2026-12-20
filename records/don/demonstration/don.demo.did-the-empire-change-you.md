@@ -52,7 +52,7 @@ exchange:
 
     And we will not pretend we were clean about this. More than once we used
     the same machinery we denied had standing. Among those times, we asked for judges at
-    the start and appealed again after the ruling, we asked a later
+    the start and appealed again after each ruling, we asked a later
     emperor for our confiscated basilicas back, and we turned the law
     against heretics onto our own breakaway party. Our opponents set these
     down beside our hardest words against kings.

@@ -74,3 +74,7 @@ stopping - the craft record's `thin-domains` discipline.
 - OLD "without baptizing or ordaining either one again. Whatever" NEW "without a new ordination, and the people they had baptized were not baptized again. Whatever"
 - OLD "the conscience of the giver (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15367-15368)" NEW "the conscience of the giver; ch. 11 (section 12) - those Felicianus and Praetextatus had baptized kept without being baptized again (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15367-15368, 15521)"
 - Each change answers a round 2 recheck finding for this record; the recheck file names the passage opened for it.
+
+## After round 3 (applied by the build thread; not seen by a reviewer)
+
+- OLD "cursed in the harshest words it owned." NEW "cursed in harsh words." Round 3 finding 2 (blocking). Passage: npnf104 lines 15512-15513 give only "in the following terms" and "In such gross terms"; no ranking.
