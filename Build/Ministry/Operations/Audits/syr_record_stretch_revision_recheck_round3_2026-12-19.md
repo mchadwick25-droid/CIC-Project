@@ -99,6 +99,8 @@ Written by the build thread after the recheck, 2026-12-19. This was the third an
 - Finding 2 (syr.gravity.covenant-life): the reviewer's semicolon wording was applied as worded. It is the round 2 wording with a semicolon.
 - Findings 3, 4, 5, 6 and 7 (non-blocking) were applied as the reviewer worded them: the catholicos guard line, the gospel-harmony guard line, "the clergy" for "our clergy" in syr.dw.unsettled, the divergence note of the Chabot source record, the covenant-life manifestation, and the stray blank line. The `shelf_row` the reviewer mentions under finding 6 was not added: no syr source record carries one yet (that migration is waived as `m9:shelf-row/syr`), and adding one row alone would start it here.
 
+After this round, a test that pins the count of long quotations inside non-quote records found three new ones in these records (eight or more quoted words from an old translation). Each was put in the world's own words with the same claim and the same locus: syr.term.qyama plain_meaning (the quotation now keeps only "sons of a covenant"), syr.gravity.covenant-life description ("his beloved solitaries, who do not take wives", unquoted), and syr.dw.outsiders-empire text ("the waters destroyed the temple of the church of the Christians", unquoted). No reviewer has read those three rewordings.
+
 No fourth round was run; the process does not allow one. The two blocking lines now carry wording a reviewer has read: round 2's for the first, round 3's for the second. Whether that closes them is the project lead's call, and the draft PR says so. The other syr records stand at Cleared review.
 
 Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).
