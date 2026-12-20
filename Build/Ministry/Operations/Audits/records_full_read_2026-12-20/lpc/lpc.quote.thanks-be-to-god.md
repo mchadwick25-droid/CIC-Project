@@ -21,3 +21,8 @@ Acta Proconsularia of Cyprian, 4.3. Latin in Knopf and Krueger's edition at cic/
 
 ## Not settled
 - The claim guard calls the Acta "an early compilation with an unnamed compiler, not a court transcript", while the source record lpc.source.acta-proconsularia-sancti-cypriani (status draft, citation_specificity D) calls it "the official trial record". The guard did not touch any spoken sentence here, so it was left; the project lead may want the two brought into line.
+
+
+## Fleet gate, quote check
+
+The quote checker reads the file path from the record's body. With the body emptied it fell back to Hartel's printing, whose scan carries misreads, and the quote no longer verified. The body's first sentence, the bare citation, is back, word for word as it stood: "Acta Proconsularia of Cyprian, 4.3. Latin in Knopf and Krueger's edition at cic/texts/knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt, lines 4910-4911." The rest of the old body stays in the relocated-notes file. No spoken field changed.

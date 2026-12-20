@@ -36,3 +36,8 @@ Re-derived from Doc_09_Story_Inventory.md's own Story Index (row lpcstory006) an
 - Finding 3 (blocking, over-removal of the dating). Applied as worded. claim: after "He wrote after the death, as one who lived on." NEW: "Harnack, in 1913, dated the account to within a year of the death, and called that the common view." concedes. OLD: "writing after the death as one who outlived him -- exactly". NEW: "writing after the death as one who outlived him, and dated by Harnack to within a year of it -- exactly". Passage: cic/texts/harnack_vita-cypriani-commentary-lat-deu_1913.txt, lines 367-381: "sie kann aber auch schwerlich später als ein Jahr nach dem Martyrium Cyprians niedergeschrieben sein ... Man wird daher nicht irren, wenn man das Jahr 259 als Jahr der Abfassung feststellt (dies ist auch die herrschende Ansicht)." New source entry lpc.source.harnack-vita-cypriani-commentary (kind vendored) with that locus.
 - Rulings (a) Delehaye on Cyprian of Antioch: for the lead, not acted on. (b) Jerome's naming via Delehaye: supported; no change.
 - Body: already empty.
+
+
+## Fleet gate, horizon
+
+The fleet gate does not let the `claim` field name a modern scholar or a modern year. The sentence naming Harnack and 1913 in `claim` went back to the words it had before the pass, "The account can be dated with fair confidence." Its support is the Harnack locus the round 1 fix added (lines 367-381), and `concedes` still names Harnack as the one who dates it. No claim was added or dropped.

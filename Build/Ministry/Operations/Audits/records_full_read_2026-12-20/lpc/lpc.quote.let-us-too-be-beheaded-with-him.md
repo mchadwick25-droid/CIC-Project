@@ -24,3 +24,8 @@ The Pontius passage that decides the change is cited only here; the record's sou
 ## Round 1 review fixes
 
 Ruling: the not_for line 'a claim that Pontius quotes this cry' was found supported (Life 18, lines 28267-28276); no sources entry needed. No edit in this round.
+
+
+## Fleet gate, quote check
+
+The quote checker reads the file path from the record's body. With the body emptied it fell back to Hartel's printing, whose scan carries misreads, and the quote no longer verified. The body's first sentence, the bare citation, is back, word for word as it stood: "Acta Proconsularia of Cyprian, 5.1. Latin in Gebhardt's edition at cic/texts/gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt, lines 6628-6631." The rest of the old body stays in the relocated-notes file. No spoken field changed.

@@ -72,3 +72,8 @@ REGISTRY ROWS 28, 29, 98, 128, AND 204 ARE NOT COMPILED AS SOURCE RECORDS FOR TH
 - Ruling on De Unitate (a), cautions item 7. Applied as worded. OLD: "Chapters 4-5 of De Unitate are in our hands in two versions." NEW: "Chapter 4 of De Unitate is in our hands in two versions." Passages as in the lpc.contested.de-unitate-recensions notes (ANF V lines 42263-42278; Hartel lines 7816-7832, 7853-7860).
 - Rulings (a) Morin 1917 and PL 38 source records, (b) date frame: for the project lead. Finding 11: formation_logic "Nearly a century and a half later" and horizon "A century later" left as they are; the demonstration now agrees.
 - Gates: records lpc PASS; regate lpc PASS. Body: already empty.
+
+
+## Fleet gate, horizon
+
+The fleet gate does not let the voice say "modern". "restored by modern editors to Optatus of Milevis" became "restored by later editors to Optatus of Milevis" in each of the four places it stands (horizon, thinness, cautions, thin_topics). No claim changed.

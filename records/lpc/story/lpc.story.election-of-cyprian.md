@@ -157,7 +157,7 @@ telling_medium: 'Our bishop Cyprian was executed by the sword, and afterward his
   By 251 certain presbyters were renewing their old attack on him, so Cyprian wrote to us. These men had long hated him as bishop, he wrote, and that meant they hated our choice and God''s judgment too.
 
 
-  In 257 Cyprian and his fellow bishops told the churches of Legio, Asturica and Emerita that a bishop should be chosen in the presence of the people. That was how Sabinus had been made bishop there.'
+  In 257 Cyprian and fellow bishops told believers at Legio, Asturica and Emerita that a bishop should be chosen in the presence of the people. That was how Sabinus was made bishop there.'
 telling_long: >-
   Our bishop Cyprian was executed by the sword, and afterward his deacon, Pontius, wrote the story of
   his life. There was too much to tell, he said, so he chose a single fact that was proof enough of the

@@ -54,3 +54,8 @@ Dates 1-14 restored as at ff184f9a (`git diff ff184f9a`), keeping the pass's sou
 13. `telling_long`: "Later, certain presbyters of our church plotted" -> "Three years later, in 251, certain presbyters of our church plotted".
 14. `telling_long`: "Another time, Cyprian and his fellow bishops wrote" -> "In 257 Cyprian and his fellow bishops wrote".
 No vendored text read contradicts these years. Whether they may be voiced is the project lead's open question (ruling 9, `use_note.years`, left for the lead).
+
+
+## Fleet gate, length only
+
+The medium telling ran 187 words after the church names went in; the gate allows 184. Last paragraph of `telling_medium` trimmed by three words with no claim changed: "his fellow bishops told the churches of" became "fellow bishops told believers at", and "had been made" became "was made".

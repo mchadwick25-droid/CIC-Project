@@ -56,8 +56,7 @@ relations:
 claim: >-
   Pontius gives us direct testimony of Cyprian's death (Life §§15-19). The account shows that its author
   shared Cyprian's exile and was with him on his last night. Jerome names him as Cyprian's deacon. He wrote
-  after the death, as one who lived on. Harnack, in 1913, dated the account to within a year of the death,
-  and called that the common view. The Scriptural patterns and the talk of God's
+  after the death, as one who lived on. The account can be dated with fair confidence. The Scriptural patterns and the talk of God's
   plan decorate a real public execution. They do not show that the account cannot be trusted.
 held_against:
 - The account itself discloses its own patterning on Scripture as an authorial aside, not a reader's inference

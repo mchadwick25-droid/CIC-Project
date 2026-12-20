@@ -54,3 +54,4 @@ modern_lens_note: A modern listener may hear this cry as a riot. In the Acta it 
 modern_rendering: After this sentence the crowd of the brothers kept saying, “Let us be beheaded with
   him too.” Because of this an uproar rose among the brothers, and a large crowd followed him.
 ---
+Acta Proconsularia of Cyprian, 5.1. Latin in Gebhardt's edition at cic/texts/gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt, lines 6628-6631.

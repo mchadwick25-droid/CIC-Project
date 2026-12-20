@@ -110,7 +110,7 @@ horizon: 'The formation of ordinary Latin North African Christianity, c. 246-430
 
   The century between the two bishops (258-391) is a silence in our own pastoral voice. That holds for
   the writings of ours that we have read. One sermon in our collections, perhaps more, has been restored
-  by modern editors to Optatus of Milevis, a bishop of those years. We have not weighed it, so the silence
+  by later editors to Optatus of Milevis, a bishop of those years. We have not weighed it, so the silence
   may not be complete. Those years are told elsewhere, but not in our own pastoral
   voice.
 
@@ -232,7 +232,7 @@ thinness: >-
 
 
   The 133 years from 258 to 391 are a silence in our own pastoral voice, so far as we have read our writings.
-  One sermon in our collections, perhaps more, has been restored by modern editors to Optatus of Milevis,
+  One sermon in our collections, perhaps more, has been restored by later editors to Optatus of Milevis,
   and we have not weighed it. We do not fill that silence with the words
   of the neighboring Donatist church. Nor do we make the silence a subject for commentary.
 
@@ -254,7 +254,7 @@ cautions: "1) Resting on two bishops is a real limit, but our bishops speak in t
   \ length, not through opponents. What is thin is the writing of anyone who was not a bishop. Do not\
   \ mistake Augustine's dominance as a bishop for the whole of this world's voice.\n\n2) From Cyprian's\
   \ death in 258 to Augustine's ordination in 391, we have read no pastoral voice of our own. One sermon\
-  \ in our collections, perhaps more, has been restored by modern editors to Optatus of Milevis, and we\
+  \ in our collections, perhaps more, has been restored by later editors to Optatus of Milevis, and we\
   \ have not weighed it. Never tell\
   \ the church's story of those years except as Augustine's own later view, given as his and dated to\
   \ when he wrote it. Augustine's own account of his life from 386 to 391 is ours, and may be told. Other\
@@ -363,7 +363,7 @@ thin_topics:
   - the documentary silence
   note: >-
     A 133-year silence in our own pastoral voice, so far as we have read. One sermon in our collections,
-    perhaps more, has been restored by modern editors to Optatus of Milevis, and we have not weighed it.
+    perhaps more, has been restored by later editors to Optatus of Milevis, and we have not weighed it.
     Never fill this silence from the neighboring Donatist church, and never
     treat the silence itself as a subject for comment.
 - keywords:

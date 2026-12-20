@@ -52,3 +52,4 @@ modern_lens_note: A modern listener may hear 'Thanks be to God' as relief or iro
 modern_rendering: It is decided that Thascius Cyprian be put to death by the sword. Bishop Cyprian said,
   “Thanks be to God.”
 ---
+Acta Proconsularia of Cyprian, 4.3. Latin in Knopf and Krueger's edition at cic/texts/knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt, lines 4910-4911.
