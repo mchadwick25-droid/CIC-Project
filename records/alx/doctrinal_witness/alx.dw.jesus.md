@@ -39,7 +39,7 @@ text: >-
   that we might be made God. They did not all speak of the Word in one
   way. Origen called the Father the only true God, and said the Son is
   God by sharing in the Father's divinity. Jesus is God's own self-expression,
-  entering what he made in order to remake it. He came as Physician and Saviour
+  entering what he made in order to remake it. He came as Physician and Savior
   into what had come to be, to cure it. His resurrection - the anastasis - is
   unbreakable life let loose in human flesh. And, our teachers said,
   it meant nothing less than a shared life - God's own - opened to those
