@@ -24,10 +24,10 @@ confidence:
     record's own account of the verdict stand in for it. This record holds the same line.
 sources:
 - source_id: don.source.migne-pl11-collatio-carthaginiensis
-  locus: 'the acts of the 411 Conference, in Migne''s printing; Emeritus and the other Donatist bishops speaking at length, not yet read into a specific claim'
+  locus: 'the acts of the 411 Conference, in Migne''s printing; Emeritus and the other Donatist bishops speaking at length, not yet read into a specific claim; the printed notice giving 286 Catholic and 279 Donatist bishops (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, lines 73339-73364); the third day''s heading on the Catholics'' case that the Maximianists were better than those who had persecuted them (lines 115278-115280)'
   license: public-domain
 - source_id: don.source.codex-theodosianus-book-16
-  locus: the penal legislation that followed the verdict; 16.5.52 (412 Ian. 30)
+  locus: 'the penal legislation that followed the verdict; 16.5.52 (412 Ian. 30): fines by rank, exile for clergy, their churches given over (cic/texts/theodosianus-16_mommsen-meyer1905.txt, lines 87872-87942)'
   license: public-domain
 - source_id: don.source.augustine-donatist-correspondence
   locus: the verdict's aftermath as the victorious party's own correspondence records it
@@ -45,32 +45,16 @@ name: The 411 Conference of Carthage's verdict and the penal legislation that fo
 kind: ending
 matrix_cell: 3A
 description: >-
-  In 411 the emperor called a conference at Carthage, with Marcellinus presiding. It seated 279 Donatist bishops against 286 Catholic bishops. It ruled against the Donatist party. Sustained penal laws followed the verdict.
+  In 411 the emperor called a conference at Carthage, with Marcellinus presiding. By one count, it seated 279 Donatist bishops against 286 Catholic bishops. It ruled against the Donatist party. Sustained penal laws followed the verdict.
 
-  The acts of the conference show Emeritus of Caesarea and our other bishops speaking at length for our side. Their words on the verdict itself can be read. We cannot say how our people at home received it.
+  The acts of the conference show Emeritus of Caesarea and our other bishops speaking at length for our side. Their own words in that exchange can be read. We cannot say how our people at home received it.
 
-  Other writings do show a conviction. A council's verdict does not settle who the true church is, even a council this large and this formal. We held that conviction throughout. Here it met its sharpest test.
+  Other writings do show a conviction. A council's verdict does not settle who the true church is, even a council this large and this formal. We held that conviction throughout. Here it was put to the test.
 
-  The verdict struck at our refusal to grant the state authority in religion. It also reshaped our bishops, basilicas and councils, which now bore its legal weight. And it pressed the Maximianist affair against us one last time.
+  The verdict struck at our refusal to grant the state authority in religion. It also struck at our clergy and our churches, which now bore its legal weight. At the conference, the Catholics also pressed the Maximianist affair against us once more.
 manifestations:
-- 279 Donatist against 286 Catholic bishops seated, Marcellinus presiding, at an imperially-convened conference
+- 279 Donatist against 286 Catholic bishops seated by one count, Marcellinus presiding, at an imperially-convened conference
 - the verdict against the Donatist party and the sustained penal legislation that followed it
 - Emeritus of Caesarea and the other Donatist bishops speaking at length on their own side of the exchange
-- the Maximianist affair pressed again, one final time, before the window closes
+- the Maximianist affair pressed against us again at the conference
 ---
-Re-derived from the cleared Doc_08 (Cell 3A, Force 3A-1, all three layers). CROSS-CELL CONNECTIONS
-(Doc_08 SS4, two of the eight). Connection 6 (incoming): '2B-4 -> 3A-1 - the fracture's own
-consequences remain live in Augustine's own writing as late as c. 405-406 and are pressed again, one
-final time, at the 411 Conference itself.' Carried as enabled-by don.force.maximianist-fracture,
-reciprocal precondition-for declared there. Connection 7 (outgoing): '3A-1 + 3A-2 -> 3B-1 - both
-ending-external forces compound rather than act independently: the Conference's own verdict and
-penal legislation press this world's institutional life for nearly three decades before the Vandal
-capture removes the enforcing power altogether - the internal attrition Force 3B-1 documents is the
-cumulative effect of both, not either alone.' Carried as precondition-for don.force.institutional-
-attrition, reciprocal enabled-by declared there, and the joint character of that connection stated
-on both halves rather than on one. GRAVITY LINKAGE (Doc_08 SS5, Force Index row 3A-1): G4 parallel
-hierarchy and G5 refusal of imperial legitimacy, both carried as associated-with, this being an
-ending-cell force acting on and pressing rather than founding. This record makes no claim about how this
-world received the verdict, and the Layer 2 above records the gap as bounded - the material exists
-and has not been read - rather than as an absolute silence. Canon_cells left empty, matching this
-world's gravity and force records generally.

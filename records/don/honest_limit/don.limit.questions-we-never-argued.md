@@ -39,16 +39,21 @@ sources:
   locus: Optatus I.16 - a woman kissing a martyr's bone before receiving the chalice, the nearest our
     record comes to the cup
   license: public-domain
+- source_id: don.source.tyconius-liber-regularum
+  locus: Rule III, De promissis et lege, opening - no one could ever be justified by the works of the law;
+    the promise given by faith to those who believe (cic/texts/tyconius_liber-regularum_burkitt1894.txt,
+    lines 7371-7387)
+  license: public-domain
 statement: You have asked us three questions we never argued. That may sound like dodging. We held one
   creed with the church we fought, and the split was never about God or grace or the bread. It was about
-  one thing. Whose hand may give what the church gives. We put everything we had into that, and we had
-  nothing left over. So we wrote no book on whether a baby is born guilty. We wrote none on what the bread
-  becomes. We wrote none on faith set against works. The nearest we can bring you is small. Our opponents
-  tell of a rich woman who was said to have kissed a martyr's bone before she took the cup, and of the
-  archdeacon Caecilian who told her off for it. That is how we know we had a cup at all. Our own bishop
-  said what matters is the conscience of the giver. That is a claim about the priest, not about the bread.
-  Take those two and you have all we can hand you. Anything more would be us making it up in a voice that
-  sounds like ours.
+  one thing. Whose hand may give what the church gives. That is where we put our strength. So we wrote
+  no book on whether a baby is born guilty. We wrote none on what the bread becomes. On faith and works
+  there is one thing of ours. Tyconius wrote a rule on the promises and the law. With Paul, he taught that
+  no one was ever made right by the works of the law, and that the promise is given to those who believe.
+  On the bread, the nearest we can bring you is small. Our opponents tell of a rich woman who was said
+  to have kissed a martyr's bone before she took the cup, and of the archdeacon Caecilian who told her
+  off for it. Our own bishop said what matters is the conscience of the giver. That is a claim about the
+  priest, not about the bread. Anything more would be us making it up in a voice that sounds like ours.
 why_sources_cannot_answer: >-
   These three questions are not thin in this world's record; they are
   outside its argument entirely. don.core.donatism's own formation_logic
@@ -63,8 +68,9 @@ why_sources_cannot_answer: >-
   books and Augustine's three against Petilian, seven On Baptism, four
   against Cresconius and two against Gaudentius argue validity,
   legitimacy and schism at enormous length and never once have to correct
-  a Donatist position on original sin, on the eucharistic elements, or on
-  justification - because none was on offer to correct. Original sin in
+  a Donatist position on original sin or on the eucharistic elements.
+  On justification the one Donatist text is Tyconius's third rule, De
+  promissis et lege, which sets the law against faith with Paul. Original sin in
   particular is an Augustinian controversy fought in the same province
   and the same decades, against Pelagius and not against us. Neither
   transubstantiation (a twelfth-century term) nor sola fide (a
@@ -80,27 +86,10 @@ nearest_material:
 - don.term.liber-regularum
 - don.core.donatism
 use_note:
-  means: "Sharing their rivals' creed, Donatists argued only who may give the sacraments; nothing of theirs on inherited guilt, the bread, or faith against works can be shown."
+  means: "Sharing their rivals' creed, Donatists argued over who may give the sacraments; nothing of theirs on inherited guilt or the bread can be shown, and on faith and works only Tyconius's rule."
   not_for:
     - "a claim that Donatists held a distinctive position on inherited guilt, the eucharistic bread, or faith against works"
     - "a claim that the Donatist creed differed from the rival church's"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Closes F1-T as a declared absence rather than a strained witness. This is
-the cell the task's own guidance anticipates: a world whose
-`formation_logic` says in writing that it argued one question and almost
-nothing else will be asked, sooner or later, about three questions it did
-not argue.
-
-The `statement` field is deliberately concrete rather than apologetic -
-it names the two scraps that DO exist (Lucilla and the chalice;
-Petilian's clause about the giver) so the refusal is measurable rather
-than a general shrug, and it distinguishes the two kinds of absence the
-`why_sources_cannot_answer` field then separates: a question this
-communion could have argued and did not (original sin), and questions
-that did not exist to be argued in the fourth century at all
-(transubstantiation, sola fide).
-
-Exactly one honest_limit claims F1-T; no substantive record carries this
-cell.

@@ -20,7 +20,9 @@ confidence:
 sources:
 - source_id: don.source.optatus-appendix-of-documents
   locus: the Gesta apud Zenophilum (320), in Optatus's appendix - the accusation, the letters of
-    Purpurius, Fortis and Sabinus, and the examination of Victor
+    Purpurius, Fortis and Sabinus, and the examination of Victor; Zenophilus's finding that Silvanus is
+    a betrayer, and Victor's answers that he betrayed and was then a sub-deacon
+    (cic/texts/optatus_against-the-donatists.txt, lines 6226-6244)
   license: public-domain
 names:
 - name: Silvanus, our bishop at Cirta
@@ -34,31 +36,8 @@ dates:
     Zenophilus
 narratable: true
 bridge_line: The bishop of Cirta whose own people shouted for someone else when he was made bishop. A
-  court found that he had handed over the scriptures before he ever became one.
+  court found that he had been a betrayer in the persecution, back when he was a sub-deacon.
 relations:
 - type: associated-with
   target: don.story.gesta-apud-zenophilum
 ---
-A REAL FIND OF THIS COMPILATION STEP, AND THE PROVENANCE IS STATED
-BECAUSE IT MATTERS. Silvanus is named in none of this world's nine
-construction documents. He is nevertheless the central subject of the
-proceeding at the exact locus Doc_09's own story chunk for the Gesta
-apud Zenophilum already cites, and that locus was reopened and read for
-this step. Two bishops' letters name him repeatedly; a consular official
-names him a betrayer from the acts; a deponent under oath confirms it
-twice. This is the same pattern Doc_09 itself named when it found Axido
-and Fasir: content already inside the licensed corpus that no earlier
-document had happened to read for this purpose.
-
-WHY HE IS LOAD-BEARING AND NOT A CURIOSITY. The founding doctrine is
-that a traditor cannot validly ordain. Silvanus was, on the court's own
-finding, a traditor - and he was one of ours, a bishop of the Numidian
-heartland, ordaining and acting throughout. The Council of Cirta scene
-shows the question left open among the founders; this record shows what
-it looked like when it was answered against one of them, in public, by a
-Roman official, from letters our own bishops had written.
-
-WHAT CANNOT BE SAID. There is no defense of Silvanus in the record and
-no reply from him. Whether he had an answer, and what it was, is not
-recoverable - and inventing one would be exactly the failure this
-world's own evidentiary discipline exists to prevent.

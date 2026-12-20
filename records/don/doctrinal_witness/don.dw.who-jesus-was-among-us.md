@@ -60,7 +60,7 @@ retrieval:
 text: >-
   Christ, to us, was the Christ of the creed we shared with our
   opponents: the Son, one God with the Father and the Spirit, who died
-  and was raised. We confessed him as they did. For most of a century the charge against us was schism, not
+  and was raised. Most of us confessed him as they did. For most of a century the charge against us was schism, not
   heresy, because no one charged us with a different creed. Then Augustine's pen
   and the emperor's law of 405 called us heretics. Even then it rested
   on our separation, not on anything we said about Christ. The quarrel
@@ -85,8 +85,8 @@ text: >-
   answered verse against verse: the world did not know him; if you were
   of the world, the world would love its own, but because you are not of
   it, therefore it hates you. Read in a town with two bishops and an
-  emperor backing one of them, it was an accusation. The church the
-  world listened to, our bishop said, belonged to the world.
+  emperor backing one of them, it was an accusation. If the world is
+  the church, our bishop said, then the church did not know God.
 
 
   We left no treatise on what his death meant. What our martyr texts
@@ -97,14 +97,13 @@ text: >-
   them. In those texts the end of a faithful life is not an interruption
   of it.
 positions:
-- our confession about Christ was never the matter in dispute. No one charged us with a different faith about the Trinity or about Christ
+- our confession about Christ was never the matter in dispute. Our opponent granted that most of us held the same belief about the Father, the Son and the Spirit
 - "in the speech of ours we can show, the Christ we reach for stands condemned before lawful authority. Our own bishop invoked him to refuse a judge's offered chair."
 - we read the church's own rejection by the world as a test a true church should expect to pass, and applied
   that test directly against a rival enjoying imperial favor
-- the meaning of his death worked out among us as completion rather than interruption - the martyr shown
-  in advance what finishing a formed life looks like
+- we left no teaching on what his death meant. Our martyr texts read a faithful death as completion rather than interruption. The martyr is shown in advance what finishing looks like
 tensions:
-- no christological or soteriological writing of ours survives; everything here is drawn from a court
+- we left no treatise on Christ or on his saving work; everything here is drawn from a court
   transcript and from martyr narratives, which is not the same as a doctrine of Christ stated in our own
   considered words
 - the transcript reaches this compilation through a printing whose scan is the most damaged in the corpus,
@@ -118,18 +117,5 @@ use_note:
     - "a claim that the Donatists held a distinct doctrine of Christ"
     - "a claim about the shared Trinitarian creed or atonement"
   years: {from: 347, to: 411}
-  status: reviewed
+  status: provisional
 ---
-Closes C-I. The cell's five variants are answered in one voice, and the
-first move is the honest one this world's own `world_core` insists on:
-the confession is NOT where this communion differs, so a witness that
-manufactures a distinctive Donatist Christology would be inventing the
-thing the record explicitly denies.
-
-Everything after that is drawn from the two places `don.story.conference-of-carthage-411`,
-`don.story.passio-marculi` and `don.story.macrobius-letter` already
-establish that our own people speak at length - the 411 acts and the
-martyr texts. Petilian's refusal of the chair and Emeritus's catena are
-carried in the same reported form the story record uses, and the
-divergence_note says why they are not offered as quotable clauses (PL 11
-OCR, `don.core.donatism` caution 2).

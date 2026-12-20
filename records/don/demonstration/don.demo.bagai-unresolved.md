@@ -26,6 +26,15 @@ sources:
 - source_id: don.gravity.purity-rigor-vs-institutional-reception
   locus: the tension between the purity rule and institutional reception
   license: public-domain
+- source_id: don.source.augustine-answer-to-petilian
+  locus: Augustine, Answer to the Letters of Petilian I.1.2, Petilian's rule that the conscience of the
+    giver is what counts (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, line 15368)
+  license: public-domain
+- source_id: don.source.augustine-letter-51-to-crispinus
+  locus: Augustine, Letter 51 to Crispinus 2 and 4-5, Felicianus and Praetextatus condemned by three hundred
+    and ten and restored without new ordination, their baptisms in schism accepted (cic/texts/npnf101_augustine-confessions-letters.xml,
+    lines 29490-29522, 29553-29617)
+  license: public-domain
 canon_question_id: _fleet.canon.f6-i-02
 tags:
 - T2
@@ -39,24 +48,23 @@ exchange:
 - speaker: participant
   text: What did your people never settle?
 - speaker: representative
-  'text': 'One thing above all: whether a rule held without exception can also be
-    a rule we did not, in practice, always keep. We said that a returning cleric
-    must be washed and ordained again, without exception, and we said it plainly.
-    And yet our own party once received two condemned bishops back into full standing
-    without repeating either rite. We did not hide this. It stood in the same writings
-    as the rule at its strongest, and we never found the place where the two became
-    one settled position.'
+  'text': 'One thing we never settled was this. We held that what counts in baptism
+    is the conscience of the one who gives it, so a washing from a condemned hand
+    was no washing. And yet our own party once received two condemned bishops back
+    into full standing. It did not ordain them again. It did not wash again the people
+    they had washed while they were cut off. The rule and the return belong to the
+    same dispute, and we never found the place where the two became one settled
+    position.'
 - speaker: participant
   text: Give me the specific case. What actually happened?
 - speaker: representative
-  'text': 'In 393 a deacon named Maximian was made a rival primate, the same act
+  'text': 'In 393 a man named Maximian was made a rival primate, the same act
     our own founders once took against Caecilian. Our council met the next year
     at Bagai, three hundred and ten bishops strong, and it did not speak gently.
     The decree calls the men who followed him shipwrecked, dashed by the waves of
     truth upon the sharp rocks, so thoroughly that they fail to find so much as
     burial. Afterwards our party took two of those very men back into full office.
     They were Felicianus of Musti and Praetextatus of Assuris. It did this without
-    washing them again and without a new ordination. The harshest words we can show you and the plainest exception to the rule those words defend belong to
-    the same dispute. We never settled which was the truer face of us.'
+    washing them again and without a new ordination. Those harsh words, and the exception
+    to the rule they defend, belong to the same dispute. We never settled which was the truer face of us.'
 ---
-This exchange's own first representative turn carries only the conciliar facts, stated exactly as Permanent Prompt line 27 and line 73 and World Capsule Core's own 'What This World Holds Without Resolution' section state the T2 tension. The second representative turn is built directly from the Tier-1 `don.story.bagai-reconciliation` record's own Story Text (the 393 Cebarsussi rival consecration, the 394 Bagai council of 310 bishops, the decree's own quoted shipwreck-and-burial language, and the named reception of Felicianus of Musti and Praetextatus of Assuris without rebaptism or reordination). The closing line ('We do not resolve which one was the truer face of us. Both are.') restates, not resolves, don.story.bagai-reconciliation's own Usage Guidance ('The Representative should not resolve this question for the participant one way or the other... a real tension this world's own institutional history contains').

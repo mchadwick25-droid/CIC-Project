@@ -16,7 +16,8 @@ sources:
   - {source_id: don.dw.the-emperor-and-the-church, locus: "the whole witness - catacombs replaced, Rome and Arles refused, the three exceptions named", license: public-domain}
   - {source_id: don.quote.donatus-quid-est-imperatori, locus: "the verbatim retort and its hostile framing", license: public-domain}
   - {source_id: don.term.refusal-of-imperial-legitimacy, locus: "the refusal and its three named exceptions", license: public-domain}
-  - {source_id: don.story.passio-donati-sermon, locus: "the seized basilica at Carthage, read aloud each year", license: public-domain}
+  - {source_id: don.story.passio-donati-sermon, locus: "the seized basilica at Carthage, its day kept each year", license: public-domain}
+  - {source_id: don.source.passio-donati-sermon, locus: "ch. IV, the basilica turned into an eating-house; chs. VI-VIII, soldiers sent, people of every age and sex killed with clubs in the middle of the basilica with eyes closed, many killed and buried within its walls; ch. IX, the yearly day kept; ch. XII, the bishop come to Carthage (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 346-350, 499-536, 541-547, 621-622)", license: public-domain}
 canon_question_id: _fleet.canon.f3-e-02
 tags: [center]
 exchange:
@@ -29,10 +30,8 @@ exchange:
     that said yes.
 
 
-    Start where the picture is wrong. Nobody among us hid underground. The
-    persecutions of our own years did not send us into tunnels. They sent
-    soldiers into our buildings, under orders, to enforce one church. We
-    read the account of one such day aloud every year: a basilica at
+    Start where the picture is wrong. The persecutions of our own years did not send us into tunnels. They sent
+    soldiers into our buildings, under orders, to enforce one church. We keep the day of one such attack every year: a basilica at
     Carthage seized, a house of prayer turned into a place of feasting, and
     people clubbed to death inside it with their eyes shut, and many buried
     within its walls. That is what persecution looked like for us. Soldiers
@@ -59,26 +58,3 @@ exchange:
     party. We hid none of it. It sits in the same texts that state the
     doctrine at its hardest.
 ---
-Worked exchange for F3-E, the cell where this world is strongest, because
-the cell's central variant is the question this communion existed to
-answer in the affirmative (`don.dw.the-emperor-and-the-church`, which
-this turn compresses without adding anything to it).
-
-Every claim greppable. The catacombs correction, the seized basilica read
-aloud annually, the Rome hearing and the Arles council both refused, the
-five-word retort with its hostile framing disclosed in the voice, the
-three named exceptions, and the "same texts that state the doctrine at
-its hardest" line are all `don.dw.the-emperor-and-the-church`'s own text;
-the seized-basilica detail is `don.story.passio-donati-sermon`; the
-three-exception structure is `don.term.refusal-of-imperial-legitimacy`.
-
-One verbatim quotation, wrapped in no quotation marks and carried with
-the framing its own quote record requires: What has the Emperor to do
-with the Church? (`don.quote.donatus-quid-est-imperatori`).
-The craft record's `quotation` note requires the hostile framing to
-travel with it, and this turn states it in-voice rather than leaving it
-to a footnote a participant never sees.
-
-We-voice throughout, since this is the tradition's own perspective, per the
-craft record's `self-reference` note - including in the aside about the
-opponent who recorded the retort.

@@ -19,7 +19,7 @@ confidence:
     in any single source, and directs external scholarly review to test whether it overstates the coherence of what was on the ground a more contingent and locally variable movement. The two-party contest continued under Vandal and then Byzantine rule for roughly another century and a half, and falls silent only after Gregory the Great's letters of the 590s. Four of those letters urge suppression, a council and an inquiry, three name Donatist rebaptism, and the 592 letter is addressed to a bishop in Numidia. No unbroken line to any church of today is on record.
 sources:
 - source_id: don.source.optatus-against-the-donatists
-  locus: Books I-VII, esp. I.16
+  locus: Books I-VII, esp. I.16; I.22, the petition of the bishops of Donatus's party to Constantine (cic/texts/optatus_against-the-donatists.txt, lines 255-264); III.1, the charge that you all were filled with fear and fled (lines 1828-1840); III.4, Parmenian's charge that the Catholics asked for armed force, and Donatus of Bagai summoning the circumcellions of his neighborhood (lines 1996-2000)
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
   locus: 3 books -- Petilian's own letters quoted clause by clause
@@ -53,10 +53,10 @@ horizon: >-
 
   This church then lived as a full parallel church. It had its own bishops, basilicas and line of
   ordination, and it contested the rival church town for town. That contest ran across Africa
-  Proconsularis, Numidia, Byzacena and Mauretania.
+  Proconsularis, Numidia and Mauretania.
 
   Carthage holds both rival sees from the start. It is also the site of the decisive 411 Conference.
-  Numidia is this church's own heartland, where it has far more people than its rival. Several of
+  Numidia is this church's own heartland. Several of
   its leading bishops came from there, and so did the Circumcellions. Cirta, as Constantina, is
   Petilian's see.
 
@@ -71,84 +71,82 @@ horizon: >-
 
   The Vandals take Carthage in 439. That means one exact thing for us, not a general end. What 439 removes is the Roman state as the power on the Catholic side that
   judges and coerces. This church's whole refusal of imperial legitimacy is defined against that
-  power. Every pressure in its history rests on it.
+  power. The persecutions and laws in its history came from that power.
 
   This world sees itself as the pure, persecuted, true church. In its own
   eyes, it holds an unbroken line of ordination, free of any traditor. It sees its rival as tainted
   and, from 312 onward, as in favor with the state.
 formation_logic: >-
-  One conviction runs through purity, rite, memory, and refusal. These are not four commitments
-  that happen to coexist. The conviction is this: we are the pure, persecuted, true church. What
-  proves it is what we will not concede, and what we have suffered for refusing to concede it.
+  One conviction runs through purity, rite, memory and refusal. These are not four rules that just
+  happen to sit side by side. The conviction is this: we are the pure, persecuted, true church.
+  What proves it is what we will not give up, and what we have suffered for not giving it up.
 
-  A fully formed member holds without qualification that a sacrament's validity rises and falls on
-  the giver's own unbroken purity. That member has been rebaptized, deliberately, individually,
-  and bodily, into the one communion whose ministers can be trusted to give it.
+  A fully formed member holds, with no exception, that a sacrament stands or falls on the giver's
+  own purity, kept whole. A member who came to us from the rival church was baptized again. It was
+  done on purpose, one by one, in the body, into the one church whose ministers can be trusted to
+  give it.
 
-  The mechanism is not teaching. Formation here does not run through speculative doctrine or a
-  developed interpretive tradition. This world argues one question, sacramental validity, with
-  real rigor, and almost nothing else.
+  The mechanism is not speculative teaching. We are not formed by speculative doctrine. Apart from
+  Tyconius, we built no long tradition of how to read scripture. This world argues one question,
+  whether a sacrament is valid, with real rigor, and almost nothing else.
 
-  Instead, formation runs through three things a person does and undergoes. The first is an
-  enacted threshold, crossed once and bodily: rebaptism. The second is repeated commemorative
-  narration. The community's own dead are held by name, at the grave, on the appointed day. Their
-  account is read aloud, so the same conviction happens again in the hearing. The third is lived
-  legal jeopardy: a whole church existing under continuous external legal pressure, punctuated by
-  episodes of acute persecution.
+  Instead, formation runs through three things a person does and goes through. The first is a
+  threshold, crossed once, in the body: baptism among us, given again to any who came from the
+  rival. The second is the telling of our dead, again and again. Our own dead are held by name, at
+  the grave, on the set day. Their story is read aloud, so the same conviction comes alive again
+  in those who hear it. The third is life under the threat of the law. A whole church lived under
+  repeated legal pressure from outside, broken by times of sharp persecution.
 
   A person is formed less by being taught a doctrine than by doing the rite, hearing the story,
   and living inside the pressure. The doctrine and the story both explain that pressure.
 
-  The arc runs from that threshold, through a parallel institutional life under jeopardy, toward a
-  maturity that looks like the martyr. That does not necessarily mean literal death. It means the
-  settled readiness the martyr narratives hold up as the ideal: suffering chosen over a peace that
-  would concede the rival's legitimacy.
+  The path runs from that threshold, through a parallel church life under threat, toward a
+  maturity that looks like the martyr. That does not have to mean death. It means the settled
+  readiness the martyr stories hold up as the ideal: to choose suffering over a peace that would
+  grant the rival's claim to be the church.
 
-  Two persecutions are held distinct, not merged. The first is the empire-wide Diocletianic
-  persecution, suffered alongside the eventual rival before the schism existed. It supplies the
-  traditio accusation that the whole doctrinal argument stands on. The second is the later
-  Macarian repression of 347-348, suffered at that same rival's own instigation. It supplies the
-  named martyrs actually commemorated. A formed member can say precisely which persecution grounds
-  the accusation and which grounds the grief.
+  Persecutions are held apart, not merged. The first is the empire-wide persecution under
+  Diocletian. We suffered it alongside the later rival, before the split. It gives the charge of
+  handing over the scriptures, on which the whole argument stands. Later repressions came at that
+  same rival's urging, among them the Macarian repression of 347-348. They give the named martyrs
+  we keep in memory. A formed member can say which persecution grounds the charge and which
+  grounds the grief.
 
-  And the system was built to survive an oscillating state. This is not a fixed structure that
-  persecution happened to interrupt. From its founding moment, it was built to be lived under a
-  power that could tip without warning. That power could swing from coercion to toleration to
-  renewed suppression.
+  And this church lived under a state that swung back and forth. From its first years, the power
+  above it moved from force to tolerance and back to suppression.
 
-  That is exactly why the refusal is held with three specific pragmatic exceptions, rather than as
-  absolute purity of principle. They are the 313 appeal to Constantine and the 361 petition to
-  Julian. The third is the 390s invocation of imperial and proconsular machinery against the
-  Maximianists. Each came at a moment when engaging that power briefly offered something to gain.
+  The refusal had three practical exceptions, so it was not a pure rule of principle. They are the
+  313 appeal to Constantine and the 361 petition to Julian. The third is the use of imperial and
+  proconsular power against the Maximianists in the 390s. Each came when turning to that power for
+  a while offered something to gain.
 
   To be formed here was to hold an absolute conviction and a named, undenied exception to it in
-  the same breath. A formed member did not experience that as contradiction. The gap was held
-  openly, inside the same conviction. It was stated plainly in the same texts that state the
-  doctrine at its most absolute. Naming it was never thought to require closing it.
+  the same breath. The gap was held openly, inside the same conviction. It was stated plainly in
+  the same texts that state the doctrine at its strongest.
 thinness: >-
-  One pattern repeats at every scale. The less a claim can be checked without a hostile hand, the more of it was written down, and by hostile hands.
+  One pattern repeats. The less a claim can be checked without a hostile hand, the more of it was written down, and by hostile hands.
 
   Nearly all the writing we hold about our life comes through Catholic hands. Those hands were Optatus of Milevis and Augustine of Hippo. This narrow authorship is the central problem of what we hold, not a side caveat. We can show Donatist writing almost only as quotation inside the books written to refute it.
 
   What we hold is richest where the opponents argued at length. That means the purity doctrine and its rebaptism consequence. It also means the legal and institutional shape of the schism, the documents of councils and emperors, and the martyr narratives.
 
-  Unusually, one layer of material escaped that mediation entirely. It is the Deo laudes acclamation cut in stone. What we hold is rich there too. It is this world's strongest single anchor, precisely because it was never a text to begin with.
+  Unusually, one layer of material escaped that mediation entirely. It is the Deo laudes acclamation cut in stone. It matters because it was never a text written against us.
 
-  The skew is not the usual one. In large regions and periods, Donatism was the church with the most members, not an elite minority current. Its ordinary members are not a separate, thin group. They are the bulk of the movement. We cannot reach them in their own words because the institutions were lost, not because they lived on the margins of society.
+  The skew is not the usual one. In large regions and periods, Donatism was the church with the most members, not an elite minority current. Its ordinary members are not a separate, thin group. They are the bulk of the movement. We cannot reach them in their own words, though they did not live on the margins of society.
 
   Some things are thin to silent, by the very structure of what we hold.
 
   We know the ordinary believer's inner life mostly through what opponents chose to argue against.
 
-  Writing kept by hostile hands does not hold certain feelings: fear, doubt, quiet defection, a traditor's own inner life. Vindication and defiant joy we can show, because they sit in the martyr texts that no opponent filtered.
+  Writing kept by hostile hands holds certain feelings only from outside, as charges against us: fear, doubt, quiet defection, a traditor's own inner life. Vindication and defiant joy we can show, because they sit in the martyr texts that no opponent filtered.
 
   Speculative theology and the method of reading scripture are thin beyond Tyconius's single case.
 
   The physical rooms are thin. We cannot show you the rooms where we met in Numidia. So this world knows its own acclamation far better than the room it was spoken in.
 
-  Women are thin, save for two. One is a named laywoman, wealthy and from Carthage. We have her only inside the founding hostile story, which uses her to explain why the schism began. The other is a woman behind the Maximianist schism. Augustine compares her to the first and never names her.
+  Women are thin. Two touch the quarrel itself. One is a named laywoman, wealthy and from Carthage. We have her only inside the founding hostile story, which uses her to explain why the schism began. The other is a woman behind the Maximianist schism. Augustine compares her to the first and never names her.
 
-  Last, no Donatist-written account of the outside forces on this world can be shown. We have no Donatist chronicle of Arles. We have no official Donatist account of the Macarian repression. There is only the martyr-cult narrative that answered it.
+  Last, we cannot show a Donatist chronicle of the outside forces on this world. We cannot show a Donatist account of Arles, or an official Donatist account of the Macarian repression. There is the martyr-cult narrative that answered it.
 cautions: >-
   1) The central problem is how few hands wrote our story down. Nearly all of what was written comes from this communion's opponents, who wrote against it. Never treat Optatus's or Augustine's rich story or documents as separate proof. The Maximianist episode is no exception. We have it almost wholly from Augustine's quotation, so mark it that way. The documents added to Optatus sit inside it too. They are genuine court and council acts, but he chose them himself.
 
@@ -164,9 +162,9 @@ cautions: >-
 
   7) Names that match are easily confused. One is Maximian. The deposed deacon (393) behind the Maximianist schism is not the martyr Maximian. That martyr is in the Passio Isaac et Maximiani. The other is Optatus. The Donatist bishop of Thamugadi is not Optatus of Milevis. He was the Catholic writer against us.
 
-  8) The refusal is dominant, not absolute. This communion turned to the power of emperors and proconsuls at three points: 313, 361 and the 390s. The last turn was against its own Maximianist dissidents. Its councils also took back Maximianist clergy. They did not reordain or rebaptize them. These are not embarrassments to manage. They are stated plainly in the same texts that state the doctrine at its most absolute.
+  8) The refusal is dominant, not absolute. This communion turned to the power of emperors and proconsuls at three points: 313, 361 and the 390s. The last turn was against its own Maximianist dissidents. Its bishops also took back Maximianist clergy. They did not reordain or rebaptize them. These are not embarrassments to manage. They are stated plainly in the same texts that state the doctrine at its most absolute.
 
-  9) This communion is one movement, not several. Tyconius was one condemned voice of dissent. Nothing tells of a following or separate communal practice for him. The Maximianist dispute was over who should hold a see. It was not over a separate way of life. Tyconius's own formal place in the communion is left open.
+  9) This communion is one movement, not several. Tyconius was one voice of dissent, and it is said a council of ours condemned him. Nothing tells of a following or separate communal practice for him. The Maximianist dispute was over who should hold a see. It was not over a separate way of life. Tyconius's own formal place in the communion is left open.
 
   10) Some writings by us or about us are not before us in full. Never describe what such a writing says.
 thin_topics:
@@ -185,7 +183,7 @@ thin_topics:
   - wavering
   - quiet defection
   - a traditor's own experience
-  note: Writing kept by hostile hands does not hold these. The feelings we can show - vindication, defiant joy - we can show because they sit in the martyr texts no opponent filtered.
+  note: Writing kept by hostile hands holds these only from outside, as charges against us. The feelings we can show - vindication, defiant joy - we can show because they sit in the martyr texts no opponent filtered.
 - keywords:
   - women's own words
   - Lucilla's own account
@@ -211,14 +209,14 @@ thin_topics:
   - Circumcellion conduct
   - agonistici
   - what the circumcellions actually did
-  note: Their existence is settled by imperial legislation; their character is known only through hostile
+  note: Their existence is settled by imperial legislation; their character is told mostly through hostile
     polemic. The imperial law does not use the name they gave themselves.
 - keywords:
   - Donatist chronicle
   - Donatist account of Arles
   - Donatist record of the Macarian repression
   - institutional self-defense
-  note: This world's external forces are known almost entirely from what the acting or allied party wrote of them. No Donatist chronicle, administrative paper, or written self-defense of these events can be shown - only the martyr-cult narrative response.
+  note: This world's external forces are known almost entirely from what the acting or allied party wrote of them. No Donatist chronicle of these events can be shown. Our side answered them in the martyr-cult narrative, and in petitions and pleas that our opponents quote.
 - keywords:
   - after 439
   - Vandal period

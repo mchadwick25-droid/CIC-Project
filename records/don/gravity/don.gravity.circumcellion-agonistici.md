@@ -34,8 +34,13 @@ sources:
   locus: the ecclesiastical edicts of the Theodosian Code as a corroborating legislative survey
   license: public-domain
 - source_id: don.source.augustine-correction-of-the-donatists
-  locus: Augustine's own report of the group, the sole channel for the agonistici self-designation and for
-    the character claims
+  locus: Augustine's own report of the group's conduct, one channel for the character claims (Letter 185,
+    chapters 3-4, sections 12-15; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 19449-19486)
+  license: public-domain
+- source_id: don.source.ziwsa-critical-edition-optatus
+  locus: Book III, chapter 4 - Donatus, bishop of Bagai, sends heralds to the fairs and names the circumcelliones
+    agonistici (Latin at cic/texts/optatus_libri-vii-critical_ziwsa1893.txt, lines 7017-7037; English at
+    cic/texts/optatus_against-the-donatists.txt, lines 2000-2012)
   license: public-domain
 - source_id: don.source.shaw-sacred-violence
   locus: the standard corrective reading of the hostile portrait
@@ -57,59 +62,26 @@ relations:
 name: Circumcellion / agonistici [SUPPORTING - scope-qualified to the Numidian regional sub-ecology]
 classification: supporting
 description: >-
-  In Numidia there were the Circumcellions, and Augustine reports that they called themselves agonistici, the contestants. Imperial law shows that they existed: it fined them ten pounds of silver.
+  In Numidia there were the Circumcellions. Optatus tells that Donatus, our bishop at Bagai, called them agonistici, the contestants. Imperial law shows that they existed: it fined them ten pounds of silver.
 
-  Beyond that bare fact and their own name, all we have comes from those who wrote against us, Optatus and Augustine, and from the laws. Their portrait of what the Circumcellions were like, and how many they were, is contested, and no writing we hold backs it.
+  Beyond that bare fact and their own name, all we have comes from those who wrote against us, Optatus and Augustine, and from the law. Their portrait of what the Circumcellions were like, and how many they were, is contested, and no writing we hold backs it.
 
-  They began in Numidia, and that is where they mattered. Augustine puts them in the country around Hippo. Nothing we hold carries them to Carthage or Cirta. The purity doctrine, rebaptism, the memory of the martyrs and our line of bishops all stand without them. Our opponents report that they took part in putting down the Maximianists, but no other teller backs it.
+  Optatus tells of them around Bagai, and Numidia is where they mattered. Nothing we hold carries them to Carthage or Cirta. The purity doctrine, rebaptism, the memory of the martyrs and our line of bishops all stand without them.
 
-  The emperor's laws named them and struck at them. That ties them to our refusal of the emperor's standing in the church, but only narrowly.
+  The emperor's law named them and fined them. That ties them to our refusal of the emperor's standing in the church, but only narrowly.
 manifestations:
 - CTh 16.5.52 fining circumcelliones ten pounds of silver - the only rank of ten fined in silver rather than
   gold
-- the agonistici self-designation, reaching this record only through Augustine's own report and confirmed
-  absent from the Theodosian Code
-- Numidia named as the phenomenon's origin and associated region, with no attested reach to Carthage, Cirta
-  or Hippo
-- the Maximianist suppression's reported Circumcellion involvement - itself hostile-mediated and not independently
-  confirming character
-- the character-and-conduct portrait itself, which survives only in hostile polemic and is left contested
+- the name agonistici, which Optatus says our bishop at Bagai gave them, and which the emperor's law that fined them does not use
+- Numidia, around Bagai, as the region where Optatus tells of them, with no told reach to Carthage or Cirta
+- the character-and-conduct portrait itself, which only those who wrote against us tell, and which is left contested
 use_note:
-  means: "Within Numidia only, the agonistici matter: imperial law shows only that they existed, their name comes only through Augustine, and their character and scale come from those who wrote against them."
+  means: "Within Numidia only, the agonistici matter: imperial law shows only that they existed, Optatus says our bishop at Bagai gave them that name, and their character and scale come from those who wrote against them."
   not_for:
     - "a claim that the agonistici shaped our whole church, beyond Numidia"
     - "a claim that anyone but those who wrote against them tells the group's character and scale"
-    - "a claim that anyone but Augustine gives the name agonistici"
+    - "a claim that the emperor's law itself calls the group agonistici"
     - "a claim about the Maximianist reception itself"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the cleared Doc_04 (candidate D-A, generated at SS1 with HIGH Author-Gravity risk
-flagged, tested at SS3.5, classified Supporting and scope-qualified at SS3.5's own Disposition and
-at SS4) and the cleared Doc_08 (SS5 and the Force Index's own D-A row). INTERACTION MATRIX (Doc_04
-SS6): reinforcing (R, narrow) with G5 refusal of imperial legitimacy - SS6's own words, the one
-clear interaction this candidate sustains at the ecology level, being the direct object of CTh
-16.5.52, itself part of that gravity's evidentiary base; R (narrow) with T2 purity-rigor against
-institutional reception - the Maximianist suppression's own reported Circumcellion involvement,
-which SS6 immediately qualifies as itself hostile-mediated and NOT treated as independently
-confirming this candidate's character. Both carried as associated-with, with SS6's narrowness
-qualifier carried in the description above rather than dropped. NOT CARRIED: Doc_04 SS6's prose
-names no relationship between this candidate and G1, G2, G3, G4, or T1. Those pairs are absent from
-the prose summary rather than declared absent; none is manufactured here. FORCES-CONNECTION (Doc_08
-SS5, Force Index row D-A: 2A-1, 2B-4): both carried as associated-with. Doc_08 reads the
-narrowness of this count deliberately - two connections, narrower than every Primary or Supporting
-gravity's own count - as CONSISTENT WITH, not contradicting, Doc_04 SS3.5's finding that this
-candidate carries the sharpest confidence divergence in the whole gravity-discovery document, and
-explicitly declines to manufacture additional force connections to bring the count closer to its
-peers. This record makes the same refusal. UNDECIDED (Doc_04 SS7): whether this
-phenomenon's regional concentration in Numidia reflects a genuine sub-ecology worth its own
-dedicated treatment, or is simply this world's own Numidian strength expressing itself in one
-further, evidentially thin way. Doc_04 names the question and does not decide it. A SEPARATE, POPULATION-LEVEL LIMIT NAMED BY DOC_04 SS5 AND
-KEPT HERE: the Cross-Voice Test is a source-mediation test, not a population-mediation one, and
-Doc_04 does not claim it covers the question of whether a different population or sub-group might
-organize around different gravities. The one place genuine population or regional variation surfaces
-in this world's record is this candidate's own Numidian concentration, handled on its own terms as a
-scope-qualified classification rather than folded into the Cross-Voice Test's finding. Frend and
-Shaw are cited on this record as in-copyright consultation-only, matching their own source records'
-rights position; neither reading is adopted. Canon_cells left empty, matching this world's gravity
-and force records generally.

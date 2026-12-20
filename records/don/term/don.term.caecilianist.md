@@ -24,6 +24,11 @@ sources:
 - source_id: don.source.optatus-against-the-donatists
   locus: the 311/312 consecration of Caecilian, the naming's own referent
   license: public-domain
+- source_id: don.source.passio-donati-sermon
+  locus: 'ch. VIII, the persecution named after Caecilian (persecutionis etiam Caecilianensis), and ch. XI,
+    the rival only commonly called catholica; cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines
+    532-539, 645-651'
+  license: public-domain
 retrieval:
   tier: 3
   retrieve_when:
@@ -51,14 +56,13 @@ senses:
     the consecration held to be defective, and withholds from it the unqualified titles ''Catholic'' and ''the
     Church''. It is a boundary act rather than a description, and it answers a legal fact: the state consistently
     recognized the rival as the catholic church.'
-  evidential: Thinly evidenced in this build. The construction documents assert the naming practice without citing
-    a vendored passage that shows it in use, and no chunk was produced. Treat as Widely Accepted background rather
-    than as a checked citation, and say so if asked.
+  evidential: Our sermon for the dead of Carthage teaches it. It names the attack on us after Caecilian.
+    It also says the rival is called catholic only because the enemy made that the common word.
   personal: Each time either side spoke the other's name, the old argument began again. Neither side had
     a neutral word for the other.
   translational: '''Weren''t the others just the Catholic Church?'' That is the claim this word refused
-    to grant in advance. The specific evidence for this naming habit is thinner than for almost anything
-    else in the same group of terms.'
+    to grant in advance. Our sermon for the dead of Carthage uses it when it speaks of the Caecilianist
+    persecution.'
 quick_meaning: Our name for the other side, taken from Caecilian -- not 'the Catholics'.
 distortion_risk: medium
 use_note:
@@ -69,6 +73,5 @@ use_note:
     - "a claim that its own bearers used it of themselves"
     - "a claim about refusing the name as one act with refusing the rival's sacraments"
   years: {from: 311, to: 411}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 SS1 entry 006 (Tier 3, 'No change'). FLAGGED AS THIN: Doc_03 Cluster 2's one-line entry is the whole of this term's development anywhere in the construction record, and no vendored passage is cited for the naming practice itself. Compiled at that level deliberately rather than written up to the polish of the Tier-1 entries.

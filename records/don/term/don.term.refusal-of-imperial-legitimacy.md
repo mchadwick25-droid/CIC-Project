@@ -23,19 +23,26 @@ confidence:
     and Doc_06 SS1 promoted it to Tier 1 -- the roster''s one tier change.'
 sources:
 - source_id: don.source.optatus-against-the-donatists
-  locus: Book III -- Donatus's reported retort, 'What has the Emperor to do with the Church?'
+  locus: 'Book III -- Donatus''s reported retort, ''What has the Emperor to do with the Church?''; Book I, chs.
+    22-26: the petition of the bishops who adhere to Donatus asking Constantine for judges, the Roman judgment
+    against Donatus, and his appeal to the emperor; Book II, ch. 16: the entreaty to Julian to be allowed to return'
   license: public-domain
 - source_id: don.source.optatus-appendix-of-documents
   locus: Anulinus's 313 relatio to Constantine
   license: public-domain
 - source_id: don.source.codex-theodosianus-book-16
-  locus: the 405 Edict of Unity and the later penal legislation
+  locus: 'the 405 Edict of Unity and the later penal legislation; 16.5.52 (412): fines on Donatists who do not
+    return, and exile for their clergy'
   license: public-domain
 - source_id: don.source.gesta-collationis-carthaginiensis-411
   locus: the Conference verdict this refusal is pressed hardest against
   license: public-domain
 - source_id: don.source.augustine-contra-cresconium
   locus: the 390s invocation of anti-heretical law against the Maximianists
+  license: public-domain
+- source_id: don.source.augustine-answer-to-petilian
+  locus: 'Book III, ch. 39 (45): the followers of Maximianus, condemned by the council, driven from their basilicas
+    by order of the judges, as quoted in the records of many proconsuls'
   license: public-domain
 retrieval:
   tier: 1
@@ -53,45 +60,40 @@ relations:
 - type: associated-with
   target: don.term.persecutio
 plain_meaning: We held that the state had no standing to say which church was the true one. 'What has
-  the Emperor to do with the Church?' -- so our primate is reported to have asked. Yet three times we
+  the Emperor to do with the Church?' -- so our primate is reported to have asked. Yet more than once we
   went to that same court when it served us. We held both facts at once, and called neither one a lie.
 world_word: Quid est imperatori cum ecclesia? ("What has the emperor to do with the church?")
 false_friend:
 - a modern principle of church-state separation held as a constitutional doctrine
-- simple hypocrisy, once the three pragmatic petitions to imperial power are noticed
+- simple hypocrisy, once the pragmatic petitions to imperial power are noticed
 - consistent political quietism or withdrawal from public life
 - an absolute rule broken by exceptions, rather than a dominant stance held under pressure
 senses:
-  informational: 'Constantine''s council at Rome and the Council of Arles both ruled against this communion, and
-    both verdicts were rejected -- not because a council cannot rule, but because a council convened and enforced
-    by a state already favoring the rival is not the church judging itself. Three documented exceptions are held
-    alongside: the 313 petition to Constantine through the governor Anulinus; the 361 petition to Julian for the
-    return of confiscated basilicas; and the 390s invocation of imperial and proconsular anti-heretical law against
-    the Maximianists.'
-  evidential: 'Documented per episode, each at its own date and each cross-corroborated. The synthesis is what
-    carries a lighter load: Doc_04 SS3.7 states plainly that reading the episodes as one principled refusal rather
-    than a series of grievances is partly the build''s own frame, corroborated by one quoted utterance of Donatus
-    preserved -- like almost everything else -- inside a hostile text. Doc_05 SS6.4 houses the same tension as
-    T1 and holds it rather than resolving it.'
-  personal: This was the posture the whole communion turned outward. It explains why the early rulings were
-    rejected, why the martyrs died for this cause and not another, and why every see was held under continuing
-    legal jeopardy. In 439 the Vandals took Carthage, and the power the stance was defined against was removed.
-    How our people took that, the record does not say.
-  translational: '''If they petitioned the emperor three times, didn''t they give the game away?'' -- from inside,
-    no. What is refused is the state''s standing to settle who the true church is. What was occasionally used
-    is the same state''s machinery, where using it conceded nothing about that question. A stance held on balance
-    under repeated pressure is not the same thing as an absolute rule that shatters the first time it bends.'
-quick_meaning: We held that the emperor had no standing to say which church was true, though three times
+  informational: 'Constantine''s council at Rome ruled against us, and so did the Council of Arles. We rejected
+    both rulings. Yet we turned to the emperor''s power more than once. In 313 we sent a petition to Constantine
+    through Anulinus, his governor. In 361 we asked Julian to let us return. In the 390s we went to the proconsuls''
+    courts against the Maximianists.'
+  evidential: Each ruling we refused, and each turn we took toward the emperor, is told at its own time. That
+    together they make one steady refusal is our own way of reading them. Donatus's question is told by Optatus,
+    who wrote against us.
+  personal: This was a posture the communion turned outward. It bears on why the early rulings were rejected,
+    on why our martyrs fell to the emperor's soldiers, and on why our sees came to stand under the law's threat.
+    In 439 the Vandals took Carthage, and the power the stance was defined against was removed. We do not tell
+    how our people took that.
+  translational: '''If they petitioned the emperor more than once, didn''t they give the game away?'' From inside,
+    no. The refusal and the petitions were held together. The first petition asked the emperor for judges. When
+    those judges ruled against us, we refused their ruling. A stance held on balance under repeated pressure is
+    not the same thing as an absolute rule that shatters the first time it bends.'
+quick_meaning: We held that the emperor had no standing to say which church was true, though more than once
   we used his courts.
 distortion_risk: high
 use_note:
-  means: "Donatists held that the state cannot say which church is true, yet three times turned to imperial authority when it served them."
+  means: "Donatists held that the state cannot say which church is true, yet more than once turned to imperial authority when it served them."
   not_for:
     - "a claim that it was a principle of church-state separation held as constitutional doctrine"
-    - "a claim that the three petitions make it simple hypocrisy"
+    - "a claim that the petitions make it simple hypocrisy"
     - "a claim that it was consistent political quietism or withdrawal from public life"
     - "a claim that it was an absolute rule broken by exceptions, rather than a dominant stance held under pressure"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 SS1 entry 019 -- the roster's one tier change, promoted from Doc_03's preliminary Tier 2 to Tier 1 on Doc_04 SS7's and Doc_05 SS11's forwarding -- and `Lexicon-Chunks/donlex019_refusal-of-imperial-legitimacy.md`. T1 (principled refusal vs pragmatic recourse) is internal to this term and is held, not resolved, per Doc_04 SS3.6.

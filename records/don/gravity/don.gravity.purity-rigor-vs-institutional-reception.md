@@ -17,13 +17,13 @@ confidence:
     or thin evidence stream.
 sources:
 - source_id: don.source.augustine-on-baptism-against-donatists
-  locus: 'On Baptism, Against the Donatists: the Cebarsussi and Bagai sentences quoted directly'
+  locus: 'On Baptism, Against the Donatists, Book I, chapters 1 and 5: Felicianus received back with those he baptized in schism, in the language of our council at Bagai (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 10809-10844 and 10896-10916)'
   license: public-domain
 - source_id: don.source.augustine-answer-to-letters-of-petilian
-  locus: 'Answer to the Letters of Petilian: the Bagai decree quoted again'
+  locus: 'Answer to the Letters of Petilian: the Bagai decree quoted again (Book I, chapter 1, sections 1-2: Petilian holds that they give what was wanting, not a repeat; Book I, chapter 24, section 26: the Maximianists condemned in council and received again; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15356-15370 and 15683-15690)'
   license: public-domain
 - source_id: don.source.augustine-letter-51-to-crispinus
-  locus: 'Letter 51 to Crispinus: Maximianist clergy restored without reordination, their baptism accepted'
+  locus: 'Letter 51 to Crispinus: Maximianist clergy restored without reordination, their baptism accepted (sections 2 and 4; cic/texts/npnf101_augustine-confessions-letters.xml, lines 29490-29586)'
   license: public-domain
 relations:
 - type: illustrated-by
@@ -44,27 +44,27 @@ name: Purity-Rigor vs. Institutional Reception (the Maximianist precedent) [TENS
 description: >-
   This is an unresolved tension in our own life. It lies between a stated rule and what our party did.
 
-  The rule is absolute. Clergy who were schismatic or invalidly ordained must be rebaptized and reordained. It comes from the purity doctrine and from rebaptism, the rite that marks our boundary.
+  The rule is absolute. A baptism given outside our communion is no baptism, so those who received it must be baptized again. It comes from the purity doctrine and from rebaptism, the rite that marks our boundary.
 
-  What our main party did was different. When the Maximianist clergy came back, it took them back into office and communion. It did not repeat their ordination or their baptism.
+  What our main party did was different. When the Maximianist clergy came back, it took them back into office and communion. It did not ordain them again. It did not repeat the baptisms they had given in schism.
 
   Augustine quotes this fact directly and often, from material close to us. He makes it his main argument against our rebaptism.
 
-  It was one dated episode. It began with the Maximianist schism of 393. Bagai condemned it in 394, and the reception followed. Its own documents are the sentences of Bagai and Cebarsussi. The strain came from inside our councils. No outside force caused it.
+  It was one dated episode. It began with the Maximianist schism of 393. Bagai condemned it in 394, and the reception followed. Its own document is the sentence of Bagai. The strain came from inside our councils. No outside force caused it.
 manifestations:
-- the mainstream Donatist party's own council at Bagai (394) receiving the Maximianist clergy back without
-  repeating either ordination or baptism
-- Augustine, quoting the Cebarsussi and Bagai sentences directly, turning the reception into his single
-  central argument against Donatist rebaptism logic
+- the mainstream Donatist party's own council at Bagai (394), which condemned Maximianus's party and gave some
+  a set time to return, and the later reception of Maximianist clergy without ordaining them again or repeating the baptisms they
+  had given
+- Augustine, quoting the Bagai sentence, turning the reception into an argument he says settles the whole
+  question against Donatist rebaptism
 classification: tensional
 use_note:
-  means: "In one dated episode of 393 to 398, the stated rule that invalid clergy be rebaptized and reordained stood against the mainstream's reception of returning Maximianist clergy without either, a tension internal to the movement."
+  means: "In one dated episode of 393 to 398, the stated rule that baptism given outside the communion be given again stood against the mainstream's reception of returning Maximianist clergy and those they baptized, a tension internal to the movement."
   not_for:
     - "a claim about the purity doctrine or the rebaptism rite as standing patterns"
     - "a claim about the appeal to imperial anti-heretical law against the Maximianists"
     - "a claim that the tension is an abstract inconsistency rather than a specific dated episode"
     - "a claim that the tension was driven by an outside imperial force"
   years: {from: 393, to: 398}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the approved Doc_04 SS3.6 (T2), tested surfacing G1's own internal consistency per Doc_04 SS1's own generation note. relations[] carries the gravity<->gravity edges (G1, G2, G4, D-A) and the gravity<->force edge (2B-4) named above. The explicit Doc_04 SS6 finding of NO demonstrated relationship with T1 is named in this record's own description and body text, not encoded as a relations[] entry -- see this script's own docstring and don.gravity.principled-refusal-vs-pragmatic-recourse's own matching note. The illustrated-by edge (added by direct targeted edit, per wb_don_s27.py's own docstring RECIPROCITY -- not regenerated by that script itself) closes the inverse of don.demo.bagai-unresolved's own illustrates edge to this record.

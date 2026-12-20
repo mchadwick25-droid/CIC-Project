@@ -32,6 +32,11 @@ sources:
 - source_id: don.source.acts-council-of-carthage-under-cyprian-npnf214
   locus: the third-century African conciliar precedent both sides inherit
   license: public-domain
+- source_id: don.source.augustine-correction-of-the-donatists
+  locus: Letter 185, ch. 4, sec. 17 - the greater part condemned Maximianus with the twelve present at his
+    ordination, gave the rest an appointed day to return, and afterwards received some back in their orders
+    (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 19493-19494)
+  license: public-domain
 retrieval:
   tier: 3
   retrieve_when:
@@ -46,26 +51,26 @@ relations:
   target: don.term.primas
 - type: precondition-for
   target: don.term.reception-without-reordination
-plain_meaning: Our bishops governed by council, as any true church does. That our councils could judge
-  and discipline our own dissidents was part of our claim to be one. Cebarsussi elected a rival primate
-  in 393. Bagai condemned him the year after.
+plain_meaning: Our bishops governed by council, and our councils could judge and punish those of ours who
+  broke away. Cebarsussi elected a rival primate in 393. Bagai condemned him the year after.
 world_word: concilium
 false_friend:
 - an ecumenical council of the whole church, like Nicaea
 - an advisory body without binding force -- these councils deposed and restored clergy
-- a proceeding whose records survive on its own terms; what survives is an opponent's quotation
+- a proceeding whose own acts we can show you, when you hear our councils through an opponent's quotation
 senses:
-  informational: 'A gathering of this communion''s bishops, claiming the same binding authority the rival hierarchy''s
-    councils claim. It is the machinery through which the Maximianist crisis was fought and closed: Cebarsussi
-    elected Maximian a rival primate in 393, and the much larger council at Bagai condemned that election in 394
-    and later received his clergy back.'
-  evidential: 'Documented at the level of these two councils and their sentences, because Augustine quotes them.
-    Beyond that the conciliar life of this church is invisible: no acta of its own survive, so how often it met,
-    how it deliberated, and what else it decided are not recoverable from the vendored corpus.'
+  informational: A gathering of this communion's bishops, claiming the same binding authority that the rival's
+    councils claim. Through it the Maximianist crisis was fought and closed. Cebarsussi chose Maximian as a
+    rival primate in 393. The council at Bagai, speaking for the greater part of our bishops, condemned that
+    choice in 394. Later we took some of his clergy back.
+  evidential: Taught to you through the councils' own sentences, which Augustine quotes against us. The council
+    at Bagai condemned Maximian and the twelve who ordained him, and gave the rest a day by which to come back.
+    Beyond these sentences, we cannot show you how often our councils met or how they deliberated.
   personal: The councils showed that we were a real church, not just a protest against one. They are also
-    where our sharpest inconsistency played out. Their record survives because an opponent found it useful.
-  translational: '''Did they have real church government?'' -- yes, with binding sentences and disciplinary force.
-    What they did not have, in the end, was custody of their own records.'
+    where we condemned the Maximianists and then took some of them back. You hear their sentences from an
+    opponent who quoted them against us.
+  translational: '''Did they have real church government?'' -- yes, with binding sentences and disciplinary
+    force. But you hear their sentences from an opponent.'
 quick_meaning: A council of our own bishops, with power to judge and to restore.
 distortion_risk: low
 use_note:
@@ -75,6 +80,5 @@ use_note:
     - "a claim that they were advisory bodies without binding force"
     - "a claim that we have their acts on their own terms rather than through an opponent's quotation"
   years: {from: 393, to: 394}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 SS1 entry 017 (Tier 3, 'No change'). Development is modest by design; the Cebarsussi/Bagai material is drawn from Doc_04 SS3.6 and Doc_05 SS4.

@@ -27,10 +27,12 @@ sources:
   locus: the Acta Purgationis Felicis (314) -- the founding accusation against Felix of Aptungi
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
-  locus: Petilian's own quoted proposition on the conscience of the giver
+  locus: 'Petilian''s own quoted proposition on the conscience of the giver; Book II, ch. 8 (17): the traditor
+    accounted dead while yet in life; Book II, ch. 36 (83): the water of the traditor does but work pollution'
   license: public-domain
 - source_id: don.source.optatus-against-the-donatists
-  locus: Books I-II on the 311/312 consecration of Caecilian
+  locus: 'Books I-II on the 311/312 consecration of Caecilian; Book I, ch. 14: the documents set in the Appendix
+    to these books; Book I, chs. 18-20: the Numidian bishops against Felix, the consecrator of Caecilian'
   license: public-domain
 - source_id: don.source.cyprian-epistles
   locus: the third-century North African purity theology this doctrine sharpens
@@ -65,16 +67,13 @@ false_friend:
 - a procedural technicality about who signed what, rather than a claim about the sacrament itself
 - handing on the faith (the ordinary, positive sense of tradere) -- here the word names the opposite act
 senses:
-  informational: Diocletian's edict of 303 demanded the surrender of scriptures and sacred vessels. Some African
-    clergy complied and some refused and suffered. When Caecilian was consecrated bishop of Carthage in 311/312,
-    the objection was that his consecrator, Felix of Aptungi, had been a traditor -- so the whole line running
-    out of that consecration was held defective at its root. The Acta Purgationis Felicis (314), Felix's own hearing,
-    is the founding documentary record of the charge.
-  evidential: 'Documented at its core on cross-voice grounds, not on Augustine''s characterization alone: Petilian
-    of Constantina argues the doctrine in his own quoted words, and the Maximianist affair presupposes it independently.
-    What is Augustine-mediated is the argumentative texture -- the step-by-step reasoning as this record can now
-    reconstruct it. Optatus''s Appendix supplies the Felix documents, and Doc_02 SS1 places even those inside
-    the Author-Gravity concentration, since Optatus chose what to include and how to frame it.'
+  informational: Diocletian's edict of 303 demanded the scriptures and the sacred vessels. Some African clergy
+    gave them up. Some refused and suffered. Caecilian was made bishop of Carthage in 311/312. The charge was that
+    the man who consecrated him, Felix of Aptungi, had been a traditor. So the whole line that ran out of that consecration
+    was held faulty at its root. Felix's own hearing on the charge, in 314, is told in the Acta Purgationis Felicis.
+  evidential: Petilian of Constantina argues the doctrine in his own words. He says the traditor is dead while
+    yet alive, and that his water works pollution. We hear his letter mostly as Augustine quotes it in order to
+    answer it. The papers on Felix are the ones Optatus set in the appendix to his books.
   personal: 'We were not vindictive toward one long-dead man. The question was the ordinary believer''s
     own at the font, asked in public: whose hands are these, and what stands behind them? A man who gave
     up the scriptures had shown, in the one moment that tested him, what his hand was worth.'
@@ -95,6 +94,5 @@ use_note:
     - "a claim that it was a procedural technicality about who signed what, rather than a claim about the sacrament"
     - "a claim that it means handing on the faith in the ordinary positive sense of tradere"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 SS1 entry 001 (Tier 1, confirmed) and the deployment chunk `Lexicon-Chunks/donlex001_traditor-traditio.md`. Confidence split (core Documented / argumentative texture Augustine-mediated) carried from Doc_04 SS3.1 rather than flattened. Tags AS/DR/TC/RT per `Lexicon_Deployment_Index.xlsx`.

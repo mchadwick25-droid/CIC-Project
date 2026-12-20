@@ -21,6 +21,11 @@ sources:
 - source_id: don.source.augustine-on-baptism-against-the-donatists
   locus: the Maximianist affair - the rival primate at Cebarsussi against him, and the reception afterward
   license: public-domain
+- source_id: don.source.augustine-donatist-correspondence
+  locus: Letter 43, section 26 - a faction of bishops pronounced sentence against Primian in his absence
+    and ordained a rival, and the other bishops of his communion in Africa freed him from that sentence
+    (cic/texts/npnf101_augustine-confessions-letters.xml, lines 28354-28389)
+  license: public-domain
 - source_id: don.source.migne-pl11-collatio-carthaginiensis
   locus: 'Gesta of the Conference of Carthage (411): the mandate of the Donatist bishops, where
     Primian''s name stands first among the seven named to plead'
@@ -38,7 +43,7 @@ dates:
     in 393 and vindicated by the council of Bagai in 394; still primate, and named first on the Donatist
     mandate, at the 411 Conference
 narratable: true
-bridge_line: The primate of Carthage whom a rival council deposed and a larger one restored. At the
+bridge_line: The primate of Carthage whom a rival council deposed and a larger one cleared. At the
   great Conference of 411 he was named first of our seven pleaders. Emeritus and Petilian did most of
   the arguing.
 relations:
@@ -47,23 +52,3 @@ relations:
 - type: associated-with
   target: don.story.conference-of-carthage-411
 ---
-THE PRIMATE THROUGH THIS COMMUNION'S HARDEST INTERNAL PASSAGE AND ITS
-FINAL PUBLIC ONE. The Maximianist schism is a rupture against him
-personally: a council at Cebarsussi deposed him in 393 and set up a rival
-primate, and a council at Bagai of three hundred and ten bishops
-condemned that party in 394 and kept him. What followed - the reception
-of two condemned Maximianist bishops without rebaptism or reordination -
-is the sharpest internal tension in this world's whole record. See
-don.story.bagai-reconciliation.
-
-HIS SILENCE AT 411 IS A READING, NOT A FACT. His name heads the mandate
-read into the transcript, so his authority is on the record; the
-argument was carried by Emeritus and Petilian. Monceaux reads that as a
-considered strategy of silence, in deliberate contrast to their advocacy.
-That is a secondary judgment about a negative - a man not speaking - and
-it is recorded here as Monceaux's reading rather than adopted as this
-world's own account of his conduct.
-
-THE WOMAN BEHIND THE SCHISM AGAINST HIM IS NEVER NAMED. Augustine
-parallels her to Lucilla, by name, in the same paragraph, and leaves her
-nameless - see don.figure.lucilla's own body note.

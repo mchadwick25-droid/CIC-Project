@@ -15,16 +15,20 @@ confidence:
   formation_confidence: Documented
   divergence_note: 'Documented to Widely Accepted at the narrative level - Macrobius names himself, names
     the congregation he is writing to, and writes close in time to what he describes. Widely Accepted to
-    Contested for the supernatural framing specifically (the wine-cup omen, Maximianus''s combat vision),
+    Contested for the supernatural framing specifically (the wine-cup omen, Isaac''s combat vision),
     which are Macrobius''s own reported understanding of what these events signified and are presented
     as his, not as independently verified occurrences. Tier 1''s own definition allows exactly this split.
     Source-level: the letter survives only in raw uncorrected Latin OCR and no established published English
-    translation was consulted; Isaac''s cry to his floggers is given here as indirect speech, not as a
+    translation was consulted; Isaac''s cry to the traditores is given here as indirect speech, not as a
     quoted translation, because the Latin was checked but not certified.'
 sources:
 - source_id: don.source.passio-isaac-et-maximiani
   locus: Macrobius, letter on the passion of Isaac and Maximianus, in Monumenta
-    Vetera ad Donatistarum historiam pertinentia (Migne, Patrologia Latina 8)
+    Vetera ad Donatistarum historiam pertinentia (Migne, Patrologia Latina 8); Isaac's cry among the
+    brothers and his being handed over to be flogged in turn (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt,
+    lines 1547-1548, 1586-1588, 1636-1649); his death in prison and his dream of the emperor and the crown,
+    seen alone by night (lines 1624-1630, 1654-1692, 1752-1765); the bodies given back to the brothers
+    (lines 1858-1864)
   license: public-domain
 retrieval:
   tier: 1
@@ -68,21 +72,21 @@ text: >-
   The night before, at a shared meal, the wine in his cup seemed to take
   the shape of a crown, shining with the mingled colors of blood and
   light: an omen, Macrobius wrote, of what the next day would ask of him.
-  He was beaten with leaded whips, then with rods. Isaac, whose very name
-  the letter reads as a sign - a victim's name, given to a victim - was
-  flogged alongside him, and in the middle of it called out to the men
-  doing the flogging, naming them traditores and crying, in the letter's
-  own Latin, "come, heal your madness of 'unity'" - a direct, defiant
-  address to his own persecutors, not a description of what their unity
-  had cost them (one manuscript witness reads "satisfy your madness of
-  cruelty" instead of "unity," a real transmission variant, not a
-  translation choice). Both men were condemned to exile and shut in
-  prison, and there Isaac died.
+  He was beaten with leaded whips, then with rods. Isaac, standing among
+  the brothers, could not hold in his joy at his companion's fight. He
+  called out to the traditores, crying, in the letter's words, "come, heal
+  your madness of 'unity'" - a direct, defiant address to his own
+  persecutors, not a description of what their unity had cost them
+  (another copy of the letter reads "satisfy your madness of cruelty"
+  instead of "unity"). He was handed over and flogged in his turn. The
+  letter reads his very name as a sign: a victim's name, given to a
+  victim. Both men were condemned to exile and shut in prison, and there
+  Isaac died.
 
-  Maximianus, still living, had his own vision that night: he saw himself
-  in combat, first against the emperor's ministers and then against the
-  emperor himself, whose eye he struck out in the dream - and then a
-  bright youth appeared and crowned him. The proconsul, wanting neither
+  Isaac had seen his own end before it came, in a dream that Macrobius
+  tells. He saw himself in combat, first against the emperor's ministers
+  and then against the emperor himself, whose eye he struck out in the
+  dream. Then a bright youth appeared and crowned him. The proconsul, wanting neither
   man venerated as a relic afterward, ordered both bodies thrown into the
   sea, Isaac's corpse and Maximianus, who by the letter's account was not
   yet dead, weighted down with jars filled with sand so they would not
@@ -90,16 +94,16 @@ text: >-
 
   The sea would not keep them. Macrobius's letter says the bodies rose and
   were driven back toward the shore again and again, for six days, until
-  both were delivered up whole to the congregation waiting for them, who
+  both were delivered up to the congregation waiting for them, who
   received them with embraces and joy and gave them a proper burial.
 
   Macrobius closes by turning to his readers directly. The two martyrs, he
   tells them, are waiting with their arms stretched out from heaven, and
   he urges the living to hurry after them.
-telling: "Maximianus, a soldier of Christ in the letter's words, was chosen to face the Roman proconsul first. The night before, at a shared meal, the wine in his cup seemed to take the shape of a crown. It shone with the colors of blood and light. Our bishop Macrobius told the story in a letter to the people of Carthage. He took it as an omen of what the next day would ask.\n\nMaximianus was beaten with leaded whips and then with rods. Isaac was flogged beside him. He called his floggers traditores, men who had handed over the scriptures, and told them to come and heal their madness of unity. Both men were sentenced to exile and shut in prison, and there Isaac died.\n\nThat night, Macrobius writes, Maximianus dreamed he fought the emperor's officials and then the emperor himself, and struck out his eye. Then a bright youth crowned him. The proconsul wanted neither man honored as a relic. He had both bodies weighted with jars of sand and thrown into the sea. By the letter's account, Maximianus was still alive.\n\nThe sea would not keep them. For six days, Macrobius says, the bodies were driven back toward the shore, until they came up whole to the people waiting. Macrobius closes by telling his readers that the two martyrs wait for them with arms stretched out from heaven. He urges the living to hurry after them."
+telling: "Maximianus, a soldier of Christ in the letter's words, was chosen to face the Roman proconsul first. The night before, at a shared meal, the wine in his cup seemed to take the shape of a crown. It shone with the colors of blood and light. Our bishop Macrobius told the story in a letter to the people of Carthage. He took it as an omen of what the next day would ask.\n\nMaximianus was beaten with leaded whips and then with rods. Isaac, among the brothers watching, called the traditores, men who had handed over the scriptures, to come and heal their madness of unity. He was handed over and flogged in his turn. Both men were sentenced to exile and shut in prison, and there Isaac died.\n\nIsaac, Macrobius writes, had dreamed beforehand that he fought the emperor's officials and then the emperor himself, and struck out his eye. Then a bright youth crowned him. The proconsul wanted neither man honored as a relic. He had both bodies weighted with jars of sand and thrown into the sea. By the letter's account, Maximianus was still alive.\n\nThe sea would not keep them. For six days, Macrobius says, the bodies were driven back toward the shore, until they came up to the people waiting. Macrobius closes by telling his readers that the two martyrs wait for them with arms stretched out from heaven. He urges the living to hurry after them."
 absent_detail: We have nothing from the proconsul's side, or from anyone who was not already ours - no
-  court record of the interrogation, no independent notice of the deaths. Macrobius does not say how he
-  knew what Maximianus dreamed, and the letter does not report what either man said in his own words at
+  court record of the interrogation, no independent notice of the deaths. The dream was Isaac's own, seen
+  alone at night, and the letter does not report what either man said in his own words at
   the end.
 modern_contrast: >-
   A modern reader may take the omen and the dream as the parts of the
@@ -115,5 +119,5 @@ use_note:
     - "a claim that the letter is a plain report of what happened rather than preparation of its readers for the same fate"
     - "a claim that a proconsul-side account of the deaths, or any account from outside this letter, can be shown"
   years: {from: 347, to: 348}
-  status: reviewed
+  status: provisional
 ---

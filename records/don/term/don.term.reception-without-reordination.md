@@ -22,10 +22,14 @@ confidence:
     and no Donatist word for the practice is preserved.'
 sources:
 - source_id: don.source.augustine-on-baptism-against-the-donatists
-  locus: the Maximianist reception turned into the central argument
+  locus: 'the Maximianist reception turned into the central argument; Book I, ch. 1 (2): Felicianus not held to
+    have lost baptism or the power to confer it, and the ordained who return are not ordained again; Book I, ch.
+    5 (7): the party of Maximianus condemned by their own council and then restored with those they baptized'
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
-  locus: Felicianus 'not held by the Donatists themselves to have lost either sacrament'
+  locus: 'Felicianus ''not held by the Donatists themselves to have lost either sacrament''; Book I, chs. 10-12
+    (11-13): Felicianus and Praetextatus brought back, and those they baptized kept without a second baptism; Book
+    III, ch. 39 (45): condemned by a council of 310 bishops, then received again with all honor'
   license: public-domain
 - source_id: don.source.augustine-contra-cresconium
   locus: the Cebarsussi and Bagai sentences quoted against the Donatist case
@@ -47,31 +51,30 @@ relations:
   target: don.term.traditor-traditio
 - type: enabled-by
   target: don.term.concilium
-plain_meaning: Our own council at Bagai took the Maximianist clergy back. It did not baptize them again. It did
-  not ordain them again. We hold to a hard rule against our rival, and here we did not apply it to our own. We
+plain_meaning: Our own council at Bagai condemned the Maximianist clergy. Later we took some of them back. We
+  did not baptize them again. We did not ordain them again. We hold to a hard rule against our rival, and here we did not apply it to our own. We
   do not hide the fact.
-world_word: reception without reordination (a describing label; no word of our own for it survives)
+world_word: reception without reordination (a describing label, not a word of ours)
 false_friend:
 - proof that the rebaptism doctrine was never seriously held
 - a formal doctrinal exception written into the rule, rather than one bounded historical decision
 - modern ecumenical recognition of another church's orders
 senses:
-  informational: 'The deacon Maximian broke from Primian, the primate at Carthage; a council of his supporters
-    at Cebarsussi (393) elected him a rival primate; the much larger mainstream council at Bagai (394) condemned
-    that election and suppressed the group. When the Maximianist clergy were later restored to office and communion,
-    neither their ordination nor their baptism was repeated. Augustine quotes this repeatedly and builds his central
-    case on it: if a schismatic''s orders survive here, why not the Caecilianists''?'
-  evidential: Documented, and unusually so -- this is the most directly and repeatedly quoted internal tension
-    in the vendored corpus. But every quotation of it is Augustine's, deployed for his own argument. The Donatist
-    side's own account of the decision -- how it squared Bagai with the rule it otherwise enforced -- does not
-    survive in any form. So the fact is secure and the reasoning behind it is a genuine blank.
+  informational: 'Maximian, a deacon, broke from Primian, the primate at Carthage. A council of his backers at
+    Cebarsussi (393) made him a rival primate. The much larger council at Bagai (394) condemned that choice and
+    suppressed the group. Later some Maximianist clergy came back to office and to communion. Neither their ordination
+    nor their baptism was repeated. Augustine tells this again and again and builds his central case on it. He
+    argues that if a schismatic''s orders hold here, the Caecilianists'' orders hold too.'
+  evidential: Augustine tells it often, and he tells it to argue against us. We tell little of how our bishops
+    squared the reception with the rule they held against our rival. The fact is plain. The reasoning behind it
+    we cannot give you.
   personal: Here the community drew the line differently against its own than against its rival. It was
-    a lived inconsistency. The record does not settle it as 'the doctrine wasn't really absolute' or as
+    a lived inconsistency. We do not settle it as 'the doctrine wasn't really absolute' or as
     'the reception was a lapse'.
-  translational: '''So they didn''t really believe their own rule?'' The record shows the rule enforced
-    hard against the rival and set aside once for our own. It does not preserve anyone explaining why the rule was set aside. Calling
-    that plain hypocrisy goes beyond the evidence. So does calling it a principled exception.'
-quick_meaning: Bagai took our own dissidents back. No one was baptized or ordained again.
+  translational: '''So they didn''t really believe their own rule?'' We held the rule hard against the rival
+    and set it aside here for our own. We tell little of why it was set aside. Calling that plain hypocrisy goes
+    beyond what we can show. So does calling it a principled exception.'
+quick_meaning: Bagai condemned our own rebels. Later some came back. No one was baptized or ordained again.
 distortion_risk: low
 use_note:
   means: "The Donatists took Maximianist clergy back after Bagai without rebaptizing or reordaining them, an open departure from the rule held against the rival."
@@ -81,6 +84,5 @@ use_note:
     - "a claim that it was ecumenical recognition of another church's orders"
     - "a claim about the tension it sets against the stated rule as a pattern"
   years: {from: 393, to: 398}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 SS1 entry 003 (Tier 2, no promotion forwarded) with content from Doc_04 SS3.6 (T2) and Doc_05 SS2/SS4. No deployment chunk was built for this term this cycle (Doc_06 SS3, disclosed deferral). register is emic-unavailable: the term is a describing label, not an attested Donatist word.

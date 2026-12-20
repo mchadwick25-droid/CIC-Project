@@ -21,13 +21,23 @@ confidence:
     an institutional record.
 sources:
 - source_id: don.source.passio-marculi
-  locus: whole work - one of the two Passiones this repression directly produced
+  locus: whole work - one of the two Passiones this repression directly produced; its opening, on accounts of
+    martyrs read aloud in church to spur courage, and on joining recent martyrs, sent to heaven by the rage of
+    the traditores, to the praise of the old witnesses sent by pagan cruelty (monumenta-vetera-donatistarum_migne-pl8.txt,
+    lines 878-893); the plan of the traditores behind Marculus's death (lines 1298-1313)
   license: public-domain
 - source_id: don.source.passio-isaac-et-maximiani
-  locus: Macrobius's own letter to the Carthage congregation on the deaths of Isaac and Maximianus
+  locus: Macrobius's own letter to the Carthage congregation on the deaths of Isaac and Maximianus; the traditores
+    who went ahead of the soldiers (monumenta-vetera-donatistarum_migne-pl8.txt, lines 1646-1648)
   license: public-domain
 - source_id: don.source.optatus-against-the-donatists
-  locus: the enforcement of unification by the imperial commissioners Paul and Macarius
+  locus: the enforcement of unification by the imperial commissioners Paul and Macarius (Book III.1, armed
+    men sent and some dying, optatus_against-the-donatists.txt, lines 1840-1844; Book III.3, Paul and Macarius
+    sent by the Emperor Constans, line 1900)
+  license: public-domain
+- source_id: don.source.passio-donati-sermon
+  locus: 'the sermon''s account set at Carthage under Leontius the count and Ursacius the general (monumenta-vetera-donatistarum_migne-pl8.txt,
+    lines 326-328)'
   license: public-domain
 relations:
 - type: precondition-for
@@ -46,27 +56,11 @@ description: >-
 
   This was not persecution suffered side by side with the rival church, as under Diocletian. This time the suffering came at the rival's urging, through the emperor's commissioners. So its dead are not remembered as victims of a general disaster. They are our martyrs, and what the rival's favored power did to them proved them true.
 
-  This repression set off those two writings, the heart of what we wrote as the church of the martyrs. It did not only test that identity but made it stronger. Each persecution brought new texts of remembrance. An earlier one, under Leontius and Ursacius, brought the sermon on the Passio Donati. Remembrance kept this repression from fading into the general memory of persecution. It stayed our most vivid memory, and the one told most often.
+  This repression gave rise to those two writings. The Passio Marculi says such accounts, read aloud in church, spur us on to courage. It joins these new martyrs to the praise of the martyrs of old. An earlier persecution, under Leontius and Ursacius, had already brought a text of remembrance: the sermon on the Passio Donati.
 manifestations:
 - the imperial commissioners Paul and Macarius enforcing unification by direct, sometimes lethal coercion
-- the Passio Marculi and the Passio Isaac et Maximiani, produced in close succession after it
+- the Passio Marculi and the Passio Isaac et Maximiani, written after it
 - the dead remembered not as casualties of a general disaster but as this communion's own martyrs
 - suffering inflicted at the rival party's own instigation, unlike the Diocletianic persecution suffered alongside
   it
 ---
-Re-derived from the cleared Doc_08 (Cell 2A, Force 2A-2, all three layers). CROSS-CELL CONNECTIONS
-(Doc_08 SS4, two of the eight). Connection 1 (incoming): '1A-1 -> 2A-2 - the earlier, empire-wide
-persecution establishes the pattern the later, specifically Macarian repression repeats and
-intensifies; both feed the same martyr-cult formation, the second at far greater documented
-intensity than the first.' Carried as enabled-by don.force.diocletianic-traditio-demand, reciprocal
-precondition-for declared there. Connection 4 (outgoing): '2A-2 -> 2B-3 - the repression is the
-direct trigger for new commemorative text production; the two best-attested Passiones follow it in
-close succession, converting an acute persecution episode into an ongoing liturgical practice.'
-Carried as precondition-for don.force.martyr-cult-commemoration, reciprocal enabled-by declared
-there. GRAVITY LINKAGE (Doc_08 SS5, Force Index row 2A-2): G3 martyr-cult only, carried as
-associated-with rather than precondition-for - the founding relation to that gravity belongs to
-1A-1, the deep root, while this force intensifies and supplies what that gravity commemorates. TWO
-LIMITS CARRIED FORWARD, NOT RESOLVED: the 347-348 dating rests on the standard field literature, not
-on the texts, whose own heading gives a day and no year; and no Donatist administrative account of
-this repression survives, only the martyr-cult narrative response to it. Canon_cells left empty,
-matching this world's gravity and force records generally.

@@ -24,7 +24,8 @@ confidence:
 sources:
 - source_id: don.source.passio-marculi
   locus: Passio Marculi, the whole text, in Monumenta Vetera ad Donatistarum historiam
-    pertinentia (Migne, Patrologia Latina 8)
+    pertinentia (Migne, Patrologia Latina 8); bound to columns at Vegesela and beaten with clubs (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt,
+    lines 1001-1005, 945-946); held at the fort of Nova Petra beside the steep cliff (lines 990, 1010-1011)
   license: public-domain
 - source_id: don.source.optatus-against-the-donatists
   locus: Optatus, Against the Donatists III.6, the argument against the alleged
@@ -76,11 +77,11 @@ text: >-
   sent to Macarius, either to turn him back from his crime or, as the
   tradition tells us happened, to face the struggle before their flock
   did. Marculus was among them. Marculus was seized at a place called
-  Vegesela. He was bound to columns and flogged, and - so the account
+  Vegesela. He was bound to columns and beaten with clubs, and - so the account
   insists - bore it without visible pain, praising God the whole time, as
-  though the whips could not reach the part of him that mattered. He was
+  though the blows could not reach the part of him that mattered. He was
   paraded through several Numidian towns as a spectacle, then held for
-  four days at a cliff called Novapetra.
+  four days at the fort of Novapetra, beside a steep cliff.
 
   In that waiting, the account says, he fasted, and was given a vision: a
   cup, a crown and a palm, shown to him together, the way we remember such
@@ -94,10 +95,10 @@ text: >-
   This is how we remember Marculus: not as a man who died, but as a man
   shown, in advance, what completing his own formation would look like,
   and then given exactly that.
-telling: "We remember Marculus as a man who had already turned from worldly advancement and given his life to the church. Our account of his suffering, the Passio Marculi, names no author. It gives a day but no year.\n\nWhen Macarius's persecution came into Numidia, ten of our bishops were sent to meet him, and Marculus was among them. He was seized at Vegesela, bound to columns and flogged. The account says he bore it without visible pain and praised God the whole time. Then he was paraded through several towns of Numidia and held four days at a cliff called Novapetra.\n\nThere, the account says, he fasted and was given a vision. A cup, a crown and a palm were shown to him together. Before dawn he was thrown from the cliff.\n\nWe hold that his body did not break in the fall. It came down gently, we say, as though something carried it. A bright cloud covered it, and flashes of light showed the brothers where he lay, so that they could take him for burial."
+telling: "We remember Marculus as a man who had already turned from worldly advancement and given his life to the church. Our account of his suffering, the Passio Marculi, names no author. It gives a day but no year.\n\nWhen Macarius's persecution came into Numidia, ten of our bishops were sent to meet him, and Marculus was among them. He was seized at Vegesela, bound to columns and beaten with clubs. The account says he bore it without visible pain and praised God the whole time. Then he was paraded through several towns of Numidia and held four days at the fort of Novapetra, beside a steep cliff.\n\nThere, the account says, he fasted and was given a vision. A cup, a crown and a palm were shown to him together. Before dawn he was thrown from the cliff.\n\nWe hold that his body did not break in the fall. It came down gently, we say, as though something carried it. A bright cloud covered it, and flashes of light showed the brothers where he lay, so that they could take him for burial."
 absent_detail: The Passio names no author and gives no year - only a day. Nothing tells us what Marculus himself said under interrogation in his own words, and no other teller backs the vision, the
-  fall, or the light. What the hostile accounts supply is only that he was killed, and an argument about
-  whether that killing counts.
+  gentle fall, or the light. What the hostile accounts supply is that he died, and an argument over whether
+  he was thrown or threw himself down, and whether his death counts.
 modern_contrast: >-
   A modern reader is likely to hear the vision, the unbroken body and the
   light as claims about what a camera would have recorded, and to weigh
@@ -113,5 +114,5 @@ use_note:
     - "a claim that the vision, the fall or the light happened, when only the Passio tells it"
     - "a claim that the Passio names its author or a year"
   years: {from: 347, to: 348}
-  status: reviewed
+  status: provisional
 ---

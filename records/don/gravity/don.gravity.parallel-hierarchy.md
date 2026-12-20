@@ -26,11 +26,11 @@ sources:
     dispute that it happened
   license: public-domain
 - source_id: don.source.migne-pl11-collatio-carthaginiensis
-  locus: 'the acts of the 411 Conference and their precise bishop counts'
+  locus: 'the acts of the 411 Conference and their bishop counts; the one tally gives 286 against 279 (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, line 73364)'
   license: public-domain
 - source_id: don.source.augustine-on-baptism-against-the-donatists
-  locus: the Cebarsussi and Bagai sentences quoted directly - the conciliar machinery of this hierarchy in
-    its own words
+  locus: Book I, chapter 5, section 7 - the party of Maximianus condemned and restored, in the language of
+    our council at Bagai (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 10896-10916)
   license: public-domain
 - source_id: don.source.codex-theodosianus-book-16
   locus: the imperial legislative targeting of an organised rival clergy and its property
@@ -63,7 +63,7 @@ classification: supporting
 description: >-
   We built a complete rival church, with our own bishops, basilicas and councils. Our central practices worked within this structure.
 
-  From the start there were two rival bishoprics, and the contest was repeated town for town. Much depended on it. The Maximianist split inside our communion could happen only because a full hierarchy already stood, with its own councils and ways to discipline. The 411 Conference took its shape from it, with 279 bishops seated against 286. So did the disputes over property and basilicas.
+  From the start there were two rival bishoprics, and the contest was repeated town for town. Much depended on it. The Maximianist split inside our communion could happen only because a full hierarchy already stood, with its own councils and ways to discipline. The 411 Conference took its shape from it, with 279 of our bishops, by one count, against 286. So did the disputes over property and basilicas.
 
   It shaped people only to a moderate degree. It decided which bishop a person answered to and which basilica they attended. The purity doctrine, rebaptism and the memory of the martyrs formed people more deeply. The church structure was the frame around them.
 
@@ -74,9 +74,8 @@ manifestations:
 - two rival bishoprics at Carthage from the outset, the contest replicated town for town across Africa Proconsularis,
   Numidia, Byzacena and Mauretania
 - the rival consecration of Majorinus (311/312), succeeded from c. 313 by Donatus
-- a full conciliar system - the councils of Cebarsussi and Bagai, and their sentences, quoted directly in
-  Augustine's own text
-- 279 Donatist against 286 Catholic bishops seated at the 411 Conference of Carthage
+- a full conciliar system - the council of Bagai and its sentence, whose own words Augustine quotes
+- 279 Donatist against 286 Catholic bishops, by one count, at the 411 Conference of Carthage
 - the property and basilica disputes that presuppose two complete rival institutional claimants
 - imperial legislation targeting an organized rival clergy and its property specifically
 use_note:
@@ -86,27 +85,5 @@ use_note:
     - "a claim that individual bishops' conduct and motives are known from anyone but those who wrote against them"
     - "a claim about the Maximianist reception decision itself"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the cleared Doc_04 (candidate G4, generated at SS1, tested at SS3.4, classified
-Supporting at SS4) and the cleared Doc_08 (SS5 and the Force Index's own G4 row). INTERACTION MATRIX
-(Doc_04 SS6): reinforcing (R) with G1 ministerial purity (the hierarchy exists specifically to
-embody an unbroken, traditor-free ordination line); R with G2 rebaptism (the hierarchy administers
-and enforces the rite at institutional scale rather than as individual conviction); R with G3
-martyr-cult (the named martyred clergy are this hierarchy's own office-holders dying in office); R
-with G5 refusal of imperial legitimacy (imperial legal action targets this hierarchy's clergy and
-property; the 411 Conference's precise bishop-count is evidence of both operating together);
-reshaping (X) with T2 (the Maximianist fracture is an event INTERNAL TO this hierarchy's own
-conciliar machinery - SS6's own reasoning: the tension could not exist without this gravity's
-institutional complexity to fracture within). All five carried as associated-with. NOT CARRIED:
-Doc_04 SS6's prose names no relationship between this gravity and T1 or D-A. Those pairs are absent
-from the prose summary rather than declared absent, the companion Gravity_Index.xlsx grid being
-where SS6 says full pairwise coverage lives; none is manufactured here. FORCES-CONNECTION (Doc_08
-SS5, Force Index row G4: 1B-2, 2B-4, 3A-1, 3A-2, 3B-1 - five, the widest count of any gravity in
-this world): 1B-2 carried as enabled-by (Doc_08's own verb is 'the specific institutional trigger
-for G4'), reciprocal precondition-for declared on that force record; the other four as associated-
-with. Note that Doc_04 SS3.4's own forces-connection names Cells 1B, 2B and 3A; Doc_08 adds 3B-1,
-and does so with its own stated reason at SS5 - the attrition force names the specific limit on what
-this construction can claim about the hierarchy's later life - so the addition is Doc_08's own
-textually-grounded finding, not an inference made here. Canon_cells left empty, matching this
-world's gravity and force records generally.

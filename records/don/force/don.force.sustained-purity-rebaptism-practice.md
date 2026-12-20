@@ -19,7 +19,7 @@ sources:
   locus: 'On Baptism, Against the Donatists: seven books on the doctrine and the rite'
   license: public-domain
 - source_id: don.source.petilian-of-constantina-letters-quoted
-  locus: 'Petilian''s letters as Augustine quotes them in his reply'
+  locus: 'Petilian''s letters as Augustine quotes them in his reply; Book II ch. 2 (the reproach of baptizing twice) and Book I ch. 11 (those whom Felicianus and Praetextatus baptized with Maximianus kept in communion without being baptized again)'
   license: public-domain
 relations:
 - type: associated-with
@@ -35,13 +35,13 @@ description: >-
 
   Augustine's own writing speaks of it directly, and does not merely describe it. Petilian's own argument, quoted in Augustine's reply, speaks of it too.
 
-  To belong among us was to have been washed again, on purpose, by a hand of unbroken standing. This was not a repeat of something already valid. It was the first true baptism a person had ever received.
+  To come to us from the other side was to be washed again, on purpose, by a hand of unbroken standing. This was not a repeat of something already valid. It was the first true baptism a person had ever received.
 
-  No one held this doctrine quietly. People lived it every day, in the choice of which minister's hands to receive from.
+  People lived this doctrine every day, in the choice of which minister's hands to receive from.
 
-  This was our central internal force, and it never stopped working. Across our whole life, it upheld two defining commitments. One was ministerial purity. The other was rebaptism, the rite that marks our boundary.
+  This was a force within us, and it never stopped working. Across our whole life, it upheld two defining commitments. One was ministerial purity. The other was rebaptism, the rite that marks our boundary.
 
-  The Maximianist affair, our own internal split, put this force to a specific test. It came through without breaking.
+  The Maximianist affair, our own internal split, put this force to a specific test. Augustine says we took Felicianus and Praetextatus back. We did not baptize again the people they had baptized while they were with Maximian. He pressed this hard against us.
 
   It grew out of the founding rupture. That rupture was the accusation of traditio against Felix of Aptungi and the rival consecration of Majorinus. It gave rise to the rite we kept. Rebaptism was repeated, and each person lived it for themselves. It lasted all our life and was never a single founding act.
 manifestations:
@@ -49,4 +49,3 @@ manifestations:
   from
 matrix_cell: 2B
 ---
-Re-derived from the approved Doc_08 Force 2B-1 (Cell 2B, Ongoing/Internal). relations[] carries the gravity<->force edges (G1, G2) and the force<->force edge (1B-2, Connection 2) named above.

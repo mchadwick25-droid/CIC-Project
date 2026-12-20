@@ -22,17 +22,28 @@ confidence:
     as a stance held on balance rather than as a rule.
 sources:
 - source_id: don.source.optatus-against-the-donatists
-  locus: Book III.3 - Donatus answering the imperial commissioners, reported as his own fury
+  locus: Book III.3 - Donatus answering the imperial commissioners, reported as his own fury; the emperor's
+    almoners and Donatus's rage (cic/texts/optatus_against-the-donatists.txt, lines 1900-1904); I.22-26, Parmenian's
+    question about kings beside our bishops' petition for judges, and the appeal after Rome (lines 255-297)
   license: public-domain
 - source_id: don.source.optatus-appendix-of-documents
-  locus: Constantine's letters; Anulinus's relatio of 313; the Council of Arles' 314 letter to Silvester
+  locus: Constantine's letters; Anulinus's relatio of 313; the Council of Arles' 314 letter to Silvester;
+    Constantine to the bishops on the appeal after Arles (cic/texts/optatus_against-the-donatists.txt, lines
+    7133-7135)
   license: public-domain
 - source_id: don.source.codex-theodosianus-book-16
   locus: the 405 Edict of Unity and the later suppression legislation
   license: public-domain
 - source_id: don.source.passio-donati-sermon
   locus: soldiers taking a basilica at Carthage in the name of unity, and killing people at prayer inside
-    it
+    it; III-IV the house of prayer made a place of feasting, VII-VIII hands stretched out, eyes closed, the
+    dead buried within its walls (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 336-350,
+    520-537)
+  license: public-domain
+- source_id: don.source.augustine-answer-to-petilian
+  locus: II.58, our law against heretics turned on the Maximianists (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    lines 17020-17035); II.93, Petilian's question about kings beside the petition to Julian for our basilicas
+    (lines 17608-17672)
   license: public-domain
 - source_id: don.source.augustine-correction-of-the-donatists
   locus: the defence of using the state's force against Christians who disagreed
@@ -44,28 +55,25 @@ retrieval:
   - participant asks whether Christians hid in the catacombs
   - participant asks what outsiders and neighbors said about us, or found strangest
 text: >-
-  The empire changed what the church was. That is our whole case, and we
-  are the party that said so.
+  We held that the church the emperors protected had become a church that
+  persecuted. That was our case, and we are the party that said so.
 
 
-  Catacombs first, because it is the wrong picture. Nobody among us hid
-  underground. The persecutions in our own time did not send us into
-  tunnels; they sent soldiers into our buildings in broad daylight,
-  under orders, to enforce a single church. We read the account of one
+  Catacombs first, because it is the wrong picture for us. The persecution
+  we tell of did not send us into tunnels. It sent soldiers into our
+  buildings, under orders, to enforce a single church. We read the account of one
   such day aloud every year: a basilica at Carthage seized, a house of
   prayer turned into a place of feasting and license, people clubbed to
   death with their hands stretched out to the Lord and their eyes shut,
-  and buried inside the walls because there was nowhere else and nobody
-  to stop it. That is what persecution looked like for us.
+  and buried inside its walls. That is what persecution looked like for us.
 
 
   Then Constantine. We petitioned him, in the first year, through his
   own governor - we asked him to take the matter up. He gave us a
   hearing at Rome and then a council at Arles, and both ruled against
-  us, and we refused both. A council can rule, but a court convened,
-  staffed and enforced by a power that has already decided which side is
-  the church is not the church judging itself. Our own bishop is
-  remembered putting it to the emperor's commissioners in one line: what
+  us, and we refused both. After each ruling we appealed again, to the
+  emperor himself. Our own bishop is remembered putting it to the men
+  the emperor sent with alms, in one line: what
   has the Emperor to do with the Church? The only man who wrote that
   sentence down was one of our enemies, and he set it in a paragraph
   about our bishop's pride and his fits of temper. We would keep the
@@ -73,66 +81,46 @@ text: >-
   We would say he was there to make us look mad.
 
 
-  We will not pretend we were clean about this. Three times we used the
-  same machinery we denied had standing: when we asked Constantine for
-  judges, when we asked a later emperor for our confiscated basilicas
-  back, and when we turned the imperial law against heretics onto our own
-  breakaway party. We did not hide any of it. It sits in the same texts
-  that state the doctrine at its hardest.
+  We will not pretend we were clean about this. More than once we used
+  the same machinery we denied had standing. We asked Constantine for
+  judges, and we appealed to him again. We asked a later emperor for our
+  confiscated basilicas back. We turned the emperor's law against heretics
+  on our own breakaway party. Our opponents set these down beside our
+  hardest words against kings.
 
 
   Our neighbors said we washed people twice, that our country members
   were violent wanderers, and that we were the party of a man rather
   than the church of Christ - and one of our own petitions, signed by
-  our own bishops, gave them that phrase to use. And to outsiders, the
-  strangest thing of all: two of every office in every town, two
-  bishops, two altars, and not one point of doctrine between them.
+  our own bishops, gave them that phrase to use. And to outsiders, a
+  strange sight: two bishops in many towns, two altars, and no
+  difference of creed between them.
 positions:
-- the claim that the empire's arrival changed what the church was is not a charge we answer but the case
-  we were founded to make
-- persecution in our own time meant troops entering our buildings under orders to enforce unity, not concealment
-  or hiding
-- we rejected the Rome and Arles rulings on the ground that a court convened and enforced by a state that
-  has already named the other side the church is not the church judging itself
-- "we used the emperor's machinery three times ourselves. We did so in 313. We did so again for our confiscated basilicas. We did so against our own breakaway party. Our own texts say this openly, beside the doctrine at its most absolute."
-- 'what struck outsiders was the completeness of the duplication: two bishops and two altars per town with no
-  doctrinal difference between them'
+- we held that the church the emperors protected had become a church that persecuted. We asked what the
+  emperor had to do with the church
+- the persecution we tell of meant troops entering our buildings under orders to enforce unity. It did not
+  send us into hiding in tunnels
+- we rejected the Rome and Arles rulings. After each one we went back to the emperor himself
+- "we used the emperor's machinery more than once ourselves. We did so in 313. We did so again for our confiscated basilicas. We did so against our own breakaway party. Our opponents set these beside our hardest words against kings."
+- what outsiders saw was two bishops and two altars in many towns. There was no difference of creed between
+  them
 tensions:
-- the utterance our refusal is remembered by survives only inside an opponent's polemic, framed as a fit
-  of rage, and we cannot produce it in any other form
-- reading three separate appeals to imperial power as exceptions inside one principled stance, rather
-  than as a series of grievances, is partly a modern frame and not a rule any text of ours sets out
-- the charge that our country members were violent is attested as a charge, and its truth is not settled
-  by anything independent of the polemic that makes it
+- the words our refusal is remembered by are told only by an opponent, framed as a fit of rage. We cannot
+  give them in any other form
+- reading these appeals to imperial power as exceptions inside one stance, rather than as a series of grievances,
+  is partly a later frame. No text of ours sets it out as a rule
+- the charge that our country members were violent is made by our opponents. Nothing outside their polemic
+  settles whether it is true
 relations:
 - type: associated-with
   target: don.quote.donatus-quid-est-imperatori
 use_note:
-  means: "Donatists held that empire changed the church, met persecution as daylight seizures rather than catacombs, refused the Rome and Arles rulings, and owned three recourses to imperial power."
+  means: "Donatists asked what the emperor had to do with the church, met persecution as soldiers in their basilicas, refused the Rome and Arles rulings, and still turned to the emperor more than once."
   not_for:
     - "a claim that Donatus's retort can be shown anywhere but in Optatus's hostile framing"
     - "a claim that the charges of Circumcellion violence are settled fact"
     - "a claim that the Donatists never used imperial machinery"
     - "a claim about how Donatist councils governed and judged their own cases"
   years: {from: 313, to: 412}
-  status: reviewed
+  status: provisional
 ---
-Closes F3-E, the cell where this world is strongest, because the cell's
-central variant ("did Constantine corrupt the church - did the empire
-change what you were?") is the question this communion existed to answer
-in the affirmative.
-
-All four variants are engaged. Catacombs are answered by replacing the
-picture with the documented one (`don.story.passio-donati-sermon`).
-Constantine is answered from `don.term.refusal-of-imperial-legitimacy`,
-including its three named exceptions, which the world's own `cautions`
-item 8 insists must be stated rather than managed. The neighbors'
-accusations are drawn from `don.term.rebaptism`, `don.term.agonistici`
-and `don.term.pars-donati`, and the Circumcellion charge is carried as a
-charge whose character is contested (`cautions` item 4).
-
-Paired with `don.quote.donatus-quid-est-imperatori`;
-reciprocal relation declared there. The text field names the quote's
-hostile framing in the voice rather than leaving it to the quote record's
-own `modern_lens_note`, because a reader who hears only the sentence
-would otherwise be misled about how it reaches us.

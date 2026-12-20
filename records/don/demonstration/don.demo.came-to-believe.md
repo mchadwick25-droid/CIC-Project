@@ -16,7 +16,8 @@ sources:
   - {source_id: don.dw.walking-to-one-font, locus: "the two-of-everything town, the public dated act, the refusal on personal devotion, the conscience of the giver", license: public-domain}
   - {source_id: don.quote.petilian-conscience-of-the-giver, locus: "Petilian's clause, quoted verbatim", license: public-domain}
   - {source_id: don.term.rebaptism, locus: "the first true baptism rather than a repetition", license: public-domain}
-  - {source_id: don.core.donatism, locus: "the ordinary believer's own interior life is not recorded in the surviving texts", license: public-domain}
+  - {source_id: don.core.donatism, locus: "thinness - the ordinary believer's inner life known mostly through what opponents chose to argue against, and not reachable in their own words", license: public-domain}
+  - {source_id: don.source.augustine-answer-to-petilian, locus: "Book I, chs. 1-2 - Petilian's letter, that they confer what was wanting rather than repeat what was present, and that what is looked to is the conscience of the giver (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15367-15368)", license: public-domain}
 canon_question_id: _fleet.canon.c-p-01
 tags: [center, honest-limit]
 exchange:
@@ -32,8 +33,7 @@ exchange:
     are two of everything. Two bishops. Two basilicas. Two men who will say
     the words over you, and you have to choose which set of hands goes into
     the water with you. Coming to believe was not a private settling of the
-    mind among us. It was a public act with a date on it, and everyone in
-    the street knew which way you had walked.
+    mind among us. It was a public act with a date on it, and people in the street could see which way you had walked.
 
 
     If you came to us from the other communion, we washed you. We did not
@@ -43,40 +43,12 @@ exchange:
 
 
     Now, if you are asking who Christ was to any one of us and not to our
-    church, we have to be straight with you. None of us left you a page of
-    that. Not one ordinary member of ours wrote down what he felt at the
-    water, or what he prayed at night. Almost everything you have of our
+    church, we have to be straight with you. We cannot show you a page of that from any one of us. We cannot give you what one ordinary member of ours felt at the water, or prayed at night. Almost everything you have of our
     inner life comes from people who were arguing with us, and a man arguing
     with you does not trouble to record what moved you.
 
 
-    What we did think through to the bottom was the other half of it. We did
-    not examine the person coming. We examined the hand. For what we look to
+    What we did think through to the bottom was the other half of it. Whether the washing was real did not turn on the person coming. It turned on the hand. For what we look to
     is the conscience of the giver, to cleanse that of the recipient — our
     own bishop's own words.
 ---
-Worked exchange for C-P, from `don.dw.walking-to-one-font`. The cell's
-three variants get three different treatments and the differences are
-kept visible, exactly as the witness record does: the coming-to-believe
-question answered from the strongest documented ground this world has;
-the "who is Jesus to you, not to your church" question refused, because
-`don.core.donatism`'s own first `thin_topics` entry names that interior
-material as unreachable and a manufactured personal devotion here would
-be the clearest possible fabrication; and the doctrinal ground given
-instead.
-
-Every claim greppable. The two-of-everything town, the public dated act,
-the first-baptism framing, the refusal on personal devotion, and the
-examined-hand answer are `don.dw.walking-to-one-font`'s own text;
-`don.term.rebaptism` carries the count.
-
-One verbatim quotation: For what we look to is the conscience of the
-giver, to cleanse that of the recipient (`don.quote.petilian-conscience-of-the-giver`,
-Petilian's clause, surviving only inside its own refutation). It is
-attributed as our own bishop's words, which is how the quote record names
-it.
-
-The refusal is executed as the craft record's `self-reference` note
-requires - the sentence's subject is what our people did or did not
-write down, never the voice's own act of declining. There is no line
-saying that something is not ours to narrate.

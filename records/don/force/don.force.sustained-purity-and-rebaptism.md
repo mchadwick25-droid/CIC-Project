@@ -24,7 +24,9 @@ sources:
   locus: the doctrine and rite attested directly rather than merely characterised, across seven books
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
-  locus: Petilian's own letters quoted clause by clause - this world's fullest surviving Donatist voice
+  locus: Petilian's own letters quoted clause by clause - this world's fullest surviving Donatist voice;
+    Book II ch. 2 (the reproach of baptizing twice) and Book I ch. 11 (those whom Felicianus and Praetextatus
+    baptized with Maximianus kept in communion without being baptized again)
   license: public-domain
 - source_id: don.source.petilian-of-constantina-letters
   locus: the letters themselves, surviving only inside their own refutation
@@ -44,13 +46,13 @@ description: >-
 
   Augustine's own writing speaks of it directly, and does not merely describe it. Petilian's own argument, quoted in Augustine's reply, speaks of it too.
 
-  To belong among us was to have been washed again, on purpose, by a hand of unbroken standing. This was not a repeat of something already valid. It was the first true baptism a person had ever received.
+  To come to us from the other side was to be washed again, on purpose, by a hand of unbroken standing. This was not a repeat of something already valid. It was the first true baptism a person had ever received.
 
-  No one held this doctrine quietly. People lived it every day, in the choice of which minister's hands to receive from.
+  People lived this doctrine every day, in the choice of which minister's hands to receive from.
 
-  This was our central internal force, and it never stopped working. Across our whole life, it upheld two defining commitments. One was the doctrine of ministerial purity. The other was rebaptism, the rite that marks our boundary.
+  This was a force within us, and it never stopped working. Across our whole life, it upheld two defining commitments. One was the doctrine of ministerial purity. The other was rebaptism, the rite that marks our boundary.
 
-  The Maximianist affair put this force to a specific test. The force came through it without breaking.
+  The Maximianist affair put this force to a specific test. Augustine says we took Felicianus and Praetextatus back. We did not baptize again the people they had baptized while they were with Maximian. He pressed this hard against us.
 manifestations:
 - the doctrine and its rite operating as an established institutional pattern from 311/312 through the 411
   Conference
@@ -58,12 +60,3 @@ manifestations:
 - Petilian's own letters arguing the position, quoted clause by clause inside their own refutation
 - seven books of On Baptism answering the practice - the measure of how contested it was
 ---
-Re-derived from the cleared Doc_08 (Cell 2B, Force 2B-1, all three layers). CROSS-CELL CONNECTION
-(Doc_08 SS4, Connection 2, incoming): '1B-2 -> 2B-1 - the founding rupture produces the ongoing
-enacted rite: rebaptism as a repeated, individually-experienced practice is the institutional life
-of the traditio accusation, sustained across the whole window rather than a single founding act.'
-Carried as enabled-by don.force.felix-accusation-majorinus-consecration, reciprocal precondition-for
-declared there. GRAVITY LINKAGE (Doc_08 SS5, Force Index row 2B-1): G1 ministerial purity and G2
-rebaptism, both carried as associated-with, this being an ongoing-cell force that sustains rather
-than founds - the founding relation for both gravities belongs to 1B-1, and for the purity gravity
-also to 1B-2. Canon_cells left empty, matching this world's gravity and force records generally.

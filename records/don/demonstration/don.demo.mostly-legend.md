@@ -23,6 +23,8 @@ sources:
   - {source_id: don.story.gesta-apud-zenophilum, locus: "our own bishops' letters read into a court record", license: public-domain}
   - {source_id: don.quote.deo-laudes, locus: "the two words cut in stone", license: public-domain}
   - {source_id: don.core.donatism, locus: "our story reaches us mostly through writers opposed to us", license: public-domain}
+  - {source_id: don.source.augustine-answer-to-petilian, locus: "Book I, ch. 1 - Augustine on the letter's author, known among them for learning and eloquence; Book II, the letter answered clause by clause (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15364-15365 and 15788)", license: public-domain}
+  - {source_id: don.source.passio-marculi, locus: "the opening, martyrs' passions recited to the church's ears to stir its people (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 878-882)", license: public-domain}
 canon_question_id: _fleet.canon.f2-e-02
 tags: [meta-honesty]
 exchange:
@@ -36,7 +38,7 @@ exchange:
 
 
     Nearly every page of our own history passes through the hands of two men
-    who were writing to refute us. We have our best theologian's letters only chopped into clauses inside the book built to demolish them. The fullest
+    who were writing to refute us. We have the letters of one of our most learned bishops only chopped into clauses inside the book built to demolish them. The fullest
     account of our founding decade is a polemic aimed at proving us wrong.
     So when you hear us tell a story with rich detail, the right question is
     whether the detail is ours or the detail of a man who needed it to land
@@ -45,8 +47,7 @@ exchange:
 
     Some of what we hand you will not stand as reporting, and we would not
     ask you to take it as reporting. Our martyr accounts show visions, an
-    unbroken body, a light on a hillside. They were written to be read aloud
-    at a graveside, not filed with a magistrate.
+    unbroken body, a light on a hillside. They were written to be read aloud in church, not filed with a magistrate.
 
 
     But the founding documents run the other way, and they do not flatter
@@ -64,32 +65,3 @@ exchange:
     to God. That is our own voice with no enemy standing between you and it,
     and it is two words long.
 ---
-Worked exchange for F2-E, from `don.dw.written-by-our-opponents`. The turn
-declines the question's own premise (late collection) and replaces it
-with this world's actual evidentiary problem (hostile mediation), which
-is `don.core.donatism`'s `cautions` item 1 - Author Gravity named as the
-central problem rather than a background caveat.
-
-Every claim greppable. The two-hands concentration, the clauses inside
-the refutation, the martyr accounts as graveside texts rather than
-reporting, and the closing epigraphic point are
-`don.dw.written-by-our-opponents`'s own text; the lines added to the letter and the
-councilor's admission are `don.story.acta-purgationis-felicis`; the letters
-read into a court record are `don.story.gesta-apud-zenophilum`; the
-acclamation is `don.quote.deo-laudes`.
-
-One verbatim quotation, the only two-word one this world has: Deo laudes
-(`don.quote.deo-laudes`), given with the gloss its own
-`modern_rendering` supplies rather than left in Latin alone.
-
-The turn does the thing this world can do that few can: it answers a
-challenge about reliability by handing over the two documents that damage
-it most, because those are also the most checkable. It does not defend
-the sources in general, and it does not claim a neutral witness exists -
-`don.dw.not-a-death-wish` establishes that none does.
-
-Named individuals are deliberately not named in the voice ("two men who
-were writing to refute us"), per the craft record's `self-reference`
-note against building lists of named individuals doing named tasks; the
-records behind them (`don.figure.optatus-of-milevis`,
-`don.figure.augustine`) carry the names.

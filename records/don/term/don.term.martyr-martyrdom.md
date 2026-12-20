@@ -23,19 +23,27 @@ confidence:
     than through the primary text directly.'
 sources:
 - source_id: don.source.passio-donati-sermon
-  locus: the sermon on the bishop of Advocata and the bishop of Sicilibba (Migne PL 8)
+  locus: the sermon on the bishop of Advocata and the bishop of Sicilibba (Migne PL 8); Mabillon's note that these
+    events came before Paul and Macarius were sent (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines
+    140-145); acts read on the yearly feast (lines 246-249); Caecilian pressing the action (lines 326-328); Honoratus
+    of Sicilibba struck at the throat (lines 526-528); the dead killed and buried in the basilica (lines 532-535);
+    laid around the altar (lines 693-699)
   license: public-domain
 - source_id: don.source.passio-marculi
-  locus: the Macarian repression of 347-348
+  locus: the Macarian repression of 347-348; the old martyrs sent to heaven by pagan cruelty, the new by the rage
+    of the traditores (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 886-893)
   license: public-domain
 - source_id: don.source.passio-isaac-et-maximiani
-  locus: Macrobius's own letter to the Carthage congregation
+  locus: Macrobius's own letter to the Carthage congregation; Isaac and Maximianus at Carthage when the edict for
+    unity was enforced again (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 1420-1431)
   license: public-domain
 - source_id: don.source.deo-laudes-acclamation
   locus: CIL VIII 17732 at Bagai, with 20482, 17368, 18669
   license: public-domain
 - source_id: don.source.monceaux-histoire-litteraire-tome5
-  locus: the dating, authorship and title analysis of the commemorative sermon
+  locus: the dating, authorship and title analysis of the commemorative sermon; the fighting in the Carthage
+    basilicas, the bishop of Sicilibba wounded, the bishop of Advocata killed with many faithful and laid near
+    the altar (cic/texts/monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt, lines 3179-3199 and 3313-3316)
   license: public-domain
 - source_id: don.source.tilley-donatist-martyr-stories
   locus: the standard English rendering of the martyr corpus
@@ -61,9 +69,9 @@ relations:
   target: don.term.persecutio
 - type: illustrated-by
   target: don.term.anniversaria-commemoratio
-plain_meaning: A martyr dies for the true faith. But our best-known dead were not killed by pagans. They
-  were killed by imperial troops sent at the urging of a rival Christian party. That party did not grant
-  them the word. We did not accept its account of our own dead.
+plain_meaning: "A martyr dies for the true faith. But our own martyr accounts tell of dead who were not killed
+  by pagans. They were killed by imperial troops sent at the urging of a rival Christian party. That party did
+  not grant them the word. We did not accept its account of our own dead."
 world_word: martyr / martyrium
 false_friend:
 - a generic early-church martyr cult, killed by pagan Rome and admired by everyone since
@@ -71,34 +79,34 @@ false_friend:
 - relic veneration treated as superstition, rather than as the community's proof of its own claim
 - a settled category both sides recognize -- here the rival refuses the word outright
 senses:
-  informational: 'The imperial commissioners Paul and Macarius came in 347-348 to enforce unity across Africa.
-    A bishop of Sicilibba was gravely wounded; the bishop of Advocata was killed with many of his faithful and
-    buried near the altar; Marculus, Isaac and Maximianus died in the same repression. Each death produced a text,
-    read aloud again at the grave on the appointed day. Two persecutions are held distinct in memory: the Diocletianic
-    one, suffered alongside the eventual rival, and the Macarian one, suffered at that rival''s instigation.'
-  evidential: 'This is the one channel where the record speaks in its own voice at volume. Three Donatist-voiced
-    or -authored texts survive -- the commemorative sermon, the Passio Marculi, and Macrobius''s letter -- alongside
-    the Deo laudes acclamation on stone, which passes through no hostile pen at all. Against that: the sermon''s
-    dating and authorship are genuinely contested between Mabillon and Monceaux, hagiographic idealization is
-    structural to the passio genre rather than incidental, and the ordinary mourner''s own experience at the graveside
-    is nowhere recorded.'
+  informational: "The emperor's men Paul and Macarius came in 347-348 to force unity across Africa. Marculus
+    died in that repression. Isaac and Maximianus died at Carthage when an edict for unity was enforced again.
+    Earlier, in Caecilian's time, soldiers broke into our churches at Carthage. Honoratus, bishop of Sicilibba,
+    was wounded at the throat by a tribune's sword. A bishop who had come from Advocata, on one reading, was
+    killed with many of his faithful and buried by the altar. These deaths were told in texts read aloud again
+    on the yearly feast. Our writers set the new martyrs beside the old. Pagan cruelty sent the old ones to
+    heaven, and the rage of the traditores sent the new."
+  evidential: "We tell of our martyrs in our own words: in the sermon on the Carthage dead, in the passion of
+    Marculus, and in Macrobius's letter to the church at Carthage. Our cry, Praise to God, is cut on stone. Our
+    accounts praise the martyrs' steadfastness. We cannot be sure when the Carthage sermon was first preached,
+    or by whom."
   personal: Commemoration here was not remembering something finished. The account was read at the grave
     so that the same formation happened again in the hearing. A people who suffered and went on suffering
     for the truth was thereby shown to hold it. This was the ground of the communion's own positive name
     for itself.
-  translational: '''Wasn''t every ancient church proud of its martyrs?'' The difference here is who did
-    the killing. These dead were killed by a Christian emperor''s forces at a Christian rival''s urging,
-    and that rival called them not martyrs but merely dead men resisting correction. Commemorating them
-    was not general piety. It was the central argument, made at a graveside.'
+  translational: "'Wasn't every ancient church proud of its martyrs?' The difference here is who did the
+    killing. These dead were killed by a Christian emperor's forces at a Christian rival's urging, and that
+    rival called them not martyrs but merely dead men resisting correction. Commemorating them was not general
+    piety. It was an argument, made at a graveside."
 quick_meaning: Our dead, killed for the true faith -- and the word our rival will not grant them.
 distortion_risk: high
 use_note:
-  means: "Donatists' best-known martyrs died for the true faith in the repression of 347-348, enforced by imperial troops sent at the rival church's urging; that church did not grant them the title."
+  means: "Martyrs like Marculus died for the true faith at the hands of troops the rival church urged on, and
+    that church denied them the name."
   not_for:
     - "a claim that these were generic early-church martyrs killed by pagan Rome"
     - "a claim that martyrdom here is a 'martyr complex'"
     - "a claim that martyr was a settled category both sides recognized"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 SS1 entry 010 (Tier 1, confirmed at Doc_04 SS7) and `Lexicon-Chunks/donlex010_martyr-martyrdom.md`. Doc_02 SS4's Contested dating of the commemorative sermon (Mabillon vs Monceaux) is carried in the divergence_note rather than resolved, per Doc_02 SS8.

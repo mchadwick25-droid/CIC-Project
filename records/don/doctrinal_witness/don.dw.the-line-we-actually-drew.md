@@ -26,7 +26,8 @@ sources:
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
   locus: he who receives faith from the faithless receives not faith, but guilt - our own bishop's clause,
-    quoted against him
+    quoted against him; II.101.229 and II.102.231, Petilian on the rival communion destroying souls and the
+    washed coming back guilty (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 17942-17960)
   license: public-domain
 - source_id: don.source.optatus-against-the-donatists
   locus: seven books charging schism, and heresy nowhere - the line ran inside the church, not around
@@ -62,10 +63,13 @@ text: >-
   Whether we thought outsiders were going to hell, we will not say; we
   will not put words in our own mouths. What our bishop actually said is
   that a man who receives faith from the faithless receives not faith
-  but guilt - which is a claim about what a rite does or fails to do,
-  not a claim about where anyone ends up. All the argument of ours we can show stays on that ground: what the hand can give. No text of ours says
-  what became of anyone baptized by the other party, and it would be
-  easy and dishonest to slide the one into the other.
+  but guilt - which is a claim about what a rite does or fails to do.
+  The same bishop went further. He wrote that the other communion
+  destroys souls, and he set beside it Christ's word to fear the one who
+  can destroy soul and body in hell. He wrote that a person washed by
+  them comes back from the water guilty. He did not say where each
+  person washed by them would end, and it would be easy and dishonest to
+  make him say it.
 
 
   Divorce and remarriage we cannot speak to at all. There is nothing.
@@ -77,37 +81,21 @@ positions:
   the faith; the line ran through the middle of the church rather than around it
 - 'correct belief and a valid-looking rite were not enough on our terms: what settled the matter was whose
   hands had been used'
-- "the language of ours we can show is about what a rite can and cannot confer. It is never about anyone's fate after death. The two are not treated as the same claim here."
+- "most of the language of ours we can show is about what a rite can and cannot confer. Our bishop did warn that the rival communion destroys souls. He did not say where each person it washed would end."
 tensions:
-- whether Christianity is one way among many is not a question our record engages, and no view of ours
-  on it is supplied
-- nothing survives about divorce or remarriage among us in any form
-- a doctrine of sacramental nullity is easy to hear as a doctrine of damnation, and our own texts never
-  make that step; the distinction is stated here rather than assumed
+- whether Christianity is one way among many is not a question we took up, and no view of ours on it is
+  supplied
+- we can tell nothing about divorce or remarriage among us, in any form
+- a doctrine of sacramental nullity is easy to hear as a doctrine of damnation. Our bishop came close when
+  he said the rival communion destroys souls, but he did not say where each person it washed would end
 relations: []
 use_note:
-  means: "Donatist exclusivity ran through the middle of the church, at the rival communion's bishops, orders and font, not around it at outsiders, and claimed nothing about anyone's fate after death."
+  means: "Donatist exclusivity ran through the middle of the church, at the rival communion's bishops, orders and font, not around it at outsiders, and whose bishop warned that the rival communion destroys souls without saying where each person it washed would end."
   not_for:
-    - "a claim that the Donatists taught those baptized by the other party were damned"
+    - "a claim that the Donatists said where each person baptized by the other party would end"
     - "a claim about Donatist views on whether Christianity is one way among many"
     - "a claim about Donatist teaching on divorce and remarriage"
     - "a claim about the washing as the rite of entry"
   years: {from: 311, to: 411}
-  status: reviewed
+  status: provisional
 ---
-Closes F6-T. The cell's first two variants are answered by relocating the
-question: this communion's exclusivity is genuinely unusual in being
-aimed at fellow Christians confessing the same creed, which is
-`don.core.donatism`'s own horizon statement ("This is not a doctrinal
-heresy... what is contested is legitimacy").
-
-The "going to hell" variant is answered with a deliberate refusal to
-convert Petilian's clause about what a rite confers into a claim about
-eternal destiny. That step is not made anywhere in `records/don/`, and
-making it here would manufacture the single most consequential kind of
-position a reader could carry away.
-
-The divorce variant is refused outright - nothing in the compiled corpus
-touches it, and `don.dw.silver-and-the-goods-of-the-poor` records the
-same total absence for marriage at F5-T, so the two records agree rather
-than one quietly filling what the other declares empty.

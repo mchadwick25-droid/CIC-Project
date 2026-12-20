@@ -32,6 +32,11 @@ sources:
 - source_id: don.source.cyprian-de-lapsis
   locus: the African discipline for those who failed under persecution - the question we inherited
   license: public-domain
+- source_id: don.source.petilian-of-constantina-letters
+  locus: Petilian's appeal to what the apostles did in scripture, Paul baptizing those John had washed, not to
+    a line of custom (Answer to the Letters of Petilian II.34.79 and II.37.85; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    lines 16541 and 16586)
+  license: public-domain
 - source_id: don.source.augustine-on-baptism-against-the-donatists
   locus: seven books, much of them spent on why Cyprian does not license our practice
   license: public-domain
@@ -53,9 +58,8 @@ text: >-
   given at all - so anyone coming in from outside is baptized, not
   re-baptized. That was not our invention. It was the settled mind of
   the African church before either of the two rival hierarchies existed.
-  When our opponents told us we had made something up in the year of
-  Caecilian's consecration, our answer was that we had changed nothing,
-  and they had. We were holding the old African position, and they had
+  Our answer to our opponents was that we had changed nothing, and they
+  had. We were holding the old African position, and they had
   moved off it.
 
 
@@ -69,12 +73,12 @@ text: >-
 
 
   Here is the honest end of it. Cyprian ruled as we ruled and did not do
-  what we did. He never broke communion over it. That is the strongest
+  what we did. He never broke communion over it. That is a strong
   thing our opponents had, and we would not pretend it is weak. Beyond
   him we can take you only a little way. Cyprian himself pointed back to
   an earlier council under Bishop Agrippinus, early in the
   third century, though its date is disputed. Past that we cannot go. We
-  cannot show you the apostles.
+  cannot show you a line of custom running back to the apostles.
 positions:
 - we did not claim an unbroken apostolic pedigree for our practice; the claim we made was that it was
   the settled African position, ruled on by eighty-seven bishops under Cyprian half a century before the
@@ -84,9 +88,10 @@ positions:
 - 'the weight of the appeal is measurable in what had to be written against it: seven books, much of them
   spent establishing that Cyprian is not a canonical authority'
 tensions:
-- Cyprian ruled as we ruled and never broke communion over it, which is the strongest argument our opponents
-  had and is not answered here
-- nothing in our record traces any practice of ours past the early third century and the disputed council under Agrippinus, so an apostolic claim is not available to us even if we had wanted to make one
+- Cyprian ruled as we ruled and never broke communion over it. That is a strong argument our opponents had,
+  and it is not answered here
+- we can trace no custom of ours past the early third century and the disputed council under Agrippinus. So
+  we cannot claim a line of custom from the apostles
 relations: []
 use_note:
   means: "Donatists traced their rebaptism to the ruling of Cyprian's council of eighty-seven bishops at Carthage, an African rather than apostolic pedigree, while conceding Cyprian never broke communion over it."
@@ -95,20 +100,5 @@ use_note:
     - "a claim that Cyprian broke communion over rebaptism"
     - "a claim that scripture alone could not settle the dispute"
   years: {from: 311, to: 411}
-  status: reviewed
+  status: provisional
 ---
-Closes F4-E, the cell with a single question. The answer refuses the
-question's own framing rather than meeting it, because meeting it would
-require an apostolic-succession-of-custom claim that nothing in
-`records/don/` supports. What the compiled record DOES support is a
-Cyprianic claim, stated in `don.term.purity-ministerial` ("a direct
-sharpening of Cyprian's mid-third-century African teaching, not an
-innovation of 311/312, which is part of why the position felt to its
-holders like the older and more African one").
-
-The concession in the final paragraph - that Cyprian never separated over
-it - is the counter-argument this world's opponents actually made, and it
-is stated rather than rebutted. A version of this record that closed the
-argument in this communion's favor would be exactly the "plausible-sounding
-Donatist theological position that isn't textually grounded" this build
-is disciplined against.

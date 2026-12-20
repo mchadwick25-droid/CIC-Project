@@ -21,10 +21,13 @@ confidence:
     doctrine it enacts.'
 sources:
 - source_id: don.source.augustine-on-baptism-against-the-donatists
-  locus: seven books devoted substantially to this practice
+  locus: 'seven books devoted substantially to this practice; Book I, ch. 1 (1): written to answer what the
+    Donatists urge on baptism; Book I, ch. 1 (2): Felicianus not held by the Donatists to have lost baptism or
+    the power to confer it, and those he baptized now in their body'
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
-  locus: Petilian's own argument for the practice, quoted clause by clause
+  locus: 'Petilian''s own argument for the practice, quoted clause by clause; Book I, ch. 1 (2): they hold that
+    they do not repeat what was present but confer what was wanting'
   license: public-domain
 - source_id: don.source.cyprian-de-unitate
   locus: the third-century North African rebaptism position this sharpens
@@ -33,7 +36,8 @@ sources:
   locus: the 256 council under Cyprian on baptism outside the church
   license: public-domain
 - source_id: don.source.codex-theodosianus-book-16
-  locus: the imperial legislation naming rebaptism specifically
+  locus: 'the imperial legislation naming rebaptism specifically; Book XVI, title 6 heading, Ne sanctum baptisma
+    iteretur, with its laws listed from 373'
   license: public-domain
 retrieval:
   tier: 1
@@ -52,7 +56,7 @@ relations:
   target: don.term.reception-without-reordination
 - type: associated-with
   target: don.term.ecclesia
-plain_meaning: We did not think of this as baptizing twice. Nothing happened the first time. A hand from
+plain_meaning: We did not think of this as baptizing twice. Nothing was given the first time. A hand from
   a tainted line washes nothing. So when someone came to us from the other church, we gave the first real
   baptism they had had.
 world_word: rebaptizare
@@ -62,19 +66,16 @@ false_friend:
 - a denial that the first rite happened at all, rather than a denial that it conferred anything
 - a private opinion held by a rigorist minority rather than the communion's own enacted norm
 senses:
-  informational: Baptism given by a minister descended from a traditor-tainted line was held to confer nothing,
-    so someone received from the rival communion was baptized -- not re-baptized, on this reckoning, but baptized.
-    Successive imperial edicts name the practice specifically, because rebaptizing a Catholic was the plainest
-    public refusal of the settlement the state was trying to impose. Its one recorded internal exception is the
-    Maximianist clergy, received back without repeating either rite.
-  evidential: Documented. Augustine devotes seven books of On Baptism and three of the Answer to Petilian to it,
-    and quotes Petilian arguing for it clause by clause -- a Donatist voice reasoning in its own favor, not merely
-    a hostile summary. Doc_04 SS3.2 rates the bare practice Documented; the qualification is that the voice reaches
-    this record from inside the hostile corpus that preserved it, and that what a rebaptism actually felt like
-    to undergo is nowhere recorded (Doc_05 SS2).
-  personal: This was the most lived thing in the communion. A believer did not merely agree with a teaching
+  informational: Baptism from a minister of a tainted line was held to give nothing. So someone who came from
+    the rival church was baptized. On this reckoning it was not a second baptism but the first. Imperial laws,
+    one after another, named the practice. One exception within our own body was some Maximianist clergy. They
+    were taken back without repeating either rite.
+  evidential: Petilian, bishop of Constantina, argues for it in his own words, and Augustine quotes him clause
+    by clause in order to answer him. Augustine also wrote seven books On Baptism against us on this question.
+    We do not tell you what it felt like to be washed into our church.
+  personal: This was lived in the communion, not only taught. A believer did not merely agree with a teaching
     about tainted ordination. A believer was washed into one church and out of another. The doctrine became
-    one person's own history on one datable day.
+    one person's own history on one day.
   translational: '''Isn''t baptizing someone twice just excessive?'' -- the answer from inside is that the count
     is wrong. There was no first baptism to repeat. And the cost of stopping is exact: to stop would be to concede
     that the rival''s ministers can baptize validly after all, and if theirs were real, this church never needed
@@ -92,6 +93,5 @@ use_note:
     - "a claim that it denied the first rite happened at all, rather than that it conferred anything"
     - "a claim that it was a private opinion of a rigorist minority"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 SS1 entry 002 (Tier 1, confirmed) and `Lexicon-Chunks/donlex002_rebaptism.md`. The one-directional Related-Terms link Doc_06 SS4 flagged (Rebaptism -> Church/Ecclesia, not yet reciprocated) is completed here as a mutual `associated-with` pair, since both records are now built; Doc_06 SS5 names that completion as the open deployment-layer item.

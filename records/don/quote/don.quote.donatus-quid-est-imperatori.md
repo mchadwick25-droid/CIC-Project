@@ -21,11 +21,13 @@ confidence:
     Latin cannot verify character-for-character against either vendored file (one carries only the English,
     the other only the OCR-corrupted scan), which is why verification_state is
     verified-via-authority rather than verified-direct: the Latin rests on standard orthography rather than a direct
-    character match to a vendored file. No clean vendored transcription of this Latin
-    exists in the corpus to repoint to.'
+    character match to a vendored file. A clean transcription of the clause does stand
+    in cic/texts/optatus_libri-vii-lat_ziwsa1893-csel26-tei.txt, line 3357 (''quid est imperatori cum ecclesia?'',
+    with a lowercase q), but no source record in this world names that file as its edition, so the state
+    stays verified-via-authority.'
 sources:
 - source_id: don.source.optatus-against-donatists
-  locus: "Book III, chapter 3 -- the Vassall-Phillips English translation (English at cic/texts/optatus_against-the-donatists.txt, line 1904)"
+  locus: "Book III, chapter 3 -- the Vassall-Phillips English translation (English at cic/texts/optatus_against-the-donatists.txt, line 1904; Paul and Macarius sent first as almoners, not to bring about unity, line 1900)"
   license: public-domain
 - source_id: don.source.ziwsa-critical-edition-optatus
   locus: "Book III, chapter 3 -- the Latin original, in Ziwsa's critical edition (CSEL 26) (Latin at cic/texts/optatus_libri-vii-lat_ziwsa1893-csel26-tei.txt, line 3357; Latin at cic/texts/optatus_libri-vii-critical_ziwsa1893.txt, line 6557)"
@@ -54,11 +56,10 @@ text: '"Quid est imperatori cum ecclesia?" ("What has the Emperor to do with the
 speaker_or_author: don.figure.donatus
 license: verbatim
 modern_lens_note: 'A modern reader may hear this as a general church-state-separation principle, the kind
-  any modern secular democracy might affirm. Donatus''s own context is narrower and more pointed: he said
-  it specifically to reject the emperor''s own claim to arbitrate which church was the true one, in the
-  moment an imperial almoner arrived offering material aid -- and this same movement petitioned that identical
-  emperor''s machinery for its own advantage at three other named points across its own history, a qualification
-  this record does not smooth away.'
+  any modern secular democracy might affirm. Donatus''s own setting was narrower. Optatus says he said it
+  when the emperor''s men, Paul and Macarius, came to him. Optatus says they were first sent to give alms
+  to the poor of the churches, not to bring about unity. And this same movement turned to imperial power
+  for its own gain at three other named points in its history. This record does not smooth that away.'
 modern_rendering: What business does the emperor have with the church?
 use_note:
   means: "Donatus, as reported by his opponent Optatus, denied the emperor any business in the church when imperial almoners came to Carthage."
@@ -68,6 +69,5 @@ use_note:
     - "a claim that these words can be shown in Donatus's own hand or in a Donatist text"
     - "a claim that the Council of Cirta shows Donatist rigor or resolve"
   years: {from: 346, to: 348}
-  status: reviewed
+  status: provisional
 ---
-Named directly in the Permanent Prompt's own Approved Source paragraph ('The retort Donatus himself is remembered to have given the emperor's own claim on the church'). Independently re-located this session at Optatus, Against the Donatists, Book III (line 1904) -- Optatus addresses the passage to Parmenian directly ('when they came to Donatus, your father...'), so the retort survives inside Optatus's own polemic against Donatus's own successor, not in Donatus's own hand. modern_rendering lightly modernizes Vassall-Phillips's own 1917 published translation, already close to plain modern English.

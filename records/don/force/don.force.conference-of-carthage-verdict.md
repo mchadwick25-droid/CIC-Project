@@ -19,7 +19,13 @@ sources:
   locus: 'the acts of the 411 Conference: the roll-call of bishops and Emeritus speaking for the Donatist side'
   license: public-domain
 - source_id: don.source.migne-pl11-collatio-carthaginiensis
-  locus: 'Migne''s printing of the 411 Conference, with its tally of 286 Catholic and 279 Donatist bishops'
+  locus: 'Migne''s printing of the 411 Conference, with its tally of 286 Catholic and 279 Donatist bishops in the printed notice (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, lines 73339-73364); the third day''s heading on the Catholics'' case that the Maximianists were better than those who had persecuted them (lines 115278-115280)'
+  license: public-domain
+- source_id: don.source.codex-theodosianus-book-16
+  locus: '16.5.52: fines by rank, exile for clergy, their churches given over (cic/texts/theodosianus-16_mommsen-meyer1905.txt, lines 87872-87942)'
+  license: public-domain
+- source_id: don.source.boyd-ecclesiastical-edicts-theodosian-code
+  locus: 'Marcellinus appointed to convoke and preside; penalties renewed in 414 and 415; the conflict going on until the Vandal invasion (cic/texts/boyd_ecclesiastical-edicts-theodosian-code_1905.txt, lines 6789-6818)'
   license: public-domain
 - source_id: don.source.optatus-appendix-of-documents
   locus: 'the imperial and conciliar documents Optatus added to his work, on the earlier stages of the dispute'
@@ -36,20 +42,19 @@ relations:
 name: The 411 Conference of Carthage's Verdict and the Penal Legislation That Followed
 kind: ending
 description: >-
-  In 411 the emperor convened a conference at Carthage, with Marcellinus presiding. It seated 279 Donatist bishops against 286 Catholic bishops. It ruled against the Donatist party.
+  In 411 the emperor convened a conference at Carthage, with Marcellinus presiding. By one count, it seated 279 Donatist bishops against 286 Catholic bishops. It ruled against the Donatist party.
 
   Sustained penal legislation followed the verdict.
 
-  The acts show Emeritus of Caesarea and the other Donatist bishops there speaking at length for their own side. We can read their words on the verdict directly. We cannot say how ordinary Donatists back home took it.
+  The acts show Emeritus of Caesarea and the other Donatist bishops there speaking at length for their own side. We can read their own words in that exchange. We cannot say how ordinary Donatists back home took it.
 
-  What the acts do show is a conviction. A council's verdict does not settle who the true church is, however large the council or formal its calling. We held to it throughout. Here it met its sharpest test.
+  Other writings show a conviction. A council's verdict does not settle who the true church is, however large the council or formal its calling. We held to it throughout. Here it was put to the test.
 
-  The verdict struck at our refusal to give the state authority in religion. It also reshaped our bishops, basilicas and councils, which now bore its legal weight. Here the effects of the Maximianist split were pressed one last time.
+  The verdict struck at our refusal to give the state authority in religion. It also struck at our clergy and our churches, which now bore its legal weight. At the conference, the Maximianist split was pressed against us once more.
 
-  Those effects were still live as late as about 405-406. The verdict and its laws pressed on our institutions for nearly three decades. Then the Vandal capture of Carthage removed the enforcing power. Our institutions wore down under this pressure.
+  The split's effects were still live as late as about 405-406. The verdict and its laws pressed on our institutions for nearly three decades. The conflict went on until the Vandals came into Africa. Our institutions wore down under this pressure.
 manifestations:
-- 279 Donatist against 286 Catholic bishops seated
+- 279 Donatist against 286 Catholic bishops seated, by one count
 - Emeritus of Caesarea speaking at length on the Donatist side of the exchange (don.figure.emeritus, don.quote.emeritus-magno-argumento)
 matrix_cell: 3A
 ---
-Re-derived from the approved Doc_08 Force 3A-1 (Cell 3A, Ending/External). relations[] carries the gravity<->force edges (G4, G5) and the force<->force edges (2B-4, Connection 6; 3B-1, Connection 7a) named above.

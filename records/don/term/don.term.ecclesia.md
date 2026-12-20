@@ -26,7 +26,8 @@ sources:
   locus: Book III -- the 313 petition text, 'of the party of Donatus'
   license: public-domain
 - source_id: don.source.passio-donati-sermon
-  locus: the preacher's sarcastic wordplay on 'catholic', via Mabillon's annotation
+  locus: the preacher's mockery of the rival's name 'catholic' (chs. III and XI) and the persecution named after
+    Caecilian (ch. VIII) (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 308-316, 532-539 and 644-651)
   license: public-domain
 - source_id: don.source.cyprian-de-unitate
   locus: the one-church theology both African parties claim
@@ -62,18 +63,16 @@ false_friend:
 - a denominational label, as though two churches could simply agree to differ and coexist
 - '''the Church'' as one settled institution whose identity nobody in the room disputes'
 senses:
-  informational: Both African hierarchies claimed to be ecclesia, and the rival additionally claimed 'catholic'
-    as its own title. This communion refused that and called the rival 'Caecilianist' instead, after the man whose
-    tainted consecration was the reason for separation. Optatus preserves Donatist clergy signing a formal petition
-    'of the party of Donatus' and turns that very phrase into a charge -- that they had named a man instead of
-    the Church of Christ.
-  evidential: 'Documented on the strength of the quoted petition itself, checked directly against the vendored
-    Optatus. But this is the sharpest single instance of the transmission asymmetry: the only vendored quotation
-    of this communion''s own petition language survives because a hostile author quoted it to attack it. Doc_06
-    SS3 also records that this term carries no gravity-test finding of its own; its Tier-1 standing is a lexicon
-    judgment, corroborated at Doc_04 SS7, not a gravity result.'
-  personal: For substantial regions and periods this communion was the largest church in Africa. So 'sect'
-    and 'schism' landed backward from inside. On our terms, the rival the state favored was the one that
+  informational: "Both African churches claimed to be the ecclesia, and the rival also took 'catholic' as its
+    own title. We refused it that title. Our preacher mocked the rival's claim to be called catholic. He named
+    the persecution of our Carthage dead after Caecilian, the bishop we would not accept. Optatus quotes our
+    clergy signing a formal petition 'of the party of Donatus'. He turns that very phrase into a charge, that
+    they had named a man instead of the Church of Christ."
+  evidential: "Optatus, who wrote against us, quotes our bishops' own petition to the emperor, and he quotes it
+    to accuse us. Our own preacher shows the other side of the quarrel. He mocks the rival for taking the name
+    catholic."
+  personal: We were a whole church, with our own bishops in town after town. So 'sect' and 'schism' landed
+    backward from inside. On our terms, the rival the state favored was the one that
     had departed. To say 'the church' at all, in one's own city, was already a contested act.
   translational: '''Surely the bigger, established church was the real one?'' -- that is the one move this claim
     refuses. Numerical size, imperial recognition and possession of the word ''catholic'' are three things; being
@@ -88,6 +87,5 @@ use_note:
     - "a claim that the two churches were parallel bodies that could agree to differ and coexist"
     - "a claim that the church was one settled institution whose identity nobody disputed"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 SS1 entry 008 (Tier 1, confirmed at Doc_04 SS7) and `Lexicon-Chunks/donlex008_church-ecclesia.md`. Doc_06 SS3's honest note -- that this term was never run through Doc_04's six-test apparatus and carries no Confidence/Gravity Cross-Check finding of its own -- is carried into the divergence_note rather than dropped.

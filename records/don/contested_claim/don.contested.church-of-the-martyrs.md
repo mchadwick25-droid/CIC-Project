@@ -15,17 +15,24 @@ confidence:
 sources:
 - source_id: don.source.passio-marculi
   locus: the whole work - the fullest hagiographic account this corpus holds, and the text both hostile
-    witnesses argue against on two different questions
+    witnesses argue against on two different questions; Marculus tells the brethren his vision of the cup,
+    crown and palm (monumenta-vetera-donatistarum_migne-pl8.txt, lines 1104-1112)
   license: public-domain
 - source_id: don.source.optatus-against-the-donatists
   locus: 'Book III: the argument that the deaths were deserved punishment for schism, on the model of Phineas, Moses and Elijah'
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
-  locus: Answer to the Letters of Petilian II.45-46 - the separate and different dispute over whether the
-    deaths were self-sought, and so whether the word martyr applies at all
+  locus: Answer to the Letters of Petilian II.46 and II.114 - the separate and different dispute over whether
+    the deaths were self-sought, and so whether the word martyr applies at all (npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    lines 16209-16210 and 16889-16891)
   license: public-domain
 - source_id: don.source.passio-donati-sermon
-  locus: 'the sermon on the anniversary day kept for the dead'
+  locus: 'the sermon on the anniversary day kept for the dead; ch. VI, the soldiers serving the traditores''
+    frenzy and the cohort sent to kill Christians (monumenta-vetera-donatistarum_migne-pl8.txt, lines 499-520)'
+  license: public-domain
+- source_id: don.source.passio-isaac-et-maximiani
+  locus: 'Macrobius''s letter: Isaac''s cry against the traditores before the proconsul (monumenta-vetera-donatistarum_migne-pl8.txt,
+    lines 1636-1644)'
   license: public-domain
 - source_id: don.source.deo-laudes-acclamation
   locus: CIL VIII 17732, with 20482, 17368, 18669 - the acclamation cut in stone, never textual to begin
@@ -44,12 +51,14 @@ held_against:
 - Augustine disputes something else entirely, and the two arguments must not be merged. On the question
   of whether the men threw themselves down or were thrown, he argues that the label martyrdom does not
   apply to a death that was sought - two authors, two arguments, two works
-  (don.source.augustine-answer-to-petilian II.45-46; don.figure.augustine)
+  (don.source.augustine-answer-to-petilian II.46, II.114; don.figure.augustine)
 - Suffering under persecution does not by itself distinguish the two African parties, because for the persecution
   the founding accusation rests on - the empire-wide Diocletianic persecution - the eventual rival suffered
-  alongside this communion, before the schism existed at all. Only the later Macarian repression of 347-348
-  was suffered AT the rival's own instigation, and it is that second persecution, not the first, that supplies
-  the martyrs actually commemorated (Doc_07 SS3A, carried in don.core.donatism's own formation_logic)
+  alongside this communion, before the schism existed at all. The persecutions this communion lays at the
+  rival's own door came after the schism. They are the attack the Passio Donati sermon tells, which it says soldiers
+  carried out to serve the traditores (its date disputed), and the Macarian repression of 347-348. Those
+  later persecutions, not the first, supply the martyrs the claim above names and the sermon commemorates
+  (Passio Donati ch. VI; Doc_07 SS3A, carried in don.core.donatism's own formation_logic)
 - The Passiones are hagiographic in form and this world's own record grades them accordingly - the Passio
   Marculi is Tier 3, its general portrait Contested and corroborated by hostile witnesses only for the
   bare fact of the killing, its visionary and miraculous details carried at Inferential-Thin confidence
@@ -58,16 +67,17 @@ held_against:
   Macarian dating rests on standard field literature rather than on the text; for the Passio Donati sermon
   two vendored authorities disagree outright - Mabillon dates the persecution c. 340, Monceaux dates it
   to 12 March 317 with composition c. 320 - and neither is adopted (don.core.donatism cautions 5 and 6)
-- Nothing survives of what any of these martyrs said under interrogation in their own words, and no independent
-  witness confirms the vision, the fall, or the light. What the hostile record supplies is that they were
-  killed, and an argument about whether the killing counts
+- These accounts give the martyrs few words of their own. Marculus tells the brethren his vision, and
+  Isaac cries out against the traditores before the proconsul; both are told by their own party's writers. No independent
+  witness confirms the vision, the fall, or the light. What the hostile record supplies is that they died,
+  Optatus granting that they were killed, and an argument about whether the deaths count
 concedes: >-
   The word martyr is doing contested work here and this communion's own record does not pretend otherwise.
   What the surviving texts establish is a formation ideal - what a finished life looks like, held up for
   a community to be formed by - not a set of verified events, and the ideal is what the texts were written
-  to carry. The bare killings are corroborated from two separate hostile directions, but neither hostile
-  writer accepts this communion's account of what happened, so that corroboration covers the killing and
-  nothing beyond it. And the deepest concession is the one about the word itself: on the founding
+  to carry. The bare deaths are corroborated from two separate hostile directions, and Optatus grants the
+  killings, but neither hostile writer accepts this communion's account of what happened, so that corroboration
+  covers the deaths and nothing beyond them. And the deepest concession is the one about the word itself: on the founding
   persecution, both African parties were persecuted together, so suffering alone cannot settle which of
   them is the true church - that argument needs the traditio accusation to do the work, and the traditio
   accusation is contested on its own separate ground.
@@ -99,31 +109,3 @@ use_note:
   years: {from: 317, to: 348}
   status: reviewed
 ---
-Built for the Table Readiness Round from the cleared Doc_04 SS3.3 (candidate G3, six of six PASS,
-classified Primary at SS4, and named there the least Author-Gravity-encumbered Primary in the whole
-gravity discovery - a positive finding, not the absence of a caveat) together with Doc_07 SS3A's
-two-persecutions structure. Held for don.gravity.church-of-the-martyrs per this step's
-Primary-gravity minimum; associated-with recorded reciprocally on that gravity record in the same
-pass.
-
-THIS IS THE ONE PRIMARY WHOSE CONTEST IS NOT ABOUT MEDIATION, and the record is built that way on
-purpose. Three Donatist-voiced or Donatist-authored texts plus epigraphy that was never textual to
-begin with make this gravity's evidentiary base the strongest in this world; contesting it on Author
-Gravity grounds would be borrowing a caveat from the neighboring gravities where it genuinely
-applies. What is genuinely contested here is different and sharper: not whether the martyrs are ours
-but whether their deaths prove what the claim says they prove. Optatus and Augustine each say no, for
-two different reasons, and don.story.passio-marculi already carries this distinction: those two
-arguments are not a citation chain and must not be merged. That distinction is honored in
-held_against above, item by item.
-
-THE TWO-PERSECUTIONS POINT IS THIS WORLD'S OWN, NOT AN OPPONENT'S. Doc_07 SS3A holds the Diocletianic
-and Macarian persecutions distinct as a matter of this world's own memory structure - a formed member
-can say precisely which persecution grounds the accusation and which grounds the grief. Carried into
-held_against and concedes above because the same distinction, stated at the table, is the strongest
-thing an opponent can say back: shared suffering in the first persecution is exactly why suffering
-alone cannot settle the legitimacy question.
-
-DATING IS CARRIED AS UNSETTLED, NOT RESOLVED. don.core.donatism cautions 5 and 6 govern: no settled
-date or author is cited for the Passio Donati anywhere in this record, and the 347-348 Macarian
-dating is named as the field's rather than the texts'. canon_cells left empty, matching this world's
-records generally.

@@ -26,10 +26,11 @@ confidence:
     rather than on the texts, whose own headings give a day and no year.
 sources:
 - source_id: don.source.passio-donati-sermon
-  locus: 'the sermon on the anniversary day kept for the dead: a bishop of Sicilibba wounded; on Monceaux''s reading, a bishop of Advocata killed'
+  locus: 'the sermon on the anniversary day kept for the dead: a bishop of Sicilibba wounded; on Monceaux''s reading, a bishop of Advocata killed; the martyrs'' acts read at the yearly feast; ch. IX: the anniversary day kept with devotion'
   license: public-domain
 - source_id: don.source.passio-marculi
-  locus: whole work - one of the two best-attested Passiones, following the Macarian repression
+  locus: 'whole work - one of the two best-attested Passiones, following the Macarian repression; its prologue:
+    the passions of martyrs are read aloud to the church for the people''s profit'
   license: public-domain
 - source_id: don.source.passio-isaac-et-maximiani
   locus: Macrobius's own letter to the Carthage congregation on the deaths of Isaac and Maximianus
@@ -61,62 +62,30 @@ relations:
 name: Martyr-cult identity - the Church of the Martyrs [PRIMARY]
 classification: primary
 description: >-
-  We held ourselves to be the pure, persecuted, true church, proved true by what we suffered. This was the center of our life.
+  We held ourselves to be the pure, persecuted, true church, proved true by what we suffered. This ran through our life.
 
-  Three texts of ours carry it. One is the Passio Marculi. One is Macrobius's letter to the church at Carthage on Isaac and Maximianus. One is the Passio Donati sermon. Words cut in stone at Bagai and elsewhere carry the Deo laudes acclamation.
+  Texts of ours carry it, these three among them. One is the Passio Marculi. One is Macrobius's letter to the church at Carthage on Isaac and Maximianus. One is the Passio Donati sermon. Words cut in stone at Bagai and elsewhere carry the Deo laudes acclamation.
 
-  Other things lean on it. Our claim to be the true church draws on it: a persecuted church is, for that reason, a true one. Our worship calendar is built around it. And because people really suffered, the purity doctrine was lived, not only stated.
+  Other things lean on it. Our claim to be the true church draws on it: a persecuted church is, for that reason, a true one. Our worship kept our martyrs' days. And because people really suffered, the purity doctrine was lived, not only stated.
 
-  We kept the martyrs' memory in worship. We preached on their anniversaries. We made memory together. We did these things again and again, and they shaped people strongly. Each new wave of persecution brought new texts of remembrance.
+  We kept the martyrs' memory in worship. We preached on their anniversaries. We made memory together. We did these things again and again, and they shaped people strongly. New waves of persecution brought new texts of remembrance.
 
-  It explains the words we used in worship, such as Deo laudes. It strengthened the purity doctrine, our rival church structure and our refusal of the state's authority in religion.
+  It strengthened the purity doctrine, our rival church structure and our refusal of the state's authority in religion.
 
   Its deep root was Diocletian's persecution. The Macarian repression of 347-348 set off the Passio Marculi and Macrobius's letter. The sermon names Honoratus, a bishop of Sicilibba, as wounded.
 manifestations:
 - the annual commemoration at the grave on the appointed day, the account read aloud - the anniversary day the Passio Donati sermon describes, kept with devotion
-- the Passio Marculi and the Passio Isaac et Maximiani, the two best-attested Passiones, following the Macarian
-  repression of 347-348
+- the Passio Marculi and the Passio Isaac et Maximiani, following the Macarian repression of 347-348
 - Macrobius's own letter to the Carthage congregation on the deaths of Isaac and Maximianus
-- the Deo laudes acclamation cut in stone at Bagai and elsewhere - this world's strongest single anchor, because
-  it was never textual to begin with
-- the named martyred clergy - a bishop of Sicilibba wounded, the bishop of Advocata killed
-- new commemorative text production after each persecution episode, rather than a single founding memory
+- the Deo laudes acclamation cut in stone at Bagai and elsewhere
+- the named clergy who suffered - a bishop of Sicilibba wounded and, on one reading, a bishop of Advocata killed
+- new texts of remembrance after more than one persecution, rather than a single founding memory
 use_note:
-  means: "The conviction of being the persecuted true church, proved by suffering, stood at the center of our church's life; it was lived in yearly graveside commemoration, the Passio texts and the Deo laudes stones, and it rests on our own words more than any other."
+  means: "The conviction of being the persecuted true church, proved by suffering, ran through our church's life; it was lived in yearly graveside commemoration, the Passio texts and the Deo laudes stones, and our own words carry it."
   not_for:
     - "a claim that this pattern is told only by Augustine or by other writers against us"
     - "a claim about the refusal of the state's authority as such"
     - "a claim about the purity doctrine itself"
   years: {from: 317, to: 348}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the cleared Doc_04 (candidate G3, generated at SS1, tested at SS3.3, classified
-Primary at SS4) and the cleared Doc_08 (SS5 and the Force Index's own G3 row). INTERACTION MATRIX
-(Doc_04 SS6): reinforcing (R) with G1 ministerial purity (martyrdom offered, and read by the
-community, as proof that the purity claim is sincerely held rather than asserted for advantage); R
-with G4 parallel hierarchy (the named martyred clergy are that hierarchy's own office-holders dying
-in office - SS6's own phrase: martyrdom and institutional structure are the same event seen from two
-angles); R with G5 refusal of imperial legitimacy (the martyrs die specifically because of, and as
-evidence for, that refusal; each new persecution episode both instantiates the refusal and generates
-new commemorative text production). All three carried as associated-with. NOT CARRIED: Doc_04 SS6's
-prose names no relationship between this gravity and G2 rebaptism, T1, T2, or D-A. Those pairs are
-absent from the prose summary rather than declared absent, the companion grid holding SS6's claimed
-full pairwise coverage; none is manufactured here. FORCES-CONNECTION (Doc_08 SS5, Force Index row
-G3: 1A-1, 2A-2, 2B-3, 3B-2): 1A-1 carried as enabled-by (Doc_08's own verb is 'the deep root of this
-world's own persecution-memory'), reciprocal precondition-for declared on that force record; 2A-2,
-2B-3 and 3B-2 as associated-with. A DOC_08-INTERNAL VARIANCE, FLAGGED RATHER THAN SILENTLY
-CONVERTED, on the 3B-2 link: Doc_08's Force Index gives 3B-2 a connected gravity of G3, and Doc_08
-SS5's own G3 entry lists 3B-2 among this gravity's connected forces - but Doc_08 SS8's
-Proportionality Principle states that 'the remaining two (Force 2B-2, Force 3B-2) are the required
-transmission entries, which this document treats as cross-cutting rather than gravity-specific',
-which would leave 3B-2 with no gravity link at all. Two of the three statements assert the link, one
-denies it, and Doc_04 SS3.3's own forces-connection independently names Cell 3B for this gravity.
-The link is carried on that weight, and the variance is recorded here rather than resolved. TWO
-SOURCE-LEVEL CAUTIONS THIS RECORD DOES NOT RESOLVE, carried from Doc_02 SS4 and SS8 through the
-world_core's own cautions 5 and 6: Mabillon dates the Passio Donati's persecution c. 340 while
-Monceaux dates it to 12 March 317 with composition c. 320 and proposes an eyewitness Donatist bishop
-of Carthage as preacher - two vendored authorities disagreeing, neither adopted, so no settled date
-or author is cited for it anywhere in this record; and the Passiones do not date themselves, the
-Passio Marculi's own heading giving a day and no year, with the 347-348 Macarian dating resting on
-standard field literature rather than on the texts. Canon_cells left empty, matching this world's
-gravity and force records generally.

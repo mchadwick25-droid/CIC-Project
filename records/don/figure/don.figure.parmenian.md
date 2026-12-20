@@ -17,7 +17,9 @@ confidence:
     it. What Parmenian actually argued, in his own order and his own words, is Inferential-Thin.
 sources:
 - source_id: don.source.augustine-contra-epistulam-parmeniani
-  locus: Contra Epistulam Parmeniani I.1 - the letter to Tyconius and its warning
+  locus: Contra Epistulam Parmeniani I.1 - the letter to Tyconius and its warning; Tyconius a man of keen
+    mind and rich speech, warned not to dare preach the church spread through the whole world
+    (cic/texts/augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt, lines 2126-2187)
   license: public-domain
 - source_id: don.source.optatus-against-the-donatists
   locus: the seven books, written in answer to Parmenian
@@ -32,26 +34,8 @@ dates:
     exile, until about 391 or 392, when Primian followed him; the interlocutor Optatus wrote his seven
     books against, and the recipient of a further refutation by Augustine a decade after his death
 narratable: true
-bridge_line: The bishop of Carthage whose writings Optatus and Augustine wrote books to answer. He told the best interpreter of Scripture on our side never to preach that argument again.
+bridge_line: The bishop of Carthage whose writings Optatus and Augustine wrote books to answer. He wrote to Tyconius, a man of keen mind on our side, and warned him not to dare preach that the church is spread through the whole world.
 relations:
 - type: associated-with
   target: don.story.tyconius-condemnation
 ---
-THE CLEAREST SINGLE ILLUSTRATION OF THIS WORLD'S CENTRAL EVIDENTIARY
-PROBLEM. Parmenian led this communion for roughly thirty-five years and
-wrote enough to provoke two full-scale refutations - Optatus's seven
-books and Augustine's three. Both refutations survive. Nothing of
-Parmenian's own does. What he thought is legible only in the shape of
-the holes his opponents wrote around.
-
-THE REBUKE OF TYCONIUS IS HIS BEST-ATTESTED ACT and it is not a
-flattering one: he wrote to the most capable interpreter of Scripture
-his own party produced, told him not to dare preach again that the
-church extends across the whole earth, and - it is reported - saw him
-condemned when he would not stop. See don.story.tyconius-condemnation,
-which keeps Augustine's own hedge on the conciliar mechanism intact.
-
-A REPRESENTATIVE SHOULD NOT FILL IN HIS ARGUMENT. The temptation with a
-lost voice is to reconstruct it from the refutation, and the refutation
-was built to be answerable. What the record supports is that he led,
-that he wrote, and that he drew a boundary at Tyconius.

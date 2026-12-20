@@ -31,7 +31,8 @@ sources:
     316-321
   license: public-domain
 - source_id: don.source.optatus-appendix-of-documents
-  locus: the conciliar and imperial documentary record of the earlier oscillation
+  locus: the conciliar and imperial documentary record of the earlier oscillation, including Constantine's
+    letter after Arles on their repeated approaches and appeal to him (Appendix V)
   license: public-domain
 - source_id: don.source.boyd-ecclesiastical-edicts-theodosian-code
   locus: the ecclesiastical edicts as a corroborating legislative survey across the whole span
@@ -57,7 +58,7 @@ description: >-
 
   Coercion, then toleration, then suppression. Through all of it we held one conviction: what has the emperor to do with the church? The state could grant us recognition or take it away. Neither settled who the true church was, and it was a condition to live inside, whichever way it turned.
 
-  Yet three times we turned to that same power, when its swing offered something: in 313, in 361 and in the 390s. The laws also struck at our rebaptism, and edict after edict named it an offense. They named the Circumcellions too, in the law that fined them in silver.
+  Yet we too turned to that same power when its swing offered something: in 313 and the years just after, in 361 and in the 390s. The laws also struck at our rebaptism, and edict after edict named it an offense. They named the Circumcellions too, in the law that fined them in silver.
 manifestations:
 - the Council of Rome (313) and the Council of Arles (314), both ruling against the Donatist party
 - Constantine's coercive measures of 316-321, which failed in practice and were reversed
@@ -66,23 +67,3 @@ manifestations:
 - edicts naming rebaptism of Catholics specifically as a targeted legal offense
 - CTh 16.5.52, naming and fining the circumcelliones
 ---
-Re-derived from the cleared Doc_08 (Cell 2A, Force 2A-1, all three layers). CROSS-CELL CONNECTIONS
-(Doc_08 SS4, two of the eight). Connection 3 (incoming): '1B-2 (313 Anulinus relatio) -> 2A-1' -
-carried as enabled-by don.force.felix-accusation-majorinus-consecration, reciprocal precondition-for
-declared there. Connection 5 (outgoing): '2A-1 -> 2B-4 - the mainstream party's own invocation of
-existing imperial and proconsular anti-heretical legislation against its own Maximianist dissidents
-in the 390s is this world's own internal use of the identical external legal machinery Force 2A-1
-names across the whole window - the same oscillating policy operating, here, as an instrument this
-world's own actors reach for against their own internal rivals.' Carried as precondition-for
-don.force.maximianist-fracture, reciprocal enabled-by declared there. GRAVITY LINKAGE (Doc_08 SS5,
-Force Index row 2A-1: G2, G5, D-A, T1 - the widest gravity count of any force in this world, four):
-all four carried as associated-with, this being an ongoing-cell force that targets, sustains and
-tests rather than founds. THE ONE SCHOLARLY TENSION TOUCHING THIS FORCE, CARRIED AT FULL STRENGTH
-AND NOT ADJUDICATED (Doc_08 SS7 and SS8's Named-Tension Principle): whether the Circumcellion
-candidate's hostile-mediated character claims substantially reflect the group's actual conduct or
-its opponents' polemical construction - Frend's older reading against Shaw's Sacred Violence
-corrective. Doc_08 does not adjudicate it and does not smooth it into this force's Layer 1 as though
-settled; neither does this record. Where Doc_08's own sources agree without live contest - the
-Diocletianic and Macarian persecutions' basic occurrence, the 411 bishop count, the Vandal capture's
-date - no artificial tension is manufactured either. Canon_cells left empty, matching this world's
-gravity and force records generally.

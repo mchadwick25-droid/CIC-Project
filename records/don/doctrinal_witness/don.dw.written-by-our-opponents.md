@@ -28,7 +28,18 @@ sources:
   locus: seven books written against us, and the largest single narrative of our founding decade
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
-  locus: our own bishop's letters surviving only as clauses inside their refutation
+  locus: our own bishop's letters surviving only as clauses inside their refutation; Book II, ch. 84,
+    §184 - the scanty numbers of the Catholics at Hippo
+  license: public-domain
+- source_id: don.source.passio-donati-sermon
+  locus: the sermon preached on the yearly day in the basilica where the slain lay buried (chapters VIII-IX)
+  license: public-domain
+- source_id: don.source.passio-isaac-et-maximiani
+  locus: Macrobius's closing turn to the brothers at Carthage, Ad vos nunc, fratres
+  license: public-domain
+- source_id: don.source.passio-marculi
+  locus: the passion addressed to the brothers; the body spared by the rocks and shown by a bright
+    cloud on the mountain
   license: public-domain
 - source_id: don.source.deo-laudes-acclamation
   locus: CIL VIII 17732 and three further inscriptions - two words, cut in stone, with no opponent holding
@@ -57,7 +68,7 @@ text: >-
   of a man who needed it to land a blow.
 
 
-  Four things escape that, and only four, and each is short. A sermon
+  Four things escape that, and each is short. A sermon
   preached at a martyr's grave. A passion of one of our clergy. One
   bishop's own letter to the church at Carthage. And one book of
   interpretation by a man our own council is reported to have condemned.
@@ -74,8 +85,8 @@ text: >-
 
   Some of it will not stand as reporting, and we would not ask you to
   take it as reporting - our martyr accounts show visions, an unbroken
-  body, a light on a hillside, and they were written to be read aloud at
-  a graveside, not filed with a magistrate. But the founding documents
+  body, a light on a hillside, and they were written to be read aloud
+  among our own people, not filed with a magistrate. But the founding documents
   run the other way, and they do not flatter us. There is a court
   transcript in which a town councilor admits, under threat of torture, that
   he added false lines to the letter proving our central accusation. There is another in which our own bishops are
@@ -89,28 +100,23 @@ text: >-
   among us. The rooms we met in. Our own account of any of the councils that judged us.
 positions:
 - "almost all that was written about us came from our opponents. We have our own writers mostly as quotes inside their refutations."
-- exactly four texts speak as us, not about us. Each is short or written for one occasion. A conference
+- four texts speak as us, not about us. Each is short or written for one occasion. A conference
   transcript also keeps our bishops' words exactly as they spoke them
-- "the one wholly unmediated witness is epigraphic, which means cut in stone. It is a two-word acclamation. So what we shouted is better kept than anything we explained."
-- our martyr accounts were written to be read at a graveside and should not be weighed as reporting, while
-  our founding documents are court transcripts that do not flatter us and cannot be removed
+- "the one wholly unmediated witness is epigraphic, which means cut in stone. It is a two-word acclamation. No account of ours stands in stone like that."
+- our martyr accounts were written to be read aloud among our own people. They should not be weighed as reporting. Our founding documents are court transcripts that do not flatter us and cannot be removed
 tensions:
 - this is a corpus assessing itself from inside; nothing here escapes the problem it describes
 - naming the gaps does not close them, and a substantial body of dedicated modern scholarship on us is
   vendored and unread by this telling
-- the movement was for whole regions the numerically dominant church rather than an elite minority, so
-  the silence of ordinary members is not a thin margin of the record but most of it
+- in some places, as at Hippo, we were the larger church rather than an elite minority, so the silence of ordinary members is not a thin margin of the record but most of it
 relations: []
 use_note:
-  means: "Almost everything known of the Donatists passed through two opponents, only four short texts, the damaged 411 transcript and the Deo laudes stones escape them, and the unflattering founding transcripts are the most checkable."
+  means: "Almost everything known of the Donatists passed through two opponents, four short texts, the damaged 411 transcript and the Deo laudes stones escape them, and the unflattering founding transcripts are the most checkable."
   not_for:
     - "a claim that the martyr accounts should be weighed as reporting"
     - "a claim that this self-assessment stands outside the corpus it describes"
     - "a claim that the silence of ordinary members is only a thin margin"
     - "a claim about whether the martyr ideal was a death wish"
   years: {from: 311, to: 411}
-  status: reviewed
+  status: provisional
 ---
-The fourth variant of this cell (whether the gospels that did not make it in were suppressed) has no ground in `records/don/` and is left unaddressed.
-
-The two court transcripts are named specifically (`don.story.acta-purgationis-felicis`, `don.story.gesta-apud-zenophilum`) because the most checkable documents in the corpus are also the least flattering. Source basis: `world_core` `thinness` and `cautions`, including that this world's evidence survives in inverse proportion to how directly it can be checked without a hostile hand mediating it.

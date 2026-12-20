@@ -23,10 +23,18 @@ sources:
   locus: the conscience-of-the-giver proposition, in Petilian's own quoted words
   license: public-domain
 - source_id: don.source.passio-donati-sermon
-  locus: the annual commemoration at the martyr's grave, as our own repeated practice
+  locus: 'the annual commemoration at the martyr''s grave, as our own repeated practice: the deeds read
+    each year to honor the martyrs and build up believers (ch. I), the dead buried by name in the basilica
+    and their yearly day kept (chs. VIII-IX); cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines
+    233-249, 532-544'
   license: public-domain
 - source_id: don.source.optatus-against-donatists
   locus: Book III, Donatus's own reported retort
+  license: public-domain
+- source_id: don.source.augustine-correction-of-the-donatists
+  locus: Letter 185, ch. 4, sec. 17 - some of the twelve condemned with Maximianus, and others, received back
+    without loss of their orders, and those they baptized outside not baptized again (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    lines 19493-19494)
   license: public-domain
 retrieval:
   tier: 2
@@ -40,25 +48,10 @@ relations:
 - type: associated-with
   target: don.gravity.martyr-cult-identity
 positions:
-- 'A minister''s own tainted hand gives nothing valid; so we are washed again, by a hand that is clean,
-  and that washing is the first true entry into this body, not a repetition of one that never took. We
-  hold our own dead by name, at the grave, on the day appointed, and hear their account again so the same
-  conviction is produced again in the hearing. And we refuse the state''s own standing to say who the
-  true church is. These are not four separate convictions that happen to sit beside one another in our
-  own life. They are one conviction, seen from four sides: we are the pure, persecuted, true church, proved
-  by what we will not concede and by what we have suffered for refusing to concede it.'
-- This is why our own bishops administer the washing, preach at the martyr's grave, and stand before an
-  emperor's officer without treating any one of those three acts as separate from the others. A washing
-  without the purity doctrine behind it would be an empty rite; a martyr's memory without the purity doctrine
-  would be a grief with nothing to prove; a refusal of the state without the same doctrine behind it would
-  be mere defiance. Held together, they are what we actually are.
+- "A minister's tainted hand gives nothing valid, so we are washed again by a hand that is clean, and that washing is our first true entry into this body, not a repeat of one that never took. We keep our dead by name, in the basilica where they lie, and we honor them on their yearly day. Their deeds are read aloud again, to honor the martyrs and to build up those who believe. And we refuse the state's own standing to say which church is the true one. You can hear these as one conviction seen from four sides: we are the pure and persecuted church, the true one, marked by what we will not give up and by what we have suffered for it."
+- "Our bishops washed those who came over to us, and they preached on our martyrs' yearly day where our dead lay. Our primate also stood before the emperor's officers and denied the emperor any standing in the church. You can read these as one way of life rather than three separate acts. Held together, they show what we took ourselves to be."
 tensions:
-- We do not claim this conviction was lived by us without strain. The same rule that requires a returning
-  cleric to be washed and ordained again did not, in practice, hold against our own returning Maximianist
-  clergy, received back without either rite; and the same refusal that says the emperor has no standing
-  to judge us turned to that emperor's own machinery three times, when it served our case. We do not treat
-  either fact as proof the doctrine was hollow, and we do not smooth it away. It is held, openly, inside
-  the same conviction that states its own rule at full strength.
+- "We do not claim that we lived this conviction without strain. Our rule was that a washing given outside us gave nothing, yet we took back some Maximianist clergy in their rank, and we did not wash again those they had baptized outside us. The same refusal that says the emperor has no standing to judge us turned to the emperor's own power three times, when it served our case. We do not treat either fact as proof that the doctrine was hollow, and we do not smooth it away. It is held openly, inside the same conviction that states its rule at full strength."
 text: >-
   You could read our life as one conviction seen from four sides, and not four separate beliefs. No text of ours that we can show puts it that way. A tainted hand gave nothing, so we were
   washed again, and that washing was our true entry, not a second
@@ -67,10 +60,10 @@ text: >-
   the emperor standing to decide which of two churches was the true one.
   Purity, the washing, the memory of our martyrs and our refusal of the
   state went together. The conviction did not hold without strain. The
-  rule we stated absolutely did not hold everywhere: our councils
-  received some Maximianist clergy back without washing or ordaining
-  them again. The refusal we held as principle, we set aside three times
-  when it served us. We can show no account of how we explained this to ourselves.
+  rule we stated absolutely did not hold everywhere: we
+  received some Maximianist clergy back in their rank, and did not
+  wash again those they had baptized outside us. The refusal we held as principle, we set aside three times
+  when it served us. How we explained this to ourselves, you hear only from the books of our opponents.
 use_note:
   means: "Purity, rebaptism, martyr memory and refusal of the state are presented together as one Donatist conviction seen from four sides, with its two unresolved strains named alongside it."
   not_for:
@@ -79,6 +72,5 @@ use_note:
     - "a claim about any one of the four on its own"
     - "a claim about the particulars of the two strains"
   years: {from: 311, to: 411}
-  status: reviewed
+  status: provisional
 ---
-Grounded directly in Doc_07_Integrated_Ecology_Analysis.md SS2I ('Formation Logic and confirmed gravities... this world's formation logic is not four separate commitments... it is one conviction... expressed through every lens... at once') and SS6 (Integrative Observation: 'to be formed in this world was to hold an absolute conviction and a named, undenied exception to it in the same breath, without experiencing that as contradiction'), restated in don_World_Profile.md's own near-identical language (line 37: 'Its self-understanding organized around one conviction, worked out through every dimension of its formation life'). This is genuinely uncaptured doctrinal-witness content: every existing don.gravity.* record (register etic) classifies ONE gravity at a time against the six tests; no record states the UNITY claim itself in this world's own first-person voice, position-and-tension shaped, the way this record type calls for. G4 (the parallel hierarchy) is deliberately not folded into positions[] as a fifth facet, matching Doc_07 SS2I's own precise language: G4 is 'the institutional container all of this operates within,' not itself one of the four facets the launch brief and Doc_07 both name (G1/G2/G3/G5). T1 and T2 are named together in tensions[] rather than as two separate entries, matching Doc_07 SS2I's own closing sentence treating them as one honestly-held strain ('T1 and T2 are not exceptions to this formation logic but its own honestly-held internal strain'), not two independent findings. relations[] links to G1 and G3 only (not all four facets), following pahc.witness.apostolic-practice's own restraint (two relations, not one per topic discussed in prose) -- reciprocal edges added directly to don.gravity.ministerial-purity.md and don.gravity.martyr-cult-identity.md after this script runs. canon_cells=['F3-I'] ('Who held authority among you, and how did anyone come to have it?') is this record's own best-fit fleet canon question: authority in this world runs on exactly the unified logic this record states (an unbroken, traidtor-free line, enacted, commemorated, and defended as one thing) -- the first don record to populate any canon_cells field, per this step's own CANON-COVERAGE FINDING above.

@@ -14,8 +14,9 @@ confidence:
   divergence_note: null
 sources:
 - source_id: don.source.optatus-against-the-donatists
-  locus: Book III - Donatus's reported retort, Quid est imperatori cum ecclesia?, the one directly-quoted
-    Donatist utterance corroborating the interpretive frame, reaching this record inside a hostile narrative
+  locus: Book III - Donatus's reported retort, Quid est imperatori cum ecclesia?, a directly-quoted Donatist
+    utterance corroborating the interpretive frame, reaching this record inside a hostile narrative (III.3;
+    cic/texts/optatus_against-the-donatists.txt, lines 1900-1904)
   license: public-domain
 - source_id: don.source.optatus-appendix-of-documents
   locus: the conciliar and imperial documentary record of 313-314, including Anulinus's relatio - the earliest
@@ -31,6 +32,12 @@ sources:
 - source_id: don.source.codex-theodosianus-book-16
   locus: the 405 Edict of Unity and the sustained legal suppression that followed; 16.5.52
   license: public-domain
+- source_id: don.source.augustine-answer-to-petilian
+  locus: 'Answer to the Letters of Petilian II.92.202, Petilian asks what the other side has to do with the kings of this world; II.93.205, the appeals to Constantine from Rome and Arles and the petition to Julian for the basilicas (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 17610 and 17719-17725)'
+  license: public-domain
+- source_id: don.source.passio-marculi
+  locus: 'the Passio Marculi, a Donatist narrative of the Macarian persecution under Constans (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 874 and 930-934)'
+  license: public-domain
 claim: >-
   Quid est imperatori cum ecclesia? The state has no standing to judge who the true church is. A verdict
   reached through a state-aligned process is not thereby a church verdict. That is why we rejected Rome in
@@ -39,10 +46,10 @@ claim: >-
 held_against:
 - The interpretive frame is the most heavily synthesized thing in this world's gravity discovery. That
   the recurring episodes together constitute a principled refusal of the state's authority, rather than
-  an unconnected series of grievances, is partly Doc_04's own reading of Doc_01 SS5, corroborated by exactly
-  one directly-quoted Donatist utterance - Donatus's retort - which reaches this record inside Optatus's
-  own hostile narrative frame, not through any Donatist-authored text
-  (don.gravity.refusal-of-imperial-legitimacy's own divergence_note)
+  an unconnected series of grievances, is partly Doc_04's own reading of Doc_01 SS5, corroborated by directly-quoted
+  Donatist words that reach this record inside hostile works - Donatus's retort inside Optatus's narrative,
+  and Petilian's question, what the other side had to do with the kings of this world, inside Augustine's
+  answer (don.gravity.refusal-of-imperial-legitimacy's own divergence_note)
 - This communion turned to the same imperial machinery three times - the 313 petition to Constantine forwarded
   through Anulinus's relatio, the 361 petition to Julian for restoration of confiscated basilicas, and
   the 390s invocation of existing imperial and proconsular anti-heretical legislation against its own Maximianist
@@ -56,10 +63,11 @@ held_against:
 - The 411 Conference shows the refusal being held and being overridden in the same room. Marcellinus conceded
   the principle - that after the contest the name Catholic belongs to those with whom the truth is found
   - and then said he was nevertheless bound to follow the imperial rescript, which had already been pleased
-  to call the other side by it. Our own bishops both denied the court's standing and argued inside it for
-  three days (don.story.conference-of-carthage-411)
-- No Donatist-authored account of any of this survives - no chronicle of Arles, no administrative record
-  of the Macarian repression, no reception of the 411 verdict in this communion's own words. The verdict
+  to call the other side by it. This communion's bishops both denied the court's standing and argued inside
+  it for three days (don.story.conference-of-carthage-411)
+- Little Donatist-authored account of any of this survives - no chronicle of Arles, no administrative record
+  of the Macarian repression (only martyr narratives such as the Passio Marculi), no reception of the 411
+  verdict in this communion's own words. The verdict
   itself is not in the numbered acts read for this world's record, and Doc_08 declines to let the hostile
   record's account of it stand in for the missing one (don.core.donatism thin_topics;
   don.gravity.refusal-of-imperial-legitimacy)
@@ -73,13 +81,14 @@ concedes: >-
   no account of the tension from this side survives; the name given to the space between the two poles
   is the build's, not this world's own self-description.
 divergence_partners:
-- ijc.contested.bishop-of-those-outside (world imperial-juridical) - the fleet's most direct, claim-against-claim
+- >-
+  ijc.contested.bishop-of-those-outside (world imperial-juridical) - the fleet's most direct, claim-against-claim
   divergence, and the same question answered at opposite ends. That claim holds that Constantine's remark
-  to the bishops - "you are bishops whose jurisdiction is within the Church; I also am a bishop, ordained
-  by God to overlook whatever is external to the church" - states a considered theory of imperial religious
+  to the bishops - "You are bishops whose jurisdiction is within the Church: I also am a bishop, ordained
+  by God to overlook whatever is external to the Church." - states a considered theory of imperial religious
   authority. This claim holds that the emperor has no standing in the church's own question at all. The
-  two records also share a structural honesty - each rests its own strongest frame on a single reported
-  utterance preserved by an interested party, Eusebius there and Optatus here, and each says so.
+  two records also share a structural honesty - each rests its own strongest frame on reported words
+  preserved by an interested party, Eusebius there and Optatus and Augustine here, and each says so.
 - ijc.gravity.church-state-alliance (world imperial-juridical) - the standing condition that world names
   as the fact every other force moves within, from Constantine's victory onward - church office as a form
   of state-adjacent power, never again simply private. This claim is the refusal of exactly that condition,
@@ -102,32 +111,5 @@ use_note:
     - "a claim that the refusal was absolute"
     - "a claim that the Donatists themselves gave the unifying frame of principled refusal"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Built for the Table Readiness Round from the cleared Doc_04 SS3.7 (candidate G5, six of six PASS with
-Persistence qualified by T1, classified Primary at SS4, Confidence/Gravity Cross-Check divergence
-flagged on the same pattern as G1) and Doc_07 SS4's own forces reading - that the three exceptions
-occur at precisely the three moments the external force briefly offered something to gain. Held for
-don.gravity.refusal-of-imperial-legitimacy per this step's Primary-gravity minimum; associated-with
-recorded reciprocally on that gravity record in the same pass.
-
-THE T1 MATERIAL APPEARS HERE AND AGAIN ON ITS OWN RECORD, DELIBERATELY, AND THE TWO ARE NOT
-DUPLICATES. Here the three recourse episodes are held AGAINST this claim, as an opponent would hold
-them; on don.contested.refusal-against-recourse the contested question is different - whether calling
-them principled exceptions rather than incoherence is a reading the record supports. Doc_04 SS3.6 and
-SS3.7 keep the same separation, testing T1 first precisely so that G5's own Persistence result can be
-qualified rather than smoothed, and this pair of records follows that structure rather than folding
-one into the other.
-
-WHAT IS NOT CLAIMED ABOUT 411. The verdict is not carried here, in either direction. The numbered
-acts read for don.story.conference-of-carthage-411 break off before any sentence is pronounced, and
-this world makes no claim about how it received the verdict. The vendored Gesta transcript has been
-read only for the Donatist bishops' recorded interventions and not in full.
-
-AUGUSTINE'S LETTER 185 IS CARRIED AT WHAT THE COMPILED RECORDS ATTEST. That it defends compulsion,
-grounds the defense on Luke 14:23, is addressed to the tribune Boniface around 417, and records
-Augustine's own earlier contrary view - all four are carried by
-don.source.augustine-correction-of-the-donatists and by the fleet's own verified quote record for the
-passage. Nothing further about that letter's handling of this communion's own recourse to law is
-asserted here; the passage was not reopened in this pass. canon_cells left empty, matching this
-world's records generally.

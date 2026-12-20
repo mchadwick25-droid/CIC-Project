@@ -18,8 +18,12 @@ sources:
     in silver rather than gold; the independent legislative attestation of bare existence
   license: public-domain
 - source_id: don.source.augustine-correction-of-the-donatists
-  locus: Augustine's own report of the group - the sole channel for the agonistici self-designation and
-    for the character claims
+  locus: Augustine's own report of the group's conduct (Letter 185, chapter 3, section 12, npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    lines 19451-19456); it does not give the name agonistici
+  license: public-domain
+- source_id: don.source.ziwsa-critical-edition-optatus
+  locus: 'Book III, chapter 4 -- Donatus of Bagai sends heralds to the fairs and summons the circumcelliones,
+    naming them agonistici (optatus_libri-vii-critical_ziwsa1893.txt, lines 7025-7039)'
   license: public-domain
 - source_id: don.source.boyd-ecclesiastical-edicts-theodosian-code
   locus: the legislative survey, which restates the hostile characterization uncritically and is explicitly
@@ -40,24 +44,24 @@ held_against:
   16.5.52 (412) fines circumcelliones ten pounds of silver - the only rank in that law fined in silver
   rather than gold - which establishes that the group existed and was legally distinguishable, and nothing
   at all about what it was (don.gravity.circumcellion-agonistici)
-- The self-designation itself is not independently attested. Agonistici reaches this record only through
-  Augustine's own report of it, is confirmed ABSENT from the Theodosian Code, and its source passage in
-  Augustine remains unidentified - so even the claim that they called themselves this is single-channel
-  reportage from an opponent (don.term.agonistici; don.core.donatism caution 4)
+- The self-designation itself is not independently attested. The name agonistici is confirmed ABSENT from
+  the Theodosian Code. In the texts this world holds it stands in Optatus's Latin (Against the Donatists
+  III.4), where Donatus, bishop of Bagai, sends heralds to the fairs and summons the circumcelliones, naming
+  them agonistici; no vendored passage of Augustine gives the name. So even the claim that they called
+  themselves this rests on single-channel reportage from an opponent, though that report puts the name
+  in a Donatist bishop's summons (don.term.agonistici; don.core.donatism caution 4)
 - Character, scale and typical conduct survive only in hostile polemic. Doc_04 SS5 names this the one candidate
   in this world's entire gravity discovery that clearly FAILS a strict cross-voice standard for anything
   beyond bare existence and self-designation - no Donatist-voiced or non-mediated text in the vendored corpus
   corroborates any of it
-- The scholarly readings do not agree and this build adjudicates none of them. Frend's older reading treats
-  more of the hostile portrait as evidentiary and ties it to a native-social-protest thesis about rural
-  Numidia's Punic- and Libyan-speaking substrate, itself contested; Shaw's Sacred Violence is the standard
-  corrective, reading the same portrait as considerably overstated; Boyd (1905) restates the hostile
-  characterization uncritically and is explicitly not licensed for it. Frend's thesis is flagged in this
-  world's own cautions for priority second-opinion review before it supports any specific claim
-  (don.core.donatism caution 3)
-- The claim cannot be made across this world at all. The phenomenon is regionally concentrated in Numidia
-  on this world's own boundary-document terms, with no attested reach to Carthage, Cirta or Hippo - which
-  is why the gravity itself is classified Supporting and scope-qualified rather than ecology-wide
+- The scholarly readings do not agree and this build adjudicates none of them. Frend's and Shaw's books
+  are named among this world's sources but are not held, so what each argues is not set out here; Boyd
+  (1905) restates the hostile characterization uncritically and is explicitly not licensed for it. Frend's
+  thesis is flagged in this world's own cautions for priority second-opinion review before it supports
+  any specific claim (don.core.donatism caution 3)
+- The claim cannot be made across this world at all. This world's own boundary documents scope the phenomenon
+  to Numidia, which is why the gravity itself is classified Supporting and scope-qualified rather than
+  ecology-wide
 concedes: >-
   Everything above the bare fact of existence. This communion's own record cannot supply what these people
   did, how many they were, how they understood themselves, or whether the name they are said to have used
@@ -88,37 +92,9 @@ relations:
 use_note:
   means: "On the Donatist claim, the agonistici were their own contenders under a self-chosen name rather than lawless brigands, though only that they existed is told outside the books written against them: an imperial law names the Circumcellions and fines them."
   not_for:
-    - "a claim that anyone but Augustine gives agonistici as their own name for themselves"
+    - "a claim that any text this world holds gives agonistici as the group's own name for itself"
     - "a claim that the group's character, scale or conduct is known from anyone outside those who wrote against them"
     - "a claim that the hostile portrait is established fact"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Built for the Table Readiness Round from the cleared Doc_04 SS3.5 (candidate D-A, classified Supporting
-and scope-qualified to the Numidian regional sub-ecology at SS3.5's own Disposition and at SS4) and
-from Doc_06 SS2, which is the direct source this step's own instruction points at: this world's
-lexicon roster carries exactly ONE [CT]-tagged term, donlex018 Agonistici, and its specified Contest
-Type is "Meaning + Historical scope" - whether the group's hostile literary characterization
-substantially reflects its actual character and scale, or is substantially a polemical construction of
-its Catholic and imperial opponents. That is the contest carried here, in the record type built for
-it.
-
-DOC_06 IS OTHERWISE A TIER-CONFIRMATION INDEX, and this step found the same thing the B-2/B-3 pass
-found: its substantive contested-claim content is the single CT table at SS2, one row wide. A sweep
-for "CT-" tags across all nine Doc_0X files and the Review-Artifacts returns that one table, its
-companion-index check sheet, and review notes about it - no per-gravity CT-tag apparatus exists in
-this world's construction record. The other seven records in this set are therefore built from Doc_04's
-own per-gravity sections and Doc_07's synthesis, as this step's own instruction anticipated, rather
-than from tags that are not there. This record is the one built from the CT tag itself.
-
-THE THREE-TIER SPLIT IS THE POINT AND IS NOT FLATTENED. don.gravity.circumcellion-agonistici carries
-it at full strength and this record repeats the discipline: bare existence, self-designation, and
-character are three different evidentiary tiers, and the formation_confidence recorded on the gravity
-is the third tier's because that is the tier a formation claim would actually rest on. The same logic
-governs concedes above.
-
-FREND IS NAMED, NOT USED. don.core.donatism caution 3 flags the native-social-protest thesis as the
-most contested single argument this world's Registry draws on, with Shaw, Brown and Tengstrom as named
-counterpoints, and flags it for priority second-opinion review before it supports any specific claim.
-It supports no claim here; it appears in held_against as one of the readings between which this build
-does not choose. canon_cells left empty, matching this world's records generally.

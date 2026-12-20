@@ -67,7 +67,7 @@ text: >-
   The response was neither quiet nor measured. A much larger council -
   three hundred and ten bishops - met at Bagai in 394 and condemned the
   Maximianists in language that did not soften what it meant. The decree,
-  preserved in Augustine's own quotation of it, describes the schismatics
+  as Augustine quotes it, describes the schismatics
   as shipwrecked men dashed by the waves of truth upon the sharp rocks,
   their bodies covering the shore, so thoroughly that they fail to find so
   much as burial.
@@ -90,25 +90,23 @@ text: >-
   condemned hand is void - did not hold even for the party that preached
   it most fiercely.
 telling: "In 393 a deacon named Maximian was made rival primate at Cebarsussi, against Primian, our primate at Carthage. In miniature, it was the act our founders had once taken against Caecilian.\n\nThe answer came the next year at Bagai. Three hundred and ten of our bishops met there and condemned the followers of Maximian in the harshest terms they had. Augustine quotes the decree word for word in his books against us. It calls them shipwrecked men, dashed by the waves of truth onto the sharp rocks. Their bodies cover the shore, it says, and they cannot even find a grave.\n\nLater our party took back two of those condemned bishops, Felicianus of Musti and Praetextatus of Assuris. Neither was baptized again or ordained again. Optatus Gildonianus, one of our bishops, used soldiers to enforce their return.\n\nThese two had baptized while in schism. Augustine made this the center of his case against us. If their baptisms could stand on our own authority, he argued, then our rule did not hold even for us."
-absent_detail: No account of ours of the Bagai council can be shown beyond the decree Augustine quotes, and nothing at all tells the reasoning by which the same council that wrote those words received
-  Felicianus and Praetextatus back unrepeated. We do not know what was said in the room, or whether anyone
-  present named the inconsistency out loud.
+absent_detail: We tell of the Bagai council only through the decree that Augustine quotes. We tell
+  little of how its bishops reasoned when they took the two men back. We cannot show you what was said
+  in the room, or whether anyone there named the inconsistency out loud.
 modern_contrast: >-
   A modern reader will be tempted to treat this as a caught-out story:
   the rigorists exposed as no better than anyone else. That reading is
   Augustine's, and it is not the only one available. What the episode
   actually shows is a communion holding an absolute conviction and a
-  named, undenied exception to it in the same breath - and not
-  experiencing that as a contradiction requiring resolution. The
-  exception was never hidden. It is stated plainly in the same body of
-  texts that state the doctrine at its most absolute. Naming a gap was
-  not thought to require closing it.
+  named exception to it in the same breath. The exception was never
+  hidden. It is stated plainly in the same body of texts that state the
+  doctrine at its most absolute.
 use_note:
   means: "In 394 the Bagai council condemned the Maximianists as shipwrecked, unburied bodies; later two condemned bishops were taken back without rebaptism or reordination."
   not_for:
     - "a claim that the episode simply exposes the rigorists as no better than anyone else"
     - "a claim that the exception was hidden"
-    - "a claim that anyone can show the council's reasoning for the reception"
+    - "a claim about how the bishops themselves reasoned when they took the two back"
   years: {from: 393, to: 398}
-  status: reviewed
+  status: provisional
 ---

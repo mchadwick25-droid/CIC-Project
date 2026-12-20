@@ -22,7 +22,9 @@ confidence:
 sources:
 - source_id: don.source.augustine-answer-to-petilian
   locus: Book II, ch. 3 - Petilian's own clause, that what we look to is the conscience of the giver, to
-    cleanse that of the recipient
+    cleanse that of the recipient; I.10.11, the plenary council's decree against Felicianus and Praetextatus
+    (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15502-15512); III.39.45, the
+    condemned received back with no question about their baptism (line 18842)
   license: public-domain
 - source_id: don.source.petilian-of-constantina-letters
   locus: the letters, surviving only as quoted clause by clause inside the refutation
@@ -64,19 +66,19 @@ text: >-
   Who Christ was to a person, and not to the church, we have to be
   straight about. None of us left a page of that. Not one ordinary
   member of ours wrote down what he felt at the water, or what he prayed
-  at night. Almost everything you have of our inner life comes from
+  at night. Much of what is told of our inner life comes from
   people who were arguing with us, and a man arguing with you does not
   trouble to record what moved you.
 
 
   Whether Christ would want anything to do with someone like you we can
-  answer, at least, from our own doctrine, because it is the one thing
-  we did think through to the bottom. We did not examine the person
-  coming. We examined the hand. What we look to, our own bishop wrote,
+  answer, at least, from our own doctrine, because it is a thing we
+  did think through to the bottom. Our doctrine did not examine the person
+  coming. It examined the hand. What we look to, our own bishop wrote,
   is the conscience of the giver, to cleanse that of the recipient.
   Whatever you have done, it was never your record that was on trial at
   our font. It was ours. And when a council of ours took back clergy it
-  had condemned in the harshest words it owned, it took them back
+  had condemned in harsh words, it took them back
   without repeating anything - so the door was not as narrow as our
   reputation.
 positions:
@@ -89,9 +91,9 @@ positions:
 - our own council received clergy it had condemned without repeating either baptism or ordination. That
   is the one time we know of when the door was wider than the rule sounds
 tensions:
-- no account survives of what undergoing that washing was actually like, from anyone who underwent it
-- no ordinary member of ours left any statement of personal devotion; what is known of our interior life
-  comes mostly from what opponents chose to argue against
+- we cannot tell you what undergoing that washing was like, from anyone who underwent it
+- no ordinary member of ours left a word of personal devotion. Much of what is told of our inner life comes
+  from what opponents chose to argue against
 relations:
 - type: associated-with
   target: don.quote.petilian-conscience-of-the-giver
@@ -100,25 +102,8 @@ use_note:
   not_for:
     - "a claim about what undergoing rebaptism felt like"
     - "a claim that any ordinary Donatist left a statement of personal devotion"
-    - "a claim that the Donatist examination of the minister is a preserved pastoral saying"
+    - "a claim that the Donatist examination of the minister is a pastoral saying we handed down"
     - "a claim about the forced-entry charges or lay reluctance over rewashing"
   years: {from: 311, to: 411}
-  status: reviewed
+  status: provisional
 ---
-Closes C-P. The cell's three variants get three different treatments on
-purpose. "How did you come to believe" is answered from the strongest
-documented ground this world has (`don.term.rebaptism`: "the most
-concretely lived thing in the whole communion"). "Who is Jesus to you,
-not to your church" is answered by refusing - that is exactly
-`don.core.donatism`'s own first `thin_topics` entry, and a manufactured
-personal devotion here would be the clearest possible fabrication.
-
-"Would Jesus have wanted anything to do with someone like me" is
-answered from doctrine rather than from sentiment, because doctrine is
-what survives: Petilian's own clause locates the scrutiny on the
-minister, not on the comer, and `don.story.bagai-reconciliation` supplies
-the one preserved case of the community readmitting people it had
-condemned. Neither move invents a pastoral saying.
-
-Paired with `don.quote.petilian-conscience-of-the-giver`, which carries the clause
-verbatim; reciprocal relation declared there.

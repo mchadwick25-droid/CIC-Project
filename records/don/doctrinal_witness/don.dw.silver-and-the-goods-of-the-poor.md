@@ -21,14 +21,15 @@ confidence:
     reading. On marriage, nothing survives at all.
 sources:
 - source_id: don.source.optatus-appendix-of-documents
-  locus: the Gesta apud Zenophilum - four hundred pieces of silver from Lucilla; Silvanus charged as a thief of the goods of the poor; Victor the fuller paying twenty pieces for a priesthood
+  locus: the Gesta apud Zenophilum (cic/texts/optatus_against-the-donatists.txt, lines 6198 and 6286-6582) - four hundred pieces of money from Lucilla, confirmed by sworn witnesses; Silvanus charged as a thief of the goods of the poor; Victor the fuller paying twenty pieces for a priesthood
   license: public-domain
 - source_id: don.source.optatus-against-the-donatists
   locus: I.16-19 - Mensurius leaving the church's gold and silver with the seniors and the inventory with
-    an old woman
+    an old woman, and the seniors keeping what they held (cic/texts/optatus_against-the-donatists.txt, lines 201-207)
   license: public-domain
 - source_id: don.source.mommsen-meyer-theodosiani-libri-xvi
-  locus: XVI, 5, 52 - the graded fines, and circumcelliones argenti pondo decem
+  locus: XVI, 5, 52 - the graded fines, every other rank in gold, and circumcelliones argenti pondo decem
+    (cic/texts/theodosianus-16_mommsen-meyer1905.txt, lines 87871-87882)
   license: public-domain
 - source_id: don.source.passio-marculi
   locus: a man of unusual virtue who refused worldly advancement before the persecution ever found him
@@ -54,11 +55,11 @@ text: >-
   sentence about holy poverty. The bishop of Cirta was charged, in the
   complaint, with being a betrayer and a thief of the goods of the poor.
   A fuller named Victor was said to have paid twenty pieces to be made a
-  priest. A previous bishop of Carthage, expecting arrest, had left the
-  whole church treasury with a group of respected laymen and the written
-  inventory with an old woman, and the laymen quietly kept back more
-  than they should have. Every scrap we have about money among us is
-  like that. It comes out of an inquiry into where the money went.
+  priest. A previous bishop of Carthage, summoned to the palace, had left the
+  church's gold and silver with a group of respected laymen and the written
+  inventory with an old woman, and the laymen kept for themselves what
+  had been entrusted to them. Much of what we can show about money among
+  us is like that. It comes out of an inquiry into where the money went.
 
 
   On money, we can show two things, not a doctrine. One: the church's
@@ -70,28 +71,26 @@ text: >-
   offered as part of what made him what he became.
 
 
-  What we can show is narrow: in Numidia we
-  were the dominant church, and imperial law thought our country members
-  worth fining ten pounds of silver a head - and of all the ranks
-  assessed at ten pounds in that law, ours is the only one reckoned in
-  silver rather than gold.
+  What we can show is narrow. Imperial law thought our country members
+  worth fining ten pounds of silver a head. Of all the ranks in that
+  law, theirs is the only one reckoned in silver rather than gold.
 
 
-  Marriage and weddings we cannot speak to. We have not a line of our own about what a marriage was, how one was made, or what we thought it was
+  Marriage and weddings we cannot speak to. We cannot give you a line of our own about what a marriage was, how one was made, or what we thought it was
   for. That is a real hole and we would rather show it to you than paper
   it over.
 positions:
-- "there was real wealth among us. We can show it by name and by sum. Four hundred pieces of silver came from a Carthaginian laywoman, testified under oath in a consular hearing."
-- 'everything we can show about money comes out of proceedings into its misuse: a bishop charged as a thief of
-  the goods of the poor, a fuller paying for a priesthood, a treasury quietly kept back'
+- "there was real wealth among us. We can show it by name and by sum. Four hundred pieces of money came from a Carthaginian laywoman, testified under oath in a consular hearing."
+- much of what we can show about money comes out of proceedings into its misuse. A bishop was charged as a thief
+  of the goods of the poor, a fuller paid for a priesthood, and a treasury was kept back
 - "the phrase 'the goods of the poor' is used in court for church property without needing explanation. That is the nearest thing we have to a doctrine of wealth."
 - refusal of worldly advancement is presented in our own martyr literature as part of what formed the
   man, rather than as a rule for everyone
 tensions:
-- whether our rural strength amounted to a movement of the poor is the most contested single argument
-  made about us, and we decline to settle it in our own favor
-- nothing whatever survives about marriage among us - not a rite, not a rule, not a description
-- our money record is a record of scandal, so it shows what money did among us and not what we taught
+- whether our rural strength amounted to a movement of the poor is a contested argument. We decline to settle it
+  in our own favor
+- we can tell you nothing of marriage among us - not a rite, not a rule, not a description
+- much of what is told of our money is scandal, so it shows what money did among us and not what we taught
   about it
 relations: []
 use_note:
@@ -102,20 +101,5 @@ use_note:
     - "a claim about Donatist marriage or weddings"
     - "a claim about the hushed letters of the 320 inquiry or the fines and exile of belonging"
   years: {from: 311, to: 412}
-  status: reviewed
+  status: provisional
 ---
-Closes F5-T. The money variant is answered from
-`don.story.gesta-apud-zenophilum` and `don.story.lucilla-affair`, both of
-which carry named sums and sworn testimony - unusually hard evidence for
-this world - and the answer is framed around what that evidence actually
-is (corruption proceedings) rather than converted into a teaching about
-wealth this communion never stated.
-
-The Frend thesis is named and explicitly not adopted, following
-`don.core.donatism` caution 3, which flags it as "the most contested
-single argument this world's Registry draws on" and directs that it be
-held open. Both Frend and Shaw are cited so the contest is visible in the
-record's own sources[] rather than only in prose.
-
-The marriage variant is refused outright: nothing in `records/don/` bears
-on it in any form.

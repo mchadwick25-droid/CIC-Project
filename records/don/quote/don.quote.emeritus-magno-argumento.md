@@ -24,7 +24,7 @@ confidence:
     No clean vendored transcription exists to repoint to.'
 sources:
 - source_id: don.source.migne-pl11-collatio-carthaginiensis
-  locus: "Gesta Collationis Carthaginiensis (the 411 Conference of Carthage), third session: Emeritus's objection that the other side would not name its envoys, their rank or their mandate (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, lines 126834-126837)"
+  locus: "Gesta Collationis Carthaginiensis (the 411 Conference of Carthage), third session: Emeritus's objection that the other side would not name its envoys, their rank or their mandate (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, lines 126834-126854, where he goes on to ask that the other side first prove its standing, and only then go down to the merits of the case)"
   license: public-domain
 retrieval:
   tier: 2
@@ -45,8 +45,8 @@ speaker_or_author: don.figure.emeritus
 license: verbatim
 modern_lens_note: 'A modern reader may hear a procedural objection like this as a stalling tactic, a lawyer
   avoiding the real question. Emeritus''s own point is closer to the opposite: he is refusing to let the
-  case proceed to its substance at all until the opposing advocates disclose their own names, rank, and
-  mandate to the court -- treating procedural standing itself as the truth the other side is trying to
+  case proceed to its substance at all until the other side discloses its envoys'' names, rank, and
+  mandate to the court, and proves its own standing -- treating procedural standing itself as the truth the other side is trying to
   keep hidden, not a distraction from it.'
 modern_rendering: 'Truth is hidden by a great device: when we ask, the other side puts forward a small
   part, and the rest is kept silent.'
@@ -57,6 +57,5 @@ use_note:
     - "a claim about the outcome or scale of the whole 411 conference"
     - "a claim resting on this Latin as a settled text"
   years: {from: 411, to: 411}
-  status: reviewed
+  status: provisional
 ---
-Named directly in the Permanent Prompt's own Approved Source paragraph ('Emeritus of Caesarea's own plea before the tribunal at Carthage, that the truth was hidden by a great device'). This is the one quote record this script independently re-locates in the raw vendored file rather than only citing Doc_02's own prior finding of it, per this step's own discipline of re-opening a primary text directly wherever this build's own confidence rating depends on it.

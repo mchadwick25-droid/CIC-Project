@@ -27,7 +27,7 @@ sources:
   locus: 'the practice attested directly rather than merely described, across seven books'
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
-  locus: 'Petilian''s own quoted argument for the practice'
+  locus: 'Petilian''s own quoted argument for the practice: Book I ch. 1, that they confer what was wanting rather than repeat baptism (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15354-15368); Crispinus of Calama baptizing eighty again, Book II ch. 84 (lines 17440-17447)'
   license: public-domain
 - source_id: don.source.codex-theodosianus-book-16
   locus: successive edicts naming rebaptism of Catholics specifically as a legal offence
@@ -36,7 +36,13 @@ sources:
   locus: 'Gregory''s letters of 592 and 594 naming Donatist rebaptism: in Numidia in 592, in Africa in 594'
   license: public-domain
 - source_id: don.source.code-of-canons-african-church-419
-  locus: 'the canons of the Council of Carthage of 419 on receiving Donatist clergy, whose content depends on this practice'
+  locus: 'Canon LVII of the Code, from the Carthage synod of 401 and gathered in 419: those baptized by the Donatists as children may be ordained, and what is given once may not be given again; Donatist clergy who pass over are referred onward (cic/texts/npnf214_seven-ecumenical-councils.xml, lines 34588-34637)'
+  license: public-domain
+- source_id: don.source.boyd-ecclesiastical-edicts-theodosian-code
+  locus: 'edicts forbidding the repetition of baptism, from Valentinian and Gratian to the three edicts of Honorius against the rebaptizers (cic/texts/boyd_ecclesiastical-edicts-theodosian-code_1905.txt, lines 7000-7027)'
+  license: public-domain
+- source_id: don.source.optatus-against-the-donatists
+  locus: 'Book I ch. 24: at the Roman council Donatus is judged to have rebaptized (cic/texts/optatus_against-the-donatists.txt, lines 277-279)'
   license: public-domain
 relations:
 - type: associated-with
@@ -58,17 +64,17 @@ relations:
 name: Rebaptism as boundary-marking practice [PRIMARY]
 classification: primary
 description: >-
-  Rebaptism was the rite by which a person crossed into our church. It marked who belonged. It was central to our life. Baptism given outside the true church is no baptism. So the one who came over was not baptized again, but baptized for the first time, and truly.
+  Rebaptism was the rite by which a person crossed into our church. It marked who belonged. Baptism given outside the true church is no baptism. So the one who came over was not baptized again, but baptized for the first time, and truly.
 
   Two works, On Baptism and Answer to the Letters of Petilian, are given largely to this practice.
 
-  Much depended on it. A person's membership depended on it. So did the canons of the Council of Carthage in 419 on receiving Donatist clergy. So did the Maximianist precedent, when clergy were received back without rebaptism. That precedent matters only because rebaptism was the normal rule.
+  Much depended on it. A person's membership depended on it. The Catholics' canon on taking in those we baptized, and our clergy, turned on it too. That canon was later gathered at Carthage in 419. So did the Maximianist precedent. Those baptized in that split were taken back without being baptized again. That precedent matters only because rebaptism was the normal rule.
 
-  It was an act of worship by which a person entered our church. It formed people directly and strongly. Of all our marks of belonging, it was the most acted out and the most personally felt.
+  It was an act of worship by which a person entered our church. It formed people directly and strongly.
 
-  Imperial law paid it sustained attention. Rebaptizing Catholics was itself a targeted offense. It also shaped the concerns of the 411 Conference. It held from our beginning through that conference.
+  Imperial law paid it sustained attention. Rebaptizing Catholics was itself a targeted offense. It held from our beginning, and it still held in Augustine's day.
 
-  Petilian argues for the practice in his own words, as Augustine quotes them. We have his words only inside a hostile text. Augustine speaks of the practice directly and often.
+  Petilian argues for the practice in his own words. Augustine quotes those words in order to answer them. He speaks of the practice directly and often.
 
   Its roots lie in the rebaptism theology of Cyprian.
 manifestations:
@@ -76,35 +82,16 @@ manifestations:
   the first true baptism a person ever received
 - On Baptism and Answer to the Letters of Petilian, both devoted substantially to this practice
 - successive imperial edicts naming rebaptism of Catholics specifically as a targeted legal offense
-- the Council of Carthage 419 canons on receiving Donatist clergy, whose content depends on this norm
-- the Maximianist clergy received back without repeated baptism - the exception that presupposes the norm
+- the Catholic canon on taking in those we baptized and our clergy, later gathered at Carthage in 419, which turns on this norm
+- the Maximianist clergy taken back with those they had baptized in the split, none of them baptized again, the exception that presupposes the norm
 - Gregory the Great's letters to Columbus (592) and Pantaleon (594), naming Donatist rebaptism - in Numidia in 592, in Africa in 594
 use_note:
-  means: "Rebaptism is the enacted rite by which a person crossed into the communion, counted as a first true baptism and named as an offense in imperial edicts, a central practice Augustine speaks of directly."
+  means: "Rebaptism is the enacted rite by which a person crossed into the communion, counted as a first true baptism and named as an offense in imperial edicts, a practice Augustine speaks of directly and often."
   not_for:
     - "a claim about the doctrine that a tainted hand confers nothing, the rite's doctrinal ground"
     - "a claim about the Maximianist clergy received back without rebaptism"
     - "a claim that the practice reflects only one author's view"
     - "a claim about the scale or character of the practice after 411"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the cleared Doc_04 (candidate G2, generated at SS1, tested at SS3.2, classified
-Primary at SS4) and the cleared Doc_08 (SS5 and the Force Index's own G2 row). INTERACTION MATRIX
-(Doc_04 SS6): reinforcing (R) with G1 ministerial purity - the organizing spine, doctrine and
-enacted rite, where both operating together is what makes the doctrine lived rather than merely
-asserted; R with G4 parallel hierarchy (the hierarchy administers and enforces this rite at
-institutional scale, not merely as individual conviction); R with G5 refusal of imperial legitimacy
-(rebaptism of Catholics is the specific practice successive imperial edicts name and target);
-reshaping (X) with T2 (directly tested and complicated by the Maximianist reception precedent, as
-with G1). All four carried as associated-with. NOT CARRIED: Doc_04 SS6's prose names no relationship
-between this gravity and G3 martyr-cult, T1, or D-A. Those pairs are absent from the prose summary
-rather than declared absent - the companion Gravity_Index.xlsx grid, which this compilation does not
-hold, is where SS6 says full pairwise coverage actually lives - and no relation is manufactured for
-them. FORCES-CONNECTION (Doc_08 SS5, Force Index row G2: 1B-1, 2A-1, 2B-1): 1B-1 carried as enabled-
-by (Doc_08's own verb is 'grounds ... G2 directly', with the explicit disambiguation that 1B-2
-grounds the institutional form rather than this rite), reciprocal precondition-for declared on that
-force record; 2A-1 and 2B-1 as associated-with. Gregory's Register is partially vendored (Registry
-row 54). Doc_02 SS7's own current, narrower hedge is the operative restraint on what the 592-594
-letters may be used to claim. Canon_cells left empty, matching this world's gravity and force
-records generally.

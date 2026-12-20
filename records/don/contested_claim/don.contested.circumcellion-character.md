@@ -22,21 +22,28 @@ sources:
   locus: 'a secondary account of the surrounding legislation; not a source for the group''s own character'
   license: public-domain
 - source_id: don.source.optatus-against-donatists
-  locus: 'the hostile literary portrait this dispute tests'
+  locus: 'the hostile literary portrait this dispute tests; III.4, Donatus of Bagai summons them, and Axido
+    and Fasir called ''Captains of the Saints'' (optatus_against-the-donatists.txt, lines 2000-2002)'
+  license: public-domain
+- source_id: don.source.ziwsa-critical-edition-optatus
+  locus: 'Book III, chapter 4 -- the Latin of the summons, naming the circumcelliones agonistici (optatus_libri-vii-critical_ziwsa1893.txt,
+    lines 7025-7039)'
   license: public-domain
 relations:
 - type: associated-with
   target: don.gravity.circumcellion-agonistici
 claim: Our opponents drew the Circumcellions, the agonistici, as wandering, outcast and prone to violence. The question is whether that portrait is largely true to what they were like and how many they were, or largely a picture our opponents drew for their own case. No writing of ours that we hold speaks to it.
 held_against:
-- 'Shaw''s *Sacred Violence* (Registry row 24), this world''s own standard corrective, reads the same
-  hostile portrait as considerably overstated against the group''s own genuinely independent core: its
-  bare existence, attested directly in imperial legislation (CTh 16.5.52) by name and by a distinct silver-denominated
-  fine no other listed rank carries.'
-- The group's own reported self-designation, *agonistici* ('contestants'), reaches this world's record
-  only through Augustine's own report of it -- reliable reportage per this world's own build documents
-  (Doc_02 SS6), but not evidentially on par with the independently-attested bare-existence claim, and
-  confirming nothing on its own about the group's typical conduct.
+- 'The group''s own genuinely independent core is its bare existence, attested directly in imperial legislation
+  (CTh 16.5.52) by name and by a distinct silver-denominated fine no other listed rank carries. Shaw''s
+  *Sacred Violence* (Registry row 24), named in this world''s build as its standard corrective, is not
+  held, so its reading of the hostile portrait is not set out here.'
+- The name *agonistici* ('contestants'), which this world's build treats as the group's own self-designation,
+  reaches this world's texts only through an opponent. Optatus (Against the Donatists III.4) has Donatus,
+  bishop of Bagai, summon the circumcelliones by that name, and no vendored passage of Augustine gives
+  it. It is reliable reportage per this world's own build documents (Doc_02 SS6), but not evidentially
+  on par with the independently-attested bare-existence claim, and confirms nothing on its own about the
+  group's typical conduct.
 - No Donatist-voiced or non-mediated text in this world's own vendored corpus corroborates the group's
   character, scale, or typical conduct at all -- Doc_04 SS5's own declared Cross-Voice Test names this
   candidate as the one that 'most clearly fails a strict cross-voice standard for anything beyond bare
@@ -45,14 +52,14 @@ concedes: 'The group''s bare existence, and the imperial state''s own targeted c
   in dispute -- CTh 16.5.52''s own text independently names and fines them, on grounds no hostile literary
   framing mediates. What is genuinely, and by this world''s own build documents'' own explicit finding,
   unresolved is everything about the group''s typical character, scale, and conduct beyond that bare fact:
-  this record does not adopt Frend''s fuller acceptance of the hostile portrait as settled, and does not
-  resolve the contest in Shaw''s favor either, since neither reading is independently corroborated in
+  this record does not adopt the hostile portrait as settled, and does not resolve the contest against
+  it either, since neither reading is independently corroborated in
   a non-hostile-mediated source (Doc_03 SS4; Doc_04 SS3.5, the sharpest Confidence/Gravity Cross-Check
   divergence in that document, split across three separate evidentiary tiers). **This record is scoped
   to the group''s own general character and scale. It does not name, quote, or characterize Axido or Fasir
   specifically, and does not resolve, narrow, or take any position on the separately-reserved Constitution
-  Article 23 question about them (whether the movement''s own petition material naming them ''leaders
-  of the saints'' constitutes deployable mediation through a figure of contested standing) -- that question
+  Article 23 question about them (whether the letters Optatus reports, from men who boasted they were
+  ''Captains of the Saints'', constitute deployable mediation through a figure of contested standing) -- that question
   remains reserved, untouched by this record in either direction.**'
 divergence_partners:
 - don.source.codex-theodosianus-book-16
@@ -67,4 +74,3 @@ use_note:
   years: {from: 311, to: 439}
   status: reviewed
 ---
-Re-derived from Doc_03_Lexicon_Candidate_List.md SS4 (the one [CT]-tagged term in this world's 21-term roster) and Doc_04_Gravity_Discovery.md SS3.5 (D-A), both read in full this session. relations[] carries the one gravity edge (D-A, don.gravity.circumcellion-agonistici) named in this script's own docstring under RECIPROCITY -- not to G5, per this script's own docstring, PRIMARY-GRAVITY COVERAGE (the Frend/Shaw contest bears on D-A's own character, not on G5's own extent, dating, or character directly). **Axido/Fasir handling:** see this script's own docstring, THE TWO RESERVED QUESTIONS, item 1, in full -- this record was deliberately scoped at the group level throughout specifically so it would not need to touch that reserved question, and it does not.

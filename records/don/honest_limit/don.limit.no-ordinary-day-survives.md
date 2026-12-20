@@ -43,8 +43,8 @@ sources:
     in their own names
   license: public-domain
 - source_id: don.source.passio-donati-sermon
-  locus: the one day of the year that is described - the account read aloud at the grave on the twelfth
-    of March
+  locus: chapter I - the acts of the persecutions are read in honor of the martyrs at the yearly solemnity
+    (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 229-249)
   license: public-domain
 - source_id: don.source.tilley-donatist-martyr-stories
   locus: the standard modern translations of our own martyr texts - in copyright and not read into this
@@ -54,12 +54,12 @@ sources:
   locus: chapter V - "sacrarum virginum stupra praetereamus" ("let us pass over the rapes of sacred
     virgins"), one clause inside a list of atrocities the sermon says it is deliberately not dwelling on
   license: public-domain
-statement: We cannot walk you through a day. Not one of us wrote a morning down. No letter of ours describes
+statement: We cannot walk you through a day. We cannot show you a morning that one of us wrote down. No letter of ours describes
   a meal, a field, a workshop, or a bed where someone lay dying. That is the shape of what was lost. And
   the loss is not the usual one. We were not a small circle of the learned. In whole regions we were simply
   the church, most of the people in it, so the voices missing here are not a few poor cousins at the edge of our story. They are nearly all of us. Of our women you have one name, Lucilla, who was rich, and
   one more woman nobody troubled to name at all. We know both of them only from our opponents' pages,
-  written to blame them for a split. Our own sermon, the one we read every year, mentions virgins among
+  which tie them to a split. Our own sermon, the one we read every year, mentions virgins among
   us who were raped, in a single clause of things it says it will not dwell on - no name, no number, nothing
   more. No child of ours speaks. No one enslaved among us speaks. What we can hand you instead is one
   kind of day. Every year, on the day one of our own was killed, we stood at the grave and heard the account
@@ -79,12 +79,11 @@ why_sources_cannot_answer: >-
   polemic, court and conciliar documents, imperial legislation, and four
   short martyr texts written to be read at a graveside. None of those
   genres records food, households, children, work, sickness or the
-  treatment of the enslaved, and the party that lost kept no archive of
-  its own to lose them from. On women specifically, don.source.lucilla-and-the-second-unnamed-woman
+  treatment of the enslaved. On women specifically, don.source.lucilla-and-the-second-unnamed-woman
   is the whole of the material: Optatus I.16 on Lucilla, and Augustine
   Letter XLIII SS26 on an unnamed woman behind the Maximianist council.
-  Neither woman wrote anything; both survive inside a narrative
-  constructed to explain the schism by blaming them. A third trace, of
+  Neither woman wrote anything; both survive inside our opponents'
+  writings, which tie them to the schism. A third trace, of
   a different kind, exists in don.source.passio-donati-sermon chapter V:
   a single clause naming "the rapes of sacred virgins" inside a list the
   sermon itself declines to develop. Unlike Lucilla and the second woman,
@@ -109,32 +108,5 @@ use_note:
     - "a claim that ordinary daily life, household or village religion is recoverable from the communion's own words"
     - "a claim that the gap is a few marginal voices rather than most of the communion"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Closes F5-I as a declared absence. This is the cell the world's own
-`thin_topics` most directly forecloses: seven questions about food,
-households, women's own words, children, the enslaved, sickness and work,
-against a corpus consisting of adversarial polemic, court records,
-imperial law and four graveside texts.
-
-The `statement` does two things a general apology would not. It names the
-UNUSUAL cause - the missing voices are the majority of the movement, not
-a marginal fringe - because getting that backwards would misrepresent the
-world at its most basic. And it hands over the one day of the year that
-IS documented (`don.term.anniversaria-commemoratio`), so the limit is
-bounded rather than total.
-
-Exactly one honest_limit claims F5-I; no substantive record carries it.
-`don.dw.two-churches-in-one-town` (F3-I) deliberately does not extend its
-gathering material into daily life, so the two records do not overlap
-into a claim neither can support.
-
-A third fragment exists on women, further into the same sermon already
-cited above for the anniversary-commemoration material. The passage was
-read directly against `cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt`
-lines 453-462; the OCR is genuinely difficult (two printed columns
-interleaved by the scan), so it is stated as "grammatically
-forced, page-image-unverified," not as a settled reading. It does not
-raise the named-women count and does not loosen this record's
-own F5-I disposition - the cell remains a declared absence, now with one
-more specific, bounded exception named rather than implied.

@@ -18,11 +18,16 @@ sources:
   locus: '''the ordinary believer''s interior life -- doubt, fear, a traditor''s own account of surrendering
     scripture -- is a register a hostile-mediated record structurally does not preserve'''
   license: public-domain
+- source_id: don.source.augustine-correction-of-donatists-letter-185
+  locus: 'Letter 185, sec. 30: our opponents'' own telling of how our people fared after the conference at
+    Carthage, many joining them in feigned reconciliation and some holding out (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    lines 19663-19667)'
+  license: public-domain
 relations: []
 statement: Was there room among us for doubt? I will not pretend anything of ours can answer that from the inside. What we can show you is the voice of those who held firm -- the martyrs, the councils, the bishops who argued
   the case. What a believer felt who wavered, who feared, or who quietly drifted back to the rival church
-  -- none of that is in our own words anywhere. Nor can I tell you how our own people received the ruling
-  against us at Carthage in 411, or the day the Vandals took Carthage from the empire that had so long
+  -- none of that is in our own words anywhere. Nor can I tell you in our own words how our own people
+  received the ruling against us at Carthage in 411, or the day the Vandals took Carthage from the empire that had so long
   ruled against us. Those days happened. What they felt like from inside, no word of ours says.
 why_sources_cannot_answer: 'Doc_08_Forces_Document.md''s own governing-principles synthesis (SS8) states
   the community''s reception of the 411 verdict, the Vandal conquest, and this world''s own later institutional
@@ -43,8 +48,7 @@ use_note:
   means: "No Donatist text keeps what wavering believers felt, or how people received the 411 ruling and the Vandal conquest."
   not_for:
     - "a claim that we have the inner doubts of ordinary believers in their own words"
-    - "a claim that anyone can show the community's own reception of the 411 verdict"
+    - "a claim that anyone can show, in the community's own words, how it received the 411 verdict"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Celled to F1-P ('Was there room among your people for doubt?') -- the fleet's own direct match for this exact absence. Folds together, as one honest_limit rather than two, both halves Phase One SS2's own Thinness Mapping and Phase Seven SS4 name under the same underlying cause (interior emotional experience unrecoverable from a hostile-mediated transmission channel): the GENERAL interior of doubt/fear/wavering, and the SPECIFIC, dated absence of any reflective community account of receiving the 411 verdict or the Vandal conquest (Doc_08 Forces 3A-1/3A-2/3B-2) -- both are the identical evidentiary fact (a hostile-mediated record structurally preserves only the vindicated register) stated at two different grains, per Phase One SS2's own account. Distinguished explicitly, per Phase Seven SS4/SS7.2's own repeated correction, from the 411 Conference's own STORY simply not having been written yet (Doc_09 SS8 item 2, 'an open integration task, not a source-availability absence') -- that is not an evidentiary gap and no honest_limit is built for it anywhere in this script. No relations[] edge: this is a blanket, multi-force absence with no single natural reciprocity target.

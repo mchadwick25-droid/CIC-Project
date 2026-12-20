@@ -18,7 +18,10 @@ confidence:
     finding (Doc_02 SS6).
 sources:
 - source_id: don.source.augustine-answer-to-letters-of-petilian
-  locus: 'Petilian''s letters, which survive only as Augustine quotes them in his reply'
+  locus: 'Petilian''s letters, which survive only as Augustine quotes them in his reply; Book III ch. 40 (Petilian''s charge that Augustine had left out two words in quoting him)'
+  license: public-domain
+- source_id: don.source.acta-saturnini-abitinian-martyrs
+  locus: 'the opening of the acts of Saturninus and his companions (the acts written down so they would not fade with the passing ages, and readers who would tell holy communion from profane bidden to read them)'
   license: public-domain
 relations:
 - type: associated-with
@@ -30,16 +33,18 @@ description: >-
   those of Optatus and Augustine, before they reached us. This is the literature of the party that
   eventually won. It was kept by institutions with every reason to keep it.
 
-  This condition is documented as this world's central evidentiary problem.
+  This condition is a real problem for anyone who would know this world.
 
-  This world's own record does not show its people reflecting on this condition directly. No
+  This world's own people seldom speak of this condition directly. Petilian did charge Augustine
+  with leaving out two words when he quoted him. No
   Donatist chronicle of Arles survives. No Donatist administrative account of the Macarian
   repression survives either. What survives is only the martyr cult's narrative response to that
   repression.
 
-  This is a genuine absence, not a silence we have filled. We cannot know what this world thought
-  it was doing when it produced its texts. Its own view of how they would or would not survive
-  cannot be recovered from what remains.
+  This is a genuine absence, not a silence we have filled. Yet some of this world's writers did say
+  why they wrote. The teller of the Abitinian martyrs' acts says they were written down so that they
+  would not fade as the ages passed. He bids readers who would tell holy communion from profane to
+  read them.
 
   This pattern of transmission is the specific reason so much of this world reaches us through one
   hostile author's concerns. Petilian's words survive only because Augustine needed them in front
@@ -47,8 +52,8 @@ description: >-
   refuted, not for fairness.
 
   The same pattern gives the small remainder that survives on its own its value. That remainder is
-  Tyconius's Liber Regularum, the martyr texts, and the inscriptions. Together they are the single
-  most valuable kind of evidence that survives.
+  Tyconius's Liber Regularum, the martyr texts, and the inscriptions. Together they are a rare and
+  valuable kind of evidence.
 
   This force is not tied to any one of this world's defining commitments. Together with its
   counterpart at the end of the period, it cuts across every one of them. That is because it is
@@ -65,4 +70,3 @@ manifestations:
   repression
 matrix_cell: 2B
 ---
-Re-derived from the approved Doc_08 Force 2B-2 (Cell 2B, Ongoing/Internal; Transmission dimension). relations[] carries only the force<->force edge (3B-2, Connection 8) named above -- deliberately no gravity<->force edge, per Doc_08's own explicit 'cross-cutting, not gravity-specific' disposition for this force, named rather than silently applied.

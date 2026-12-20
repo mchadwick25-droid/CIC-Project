@@ -62,7 +62,7 @@ held_against:
 concedes: 'The reception itself -- no reordination, no repeated baptism -- is not itself disputed anywhere
   in this world''s own vendored record: it is common ground even in the Cresconius-account Donatist apologia
   Augustine reports (the dispute there is over how to justify the reception, not over whether it happened),
-  and it is independently corroborated across multiple works in Augustine''s own primary text (*On Baptism*
+  and it is stated across multiple works in Augustine''s own primary text (*On Baptism*
   I.1.2, I.5.7; *Answer to the Letters of Petilian*; Letter 51 to Crispinus). Doc_01 SS4''s own strand-singular
   finding does not rest on this contested episode alone -- it separately finds no distinct formation emphasis,
   practice, or ecological orientation dividing the two bodies on several other grounds -- so this contest,
@@ -82,4 +82,3 @@ use_note:
   years: {from: 393, to: 411}
   status: reviewed
 ---
-Re-derived from Doc_01_World_Identification_Boundaries_Orientation.md SS4 (Strand Determination) and Doc_02_Source_Ecology.md SS1's own 'Maximianist schism's rebaptism-theology evidence' paragraph and its own following paragraph on the Cresconius-account apologia, both read in full this session. relations[] carries three gravity edges (T2, G1, G2) named in this script's own docstring under RECIPROCITY and PRIMARY-GRAVITY COVERAGE -- Doc_04 SS6's own Interaction Matrix names G1<->T2 and G2<->T2 as X (reshaping) specifically because this episode reshapes both Primaries' own internal consistency, not only T2's own standing as a Tensional gravity. **Article 29 Limb 2 handling:** this record's own extensive citation of Augustine's primary text is ordinary Author Gravity discipline (Doc_01 SS7 item 1), not a touch on Augustine's own standing as a source in the Article 29 Limb 2 sense -- see this script's own docstring, THE TWO RESERVED QUESTIONS, item 2, in full.

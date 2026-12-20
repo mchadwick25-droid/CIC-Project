@@ -25,7 +25,7 @@ sources:
   locus: 'Macrobius''s letter to the church at Carthage on the deaths of Isaac and Maximianus'
   license: public-domain
 - source_id: don.source.passio-donati-sermon
-  locus: 'the Passio Donati sermon, on the anniversary day kept for the dead'
+  locus: 'the Passio Donati sermon, on the anniversary day kept for the dead (chs. I and IX: passions read at the yearly feast, the day kept each year; cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 233-249 and 541-545)'
   license: public-domain
 - source_id: don.source.deo-laudes-acclamation-cil8
   locus: 'CIL VIII 17732, with 20482, 17368 and 18669: the Deo laudes inscriptions'
@@ -56,7 +56,7 @@ description: >-
 
   Three texts of ours carry it. One is the Passio Marculi. One is Macrobius's letter to the church at Carthage on Isaac and Maximianus. One is the Passio Donati sermon. Words cut in stone at Bagai and elsewhere carry the Deo laudes acclamation.
 
-  Other things lean on it. Our claim to be the true church draws on it: a persecuted church is, for that reason, a true one. Our worship calendar is built around it. And because people really suffered, the purity doctrine was lived, not only stated.
+  Other things lean on it. Our claim to be the true church draws on it: a persecuted church is, for that reason, a true one. We kept our martyrs' days each year in worship. And because people really suffered, the purity doctrine was lived, not only stated.
 
   We kept the martyrs' memory in worship. We preached on their anniversaries. We made memory together. We did these things again and again, and they shaped people strongly. Each new wave of persecution brought new texts of remembrance.
 
@@ -67,15 +67,14 @@ manifestations:
 - the Deo laudes / Bagai acclamation, "Praise to God" (don.quote.deo-laudes; CIL VIII 17732,
   epigraphic, no manuscript mediation)
 - Marculus's vision of a cup, a crown, and a palm in the night before his death at Novapetra (don.story.passio-marculi)
-- the annual reading, every twelfth of March, of the Passio Donati at the martyrs' own grave (don.story.passio-donati-sermon)
+- the annual reading, every twelfth of March, of the Passio Donati on the day kept for the dead (don.story.passio-donati-sermon)
 classification: primary
 use_note:
-  means: "Donatist identity centered on the martyrs, lived in graveside commemoration and carried by three Donatist-voiced texts and the Deo laudes stones, with the claim to legitimacy and the worship calendar drawing on it."
+  means: "Donatist identity centered on the martyrs, lived in graveside commemoration and carried by three Donatist-voiced texts and the Deo laudes stones, with the claim to legitimacy and the yearly keeping of the martyrs' days drawing on it."
   not_for:
     - "a claim that this pattern is told only by Augustine or by other writers against us"
     - "a claim about the refusal of the state's authority as such"
     - "a claim about the purity doctrine itself"
   years: {from: 317, to: 348}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the approved Doc_04 SS3.3 (G3). relations[] carries the gravity<->gravity edges (G1, G4, G5) and gravity<->force edges (1A-1, 2A-2, 2B-3, 3B-2) named above.

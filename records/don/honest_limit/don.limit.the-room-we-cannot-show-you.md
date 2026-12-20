@@ -37,13 +37,17 @@ sources:
   locus: the physical rooms - Numidian basilica archaeology remains undone, so we know our own acclamation
     far better than the room it was spoken in
   license: public-domain
+- source_id: don.source.optatus-appendix-of-documents
+  locus: the hearing that cleared Felix and the proceedings before Zenophilus, court records carried in
+    the appendix (cic/texts/optatus_against-the-donatists.txt, lines 5468 and 5943-5946)
+  license: public-domain
 statement: 'We cannot show you the room where we met. We do not describe a church building of ours in Numidia: no site, no plan, no floor. What we can show is four inscriptions. One is on two
   pillars near Bagai, where someone cut two words twice over: Deo laudes. Praise to God. Three more inscriptions
   elsewhere carry those words too. That is all we can show you that you could touch. It is enough
   to show we were there and what we shouted. It is not enough to show you a font, an altar, a doorway,
   or a room. We know our own shout better than the place we shouted it in. And if you ask how anyone knows
   our daily life at all, the answer is that mostly they do not. What they have is our enemies'' books,
-  one court transcript, three martyr texts, one book on reading scripture, and the emperor''s law. Every
+  a few court records, three martyr texts, one book on reading scripture, and the emperor''s law. Every
   one of those is paper. None of it is a room.'
 why_sources_cannot_answer: >-
   This is a disclosed absence in the evidentiary base this compilation
@@ -80,21 +84,5 @@ use_note:
     - "a claim that the layout of a Donatist church building is known"
     - "a claim that the Deo laudes stones show a font, an altar or a doorway"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Closes F5-E as a declared absence rather than a strained witness, on the
-same pattern as `cappadocian.limit.no-stones-to-show` and for a stronger
-reason: this world's own `world_core` names basilica archaeology in
-`thin_topics` and again in `thinness`, and the relevant source record
-carries no edition at all.
-
-The `statement` is deliberately not a general apology. It states exactly
-what material evidence exists (four inscriptions, one of them the
-primary witness on two pillars near Bagai) and exactly what that evidence
-cannot do, so a reader can measure the limit rather than take it on
-trust. The Deo laudes stones are this world's strongest single anchor -
-the one stratum that "was never textual to begin with" - and burying them
-inside a limit record would understate what is actually held.
-
-Both variants of the cell are answered in one voice. Exactly one
-honest_limit claims F5-E; no substantive record carries it.

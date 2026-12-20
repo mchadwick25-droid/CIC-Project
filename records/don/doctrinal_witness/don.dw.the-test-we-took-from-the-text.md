@@ -26,6 +26,10 @@ sources:
 - source_id: don.source.gesta-collationis-carthaginiensis-411
   locus: the conference acts as a whole
   license: public-domain
+- source_id: don.source.augustine-answer-to-petilian
+  locus: II.86-88, Petilian that God never rejoiced in human blood and that Christ gave Christians a way of
+    dying, not of slaying (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 17492-17531)
+  license: public-domain
 - source_id: don.source.deo-laudes-acclamation
   locus: the acclamation cut in stone - what a two-word phrase was actually for
   license: public-domain
@@ -38,8 +42,8 @@ retrieval:
   - participant asks what we looked for in the scriptures that a modern reader might miss
   - participant asks whether the violence in the biblical texts troubled us
 text: >-
-  You might miss that we were not reading for comfort or for
-  doctrine. We were reading for a test we could apply on a Tuesday, in a
+  You might miss that we were not only reading for comfort or for
+  doctrine. We were also reading for a test we could apply on a Tuesday, in a
   street, to two buildings.
 
 
@@ -62,51 +66,36 @@ text: >-
 
 
   You may miss something smaller too. Two words could carry
-  all of this. Where they said thanks to God, we said praise to God -
-  Deo laudes - and we cut it into stone. The two phrases differ very
-  little in meaning. In practice they separated everything. A great deal
-  of our reading worked like that: a plain sentence turned into a badge
-  you could be identified by.
+  all of this. We said praise to God, Deo laudes, and we cut it into
+  stone. Our bishop's verses at Carthage worked like that too: a plain
+  sentence turned into a badge you could be identified by.
 
 
-  Whether the violence in those books troubled us, we cannot tell.
-  Nobody among us left a line about it either way, and we would rather
-  leave it open than answer it with someone else's words.
+  Whether the violence in those books troubled us, we can tell you only
+  a little. Our bishop Petilian wrote that God never rejoiced in human
+  blood, for he let even Cain the murderer live. He wrote that Christ
+  gave Christians a way of dying, not a way of killing. He wrote this
+  against those who were killing us. Past that we would rather leave it
+  open than answer it with someone else's words.
 positions:
-- we read the scriptures for a visible test that could distinguish two rival churches holding the same
-  creed, rather than for doctrine or for consolation
+- we read the scriptures for a visible test that could tell apart two rival churches holding the same creed.
+  We did not read only for doctrine or for comfort
 - 'the mark we found and used was rejection: the true church is the one the world hates rather than the one it
   favors, applied directly against a rival enjoying imperial protection'
-- a plain sentence functioning as a badge of identification, rather than a hidden meaning, is characteristic
-  of how words worked among us
+- in the one exchange we can show, a plain sentence worked as a badge of identity. Our cry of praise to God
+  worked the same way
 tensions:
-- the whole description rests on one extended exchange preserved in a transcript, which is a narrow base
-  for a claim about a community's habitual reading
-- nothing survives of what we thought about the violence in the scriptures, in either direction, and none
-  is supplied here
+- the whole description rests on one long exchange set down in the acts of 411. That is a narrow base for
+  a claim about how a whole community read
+- we can show little of what we thought about the violence in the scriptures. Our bishop wrote that God
+  never rejoiced in human blood, and we supply nothing past that
 relations: []
 use_note:
   means: "Donatists read scripture for a mark visible from the street that would separate two creedally identical churches, finding it in the church the world hates, and turned plain phrases like Deo laudes into badges."
   not_for:
     - "a claim about the whole community's habit of reading beyond the one 411 exchange"
-    - "a claim about what the Donatists thought of the violence in scripture"
+    - "a claim about what the Donatists thought of the violence in scripture beyond Petilian's lines"
     - "a claim about scripture as a surrendered object or how most believers heard it"
   years: {from: 311, to: 411}
-  status: reviewed
+  status: provisional
 ---
-Closes F2-P. The cell's first variant is answered from
-`don.story.conference-of-carthage-411`'s own reconstruction of Emeritus's
-chain of verses, and the answer is genuinely the thing a modern reader
-would miss: a set of texts read as an identification test between two
-visible institutions rather than as devotional or doctrinal material.
-
-The second variant is refused. `records/don/` contains no material on how
-this communion regarded scriptural violence, and the world's own
-`thin_topics` names biblical interpretation beyond Tyconius as a
-disclosed absence, so an answer here would be manufactured. The refusal
-is voiced rather than silent, following the same discipline as
-`don.dw.how-we-read-and-heard`'s refusal of the canon question.
-
-The `Deo laudes` movement is included because it makes the same point in
-non-scriptural form and is this world's one unmediated witness
-(`don.term.deo-laudes`).

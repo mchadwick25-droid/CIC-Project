@@ -23,13 +23,24 @@ confidence:
     at all.
 sources:
 - source_id: don.source.augustine-on-baptism-against-the-donatists
-  locus: 'On Baptism, Against the Donatists: the Cebarsussi and Bagai sentences quoted directly'
+  locus: 'On Baptism, Against the Donatists I.1.2 and I.5.7: Felicianus received back with those he baptized
+    in schism, neither baptism nor ordination repeated, and the council''s own word on them (npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    lines 10830-10838 and 10906-10912)'
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
-  locus: 'Answer to the Letters of Petilian: the Bagai decree quoted again and turned into the central argument against Donatist rebaptism'
+  locus: 'Answer to the Letters of Petilian: the Bagai decree quoted again and turned into the central argument
+    against Donatist rebaptism (I.10.11 to I.12.13: the decree quoted, Felicianus and Praetextatus among the twelve
+    ordainers of Maximianus, Primianus condemned and a rival bishop ordained, the two received back with those
+    they baptized; npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15504-15530); II.58.131-132, the
+    proconsul''s edicts and the laws against heretics used to expel them (lines 17028-17035); III.34.40,
+    Primianus of Carthage (lines 18776-18777); III.39.45, the council of 310 bishops (line 18842)'
   license: public-domain
 - source_id: don.source.augustine-contra-cresconium
   locus: 'Against Cresconius: the affair pressed again, its consequences still live in Augustine''s writing around 405 to 406'
+  license: public-domain
+- source_id: don.source.petschenig-scripta-contra-donatistas-csel51-53
+  locus: 'Augustine, Breviculus collationis, third day, ch. IX.18 to X.19 (augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt,
+    lines 64407-64413): the case of the Maximianists, so often put to them already, raised again at the conference'
   license: public-domain
 relations:
 - type: precondition-for
@@ -50,43 +61,19 @@ name: The internal Maximianist fracture (393-398) [2B - ongoing/internal]
 kind: ongoing
 matrix_cell: 2B
 description: >-
-  In 393 the deacon Maximian broke from our main body. His complaints concerned discipline and procedure, and they were aimed at Primian, bishop of Carthage. A council at Cebarsussi elected Maximian as a rival primate. In 394 our party held its own, much larger council at Bagai and condemned the Maximianists. From 394 to 398 we put them down. To do it, we turned the emperor's and the proconsul's laws against heretics on our own dissidents.
+  In 393 the deacon Maximian broke from our main body. He set himself against Primian, bishop of Carthage. A council at Cebarsussi condemned Primian and ordained Maximian as a rival bishop. In 394 our party held its own, much larger council at Bagai and condemned the Maximianists. From 394 to 398 we put them down. To do it, we turned the emperor's and the proconsul's laws against heretics on our own dissidents.
 
   Afterward we received the Maximianist clergy back, and we repeated neither their ordination nor their baptism.
 
-  Our own councils judged our own dissidents, with the same authority that governed the rest of our life. Yet in taking those clergy back, they did not repeat the rebaptism we otherwise insisted on. The texts state this plainly, the same texts that state the doctrine at its most absolute. They do not treat the two as canceling each other out. Augustine quotes the sentences of Cebarsussi and Bagai again and again.
+  Our own councils judged our own dissidents, with the same authority that governed the rest of our life. Yet in taking those clergy back, they did not repeat the rebaptism we otherwise insisted on. Augustine quotes our council's sentence at Bagai again and again, and sets it beside this return.
 
-  This affair is one of the deep strains in our life, between strict purity and taking people back. It bent the purity doctrine but did not break it, and it was also one of the three times we turned to the state's power, this time against our own. The conference of 411 pressed the affair against us once more.
+  This affair is one of the deep strains in our life, between strict purity and taking people back. It bent the purity doctrine but did not break it. It was also another time we turned to the state's power, this time against our own. The conference of 411 pressed the affair against us once more.
 manifestations:
-- the deacon Maximian's break from Primian of Carthage in 393 over disciplinary and procedural grievances
-- the council at Cebarsussi electing Maximian a rival primate, and the much larger council at Bagai (394)
+- the deacon Maximian's break from Primian of Carthage in 393
+- the council at Cebarsussi ordaining Maximian a rival bishop, and the much larger council at Bagai (394)
   condemning them
 - the invocation of existing imperial and proconsular anti-heretical legislation against this communion's
   own dissidents
 - the Maximianist clergy received back into office and communion without repeating either ordination or baptism
 - the affair still live in Augustine's writing c. 405-406 and pressed again at the 411 Conference
 ---
-Re-derived from the cleared Doc_08 (Cell 2B, Force 2B-4, all three layers; the longest and most
-detailed Layer 1 in that document, proportional per Doc_08 SS8 to the episode's own attestation
-strength). CROSS-CELL CONNECTIONS (Doc_08 SS4, two of the eight). Connection 5 (incoming): '2A-1 ->
-2B-4 - the mainstream party's own invocation of existing imperial and proconsular anti-heretical
-legislation against its own Maximianist dissidents in the 390s is this world's own internal use of
-the identical external legal machinery Force 2A-1 names across the whole window.' Carried as
-enabled-by don.force.oscillating-imperial-policy, reciprocal precondition-for declared there.
-Connection 6 (outgoing): '2B-4 -> 3A-1 - the fracture's own consequences remain live in Augustine's
-own writing as late as c. 405-406 and are pressed again, one final time, at the 411 Conference
-itself - an internal-ongoing force whose resolution is not complete until the ending-external
-force's own verdict.' Carried as precondition-for don.force.conference-of-411-verdict, reciprocal
-enabled-by declared there. GRAVITY LINKAGE (Doc_08 SS5, Force Index row 2B-4: G1, G4, T1, T2, D-A -
-five, the widest gravity count of any force in this world alongside 2A-1's four): T2 carried as
-precondition-for, because Doc_08's own verb for that pairing is 'the direct engine of T2' and Doc_08 states that tension's entire evidentiary base IS this affair - a founding relation, not
-a shaping one; reciprocal enabled-by declared on don.gravity.rigor-against-reception. G1, G4, T1 and
-D-A carried as associated-with, Doc_08's own verbs there being testing, operating within, supplying
-a further instance, and reported involvement respectively. THE D-A LINK CARRIED WITH ITS OWN
-QUALIFIER INTACT (Doc_08 SS5, Doc_04 SS3.5, SS6): the Circumcellion involvement in this suppression
-is REPORTED and hostile-mediated, and neither Doc_04 nor Doc_08 treats it as independently
-confirming that candidate's own character. The relation is declared because both documents declare
-it; the qualifier travels with it rather than being dropped on the way into a record. A HOMONYM
-HAZARD KEPT IN VIEW (world_core caution 7): the Maximian of this schism, a deposed deacon of 393, is
-a different person from the martyr Maximian of the Passio Isaac et Maximiani. Canon_cells left
-empty, matching this world's gravity and force records generally.

@@ -50,14 +50,13 @@ positions:
   case to Constantine, through the governor Anulinus. In 361 we asked Julian to give us back basilicas
   that had been taken from us. And in the 390s we invoked the imperial law against heretics on our own
   Maximianist dissidents. Three times, at three real moments, we used the very machinery whose standing
-  to judge us we otherwise deny. We do not call this a betrayal of our own principle. We call it what
-  it plainly is: a refusal, held as our settled posture, with three named exceptions where it served our
-  case to reach for the thing we refuse.'
+  to judge us we otherwise deny. We do not hide it. Refusal was our settled stance, and the three exceptions
+  stand beside it.'
 tensions:
 - 'We do not resolve this into either ''we never really meant the refusal'' or ''those three turns were
-  not really us.'' Both are true at once, plainly stated, in the same record: the emperor has no standing
-  to judge us, and three times we asked him to rule in our favor anyway. We hold both, because our own
-  record holds both, and we would rather you see the whole of it than a tidier half.'
+  not really us.'' Both are true at once, and we state them plainly together: the emperor has no standing
+  to judge us, and three times we turned to his power for our own case anyway. We hold both, because both are
+  true of us, and we would rather you see the whole of it than a tidier half.'
 text: >-
   We held that the emperor had no standing to judge us. Our primate is
   reported to have said as much in one line when the emperor's almoners
@@ -77,6 +76,5 @@ use_note:
     - "a claim that Donatus's retort can be shown anywhere but in Optatus's report"
     - "a claim about the rejected Rome and Arles rulings or the daylight seizures of basilicas"
   years: {from: 313, to: 411}
-  status: reviewed
+  status: provisional
 ---
-Grounded in `don.gravity.principled-refusal-vs-pragmatic-recourse` (Doc_04 SS3.6: three named, dated instances -- 313, 361, the 390s -- each independently Documented) and in Doc_07 SS4/SS6, which hold that this world's three qualified turns to imperial power are facts its own record states plainly. Donatus's retort is the text of `don.quote.donatus-quid-est-imperatori` (Optatus, Against the Donatists, Book III, line 1904, `cic/texts/optatus_against-the-donatists.txt`). The fit to canon cell F1-E is direct: this is a dispute over who has the right to decide ecclesial legitimacy. Relations: the gravity record and the quote record above.
