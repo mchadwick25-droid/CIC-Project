@@ -18,10 +18,16 @@ confidence:
     daily baptismal form are each attested in their own voice, not inferred from one another.'
 sources:
 - source_id: witt.source.luther-disputation-on-the-power-and-efficacy
-  locus: the Ninety-Five Theses, Theses 1-2
+  locus: >-
+    the Ninety-Five Theses, Theses 1-2 (cic/texts/luther_works-v1-selected_jacobs-spaeth1915.txt, lines
+    1154-1160); the explanatory letter to Staupitz on 'poenitentiam agere' as an action, not a change of
+    heart (same file, lines 1674-1681)
   license: public-domain
 - source_id: witt.source.luther-babylonian-captivity-of-the-church
-  locus: Babylonian Captivity's account of penance -- contrition, confession, satisfaction
+  locus: >-
+    Babylonian Captivity's account of penance -- contrition, confession, satisfaction (the three parts
+    'they' made of penance, each taken up in turn; cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt,
+    lines 8952-8960, 9157-9163)
   license: public-domain
 - source_id: witt.source.luther-large-catechism
   locus: the Large Catechism
@@ -74,25 +80,25 @@ world_word: repentance -- 'the whole life of believers should be repentance'
 false_friend:
 - '''penance'' heard as a punishment or penalty a priest hands down'
 - '''repentance'' heard as a single feeling of regret or a one-time conversion'
-- the Latin left untranslated as though the meaning were self-evident -- our own translators had to argue
-  for 'repent' against 'do penance'
+- the Latin left untranslated as though the meaning were self-evident -- our founder had to argue that the
+  Latin words name an action rather than a change of heart
 senses:
-  informational: 'The first thing we said in public was a sentence about this word: ''Our Lord and Master
+  informational: 'The first of our founder''s Ninety-Five Theses was a sentence about this word: ''Our Lord and Master
     Jesus Christ, when He said Poenitentiam agite, willed that the whole life of believers should be repentance''
-    -- and the second was that this could not mean ''the sacramental penance, confession and satisfaction,
-    administered by the priests.'' We used to speak of penance as having three parts, contrition, confession
+    -- and the second said this word cannot mean ''sacramental penance,'' that is, confession and satisfaction
+    administered by the priests. The old teachers made three parts of penance, contrition, confession
     and satisfaction; we re-founded each one. By 1530 we held to two parts only: ''one is contrition,
     that is, terrors smiting the conscience through the knowledge of sin; the other is faith, which is
     born of the Gospel, or of absolution.'' We even say the word had been dark before us: ''before the
     writings of Luther appeared, the doctrine of repentance was very much confused.'' In the household
-    it is daily and bodily -- baptism means ''the old Adam in us should be drowned by daily sorrow and
+    it is daily -- baptism means ''the old Adam in us should be drowned by daily sorrow and
     repentance, and die with all sins and evil lusts, and, in turn, a new person daily come forth.'''
   evidential: Attested in every register we use, from the founding Theses through the household catechism
     to the confession signed before the Emperor; the Apology names the founder by name as the one who
     cleared the word's confusion.
   personal: This word explains, in one breath, why we kept private confession and refused the sale of
-    pardons at the same time -- both answer to the same two-part shape, terror then comfort, that our
-    whole doctrine runs on.
+    pardons at the same time -- both answer to the same two-part shape, terror then
+    comfort.
   translational: 'Do not hear ''repentance'' as an episode of feeling sorry, and do not hear ''penance''
     as a penalty a priest assigns: we hold one word, a lifelong turning with two parts, daily in baptism
     and sacramental in absolution, never a work that earns anything.'
@@ -106,8 +112,5 @@ use_note:
     - "repentance as a single feeling of regret or a one-time conversion"
     - "contrition alone"
   years: {from: 1517, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 1.2 (repentance / penance, Tier 1, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][DR][TC][RT]. Author Gravity: none -- both voices, every register from the first Thesis to the Apology. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

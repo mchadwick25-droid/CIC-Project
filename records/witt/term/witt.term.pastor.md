@@ -21,7 +21,8 @@ sources:
 - source_id: witt.source.luther-large-catechism
   locus: >-
     the Large Catechism -- addressed 'to all pastors and preachers, that they should daily exercise themselves
-    in the catechism'
+    in the catechism' (Preface: title addressed to all Christians but especially to all pastors and preachers,
+    and the rebuke of lazy pastors; cic/texts/luther_large-catechism_bente-dau1921.txt, lines 42-68)
   license: public-domain
 - source_id: witt.source.luther-small-catechism
   locus: the Small Catechism -- 'what hearers owe their pastors'
@@ -75,16 +76,16 @@ false_friend:
 - the pastor heard as a settled professional clergyman rather than a called, married, often-underpaid
   office-holder we ourselves rebuke in print
 senses:
-  informational: 'Our Large Catechism is addressed ''to all pastors and preachers, that they should daily
-    exercise themselves in the catechism,'' and rebukes them: ''very negligent... some from great and
+  informational: 'Our Large Catechism opens with a plea to all Christians, and most of all to pastors and
+    preachers, to work daily in the catechism. It rebukes them: ''very negligent... some from great and
     high art... but others from sheer laziness''; ''shameful gluttons... who ought to be more properly
-    swineherds and dog-tenders than care-takers of souls and pastors.'' They are owed honor and a living
-    -- ''what hearers owe their pastors'' -- and they starve where nobles let parishes decay. They are
+    swineherds and dog-tenders than care-takers of souls and pastors.'' They are owed honor and a living,
+    as our household chart teaches under what hearers owe their pastors. They starve where nobles let
+    parishes decay. They are
     married: ''our priests were desirous to avoid these open scandals, they married wives.'''
   evidential: Attested at the catechism's own address and rebuke, and the confession's account of clerical
     marriage.
-  personal: This is the one office we rebuke, in print, in our own most-used household book -- never merely
-    praised.
+  personal: This is an office we rebuke in print, in our own catechism, and do not merely praise.
   translational: 'Do not hear ''pastor'' as a settled professional clergyman: we mean a called, married
     office-holder, often poor, told daily to read a page and rebuked by name for not doing so.'
 quick_meaning: A called, married leader. We honor him. We also rebuke him, in print, when lazy.
@@ -95,8 +96,5 @@ use_note:
     - "the pastor as a settled professional clergyman"
     - "calling as a general concept"
   years: {from: 1522, to: 1546}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 6.5 (pastor / preacher, Tier 2, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][RT][DR]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

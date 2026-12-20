@@ -19,7 +19,9 @@ sources:
 - source_id: witt.source.luther-treatise-on-the-holy-sacrament
   locus: >-
     Concerning Baptism (1519), opening only -- 'the life of a Christian, from baptism to the grave, is
-    nothing else than the beginning of a blessed death'
+    nothing else than the beginning of a blessed death' (luther_works-v1-selected_jacobs-spaeth1915.txt,
+    lines 2318-2321); the comfort of the covenant, sin 'daily more and more destroyed' and the one who
+    falls told to 'comfort himself joyfully' with his baptism (lines 2463-2483)
   license: public-domain
 - source_id: witt.source.luther-open-letter-to-the-christian-nobility
   locus: Christian Nobility -- 'through baptism all of us are consecrated to the priesthood'
@@ -29,10 +31,14 @@ sources:
   license: public-domain
 - source_id: witt.source.luther-large-catechism
   locus: >-
-    the Large Catechism, opening only -- 'faith clings to the water, and believes that it is Baptism'
+    the Large Catechism, Of Baptism -- 'faith clings to the water, and believes that it is Baptism'
+    (luther_large-catechism_bente-dau1921.txt, lines 3919-3922); when sins and conscience oppress us,
+    'Nevertheless I am baptized' (lines 4013-4017)
   license: public-domain
 - source_id: witt.source.luther-small-catechism
-  locus: the Small Catechism -- the old Adam drowned daily
+  locus: >-
+    the Small Catechism -- the old Adam drowned daily and a new person daily come forth
+    (luther_small-catechism_smith1994.txt, lines 404-406)
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: the Augsburg Confession
@@ -79,10 +85,11 @@ senses:
     It consecrates: ''through baptism all of us are consecrated to the priesthood.'' And it comforts,
     counted among our ''many absolutions.'''
   evidential: Attested at the founder's own baptism treatise and both catechisms.
-  personal: This is a death begun once and repeated every morning -- the ground of every one of us being
-    a priest, and a comfort we reach for even on our deathbed.
-  translational: 'Do not hear baptism as a one-time naming rite: we mean a death begun that is repeated
-    every morning, the ground of every Christian''s priesthood, and a comfort for the deathbed.'
+  personal: This is a death begun once and renewed every day. It is the ground of every one of us being
+    a priest. It is a comfort we hold to when our sins and our conscience press on us.
+  translational: Do not hear baptism as a one-time naming rite. We mean a death begun once and renewed
+    every day, which makes every Christian a priest and comforts us when our sins and conscience press
+    on us.
 quick_meaning: Water joined to God's word. A death begun once, renewed every day.
 distortion_risk: high
 use_note:
@@ -91,8 +98,5 @@ use_note:
     - "baptism as a one-time naming rite or a personal decision made once"
     - "the general definition of a sacrament"
   years: {from: 1519, to: 1530}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 5.2 (baptism, Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [SC][DR][TC][RT]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

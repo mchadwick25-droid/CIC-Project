@@ -16,7 +16,9 @@ confidence:
     passage.
 sources:
 - source_id: witt.source.luther-disputation-on-the-power-and-efficacy
-  locus: 'v1 1205-1388: the disputation''s own theses, contrition, penalty and the treasury of merit'
+  locus: 'v1 1205-1388: the disputation''s own theses, contrition, penalty and the treasury of merit (Th. 56-62,
+    v1 1360-1388); v1 1614-1647: the 1518 letter to Staupitz, the word on penitence that "stuck in me like a
+    sharp arrow," undated ("once")'
   license: public-domain
 - source_id: witt.source.luther-selections-from-luthers-prefaces-to-his
   locus: 'v1 365-397: the 1545 preface''s own retrospect'
@@ -35,27 +37,28 @@ name: A friar-professor's conviction that the church's practice rested on an aut
   not support
 kind: initiating
 matrix_cell: 1B
-description: 'This was a conviction "argued first over the specific, bounded question of indulgence sales, then rapidly
-  generalized." Its target, as our own texts name it, is something the church claimed to hold and hand out: a treasury of merit
+description: 'This conviction was argued first over the bounded question of indulgence sales, and then it widened.
+  Its target, as our own texts name it, is something the church claimed to hold and hand out: a treasury of merit
   that could be exchanged to release people from penalty. This is the specific mechanism the Theses attack, and
   the occasion that gave rise to this world.
 
-  Our copy of the 1545 preface stops before he tells how the conviction came to him, so we cannot date any "breakthrough." What we do hold is the conviction''s public form: the Theses and the treatises of 1520.
+  Our 1545 preface does not tell how the conviction came to him. His 1518 letter to Staupitz tells of a word on
+  penitence that "stuck in me like a sharp arrow," but it gives no date. So we cannot date any "breakthrough."
+  What we do hold is the conviction''s public form: the Theses and the treatises of 1520.
 
-  The founder''s own account of how it began is a preface written in 1545, and it frames the story openly: "Such a
-  Saul was I at that time" (v1 365). He "fell, quite unexpectedly, into this wrangling and contention" (v1
-  390-391). This is his own description of himself, and it is contested; it is carried as reported experience,
-  showing how the founder told this world its own beginning rather than established fact.
+  Looking back in 1545, the founder framed the story openly: "Such a Saul was I at that time" (v1 365). He "fell,
+  quite unexpectedly, into this wrangling and contention" (v1 390-391). This is his own telling of himself,
+  written long after. It shows how the founder told this world its own beginning.
 
   The conviction''s substance appears in its own first words, where giving to the poor is "a better work than
   buying pardons" (Th. 43). "No one is sure that his own contrition is sincere" (Th. 30). This world also refused, in its own words, to make the founder''s own person its organizing force: "I did nothing; the Word did it all" (v2
   14931).
 
-  This force gave rise to the teaching that we are justified by faith alone, in its first, limited form. Through
-  the same disputation, it also gave rise to the founding case of the terrified and comforted conscience, which
-  lies in the theses on fear and despair, fourteen theses before Th. 30. Once refused, this force shapes nothing
-  further on its own, and no text of ours shows any formation work in the Wittenberg years that is shaped
-  by indulgences.'
+  This force led on to the teaching that we are justified by faith alone. The Theses themselves do not yet speak
+  of faith. They set the Gospel against pardons as "the true treasure of the Church" (Th. 62). Through the same
+  disputation, this force also gave rise to the founding case of the terrified and comforted conscience, which
+  lies in the theses on fear and despair, fourteen theses before Th. 30. Once refused, indulgences come back in
+  our catechism only as a thing of the past (LC 3805-3807).'
 manifestations:
 - '"Such a Saul was I at that time" (v1 365); "fell, quite unexpectedly, into this wrangling and contention"
   (v1 390-391)'
@@ -65,4 +68,3 @@ manifestations:
   a defunct practice'
 - '"I did nothing; the Word did it all" (v2 14931)'
 ---
-Re-derived from the approved Doc_08 (Cell 1B, Force 1B-1). Cross-cell connections (Doc_08 §4): witt.force.parishes-state-as-reported (precondition-for). Gravity linkage (Doc_08 §5): witt.gravity.justified-by-faith-alone (precondition-for), witt.gravity.terrified-and-comforted-conscience (precondition-for) -- precondition-for used exactly where Doc_08 §5's own text uses the verb 'generated' (or its own paraphrases, 'generated as the refusal of...', 'generated in response', 'generated from the inheritance refused') for this pair, associated-with for every other verb, matching Gallic's own precedent exactly (gallic.force.egyptian-standard: 'the founding relationship an initiating-cell force has to the gravity it originates'). Canon_cells left empty, matching fleet convention for gravity/force records.

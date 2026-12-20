@@ -45,6 +45,11 @@ sources:
   locus: >-
     the Apology -- 'if the matter were to depend upon our merits, the promise would be uncertain and useless'
   license: public-domain
+- source_id: witt.source.luther-large-catechism
+  locus: >-
+    the Large Catechism, Part Third (Of Prayer) -- prayer made on God's promise, 'which cannot fail or deceive
+    me' (luther_large-catechism_bente-dau1921.txt, lines 3121-3123)
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -88,8 +93,8 @@ senses:
     me to despair,'' our own hymn sings.'
   evidential: Attested at the founding Theses, both catechisms, the confession's own logic, and the founder's
     own hymn.
-  personal: 'This is the whole purpose of our doctrine, for us: a certainty grounded outside ourselves,
-    in a promise ''that cannot fail or deceive me.'''
+  personal: 'For us this is a certainty grounded outside ourselves, in a promise that ''cannot fail or
+    deceive me.'''
   translational: Do not hear 'assurance' as self-confidence or presumption; we mean a certainty grounded
     outside the self, in a promise, against the self-torture of endless doubt.
 quick_meaning: Real certainty from faith, not endless doubt. 'I cannot doubt I have a gracious God.'
@@ -101,8 +106,5 @@ use_note:
     - "the Table Talk line about praying 'conditionaliter' as a settled verbatim quotation, since it is contested as verbatim"
     - "comfort for a troubled conscience in general"
   years: {from: 1517, to: 1546}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 9.3 (assurance / 'sure' / 'certain', Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [SC][DR][RT]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

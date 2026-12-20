@@ -30,6 +30,10 @@ sources:
   locus: 'Currie 11887 (5 Aug. 1528), 12209 (15 Feb. 1529), 12227-12228 (3 Mar. 1529), 12816-12821
     (7 Nov. 1529), 21370-21393 (2 Feb. 1539), 23368-23370 (18 Sept. 1541), 23727-23749 (26 Mar. 1542)'
   license: public-domain
+- source_id: witt.source.luther-deutsche-geistliche-lieder-the-hymns
+  locus: 'Hy 478-481, 4365-4376: "Erhalt'' uns, Herr," a children''s song against "the two arch-enemies of
+    Christ and his Holy Church, the Pope and the Turks"; "Restrain the murderous Pope and Turk"'
+  license: public-domain
 relations:
 - type: associated-with
   target: witt.gravity.two-governments
@@ -61,8 +65,8 @@ description: 'The Diet of 1530 was called "concerning measures against the Turk,
   it argued.
 
   This force came to us as a summons, a petition, a rumor and a tax. Its mark on how this world was formed
-  lies in prayer and in the naming of enemies. The Turk became one of the three named enemies of an embattled
-  Christendom, beside the devil and the pope. He also set a war on the Diet''s agenda, beside the quarrel over
+  lies in prayer and in the naming of enemies. A children''s hymn of ours names the pope and the Turk
+  together as the two arch-enemies of Christ and his Church. He also set a war on the Diet''s agenda, beside the quarrel over
   religion, at the hour our princes confessed.'
 manifestations:
 - the Diet summoned "concerning measures against the Turk, that most atrocious, hereditary, and ancient

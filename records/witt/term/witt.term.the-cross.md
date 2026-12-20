@@ -21,7 +21,14 @@ sources:
   locus: the 1519 baptism treatise -- the Holy Cross as our banner
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
-  locus: the Augsburg Confession XXVI, the true mortification
+  locus: >-
+    the Augsburg Confession XXVI, the true mortification (cic/texts/melanchthon_augsburg-confession_anon-pg275.txt,
+    lines 1041-1046); bodily exercises kept, but not to merit grace (lines 1048-1051)
+  license: public-domain
+- source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
+  locus: >-
+    the Apology XII -- the cross and punishments 'which God lays upon the old Adam' (cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt,
+    lines 5303-5305)
   license: public-domain
 retrieval:
   tier: 2
@@ -47,9 +54,9 @@ false_friend:
 senses:
   informational: 'Our Ninety-Five Theses end on it: ''Blessed be all those prophets who say to the people
     of Christ, Cross, cross, and there is no cross!'' -- against those who say ''Peace, peace.'' In baptism
-    a Christian is enrolled under ''our Captain, under Whose banner (i.e., the Holy Cross) we continually
-    fight against sin.'' Our confession calls this teaching our own kind of mortification -- ''true, earnest,
-    and unfeigned'' -- against a chosen or self-imposed kind.'
+    a Christian is enrolled under ''our Captain, under Whose banner (i. e., the Holy Cross) we continually
+    fight against sin.'' Our confession says that to bear afflictions is the ''true, earnest, and unfeigned''
+    mortification. It keeps bodily discipline too, but never as a way to merit grace.'
   evidential: Attested from the founding Theses through both confessional documents.
   personal: We do not choose the cross as a discipline; it is sent, and it is the banner under which our
     baptism enrolls us for the whole of the fight against sin.
@@ -63,8 +70,5 @@ use_note:
     - "'theology of the cross' as a system, or the cross as a voluntary austerity"
     - "temptation broadly"
   years: {from: 1517, to: 1530}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 1.7 (the cross, Tier 2, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][DR][RT]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

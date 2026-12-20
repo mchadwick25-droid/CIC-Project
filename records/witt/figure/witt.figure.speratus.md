@@ -22,7 +22,8 @@ sources:
 - source_id: witt.source.leonard-introduction-to-the-hymns-of-martin
   locus: Bacon's own bibliographic note naming "not less than three" of the 1524 hymn-book's four hymns
     as Speratus's own, including "Es ist das Heil uns kommen her"; the window anecdote, which names only
-    "a wanderer from Prussia," not Speratus by name, as its own singer
+    "a wanderer from Prussia," not Speratus by name, as its own singer (cic/texts/luther_hymns_bacon-allen.txt,
+    lines 685-692 and 105-109)
   license: public-domain
 retrieval:
   tier: 3
@@ -45,8 +46,8 @@ dates:
     held here.
 narratable: true
 bridge_line: >-
-  Paul Speratus wrote at least three of the eight hymns in the first Wittenberg hymn-book, in 1524. We
-  know almost nothing else about him. One of his hymns is said to have delighted Luther when a traveler
+  Later tellers name Paul Speratus as the writer of at least three of the eight hymns in the first Wittenberg
+  hymn-book, in 1524. We know almost nothing else about him. One of his hymns is said to have delighted Luther when a traveler
   from Prussia sang it beneath his window.
 relations:
 - type: associated-with
@@ -54,18 +55,3 @@ relations:
 - type: associated-with
   target: witt.gravity.german-for-the-people
 ---
-Narratable: true, but at a boundary this record states with unusual care, because the temptation to
-overclaim is real and specific here. What is genuinely Documented is narrow and biographical almost not
-at all: Speratus is named as the author of at least three of the eight hymns in Wittenberg's earliest hymn-book
-(1524), a fact Bacon's Introduction states directly and this record has verified against the vendored
-text. Everything else commonly attached to this figure - that he personally sang under Luther's window,
-that the encounter is a verified historical meeting between the two men - is not what the vendored text
-itself supports. The anecdote names its own singer only as "a wanderer from Prussia," never as Speratus
-in person; Speratus is named, throughout this library, only as the hymn's author, never as the
-anecdote's protagonist. witt.story.speratus-hymn-under-the-window's own text narrates the anecdote at
-exactly this narrower level, and this figure record does the same: narratable as a named hymn-writer
-whose work is attested to have reached and moved Luther, by tradition; not narratable as a person who
-is shown, by this library's own text, to have stood beneath that window himself. No other biographical
-fact about Speratus - birth, death, career, or any other writing - is attested anywhere in this library.
-
-FEC / GRAVITY LINKAGE (closed at B-5): the connection this record's own Doc_09 entry named above is now a real relations[] entry in this file's frontmatter -- associated-with to G11 (German for the people: vernacular teaching and singing, Latin retained for the learned [SUPPORTING]) -- with the reciprocal edge declared on each gravity record itself (witt.gravity.*), exactly as this note said it would when B-5 ran. No longer parked.

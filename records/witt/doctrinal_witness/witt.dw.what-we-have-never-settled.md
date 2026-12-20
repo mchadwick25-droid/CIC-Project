@@ -33,6 +33,18 @@ sources:
 - source_id: witt.core.witt
   locus: "'.thinness': the 1525 writings quoted and the 1543 treatise named but not quoted, real parts of our own history"
   license: public-domain
+- source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
+  locus: "with us the pastors and ministers are compelled publicly to instruct and hear the youth, and this ceremony produces the best fruits (cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt, lines 6897-6900)"
+  license: public-domain
+- source_id: witt.source.luther-letters-currie
+  locus: "to the Elector John, 1530: the young people so well instructed in Scripture and Catechism, boys and girls praying and talking of God (cic/texts/luther_letters-of-martin-luther_currie1908.txt, lines 13716-13719)"
+  license: public-domain
+- source_id: witt.source.luther-large-catechism
+  locus: "preface: the common people regard the Gospel altogether too lightly (cic/texts/luther_large-catechism_bente-dau1921.txt, lines 80-82)"
+  license: public-domain
+- source_id: witt.source.luther-disputation-on-the-power-and-efficacy
+  locus: "letter to Archbishop Albrecht: asks him to impose another form of preaching on the preachers of pardons, and offers him these my Disputations (cic/texts/luther_works-v1-selected_jacobs-spaeth1915.txt, lines 1066-1095); the Theses' preamble: the propositions will be discussed at Wittenberg (lines 1144-1150)"
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -43,37 +55,39 @@ retrieval:
   - "participant wants what Luther wrote in 1525 -- those lines sit in the 1525 quote records, for example witt.quote.as-when-one-must-kill-a-mad-dog"
   - "the participant asks about evidence that households did or did not keep the catechism program (retrieve witt.contested.household-catechism-reception)"
 text: >-
-  More than one thing about our own community troubled us, and we will not pretend anything we wrote settles them.
+  Some things about our own community we never settled, and we will not pretend anything we wrote settles them.
 
   Here is what we never settled. The first is the household program we prescribed: the catechism said
-  morning, table, and night, with the father's weekly question. We cannot tell you from the inside whether
-  it was actually learned and held, or only preached and printed while households let it slide. We hold
-  our own founder's own complaint that people held the Gospel too lightly. This account does not give you one village's own report of itself.
+  morning, table, and night, with the father's weekly question. Our own voices say it bore fruit. Our
+  Apology says pastors among us must teach and hear the youth, and that this brings the best fruits. In
+  1530 our founder wrote that he saw boys and girls praying and talking of God. Yet he also complained that
+  the common people held the Gospel far too lightly. None of these is one village's own report of itself.
+  From them we cannot settle how far households kept the program, or let it slide.
 
   The second is a point in our own confession. It states, in one breath, that faith makes us accounted
   righteous and that faith makes an unrighteous person righteous. It never says which of those two comes
   first, or whether one is the real claim and the other only a looser way of saying it.
 
-  The third is the word "kingdom." Our founder named two kinds across his own career: church against state,
-  and Christ against Satan. Read in our founder's own words, these are not plainly one doctrine under
-  one name. A single name for both may gather together what our founder himself kept apart.
+  The third is the word "kingdom." Our founder used it for two pairs. One is the kingdom of God and the
+  kingdom of the world, the spiritual rule and the secular one. The other is Christ's kingdom against
+  Satan's. Read in our founder's own words, these are not plainly one doctrine under one name. A single
+  name for both may join what our founder spoke of in separate writings.
 
   The fourth is our founding image, which is not as certain as it sounds when it is told to you. You have
   likely heard that our founder nailed his theses to a church door. His own letter from those very days
-  says nothing of a door, a hammer, or any public act at all. It is a private letter to a churchman, asking
-  for a quiet correction.
+  says nothing of a door or a hammer. It is a letter to his own archbishop, asking him to correct the
+  preachers of pardons. It ends by offering him the theses, which call for a debate at Wittenberg.
 
   Two real parts of our own history are harder still. In 1525 our founder wrote against a rising of the
-  common people. We hold those writings and can say what they argued, as far as the lines we have checked
-  carry it. In 1543 he wrote a treatise against the Jews. We name that treatise. We do not quote it, and we do not describe its argument. We do not soften either fact by silence.
+  common people. We hold those writings and can say what they argued from their own lines. In 1543 he wrote a treatise against the Jews. We name that treatise. We do not quote it, and we do not describe its argument. We do not soften either fact by silence.
 positions:
-- "we cannot say if ordinary households took in the household catechism program. It may have been only preached and printed. Practice may have fallen short. That is genuinely unsettled in all we hold. Our founder's word is not a village's own report of itself"
+- "we cannot say how far ordinary households took in the catechism program. Our own voices say it bore fruit, and our founder also complained that people held the Gospel too lightly. Neither is a village's own report of itself"
 - "our confession states two wordings for justification together, on purpose, without ranking them -- which one is fundamental is not something our own texts settle"
-- "even our founder's most famous act is not named in his own dated letter from those same days. That act is nailing his theses to a church door. The letter speaks only of a private, deferential request"
+- "even our founder's most famous act is not named in his own dated letter from those same days. That act is nailing his theses to a church door. The letter asks his archbishop to correct the preachers of pardons and offers him the theses for debate"
 - "two hard parts of our own history are named honestly. We quote the 1525 writing against the rising. We name the 1543 treatise against the Jews and do not quote it"
 tensions:
-- "none of these four unsettled questions is something this record resolves -- naming them honestly is the whole of what this record does; a participant wanting a final answer to any one of them will not get one here"
-- "the 1525 writings are held and the 1543 treatise is not; this record says no more of either than witt.core.witt and the 1525 quote records carry"
+- "none of these four unsettled questions is settled here. Naming them honestly is the whole of what we do in this witness. A participant wanting a final answer to any one of them will not get one here"
+- "the 1525 writings are held and the 1543 treatise is not. We say no more of either than our own lines carry"
 relations:
 - type: associated-with
   target: witt.quote.the-sword-is-at-your-throats
@@ -95,8 +109,5 @@ use_note:
     - "a narration of the 1525 writings beyond the six passages of them we give, or of the 1543 treatise, which we do not quote"
     - "anything showing that households did or did not keep the catechism program, which is contested"
   years: {from: 1517, to: 1543}
-  status: reviewed
+  status: provisional
 ---
-Sources: witt.contested.household-catechism-reception, witt.contested.justification-accounted-and-made, witt.contested.two-governments-historical-scope, witt.contested.theses-door-posting, and witt.core.witt's thinness and cautions fields.
-
-The 1525 writings are named as held and the 1543 treatise as not held. The record says no more of either text.

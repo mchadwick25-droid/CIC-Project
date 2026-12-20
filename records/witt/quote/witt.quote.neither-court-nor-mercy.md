@@ -65,11 +65,11 @@ speaker_or_author: >-
 license: verbatim
 modern_lens_note: >-
   A modern reader may expect this letter to be an apology. It is not. Luther keeps the hard line -- "we
-  ought to slay the rebels without any mercy" -- and draws one limit: mercy for captives and those who
+  ought to slay the rebels without any mercy" -- and draws two limits: mercy for captives and those who
   surrender, and no praise for lords who rage. Whether the earlier tract really said that is his claim; the
   tract itself asks a Christian ruler to offer terms before fighting, and calls on the rulers to have mercy on people the
-  peasants forced to join them by rescuing them with the sword, but it does not speak of surrender. "Turks" in his list was the common word then
-  for the Muslims of the Ottoman Empire. "Court" means a trial or hearing.
+  peasants forced to join them by rescuing them with the sword, but it does not speak of surrender. "Turks" in his list means the Muslim
+  Turks. "Court" means a trial or hearing.
 modern_rendering: >-
   For rebellion is a crime that deserves neither a trial nor mercy. That is so whether it happens among
   heathen, Jews, Turks, Christians, or any other people. The crime is already heard, judged, condemned and
@@ -107,9 +107,7 @@ use_note:
   status: provisional
 ---
 Verbatim from cic/texts/luther_works-v4-selected_various1931.txt, lines 13440-13462 (Philadelphia Ed.
-vol. IV p. 278, page header at 13432), in the Open Letter whose text opens at line 12370. The quoted span
-opens at "For rebellion is a crime" mid-line 13440 and closes at "or to praise their raving." mid-line
-13462; the next sentence carries a footnote marker ("knight-lets^", 13462-13463) and is left out. The
+vol. IV p. 278, page header at 13432), in the Open Letter whose text opens at line 12370.
+The
 earlier tract's offer of terms is at lines 12107-12109 and its plea for mercy on those the peasants forced
 to join is at lines 12218-12230; the word "surrender" does not occur in that tract (lines 11802-12266).
-No change within the quoted span.

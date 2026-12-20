@@ -15,7 +15,20 @@ confidence:
     calling) carried as an alias, not a divergence (Doc_04 §3 G7). No Confidence/Gravity Cross-Check divergence.
 sources:
 - source_id: witt.source.luther-open-letter-to-the-christian-nobility
-  locus: 'v2 2159-2236: the priesthood of all believers; office, not estate'
+  locus: 'v2 2159-2236: the priesthood of all believers; office, not estate; 2214-2217: no one may act ''without our
+    consent and election'''
+  license: public-domain
+- source_id: witt.source.luther-eight-wittenberg-sermons
+  locus: 'v2 14778-14779: ''regularly called by the Council to preach in this place'' (1522)'
+  license: public-domain
+- source_id: witt.source.luther-treatise-on-good-works
+  locus: 'v1 6863-6874: work at a trade, eat, drink, sleep, God served by all things done ''in faith'''
+  license: public-domain
+- source_id: witt.source.luther-large-catechism
+  locus: 'LC 1715: marriage ''the most common and noblest estate'''
+  license: public-domain
+- source_id: witt.source.luther-small-catechism
+  locus: 'SC 616-619: The Home Chart, passages for all holy orders and statuses in life'
   license: public-domain
 - source_id: witt.source.luther-to-the-knights-of-the-teutonic
   locus: 'v3 20887-20913: the Teutonic Order''s monastic vows refused'
@@ -86,15 +99,16 @@ description: '''It is pure invention that pope, bishops, priests and monks are t
   the Home Chart''s own shape, and the climax of the martyrs'' ballad.
 
   It lasts across both of this world''s voices, with two changes our own texts show. First, the wording splits: one side
-  uses "office" and "estate," while Melanchthon uses "calling." Second, by 1522-30 a limit appears that the 1520
-  text did not have: a person must be "regularly called."
+  uses "office" and "estate," while Melanchthon uses "calling." Second, the limit grows plainer. The 1520 text already
+  says no one may take the office "without our consent and election." By 1522-30 the words are that a person must be
+  "regularly called."
 
   It organizes the social side of life, deciding who may do what and what counts as a holy station, but it does
   this within the setting justified by faith alone, the Word, and promise and sign set up. Works are good only "in
   faith," as justified by faith alone holds; the office is defined by the Word; and the priest administers the sacraments,
   as promise and sign holds.
 
-  Of all the gravities, its 1520 form is also the most visibly fenced in by 1530. It bends to those convictions
+  By 1530 its 1520 form is also fenced by the rule of a regular call. It bends to those convictions
   and to the forces acting on it rather than organizing them.
 
   It began as the refusal of the first wall, the clergy''s claim to be "spiritual" over against the "temporal."
@@ -102,8 +116,8 @@ description: '''It is pure invention that pope, bishops, priests and monks are t
   monastic form, which the inheritance refused also shaped, as with the Teutonic knights and the martyrs'' "monkish
   garb."
 
-  Then the reform''s own inner pressure fenced it in. The universal priesthood of 1520 gained an explicit need for
-  a regular call, which appears in the Sermons of 1522 and Article XIV of 1530. That change came as the reform''s
+  Then the reform''s own inner pressure fenced it in. The universal priesthood of 1520 already asked for
+  the community''s consent. The Sermons of 1522 and Article XIV of 1530 name this a regular call. That change came as the reform''s
   own radicals pressed ahead. In the confessional writing it was reworded as "calling," and it held.'
 manifestations:
 - '"It is pure invention that pope, bishops, priests and monks are to be called the ''spiritual estate''...
@@ -123,6 +137,5 @@ use_note:
     - "the household catechism as a teaching mechanism"
     - "the ideal of equal estates as ordinary social practice"
   years: {from: 1520, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the approved Doc_04 (§2.1 candidate G7 -> §3 G7 -> §7 row G7; SUPPORTING). Interaction Matrix (Doc_04 §5, row/col G7): G1 (S), G2 (R), G3 (S), G4 (R), G5 (R(t)), G6 (R), G8 (R), G9 (R), G11 (R(t)), G12 (R(t)), G13 (C) -- all carried as associated-with here, R/S/C character preserved in this record's own description field above, per Gallic's own precedent (relation TYPE is not overloaded to carry the R/S/C code). DECLARED ABSENCES, not converted into a relation here: G10. Forces-connection (Doc_08 §5): witt.force.inheritance-refused (enabled-by), witt.force.papal-force-initiating (enabled-by), witt.force.internal-radical-force (associated-with), witt.force.internal-fracture-fenced (associated-with), witt.force.imperial-force-ongoing (associated-with), witt.force.confessional-territorial-transformation (associated-with) -- enabled-by used exactly where Doc_04's own notation uses the verb 'generated' for this force/gravity pair, associated-with for every other verb (held, intensified, shifted, reshaped, fenced, fractured, re-set, reversed, settled, pressed, corrupted), matching Gallic's own precedent exactly.

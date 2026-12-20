@@ -38,7 +38,7 @@ retrieval:
   - free will, or bondage of the will
   - the Erasmus debate
   prefer_instead:
-  - the participant means predestination as a separate question, which our library does not develop
+  - the participant means predestination as a separate question
 relations:
 - type: associated-with
   target: witt.term.justification
@@ -64,7 +64,7 @@ senses:
     Holy Spirit is not a sceptic.'''
   evidential: The one sustained argument in our library, weighted to a single OCR-degraded work; the confession's
     own statement is the cleaner witness.
-  personal: This is the ground of our refusal of merit -- what cannot even begin toward God cannot earn
+  personal: This is one ground of our refusal of merit -- what cannot even begin toward God cannot earn
     anything from God.
   translational: 'Do not hear ''free will'' denied as denying every human choice: we mean a will free
     for civil things and bound toward God -- and a claim we insist on asserting, not holding lightly.'
@@ -74,10 +74,7 @@ use_note:
   means: "Free will meant a will free for ordinary civil good but bound toward the righteousness God asks, which only the Holy Spirit gives."
   not_for:
     - "free will as a philosophical problem of determinism, or as denying all human choice"
-    - "a developed doctrine of predestination, which our texts do not carry"
+    - "predestination as a question apart from the will's bondage"
   years: {from: 1520, to: 1545}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 2.9 (free will / bondage, Tier 2, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][TC][DR]. Author Gravity: weighted to a single work (Bondage) whose OCR requires per-quotation re-check. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

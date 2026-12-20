@@ -14,9 +14,9 @@ confidence:
   evidentiary_weight: load-bearing
   formation_confidence: Documented
   divergence_note: 'Documented at the hymnal prefaces and the confessional statement of purpose alike;
-    evidential weakness disclosed, not used to hold down the tier: no hymn text beyond a few openings
-    has been read in this build, every English line is a single translator''s rendering, and no tune or
-    parish record is in our library -- what any parish actually sang is Inferential/Thin. This record
+    evidential weakness disclosed, not used to hold down the tier: the hymn texts stand in our library
+    in German with English renderings by several translators, but no tune in notation and no parish
+    record is there -- what any parish actually sang is Inferential/Thin. This record
     carries Reported-Experience Status for the same reason.'
 sources:
 - source_id: witt.source.luther-large-catechism
@@ -26,7 +26,7 @@ sources:
   locus: the Small Catechism -- 'go about your work and perhaps sing a song'
   license: public-domain
 - source_id: witt.source.luther-deutsche-geistliche-lieder-the-hymns
-  locus: the hymn texts (Bacon's composite English; tunes absent from the file)
+  locus: the hymn texts, German with English renderings by several translators (tunes named, not written out); 'Ein' feste Burg', hymn XXVI (luther_hymns_bacon-allen.txt, lines 3660-3720)
   license: public-domain
 - source_id: witt.source.luther-four-hymnal-prefaces-to-walters-gesangb
   locus: the four hymnal prefaces -- 'to make a good beginning and to encourage others'
@@ -40,10 +40,13 @@ sources:
 - source_id: witt.source.johann-letter-of-reminiscence-on-luther-as
   locus: >-
     Walter's late reminiscence -- 'he kept me three weeks long at Wittenberg... until the first German
-    Mass was sung'
+    Mass was sung' (luther_hymns_bacon-allen.txt, lines 743-790)
+  license: public-domain
+- source_id: witt.source.coleridge-heine
+  locus: Heine, as quoted in Bacon's introduction -- the hymn made on the way to Worms (luther_hymns_bacon-allen.txt, lines 597-600); Bacon's footnote doubts it (lines 857-866)
   license: public-domain
 - source_id: witt.source.cyriacus-preface-to-the-cithara-lutheri
-  locus: Spangenberg's preface
+  locus: Spangenberg's preface, as quoted in Bacon's introduction (luther_hymns_bacon-allen.txt, lines 556-571)
   license: public-domain
 retrieval:
   tier: 1
@@ -52,7 +55,7 @@ retrieval:
   - what our hymns were for
   - '''A Mighty Fortress'''
   prefer_instead:
-  - the participant wants a specific hymn's full text -- our library holds only openings and fragments
+  - the participant wants a specific hymn's full text rather than what our hymns were for
 relations:
 - type: associated-with
   target: witt.term.the-word
@@ -75,13 +78,13 @@ relations:
 - type: associated-with
   target: witt.term.pastor
 plain_meaning: Hymns are songs in our own language, written to teach ordinary people who cannot read Latin.
-  We sing them at work, at burial, and inside our services. Old tunes often carry new, Christian words.
+  We sing them at work, at burial, and inside our services. Some old tunes carry new, Christian words.
 world_word: hymn -- German song, 'to make a good beginning,' teaching the unlearned
 false_friend:
 - hymns heard as mere ornament or mood in a service
 - the German hymn heard as a total break with Latin, when we kept both side by side
-- '''A Mighty Fortress'' heard as a battle-anthem sung defiantly at Worms -- our own translator''s footnote
-  refuses that legend'
+- '''A Mighty Fortress'' heard as a battle-anthem first sung at Worms, a tale later tellers both tell and
+  doubt'
 senses:
   informational: '''To make a good beginning and to encourage others who can do it better, I have myself,
     with some others, put together a few hymns, in order to bring into full play the blessed Gospel''
@@ -92,14 +95,13 @@ senses:
     dirges nor lamentations, but comforting songs,'' old tunes kept with new words: ''the notes and melodies
     are of great price; it were pity to let them perish; but the words to them were unchristian and uncouth,
     so let these perish.'''
-  evidential: Attested at the hymnal prefaces, the confession, and one late reminiscence (Walter) -- the
-    fullest non-founder voice in our library, though evidentially thin (no tune, one witness, decades
-    on).
-  personal: This is the register with the widest reach among our own people -- teaching set to old tunes
-    so the unlearned may learn or pray while the learned keep their Latin.
-  translational: 'Do not hear our hymns as mere ornament, or the German hymn as abolishing Latin, or ''A
-    Mighty Fortress'' as a defiant anthem at Worms: we mean teaching set to memorable tunes, a household
-    work-song, a burial comfort, and a weapon against the devil.'
+  evidential: Set down in the hymnal prefaces and in our confession. Beside them stand Walter's memories,
+    written some forty years on, and Spangenberg's praise of Luther's hymns.
+  personal: This is teaching that reaches the common people. Our songs are set to tunes so the unlearned
+    may learn and pray. The learned keep their Latin.
+  translational: Do not hear our hymns as mere ornament. Do not hear the German hymn as doing away with
+    Latin. We mean teaching set to tunes that stay in the mind. A hymn is a work-song in the house, a comfort
+    at burial, and a weapon against the devil.
 quick_meaning: Songs in our own language, teaching those who cannot read Latin.
 distortion_risk: high
 use_note:
@@ -107,12 +109,7 @@ use_note:
   not_for:
     - "hymns as mere ornament or mood in a service"
     - "the German hymn as a total break with Latin"
-    - "a specific hymn's full text, since we hold only openings and fragments"
+    - "'A Mighty Fortress' as a battle-anthem first sung at Worms"
   years: {from: 1523, to: 1545}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 4.9 (hymn / German singing, Tier 1 ↑ from Doc_03's estimate of 2). Register emic. Doc_06 tags: [SC][RT][DR]. Author Gravity: none -- both voices, plus the fullest non-founder attestation in the build. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Reported-Experience Status (Doc_06 §5 entry 4.9): reported as our own self-understanding, not assessed for historical accuracy; the hymn's formative work is central by our own account and by the register's reach, while what was actually sung, where, and to what tune is thinly attested -- one late participant, no tune, no parish record.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

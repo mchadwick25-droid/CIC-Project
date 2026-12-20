@@ -31,6 +31,19 @@ sources:
 - source_id: witt.quote.neither-court-nor-mercy
   locus: the Open Letter, where Luther stands by the tract and speaks of mercy
   license: public-domain
+- source_id: witt.source.luther-admonition-to-peace
+  locus: >-
+    Admonition to Peace, to the peasants: princes who 'oppress the people so unbearably' have no excuse; 'you make
+    yourselves your own judges, and avenge yourselves' (cic/texts/luther_works-v4-selected_various1931.txt, lines 10671-10677, 10814-10818)
+  license: public-domain
+- source_id: witt.source.luther-against-the-robbing-and-murdering-hordes
+  locus: >-
+    'let everyone who can, smite, slay, and stab, secretly or openly' (cic/texts/luther_works-v4-selected_various1931.txt, lines 11957-11959)
+  license: public-domain
+- source_id: witt.source.luther-open-letter-on-the-hard-book
+  locus: >-
+    'we ought to slay the rebels without any mercy' (cic/texts/luther_works-v4-selected_various1931.txt, lines 13455-13457)
+  license: public-domain
 canon_question_id: _fleet.canon.f3-p-02
 tags: [hard-places]
 exchange:
@@ -45,16 +58,16 @@ exchange:
 
     He wrote to both sides. To the princes he said that the sword was at their throats, and that they were
     the cause of God's anger. He wrote that it would surely come upon them if they did not change their
-    ways in time. To the peasants he granted that the princes "oppress the people beyond bearing," and that
-    they have no excuse. Then he turned on the peasants. "You make yourselves your own judges," he wrote.
-    "You take revenge for yourselves," he went on. He said that went against Christian law and the Gospel.
+    ways in time. To the peasants he granted that the princes "oppress the people so unbearably," and that
+    they have no excuse. Then he turned on the peasants. He told them that "you make yourselves your own judges," and
+    that they took revenge for themselves. He said that went against Christian law and the Gospel.
 
-    In a harder tract he wrote that the rebels were to be struck down. "Let everyone who can, strike, kill
-    and stab, secretly or openly," he wrote. "It is the time of the sword, not the day of grace," he told
+    In a harder tract he wrote that the rebels were to be struck down. He wrote, "let everyone who can, smite,
+    slay, and stab, secretly or openly." "It is the time of the sword, not the day of grace," he told
     the rulers. He wrote that any peasant who is killed is lost in body and soul.
 
-    Later, in an open letter, he stood by the harder tract. "We ought to kill the rebels without any
-    mercy," he wrote. He also wrote that he never taught that no mercy should be shown to captives and to
+    Later, in an open letter, he stood by the harder tract. He wrote that he had been right to say "we ought to slay the rebels without any
+    mercy." He also wrote that he never taught that no mercy should be shown to captives and to
     those who had surrendered. His critics said he had. He wrote that his book proves the opposite. We do
     not settle that.
 
@@ -68,4 +81,3 @@ use_note:
   years: {from: 1525, to: 1525}
   status: provisional
 ---
-Hard-places exchange for the canon question on power used against Christians who disagreed. The turn reports what Luther wrote in 1525 to the princes and to the peasants, using only the six 1525 quote records, and gives neither a defense nor a condemnation.

@@ -16,13 +16,19 @@ confidence:
     saying quoted here is Contested as verbatim, Documented as Aurifaber's report.
 sources:
 - source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
-  locus: 'Ap 8447-8449: the Confutation withheld in writing, cited as ''the adversaries'' -- the Confutation''s own text is never independently vendored, reaching this library only as the Apology answers it'
+  locus: 'Ap 8447-8449: the Confutation withheld in writing, cited as ''the adversaries'''
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: 'AC 765-766, 787-799: married priests defended; the gate kept, what it checks changed'
   license: public-domain
 - source_id: witt.source.luther-eight-wittenberg-sermons
   locus: 'v2 15468-15476: the Easter compulsion, remembered with a graveyard attached'
+  license: public-domain
+- source_id: witt.source.roman-confutation-of-the-augsburg-confession
+  locus: 'CR 27 3645-3670: the Confutation''s own Latin text begins, the German from about line 12883; CR 27 29070-29086: the Apology''s Latin preface, the Confutation read before the princes and a copy refused except on dangerous terms'
+  license: public-domain
+- source_id: witt.source.luther-babylonian-captivity-of-the-church
+  locus: 'v2 10412-10414: the book closes on a rumor of "new bulls and papal maledictions" against its author'
   license: public-domain
 relations:
 - type: precondition-for
@@ -53,12 +59,11 @@ description: 'After the bull, the papal force continues in three forms our own t
   which was read before the Emperor while our party was refused a written copy: "they were unwilling to
   exhibit to us a copy of their Apology" (Ap 8447-8449). Our side cites it again and again as "the
   adversaries." The second is the confession''s own report that "men, and that, priests, are cruelly put to
-  death... for no other cause than marriage" (AC 765-766). We hold the confession making this argument,
-  while the practice the argument takes for granted is widely accepted. The third is the Easter communion law, the
-  fast, and the seven hours, which the world remembers as compulsions it had left behind. We give the Roman side of this period only as the answering side quotes it.
+  death... for no other cause than marriage" (AC 765-766). The third is the Easter communion law, the
+  fast, and the seven hours, which the world remembers as compulsions it had left behind. The Confutation also speaks in its own Latin and German words.
 
   Inside this world, the name for this force changes with the kind of writing. The sermons call it "the pope...
-  the Antichrist," the catechism calls it "the old way under the Pope" (LC 4327), and the confession speaks of
+  the Antichrist," the catechism calls it "the old way under the Pope" (LC 4327), and the confession, claiming agreement, speaks of
   "the Church of Rome as known from its writers" (AC 631-633). The body remembers it as a command with a graveyard
   attached: "he who does not go [to the sacrament at Eastertide] shall not be buried in consecrated ground" (v2
   15468-15470). The conscience remembers it as its tormentor: "The Pope is a mere tormentor of the conscience" (TT
@@ -66,7 +71,7 @@ description: 'After the bull, the papal force continues in three forms our own t
 
   This force held in place and strengthened four of the world''s gravities: justification by faith alone, the
   authority of the Word, promise and sign in the sacraments, and the terrified and comforted conscience. This
-  shows in the Babylonian Captivity, "written against the bull''s year"; in the "under the bench" form; and in the
+  shows in the Babylonian Captivity, which closes on a rumor of new bulls against its author; in the "under the bench" form; and in the
   pope as "tormentor of the conscience." Through the deaths of married priests, it also strengthened the world''s
   teaching on vows, chastity, and marriage. The removal of this force was itself a force, and the founder reports
   it: "because the nonsense of the Pope has been abolished... [they] go one, two, three years, or even longer
@@ -82,4 +87,3 @@ manifestations:
 - '"because the nonsense of the Pope has been abolished... [they] go one, two, three years, or even longer
   without the Sacrament" (LC 4238-4241)'
 ---
-Re-derived from the approved Doc_08 (Cell 2A, Force 2A-1). Cross-cell connections (Doc_08 §4): witt.force.parishes-state-as-reported (precondition-for); witt.force.inheritance-refused (enabled-by), witt.force.papal-force-initiating (enabled-by). Gravity linkage (Doc_08 §5): witt.gravity.justified-by-faith-alone (associated-with), witt.gravity.the-word (associated-with), witt.gravity.promise-and-sign (associated-with), witt.gravity.terrified-and-comforted-conscience (associated-with), witt.gravity.vows-chastity-and-marriage (associated-with), witt.gravity.embattled-christendom (associated-with), witt.gravity.hearers-and-repeaters-of-words (associated-with) -- precondition-for used exactly where Doc_08 §5's own text uses the verb 'generated' (or its own paraphrases, 'generated as the refusal of...', 'generated in response', 'generated from the inheritance refused') for this pair, associated-with for every other verb, matching Gallic's own precedent exactly (gallic.force.egyptian-standard: 'the founding relationship an initiating-cell force has to the gravity it originates'). Canon_cells left empty, matching fleet convention for gravity/force records.

@@ -15,8 +15,10 @@ confidence:
   divergence_note: >-
     Documented that two named men, John and Henry, were burned at Brussels for refusing to
     recant (the song's editor dates it 1 July 1523; the song's own heading says 1522), attested within months by a near-contemporary author (witt.story.brussels-martyrs). Thin, and
-    named as thin, for what an outside observer made of our own worship: no outside account of it is among this
-    world's source records; the Roman Confutation answers our confession and does not describe our worship.
+    named as thin, for what an outside observer made of our own worship: the Roman Confutation answers our
+    confession, and in its article on the Mass it complains that the rites are held in German and claims
+    less devotion among those who hear the Mass in German (Corpus Reformatorum 27, Latin text, lines
+    9361-9374, 9500-9514); no outsider of our own years describes one of our services from his own eyes.
 sources:
 - source_id: witt.story.brussels-martyrs
   locus: >-
@@ -31,8 +33,26 @@ sources:
   license: public-domain
 - source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
   locus: >-
-    the Apology's quotation of, and answer to, Rome's reply -- the only trace of an outside voice, and
-    the Confutation's own text is in the Library (Corpus Reformatorum 27) and answers the Confession
+    the Apology's quotation of, and answer to, Rome's reply, and the Confutation's own text is in the Library (Corpus Reformatorum 27) and answers the Confession
+  license: public-domain
+- source_id: witt.source.roman-confutation-of-the-augsburg-confession
+  locus: >-
+    Latin Confutatio, on the Mass: displeasure that the rites are performed in German, not Latin, against the
+    custom of the whole Roman church (cic/texts/corpus-reformatorum_v27-confutatio-et-apologia-confessionis-augustanae-lat-deu_bindseil1859.txt,
+    lines 9361-9374); they themselves do not perform the whole Mass in German, and experience shows greater
+    devotion among Germans who did not understand Latin than among those who now hear the Mass in German
+    (lines 9500-9514)
+  license: public-domain
+- source_id: witt.source.luther-deutsche-geistliche-lieder-the-hymns
+  locus: >-
+    hymn V, heading: the two martyrs burnt at Brussels by the Sophists of Louvain, in the year 1522
+    (cic/texts/luther_hymns_bacon-allen.txt, lines 1744-1745); stanzas 3-6, the Sophists from Louvain, the
+    monkish garb taken off, true priests of God's own making (lines 1769-1807)
+  license: public-domain
+- source_id: witt.source.luther-letters-currie
+  locus: >-
+    Henry von Zutphen hanged and burned in Dietmarschen (cic/texts/luther_letters-of-martin-luther_currie1908.txt,
+    lines 9359-9361); on Leonhardt Kaiser's death, who offered up his body as a sacrifice (lines 11140-11173)
   license: public-domain
 retrieval:
   tier: 2
@@ -43,36 +63,34 @@ retrieval:
   - "participant wants the martyrs' own reported last words treated as verified reportage rather than a ballad's own commemorative voice"
   - "the participant asks about the event itself as told (retrieve witt.story.brussels-martyrs)"
 text: >-
-  We give you no outsider's account of our worship. What comes closest is Rome's reply to our confession, the Confutation. It answers what we confessed. It does not describe our worship. Our own Apology quotes it and answers it.
+  The nearest outside account of our worship in our own years is Rome's reply to our confession, the Confutation. It mostly answers what we confessed. But it does say a little about our worship from outside. It complains that we held the church's rites in German, against the custom of the whole Roman church. It notes that even we did not say the whole Mass in German. And it claims that Germans who once heard the Mass in Latin showed more devotion than those who now hear it in German. Our own Apology quotes it and answers it.
 
   We do not have a whole cult of martyrdom. So we cannot answer broadly whether wanting to die as a martyr,
-  and calling it faithfulness, is a death wish in religious language. We have exactly one case. On the first of July,
-  1523, two young monks, John and Henry, were burned at Brussels after theologians from
-  Louvain pressed them to take back a teaching they had come to hold, and they refused. Our founder, in
-  Wittenberg, wrote a ballad about it within the year -- our only martyr-song. The ballad says that, stripped
-  of their monks' habits, they were by the power of grace true priests of God's own making. We would not
-  call that a death wish. We would call it a refusal to deny God's Word, held to its real cost. Our one
-  ballad cannot settle for a doubter whether that is faithfulness or something else. It tells us what
-  it cost these two men, once.
+  and calling it faithfulness, is a death wish in religious language. Our one martyr-song tells of one case.
+  Two young monks, John and Henry, were burned at Brussels after theologians from
+  Louvain pressed them to take back a teaching they had come to hold, and they refused. The song's own
+  heading sets it in the year 1522. Our founder wrote a ballad about it within the year -- our only
+  martyr-song. The ballad says that, stripped of their monks' habits, they were by the power of grace
+  true priests of God's own making. Our founder's letters name a few others who died for the teaching,
+  such as Henry von Zutphen and Leonhardt Kaiser. We would not call that a death wish. We would call it a
+  refusal to deny God's Word, held to its real cost. Our one ballad cannot settle for a doubter whether
+  that is faithfulness or something else. It tells us what it cost these two men, once.
 positions:
-- "we give no outsider's account of our own worship. The nearest text is Rome's reply, the Confutation. It answers our confession and does not describe our worship"
+- "the nearest outside account of our worship in our own years is Rome's reply, the Confutation. It mostly answers our confession, but it also complains that we held the rites in German"
 - "John and Henry, two named men, were burned at Brussels for refusing to recant. Luther's ballad is for these two; he later named others who died for the teaching, but this witness tells only this martyr story"
 - "the ballad our founder wrote of their deaths names its own point plainly: by that refusal, they became true priests of God's own making, no ordination needed"
 - "we would not call that faithfulness a death wish -- we would call it a promise held at its real cost, though we do not claim our one ballad can settle the question for someone who doubts it"
 tensions:
-- "the outside-account question is not a thin answer we are stretching -- no record of this world yet lets an outsider's own eyes describe our worship"
-- "the martyrdom itself is well documented (two names, one date, a near-contemporary author); the martyrs' own reported cheerfulness and exact words are the ballad's own commemorative voice, not an independent witness standing beside it, and we do not blur the two"
+- "the outside-account question has only a thin answer. Rome's reply says a little about our worship, but no outsider of our own years describes one of our services from his own eyes"
+- "we know the martyrdom from our founder's own ballad and his letters, which name the two men. The martyrs' reported cheerfulness and exact words are the ballad's own voice of praise, not a separate witness beside it, and we do not blur the two"
 relations: []
 use_note:
-  means: "This witness gives no outsider's account of our worship, and holds that John and Henry were burned at Brussels, celebrated in our founder's ballad."
+  means: "This witness holds that Rome's reply says little of how we worship, and that two young men were burned at Brussels, as our founder's song tells."
   not_for:
     - "the martyrs' reported words and cheerfulness as reported fact rather than the ballad's commemorative voice"
     - "a claim that we held a broad cult or theology of martyrdom"
-    - "the Roman Confutation as an outside account of our worship, which it is not"
+    - "Rome's reply taken as a full outside account of how we worship, beyond its few words on the German rites"
     - "the event itself as told"
   years: {from: 1523, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Sources: witt.story.brussels-martyrs, witt.term.martyr, and witt.source.roman-confutation-of-the-augsburg-confession (in the Library as Corpus Reformatorum 27). Cited term, story and force records were not re-read for this record.
-
-A related demonstration turn on the same cell is witt.demo.true-priests-by-no-ordination.

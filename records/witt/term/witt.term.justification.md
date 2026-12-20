@@ -32,7 +32,7 @@ sources:
   locus: the Augsburg Confession IV, XX -- 'this faith God imputes for righteousness in His sight'
   license: public-domain
 - source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
-  locus: the Apology IV -- both wordings held together on purpose
+  locus: the Apology IV -- both wordings held together on purpose; 'For Scripture speaks in both ways' (melanchthon_apology-augsburg-confession_bente-dau1921.txt, lines 1079-1091); 'the merits of another, namely, of Christ' (lines 8685-8687)
   license: public-domain
 retrieval:
   tier: 1
@@ -82,7 +82,7 @@ senses:
   informational: >-
     'This faith God imputes for righteousness in His sight' -- and 'in this controversy the chief topic
     of Christian doctrine is treated.' Our own word for the ground is 'the merits of another, namely,
-    of Christ alone.' Remission of sins 'is something promised for Christ's sake. Therefore it cannot
+    of Christ.' Remission of sins 'is something promised for Christ's sake. Therefore it cannot
     be received except by faith alone. For a promise cannot be received except by faith alone.' We say
     the word does two things at once, on purpose: 'by faith itself, we are for Christ's sake accounted
     righteous... and because "to be justified" means that out of unjust men just men are made, or born
@@ -96,9 +96,10 @@ senses:
     Our whole doctrine turns on this word being able to give a terrified conscience something sure --
     'how will such persons sustain themselves in death who have heard nothing of this faith?'
   translational: >-
-    Do not resolve this word into 'a legal fiction' or into 'a moral improvement.' We hold the two descriptions
+    Do not resolve this word into a legal fiction or into a moral improvement. We hold the two descriptions
     together on purpose: accounted and made righteous, received by faith alone, for Christ's sake. Our
-    own texts leave open exactly how the two relate. They give no settled formula.
+    Apology ties the two together. To be made just is to receive the remission of sins, and so to be
+    accounted just.
 quick_meaning: God's act of naming us righteous, and of making us so, through faith, for Christ's sake.
 distortion_risk: high
 use_note:
@@ -109,12 +110,5 @@ use_note:
     - "faith itself as trust"
     - "any reading of justification beyond what our texts say"
   years: {from: 1520, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 2.2 (justification / to justify, Tier 1, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][TC][DR][RT][CT]. Author Gravity: none by attestation; weighted to the Apology's technical development. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-CT status carried from Doc_06 SS2.1: two contest types -- meaning within its historical context (how 'accounted' and 'made' relate) and relationship to present-day traditions (this entry characterizes none). No secondary source is rowed in the Source Registry for either contest; Doc_06 names leads for the Registry owner (McGrath's Iustitia Dei; Mannermaa's Christ Present in Faith; the 1999 Joint Declaration) but cites none as a source.
-
-CT PARKING CLOSED AT B-6: this term's own [CT] content now has full contested_claim treatment at witt.contested.justification-accounted-and-made, held for G1 (Justified by faith alone [PRIMARY]), with the reciprocal edge declared on this record's own relations[] above, on the pattern witt.story.letter-to-albrecht-and-theses-circulation's own body note describes for B-5's FEC/gravity linkage. The contest itself is not resolved there -- it carries the same "no rowed source, builder judgment only" limit forward -- but the parking Doc_03/Doc_06 left owed to this document's B-6 pass is now closed.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

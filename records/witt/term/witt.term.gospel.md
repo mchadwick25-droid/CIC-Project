@@ -23,7 +23,7 @@ sources:
   locus: Christian Liberty
   license: public-domain
 - source_id: witt.source.luther-earnest-exhortation-for-all-christians-warning
-  locus: Earnest Exhortation
+  locus: Earnest Exhortation -- the light of Christian truth, suppressed for a time by the pope, has again risen (opening)
   license: public-domain
 - source_id: witt.source.luther-large-catechism
   locus: the Large Catechism
@@ -83,6 +83,3 @@ use_note:
   years: {from: 1517, to: 1545}
   status: reviewed
 ---
-Built from Doc_06 §5 entry 3.2 (the Gospel, Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [SC][DR][RT]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

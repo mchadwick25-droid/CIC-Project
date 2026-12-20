@@ -26,12 +26,13 @@ sources:
     "Of Luther's Journey and Proceedings at the Imperial Diet at Worms, Anno 1520" [Table Talk's own heading
     date; the Diet itself was 1521] - the herald, the "tiles" saying, Bucer's warning, the Landgrave of
     Hesse, and the exchange with Dr. Eck before the assembled Empire
+    (cic/texts/luther_table-talk_bell1886.txt, lines 3494-3574)
   license: public-domain
 - source_id: witt.source.coleridge-heine
   locus: >-
     Carlyle's rendering of the Worms saying, including "Here I stand - I cannot do otherwise - God be
     my help, Amen," as quoted in Bacon's Introduction - cited only to show its separate, weaker provenance,
-    not as Luther's recorded wording
+    not as Luther's recorded wording (cic/texts/luther_hymns_bacon-allen.txt, lines 604-655)
   license: public-domain
 retrieval:
   tier: 1
@@ -68,8 +69,8 @@ text: >-
   table.
 
   He had been cited to appear before the Diet, he said, carrying an imperial safe-conduct - and that safe-conduct
-  was broken within a day of his leaving, when he was condemned at Worms and his books were burned, before
-  he had even arrived. By the time he reached Erfurt, on the road, word had already spread that he was
+  was broken the very next day at Worms, where he was condemned and his books were burned, before he
+  had even arrived. By the time he reached Erfurt, on the road, word had already spread that he was
   condemned; the herald asked whether he still meant to go on. "Although I was somewhat astonished at
   the news," Luther told his students, "yet I answered the herald, and said, although in Worms there were
   as many devils as there are tiles on the houses, yet, God willing, I will go thither."
@@ -101,20 +102,19 @@ text: >-
   He had not, he said, and never intended to.
 
   The sentence most people today know this story by does not appear anywhere in Luther's own account in
-  the Table Talk, at this moment or any other. The nearest wording we hold is "Here I stand - I cannot
-  do otherwise - God be my help, Amen." It reaches us only secondhand, through a nineteenth-century writer's
-  translation, quoted by a hymn-book editor later still.
-telling: "At Erfurt, on the road to Worms, a herald asked Luther whether he still meant to go on. Word had spread that he was condemned.\n\nSo Luther told it, years later, to the students at his table. He had been summoned to the Diet under an imperial safe-conduct, and within a day of his leaving it was broken. His books were burned at Worms before he arrived. He answered the herald that he would go, \"although in Worms there were as many devils as there are tiles on the houses.\"\n\nBefore the Emperor and Electors, Dr. Eck asked whether the books on the table were his. He said they were his. Some were books of doctrine, and those he could not recant. He asked for time to consider, and was given one day and one night.\n\nThe next day the Bishops pressed him. God's Word, he told them, was not his word, so he did not know how to give it away. In whatever did not touch the Holy Scriptures, he would obey.\n\nWord reached the Emperor, wrongly, that he had recanted. A Bishop came to ask if he had left his cause to the Emperor. He had not, Luther said, and never meant to."
+  the Table Talk, at this moment or any other. One later writer, quoted by a hymn-book editor, gives it
+  as "Here I stand - I cannot do otherwise - God be my help, Amen." We do not give it as his words from
+  the table.
+telling: "At Erfurt, on the road to Worms, a herald asked Luther whether he still meant to go on. Word had spread that he was condemned.\n\nSo Luther told it, years later, to the students at his table. He had been summoned to the Diet under an imperial safe-conduct, and the very next day, he said, it was broken. His books were burned at Worms before he arrived. He answered the herald that he would go, \"although in Worms there were as many devils as there are tiles on the houses.\"\n\nBefore the Emperor and Electors, Dr. Eck asked whether the books on the table were his. He said they were his. Some were books of doctrine, and those he could not recant. He asked for time to consider, and was given one day and one night.\n\nThe next day the Bishops pressed him. God's Word, he told them, was not his word, so he did not know how to give it away. In whatever did not touch the Holy Scriptures, he would obey.\n\nWord reached the Emperor, wrongly, that he had recanted. A Bishop came to ask if he had left his cause to the Emperor. He had not, Luther said, and never meant to."
 absent_detail: Our text of Luther's retelling does not include the words "Here I stand,
   I cannot do otherwise" in any form, at the moment of his final refusal or anywhere else - it does go on
   to quote his actual answer the next day at length ("God's Word is not my word..." and the exchange that
   followed), just not that particular sentence, in that particular wording. We do not give that sentence as his.
-modern_contrast: A modern reader almost certainly knows Worms through one sentence - "Here I stand, I
-  cannot do otherwise, so help me God" - treated as something close to a verified motto. What Luther's
-  own later retelling, as this library holds it, actually gives at the comparable moment of decision is
-  a different sentence entirely, about tiled roofs and devils, spoken not at the Diet itself but on the
-  road toward it. The two sayings serve the same function in memory - defiance in the face of danger -
-  but only one of them is this library's own directly attested wording from Luther's own mouth.
+modern_contrast: A modern reader often knows Worms through one sentence, Here I stand, I cannot do otherwise,
+  treated as something close to a sure motto. Luther's own later retelling, as this library holds it,
+  gives other words. On the road he says he will go on though there be as many devils in Worms as tiles
+  on the houses. Before the Bishops he says that God's Word is not his word to give away. The famous
+  sentence is not in that retelling.
 use_note:
   means: >-
     Luther told how he went to Worms despite warnings, and next day said he would accept correction in
@@ -128,26 +128,5 @@ use_note:
   years:
     from: 1521
     to: 1546
-  status: reviewed
+  status: provisional
 ---
-Converted at B-4 from Doc_09 witt-S03 (witt_Doc_09_Story_Inventory.md SS2), including that document's
-own handling of the "tiles"/"Here I stand" quotation question - carried forward
-exactly, not re-litigated. Quotations verified verbatim by this authoring pass directly against
-cic/texts/luther_table-talk_bell1886.txt, lines 3495-3593 ("Of Luther's Journey and Proceedings at the
-Imperial Diet at Worms"). Source Registry (Primary); (the "Here I stand" caution, Secondary, as
-embedded quotation only, per Registry row 69's own note: "Not licensed for the 'Here I stand' sentence"
-standing at Boundary-Status level).
-
-`cic/texts/luther_table-talk_bell1886.txt`
-lines 3563-3593 hold a substantial, quotable, first-person exchange - "God's Word is not my word... I
-will show obedience," the refusal to refer the cause to the Emperor, the safe-conduct offer, the Bishops'
-false report and Luther's correction - none of it picked up by any other record in this world's own
-store (checked directly: no hit anywhere in records/witt/ for "God's Word is not my word"). The exchange
-is narrated in the same close-third-person, directly-quoted register the rest of this record
-uses, verified verbatim against the extended locus. The record's central claim - that "Here I
-stand, I cannot do otherwise" itself never appears in this library's own account, at this moment or any
-other - remains true.
-
-Register note: close-third-person throughout, never first-person "we."
-
-FEC / GRAVITY LINKAGE (closed at B-5): the connection this record's own Doc_09 entry named above is now a real relations[] entry in this file's frontmatter -- associated-with to G2 (The Word: Scripture's authority, and the agent that "must do it" [PRIMARY]), G6 (The two governments: the temporal sword, obedience, and the prince as addressee [SUPPORTING]) -- with the reciprocal edge declared on each gravity record itself (witt.gravity.*), exactly as this note said it would when B-5 ran. No longer parked.

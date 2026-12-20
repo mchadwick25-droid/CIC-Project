@@ -19,13 +19,18 @@ sources:
   locus: Discussion of Confession, opening only
   license: public-domain
 - source_id: witt.source.luther-eight-wittenberg-sermons
-  locus: the Eight Wittenberg Sermons -- 'I will let no man take private confession away from me'
+  locus: >-
+    the Eight Wittenberg Sermons -- 'I will let no man take private confession away from me'; 'I would
+    force no one to it' (luther_works-v2-selected_jacobs-spaeth1916.txt, Eighth Sermon, lines 15670-15705)
   license: public-domain
 - source_id: witt.source.luther-small-catechism
   locus: 'the Small Catechism -- confession''s two parts: admitting sin, receiving absolution'
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
-  locus: the Augsburg Confession -- 'Private Absolution ought to be retained'
+  locus: >-
+    the Augsburg Confession -- 'Private Absolution ought to be retained' (Article XI); the body of the
+    Lord given only to those 'previously examined and absolved' (Article XXV;
+    melanchthon_augsburg-confession_anon-pg275.txt, lines 904-908)
   license: public-domain
 - source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
   locus: >-
@@ -61,8 +66,9 @@ relations:
 - type: associated-with
   target: witt.term.promise-and-testament
 plain_meaning: 'Confession has two parts: admitting our sin, then hearing forgiveness as though from God
-  himself. We treasure this practice. We never force it, and we never demand a full list of every sin.'
-world_word: confession and absolution -- two parts, kept as a treasure, never compelled
+  himself. We treasure this practice. Our founder would force no one to it, though we usually give the
+  Lord''s body only to those first examined and absolved. We never demand a full list of every sin.'
+world_word: confession and absolution -- two parts, kept as a treasure, free of the pope's compulsion
 false_friend:
 - assuming we abolished confession, or that 'absolution' is a word belonging only to the papacy
 senses:
@@ -76,22 +82,19 @@ senses:
     necessary.'''
   evidential: Attested at both catechisms, the founder's own personal testimony, and the confession before
     the Emperor.
-  personal: This is one of the most-loved of our 'many absolutions' -- kept freely, not because compelled,
-    and precious enough that our own founder credits it with sustaining him against the devil.
-  translational: 'Do not assume we abolished confession or that ''absolution'' belongs only to the papacy:
-    we mean private confession kept as a comfort, freed from compulsion and enumeration, heard ''as if
-    from God Himself.'''
+  personal: This is one of our 'many absolutions,' kept freely and not by the pope's command. It is precious
+    enough that our own founder credits it with sustaining him against the devil.
+  translational: 'Do not assume we did away with confession, or that ''absolution'' belongs only to the
+    papacy. We mean private confession kept as a comfort, freed from the pope''s force and from listing
+    every sin, heard ''as if from God Himself.'''
 quick_meaning: Admitting sin, then hearing forgiveness as if from God himself. We kept it as a treasure.
 distortion_risk: high
 use_note:
-  means: "Confession and absolution meant admitting sin and hearing forgiveness as from God himself, kept as a treasure, never compelled and never requiring a full list of sins."
+  means: "Confession and absolution meant admitting sin and hearing forgiveness as from God himself, kept as a treasure, not forced by the pope's command and never requiring a full list of sins."
   not_for:
     - "a claim that Wittenberg abolished confession"
     - "'absolution' as a word belonging only to the papacy"
     - "the keys' wider authority"
   years: {from: 1520, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 5.10 (confession / absolution, Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [SC][DR][TC][RT]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

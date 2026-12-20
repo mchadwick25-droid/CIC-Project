@@ -22,6 +22,9 @@ sources:
 - source_id: witt.source.luther-small-catechism
   locus: "The Second Article, On Redemption, and its own explanation: the creed's own confession and the household's own 'I believe that Jesus Christ is truly God... and also truly man' (cic/texts/luther_small-catechism_smith1994.txt, lines 195-211)"
   license: public-domain
+- source_id: witt.source.luther-large-catechism
+  locus: "Article II of the Creed: no help or comfort until the eternal Son came; he became man, suffered and died to pay what I owe, not with silver nor gold (cic/texts/luther_large-catechism_bente-dau1921.txt, lines 2711-2737)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -55,13 +58,13 @@ speaker_or_author: "the Small Catechism's Second Article -- the creed and its ex
 license: verbatim
 modern_lens_note: >-
   A modern reader may hear "bought and won me" as cold, commercial language -- a transaction. We do not
-  mean it that way. The point of naming a price at all is to name what it was not: not gold, not silver,
+  mean it that way. The price is named first by what it was not: not gold, not silver,
   nothing we could ourselves have paid. The price was a person, given. And "He is my Lord" can sound to
   a modern ear like the American phrase "personal Lord and Savior," which we do not use and would not
   quite recognize -- we are not describing a private feeling we each produce; we are a household reciting,
   together, what was done for each of us and for all of us at once. The claim that he is "truly God" and
-  "truly man" in the same sentence is not a philosophical puzzle to us; it is why the price could be paid
-  at all.
+  "truly man" in the same sentence is not a philosophical puzzle to us. The eternal Son of God became man,
+  and suffered and died, so that he might pay what we owe.
 modern_rendering: >-
   And in Jesus Christ, his only Son, our Lord. He was conceived by the Holy Spirit and born of the Virgin
   Mary. He suffered under Pontius Pilate, was crucified, died and was buried. He descended to Hell. On
@@ -89,34 +92,6 @@ use_note:
     - "an argued or eyewitness case for the resurrection, when this is confession only"
     - "an argued defense of the Trinity as a formula, which the creed's words do not make"
   years: {from: 1529, to: 1529}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim at this step (Answer-the-Canon pass, inserted between B-7a and B-8) directly against
-the vendored cic/texts/luther_small-catechism_smith1994.txt. `grep -n "The Second Article\|born of the
-Virgin Mary, suffered\|rose again from the dead\|is risen from death, lives and reigns forever. Yes,
-this is true."` returns hits at line 186 ("The Second Article"), line 190 ("Holy Spirit, born of the
-Virgin Mary, suffered under Pontius Pilate,"), line 192 ("rose again from the dead, ascended to Heaven
-and sat down at the right"), and line 205 ("is risen from death, lives and reigns forever. Yes, this is
-true."). `sed -n '186,205p'` confirms the whole span read as one continuous unit: heading at 186-187
-("The Second Article" / "On Redemption"), the creed's own wording at 189-194 (opening "And in Jesus
-Christ" at 189, closing "living and the dead." at 194), "What does this mean?" at 196, and the household's
-own explanation at 198-205 (opening "I believe that Jesus Christ is truly God" at 198, closing "Yes, this
-is true." at 205). No word added, dropped, substituted, or reordered; blank lines in the source (188,
-195, 197) are the file's own paragraph breaks, preserved here as the paragraph breaks in `text`.
-
-This is the same passage witt.core.witt's own formation_logic and witt.voice.craft's own body note (the
-"QUOTE / DOCTRINAL_WITNESS GAP" section) named as the natural ground for a future C-cell pass: "His own
-word stands behind bread, behind water, behind the sentence of absolution spoken over a frightened
-conscience" (witt.core.witt.formation_logic) is this same Second Article's own content, restated there in
-the founder's telos language rather than the catechism's own words. It had no term, story, quote, or
-doctrinal_witness record behind its own exact wording anywhere in this world's store before this record.
-Ground for witt.dw.truly-god-and-truly-man (C-T: was Jesus God, did he die for our sins, is he a personal
-Lord) and witt.dw.how-the-promise-reached-us (C-E: what did we have of Jesus, how did it reach us, how do
-we know the resurrection happened) -- reciprocal associated-with declared on both.
-
-speaker_or_author names the Small Catechism's own Second Article rather than a person: this is recited,
-confessional text, not a remembered individual saying, and per Doc_10's own household-catechism ecology
-these same words were prescribed for every household's weekly use under this program; how far households took
-them up is Contested (witt.contested.household-catechism-reception) -- the household's
-own "I" is deliberately corporate, not an invented individual's biography, matching this world's own
-guard against any invented personal history.
+Verbatim from cic/texts/luther_small-catechism_smith1994.txt, lines 195-211, under "The Second Article" / "On Redemption" (lines 192-193).

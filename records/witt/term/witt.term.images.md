@@ -19,7 +19,8 @@ sources:
 - source_id: witt.source.luther-eight-wittenberg-sermons
   locus: >-
     the Third and Fourth Sermons -- 'images are neither here nor there, neither evil nor good, we may
-    have them or not, as we please'
+    have them or not, as we please'; the Third Sermon, 'this man has broken the images and burnt them'
+    (luther_works-v2, lines 15034-15035, 15062-15130); the Fourth Sermon (lines 15140-15206)
   license: public-domain
 - source_id: witt.source.luther-that-doctrines-of-men-are
   locus: That Doctrines of Men Are to Be Rejected
@@ -48,10 +49,10 @@ relations:
 - type: associated-with
   target: witt.term.both-kinds
 plain_meaning: Images in worship are neither commanded nor forbidden, for us. We may keep them or remove
-  them freely. We remove them only where people begin to worship them, and never by force.
+  them freely. Our teaching is to remove them only where people begin to worship them, and never by force.
 world_word: images -- 'neither here nor there,' free to keep or remove, never by compulsion
 false_friend:
-- assuming we smashed images, or forbade them outright
+- assuming our teaching called for smashing images, or forbade them outright
 senses:
   informational: '''Images are unnecessary, and we are free to have them or not, although it would be
     much better if we did not have them. I am not partial to them''; they ''ought to be abolished if they
@@ -63,18 +64,16 @@ senses:
   evidential: Attested at both voices -- the Third and Fourth Sermons and the Apology, read this pass.
   personal: A free thing among us -- the 1522 crisis's own test case, and the boundary against those who
     would remove images by force.
-  translational: 'Do not assume we smashed or forbade images outright: we mean images held indifferent,
-    kept or removed freely, removed only where worshipped, and never by compulsion.'
+  translational: Do not assume our teaching called for smashing images, or forbade them. We hold images
+    to be free things. We may keep them or remove them. They are to be removed only where they are worshiped,
+    and never by force.
 quick_meaning: Neither commanded nor forbidden. Kept or removed freely, never by force.
 distortion_risk: high
 use_note:
   means: "Images meant objects in worship neither commanded nor forbidden, free to keep or remove, removed only where people began to worship them and never by force."
   not_for:
-    - "a claim that Wittenberg smashed images or forbade them outright"
+    - "a claim that our teaching called for smashing images or forbade them outright"
     - "saints and their invocation"
   years: {from: 1522, to: 1545}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 8.8 (images, Tier 2 ↑ from Doc_03's estimate of 3). Register emic. Doc_06 tags: [SC][RT][DR]. Author Gravity: none -- both voices. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

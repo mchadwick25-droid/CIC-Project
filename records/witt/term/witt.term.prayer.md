@@ -32,7 +32,8 @@ sources:
 - source_id: witt.source.luther-selections-from-the-table-talk
   locus: >-
     the Table Talk -- 'Sir! how is it, that in Popedom they pray so often with great vehemence, but we
-    are very cold and careless in praying?' (Contested as verbatim)
+    are very cold and careless in praying?' (Contested as verbatim; Luther tells of his wife's question,
+    cic/texts/luther_table-talk_bell1886.txt, lines 3143-3150)
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: >-
@@ -83,12 +84,12 @@ senses:
     -- 'at Thy commandment and promise, which cannot fail or deceive me' -- and a given form, since 'God
     anticipates us, and Himself arranges the words and form of prayer for us.' It is our community's own
     defense: 'the prayer of a few godly men intervened like a wall of iron on our side.' Its old form
-    was doubt: 'we always prayed in Popedom conditionaliter.' And the one sentence we have from the household's
-    other side is about it: 'Sir! how is it, that in Popedom they pray so often with great vehemence,
+    was doubt: 'we always prayed in Popedom conditionaliter.' And at table our founder told of his wife's
+    question about it: 'Sir! how is it, that in Popedom they pray so often with great vehemence,
     but we are very cold and careless in praying?'
   evidential: >-
-    Attested at both voices, and by the one non-founder voice in our whole library, who asks a question
-    about this very practice.
+    Attested at both voices, and in a question the founder's wife put about this very practice, as he
+    told it at table.
   personal: >-
     Prayer is our community's own defense and the household's frame. By our own report, we hold it too
     coldly, and we confess this ourselves.
@@ -105,8 +106,5 @@ use_note:
     - "temptation as the occasion for prayer"
     - "the exchange about cold prayer at Luther's table"
   years: {from: 1520, to: 1546}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 9.5 (prayer, Tier 2, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][RT]. Author Gravity: none -- both voices; the one non-founder voice in the library is about this very practice. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

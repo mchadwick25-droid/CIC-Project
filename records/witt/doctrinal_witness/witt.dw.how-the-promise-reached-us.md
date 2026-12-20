@@ -27,6 +27,12 @@ sources:
 - source_id: witt.quote.second-article-of-the-creed
   locus: "the creed's own resurrection confession: 'on the third day rose again from the dead... just as He is risen from death, lives and reigns forever. Yes, this is true'"
   license: public-domain
+- source_id: witt.source.luther-eight-wittenberg-sermons
+  locus: "'I simply taught, preached, wrote God's Word; otherwise I did nothing ... I did nothing; the Word did it all' (cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 14924-14931)"
+  license: public-domain
+- source_id: witt.source.luther-small-catechism
+  locus: "Appendix I, morning and evening devotions: 'say the creed and pray the Lord's Prayer' (cic/texts/luther_small-catechism_smith1994.txt, lines 543-572)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -38,9 +44,9 @@ retrieval:
   - "the participant asks about the teaching on who Christ is and what he did (retrieve witt.dw.truly-god-and-truly-man)"
 text: >-
   What we have of Jesus is the Word -- his own speech, the good news of Christ, carried in Scripture.
-  We did not invent it and we did not discover it freshly ourselves; it reached us the way the Word always
-  reaches anyone, our own founder says: preached, taught, and written down, not argued into being by our
-  own effort. Our founder said of his own reforming work, "I did nothing; the Word did it all." Before
+  We did not invent it and we did not discover it freshly ourselves. Our own founder says he simply taught,
+  preached, and wrote God's Word, and otherwise did nothing. It was not argued into being by our own effort.
+  Our founder said of his own reforming work, "I did nothing; the Word did it all." Before
   him, that same Word had lain, in his own words, forgotten in the dust under the bench -- covered by
   teaching that was not its own. We believed it came back because Scripture's own authority was heard
   again over every other voice, ours included.
@@ -55,9 +61,9 @@ text: >-
   argument for a doubter built from witnesses we ourselves could name.
 positions:
 - "what we have of Jesus is the Word itself -- Scripture, the good news of Christ -- received through preaching, print, and catechism, not discovered fresh by any of our own investigation"
-- "our founder's own account of how reform happened is the same account of how the Word reaches anyone: 'I did nothing; the Word did it all'"
+- "our founder's own account of reform is that he only taught, preached, and wrote God's Word. The Word did the rest: 'I did nothing; the Word did it all'"
 - "we hold no eyewitness chain and do not claim one -- more than fourteen centuries lie between Christ's own days and our own"
-- "the resurrection is confessed, not argued. The household's own weekly creed states it as a settled 'Yes, this is true.' It is not a case built to convince a doubter"
+- "the resurrection is confessed, not argued. The household's own creed, said morning and evening, states it as a settled 'Yes, this is true.' It is not a case built to convince a doubter"
 tensions:
 - "this cell's own evidentiary questions -- who saw him, how do we know -- are, on our own record, unanswerable in the register a historian would ask them; what we give instead is confession, a different kind of answer, and we name that difference rather than blur it"
 - "our own library holds no argued case for the resurrection addressed to someone who doubts it; the creed states the claim, and does not defend it against a skeptic's own questions"
@@ -71,8 +77,5 @@ use_note:
     - "an argued historical case for the resurrection addressed to a doubter"
     - "the teaching on who Christ is and what he did"
   years: {from: 1520, to: 1545}
-  status: reviewed
+  status: provisional
 ---
-Sources: witt.quote.second-article-of-the-creed (cic/texts/luther_small-catechism_smith1994.txt lines 186-205), the founder's sentence "I did nothing; the Word did it all" (Luther, Eight Wittenberg Sermons, cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt line 14931), witt.term.the-word, and witt.term.scripture-against-tradition. Cited term, story and force records were not re-read for this record.
-
-The same Second Article is drawn on in witt.dw.truly-god-and-truly-man, which answers what we believe about who he is and what he did.

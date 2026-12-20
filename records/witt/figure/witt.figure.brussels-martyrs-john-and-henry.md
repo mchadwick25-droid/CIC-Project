@@ -14,14 +14,20 @@ confidence:
   divergence_note: 'Documented that two named monks, John and Henry, were burned at Brussels for refusing
     to recant an evangelical teaching; the event is Tier 1 in Doc_09''s own classification, datable and
     attested by a near-contemporary author. Contested to Inferential-Thin for anything beyond the bare
-    fact of their names and their deaths: the ballad that is this library''s only source for them is composed
-    in a hagiographic, commemorative register, and supplies no family name, age, or biographical detail
+    fact of their names and their deaths: the ballad, this record''s main text for them, is composed
+    in a hagiographic, commemorative register (Luther''s own July 1523 letter in Currie also names them, as
+    Heinrich and Johann), and supplies no family name, age, or biographical detail
     for either man beyond "John" and "Henry." "Augustinian" does not occur anywhere in the vendored text
     in connection with them.'
 sources:
 - source_id: witt.source.luther-ein-neues-lied-wir-heben
   locus: Hymn V's own heading and stanzas 1-6, naming "one of these youths... called John, and Henry was
     the other," their burning at Brussels, and the ballad's own commemorative account of their end
+  license: public-domain
+- source_id: witt.source.luther-letters-currie
+  locus: 'Currie 9334-9362 (to John Brismann, 11 January 1525: "Our Henry von Zutphen, the Bremen evangelist,
+    was hanged and burned with cruel fanaticism in Dietmarschen"); Currie 8290-8312 (to the Christians in
+    Holland, Brabant, and Flanders, July 1523: "Christ''s two precious gems, Heinrich and Johann in Brussels")'
   license: public-domain
 retrieval:
   tier: 1
@@ -41,7 +47,7 @@ dates:
     source gives either man's birth date or age.
 narratable: true
 bridge_line: >-
-  Two young monks, John and Henry, were burned at Brussels in 1523 for refusing to recant. Luther wrote his only martyr-ballad for them. He later named others who died for the teaching. Henry of Zutphen was burned in Holstein in 1524, Caspar Tauber at Vienna, and George the bookseller in Hungary.
+  Two young monks, John and Henry, were burned at Brussels in 1523 for refusing to recant. Luther wrote his only martyr-ballad for them. In a later letter he told of another who died. Henry von Zutphen, the Bremen evangelist, was hanged and burned in Dietmarschen in 1524.
 relations:
 - type: associated-with
   target: witt.story.brussels-martyrs
@@ -50,19 +56,3 @@ relations:
 - type: associated-with
   target: witt.gravity.estate-office-and-calling
 ---
-Narratable: true as a pair, and only as a pair - the boundary this record holds to deliberately, per
-this project's own discipline against inventing individual distinction the source does not supply. The
-vendored ballad names both men and states plainly that they died together, for the same refusal, on the
-same day; it gives no line, image, or reported word that belongs to one of them rather than the other.
-Building two separate figure records, or narrating one as somehow more central than the other, would
-manufacture a distinction the source itself never draws. This single record accordingly stands for both
-men together, exactly as the ballad itself presents them.
-
-What is documented: two named monks, burned at Brussels on 1 July 1523, after examination by Louvain
-theologians, for refusing to give up an evangelical teaching. What is not documented, anywhere in this
-library: either man's age, family name, order beyond what the ballad itself implies ("their monkish
-garb... and gown of ordination" taken from them before the burning - the vendored text's own words,
-not a stated religious order by name), or any individually attributed word, thought, or action. The
-scholarly identification sometimes given outside this library (Hendrik Vos and Johann van Esschen, as
-Augustinian friars) is not this library's own text and is carried here, in names[], only as a disclosed
-external identification - never narrated as though the vendored ballad itself supplied it.

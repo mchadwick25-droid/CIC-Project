@@ -22,6 +22,7 @@ sources:
   locus: >-
     "Of Luther's Prayer for a gracious Rain": the 1532 drought, "Luther called together the whole assembly
     into the church," the prayer's own text, and the rain that followed "within the space of half an hour"
+    (cic/texts/luther_table-talk_bell1886.txt, lines 3154-3192)
   license: public-domain
 retrieval:
   tier: 3
@@ -72,14 +73,14 @@ text: >-
   an hour of the people leaving the church, it began to rain. The rain was gentle, the account says, and
   it lasted a whole fortnight, so that the grounds were "changed and refreshed in a most miraculous manner."
 
-  This is the one story here where the people being formed are not Luther alone, and not his students,
-  but the gathered congregation itself, called together and addressed. Even so, the account reaches us
-  only through Luther's own recorded prayer, not through any one congregant's voice.
+  In this story the people being formed are not Luther alone, and not his students, but the gathered
+  congregation itself, called together and addressed. Even so, we hear only Luther's own prayer, not any
+  one congregant's voice.
 absent_detail: Nothing else of ours tells the drought's severity, the prayer's exact wording, or the rain's precise timing beyond this one Table Talk account - no other teller and no weather log backs any of it. The account does not name a single member of the congregation
   present that day.
 modern_contrast: A modern reader may be tempted either to dismiss this story outright, as an unverifiable
   weather claim, or to treat the rain itself as the point. What the account itself actually dwells on
-  longest is not the rain but the prayer's own content - a public rebuke of the town's own "rich farmers"
+  longest is not the rain but the prayer's own content - a public rebuke of the "rich farmers"
   and a worry that Christian liberty had curdled into "unbridled" self-interest. The tradition remembers
   this as answered prayer, and this library records that as a fact about what the community believed happened,
   not as an independently verified meteorological finding.
@@ -90,13 +91,5 @@ use_note:
     - "an ordinary parish Sunday, since the account tells of a public event"
     - "Luther's exact words of prayer as certain"
   years: {from: 1532, to: 1532}
-  status: reviewed
+  status: provisional
 ---
-Grounded in a reading of TT lines 3154-3192 (witt_Doc_09_Story_Inventory.md SS2). Quotations verified
-verbatim directly against cic/texts/luther_table-talk_bell1886.txt, lines 3150-3192 ("Of Luther's Prayer
-for a gracious Rain").
-
-Register note: close-third-person throughout; Luther's own prayer is quoted directly as reported speech
-within the narration, matching the account's own form.
-
-FEC / GRAVITY LINKAGE (closed at B-5): the connection this record's own Doc_09 entry named above is now a real relations[] entry in this file's frontmatter -- associated-with to G8 ("Must" and "free": liberty bound by love to the weak, and the pace of reform [TENSIONAL]), G13 ("Hearers and repeaters of words": the founder's persistent testimony that the Gospel is taught and not held [TENSIONAL]) -- with the reciprocal edge declared on each gravity record itself (witt.gravity.*), exactly as this note said it would when B-5 ran. No longer parked.

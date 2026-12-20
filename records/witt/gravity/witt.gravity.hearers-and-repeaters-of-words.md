@@ -22,7 +22,17 @@ sources:
   locus: 'v2 14676-14688: the 1522 rebuke, ''hearers and repeaters of words'''
   license: public-domain
 - source_id: witt.source.luther-large-catechism
-  locus: 'LC 51-97, 4240-4265: the 1529 preface''s rebuke of pastors, people, and nobles'
+  locus: 'LC 51-97, 4240-4265: the 1529 preface''s rebuke of pastors and people; freed from the pope''s ''laws and
+    coercion,'' some go years without the Sacrament; 1840-1844, 2295-2299: noblemen rebuked; 330-334: children
+    given ''neither food nor drink'' until they repeat the parts'
+  license: public-domain
+- source_id: witt.source.luther-small-catechism
+  locus: 'Kidd No. 97, file lines 12201-12220 (Luther''s 1529 preface to the Small Catechism, in Kidd''s English): the
+    ''wretched and lamentable state of affairs which I discovered lately when I acted as inspector'''
+  license: public-domain
+- source_id: witt.source.luther-letters-currie
+  locus: 'Currie 10077-10097: Luther asks the Elector to have all the churches visited (1525); 10725-10730,
+    10904, 10941: the visitation begun and its report'
   license: public-domain
 - source_id: witt.source.luther-four-hymnal-prefaces-to-walters-gesangb
   locus: 'Hy 1065-1087: the 1543 hymnal preface, print corrupted, names required'
@@ -88,21 +98,21 @@ description: '''Let us beware lest Wittenberg become Capernaum. I notice that yo
   examination, food withheld, and hymnals revised with the authors'' names attached. As a picture of the people
   themselves, though, what we hold is thin.
 
-  This complaint accounts for why the 1529 catechisms exist at all. It also accounts for why the Small Catechism
-  is scripted for a father rather than addressed to a believer, and why the 1543 hymnal names its authors.
+  This complaint accounts for why the 1529 catechisms exist at all. It also accounts for why the 1543 hymnal
+  names its authors.
 
-  In the founder''s own testimony, every one of the core convictions we trace in this world was taught more than
-  it was held. This world''s most distinctive institution, the self-checking visitation (known to us only by reference),
-  is its answer.
+  In the founder''s own testimony, much of what we teach was taught more than it was held. He urged the Elector to
+  have all the churches visited, and he served as a visitor himself.
 
-  The parishes'' actual state, as the territorial princes'' inspecting arm saw it, is not told here.
+  The visitors'' own reports on the parishes are not told here. What we have is the founder''s word on what he found
+  when he served as a visitor.
 
-  Its target shifts three times: in 1522 it is one congregation''s conduct, in 1529 the parishes'' pastors, people,
-  and nobles, and in 1543 the print market. The founder''s response shifts with it, moving from rebuke to program
-  to control of print. He reads the internal radical force as the devil''s work, and print turned inward is his
+  Its target differs from text to text: in 1522 it is one congregation''s conduct, in 1529 the parishes'' pastors,
+  people, and nobles, and in 1543 the print market. His answer differs too: rebuke in 1522, a program of teaching
+  in 1529, and care over printing in 1543. He reads the internal radical force as the devil''s work, and print turned inward is his
   late target.
 
-  Something taken away also set it off: the lifting of the Easter compulsion, part of the ongoing papal force. The
+  Something taken away also set it off: the lifting of the pope''s compulsion to the Sacrament, part of the ongoing papal force. The
   founder reports this as the reason some now go years without the Sacrament.
 
   One text gives this gravity an institutional form rather than a preaching form: the Small Catechism''s 1529 preface. In it our founder tells what he found on a visit to the congregations. This world keeps teaching as if its program works, while its own founder keeps saying,
@@ -127,6 +137,5 @@ use_note:
     - "the household catechism's prescribed form"
     - "our own admission that we hold little on practice"
   years: {from: 1522, to: 1546}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the approved Doc_04 (§2.1 candidate G13 -> §3 G13 -> §7 row G13; TENSIONAL). Interaction Matrix (Doc_04 §5, row/col G13): G1 (C), G2 (C), G3 (C), G4 (C), G5 (C), G6 (R(t)), G7 (C), G8 (S), G11 (S), G12 (R) -- all carried as associated-with here, R/S/C character preserved in this record's own description field above, per Gallic's own precedent (relation TYPE is not overloaded to carry the R/S/C code). DECLARED ABSENCES, not converted into a relation here: G9, G10. Forces-connection (Doc_08 §5): witt.force.parishes-state-as-reported (associated-with), witt.force.territorial-princely-force (associated-with), witt.force.internal-radical-force (associated-with), witt.force.print-turned-inward (associated-with), witt.force.papal-force-ongoing (associated-with), witt.force.transmission-within-the-worlds-life (associated-with), witt.force.transmission-at-the-windows-edge (associated-with) -- enabled-by used exactly where Doc_04's own notation uses the verb 'generated' for this force/gravity pair, associated-with for every other verb (held, intensified, shifted, reshaped, fenced, fractured, re-set, reversed, settled, pressed, corrupted), matching Gallic's own precedent exactly.

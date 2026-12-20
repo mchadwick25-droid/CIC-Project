@@ -65,7 +65,7 @@ senses:
     must fight his own battle with death by himself, alone.'' Our founder''s funeral preface: we ''should
     exercise and wont ourselves in faith to despise death, to look on it as a deep, sound, sweet sleep,
     the coffin no other than the bosom of our Lord Christ.'' ''No dirges nor lamentations, but comforting
-    songs''; churchyards named ''Cemeteries,'' ''resting and sleeping places'' -- yet ''it is meet and
+    songs''; our churches no longer houses of mourning but ''Cemeteries,'' ''resting and sleeping places'' -- yet ''it is meet and
     right to give care and honor to the burial of the dead.'''
   evidential: Attested for death as the terror faith overcomes at both voices; the sleep and burial register
     is specifically the founder's own.
@@ -81,8 +81,5 @@ use_note:
     - "death as an end faced by private inner resolve, or burial as private grief"
     - "purgatory"
   years: {from: 1519, to: 1545}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 9.4 (death, Tier 2, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][DR][RT]. Author Gravity: none for death as the terror faith overcomes; Luther-only for the sleep/burial register. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

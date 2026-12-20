@@ -60,8 +60,7 @@ senses:
     and to serve our calling.'' ''They who believe and love the most are the perfect ones, whether outwardly
     they be male or female, prince or peasant, monk or layman.'' The Apology adds the story of Anthony
     sent to a shoemaker who ''prayed in a few words for the entire state, and then attended to his trade.'''
-  evidential: Weighted to the confessional voice -- the Augsburg Confession and the Apology XXVII, entire,
-    this pass.
+  evidential: Weighted to the confessional voice -- the Augsburg Confession and the Apology XXVII.
   personal: Perfection for us is not an elite's achievement but growth in fear, faith and one's own calling
     -- the farmer's as much as any monk's.
   translational: 'Do not hear ''perfection'' as moral flawlessness or an elite''s own rank: we mean growth
@@ -75,8 +74,5 @@ use_note:
     - "'perfection' as moral flawlessness or a spiritual elite's achievement"
     - "vows specifically"
   years: {from: 1522, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 8.5 (perfection, Tier 2, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][DR][TC]. Author Gravity: weighted to Melanchthon. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

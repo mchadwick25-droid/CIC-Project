@@ -23,10 +23,14 @@ sources:
   locus: 'LC 1687-1727: marriage as the most common and noblest estate'
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
-  locus: 'AC 751-767, 1110-1115: married priests defended; vows refused as equal to baptism'
+  locus: 'AC 751-767, 1110-1115: married priests defended; vows refused as equal to baptism; AC 713-715: our
+    priests married wives; AC 759-761: impure celibacy, crimes deserving the punishments of just magistrates'
   license: public-domain
 - source_id: witt.source.luther-selections-from-the-table-talk
-  locus: 'TT 3013-3014, 2432-2438: the founder''s own married household'
+  locus: 'TT 3013-3014, 2432-2438: the founder''s own married household; TT 2316: fifteen years a Friar'
+  license: public-domain
+- source_id: witt.source.luther-ein-neues-lied-wir-heben
+  locus: 'Bacon 149-150, 1744-1807: the song of the two martyrs burnt at Brussels, their monkish garb taken from them'
   license: public-domain
 - source_id: witt.source.philadelphia-vols-i-iii-general-introduction
   locus: "the editorial apparatus's own note (v3) that On Monastic Vows was excluded from this volume
@@ -70,19 +74,19 @@ name: Vows, "false chastity," and marriage [SUPPORTING]
 classification: supporting
 description: 'This world refuses the monastic estate and affirms the married household and the married pastor. The Teutonic Knights are told to ''give up your unchaste chastity and to marry'' (v3 20887-20908). Marriage is ''the most common and noblest estate, which pervades all Christendom'' (LC 1687-1727). ''Men, and that, priests, are cruelly put to death, contrary to the intent of the Canons, for no other cause than marriage'' (AC 751-767).
 
-  The Teutonic Order was turned into a secular state, which we see only at one remove. Other gravities rest on it. The household catechism''s setting is the married household. Estate, office, and calling speaks of "the most common and noblest estate," and under the two governments, magistrates punish "the scandals" of impure celibacy.
+  Other gravities rest on it. The household catechism''s setting is the married household. Estate, office, and calling speaks of "the most common and noblest estate," and under the two governments, impure celibacy brings scandals and crimes "deserving the punishments of just magistrates."
 
   It shaped the world through teaching and through the founder''s own household, which we see only at one remove, through Kate.
 
-  It lasts from 1520 to 1531 and on into the Table Talk of the 1530s and 1540s. By region, though, it reaches only Wittenberg and the knights of the Teutonic Order to whom our founder wrote.
+  It lasts from 1520 to 1531 and on into the Table Talk of the 1530s and 1540s. By region, it reaches beyond Wittenberg. The Confession says its priests married wives, and our founder wrote to the knights of the Teutonic Order.
 
   It organizes the household and the refusal of monastic life, but it works inside three of this world''s other convictions. Under justified by faith alone, vows are refused as works done to earn merit. Under estate, office, and calling, marriage is an estate. Under the Word, "no man''s law, no vow, can annul the commandment and ordinance of God" (AC 726-727).
 
   Where this vocabulary first grew is a question we cannot answer. Is it this world''s own, or inherited from the Augustinian order?
 
-  It grew from the refusal of the monastic system this world inherited. The founder was a friar, the world''s martyrs were monks, and the "unchaste chastity" it names was its own former estate.
+  It grew from the refusal of the monastic system this world inherited. The founder was a friar, the martyrs it sang of were monks, and the "unchaste chastity" it names was its own former estate.
 
-  Papal and territorial-princely pressure intensified it, pushing from both sides. Married priests "cruelly put to death" is the Confession''s own report of persecution. The Teutonic Order''s change into a hereditary duchy, which we see only at one remove, is this gravity''s largest effect on institutions. Under the Emperor''s ongoing pressure, it held firm in the Confession, in Articles XXIII and XXVII. We name the treatise that argued it in full, On Monastic Vows, and do not quote it.'
+  Papal and territorial-princely pressure intensified it, pushing from both sides. Married priests "cruelly put to death" is the Confession''s own report of persecution. Under the Emperor''s ongoing pressure, it held firm in the Confession, in Articles XXIII and XXVII. We name the treatise that argued it in full, On Monastic Vows, and do not quote it.'
 manifestations:
 - the Teutonic Knights told to "give up your unchaste chastity and to marry" (v3 20887-20908)
 - marriage as "the most common and noblest estate, which pervades all Christendom" (LC 1687-1727)
@@ -97,6 +101,5 @@ use_note:
     - "the term-level argument on vows"
     - "women's own views on marriage, which we do not hold"
   years: {from: 1520, to: 1546}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the approved Doc_04 (§2.1 candidate G9 -> §3 G9 -> §7 row G9; SUPPORTING). Interaction Matrix (Doc_04 §5, row/col G9): G1 (R), G2 (R), G3 (R(t)), G4 (R), G5 (R), G6 (R), G7 (R), G8 (R), G12 (R(t)) -- all carried as associated-with here, R/S/C character preserved in this record's own description field above, per Gallic's own precedent (relation TYPE is not overloaded to carry the R/S/C code). DECLARED ABSENCES, not converted into a relation here: G10, G11, G13. Forces-connection (Doc_08 §5): witt.force.inheritance-refused (enabled-by), witt.force.papal-force-ongoing (associated-with), witt.force.territorial-princely-force (associated-with), witt.force.imperial-force-ongoing (associated-with), witt.force.transmission-at-the-windows-edge (associated-with) -- enabled-by used exactly where Doc_04's own notation uses the verb 'generated' for this force/gravity pair, associated-with for every other verb (held, intensified, shifted, reshaped, fenced, fractured, re-set, reversed, settled, pressed, corrupted), matching Gallic's own precedent exactly.

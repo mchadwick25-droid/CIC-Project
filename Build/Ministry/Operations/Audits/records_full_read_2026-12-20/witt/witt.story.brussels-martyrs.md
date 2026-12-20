@@ -1,0 +1,30 @@
+# witt.story.brussels-martyrs
+
+Sentences read: 35 | supported+fair: 30 | stretch: 2 | unsupported: 0 | contradicted: 0 | false limit: 2 | rests on unvendored/editor: 0 | changed: 4 | held: 0
+
+## Changes
+1. `text`, OLD: "It is the only martyr-song we have from his hand, and the only story here in which the movement's teaching cost two people their lives." NEW: "It is the only martyr-song among his hymns. He also wrote to the Christians of Holland, Brabant and Flanders. He praised God that he had lived to see holy martyrs, and he said that his own people had not yet been found worthy to become such an offering to Christ." Class: STRETCH (a ranking over the record inventory, "the only story here"). Passage: Luther's letter XCIII, To the Christians in Holland, Brabant and Flanders, cic/texts/luther_letters-of-martin-luther_currie1908.txt, lines 8292-8331: "Christ's two precious gems, Heinrich and Johann in Brussels"; "God be praised to all eternity that we have lived to see holy martyrs. We up here have not yet been esteemed worthy to become such a precious offering to Christ". "Only martyr-song among his hymns": searched cic/texts/luther_hymns_bacon-allen.txt for "martyr"; the only other hit in a hymn is the Te Deum line "The martyrs' noble army raise" (line 3804), which is not a martyr-song.
+2. `text`, OLD: "What can be said as documented fact is this:" NEW: "What we can say for certain is this:". Class: record-talk ("documented").
+3. `modern_contrast`, OLD: "What this library actually holds is a song, written by a man who was not there, in a register built for singing and memory rather than documentation. That does not make the deaths themselves less real - the burning at Brussels is this library's most solidly documented single event of persecution - but it means the vivid details most likely to move a modern reader are exactly the details the ballad supplies rather than an independent record confirms." NEW: "What we have from Luther's hand is a song and a letter, written by a man who was not there. The song is built for singing and memory rather than for reporting. That does not make the deaths themselves less real. But the vivid details most likely to move a reader today are the details the ballad supplies, not details an independent witness confirms." Classes: FALSE LIMIT (only a song; the letter XCIII is held, Currie lines 8292-8331), STRETCH (ranking "most solidly documented"), record-talk.
+4. `use_note.means`, OLD: "... and Luther's ballad about them is the only account we hold of it." NEW: "... and Luther wrote both a ballad and a letter about them." Class: FALSE LIMIT (same letter).
+5. `sources`: added witt.source.luther-letters-currie, letter XCIII, lines 8292-8331. `use_note.status` reviewed to provisional.
+
+## Checked and left as it is
+- The ballad's quotations and the narrated details (Louvain theologians, "like rocks", monks' garb stripped before the burning, "a cheerful Amen", "Satan's mock and masquerade", "true priests of God's own making"): cic/texts/luther_hymns_bacon-allen.txt, Hymn V, lines 1741-1805, stanzas 1-6, and stanza 8 (two fires) for the order.
+- "two young monks": "two youths" (line 1757), "Their monkish garb" (line 1786). Fair.
+- `absent_detail` limits ("does not call them 'Augustinian'"; "We cannot check his details against a second witness"): true. The ballad never says Augustinian; only editors' notes do (Currie heading line 8297, v6 line 14034, v4 notes 4877, 8544). Files searched for limits (the editions named by records/witt/source/*.md that are vendored): luther_works-v1/v2/v3/v4/v6, luther_hymns_bacon-allen, luther_bondage-of-the-will_cole1823, luther_table-talk_bell1886, luther_letters-of-martin-luther_currie1908, luther_small-catechism_smith1994, luther_large-catechism_bente-dau1921, melanchthon_apology-augsburg-confession_bente-dau1921, melanchthon_augsburg-confession_anon-pg275, kidd_documents-illustrative-of-the-continental-reformation (source record for the Peace of Augsburg only), luther_werke-kritische-gesamtausgabe-bd-30-abt-3 and corpus-reformatorum_v27 (all under cic/texts/). Searched them for Brussels, Bruxell, Esch, Voes and martyr; Luther's own letter XCIII is the only other account, and it is Luther again, not a second witness.
+- `use_note.not_for` lines: true guards.
+
+## Held claims
+None.
+
+## Confidence
+None changed.
+
+## Removed body (verbatim)
+```
+Quotations are from cic/texts/luther_hymns_bacon-allen.txt, lines 1741-1805 (Hymn V, stanzas 1-6). The two men are named John and Henry, not "Augustinian friars", following the vendored text. Reported ballad speech is framed as the ballad's own voice, never as independent reportage. Gravity links: associated-with G1 (justified by faith alone) and G7 (estate, office and calling).
+```
+
+## Not settled
+- Dates: `text`, `telling`, `use_note.means` and `divergence_note` give "1 July 1523" / "the first of July, 1523"; this rests on the editor's bracket in Bacon's heading (line 1745, "[July 1, 1523]") and Bacon's introduction (line 697); the hymn's own heading says "in the year MDXXII" (line 1744). "Word ... reached Wittenberg quickly", "Within months" (`text`, `telling`, `tellable_as`) and "within the year" (`text`) rest on the same editors' dating and on Currie's heading "July 1523" for letter XCIII (line 8298). Left as they are.

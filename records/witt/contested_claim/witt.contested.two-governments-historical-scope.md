@@ -91,7 +91,7 @@ held_against:
   are the two moments - popular insurrection and the doctrine's eventual legal settlement - at which a
   single, stable "two kingdoms doctrine" would have been tested hardest against events. Whether the founder held the
   church/civil and Christ/Satan pairings apart consistently across a whole career, or whether a later system
-  reads a settled architecture into usage this library shows only piecemeal and only through 1531, is a
+  reads a settled architecture into usage this library shows only piecemeal, is a
   question this library cannot adjudicate either way; it can show only that the founder's own vendored words
   are not, on their face, one doctrine under one name.
 concedes: >-
@@ -123,9 +123,5 @@ use_note:
     - "the church-and-civil distinction itself, which our texts state plainly"
     - "the Christ-against-Satan pairing of the Bondage of the Will as the same pairing as in Secular Authority"
   years: {from: 1522, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-The contested historical scope of the two governments (Doc_06 SS2.2, lexicon entry 7.1, contest type
-"Historical scope"), held against witt.gravity.two-governments (Supporting, Doc_04 SS3 G6) and
-witt.term.the-two-governments. Cargill Thompson and Wright are named in held_against as Doc_06's proposed
-leads for the Source Registry, not as sources, so neither is in sources[].

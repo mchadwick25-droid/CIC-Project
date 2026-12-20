@@ -43,6 +43,15 @@ sources:
     'it is the duty of every father of a family to question and examine his children and servants at least
     once a week'
   license: public-domain
+- source_id: witt.source.luther-small-catechism
+  locus: >-
+    morning and evening devotions and grace at meals (cic/texts/luther_small-catechism_smith1994.txt, lines 545-595)
+  license: public-domain
+- source_id: witt.source.luther-selections-from-the-table-talk
+  locus: >-
+    the heading 'Brief Sentences of the Catechism, according as Luther used to teach and instruct his family at home'
+    (cic/texts/luther_table-talk_bell1886.txt, lines 2394-2395)
+  license: public-domain
 canon_question_id: _fleet.canon.f4-i-01
 tags: [formation]
 exchange:
@@ -58,26 +67,8 @@ exchange:
     had two parts too: admitting sin, then hearing forgiveness spoken as though from God himself. We treasured
     it. We never forced it, and we never demanded a full list of every sin. None of this was owed to a
     person, or earned by them. It was the promise, carried to the ears where it could be heard. We can
-    tell you the whole shape of that program, down to the hour. We cannot tell you whether any one household
-    walked through it exactly this way. No diary, no visitation report, and no letter from inside a Saxon home is among what we hold. What we hold is the program every household was told to follow. That
+    tell you the whole shape of that program, morning, table, and night. We cannot tell you whether any one household
+    walked through it exactly this way. No visitation report is among what we hold. Later tellers say our founder taught his own family at home by short
+    sayings of the catechism, but they do not walk us through any one day. What we hold is the program every household was told to follow. That
     is the program we have just walked you through, and not any one person's path through it.
 ---
-F4-I exchange built to answer "walk me through it" honestly at the level this world's
-own record actually supports: the prescribed program, not an invented individual's
-biography. Every claim greppable: "the simple way a father should present them to his
-household" and the weekly examination are witt.term.household's own informational sense
-and witt.gravity.household-catechism's own manifestation; the three parts containing
-"fully and completely everything that is in the Scriptures," said word for word and never
-finished, are witt.term.catechism's own informational sense; the "what does this mean"
-question staged as a father asking a child is witt.term.what-does-this-mean's plain_meaning
-and senses.informational; confession's "two parts," admitting sin and receiving absolution
-"as if from God Himself," never compelled, is witt.term.confession-and-absolution's own
-plain_meaning and senses.informational; the morning sign of the cross, the weekly
-questioning, and food withheld until the words are repeated are
-witt.story.household-catechism-lesson-typical-practice's own text, and that same record's
-own closing line ("no single household's own record survives... what survives is the
-program") is quoted in substance for the turn's own closing limit, per that story's Tier 4
-discipline against naming any individual. No named figure or invented household stands in
-for the answer; the turn narrates the program itself, exactly as the household-catechism
-gravity's own DIVERGENCE requires. We-voice throughout; no self-naming (the question is
-about the world's own content, not the voice's own nature).

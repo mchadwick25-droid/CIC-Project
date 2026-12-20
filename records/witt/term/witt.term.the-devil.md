@@ -21,10 +21,15 @@ sources:
   license: public-domain
 - source_id: witt.source.luther-eight-wittenberg-sermons
   locus: >-
-    the Eight Wittenberg Sermons -- 'here we battle not against pope or bishop, but against the devil'
+    the Eight Wittenberg Sermons -- 'here we battle not against pope or bishop, but against the devil';
+    'the devil never sleeps' (cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 14697-14698,
+    14751-14753)
   license: public-domain
 - source_id: witt.source.luther-large-catechism
-  locus: the Large Catechism -- 'the devil is called the master of a thousand arts'
+  locus: >-
+    the Large Catechism -- 'the devil is called the master of a thousand arts'; God's Word used daily
+    against 'the daily and unabated attacks' of the devil (cic/texts/luther_large-catechism_bente-dau1921.txt,
+    lines 129-160)
   license: public-domain
 - source_id: witt.source.luther-small-catechism
   locus: the Small Catechism -- morning prayer 'so that the evil enemy will not gain power over me'
@@ -37,6 +42,11 @@ sources:
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: the Augsburg Confession
+  license: public-domain
+- source_id: witt.source.luther-open-letter-to-the-christian-nobility
+  locus: >-
+    Christian Nobility -- 'the judgment day is at the door' (cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt,
+    lines 4293, 4944)
   license: public-domain
 retrieval:
   tier: 1
@@ -79,14 +89,13 @@ relations:
   target: witt.term.sacrament-of-the-altar
 - type: associated-with
   target: witt.term.christendom
-plain_meaning: 'The devil is a real, personal enemy, not a figure of speech. We name him in every part
-  of our life: sermon, hymn, prayer, and confession. The Word, our sacraments, and our catechism are all
+plain_meaning: 'The devil is a real, personal enemy, not a figure of speech. We name him in sermon, hymn,
+  prayer, and confession. The Word, our sacraments, and our catechism are all
   daily defenses against him.'
 world_word: the devil -- 'the old evil foe,' 'a liar and murderer,' our daily adversary
 false_friend:
 - '''the devil'' heard as a metaphor or a figure of speech for evil in general'
-- the apocalyptic reading of our whole frame heard as our own self-understanding, when it is a modern
-  reconstruction we do not build on
+- the devil heard only as a sign of the end times, rather than a daily foe
 senses:
   informational: '''The devil is called the master of a thousand arts. But what shall we call God''s Word,
     which drives away and brings to naught this master of a thousand arts.'' He is ''nothing else than
@@ -98,12 +107,11 @@ senses:
     holy water and holy sign from which he flees.'''
   evidential: Attested at every register we speak in -- sermon, catechism, hymn, table and confession
     -- with no register missing.
-  personal: 'This is the constant frame under nearly everything we do: formation, for us, is arming, and
-    this adversary is who we arm against.'
-  translational: Do not hear 'the devil' as a metaphor for evil in general, and do not assume the apocalyptic
-    reading of our whole movement is our own self-understanding -- that reading is a modern reconstruction
-    we do not build on. We mean a literal, daily, personal adversary named identically in every register
-    we speak.
+  personal: This foe never sleeps. So our daily life with the Word is a kind of arming, and he is the one
+    we arm against.
+  translational: Do not hear 'the devil' as a metaphor for evil in general. Our founder did believe the
+    judgment day was at the door. Yet this word names a foe we meet daily. We mean a literal, daily, personal
+    adversary named in every register we speak.
 quick_meaning: >-
   A real, personal enemy. We fight him daily with the Word, the sacraments, and the catechism.
 distortion_risk: high
@@ -111,11 +119,8 @@ use_note:
   means: "The devil meant a real, personal enemy named in sermon, hymn, prayer and confession, against whom Word, sacraments and catechism are daily defenses."
   not_for:
     - "the devil as a metaphor or figure of speech for evil in general"
-    - "an end-times reading of the whole movement as our own self-understanding"
+    - "an end-times reading as the whole of our self-understanding"
     - "the pope as one of his instruments"
   years: {from: 1522, to: 1546}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 4.7 (the devil, Tier 1, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][DR][RT]. Author Gravity: none -- both voices, every register; the apocalyptic frame is unread and not built on here. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

@@ -42,12 +42,12 @@ plain_meaning: >-
   God. The First Commandment's own explanation adds 'trust.'
 world_word: '''fear and love God'' -- the formula opening every commandment''s explanation'
 false_friend:
-- hearing this as a pious phrase rather than the First Commandment restated ten times
+- hearing this as a pious phrase rather than the First Commandment restated nine times over
 senses:
   informational: >-
-    'We must fear and love God, so that...' opens the explanation of every commandment in our Small Catechism;
-    our confession's own 'Christian perfection is to fear God from the heart, and yet to conceive great
-    faith' belongs to this same formula.
+    'We must fear and love God, so that...' opens the explanation of each commandment after the first in
+    our Small Catechism. Our confession likewise says that 'Christian perfection is to fear God from the
+    heart, and yet to conceive great faith.'
   evidential: Attested throughout the Small Catechism's own repeated structure.
   personal: >-
     This formula came back at every commandment. It reminded us that each one is finally a question of
@@ -66,8 +66,5 @@ use_note:
   years:
     from: 1529
     to: 1530
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 4.5 ('fear and love God', Tier 3 ↓ from Doc_03's estimate of 2). Register emic. Doc_06 tags: [SC][RT]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

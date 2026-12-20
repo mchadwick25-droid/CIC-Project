@@ -18,7 +18,9 @@ sources:
   locus: 'v1 260-330: the founder''s own reluctance to be collected, 1539 and 1545'
   license: public-domain
 - source_id: witt.source.luther-four-hymnal-prefaces-to-walters-gesangb
-  locus: 'the hymnal prefaces, 1525-1545: Walter, Klug, Bapst, under the founder''s own hand'
+  locus: 'the hymnal prefaces, 1525-1545, under the founder''s own hand: Walter 1525 (Hy 890-894), the funeral
+    hymns 1542 (Hy 940-943), Klug 1543 (Hy 1059-1061), Bapst 1545 (Hy 1103-1105); Klug''s editions of 1535 and 1543 (Hy
+    710-711, editorial)'
   license: public-domain
 - source_id: witt.source.luther-selections-from-the-table-talk
   locus: 'TT 108-157: Lauterbach''s notes, Aurifaber''s collection and dedication'
@@ -37,8 +39,8 @@ name: 'Transmission within the world''s life: the founder''s own printing, the c
 kind: ongoing
 matrix_cell: 2B
 description: 'Many hands passed on our writings in our own years. The printers of Wittenberg and other towns did
-  so, and so did the makers of our hymn-books: Walter in 1525, Klug in 1535 and 1543, and Bapst in 1545. Each hymn-book
-  carries our founder''s own preface. Lauterbach and Aurifaber gathered his talk at table.
+  so, and so did the makers of our hymn-books: Walter in 1525, Klug in 1535 and 1543, and Bapst in 1545. Our founder wrote
+  prefaces for Walter''s book, for Klug''s of 1543 and for Bapst''s, and one more for the funeral hymns of 1542. Lauterbach and Aurifaber gathered his talk at table.
 
   Our founder was a reluctant collector of his own books. He wished them forgotten, "if only for the reason that
   I am afraid of the example" (v1 260-261). He hoped "the Bible would have kept its place in the pulpit" (v1 329-330).
@@ -48,8 +50,6 @@ description: 'Many hands passed on our writings in our own years. The printers o
 
   What we hold is chiefly our founder''s argued teaching, from Wittenberg. We give no book of the parish''s own life. The visitors wrote down what they found in the parishes, but their reports are not told here.'
 manifestations:
-- 'the survivorship finding: "which forces threatened the community''s literary output? On the evidence
-  in hand, none did... What shaped survival was selection, not suppression"'
 - '"I would gladly have seen all my books forgotten and destroyed... if only for the reason that I am
   afraid of the example" (v1 260-261)'
 - '"to make a good beginning and to encourage others who can do it better, I have myself, with some others,
@@ -58,4 +58,3 @@ manifestations:
   (Hy 1093-1094)'
 - 'Aurifaber''s dedication: gathering "fragments that fell from Luther''s Table" (TT 156-157)'
 ---
-Re-derived from the approved Doc_08 (Cell 2B, Force 2B-2). Cross-cell connections (Doc_08 §4): witt.force.transmission-at-the-windows-edge (precondition-for). Gravity linkage (Doc_08 §5): witt.gravity.the-word (associated-with), witt.gravity.german-for-the-people (associated-with), witt.gravity.hearers-and-repeaters-of-words (associated-with) -- precondition-for used exactly where Doc_08 §5's own text uses the verb 'generated' (or its own paraphrases, 'generated as the refusal of...', 'generated in response', 'generated from the inheritance refused') for this pair, associated-with for every other verb, matching Gallic's own precedent exactly (gallic.force.egyptian-standard: 'the founding relationship an initiating-cell force has to the gravity it originates'). Canon_cells left empty, matching fleet convention for gravity/force records.

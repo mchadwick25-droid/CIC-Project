@@ -15,7 +15,8 @@ confidence:
     Catechism's own report, both read directly at the loci given.
 sources:
 - source_id: witt.source.luther-four-hymnal-prefaces-to-walters-gesangb
-  locus: 'the 1543 preface to Klug''s hymnal: names required, the warning quatrain'
+  locus: 'the 1543 preface to Klug''s hymnal: our own hymns put in order "with name attached" (Hy 1081-1087); the
+    warning quatrain, Wittenberg 1543 (Hy 1240-1250)'
   license: public-domain
 - source_id: witt.source.luther-large-catechism
   locus: 'LC 87-97: the book thrown into a corner; the excuse, ''we have everything in books'''
@@ -32,8 +33,8 @@ name: 'Print turned inward: the book that makes pastors unnecessary; the hymns "
 kind: ongoing
 matrix_cell: 2B
 description: 'In 1543 the founder wrote a preface to Klug''s hymnal. His own complaint there is that "the earliest
-  of our hymns are more perverted the more they are printed" (Hy 1065-1069). He requires that names be attached
-  and that a warning quatrain (a four-line verse) be printed. The Large Catechism reports, as the founder''s own testimony, nobles who say "we have everything in books, and every one can easily learn it by himself"
+  of our hymns are more perverted the more they are printed" (Hy 1065-1069). He puts our own hymns in order with names attached,
+  and a warning quatrain (a four-line verse) is printed at Wittenberg. The Large Catechism reports, as the founder''s own testimony, nobles who say "we have everything in books, and every one can easily learn it by himself"
   (LC 94-95). We count this as a separate, internal pressure because by 1529 it comes from the world''s own printed output and its own imitators. It does not come from the press as such.
 
   Inside this world, the medium is felt as an excuse, "we have everything in books" (LC 94-95), and as a book
@@ -56,4 +57,3 @@ manifestations:
 - '"lest strange and unsuitable songs come to be sold under our name" (Hy 1086-1087)'
 - '"False masters now abound, who songs indite; / Beware of them, and learn to judge them right" (Hy 1249-1250)'
 ---
-Re-derived from the approved Doc_08 (Cell 2B, Force 2B-4). Cross-cell connections (Doc_08 §4): witt.force.print-as-medium (enabled-by). Gravity linkage (Doc_08 §5): witt.gravity.german-for-the-people (associated-with), witt.gravity.hearers-and-repeaters-of-words (associated-with) -- precondition-for used exactly where Doc_08 §5's own text uses the verb 'generated' (or its own paraphrases, 'generated as the refusal of...', 'generated in response', 'generated from the inheritance refused') for this pair, associated-with for every other verb, matching Gallic's own precedent exactly (gallic.force.egyptian-standard: 'the founding relationship an initiating-cell force has to the gravity it originates'). Canon_cells left empty, matching fleet convention for gravity/force records.

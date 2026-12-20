@@ -78,7 +78,7 @@ relations:
 - type: associated-with
   target: witt.dw.what-we-have-never-settled
 use_note:
-  means: "In the Admonition to Peace (1525) Luther tells the princes and lords that that they are the cause of God's anger, that their false security will break their necks, and that it will fall on them unless they change their ways in time."
+  means: "In the Admonition to Peace (1525) Luther tells the princes and lords that they are the cause of God's anger, that their false security will break their necks, and that it will fall on them unless they change their ways in time."
   not_for:
     - "a claim that Luther supported the peasants' rising or called anyone to fight the princes"
     - "a paraphrase that goes beyond these lines, or this passage offered as the whole of Luther's view of 1525"
@@ -89,9 +89,4 @@ use_note:
 ---
 Verbatim from cic/texts/luther_works-v4-selected_various1931.txt, lines 10419-10432 (Philadelphia Ed.
 vol. IV p. 221, page header at 10413-10416), two paragraphs in the section headed "TO THE PRINCES AND
-LORDS" at line 10394. The quoted span closes at "no good will come to you." mid-line 10432; the sentence
-that follows ("A great part of God's wrath has already come...") carries a footnote marker at 10434 and
-is left out. The section's opening paragraph (10396-10404, "We have no one on earth to thank for this
-mischievous rebellion, except you princes and lords") is not quoted because its line 10398 carries a
-stray OCR character ("j blind bishops") the record cannot reproduce as Luther's text. Hyphenated line
-breaks are joined; no other change.
+LORDS" at line 10394.

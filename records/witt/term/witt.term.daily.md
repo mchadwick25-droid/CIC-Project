@@ -16,7 +16,7 @@ confidence:
     disclosed.
 sources:
 - source_id: witt.source.luther-large-catechism
-  locus: the Large Catechism -- daily forgiveness obtained in the Church
+  locus: the Large Catechism -- daily forgiveness obtained in the Church; the Short Preface on the three daily times by rule of the house; the Long Preface on the 'babbling' of the Seven Canonical Hours
   license: public-domain
 - source_id: witt.source.luther-small-catechism
   locus: the Small Catechism -- daily bread as a whole household economy in one petition
@@ -59,8 +59,9 @@ senses:
     they retire at night.'''
   evidential: Luther-only, single-register (catechesis) -- disclosed rather than claimed as confessional
     too.
-  personal: 'This is the form our whole formation was meant to take: not an occasional practice but a
-    daily rhythm, the household''s own answer to the canonical hours it calls ''babbling.'''
+  personal: 'This is a form our formation was meant to take: not an occasional practice but a daily
+    rhythm kept by rule of the house. Our catechism calls the old canonical hours ''babbling'' and asks
+    pastors to read and pray morning, noon, and evening instead.'
   translational: 'Do not hear ''daily bread'' as merely food, or ''daily'' as an optional devotion: we
     mean a whole household economy in one petition, and a day whose three hours belong to the house by
     rule.'
@@ -73,8 +74,5 @@ use_note:
     - "'daily bread' as simply food"
     - "the Lord's Prayer's full content"
   years: {from: 1529, to: 1529}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 4.8 (daily, Tier 2, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][RT]. Author Gravity: Luther-only, single-register (catechesis). Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

@@ -32,7 +32,8 @@ sources:
 - source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
   locus: >-
     the Apology XXVII -- 'callings are personal... perfection with us is that every one with true faith
-    should obey his own calling'
+    should obey his own calling' (melanchthon_apology-augsburg-confession_bente-dau1921.txt, Article
+    XXVII Of Monastic Vows, lines 10008-10021)
   license: public-domain
 retrieval:
   tier: 2
@@ -74,7 +75,7 @@ senses:
   informational: >-
     Our confession claims we 'have taught to good purpose concerning all estates and duties of life, as
     to what estates of life and what works in every calling be pleasing to God' -- against monks who 'put
-    it far above all other kinds of life ordained of God.' The Apology's closing word: 'callings are unlike...
+    it far above all other kinds of life ordained of God.' The Apology says: 'callings are unlike...
     callings are personal... perfection with us is that every one with true faith should obey his own
     calling.' Of the ministry: 'no one should publicly teach in the Church or administer the Sacraments
     unless he be regularly called,' which our founder says of himself -- 'I was regularly called by the
@@ -98,8 +99,5 @@ use_note:
     - "'vocation' as a religious profession specifically"
     - "office as a structural term"
   years: {from: 1522, to: 1546}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 6.4 (calling / 'regularly called', Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [SC][DR][TC][RT]. Author Gravity: none by attestation, weighted to the confessional register. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

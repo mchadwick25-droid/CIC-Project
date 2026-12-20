@@ -19,8 +19,9 @@ sources:
   locus: 'v2 11618-11631: the free lord / dutiful servant paradox'
   license: public-domain
 - source_id: witt.source.luther-eight-wittenberg-sermons
-  locus: 'v2 14711-14796: the 1522 sermons, restraint addressed to Wittenberg by name; Karlstadt''s 1521-22
-    theses, per Steimle''s editorial account in the same volume (context only)'
+  locus: 'v2 14711-14796: the 1522 sermons, restraint addressed to Wittenberg by name; v2 14996-14998: the
+    preaching of ''Dr. Carlstadt, or Gabriel'' named; Karlstadt''s 1521-22 theses, per Steimle''s editorial
+    account in the same volume (context only)'
   license: public-domain
 - source_id: witt.source.luther-large-catechism
   locus: 'LC 78-97, 4244-4299: the 1529 reversal, ''carnal liberty'' rebuked'
@@ -84,22 +85,22 @@ description: '''A Christian man is a perfectly free lord of all, subject to none
   is turned the other way: pastors retain ''no more of the Gospel than such a lazy, pernicious, shameful, carnal
   liberty'' (LC 78-80).
 
-  It is the one teaching shown acting on a specific congregation, Wittenberg in March 1522.
+  Here a teaching is shown acting on one congregation: Wittenberg in March 1522.
 
-  It explains the 1522 transition and the arc of the mass across the period, as well as why the Large Catechism
+  It explains the 1522 sermons on the pace of reform and the mass, as well as why the Large Catechism
   of 1529 has to rebuke the opposite fault.
 
   It persists from 1520 to 1530, and its direction is shown reversing in our own texts: in 1522 it holds back those going
   too fast, and in 1529 it goads the slack.
 
   This is the lasting counter-force inside the reform that pushes against the reform''s own logic. The Word gives
-  freedom and love holds it back; then restraint produces sloth, and the same word "liberty" becomes the charge.
+  freedom and love holds it back. Later, some take that freedom as leave to be lazy, and the same word "liberty"
+  becomes the charge.
   It does not organize the world broadly, but this world cannot be reduced to justification by faith, the Word,
   and promise and sign without it.
 
-  The internal radical force of 1522 set it off, as Karlstadt and Zwilling pushed reform fast during the founder''s
-  absence at the Wartburg. That pace, under the Edict and the imperial force, is the occasion of every "must"/"free"
-  sentence.
+  In 1522 the reform''s own radicals brought it to the fore. Karlstadt and Gabriel pushed reform fast while the
+  founder was away. That pace is the occasion of the 1522 sermons on "must" and "free."
 
   The parishes'' state, as the founder reported it, then reversed its direction: by 1529 the danger is not haste
   but "carnal liberty."
@@ -126,6 +127,5 @@ use_note:
     - "the term's definition"
     - "the return to Wittenberg as narrative"
   years: {from: 1520, to: 1530}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the approved Doc_04 (§2.1 candidate G8 -> §3 G8 -> §7 row G8; TENSIONAL). Interaction Matrix (Doc_04 §5, row/col G8): G1 (R), G2 (C), G3 (C), G4 (S), G5 (R), G6 (S), G7 (R), G9 (R), G10 (C(t)), G11 (R(t)), G12 (S), G13 (S) -- all carried as associated-with here, R/S/C character preserved in this record's own description field above, per Gallic's own precedent (relation TYPE is not overloaded to carry the R/S/C code). DECLARED ABSENCES, not converted into a relation here: none -- every other candidate shows a demonstrated relationship. Forces-connection (Doc_08 §5): witt.force.internal-radical-force (enabled-by), witt.force.imperial-force-ongoing (enabled-by), witt.force.parishes-state-as-reported (associated-with), witt.force.confessional-territorial-transformation (associated-with), witt.force.popular-insurrectionary-force (associated-with) -- enabled-by used exactly where Doc_04's own notation uses the verb 'generated' for this force/gravity pair, associated-with for every other verb (held, intensified, shifted, reshaped, fenced, fractured, re-set, reversed, settled, pressed, corrupted), matching Gallic's own precedent exactly.

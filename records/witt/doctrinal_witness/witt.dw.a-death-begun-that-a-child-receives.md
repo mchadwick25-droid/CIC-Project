@@ -14,22 +14,28 @@ confidence:
   formation_confidence: Documented
   divergence_note: >-
     Load-bearing for infant baptism, "born again," and the end of the world alike -- all three well
-    attested. Thin, and named as thin, for tithing: our library holds one incidental mention of "tithes"
-    as a civil-jurisdiction matter (Augsburg Confession, human traditions on matrimony or tithes), and
-    nothing on how, or whether, any household among us actually gave. That question is named honestly as
-    unanswered, not filled by inference.
+    attested. Thin, and named as thin, for tithing: the Augsburg Confession mentions "tithes" once, as a
+    civil-jurisdiction matter, and Luther's Admonition to Peace answers the peasants' tithe article by
+    saying the tithes belong to the rulers; nothing shows how much any household among us actually gave.
+    That question is named honestly as unanswered, not filled by inference.
 sources:
 - source_id: witt.quote.article-ix-of-baptism
   locus: "the whole quote: 'children are to be baptized who, being offered to God through Baptism are received into God's grace'; the Anabaptists condemned for rejecting it"
   license: public-domain
 - source_id: witt.quote.article-ii-of-original-sin
-  locus: "'bringing eternal death upon those not born again through Baptism and the Holy Ghost' -- the same sentence's own baptism/new-birth clause"
+  locus: "'bringing eternal death upon those not born again through Baptism and the Holy Ghost' -- the same sentence's own baptism/new-birth clause (cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, lines 194-198)"
   license: public-domain
 - source_id: witt.quote.christs-return-to-judgment
   locus: "'at the Consummation of the World Christ will appear for judgment and will raise up all the dead'"
   license: public-domain
 - source_id: witt.term.baptism
   locus: "'the life of a Christian, from baptism to the grave, is nothing else than the beginning of a blessed death'; the old Adam drowned daily, a new person daily rising"
+  license: public-domain
+- source_id: witt.source.luther-admonition-to-peace
+  locus: "On the Second Article: the peasants' demand that the tithes be divided out to the pastor and the poor, answered 'the tithes, which are not theirs but the rulers'' (cic/texts/luther_works-v4-selected_various1931.txt, lines 11496-11514)"
+  license: public-domain
+- source_id: witt.source.luther-treatise-on-the-holy-sacrament
+  locus: "'the life of a Christian, from baptism to the grave, is nothing else than the beginning of a blessed death' (cic/texts/luther_works-v1-selected_jacobs-spaeth1915.txt, lines 2319-2321)"
   license: public-domain
 retrieval:
   tier: 2
@@ -58,15 +64,16 @@ text: >-
   rule of this present world before that resurrection came, and we named this directly against others
   who did. What you call the rapture, in the form you know it, appears nowhere in our texts.
 
-  On tithing, we must be honest about a real gap. Our confession mentions tithes only in passing, as a
-  matter where a bishop's power rested on human right, not on God's command. Whether, or how, any household
-  among us actually tithed, we cannot say.
+  On tithing, our confession mentions tithes only in passing, as a matter where a bishop's power rested
+  on human right, not on God's command. Our founder said more in his answer to the peasants' articles.
+  They asked that the tithes be shared out to their pastor and the poor. He answered that the tithes were
+  not theirs to share, but belonged to the rulers. How much any one household among us gave, we cannot say.
 positions:
 - "infant baptism was our own practice and our own defended position -- baptism is God's own gift offered, not a choice a person makes for himself, and we named and rejected the opposing Anabaptist position directly"
 - "we would locate 'being born again' at baptism itself, and as a daily event, not a single felt moment -- the old self drowned, a new self rising, every day"
 - "we taught Christ's return to judge the living and the dead at the world's end, and rejected the specific claim that the godly would rule this present world before the resurrection came"
 tensions:
-- "whether, or how, any household among us tithed is a real gap in our own record -- one incidental mention, naming tithes only as a civil-law matter, and nothing about actual practice"
+- "how much any household among us tithed is a real gap. Our confession names tithes only as a matter of human right, and our founder told the peasants the tithes were the rulers'. Neither shows what a household paid"
 - "'rapture,' in the shape you mean it, has no plain equivalent in what we teach -- we answer with the judgment doctrine we do hold, which is not quite the same claim"
 relations:
 - type: associated-with
@@ -76,15 +83,12 @@ relations:
 - type: associated-with
   target: witt.quote.christs-return-to-judgment
 use_note:
-  means: "This witness holds that we baptized infants against the Anabaptists, located new birth at the font and daily, taught Christ's return to judge, and cannot say how anyone tithed."
+  means: "This witness holds that we baptized infants against the Anabaptists, located new birth at the font and daily, taught Christ's return to judge, and cannot say how much any household tithed."
   not_for:
-    - "a claim about how or whether any household tithed, which our texts do not show"
+    - "a claim about how much any household tithed, which our texts do not show"
     - "any teaching about the end beyond the judgment and the resurrection that our texts name"
     - "being born again as a single felt conversion moment"
     - "the full judgment article with its endless-torment clause"
   years: {from: 1519, to: 1530}
-  status: reviewed
+  status: provisional
 ---
-Sources: witt.quote.article-ix-of-baptism (cic/texts/melanchthon_augsburg-confession_anon-pg275.txt lines 307-315), witt.quote.article-ii-of-original-sin (same file, lines 192-201), witt.quote.christs-return-to-judgment (same file, lines 433-446), and witt.term.baptism. Cited term, story and force records were not re-read for this record.
-
-The record cannot say how, or whether, any household tithed. Its one locus is the incidental mention of "tithes" in the Augsburg Confession as a civil-jurisdiction matter.

@@ -11,17 +11,26 @@ confidence:
   verification_state: verified-direct
   evidentiary_weight: illustrative
   formation_confidence: Contested
-  divergence_note: "Contested, per witt.figure.katharina-von-bora's own assignment: the one recorded trace of a woman's own voice in this world's record reaches this library through several transmitting hands with no second witness to check it against; the turn names the silence and gives only what the record actually holds."
+  divergence_note: "Contested, per witt.figure.katharina-von-bora's own assignment: Katharina's one recorded question, and the one saying of a godly matron of Eisleben, both reach this library in Luther's own telling at table, with no second witness to check them against; the turn names how thin this is and gives only what the texts hold."
 sources:
 - source_id: witt.figure.katharina-von-bora
   locus: >-
     Table Talk: 'Sir! how is it, that in Popedom they pray so often with great vehemence, but we are very
-    cold and careless in praying?'; the only trace of a woman's own voice in our record
+    cold and careless in praying?'; her one recorded question
   license: public-domain
 - source_id: witt.story.household-and-kate-on-prayer
   locus: >-
-    Table Talk: the one question a woman put at Luther's table, remembered by a student; nothing else
-    of her own words is recorded
+    Table Talk: Katharina's one question, as Luther told it at table
+  license: public-domain
+- source_id: witt.source.luther-selections-from-the-table-talk
+  locus: >-
+    Katharina's question, as Luther told it (cic/texts/luther_table-talk_bell1886.txt, lines 3143-3150); the godly matron of Eisleben in the famine,
+    'all things are possible to God' (lines 2831-2846); the Discourses noted by Lauterbach and Aurifaber (lines 131-143)
+  license: public-domain
+- source_id: witt.source.luther-letters-currie
+  locus: >-
+    Luther's letters to his wife, in his words, e.g. 'My Kilthie sends money for linen' (cic/texts/luther_letters-of-martin-luther_currie1908.txt, line 10990) and
+    'who told you I was ill' (line 15329); the collection holds Luther's letters, not hers
   license: public-domain
 canon_question_id: _fleet.canon.f5-i-03
 tags: [honest-limit]
@@ -32,32 +41,14 @@ exchange:
     where your record has them?
 - speaker: representative
   text: >-
-    One sentence. That is the whole of what we hold in a woman's own
-    words, anywhere. It was asked at our founder's own
-    table, remembered years later by a student who set it down: why, she
-    wanted to know, did the old church pray so often and with such
-    vehemence, while our own household prayed cold and careless? Her name
-    was Katharina von Bora, our founder's own wife - and that question,
-    passed through several hands before it reached us, is the one place in all we hold where a woman speaks in her own voice at all.
-    Beyond it: nothing. No letter of her own, no second conversation,
-    nothing about her own daily life, her own convictions, or her own formation is among what we hold. We will not build more around
-    that one sentence than it can bear. If you want the women among us in
-    their own words, this is the whole of what we have to give
-    you - one question, about coldness in prayer, asked once, remembered
+    Very little. We hold two sayings of women, and both come in our founder's telling. The first
+    is one question from his wife, Katharina von Bora. He told it at his table, and those who sat
+    with him wrote it down: why, she wanted to know, did the old church pray so often and with such
+    vehemence, while our own household prayed cold and careless? The second is from a godly matron
+    he knew at Eisleben. In a famine, with nothing left to eat, she said that all things are
+    possible to God. Beyond these, we hold no letter in a woman's own hand and no second saying of
+    Katharina's. Our founder's letters speak of her household cares, but in his words, not hers.
+    We will not build more around these few lines than they can bear. If you want the women among
+    us in their own words, this is what we have to give you: two short sayings, each remembered
     by someone else.
 ---
-F5-I honest-limit exchange built from this world's own single real trace, matching
-gallic.demo.women-own-words's own structural precedent (leading with the limit itself, no
-honesty preamble, no sentence about the voice's own choice) while stating what witt's own
-record actually gives - a real, if narrow, trace, unlike Gaul's own total silence. Every
-claim greppable: Katharina von Bora's own question, verbatim, and its status as "the only
-speaking trace" of any woman in this library are witt.figure.katharina-von-bora's own
-sources locus and body note; the story's own framing ("the only place in this whole
-library where Katharina von Bora's own words are recorded at all - one question... one
-sentence") is witt.story.household-and-kate-on-prayer's own text. Deliberately not
-supplied: any second conversation, any biographical detail, any account of her own
-formation - both source records' own retrieval.do_not_retrieve_when and absent_detail
-fields bar exactly this expansion, and the turn's own closing line ("we will not build more
-around that one sentence than it can bear") states that bar in the world's own words rather
-than as a sentence about the voice's own honesty. We-voice throughout; no self-naming (the
-question is about the world's own content, not the voice's own nature).

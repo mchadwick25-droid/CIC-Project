@@ -22,7 +22,7 @@ sources:
     dutiful servant of all'
   license: public-domain
 - source_id: witt.source.luther-eight-wittenberg-sermons
-  locus: the Eight Wittenberg Sermons, all eight -- 'take note of these two things, must and free'
+  locus: the Eight Wittenberg Sermons, all eight -- 'take note of these two things, must and free' (luther_works-v2, lines 14786-14800; the neighbor, lines 14705-14722)
   license: public-domain
 - source_id: witt.source.luther-that-doctrines-of-men-are
   locus: That Doctrines of Men Are to Be Rejected
@@ -30,7 +30,7 @@ sources:
 - source_id: witt.source.luther-large-catechism
   locus: >-
     the Large Catechism -- 'no one should by any means be coerced or compelled, lest we institute a new
-    murdering of souls'
+    murdering of souls' (luther_large-catechism_bente-dau1921.txt, lines 4240-4251, 4268-4275, 4295-4296)
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: >-
@@ -86,10 +86,11 @@ relations:
   target: witt.term.catechism
 - type: associated-with
   target: witt.term.patience
-plain_meaning: Faith is a 'must' that never bends. Everything else is 'free,' ours to use or not. We measure
-  our freedom by love for the weaker believer beside us. Freedom, for us, is never simply doing as we
-  please.
-world_word: '''must'' and ''free'' -- Christian liberty measured entirely by the weak brother'
+plain_meaning: >-
+  Some things are a 'must' that never bends, and faith is the first of them. Other things are
+  'free,' ours to use or not. We measure our freedom by love for the weaker believer beside us.
+  Freedom, for us, is never simply doing as we please.
+world_word: '''must'' and ''free'' -- Christian liberty measured by love for the weak brother'
 false_friend:
 - Christian liberty heard as autonomy -- freedom from rules, the right to do whatever Scripture permits
   regardless of others
@@ -109,22 +110,22 @@ senses:
     use of liberty is to be so controlled that the inexperienced may not be offended.'''
   evidential: Attested at all eight of the 1522 sermons and both confessional documents; the pairing's
     exact phrasing is single-register (the Sermons), the underlying liberty both voices.
-  personal: 'This is the sharpest tension we carry: the Word licenses, love restrains, and then, when
-    restraint has produced sloth, the same word ''liberty'' becomes our own charge against ourselves.'
-  translational: 'Do not hear Christian liberty as autonomy, and do not hear our 1529 rebuke as retracting
-    1522''s liberty: we mean a liberty of captive consciences, measured entirely by the weak brother --
-    a ''must'' that never yields and a ''free'' that is never made a law.'
-quick_meaning: Faith never bends. Everything else is free, measured by love for the weak.
+  personal: >-
+    This is a tension we carry. The Word sets us free, and love holds us back for the sake of the
+    weak. Later, when some used liberty as a pretext to stay away from the Sacrament, the same word
+    'liberty' became our own charge against ourselves.
+  translational: >-
+    Do not hear Christian liberty as autonomy. Do not hear our 1529 rebuke as taking back 1522's
+    liberty. We mean consciences set free, with liberty measured by love for the weak brother. The
+    'must' never yields, and the 'free' is never made a law.
+quick_meaning: Faith never bends. Free things are measured by love for the weak.
 distortion_risk: high
 use_note:
-  means: "'Must' and 'free' meant faith as the one unbending must and everything else free, with Christian liberty measured by love for the weaker neighbor."
+  means: "'Must' and 'free' meant what must be held, such as faith, and what is left to our choice, with our liberty measured by love for the weak."
   not_for:
     - "Christian liberty as autonomy, the right to do whatever Scripture permits"
     - "one specific 'free' matter on its own, such as fasting"
     - "the neighbor whom the second table of the Commandments protects"
   years: {from: 1520, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 7.5 ('must' and 'free', Tier 1, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [AS][DR][TC][RT]. Author Gravity: none for 'liberty'; Luther-only, single-register (the Sermons) for the 'must'/'free' pairing itself. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

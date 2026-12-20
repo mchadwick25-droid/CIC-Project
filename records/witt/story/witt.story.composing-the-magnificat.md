@@ -23,7 +23,16 @@ sources:
   locus: >-
     The editor's introduction, on the dating of the work: John Frederick's letters, Spalatin's report
     of December 31, Luther's letter to Spalatin of February 27, 1521, and the sending of three quires
-    on Easter Sunday, three days before the departure for Worms
+    on Easter Sunday, three days before the departure for Worms; Luther's Easter letter quoted there,
+    being summoned to the Diet, "I must let everything lie" (cic/texts/luther_works-v3-selected_various1930.txt,
+    lines 6355-6362); the dedication to John Frederick, "which I long since promised you" and the prince's
+    "youthful spirit" that should not be "retarded" (lines 6497-6517)
+  license: public-domain
+- source_id: witt.source.luther-letters-currie
+  locus: >-
+    Letter LXIV, to Spalatin, dated June 10, 1521: "now send you the Magnificat complete"
+    (cic/texts/luther_letters-of-martin-luther_currie1908.txt, lines 6505-6516); letter LIV, to John
+    Frederick, dated March 10, 1521 (lines 5875-5950)
   license: public-domain
 retrieval:
   tier: 2
@@ -50,14 +59,13 @@ narrative_tier_justification: 'Tier 1, Documented Historical Narrative: a databl
   is Widely Accepted rather than Documented specifically because the dating is an editorial reconstruction
   from primary letters, not a directly dated colophon on the work itself (Doc_09 witt-S06).'
 tellable_as: >-
-  Before Worms, in danger, Luther kept a promise to a seventeen-year-old prince who had written to support
+  Before Worms, in danger, Luther kept a promise to a seventeen-year-old prince who had written to
   him. He worked on a book about Mary's song of praise, between interruptions he called "the troublesome
   quarrels of many adversaries." Three days before he left Wittenberg for the Diet, he sent the prince
   what was printed.
 text: >-
-  When the papal bull Exsurge Domine appeared against Luther, a seventeen-year-old prince named John Frederick,
-  nephew of the Elector, wrote to assure him of his sympathy. He sent Luther a copy of his letter pleading
-  Luther's case with his uncle. Luther wrote back on 30 October 1520. He was glad of the young man's zeal
+  When the papal bull Exsurge Domine appeared against Luther, a seventeen-year-old prince named John Frederick
+  wrote to him. Luther wrote back on 30 October 1520. He was glad of the young man's zeal
   "for the sacred truth of God." By the end of the year he had promised the prince an exposition of the
   Magnificat, Mary's song of praise in the Gospel of Luke.
 
@@ -65,31 +73,24 @@ text: >-
   that Luther "has also begun to expound the Magnificat and to dedicate it to the young lord." By late
   February, Luther himself wrote to Spalatin that he was busy on it, "as an answer, though a tardy one"
   to the prince's gracious letter. He said the work kept being interrupted by "the troublesome quarrels
-  of many adversaries." The most serious interruption came next. He was cited to appear at the Diet of
-  Worms, and that stopped his writing for a time.
+  of many adversaries." Then he was summoned to the Diet at Worms. He wrote to the
+  prince that, being summoned, he must let everything lie until he came home.
 
   Before he left, he sent on what he had. On Easter Sunday, three days before he left Wittenberg for Worms,
   Luther sent his young prince three quires of the exposition. A quire is a gathering of printed pages.
   The letter of dedication went with them.
-absent_detail: The dedication letter is dated 10 March 1521. The rest of the composition history is worked out from Luther's letters. Three printed quires went to the young prince before Luther left for Worms. By 10 June he had finished the remainder, at the Wartburg, and sent it to Spalatin.
+absent_detail: The dedication letter is dated 10 March 1521. The rest of the composition history is worked out from Luther's letters. Three printed quires went to the young prince before Luther left for Worms. By 10 June he had finished the remainder and sent it to Spalatin.
 modern_contrast: A modern reader might expect a work written "under danger" to be about danger, or written
   in a register of crisis. What Luther actually produced, in these same weeks, was patient devotional
-  teaching for a teenager - proof, in this library's own account, that the movement's habit of forming
-  the young through careful written instruction did not stop even when its own teacher's life was genuinely
-  at risk.
+  teaching for a young prince. He wrote that he would make no more excuses, lest the prince's youthful
+  spirit, which inclined to love of Holy Writ, be held back. He kept at it while he did not know if he
+  would come home safe from the Diet.
 use_note:
   means: "Before Worms, Luther kept a promise to a seventeen-year-old prince by working on his Magnificat exposition, sending three quires three days before leaving Wittenberg."
   not_for:
     - "the composition date as certain from a colophon, since it is worked out from dated letters"
     - "the Magnificat's content as a woman's own voice, since it is Luther's exposition of Mary's song"
-    - "a claim that Luther finished the exposition after Worms, which our texts do not say"
+    - "a claim that Luther finished the exposition before Worms, since he sent the rest to Spalatin on 10 June"
   years: {from: 1520, to: 1521}
-  status: reviewed
+  status: provisional
 ---
-Converted at B-4 from Doc_09 witt-S06 (witt_Doc_09_Story_Inventory.md SS2). Composition-history detail
-verified verbatim by this authoring pass directly against cic/texts/luther_works-v3-selected_
-various1930.txt, lines 6300-6335 (the editor's introduction to the Magnificat).
-
-Register note: close-third-person throughout.
-
-FEC / GRAVITY LINKAGE (closed at B-5): the connection this record's own Doc_09 entry named above is now a real relations[] entry in this file's frontmatter -- associated-with to G4 (The household catechism as this world's prescribed formation mechanism [PRIMARY]), G9 (Vows, "false chastity," and marriage [SUPPORTING]) -- with the reciprocal edge declared on each gravity record itself (witt.gravity.*), exactly as this note said it would when B-5 ran. No longer parked.

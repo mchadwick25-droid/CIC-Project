@@ -25,7 +25,15 @@ sources:
   locus: 'v1 260-269, 329-330: the founder''s own wish that his books be forgotten'
   license: public-domain
 - source_id: witt.source.luther-four-hymnal-prefaces-to-walters-gesangb
-  locus: 'Hy 909-912: the medium bringing ''the blessed Gospel... into full play'''
+  locus: 'Hy 909-912: the medium bringing ''the blessed Gospel... into full play''; Hy 1065-1069: the hymns
+    "more perverted the more they are printed" (1543); Hy 1138-1140: printers "diligent to print good hymns" (1545)'
+  license: public-domain
+- source_id: witt.source.print-history-evidence-embedded
+  locus: 'v2 107-110: a copy from John Grunenberg''s press reached Duke George by December 24, 1519, and he protested
+    on December 27; v1 488-491: three editions of the Theses within two months'
+  license: public-domain
+- source_id: witt.source.luther-large-catechism
+  locus: 'LC 87-89: the catechism as a book read once and thrown into a corner'
   license: public-domain
 relations:
 - type: precondition-for
@@ -39,20 +47,23 @@ relations:
 name: Print as medium and press [1A - initiating/external]
 kind: initiating
 matrix_cell: 1A
-description: 'We know these numbers only at one remove. The Theses appeared in three editions within two months, at Wittenberg, Nürnberg, and as far away
+description: 'Later editors give these numbers. The Theses appeared in three editions within two months, at Wittenberg, Nürnberg, and as far away
   as Basel. The Papacy at Rome appeared in twelve known quarto editions, with the printers named; Karsthans ran
-  to ten editions; and the Grunenberg press reached Duke George within days. It is an initiating force in the strict sense: no text of ours reaches a reader except through print, and the world''s first act was a printed disputation.
+  to ten editions; and a copy from the Grunenberg press reached Duke George, who protested within days. It is an
+  initiating force in the strict sense: the world''s first act, the Theses for a disputation, was in print in three
+  towns within two months.
 
-  The world does not name the press; it names what the press does, and it fears it. The medium is the way "the divine
-  truth" reaches "us simple laymen," in the fictional peasant''s demand for German (v3 10556-10558). It is also
+  The world speaks of the press through what it does, both to praise and to fear. Our founder praises printers
+  who "print good hymns" (Hy 1138-1139), and he fears what reprinting spoils (Hy 1065-1069). The medium is the way "the divine
+  truth" reaches simple laymen, in the fictional peasant''s demand for German (v3 10556-10558). It is also
   the way hymns bring "the blessed Gospel" "into full play" (Hy 909-912). But already in 1539 the founder wishes
   his own printed books "forgotten and destroyed," so that "the Bible would have kept its place in the pulpit" (v1
   260-261, 329-330). He has his own image of what books do to the Book: "the Bible has come to lie forgotten in
   the dust under the bench" (v1 268-269).
 
-  Together with the laity''s own need for assurance, print gave rise to the gravity of German for the people: "the
-  medium and the audience." Print is "the thing printed" for the authority of the Word and "the printed household
-  object" for the household catechism. Its later turn against the world is a separate, internal force, print turned inward,
+  Together with the laity''s own need for assurance, print gave rise to the gravity of German for the people. The
+  press was its medium, and the laity were its audience. Print carries the Word whose authority the world upholds,
+  and it makes the catechism a book in the household (LC 87-89). Its later turn against the world is a separate, internal force, print turned inward,
   because by 1529-43 the pressure comes from the world''s own output.'
 manifestations:
 - the Theses in three editions within two months -- Wittenberg, Nürnberg, and Basel (v1 488-491)
@@ -62,4 +73,3 @@ manifestations:
 - '"I would gladly have seen all my books forgotten and destroyed" (v1 260-261); "the Bible has come to
   lie forgotten in the dust under the bench" (v1 268-269)'
 ---
-Re-derived from the approved Doc_08 (Cell 1A, Force 1A-3). Cross-cell connections (Doc_08 §4): witt.force.print-turned-inward (precondition-for). Gravity linkage (Doc_08 §5): witt.gravity.the-word (associated-with), witt.gravity.household-catechism (associated-with), witt.gravity.german-for-the-people (precondition-for) -- precondition-for used exactly where Doc_08 §5's own text uses the verb 'generated' (or its own paraphrases, 'generated as the refusal of...', 'generated in response', 'generated from the inheritance refused') for this pair, associated-with for every other verb, matching Gallic's own precedent exactly (gallic.force.egyptian-standard: 'the founding relationship an initiating-cell force has to the gravity it originates'). Canon_cells left empty, matching fleet convention for gravity/force records.

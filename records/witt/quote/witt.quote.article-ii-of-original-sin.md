@@ -46,7 +46,7 @@ modern_lens_note: >-
   A modern reader may hear "born already guilty" as a claim about a baby's own moral blame -- something a
   newborn has personally done wrong. We do not mean that. The condition named here is not an act; it is a
   state we are born into, described by what is missing rather than what is done: no fear of God, no trust
-  in God, and a disordered desire turned toward the self instead. It is named a "disease" and a "vice of
+  in God, and a disordered desire instead. It is named a "disease" and a "vice of
   origin" -- something we are born carrying, not something any infant has chosen. And the remedy named in
   the same breath is not effort but a new birth, through baptism and the Holy Spirit -- the same claim
   witt.quote.article-ix-of-baptism states from baptism's own side.
@@ -71,26 +71,5 @@ use_note:
     - "the infant-baptism teaching and the Anabaptist condemnation"
     - "a claim that this article states how the condition is remedied beyond its one clause on baptism and the Holy Ghost"
   years: {from: 1530, to: 1530}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim at this step (Answer-the-Canon pass, inserted between B-7a and B-8) directly against
-the vendored cic/texts/melanchthon_augsburg-confession_anon-pg275.txt. `grep -n "Article II: Of Original
-Sin\|bringing eternal death upon those not born again\|They Condemn the Pelagians"` returns the article
-heading at line 192, "of origin, is truly sin, even now condemning and bringing eternal death" at line
-197, and "They Condemn the Pelagians and others who deny that original depravity" at line 200. `sed -n
-'192,203p'` confirms the whole span: heading at 192, the article's own definition at 194-198 (opening
-"Also they teach that since the fall of Adam" at 194, closing "the Holy Ghost." at 198), and the full
-condemnation clause at 200-203 ("They Condemn the Pelagians and others who deny that original depravity /
-is sin, and who, to obscure the glory of Christ's merit and benefits, / argue that man can be justified
-before God by his own strength and reason."). The `text` field quotes the condemnation clause to the
-sentence's own actual end. No word added, dropped, substituted, or reordered within the quoted span.
-
-This is the fuller span behind witt.term.sin's own informational sense, which already carries "born with
-sin, that is, without the fear of God, without trust in God, and with concupiscence" from this same
-article (F1-I) but whose own divergence_note discloses "the Apology's own Article II... remains unread by
-this build" and that the confessional definition's own condemnation clause was not separately verified at
-that authoring pass. This record verifies that fuller clause directly and grounds it as its own record,
-without editing witt.term.sin. Ground for witt.dw.born-in-sin-fed-at-the-table (F1-T: original sin,
-alongside faith alone and the bread and cup) and, via the baptism/new-birth clause in the same sentence,
-for witt.dw.a-death-begun-that-a-child-receives (F4-T: infant baptism and being "born again"). Reciprocal
-associated-with declared on both.

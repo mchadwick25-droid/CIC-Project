@@ -23,7 +23,9 @@ sources:
   license: public-domain
 - source_id: witt.source.luther-eight-wittenberg-sermons
   locus: >-
-    the Eight Wittenberg Sermons -- the cup 'necessary... nevertheless it must not be made compulsory'
+    the Eight Wittenberg Sermons -- the cup 'necessary... nevertheless it must not be made compulsory';
+    some in the city had 'forced it into a law' and must look to the Word (luther_works-v2-selected_jacobs-spaeth1916.txt,
+    Fifth Sermon, lines 15373-15390)
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: the Augsburg Confession -- both kinds as 'the commandment of the Lord'
@@ -56,10 +58,10 @@ senses:
     it must not be made compulsory nor a general law'' -- our own congregation had forced into a law what
     should have waited on the Word. By 1530 it is simply ''the commandment of the Lord.'''
   evidential: Attested across three distinct periods of our own history -- 1519, 1522, 1530.
-  personal: This became our own test case for how a right thing must be done -- by the Word, not by a
-    law forced ahead of it.
-  translational: Do not hear this as a minor liturgical detail; we mean Christ's own command to the laity,
-    and the test of whether even a right change may be compelled.
+  personal: 'For us this is a test case for how a right thing must be done: by the Word, not by a law
+    forced ahead of it.'
+  translational: Do not hear this as a minor liturgical detail. We mean Christ's own command to the laity,
+    and a test of whether even a right change may be forced.
 quick_meaning: Bread and cup together for everyone. Christ's command, never a forced law.
 distortion_risk: high
 use_note:
@@ -67,10 +69,7 @@ use_note:
   not_for:
     - "the cup as a minor liturgical detail rather than a test of how a right thing must be done"
     - "the Supper's whole doctrine"
-    - "a claim that Wittenberg compelled the cup by law"
+    - "a claim that our preachers taught the cup should be forced by law"
   years: {from: 1519, to: 1530}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 5.5 (both kinds / the cup, Tier 2, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][TC][RT]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.
