@@ -89,3 +89,10 @@ Minimal fix: "Our sage taught that of all who ever put on a body, only one carri
 - Hallock lines 38-41.
 - Source record syr.source.ephrem-three-homilies for attribution; grep of the syr demonstrations for "our sage" and "our poet".
 - `sources` entries in all eight records for the three-key shape.
+
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix (commit 65028ceb); each record's notes file has a section "Round 2 recheck fixes". Parts 1 and 12 held one blocking finding each, so the round 2 fixes across all parts went to one round 3 recheck, the last the three-round cap allows: `syr_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

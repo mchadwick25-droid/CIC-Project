@@ -131,3 +131,10 @@ No faulty sentence found.
 - Consistency checked against syr.limit.marriage, syr.term.ewangeliyon-da-mhallete, syr.source.bardaisan-book-of-laws, and the other records in this set (the Rabbula and Theodoret sequence agrees between diatessaron-name and rabbula-peshitta).
 - Front matter: no confidence mark raised; changed contested records have `use_note.status: provisional`; bodies empty where changed; `means` one sentence; `not_for` at most three lines; no record-talk words in the changed emic turns; no "modern" or scholar name in any contested `claim`.
 - Not checked: the unvendored books (Possekel, Ramelli, Drijvers, Petersen, Malki, Griffith, Vööbus, Crawford), since they are not in the repo.
+
+
+## Disposition
+
+Written by the build thread after the review, 2026-12-20. Every blocking finding, every non-blocking finding with a concrete fix, and every ruling that found a sentence faulty was applied in the fix round (commit e6f81dc3), except findings that ask to change a `name`, `names`, `dates`, `years` or `divergence_note` field, which are left for the project lead. Dates listed to restore were put back as they stood before the pass, except where the fixer's notes say why not; whether such dates may be voiced is the project lead's open question, carried in this world's Open Gaps entry 70. Each record's notes file in `records_full_read_2026-12-20/syr/` has a section "Round 1 review fixes" saying what was applied as worded, applied in other words, or declined, and why. "Same fault elsewhere" items were passed to the fixer holding that record. Items under "For the project lead" were left as they are and are carried in entry 70. The fix round went to a round 2 recheck.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

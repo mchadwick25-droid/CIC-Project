@@ -61,3 +61,10 @@ syr.contested.qyama-structure, syr.demo.jesus and syr.demo.unsettled were not to
 - npnf213: Gwynn lines 13645-13676; Dem. I lines 24762-24767 and 24960-24972; Pearl Hymn I.3 lines 21826-21840 and Hymn IV lines 21986-22016; Dem. VIII.25 lines 26830-26845; Dem. XXI lines 27414-27994 (searched for resurrect, rise, raise, reward, life, kingdom; read 27625-27645 and 27940-27994); Dem. XXII lines 27994-28400 (searched for persecut, martyr, resurrect, rise; read 28300-28340).
 - Parisot preface lines 2255-2266. anf08 lines 68978-68986. npnf201 lines 26630-26657.
 - Source records present: syr.source.aphrahat-demonstrations-parisot, syr.source.ephrem-hymns-on-faith-pearl, syr.source.aphrahat-select-demonstrations.
+
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix (commit 65028ceb); each record's notes file has a section "Round 2 recheck fixes". Parts 1 and 12 held one blocking finding each, so the round 2 fixes across all parts went to one round 3 recheck, the last the three-round cap allows: `syr_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

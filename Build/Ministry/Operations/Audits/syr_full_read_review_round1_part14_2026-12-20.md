@@ -89,3 +89,10 @@ I read these three sentence by sentence: syr.quote.aphrahat-anti-jewish-frame (l
 - Every locus line range cited in the changed records and notes: npnf213 (Aphrahat XVII.1-3, XXI.1-2, XXI.23, XXII.4-5, XXII.25, VI.6), Hallock VII.1-8, npnf208 (Hexaemeron I, II, III; front matter for Athens), anf02 (Tatian chs. I, XXX, XXXV, XLII; editors' notes at 5545 and 5631-5635), anf08 (Laws of Countries 68960-68990), Cowper (lines 26-36, 42-59, 255-285, whole-file term search), Palladius Budge line 1293 and Clarke line 471, Parisot (preface 1284-1330; headings for XI to XXI; XVIII.8 at 47848-47858), npnf202 Sozomen III.16 (32070-32102).
 - Term searches across the files this world's source records name: Jewish-reading terms (above), Daisan and Scirtus, "two thousand" in Cowper, and the removed wordings across records/syr.
 - engine/m1/spoken_fields.py, engine/m2/builders.py and engine/m4/reading_context.py, to see how `modern_lens_note` is used.
+
+
+## Disposition
+
+Written by the build thread after the review, 2026-12-20. Every blocking finding, every non-blocking finding with a concrete fix, and every ruling that found a sentence faulty was applied in the fix round (commit e6f81dc3), except findings that ask to change a `name`, `names`, `dates`, `years` or `divergence_note` field, which are left for the project lead. Dates listed to restore were put back as they stood before the pass, except where the fixer's notes say why not; whether such dates may be voiced is the project lead's open question, carried in this world's Open Gaps entry 70. Each record's notes file in `records_full_read_2026-12-20/syr/` has a section "Round 1 review fixes" saying what was applied as worded, applied in other words, or declined, and why. "Same fault elsewhere" items were passed to the fixer holding that record. Items under "For the project lead" were left as they are and are carried in entry 70. The fix round went to a round 2 recheck.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

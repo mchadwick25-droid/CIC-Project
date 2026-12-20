@@ -38,11 +38,10 @@ text: >-
   our homily says, repays everyone what is due and admits the invited with
   distinction, and we sang the warning alongside the hope. Our sage set
   out degrees of punishment, each by its deeds. Our teachers warned that
-  some sins lead to Gehenna. Beyond Judas the betrayer, they named no man
-  and no nation who must burn. Our certainties were these: death is
-  beaten; judgment is real and just; and the door stands open while life
-  lasts. The dialogue from Bardaisan's school said that Christ, at his
-  coming, planted one new people in every country.
+  some sins lead to Gehenna. Our certainties were these: death is beaten;
+  judgment is real and just; and the door stands open while life lasts.
+  The dialogue from Bardaisan's school said that Christ, at his coming,
+  planted one new people in every country.
 positions:
 - Sheol's rule is already broken; the hymns show death's own defeat
 - judgment is real, just, and requiting - urgency and hope are sung together

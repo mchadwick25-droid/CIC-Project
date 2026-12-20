@@ -73,3 +73,10 @@ None.
 - Patrologia Syriaca I.2, lines 505-515, 560-790, 878-888, 44190-44202; every numbered section opening ("^N. ") in the file.
 - records/syr/source/syr.source.aphrahat-demonstrations-parisot.md for the file it names.
 - npnf213 line 12557; REGISTRY.yaml for Narsai.
+
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. No finding. Nothing to apply. The records in this part stand at Cleared review.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

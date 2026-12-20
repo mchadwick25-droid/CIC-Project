@@ -90,3 +90,10 @@ All four changed records read whole at HEAD. Each is self-consistent after the f
 - npnf203: lines 15055-15067 (Theodoret IV.26).
 - palladius_paradise-v1-syriac_budge1907.txt lines 1293-1295.
 - engine/m1/gates.py lines 240-345 (story telling length limits); engine/m1/spoken_fields.py story spoken-field list.
+
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix (commit 65028ceb); each record's notes file has a section "Round 2 recheck fixes". Parts 1 and 12 held one blocking finding each, so the round 2 fixes across all parts went to one round 3 recheck, the last the three-round cap allows: `syr_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

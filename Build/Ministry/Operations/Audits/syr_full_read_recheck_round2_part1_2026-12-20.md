@@ -86,3 +86,10 @@ No changed emic spoken field has the word "modern", a modern scholar's name, or 
 - addai_doctrine-of-addai.txt: lines 29, 87-89.
 - anf08: lines 68962-68976.
 - npnf203: lines 6226-6230, 6244-6253, 6269-6270, 6360-6364.
+
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix (commit 65028ceb); each record's notes file has a section "Round 2 recheck fixes". Parts 1 and 12 held one blocking finding each, so the round 2 fixes across all parts went to one round 3 recheck, the last the three-round cap allows: `syr_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

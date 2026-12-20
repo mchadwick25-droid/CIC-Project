@@ -158,3 +158,25 @@ stays open.
   index regenerated.
 
 Disposition: Cleared review. The draft PR waits on Mark.
+
+## Full read of the rest of the world — 2026-12-20
+
+Scope: the 119 voiced records the stretch revision of nine records did
+not cover, read sentence by sentence against the vendored texts. 93
+changed, 26 read and left as they were. Detail and the open items are in
+`Build/worlds/syr/Open_Gaps_Tracking.md`, item 70.
+
+- Notes per record (tally, old words, new words, passage, held claims):
+  `Build/Ministry/Operations/Audits/records_full_read_2026-12-20/syr/`.
+- Bodies of the changed records: emptied, and kept word for word in
+  `Build/Ministry/Operations/Audits/Live_Commentary_Relocated_Notes_2026-12-20_syr_full_read.md`.
+- Reviews: Opus, three rounds; files in
+  `Build/Ministry/Operations/Audits/syr_full_read_*_2026-12-20.md`.
+- Dates resting on an editor's or the standard dating were left as they
+  stood; the question is the project lead's.
+- Package rebuilt and repinned; site page data recompiled; the Library
+  index regenerated.
+
+Disposition: Cleared review, except `syr.dw.death-judgment`, where the
+third and last round found one false sentence; it was deleted and the
+deletion has had no review. The draft PR waits on Mark.

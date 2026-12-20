@@ -137,3 +137,10 @@ Only one unchanged record was in the set, so I read it: syr.dw.apostolic. Senten
 - npnf202 lines 32083-32104; npnf203 lines 15055-15067; anf08 lines 68960-68982.
 - ephraim_prose-refutations_mitchell1912-1921.txt lines 683, 959, 981-983, 991, 1015, 1541, 1551; grep "communion", "fellowship".
 - engine/m1/spoken_fields.py, engine/m1/gates.py, engine/m1/schemas.py, engine/m1/cross_world.py, to learn which fields are spoken and whether `license` is required.
+
+
+## Disposition
+
+Written by the build thread after the review, 2026-12-20. Every blocking finding, every non-blocking finding with a concrete fix, and every ruling that found a sentence faulty was applied in the fix round (commit e6f81dc3), except findings that ask to change a `name`, `names`, `dates`, `years` or `divergence_note` field, which are left for the project lead. Dates listed to restore were put back as they stood before the pass, except where the fixer's notes say why not; whether such dates may be voiced is the project lead's open question, carried in this world's Open Gaps entry 70. Each record's notes file in `records_full_read_2026-12-20/syr/` has a section "Round 1 review fixes" saying what was applied as worded, applied in other words, or declined, and why. "Same fault elsewhere" items were passed to the fixer holding that record. Items under "For the project lead" were left as they are and are carried in entry 70. The fix round went to a round 2 recheck.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

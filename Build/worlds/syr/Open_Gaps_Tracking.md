@@ -487,3 +487,37 @@ Still open, for Mark (the round 1 files list each under "For the project lead"):
 - The rest of this world's records have had no sentence-by-sentence read.
 
 Status: OPEN. Owner: this world's build thread; the items above wait on Mark.
+
+## 70. The full read of the rest of this world's records against their sources, 2026-12-20
+
+Item 69 closed with the note that the rest of this world's records had had no sentence-by-sentence read. Mark's word on that report, on 2026-12-20, was "Fix". This pass read the 119 voiced records the nine revised records of item 68 did not cover, every sentence in every spoken field, against the vendored texts, and fixed what stretched. The 32 siblings of item 69, which had only a targeted pass, got the full read too. With item 68, all 128 voiced records of this world have now had that read.
+
+What changed. 93 records were changed and 26 were read and left as they were. By type: 17 quote records (the quoted words untouched; only the words around the quote and the loci), 14 witness, 13 force, 10 story, 8 contested claim, 7 demonstration, 7 term, 6 figure, 5 honest limit, 4 gravity, the voice-craft record and the world core.
+
+The main corrections. False limits were the largest class and are fixed: the voice no longer says there is "no rapture" in a Demonstration that has the righteous fly up to meet the Redeemer; that no text of ours puts any piece of worship in order; that no single act is named for one who asks what to do; that nothing can be told of enslaved believers; that doubt was not warned against; that Aphrahat never names the rival teachers; that the western pattern of the 410 synod is a single chronicle's claim. Claims that rested only on an unvendored book or a modern editor's note were re-anchored on a vendored text or held: the choirs story is now told from Sozomen and Theodoret, with Jacob of Serug's credit to Ephrem voiced as later memory; Bardaisan "at the court" now stands on Julius Africanus as Nau quotes him; Rabbula's rule is given in its own words. Later historians are voiced as later tellers. The world core now tells the reading of the Diatessaron as our own story of Addai tells it, at Edessa.
+
+Dates were left as they stood. The fixers were told not to remove a year or span that rests only on an editor's or the standard dating, and to list each in the notes. Two were put back after review ("the years without a head"; "a manuscript dated 512"). Whether the voice may say such years is Mark's to rule.
+
+Each changed record's body is empty, except `syr.quote.tatian-barbaric-writings`, which keeps one citation sentence. The old bodies are kept word for word in `Build/Ministry/Operations/Audits/Live_Commentary_Relocated_Notes_2026-12-20_syr_full_read.md` (67 bodies; the other changed records had none). No confidence mark was raised. A changed record whose `use_note.status` was reviewed is now provisional. One notes file per record, changed or not, is in `Build/Ministry/Operations/Audits/records_full_read_2026-12-20/syr/`.
+
+Reviews. Opus, three rounds, each saved as a file with its disposition. Round 1, fourteen files `Build/Ministry/Operations/Audits/syr_full_read_review_round1_part1_2026-12-20.md` to `..._part14_...`: 11 revise, 3 pass; 25 blocking findings; all applied except those that ask to change a `name`, `names`, `dates`, `years` or `divergence_note` field. Round 2, thirteen files `syr_full_read_recheck_round2_part1_2026-12-20.md` to `..._part13-14_...`: 11 pass, 2 revise with one blocking finding each; all applied. Round 3, `syr_full_read_recheck_round3_2026-12-20.md`: every round 2 item confirmed, and one blocking finding left.
+
+One record is not at Cleared review: `syr.dw.death-judgment`. Round 3 found its sentence "they named no man and no nation who must burn" still false (Aphrahat, Demonstration XXI.19, has the accusers of Jesus burned in flames at the end). Three rounds is the cap, so no fourth was run. The sentence was deleted, as the reviewer's minimal fix says, and nothing was written in its place. That deletion has had no review. Every other record of this pass stands at Cleared review.
+
+Still open, for Mark (each round 1 file lists its own under "For the project lead"):
+
+- The dates rule, as in lpc OG-181. Here it covers the flood year (the record says 201; the vendored edition's note computes 202), 337, 344, 363, 399 and 410, the vacancy "about twenty years" (an editor's footnote), the manuscript year (512 in the records, 510 in Parisot), the numbering of King Abgar, and "century of contest".
+- Whether a later source that is not vendored may be voiced as later memory. `syr.story.choirs-tradition` does so for Jacob of Serug's homily, because this world's own source record licenses that tradition for told-as-later-memory stories. The same question decides whether that story stays at its tier and keeps its id.
+- The Syriac words the records teach (raza, shrara, tahwyata, the gloss "my lord" for mar, memra as "homily") stand in no vendored text; they rest on unvendored books or on an editor's gloss. `syr.term.mar` and `syr.term.memra` are thinner for it.
+- The Nisibis baptistery and its inscription are held; they rest only on a study the project may consult but not quote.
+- Vendored texts with no source record in this world, each of which would settle or widen a claim: Ephrem's Hymns against Heresies, Gennadius, Ephrem's Testament and the summary of his Life, Gwynn's introductions, Theodoret's letters, Kmosko's Martyrdom of Simeon (the double tax), the file holding Aphrahat's twenty-third Demonstration and Nau's preface, the Chronicle of Seert.
+- `name` fields that claim more than the texts: "Resolved Only From Without", "Formal Toleration (399)".
+- `dates` and `names` fields with claims the texts do not carry or contradict: `syr.figure.jacob-of-nisibis` (the Chronicon Paschale line; "the city's remembered intercessor"), `syr.figure.aphrahat` (Adiabene), `syr.figure.bardaisan`, `syr.figure.rabbula`.
+- Divergence notes that no longer match their spoken fields (the round 1 files for parts 8 and 13 list them).
+- `syr.voice.craft` says the voice speaks from the Persian side, while the world counts Edessa, Nisibis and Ephrem as its own.
+- `syr.demo.marriage-ending` answers from the dialogue of Bardaisan's school, which its own source record calls a comparandum and never this world's voice. The reply now credits it so; whether it should answer a pastoral question at all is his call.
+- Whether `syr.contested.jacob-death-year` should stay Contested, since the vendored editors treat 338 as settled.
+- Whether the horizon and record-talk rules reach `tensions` fields; demonstration and force records carry no `use_note`, so nothing marks a changed one provisional.
+- Several records list one source twice with different loci; three were merged, the rest left.
+
+Status: OPEN. Owner: this world's build thread; the items above wait on Mark.

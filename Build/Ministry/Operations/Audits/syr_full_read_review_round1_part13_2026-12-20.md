@@ -89,3 +89,10 @@ I read three: syr.quote.theodoret-gnats, syr.quote.symeon-and-usthazanes, syr.qu
 - `records/syr/` for "interpol" and "Philip"; `records/syr/source/` for Book of the Laws and Eusebius source records.
 - `engine/m1/spoken_fields.py` and `engine/m1/gates.py` (horizon gate) for which quote fields are spoken.
 - A read-only front-matter comparison, base against HEAD, of all seventeen records.
+
+
+## Disposition
+
+Written by the build thread after the review, 2026-12-20. Every blocking finding, every non-blocking finding with a concrete fix, and every ruling that found a sentence faulty was applied in the fix round (commit e6f81dc3), except findings that ask to change a `name`, `names`, `dates`, `years` or `divergence_note` field, which are left for the project lead. Dates listed to restore were put back as they stood before the pass, except where the fixer's notes say why not; whether such dates may be voiced is the project lead's open question, carried in this world's Open Gaps entry 70. Each record's notes file in `records_full_read_2026-12-20/syr/` has a section "Round 1 review fixes" saying what was applied as worded, applied in other words, or declined, and why. "Same fault elsewhere" items were passed to the fixer holding that record. Items under "For the project lead" were left as they are and are carried in entry 70. The fix round went to a round 2 recheck.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

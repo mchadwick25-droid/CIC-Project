@@ -47,3 +47,10 @@ Fix: change "20451-20456" to "20450-20455".
 - `records/syr/source/` for syr.source.ephrem-epiphany-hymns (exists). syr.gravity.authority-ambiguity for its "until after Julian died" wording (line 71) and its Bar Hebraeus locus (line 31).
 - The six records for "modern", "19th", "20th", "scholar".
 - Not run: no engine CLI, no gates, no network.
+
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix (commit 65028ceb); each record's notes file has a section "Round 2 recheck fixes". Parts 1 and 12 held one blocking finding each, so the round 2 fixes across all parts went to one round 3 recheck, the last the three-round cap allows: `syr_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

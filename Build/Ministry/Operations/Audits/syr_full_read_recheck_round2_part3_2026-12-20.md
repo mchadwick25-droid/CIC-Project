@@ -63,3 +63,10 @@ Fix: Fold "VI (the order already established)" into the exact Dem. VI.2 and VI.4
 - Socrates/Sozomen (npnf202) lines 12215-12222, 13192-13212.
 - Aphrahat (npnf213) lines 28554-28562; Parisot lines 33094-33101, 36238-36248.
 - Duplicate `source_id` check across all seven records at `db7a083a` and HEAD.
+
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix (commit 65028ceb); each record's notes file has a section "Round 2 recheck fixes". Parts 1 and 12 held one blocking finding each, so the round 2 fixes across all parts went to one round 3 recheck, the last the three-round cap allows: `syr_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

@@ -81,3 +81,10 @@ Minimal fix: merge them into one entry: "II.9-14; II.10-11, II.13 (...same words
 - npnf213 lines 21794-21808; npnf202 lines 29140-29160.
 - syr.core.syriac (cautions), syr.figure.ephrem (dates, body), syr.story.basil-legend (sources, text, telling, absent_detail), syr.contested.diatessaron-name (sources, held_against) at HEAD.
 - A YAML parse of the six records' `sources`: keys per entry, exact duplicate entries, repeated source_ids, and that each cited source record exists (all exist; only shapur-persecution repeats a source_id).
+
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix (commit 65028ceb); each record's notes file has a section "Round 2 recheck fixes". Parts 1 and 12 held one blocking finding each, so the round 2 fixes across all parts went to one round 3 recheck, the last the three-round cap allows: `syr_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

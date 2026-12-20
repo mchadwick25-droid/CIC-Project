@@ -41,3 +41,8 @@ None.
 Applied from the round 2 recheck (the reviewer's minimal fix, checked against the lines the reviewer cites), by the build thread:
 - OLD: "But they named no man and no nation who must burn."
   NEW: "Beyond Judas the betrayer, they named no man and no nation who must burn."
+
+
+## Round 3 recheck
+
+Round 3, the last round the cap allows, found the sentence "Beyond Judas the betrayer, they named no man and no nation who must burn." still a false limit: Aphrahat, Demonstration XXI.19, says of Jesus that "His accusers and they that crucified Him shall be burned in flames at the end" (cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 27881-27884). The build thread applied the reviewer's minimal fix, which is to delete the sentence. Nothing was written in its place. The sentence before it ("Our teachers warned that some sins lead to Gehenna.") was checked true in rounds 1 and 2. No fourth round was run; the deletion itself has had no review, and that is said in the round 3 file's disposition, the world's Open Gaps entry and the PR.

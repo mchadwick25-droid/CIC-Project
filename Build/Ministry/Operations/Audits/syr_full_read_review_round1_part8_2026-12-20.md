@@ -98,3 +98,10 @@ The unchanged list (/home/claude/work/p2/assign/syr_RS7b_unchanged.txt) is empty
 - cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt for "ephr", "basil" (no Ephrem-Basil meeting found).
 - records/syr for "champion of the faithful", "Eusebius of Emesa", "oldest hard fact", "royal scribes", "sound of mourning", "father and guardian"; the list of vendored paths named in records/syr/source/*.md.
 - Not checked: Sozomen II.11-14 beyond the fixer's line numbers; any Basil writing not in npnf208 (none vendored).
+
+
+## Disposition
+
+Written by the build thread after the review, 2026-12-20. Every blocking finding, every non-blocking finding with a concrete fix, and every ruling that found a sentence faulty was applied in the fix round (commit e6f81dc3), except findings that ask to change a `name`, `names`, `dates`, `years` or `divergence_note` field, which are left for the project lead. Dates listed to restore were put back as they stood before the pass, except where the fixer's notes say why not; whether such dates may be voiced is the project lead's open question, carried in this world's Open Gaps entry 70. Each record's notes file in `records_full_read_2026-12-20/syr/` has a section "Round 1 review fixes" saying what was applied as worded, applied in other words, or declined, and why. "Same fault elsewhere" items were passed to the fixer holding that record. Items under "For the project lead" were left as they are and are carried in entry 70. The fix round went to a round 2 recheck.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

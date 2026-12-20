@@ -61,3 +61,10 @@ No blocking finding. No round 1 fix was left half done in any field where the fa
 - npnf213 lines 27118-27134 (Aphrahat XVII.2-4).
 - Parisot lines 47844-47856 and 47978-47986 (Dem. XVIII sec. 8 to the start of sec. 9).
 - `records/syr/source/syr.source.aphrahat-demonstrations-parisot.md` (id and edition).
+
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix (commit 65028ceb); each record's notes file has a section "Round 2 recheck fixes". Parts 1 and 12 held one blocking finding each, so the round 2 fixes across all parts went to one round 3 recheck, the last the three-round cap allows: `syr_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

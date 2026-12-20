@@ -73,3 +73,10 @@ Fix: "That same chronicle does date some others: the church Bishop Conon founded
 - The source record syr.source.aphrahat-select-demonstrations, `work` line, for Dem VIII.
 - A parse of each record's front matter for `sources` keys, duplicates, `use_note.status` and body; a search for "modern" and "scholar" in the five changed records.
 - Whole reads at HEAD of syr.dw.cost-distance, syr.dw.doubt, syr.dw.reading, syr.dw.remains, syr.dw.suffering, syr.demo.room-for-doubt, and lines 45-52 of syr.demo.suffering.
+
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. Every finding in this file, blocking or not, was applied as the reviewer's minimal fix (commit 65028ceb); each record's notes file has a section "Round 2 recheck fixes". Parts 1 and 12 held one blocking finding each, so the round 2 fixes across all parts went to one round 3 recheck, the last the three-round cap allows: `syr_full_read_recheck_round3_2026-12-20.md`.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).
