@@ -19,12 +19,18 @@ sources:
 - source_id: desert.source.cassian-conferences
   locus: "Conference X, ch. II (npnf211 file lines 35963-35999): the festal letters of Theophilus against the Anthropomorphites arriving at Scete"
   license: public-domain
+- source_id: desert.source.palladius-lausiac-history
+  locus: "ch. X, Pambo teacher of Dioscorus, Ammonius, Eusebius and Euthymius, 'the (Tall) Brethren' (cic/texts/palladius_lausiac-history_clarke1918.txt, line 241); ch. XI, Evagrius's witness to Ammonius (line 251); ch. XII, Dioscorus, then a priest of Nitria, took Evagrius and Palladius to Benjamin (line 257); ch. XXIV, 'the holy Ammonius and Evagrius and their companions' (line 365)"
+  license: public-domain
+- source_id: desert.source.sozomen-historia-ecclesiastica
+  locus: "Book VI, ch. XXX - Ammon, Eusebius and Dioscorus, the Long Brothers; Ammon had read the works of Origen, and the wise Evagrius formed an intimacy with him (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 39609-39652)"
+  license: public-domain
 name: "Episcopal and conciliar intervention in the First Origenist Controversy (399-400), scattering the semi-anchoritic strand's intellectual leadership"
 kind: ending
 description: |-
   Theophilus was bishop of Alexandria. In his Festal Letter of 399 he first attacked the view that God has a human form. Monks who held it were called anthropomorphites. Then he turned the other way and began a campaign against those who followed Origen. In 400 he called many bishops together. They condemned the books of Origen. That same year the Tall Brothers and other monks who followed Origen were driven out of Egypt.
 
-  We have no first-hand account from anyone in the semi-anchoritic strand of how they lived through the expulsion. Cassian, who was at Scete, tells first-hand only how the bishop's letter was received there. Evagrius himself died in January 399, before the fight fully broke out. So he never saw the fight that later scattered the Tall Brothers and the monks with them.
+  No monk of the semi-anchoritic strand tells first-hand how they lived through the expulsion. Cassian, who was at Scete, tells first-hand only how the bishop's letter was received there. Evagrius himself died in January 399, before the fight fully broke out. So he never saw the fight that later scattered the Tall Brothers. Two of them, Ammonius and Dioscorus, had been his companions in the desert.
 matrix_cell: 3A
 manifestations:
 - "Theophilus's own 399-to-400 reversal, from an anti-anthropomorphite to an anti-Origenist campaign"

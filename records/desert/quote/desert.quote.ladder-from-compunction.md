@@ -15,7 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: desert.source.cassian-institutes
-  locus: "Institutes IV.43, the summary of the stages that closes Abbot Pinufius's charge to a novice (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 20064-20073); the charge opens at IV.32 (lines 19702-19716)"
+  locus: "Institutes IV.43, the summary of the stages that closes Abbot Pinufius's charge to a novice (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 20064-20073); the charge opens at IV.32 (lines 19702-19716); Preface, written for a new establishment in the West, in the parts of Gaul (lines 16433-16436, 16518-16523)"
   license: public-domain
 - source_id: desert.source.cassian-conferences
   locus: "Conference I.4 (Abbot Moses: purity of heart the immediate goal, the kingdom of God the end), I.19 and IV.5 (compunction sent by God to stir and wake us; cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 26100-26115, 26806-26814 and 29400-29408)"
@@ -54,7 +54,7 @@ relations:
 use_note:
   means: "Cassian's Institutes sets out a sequence from the fear of the Lord through compunction, renunciation and humility to purity of heart and apostolic love."
   not_for:
-    - "the Egyptian elders' own words, when Cassian gives in Latin what Abbot Pinufius told a new monk"
+    - "the Egyptian elders' own words, when Cassian later wrote in Latin for Gaul what Abbot Pinufius told a new monk"
     - "compunction as mere guilt feeling"
     - "Evagrius's chain from belief to charity"
   years: {from: 385, to: 429}

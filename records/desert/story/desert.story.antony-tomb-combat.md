@@ -37,7 +37,7 @@ relations:
   target: desert.quote.antony-not-worsted
 narrative_tier: 3
 narrative_tier_justification: "Tier 3 (Attributed Tradition): the tradition's own portrait of a formed life at its most extreme, not verified incident report, distinguished from Tier 1 material in the same Vita by its own hagiographic genre markers (physically embodied demons, a beast-form combat scene, a climactic vision of light)."
-tellable_as: "shut in a tomb, beaten by demons in the shape of beasts, and rising each time still standing"
+tellable_as: "shut in a tomb, beaten by demons in the shape of beasts, and not overcome"
 text: >-
   We tell how Antony, tightening his hold on himself, went out to the tombs some way from his
   village. He went into one of them, the door was shut on him, and he stayed there alone. Demons came to him there in

@@ -17,7 +17,8 @@ sources:
   locus: "ch. XIX - Moses, whose own struggle with his old habits was long and real, not erased in a moment (vendored lines 331-337: tempted to his old habit, six years of night prayer, a year of illness, then freed)"
   license: public-domain
 - source_id: desert.source.apophthegmata-patrum
-  locus: "Budge, Paradise vol. 2 (Syriac Sayings), ch. I secs. 1-2 (vendored lines 54-56) - Arsenius prays in the palace and is told to flee from men; praying again in the monastery he is told to flee, keep silence, and lead a life of silent contemplation. Questions and Answers no. 22 (vendored lines 1414-1415) - the Scete elder who could not believe the bread was truly the Body of Christ until he and two fathers prayed a week and he cried out that he believed"
+  locus: "Budge, Paradise vol. 2 (Syriac Sayings), ch. I secs. 1-2 (vendored lines 54-56) - Arsenius prays in the palace and is told to flee from men; praying again in the monastery he is told to flee, keep silence, and lead a life of silent contemplation. Questions and Answers no. 22 (vendored lines 1414-1416) - the Scete elder who could not believe the bread was truly the Body of Christ until he and two fathers prayed a week and he cried out that he believed"
+  license: public-domain
 canon_question_id: _fleet.canon.c-p-01
 exchange:
 - speaker: participant

@@ -55,3 +55,30 @@ formation_confidence and citation_specificity are unchanged by it.
 ## Not settled
 - Dates: use_note.years {from: 320, to: 430}; left.
 - Cassian's Institutes III.9 places the Sabbath vigil "throughout the whole of the East"; whether that covers Kellia's weekly gathering is fair synthesis, not a passage that names Kellia.
+
+## Round 1 review fixes
+
+Review: part 4 (review file desert_full_read_review_round1_part4_2026-12-20.md); cross-set: part 10 (lines 89, 118) and the task's other reviewer on Institutes III.9. No dates listed to restore. Body was already empty.
+
+- Finding 4 (blocking), senses.evidential. Applied as worded.
+  Old: "One saying also tells of brothers in the desert who sang twelve Psalms at evening and again in the night."
+  New: "One saying also tells of brothers from the great monastery who visited a monk in the desert. They sang twelve Psalms at evening and again in the night."
+  Passage: cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 1392 (Rule of Life, saying 14): "Certain brethren from the great monastery went forth and departed to the desert, and they came to one of the monks ... Now when the evening was come they sang twelve Psalms, and they did the same thing during the night". Locus updated.
+- Finding 8 (non-blocking), senses.personal. Applied as worded.
+  Old: "Apart from it, the brothers of Kellia seldom spoke together."
+  New: "Otherwise, Sozomen says, the brothers of Kellia seldom spoke together, except to nurse the sick or to hear one who could teach of God."
+  Passage: cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 39710-39716 (VI.31): "they do not all go immediately to see and nurse him ... Except for such a cause, they seldom converse together, unless, indeed, there be one among them capable of communicating further knowledge concerning God". Locus updated.
+- Finding 9 (non-blocking), senses.evidential. Applied as worded; the limit to the semi-solitary settlements and the not_for line keeping Cassian from Nitria, Kellia and Scetis by name are kept.
+  Old: "He uses the word synaxis for those offices too."
+  New: "He says the Egyptians called those meetings synaxes."
+  Passage: npnf211, lines 17392-17396 (Institutes II.10, "Of the silence ... offered up by the Egyptians"): "When, then, they meet together to celebrate the aforementioned rites, which they term synaxes".
+- Cross-set (part 10 and the other reviewer; world brief: Institutes III describes Palestine and Mesopotamia, not Egypt). Applied in own words in every field where it stood.
+  plain_meaning. Old: "They came in for vigil, worship, and a shared meal." New: "They came in for worship, Communion, and a shared meal."
+  senses.informational. Old: "came together from Saturday into Sunday. They kept vigil, worshiped at the church, and shared a meal, under the priests who served it." New: "came together on Saturday and Sunday. They met at the church for Communion and shared a meal, under the priests who served it."
+  quick_meaning. Old: 'The weekly meeting of monks who lived alone: vigil, worship, and a shared meal.' New: 'The weekly meeting of monks who lived alone, for worship, Communion, and a meal.' (reworded once more for the reading-ease floor).
+  use_note.means. Old: "the weekly Saturday-to-Sunday gathering of monks who lived alone, for vigil, worship, and a shared meal." New: "the weekly gathering on Saturday and Sunday of monks who lived alone, for worship, Communion, and a shared meal."
+  Cassian locus: III.9 taken out as an Egyptian witness; III.2 glossed; a note added that Book III otherwise sets out Palestine, Mesopotamia and the East.
+  Passages: npnf211 line 17781 (III.1: "according to the rule of the monasteries of Palestine and Mesopotamia"), line 17849 (III.3: "in the monasteries of Palestine and Mesopotamia and all the East"), lines 18348-18352 (III.9 heading: "a Vigil is appointed as the Sabbath day dawns ... all through the East"); for Egypt, lines 17808-17812 (III.2, "among them (viz., the Egyptians) ... except Vespers and Nocturns, there are no public services among them in the day except on Saturday and Sunday, when they meet together at the third hour for the purpose of Holy Communion"); palladius_lausiac-history_clarke1918.txt line 225 (ch. VII, Nitria: "They occupy the church only on Saturday and Sunday. There are eight priests who serve the church"); Sozomen VI.31 lines 39710-39712 ("They assemble together on the first and last days of each week"); the meal: Budge line 262 (saying 103, "when the brethren were assembled in the evening he used to flee to his cell in order that he might eat nothing in the church"), line 226 (saying 85, wine at "a congregation on the Sabbath, or on Sunday"), line 1500 (saying 63, food boiled on the First Day before the service in the church at the Cells). No Egyptian passage tells of a weekly vigil kept together (Budge line 268, Arsenius's Sabbath-night prayer, is his own), so "vigil" was held.
+- Sources check: added `license: public-domain` to the apophthegmata-patrum entry, which had none.
+
+Held claims: "vigil" as part of the weekly gathering in Egypt (searched Palladius VII, XVI, XXXII; Sozomen VI.31; Institutes II-III.2; Budge for "vigil", "Sabbath", "First Day"). Would need an Egyptian passage of a common weekly vigil.

@@ -67,3 +67,13 @@ record's own evidence.
 - The removed body says the "mother of all virtues" attribution to Cassian was fabricated. It is not: Gibson's Cassian, Conference II.4, line 27345, reads "For discretion is the mother of all virtues". The record now quotes those words. desert.term.diakrisis may carry the same mistaken guard; not my record.
 - The removed body says no elder named Poemen has any basis in the vendored files. Budge's Syriac sayings (anan-isho_paradise-v2-sayings_budge1907.txt) name Abba Poemen about 233 times. I left the elder of saying 102 unnamed so as not to cross the standing prompt guard the body mentions; the guard itself needs the project lead's ruling.
 - confidence fields unchanged.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part7_2026-12-20.md (findings 6, 7; rulings).
+
+- Finding 6, applied as worded. description OLD: "Antony says that those who fell had not been taught enough by their elders." NEW: "Moses recalls Antony teaching that those who fell had not been taught enough by their elders." Passage: npnf211, Conference II.2, lines 27197-27245: Moses, "while I was still a boy, in the region of Thebaid", recalls that "the blessed Antony spoke and said" that "as they were not sufficiently instructed by their elders they could not obtain judgment and discretion". Cassian-conferences locus OLD: "II.2 Antony on those not sufficiently instructed by their elders"; NEW: "II.2 Moses recalling Antony on those not sufficiently instructed by their elders". FK 7.6, FRE 69.0.
+- Finding 7, applied as worded. manifestations[2] OLD: "its sustained treatments are Cassian's Conference II,"; NEW: "its longer treatments include Cassian's Conference II, with the close of Conference I,". Passage: npnf211, Conference I.20 title, line 26859: "About discerning the thoughts, with an illustration from a good money-changer"; I.22 title, line 27020: "Of the fourfold method of discrimination"; Conference II.1, lines 27160-27161: "on which subject our discourse of last night had entered". Locus extended with "I.20-22 ... lines 26859-27140".
+- Rulings: "mother of all virtues" sentence ruled supported; saying 102 left unnamed ruled fair; "written decades after the fact" left (dates rule). No change.
+- Sources slip (brief): added `license: public-domain` to the apophthegmata-patrum entry.
+- Left for the lead: Abba Poemen and the standing prompt guard (review, For the project lead 1); `use_note.years`.

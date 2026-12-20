@@ -49,3 +49,12 @@ No sentence of the old body only cited the passage without build talk, so the bo
 ## 6. Not settled
 
 - Not settled: dates. use_note.years (419-420) rests on the standard chronology or a modern editor's note, not on a passage of the quoted text. Left as it is. (Budge's Introduction, line 101, gives 420.)
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part16_2026-12-20.md.
+
+- Finding 6 (non-blocking, over-shrink), `modern_lens_note`. Old: "He did not know she was of noble rank." New: "She had dressed as one of her servants to carry food to the exiled bishops, and he did not know she was of noble rank." Applied as worded. Passage: Budge, cic/texts/palladius_paradise-v1-syriac_budge1907.txt, line 1149, "(now with these also was Ammonius, that is to say, twelve holy bishops), this blessed woman clave to them" ... "used to clothe herself in the garment of one of her servants, and carry unto them late in the evening the food which they needed"; line 1151, "being unaware that she was a woman of noble rank".
+- Readability of the whole `modern_lens_note`: FK 7.1, FRE 68.5.
+- Left as it is: "A modern reader" in `modern_lens_note` (listed for the project lead).
+- Body: already empty; nothing cut. `use_note.status` already provisional.

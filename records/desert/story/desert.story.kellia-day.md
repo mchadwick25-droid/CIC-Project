@@ -14,7 +14,8 @@ confidence:
   divergence_note: "Inferential/Thin throughout, per the prior build's cleared Story Repository Chunk Template's own rule: a Tier 4 reconstruction always carries this level regardless of individual element quality, since the reconstruction itself - assembling several independently attested elements into one day - is not itself independently attested as a single account."
 sources:
 - source_id: desert.source.apophthegmata-patrum
-  locus: "Budge, Paradise vol. 2 (Syriac Sayings), sec. 527 (vendored line 2442) - the men in the cells kept a daily rule of assembled service and hand-work; sec. 637 (vendored line 2810) - the Fathers sang the Psalms in their cells; sec. 85 (vendored line 226) - a congregation on the Sabbath or on Sunday, with wine at table. Neither sec. 527 nor sec. 637 names the settlement"
+  locus: "Budge, Paradise vol. 2 (Syriac Sayings), sec. 527 (vendored line 2442) - the men in the cells kept a daily rule of assembled service and hand-work; sec. 637 (vendored line 2810) - the Fathers sang the Psalms in their cells; sec. 85 (vendored line 226) - a congregation on the Sabbath or on Sunday, with wine at table; sec. 103 (vendored line 262) - a brother in the Cells fled to his cell so as to eat nothing in the church when the brethren were assembled. Neither sec. 527 nor sec. 637 names the settlement"
+  license: public-domain
 - source_id: desert.source.kellia-excavations
   locus: "the cell as basic architectural unit - single cells to multi-room hermitages, each with an attached oratory"
 - source_id: desert.source.athanasius-vita-antonii
@@ -24,7 +25,10 @@ sources:
   locus: "ch. VII - Nitria's linen-manufacture, self-supporting labor, matching desert.gravity.manual-labor's own registered evidence (a comparable settlement, not Kellia itself); the same chapter's church-attendance passage desert.term.synaxis registers for the weekly gathering, and its note that a man may live alone, with another, or with a number of others (vendored lines 225-227); ch. VIII - Amoun made himself two round cells (line 231); ch. XXXV - John of Lycopolis made three cells, the third where he prayed (line 421)"
   license: public-domain
 - source_id: desert.source.cassian-institutes
-  locus: "Institutes III.2 - among the Egyptians manual labor goes on in the cells so that meditation on the Psalms is never entirely omitted, and they meet on Saturday and Sunday for Communion (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 17794-17816); III.8 - the weekly vigil (lines 18270-18300); III.12 - dinner and supper on Saturday and Sunday (lines 18468-18512); X.24 - Abbot Paul burned a year's work, doing it to purify his heart and stay in his cell (lines 24215-24245)"
+  locus: "Institutes III.2 - among the Egyptians manual labor goes on in the cells so that meditation on the Psalms is never entirely omitted, and they meet on Saturday and Sunday for Communion (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 17794-17816); X.24 - Abbot Paul burned a year's work, doing it to purify his heart and stay in his cell (lines 24215-24245)"
+  license: public-domain
+- source_id: desert.source.sozomen-historia-ecclesiastica
+  locus: "VI.31 - at Cellia the dwellings are far apart, and the monks assemble together on the first and last days of each week (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 39702-39711)"
   license: public-domain
 retrieval:
   tier: 3
@@ -48,10 +52,10 @@ text: >-
   its own right, as Antony did from the start of his withdrawal. The cell itself might be a
   single room, or a dwelling of two or three rooms, sometimes with one room kept for prayer.
   Not every cell held one person living entirely alone. Each week, on Saturday and Sunday, we
-  left the cell and went to the church for the synaxis: a vigil, worship, and a meal eaten
-  together. Then we returned to the week's own solitude.
+  left the cell and went to the church for the synaxis. We gathered for Communion and ate a
+  meal together. Then we returned to the week's own solitude.
 absent_detail: "This is not a single person's own day as he told it but a reconstruction from several elements, each with its own ground; no text of ours tells one specific day this way."
-modern_contrast: "A modern reader may hear \"a typical day\" and reach for the contemporary genre of routine-optimization content - a schedule to adopt for its own productivity value. This world's own record frames the same rhythm (Psalms, manual work, the cell) as formation, not efficiency: the labor was itself a discipline as much as a livelihood (desert.gravity.manual-labor), not a productivity technique borrowed from elsewhere."
+modern_contrast: "A modern reader may hear \"a typical day\" and reach for the contemporary genre of routine-optimization content - a schedule to adopt for its own productivity value. We held the same rhythm of Psalms, work, and the cell as a way of being formed, not a way to get more done. The work was a discipline as much as a living."
 use_note:
   means: "This is a reconstruction, not a recorded day, assembling what is told of psalms, hand-work, cell life, and the weekly gathering into a typical Kellia day."
   not_for:

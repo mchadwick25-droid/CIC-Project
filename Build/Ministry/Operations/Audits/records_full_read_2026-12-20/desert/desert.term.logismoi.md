@@ -33,3 +33,17 @@ record self-reference.
 ## Not settled
 - senses.translational says "A modern reader may hold any view"; the word "modern" is in an emic spoken field I did not otherwise change. The fast gates pass it; left as it is.
 - Dates: use_note.years {from: 270, to: 430}; left.
+
+## Round 1 review fixes
+
+Review: part 4 (review file desert_full_read_review_round1_part4_2026-12-20.md). No dates listed to restore. Body was already empty.
+
+- Finding 5 (senses.translational, "A modern reader may hold any view ..."): NOT applied. The world brief says "modern" in `senses.translational` is left as it is for the project lead.
+- World brief shape (the eight thoughts are not Evagrius's alone), use_note.not_for line 2. Applied (own wording).
+  Old: "Presenting Evagrius's eight-fold list as the whole movement's shared checklist"
+  New: "Presenting the eight-fold list as a checklist that our sayings use"
+  Passage: cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 30914-30916 (Conf. V ch. XVIII): "Serapion: Everybody is perfectly agreed that there are eight principal faults which affect a monk." The new line matches the record's own limit ("Our other sayings do not count the thoughts by this list"), which the review checked. Cassian locus extended to ch. XVIII.
+- Praktikos locus (not spoken), in line with finding 6: "whether a thought arrives is not up to us" became "whether the thoughts disturb the soul is not up to us". Passage: cic/texts/evagrius_praktikos_dysinger.txt, line 197: "Whether these thoughts are able to disturb the soul or not is not up to us; but whether they linger or not ... that is up to us."
+- Sources check: added `license: public-domain` to the apophthegmata-patrum entry, which had none. Praktikos entry already cc-by-4.0.
+
+Left for the lead: "modern" in senses.translational.

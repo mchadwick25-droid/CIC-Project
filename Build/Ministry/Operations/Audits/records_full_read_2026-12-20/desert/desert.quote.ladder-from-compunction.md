@@ -58,3 +58,11 @@ No sentence of the old body only cited the passage without build talk, so the bo
 
 - speaker_or_author reads "John Cassian, summarising what he was taught in Egypt"; the summary is Abbot Pinufius's own, reported by Cassian (IV.32, IV.43). Field may not be changed.
 - Not settled: dates. use_note.years (385-429) rests on the standard chronology or a modern editor's note, not on a passage of the quoted text. Left as it is.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part16_2026-12-20.md.
+
+- Finding 7 (non-blocking, over-removal), `use_note.not_for`. Old: "the Egyptian elders' own words, when Cassian gives in Latin what Abbot Pinufius told a new monk". New: "the Egyptian elders' own words, when Cassian later wrote in Latin for Gaul what Abbot Pinufius told a new monk". Applied in other words: the reviewer's wording ("Cassian, later a presbyter at Marseilles, gives in Latin ...") scored FK 12.3, FRE 46.1, over the readability limit. I put back the place from Cassian's own preface to the Institutes instead, which the brief allows ("in Gaul" may stand). Passage: Institutes, Preface, cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 16433-16436, "you are anxious that the institutions of the East and especially of Egypt should be established in your province, which is at present without monasteries"; lines 16521-16523, "a new establishment in the West, in the parts of Gaul". Gennadius LXII (npnf203, lines 43244-43246, 43271-43272: "a presbyter at Marseilles" ... "made an end, both of writing and living, at Marseilles") agrees; I did not add it, since the preface carries the claim. The preface lines were appended to the end of the existing Institutes locus, after the quoted lines, so the quote checker still reads lines 20064-20073 first. New line: FK 9.3, FRE 63.9.
+- Finding 8 (non-blocking, consistency with desert.term.penthos): no change in this record. The reviewer confirms the removal of "'Compunction' is penthos" stands; the term record is outside my set. Left for the build thread.
+- Body: already empty; nothing cut.

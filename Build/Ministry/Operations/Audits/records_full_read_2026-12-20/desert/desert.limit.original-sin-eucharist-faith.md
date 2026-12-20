@@ -54,3 +54,18 @@ position it takes was condemned within a generation.
 ## Not settled
 - `retrieval.retrieve_when` lines are about infant baptism, which no field of this record answers. Left as is (retrieval untouched by rule).
 - The new statement uses "Our fathers said that it was" for the Eucharist on the strength of one saying (plus Budge vol. II saying 691, line 2918, "He gave us the Body of our Lord ... and His holy Blood"). Fair synthesis, flagged for the lead.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part12_2026-12-20.md.
+
+- Finding 1 (blocking, stretch: a universal from one story). Applied in other words (the story is kept whole; the homily sentences follow it).
+  - `statement` old: "Our fathers said that it was. An old man of Scete once called the bread only a likeness of the Body. Two fathers told him that, as the Church has handed down, the bread is truly the Body of Christ."
+  - new: "Two of our fathers said that it was. An old man of Scete once called the bread only a likeness of the Body. The two fathers told him that, as the Church has handed down, the bread is truly the Body of Christ. ... The homilies under our Macarius's name speak of it another way. They call the bread and wine offered in the church the symbol of his flesh and blood. They say that those who eat the bread eat the flesh of the Lord in the spirit."
+  - `use_note.means` old: "we held the bread to be truly Christ's Body"; new: "two of our fathers held the bread to be truly Christ's Body" (reviewer's wording).
+  - `why_sources_cannot_answer`: added "The Greek homilies under Macarius's name call the bread and wine offered in the church the symbol of his flesh and blood, eaten in the spirit (Homily XXVII.17)."
+  - `not_for`: added "A claim that all of us held the bread to be truly Christ's Body".
+  - `sources`: added desert.source.macarian-homilies (kind vendored), Homily XXVII.17.
+  - Passages: cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 1414 (ch. XIV, saying 22): "two of the fathers heard this word ... this bread is the Body of Christ in very truth, and is not a mere similitude". cic/texts/macarius_fifty-spiritual-homilies_mason1921.txt, lines 8230-8234 (Homily XXVII, under the running head at 8209): "that in the church bread and wine should be offered, the symbol of His flesh and blood, and that those who partake of the visible bread eat spiritually the flesh of the Lord".
+- Sources slip: the first apophthegmata entry had no `license` line; added "license: public-domain".
+- Left for the lead: `confidence.divergence_note` still names only saying 22 for the bread; the `retrieval.retrieve_when` infant-baptism lines (review, "For the project lead").

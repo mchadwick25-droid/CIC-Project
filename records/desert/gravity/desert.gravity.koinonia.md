@@ -15,11 +15,15 @@ confidence:
 sources:
 - source_id: desert.source.pachomian-corpus
   locus: "the organizing principle of the entire corpus"
+  license: public-domain
 - source_id: desert.source.palladius-lausiac-history
   locus: "ch. XXXII (the Tabennesiot rule as reported; XXXII.1-7, the angel, the tablet, the rule, a different rule in other monasteries, the perfect needing no rule, 7000 men and 1300 in the parent house, cic/texts/palladius_lausiac-history_clarke1918.txt, lines 399-405); ch. VII.2 (Nitria, each living alone or with others, line 225)"
   license: public-domain
 - source_id: desert.source.sozomen-historia-ecclesiastica
   locus: "III.14 (the rule summary at one remove; the angel and tablet, one rule, all things in common, seven thousand men, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 31705-31762)"
+  license: public-domain
+- source_id: desert.source.cassian-institutes
+  locus: "IV.1, the rule of the Egyptians and of Tabenna, five thousand brethren under one Abbot (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 18524-18544)"
   license: public-domain
 - source_id: desert.source.rousseau-pachomius
   locus: "the named modern authority for the federation's house count, a Lives-incident claim - not carried by either vendored witness, which give population, not house, counts"

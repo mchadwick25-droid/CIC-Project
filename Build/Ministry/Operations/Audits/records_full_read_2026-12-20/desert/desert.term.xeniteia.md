@@ -34,3 +34,10 @@ matching how apophthegma's own evidential sense states it.
 ## Not settled
 - senses.translational says "The nearest modern experience"; "modern" in an emic spoken field I did not otherwise change. The fast gates pass it; left.
 - Dates: use_note.years {from: 320, to: 430}; left.
+
+## Round 1 review fixes
+
+Review: part 4 (review file desert_full_read_review_round1_part4_2026-12-20.md). No dates listed to restore. Body was already empty.
+
+- Finding 5 (senses.translational, "The nearest modern experience"): NOT applied; left for the project lead per the world brief.
+- Sources check: added `license: public-domain` to the apophthegmata-patrum entry (kind vendored, Budge 1907), which had none. No spoken field changed.

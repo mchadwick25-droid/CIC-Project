@@ -19,6 +19,9 @@ sources:
 - source_id: desert.source.cassian-conferences
   locus: "Conference XVIII.5 - Abbot Piamun: the common life of monks began with the believers at Jerusalem in the apostles' day and continued unbroken up to the time of Abbot Paul and Antony (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 42480-42540)"
   license: public-domain
+- source_id: desert.source.cassian-institutes
+  locus: "Institutes II.5 - the first monks, few and the best of men, received their mode of life from the Evangelist Mark, the first bishop of Alexandria (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 17140-17146)"
+  license: public-domain
 - source_id: desert.source.jerome-life-of-paulus
   locus: "prologue - the opinion commonly received makes Antony the originator of the hermit life; Amathas and Macarius name Paul of Thebes (cic/texts/npnf206_jerome-principal-works.xml, lines 29741-29754)"
   license: public-domain
@@ -31,7 +34,8 @@ text: >-
   Our tellings do not agree on where our way of life began. Abbot Piamun, as Cassian tells it,
   traced the common life of monks back to the believers at Jerusalem in the apostles' day. Those
   who kept the apostles' strictness left the cities, he said. That life went on unbroken up to the
-  time of Abbot Paul and Antony. The Life of Antony does not trace such a line. It says that before
+  time of Abbot Paul and Antony. Cassian also tells that the first monks took their way of life from
+  Mark the Evangelist, the first bishop of Alexandria. The Life of Antony does not trace such a line. It says that before
   Antony, those who wished to keep the discipline kept it alone near their own villages. In the
   next village lived an old man who had been a hermit from his youth. Antony, whom many remember as
   the first among us, saw him and copied him before going further alone. So no one man invented our

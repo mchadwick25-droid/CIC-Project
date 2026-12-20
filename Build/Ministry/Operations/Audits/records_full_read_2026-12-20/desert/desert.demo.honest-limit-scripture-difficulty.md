@@ -44,3 +44,8 @@ every compiled field carrying its material.
 - This record carries tags: [honest-limit] and voiced an honest_limit record. The limit it voiced is false, so the turn now gives what the texts say and keeps only a limit about the reader. Whether it should still be tagged honest-limit is for the project lead.
 - desert.limit.f2-scripture-detail and desert.gravity.scriptural-engagement (not mine) likely carry the same false limit; Budge vol. 2 line 1178 and Cassian Conference XIV.10 bear on them.
 - Origen's Philocalia (origen_philocalia_lewis1911.txt, which has a source record here) also treats the hard places of Scripture, but it is Origen's voice, not the desert's; not used.
+
+## Round 1 review fixes
+- Finding 8 (non-blocking, process talk in divergence_note): not applied; the brief leaves divergence_note to the lead. The sentence is "An earlier version voiced a gap in our own teaching on Scripture's hard parts; those passages contradict it, so the turn no longer says it."
+- Cross-set, part 12: the turn does not repeat "no desert text treats hard passages"; checked, no change.
+- Sources: added the missing license line (public-domain) to the apophthegmata entry. No other change.

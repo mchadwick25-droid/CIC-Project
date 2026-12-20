@@ -26,7 +26,7 @@ sources:
   locus: "Institutes II.18 (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 17735-17743)"
   license: public-domain
 - source_id: desert.source.cassian-conferences
-  locus: "Conference XXI.11 and XXI.20 (Abbot Theonas on why the Egyptians neither kneel nor fast on Sunday and through the fifty days, and that Cassian had not seen it kept so carefully in Syria; cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 44950-44968 and 45305-45315)"
+  locus: "Conference XXI.11 and XXI.20 (Abbot Theonas on why the Egyptians neither kneel nor fast on Sunday and through the fifty days, and that Cassian had not seen it kept so carefully in Syria; cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 44952-44976 and 45305-45318)"
   license: public-domain
 - source_id: desert.source.palladius-lausiac-history
   locus: "ch. VII.5, the mountain of Nitria (the monks occupy the church only on Saturday and Sunday; cic/texts/palladius_lausiac-history_clarke1918.txt, line 225)"
@@ -46,7 +46,7 @@ modern_lens_note: >-
   standing rather than kneeling. By Cassian's own account the custom was not a monks' invention.
   Abbot Theonas tells him that earlier teachers taught it out of reverence for the Lord's
   Resurrection, since kneeling is a sign of penitence and mourning. The English editor's note also
-  points to Tertullian and Irenaeus for the same custom in the wider early church. Cassian does
+  points to Tertullian and Irenaeus for the same second-century custom in the wider early church. Cassian does
   say he had never seen it kept so carefully in the monasteries of Syria. Use it to answer what
   the body did during the gathering, not as evidence this world invented the custom.
 retrieval:

@@ -43,3 +43,10 @@ borne.
 - Dates: `use_note.years` {from: 270, to: 286} rests on the standard chronology (the Vita gives only "about thirty-five years old", line 31518). Left as it is.
 - divergence_note (unvoiced) still names the martyrdom-unavailable force; left, since it is not a spoken field.
 - The Greek Life puts the tombs "at a distance from the village" (line 31455); the Syriac Life (Budge vol. 1, line 647) puts them "close by the village". The text follows the Greek, which is the record's cited source.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part9_2026-12-20.md.
+
+- Finding 4 (non-blocking), applied as worded. Field `tellable_as`. Old: "shut in a tomb, beaten by demons in the shape of beasts, and rising each time still standing". New: "shut in a tomb, beaten by demons in the shape of beasts, and not overcome". Passage: cic/texts/npnf204_athanasius-select-works-letters.xml, lines 31476-31477 (Vita 9): "And he could not stand up on account of the blows, but he prayed as he lay."; line 31519 (Vita 10): "since thou hast endured, and hast not been worsted"; he rises only at line 31520, "Antony arose".
+- Body: already empty; nothing cut.

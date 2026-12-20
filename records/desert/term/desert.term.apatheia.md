@@ -14,14 +14,14 @@ confidence:
   divergence_note: null
 sources:
 - source_id: desert.source.evagrius-praktikos
-  locus: "Praktikos prologue SS8 and chs. 2-3, 64, 81 - the ladder from faith to love and beyond (desert.quote.the-ladder-from-faith-to-love), apatheia as the Kingdom of Heaven (desert.quote.the-kingdom-is-apatheia), its three tests (desert.quote.the-nous-beholds-its-own-radiance), and charity as its offspring (desert.quote.charity-is-the-offspring-of-apatheia); exact lines: prologue 8 (cic/texts/evagrius_praktikos_dysinger.txt, lines 159-161), ch. 2 (line 174), ch. 81 (apatheia the flower of praktike, charity its offspring; line 497)"
+  locus: "Praktikos prologue SS8 and chs. 2-3, 64, 81 - the ladder from faith to love and beyond (desert.quote.the-ladder-from-faith-to-love), apatheia as the Kingdom of Heaven (desert.quote.the-kingdom-is-apatheia), its three tests (desert.quote.the-nous-beholds-its-own-radiance), and charity as its offspring (desert.quote.charity-is-the-offspring-of-apatheia); exact lines: prologue 8 (the words the fathers always say when conferring the habit; cic/texts/evagrius_praktikos_dysinger.txt, lines 158-161), ch. 2 (line 174), ch. 81 (apatheia the flower of praktike, charity its offspring; line 497)"
   license: cc-by-4.0
 - source_id: desert.source.rubenson-letters
   locus: "the contested Antony-literacy scope of the term's founding association (consult-only)"
 - source_id: desert.source.gould-desert-fathers
   locus: "the named counter-position to Rubenson's Origenist-influence reading (consult-only)"
 - source_id: desert.source.palladius-lausiac-history
-  locus: "ch. VIII.4 (Amoun and his wife 'both having attained impassivity'; cic/texts/palladius_lausiac-history_clarke1918.txt, line 231); ch. XXXVIII.10 (Evagrius lived fourteen years at Cellia; cic/texts/palladius_lausiac-history_clarke1918.txt, line 459)"
+  locus: "ch. VIII.4 (Amoun and his wife 'both having attained impassivity'; cic/texts/palladius_lausiac-history_clarke1918.txt, line 231)"
   license: public-domain
 - source_id: desert.source.cassian-conferences
   locus: "Conference I.4 (Abbot Moses: the end is the kingdom of God, the immediate goal purity of heart; cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 26109-26112)"
@@ -62,7 +62,7 @@ world_word: apatheia
 false_friend:
 - apathy (not caring)
 senses:
-  informational: "In Evagrius's scheme, it is the flower of the practical life: freedom from disordered passion. Love is born from it, and love is the door to knowledge. This staged scheme is his own teaching, given while he lived at the Cells. The word itself reaches wider. Palladius says Amoun of Nitria and his wife both reached it."
+  informational: "In Evagrius's scheme, it is the flower of the practical life: freedom from disordered passion. Love is born from it, and love is the door to knowledge. Evagrius gives this ladder as the words the fathers say when they give a monk his habit. He set it in order in his Praktikos. The word itself reaches wider. Palladius says Amoun of Nitria and his wife both reached it."
   evidential: "Evagrius teaches it in his Praktikos. There it is born from faith, the fear of God, continence, endurance and hope, and it brings love into being. With true knowledge, he calls it the Kingdom of Heaven. The historian Socrates also names his works and gives some of his sayings."
   personal: The opposite of not caring. It meant being fully engaged without being ruled by your reactions. It was reached, if at all, after long combat with the thoughts, and never assumed at the start.
   translational: "Never call it apathy. 'Freedom from compulsion' is closer. Writing in Latin, Cassian has Abbot Moses name purity of heart as the monk's goal."
@@ -72,7 +72,7 @@ use_note:
   means: "Apatheia meant freedom from the passions that drive a person, the flower of the working stage in Evagrius's plan, and not apathy at all."
   not_for:
     - "Translating it as apathy or not caring"
-    - "Presenting Evagrius's staged scheme as the whole movement's teaching"
+    - "Presenting Evagrius's ordered system as the whole movement's teaching, when he gives the ladder as the fathers' words"
     - "Presenting as settled that Antony himself had the philosophical literacy this vocabulary presupposes"
   years: {from: 385, to: 399}
   status: provisional

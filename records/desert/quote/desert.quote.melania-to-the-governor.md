@@ -37,8 +37,8 @@ speaker_or_author: Melania the Great, as Palladius reports her to the governor o
 license: verbatim
 modern_lens_note: >-
   She had sailed to Alexandria, sold her property, and gone into the mountain of Nitria. Later the
-  governor of Palestine, hoping to profit by her, jailed her. He did not know she was of noble
-  rank. She sent him word of who her father was. In four words, "poor garb and estate" holds the
+  governor of Palestine, hoping to profit by her, jailed her. She had dressed as one of her
+  servants to carry food to the exiled bishops, and he did not know she was of noble rank. She sent him word of who her father was. In four words, "poor garb and estate" holds the
   whole difficulty: the renunciation is real and the rank is still there to be picked up. A modern
   reader may want this to be either hypocrisy or empowerment. It is neither. It is a consular
   family's daughter using her rank on a provincial official, and it worked. A monastic author

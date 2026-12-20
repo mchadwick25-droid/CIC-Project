@@ -34,7 +34,7 @@ text: >-
 positions:
 - "the phrase 'born again' does occur in our own wider circle: in Philoromus's reported words and in the homilies under Macarius's name. It is not absent from our speech"
 - "Philoromus ties it to the time he was initiated. The homilies under Macarius's name use it for God's power at work in the heart"
-- "one man used the phrase once. That does not show it was a common or expected way for this world's participants to describe themselves"
+- "Philoromus used the phrase once. That does not show it was a common way for us to speak of ourselves"
 tensions:
 - "a real use of the phrase against real doubt about how widely it was used. Philoromus is one voice, not a chorus, and Palladius tells his words for him"
 relations:

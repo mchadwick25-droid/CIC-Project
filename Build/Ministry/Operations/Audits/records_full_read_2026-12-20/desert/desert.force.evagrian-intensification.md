@@ -86,3 +86,11 @@ parallel locus.
 ## Not settled
 - Not settled: dates. The `evagrius-praktikos` locus keeps "at Kellia from c. 385 to his death", taken from that source record's author field (a modern dating). Left as it is.
 - `cassian-conferences` decides changes 3 and 5 but was not added as a source entry, since no kept sentence rests on it.
+
+## Round 1 review fixes
+Review: `desert_full_read_review_round1_part5_2026-12-20.md`. No other review part names this record.
+
+- Finding 4 (non-blocking), applied as worded. `evagrius-praktikos` locus. Old: "ch. 1, the Kingdom of Heaven as apatheia with true knowledge;". New: "ch. 1, Christianity as ascetical practice, nature and theology; ch. 2, the Kingdom of Heaven as apatheia with true knowledge;". Passage: `cic/texts/evagrius_praktikos_dysinger.txt`, lines 170-174: "[1] Christianity is the teaching of our Savior Christ consisting of asctical practice, the [contemplation of] nature, and theology." "[2] The Kingdom of Heaven is apatheia (dispassion) of the soul together with true knowledge of beings". Quoted lines stay first in the range (158-196).
+- Sources check: the Praktikos entry had no `license` line. Added "license: cc-by-4.0", as the world brief and the source record's rights_status give for Dysinger's English. Other entries sound.
+- Shared shapes checked: no spoken field makes the eight thoughts Evagrius's alone or calls his the only systematic account; the ladder is told as what the elders taught him. No change.
+- No spoken field changed. Body already empty. "c. 385" in the locus stands (dates).

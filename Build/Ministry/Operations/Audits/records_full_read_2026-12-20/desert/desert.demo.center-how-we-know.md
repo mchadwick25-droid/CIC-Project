@@ -45,3 +45,13 @@ own parent record cites for its other claims.
 ## Not settled
 - The body says the turn was adapted from desert.dw.writings. That record (not assigned to me) may carry the same false limit ("nothing more, nothing of our own") and the "small number of verses" claim; Budge vol. 2 line 1414 and Cassian Conference XIV.10 bear on it.
 - No dates in this record.
+
+## Round 1 review fixes
+- Finding 4 (non-blocking): applied as worded, split in two for readability.
+  - Added after the Cassian sentence: "Later tellers say Evagrius gathered verses into a book against the tempting spirits. It had eight parts."
+  - Passage: cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, Socrates IV.23, lines 13521-13543 (Evagrius named at 13521): "A third is designated Antirrheticus, and contains selections from the Holy Scriptures against tempting spirits, distributed into eight parts". Source record desert.source.socrates-historia-ecclesiastica is kind vendored; entry added with all three lines. Same shape as desert.dw.writings.
+- Finding 5 (non-blocking): applied as worded.
+  - Old: "But he listened so closely when they were read" New: "But he listened so closely when the Scriptures were read"
+  - Passage: npnf204, SS1 lines 31214-31233 "attentive to what was read"; SS3 lines 31293-31297 "he remembered all".
+- Sources: added the missing license line (public-domain) to the apophthegmata entry.
+- Cross-set: part 7 names this record only as a locus that speaks Poemen's name; no fix asked.

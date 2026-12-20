@@ -25,7 +25,7 @@ retrieval:
   - "participant is expressing their own wish to die or suicidal ideation - this record's talk of living as though dying daily must never be offered as validation for that"
 text: 'It was not death we wanted, though from outside it can look that way: shutting ourselves in tombs, courting demons, treating every day as our last. Antony taught us to live as though dying daily, so that we would not sin. Athanasius tells that in the persecution Antony longed to suffer martyrdom. Yet he would not give himself up. He served the confessors in the mines and the prisons instead. When at last the persecution ceased, Athanasius says, Antony went back to his cell and was there daily a martyr to his conscience. In that cell the struggle went on inside him: against fear, against pride, against the thoughts that pull a mind away from God. That struggle was not a wish to die.'
 positions:
-- "Antony's struggle was not a wish to die. He would not give himself up to the judge. He taught us to live as though dying daily, so that we would not sin"
+- "Antony longed to suffer martyrdom, but he would not give himself up. His struggle was not a wish to die. He taught us to live as though dying daily, so that we would not sin"
 - "Athanasius tells this of Antony alone: when the persecution ceased, he went back to his cell. There he was daily a martyr to his conscience"
 - "the tie between Antony's struggle and martyrdom is Athanasius's telling of one man. It is not a rule laid down for every monk"
 tensions:

@@ -15,9 +15,10 @@ confidence:
 sources:
 - source_id: desert.source.macarian-homilies
   locus: "Homily I (the soul as the chariot of Ezekiel's vision); Homily IV (grace known in real experience and feeling); Homily XV SS14 (even after baptism the thief is free to enter; cic/texts/macarius_fifty-spiritual-homilies_mason1921.txt, lines 5055-5071); Homily XVII (the heart as a deep gulf); Homily XXVI SS18 (sin and grace in the same soul); and Mason's Introduction SS3, HIS TEACHING, where the disputed doctrines are set out"
+  license: public-domain
 - source_id: desert.source.evagrius-praktikos
   locus: "Praktikos 64: the proof of apatheia is that the nous begins to behold its own proper gentle radiance (cic/texts/evagrius_praktikos_dysinger.txt, line 443); Praktikos 43: knowing the thoughts so as to speak out to them before we are driven too far (lines 353-356)"
-  license: public-domain
+  license: cc-by-4.0
 retrieval:
   tier: 1
   retrieve_when:

@@ -57,3 +57,16 @@ locus rather than the evidential sense.
 - Source record kind: rousseau-pachomius (`kind: unvendored`) stays under the waiver; no spoken sentence now rests on it.
 - `senses.translational` still says "The modern picture is one big gesture"; the gates passed it, so left.
 - Dates: `use_note.years` 270-430; left.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/desert_full_read_review_round1_part3_2026-12-20.md. No dates to restore in this record. Other review parts were searched for this id.
+
+- F4 ("modern" in `senses.translational`): left as it is per the assignment brief (the field speaks to today's hearer by design); listed for the project lead. Words: "The modern picture is one big gesture.".
+- F7(a), `senses.evidential`. OLD: "the Life records him giving away" NEW: "the Life tells of him giving away". Applied as worded.
+- F7(b), `senses.evidential`. OLD: "and was then searched for any coin kept from his former goods." NEW: "Then they asked with great care whether he still kept any coin from his former goods." Applied in other words (made a sentence of its own, for readability; field FK 9.2, FRE 68.5). Passage: cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, Institutes IV.3, lines 18584-18586: "then they enquire with the utmost care whether he is contaminated by a single coin from his former possessions clinging to him."
+- Same fault in `senses.informational`. OLD: "Cassian tells that the monks of Tabenna and Egypt made sure no coin from a newcomer's former goods still clung to him." NEW: "Cassian tells that the monks of Tabenna and Egypt asked with great care whether any coin from a newcomer's former goods still clung to him." Same passage. The cassian-institutes locus OLD "then a search for any coin kept from former goods" NEW "then careful enquiry whether any coin from former goods still clings".
+- World shape (Ethiopic Rules Part III may not be given to Pachomius), `senses.evidential`. OLD: "The rules told under Pachomius's name let no brother keep even a needle without his teacher knowing." NEW: "A later teaching kept with the Ethiopic rules lets no brother keep even a needle without his teacher knowing." Passage: cic/texts/pachomius_rules-ethiopic_schodde1885.txt, line 222 ("if there is any one who accumulates a possession, even to a needle, without his teacher knowing it") stands under "PART III." (line 208); the file header, lines 46-50: "PART III MAY NOT BE ATTRIBUTED TO PACHOMIUS and must be cited as the late Ethiopic homily it is." The reviewer's F7 note did not catch this. The pachomian-corpus locus now names Part III as the late homily and gives line 208.
+- Sources (license check): the `desert.source.pachomian-corpus` entry had no `license` line. Added `license: public-domain` (Schodde 1885, the vendored file).
+- Unvendored-kind entries (rousseau-pachomius) carry no `license` line; left as they are under the waiver (for the project lead).

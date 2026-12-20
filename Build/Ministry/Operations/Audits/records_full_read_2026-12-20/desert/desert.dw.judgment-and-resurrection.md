@@ -45,3 +45,6 @@ basis is the four cited passages, not a claim to exhaustiveness.
 - Unchanged positions[1] and not_for[2] fail readability at the base; left as is.
 - Source record kind: desert.source.macarian-homilies reads kind: vendored in its own file; entry added on that basis.
 - Dates: use_note.years left as is; the editor's note on the later history of Antony's body (Vita note 1145) is not voiced.
+
+## Round 1 review fixes
+- Finding 8, not applied: it asks to change confidence.divergence_note, which this assignment leaves for the project lead. The reviewer's finding stands: the note says the born-again question and the tithe "are named in this record's own tensions field", and tensions names neither. Proposed words (reviewer's): "both of which this witness does not answer; see desert.dw.born-again and desert.limit.tithe."

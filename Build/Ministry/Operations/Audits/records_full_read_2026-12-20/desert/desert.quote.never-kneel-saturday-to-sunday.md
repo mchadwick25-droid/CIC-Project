@@ -52,3 +52,12 @@ No sentence of the old body only cited the passage without build talk, so the bo
 
 - confidence.divergence_note (unvoiced) says this world's sources do not show the monks keeping it as distinctive; Conference XXI.11 says Cassian had not seen it so carefully kept in Syria's monasteries. Left for the project lead.
 - Not settled: dates. use_note.years (385-429) rests on the standard chronology or a modern editor's note, not on a passage of the quoted text. Left as it is.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part16_2026-12-20.md.
+
+- Finding 3 (non-blocking), `sources` (Conferences entry). Old: "lines 44950-44968 and 45305-45315". New: "lines 44952-44976 and 45305-45318". Applied as worded. Passage: npnf211, Conference XXI.11 opens at line 44952; "we had never seen this custom so carefully observed in the monasteries of Syria" at lines 44975-44976; XXI.20, "because the bending of the knees is a sign of penitence and mourning" at line 45314 and "out of reverence for the Lord's Resurrection" at lines 45317-45318.
+- Date to restore, `modern_lens_note`. Old (before the pass): "it traces back to ordinary second-century Christian custom". Current before this fix: "The English editor's note also points to Tertullian and Irenaeus for the same custom in the wider early church." New: "The English editor's note also points to Tertullian and Irenaeus for the same second-century custom in the wider early church." Restored, because the sentence did not go out: the pass kept it, attributed to the editor, and only the century dropped. The endnote, npnf211 lines 17743-17747, reads "That this was the rule of the primitive Church is shown by Tertullian, De Corona Militis ... And even earlier, in a fragment of Irenaeus". The endnote gives no century; "second-century" rests on the standard dating and stays under the dates rule until the project lead rules. No vendored ancient text contradicts it.
+- Readability of the whole `modern_lens_note`: FK 7.9, FRE 64.0.
+- Body: already empty; nothing cut.

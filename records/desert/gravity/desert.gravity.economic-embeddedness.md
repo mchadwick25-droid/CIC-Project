@@ -23,7 +23,8 @@ sources:
   locus: "ch. VII.1-5 - Nitria a day and a half's sail from Alexandria beside the great desert; seven bakeries serving the mountain and 600 anchorites of the great desert; wine on sale; all working at linen so that all are self-supporting (cic/texts/palladius_lausiac-history_clarke1918.txt, lines 225-227); ch. XXXII.8-9 - Aphthonius sent to Alexandria to sell produce; surplus for the women's convents and the prisons (line 405)"
   license: public-domain
 - source_id: desert.source.apophthegmata-patrum
-  locus: "Budge's Syriac recension: a brother in Scete going to the harvest (Book I, ch. I, saying 18, line 88); Isaac, priest of the Cells, on a brother reaping another's field (saying 301, line 670); three brethren reaping for a sum of money (saying 416, line 902); Agathon selling his handiwork in the city (saying 422, line 914) (cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt)"
+  locus: "Budge's Syriac recension: a brother in Scete going to the harvest (Book I, ch. I, saying 18, line 88); Sisoes and six others going up from Scete with Macarius to reap (saying 614, line 1316); the brethren coming down from the harvest to Scete (saying 414, line 2214); Isaac, priest of the Cells, on a brother reaping another's field (saying 301, line 670); three brethren reaping for a sum of money (saying 416, line 902); Agathon selling his handiwork in the city (saying 422, line 914) (cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt)"
+  license: public-domain
 relations:
 - type: tension-with
   target: desert.gravity.withdrawal
@@ -48,13 +49,13 @@ description: "This pattern runs against withdrawal's own talk of total separatio
   Its effect on formation is indirect. It shapes practice more than the ideal people professed. It accounts for a real gap between what the rhetoric claimed and how people actually lived.
 
 
-  The pattern shows in more than one part of this world. We see it in the Pachomian federation. Its monks sold their produce in Alexandria and gave their surplus to the women's houses and the prisons. We see it at Nitria too, where Palladius tells of seven bakeries, wine on sale, and every man working at linen to support himself. For Kellia and Scetis the sayings tell less. Still, they show brothers going out to reap the harvest, some for an agreed sum.
+  The pattern shows in more than one part of this world. We see it in the Pachomian federation. Its monks sold their produce in Alexandria and gave their surplus to the women's houses and the prisons. We see it at Nitria too, where Palladius tells of seven bakeries, wine on sale, and every man working at linen to support himself. For Kellia and Scetis the sayings tell less. Still, they show brothers of Scetis going up to reap the harvest. Other sayings tell of brothers reaping for an agreed sum.
 
 
   It is a lasting, materially real pressure against how we understood ourselves. It is not a force that shaped that self-understanding directly. It underlies the more visible responses. The settlements had to eat."
 classification: tensional
 manifestations:
-- "the sayings' brothers going out to reap at harvest, at Scetis and in a field seen by the priest of the Cells, some for an agreed sum of money"
+- "the sayings' brothers going up to reap at harvest, from Scetis and in a field seen by the priest of the Cells, and others reaping for an agreed sum of money"
 - "cheironaxia's own hand-work, sustaining the ascetics and funding alms beyond the settlements - the same practice read on the discipline side by gravity 4"
 use_note:
   means: "The settlements' real economic ties to villages run against withdrawal's rhetoric of total separation, qualifying it without eliminating it."

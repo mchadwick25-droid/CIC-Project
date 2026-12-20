@@ -14,7 +14,8 @@ confidence:
   divergence_note: null
 sources:
 - source_id: desert.source.apophthegmata-patrum
-  locus: "the collection's entire organizing structure; in the vendored Syriac, sayings set in thematic chapters under elders' names; Mother Sarah's sayings (nos. 268, 276, 428, 566, 75, 525; cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, lines 604, 620, 926, 1210, 1524, 2438)"
+  locus: "the address throughout the sayings; in the vendored Syriac, fourteen chapters set by theme, each saying naming its elder or 'an old man' (chapter headings from line 52); Mother Sarah's sayings (nos. 268, 276, 428, 566, 75, 525; cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, lines 604, 620, 926, 1210, 1524, 2438)"
+  license: public-domain
 - source_id: desert.source.palladius-lausiac-history
   locus: "elder authority in practice across the settlements (e.g. Pambo, ch. X); ch. LIX (Amma Talis at Antinoe; cic/texts/palladius_lausiac-history_clarke1918.txt, line 571); ch. VII.5 (at Nitria the senior priest alone gives decisions; line 225)"
   license: public-domain

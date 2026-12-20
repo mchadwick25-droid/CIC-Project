@@ -22,7 +22,7 @@ retrieval:
   - "participant asks who decided doctrine - did desert monks sit in councils or cast a vote"
   - "participant asks how this world related to the wider church's own councils and bishops"
   - "participant asks who appointed or ordained the bishops"
-text: "As monks, we were not the ones who sat in council and decided what the church would hold. That happened elsewhere, among the bishops. But we were not silent either. Once, the Arians claimed one of us as agreeing with them. The bishops sent for him. He came down from his own mountain to the city, stood up in public, denounced them, and taught what the settled faith actually held. His authority to do that came from a life spent in discipline, not from any office in the church. Yet the bishops and the brothers sent for him. And the people rejoiced to hear the heresy condemned by such a man."
+text: "As monks, we were not the ones who sat in council and decided what the church would hold. That happened elsewhere, among the bishops. But we were not silent either. Once, the Arians claimed one of us as agreeing with them. The bishops and the brothers sent for him. He came down from his own mountain to the city, stood up in public, denounced them, and taught what the settled faith actually held. His authority to do that came from a life spent in discipline, not from any office in the church. Yet they sent for him. And the people rejoiced to hear the heresy condemned by such a man."
 positions:
 - "the bishops in council decided doctrine. We monks, as monks, did not sit in council or cast a vote"
 - "Antony's authority was earned, not given by office. Yet at least once the bishops sent for him to defend the faith in public"

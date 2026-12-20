@@ -45,3 +45,13 @@ does ("...according to the number of the arguments" continues it).
 
 ## Not settled
 - Dates: `use_note.years` 385-399 rests on the standard chronology; left.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/desert_full_read_review_round1_part3_2026-12-20.md. No dates to restore in this record. Other review parts were searched for this id.
+
+- F6, `senses.informational`. OLD: "It pairs verses with thoughts under his eight headings." NEW: "It pairs verses with thoughts under eight headings." Applied as worded. Passage: cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, Conference V.18, lines 30914-30916: "Everybody is perfectly agreed that there are eight principal faults which affect a monk."; Socrates IV.23, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 13541-13544: "distributed into eight parts, according to the number of the arguments". The next sentence ("The handbook and its eight parts are his own") is true of the book and stays.
+- Same fault elsewhere in the record (world shape: the eight thoughts are not Evagrius's alone; his wording and order are). `retrieval.prefer_instead` OLD: "do not present Evagrius's eight-part system as the whole movement's general method" NEW: "do not present the order of Evagrius's eight-part handbook as the whole movement's general method". `use_note.not_for` line 2 OLD: "Presenting Evagrius's eight-part system as the whole movement's shared method" NEW: "Presenting the order of Evagrius's eight-part handbook as the whole movement's shared method". Same passages.
+- F6 optional (Palladius XXXVIII.10 as a second witness to the Antirrhetica, line 459: "composed three holy books for monks, called Antirrhetica"): not added; no sentence needs it.
+- Sources (license check): the `desert.source.evagrius-praktikos` entry had no `license` line. Added `license: cc-by-4.0`, as its source record gives.

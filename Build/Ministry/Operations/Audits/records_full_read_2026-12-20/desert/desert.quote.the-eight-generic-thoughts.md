@@ -40,3 +40,12 @@ pair a transmission witness as well as a doctrinal one.
 ## Not settled
 - Dates: `confidence.divergence_note` "condemned in 553" rests on the standard chronology (not a spoken field; left).
 - `confidence.divergence_note` still calls Evagrius "the least representative" of this world; not a spoken field; left for the project lead.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part17_2026-12-20.md.
+
+- Finding 1 (blocking), applied as worded. Field `use_note.not_for`, line 2. Old: "what all desert monks taught, when this is the scheme of one learned teacher, Evagrius". New: "what all desert monks taught, when this is Evagrius's own wording and order of the eight". Passages: cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, Conference V ch. II, lines 30132-30137, "There are eight principal faults which attack mankind; viz., first gastrimargia, which means gluttony, secondly fornication, thirdly philargyria, ... fourthly anger, fifthly dejection, sixthly acedia"; ch. XVIII, line 30916, "Serapion: Everybody is perfectly agreed that there are eight principal faults which affect a monk." Against cic/texts/evagrius_praktikos_dysinger.txt, ch. 6, lines 192-193, "fourth, sadness; fifth, anger;". Added a `sources` entry for desert.source.cassian-conferences (kind: vendored) with those lines, after the Praktikos entry so the first locus stays the quoted lines. Grade of new line: FK 6.1, FRE 79.6.
+- Finding 2 (non-blocking), applied as worded. Field `modern_lens_note`. Old: "'acedia' is left in its Greek form here." New: "'acedia' is left untranslated here." Passage: evagrius_praktikos_dysinger.txt line 194, "sixth acedia;" (the Latin spelling, not a Greek form).
+- `sources` license check: Praktikos entry carries cc-by-4.0, matching its source record; Palladius entry public-domain. The Praktikos entry also keeps its pre-existing `address` line (an optional field the gates read, gates.py line 552); left as it was.
+- Left for the lead: `confidence.divergence_note` ("most systematic thing this world produced and the least representative of it"; "condemned in 553"); the word "modern" in `modern_lens_note` ("A modern reader who hears..."), left as it is per the brief; `use_note.years`.

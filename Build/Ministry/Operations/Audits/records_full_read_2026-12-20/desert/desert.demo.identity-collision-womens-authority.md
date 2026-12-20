@@ -56,3 +56,16 @@ the whole edit.
 - Budge vol. 2 also has Mother Sarah sending a rebuke to Abba Paphnutius (line 620, sec. 276: "Dost thou think that thou art doing God's work in allowing thy brother to be reviled?"), which bears directly on whether a woman carried authority among the fathers. I did not add it (scope); the project lead may want it in this turn.
 - Sarah "contended against the devil of fornication for seven years" (line 1210, sec. 566). It is a cost of her ascetic life, not of her authority, so "What it cost her, we are not told" stays true as written; a reader may take it more widely.
 - The Greek labels diakrisis and apophthegma rest on term records, not on the vendored Syriac-English text.
+
+## Round 1 review fixes
+Review: desert_full_read_review_round1_part11_2026-12-20.md.
+
+- Finding 1 (blocking, false limit): applied in other words, without Amma Talis.
+  - Old: "But we do have one clear case." New: "But we do tell of a woman like that."
+  - Old: "This is one short saying carrying a large question, and we have told you what we tell, not more."
+  - New: "We tell other sayings of hers too. Once she sent word to Abba Paphnutius. She asked him if he thought he was doing God's work by letting his brother be reviled. That is a few sayings carrying a large question, and we will not make them say more."
+  - Passage: cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 620, sec. 276: "Mother Sarah sent a message to Abbâ Paphnutius, saying, “Dost thou think that thou art doing God’s work in allowing thy brother to be reviled?”" Other sayings of Mother Sarah checked: lines 470, 604, 926, 1210, 1524.
+  - Amma Talis (Palladius ch. LIX, clarke line 571) left out: the review puts the question of reaching beyond the sayings collection to the project lead, and line 620 alone cures the false limit.
+  - Sources: added an apophthegmata entry for sec. 276 (line 620). Added the missing license line (public-domain) to the existing apophthegmata entry.
+- Ruling, "What it cost her, we are not told": FAIR; optional rewording not applied.
+- Left for the lead: divergence_note ("one of a small number of sayings ... genuinely thin material", "surviving record") leans toward the old limit; the brief leaves divergence_note to the lead.

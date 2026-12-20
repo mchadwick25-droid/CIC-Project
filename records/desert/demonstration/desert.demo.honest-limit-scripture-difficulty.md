@@ -15,6 +15,7 @@ confidence:
 sources:
 - source_id: desert.source.apophthegmata-patrum
   locus: "Budge, Paradise vol. 2 (Syriac Sayings), ch. X sec. 551 (vendored line 1178) - Antony tests visiting elders with a word from the Book; each says he has never yet understood it; Abba Joseph says I do not know, and Antony says he has found the way"
+  license: public-domain
 - source_id: desert.source.cassian-conferences
   locus: "Conference XIV (Abbot Nesteros), ch. 10 (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 39090-39152) - humility of heart first; the whole series of the Scriptures committed to memory and repeated; what could not be understood while learning it is seen more clearly later, in silence and at night"
   license: public-domain

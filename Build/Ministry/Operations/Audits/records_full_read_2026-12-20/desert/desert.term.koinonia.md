@@ -51,3 +51,25 @@ than this build's own lettered taxonomy.
 - Possible new source record: cic/texts/jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt (Jerome's Latin Regula Pachomii) has no source record in this world.
 - Source record kind: desert.source.rousseau-pachomius (unvendored) stays as it was; no entry of that kind was added or removed.
 - Dates: use_note.years {from: 318, to: 430}; left.
+
+## Round 1 review fixes
+
+Review: part 4 (review file desert_full_read_review_round1_part4_2026-12-20.md). No dates listed to restore; "By his death in 346" kept as it stood. Body was already empty.
+
+- Finding 1 (blocking), senses.informational. Applied in other words.
+  Old: "By his death in 346 it held nine men's houses and two women's houses."
+  New: "By his death in 346 it had many houses, and the first, where Pachomius lived, was the parent of the others. Palladius counts some seven thousand men under its rule in his day, and a longer set of rules counts five thousand. A house of women kept the same way of life."
+  Why other words: the world brief says the Ethiopic gives five thousand where Palladius gives seven thousand, and no record may voice one number bare; so both are given, each named.
+  Passages: cic/texts/palladius_lausiac-history_clarke1918.txt, line 404 (ch. XXXII): "Now there are a number of these monasteries which have observed this rule, amounting to 7000 men. But the first and great monastery is that where Pachomius himself dwelt, which itself also is the parent of the other monasteries"; line 409 (ch. XXXIII): "THEY also had a monastery of women with some 400 members; it had the same constitution and the same manner of life"; line 227 (ch. VII): Pachomius "a prophet and archimandrite over 3000 men" (supports many houses in his lifetime); cic/texts/pachomius_rules-ethiopic_schodde1885.txt, line 182 (Part I): "And many are the cloisters of this ordinance, and they amount to five thousand men."
+- Finding 2 (blocking), senses.personal. Applied in other words.
+  Old: "No brother kept anything, even a needle, without his teacher knowing."
+  New: "A brother was to go nowhere without the prior knowing. A later rule bids him keep nothing, not even a needle, without his teacher knowing."
+  Why other words: the needle rule is in Part III of the Ethiopic rules, which the world brief calls a late homily that may not be given to Pachomius, so it is told as a later rule; the Part II rule on the prior is added as the Pachomian-tradition anchor, in the same rule form (not as a fact about every brother).
+  Passages: Ethiopic rules, line 222 (Part III): "And if there is any one who accumulates a possession, even to a needle, without his teacher knowing it, then let his penance be fifty days"; line 230 (Part III) shows some monks did so; line 200 (Part II): "And let no one go anywhere without the knowledge of the prior."; line 208 heading "PART III."; file header lines 46-50 on Part III.
+- Loci: pachomian-corpus locus rewritten to give Part I line 182, Part II line 200, and Part III marked as the later homily (lines 222, 250); `license: public-domain` added to that entry (kind vendored; Schodde 1885). Palladius locus extended to ch. XXXII line 404 and ch. XXXIII line 409.
+
+Not settled / left for the lead:
+- desert.source.rousseau-pachomius entry left as it is (waived unvendored entry, no license line); its locus still names the house count, which no spoken field now carries.
+- evidential "A longer set of rules for the brothers speaks of the association, with Christ as its Head" rests on Part III (line 250); it does not give the homily to Pachomius, so left; flagged.
+- Whether "Koinonia" may name the body (no vendored text uses the word) is the lead's question.
+- `use_note.years` not touched.

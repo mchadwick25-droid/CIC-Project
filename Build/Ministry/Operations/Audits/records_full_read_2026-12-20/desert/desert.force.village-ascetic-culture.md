@@ -44,3 +44,7 @@ to Doc_02 SS1.1, verbatim.
 ## Not settled
 
 - The description (unchanged) fails the readability gate (FK 20.0, FRE 10.5); regate reports it as failing at the base and unchanged. I left it because its claims are sound and the brief says to change only what is wrong.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part6_2026-12-20.md found this record sound (Pass). Sources check: its one entry carries source_id, locus, license. No change. The description's readability failure (FK 20.0, FRE 10.5) predates the pass and is left for the build thread and the lead, as the review rules.

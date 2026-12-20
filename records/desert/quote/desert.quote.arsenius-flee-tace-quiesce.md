@@ -27,10 +27,11 @@ modern_rendering: >-
   keep a person from sinning.
 speaker_or_author: a voice Arsenius reports having heard
 license: verbatim
-modern_lens_note: '"Flee" risks a modern misreading as anxious avoidance - running from a problem rather
-  than facing it, the opposite of what contemporary therapeutic language usually recommends. In this world''s
-  own idiom it names a disciplined strategy, not evasion, matching the same risk desert.term.anachoresis''s
-  own translational note names for "withdrawal."'
+modern_lens_note: >-
+  "Flee" risks a modern misreading as anxious avoidance. It can sound like running from a problem
+  instead of facing it, the opposite of what today's therapy talk usually advises. In our own way
+  of speaking it names a chosen discipline, not escape. The voice gives the reason: these things
+  keep a man from sin.
 retrieval:
   tier: 2
   retrieve_when:
@@ -49,8 +50,6 @@ use_note:
     - "the separate first saying, to flee from men, which stands at §1 and is not quoted here"
     - "the saying as securely datable to Arsenius"
   years: {from: 320, to: 430}
-  status: reviewed
+  status: provisional
 ---
-The text is §2 of Budge's Syriac Sayings, at cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 56. These are the voice's words only. The framing that precedes them ("And when Arsenius was living the ascetic life in the monastery, he prayed to God the same prayer, and again he heard a voice saying unto him") is not quoted.
-
-§1, the voice telling Arsenius to flee from men, is a separate saying at line 54 and is not joined to this one. Neither the Greek nor the Latin collection of the sayings is vendored in this corpus. The three-word form appears here only in later writers. Peter of Damascus gives it with the same reason clause this text has ("for these are the roots of sinlessness"; cic/texts/philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt, lines 1157-1159). Kallistos and Ignatios Xanthopoulos give it to Arsenius and add "and you will be saved" (same file, lines 49822-49823), as does Nikodemos's Synaxaristes (cic/texts/nikodemos-hagiorite_synaxaristes-vol2-mar-aug-grc_1900.txt, lines 16296-16297). Ebedjesu's collection of canons gives it to Arsenius in Mai's Latin translation (cic/texts/mai_scriptorum-veterum-nova-collectio-tomus10-ebedjesu-synodus-timothei-lat_mai1838.txt, lines 14913-14915); the Latin is Mai's and shows nothing about Ebedjesu's Syriac wording. Thomas à Kempis uses the formula without naming Arsenius (cic/texts/kempis_opera-omnia-vallis-liliorum-epistulae-lat_pohl1918.txt, line 1224). This record quotes Budge's Syriac wording only.
+The text is §2 of Budge's Syriac Sayings, at cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 56.

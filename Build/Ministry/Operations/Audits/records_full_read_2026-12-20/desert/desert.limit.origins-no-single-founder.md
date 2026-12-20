@@ -28,3 +28,18 @@ Cell F3-I: how did your tradition start, who began it, and how did it get going.
 
 ## Not settled
 - The record (citation_specificity A) carries the Pachomius sentence without a Palladius entry in `sources`; the passage exists (Palladius XXXII, lines 397-401). I did not add it because I did not change that sentence.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part12_2026-12-20.md.
+
+- Finding 8 (non-blocking). Applied in other words.
+  - `statement` added after the Piamun sentences: "In another of his books, Cassian says the first monks took their way of life from Mark, the first bishop of the church of Alexandria."
+  - `use_note.means` old: "Cassian points to Jerusalem" new: "Cassian points to Jerusalem and to Mark at Alexandria".
+  - `why_sources_cannot_answer` added: "in the Institutes (II.5, npnf211 lines 17140-17145) Cassian also says the first monks received their mode of life from Mark, the first bishop of Alexandria".
+  - `sources`: added desert.source.cassian-institutes, Book II ch. V.
+  - Passage: npnf211, lines 17140-17145 (Institutes II, ch. V): "who, as they received that mode of life from the Evangelist Mark of blessed memory, the first to preside over the Church of Alexandria as Bishop". Sozomen's tellings (I.12) not added; the record does not claim completeness.
+- Finding 9 (non-blocking, consistency). Applied as worded.
+  - old: "You ask who started us. No single man did, and the tellings we have do not agree." new: "You ask who started us. The tellings we have do not agree on one man."
+  - Passage: npnf206, lines 29752-29754 (Jerome, Life of Paulus, prologue): Paul "the leader in the movement", which Jerome approves.
+- Finding 10 (non-blocking; ruling "supported"). Applied: added desert.source.palladius-lausiac-history, ch. XXXII, lines 397-401 (cic/texts/palladius_lausiac-history_clarke1918.txt, line 399: "so legislate for them;" and he gave him a brass tablet).

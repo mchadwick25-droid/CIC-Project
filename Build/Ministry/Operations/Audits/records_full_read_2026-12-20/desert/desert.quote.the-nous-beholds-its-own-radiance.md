@@ -30,3 +30,12 @@ tradition often read as pure interiority, and nothing in the corpus carried it.
 
 ## Not settled
 - Dates: use_note.years 385 to 399 left as it is.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part18_2026-12-20.md.
+
+- Finding 2, applied as worded. Field `modern_lens_note`, sentence 3. OLD: "Dreams as a sign of the soul's health come back in ch. 56." NEW: "Dreams as a sign of the soul's health also appear in ch. 56." Passage: cic/texts/evagrius_praktikos_dysinger.txt, ch. [56], line 401: "We shall recognise the signs of passionlessness through our [tempting-] thoughts (logismoi) during the day and through our dreams at night And passionlessness is what we shall call the soul's health". Ch. 56 comes before ch. 64 (line 443), so "come back" had the order wrong.
+- Locus: added the ch. 56 line after the quoted line, which stays first. OLD: "Praktikos ch. 64, in Luke Dysinger's English (cic/texts/evagrius_praktikos_dysinger.txt, line 443)". NEW: same, followed by "; dreams as a sign of the soul's health also in ch. 56 (line 401)".
+- Sources entry checked: license cc-by-4.0, as desert.source.evagrius-praktikos gives. The entry also carries an `address` key, which stood at the base; left as it is (see return message).
+- Body: already empty. No body text.

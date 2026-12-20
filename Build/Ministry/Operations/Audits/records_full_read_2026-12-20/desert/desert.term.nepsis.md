@@ -38,3 +38,13 @@ substantive reason plainly, matching hesychia's parallel fence.
 ## Not settled
 - Horizon line: "The later Byzantine teaching on watchfulness, with all its methods, is not ours." This states the voice's own horizon (FULL_ADD, added after the fourth world); I reworded it for the readability gate only and did not test it as a limit.
 - Dates: use_note.years {from: 320, to: 430}; left.
+
+## Round 1 review fixes
+
+Review: part 4 (review file desert_full_read_review_round1_part4_2026-12-20.md). No dates listed to restore. Body was already empty.
+
+- Finding 6 (non-blocking), senses.evidential. Applied as worded.
+  Old: "whether a thought comes is not up to us, but whether it lingers is."
+  New: "whether a thought troubles the soul is not up to us, but whether it lingers is."
+  Passage: cic/texts/evagrius_praktikos_dysinger.txt, line 197 (ch. 6): "Whether these thoughts are able to disturb the soul or not is not up to us; but whether they linger or not, and whether they arouse passions or not; that is up to us." Praktikos locus now gives line 197.
+- Sources check: added `license: public-domain` to the apophthegmata-patrum entry, which had none. Praktikos entry already cc-by-4.0.

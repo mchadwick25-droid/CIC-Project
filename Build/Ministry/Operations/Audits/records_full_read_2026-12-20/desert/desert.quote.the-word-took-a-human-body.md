@@ -45,3 +45,13 @@ tradition put in Antony's mouth, not that Antony said it.
 ## Not settled
 - Dates: use_note.years 313 to 356 left as it is.
 - Possible new source record for the project lead: Athanasius, On the Incarnation, is in cic/texts/npnf204_athanasius-select-works-letters.xml but has no source record in this world.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part18_2026-12-20.md.
+
+- Finding 1, applied as worded. Field `modern_lens_note`, sentence 2. OLD: "In this argument it is the purpose for which the Word took a human body." NEW: "In this argument it is one purpose for which the Word took a human body." Passage: cic/texts/npnf204_athanasius-select-works-letters.xml, Vita Antonii section 74, lines 33023-33026: "He took a human body for the salvation and well-being of man, that having shared in human birth He might make man partake in the divine and spiritual nature". The text gives two purposes, so "the purpose" overstated.
+- Cross-set (part 12, line 105): said this record may repeat "no account of how his death saves". Checked: no field of this record says that. No change.
+- Sentence 1 of the lens note begins "A modern reader"; left as it is (lens-note wording left for the project lead).
+- Sources entry checked: exactly source_id, locus, license; public-domain. No change.
+- Body: already empty. No body text.

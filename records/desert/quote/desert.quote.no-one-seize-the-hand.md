@@ -39,7 +39,7 @@ license: verbatim
 modern_lens_note: >-
   A modern reader meets these as a list of prohibitions and hears repression. Read what they
   regulate: talk at the sleeping place and in the dark, and touch. The rule does not despise the
-  body. It allows washing in sickness, and it gives every man a mat. It guards the life of a house
+  body. It allows washing in sickness, and each man has his couch and his mat. It guards the life of a house
   of several hundred men living at close quarters. Part III of this same collection tells of monks
   who fail at night, going out in the dark to the women's cloister.
 retrieval:

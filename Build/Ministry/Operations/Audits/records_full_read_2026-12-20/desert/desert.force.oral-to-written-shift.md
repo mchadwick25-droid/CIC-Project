@@ -71,3 +71,13 @@ far end: "up to a century or more."
 
 - Dates: manifestations[0] "up to a century or more after this world's own closing boundary" rests on the source record's "5th-6th c." compiler dating, not on a vendored ancient text. Left as it is.
 - sources[1] (Lausiac History) locus "c. 419-420, already treating the material as a substantially completed body of teaching" is unvoiced; not checked further.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part6_2026-12-20.md.
+
+- Finding 5 (non-blocking), description. Old: "A saying was given to those who asked for a word, at one moment of their own need." New: "Many sayings were given to those who asked for a word, at one moment of their own need." Passage: cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 170 (saying 58, a request for a word) and line 468 (saying 202); against it, lines 604 and 926 ("Mother Sarah used to say"), sayings given to no one's request. Applied as worded.
+- Finding 6 (non-blocking), manifestations[1]. Old: "the ammas' own material surviving thin relative to the male-authored bulk". New: "the ammas' sayings, few beside the many sayings of the fathers". Passage: Mother Sarah at lines 604, 620, 926, 1210, 1524, 2438 of the Budge sayings; Syncletica and Theodora 0 there (per the review). Applied in other words: the reviewer's "of the abbas we tell" puts the etic record into the "we" voice; "of the fathers" follows the collection's own title, Sayings of the Fathers, and drops the archivist "surviving" and the ill-fitting "male-authored".
+- Sources check: apophthegmata-patrum entry had no license line, added "license: public-domain"; evagrius-praktikos entry had none, added "license: cc-by-4.0" (Dysinger's English, as its source record gives).
+- Left for the lead: manifestations[0] "up to a century or more" (editor dating; dates rule); sources[1] locus "c. 419-420" (unvoiced locus).
+- Body: already empty. Readability of description: FK 5.3, FRE 82.5.

@@ -24,7 +24,7 @@ modern_rendering: >-
   spiritual nature...
 speaker_or_author: desert.figure.antony
 license: verbatim
-modern_lens_note: "A modern reader may hear 'partake in the divine and spiritual nature' as mysticism or as self-improvement. In this argument it is the purpose for which the Word took a human body."
+modern_lens_note: "A modern reader may hear 'partake in the divine and spiritual nature' as mysticism or as self-improvement. In this argument it is one purpose for which the Word took a human body."
 retrieval:
   tier: 1
   retrieve_when:

@@ -81,7 +81,7 @@ use_note:
   status: provisional
 ---
 Text verified directly against
-cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml at line
-17133, no elisions within the quoted span (Institutes II.5 is a single
+cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml at lines
+17184-17211, no elisions within the quoted span (Institutes II.5 is a single
 continuous paragraph; this quote takes its back half, from "And when
 each man" to the chapter's close).

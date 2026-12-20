@@ -60,3 +60,10 @@ already names.
 ## Not settled
 - Dates: use_note.years {from: 270, to: 430}, standard chronology. Left as it is.
 - The evagrius-praktikos locus (not spoken) still says "consult-only; vendored excerpt witness via Socrates IV.23"; the Praktikos is now vendored (cic/texts/evagrius_praktikos_dysinger.txt). Left for the project lead.
+
+## Round 1 review fixes
+Review: desert_full_read_review_round1_part8_2026-12-20.md. Part 8 passes this record; no spoken change.
+
+- Cross-set (part 1, line 84): the Evagrius Praktikos entry had no `license` line. Added `license: cc-by-4.0`, as its source record requires (desert.source.evagrius-praktikos `rights_status`: Dysinger's English is carried "under the Guide to Evagrius Ponticus's own CC BY 4.0 licence"; "no record here may call this text public domain"). Applied.
+- Sources license check: added `license: public-domain` to the apophthegmata-patrum entry, which had none.
+- Left for the lead: the evagrius-praktikos locus still says "consult-only" though cic/texts/evagrius_praktikos_dysinger.txt is vendored (a locus, not spoken; the review gives it to the lead); `use_note.years`.

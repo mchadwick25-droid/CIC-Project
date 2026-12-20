@@ -41,3 +41,13 @@ circle rather than this build's own lettered taxonomy.
 ## Not settled
 - Dates: use_note.years {from: 385, to: 399}; left.
 - The Praktikos locus still says the Chapters on Prayer "remains unvendored and consult-only"; that is a build note in an unspoken field, true, and left.
+
+## Round 1 review fixes
+
+Review: part 4 (review file desert_full_read_review_round1_part4_2026-12-20.md). No dates listed to restore. Body was already empty.
+
+- Finding 11 (non-blocking), senses.evidential. Applied in other words (split in two sentences for reading level).
+  Old: "The later teller Socrates gives words from his book The Gnostic, on prudence that looks on the holy powers."
+  New: "The later teller Socrates gives words from his book The Gnostic. There Evagrius says he learned from Gregory the Just that prudence looks on the holy powers."
+  Passage: cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 13633-13636 (Socrates IV.23): "And in that which he called The Gnostic he says, 'We have learned from Gregory the Just, that there are four virtues ... That it is the province of prudence to contemplate the sacred and intelligent powers". Socrates locus updated.
+- Sources check: all three entries carry a license; Praktikos is cc-by-4.0. No change.

@@ -26,3 +26,7 @@ No body text removed (record unchanged).
 ## Not settled
 - Dates: `use_note.means` "writing around 420" rests on the standard chronology, not on a line of the vendored text. Left as it is per the dates rule.
 - The body says "ch. XXXII, line 397"; the tablet's words are at line 401 (397 is the chapter heading). Body left alone because the record is otherwise unchanged.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part17_2026-12-20.md. The review found no faulty spoken sentence in this record and lists no date to restore; no other review part names it. No change made. `sources` license lines checked against their source records: correct. Any `divergence_note`, body or policy item the review raises for this record is left for the project lead.

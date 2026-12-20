@@ -54,3 +54,7 @@ first, the world's own word after it as a label.
 - The Socrates VI.7 account of the "Anthropomorphitae" (npnf202, lines 17680-17690), where "the more ignorant who greatly exceeded the others in number" opposed the Origenist monks, could bear on how widely contemplative teaching was shared; not used, as it is outside this record's scope.
 - Unchanged positions[0] and use_note.means fail readability at the base; left as is.
 - Dates: use_note.years left as is.
+
+## Round 1 review fixes
+- Finding 7, applied as worded. sources, desert.source.evagrius-praktikos entry: added "license: cc-by-4.0" (it had no license line). Passage: records/desert/source/desert.source.evagrius-praktikos.md, line 28: Dysinger's English is under CC BY 4.0 and "no record here may call this text public domain".
+- Cross-set (part 12, "For the build thread"): checked whether this record says there is no account of how Christ's death saves. It does not (grep for "death saves", "how his death", "no account": none). No change.

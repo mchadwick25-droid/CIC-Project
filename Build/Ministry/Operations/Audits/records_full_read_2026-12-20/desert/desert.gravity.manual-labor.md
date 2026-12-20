@@ -58,3 +58,10 @@ elder-authority, manual-labor, diakrisis).
 - Dates: use_note.years {from: 270, to: 430}, standard chronology. Left as it is.
 - Source record kind: the nepheros-archive and kellia-excavations entries (kind unvendored) stay; no spoken field now carries them. not_for[1] (a rival community's business) still names the Nepheros caution and is a true guard.
 - Possible re-anchor for the project lead: Bell's Meletian papyri (cic/texts/bell_jews-christians-egypt-meletian-papyri_1924.txt, source record vendored) hold letters of a Melitian community (Hathor); a kindred manifestation could be built from the papyri themselves, not Bell's commentary. Not done here.
+
+## Round 1 review fixes
+Review: desert_full_read_review_round1_part8_2026-12-20.md. Part 8 passes this record; no spoken change.
+
+- Sources license check: added `license: public-domain` to the apophthegmata-patrum entry, which had none. The nepheros-archive and kellia-excavations entries (kind unvendored) have no license and none was invented.
+- Cross-set: part 4 names this record only as having rightly removed the excavated commercial center; part 10 quotes it only as content another record draws on. No change.
+- Left for the lead: `use_note.years`; nepheros-archive and kellia-excavations source kinds; the suggested manifestation from Bell's papyri (a build choice).

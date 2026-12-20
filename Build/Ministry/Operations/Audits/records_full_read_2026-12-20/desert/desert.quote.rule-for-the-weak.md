@@ -39,3 +39,7 @@ for what Strand A has.
 
 ## Not settled
 - `confidence.divergence_note` says the angel's answer is unmarked by quotation glyphs; the file has a closing quotation mark after "with shining countenance." (line 180). Not a spoken field; left.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part17_2026-12-20.md. The review found no faulty spoken sentence in this record and lists no date to restore; no other review part names it. No change made. `sources` license lines checked against their source records: correct. Any `divergence_note`, body or policy item the review raises for this record is left for the project lead.

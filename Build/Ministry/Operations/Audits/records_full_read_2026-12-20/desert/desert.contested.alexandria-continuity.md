@@ -93,3 +93,17 @@ unresolved external contact with Alexandria's own episcopal authority.
 - `concedes` first sentences rest on Rubenson's reading of Antony's Letters (desert.source.rubenson-letters, kind unvendored). Jerome, De Viris LXXXVIII (npnf203 lines 41173-41180), carries only that Antony sent seven letters. Holding the reading would empty the record's concession and change its purpose, so I left it and flag it.
 - desert.source.evagrius-praktikos locus ("Greek philosophical training under the Cappadocian Fathers, consult-only"): the vendored Praktikos does not carry this; Palladius XXXVIII (Basil ordained him reader, Gregory Nazianzen) and Socrates IV.23 partly do. Locus not changed.
 - held_against[1] "substantially non-elite" rests on the world's analysis documents rather than a named passage; fair in direction (Vita SS1, SS72-73), not pinned.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part12_2026-12-20.md.
+
+- Finding 2 (blocking, a limit a vendored text contradicts). Applied as worded.
+  - `held_against[0]` old: "This world's own tellings of its beginning point away from Alexandria's institutions: Jerome names Antony and Paul of Thebes, Cassian's Abbot Piamun traces the shared life to the believers at Jerusalem, and Palladius has an angel give Pachomius his rule in the Thebaid. None of these tellings roots the life in Alexandria's school"
+  - new: "This world's own tellings of its beginning differ. Jerome names Antony and Paul of Thebes. Cassian's Abbot Piamun traces the shared life to the believers at Jerusalem. Palladius has an angel give Pachomius his rule in the Thebaid. Cassian's Institutes say the first monks took their way of life from Mark, the first bishop of the Church of Alexandria. None of these tellings roots the life in Alexandria's school of teachers"
+  - `sources`: added desert.source.cassian-institutes, Book II ch. V.
+  - Passage: npnf211, lines 17140-17145 (Institutes II, ch. V): "as they received that mode of life from the Evangelist Mark of blessed memory, the first to preside over the Church of Alexandria as Bishop".
+  - Moving the Mark telling into `concedes`: left for the lead.
+- Ruling on the Evagrius locus ("partly supported"): applied. Old locus: "the systematized register's own attributed formation (Greek philosophical training under the Cappadocian Fathers, consult-only) ..." New: "the systematized register's own attributed formation: ordained reader by Basil and deacon by Gregory of Nazianzus (Palladius XXXVIII, line 457; Socrates IV.23, npnf202 lines 13527-13529) ...". Passages: cic/texts/palladius_lausiac-history_clarke1918.txt, line 457: "He was ordained reader by the holy Basil"; npnf202 line 13528: "He was ordained deacon at Constantinople by Gregory of Nazianzus".
+- Sources slips: three entries had no `license` line. Added public-domain (apophthegmata), in-copyright-consultation (rubenson-letters, kind unvendored; the value other worlds use for copyrighted consult-only books), cc-by-4.0 (evagrius-praktikos, as its source record gives).
+- Left for the lead: `concedes` resting on Rubenson (unvendored).

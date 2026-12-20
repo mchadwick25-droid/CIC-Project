@@ -40,3 +40,10 @@ The text follows the desert register: short sentences, everyday words; every cla
 ## Not settled
 - Not settled: source record kind. The existing entry desert.source.nepheros-archive (kind: unvendored) stays as it is under the waiver; the divergence_note still rests on it.
 - Not settled: dates. use_note.years {from: 330, to: 360} rests on standard chronology; left as it is.
+
+## Round 1 review fixes
+Review: desert_full_read_review_round1_part2_2026-12-20.md (finding 5). No dates to restore.
+
+- Finding 5 (non-blocking), applied as worded. Field `sources`. Old: `license: public-domain` stood under the new desert.source.bell-jews-christians-egypt entry, and the desert.source.athanasius-vita-antonii entry had none. New: `license: public-domain` moved back under the Vita entry (source record rights_status: public-domain); the Bell entry has no license line, as the pass-1 notes intended. Passage: records/desert/source/desert.source.bell-jews-christians-egypt.md, rights_status: "public domain in the United States by publication date ... NOT yet public domain in a life+70 jurisdiction", so a bare public-domain overstates it.
+- desert.source.nepheros-archive entry (kind unvendored) left as it stood, under the waiver.
+- No spoken field changed in this round.

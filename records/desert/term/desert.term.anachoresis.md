@@ -18,6 +18,7 @@ sources:
   license: public-domain
 - source_id: desert.source.apophthegmata-patrum
   locus: "passim (the tradition's organizing act); ch. IX nos. 394, 395, 422 (brothers go to the market or the city to sell their handiwork; cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, lines 858, 860, 914); Questions and Answers no. 659 (world, then common house, then cell; cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 2854) and no. 667 (the war in the heart is harder in solitude; cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 2870)"
+  license: public-domain
 - source_id: desert.source.palladius-lausiac-history
   locus: "ch. VII, XVIII (withdrawal as the ordinary shape of settlement life at Nitria and Kellia), ch. VIII (Amoun's own founding withdrawal into Nitria, before any monastery stood there); ch. VII.2-5 (seven bakeries, doctors and confectioners, wine on sale, all self-supporting by linen-work; cic/texts/palladius_lausiac-history_clarke1918.txt, line 225)"
   license: public-domain

@@ -54,3 +54,13 @@ desert.gravity.authority-tension names.
 
 ## Not settled
 - Not settled: dates. `text`: "Pachomius's death in 346" and "Writing decades after Pachomius's death" rest on the standard chronology, not on a vendored ancient text. Kept per the dates rule; 346 was carried into the kept sentence when the held sentence was cut.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part10_2026-12-20.md.
+
+- Finding 3 (non-blocking): asks to add a sentence to `divergence_note` (Palladius ch. VII, line 227, "archimandrite over 3000 men"). Not applied: `divergence_note` is left for the project lead.
+- Same fault as the kellia-day ruling (record-talk "This world's own record" and a record id in `modern_contrast`), fixed for consistency. OLD: "This world's own record frames the angel and tablet as an answer to a real, specific problem this world faced (desert.force.formation-at-scale: how a formation demanding one extraordinary hermit's own intensity could work for many, not one man's ambition), and the vision itself carries Palladius's own hagiographic frame rather than neutral incident report." NEW: "Our telling frames the angel and the tablet as an answer to a real problem we faced. A way of life that asked so much of one hermit had to work for many. The rule was pitched so that even the weak could keep it. It was not one man's ambition. And the vision is told in Palladius's own frame, as a holy story, not as a plain report." Passage: Palladius ch. XXXII (palladius_lausiac-history_clarke1918.txt, line 403), "I gave this rule so as to make sure in advance that even the little ones keep the rule", and the perfect need no rule. First sentence with "modern" left (world rule).
+- Cross-set: part 12 (Mark-at-Alexandria origin telling) checked: this record lists no origin tellings; no change. Part 9 (inside-versus-outside contrast) checked: this record does not set the Ethiopic text against Palladius; no change. Part 4 (nine and two houses held): still held here; consistent.
+- License check: the one entry has `license: public-domain`. Sound.
+- Body: already empty.

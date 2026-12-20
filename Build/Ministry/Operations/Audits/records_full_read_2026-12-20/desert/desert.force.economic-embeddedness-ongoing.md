@@ -89,3 +89,15 @@ the same source for the same passages.
 ## Not settled
 - Not settled: source record kind. The entries for `nepheros-archive`, `kellia-excavations` and `goehring-ascetics` (all `kind: unvendored`) stay as they are; the spoken claims that leaned on the first two are now carried by vendored passages. No unvendored entry was removed.
 - The `athanasius-vita-antonii` locus still says "the Vita's own emphasis on total withdrawal". It is a locus, not a spoken field, and was left as it is; the spoken word "total" was dropped (change 2).
+
+## Round 1 review fixes
+Review: `desert_full_read_review_round1_part5_2026-12-20.md`. Part 4 names this record only as an example of handling the Kellia excavations; it asks nothing of it.
+
+- Finding 2 (blocking, false limit), applied as worded.
+  - `description`. Old: "But they tell it only in passing, as the setting of some other lesson." New: "But they mostly tell it in passing, as the setting of some other lesson. A few sayings turn on buying and selling itself."
+  - `manifestations[2]`. Old: "the sayings' own passing notices of brothers selling handiwork in the city and reaping for hire, set inside a literary voice that stresses withdrawal". New: "the sayings' own notices of brothers selling handiwork in the city and reaping for hire, mostly in passing, set inside a literary voice that stresses withdrawal".
+  - `apophthegmata-patrum` locus: "with its passing notices of trade and hire" became "with its notices of trade and hire, mostly in passing"; added "Chapter VIII, saying 320 ... ; Questions and Answers, no. 280 ..." and lines 708, 1944. The reviewer placed no. 280 in Chapter XIV; it stands after the heading "Questions And Answers On The Rule Of Life Of The Holy Men" (line 1362), so the locus names that division.
+  - Passages, `cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt`: line 708 (Chapter VIII, saying 320): "whilst other monks would give a pledge for the palm leaves when they wished to buy, he would never give any pledge whatsoever, but whensoever he required leaves he would send the price of them"; line 1944 (Questions and Answers, no. 280): "We work day by day with our hands, and we sell [what we make], and buy food for ourselves in the market." ... "My market is my cell". Sayings 416 and 422 (lines 902, 914) still fit "in passing".
+- Sources check: the `bell-jews-christians-egypt` entry, added by the pass, had no `license` line. Added "license: public-domain" (the source record's rights_status: public domain in the United States by publication date, 1924). The `nepheros-archive`, `kellia-excavations`, `goehring-ascetics` and `apophthegmata-patrum` entries had no `license` at the base; left as they are. No entry sits above another's `license:` line.
+- Finding 5 (non-blocking): `divergence_note` still speaks of Kellia's infrastructure and the Nepheros editors' reading, and the two unvendored entries keep their old loci. Not applied: left for the project lead (divergence_note and source-record kind).
+- Readability: `description` FK 7.1, FRE 70.9. Body already empty.

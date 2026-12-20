@@ -37,3 +37,11 @@ No sentence of the old body only cited the passage without build talk, so the bo
 ## 6. Not settled
 
 None.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part16_2026-12-20.md.
+
+- Finding 4 (non-blocking), `modern_lens_note`. Old: "It allows washing in sickness, and it gives every man a mat." New: "It allows washing in sickness, and each man has his couch and his mat." Applied as worded. Passage: Schodde, cic/texts/pachomius_rules-ethiopic_schodde1885.txt, line 200, "And let no one sleep outside of his couch." ... "And let no one spread upon his couch anything except the mat alone. And let no one anoint or wash his whole body, except in his sickness."
+- Left as it is: "A modern reader" in `modern_lens_note` (the field speaks to today's hearer by design; listed for the project lead).
+- Body: already empty; nothing cut. The record has no `use_note`, so no status to set.

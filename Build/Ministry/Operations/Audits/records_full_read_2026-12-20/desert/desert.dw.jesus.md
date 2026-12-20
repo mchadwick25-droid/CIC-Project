@@ -53,3 +53,7 @@ narrowed bound.
 ## Not settled
 - Unchanged positions[0], positions[1], positions[2] and use_note.means fail readability at the base; left as is.
 - Dates: use_note.years left as is.
+
+## Round 1 review fixes
+- Finding 7, applied as worded. sources: added "license: cc-by-4.0" to the desert.source.evagrius-praktikos entry (source record line 28). Vita locus: removed the duplicate early mentions "SS19 - Antony's own teaching on 1 Corinthians 15:31, living as though dying daily; SS41 - the coming of Christ having made the enemy weak; " and kept the later entries with lines ("SS19 - live as though dying daily (... lines 31712-31729)"; "SS41 and SS47 ... (lines 32240-32262, 32395-32400)").
+- Cross-set (part 12): the record does not say there is no account of how Christ's death saves (grep: none). No change.

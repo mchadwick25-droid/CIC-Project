@@ -49,3 +49,14 @@ sense above, not only in sources[].
 - Source record kind: the kellia-excavations, nepheros-archive and goehring-ascetics entries (all `kind: unvendored`) stay in `sources` under the world's waiver, though no spoken sentence now rests on them. None removed.
 - Dates: `use_note.years` 270-430 rests on the standard chronology; left.
 - `senses.translational` still says "in the modern sense"; the gates passed it, so left.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/desert_full_read_review_round1_part3_2026-12-20.md. No dates to restore in this record. Other review parts were searched for this id.
+
+- F2 ("modern" in `senses.translational`): left as it is per the assignment brief (the field speaks to today's hearer by design); listed for the project lead. Words: "'Withdrawal' or 'retreat' in the modern sense, a break to recharge or an escape from duty, reverses the meaning.".
+- F9 (`use_note.not_for` line 3, the rival-community guard): declined to cut. The reviewer offers keep or cut; the line is a true guard and names no false claim. Kept as it is.
+- Part 14 (desert.quote.arsenius-flee-tace-quiesce names this record in its modern_lens_note) and part 4 ("modern" list): nothing to apply in this record beyond F2.
+- Sources (license check of every entry): the `desert.source.apophthegmata-patrum` entry had no `license` line. Added `license: public-domain` (Budge 1907, cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt; the same entry carries public-domain in other desert records). Unvendored-kind entries without a license line were left as they are under the waiver.
+- Unvendored-kind entries (kellia-excavations, nepheros-archive, goehring-ascetics) carry no `license` line; left as they are under the waiver (for the project lead).

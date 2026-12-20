@@ -216,3 +216,14 @@ instead of chained with dashes and colons. Same words, same facts, same
 rules; nothing cut, nothing added. `gate_readability` reports 0
 findings for this record.
 ```
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part13_2026-12-20.md. No other review part names this record.
+
+- Finding 5 (non-blocking), `guard`. Old: "Our bishop wrote it for brothers abroad who asked how Antony lived, so that they might follow him." New: that sentence kept, followed by "He also asked that it be read, if need be, among those outside the faith, so that they might learn that Christ is God." Applied in other words, closer to the passage than "so that others might learn". Passage: Vita Antonii 94, cic/texts/npnf204_athanasius-select-works-letters.xml, lines 33583-33593: "Read these words, therefore, to the rest of the brethren ... And if need be, read this among the heathen, that even in this way they may learn that our Lord Jesus Christ is not only God and the Son of God". Locus SS94 added to the athanasius entry.
+- Finding 6 (non-blocking), `guard`. Old: "Much of what we teach comes as short sayings, gathered under headings for teaching, such as fasting, humility and patience. They were gathered by theme, not kept in the order the elders spoke them." New: "Much of what we teach comes as short sayings. Later hands gathered them by theme under headings for teaching, such as fasting, humility and patience." Applied in near the reviewer's words, keeping "by theme" and dropping archivist "kept". Passage: cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, chapter headings lines 180 ("Of Fasting And Abstinence"), 428 ("Of Patient Endurance"), 958 ("Of Humility"). Now agrees with desert.core.desert `cautions` 2).
+- Readability: guard FK 5.9 / FRE 75.8.
+- Sources: both entries already carry source_id, locus, license.
+- Left for the lead: `identity` "c. 320-430" (dates rule); `characteristic_concerns[1]`, `[2]` below the FRE floor (unchanged from base; the reviewer marks them not a content fault).
+- Body: already empty.

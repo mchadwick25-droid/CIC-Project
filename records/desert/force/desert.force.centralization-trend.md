@@ -19,7 +19,7 @@ sources:
   license: public-domain
 name: "The longer imperial-ecclesiastical trend toward doctrinal and institutional centralization [3A - ending/external]"
 kind: ending
-description: "A broader trend ran on past this world's own c. 430 closing boundary, toward the Council of Chalcedon (451) and beyond. Bishops and their councils claimed more say over what monks held and how they lived. The Origenist controversy is one early instance of it. Later tellers say that Theophilus, bishop of Alexandria, condemned Origen's books when monks pressed him. They say he then had synods of bishops condemn the books as well. Within this world's own span only such instances can be seen, not the whole pattern. This force names a trend this world's own participants could not have recognized as complete, since it ran past their span. It does not build an experience they could not have had."
+description: "A broader trend ran on past this world's own c. 430 closing boundary, toward the Council of Chalcedon (451) and beyond. Bishops and their councils claimed more say over what monks held and how they lived. The Origenist controversy is one early instance of it. Later tellers say that Theophilus, bishop of Alexandria, promised to condemn Origen's books when monks pressed him. They say he then had synods of bishops condemn the books. Within this world's own span only such instances can be seen, not the whole pattern. This force names a trend this world's own participants could not have recognized as complete, since it ran past their span. It does not build an experience they could not have had."
 matrix_cell: 3A
 manifestations:
 - "the Origenist controversy itself, as one early instance of a longer trend rather than an isolated event"

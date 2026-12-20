@@ -20,16 +20,15 @@ sources:
   license: public-domain
 - source_id: desert.source.evagrius-praktikos
   locus: "Praktikos 42-43 - speak out to the tempting thoughts before we are driven too far (cic/texts/evagrius_praktikos_dysinger.txt, lines 350-356); the Antirrhetikos itself is not held"
+  license: cc-by-4.0
 - source_id: desert.source.socrates-historia-ecclesiastica
   locus: "IV.23 - Evagrius's Antirrheticus, selections from the Holy Scriptures against tempting spirits, in eight parts (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 13541-13544)"
 - source_id: desert.source.palladius-lausiac-history
-  locus: "ch. XXXII.12 - the Tabennesiots learn all the scriptures by heart (cic/texts/palladius_lausiac-history_clarke1918.txt, line 405)"
+  locus: "ch. XXXII.12 - the Tabennesiots learn all the scriptures by heart (cic/texts/palladius_lausiac-history_clarke1918.txt, line 405); ch. XI.4, Ammonius learned the Testaments and passages of Origen, Didymus, Pierius and Stephen by heart (line 251)"
 - source_id: desert.source.cassian-conferences
-  locus: "Conference XIV.8 (Abbot Nesteros) - spiritual knowledge in its historical, tropological, allegorical and anagogical senses (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 38874-38890)"
+  locus: "Conference XIV.8 (Abbot Nesteros) - spiritual knowledge in its historical, tropological, allegorical and anagogical senses (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 38874-38890); Conference X.10 (Abbot Isaac) - one verse, O God, make speed to save me, said against every condition and all assaults (lines 36317-36404)"
 - source_id: desert.source.pachomian-corpus
   locus: "the Ethiopic Rules, ordinances of the holy Abba Pachomius (Schodde 1885; cic/texts/pachomius_rules-ethiopic_schodde1885.txt, lines 188-204)"
-- source_id: desert.source.origen-commentary-matthew
-  locus: "Commentary on Matthew, ch. 30 (The Sinning Brother) - a single verse weighed phrase by phrase against rival readings (cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 36205-36225)"
 retrieval:
   tier: 1
   retrieve_when:
@@ -45,7 +44,8 @@ text: >-
   went further. Later tellers say he gathered verses into a book against the tempting spirits,
   in eight parts. He taught us to speak back to a tempting thought as soon as it stirred. That
   was not a commentary explaining the text, but the text itself turned into a tool for the
-  fight. A single verse, heard once, could turn a whole life. Antony heard the Gospel tell a
+  fight. Abbot Isaac, as Cassian tells it, gave us one verse to say against every assault: O God,
+  make speed to save me. A single verse, heard once, could turn a whole life. Antony heard the Gospel tell a
   rich man to sell what he had and give to the poor, and he went out and did it.
 positions:
 - "no scripture of our own beyond what the wider church already held"
@@ -53,7 +53,7 @@ positions:
 - "Evagrius gathered verses to answer the tempting thoughts. That took our plain use of a verse one step further. It was not a commentary"
 - "a single verse heard and acted on could turn a whole life, as Matthew 19:21 did for Antony"
 tensions:
-- "a contrast with the learned, line-by-line reading of teachers like Origen. For us it was a matter of how to live, not simply an absence of learning"
+- "Much of our use of Scripture was plain and practical. Yet some of us, like Ammonius, learned passages of Origen's writings by heart. For us it was a matter of how to live, not simply an absence of learning"
 relations:
 - type: associated-with
   target: desert.limit.original-sin-eucharist-faith

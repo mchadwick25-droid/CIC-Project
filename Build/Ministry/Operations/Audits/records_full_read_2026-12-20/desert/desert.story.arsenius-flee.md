@@ -47,3 +47,12 @@ voice"), with no elder in it.
 - Quoted speech in `telling` renders Budge's "O Lord, direct me how to live", "Arsenius, flee from men, and thou shalt live" and the second call in modern English ("Lord, show me how to live", "Arsenius, flee from men, and you will live", ...). Faithful; kept. The verbatim-versus-rendering rule for tellings needs the project lead's ruling.
 - The record's single `sources` entry has no `license` key (pre-existing). Left.
 - Dates: `use_note.years` {from: 320, to: 430} rests on the standard chronology. Left as it is.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part9_2026-12-20.md.
+
+- Finding 1 (blocking, over-removal), applied as worded. Field `absent_detail`. Old: "Our sayings tell that he was in the palace, and that in the world he dressed more finely than anyone. We tell no more of his life at court here; we vouch only for these two sayings and the place our old men gave them." New: "Our sayings tell that he lived forty years in the palace, in the days of the great king Theodosius. In the world he dressed more finely than anyone. Here we vouch only for these two sayings and the place our old men gave them." Passage: cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 392 (Book the First, Chapter V, saying 165): "He lived in the world, in the palace, for forty years, in the days of Theodosius, the great king". The earlier held claim (court life told nowhere beyond these lines) was wrong and is withdrawn. The tutor role stays out (saying 165 does not give it); `not_for[2]` unchanged. FK 4.6, FRE 88.1.
+- Same finding, `sources[0].locus`: added to the saying 165 part ", and he lived in the world, in the palace, for forty years, in the days of Theodosius" (same line 392).
+- Ruling (missing `license`), applied: added `license: public-domain` to the one `sources` entry (Budge 1907; the other records citing desert.source.apophthegmata-patrum carry public-domain).
+- Body: already empty; nothing cut.

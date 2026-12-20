@@ -81,3 +81,9 @@ companion (only "collect all the young monks").
 - Not settled: source record kind. The `rousseau-pachomius` entry (`kind: unvendored`) stays as it is; its locus still names Doc_02 and the office names. No unvendored entry was removed.
 - `cic/texts/jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt` (Jerome's Latin Regula Pachomii) is vendored with no source record in this world. A possible new source record.
 - The `palladius-lausiac-history` locus says "per desert.source.pachomian-corpus's own standing channel-naming rule"; left as it is.
+
+## Round 1 review fixes
+Review: `desert_full_read_review_round1_part5_2026-12-20.md`. The review passed this record; no other review part names it.
+
+- No finding to apply. Sources check: no Praktikos entry; no entry sits above another's `license:` line; the `pachomian-corpus`, `rousseau-pachomius` and `apophthegmata-patrum` entries had no `license` at the base and are left as they are. Shared shapes checked: no "first" cenobitic house, no "brother John", no housemaster, no Pachomian house counts or bare numbers. No change; record not edited.
+- For the build thread (from the review, not applied here): `desert.figure.pachomius` `floruit` still says "the first cenobitic community" and "his brother John"; that record is not in this set.

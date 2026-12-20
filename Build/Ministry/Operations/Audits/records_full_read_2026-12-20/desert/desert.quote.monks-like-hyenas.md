@@ -48,3 +48,12 @@ No sentence of the old body only cited the passage without build talk, so the bo
 ## 6. Not settled
 
 - confidence.divergence_note (unvoiced) carries Schodde's and Dillmann's judgments on Part III's date; left.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part16_2026-12-20.md.
+
+- Finding 5 (non-blocking), `modern_lens_note`. Old: "When the homily calls some monks brothers \"as far as their names are concerned\", a community is saying that for them its own roll means nothing." New: "When the homily says some monks abide with their brethren only \"as far as their names are concerned\", a community is saying that for them its own roll means nothing." Applied as worded. Passage: Schodde, cic/texts/pachomius_rules-ethiopic_schodde1885.txt, line 224, "those monks who abide with their brethren of the association as far as their names are concerned, but their actions are like those of the hyena". The quoted span is unchanged and exact.
+- Readability of the whole `modern_lens_note`: FK 9.5, FRE 64.8.
+- Left as it is: "a modern reader" in `modern_lens_note` (listed for the project lead).
+- Body: already empty; nothing cut. No `use_note`.

@@ -15,6 +15,7 @@ confidence:
 sources:
 - source_id: desert.source.evagrius-praktikos
   locus: "the Praktikos, Chapters on Prayer, and Antirrhetikos (consult-only; vendored excerpt witness via Socrates IV.23); the anchoring calendar year (c. 345-399) for this record's own dates block; Praktikos 6 (eight generic thoughts that contain every thought; cic/texts/evagrius_praktikos_dysinger.txt, lines 187-197)"
+  license: cc-by-4.0
 - source_id: desert.source.palladius-lausiac-history
   locus: "ch. XXXVIII - a dedicated eyewitness chapter: ordained reader by Basil, deacon by Gregory Nazianzen, two years at Nitria then fourteen at Kellia, died at fifty-four after communicating in church at Epiphany, with multiple direct quotations of his own reported speech; XXXVIII.2 (left with Nectarius 'since he was skilled in argument against all heresies', flourished in the great city; line 457) and XXXVIII.10 (fourteen years in Cellia, composed the Antirrhetica teaching the arts against demons; line 459); X.6, XI.5, XII.1, XXIV.2 (Ammonius, Dioscorus and Evagrius as companions; lines 243-257, 365)"
   license: public-domain

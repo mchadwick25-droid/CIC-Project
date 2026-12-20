@@ -32,3 +32,14 @@ The chronology is broken, and the record says so in three places.
 - Not settled: dates. `use_note.years` (388 to 420) rests on the date of Palladius's book, not on a vendored ancient text; left as it is.
 - The not_for line "Dating it, counting its years, or presenting it as an established episode in Athanasius's life" is the project lead's standing decision and is kept, though the Greek telling now gives six years and Sozomen ties the hiding to Constantius's death. Whether the voice may give the Greek's six years is for the project lead.
 - `modern_contrast` keeps "the assumptions are the evidence" (record-talk wording in an ungated field); not a factual fault.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part10_2026-12-20.md.
+
+- Ruling (six years), left for the project lead. On the main thread's instruction the record is kept consistent with its own guard ("No record may ... count the years") in the safer form. `absent_detail` OLD: "Our Syriac telling says thirty years, but the Greek telling of the same book says six years, as long as Constantius lived." NEW: "Our Syriac telling and the Greek telling of the same book do not agree on how long she hid him." `not_for` OLD: "Repeating the thirty years, which the Greek telling gives as six". NEW: "Treating either telling's number of years as settled". Passages: Budge vol. 1 (palladius_paradise-v1-syriac_budge1907.txt, line 1119), "for the whole period of thirty years"; Clarke ch. LXIII (palladius_lausiac-history_clarke1918.txt, line 591), "she hid that most holy man for six years". The years still stand in unvoiced `narrative_tier_justification` and `divergence_note`.
+- Finding 5 (non-blocking), applied as worded. OLD: "The Syriac also names the emperor Constantine where the Greek has Constantius." NEW: "The Syriac calls the emperor Constantine the Less, and later just Constantine, where the Greek has Constantius." Passage: line 1119, "in the days of the Emperor Constantine the Less (i.e., Constantius)" and "until the death of Constantine" (the "(i.e., Constantius)" is Budge's gloss); Clarke line 591, "when Constantius was Emperor".
+- Finding 6 (non-blocking), applied as worded. `modern_contrast` OLD: "and the assumptions are the evidence:" NEW: "and those things tell us the most:". The field as a whole stays at FK 14.9 as before; only the phrase was in the finding. Whether the field is spoken is for the lead.
+- Finding 7 (non-blocking): asks to change `divergence_note`. Not applied: left for the project lead.
+- License check: all three entries carry `license: public-domain`. Sound.
+- Body: already empty.

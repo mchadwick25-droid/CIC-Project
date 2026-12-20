@@ -45,3 +45,9 @@ exception.
 
 ## Not settled
 - desert.demo.honest-limit-scripture-difficulty, desert.dw.writings and desert.gravity.scriptural-engagement (not assigned to me) may repeat the old limit that no desert text treats hard passages; they should be checked against Conference V.16, VIII.20-21 and XIV.8.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part12_2026-12-20.md. No finding against this record ("Passes").
+
+- Sources slip only: the apophthegmata entry had no `license` line; added "license: public-domain". No spoken field changed.

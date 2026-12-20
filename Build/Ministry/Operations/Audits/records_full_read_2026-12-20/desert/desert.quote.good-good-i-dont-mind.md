@@ -41,3 +41,13 @@ the automated verification gate does not strip.
 
 ## 6. Not settled
 - modern_lens_note keeps archive wording ('not something the source lets a reader settle, and this record does not settle it either'). It states nothing false, so I left it; a later wording pass could say 'Palladius does not let a reader settle it'.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part15_2026-12-20.md.
+
+- Finding 2 (non-blocking), `modern_lens_note`, last sentence. Applied as worded.
+  - Old: "Whether that is holiness, shock, or a story shaped for its ending is not something the source lets a reader settle, and this record does not settle it either."
+  - New: "Palladius does not say whether that is holiness, shock, or a story shaped for its ending. We leave it open too."
+  - Passage: cic/texts/palladius_lausiac-history_clarke1918.txt, line 355, Lausiac History ch. XXII: "And laughing discreetly he called to them and said" and "Providence thus guiding Paul to what was best for himself." Palladius gives the laugh and the providence and no further judgment on it. Whole lens note scores FK 7.1, FRE 69.2.
+- Sources check: one entry, exactly source_id, locus, license; no Praktikos slip.

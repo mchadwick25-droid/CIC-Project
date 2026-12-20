@@ -23,7 +23,7 @@ modern_rendering: >-
 speaker_or_author: desert.figure.antony
 license: verbatim
 modern_lens_note: "Reads today like modesty. In context it is a claim about agency: the healing
-  points to Christ, not to Antony. The narrator makes the same point about him again at SS84 (see desert.quote.he-healed-by-the-name)."
+  points to Christ, not to Antony. Athanasius makes the same point later. He says it was not Antony who worked, but the Lord who healed by his means."
 retrieval:
   tier: 1
   retrieve_when:

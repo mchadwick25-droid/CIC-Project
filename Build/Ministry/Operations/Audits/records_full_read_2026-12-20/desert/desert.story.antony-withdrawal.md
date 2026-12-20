@@ -65,3 +65,10 @@ The text follows the desert register: short sentences, everyday words; every cla
 - divergence_note (unvoiced) still says the inner mountain's location is Doc_01's claim and gives dates c. 286, c. 305, c. 311-313. Left, since it is not a spoken field and dates stay; the project lead may wish to note there that Palladius ch. XXI now carries the placement.
 - Dates: `use_note.years` {from: 270, to: 313} rests on the standard chronology. Left as it is.
 - Quoted speech: none in this record's spoken fields.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part9_2026-12-20.md.
+
+- Finding 7 (non-blocking), declined here and left for the project lead: it asks to change `confidence.divergence_note`, which the brief (item 4 and "Added for this world") reserves to the lead. The note still calls the location between the Nile and the Red Sea a Doc_01 claim not taken from the texts, while `text` now places the mountain from Palladius, cic/texts/palladius_lausiac-history_clarke1918.txt, line 345 (ch. XXI): "It lay between Babylon and Heracles in the great desert that leads to the Red Sea, about thirty miles from the River". Suggested addition for the lead: "Palladius, ch. XXI, places the mountain in the great desert that leads to the Red Sea, about thirty miles from the river."
+- No other change.

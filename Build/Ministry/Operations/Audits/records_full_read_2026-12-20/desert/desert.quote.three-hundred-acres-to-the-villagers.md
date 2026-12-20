@@ -38,3 +38,7 @@ and "his sister ."), matching the source exactly.
 ## Not settled
 - Dates: use_note.years 269 to 275 left as it is (standard chronology; the Vita gives only "about eighteen or twenty").
 - The project lead may prefer the editor's reading to live somewhere other than divergence_note; it was moved there rather than lost.
+
+## Round 1 review fixes
+
+Review part 18, finding 4 (non-blocking): the removed not_for guard on the tax-immunity reading rests only on the translator endnote and Neander (npnf204 lines 31252-31255); the review sends whether it may stand as a guard to the project lead. Not acted on. No change to this record in round 1.

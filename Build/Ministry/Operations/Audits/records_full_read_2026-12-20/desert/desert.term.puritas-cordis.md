@@ -45,3 +45,13 @@ antirrhesis's and theoria's sibling clauses.
 
 ## Not settled
 - Dates: senses.informational "written for Gaul in the 420s" and senses.evidential "decades later" rest on the standard chronology and the editor's introduction, not on an ancient vendored text; left as they are. use_note.years {from: 420, to: 430}; left.
+
+## Round 1 review fixes
+
+Review: part 4 (review file desert_full_read_review_round1_part4_2026-12-20.md). No dates listed to restore; "in the 420s" and "decades later" kept. Body was already empty.
+
+- Finding 10 (non-blocking), and the world brief's shape on Institutes IV.43, senses.evidential. Applied in other words.
+  Old: "His Institutes climb from the fear of the Lord, through compunction and humility, to purity of heart."
+  New: "In his Institutes, Abbot Pinufius charges a new brother to climb from the fear of the Lord, through compunction and humility, to purity of heart."
+  Passages: cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 19708-19716 (IV.32, Pinufius's charge to a brother he admitted) and lines 20051-20073 (IV.43, "Hear then in few words how you can mount up to the heights of perfection ... By the budding of virtues purity of heart is gained"). Institutes locus extended.
+- Sources check: added `license: public-domain` to the apophthegmata-patrum entry, which had none.

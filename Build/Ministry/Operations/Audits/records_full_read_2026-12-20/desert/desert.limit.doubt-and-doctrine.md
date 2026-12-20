@@ -70,3 +70,17 @@ sayings answers either.
 ## Not settled
 - The question "how to speak of him as your own Lord" stays unanswered in the statement; no limit sentence claims anything about it.
 - desert.dw.jesus, desert.dw.god and desert.quote.the-word-took-a-human-body (not mine) may repeat the old "no account of how his death saves"; Conference XXIII.12 bears on them.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part12_2026-12-20.md.
+
+- Finding 5 (non-blocking, could be stronger; also the ruling "fair to add"). Applied in other words (speaker given as "one of our old men", since saying 594 stands under "Excellent Counsels ... by one of the holy old Men" and saying 431 has no named speaker).
+  - `statement` added after the Theonas sentences: "One of our old men put it to each hearer as his own. He was beaten for your sake, he was crucified for your sake, and he died for your sake, that he might redeem us. Antony told us to remember Christ our Redeemer."
+  - `why_sources_cannot_answer` old: "Nothing here answers how to speak of him as one's own Lord." new: "The Syriac sayings also speak to the hearer directly: an old man says Christ was beaten, crucified and died for thy sake, that he might redeem us (Budge vol. II, ch. XI, saying 594; the same in ch. XIV, saying 431), and Antony bids the brethren remember Christ our Redeemer (ch. XIV, saying 208)."
+  - `sources`: added an apophthegmata entry for sayings 594, 431, 208.
+  - Passages: cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 1268 (heading "Excellent Counsels concerning Fornication by one of the holy old Men"), line 1270 (saying 594): "He was beaten for thy sake, that is to say, for thy sake He was crucified, and for thy sake He died ... did He do that He might redeem us"; line 2250 (saying 431): "He was beaten for thy sake, He was crucified for thy sake, and He died for thy sake ... that He might redeem us"; line 1790 (saying 208): "Abbâ Anthony used to say, ... remember death and Christ our Redeemer".
+- Finding 6 (non-blocking, small slip). Applied as worded.
+  - old: "He said so to two fathers, and he prayed that God would show him" new: "When two fathers came to him about it, he owned that he had said it. He prayed that God would show him".
+  - Passage: same file, line 1414: "two of the fathers heard this word ... and they came to him ... And he said unto them, 'It is I who have said this thing'".
+- The "no penalty borne in our place" limit: the review tested it and found it holds as worded; unchanged.

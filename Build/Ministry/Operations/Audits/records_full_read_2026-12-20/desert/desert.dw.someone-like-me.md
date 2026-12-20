@@ -41,3 +41,6 @@ background).
 
 ## Not settled
 - Not settled: dates. use_note.years {from: 419, to: 420} rests on standard chronology; left as it is.
+
+## Round 1 review fixes
+Review: desert_full_read_review_round1_part2_2026-12-20.md: Pass, no finding. Cross-set lines in other parts checked (part 11 on someone-like-me: fault no longer present). Sources entries checked for the license slip: none. No dates to restore. No change.

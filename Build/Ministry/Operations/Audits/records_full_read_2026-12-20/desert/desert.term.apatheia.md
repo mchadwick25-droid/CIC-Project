@@ -53,3 +53,13 @@ with a reciprocal associated-with relation.
 ## Not settled
 - Source record kind: the rubenson-letters and gould-desert-fathers entries (`kind: unvendored`) stay in `sources` under the world's waiver; no spoken sentence now rests on them. None removed.
 - Dates: `use_note.years` 385-399; left.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/desert_full_read_review_round1_part3_2026-12-20.md. No dates to restore in this record. Other review parts were searched for this id.
+
+- F1 (blocking), `senses.informational`. OLD: "This staged scheme is his own teaching, given while he lived at the Cells." NEW: "Evagrius gives this ladder as the words the fathers say when they give a monk his habit. He set it in order in his Praktikos." Applied as worded. Passage: cic/texts/evagrius_praktikos_dysinger.txt, prologue 8, lines 158-161: "The habit, then is like a symbol which summarizes [these] things. And these are the words the fathers always say to them: [when conferring it]"; prologue 9, line 165: "not [merely] what I have heard or seen, but what I have also been taught by [the elders] to say to others. I have compactly divided ascetical matters into a hundred chapters". "At the Cells" removed: no vendored passage says where the Praktikos was written (Palladius XXXVIII.10, line 459, names the Antirrhetica, not the Praktikos).
+- F1, `use_note.not_for` line 2. OLD: "Presenting Evagrius's staged scheme as the whole movement's teaching" NEW: "Presenting Evagrius's ordered system as the whole movement's teaching, when he gives the ladder as the fathers' words". Applied as worded.
+- Sources: the Palladius locus lost its clause "ch. XXXVIII.10 (Evagrius lived fourteen years at Cellia; ... line 459)", which no longer supports any sentence. The Praktikos locus for prologue 8 now reads lines 158-161 with "the words the fathers always say when conferring the habit".
+- Unvendored-kind entries (rubenson-letters, gould-desert-fathers) carry no `license` line; left as they are under the waiver (for the project lead).

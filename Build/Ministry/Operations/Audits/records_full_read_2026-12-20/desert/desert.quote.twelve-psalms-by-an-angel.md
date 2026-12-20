@@ -52,3 +52,7 @@ the source exactly.
 ## 6. Not settled
 - The kept body sentence gives "line 17133"; the quoted span sits at lines 17184-17211 (the chapter opens at 17134). Kept verbatim under the rule; the `sources` locus is correct.
 - `confidence.divergence_note` (unspoken) carries build talk ("Doc_02 SS4") and says the world's other sources "never claim to have surveyed comprehensively"; not changed.
+
+## Round 1 review fixes
+- Finding 2 (review part 19, non-blocking): body citation sentence. Old words: "at line 17133". New words: "at lines 17184-17211". Passage: cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, Institutes II.5; line 17131 closes chapter IV ("</div4>") and line 17134 opens "Chapter V."; the quoted span runs from line 17184 ("And when each man in proportion to his own") to line 17211 ("their discussion and their service."). The rest of the body sentence and every other field are unchanged. This settles the first item under "Not settled" above.
+- Ruling 2 (review part 19): the line fault is the same as finding 2, applied above. The `divergence_note` build talk is left for the project lead.

@@ -15,8 +15,10 @@ confidence:
 sources:
 - source_id: desert.source.apophthegmata-patrum
   locus: "the sayings' own practical, applied use of scripture (for example Budge II, saying 128, a brother wearied at his labor answered with a psalm verse, cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 314)"
+  license: public-domain
 - source_id: desert.source.cassian-conferences
-  locus: "Conf. XIV.2 and XIV.8 - Abbot Nesteros: practical knowledge must come first; theoretical knowledge has a historical and a threefold spiritual sense (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 38677-38681, 38874-38890)"
+  locus: "Conf. XIV.1, XIV.2 and XIV.8 - Abbot Nesteros: practical knowledge is brought about by improvement of morals and purification from faults, and must come first; theoretical knowledge has a historical and a threefold spiritual sense (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 38664-38668, 38677-38681, 38874-38890)"
+  license: public-domain
 - source_id: desert.source.burton-christie-word
   locus: "the oral/practical scripture-use thesis"
 relations:
@@ -34,7 +36,7 @@ relations:
   target: desert.quote.origen-to-gregory-handmaidens
 - {type: illustrated-by, target: desert.quote.three-renunciations-solomon}
 name: "Practical, non-systematized scriptural engagement [PRIMARY, softest]"
-description: "Here scripture is read for how it applies right now to a specific struggle or thought. It speaks in the terse idiom of the sayings tradition. In the sayings it is not read through a systematic program of interpretation. Cassian's Abbot Nesteros does set out a fourfold way of reading scripture. But he teaches that practical knowledge must come first.\n\nIt feeds diakrisis, or discernment, and the content of elders' teaching. It forms people directly. It explains a great deal, especially our applied, non-systematic way of reading scripture. It holds across every part of this world, though we tell less of it for the Pachomian federation."
+description: "Here scripture is read for how it applies right now to a specific struggle or thought. It speaks in the terse idiom of the sayings tradition. In the sayings it is not read through a systematic program of interpretation. Cassian's Abbot Nesteros does set out a fourfold way of reading scripture. But he teaches that a monk must first be cleansed of his faults. He calls this practical knowledge.\n\nIt feeds diakrisis, or discernment, and the content of elders' teaching. It forms people directly. It explains a great deal, especially the applied way the sayings read scripture. It holds across every part of this world, though we tell less of it for the Pachomian federation."
 classification: primary
 manifestations:
 - "a scriptural word given directly by an elder as counsel for one disciple's specific struggle, in the sayings tradition's own terse idiom, rather than expounded systematically"

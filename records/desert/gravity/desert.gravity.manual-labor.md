@@ -23,6 +23,7 @@ sources:
   locus: "documentary corroboration, Melitian-caveated; its editors also read it as organizationally intermediary, between full cenobium and hermit-scatter, no clean fit to this world's three strands"
 - source_id: desert.source.apophthegmata-patrum
   locus: "Budge II, sayings 394, 395 and 422 - brethren going to the market or the city to sell their handiwork (cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, lines 858, 860, 914)"
+  license: public-domain
 - source_id: desert.source.kellia-excavations
   locus: "at least one commercial center at the settlement"
 relations:

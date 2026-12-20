@@ -39,3 +39,12 @@ record's own point is complete at "heavenly grace."
 
 ## Not settled
 - Dates: use_note.years 385 to 429 left as it is.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part18_2026-12-20.md.
+
+- Finding 3, applied as worded. Field `modern_lens_note`, sentence 2. OLD: "It leaves a part to us, and the same sentence names that part: when we do not always resist, everything is granted to us by God." NEW: "It leaves a part to us. The same sentence names that part: that we do not always resist or stay unwilling." Passage: cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, Conference XIII ch. XVIII, lines 38591-38594: "But that, when we do not always resist or remain persistently unwilling, everything is granted to us by God, and that the main share in our salvation is to be ascribed not to the merit of our own works but to heavenly grace". The old words made "everything is granted to us by God" read as our part.
+- Locus: OLD "lines 38592-38594"; NEW "lines 38591-38594", so it covers the clause the lens note now names. The quoted lines stay inside the first range.
+- Sources entry checked: exactly source_id, locus, license; public-domain.
+- Body: already empty. No body text.

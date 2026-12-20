@@ -40,3 +40,13 @@ currently trace to a specific, individually verified saying.
 ## Not settled
 - The first sentence of `senses.translational` still says "in the modern sense"; the gates passed it, so left.
 - Dates: `use_note.years` 320-430; left.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/desert_full_read_review_round1_part3_2026-12-20.md. No dates to restore in this record. Other review parts were searched for this id.
+
+- F5 ("modern" in `senses.translational`): left as it is per the assignment brief (the field speaks to today's hearer by design); listed for the project lead. Words: "Not a mentor, coach, or counselor in the modern sense, and not an office anyone appointed.".
+- F13, `sources` (apophthegmata-patrum locus). OLD: "the collection's entire organizing structure; in the vendored Syriac, sayings set in thematic chapters under elders' names;" NEW: "the address throughout the sayings; in the vendored Syriac, fourteen chapters set by theme, each saying naming its elder or 'an old man' (chapter headings from line 52);". Applied as worded, with the line added. Passage: cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, chapter headings at lines 52 ("Chapter I: Of Flight From Men...") to 1350 ("Chapter XIV").
+- Part 4 ("modern" list): same as F5, left for the lead.
+- Sources (license check of every entry): the `desert.source.apophthegmata-patrum` entry had no `license` line. Added `license: public-domain` (Budge 1907, cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt; the same entry carries public-domain in other desert records). Unvendored-kind entries without a license line were left as they are under the waiver.

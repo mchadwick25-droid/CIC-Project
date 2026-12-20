@@ -53,3 +53,11 @@ belonging.
 ## Not settled
 - The same false limit (no doubt-then-belief story in this world) may stand in desert.dw.someone-like-me and in desert.limit.doubt-and-doctrine, which I was not assigned. The Scete elder (Budge vol. 2, lines 1414-1415) bears on both.
 - The apophthegmata-patrum source entry carries no license field (pre-existing); left as it was.
+
+## Round 1 review fixes
+- Finding 7 (non-blocking): applied in the sources locus.
+  - Old: "Questions and Answers no. 22 (vendored lines 1414-1415)" New: "Questions and Answers no. 22 (vendored lines 1414-1416)"
+  - Passage: cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 1415 blank, line 1416: "there appeared to the three of them as it were a child on the table".
+  - The same "1414-1415" in divergence_note is left for the lead (divergence_note).
+- Sources: added the missing license line (public-domain) to the apophthegmata entry.
+- "Two fathers prayed with him": reviewer calls it fair; left as it is.

@@ -53,3 +53,12 @@ informational and evidential senses above, not only in sources[].
 - Source record kind: kellia-excavations, nepheros-archive, goehring-ascetics (`kind: unvendored`) stay under the waiver; no spoken sentence now rests on them. None removed.
 - Possible support: Bell's vendored Meletian papyri (source record desert.source.bell-jews-christians-egypt) might carry the Melitian economic point if a reader finds a passage; I did not.
 - Dates: `use_note.years` 270-430; left.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/desert_full_read_review_round1_part3_2026-12-20.md. No dates to restore in this record. Other review parts were searched for this id.
+
+- F8, `sources`. Added an entry: source_id desert.source.cassian-institutes, locus "Book X.22 (alms to Libya and to prisons; cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 24156-24192)", license public-domain. Applied (locus given in this record's file-and-lines style). Passage, lines 24188-24191: "collect an enormous store of provisions and food, and distribute it in the parts of Libya which suffer from famine and barrenness, and also in the cities, to those who are pining away in the squalor of prison". It supports the kept sentence "It paid for alms beyond the settlements".
+- F9 (`use_note.not_for` line 3, the rival-community guard): declined to cut; the reviewer offers keep or cut, and the line is a true guard. Kept.
+- Unvendored-kind entries (nepheros-archive, kellia-excavations, goehring-ascetics) carry no `license` line; left as they are under the waiver (for the project lead).

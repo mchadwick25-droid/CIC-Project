@@ -15,6 +15,7 @@ confidence:
 sources:
 - source_id: desert.source.apophthegmata-patrum
   locus: "the practical, applied scriptural idiom that stands in documented contrast to Alexandria's systematic exegesis (desert.gravity.scriptural-engagement)"
+  license: public-domain
 - source_id: desert.source.rubenson-letters
   locus: "the one register where this world's own evidence raises a conceptual-affinity question with Alexandria's intellectual tradition at all - contested, and at this world's founding moment rather than its margins"
 - source_id: desert.source.palladius-lausiac-history
@@ -33,10 +34,14 @@ sources:
   locus: "SS69, summoned by the bishops, Antony enters Alexandria and denounces the Arians (npnf204 lines 32924-32935)"
   license: public-domain
 - source_id: desert.source.evagrius-praktikos
-  locus: "the systematized register's own attributed formation (Greek philosophical training under the Cappadocian Fathers, consult-only) - a channel distinct from, and not evidence for, an Alexandrian one"
+  locus: "the systematized register's own attributed formation: ordained reader by Basil and deacon by Gregory of Nazianzus (Palladius XXXVIII, cic/texts/palladius_lausiac-history_clarke1918.txt, line 457; Socrates IV.23, npnf202 lines 13527-13529) - a channel distinct from, and not evidence for, an Alexandrian one"
+  license: cc-by-4.0
+- source_id: desert.source.cassian-institutes
+  locus: "Book II, ch. V (npnf211 lines 17140-17150): in the early days of the faith the few monks received that mode of life from the Evangelist Mark, the first to preside over the Church of Alexandria as Bishop"
+  license: public-domain
 claim: "Desert monastic formation is part of Alexandria's own teaching and formation, only more intense. It is not a separate way of shaping people. It has no logic of its own."
 held_against:
-- "This world's own tellings of its beginning point away from Alexandria's institutions: Jerome names Antony and Paul of Thebes, Cassian's Abbot Piamun traces the shared life to the believers at Jerusalem, and Palladius has an angel give Pachomius his rule in the Thebaid. None of these tellings roots the life in Alexandria's school"
+- "This world's own tellings of its beginning differ. Jerome names Antony and Paul of Thebes. Cassian's Abbot Piamun traces the shared life to the believers at Jerusalem. Palladius has an angel give Pachomius his rule in the Thebaid. Cassian's Institutes say the first monks took their way of life from Mark, the first bishop of the Church of Alexandria. None of these tellings roots the life in Alexandria's school of teachers"
 - "Geography, social structure, and transmission medium diverge sharply from Alexandria's own catechetical-school world: this world's settlements sit at the desert's edge rather than in an urban school setting, its formation is labor-sustained and substantially non-elite rather than resting on a literate scholarly tradition, and much of its teaching travels as the oral saying - gathered and written down by others after the fact - rather than as Alexandria's own text-centered, systematic teaching corpus"
 - "This world's own scriptural engagement is largely practical and applied, a verse given as counsel for one struggle. Where an abbot does set out a method, as Nesteros does with four senses of scripture in Cassian's Conference XIV, he makes it follow from practical purity of life rather than from a school's program. That contrast with Alexandria's catechetical tradition counts as evidence for this world's own distinct interpretive logic, not as a variant within a shared one"
 - "One sharp contact with Alexandria's own institutional authority comes late and remains an unresolved feature of this world's own boundary: the bishop of Alexandria's own role in the controversy that convulsed part of this world's own intellectual circle at the turn of the fifth century reaches in as episcopal and conciliar authority overriding the ascetic community's own elder-mediated structure, a genuine shift in where final authority over ascetic teaching actually sat. Earlier contact ran the other way, as when Antony came down to Alexandria at the summons of the bishops to denounce the Arians"

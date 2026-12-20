@@ -54,3 +54,10 @@ neither should a telling of it."
 ## Not settled
 - "We do not give you a reason why God allows such suffering." is the voice's own horizon statement, left as it is under the addendum. Our texts do give reasons for trials in particular cases: Vita SS10 ("I waited to see thy fight"), Lausiac ch. XXIII [6], line 361 (Pachon: "this is why I have left you to be tyrannized over, that you should not be proud"), ch. XIX [10], line 337 (Isidore to Moses: "this is why you have been oppressed, for your good").
 - The editor's age note in SS10 ("about thirty-five years old" is Athanasius's own) is not voiced; nothing to settle on dates.
+
+## Round 1 review fixes
+- Finding 3 (non-blocking): applied as worded.
+  - Old: "It was not death Antony wanted. When the persecution came, he prayed to be a martyr, and the Lord kept him back."
+  - New: "But Antony did not go to the tombs to die. Once, when the persecution came, he did pray to be a martyr, and the Lord kept him back."
+  - Passage: npnf204, lines 32364-32395, Vita SS46: "longed to suffer martyrdom" and "prayed himself to be a martyr"; SS8, lines 31450-31470, the tombs. Martyrdom kept to Antony alone (OG-51).
+- Ruling, "We do not give you a reason why God allows such suffering.": FAIR; optional rewording not applied.

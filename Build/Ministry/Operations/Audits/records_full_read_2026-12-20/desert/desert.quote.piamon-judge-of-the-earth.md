@@ -49,3 +49,7 @@ The rendering follows the desert register: short sentences, everyday words, with
 ## Not settled
 - `confidence.divergence_note` (not a spoken field) says "the elders of a village church come to an ascetic woman, are refused, and fall at her feet". In the text she calls them, and they fall at her feet before she refuses (lines 1123-1125). Left as it is because it sits in the confidence block; the project lead may want it reworded.
 - Dates: none in spoken fields (`years` is code-like).
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part17_2026-12-20.md. The review found no faulty spoken sentence in this record and lists no date to restore; no other review part names it. No change made. `sources` license lines checked against their source records: correct. Any `divergence_note`, body or policy item the review raises for this record is left for the project lead.

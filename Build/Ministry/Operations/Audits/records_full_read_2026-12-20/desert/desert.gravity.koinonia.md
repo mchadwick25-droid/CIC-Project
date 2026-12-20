@@ -51,3 +51,11 @@ answer to.
 - Dates: manifestations[0] "by his death in 346" (standard chronology; the Ethiopic file's modern introduction, line 136, says 348); use_note.years {from: 318, to: 430}. Left as they are.
 - Source record kind: the rousseau-pachomius entry (kind unvendored) stays; its locus speaks of the house count, which no spoken field now carries.
 - Cassian, Institutes IV.1, carries the "rules of their own" and the spread of the Tabennesiot rule; the Institutes has a source record (vendored) but is not in this record's sources. I did not add it; the Palladius locus carries the sentence.
+
+## Round 1 review fixes
+Review: desert_full_read_review_round1_part8_2026-12-20.md.
+
+- Finding 4 (non-blocking), `sources`. No spoken change. Added an entry: `desert.source.cassian-institutes` (kind vendored), locus "IV.1, the rule of the Egyptians and of Tabenna, five thousand brethren under one Abbot (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 18524-18544)", license public-domain. Applied as worded. Passage: lines 18530-18531, "adding some things from the rule of the Egyptians, some from that of the monks of Tabenna"; lines 18541-18542, "more than five thousand brethren under the rule of one Abbot". This carries "one head" and "Other monasteries in Egypt kept rules of their own" (with Palladius XXXII.5, cic/texts/palladius_lausiac-history_clarke1918.txt, line 401, "A stranger of another monastery which has a different rule").
+- Sources license check: added `license: public-domain` to the pachomian-corpus entry (vendored Schodde 1885; other desert records citing it give public-domain). The rousseau-pachomius entry (kind unvendored, copyrighted) has no license and none was invented.
+- Cross-set: part 4 names this record only as consistent ("Koinonia here names"); the naming itself is a lead item. No change.
+- Left for the lead: the date 346 in `manifestations[0]` and `use_note.years`; rousseau-pachomius source kind; the naming of the federation as "Koinonia" (part 4).

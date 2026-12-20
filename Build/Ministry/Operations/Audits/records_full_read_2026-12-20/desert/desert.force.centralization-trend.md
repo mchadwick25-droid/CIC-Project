@@ -65,3 +65,12 @@ that record's own sources[] is not empty.
 ## Not settled
 - Not settled: dates. `description`: "c. 430 closing boundary" (the world's build boundary) and "toward the Council of Chalcedon (451) and beyond" rest on the standard chronology, not on a vendored ancient text with a source record here. Kept per the addendum.
 - The trend after this world's window ("Bishops and their councils claimed more say ...", as it ran on toward Chalcedon) has no passage in this world's source records. `cic/texts/npnf214_seven-ecumenical-councils.xml` is vendored and holds the canons of Chalcedon (division "The XXX Canons of the Holy and Fourth Synods, of Chalcedon" at line 20611; not read further in this pass) but has no source record in this world. A possible new source record for the project lead.
+
+## Round 1 review fixes
+Review: `desert_full_read_review_round1_part5_2026-12-20.md`. No other review part names this record.
+
+- Finding 3 (non-blocking), applied as worded. `description`. Old: "Later tellers say that Theophilus, bishop of Alexandria, condemned Origen's books when monks pressed him. They say he then had synods of bishops condemn the books as well." New: "Later tellers say that Theophilus, bishop of Alexandria, promised to condemn Origen's books when monks pressed him. They say he then had synods of bishops condemn the books." Passages: Socrates VI.7, `cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml`, lines 17604-17609: "'I will readily do what you require: and be ye not angry with me, for I myself also disapprove of Origen's works ...' Thus he succeeded in appeasing and sending away the monks at that time"; VI.10, lines 17893-17897: "himself also assembled a great number of bishops. In that convention, pursuing the same course as Epiphanius, he caused a like sentence of condemnation to be pronounced on the writings of Origen". The locus already says "agreeing to anathematize" and is left as it is.
+- Ruling (the sentence "Bishops and their councils claimed more say ..."): reviewer found it fair; no change.
+- Finding 5 (non-blocking): `divergence_note` still grades the held Shenoute claim. Not applied: `divergence_note` is left for the project lead.
+- Dates: none to restore; "c. 430" and "(451)" stand.
+- Sources check: one entry, three keys; sound. Readability: `description` FK 6.7, FRE 70.2. Body already empty.

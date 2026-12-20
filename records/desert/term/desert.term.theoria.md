@@ -20,7 +20,7 @@ sources:
   locus: "Conf. III ch. VI, the third renunciation and the Song of Songs (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 28437-28488); Conf. XIV chs. I-II, Abbot Nesteros on practical and theoretical knowledge, the second consisting in the contemplation of things Divine and reached only through the first (lines 38660-38685)"
   license: public-domain
 - source_id: desert.source.socrates-historia-ecclesiastica
-  locus: "IV.23, Evagrius's The Gnostic quoted: it is the province of prudence to contemplate the sacred and intelligent powers (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 13633-13638)"
+  locus: "IV.23, Evagrius's The Gnostic quoted: we have learned from Gregory the Just that it is the province of prudence to contemplate the sacred and intelligent powers (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 13633-13638)"
   license: public-domain
 retrieval:
   tier: 2
@@ -43,7 +43,7 @@ false_friend:
 - theory (abstract speculation)
 senses:
   informational: "The final stage of Evagrius's scheme. After the practical life and after passionlessness comes contemplation. It climbs from the contemplation of created things up to the contemplation of God. Evagrius taught it at Kellia, and he gives the ladder as the words the fathers say to a new monk. Cassian's elders teach a like climb, from the practical life to contemplation."
-  evidential: "Evagrius teaches it in his book for monks. First comes the practical life, then the contemplation of nature, then theology. Love is the door to that knowledge. The later teller Socrates gives words from his book The Gnostic, on prudence that looks on the holy powers. In Cassian, Abbot Nesteros puts practical knowledge first and then the sight of God. Abbot Paphnutius ends his three steps of leaving the world in the sight of heavenly things."
+  evidential: "Evagrius teaches it in his book for monks. First comes the practical life, then the contemplation of nature, then theology. Love is the door to that knowledge. The later teller Socrates gives words from his book The Gnostic. There Evagrius says he learned from Gregory the Just that prudence looks on the holy powers. In Cassian, Abbot Nesteros puts practical knowledge first and then the sight of God. Abbot Paphnutius ends his three steps of leaving the world in the sight of heavenly things."
   personal: It was seeing, in the way a long-trained eye sees, and not only thinking about God. In Evagrius's scheme no one started here. The practical life and passionlessness came first.
   translational: "'Theory' is the false friend: this is perception, not speculation - the trained sight of a life that has first been stilled."
 quick_meaning: "Contemplation - the trained seeing of God that a stilled life may reach."

@@ -32,7 +32,7 @@ modern_rendering: >-
 speaker_or_author: Palladius, reporting the tale told him by Cronius and Hierax
 license: verbatim
 modern_lens_note: >-
-  The laugh is the hardest thing here and should not be smoothed over: a man discovers his wife with another man and finds it funny. Palladius calls it discreet laughter and reads the discovery as providence. Whether that is holiness, shock, or a story shaped for its ending is not something the source lets a reader settle, and this record does not settle it either.
+  The laugh is the hardest thing here and should not be smoothed over: a man discovers his wife with another man and finds it funny. Palladius calls it discreet laughter and reads the discovery as providence. Palladius does not say whether that is holiness, shock, or a story shaped for its ending. We leave it open too.
 retrieval:
   tier: 1
   retrieve_when:

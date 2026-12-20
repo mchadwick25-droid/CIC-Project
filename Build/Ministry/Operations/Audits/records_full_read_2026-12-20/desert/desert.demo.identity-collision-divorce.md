@@ -46,3 +46,6 @@ LXI, LXVI) rather than implying they do not exist.
 ## Not settled
 - desert.dw.marriage-ending (not mine) is named in the body as the parent text; it may carry the same universal and "clearest" ranking.
 - "at sixty" is Palladius's own number (ch. XXII [2]); no modern date involved.
+
+## Round 1 review fixes
+- No finding names this record. Sources checked: every entry has source_id, locus, license. No change.

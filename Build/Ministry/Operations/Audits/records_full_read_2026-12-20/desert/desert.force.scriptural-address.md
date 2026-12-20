@@ -48,3 +48,7 @@ compiler screen carried in both its locus and the manifestation itself.
 ## Not settled
 
 None.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part6_2026-12-20.md found this record sound (Pass). One change from the brief's sources check: the apophthegmata-patrum entry had no license line; added "license: public-domain" (the value every other desert record gives this source). No spoken field changed. Body already empty.

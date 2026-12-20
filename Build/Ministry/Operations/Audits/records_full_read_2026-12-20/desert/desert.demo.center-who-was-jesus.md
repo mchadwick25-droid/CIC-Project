@@ -48,3 +48,8 @@ at once.
 ## Not settled
 - The removed body says "a second giving weeks or longer later"; the Vita says only "again as he went into the church". That wording is gone with the body; desert.story.antony-call (not mine) may carry it.
 - No dates voiced.
+
+## Round 1 review fixes
+- Finding 6(a) (non-blocking): applied as worded.
+  - Old: "Following him meant following him into that." New: "Following Jesus meant following him into that."
+- Finding 6(b): divergence_note ("answers who Jesus was obliquely ... rather than through direct theological statement") disagrees with Vita SS69 and SS74 (npnf204 lines 33013-33040, "the Word of God was not changed"). Left for the lead (divergence_note).

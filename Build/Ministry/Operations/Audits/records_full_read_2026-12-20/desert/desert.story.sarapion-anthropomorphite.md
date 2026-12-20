@@ -78,3 +78,12 @@ own standing convention for a new record wired against an existing one
 ## Not settled
 - Not settled: dates. `text` "In the year 399", `use_note.means` "In 399", and `years`: the year rests on the translator's note to Conference X.2 ("The festal letters of which Cassian here speaks were issued by him in the year 399"), not on Cassian. Kept per the dates rule.
 - Not settled: dates. `absent_detail` "the following year" (Theophilus's turn) rests on chronology; Socrates VI.7 gives no year. Kept per the dates rule.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part10_2026-12-20.md.
+
+- Finding 4 (non-blocking), applied as worded, and the field split into short sentences for reading ease (old field FK 17.1). OLD: "Cassian does not tell what became of Sarapion afterward - whether he found a new way to pray, or whether he was still at Scete the following year when Theophilus reversed course and the community's own learned monks were driven out. Cassian's own account is shaped for a teaching purpose (Conference X's larger subject is the right way to pray), so the scene is told because it served that argument, not as a stand-alone report of Sarapion's own later life." NEW: "Cassian does not tell what became of Sarapion afterward. He does not say if Sarapion found a new way to pray. Nor does he say if Sarapion was still at Scete the following year, when Theophilus turned against the learned monks of Nitria and they were driven out. Cassian tells the scene for a teaching purpose, since Conference X is about the right way to pray. So the scene is told because it served that teaching, not as a report of Sarapion's later life." Passage: Socrates VI.7 (npnf202, lines 17689-17693): "went to Nitria where the monasteries are ... and armed the monks against Dioscorus and his brethren; who being in danger of losing their lives, made their escape with great difficulty." "the following year" kept (dates rule).
+- Same record-talk fault as the kellia-day ruling, in `modern_contrast`. OLD: "This world's own record does not let the story land there." NEW: "Our telling does not let the story land there." Whether the field is spoken is for the lead.
+- License check: both entries carry `license: public-domain`. Sound.
+- Body: already empty.

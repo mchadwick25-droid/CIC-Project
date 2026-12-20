@@ -15,6 +15,7 @@ confidence:
 sources:
 - source_id: desert.source.apophthegmata-patrum
   locus: "the collections as a whole (Alphabetical and Systematic); in the vendored Syriac, fourteen chapters set in order by theme (cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, chapter headings from line 52), a week of rope-twisting given as a word (no. 89, line 234), and later brothers asking an old man to explain the sayings (Questions and Answers, from line 1362; no. 667, line 2870)"
+  license: public-domain
 - source_id: desert.source.burton-christie-word
   locus: "the sayings' scriptural and formational function (consult-only)"
 - source_id: desert.source.athanasius-vita-antonii
@@ -41,7 +42,7 @@ false_friend:
 - a quotable aphorism
 - a soundbite
 senses:
-  informational: "The terse saying was a common way this world taught: an elder's word, given orally to a specific disciple's specific need, portable enough to be turned over in the mind through a week of solitary work. Longer teaching was given too, as when Antony spoke at length to the monks gathered round him, in his Life. But much of our teaching travels as sayings."
+  informational: "The terse saying was a common way this world taught: an elder's word, often given orally to one disciple's need, portable enough to be turned over in the mind through a week of solitary work. Longer teaching was given too, as when Antony spoke at length to the monks gathered round him, in his Life. But much of our teaching travels as sayings."
   evidential: "Our elders spoke these words to their disciples while this way of life was still being lived, and others passed them on. After our own days, later tellers wrote them down and set them in order by theme. So each saying now stands where their hands placed it, and honesty about that is part of telling any of them."
   personal: "A saying was medicine measured for one patient. Asking an elder for a word was a real request with a real weight: what came back was meant to be lived with, not filed."
   translational: "Not a quote in the modern shareable sense. Its brevity was a way of forming a person, and it was often first given to one person. The anthology form is the later editors' doing, and the teaching never had that shape."

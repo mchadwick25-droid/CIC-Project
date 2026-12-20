@@ -30,3 +30,7 @@ None.
 ## 5. Removed body (verbatim)
 
 No body text removed (record unchanged; its body was left in place).
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part13_2026-12-20.md (second read: no faulty sentence); part 7 names this record (relations only, out of scope). No change. Its one sources entry already has source_id, locus, license. Body left as it is.

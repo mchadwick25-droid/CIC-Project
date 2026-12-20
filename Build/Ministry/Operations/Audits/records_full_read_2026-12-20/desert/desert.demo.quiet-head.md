@@ -54,3 +54,6 @@ it as a label. Claims unchanged; the labels are the whole edit.
 ## Not settled
 - The record's sources are two other records (desert.dw.the-heart-and-the-spirit, desert.quote.the-eight-generic-thoughts), not source records; pre-existing, left.
 - The removed body says hesychia is labeled at the at-rest line; the turn has no such label. Nothing changed; noted only.
+
+## Round 1 review fixes
+- No finding names this record. Sources checked: every entry has source_id, locus, license. No change. The two record-as-source entries are a question for the lead (review, "For the project lead").

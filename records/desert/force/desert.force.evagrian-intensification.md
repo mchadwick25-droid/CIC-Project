@@ -14,7 +14,8 @@ confidence:
   divergence_note: "Widely Accepted as to authorship and general content, matching desert.gravity.evagrian-systematization's own rating - not extended to any claim about how representative this intensification was of this world's own wider, non-systematic formation logic."
 sources:
 - source_id: desert.source.evagrius-praktikos
-  locus: "Praktikos, in Dysinger's English: prologue 8, the fathers' chain from the fear of God to apatheia, love and knowledge; prologue 9, what he was taught by the elders to say to others; ch. 1, the Kingdom of Heaven as apatheia with true knowledge; ch. 6, the eight generic thoughts (cic/texts/evagrius_praktikos_dysinger.txt, lines 158-196); Kellia residence per this source's own author field ('at Kellia from c. 385 to his death')"
+  locus: "Praktikos, in Dysinger's English: prologue 8, the fathers' chain from the fear of God to apatheia, love and knowledge; prologue 9, what he was taught by the elders to say to others; ch. 1, Christianity as ascetical practice, nature and theology; ch. 2, the Kingdom of Heaven as apatheia with true knowledge; ch. 6, the eight generic thoughts (cic/texts/evagrius_praktikos_dysinger.txt, lines 158-196); Kellia residence per this source's own author field ('at Kellia from c. 385 to his death')"
+  license: cc-by-4.0
 - source_id: desert.source.socrates-historia-ecclesiastica
   locus: "IV.23 - Evagrius's works named and described, in Zenos's English (quotable with the double caveat: Socrates's excerpting, Zenos's translation); VI.7, the majority of the monks, the greater part of them quite illiterate, against the cultivated few who held with Dioscorus and Origen (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 13527-13548, 17664-17681)"
   license: public-domain

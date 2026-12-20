@@ -17,12 +17,13 @@ sources:
   locus: "the combat narratives (SS5-10, SS23; the general theme); SS5, the devil suggests foul thoughts and Antony counters them with prayers (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 31344-31348); SS55, note and write down our thoughts as though to tell them to one another (lines 32605-32617)"
   license: public-domain
 - source_id: desert.source.evagrius-praktikos
-  locus: "Praktikos ch. 6 (cic/texts/evagrius_praktikos_dysinger.txt) - the eight-fold taxonomy in Evagrius's own words, with its governing clause that whether a thought arrives is not up to us but whether it lingers is; see desert.quote.the-eight-generic-thoughts, and ch. 12 on acedia at desert.quote.the-noonday-demon. The Antirrhetikos remains unvendored and consult-only"
+  locus: "Praktikos ch. 6 (cic/texts/evagrius_praktikos_dysinger.txt) - the eight-fold taxonomy in Evagrius's own words, with its governing clause that whether the thoughts disturb the soul is not up to us but whether they linger is; see desert.quote.the-eight-generic-thoughts, and ch. 12 on acedia at desert.quote.the-noonday-demon. The Antirrhetikos remains unvendored and consult-only"
   license: cc-by-4.0
 - source_id: desert.source.apophthegmata-patrum
   locus: "passim (disclosure of thoughts to an elder); Budge, ch. VIII, Of Scrupulous Watchfulness in Our Thoughts (cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 562); Rule of Life, saying 138, the Enemy rejoices in those who do not reveal their thoughts to their fathers (line 1648); no eight-fold list of thoughts in the collection (searched 'eight')"
+  license: public-domain
 - source_id: desert.source.cassian-conferences
-  locus: "Conf. V ch. II, Serapion's enumeration of eight principal faults (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 30125-30134)"
+  locus: "Conf. V ch. II, Serapion's enumeration of eight principal faults (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 30125-30134); ch. XVIII, Serapion: everybody is perfectly agreed that there are eight principal faults (lines 30914-30916)"
   license: public-domain
 retrieval:
   tier: 1
@@ -64,7 +65,7 @@ use_note:
   means: "Logismoi meant unwanted, intruding thoughts and urges, taken as the main battlefield of ascetic life and answered one by one."
   not_for:
     - "Hearing it as clinical intrusive thoughts or mere distractions"
-    - "Presenting Evagrius's eight-fold list as the whole movement's shared checklist"
+    - "Presenting the eight-fold list as a checklist that our sayings use"
   years: {from: 270, to: 430}
   status: provisional
 ---

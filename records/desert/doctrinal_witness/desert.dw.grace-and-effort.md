@@ -14,7 +14,7 @@ confidence:
   divergence_note: "Contested, and the contest is the record. Conference XIII is Cassian writing up Egyptian teaching in Gaul, decades later, in Latin, inside a live Western argument with Augustine's followers - the NPNF edition's own apparatus flags it as semi-Pelagian and notes that Prosper of Aquitaine extracted passages from it as erroneous. So this is solid evidence of what a desert-formed teacher argued about grace, and weak evidence of what Egyptian elders said in Coptic. The associated quote records carry verbatim text from the vendored file; positions[3]'s own closing point paraphrases Conference XIII, ch. XVIII (Cassian's own 'led not by chattering words but by experience,' npnf211_sulpitius-severus-vincent-lerins-cassian.xml, id=\"iv.v.iv.xviii-p2\") rather than quoting it directly. Every claim beyond Cassian's own reporting is bounded here rather than in the voice."
 sources:
 - source_id: desert.source.cassian-conferences
-  locus: "Conference XIII (Third Conference of Abbot Chaeremon, On the Protection of God), chs. I, XI, XVIII - the whole Conference is on this question (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml: ch. I, lines 37483-37506; ch. XI, lines 37975-38043; ch. XVIII, lines 38564-38630); Preface to Conferences I-X - written for Bishop Castor, then dedicated to Bishop Leontius and Helladius (lines 25869-25893)"
+  locus: "Conference XIII (Third Conference of Abbot Chaeremon, On the Protection of God), chs. I, XI, XVIII - the whole Conference is on this question (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml: ch. I, lines 37483-37506; ch. XI, lines 37975-38043; ch. XVIII, lines 38564-38630); Preface to Part II (Conferences XI-XVII) - written for the holy brothers Honoratus and Eucherius, one of whom longed to leave the cold of Gaul for Egypt (lines 36709-36745)"
   license: public-domain
 - source_id: desert.source.cassian-institutes
   locus: "Preface - written at Bishop Castor's request to bring the customs of Egypt to a province without monasteries, after many years away from the elders (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 16391-16462)"
@@ -36,7 +36,7 @@ positions:
 - "God observed acting differently on different people: beginning the willing in some, completing the work in others, rescuing some who were not willing at all (XIII.18)"
 - "the fathers' judgment is said to rest on experience, not on chattering words, and it is argued from cases in Scripture (XIII.11, XIII.18)"
 tensions:
-- "this teaching is Cassian's telling of Abbot Chaeremon. Cassian wrote it down for bishops far from Egypt, years after he had lived among the elders"
+- "this teaching is Cassian's telling of Abbot Chaeremon. He wrote it down in Gaul, years after he had lived among the elders. He wrote it for two brothers, Honoratus and Eucherius"
 - "the question Chaeremon answers is grace and the will, not faith against works. The homilies under Macarius's name do say, with Paul, that the Spirit is given by the hearing of faith and not by the works of the law"
 relations:
 - type: associated-with
@@ -58,7 +58,7 @@ relations:
 use_note:
   means: "This witness reports Cassian's Abbot Chaeremon holding grace and free will in harmony, giving grace the main share in salvation and effort a real share."
   not_for:
-    - "the Egyptian elders' own words, when this is Cassian's telling, written years later far from Egypt"
+    - "the Egyptian elders' own words, when this is Cassian's telling, written years later in Gaul"
     - "an answer to whether faith or works saves"
     - "accepted doctrine in the West"
   years: {from: 385, to: 429}

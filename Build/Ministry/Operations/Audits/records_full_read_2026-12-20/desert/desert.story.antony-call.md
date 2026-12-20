@@ -50,3 +50,7 @@ shalt have treasure in heaven."
 ## Not settled
 - Quoted speech in `telling` ("If you want to be perfect, go and sell what you have ...", "Do not be anxious about tomorrow.") renders Ellershaw's "If thou wouldest be perfect, go and sell that thou hast ..." and "be not anxious for the morrow" (lines 31245-31246, 31264-31265). The repo treats telling speech as a modern rendering (engine/m1/embedded_quotations.py); COMMON.md's verbatim rule would require Ellershaw's characters. Left as faithful renderings; the project lead should rule.
 - Dates: `confidence.divergence_note` "c. 356-362" and `use_note.years` {from: 268, to: 274} rest on the standard chronology. Left as they are.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part9_2026-12-20.md. Result: pass. No finding names this record; rulings (telling speech fair, dates policy) need no change. Part 11's mentions of this record find no fault. No change.

@@ -46,3 +46,6 @@ of communion at home, and summoned public argument in the city.
 - Paphnutius (Socrates I.11; Sozomen I.23) is now only reflected in the narrowing "as monks" and in the divergence_note. Whether the voice should tell his story is for the project lead (OG-50's five men named Paphnutius apply).
 - Unchanged tensions[0] fails readability at the base; left as is.
 - Dates: use_note.years left as is; the editor's date for the Alexandria visit (Vita note 1116, "July 25-27, 338") is not voiced.
+
+## Round 1 review fixes
+- Finding 4, applied as worded. text. Old: "The bishops sent for him." and later "Yet the bishops and the brothers sent for him." New: "The bishops and the brothers sent for him." and "Yet they sent for him." Passage: cic/texts/npnf204_athanasius-select-works-letters.xml, lines 32927-32928 (Life of Antony SS69): "being summoned by the bishops and all the brethren, he descended from the mountain".

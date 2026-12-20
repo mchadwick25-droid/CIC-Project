@@ -34,3 +34,7 @@ quote keeps to one self-contained idea: the silence itself.
 
 ## Not settled
 - `sources[0].locus` calls II.10 "the source's own naming and glossing of 'synaxes'" and `confidence.divergence_note` says "Cassian uses and glosses the word". The gloss is the editor's endnote 697. Neither field is spoken; left for the project lead.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part17_2026-12-20.md. The review found no faulty spoken sentence in this record and lists no date to restore; no other review part names it. No change made. `sources` license lines checked against their source records: correct. Any `divergence_note`, body or policy item the review raises for this record is left for the project lead.

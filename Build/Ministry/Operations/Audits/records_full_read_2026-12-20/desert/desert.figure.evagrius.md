@@ -71,3 +71,13 @@ relation - this record's own biography is that force's own generating
 evidence, per Doc_08's Transmission Specificity treatment of this
 force.
 ```
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part13_2026-12-20.md; part 1 names this record (Praktikos entry without a license).
+
+- Part 1 / world brief sources check: the evagrius-praktikos entry had no `license` line. Added `license: cc-by-4.0`, as its source record gives (Dysinger's English under CC BY 4.0, rights_status line 28). No spoken field changed.
+- Finding 8: `dates.floruit` ranking ("most systematic ... most atypical") left for the lead (`dates` field).
+- Ruling on "His own circle was scattered in a controversy that broke open only after he died": reviewer rules leave; left as it is.
+- `divergence_note` (says no vendored Praktikos exists) left for the lead. The evagrius-praktikos locus still says "consult-only"; locus not spoken, left as it is.
+- Body: already empty.

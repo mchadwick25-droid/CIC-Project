@@ -33,7 +33,7 @@ modern_rendering: >-
 speaker_or_author: the angel of the Lord, as the rule handed down gives it
 license: verbatim
 modern_lens_note: >-
-  "Association" is the rule's own word. Just before, the rule splits the brothers into
+  "Association" is the word this English text of the rule uses. Just before, the rule splits the brothers into
   twenty-four associations. Each is called by a Greek letter. A modern reader may hear a
   probationary period at a job. The rule gives no reason for the three years. It says only that he
   waits three years, and in the meantime he serves.

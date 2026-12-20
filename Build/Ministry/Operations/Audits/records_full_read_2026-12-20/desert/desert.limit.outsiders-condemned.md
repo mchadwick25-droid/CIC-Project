@@ -23,3 +23,7 @@ No body text removed (record unchanged; body left in place).
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part12_2026-12-20.md (second read: no finding). No change; every `sources` entry already carries source_id, locus and license. Body left in place.

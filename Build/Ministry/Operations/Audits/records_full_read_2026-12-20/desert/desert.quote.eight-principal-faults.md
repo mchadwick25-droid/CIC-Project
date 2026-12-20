@@ -54,3 +54,15 @@ The rendering follows the desert register: short sentences, everyday words, with
 
 ## 6. Not settled
 None.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part15_2026-12-20.md.
+
+- Finding 1 (blocking), `use_note.not_for` line 1. Applied in other words. The reviewer's wording ("the scheme as Cassian's or Serapion's own invention, when Serapion says all agree on the eight and Evagrius gives the same list") is true to the passages but scored FK 10.15, above the ceiling of 10, so I shortened it without changing its claim.
+  - Old: "the scheme as Cassian's or Serapion's invention, when it is Evagrian and Cassian leaves its author unnamed"
+  - New: "the eight as Cassian's or Serapion's own scheme, when Serapion says all agree on them and Evagrius gives the same list" (FK 8.9, FRE 68.7)
+  - Passages: cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 30914-30916, Conference V ch. XVIII: "Serapion: Everybody is perfectly agreed that there are eight principal faults which affect a monk." cic/texts/evagrius_praktikos_dysinger.txt, lines 187-197, Praktikos [6]: "There are eight generic [tempting-] thoughts (logismoi), that contain within themselves every [tempting-]thought: first is that of gluttony; ... eighth, pride."
+  - Sources: added "and ch. XVIII ... (same file, lines 30914-30916)" after the quoted lines in the Cassian locus (quoted lines stay first); added an entry `desert.source.evagrius-praktikos` (kind vendored), locus Praktikos SS6, lines 187-197, license cc-by-4.0 as its source record gives.
+- Sources check: every entry has exactly source_id, locus, license; no Praktikos public-domain slip.
+- Left for the lead: `confidence.divergence_note` ("The scheme is Evagrian before it is Cassian's ... an act of concealment about where it came from") carries the same Evagrius-as-author framing and a motive no vendored text gives; not changed under the brief.

@@ -36,3 +36,17 @@ the sayings tradition is filtered through later, anonymous compilers.
 ## Not settled
 - senses.translational says "The nearest modern frame is regret kept on purpose"; "modern" in an emic spoken field I did not otherwise change. The fast gates pass it; left.
 - Dates: use_note.years {from: 320, to: 430}; left.
+
+## Round 1 review fixes
+
+Review: part 4 (review file desert_full_read_review_round1_part4_2026-12-20.md). No dates listed to restore. Body was already empty.
+
+- Finding 5 (senses.translational, "The nearest modern frame"): NOT applied; left for the project lead per the world brief.
+- Finding 10 (non-blocking), and the world brief's shape on Institutes IV.43. Applied in other words, in both fields.
+  senses.informational. Old: "and Cassian says compunction springs from the fear of the Lord." New: "and Cassian gives Abbot Pinufius's word that compunction springs from the fear of the Lord."
+  senses.evidential. Old: "Cassian sets compunction on the climb from the fear of the Lord toward love." New: "Cassian gives Abbot Pinufius's charge to a new brother, which sets compunction on the climb from the fear of the Lord toward love."
+  Passages: cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 19708-19716 (Institutes IV.32): "The charge which the same Abbot Pinufius gave to a brother whom he admitted into his monastery in our presence"; lines 20063-20073 (IV.43, inside the same charge, "stamped on your heart"): "From the fear of the Lord arises salutary compunction." Institutes locus extended to IV.32.
+- Sources check: added `license: public-domain` to the apophthegmata-patrum entry, which had none.
+
+Not settled: part 16 notes that this record ties Cassian's compunction to the word penthos while desert.quote.ladder-from-compunction no longer does; no vendored text gives "penth" for Cassian. Not changed here (the review names it for the build thread).
+Left for the lead: "modern" in senses.translational.

@@ -40,8 +40,8 @@ exchange:
     weakness. At the worst of it, our own telling has a light breaking in, and the pain leaving
     him at once. He asked where the light had been at the start of his struggle. He was told, so
     the story goes, that it had been there the whole time, waiting to see his fight through. It
-    can look, from outside, like people who do this want to die. It was not death Antony wanted. When the persecution came, he prayed to be a
-    martyr, and the Lord kept him back. When it ended, Athanasius says, he was a martyr every
+    can look, from outside, like people who do this want to die. But Antony did not go to the tombs to die. Once, when the persecution came,
+    he did pray to be a martyr, and the Lord kept him back. When it ended, Athanasius says, he was a martyr every
     day in his own conscience, still fighting for the faith. We do not know where
     God was in your own suffering. We only know what we made of ours, and we are not going to
     pretend that answers yours.

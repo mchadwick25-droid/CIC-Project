@@ -46,3 +46,8 @@ desert.dw.only-true-religion.
 
 ## Not settled
 - Not settled: dates. use_note.years {from: 419, to: 420} (Palladius's date of writing) rests on standard chronology, not on a passage; left as it is.
+
+## Round 1 review fixes
+Review: desert_full_read_review_round1_part2_2026-12-20.md (finding 4); part 11 divorce ruling read (fair, no change). No dates to restore.
+
+- Finding 4 (non-blocking), applied in other words. Field `text`. Old: "In time Antony even sent him a man with a demon that Antony said was beyond his own power." New: "In time Antony himself brought him a man with a demon, and said it was beyond his own power." Field `positions[2]`. Old: "was later sent a case Antony said was beyond his own power". New: "was later brought a case Antony said was beyond his own power". Passage: cic/texts/palladius_lausiac-history_clarke1918.txt, ch. XXII [10], line 357: "This is not my work, for I have not yet been counted worthy of power over this order of high rank, but this is Paul's business." So Antony went off and led them to Paul". Why other words: the reviewer's sentence is kept but with "Antony himself brought him", which matches "led them to Paul". Locus updated: old "XXII.10, Antony sends a demoniac to Paul as beyond his own power (line 357)", new "XXII.10, Antony leads a demoniac to Paul himself, saying he has not yet been counted worthy of power over it (line 357)".

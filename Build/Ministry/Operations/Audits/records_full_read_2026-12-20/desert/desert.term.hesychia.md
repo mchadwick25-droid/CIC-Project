@@ -34,3 +34,12 @@ does not belong here.
 ## Not settled
 - `use_note.not_for` line 2 ("Supplying a method of prayer that none of our writings give") and the claim guard: Cassian, Conference X, offers a set verse for unceasing prayer (npnf211, line 36343: "O God, make speed to save me"). If the lead reads "a method of prayer" broadly, this line would need narrowing to "the later hesychast method of prayer". Left as a horizon statement.
 - Dates: `use_note.years` 270-430; left.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/desert_full_read_review_round1_part3_2026-12-20.md. No dates to restore in this record. Other review parts were searched for this id.
+
+- F12, `senses.evidential`. OLD: "In our own time it is not yet a system: the later Byzantine hesychast method does not belong here." NEW: "The later Byzantine hesychast method does not belong to our time. Cassian does pass on a short verse the oldest fathers gave for unceasing prayer." Applied as worded. Passage: cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, Conference X.10 (heading line 36319), lines 36334-36343: "This formula then shall be proposed to you of this system, which you want, and of prayer ... as this was delivered to us by a few of those who were left of the oldest fathers ... O God, make speed to save me". Added a sources entry for it: desert.source.cassian-conferences, Conference X.10, lines 36334-36343, license public-domain.
+- Ruling on `use_note.not_for` line 2 and `claim_guards`: supported as worded; no change.
+- Sources (license check of every entry): the `desert.source.apophthegmata-patrum` entry had no `license` line. Added `license: public-domain` (Budge 1907, cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt; the same entry carries public-domain in other desert records). Unvendored-kind entries without a license line were left as they are under the waiver.

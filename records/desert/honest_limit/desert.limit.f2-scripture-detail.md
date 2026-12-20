@@ -15,6 +15,7 @@ confidence:
 sources:
 - source_id: desert.source.apophthegmata-patrum
   locus: "the question-and-answer books, e.g. the run at 608-610. A vendored edition of this collection exists, and the ordinary case is quotable from it (desert.quote.whence-canst-thou-prove-to-us). Antony asked about a verse of the book of the Levites, cries to God to send Moses to teach him: Budge vol. II, ch. XIV, saying 39 (cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 1452)"
+  license: public-domain
 - source_id: desert.source.athanasius-vita-antonii
   locus: "SS16, Antony's address to the monks: the Scriptures are enough for instruction, but it is good to encourage one another in the faith (npnf204 lines 31642-31648)"
   license: public-domain

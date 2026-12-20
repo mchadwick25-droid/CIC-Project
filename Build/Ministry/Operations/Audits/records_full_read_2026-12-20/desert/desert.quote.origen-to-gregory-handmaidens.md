@@ -40,3 +40,12 @@ No sentence of the old body only cited the passage without build talk, so the bo
 ## 6. Not settled
 
 - Not settled: dates. use_note.years (201-253) rests on the standard chronology or a modern editor's note, not on a passage of the quoted text. Left as it is. The not_for line "a date inside our years" also left.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part16_2026-12-20.md.
+
+- Finding 1 (blocking), `modern_lens_note`. Old: "Antony, its best-remembered figure, had not learned letters." New: "Antony, whose name was known far beyond Egypt, had not learned letters." Applied as worded (the reviewer's first option). Passages: Vita Antonii 72, cic/texts/npnf204_athanasius-select-works-letters.xml, lines 32983-32984, "although he had not learned letters, he was a ready-witted and sagacious man"; Vita Antonii 93, lines 33572-33573, "into Spain and into Gaul, how into Rome and Africa, was the man heard of who abode hidden in a mountain". Locus of the Vita entry extended with SS93 (lines 33570-33574).
+- Finding 2 (non-blocking), `modern_lens_note`. Old: "On this world's own account, the desert did not work from that idea." New: "On this world's own account, most of the desert did not work from that idea, though the more learned monks held to Origen." Applied in other words: I dropped "of Nitria" from the reviewer's wording because Socrates VI.7 at the cited lines speaks of the monks in the desert and those "of a cultivated mind", without naming Nitria in that sentence. Passage: Socrates VI.7, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 17670-17682, "the greater part of whom were quite illiterate" ... "Such as had a cultivated mind indeed were not beguiled by this plausibility, and therefore still adhere to Dioscorus and Origen; but the more ignorant who greatly exceeded the others in number". Added a `sources` entry for desert.source.socrates-historia-ecclesiastica (kind: vendored), all three lines together, at the end of the list.
+- Readability of the whole `modern_lens_note` after the change: FK 7.1, FRE 68.3.
+- Body: already empty; nothing cut.

@@ -18,8 +18,11 @@ confidence:
     came from.'
 sources:
 - source_id: desert.source.cassian-conferences
-  locus: "Conference V (Conference of Abbot Serapion), ch. II (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 30132-30137)"
+  locus: "Conference V (Conference of Abbot Serapion), ch. II (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 30132-30137); and ch. XVIII, where Serapion says everybody is agreed there are eight principal faults (same file, lines 30914-30916)"
   license: public-domain
+- source_id: desert.source.evagrius-praktikos
+  locus: "Praktikos SS6, the eight generic thoughts in Evagrius's order, in Luke Dysinger's English (cic/texts/evagrius_praktikos_dysinger.txt, lines 187-197)"
+  license: cc-by-4.0
 text: >-
   There are eight principal faults which attack mankind; viz., first gastrimargia, which means
   gluttony, secondly fornication, thirdly philargyria, i.e., avarice or the love of money, fourthly
@@ -48,7 +51,7 @@ relations:
 use_note:
   means: "In Cassian, Abbot Serapion of Scetis lists eight principal faults, from gluttony through dejection, acedia and vainglory to pride."
   not_for:
-    - "the scheme as Cassian's or Serapion's invention, when it is Evagrian and Cassian leaves its author unnamed"
+    - "the eight as Cassian's or Serapion's own scheme, when Serapion says all agree on them and Evagrius gives the same list"
     - "the eight faults merged into a shorter list or counted any other way"
     - "the faults as sins committed rather than thoughts that assail"
   years: {from: 385, to: 429}

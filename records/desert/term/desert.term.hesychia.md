@@ -18,6 +18,10 @@ sources:
   license: public-domain
 - source_id: desert.source.apophthegmata-patrum
   locus: "scattered sayings (e.g. the Arsenius tradition: flee, be silent, be still); ch. I nos. 1-2 (Arsenius: flee, keep silence, lead a life of silent contemplation; cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, lines 54-56); Questions and Answers no. 659 (the calls explained; line 2854)"
+  license: public-domain
+- source_id: desert.source.cassian-conferences
+  locus: "Conference X.10 (a formula for continual recollection of God, delivered by a few left of the oldest fathers: O God, make speed to save me; cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 36334-36343)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -39,7 +43,7 @@ false_friend:
 - the later Byzantine hesychast method (the Jesus Prayer technique)
 senses:
   informational: "Interior and exterior stillness, cultivated across all three strands - easier to reach in a solitary cell than in the Pachomian round of common labor and prayer, which is a real difference of texture between the strands."
-  evidential: "The Life of Antony teaches it: a voice tells Antony that if he truly wishes to be in quiet, he must go into the inner desert. Our sayings teach it too, and the counsel given to Arsenius sums it up: flee, keep silence, and live in silent contemplation. In our own time it is not yet a system: the later Byzantine hesychast method does not belong here."
+  evidential: "The Life of Antony teaches it: a voice tells Antony that if he truly wishes to be in quiet, he must go into the inner desert. Our sayings teach it too, and the counsel given to Arsenius sums it up: flee, keep silence, and live in silent contemplation. The later Byzantine hesychast method does not belong to our time. Cassian does pass on a short verse the oldest fathers gave for unceasing prayer."
   personal: "Stillness here was pursued to expose disturbance, not soothe it. A person entered the quiet expecting to meet what the noise had covered - and stayed."
   translational: Not mindfulness, not stress relief, not a wellness practice. The nearest honest word is 'stillness', and its purpose ran opposite to comfort.
 quick_meaning: "Stillness sought on purpose - quiet that shows you what the noise was hiding."

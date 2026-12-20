@@ -15,6 +15,7 @@ confidence:
 sources:
 - source_id: desert.source.apophthegmata-patrum
   locus: "scattered sayings (strongest in the Strand A/C material); Budge, saying 476, what is the work of exile (cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 1026); saying 163, a monk refuses his kinsfolk's call (line 388); Rule of Life, saying 47, Arsenius, the monk is a stranger in a foreign land (line 1468); saying 159, a brother departs into exile (line 1690)"
+  license: public-domain
 - source_id: desert.source.cassian-conferences
   locus: "Conf. XXIV, Abraham reporting Antony on the monk who lived near his relations (ch. XI, cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 47560-47590); ch. VII-VIII, Germanus notes that some of the elders live in their own country, and Abraham answers that all things are not suitable for all men (lines 47414-47440)"
   license: public-domain

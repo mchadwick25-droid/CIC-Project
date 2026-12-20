@@ -81,3 +81,14 @@ diakrisis), with reciprocal relations on each.
 
 - Dates: description "303-311/313" and manifestations[0] "c. 311-313" rest on the NPNF editor's endnote to Life 46 ("a.d. 303-311", line 32367) and the standard chronology; no vendored ancient text gives the years. Left as they are.
 - divergence_note (unvoiced) says the build carries no vendored source on the persecution's end and Constantine's toleration; Socrates I.2 (lines 1966-1972, a registered vendored source) does carry it. Not changed (confidence field).
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part6_2026-12-20.md.
+
+- Finding 1 (blocking), manifestations[1]. Old: "Antony's demonic combat at the tombs and in the fort. Athanasius tells it in words of contest, the same words he uses for the martyrs." New: "Antony's demonic combat at the tombs and in the fort. At the fort he is not 'wearied with the contest'. Athanasius uses the same word, contest, for the martyrs." Passage: cic/texts/npnf204_athanasius-select-works-letters.xml, line 31584 (Life 9, the fort scene): "nor was he wearied with the contest"; Life 46, lines 32370-32374: "we may contend or behold them that are contending" and "when in their contest". The tomb section (Life 10, lines 31510-31518) has "Antony's wrestling" and "I waited to see thy fight", not "contest". Applied as worded.
+- Finding 2 (non-blocking), description. Old: "He grieved that he had not borne his witness." New: "He seemed grieved that he had not borne his witness. When the persecution ended, he became daily a martyr to his conscience." Kept the sentence before it ("For Antony at least, this was not a neutral relief."), which the reviewer found stands on Life 47. Passage: Life 46, lines 32385-32386: "wherefore he seemed as one grieved that he had not borne his witness"; Life 47, lines 32396-32400: "when at last the persecution ceased ... was there daily a martyr to his conscience". Locus for Vita extended with Life 47 lines 32396-32400. Applied as worded.
+- Sources check: the apophthegmata-patrum entry had no license line; added "license: public-domain" (the value every other desert record gives this source).
+- Cross-set: part 1 (line 78) asks whether this record should name Piamun's "living martyrs" (Cassian, Conference XVIII.7). Marked there as the lead's to decide; not acted on.
+- Left for the lead: dates "303-311/313" and "c. 311-313" (editor dates; dates rule); divergence_note (says no vendored source carries the end of persecution; Socrates I.2, npnf202 lines 1966-1972, does).
+- Body: already empty. Readability: description FK 6.8, FRE 64.9; manifestations[1] FK 5.3, FRE 74.5.

@@ -21,12 +21,11 @@ sources:
   locus: "SS68 - Athanasius narrating that Antony 'never held communion with the Meletian schismatics, knowing their wickedness and apostacy from the beginning'; SS89 - Athanasius narrating Antony's own deathbed exhortation to 'have nought to do with the Meletian schismatics, for you know their wicked and profane character'"
   license: public-domain
 - source_id: desert.source.bell-jews-christians-egypt
-  locus: "the Melitian monks of the London papyri: Pageus, priest, and the monastery of monks called Hathor in the eastern desert of the Upper Cynopolite nome, with its priors, a deputy chosen by the monks, and stewards, in the contract of 334 (cic/texts/bell_jews-christians-egypt-meletian-papyri_1924.txt, lines 3897-3917); Bell's summary of the letters on the Meletian monks' common life (lines 3520-3530); Meletian monks still traced centuries later (lines 3382-3404)"
-- source_id: desert.source.socrates-historia-ecclesiastica
-  locus: "Book I, ch. XXVII - certain of the Melitian heresy suborned to fabricate charges against Athanasius, through the Melitians Ision, Eudaemon and Callinicus (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 4944-4950)"
+  locus: "the Melitian monks of the London papyri: Pageus, priest, and the monastery of monks called Hathor in the eastern desert of the Upper Cynopolite nome, with its priors, a deputy chosen by the monks, and stewards, in the contract of 334 (cic/texts/bell_jews-christians-egypt-meletian-papyri_1924.txt, lines 3897-3917); Bell's summary of the letters on the Meletian monks' common life (lines 3520-3530); Meletian monks still traced centuries later (lines 3382-3404); Bell's account of the charges the Meletians brought against Athanasius (lines 3615-3631) and of his reprisals against them (lines 3676-3692); the letter of Callistus, in which the adherents of Athanasius beat Meletian monks and confine their bishops (lines 4686-4740)"
   license: public-domain
 - source_id: desert.source.apophthegmata-patrum
   locus: "the sayings tradition's own comparable silence about Melitian ascetics as a named, ongoing presence (compiler-mediated, per this source's own compiler screen)"
+  license: public-domain
 name: "The Melitian schism as a persistent, doctrinally distinct rival ascetic movement [2A - ongoing/external]"
 kind: ongoing
 description: "The Melitians were a rival church body in Egypt, separate from the Nicene church this world's own writings come from.
@@ -34,7 +33,7 @@ description: "The Melitians were a rival church body in Egypt, separate from the
   community. They had their own ways of organizing.
 
 
-  Our Life of Antony and our sayings say almost nothing of Melitian monks as a live, named rival. We read that silence as maybe meaningful, not neutral. The reason is Athanasius. He fought the Melitians hard, and they brought charges against him.
+  Our Life of Antony says almost nothing of Melitian monks as a live, named rival. The sayings we tell do not name them at all. We read the Life's silence as maybe meaningful, not neutral. The reason is Athanasius. He fought the Melitians hard, and they brought charges against him.
 
 
   He wrote the Life of Antony, and in it Antony will have nothing to do with the Melitians. From both points we draw a conclusion of our own. This writing had reason not to dwell on Melitian ascetic communities as rightful partners in the same way of forming a life."

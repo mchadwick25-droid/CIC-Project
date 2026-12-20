@@ -56,3 +56,10 @@ monastic teaching of a neighboring milieu. No record shows desert monks carried 
 - "We cannot say where they were written." is a statement of the voice's own horizon. The manuscript title in the editor's Introduction addresses the collection to "the Abbot Symeon of Mesopotamia of Syria" (lines 33-34, 600-607), and the editor argues where they came from; left as it is per the addendum.
 - Possible new source record for the project lead: Theodoret, Ecclesiastical History IV.10 (npnf203, line 13626), on the Messalians.
 - Not settled: dates. use_note.years {from: 380, to: 430} rests on standard chronology; left as it is.
+
+## Round 1 review fixes
+Review: desert_full_read_review_round1_part2_2026-12-20.md (finding 3; ruling on "We cannot say where they were written."). No dates to restore.
+
+- Finding 3 (blocking), applied in other words. Field `sources`. Old: the `license: public-domain` line stood under the new desert.source.evagrius-praktikos entry, and the desert.source.macarian-homilies entry had none (at base it stood under the Macarian entry). New: `license: public-domain` moved back under the Macarian entry; the Evagrius entry given `license: cc-by-4.0`. Passage: records/desert/source/desert.source.evagrius-praktikos.md, rights_status: "The vendored Praktikos is NOT: Dysinger's English is a modern translation ... carried here under the Guide to Evagrius Ponticus's own CC BY 4.0 licence"; records/desert/source/desert.source.macarian-homilies.md, rights_status: "public-domain - published 1921". The world brief names cc-by-4.0 as this source's license, so the entry carries it rather than none.
+- Ruling (FAIR, no change): "We cannot say where they were written." Left as it is.
+- No spoken field changed in this round.

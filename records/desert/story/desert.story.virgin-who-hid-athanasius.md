@@ -88,13 +88,13 @@ absent_detail: >-
   She is not named, here or anywhere. Nothing is said about what she thought of the arrangement
   beyond that she was astonished and then joyful, and nothing about what it cost her to keep a
   wanted man in her house. Athanasius' own writings do not mention it; Sozomen tells it later.
-  Our Syriac telling says thirty years, but the Greek telling of the same book says six years,
-  as long as Constantius lived. The Syriac also names the emperor Constantine where the Greek
-  has Constantius.
+  Our Syriac telling and the Greek telling of the same book do not agree on how long she hid
+  him. The Syriac calls the emperor Constantine the Less, and later just Constantine, where the
+  Greek has Constantius.
 modern_contrast: >-
   A modern reader will hear a story about a woman being useful to a great man, and will notice
   that she is the only person in it without a name. Both are fair. The story also takes things for
-  granted about her, and the assumptions are the evidence: that a virgin in Alexandria
+  granted about her, and those things tell us the most: that a virgin in Alexandria
   could take in a fugitive bishop and not be found out for years; that she could get books; that
   Athanasius' own explanation to those who loved him is not an apology for the impropriety but a
   calculation of it - he says the reason she was safe is precisely the reason it looked bad. His
@@ -105,7 +105,7 @@ use_note:
   not_for:
     - "Dating it, counting its years, or presenting it as an established episode in Athanasius's life"
     - "Naming the woman, whom no text names"
-    - "Repeating the thirty years, which the Greek telling gives as six"
+    - "Treating either telling's number of years as settled"
   years: {from: 388, to: 420}
   status: provisional
 ---

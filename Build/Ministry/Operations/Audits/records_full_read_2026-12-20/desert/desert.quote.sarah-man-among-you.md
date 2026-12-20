@@ -25,3 +25,7 @@ No body text removed (record unchanged).
 ## Not settled
 - The body says "Paraphrase, not verbatim quotation - desert.source.apophthegmata-patrum carries no vendored edition". That contradicts the record (license verbatim; the source record now names the vendored Budge file). Left because the record is otherwise unchanged and bodies are touched only on change.
 - `confidence.divergence_note` says no public-domain English of the Greek alphabetical collection exists; not tested against a vendored file (none of this world's files is the Greek alphabetical collection).
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part17_2026-12-20.md. The review found no faulty spoken sentence in this record and lists no date to restore; no other review part names it. No change made. `sources` license lines checked against their source records: correct. Any `divergence_note`, body or policy item the review raises for this record is left for the project lead.

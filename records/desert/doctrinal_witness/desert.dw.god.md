@@ -18,6 +18,7 @@ sources:
   license: public-domain
 - source_id: desert.source.evagrius-praktikos
   locus: "prologue 8 - the fathers' words: apatheia brings love, the door to knowledge of nature, which leads to theology; chs. 1-3 - practice, the contemplation of nature, theology, and the Kingdom of God as knowledge of the Holy Trinity (cic/texts/evagrius_praktikos_dysinger.txt, lines 158-177); ch. 64 - the nous beholds its own gentle radiance (lines 442-443)"
+  license: cc-by-4.0
 retrieval:
   tier: 1
   retrieve_when:

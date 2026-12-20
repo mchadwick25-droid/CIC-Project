@@ -33,3 +33,10 @@ The modern_rendering is a modern-English translation of the text field, not a su
 
 ## Not settled
 Not settled: dates. `use_note.years` {from: 356, to: 362} rests on the standard chronology; left as it is.
+
+## Round 1 review fixes
+
+Finding 2 (non-blocking), `modern_lens_note`: applied as worded.
+- Old words: "The narrator makes the same point about him again at SS84 (see desert.quote.he-healed-by-the-name)."
+- New words: "Athanasius makes the same point later. He says it was not Antony who worked, but the Lord who healed by his means."
+- Passage: cic/texts/npnf204_athanasius-select-works-letters.xml, lines 33320-33323, Vita 84: "So that it was clear to all that it was not he himself who worked, but the Lord who showed mercy by his means and healed the sufferers." The locus already names SS84 at lines 33320-33324; no change to `sources`. `use_note.status` was already provisional. Body already empty.

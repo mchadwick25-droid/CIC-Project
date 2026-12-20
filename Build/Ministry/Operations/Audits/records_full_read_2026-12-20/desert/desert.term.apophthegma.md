@@ -40,3 +40,14 @@ lived.
 - Source record kind: burton-christie-word (`kind: unvendored`) stays under the waiver; no spoken sentence rests on it now.
 - Dates: `senses.evidential` keeps the timing "After our own days, later tellers wrote them down" (old: "compiled in writing after this world's own close"); it rests on the standard dating of the collections, not on an ancient passage. `use_note.years` 320-430 left.
 - `senses.translational` still says "in the modern shareable sense"; gates passed it, so left.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/desert_full_read_review_round1_part3_2026-12-20.md. No dates to restore in this record. Other review parts were searched for this id.
+
+- F3 ("modern" in `senses.translational`): left as it is per the assignment brief (the field speaks to today's hearer by design); listed for the project lead. Words: "Not a quote in the modern shareable sense.".
+- F10, `senses.informational`. OLD: "an elder's word, given orally to a specific disciple's specific need," NEW: "an elder's word, often given orally to one disciple's need,". Applied as worded. Passage: general maxims among the sayings, cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, lines 604 and 926 ("used to say" sayings), against one-to-one sayings such as no. 89, line 234. Now consistent with `plain_meaning`, `use_note.means` and `senses.translational`.
+- Part 4 ("modern" list): same as F3, left for the lead.
+- Sources (license check of every entry): the `desert.source.apophthegmata-patrum` entry had no `license` line. Added `license: public-domain` (Budge 1907, cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt; the same entry carries public-domain in other desert records). Unvendored-kind entries without a license line were left as they are under the waiver.
+- Unvendored-kind entries (burton-christie-word) carry no `license` line; left as they are under the waiver (for the project lead).

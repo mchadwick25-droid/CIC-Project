@@ -24,6 +24,9 @@ sources:
 - source_id: desert.source.palladius-paradise-syriac
   locus: "Book I, ch. xxxvij, Of the Virgin Taor, in Budge's English (cic/texts/palladius_paradise-v1-syriac_budge1907.txt, line 1133)"
   license: public-domain
+- source_id: desert.source.palladius-lausiac-history
+  locus: "ch. LIX [2], Taor refuses a new habit, hood and shoes, lest she be forced also to go out, in Clarke's translation (cic/texts/palladius_lausiac-history_clarke1918.txt, line 573)"
+  license: public-domain
 text: >-
   I do not require [them], for I am not compelled to go down into the market.
 modern_rendering: >-
@@ -36,8 +39,9 @@ modern_lens_note: >-
   She is saying something more specific and more practical. Clothes and shoes are what you need in
   order to be seen in public; she does not go out, so she does not need them. That is the reason she
   gives. Palladius adds that she had lived thirty years in the house, in rags, at her work at all
-  hours. That makes the refusal a consequence of enclosure rather than a mortification chosen for its
-  own sake. Note too that the
+  hours. Her reason makes the refusal part of staying in, not a hardship chosen for its own sake. In
+  another telling of Palladius she says she refuses them so she will not be forced to go out. Note
+  too that the
   other women of the house DID go down to the church each week and she did not: she is the
   exception within her own community, not its rule.
 retrieval:

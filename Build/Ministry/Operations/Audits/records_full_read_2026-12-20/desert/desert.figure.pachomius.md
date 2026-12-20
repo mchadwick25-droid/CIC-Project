@@ -83,3 +83,13 @@ desert.force.formation-at-scale is carried as a reciprocal relation -
 this record's own founding narrative is that force's own generating
 evidence.
 ```
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part13_2026-12-20.md; parts 4 and 5 also name this record (both on `dates`).
+
+- Finding 7 (non-blocking), `bridge_line`. Old: "Later tellers counted seven thousand men keeping his rule, and a house of women across the river with the same way of life." New: "Later tellers counted thousands of men keeping his rule, seven thousand in one telling and five thousand in another. They also tell of houses of women across the river, with the same way of life." Applied in other words, so no one number is voiced as settled (world brief). Passages: Palladius XXXII.7-9, cic/texts/palladius_lausiac-history_clarke1918.txt, line 405 ("amounting to 7000 men"; "the women's convents"); XXXIII.1, line 409 ("the women are on the far side of the river"); Ethiopic Rules, cic/texts/pachomius_rules-ethiopic_schodde1885.txt, line 182 ("they amount to five thousand men"; "for the cloisters of women"), line 206 (a dwelling for his sister "on the opposite side of the river"). Loci added to the pachomian-corpus and palladius entries.
+- Sources entries (world brief): added `license: public-domain` to pachomian-corpus; `license: in-copyright-consultation` to rousseau-pachomius and veilleux-koinonia (consult-only per their source records). No entry added or removed.
+- Readability: bridge_line FK 9.2 / FRE 62.9.
+- Finding 8 and parts 4, 5: `dates.died` (nine houses, low thousands) and `dates.floruit` ("the first", "his brother John") left for the lead (`dates` field).
+- Body: already empty.

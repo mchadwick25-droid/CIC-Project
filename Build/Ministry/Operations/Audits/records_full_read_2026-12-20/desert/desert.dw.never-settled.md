@@ -45,3 +45,11 @@ divergence_note.
 ## Not settled
 - Not settled: dates. use_note.years {from: 320, to: 430} rests on standard chronology; left as it is.
 - divergence_note still speaks of the Apophthegmata's "unconditional bound" as if unvendored; it is an unvoiced confidence field and was not changed.
+
+## Round 1 review fixes
+Review: desert_full_read_review_round1_part2_2026-12-20.md. No dates to restore in this record.
+
+- Finding 1 (blocking), applied as worded. Field `text`. Old: "He loved his brothers, and in his Rule he calls them his children." New: "He loved men, and he loved his brothers." Passage: cic/texts/pachomius_rules-ethiopic_schodde1885.txt, line 250 (PART III, which begins at line 208): "Blessed are ye, my children." Header lines 46-50: "PART III MAY NOT BE ATTRIBUTED TO PACHOMIUS and must be cited as the late Ethiopic homily it is." A search of the file for "children" finds only lines 174 and 250, and 174 is about hoods "like those of children". Support for the new words: Part I, line 170: "this man was a great lover of men and a lover of brethren"; Palladius XXXII.1, line 399. Locus of desert.source.pachomian-corpus: old "the closing address to the brothers as his children (line 250)", new "Part I: a great lover of men and a lover of brethren (line 170)".
+- Finding 6 (non-blocking), applied as worded. Field `text`. Old: "One of our tellers says the two were joined in Egypt: no one was set over the brothers until he had first learned by obedience." New: "One of our tellers says that in Egypt no one was set over the brothers until he had first learned by obedience." Passage: cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, Institutes II.3, lines 17082-17086: "no one is chosen to be set over a congregation of brethren before that he who is to be placed in authority has learnt by obedience what he ought to enjoin".
+- Checked and left: `use_note.means` "Pachomius remembered partly as a personal father". It does not rest on line 250: Part I, line 168, calls him "Abba Pachomius", and the record's positions speak of the personal, elder idiom. Lines 196-204 (cited for the prior) sit in Part II, which the file header calls Pachomian-tradition legislation of uncertain date; the text says "the Rule", not "his Rule", so no change.
+- Readability of new `text`: FK 6.6, FRE 71.6.

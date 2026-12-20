@@ -24,10 +24,13 @@ sources:
     Philocalia ch. XIII, the Letter to Gregory (cic/texts/origen_philocalia_lewis1911.txt, line 149)
   license: public-domain
 - source_id: desert.source.athanasius-vita-antonii
-  locus: "Vita Antonii SS72-73 (Antony had not learned letters; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 32983-33000)"
+  locus: "Vita Antonii SS72-73 (Antony had not learned letters; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 32983-33000); SS93 (he was heard of in Spain, Gaul, Rome and Africa; lines 33570-33574)"
   license: public-domain
 - source_id: desert.source.pachomian-corpus
   locus: "Ethiopic recension, Part I, p. 683, in Schodde's English (they all repeat the Gospel books from memory; cic/texts/pachomius_rules-ethiopic_schodde1885.txt, line 182)"
+  license: public-domain
+- source_id: desert.source.socrates-historia-ecclesiastica
+  locus: "VI.7 - most monks quite illiterate, while those of cultivated mind still adhere to Dioscorus and Origen (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 17670-17682)"
   license: public-domain
 text: >-
   I am therefore very desirous that you should accept such parts even of Greek philosophy as may
@@ -50,8 +53,9 @@ modern_lens_note: >-
   serves Christianity, and each is worth having in its place. A modern reader may hear either a
   defense of a broad education or a fear of pagan learning. Neither is quite it. Origen is saying
   that reading scripture WELL can use tools, geometry and astronomy among them. On this world's
-  own account, the desert did not work from that idea. Its ascetics read scripture by learning it
-  by heart and living by it. Antony, its best-remembered figure, had not learned letters. Both are
+  own account, most of the desert did not work from that idea, though the more learned monks held
+  to Origen. Its ascetics read scripture by learning it by heart and living by it. Antony, whose
+  name was known far beyond Egypt, had not learned letters. Both are
   ways of taking the text seriously; they are not the same way.
 retrieval:
   tier: 2

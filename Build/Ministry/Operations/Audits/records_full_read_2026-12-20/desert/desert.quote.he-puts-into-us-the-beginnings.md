@@ -34,3 +34,16 @@ the wanting is itself something given, and that people were rescued who were not
 ## 6. Not settled
 - divergence_note (not spoken; not changed) carries the same editor-based framing as desert.quote.grace-and-free-will-in-harmony.
 - Not settled: dates. use_note.years 426-429 rests on chronology. Kept.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part15_2026-12-20.md.
+
+- Finding 3 (non-blocking), `modern_lens_note`, sentence 1. Applied as worded.
+  - Old: "Not a doctrine of irresistible grace: a list of different ways God was seen to act on different people, offered as what experience showed rather than as a system."
+  - New: "Not a system of irresistible grace, though Chaeremon says God sometimes draws the unwilling and forces them to a good will. It is a list of different ways God was seen to act on different people, offered as what experience showed rather than as a system."
+  - Passage: cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 38585-38590, Conference XIII ch. XVIII: "now saves men, even against their will and without their knowledge" and "assists some who are already willing and running, while He draws others who are unwilling and resisting, and forces them to a good will." Whole lens note scores FK 8.5, FRE 63.2.
+  - Sources: Cassian locus extended after the quoted lines (which stay first): "the same sentence goes on that God draws others who are unwilling and resisting and forces them to a good will (same file, lines 38588-38590)".
+  - The `not_for` line "a systematic doctrine of irresistible grace" agrees with the new wording; left as it is.
+- Sources check: both entries have exactly source_id, locus, license; no Praktikos slip.
+- Left for the lead: `confidence.divergence_note` ("against Augustine's followers", "The NPNF edition's own apparatus") rests on editor's notes; not changed under the brief.

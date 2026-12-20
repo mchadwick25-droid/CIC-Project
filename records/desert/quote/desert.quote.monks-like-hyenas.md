@@ -41,8 +41,8 @@ modern_lens_note: >-
   goats) and five sound (sheep, doves, turtle-doves, bees, deer) - a form a modern reader is
   likely to read as moralizing decoration. It is doing something harder than that. The charge
   against the hyena is a split between the daytime self and the night one. The fast is real and is
-  kept in company, and the failure comes in the dark. When the homily calls some monks brothers
-  "as far as their names are concerned", a community is saying that for them its own roll means
+  kept in company, and the failure comes in the dark. When the homily says some monks abide with
+  their brethren only "as far as their names are concerned", a community is saying that for them its own roll means
   nothing.
 retrieval:
   tier: 2

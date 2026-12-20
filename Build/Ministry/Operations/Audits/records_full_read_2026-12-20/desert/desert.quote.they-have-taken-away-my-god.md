@@ -57,3 +57,7 @@ short sentences, everyday words, translation fidelity kept.
 - Dates: use_note.years 399 to 399 left as it is; it rests on the editor's endnote (line 35967, "issued by him in the year 399").
 - speaker_or_author carries "the surviving text marks the two with different spellings" and "a different named elder": record-talk and the same unsupported claim as the old guard, in a field this pass may not change.
 - The old body's citation sentence also held build talk ("Verified verbatim"), so the body was emptied whole; quote-verbatim still resolves the file from the source record's edition (gate clean).
+
+## Round 1 review fixes
+
+Review part 18, finding 5 (non-blocking): `speaker_or_author` says "a different named elder" and uses "surviving"; the review rules the label faulty and proposes "Abbot Sarapion of Scete, as Cassian records him". A quote speaker may not change in this pass, so it is left for the project lead. No change to this record in round 1.

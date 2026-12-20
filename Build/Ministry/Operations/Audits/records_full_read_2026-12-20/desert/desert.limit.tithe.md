@@ -42,3 +42,15 @@ restated in desert.voice.craft's own flavor_notes).
 
 ## Not settled
 - Conference XXI.30 (lines 45743-45776) also says the priests constrained worldly people by "the necessity of paying the legal tithes". The record does not voice it; a later editor may wish to add it.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part12_2026-12-20.md.
+
+- Finding 3 (blocking): asks to change `confidence.divergence_note` ("Documented that this content gap exists ..."). Declined here by rule (divergence_note is left for the project lead); listed in the return message. The note now disagrees with the statement.
+- Finding 7 (non-blocking, could be stronger). Applied in other words (slightly longer than the reviewer's sentence).
+  - `statement` added at the end: "Abbot Theonas also taught that we owe God a tithe of our days, not only of our goods. He counted the fast of Lent as that tithe of the year."
+  - `why_sources_cannot_answer` added: "Theonas also counts the fast of Lent as a tithe of the days of the year (Conference XXI.25)."
+  - `not_for` old: "A rule that our monks paid a fixed tithe" new: "A rule that our monks paid a fixed tithe of goods".
+  - `sources`: added a cassian-conferences entry for XXI.25.
+  - Passage: cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 45521-45548 (Conference XXI, ch. XXV, Theonas): "while we are commanded to offer tithes of our substance and all our fruits, it is much more needful for us to offer tithes of our life and ordinary employments and actions, which certainly is clearly arranged for in the calculation of Lent. For the tithe of the number of all the days included in the revolving circle of the year is thirty-six days and a half."

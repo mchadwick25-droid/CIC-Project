@@ -54,3 +54,10 @@ matching the relation declared here.
 
 ## Not settled
 - Rests on unvendored sources, left in place because holding them would empty the contested record: held_against[0] (Rubenson's reading), held_against[1] (manuscript attribution, Shenoute and Besa, Apophthegmata echoes), held_against[2] (Brakke), concedes (authenticity "reasonably well-supported"; Gould's counter-position). Source records desert.source.rubenson-letters, desert.source.brakke-athanasius, desert.source.gould-desert-fathers and desert.source.antony-letters are kind unvendored. For the project lead.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part12_2026-12-20.md. No finding against this record ("Passes").
+
+- Sources slips only: four entries had no `license` line (antony-letters, rubenson-letters, gould-desert-fathers, brakke-athanasius, all kind unvendored). Added "license: in-copyright-consultation" to each. No spoken field changed.
+- Left for the lead: the four unvendored-based elements (review, rulings).

@@ -37,3 +37,22 @@ figure, and none is claimed in the evidential sense.
 ## Not settled
 - Rests on unvendored source: the evidential sentence on the excavations (more than 1,500 buildings, hermitages with prayer rooms, shared service buildings, no building tied to a named monk) rests only on desert.source.kellia-excavations (kind: unvendored). I kept it because the entry stood before this pass under the world's waiver and the record serves the F5-E question (what archaeologists found); the project lead should rule whether a claim, not just an entry, may stand on that waiver. The confidence divergence_note still says "corroboration"; it is not a spoken field and I left it.
 - Dates: use_note.years {from: 320, to: 430} rests on the standard chronology; left as it is.
+
+## Round 1 review fixes
+
+Review: part 4 (review file desert_full_read_review_round1_part4_2026-12-20.md). No dates listed to restore. Body was already empty.
+
+- Finding 3 (blocking), senses.evidential. Applied as worded (both sentences removed).
+  Old: "Later diggers there found more than 1,500 buildings, from single cells to hermitages of many rooms with their own prayer rooms, and service buildings shared among them. No building can be tied to a named monk."
+  New: (removed; the sentence before now ends the field).
+  Passage: none vendored. The claim rested only on desert.source.kellia-excavations (kind unvendored, edition "No vendored file"). The world brief says Kellia's excavations rest only on unvendored books and no spoken sentence may rest on them. The second sentence was archivist talk about evidence.
+- Finding 7 (non-blocking), senses.translational. Applied as worded.
+  Old: "The elders urged a brother not to leave his cell in a time of temptation."
+  New: "The elders urged a brother not to leave the place where he dwelt in a time of temptation."
+  Passage: cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 822 (ch. VIII, saying 377): "If temptation cometh upon thee in the place where thou dwellest, forsake not the place in the time of temptation". Apophthegmata locus updated to give these words.
+- Sources check: added `license: public-domain` to the apophthegmata-patrum entry (kind vendored, Budge 1907), which had none.
+
+Not settled / left for the lead:
+- The desert.source.kellia-excavations entry stays as it is (waived unvendored entry; no license line; locus still names the 1,500 structures). Whether the waiver may carry a spoken claim is the lead's question (review "For the project lead").
+- `confidence.divergence_note` still speaks of the excavated structures; left for the lead.
+- `retrieval.retrieve_when` "what archaeologists actually found" now draws a question the record no longer answers; not changed, pending the lead's ruling on the excavations.

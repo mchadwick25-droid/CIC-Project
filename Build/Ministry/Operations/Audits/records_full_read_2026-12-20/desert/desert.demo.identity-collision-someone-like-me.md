@@ -36,3 +36,6 @@ framing for the killing specifically.
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+- No finding names this record. Sources checked: every entry has source_id, locus, license. No change.

@@ -28,6 +28,9 @@ sources:
 - source_id: desert.source.apophthegmata-patrum
   locus: "ch. I no. 89 (a week of plaiting palm leaves and twisting ropes; cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 234); ch. I (weaving baskets, line 66; weaving ropes, line 104); ch. IX nos. 394, 395, 422 (brothers go to the market or the city to sell their handiwork and buy what they need; lines 858, 860, 914)"
   license: public-domain
+- source_id: desert.source.cassian-institutes
+  locus: "Book X.22 (alms to Libya and to prisons; cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 24156-24192)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:

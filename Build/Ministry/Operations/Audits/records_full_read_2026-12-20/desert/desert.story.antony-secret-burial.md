@@ -55,3 +55,12 @@ associated with.
 - Palladius ch. XXI (line 345) says both Macarius and Amatas buried Antony; Jerome says Amathas laid him in the grave. Not a contradiction of the record, noted for whoever holds the figure record.
 - modern_contrast carries a section marker "(SS92)" in a spoken field. Not a factual fault; left.
 - Dates: `use_note.years` {from: 355, to: 356}; divergence_note's 561 discovery and later translations rest on the editor's endnote 1145 (lines 33521-33530), in an unvoiced field. Left as they are.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part9_2026-12-20.md.
+
+- Finding 5 (non-blocking), applied as worded. `sources`: added desert.source.jerome-life-of-paulus (kind vendored), locus "prologue - Amathas and Macarius, two of Antony's disciples, the former of whom laid his master in the grave (cic/texts/npnf206_jerome-principal-works.xml, lines 29750-29752)", license public-domain. Passage lines 29750-29752: "Amathas and Macarius, two of Antony's disciples, the former of whom laid his master in the grave". Supports the unchanged `absent_detail` sentence 2.
+- Finding 6 (non-blocking), applied as worded. Field `modern_contrast`. Old: "guarding them as a treasure (SS92), so it does not say". New: "guarding them as a treasure, so it does not say".
+- Rulings on this record's unsettled items: telling speech fair; Amathas/Palladius attribution supported; no change.
+- Body: already empty; nothing cut.

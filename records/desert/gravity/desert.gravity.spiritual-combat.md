@@ -18,8 +18,10 @@ sources:
   license: public-domain
 - source_id: desert.source.apophthegmata-patrum
   locus: "passim - the logismoi as the tradition's ordinary subject; Budge II, saying 108 (Pachomius striving with devils), 272 (Zeno answers his thought), 359 (the monk who turns at once to prayer when thoughts are sown), cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, lines 274, 612, 786"
+  license: public-domain
 - source_id: desert.source.evagrius-praktikos
   locus: "the general combat theme, prior to its systematized form (consult-only; vendored excerpt witness via Socrates IV.23)"
+  license: cc-by-4.0
 relations:
 - type: associated-with
   target: desert.quote.christ-worketh-them-not-we

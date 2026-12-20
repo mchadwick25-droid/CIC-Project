@@ -45,3 +45,12 @@ for the same source.
 
 ## Not settled
 - Dates: `senses.evidential` "writing decades later" rests on the standard chronology; left. `use_note.years` 320-430 left.
+
+
+## Round 1 review fixes
+
+Review: Build/Ministry/Operations/Audits/desert_full_read_review_round1_part3_2026-12-20.md. No dates to restore in this record. Other review parts were searched for this id.
+
+- F11, `senses.evidential`. OLD: "an eager newcomer asks an elder for an extreme practice and is redirected toward something more moderate" NEW: "a monk asks an elder about a hard practice and is turned toward a more modest one". Applied as worded. Passages, cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt: line 260 ("Abba Joseph asked Abba Poemen what was the proper way in which to fast"), line 966 ("an old man in a cell, who performed many ascetic labours ... went to Abba Ammon"), line 232 (Agathon questions his own disciples). None has a newcomer.
+- Part 7 ("mother of all virtues" and the Poemen guard): already correct in this record; nothing to apply.
+- Sources (license check of every entry): the `desert.source.apophthegmata-patrum` entry had no `license` line. Added `license: public-domain` (Budge 1907, cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt; the same entry carries public-domain in other desert records). Unvendored-kind entries without a license line were left as they are under the waiver.

@@ -60,3 +60,12 @@ treatment of this gravity's evidential complications.
 - Source record kind: the Goehring, Kellia and Nepheros entries (kind unvendored) stand as before; none removed, none added. With the two manifestations held, the Kellia and Nepheros entries now support only the divergence note.
 - not_for line 3 ("Presenting a rival community's life as that of Nitria, Kellia, or Scetis") now guards a manifestation that was held; left as a harmless guard.
 - Dates: use_note.years {from: 320, to: 430} left.
+
+## Round 1 review fixes
+
+Review: desert_full_read_review_round1_part7_2026-12-20.md (finding 8; rulings).
+
+- Finding 8, description applied as worded; manifestation applied in other words. description OLD: "Still, they show brothers going out to reap the harvest, some for an agreed sum." NEW: "Still, they show brothers of Scetis going up to reap the harvest. Other sayings tell of brothers reaping for an agreed sum." manifestations[0] OLD: "the sayings' brothers going out to reap at harvest, at Scetis and in a field seen by the priest of the Cells, some for an agreed sum of money". NEW: "the sayings' brothers going up to reap at harvest, from Scetis and in a field seen by the priest of the Cells, and others reaping for an agreed sum of money". ("from Scetis" in place of the reviewer's "at Scetis": saying 614 has them in Scete going "up to reap", and saying 414 has them "coming down from the harvest to Scete", so the reaping was away from Scetis.) Passages: cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 902 (saying 416): "three brethren went to harvest, and the three of them undertook to reap the harvest [in certain fields] together for a certain sum of money" (no place named); line 1316 (saying 614): "When we were in Scete, with Abbâ Macarius, seven of us went up to reap with him"; line 2214 (saying 414): "when [the brethren] were coming down from the harvest to Scete". Apophthegmata locus: added sayings 614 (line 1316) and 414 (line 2214).
+- Sources slip (brief): added `license: public-domain` to the apophthegmata-patrum entry. The goehring-ascetics, kellia-excavations and nepheros-archive entries (kind unvendored, under the waiver) still carry no license line; none is invented.
+- Rulings: `not_for` line 3 ruled fair; left. Unvendored entries: left (policy).
+- Left for the lead: whether the unvendored waiver covers claims in etic fields (review, For the project lead 4); `divergence_note` (still speaks of Kellia and Nepheros as point-evidence); `use_note.years`.

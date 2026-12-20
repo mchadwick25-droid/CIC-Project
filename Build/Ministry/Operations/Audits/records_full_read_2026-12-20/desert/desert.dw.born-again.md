@@ -39,3 +39,7 @@ honest_limit covers only the genuinely absent question
 - Source record kind: desert.source.macarian-homilies reads kind: vendored in its own file, though the world file names the Macarian homilies among unvendored-kind records. I added entries to it on that basis. Project lead to confirm.
 - Whether Clarke's "initiated" means baptism is not settled from any vendored text; left unsaid.
 - Dates: use_note.years left as is.
+
+## Round 1 review fixes
+- Finding 3, applied as worded. positions[2]. Old: "one man used the phrase once. That does not show it was a common or expected way for this world's participants to describe themselves". New: "Philoromus used the phrase once. That does not show it was a common way for us to speak of ourselves". Passage: cic/texts/macarius_fifty-spiritual-homilies_mason1921.txt, line 4633 (Homily XII.17) "that they should be spiritually born again"; line 7472 (Homily XXVI.5) "an unlearned person is spiritually born again"; so "one man ... once" read beside positions[0] was untrue. Philoromus's one use: cic/texts/palladius_lausiac-history_clarke1918.txt, line 495 (ch. XLV).
+- Checked and left: use_note.not_for[0] ("born again as a common desert term, on the strength of one Galatian's single use") names a claim to refuse and is true as worded.
