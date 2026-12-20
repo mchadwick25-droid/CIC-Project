@@ -31,9 +31,6 @@ sources:
   locus: 'AC 246-261, 631-633: the Word and Sacraments as instruments; the additive Scripture/Church Catholic
     form'
   license: public-domain
-- source_id: witt.source.twelve-articles-of-the-peasants
-  locus: 'v4 9955-9963: the First Article, a pastor chosen by the community to preach the Gospel purely and clearly'
-  license: public-domain
 - source_id: witt.source.luther-selections-from-luthers-prefaces-to-his
   locus: 'v1 255-270, 298-306: the 1539 preface, his books gladly forgotten, the Bible under the bench'
   license: public-domain
@@ -109,9 +106,8 @@ description: 'Scripture''s authority stands against pope, councils and "doctrine
   Scriptures, "or from the Church Catholic" (AC 631-633).
   But this reads as one rule stated two ways, not as two rules.
 
-  Voices from outside the founders take it up too. Karsthans''s fictional peasant demands "the divine truth in our
-  language." The peasants'' Twelve Articles of 1525 ask for a pastor who will preach "the Holy Gospel purely and
-  clearly" (v4 9958-9963). The founder, for his part, tells Wittenberg''s own congregation that it has "the pure Word
+  A voice from outside the founders takes it up too. Karsthans''s fictional peasant demands "the divine truth in our
+  language." The founder, for his part, tells Wittenberg''s own congregation that it has "the pure Word
   of God" (v2 14744-14745).
 
   It began as a refusal: the papacy claimed the authority to bind conscience apart from Scripture, and this world

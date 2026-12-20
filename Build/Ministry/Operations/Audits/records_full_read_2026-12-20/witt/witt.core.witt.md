@@ -95,3 +95,7 @@ Review: witt_full_read_review_round1_part19_2026-12-20.md.
 - Rulings 11, 12: for the lead; no change.
 - Dates restored: none. 1555 (horizon, thinness, thin_topics) left as the earlier fixer left it, listed for the lead.
 - Status: this record has no use_note; body already empty; no confidence mark changed.
+
+## Build thread: the 1555 peace and the Twelve Articles put back to the world's earlier decision
+
+After the third review round the build thread checked this pass against this world's Open Gaps entries OG-110, OG-111 and OG-112 (2026-12-17). OG-112 settled that no voiced field quotes the Peace of 1555 or the peasants' Twelve Articles, and that the voiced lines give 1555 as a limit of the world's horizon, so that the tested `voice_and_stance` text of `witt.voice.craft` stays true as written. Whether the voice should tell either is with the project lead (OG-110, item 1). The first pass had classed those horizon sentences as false limits and had begun to tell the Peace and to quote the Articles. A horizon sentence says what the voice tells; it is not a claim that the Library lacks the text. So in this record the sentences on the 1555 peace or the Twelve Articles, and any source entry added only for them, are back to the wording they had before this pass. Every other change of this pass stands. No review round followed this restoration; the wording restored is the wording reviewed on 2026-12-17.

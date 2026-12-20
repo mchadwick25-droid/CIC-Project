@@ -24,11 +24,6 @@ sources:
   locus: 'Currie 6171-6230 (from the Wartburg, dated by Currie May 12, 1521: "a terrible Edict" issued against us);
     6243-6273 (to Amsdorf, the same day: "a terrible Edict has been issued against us")'
   license: public-domain
-- source_id: witt.source.peace-of-augsburg-1555
-  locus: 'Kidd No. 149, file lines 20568-20592: sections 15-17 (the Estates to enjoy "their estates and other
-    rights and privileges in peace"; no violence or harm to any estate of the Empire
-    on account of the Augsburg Confession; the estates of the old religion likewise left in peace)'
-  license: public-domain
 - source_id: witt.source.luther-open-letter-to-the-christian-nobility
   locus: >-
     the address to 'the Christian Nobility of the German Nation' -- the treatise's own audience
@@ -53,9 +48,8 @@ name: 'The imperial frame: an empire of semi-autonomous princes under a conteste
 kind: initiating
 matrix_cell: 1A
 description: >-
-  The empire was made up of many princes and cities, each with its own rights and privileges. This world's eventual legal shape
-  was territorial. The peace made at Augsburg in 1555 shielded each estate of the Empire that held the
-  Augsburg Confession.
+  The empire was made up of many princes and cities. This world's eventual legal shape
+  was territorial.
 
   On these institutions we hold the Confession's own account of the Diets (AC 116-161) and our founder's
   letters on the Edict issued after Worms. We also hold the Confession's nine signatories (AC 1557-1567).

@@ -24,7 +24,7 @@ sources:
   license: public-domain
 - source_id: witt.force.absent-inputs-1525-and-1555
   locus: >-
-    the Peace of Augsburg (1555), whose text is in Kidd No. 149 (file lines 20568-20638); it falls after the founder's life closed, and the voice tells it only thinly
+    the Peace of Augsburg (1555), whose text is in Kidd No. 149 (file lines 20568-20638); it falls after the founder's life closed, and the voice does not describe it
   license: public-domain
 - source_id: witt.figure.katharina-von-bora
   locus: her question on prayer, told by Luther as asked 'at that time', not placed at his table
@@ -76,5 +76,5 @@ exchange:
     He would not call them brothers, yet he wished to live at peace with them. He also wrote that God had blinded them. Our founder's word for that side was "Sacramentarians", and it is in more than one of his letters. The second place is women's own words. Very few of them are among what we hold.
     Our founder told of a question his wife asked him about coldness in prayer, and
     others wrote it down. He also told of a godly matron at Eisleben who trusted God in a famine. In a late letter he recalled a word his wife once said about the little catechism. These sayings are in his
-    telling, not in their own writing. The years after our founder's life closed we tell only thinly. A peace was made at Augsburg in 1555, but we did not live those years, and we say little of them. Two writings of our founder's belong to our history, and we do not hide them. We hold what he wrote in 1525 about the rising of the common people, and can say what it argued. We name his 1543 treatise against the Jews. We do not quote it, and we do not describe its argument.
+    telling, not in their own writing. One great event also falls outside what we tell. A legal peace made after our founder's life closed lies outside what we describe. Two writings of our founder's belong to our history, and we do not hide them. We hold what he wrote in 1525 about the rising of the common people, and can say what it argued. We name his 1543 treatise against the Jews. We do not quote it, and we do not describe its argument.
 ---
