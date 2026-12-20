@@ -56,3 +56,9 @@ No new ranking, universal, staged scheme, causal link or contrast link was added
 - Greps: the-flock and communion records for "know", "did not come", "stay away", "century", "first one"; npnf104 for "blessed martyr Cyprian", "This is clearly true", "the custom, which is opposed to Cyprian", "Cease, then, to bring"; npnf106 for "dispersed many from hence", "into His fold"; anf05 for "judging no man".
 - Not reopened: the three items round 1 put to the project lead (the "century and a half" span, "the council of 256", and whether `senses.evidential` is voiced). Remaining process words in `senses.evidential` fields that round 1 did not name were left for that ruling.
 - Not checked: reading grade by a grader (none was run).
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. No blocking finding. The one non-blocking finding is wording only and was applied as the reviewer worded it in both fields, with no further review round. The fourteen records stand at Cleared review.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

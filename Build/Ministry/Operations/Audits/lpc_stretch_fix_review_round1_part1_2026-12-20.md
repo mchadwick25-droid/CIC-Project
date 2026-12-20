@@ -130,3 +130,9 @@ Completeness against the earlier read (lpc_part1.md, lpc_part2.md): every line i
 - Record-talk words: grep of the spoken fields of all 11 records.
 
 Not checked: the syr and alx sibling records (not in this set); the Latin of Ep LXVI, LXXI and LXXIV (the English was enough to decide each item).
+
+## Disposition
+
+Written by the build thread after the review, 2026-12-20. Every blocking finding, every non-blocking finding with a concrete fix, and every ruling that found a sentence faulty was applied in the fix round (commit 421dbfb5); each record's notes file in `records_stretch_fix_2026-12-20/` has a section "Round 1 review fixes" saying what was applied as worded, applied in other words, or declined, and why. Items under "For the project lead" were left as they are and are carried in the world's Open Gaps entry. The fix round went to a round 2 recheck.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

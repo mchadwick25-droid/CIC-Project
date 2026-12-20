@@ -77,3 +77,9 @@ Not raised, by the brief: items round 1 put to the project lead (Braun's acts, w
 - Source passages opened (line ranges): Sozomen (npnf202) 28880-28892, 29005-29026, 29026-29072, 29140-29172, 29190-29200; Bar Hebraeus III 2240-2290, 2300-2330, 2340-2356, 2385-2392, 2474-2492, 2570-2592, and a search for Schahdost; Theodoret (npnf203) 6244-6253, 6268-6271, 13916-13930, 13940-13956, 13970-14003; Synodicon 17184-17192, 17650-17657, 17714-17721, 19017-19036; Parisot 36242-36248, 42448-42456; Addai lines 65, 91, 219-221; Cowper 50-60; ANF9 2195-2211.
 - Searches: the 13 changed records for record-talk and for removed claims ("record", "survive", 341, "344-345", "twenty years", "great massacre", "never settled"); `records/syr/source` for a Theodoret source record (present: syr.source.theodoret-historia-ecclesiastica).
 - Readability of my proposed wordings and two new sentences was checked with `engine.m1.gates.grade_text` (all FK below 7, FRE above 69). No gate CLI was run, and `engine.m9.cli` was not run. Nothing in the repo was changed except this file.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. No blocking finding. Finding 1 was applied: the Bar Hebraeus locus in `syr.force.shapur-persecution` now gives lines 2241 and 2272-2284. Findings 2 and 3 are left for the project lead and listed in the world's Open Gaps entry: the Valens sentences in `syr.gravity.persecution-endurance` are true to Theodoret but fall after that record's own years, and the two `name` fields and one divergence note still carry the three-paths frame. The records in this set stand at Cleared review.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

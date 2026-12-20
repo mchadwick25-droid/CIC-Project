@@ -167,3 +167,9 @@ Unchanged siblings, completeness check (step 6): alx.dw.jesus, alx.figure.dionys
 - Front matter: diff of `confidence` keys (none changed); status, body length, not_for counts per changed record.
 
 Not checked: readability scores of the rewritten sentences (no gate was run); the Rufinus Homilies on Numbers file (no source record, so not usable by the voice); Greek or Syriac originals behind the English translations.
+
+## Disposition
+
+Written by the build thread after the review, 2026-12-20. Every blocking finding, every non-blocking finding with a concrete fix, and every ruling that found a sentence faulty was applied in the fix round (commit 421dbfb5); each record's notes file in `records_stretch_fix_2026-12-20/` has a section "Round 1 review fixes" saying what was applied as worded, applied in other words, or declined, and why. Items under "For the project lead" were left as they are and are carried in the world's Open Gaps entry. The fix round went to a round 2 recheck. The review's finding 1 also reached a record outside its set, the already revised `alx.force.post-nicene-authority-shift`, whose Festal Index loci named years for which the edition holds a letter; its loci were corrected in the same fix round.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

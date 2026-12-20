@@ -69,3 +69,9 @@ Every changed sentence was checked against its passage.
 - Passages read with `sed`: Bar Hebraeus 2466-2520; Mitchell 950-960, 991, 1045 and the Hypatius headings; npnf213 27415-27432; Hallock line 57; the `work` fields of syr.source.ephrem-prose-refutations and syr.source.aphrahat-select-demonstrations. Round 1's readings of npnf213 25797-25853, 21861-21916, 28536-28552 and Chabot 16155-16172, 32105-32115 were relied on where the fixer's quotes matched them word for word.
 - Leftover scans: synod, canon, vigil, burial in syr.story.choirs-tradition; madrash, sing, sung, choir in syr.story.qyama-morning; chief, dominant, acrostic in syr.term.madrasha; twenty, Ihidaya, Our poet, Addai in syr.voice.craft; deception, sharpest, greatest, no other side, attested, Koltun in four records. Duplicate source ids across syr records (common, not a fault).
 - Not checked: the part 2 records, the regate command, and the fast gate (not run).
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. No blocking finding. Finding 1 was applied ("at least nine"). Finding 2, the `name` of `syr.force.qyama-commitment`, was not applied: every force record's name carries its matrix code, and changing one name is a naming decision for the project lead; it is listed in the world's Open Gaps entry. The records in this set, and `syr.dw.failures`, stand at Cleared review.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

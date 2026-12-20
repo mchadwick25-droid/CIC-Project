@@ -58,7 +58,7 @@ senses:
 quick_meaning: The mark God gave every person, which makes it possible to know God and be formed by God.
 distortion_risk: medium
 use_note:
-  means: "Eikon meant God's image, given to each person at creation to know the Logos, effaced by sin and made new by the Word."
+  means: "Eikon meant God's image, given to each person at creation to know the Logos, stained by sin like a portrait and made new by the Word."
   not_for:
     - "reducing it to human dignity or rights language"
     - "describing it as a conferred status rather than a given capacity"

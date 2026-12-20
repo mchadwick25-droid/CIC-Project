@@ -68,3 +68,9 @@ Whole-record reads after the fixes: the seven changed records each read as one v
 - YAML parse of every lpc record changed in this pass.
 
 Not checked: lpc records outside the 11 of part 1 (they belong to other review parts), and the syr and alx records.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-20. No blocking finding. The one non-blocking finding is wording only and was applied as the reviewer worded it ("the other bishop"), with no further review round. The eleven records stand at Cleared review.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

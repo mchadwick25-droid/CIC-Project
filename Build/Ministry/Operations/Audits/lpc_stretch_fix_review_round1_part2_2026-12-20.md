@@ -124,3 +124,9 @@ All other items listed for these 14 records in `_not_settled_by_fixers.txt` read
 - Counts (Python, notes removed): "communion" in anf05 28306-57670 = 102; "flock/shepherd/pastor" with plurals over 27373-59723 = 102 (matches the record's stated count, which includes the ANF introductory notice and Pontius's Life).
 - Division checks: paragraph numbers in npnf104 On Baptism II.7 (10 at 11392, 12 at 11417) and IV.24 (32 at 12632); anf05 Ep. LXXIII paragraphs 2 (39108), 8 (39271), 9 (39316), 10 (39344); Letter 185 chapter 6 (div at 19543) and chapter 7 (19622).
 - Not checked: whether `senses` fields are voiced (a design question, not a text question); readability grade of the new sentences (no grader was run).
+
+## Disposition
+
+Written by the build thread after the review, 2026-12-20. Every blocking finding, every non-blocking finding with a concrete fix, and every ruling that found a sentence faulty was applied in the fix round (commit 421dbfb5); each record's notes file in `records_stretch_fix_2026-12-20/` has a section "Round 1 review fixes" saying what was applied as worded, applied in other words, or declined, and why. Items under "For the project lead" were left as they are and are carried in the world's Open Gaps entry. The fix round went to a round 2 recheck.
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).
