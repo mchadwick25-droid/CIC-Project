@@ -126,3 +126,12 @@ def test_a_drawn_draft_is_not_drawn_again():
 def test_the_dense_note_extends_the_delivery_note():
     assert ergo_fix.DENSE_NOTE.startswith(ergo_fix.DELIVERY_NOTE)
     assert "150 to 220 words" in ergo_fix.DENSE_NOTE
+
+
+def test_the_limits_note_models_no_limit_phrases_and_keeps_tagging():
+    note = ergo_fix.LIMITS_NOTE
+    for phrase in ("we did not write that down", "no letter of ours tells it", "Say a limit"):
+        assert phrase not in note
+    assert "not a silence of our writings" in note
+    assert "[[...]] tag" in note
+    assert note.startswith(ergo_fix.ERGO_NOTE.split("\n\n")[0])

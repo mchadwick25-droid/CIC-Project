@@ -721,3 +721,35 @@ It listed every sentence that states a limit of what the world's writings say, a
 - **The records.** Correct the records whose own limit lines are false, starting with `alx.dw.original-sin` and the Ephrem famine record. That is records work.
 
 **Limits:** one reader per answer; readers could open but not search the large library files; the plain-Ergo and note arms' offered records are inferred from the delivery arm's.
+
+## The limits-note arm, built for the side-by-side
+
+Mark asked for an arm with a revised note to join the Plan A side-by-side. It is built in the trial harness, and nothing has run.
+
+**What the note says.** The note is `LIMITS_NOTE` in `Sandbox/DeepSeek-Trial/ergo_fix.py`. It keeps:
+- the reading-level lines;
+- the line that tells the voice not to say the prompt's own labels;
+- the line asking that every paragraph carry a tag.
+
+It drops the modelled limit phrases ("we did not write that down", "no letter of ours tells it") and the push to state limits. In their place it says:
+- what the voice was not given this turn is not a silence of the world's writings;
+- answer from what was given, and do not tell the visitor what the writings leave out;
+- say that something is unknown only when what was given says so, and then say exactly what is unknown, once.
+
+**The two arms.**
+- `ergo_limits` puts the note on Ergo.
+- `planA_limits` puts it on Plan A: Sonnet 5.5 as the voice, with Haiku 5.5 doing the safety, reader and turn-picker checks.
+
+Both arms keep the delivery arm's resend on an empty draft and its paragraph repair. The plain `planA` arm runs the engine as it is, with no note.
+
+**What a run needs.**
+- Plan A's own checks are fresh calls on Haiku 5.5. They can't be replayed from the stored Haiku 4.5 calls.
+- The harness refuses to start a Plan A arm until both models have a published price row in `engine/m8/price_tables.py`. Haiku 5.5 has none yet.
+
+**Status.**
+- All 16 trial tests pass, and a dry run prints both arms' settings.
+- The run itself still waits on:
+  - Bedrock access to Sonnet 5.5 and Haiku 5.5;
+  - the Haiku 5.5 price row;
+  - Mark's approval of a name and cap.
+- With the plain and reading-context arms, the side-by-side would have six arms and cost about $3.20. A $4 cap fits it.

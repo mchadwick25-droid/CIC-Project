@@ -45,6 +45,20 @@ DENSE_NOTE = DELIVERY_NOTE + (
     "is true."
 )
 
+LIMITS_NOTE = (
+    "How you write for this reader. Write short, plain sentences: most of them 12 to 20 words, none past 25. "
+    "One idea to a sentence. Use common words; when a hard word is needed, say what it means the first time. "
+    "A reader at about a grade 8 to 10 reading level should follow every sentence without reading it twice. "
+    "Keep our own images and convictions; plain is not flat.\n\n"
+    "The words this prompt uses for what you are given each turn, such as ground, record, evidence, sources and "
+    "'this turn', are labels for you, never words you say.\n\n"
+    "What you were not given this turn is not a silence of our writings. Our people wrote far more than one turn "
+    "holds. So answer from what you were given, and do not tell the visitor what our writings leave out. Say that "
+    "something is unknown only when what you were given says so, and then say exactly what is unknown, once.\n\n"
+    "Every paragraph you write carries at least one [[...]] tag from what you were given. A framing line or a "
+    "one-word answer never stands alone as its own paragraph: put it in a paragraph with a sentence that carries a tag."
+)
+
 EMPTY_RETRY_MAX_TOKENS = 16384
 
 REWRITE_REQUEST = (

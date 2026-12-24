@@ -37,6 +37,8 @@ VOICE_PATTERN = "us.anthropic.claude-sonnet-4-6"
 GATE_PATTERN = "us.anthropic.claude-haiku-4-5"
 CHALLENGER = "deepseek.v3.2"
 ERGO_PATTERN = "us.amazon.ergo-1.0"
+PLAN_A_VOICE = "us.anthropic.claude-sonnet-5-5"
+PLAN_A_GATE = "us.anthropic.claude-haiku-5-5"
 ERGO_MAX_TOKENS = 8192  # the Ergo model card: reasoning is fixed and uses part of the output budget; keep >= 8192
 ENGINE_FLAGS = {"r27_enforce": True, "self_revision_enabled": True, "citation_attach_enabled": False, "streaming_enabled": False}
 CAP_CEILING_USD = 5.00
@@ -133,7 +135,8 @@ class Router:
     calls (stream) to the client of the model the request names."""
 
     def __init__(self, gate_client, voice_clients: dict, gate_dir: Path, log: list, max_tokens: dict | None = None, redraft: frozenset = frozenset(),
-                 note_only: frozenset = frozenset(), deliver: frozenset = frozenset(), dense: frozenset = frozenset()):
+                 note_only: frozenset = frozenset(), deliver: frozenset = frozenset(), dense: frozenset = frozenset(),
+                 limits: frozenset = frozenset()):
         self._gate = gate_client
         self._voice = voice_clients
         self._max_tokens = max_tokens or {}
@@ -141,6 +144,7 @@ class Router:
         self._note_only = note_only
         self._deliver = deliver
         self._dense = dense
+        self._limits = limits
         self._dir = gate_dir
         self._log = log
         self.messages = self
@@ -171,6 +175,11 @@ class Router:
             from ergo_fix import RedraftStream
 
             return RedraftStream(self._voice[kwargs["model"]], kwargs, self._log, price)
+        if kwargs["model"] in self._limits:
+            from ergo_fix import EMPTY_RETRY_MAX_TOKENS, LIMITS_NOTE, RedraftStream
+
+            return RedraftStream(self._voice[kwargs["model"]], kwargs, self._log, price, note_text=LIMITS_NOTE, redraft=False,
+                                 empty_retry_max_tokens=EMPTY_RETRY_MAX_TOKENS)
         if kwargs["model"] in self._dense:
             from ergo_fix import DENSE_NOTE, EMPTY_RETRY_MAX_TOKENS, RedraftStream
 
@@ -257,6 +266,8 @@ def print_settings(args, questions, worlds) -> None:
     print(f"  arms: {', '.join(args.arms)}" + ("; ergo_fix: Ergo with the writing note and one redraft below the NorthStar grade (Sandbox/DeepSeek-Trial/ergo_fix.py)" if "ergo_fix" in args.arms else "")
           + ("; ergo_note: Ergo with the writing note and its true-limits line, no redraft (Sandbox/DeepSeek-Trial/ergo_fix.py)" if "ergo_note" in args.arms else "")
           + ("; ergo_dense: ergo_deliver plus a dense-not-long line, about 150-220 words of substance (Sandbox/DeepSeek-Trial/ergo_fix.py)" if "ergo_dense" in args.arms else "")
+          + ("; ergo_limits and planA_limits: the limits note (ergo_fix.LIMITS_NOTE: the writing note without modelled limit phrases, a limit only when what was given says so, every paragraph tagged), one resend on an empty draft, and the paragraph repair in place of a set-aside" if {"ergo_limits", "planA_limits"} & set(args.arms) else "")
+          + (f"; planA and planA_limits: voice {PLAN_A_VOICE}, safety, reader and turn-picker calls on {PLAN_A_GATE} (their own gate, not replayed from the Haiku 4.5 one)" if {"planA", "planA_limits"} & set(args.arms) else "")
           + ("; ergo_deliver: ergo_note plus a tag-every-paragraph line, one resend at 16,384 tokens on an empty draft, and the paragraph repair in place of a set-aside (Sandbox/DeepSeek-Trial/delivery.py)" if "ergo_deliver" in args.arms else ""))
     if args.reading_context:
         print("  reading context: ON for every arm (frame reading_context set in memory; cards and lens notes from records/<world>/; arm names gain _rc)")
@@ -305,7 +316,7 @@ def main() -> None:
     parser.add_argument("--cache-probe", action="store_true", help="two Converse calls with cache points on the syr prompt")
     parser.add_argument("--probe-model", default=CHALLENGER, choices=(CHALLENGER, ERGO_PATTERN), help="the model --cache-probe calls")
     parser.add_argument("--only", nargs="*", help="question ids to run")
-    parser.add_argument("--arms", nargs="+", default=["sonnet", "deepseek", "ergo"], choices=("sonnet", "deepseek", "ergo", "ergo_fix", "ergo_note", "ergo_deliver", "ergo_dense"), help="the arms to run")
+    parser.add_argument("--arms", nargs="+", default=["sonnet", "deepseek", "ergo"], choices=("sonnet", "deepseek", "ergo", "ergo_fix", "ergo_note", "ergo_deliver", "ergo_dense", "ergo_limits", "planA", "planA_limits"), help="the arms to run")
     parser.add_argument("--reading-context", action="store_true", help="answer with the reading additions of engine.m4.reading_context")
     guard.add_arguments(parser)
     args = parser.parse_args()
@@ -342,6 +353,15 @@ def main() -> None:
     gate_id = resolve_model_id(GATE_PATTERN, args.region)
     challenger_id = bedrock_converse.confirm_foundation_model(CHALLENGER, args.region)
     ergo_id = resolve_model_id(ERGO_PATTERN, args.region)
+    plan_a = {"planA", "planA_limits"} & set(args.arms)
+    plan_a_voice = plan_a_gate = None
+    if plan_a:
+        from engine.m8.price_tables import price_for_route
+
+        plan_a_voice, plan_a_gate = resolve_model_id(PLAN_A_VOICE, args.region), resolve_model_id(PLAN_A_GATE, args.region)
+        unpriced = [m for m in (plan_a_voice, plan_a_gate) if price_for_route("voice_generation", m, "bedrock") is None]
+        if unpriced:
+            raise SystemExit(f"no published price row for {', '.join(unpriced)} in engine/m8/price_tables.py; add it before a live run")
     anthropic_client = make_client(args.region)
     converse_client = bedrock_converse.make_client(args.region, cache_points=False)
     converse_cached = bedrock_converse.make_client(args.region, cache_points=True)
@@ -353,24 +373,31 @@ def main() -> None:
 
     for q in questions:
         loaded, _ = worlds[q["world"]]
-        for arm, model_id in (("sonnet", voice_id), ("deepseek", challenger_id), ("ergo", ergo_id), ("ergo_fix", ergo_id), ("ergo_note", ergo_id), ("ergo_deliver", ergo_id), ("ergo_dense", ergo_id)):
+        for arm, model_id in (("sonnet", voice_id), ("deepseek", challenger_id), ("ergo", ergo_id), ("ergo_fix", ergo_id), ("ergo_note", ergo_id),
+                              ("ergo_deliver", ergo_id), ("ergo_dense", ergo_id), ("ergo_limits", ergo_id),
+                              ("planA", plan_a_voice), ("planA_limits", plan_a_voice)):
             name = arm + ("_rc" if args.reading_context else "")
             if arm not in args.arms or (q["id"], name) in done:
                 continue
             log: list = []
-            router = Router(anthropic_client, {voice_id: anthropic_client, challenger_id: converse_client, ergo_id: converse_cached}, gate_dir, log,
+            voice_clients = {voice_id: anthropic_client, challenger_id: converse_client, ergo_id: converse_cached}
+            if plan_a_voice:
+                voice_clients[plan_a_voice] = anthropic_client
+            router = Router(anthropic_client, voice_clients, gate_dir, log,
                             max_tokens={ergo_id: ERGO_MAX_TOKENS}, redraft=frozenset({ergo_id}) if arm == "ergo_fix" else frozenset(),
                             note_only=frozenset({ergo_id}) if arm == "ergo_note" else frozenset(),
                             deliver=frozenset({ergo_id}) if arm == "ergo_deliver" else frozenset(),
-                            dense=frozenset({ergo_id}) if arm == "ergo_dense" else frozenset())
+                            dense=frozenset({ergo_id}) if arm == "ergo_dense" else frozenset(),
+                            limits=frozenset({model_id}) if arm in ("ergo_limits", "planA_limits") else frozenset())
+            arm_gate = plan_a_gate if arm in ("planA", "planA_limits") else gate_id
             try:
-                row = answer_one(loaded, registry, router, model_id, gate_id, q, readings.get(q["world"]) if args.reading_context else None)
+                row = answer_one(loaded, registry, router, model_id, arm_gate, q, readings.get(q["world"]) if args.reading_context else None)
             except guard.LiveTestCapReached:
                 print(f"CAP REACHED before {q['id']} {arm}; stopping. Priced total ${guard.priced_total():.4f}")
                 return
             except Exception as error:  # a turn that fails is recorded, not retried past the engine's own resend
                 row = {"error": f"{type(error).__name__}: {error}"}
-            if arm in ("ergo_deliver", "ergo_dense") and not row.get("error") and (row.get("voice_set_aside") or (row.get("voice_event_kind") == "voice" and not row["text"].strip())):
+            if arm in ("ergo_deliver", "ergo_dense", "ergo_limits", "planA_limits") and not row.get("error") and (row.get("voice_set_aside") or (row.get("voice_event_kind") == "voice" and not row["text"].strip())):
                 from delivery import repair
                 from engine.m4 import evidence as m4_evidence
 
