@@ -744,12 +744,11 @@ Both arms keep the delivery arm's resend on an empty draft and its paragraph rep
 
 **What a run needs.**
 - Plan A's own checks are fresh calls on Haiku 5.5. They can't be replayed from the stored Haiku 4.5 calls.
-- The harness refuses to start a Plan A arm until both models have a published price row in `engine/m8/price_tables.py`. Haiku 5.5 has none yet.
+- The harness refuses to start a Plan A arm until both models have a published price row in `engine/m8/price_tables.py`. Haiku 5.5's row was added to `main` in pull request #2058 and merged into this branch.
 
 **Status.**
 - All 16 trial tests pass, and a dry run prints both arms' settings.
 - The run itself still waits on:
   - Bedrock access to Sonnet 5.5 and Haiku 5.5;
-  - the Haiku 5.5 price row;
   - Mark's approval of a name and cap.
 - With the plain and reading-context arms, the side-by-side would have six arms and cost about $3.20. A $4 cap fits it.
