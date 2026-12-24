@@ -1,5 +1,16 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "claudeMdExcludes": ["**/CLAUDE.md"],
+  "enabledPlugins": {
+    "cic-build-cycle@synced": false,
+    "cic-forces-index@synced": false,
+    "cic-frontend-strategy@synced": false,
+    "cic-gravity-index@synced": false,
+    "cic-lexicon-index@synced": false,
+    "cic-org-funding-strategy@synced": false,
+    "cic-story-repository@synced": false,
+    "cic-validation-suite@synced": false
+  },
   "permissions": {
     "allow": [
       "Read", "Glob", "Grep", "Edit", "Write",
