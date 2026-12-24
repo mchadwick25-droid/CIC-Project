@@ -1,6 +1,6 @@
 # Source research — proactive acquisition practice
 
-How the dedicated source-research thread works. `CLAUDE.md` 3.4 points here. Moved out of `CLAUDE.md` on 2026-10-19 with no change in substance.
+How the dedicated source-research thread works. `CLAUDE.md`, "Scaling the build", states the same practice: this page was split out of it on 2026-10-19, and the 2026-10-21 restoration of `CLAUDE.md` put the original text back there.
 
 ## Search ahead of need
 

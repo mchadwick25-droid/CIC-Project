@@ -81,7 +81,7 @@ the standing build pipeline — e.g. a required step in the
 Representative is validated, before status flips to "Built & Live"),
 or a checklist this thread runs against each newly-built world on
 notice. Don't invent a new standing gate silently; that is itself a
-methodology change (CLAUDE.md 4.1: ask) and needs Mark's ruling like everything else here. But do
+methodology change (CLAUDE.md, "Convergence signal and default actions": ask) and needs Mark's ruling like everything else here. But do
 treat "how does this thread find out about the next built world" as a
 real open question to resolve early, not an afterthought once the
 backlog has already started.
@@ -109,7 +109,7 @@ decision:** where the canonical per-world source text actually lives
 (a new file per world? a new field in an existing record?), and exactly
 how each of the four surfaces derives its own rendering from it. Do not
 default this silently. Propose 2–3 concrete options with a
-recommendation, per CLAUDE.md 4.2 (divergent, groan zone, convergent), and get Mark's ruling before
+recommendation, per CLAUDE.md, "How we work" (divergent, groan zone, convergent), and get Mark's ruling before
 touching any live file. This is a real decision, not a formality — the
 options likely trade off differently on how much becomes hand-maintained
 prose versus generated/derived text, and on how the info sheet's
@@ -118,7 +118,7 @@ one shared source.
 
 ## Governing standard
 
-The standard is CLAUDE.md 1.2 and the files it names. `reference/method/CiC_Voice_Style_Guide_and_Scaling_Plan.md` is this workstream's working guide; where they differ, CLAUDE.md 1.2 wins — read both first, in full, before
+The standard is CLAUDE.md, "Accessible and rigorous", and the files it names. `reference/method/CiC_Voice_Style_Guide_and_Scaling_Plan.md` is this workstream's working guide; where they differ, CLAUDE.md wins — read both first, in full, before
 drafting anything. Treat PR #246's actual rewritten Atlas prose (once
 you've read it) as the working example of what this style guide looks
 like applied to real text, not just theory. If this thread discovers a
@@ -139,23 +139,23 @@ one shared source means making a real voice call: does the shared
 source speak as the tradition ("we") or about it ("this tradition"),
 with the other surfaces adapting person/tense as needed, or does one
 voice win outright everywhere? This is a **distinctive-vs-accessible**
-question in the sense CLAUDE.md 1.2 already names — don't resolve it by default toward whichever is easier to
+question in the sense CLAUDE.md, "Accessible and rigorous", already names — don't resolve it by default toward whichever is easier to
 template; bring it to Mark as a real option with a recommendation.
 
 ## Working with Mark
 
-- Ask as CLAUDE.md 4.2 sets out. Present real options with a recommendation at every open decision —
+- Ask as CLAUDE.md, "How we work", sets out. Present real options with a recommendation at every open decision —
   never a flat conclusion with no alternative shown. Say explicitly
   which phase (divergent / groan zone / convergent) the conversation is
   in whenever it isn't obvious.
 - Dated ledger entries in this workstream's own `Decision-Log.md` for
   every ruling.
-- No invented history, quotes, or detail for any built world — CLAUDE.md
-  1.1 applies here exactly as it does
+- No invented history, quotes, or detail for any built world — CLAUDE.md,
+  "Trust and source fidelity", applies here exactly as it does
   everywhere else in this project. A plain-English rewrite is a
   register change, never license to simplify away from what the sources
   actually support.
-- Target register: CLAUDE.md 1.2 (scored by `engine/m7/turn_readability.py`).
+- Target register: CLAUDE.md, "Accessible and rigorous" (scored by `engine/m7/turn_readability.py`).
 
 Start by reading the governing standard and the three prior threads
 named above in full, then locate the conversation/Table introduction

@@ -9353,3 +9353,13 @@ Drafted on Sonnet; Opus reviewed. Every line was checked against its page. Censu
 **Mark:** asked whether to make (A) a named change order so `Build/tools/generate_docstory_narration.mjs` records the Documented Stories of entries that have compiled worlds, or (B) no recording: "b" (2026-12-17, relayed by the production coordinator).
 
 The tool is not changed and no recording run is made for the grandsons of Jude, Pergamum's witnesses, Vienne and Lyon, the Scillitan martyrs, the Easter quarrel and Potamiaena and Basilides. The six stories stay live as text. The Scattered Households re-plan after Friday's allowance reset stands.
+
+## 2026-12-24 — Engine change orders M36 and M37: narrow corrections, and merging on Mark's word (Mark)
+
+**Mark (2026-12-24):** "For Church Family Tree, the Engine governs new work and substantive rewrites. Preserve historical work. Narrow factual corrections may follow a proportionate correction process without requiring complete redevelopment of the brief." And: "Merging to main, promotion to live, Frozen status and metered spending require my separate authorization."
+
+**M36, `steps/changes.md`.** A substantive rewrite of a live text runs every step, as before. A narrow factual correction does not: once Mark has ruled on the fault, an Opus hand changes only the wrong words, and a fresh source checker tests each changed sentence. It keeps the standard the text was written under, so a text written on the Brief Kit is not brought onto the engine for a wrong date.
+
+**M37, `steps/release.md`.** A batch's pull request is merged on Mark's word once CI is green.
+
+`README.md` and `PM-Status.md` say the same. No brief, card, model or bar changed. The judged set was not run: neither order touches what a check reads. The Brief Kit is locked and unchanged; its `Launch_Template.md` still says a pull request is merged when CI is green, and `CLAUDE.md` holds over it on that point.
