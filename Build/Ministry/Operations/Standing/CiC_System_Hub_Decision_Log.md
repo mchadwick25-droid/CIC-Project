@@ -8020,3 +8020,48 @@ Mark said on 2026-12-17 to start the five N1 follow-ups approved on 2026-12-16 (
 Review files: `Build/worlds/{rzg,witt,cappadocian}/Review-Artifacts/N1_Followups_Review_Round{1,2}_2026-12-17.md`.
 
 Open for the project lead, logged in witt OG-111: whether Doc_04's G6 (two governments) stays Supporting now that the Library holds texts for 1525 and 1555.
+
+## 2026-12-24 - The 21 October restoration of CLAUDE.md, recorded late
+
+This log carried no entry for the restoration. It is recorded now from the commits.
+
+**What happened.** On 2026-10-21 at 19:18 UTC, commit `1c29a6e6` put `CLAUDE.md` back to its 2026-10-17 version, at the project lead's direction. The commit message gives the reason: the 2026-10-19 reorganization and the later additions "grew the rules and the friction". The restored file was byte-identical to the version at `f59e427e` (checked by hash, 2026-12-24). Commit `dcf2cdd4` then put back one ruling: threads merge into `main`, and promotion to `live` is Mark's.
+
+**What it removed.** The numbered sections (Parts 1 to 5), and with them these rules, which the 2026-10-19 and 2026-10-21 entries above still describe as in `CLAUDE.md`:
+- 3.2, "Asking for any spend": the explanation before a request, the $5 say-back, and the "Approve" and "Not now" box.
+- 3.5: the session handoff rule. The template and the handoffs folder remain.
+- 3.6: "Check, then say".
+- 4.2: asking through the `AskUserQuestion` tool.
+- 4.4: the independent review of a change to `CLAUDE.md`, a skill, a launch prompt or a governance document.
+- Part 5: the finishing checklist.
+
+The same day the project lead also had the `block_live_pr` hook removed (commits `d3019ff3` and `4a7d7e15`).
+
+**What it did not touch.** Approval by name with a cap for metered runs, the sample-first rule for paid bulk runs, the review cap with its Cap ruling exception, the governance vocabulary, and promotion as Mark's alone. The files that cited the numbered sections were not changed, so they pointed at sections that no longer existed until the entry below.
+
+Whether any removed rule should return is the project lead's decision. None is brought back here.
+
+## 2026-12-24 - Instruction repair, Phase 1 (project lead)
+
+An audit of the instructions that govern development threads found references to deleted sections and rules that contradicted each other. The project lead accepted its findings and approved twelve decisions for a repair with no rewrite or reorganization.
+
+**Changed in `CLAUDE.md`.**
+- Church Family Tree: the brief engine governs new work, and its model table applies. The Brief Kit stays in force for texts written under it.
+- Safety: the design stays settled. Reporting and correcting a defect in the working protections is always appropriate.
+- Fix it right: temporary, reversible containment is allowed once the underlying defect is documented and tracked.
+- Review files of a world's documents live in `Build/worlds/<code>/` or its `Review-Artifacts/`, where the gates in `engine/m10/` read them.
+- Commentary cleanup stops at the files an assignment already edits, which is what CI enforces. Anything else is reported.
+- The Kaner process covers consequential design, architectural and strategic choices. Routine technical decisions use engineering judgment. Approving a specific implementation is a convergence signal, and never approves a paid run, Frozen status or promotion to `live`.
+- The review cap is three review files, as `roundcount` counts them. The "three rounds of substantial revision" wording is gone.
+
+**Changed elsewhere.** References to numbered `CLAUDE.md` sections now use section titles in the `cic-build-cycle` skill, three launch prompts, the Promotion Runbook, two standing pages, the Conversation Chooser's README and plan, and two code comments. In the skill, two sentences that said "change order" now say "a named and reasoned order", with the same meaning, because the commentary check blocks the term in an edited method file. The Settled Items Register gains rows 26 and 27. Dated records keep the references they were written with.
+
+**Unchanged.** The five `formation_confidence` levels and "Not Attested" as an absent claim; source fidelity; the Facilitator's sole responsibility for distress; paid-run approval and caps; independent review; Frozen status and promotion to `live` as Mark's alone. No engine, gate, record, package or site behavior changed.
+
+**Skills.** The repo copies of the six build skills are authoritative. The copies installed on claude.ai date from 2026-09-25 and are updated by the project lead there.
+
+**Found and not fixed.**
+- `tools/check_live_commentary.py` says the method files may use "change order" as process vocabulary, but `_METHOD_VOCAB` leaves it out. Any edit to Process V2.0 therefore fails CI on seven lines that hold only that term or its heading.
+- Process V2.0 rule 20 sends review rounds to `Build/Ministry/`, against its own Section 3 and the gates. Section 3 and `CLAUDE.md` hold. The line waits on the point above.
+- Process V2.0 rule 9 says "Push only on Mark's word", against the default actions in `CLAUDE.md`.
+- `Engine/steps/changes.md` says a fix to a live text runs every engine step, while the tree's README says the Brief Kit governs a fix to a text written under it.

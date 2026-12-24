@@ -23,7 +23,7 @@ The people in these conversations rely on what we say and on how we read them. A
 - A Representative's hedge language is emic, not etic — a world's own way of naming its own uncertainty, not the generic academic phrasing ("historians disagree") that a Facilitator, speaking from outside every world, may use directly.
 - No AI tells. Nothing should read as generated — no hedging filler, no assistant-voice cadence, no telltale LLM phrasing, no disclaimer-as-crutch. If a participant can hear the chatbot instead of the world's own voice, that's a defect, independent of whether the content is otherwise accurate.
 - This applies to everything participant-facing, not just Representative dialogue — UI text, instructions, and onboarding flow are held to the same bar.
-- Church Family Tree texts follow the Brief Kit (`Build/Ministry/Features/Church-Family-Tree/Brief-Kit/Kit.md`), which holds their readability limits, sentence targets, models and review rounds; where it differs from this file, the kit governs that work.
+- Church Family Tree: every new brief, story and card follows the brief engine (`Build/Ministry/Features/Church-Family-Tree/Engine/README.md`). The Brief Kit (`Build/Ministry/Features/Church-Family-Tree/Brief-Kit/Kit.md`) stays in force for texts written under it. Each holds its own readability limits, sentence targets, models and review rounds; where the one that governs the work differs from this file, it wins for that work.
 
 ## Safety
 
@@ -31,13 +31,14 @@ The people in these conversations rely on what we say and on how we read them. A
 - Near anything safety-adjacent, default to caution over assuming resilience, and never make a redirect conditional on the participant confirming they're okay.
 - The protocol is built to be proportionate: as cheap as it can be while still reliably catching the real event. A rare event does not raise the cost of ordinary turns beyond what detection needs.
 - The safety protocol is functioning: the Facilitator classifies acute distress and harmful dynamics on each turn, the Representative stays silent on those turns, and the template-anchored crisis resources are appended by code. The governing doc is `CiC_L3D_Facilitator_Governance_V3.6`, a Word file at `Archive/Syriac-Build-2026-07/L3D-Encounter-Methodology/CiC_L3D_Facilitator_Governance_V3.6.docx`.
-- Safety is settled. Do not raise it again.
+- The safety design is settled. Do not reopen it. Reporting and correcting a defect in the working protections is always appropriate.
 
 ## Fix it right
 
-- No easy fixes. No band-aids, no workarounds, no "good enough for now."
+- No easy fixes. No band-aids, no workarounds, no "good enough for now." The one exception is temporary containment, below.
 - No fix on a fix. If a previous fix was wrong or incomplete, undo it and redo it right — don't stack a second patch on top of it.
 - Find and fix the root cause, not the symptom. If the root cause isn't clear yet, say so and investigate before touching code.
+- Temporary containment is allowed when it is necessary and reversible, and only once the underlying defect is documented and tracked ("Track gaps and exceptions explicitly," below). It never closes the defect: the root-cause fix stays the objective.
 - No shortcuts that trade correctness or completeness for speed.
 
 ## Governance vocabulary and closure
@@ -59,9 +60,9 @@ The following are **live and used by the program, or are canonical build output*
 - `Build/reference/` — the method and spec library: the Level documents, the Redesign-Spec, the current-era method documents, the fleet-voice exemplar. Read constantly, edited rarely; a template exists once, here.
 - `Sandbox/` — next-version work in progress: pure code only, held to the same discipline as everything above (decided 2026-09-26). Support material for `Sandbox/<project>/` lives in `Build/Ministry/Features/<project>/`, never inline here.
 
-Notes, decision logs, audit trails, adversarial-review rounds, status reports, and strategy discussion belong in `Build/Ministry/` (e.g. `Build/Ministry/Operations/Audits/`, the various `*_Decision_Log.md` files) — never inline in the files listed above. If you find commentary, changelog cruft, or leftover process notes in a live/canonical file, treat that as corruption: remove it, don't add to it. Superseded material goes to `Archive/`; nothing is deleted without instruction.
+Notes, decision logs, audit trails, adversarial-review rounds, status reports, and strategy discussion belong in `Build/Ministry/` (e.g. `Build/Ministry/Operations/Audits/`, the various `*_Decision_Log.md` files) — never inline in the files listed above. One kind of review lives elsewhere: the review files of a world's construction documents sit in `Build/worlds/<code>/` or its `Review-Artifacts/` folder, as files of their own, because the review gates in `engine/m10/` read them there. Commentary, changelog cruft, or leftover process notes in a live/canonical file are corruption: never add to them. Superseded material goes to `Archive/`; nothing is deleted without instruction.
 
-Any PR that edits a live or canonical file also removes the commentary already in that file; the check in tools/check_live_commentary.py shows what is there.
+Any PR that edits a live or canonical file also removes the commentary already in that file; `tools/check_live_commentary.py` shows what is there, and CI fails the PR while any remains. The cleanup stops at the files the assignment already edits: never open another file only to clean it. Report commentary found elsewhere, and any unrelated defect, instead of fixing it.
 
 The root `README.md` is the map of the whole tree — every top-level entry, its kind, and what reads it. This list follows the map; if they disagree, fix the map first (and log it in `Build/Ministry/Operations/Standing/CiC_Repo_Structure_Tracking.md`), then this list.
 
@@ -72,7 +73,7 @@ The root `README.md` is the map of the whole tree — every top-level entry, its
 
 ## How we work — Sam Kaner's model: diverge, struggle, converge, then auto mode
 
-Exploring, analyzing, or designing something follows Sam Kaner's facilitation model (the Diamond of Participation), not a jump straight to a conclusion:
+Routine technical decisions inside an assignment use independent engineering judgment and need no facilitation. A consequential design, architectural or strategic choice follows Sam Kaner's facilitation model (the Diamond of Participation), not a jump straight to a conclusion:
 
 - **Divergent** — go wide first. Surface the real range of possibilities before narrowing to any one of them.
 - **Groan zone** — struggle with it honestly. Explore options, ask "what if," sit with the tradeoffs rather than resolving them prematurely.
@@ -88,19 +89,21 @@ Anything for Mark to review or approve — options to choose between, a draft to
 
 ### Convergence signal and default actions
 
-**The literal trigger.** "Converged, auto mode" — or an unambiguous equivalent Mark states directly — means the decision is final. A thread that hears it executes the full scope without re-asking. Absent that phrase, keep checking. This doesn't replace divergent/groan-zone/convergent above; it's the signal that closes it.
+**The trigger.** "Converged, auto mode" — or an unambiguous equivalent Mark states directly, such as approving a specific implementation — means the decision is final. A thread that hears it executes the full scope without re-asking. It never stands in for the separate approval that a paid run, Frozen status or a promotion to `live` needs. Absent that signal, keep checking on the consequential choices this section covers. This doesn't replace divergent/groan-zone/convergent above; it's the signal that closes it.
 
 **Default actions**, so a thread checks this instead of guessing under uncertainty:
 
 | Action | Default |
 |---|---|
 | CI/infra mechanical fix (config, workflow YAML, build script) | Just do it |
+| Routine technical decision inside the assignment | Use engineering judgment |
 | Package rebuild after a `records/` edit | Just do it |
 | Merging your own pull request into `main` once its CI is green, bringing it up to date when it falls behind, and checking the deploy | Just do it (Mark, 2026-10-17, 2026-10-19) |
 | Promoting `main` to `live` (production), or opening a pull request into `live` | Mark's call, through `Build/Ministry/Operations/Standing/CiC_Promotion_Runbook.md`. Never do it yourself. |
 | Making a change Mark approved in chat in a connected service (Tally and the like), including publishing it | Just do it (Mark, 2026-10-17) |
 | Anything only a dashboard can do (Render, AWS, Cloudflare, GitHub settings) | Give Mark the exact steps |
-| Doc-hygiene fix on content that isn't your own thread's | Flag it, don't touch it |
+| Doc-hygiene fix on content that isn't your own thread's, or an unrelated defect | Flag it, don't touch it. The one exception is commentary in a live file the assignment already edits ("Keep the live/canonical surfaces clean"). |
+| Significant product or architectural decision | Always ask |
 | Cross-world or portfolio-level decision | Always ask |
 | Governance or methodology change | Always ask |
 
@@ -116,7 +119,7 @@ The build-cycle discipline already self-governs: escalation is limited to four c
 - The source-research thread runs long and accumulates enormous context (multi-day continuous sessions have run past a billion cached tokens). Split its work into fresh sessions per batch (an era/region at a time) rather than growing one thread indefinitely — an ever-larger context makes every later turn more expensive regardless of how good the research is.
 - Representative identity and image are decided together, once, as a single packaged choice among 2–4 named candidates with trade-offs (per `Representative_Construction_Notes_Template.md`) — never open-ended, never split across two separate interruptions.
 - Doc_04 (Gravity Discovery) and Doc_10 (Representative construction) are the build's instances of the "complex design and research" framing work described under Fable, below — the strategic classification and the voice the rest of a world depends on. Doc_02 (Source Ecology) belongs to the Library thread.
-- **Review cycles are capped, not open-ended.** The bar is acceptable scholarly rigor, not perfection — a review flagging that a document *could* be stronger or more thorough, with nothing in it actually wrong, unsupported, or misleading, is not a substantial finding and does not justify another revision round. Three rounds of substantial revision on the same document without it clearing review is itself an "unresolved tension the pipeline can't close on its own" (an existing escalation category) — stop and escalate rather than attempt a fourth round. Every review file on a document counts toward the three, whatever its kind or verdict (the `roundcount` gate enforces it). The one exception: once a document has escalated to Mark at the cap, a review he orders in his ruling does not count, when a "Cap ruling" entry in the System Hub Decision Log names its file. Why this cap exists: `Build/Ministry/Operations/Standing/CiC_Governance_Rationale_Log.md`. Full mechanics: the `cic-build-cycle` skill's own Revision decision section.
+- **Review cycles are capped, not open-ended.** The bar is acceptable scholarly rigor, not perfection — a review flagging that a document *could* be stronger or more thorough, with nothing in it actually wrong, unsupported, or misleading, is not a substantial finding and does not justify another review. A document gets at most three review files. Every review file counts, whatever its kind or verdict (the `roundcount` gate enforces it). A document that has not cleared after its third review file is itself an "unresolved tension the pipeline can't close on its own" (an existing escalation category) — stop and escalate rather than write a fourth. The count restarts only under the Cycle reset in Process V2.0 (Section 4, "Round cap and new material"). The one exception: once a document has escalated to Mark at the cap, a review he orders in his ruling does not count, when a "Cap ruling" entry in the System Hub Decision Log names its file. Why this cap exists: `Build/Ministry/Operations/Standing/CiC_Governance_Rationale_Log.md`. Full mechanics: the `cic-build-cycle` skill's own Revision decision section.
 
 ## Usage/credit discipline
 
@@ -128,7 +131,7 @@ Weekly usage credits keep running out. The rules below fix that without losing q
 - Use Plan Mode before committing to implementation on anything with uncertain scope — explore read-only first rather than burning implementation-priced turns on discovery.
 - When a path turns out wrong, back out of it with a checkpoint/`/rewind` instead of patching over it — this is "no fix on a fix" (above), enforced mechanically.
 - Fable is reserved for complex design and research — the strategic thinking that sets the frame for everything downstream (system/front-end redesign proposals, comparative source-ecology and world-strategy research, org/funding strategy). Use it where getting the frame right the first time avoids many cheaper rounds of rework later, not for routine drafting or anything that repeats.
-- Opus 5.5 reviews every adversarial-review round; Sonnet 5.5 drafts and revises, except that Fable drafts Doc_04 and Doc_10, and writes the Church Family Tree's story briefs (Opus plans and mends them).
+- Opus 5.5 reviews every adversarial-review round; Sonnet 5.5 drafts and revises, except that Fable drafts Doc_04 and Doc_10. New Church Family Tree work follows the engine's own model table (`Build/Ministry/Features/Church-Family-Tree/Engine/steps/coordinator.md`), where Fable writes the stories and Opus writes the other briefs.
 - One exception: modern-English renderings the voice speaks (a quote's `modern_rendering`, and any re-rendering of it) are authored by Opus. Sonnet did not hold the rendering bar on them (every clause, nothing added, one thought per sentence, nothing past about 25 words, no word whose modern sense misleads). Everything else still drafts on Sonnet.
 - The weekly allowance resets Friday at 2:00 pm, and at least half of it goes to building. Every world keeps two ledgers: allowance share, and metered spend in dollars. Start a world only when the remaining build allocation covers a typical world plus a reserve; heavy steps go early in the week.
 - From round 2 onward, do a targeted recheck at lower effort (only what changed, against prior findings) instead of a full re-review from scratch.

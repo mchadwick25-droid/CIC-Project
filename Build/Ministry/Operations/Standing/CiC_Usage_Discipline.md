@@ -1,10 +1,10 @@
 # Usage discipline — Mark's own account settings
 
-The cost rules threads follow live in `CLAUDE.md` (2.2 models, 2.3 budget, 3.2 spending, 3.3 context). This page holds only the account-level settings Mark manages himself, which moved out of `CLAUDE.md` on 2026-10-19.
+The cost rules threads follow live in `CLAUDE.md`, "Usage/credit discipline". This page holds only the account-level settings Mark manages himself. They were split out of `CLAUDE.md` on 2026-10-19, and the 2026-10-21 restoration put the original text back there, so both files state them.
 
 ## The plan
 
-- The account is on Max-200. $200 a month is a real financial stretch, not a comfortable ceiling with room to spend past. The hard-cap rule itself is `CLAUDE.md` 2.3.
+- The account is on Max-200. $200 a month is a real financial stretch, not a comfortable ceiling with room to spend past. The hard-cap rule itself is in `CLAUDE.md`, "Usage/credit discipline".
 - Max-200 draws Claude chat, Claude Code, and Cowork from one shared usage pool. When more than one surface is in use, watch the total burn across all of them, not just one session.
 
 ## Settings to keep
