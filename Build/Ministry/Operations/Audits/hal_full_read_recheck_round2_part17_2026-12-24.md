@@ -94,3 +94,12 @@ No record in this set carries a `telling`. The unchanged records (she-put-on-sac
 - npnf206: Ep. 22 sec. 28; Ep. 77 secs. 3-4; Ep. 108 secs. 6, 20, 27; Ep. 125 sec. 12; Ep. 127 secs. 3, 5, 7, 10, 12-14; Epp. 135, 137, 138, 139; the preface to the books of Solomon; Against John of Jerusalem secs. 13 and 42; searches for "copyist", "secretar", "catechumen", "forty".
 - npnf203: Rufinus's Apology II.8; Jerome's Apology III.24; De Viris ch. 135. npnf211: Dialogue I.8-9. npnf105: Proceedings of Pelagius chs. 65-66.
 - Source records: attack-letters-416, rufinus-apology, vulgate-prefaces, sulpitius-dialogues, jerome-ep45, ep108, ep125, ep127.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-24. Round 2 was a targeted recheck of the round 1 findings and the fix diff, and a test of the fifteen shared matters in the spoken fields of every record, changed or not. Across the 17 files it returned 13 pass (six of them with non-blocking findings) and 4 revise (parts 5, 10, 11 and 17), with 6 blocking and 10 non-blocking findings and no date missing. The build thread opened each cited passage and applied all 16, together with part 11's note that `hal.dw.hell` carried the same half sentence as `hal.demo.hell`: 25 wording and locus changes in 17 records. Four used other words than the reviewer's: the recorded telling of `hal.story.marcella-standing` took three added words and nothing else; `hal.story.rome-crisis` says "church document", Jerome's own word, because the horizon gate rejects "record"; `hal.term.propositum` leaves "Latin" out of one field for the readability floor; `hal.term.virginitas` names Rufinus with "took offense". Part 12's note on fuller line ranges for one `hal.limit.martyrdom` locus was left, since the reviewer found the present ranges not wrong. Each changed record's notes file ends with a section "Round 2 review fixes (applied by the build thread)".
+
+The round 2 corrections went to round 3, the last round the build cycle allows.
+
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

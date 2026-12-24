@@ -69,3 +69,12 @@ Matters 1, 8, 9, 13 and 15 are not told in these eight records. No hostile telle
 - All hal records for "God's sentence", "judgment on", "Nicaea", "Nicene" and "great council".
 - The spoken fields of the eight records, by script, for the horizon words, years after 420, "Goths", "Alaric", "Ostia", "Pelagius", "Aventine", "August", "secretary", "burned", "driven". One hit: "driven out of Rome" in hal.dw.suffering is the crowd's threat against the monks (8113-8114), which is true.
 - The gate checks horizon, quote-verbatim, quote-locus, reading-card, schema-validation, use-note-shape, no-build-attribution and voice-perspective, through `m1_world.py`: 0 findings each for hal.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-24. Round 2 was a targeted recheck of the round 1 findings and the fix diff, and a test of the fifteen shared matters in the spoken fields of every record, changed or not. Across the 17 files it returned 13 pass (six of them with non-blocking findings) and 4 revise (parts 5, 10, 11 and 17), with 6 blocking and 10 non-blocking findings and no date missing. The build thread opened each cited passage and applied all 16, together with part 11's note that `hal.dw.hell` carried the same half sentence as `hal.demo.hell`: 25 wording and locus changes in 17 records. Four used other words than the reviewer's: the recorded telling of `hal.story.marcella-standing` took three added words and nothing else; `hal.story.rome-crisis` says "church document", Jerome's own word, because the horizon gate rejects "record"; `hal.term.propositum` leaves "Latin" out of one field for the readability floor; `hal.term.virginitas` names Rufinus with "took offense". Part 12's note on fuller line ranges for one `hal.limit.martyrdom` locus was left, since the reviewer found the present ranges not wrong. Each changed record's notes file ends with a section "Round 2 review fixes (applied by the build thread)".
+
+The round 2 corrections went to round 3, the last round the build cycle allows.
+
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

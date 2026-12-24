@@ -79,3 +79,12 @@ Minimal fix: after "before the day of judgment" add "; the sinner who believes i
 - `records/hal` searched for the old wordings ("men in chains", "her heirs", "against his answers", "After that dream", "does not say whether", "no text of ours tells", "told only in", "this Latin word"): none is left in a spoken field where it was at fault. "Men in chains" stands only in the dw.empire locus label, which is unspoken.
 - `cic/texts` searched for "propositum" and for the Latin of Ep. 22 sec. 3: the second is not there.
 - The world gate script, read-only, for the eleven checks the fix brief names: 0 lines each.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-24. Round 3 is the last round the build cycle allows; no fourth round was run. It found every round 2 finding fixed in every field where it stood and returned PASS WITH NON-BLOCKING: no blocking finding, and two pointers, one of wording and one of citation. Both were applied as the reviewer worded them: `hal.term.virginitas`, `senses.translational`, now says "Rufinus says that many took offense at Jerome's books on it", and the Against the Pelagians locus of `hal.dw.hell` now names the ground of the sentence added in round 2. Neither is a change of substance, so they start no new round.
+
+These two changes are the build thread's own and no reviewer has seen them; they are put to the project lead in the pull request and in Open Gaps entry OG-42. The reviewer's two notes are carried there too: the recorded telling of `hal.story.marcella-standing` now differs further from its audio, and whether the Latin of Ep. 22 uses "propositum" to Eustochium is worth looking up, since no Latin text of the letter is vendored.
+
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).

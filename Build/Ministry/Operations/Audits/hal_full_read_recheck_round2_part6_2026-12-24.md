@@ -66,3 +66,12 @@ No recorded telling is in this set.
 - Ranges printed: npnf206 46343; 46626-46655; 47034-47038; 47119-47125; 47203-47209; 47602-47611; 48126-48145; 8399-8400; 8605-8642; 8695-8698; 8109-8118; 21406-21411; 21691-21699; 26035-26110; 26157-26190; 28468-28482; 28529-28533; 28596-28600. npnf101 32450-32483; 32516-32561; 33905-33935; 35700-35751. npnf203 55428-55434; 55456-55462. npnf211 2889-2900. Every range this round added or changed holds the words it cites.
 - Source records for scope: vulgate-prefaces, sulpitius-dialogues, augustine-letters, jerome-marcella-letters. This round added no new `sources` entry in this set. The two lengthened loci (Amos preface, div vii.iv; Origen homilies preface, div vii.ii) are inside the registered divisions.
 - Front matter parsed for all eight: no duplicate source, every entry has `source_id` and `locus`, every license is `public-domain`, bodies empty, all manifestations are plain strings.
+
+## Disposition
+
+Written by the build thread after the recheck, 2026-12-24. Round 2 was a targeted recheck of the round 1 findings and the fix diff, and a test of the fifteen shared matters in the spoken fields of every record, changed or not. Across the 17 files it returned 13 pass (six of them with non-blocking findings) and 4 revise (parts 5, 10, 11 and 17), with 6 blocking and 10 non-blocking findings and no date missing. The build thread opened each cited passage and applied all 16, together with part 11's note that `hal.dw.hell` carried the same half sentence as `hal.demo.hell`: 25 wording and locus changes in 17 records. Four used other words than the reviewer's: the recorded telling of `hal.story.marcella-standing` took three added words and nothing else; `hal.story.rome-crisis` says "church document", Jerome's own word, because the horizon gate rejects "record"; `hal.term.propositum` leaves "Latin" out of one field for the readability floor; `hal.term.virginitas` names Rufinus with "took offense". Part 12's note on fuller line ranges for one `hal.limit.martyrdom` locus was left, since the reviewer found the present ranges not wrong. Each changed record's notes file ends with a section "Round 2 review fixes (applied by the build thread)".
+
+The round 2 corrections went to round 3, the last round the build cycle allows.
+
+
+Simulated review — informational only, not an Article 31 substitute (Constitution Article 31).
