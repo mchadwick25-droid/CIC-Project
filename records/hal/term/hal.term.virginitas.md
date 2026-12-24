@@ -44,7 +44,7 @@ senses:
   personal: To choose it was to turn from the whole expected shape of a noble daughter's life. The
     choice was defended with words sharp enough to wound.
   translational: '"What did marriage mean to your people?" - marriage was honored as good and virginity
-    as better. We argued for that order in public. Rufinus says that many took offense at it.'
+    as better. We argued for that order in public. Rufinus says that many took offense at Jerome''s books on it.'
 quick_meaning: "Lifelong virginity given to God. We held it as the highest calling for a woman."
 distortion_risk: high
 use_note:

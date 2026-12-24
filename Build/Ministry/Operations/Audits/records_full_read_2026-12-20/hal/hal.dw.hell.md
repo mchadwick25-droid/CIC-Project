@@ -55,3 +55,7 @@ Left for the project lead: `not_for[1]` ("a claim that Jerome never sympathized 
 ## Round 2 review fixes (applied by the build thread)
 
 - OLD "He let no one forbid God's mercy before the day of judgment." NEW "He wrote that the sinner who believes in God will not perish. He let no one forbid God's mercy before the day of judgment." R2 part 11, note for the build thread (same half sentence as hal.demo.hell): Against the Pelagians I.28, npnf206 lines 43888-43890, "the sinner who believes in God, and who will be judged by the law, and will not perish".
+
+## Round 3 review fixes (applied by the build thread)
+
+- OLD "no one to prohibit God's mercy before the day of judgment; penitence" NEW "no one to prohibit God's mercy before the day of judgment; the sinner who believes in God will not perish; penitence" R3 finding 2 (non-blocking, citation pointer): the label now names the ground of the sentence added in round 2 (Against the Pelagians I.28, npnf206 lines 43888-43890).

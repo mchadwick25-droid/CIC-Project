@@ -18,7 +18,7 @@ sources:
   locus: Book I secs. 25-27 (the charge and the answer); Book II secs. 12-13 (the renunciation of Origen's universal restoration)
   license: public-domain
 - source_id: hal.source.jerome-against-pelagians
-  locus: Book I secs. 28, 33 (mercy blended with God's threatenings; no one to prohibit God's mercy before the day of judgment; penitence a copy of the grace of baptism)
+  locus: Book I secs. 28, 33 (mercy blended with God's threatenings; no one to prohibit God's mercy before the day of judgment; the sinner who believes in God will not perish; penitence a copy of the grace of baptism)
   license: public-domain
 retrieval:
   tier: 1
