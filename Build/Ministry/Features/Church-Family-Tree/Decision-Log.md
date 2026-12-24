@@ -9354,7 +9354,7 @@ Drafted on Sonnet; Opus reviewed. Every line was checked against its page. Censu
 
 The tool is not changed and no recording run is made for the grandsons of Jude, Pergamum's witnesses, Vienne and Lyon, the Scillitan martyrs, the Easter quarrel and Potamiaena and Basilides. The six stories stay live as text. The Scattered Households re-plan after Friday's allowance reset stands.
 
-## 2026-12-18 — Brief engine change order M36: find the story first, and send structure back to the plan (Mark)
+## 2026-12-18 — Brief engine change order M38: find the story first, and send structure back to the plan (Mark)
 
 **What Mark asked.** Mark, 2026-12-18: "this is a conversation i had about the engine (not the specific story), we want an engine that can produce this quality on all stories." With it he pasted an outside conversation that proposed a six-stage engine, three levels of editorial authority and a 30-subject trial. That conversation was read as input, not as decisions.
 
@@ -9371,15 +9371,15 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 7. The trial on real waiting subjects: twelve, then thirty.
 8. One evidence store shared by the tree and Church in Conversation is parked (Open-Gaps 561).
 
-**The change, named.** New: `Engine/steps/discover.md` (ten questions and the central story; the re-plan), `Engine/steps/story-edit.md` (the whole hearing, and each finding sorted as structural or sentence), `Engine/steps/trial.md` (subjects, outside reviews, the freeze and the measures), `Engine/kinds/tradition.md` (Mark's test, "Who they were, what they believed and how the lived it out over the life of the tradition", and "The focus should be the tradition and the people in it", both of 2026-12-18), `Engine/kinds/era.md` and `Engine/kinds/river.md`. Changed: `Engine/steps/coordinator.md` (discovery, the story editor, REPLAN, `ruling outside` and `ruling replan`); `Engine/steps/plan.md` (the center from the central story); `Engine/Focus.md` (the center from discovery; the tradition row points to its test); `Engine/steps/seats.md` (the plan seats name the central story and say whether they would stay; "no" blocks as bar 20); `Engine/Bar.md` (the three levels under How findings are given; a one-line tell or a count is a note; a brief heard whole as machine-made blocks; bar 11's word counts and bar 12's sentence count leave the bar); `Engine/steps/claims-check.md` and `Engine/steps/ai-skeptic.md` (tells weighed as Bar.md now gives them); `Engine/steps/outside-review.md` (a structural point is listed, not mended; REPLAN); `Engine/steps/write.md` (the mend takes the sentence findings); `Engine/steps/research.md` (a tradition's beliefs get their own sweep); `Engine/standard/witness-aloud.md` (the attribution line); `Engine/README.md` (the freeze); `Engine/checks/tally.py` and `test_checks.py` (Discovery.md and Story-Edit.md before their counts; REPLAN; three rounds of checking; a seat's `stay: no`). `Rulings.md` M36; `Lock.md` written under M36. No limit changed.
+**The change, named.** New: `Engine/steps/discover.md` (ten questions and the central story; the re-plan), `Engine/steps/story-edit.md` (the whole hearing, and each finding sorted as structural or sentence), `Engine/steps/trial.md` (subjects, outside reviews, the freeze and the measures), `Engine/kinds/tradition.md` (Mark's test, "Who they were, what they believed and how the lived it out over the life of the tradition", and "The focus should be the tradition and the people in it", both of 2026-12-18), `Engine/kinds/era.md` and `Engine/kinds/river.md`. Changed: `Engine/steps/coordinator.md` (discovery, the story editor, REPLAN, `ruling outside` and `ruling replan`); `Engine/steps/plan.md` (the center from the central story); `Engine/Focus.md` (the center from discovery; the tradition row points to its test); `Engine/steps/seats.md` (the plan seats name the central story and say whether they would stay; "no" blocks as bar 20); `Engine/Bar.md` (the three levels under How findings are given; a one-line tell or a count is a note; a brief heard whole as machine-made blocks; bar 11's word counts and bar 12's sentence count leave the bar); `Engine/steps/claims-check.md` and `Engine/steps/ai-skeptic.md` (tells weighed as Bar.md now gives them); `Engine/steps/outside-review.md` (a structural point is listed, not mended; REPLAN); `Engine/steps/write.md` (the mend takes the sentence findings); `Engine/steps/research.md` (a tradition's beliefs get their own sweep); `Engine/standard/witness-aloud.md` (the attribution line); `Engine/README.md` (the freeze); `Engine/checks/tally.py` and `test_checks.py` (Discovery.md and Story-Edit.md before their counts; REPLAN; three rounds of checking; a seat's `stay: no`). `Rulings.md` M38; `Lock.md` written under M38. No limit changed.
 
 **Kept as it was.** Rigor, bars 1 to 9, is unchanged. The reading-level hard limits stay blocking, as the program's readability target requires, and so does a chain (M34). The Brief Kit's own era, river and tradition pages are not edited (Mark, 2026-11-26). Their rules that name historians aloud or tell Dominant Modern Reconstruction claims plainly were not carried over, since bars 3 and 5 and Focus's Eras and rivers already rule otherwise. The one-file trial on Scattered Households is untouched: `Length.md` and `standard/telling.md` did not change.
 
 **What follows.** A re-planned brief uses one of its three rounds, so it reaches Mark before its outside review, and he may order it (`ruling outside`). The judged set was run again with the scripts and reaches the same verdicts as before; no sitting holds the new questions, so discovery, the story editor and the stay question are first tested in the trial. The replay of both standards is unchanged. The trial waits for Mark to start it. The change merges after the Scattered Households redo (#2043) lands.
 
-## 2026-12-18 — M36 trimmed: limits on the hands removed (Mark)
+## 2026-12-18 — M38 trimmed: limits on the hands removed (Mark)
 
-**Decided.** Mark, 2026-12-18: "remove any unnessessary rules or agent limitations" (relayed by the project coordinator). It is carried as part of M36, and the M36 row in `Engine/Rulings.md` now quotes it.
+**Decided.** Mark, 2026-12-18: "remove any unnessessary rules or agent limitations" (relayed by the project coordinator). It is carried as part of M38, and the M38 row in `Engine/Rulings.md` now quotes it.
 
 **Removed.**
 - The cap of three notes for a check (`Engine/Bar.md`).
@@ -9394,11 +9394,11 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 
 **Checked.** The judged set reaches the same verdicts as before the trim (seats-opus 1 of 8, seats-sonnet 3 of 12), and both standards replay as locked.
 
-## 2026-12-18 — Brief engine change order M37: the standard, and ten rulings lifted or loosened (Mark)
+## 2026-12-18 — Brief engine change order M39: the standard, and ten rulings lifted or loosened (Mark)
 
 **What came to Mark.** He asked what would get briefs generated with the rigor, craft and accessibility his audience needs, at the quality and cost he is working toward, and asked for the engine to be refined "until we get the standard we are striving for, not perfection but scholorly appreciation". The engine thread set out the standard and recommended lifting or loosening ten of his 144 rulings, all of form or process, keeping every rigor ruling, on the page "Brief engine: the standard and what to lift".
 
-**Decided.** Mark, 2026-12-18: "Yes, go ahead" (relayed by the project coordinator), to the ten changes and the standard. `Engine/Rulings.md` M37.
+**Decided.** Mark, 2026-12-18: "Yes, go ahead" (relayed by the project coordinator), to the ten changes and the standard. `Engine/Rulings.md` M39.
 
 **The standard.** A first draft meets it when all of these hold:
 1. A fresh reader with the sources and none of the engine's pages finds no rigor fault (bars 1 to 9). Every quote matches its vendored source, checked by two methods. Contested claims are told as contested, each witness credited. A tradition meets Mark's test: who they were, what they believed across its full range, Christ included, how they lived it out, and how that changed over the tradition's life.
@@ -9428,11 +9428,11 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 
 **What follows.** The engine is refined on blind runs against the standard: Scattered Households, then one era 10 story and one person, until two first drafts in a row meet it, or after four runs. Each run is recorded in `Trial.md`, Refining runs.
 
-## 2026-12-18 — Refining run 1 (Scattered Households, blind) scored, and the hands changed (M37 loop)
+## 2026-12-18 — Refining run 1 (Scattered Households, blind) scored, and the hands changed (M39 loop)
 
-**Ruling:** Mark's "Yes, go ahead" (M37) to the refinement loop: score each blind first draft against the standard in `Trial.md`, and change how the hands work, not the bar, until two first drafts in a row meet it or four runs are done.
+**Ruling:** Mark's "Yes, go ahead" (M39) to the refinement loop: score each blind first draft against the standard in `Trial.md`, and change how the hands work, not the bar, until two first drafts in a row meet it or four runs are done.
 
-**Run 1.** The blind Scattered Households first draft, on the trimmed engine (6473484, before M37), scored from the copy of its folder the blind run thread shared.
+**Run 1.** The blind Scattered Households first draft, on the trimmed engine (6473484, before M39), scored from the copy of its folder the blind run thread shared.
 
 - Rigor: 6 of 155 sentences not held (Source-Check), 22 sentences heard in the narrator's voice where a source spoke (Claims-Check), and one stop: Clement as "the third to lead Rome's church after the apostles", Irenaeus's count. All are sentence findings, and the checks found on the first pass several of the faults the two outside reviews found by hand (Clement's count, "hostile" Pliny, the "servers", Hermas's repentance).
 - Seats: all six retell the plan's center; five hear the middle as a tour of books or the writers' story; several would not stay to the end.
@@ -9441,7 +9441,7 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 - Tokens: 2,843,543 to the story edit (2,501,627 reported), past the 2.5M set for a tradition before any mend.
 - Met: no.
 
-**Why it fell short.** The plan listed its rows in the order of the documents, so the middle became a tour of them; the tradition page said "one story, in order", and the documents are the dated anchors. Each witness to the same practice got its own telling, so the length doubled, and the write step followed the plan's parts but not its length. The opening fault falls under M37's whole picture in the first minute, which the draft was written before.
+**Why it fell short.** The plan listed its rows in the order of the documents, so the middle became a tour of them; the tradition page said "one story, in order", and the documents are the dated anchors. Each witness to the same practice got its own telling, so the length doubled, and the write step followed the plan's parts but not its length. The opening fault falls under M39's whole picture in the first minute, which the draft was written before.
 
 **What changed (the hands only; no bar, check or limit):**
 - `Engine/kinds/tradition.md`, The telling: the middle is built from what they lived through together (meeting and the meal, giving, leading, quarrels, trials); each told once at its fullest witness, through people acting, another witness joining in a clause; time runs through it and a change is named where it happens; a document or writer is never the unit. Traps: the same practice told again from each witness.
@@ -9452,9 +9452,9 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 
 **What follows:** run 2 is an era 10 story, run 3 a person, each blind on the new head. The Scattered Households re-plan already under way finishes on 1debe4a and is reported by its own thread.
 
-## 2026-12-18 — The tally gives a re-plan a whole planning (M37, steps/plan.md)
+## 2026-12-18 — The tally gives a re-plan a whole planning (M39, steps/plan.md)
 
-**Ruling:** M37 ("Yes, go ahead"): a plan that fails twice is written a third time from `Discovery.md`, a test that is one of the three rounds (`Engine/steps/plan.md`).
+**Ruling:** M39 ("Yes, go ahead"): a plan that fails twice is written a third time from `Discovery.md`, a test that is one of the three rounds (`Engine/steps/plan.md`).
 
 **What was wrong.** The Scattered Households blind run found that after a re-plan the tally opened only one more plan test, so a re-plan's second failure printed MARK, where `steps/plan.md` gives it a third test written from Discovery.
 
@@ -9462,9 +9462,9 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 
 **Kept:** every ruling (144/144), the bar, the standard and the judged set (1 of 8, 3 of 12).
 
-## 2026-12-18 — Refining run 1's re-plan: the plan test, and what came of a tradition (M37 loop)
+## 2026-12-18 — Refining run 1's re-plan: the plan test, and what came of a tradition (M39 loop)
 
-**Ruling:** M37 ("Yes, go ahead"): the refinement loop changes how the hands work, not the bar.
+**Ruling:** M39 ("Yes, go ahead"): the refinement loop changes how the hands work, not the bar.
 
 **What happened.** Run 1's re-plan, on 1debe4a (before the tradition telling changed at cff53e7), was written three times and failed its plan test each time, so no second draft was written (4.08M tokens in all). Each time one of the two seats heard a list or a partial match, and a seat that passed one version failed the next. A fresh reader of the blind first draft beside the six-round brief, both blind as A and B: the blind draft is stronger on who they were, what they believed and change over time; the six-round is stronger on story, voice, crediting and ending; the blind draft told five one-sided claims as fact and slips into how the record came down (the 1873 find, the book list of 367, the copyists).
 
@@ -9478,13 +9478,13 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 
 **What follows:** runs 2 and 3 are running on cff53e7. Run 4 is the Scattered Households again, blind, on the new head, to see whether the shape and the plan test hold.
 
-## 2026-12-18 — Change orders M38 and M39: a split plan test goes to a draft, and only rigor stops a brief (Mark)
+## 2026-12-18 — Change orders M40 and M41: a split plan test goes to a draft, and only rigor stops a brief (Mark)
 
-**Decided.** Mark, 2026-12-18, both relayed by the project coordinator. "Yes, go to a draft": when the two plan-test seats disagree, the plan goes on to a draft with their objections kept, unless a source fault or a broken shape makes it unworkable (`Engine/Rulings.md` M38). "Yes, split them", to the question whether findings should be split in two: one kind stops a draft (invented events, unsupported quotes, wrong attribution, real date errors, or a claim stated as fact when the evidence does not support it); the other only guides the next mend, such as how engaging the opening is, a section that feels like a list, or a weak transition (`Engine/Rulings.md` M39). Both answer an outside comparative review of refining run 1 that Mark pasted on 2026-12-18, which was taken as input, not as a ruling.
+**Decided.** Mark, 2026-12-18, both relayed by the project coordinator. "Yes, go to a draft": when the two plan-test seats disagree, the plan goes on to a draft with their objections kept, unless a source fault or a broken shape makes it unworkable (`Engine/Rulings.md` M40). "Yes, split them", to the question whether findings should be split in two: one kind stops a draft (invented events, unsupported quotes, wrong attribution, real date errors, or a claim stated as fact when the evidence does not support it); the other only guides the next mend, such as how engaging the opening is, a section that feels like a list, or a weak transition (`Engine/Rulings.md` M41). Both answer an outside comparative review of refining run 1 that Mark pasted on 2026-12-18, which was taken as input, not as a ruling.
 
-**How M39 is read.** The stopping kind is the rigor lines of `Engine/Bar.md` (1 to 9) and a false belief (22); the five examples in Mark's question are all among them. Every other line guides the one mend, structural findings and every seat's answer included. The hard limits of `checks/check_brief.py` and a record fault from `checks/check_record.py` still stop a brief, as before; they are checks, not findings.
+**How M41 is read.** The stopping kind is the rigor lines of `Engine/Bar.md` (1 to 9) and a false belief (22); the five examples in Mark's question are all among them. Every other line guides the one mend, structural findings and every seat's answer included. The hard limits of `checks/check_brief.py` and a record fault from `checks/check_record.py` still stop a brief, as before; they are checks, not findings.
 
-**What follows from it, named.** A structural finding on a draft no longer sends it back to the plan on its own: the author changes the plan where the finding touches, then the text, in the one mend. This replaces M36's "a structural fault goes back to the plan" for a brief already written. Mark can still order a re-plan with `ruling replan`, beyond the three rounds. The seats no longer hear the mended text again, since what they answer now guides and does not stop. The recheck rules only on a dispute of a finding that stops; a dispute of one that guides stands with its reason. After the outside review, only a stopping finding goes to Mark.
+**What follows from it, named.** A structural finding on a draft no longer sends it back to the plan on its own: the author changes the plan where the finding touches, then the text, in the one mend. This replaces M38's "a structural fault goes back to the plan" for a brief already written. Mark can still order a re-plan with `ruling replan`, beyond the three rounds. The seats no longer hear the mended text again, since what they answer now guides and does not stop. The recheck rules only on a dispute of a finding that stops; a dispute of one that guides stands with its reason. After the outside review, only a stopping finding goes to Mark.
 
 **What changed.**
 - `Engine/checks/tally.py`: the plan test passes with the objections kept for the writer where one seat faults the plan, and fails where both do or the shape is broken. Findings are sorted into those that stop (bars 1 to 9 and 22, a finding not held, or a finding with no bar) and those that guide. The full check gives MEND where any finding stands, MARK only for a stop the plan sent to Mark; REPLAN is no longer printed. The recheck gives OPEN only for a stopping finding; the outside check gives MARK only for one.
@@ -9494,7 +9494,7 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 - `Engine/steps/write.md`, Mend: rigor and a false belief must be settled, the rest guide; a structural finding changes the plan where it touches, then the text; a kept sentence is listed under Disputed with its reason. The writer weighs each objection the plan test kept.
 - `Engine/steps/seats.md`, `Engine/steps/recheck.md`, `Engine/steps/story-edit.md`, `Engine/steps/outside-review.md`, `Engine/steps/coordinator.md` and `Engine/steps/discover.md`: brought in line; REPLAN removed, `ruling replan` kept.
 
-**Hand changes under the M37 loop, from the same outside review (no bar, check or limit):**
+**Hand changes under the M39 loop, from the same outside review (no bar, check or limit):**
 - `Engine/standard/witness-aloud.md`: a claim only one witness makes, or a judgment of theirs, stays in their voice, credited in the sentence that tells it (bar 6). The review found source claims becoming the narrator's.
 - `Engine/standard/accessibility.md`, Today's English: our own sentences never borrow a translation's phrasing; it stays inside the quote (bars 17 and 21). The review found translated word order in the narrator's lines.
 - `Engine/kinds/tradition.md`, The telling: the whole picture is told through people acting, never a sentence that lists what they held. The review found engineered summary paragraphs.
@@ -9504,28 +9504,28 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 
 **What follows:** runs 2, 3 and 4 stopped at the weekly usage limit before their folders landed, and are to be run again blind on the new head.
 
-## 2026-12-18 — Refining run 4 (Scattered Households, blind, again) scored, and the plan marks each scene's fullest witness (M37 loop)
+## 2026-12-18 — Refining run 4 (Scattered Households, blind, again) scored, and the plan marks each scene's fullest witness (M39 loop)
 
-**Ruling:** M37 ("Yes, go ahead"): score each blind first draft against the standard in `Trial.md`, and change how the hands work, not the bar.
+**Ruling:** M39 ("Yes, go ahead"): score each blind first draft against the standard in `Trial.md`, and change how the hands work, not the bar.
 
-**Run 4.** The Scattered Households again, blind, on caa44b9: after M37's tradition shape, before M38, M39 and the hand changes at 3e80c153. Its plan failed its test once (a list) and passed when written again. The draft is 2,390 words against a plan of about 2,100; grade 8.5, ease 70.8. All six seats retold the plan's center and answered "story". The source check held all but 5 of 112 sentences; the claims check found 15, 14 of them a witness's claim or verdict told in the narrator's voice. The story edit found 2 structural faults: the middle runs writer by writer, and time follows the documents. It did not meet the standard (rigor, the seats and right the first time); reading met it; it cost 3.93M tokens, 0.67M of them seats run again after the usage limit.
+**Run 4.** The Scattered Households again, blind, on caa44b9: after M39's tradition shape, before M40, M41 and the hand changes at 3e80c153. Its plan failed its test once (a list) and passed when written again. The draft is 2,390 words against a plan of about 2,100; grade 8.5, ease 70.8. All six seats retold the plan's center and answered "story". The source check held all but 5 of 112 sentences; the claims check found 15, 14 of them a witness's claim or verdict told in the narrator's voice. The story edit found 2 structural faults: the middle runs writer by writer, and time follows the documents. It did not meet the standard (rigor, the seats and right the first time); reading met it; it cost 3.93M tokens, 0.67M of them seats run again after the usage limit.
 
-**Why it fell short.** The plan was built by what they lived through (the meeting and the meal, the shared purse, hated for the name), as M37 asks. But each scene's rows were listed source by source, with four or five witnesses in a scene and none named its fullest. The writer told each witness as its own paragraph, opening on a new writer or book, so the plan's shape came out a tour of documents again, and a scene's witnesses ran in the order they were listed, not in time. `kinds/tradition.md` already says each experience is told once, at its fullest witness, with another witness joining it in a clause; the plan gave the writer no way to see which was which.
+**Why it fell short.** The plan was built by what they lived through (the meeting and the meal, the shared purse, hated for the name), as M39 asks. But each scene's rows were listed source by source, with four or five witnesses in a scene and none named its fullest. The writer told each witness as its own paragraph, opening on a new writer or book, so the plan's shape came out a tour of documents again, and a scene's witnesses ran in the order they were listed, not in time. `kinds/tradition.md` already says each experience is told once, at its fullest witness, with another witness joining it in a clause; the plan gave the writer no way to see which was which.
 
-**The stop for Mark, settled at source.** The claims check stopped on "Their churches were households of husbands and wives, children, widows and slaves", asking whether a listener hears house churches everywhere. The source check held the sentence (Ignatius greets Smyrna's households, wives and children; Polycarp writes to Philippi's wives and widows; a slave of Caesar stands trial at Rome), and it does not say where they met. Saying "made up of households" settles any doubt in the one mend. It needs no ruling from Mark. Under M39 such a point guides or is mended; it does not send a brief to Mark.
+**The stop for Mark, settled at source.** The claims check stopped on "Their churches were households of husbands and wives, children, widows and slaves", asking whether a listener hears house churches everywhere. The source check held the sentence (Ignatius greets Smyrna's households, wives and children; Polycarp writes to Philippi's wives and widows; a slave of Caesar stands trial at Rome), and it does not say where they met. Saying "made up of households" settles any doubt in the one mend. It needs no ruling from Mark. Under M41 such a point guides or is mended; it does not send a brief to Mark.
 
 **What changed (the hands only; no bar, check or limit):**
 - `Engine/templates/Plan.md`, Rows: for a tradition, each group's rows run in time order, its fullest witness is marked, and every other row is marked as joining it in a clause.
 
-**Already changed at 3e80c153, after this run started:** a claim only one witness makes stays in their voice (`Engine/standard/witness-aloud.md`), which answers 14 of the claims check's 15; structural findings guide the one mend rather than sending the brief back to the plan (M39).
+**Already changed at 3e80c153, after this run started:** a claim only one witness makes stays in their voice (`Engine/standard/witness-aloud.md`), which answers 14 of the claims check's 15; structural findings guide the one mend rather than sending the brief back to the plan (M41).
 
 **Kept:** every ruling (146 rows hold their line), the bar, the checks and the standard.
 
 **What follows:** runs 2 (Petrograd, 1922) and 3 (Charles de Foucauld) are scored as their folders land. A later run uses the new head.
 
-## 2026-12-18 — Refining run 2 (Petrograd trial, 1922, blind) scored, and the center in the first minute stops at its turn (M37 loop)
+## 2026-12-18 — Refining run 2 (Petrograd trial, 1922, blind) scored, and the center in the first minute stops at its turn (M39 loop)
 
-**Ruling:** M37 ("Yes, go ahead"): score each blind first draft against the standard in `Trial.md`, and change how the hands work, not the bar.
+**Ruling:** M39 ("Yes, go ahead"): score each blind first draft against the standard in `Trial.md`, and change how the hands work, not the bar.
 
 **Run 2.** A story, blind, on cff53e7. Its plan failed its test twice and passed the third time. The draft is 1,720 words against a plan of about 1,100; the writer said the plan's rows would not fit. Grade 8.2, ease 70.5. The source check held all but 3 of 85 sentences; the claims check found 4 (bars 4 and 6). All six seats retold the center and answered "story", and all six said it is not told once in order. The story edit found 1 structural fault. It did not meet the standard (rigor, the seats, right the first time and the cost); reading met it. It cost 4.71M tokens to the story edit.
 
@@ -9534,13 +9534,13 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **What changed (the hands only; no bar, check or limit):**
 - `Engine/standard/telling.md`, The story: the plan's center is said plainly up to its turn, and how it ends is told once, where it falls. Bar 11 still holds: the center is told plainly in the first minute, and its end is heard where it happens.
 
-**The run's re-plan.** On cff53e7 the tally sent the brief back to discovery for a re-plan. Under M39 a structural finding guides the one mend instead, and the loop scores first drafts. The re-plan on the old engine would spend more of the week's allowance on a draft the loop does not score.
+**The run's re-plan.** On cff53e7 the tally sent the brief back to discovery for a re-plan. Under M41 a structural finding guides the one mend instead, and the loop scores first drafts. The re-plan on the old engine would spend more of the week's allowance on a draft the loop does not score.
 
 **Kept:** every ruling (146 rows hold their line), the bar, the checks and the standard.
 
-## 2026-12-18 — Refining run 3 (Charles de Foucauld, blind) scored; the loop ends at four runs (M37 loop)
+## 2026-12-18 — Refining run 3 (Charles de Foucauld, blind) scored; the loop ends at four runs (M39 loop)
 
-**Ruling:** M37 ("Yes, go ahead"): score each blind first draft against the standard in `Trial.md`, and change how the hands work, not the bar, until two first drafts in a row meet it or four runs are done.
+**Ruling:** M39 ("Yes, go ahead"): score each blind first draft against the standard in `Trial.md`, and change how the hands work, not the bar, until two first drafts in a row meet it or four runs are done.
 
 **Run 3.** A person in two parts, blind, on cff53e7. Its plan failed its test once and passed the second time. The parts are 997 and 1,019 words against a plan of about 750 and 700; grade 7.3 and 8.4, ease 76.5 and 70.7. The source check held all but 4 of 100 sentences, one of them blocking: the force used at Timiaouin in April 1904 is laid on the column Foucauld rode with, where his diary lays it on the officers of the troop from the Niger. The claims check found 7. All six seats retold the center; five heard a story and the skeptic a list with a repeat. The story edit found 1 structural fault: part two, from 1907 on, walks his letters and diary year by year, one position to a sentence. It did not meet the standard (rigor, the seats, reading in part one, right the first time and the cost). It cost 5.48M tokens to the story edit.
 
@@ -9549,7 +9549,7 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 **What changed (the hands only; no bar, check or limit):**
 - `Engine/kinds/person.md`, Length: part two is the teaching, each idea shown through a moment or their own words, whatever the shape. The teacher's trap keeps "a list of books"; "inside the scope" leaves the length sentence, which the Scope section already sets. The page stays within its limit.
 
-**The loop ends.** Four runs are done and none met the standard, so the loop stops here, as M37 set. The changes made after runs 2, 3 and 4 have not yet been tested on a first draft.
+**The loop ends.** Four runs are done and none met the standard, so the loop stops here, as M39 set. The changes made after runs 2, 3 and 4 have not yet been tested on a first draft.
 
 **Kept:** every ruling (146 rows hold their line), the bar, the checks and the standard.
 
@@ -9573,11 +9573,11 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 
 **Kept:** every ruling, the bar, the checks and the standard. No engine change is made for this run; what comes next goes to Mark.
 
-## 2026-12-19 — Brief engine change order M40: a tradition's material by what they lived through, and a story told in order from its opening (Mark)
+## 2026-12-19 — Brief engine change order M42: a tradition's material by what they lived through, and a story told in order from its opening (Mark)
 
-**What came to Mark.** After six blind first drafts missed the standard (runs 1 to 6, `Trial.md`), the engine thread set out change order M40 on the page "Change order M40: material by what they lived through, and a story's first minute". Part 1 changes how a tradition's material reaches the writer. Part 2 offered two ways to settle a pull between two of his rulings: "what is important has to be mentioned in the first minute" (C33) and "tell it once, in order" (C31).
+**What came to Mark.** After six blind first drafts missed the standard (runs 1 to 6, `Trial.md`), the engine thread set out change order M42 on the page "Change order M40: material by what they lived through, and a story's first minute". Part 1 changes how a tradition's material reaches the writer. Part 2 offered two ways to settle a pull between two of his rulings: "what is important has to be mentioned in the first minute" (C33) and "tell it once, in order" (C31).
 
-**Decided.** Mark, 2026-12-19, both relayed by the project coordinator: "Write up M40", then, asked "Do you approve M40, with 'mention, not tell' for stories?": "Drop my important in first minute, to tell it in order". Read as: M40 approved, with Part 2 replaced by his answer. C33 is lifted; C31 stands. `Engine/Rulings.md` M40; the C33 row leaves it.
+**Decided.** Mark, 2026-12-19, both relayed by the project coordinator: "Write up M40", then, asked "Do you approve M40, with 'mention, not tell' for stories?": "Drop my important in first minute, to tell it in order". Read as: M42 approved, with Part 2 replaced by his answer. C33 is lifted; C31 stands. `Engine/Rulings.md` M42; the C33 row leaves it.
 
 **Part 1, a tradition's material.**
 - `Engine/kinds/tradition.md`, In the research: its one table of rows runs by what they lived through, named in the Theme column, each group in time order, its source in its column. The Telling: each experience is told once, from its main witness; at most two others join it, each in a clause, never a paragraph of its own, and the rest go to the card. "At most two" is a new limit, named on the page Mark approved.
@@ -9593,9 +9593,9 @@ The tool is not changed and no recording run is made for the grandsons of Jude, 
 
 **What follows:** the two fresh blind first drafts the page set out, one tradition and one story, scored against the standard.
 
-## 2026-12-19 — Test run 8 (Guadalajara, 1 April 1927, blind, on M40) scored
+## 2026-12-19 — Test run 8 (Guadalajara, 1 April 1927, blind, on M42) scored
 
-**Ruling:** M40 (Mark, 2026-12-19, "Write up M40"; "Drop my important in first minute, to tell it in order"): two fresh blind first drafts on 126a7cfcd9, one tradition and one story.
+**Ruling:** M42 (Mark, 2026-12-19, "Write up M40"; "Drop my important in first minute, to tell it in order"): two fresh blind first drafts on 126a7cfcd9, one tradition and one story.
 
 **Run 8.** The Guadalajara story again, blind, on 126a7cfcd9. Its plan passed its test the first time. The draft is 1,054 words against a plan of about 850; grade 7.0, ease 76.6. The seats ran on Opus. The coordinator reports that the writer mentioned a background line about the first-minute ruling, likely from the channel's notes in its context, so the writing step may not have been fully blind.
 
@@ -9603,48 +9603,48 @@ All six seats heard a story told once and in order, where under the old first mi
 
 **What it shows so far.** With the first-minute center lifted, the repeat is gone. What remains is sentence-level rigor and the setting's place, and a story that reads below grade 8, as runs 3 and 6 did. No engine change is made until run 7 is scored.
 
-## 2026-12-19 — Test run 7 (Scattered Households, blind, on M40) scored; both M40 tests missed
+## 2026-12-19 — Test run 7 (Scattered Households, blind, on M42) scored; both M42 tests missed
 
-**Ruling:** M40 (Mark, 2026-12-19): two fresh blind first drafts on 126a7cfcd9.
+**Ruling:** M42 (Mark, 2026-12-19): two fresh blind first drafts on 126a7cfcd9.
 
 **Run 7.** The Scattered Households a fourth time, blind, on 126a7cfcd9, every hand on Opus. Its plan failed its test once and passed the second time with the skeptic's objection (a list) kept for the writer. The draft is 2,726 words against a plan of about 2,300; grade 7.8, ease 74.7. The source check held all but 8 of 135 sentences, 6 of them stops; the claims check found 5, 3 of them stops. All six seats retold the center. Three heard the writers' story and one a list; five of six said it is not told once in order. The story edit found 2 structural findings. The middle's spine is its documents, one to a scene in rough date order. The first minute and a half steps forward to 367, leaves the opening scene and returns to it, introduces two books twice, and sums up the trials and quarrels that are later told in full. It did not meet the standard (rigor, the seats, reading below grade 8, right the first time and the cost). It cost 4.94M tokens.
 
-**What M40 changed, and what it did not.**
-- The plan named one main witness for each scene, as M40 asks, and each scene became that witness's document: Rome's letter, Ignatius's letters, the Teaching, Justin, the Shepherd. One main witness a scene, in time order, is a tour of documents by another road.
+**What M42 changed, and what it did not.**
+- The plan named one main witness for each scene, as M42 asks, and each scene became that witness's document: Rome's letter, Ignatius's letters, the Teaching, Justin, the Shepherd. One main witness a scene, in time order, is a tour of documents by another road.
 - For a story, lifting the first-minute center removed the repeat (run 8). For a tradition, the first minute still gives the whole picture (C39, bar 11), and here it did what the story's center did in runs 2 and 6: it told ahead, then went back, and named things that were then introduced again.
 - Both runs read below grade 8, as runs 3 and 6 did; no seat in run 8 heard it talk down.
 
 **Kept:** every ruling, the bar, the checks and the standard. No engine change is made; what comes next goes to Mark.
 
-## 2026-12-19 — Brief engine change order M42: a tradition told on three levels (Mark)
+## 2026-12-19 — Brief engine change order M44: a tradition told on three levels (Mark)
 
 **What came to Mark.** After run 7, the engine thread found that the six-round Scattered Households also tells its middle writer by writer, and reached the people's story only after six mends (page "The tradition's middle: what the six-round brief shows, and a proposal"). Mark then set a frame for a tradition, and the thread proposed writing it into the engine and testing it once.
 
-**Decided.** Mark, 2026-12-19, relayed by the project coordinator: "So we have three levels, introduction, time flow of tradition and separate story and profile stories."; "Pass it on"; asked whether M42 should go into the engine and get one test: "Yes, M42 and test". `Engine/Rulings.md` M42. It also carries his ruling of 2026-12-17, "if we are doing a full story brief then we do less in the tradition brief", which had been given for one brief and was not yet in the engine.
+**Decided.** Mark, 2026-12-19, relayed by the project coordinator: "So we have three levels, introduction, time flow of tradition and separate story and profile stories."; "Pass it on"; asked whether M42 should go into the engine and get one test: "Yes, M42 and test". `Engine/Rulings.md` M44. It also carries his ruling of 2026-12-17, "if we are doing a full story brief then we do less in the tradition brief", which had been given for one brief and was not yet in the engine.
 
 **What changed.**
-- `Engine/kinds/tradition.md`, The telling: a tradition is told on three levels, the opening's summary, the time flow, and the stories and people in their own briefs. The middle is the time flow: its generations in order, who they were, what they believed and how they lived it out, each change named where it happens. A happening or person with its own brief, or waiting for one, gets a sentence or two on what it shows of the people, never its scenes. This replaces M40's one main witness a scene for a tradition.
-- `Engine/kinds/tradition.md`, In the research, and `Engine/templates/Research.md`: a tradition's one table of rows runs in time order, generation by generation, its theme and source in their columns (replacing M40's order by what they lived through).
+- `Engine/kinds/tradition.md`, The telling: a tradition is told on three levels, the opening's summary, the time flow, and the stories and people in their own briefs. The middle is the time flow: its generations in order, who they were, what they believed and how they lived it out, each change named where it happens. A happening or person with its own brief, or waiting for one, gets a sentence or two on what it shows of the people, never its scenes. This replaces M42's one main witness a scene for a tradition.
+- `Engine/kinds/tradition.md`, In the research, and `Engine/templates/Research.md`: a tradition's one table of rows runs in time order, generation by generation, its theme and source in their columns (replacing M42's order by what they lived through).
 - `Engine/templates/Plan.md`, Rows: a tradition's rows go generation by generation, only those the time flow tells; a happening or person with its own brief gets a row or two, the rest go under Where each find goes.
-- `Engine/Rulings.md`: the M40 row now points to its story line in `standard/telling.md`, since its tradition line has gone.
+- `Engine/Rulings.md`: the M42 row now points to its story line in `standard/telling.md`, since its tradition line has gone.
 
-**Kept:** every other ruling (148 rows hold their line), the bar, the checks, the standard and every page's word limit; M41's opening summary. The judged set reaches the same verdicts (seats-opus 1 of 8, seats-sonnet 3 of 12); both standards replay as locked; 79 checks pass.
+**Kept:** every other ruling (148 rows hold their line), the bar, the checks, the standard and every page's word limit; M43's opening summary. The judged set reaches the same verdicts (seats-opus 1 of 8, seats-sonnet 3 of 12); both standards replay as locked; 79 checks pass.
 
 **What follows:** one blind tradition first draft, the Scattered Households from run 7's research, scored against the standard. Judging a brief after its one mend waits for that result.
 
 ## 2026-12-19 — Test run 9 (Scattered Households, three levels, blind) scored
 
-**Ruling:** M42 (Mark, 2026-12-19, "Yes, M42 and test"): one blind tradition first draft on cc14b515ca, from run 7's research.
+**Ruling:** M44 (Mark, 2026-12-19, "Yes, M42 and test"): one blind tradition first draft on cc14b515ca, from run 7's research.
 
 **Run 9.** Built from run 7's research, its rows put in time order, so no research was done again. The run reports three small blindness breaks, none opened: two searches printed lines from the replay standard and the judged set, and a word count printed the model brief's counts. Its plan failed its test once (both seats heard a list) and passed when written again. The draft is 3,836 words against a plan of about 2,700; grade 8.4, ease 71.6. The source check held all but 10 of 187 sentences, 1 of them a stop; the claims check found 11, 9 of them stops. All six seats retold the center; four heard the writers' story, two a list, two a step back. The story edit found 9 structural findings. It did not meet the standard (rigor, the seats, right the first time and the cost); reading met it. It cost 3.66M tokens with the research reused.
 
-**What it shows.** The plan went generation by generation, as M42 asks, but inside each generation it listed its rows document by document (Rome's letter, Bithynia, Ignatius's road), and the draft followed. Pliny, Justin's trial, Lyon, the Easter quarrel and Ignatius's road, each with its own brief or waiting for one, were told at scene length (nine to fourteen sentences each), where M42 gives them a sentence or two. The draft ran 42% past its plan. Five blind tradition first drafts under five versions of the tradition page have all run document by document.
+**What it shows.** The plan went generation by generation, as M44 asks, but inside each generation it listed its rows document by document (Rome's letter, Bithynia, Ignatius's road), and the draft followed. Pliny, Justin's trial, Lyon, the Easter quarrel and Ignatius's road, each with its own brief or waiting for one, were told at scene length (nine to fourteen sentences each), where M44 gives them a sentence or two. The draft ran 42% past its plan. Five blind tradition first drafts under five versions of the tradition page have all run document by document.
 
 **Kept:** every ruling, the bar, the checks and the standard. No engine change is made; what comes next goes to Mark.
 
 ## 2026-12-19 — A tradition is judged after its one mend; the test on run 9 (Mark)
 
-**Decided.** Mark, 2026-12-19, relayed by the project coordinator, asked "Should the standard judge a tradition after its one mend, with that test on run 9?": "Yes, test the mend". `Trial.md`, The standard: a tradition is judged after its one mend, its structural findings mended in it. A story or person is still judged on its first draft. No engine page changes: under M39 every finding already goes to the one mend.
+**Decided.** Mark, 2026-12-19, relayed by the project coordinator, asked "Should the standard judge a tradition after its one mend, with that test on run 9?": "Yes, test the mend". `Trial.md`, The standard: a tradition is judged after its one mend, its structural findings mended in it. A story or person is still judged on its first draft. No engine page changes: under M41 every finding already goes to the one mend.
 
 **The test.** Run 9's own thread makes the one mend (`Engine/steps/write.md`, Mend) from its full check, then the recheck (`Engine/steps/recheck.md`), then six fresh seats hear the mended brief once. The seats' second hearing is for this test only; the engine does not call for it. No new draft and no paid calls.
 
@@ -9680,7 +9680,7 @@ All six seats heard a story told once and in order, where under the old first mi
 
 **Run 11.** A person, era 10 item E-95, blind, on f6f745379d; one part of 1,834 words; grade 8.0, ease 73.7. All six seats heard a story, the people's, told once and in order, and retold the center, where run 3 (the same subject, cff53e7) had a list with a repeat and part two a dated run of sayings. The source check held all but 10 of 85 sentences; with the claims check there are 22 stops, each a phrase larger than its line ("who never met him", "never named", a first name no held line gives, a source's view in the narrator's voice). The story edit found 2 structural findings: the Tamanrasset years told by topic and out of time, and what came of him left out though the research holds it. It did not meet the standard on rigor, right the first time or the cost (5.26M tokens).
 
-**What runs 8, 10 and 11 show.** On the story and person pages as they now stand, three first drafts in a row were heard by all six seats as a story about the people, told once and in order, and reading met the standard in two of three. What keeps them from it is rigor, a phrase at a time, which the source and claims checks catch and the one mend is for (M39); one or two structural findings each; and cost, 3.3M to 5.3M tokens against 2M.
+**What runs 8, 10 and 11 show.** On the story and person pages as they now stand, three first drafts in a row were heard by all six seats as a story about the people, told once and in order, and reading met the standard in two of three. What keeps them from it is rigor, a phrase at a time, which the source and claims checks catch and the one mend is for (M41); one or two structural findings each; and cost, 3.3M to 5.3M tokens against 2M.
 
 **Kept:** every ruling, the bar, the checks and the standard. No engine change is made; what comes next goes to Mark.
 
@@ -9699,3 +9699,28 @@ All six seats heard a story told once and in order, where under the old first mi
 **Run 11, Charles de Foucauld, after its mend.** The mend changed or moved 82 places; the brief is 2,354 words, grade 8.0, ease 73.8. The recheck left one stop: his judgment of Moussa keeps every fault and drops most of the praise he gave with it (bar 2). With the one recheck spent, that sentence goes to Mark. It cost 6.01M tokens.
 
 **Kept:** every ruling, the bar, the checks and the standard. No engine change.
+## 2026-12-24 — Engine change orders M36 and M37: narrow corrections, and merging on Mark's word (Mark)
+
+**Mark (2026-12-24):** "For Church Family Tree, the Engine governs new work and substantive rewrites. Preserve historical work. Narrow factual corrections may follow a proportionate correction process without requiring complete redevelopment of the brief." And: "Merging to main, promotion to live, Frozen status and metered spending require my separate authorization."
+
+**M36, `steps/changes.md`.** A substantive rewrite of a live text runs every step, as before. A narrow factual correction does not: once Mark has ruled on the fault, an Opus hand changes only the wrong words, and a fresh source checker tests each changed sentence. It keeps the standard the text was written under, so a text written on the Brief Kit is not brought onto the engine for a wrong date.
+
+**M37, `steps/release.md`.** A batch's pull request is merged on Mark's word once CI is green.
+
+`README.md` and `PM-Status.md` say the same. No brief, card, model or bar changed. The judged set was not run: neither order touches what a check reads. The Brief Kit is locked and unchanged; its `Launch_Template.md` still says a pull request is merged when CI is green, and `CLAUDE.md` holds over it on that point.
+
+## 2026-12-24 — Engine change orders renumbered on merging main: M36 to M42 become M38 to M44
+
+**What happened.** Main gained two change orders of Mark's dated 2026-12-24, M36 (the Engine governs new work and substantive rewrites; narrow factual corrections follow a proportionate process) and M37 (merging to main, promotion to live, Frozen status and metered spending need his separate authorization). The story-engine branch had used M36 to M42 for its own change orders of 2026-12-18 and 2026-12-19. On merging main into that branch, the branch's seven are renumbered M38 to M44 in `Engine/Rulings.md`, `Engine/Lock.md`, `Trial.md`, `Engine/checks/test_checks.py`, `Open-Gaps.md` and the branch's own Decision-Log entries. Mark's own words are quoted as he wrote them: "Write up M40" is the ruling now numbered M42, and "Yes, M42 and test" the ruling now numbered M44; the page "Change order M40: material by what they lived through, and a story's first minute" is M42.
+
+| Before | Now |
+|---|---|
+| M36 (discovery, structure back to the plan) | M38 |
+| M37 (the standard, ten rulings lifted) | M39 |
+| M38 (a split plan test goes to a draft) | M40 |
+| M39 (findings split: stopping and guiding) | M41 |
+| M40 (a tradition's material; a story told in order) | M42 |
+| M41 (a tradition's summary, not repeated) | M43 |
+| M42 (a tradition on three levels) | M44 |
+
+**Kept.** No page's wording changed in the merge, and main's M36 and M37 stand as main has them. `Engine/steps/changes.md` is locked under M36 and `Engine/steps/release.md` under M37. 150 rows hold their line; 128 locked files match; both standards replay as locked; 79 checks pass; the judged set reaches the same verdicts.

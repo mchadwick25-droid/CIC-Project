@@ -183,16 +183,17 @@ corpus index.
 - The bar is what a church history scholar would call good. A finding
   that a document could be stronger, with nothing wrong, unsupported or
   misleading, is not substantial. It does not justify another round.
-- The review cap and its one exception are in CLAUDE.md 3.4. Name each file `Doc_NN_<Topic>_<Kind>_Round<N>.md`, where `<Kind>`
+- The review cap and its one exception are in CLAUDE.md, "Scaling the build". Name each file `Doc_NN_<Topic>_<Kind>_Round<N>.md`, where `<Kind>`
   is `Review`, `Recheck` or `SpotCheck` and `N` is 1, 2 or 3 in order
   (`Step0_...` for Step 0).
-- Governance vocabulary and closure: CLAUDE.md 4.4. Only Mark closes a world.
+- Governance vocabulary and closure: CLAUDE.md, "Governance vocabulary and closure". Only Mark closes a world.
 - Every open item in a review or phase document gets an entry in
   `Open_Gaps_Tracking.md`. Entries are append-only.
 
 ## Fabrication and voice
 
-- Never invent, readability and safety: CLAUDE.md Part 1. Read every
+- Never invent, readability and safety: CLAUDE.md, "Trust and source fidelity",
+  "Accessible and rigorous" and "Safety". Read every
   public-facing field for AI tells against `records/syr/demonstration/syr.demo.room-for-doubt.md`.
 - Label every probe result observed (with a transcript reference) or
   authored. An authored result never scores PASS or FAIL.
@@ -211,7 +212,7 @@ corpus index.
 ## Paid runs
 
 Model calls outside a conversation (live interviews, blind probes, grading)
-and paid bulk runs (text-to-speech and the like) follow CLAUDE.md 3.2 and the
+and paid bulk runs (text-to-speech and the like) follow CLAUDE.md, "Usage/credit discipline", and the
 Promotion Runbook's "A named, capped run". Check the run's printed name, cap,
 model ids and route against Mark's approval before you call the run valid.
 Stay under the world's metered ceiling (Process V2.0, Section 9). Record the
@@ -245,21 +246,21 @@ steps (Opus review rounds, Fable drafts) early in the weekly window.
 
 ## Stop and ask Mark only for
 
-- The metered ceiling number, a paid run that would pass it, or any model call outside a conversation (CLAUDE.md 3.2).
+- The metered ceiling number, a paid run that would pass it, or any model call outside a conversation (CLAUDE.md, "Usage/credit discipline").
 - A budget number that would thin the work.
 - A missing input you cannot supply or derive yourself.
 - The pilot world choices.
 - The Representative's identity and title. Offer 2 to 4 named candidates
   with trade-offs and one recommendation, all checked against the naming
-  discipline document. Ask for identity and image together, once, as CLAUDE.md 4.2 sets out.
+  discipline document. Ask for identity and image together, once, as CLAUDE.md, "Scaling the build", sets out.
 - Any cross-world or portfolio decision.
 - Any governance or methodology change not already decided in Process
   V2.0. Route a framework or template gap as a flagged finding.
 - An unresolved tension after three review files.
 - Frozen status. Never assign it yourself.
 
-Do not create the registry entry. Do not go live. Commit at each green checkpoint, with the step ID. Pushes, PRs and merging
-follow CLAUDE.md Part 5 and 4.1.
+Do not create the registry entry. Do not go live. Commit at each green checkpoint, with the step ID. Merging follows
+CLAUDE.md, "Convergence signal and default actions"; pushes and PRs are batched as "Usage/credit discipline" sets out.
 
 ## When done
 
@@ -280,5 +281,5 @@ Hand Mark one package:
 - the fleet sweep result
 - the world-boundary completion summary
 
-Send a summary to the System Hub thread, and hand off as CLAUDE.md 3.5 sets out. Do not edit the Standing dashboard
+Send a summary to the System Hub thread, and hand off as CLAUDE.md, "Track gaps and exceptions explicitly", sets out. Do not edit the Standing dashboard
 files, the Task Board or the Gantt. Mark decides Frozen status.

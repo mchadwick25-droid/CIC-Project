@@ -214,7 +214,7 @@ def test_a_list_heard_by_one_seat_is_mended(tmp_path):
 
 
 def test_a_list_heard_by_three_seats_guides_the_mend_and_never_stops_the_brief(tmp_path):
-    """Mark, M39: a seat's answer is editorial; it guides the one mend."""
+    """Mark, M41: a seat's answer is editorial; it guides the one mend."""
     tally, folder = brief_folder(tmp_path, {"seeker": LIST_SEAT, "pastor": LIST_SEAT, "skeptic": LIST_SEAT})
     word, lines = tally.judge(folder, "brief")
     assert word == "MEND" and "guides the mend: seeker hears a list (bar 14)" in lines
@@ -332,7 +332,7 @@ GUIDE_SOURCE = CLEAN_SOURCE.replace("findings: 0\nbars:", "findings: 2\nbars: 17
 
 
 def test_only_rigor_or_a_false_belief_stops_a_brief(tmp_path):
-    """Mark, M39: rigor (1 to 9) and a false belief (22) stop a brief; every other finding guides the mend."""
+    """Mark, M41: rigor (1 to 9) and a false belief (22) stop a brief; every other finding guides the mend."""
     tally, folder = brief_folder(tmp_path, source=GUIDE_SOURCE)
     word, lines = tally.judge(folder, "brief")
     assert word == "MEND" and lines[0] == "guides the mend: Source-Check.md: findings 2"
@@ -908,7 +908,7 @@ def test_the_plan_and_the_full_check_wait_for_discovery_and_the_story_editor(tmp
 
 
 def test_plan_seats_that_disagree_send_the_plan_to_a_draft_with_the_objection_kept(tmp_path):
-    """Mark, M38: where the two seats disagree, the plan goes on to a draft; where both fault it, it is written again."""
+    """Mark, M40: where the two seats disagree, the plan goes on to a draft; where both fault it, it is written again."""
     tally, folder = plan_folder(tmp_path)
     away = CLEAN_SEAT.replace("match: yes", "stay: no\nmatch: yes")
     (folder / "seats" / "plan-seeker.md").write_text(away.format(seat="seeker"), encoding="utf-8")
@@ -926,7 +926,7 @@ def test_the_story_editors_own_sentence_finding_is_mended(tmp_path):
 
 
 def test_a_structural_finding_guides_the_one_mend(tmp_path):
-    """Mark, M39: a structural finding guides the mend, the plan changed first where it touches; Mark may still order a re-plan."""
+    """Mark, M41: a structural finding guides the mend, the plan changed first where it touches; Mark may still order a re-plan."""
     tally, folder = plan_folder(tmp_path)
     assert tally.main(["tally", str(folder), "plan"]) == 0
     (folder / "Story-Edit.md").write_text(STRUCTURAL, encoding="utf-8")

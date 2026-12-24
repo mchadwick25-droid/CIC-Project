@@ -131,7 +131,7 @@ def open_or_update_pr(info: dict, *, token: str, repo: str, owner: str) -> str:
         f"- new manifest hash: `{info['new_manifest_hash']}`\n\n"
         "Opened by `repin-on-library-change` (Library Access Gate D3 SS6.3, increment 5). "
         "`m2-staleness-check` passing on this branch is the proof the repin is correct - "
-        "merge once CI is green."
+        "merge on Mark's word, once CI is green."
     )
     existing = _existing_open_pr(info["branch"], token=token, repo=repo, owner=owner)
     if existing:
