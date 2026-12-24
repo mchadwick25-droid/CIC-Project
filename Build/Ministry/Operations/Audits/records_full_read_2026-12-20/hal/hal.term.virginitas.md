@@ -40,3 +40,7 @@ caution (Doc_05 section 9) is carried in the evidential sense.
   - senses.evidential (same fault, not named by the reviewer). OLD: "So many readers had taken offense at them." NEW: "He says that many readers had taken offense at them." The offense also rests on Rufinus alone.
   - sources: the second telling (sec. 44, lines 50742-50749) added inside the existing Rufinus locus, as the reviewer suggested. No new entry.
 - Left for the project lead: Epp. 48-50 (possible widening).
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "We argued for that order in public and were blamed for it in our own day.'" NEW "We argued for that order in public. Rufinus says that many took offense at it.'" R2 part 5 finding 2 (non-blocking, outside the diff; hostile teller named): Rufinus, npnf203 lines 50535-50536: "They were read by a great many people, and almost every one was offended by them".

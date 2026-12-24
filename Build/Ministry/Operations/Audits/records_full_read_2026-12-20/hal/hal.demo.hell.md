@@ -52,3 +52,8 @@ The spoken field is written in plain modern English (mostly sentence-splitting -
 - `sources`, hal.source.jerome-against-pelagians locus. OLD: "Book I sec. 28 (he will not sit in judgment on the Judge's sentence before the day of judgment; ...". NEW: "Book I sec. 28 (who can suffer you to prohibit the mercy of God and to sit in judgment on the sentence of the Judge before the day of judgment; ...". Same passage; the lines are unchanged.
 - The two held claims ("We did not draw up lists of the lost", "The one certainty ... was hope") stay out: part 11 found the removal warranted, and world matter 13 says the same.
 - Ruling on dashes: for the project lead. No change.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "It said no one may forbid God's mercy before the day of judgment." NEW "It said mercy stays open to sinners who believe. No one may forbid God's mercy before the day of judgment." R2 part 11 finding 1 (blocking): Against the Pelagians I.28, npnf206 lines 43887-43890: "The man without law is the unbeliever who will perish for ever. Under the law is the sinner who believes in God, and who will be judged by the law, and will not perish."
+- OLD "threatenings of God; cic/texts/npnf206_jerome-principal-works.xml, lines 43839-43851);" NEW "threatenings of God; cic/texts/npnf206_jerome-principal-works.xml, lines 43839-43851; the sinner who believes in God will not perish; lines 43887-43890);" R2 part 11 finding 1 (blocking): Against the Pelagians I.28, npnf206 lines 43887-43890: "The man without law is the unbeliever who will perish for ever. Under the law is the sinner who believes in God, and who will be judged by the law, and will not perish."

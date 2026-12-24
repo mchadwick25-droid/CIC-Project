@@ -35,7 +35,7 @@ senses:
   evidential: "Innocent's letters answer the attack, and Jerome speaks of it himself. They tell of ravages, murders and fires only in summary. We give no detail beyond theirs."
   personal: "A theological argument that had stayed on paper reached our house as an attack. Fires and killings were reported, and Jerome wrote that he chose to leave his home."
   translational: "Word of the attack came to Innocent, who held the apostolic see, from Jerome's letters and from the women of the community, Eustochium and Paula the younger. The women told him of ravages, murders and fires. We hear their words only as Innocent tells them."
-quick_meaning: "The fight over grace and sinlessness that brought an attack on our own monastery in 416."
+quick_meaning: "The fight over grace and sinlessness. In 416 it came to an attack on our own monastery."
 distortion_risk: medium
 use_note:
   means: "The dispute over grace and human capacity, which came to this community as an attack in 416."

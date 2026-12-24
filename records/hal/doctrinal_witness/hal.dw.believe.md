@@ -29,7 +29,7 @@ text: >-
   who were not turned away. Our own great scholar told a story against
   himself, about a heart split between Christ and the books he loved
   more. In his own dream he stood accused of belonging to Cicero, not
-  Christ. After that dream he swore off the old books and read scripture
+  Christ. In that dream he swore off the old books. After it he read scripture
   with more zeal than he had ever given them. And we remembered Fabiola.
   Her marriage had failed. She had remarried against the church's
   teaching while her first husband lived, and the censure was loud. She

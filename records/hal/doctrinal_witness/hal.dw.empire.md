@@ -44,7 +44,7 @@ text: >-
   their hair, beg furniture from the women they visit, and get up with
   the sun to make social calls. Rufinus, who opposed him, said he wrote
   that letter while he lived at Rome. The same letter warns against men
-  in chains, with long hair and beards like those of goats. Rome had
+  who put on chains for show, with long hair and beards like those of goats. Rome had
   groaned over one such man. Our own answer to worldliness was to leave:
   trade the comforts of the establishment for sackcloth, a monastery
   beside a cave, and a Bible. In a dialogue by another writer,

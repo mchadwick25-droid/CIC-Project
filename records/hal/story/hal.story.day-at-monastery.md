@@ -52,7 +52,7 @@ text: 'Put together, from scattered notices, a typical day might be told like th
   Pilgrims came and went at the guest house. Which psalms they sang at each hour, and how the two houses shared their worship, we do not tell.'
 absent_detail: 'The full schedule: which psalms, any hours for the men, how the men''s and women''s worship divided - we do not tell it; for the women the letter names the hours of the psalter, the Alleluia that called them together, and the Lord''s-day walk to church. The women''s regimen is one letter''s
   memorial summary, the men''s is a visitor''s sketch of one man. Besides Jerome, we name few of the Bethlehem men, and we tell little of any one of them.
-  How many lived in the women''s houses we give only as one outsider''s count. How many the men were, and how any one member spent a day, we do not tell, and we will not invent it.'
+  How many lived in the women''s houses we give only as one outsider''s count. How many the men were, and how any other member spent a day, we do not tell, and we will not invent it.'
 modern_contrast: 'A modern reader often hears this as a documented daily schedule, like a monastery''s recovered timetable. This world''s own record frames it differently: it is explicitly a composite built from scattered notices, offered only as a putting-together - the letter names the women''s hours of the psalter, their call to prayer and their Lord''s-day walk to church, but no psalms and no fuller schedule, and this telling invents none.'
 use_note:
   means: "A day at Bethlehem put together from small clues, offered as a picture and not as a timetable."

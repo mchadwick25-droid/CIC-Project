@@ -47,3 +47,7 @@ Serves F6-P (woman-authority) and F3-I. The Tensional gravity's telling.
 - Left for the project lead: the recorded telling still says "Her aim, he said, was to learn what could be said against his answers." Part 12's finding on that wording is non-blocking, so the telling was not changed. Also retrieval.retrieve_when "among the Roman clergy".
 - Part 6's note on "more than a dozen of them were written to her": sixteen letters from Rome and one from Bethlehem are titled To Marcella, and the record does not say that all answer questions. True; no change.
 - Dates: none to restore; no year or span was changed.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "Her aim, he said, was to learn what could be said against his answers." NEW "Her aim, he said, was to learn how to answer what could be said against his answers." R2 part 10 finding 1 (blocking; recorded telling, three words added): Ep. 127 sec. 7, npnf206 lines 26168-26170: "not, however, for argument's sake but to learn the answers to those objections which might, as she saw, be made to my statements".

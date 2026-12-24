@@ -36,7 +36,7 @@ text: >-
   Jesus is God the Son, of one being with the Father; and the Trinity -
   Father, Son, and Holy Spirit, one God - is simply the faith of the
   church, which we defended against the heretics. We were born after the
-  great council. In our day the whole world confessed it, and we never
+  great council. In our day the whole world confessed that faith, and we never
   treated it as negotiable. To us it would be strange to hear it asked as an open
   question. We spoke of his death as redemption: the blood by which we
   were bought back. We gave no exact formula for how that blood bought us. We called him Lord and Savior, though we did not add the word personal.

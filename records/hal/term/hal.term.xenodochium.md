@@ -37,7 +37,7 @@ false_friend:
   institutions)
 senses:
   informational: A passing traveler could find shelter at Paula's guest house near Bethlehem. She paid
-    for that welcome with wealth she chose not to leave to her heirs.
+    for that welcome with wealth she chose not to leave to her daughter.
   evidential: "Jerome tells of Paula's guest house in his letter on her death, and of the house at
     Portus in his letter on Fabiola. He tells of a crowd at Portus but gives no count of guests for
     either. They were two foundations, not one: Paula's at Bethlehem, and the later one Fabiola and

@@ -28,8 +28,8 @@ retrieval:
   prefer_instead:
   - presenting this as a term directly quoted from Jerome about these specific four women
 relations: []
-plain_meaning: The vowed resolve behind a chosen ascetic life. We cannot show this Latin word used of
-  the women of our circle in our letters.
+plain_meaning: The vowed resolve behind a chosen ascetic life. We cannot show that Jerome
+  used this word to Eustochium.
 world_word: propositum
 false_friend:
 - a private, informal intention rather than a named commitment
@@ -43,14 +43,14 @@ senses:
   personal: "Taking up this way of life meant a vowed commitment. It was more than a private choice."
   translational: >-
     Wasn't this just a personal choice, private and informal? Jerome speaks of a monastic vow and a
-    fixed resolve. We cannot show him using this Latin word for the women of our circle, so take it as a fair name
-    for that resolve, not as his own word.
-quick_meaning: "A vowed ascetic way of life. We cannot show the word itself used for the women of our circle."
+    fixed resolve. We cannot show that he used this Latin word to Eustochium, so take it as a fair name
+    for her resolve.
+quick_meaning: "A vowed ascetic way of life. We cannot show that Jerome used the word itself to Eustochium."
 distortion_risk: medium
 use_note:
-  means: "The vowed resolve that Jerome calls a monastic vow, though we cannot show this word used of the women of our circle."
+  means: "The vowed resolve that Jerome calls a monastic vow, though we cannot show that he used this word to Eustochium."
   not_for:
-    - "claiming Jerome or the women of our circle used this exact word"
+    - "claiming Jerome used this exact word to Eustochium, or that the women of our circle used it"
     - "reading it as a private informal intention"
   years: {from: 382, to: 420}
   status: provisional

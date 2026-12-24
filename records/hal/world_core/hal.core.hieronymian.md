@@ -55,7 +55,7 @@ thin_topics:
 - keywords: [women's own words, Paula's writings, Eustochium's writings, Marcella's letters, her own voice]
   note: I cannot give you a text any of the women wrote; nearly everything of theirs comes through Jerome's hand.
 - keywords: [ordinary monks, unnamed residents, lay believers, congregation, catechumenate]
-  note: Besides Jerome, we name few of the Bethlehem men, and we tell little of any one of them; no text of ours tells of their catechumenate or ordinary-lay formation.
+  note: Besides Jerome, we name few of the Bethlehem men, and we tell little of any one of them. We tell little of how ordinary believers were taught or brought to baptism.
 - keywords: [slaves, enslaved persons, servants, household dependents]
   note: They are seen only in passing. What their patrons gave up touched them, but we never hear them.
 - keywords: [daily schedule, horarium, liturgy hours, scriptorium, school]

@@ -54,3 +54,7 @@ Passages are in cic/texts/npnf206_jerome-principal-works.xml unless a file is na
 3. Part 3, ruling 10, and shared matter 7, applied as worded. `absent_detail`: "The unnamed members of both houses - their number aside from one outsider's count, their names, their own days - we do not tell, and we will not invent them." -> "Besides Jerome, we name few of the Bethlehem men, and we tell little of any one of them. How many lived in the women's houses we give only as one outsider's count. How many the men were, and how any one member spent a day, we do not tell, and we will not invent it." Some men are named: cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 55562-55564 and 51987 (Jerome's Apology III.24, I.21), and Ep. 138 (lines 28543-28544), "the deacon Alentius". The one count is of Eustochium's women, not of the men: Palladius ch. 41 (cic/texts/palladius_lausiac-history_clarke1918.txt, line 475), "she has a convent of fifty virgins".
 
 Left for the project lead: the `modern_contrast` template phrase.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "and how any one member spent a day, we do not tell" NEW "and how any other member spent a day, we do not tell" R2 part 9 finding 1 (non-blocking): the record itself gives the visitor's sketch of Jerome, "always at his books" (npnf211 lines 2960-2962).

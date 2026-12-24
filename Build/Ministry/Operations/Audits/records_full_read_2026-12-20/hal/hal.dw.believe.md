@@ -44,3 +44,7 @@ Review file: `hal_full_read_review_round1_part1_2026-12-20.md` unless another pa
 No finding, date or ruling names this record. The full-read text stands; nothing was changed.
 
 Seen in passing, not changed: the text says "After that dream he swore off the old books". In Ep. 22 sec. 30 (`cic/texts/npnf206_jerome-principal-works.xml`, lines 6500-6504) the oath is made before the judge, inside the dream ("Dismissed, then, on taking this oath, I returned to the upper world"). Listed for the lead.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "After that dream he swore off the old books and read scripture with more zeal" NEW "In that dream he swore off the old books. After it he read scripture with more zeal" R2 part 1 finding 2 (non-blocking, outside the diff): Ep. 22 sec. 30, npnf206 lines 6499-6511: the oath is sworn inside the dream; "thenceforth I read the books of God with a zeal greater".

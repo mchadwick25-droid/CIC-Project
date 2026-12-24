@@ -30,7 +30,7 @@ text: >-
   that teaching out as a heresy, and we publicly renounced it. That door
   we closed. But our writings also show mercy beside the threats. Our
   scholar wrote that mercy is sometimes blended with the threats of God.
-  He held that penance is a copy of the grace of baptism. He let no one
+  He held that penance is a copy of the grace of baptism. He wrote that the sinner who believes in God will not perish. He let no one
   forbid God's mercy before the day of judgment. We held one way without
   embarrassment: Christ. We did not claim to know who, in the end, finds
   that way.

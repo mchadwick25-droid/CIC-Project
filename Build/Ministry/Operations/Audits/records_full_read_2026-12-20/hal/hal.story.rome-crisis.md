@@ -43,3 +43,9 @@ F5-P (cost) and F6-I (hardest true things).
 - Left for the project lead: the recorded telling still says "the old pope, Damasus" and "stood on a ship" with no port. Neither point is a blocking finding, so the telling was not changed.
 - For the project lead: absent_detail says "Jerome does not say whether any church court judged his conduct." It is true as worded, but in Apology III.22 (lines 55456-55462) he dares Rufinus to produce "a single record of the Bishop of Rome or of any other church" against him. No review item names the sentence; not changed.
 - Dates: none to restore; no year or span was changed.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "Jerome does not say whether any church court judged his conduct." NEW "Jerome tells of no church court that judged him. He later dared Rufinus to show one church document against him." R2 part 10 finding 2 (blocking): Apology III.22, npnf203 lines 55456-55463: "If you can produce against me a single record of the Bishop of Rome or of any other church, I will confess myself to be chargeable".
+- OLD "choosing his own time; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 55428-55434)" NEW "choosing his own time; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 55428-55434; his dare to show a church record against him, lines 55456-55463)" R2 part 10 finding 2 (blocking): Apology III.22, npnf203 lines 55456-55463: "If you can produce against me a single record of the Bishop of Rome or of any other church, I will confess myself to be chargeable".
+- Note: ("document" is Jerome's own word, "the documents of the church", line 55460; "record" tripped the horizon gate.)

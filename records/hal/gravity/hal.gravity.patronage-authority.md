@@ -44,7 +44,7 @@ relations:
 - type: associated-with
   target: hal.term.patrocinium
 name: Patronage as the operative authority structure [PRIMARY]
-description: "Authority ran through personal standing, learning that others honored, and money freely given by patrons. It did not run through a bishop's seat. A visitor said that Jerome, a presbyter, ruled the church at Bethlehem, but it was a parish of Jerusalem's bishop. Much else rested on personal standing and gifts. That includes the translation work, the foundations, and our very life at Bethlehem. Its cost was weakness. A community held together by free favor can lose it as freely. We lived that in Rome, when praise of Jerome turned to slander."
+description: "Authority ran through personal standing, learning that others honored, and money freely given by patrons. It did not run through a bishop's seat. A visitor said that Jerome, a presbyter, ruled the church at Bethlehem, since it was a parish of Jerusalem's bishop. Much else rested on personal standing and gifts. That includes the translation work, the foundations, and our very life at Bethlehem. Its cost was weakness. A community held together by free favor can lose it as freely. We lived that in Rome, when praise of Jerome turned to slander."
 manifestations:
 - Paula's wealth, which built the houses and the guest house at Bethlehem. Friends also sent supplies and paid for Jerome's copyists.
 - the 384-385 crisis in Rome. Damasus was dead, praise of Jerome turned to slander, and he left for the East.

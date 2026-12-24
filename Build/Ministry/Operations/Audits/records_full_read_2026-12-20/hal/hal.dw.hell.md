@@ -51,3 +51,7 @@ Review file: `hal_full_read_review_round1_part1_2026-12-20.md` unless another pa
 6. Part 11, "same fault elsewhere" (and world file matter 13), `positions[2]`. OLD: "one way, held without apology; no census of the lost". NEW: "one way, Christ, held without apology". No registered passage speaks of a count or list of the lost.
 
 Left for the project lead: `not_for[1]` ("a claim that Jerome never sympathized with universal restoration; he renounced it under controversy") guards against Jerome's own account in Apology Book I sec. 27.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "He let no one forbid God's mercy before the day of judgment." NEW "He wrote that the sinner who believes in God will not perish. He let no one forbid God's mercy before the day of judgment." R2 part 11, note for the build thread (same half sentence as hal.demo.hell): Against the Pelagians I.28, npnf206 lines 43888-43890, "the sinner who believes in God, and who will be judged by the law, and will not perish".

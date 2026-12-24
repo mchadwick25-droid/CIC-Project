@@ -34,3 +34,7 @@ distinct). Reciprocal associated-with hal.term.nosocomium.
 
 ## Round 1 review fixes
 - No finding, date or ruling names this record. It was read again against the shared matters (Paula, Fabiola) and agrees with them. No change.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "wealth she chose not to leave to her heirs." NEW "wealth she chose not to leave to her daughter." R2 part 5 finding 3 (non-blocking, outside the diff; matter 6): Ep. 108 sec. 15, npnf206 lines 21470-21472: "not leaving a penny to my daughter"; sec. 6 says she gave her children all she had before setting out.

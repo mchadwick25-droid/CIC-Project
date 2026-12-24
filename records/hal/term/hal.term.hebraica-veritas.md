@@ -17,7 +17,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.vulgate-prefaces
-  locus: "passim (the principle argued book by book); Hebrew Questions preface, to correct the Greek and Latin copies 'by a reference to the original authority' (cic/texts/npnf206_jerome-principal-works.xml, lines 46511-46515); Gospels preface, the Gospels revised against the Greek and the charge of 'a forger' (lines 46640-46644, 46714-46716); Job preface, the paid teacher from Lydda 'amongst the Hebrews' (lines 47034-47036); Daniel preface, 'a certain Hebrew who encouraged me' (lines 47205-47206)"
+  locus: "passim (the principle argued book by book); Hebrew Questions preface, to correct the Greek and Latin copies 'by a reference to the original authority' (cic/texts/npnf206_jerome-principal-works.xml, lines 46511-46515); Gospels preface, the Gospels revised against the Greek and the charge of 'a forger' (lines 46640-46644, 46714-46716); Job preface, the paid teacher from Lydda 'amongst the Hebrews' (lines 47034-47036); Daniel preface, 'the expenditure of much time and energy' and 'a certain Hebrew who encouraged me' (lines 47197-47206)"
   license: public-domain
 - source_id: hal.source.jerome-augustine-letters
   locus: Ep. 112 (the defense against Augustine; headnote only in this edition)

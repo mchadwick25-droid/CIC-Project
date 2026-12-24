@@ -44,3 +44,7 @@ anachronistic yes.
   - `sources`: NEW entry hal.source.jerome-de-viris (public-domain, the value its other hal entries carry).
 - "healing" stays held; no review asks for it.
 - Left for the lead: `use_note.years`; Epp. 15 and 84 (unregistered).
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "In our day the whole world confessed it, and we never" NEW "In our day the whole world confessed that faith, and we never" R2 part 2 finding 1 (non-blocking): "it" read as the council; Jerome's words are about the Trinity (npnf203 lines 52880-52881).

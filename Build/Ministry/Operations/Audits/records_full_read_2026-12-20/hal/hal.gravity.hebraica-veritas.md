@@ -56,3 +56,7 @@ Review: hal_full_read_review_round1_part6_2026-12-20.md. No finding on this reco
 - Part 3, matter 8 (Oea): this record already says "tumult" (cic/texts/npnf101_augustine-confessions-letters.xml, Ep. 71 sec. 5, lines 32546-32547, "arose such a tumult in the congregation"). No edit.
 - Left for the lead or the build thread: the Ep. 112 entry (headnote only in npnf206) and the relation to hal.quote.no-one-preferred-to-the-seventy.
 - Dates restored: none. Sources added or removed: none.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "- the prefaces he set before the books he translated." NEW "- the prefaces Jerome set before the books he translated." R2 part 6 finding 2 (non-blocking): "he" had no name in the list.

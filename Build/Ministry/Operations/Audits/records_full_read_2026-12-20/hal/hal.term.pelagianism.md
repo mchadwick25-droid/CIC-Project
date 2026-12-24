@@ -41,3 +41,7 @@ this build's own, not an identified external scholarly contest.
 - Shared matter 3 of the fix brief, use_note.not_for[2]. OLD: "quoting the women's own report to Rome" NEW: "quoting the women's own words to Innocent". Passage: cic/texts/npnf206_jerome-principal-works.xml, lines 28468-28472 and 28490 (Ep. 137): "have deplored to me the ravages" and "These ladies tell me"; no report of theirs is named.
 - Shared matter 3, false_friend[0]. OLD: "(this world experienced it as fire at its own door)" NEW: "(for us it came to our own house as an attack)". Passages: Ep. 137, lines 28470-28472, sets the fires "in the district belonging to their church", not at the monastery door; Ep. 139, lines 28596-28600: "As for our house" ... "completely destroyed by the onslaughts of the heretics". "This world" was also build talk.
 - Rulings: "Paula the younger" kept (pinned, OG-19); retrieve_when "gates" left for the project lead. No date to restore.
+
+## Round 2 review fixes (applied by the build thread)
+
+- OLD "quick_meaning: "The fight over grace and sinlessness that brought an attack on our own monastery in 416."" NEW "quick_meaning: "The fight over grace and sinlessness. In 416 it came to an attack on our own monastery."" R2 part 4 finding 1 (non-blocking, outside the diff): "that brought" stated a cause as fact; now agrees with the record's other fields ("it came to our own house as an attack").

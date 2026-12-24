@@ -28,7 +28,7 @@ modern_rendering: >-
 speaker_or_author: Innocent of Rome, Letter to John of Jerusalem (Jerome, Ep. CXXXVII)
 license: verbatim
 modern_lens_note: >-
-  The murders here fell on the district of our own church, and almost everything about them is missing. The killers were other Christians. The dead are not named. The man behind it is not named either. The two women who told the pope chose not to name him, and he wrote down that they had chosen. We cannot give you their own words. We have them only as he tells them. So the martyr question does not land here. Nobody in this world died at the hands of a hostile empire. The deaths in that attack are told only in someone else's rebuke to a third party.
+  The murders here fell on the district of our own church, and almost everything about them is missing. The killers were other Christians. The dead are not named. The man behind it is not named either. The two women who told the pope chose not to name him, and he wrote down that they had chosen. We cannot give you their own words. We have them only as he tells them. So the martyr question does not land here. Nobody in this world died at the hands of a hostile empire. Innocent tells of the deaths in that attack while he rebukes a third party.
 retrieval:
   tier: 1
   retrieve_when:
