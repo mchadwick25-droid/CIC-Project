@@ -119,7 +119,7 @@ The tradition engine is locked at version 1, as Mark ordered on 2026-12-07 (Deci
 | `steps/outside-review.md` | f14a5b8892ac6386 | M41 |
 | `steps/plan.md` | 5f3ad479117fe582 | M40 |
 | `steps/recheck.md` | 906518dfa2f93703 | M41 |
-| `steps/release.md` | 08858e3af025a205 | M37 |
+| `steps/release.md` | 08858e3af025a205 | M39 |
 | `steps/research-check.md` | 7547a77e3562588b | M12 |
 | `steps/research.md` | ed416ff5f9a54de6 | M38 |
 | `steps/seats.md` | ef697aa0d00e1742 | M42 |

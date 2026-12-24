@@ -9723,4 +9723,4 @@ All six seats heard a story told once and in order, where under the old first mi
 | M41 (a tradition's summary, not repeated) | M43 |
 | M42 (a tradition on three levels) | M44 |
 
-**Kept.** No page's wording changed in the merge, and main's M36 and M37 stand as main has them. `Engine/steps/changes.md` is locked under M36 and `Engine/steps/release.md` under M37. 150 rows hold their line; 128 locked files match; both standards replay as locked; 79 checks pass; the judged set reaches the same verdicts.
+**Kept.** No page's wording changed in the merge, and main's M36 and M37 stand as main has them. `Engine/steps/changes.md` is locked under M36, as main has it, and `Engine/steps/release.md` under M39, the branch's change to it, since the lock takes only a ruling new beside main. 150 rows hold their line; 128 locked files match; both standards replay as locked; 79 checks pass; the judged set reaches the same verdicts.
