@@ -1686,6 +1686,7 @@ _METHOD_DOC = re.compile(
 )
 _METHOD_VOCAB = {
     "reviewer", "review-round", "era-gate", "route-cue", "change-history-cue", "change-history-block", "marks-word",
+    "change-order",
 }
 _METHOD_HISTORY = re.compile(
     r"^\s*[-*]?\s*\**Round\s+\d+\**\s*[:(]"
@@ -1699,6 +1700,17 @@ _METHOD_STATUS = re.compile(
     re.I,
 )
 _MARKS_ROLE = re.compile(r"\bMark'?s\s+(?:word|call)\b", re.I)
+# "A change to a frozen item is a named change order" states the policy. A
+# change order cited by its id, a particular one ("under the accounts change
+# order"), or an edit one made ("was added by change order") is provenance and
+# is still flagged.
+_CHANGE_ORDER_PROVENANCE = re.compile(
+    r"\bCO-[A-Z0-9]"
+    r"|\b(?:by|in|per|under)\s+(?:the|this|that)\s+(?:[\w'-]+\s+){1,3}change[- ]orders?\b"
+    r"|\b(?:was|were|been)\s+(?:added|adopted|amended|changed|corrected|fixed|introduced|moved|removed|replaced|revised|reworded|updated)\b"
+    r"[^.]{0,60}\bchange[- ]orders?\b",
+    re.I,
+)
 
 
 def _method_vocabulary_category(rel: Path, line: str, matched: list[str], category: str) -> str:
@@ -1707,6 +1719,8 @@ def _method_vocabulary_category(rel: Path, line: str, matched: list[str], catego
     if not set(matched) <= _METHOD_VOCAB:
         return category
     if "marks-word" in matched and not _MARKS_ROLE.search(line):
+        return category
+    if "change-order" in matched and _CHANGE_ORDER_PROVENANCE.search(line):
         return category
     if _METHOD_HISTORY.search(line) or _METHOD_STATUS.search(line):
         return category

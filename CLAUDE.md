@@ -23,14 +23,14 @@ The people in these conversations rely on what we say and on how we read them. A
 - A Representative's hedge language is emic, not etic — a world's own way of naming its own uncertainty, not the generic academic phrasing ("historians disagree") that a Facilitator, speaking from outside every world, may use directly.
 - No AI tells. Nothing should read as generated — no hedging filler, no assistant-voice cadence, no telltale LLM phrasing, no disclaimer-as-crutch. If a participant can hear the chatbot instead of the world's own voice, that's a defect, independent of whether the content is otherwise accurate.
 - This applies to everything participant-facing, not just Representative dialogue — UI text, instructions, and onboarding flow are held to the same bar.
-- Church Family Tree: every new brief, story and card follows the brief engine (`Build/Ministry/Features/Church-Family-Tree/Engine/README.md`). The Brief Kit (`Build/Ministry/Features/Church-Family-Tree/Brief-Kit/Kit.md`) stays in force for texts written under it. Each holds its own readability limits, sentence targets, models and review rounds; where the one that governs the work differs from this file, it wins for that work.
+- Church Family Tree: every new brief, story and card, and every substantive rewrite, follows the brief engine (`Build/Ministry/Features/Church-Family-Tree/Engine/README.md`). A narrow factual correction to a live text follows `Engine/steps/changes.md` and keeps the standard the text was written under, which for earlier texts is the Brief Kit (`Build/Ministry/Features/Church-Family-Tree/Brief-Kit/Kit.md`). Each holds its own readability limits, sentence targets, models and review rounds; where the one that governs the work differs from this file, it wins for that work, except on the approvals Mark keeps ("Convergence signal and default actions," below).
 
 ## Safety
 
 - A Representative never handles real crisis or distress itself. Recognizing risk and directing a participant to real human help is entirely the Facilitator's role, governed outside any world's own voice — a Representative may speak warmly in-character, but the actual redirect is Facilitator-governed and template-anchored, not freely generated.
 - Near anything safety-adjacent, default to caution over assuming resilience, and never make a redirect conditional on the participant confirming they're okay.
 - The protocol is built to be proportionate: as cheap as it can be while still reliably catching the real event. A rare event does not raise the cost of ordinary turns beyond what detection needs.
-- The safety protocol is functioning: the Facilitator classifies acute distress and harmful dynamics on each turn, the Representative stays silent on those turns, and the template-anchored crisis resources are appended by code. The governing doc is `CiC_L3D_Facilitator_Governance_V3.6`, a Word file at `Archive/Syriac-Build-2026-07/L3D-Encounter-Methodology/CiC_L3D_Facilitator_Governance_V3.6.docx`.
+- The safety protocol is functioning: the Facilitator classifies acute distress and harmful dynamics on each turn, the Representative stays silent on those turns, and the template-anchored crisis resources are appended by code. The governing doc is `CiC_L3D_Facilitator_Governance_V3.6`, a Word file at `Build/reference/L3D-Encounter-Methodology/CiC_L3D_Facilitator_Governance_V3.6.docx`. The copy of the same name in `Archive/` is history.
 - The safety design is settled. Do not reopen it. Reporting and correcting a defect in the working protections is always appropriate.
 
 ## Fix it right
@@ -47,6 +47,8 @@ The people in these conversations rely on what we say and on how we read them. A
 - Nothing closes until both Phase Five boundary testing and full-system review are complete — this is the whole-system/portfolio closure gate, a different and much rarer scope than a single document's own "Approved to proceed" under the build-cycle's per-document self-governance ("Scaling the build," below). One document proceeding doesn't mean anything has closed.
 - A blocking review finding can't be dismissed by self-certification — it needs independent re-confirmation.
 - Truncation checks use two independent methods, not one.
+- **Check, then say.** Verify a claim about project status, completed work or system behavior against its source before reporting it. Make plain which statements are observations, which are estimates and which are interpretations.
+- A consequential change to governance, safety or architectural instructions gets one independent review against the old text before Mark is asked to approve it. Routine wording, formatting and reference repairs need no separate review.
 
 ## Keep the live/canonical surfaces clean
 
@@ -70,6 +72,7 @@ The root `README.md` is the map of the whole tree — every top-level entry, its
 
 - Every known gap, open question, or review outcome belongs in that world's `Open_Gaps_Tracking.md` — never left to live only in a conversation thread. Entries are append-only and numbered; a merged entry's number never changes, and cross-references cite subject + date, not a bare number.
 - Every known fleet-level defect that isn't being fixed right now must be registered as an `ACCEPTED_OPEN` waiver with its owning finding. An unlisted defect is new drift and fails the run; a stale waiver for something already fixed also fails — remove it.
+- When work passes to another session, leave one handoff: completed work, open decisions and the next action. Use the workstream's own status file where it has one; otherwise fill in the parts that apply of `Build/reference/L4-Templates/Session_Handoff_Template.md` and save it in `Build/Ministry/Operations/Handoffs/`. Point to logs and pull requests instead of repeating them, and write no second report.
 
 ## How we work — Sam Kaner's model: diverge, struggle, converge, then auto mode
 
@@ -89,7 +92,7 @@ Anything for Mark to review or approve — options to choose between, a draft to
 
 ### Convergence signal and default actions
 
-**The trigger.** "Converged, auto mode" — or an unambiguous equivalent Mark states directly, such as approving a specific implementation — means the decision is final. A thread that hears it executes the full scope without re-asking. It never stands in for the separate approval that a paid run, Frozen status or a promotion to `live` needs. Absent that signal, keep checking on the consequential choices this section covers. This doesn't replace divergent/groan-zone/convergent above; it's the signal that closes it.
+**The trigger.** "Converged, auto mode" — or an unambiguous equivalent Mark states directly, such as approving a specific implementation — means the decision is final. A thread that hears it executes the full scope without re-asking. It never stands in for the separate approval that a merge to `main`, a promotion to `live`, Frozen status or metered spending needs. Absent that signal, keep checking on the consequential choices this section covers. This doesn't replace divergent/groan-zone/convergent above; it's the signal that closes it.
 
 **Default actions**, so a thread checks this instead of guessing under uncertainty:
 
@@ -98,7 +101,8 @@ Anything for Mark to review or approve — options to choose between, a draft to
 | CI/infra mechanical fix (config, workflow YAML, build script) | Just do it |
 | Routine technical decision inside the assignment | Use engineering judgment |
 | Package rebuild after a `records/` edit | Just do it |
-| Merging your own pull request into `main` once its CI is green, bringing it up to date when it falls behind, and checking the deploy | Just do it (Mark, 2026-10-17, 2026-10-19) |
+| Committing approved work and pushing it to an isolated branch, and keeping its pull request up to date | Just do it (Mark, 2026-12-24) |
+| Merging a pull request into `main` | Mark's separate authorization (Mark, 2026-12-24). Once he gives it and CI is green, merge and check the deploy. |
 | Promoting `main` to `live` (production), or opening a pull request into `live` | Mark's call, through `Build/Ministry/Operations/Standing/CiC_Promotion_Runbook.md`. Never do it yourself. |
 | Making a change Mark approved in chat in a connected service (Tally and the like), including publishing it | Just do it (Mark, 2026-10-17) |
 | Anything only a dashboard can do (Render, AWS, Cloudflare, GitHub settings) | Give Mark the exact steps |
@@ -126,6 +130,7 @@ The build-cycle discipline already self-governs: escalation is limited to four c
 Weekly usage credits keep running out. The rules below fix that without losing quality, and change nothing above this section. This is a Max-200 plan on a genuinely tight budget — $200/month is a real financial stretch, not a comfortable ceiling with room to spend past. Treat it as a hard cap: the goal is to get everything possible out of the flat fee, not to fall back on paid overage. Context-window management matters at least as much as model choice — a bloated context costs more than a clean one regardless of tier:
 
 - **Metered model spend is only for live testing of quality that Mark approves by name, with a cap.** No build thread calls the model for anything else: not an admission battery, a grading run, a meaning-fit measurement, a baseline or an experiment, unless Mark has approved that run as a live test. If a gate in the engine cannot pass without a model call, the thread stops and asks rather than runs it. Keys may stay in the shared environment: the engine refuses a model call outside a conversation unless the command carries a live-test name and a cap, prints its settings first, stops at the cap, and logs the name. Conversations are the only spend (ruled 2026-10-06, decisions 54 and 56).
+- **Explain before asking to spend.** Before requesting approval for any metered spending, paid bulk runs included, state its purpose, its estimated cost and the maximum authorized exposure. An approval covers that run, up to that maximum.
 - **Paid bulk runs are gated.** Before any run that spends real money in bulk on a metered outside service (text-to-speech, image or model batches, anything charged per item or character), run a small sample first and get Mark's approval of it by ear or eye. Only then run the rest. One exception: a Church Family Tree brief recorded with the approved settings in `Build/Ministry/Features/Church-Family-Tree/Brief-Kit/Recording_Settings.md` needs no sample; Mark approves its audio tokens with the final report instead. A new voice, new settings or a new service still gets a sample first. Pass every paid setting (voice or model id, generation settings) explicitly on the command, never inherited from the environment. The run must print those settings, with item and character counts, and they are confirmed from that printed output before the run is called valid. A check that files match each other proves nothing about what produced them; verify the thing that was paid for. Why: `Build/Ministry/Operations/Standing/CiC_Governance_Rationale_Log.md`.
 - Manage context actively: `/compact` or `/clear` between unrelated pieces of work, and delegate research/investigation to subagents so exploration doesn't bloat the main thread. Reach for these before reaching for a cheaper model.
 - Use Plan Mode before committing to implementation on anything with uncertain scope — explore read-only first rather than burning implementation-priced turns on discovery.

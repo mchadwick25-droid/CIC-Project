@@ -88,8 +88,9 @@ and exits before a client exists. To get one:
 
 1. The thread that needs a run stops and asks Mark in the conversation, giving the
    command, what it will measure, the models and the route (Bedrock regional or global
-   profile, or the Anthropic API), and a proposed cap. The standing rule
-   is in CLAUDE.md, "Usage/credit discipline".
+   profile, or the Anthropic API), and a proposed cap. The ask states the
+   purpose, the estimated cost and the maximum authorized exposure (CLAUDE.md,
+   "Usage/credit discipline").
 2. Mark approves it by name with a dollar cap, once. The approval is logged in the
    System Hub Decision Log before the run starts, so the monthly reconciliation can
    match each charge to it.

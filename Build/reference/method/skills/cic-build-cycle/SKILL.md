@@ -115,7 +115,7 @@ Check these before any disposition. If one applies, stop and escalate to Mark, h
 - **Governance or methodology decisions.** Anything that changes how the build process works.
 - **Unresolved tensions.** Two reviews disagreeing, a contradiction between two cleared documents, a finding that cuts against an earlier decision, or a document that has not cleared after its third review file. A defect class that keeps returning across rounds is named in the review file and escalated. Do not chase it one instance at a time.
 
-Also escalate a missing input, any model call outside a conversation (CLAUDE.md, "Usage/credit discipline"), and any change to a settled decision. A frozen or settled item changes only by a named and reasoned order, never by a quiet edit (CLAUDE.md, "How we work").
+Also escalate a missing input, any model call outside a conversation (CLAUDE.md, "Usage/credit discipline"), and any change to a settled decision. A change to a frozen or settled item is a named, reasoned change order, never a quiet edit.
 
 ## Naming and term propagation
 
@@ -145,7 +145,7 @@ When two documents state the same claim (a fact, number, quoted phrase, term) fr
 - Keep two ledgers per world. (1) Weekly allowance share: note the /usage percent at world start and at freeze, plus tokens by model tier, review rounds, and hours. (2) Metered API spend in dollars. Model calls outside a conversation need a test Mark approved by name, with a cap; paid bulk runs such as TTS follow the paid-bulk-run rule. Both are in CLAUDE.md, "Usage/credit discipline".
 - Read /usage before starting a world. Start only if the remaining build allocation covers a typical world plus reserve.
 - Heavy steps (Opus review rounds, Fable drafts) go early in the weekly window. Pause only at document boundaries. Keep a compact state file so the world can resume after the weekly reset.
-- The process version is stamped on each world at start. A change after that is made only by a named and reasoned order.
+- The process version is stamped on each world at start. A change after that is a named change order.
 - Budget targets plan the work and never thin it. If staying inside a number would mean shipping work below the bar, stop at the last green checkpoint and put the choice to Mark in allowance and dollars. Running out is never a licence to rush.
 - The state file, the commits and the checkpoint artifacts tell one story. File any mismatch in `Open_Gaps_Tracking.md`.
 
@@ -153,7 +153,7 @@ When two documents state the same claim (a fact, number, quoted phrase, term) fr
 
 A coach thread checks in across a batch of already-disposed work, not per document. It runs after every five worlds (Process V2.0, Section 11) and across any batch Mark names. It verifies that review files exist and support what cites them, that escalation triggers were not missed, that the decision log matches disk, and that decisions match the governing designs. It reports to Mark and does not draft or revise world documents.
 
-Editing authority over non-world files (Construction Framework, Representative Construction Framework, build process and completion standard, change-order register, L3B and L4 templates) belongs to a coach thread. A build thread writes only inside its own world's folder, plus its handoff (`Build/reference/L4-Templates/Session_Handoff_Template.md`). Merging and promotion follow CLAUDE.md, "Convergence signal and default actions"; batching pull requests follows "Usage/credit discipline"; consequential questions to Mark follow "How we work".
+Editing authority over non-world files (Construction Framework, Representative Construction Framework, build process and completion standard, change-order register, L3B and L4 templates) belongs to a coach thread. A build thread writes only inside its own world's folder, plus its handoff (CLAUDE.md, "Track gaps and exceptions explicitly"). Merging and promotion follow CLAUDE.md, "Convergence signal and default actions"; batching pull requests follows "Usage/credit discipline"; consequential questions to Mark follow "How we work".
 
 A coach may make small technical corrections inside a world file (a citation misattribution, a broken cross-reference, a propagation fix) if the correction changes no claim, finding, or decision and is logged with its date in the Build/Ministry decision log, never as a note inside the world file. Anything touching substance stays with the build thread or goes through escalation.
 

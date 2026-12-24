@@ -281,5 +281,5 @@ Hand Mark one package:
 - the fleet sweep result
 - the world-boundary completion summary
 
-Send a summary to the System Hub thread, and hand off with `Build/reference/L4-Templates/Session_Handoff_Template.md`. Do not edit the Standing dashboard
+Send a summary to the System Hub thread, and hand off as CLAUDE.md, "Track gaps and exceptions explicitly", sets out. Do not edit the Standing dashboard
 files, the Task Board or the Gantt. Mark decides Frozen status.

@@ -12,7 +12,7 @@
 ## How briefs are made
 
 - **`Engine/`** — the one brief engine, from the design Mark converged on 2026-12-04. Every new brief, story and card runs on it. Start with its `README.md`.
-- **`Brief-Kit/`** — the earlier kit. It still governs any fix to a live text written under it, and `CLAUDE.md` names it for the tree's texts.
+- **`Brief-Kit/`** — the earlier kit, kept as the standard of the texts written under it. A narrow factual correction to one keeps that standard; a substantive rewrite runs on the engine (`Engine/steps/changes.md`).
 - **`Lessons.md`** — the engine's running list of findings, ruled on by batch.
 
 ## The work
