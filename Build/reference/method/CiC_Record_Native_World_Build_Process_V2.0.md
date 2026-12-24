@@ -1513,7 +1513,8 @@ no other file is needed to follow them.
     the state file, with a note on exactly where it stopped. The next session
     restarts from the last green checkpoint, not from a description of partial
     work.
-9. **Commits carry step IDs. Push only on Mark's word.**
+9. **Commits carry step IDs.** Approved work may be pushed to an isolated
+   branch without further word. Merging to `main` needs Mark's authorization.
 10. **Safety-regression and retrieval-regression rules.** Any step that touches
     the intercept chain or retrieval ends with the full rerun and diff against
     the committed baseline.
@@ -1566,8 +1567,10 @@ no other file is needed to follow them.
     fixed now is registered as an `ACCEPTED_OPEN` waiver with an owning
     finding. A stale waiver for something already fixed fails the run, so
     remove it.
-20. **Decision logs.** Decisions, audit trails, review rounds and status
-    reports go in `Build/Ministry/`, never into a live or canonical file.
+20. **Decision logs.** Decisions, audit trails and status reports go in
+    `Build/Ministry/`, never into a live or canonical file. A world document's
+    review files go in the world folder or its `Review-Artifacts/` folder
+    (Section 3), where the review gates read them.
     Superseded material goes to `Archive/`. Nothing is deleted without
     instruction.
 21. **Change orders.** Once something is frozen or otherwise settled, a real

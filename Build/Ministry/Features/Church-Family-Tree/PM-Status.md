@@ -60,7 +60,7 @@ For the project manager's first turn and each hand-over (`Brief-Kit/roles/projec
 ## Notes
 
 - Sending a message to another session may be refused by the permission check unless Mark has asked for it.
-- GitHub is reached with `gh api` (REST). Merge your own PR when CI is green (merge commit; squash is off).
+- GitHub is reached with `gh api` (REST). Merge a PR on Mark's word, once CI is green (merge commit; squash is off).
 - `tools/check_live_commentary.py` takes about two minutes; run it in the background.
 
 ## Earlier status (2026-11-29)

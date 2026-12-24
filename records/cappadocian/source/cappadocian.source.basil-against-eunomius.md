@@ -7,41 +7,43 @@ status: ready
 register: etic
 canon_cells: []
 confidence:
-  citation_specificity: C
+  citation_specificity: B
   verification_state: unverified
   evidentiary_weight: corroborating
   formation_confidence: Widely Accepted
-  divergence_note: 'Direct inspection of npnf208''s own div1 structure (Title Page, Preface,
-    Genealogical/Chronological Tables, Prolegomena, De Spiritu Sancto, the Hexaemeron, the Letters,
-    Indexes) found no division containing the three-book treatise''s own translated text -- only the
-    Prolegomena''s third-person scholarly discussion of it, and, separately, Epistle XVI in The Letters
-    division (also historically titled "Against Eunomius the heretic" but a distinct, genuine,
-    directly-vendored short polemical letter in Basil''s own voice on adjacent epistemological ground --
-    not the three-book treatise itself, and not to be conflated with it). No open-license English translation
-    of the treatise exists in cic/texts/ or elsewhere in this project''s manifest (world_core''s own caution
-    #6; Source Registry rows 14 and 24, both naming DelCogliano & Radde-Gallwitz 2011 as the only complete
-    translation, copyrighted and excluded). formation_confidence stays Widely Accepted for the historical
-    fact that Basil wrote this three-book treatise and its general anti-Eunomian argument -- that is not
-    in dispute -- but the specific treatise text is unverified, not verified-via-authority, and citations
-    to its content rest on the Prolegomena''s own scholarly summary and on the directly-vendored Epistle
-    XVI, not a checkable primary text of the treatise itself.'
+  divergence_note: 'The Greek of the three books is vendored in Migne, Patrologia Graeca 29. Only the
+    book headings were checked there (file lines 98129, 105664 and 112086); no passage of the treatise
+    is read for this record or for any record that cites it. No English translation of the treatise is
+    held: the only complete one, DelCogliano & Radde-Gallwitz 2011, is in copyright and excluded
+    (Source Registry row 24). The npnf208 Prolegomena discusses the treatise only in third-person
+    summary. Epistle XVI ("Against Eunomius the heretic"), in the Letters division of npnf208, is a
+    distinct short letter, not the three-book treatise. formation_confidence stays Widely Accepted for
+    the historical fact that Basil wrote this three-book treatise and its general anti-Eunomian
+    argument, which is not in dispute; the specific treatise text is unverified.'
 sources: []
 relations: []
 author: Basil of Caesarea
 work: Basil, Against Eunomius (books 1-3; later books spurious, Widely Accepted)
-edition: 'No open edition of the complete treatise acquired -- no open-license English translation of Basil''s
-  three-book Against Eunomius exists in cic/texts/ or elsewhere in this project''s manifest (world_core
-  cautions #6; Source Registry rows 14, 24, both naming DelCogliano & Radde-Gallwitz 2011 as the only
-  complete translation, copyrighted and excluded). Not to be confused with Epistle XVI ("Against Eunomius
-  the heretic"), a distinct, shorter letter genuinely vendored within the vendored file npnf208_basil-letters-select-works.xml''s
-  Letters division, covering adjacent epistemological ground in Basil''s own voice.'
+edition: 'Held in Greek, not in English. Migne, Patrologia Graeca 29 (Greek with a Latin column, 1857),
+  vendored as cic/texts/basil_opera-omnia-pg29-grc-lat_migne1857.txt: Book I from file line 98129
+  (its book heading at file line 98142, OCR line 98130), Book II (on the Son) from file line 105664,
+  Book III (on the Holy Spirit) from file line 112086 to about file line 113501. Books IV and V, which
+  follow in the same file from file line 113534, are not Basil''s and are not this record. Migne''s
+  Latin column is garbled into Greek-looking glyphs, so the Greek is the only legible witness; nothing
+  in it is quotable until the passage is checked against the page image. No English translation of the
+  treatise is held (cappadocian.source.delcogliano-radde-gallwitz-against-eunomius-translation). Not
+  to be confused with Epistle XVI ("Against Eunomius the heretic"), a distinct, shorter letter vendored
+  within npnf208_basil-letters-select-works.xml''s Letters division.'
 citation: Basil of Caesarea, Against Eunomius (books 1-3)
-kind: unvendored
-rights_status: "not applicable to the treatise itself - no text of it is vendored or acquired to hold rights over (a separately vendored epistle by the same author carries public-domain status)"
+kind: vendored
+shelf_row: basil_opera-omnia-pg29-grc-lat_migne1857--hexaemeron-psalm-homilies-against-eunomius-pg-29-greek
+rights_status: public-domain (pd-us-by-date, a mid-nineteenth-century Migne printing), as the vendored file's own
+  rights line records; 1857 is archive.org's catalog date
 attribution_status: attributed
 discovery_channel: 'Direct inspection of npnf208''s own div1 structure found no division for the three-book
-  treatise -- its content occurs only inside the Prolegomena''s own scholarly summary, distinct from
-  Epistle XVI''s genuine, separately vendored text.'
+  treatise. The cappadocian corpus map lists it in PG 29 (row
+  basil_opera-omnia-pg29-grc-lat_migne1857--hexaemeron-psalm-homilies-against-eunomius-pg-29-greek,
+  Against Eunomius from OCR line 98130), and the three book headings were found in the vendored file.'
 external_ids:
   cappadocian_source_registry_row: 14
 ---

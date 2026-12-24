@@ -35,8 +35,8 @@ thinness_statement: "Richest in confessional and doctrinal content: Calvin's Ins
 living_tradition_flag: true
 state: admitted
 package:
-  manifest_hash: "sha256:cf2d4b5439dec5349836968126917647d80399101b563db3ac08b4be05fc0782"
-  location: "packages/rzg/2026-12-17T05-01-53Z"
+  manifest_hash: "sha256:96e6bd685cc5debe801ca898d2569bcf90f222aefaaffd54f44791deff6452e9"
+  location: "packages/rzg/2026-12-17T21-51-01Z"
 story_placement: false
 card:
   portrait: "assets/portraits/theophilus.jpg"

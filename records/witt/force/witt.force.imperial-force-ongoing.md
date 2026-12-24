@@ -13,7 +13,8 @@ confidence:
   formation_confidence: Documented
   divergence_note: Documented as to the Diet and the Confession's own documents (Doc_08 Cell 2A, Force
     2A-2); Widely Accepted for the Edict and Wartburg dates, editorial. The force's 1555 legal settlement
-    is Not Attested in this library, entered at 3A-2 as an absent input.
+    falls after the founder's life closed and is not told in this record's voiced fields; the Peace's own
+    text is in the Library (Kidd No. 149) and is entered at 3A-2 (witt.force.absent-inputs-1525-and-1555).
 sources:
 - source_id: witt.source.luther-eight-wittenberg-sermons
   locus: 'v2 14727-14728, 14932-14935: the Edict felt as absence; Worms declined as ''a fool''s play'''
@@ -89,4 +90,4 @@ manifestations:
   (AC 81-83)
 - the Mass "retained among us, and celebrated with the highest reverence" (AC 787-788)
 ---
-Re-derived from the approved Doc_08 (Cell 2A, Force 2A-2). Cross-cell connections (Doc_08 §4): witt.force.internal-radical-force (precondition-for), witt.force.confessional-territorial-transformation (precondition-for); witt.force.internal-radical-force (enabled-by). Gravity linkage (Doc_08 §5): witt.gravity.justified-by-faith-alone (associated-with), witt.gravity.the-word (associated-with), witt.gravity.promise-and-sign (associated-with), witt.gravity.terrified-and-comforted-conscience (associated-with), witt.gravity.estate-office-and-calling (associated-with), witt.gravity.must-and-free (precondition-for), witt.gravity.vows-chastity-and-marriage (associated-with), witt.gravity.german-for-the-people (associated-with), witt.gravity.embattled-christendom (associated-with) -- precondition-for used exactly where Doc_08 §5's own text uses the verb 'generated' (or its own paraphrases, 'generated as the refusal of...', 'generated in response', 'generated from the inheritance refused') for this pair, associated-with for every other verb, matching Gallic's own precedent exactly (gallic.force.egyptian-standard: 'the founding relationship an initiating-cell force has to the gravity it originates'). Canon_cells left empty, matching fleet convention for gravity/force records.
+The imperial force of the world's ongoing cell (2A, Force 2A-2 of Doc_08). Relations follow Doc_08 §4 for cross-cell connections and §5 for gravity linkage: precondition-for where Doc_08 §5 says the force generated the gravity, associated-with for every other verb. Canon_cells is empty, the fleet convention for gravity and force records.

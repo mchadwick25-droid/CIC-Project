@@ -102,8 +102,9 @@ spaces.
 This Letter XVI passage is Basil's own argument aimed directly at
 Eunomius's claim to grasp God's own essence completely - cited through
 cappadocian.source.basil-letters-general-corpus, the vendored Letters,
-since the three-book treatise Against Eunomius itself is not vendored
-(see cappadocian.source.basil-against-eunomius). This quote backs the
+since the three-book treatise Against Eunomius is held in Migne's
+Greek (PG 29), which is not yet checked here (see
+cappadocian.source.basil-against-eunomius). This quote backs the
 dw's epistemology claim specifically; the dw's separate delayed-baptism
 strand remains without its own quote in this batch - a real, honestly
 named remaining gap, not filled here.

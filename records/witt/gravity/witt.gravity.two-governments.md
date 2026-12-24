@@ -142,7 +142,7 @@ use_note:
   not_for:
     - "the word 'kingdom' as one settled system across the founder's career, which is contested"
     - "the obedience limit as a general right of resistance"
-    - "the 1525 Peasants' War itself as told from a text of the war (we hold the founder's 1525 writings; we know the war only from a telling several steps removed)"
+    - "the course and battles of the 1525 war (we give the founder's writings of that year, not a telling of the fighting)"
     - "the term-level definition"
   years: {from: 1520, to: 1531}
   status: reviewed
