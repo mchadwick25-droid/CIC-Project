@@ -38,3 +38,6 @@ distance is part of what the quote is evidence for.
 - Dates: `use_note.means` "around 404" and `use_note.years` 393-404 rest on the standard chronology; kept.
 - `speaker_or_author` reads "Sulpitius Severus, Dialogues"; within the dialogue the words are Postumianus's. Not changed (never-change field). `hal.quote.always-at-his-books` names Postumianus in that field; the lead may want the two to match.
 - Sulpitius I.7 scope widening is already on the lead's list.
+
+## Round 1 review fixes
+- No finding or ruling in the part 13 review asks for a change to this record, and the other part reviews raise nothing about it that calls for one (grep of all part files). Shared matters it touches were checked against the passage and agree; no change made.

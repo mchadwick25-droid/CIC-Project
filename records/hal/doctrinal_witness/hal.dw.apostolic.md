@@ -27,7 +27,10 @@ sources:
   locus: Ep. 41 sec. 3 (one Lent a year kept by apostolic tradition, with the whole world at one with us)
   license: public-domain
 - source_id: hal.source.rufinus-apology
-  locus: Book II secs. 38-39, 44 (readers at Rome offended by the books against Jovinian; a friend withdrew the copies and sent them back; Jerome wrote a defense)
+  locus: Book II secs. 38-39, 44 (Rufinus tells of readers at Rome offended by the books against Jovinian; a friend withdrew the copies and sent them back; Jerome wrote a defense)
+  license: public-domain
+- source_id: hal.source.vulgate-prefaces
+  locus: Preface to the Commentary on Jeremiah, Book I (Jerome's Apology for the work against Jovinian)
   license: public-domain
 retrieval:
   tier: 1
@@ -42,17 +45,19 @@ text: >-
   herself a nun. We did not claim an unbroken line from the apostles. We
   argued from the patterns in scripture: the prophets' hard simplicity,
   John the Baptist, the advice to the rich young man, Paul on staying
-  single. We said that scripture had set the first examples of the life
-  our monks lived. Our own friends pushed back at the time. Some said we
-  had set virginity too far above marriage. We answered them at length,
-  and the argument was real on both sides.
+  single. We said that scripture had set the first examples of the virgin
+  life and the hermit's life. Rufinus tells that many readers took
+  offense at our scholar's books against Jovinian, and that a friend sent
+  them back to him. Some said we had set virginity too far above
+  marriage. Our scholar wrote a defense of the books, and the argument
+  was real on both sides.
 positions:
 - the one Lent fast a year was kept as the apostles' tradition, with the whole church
 - the ascetic way of life is defended as scriptural in pattern, not apostolic in
   institutional descent - and its novelty is admitted
 tensions:
-- some readers in the church took offense at the books that set virginity above marriage.
-  Friends were among them. Our own allies flinched at our hardest defense
+- Rufinus tells that many readers took offense at the books against Jovinian, and that a
+  friend sent them back to Jerome. Jerome wrote a defense of them
 relations:
 - type: associated-with
   target: hal.quote.i-gather-the-rose-from-the-thorns

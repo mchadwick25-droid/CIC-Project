@@ -40,3 +40,11 @@ hal.quote.always-at-his-books (the outsider's actual view).
 
 ## Not settled
 - `use_note.status` set from reviewed to provisional.
+
+## Round 1 review fixes
+
+Review file: `hal_full_read_review_round1_part1_2026-12-20.md` unless another part is named. Where these entries differ from the sections above, these are later and stand.
+
+1. Part 1 finding 3, `text`. Applied in other words. OLD: "Its writer had seen this in Rome, and he named men the city had groaned over." NEW: "Rufinus, who opposed him, said he wrote that letter while he lived at Rome. The same letter warns against men in chains, with long hair and beards like those of goats. Rome had groaned over one such man." Passages: Rufinus, Apology Book II sec. 5, `cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml`, lines 49018-49022 ("When he was living at Rome he wrote ... a treatise on the preservation of virginity"); the lines that follow (49032-49068) quote Ep. 22 at length, so it is that letter. Ep. 22 sec. 28, `cic/texts/npnf206_jerome-principal-works.xml`, lines 6355-6361 ("Avoid men, also, when you see them loaded with chains and wearing their hair long like women ... beards like those of goats ... Such an one Rome groaned over some time back in Antimus"). The review's "men in chains and goat's hair" was not used: the goat's hair clothing in sec. 27 (6350) is worn by women; the men have beards like goats'.
+2. `sources`: new entry `hal.source.rufinus-apology`, Book II sec. 5, required by finding 3; the Ep. 22 locus now names the men in chains and Antimus.
+3. Part 1 finding 8, `text`. Applied as worded. OLD: "Our own answer to that worldliness was to leave". NEW: "Our own answer to worldliness was to leave". Passage: Ep. 108 sec. 6, lines 20949-20953 (Paula fled "the visits and crowded receptions, which her high position in the world and her exalted family entailed upon her").

@@ -19,7 +19,7 @@ sources:
   locus: whole work
   license: public-domain
 - source_id: hal.source.jerome-apology-rufinus
-  locus: 'whole work (Book I sec. 2, their earlier misunderstanding and reconciliation, lines 51076-51079; Book III, Chromatius begged him to keep silence, lines 54554-54558; Book I, the letters of the pope Anastasius against Origen, lines 51455-51458)'
+  locus: 'whole work (Book I sec. 1, their earlier misunderstanding and reconciliation, lines 51076-51079; Book III, Chromatius begged him to keep silence, lines 54554-54558; Book I, the letters of the pope Anastasius against Origen, lines 51455-51458)'
   license: public-domain
 - source_id: hal.source.augustine-letters
   locus: 'Ep. 73 (his grief at the breach between Jerome and Rufinus, lines 32947-32951; their long and close fellowship in the scriptures, lines 32989-32993)'

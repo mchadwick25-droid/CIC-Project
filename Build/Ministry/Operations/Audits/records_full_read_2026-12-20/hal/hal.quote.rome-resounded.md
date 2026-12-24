@@ -34,3 +34,9 @@ like to lose. Serves F6-I.
 ## Not settled
 - Dates: the year 385 in use_note.means and years 382-385 rest on the editor's headnote (line 8592); kept under the dates rule.
 - Outside this set: hal.force.clerical-precarity line 42 still says "the August 385 departure"; hal.source.jerome-ep45 also carries "August".
+
+## Round 1 review fixes
+- Finding 2 (part 16), and shared matter 1 (leaving Rome). Field use_note.means. OLD: "Jerome, leaving Rome in 385, claims that before he knew Paula's family all Rome praised him and judged him worthy of the episcopate." NEW: "Jerome, leaving Rome in August 385, claims that before he knew Paula's family all Rome praised him and judged him worthy of the episcopate." Passage: cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 55425-55431 (Apology against Rufinus III.22, div vi.xii.iii.xxiii, inside the div vi.xii that hal.source.jerome-apology-rufinus registers): "In the month of August, when the etesian winds were blowing" (an endnote mark stands after "August,"). The month is Jerome's own; the year 385 is the editor's endnote (n. 3182) and stays under the dates rule. The earlier held-claim note was true of Ep. 45 alone.
+- No sources entry added. The reviewer's optional Apology III.22 entry (hal.source.jerome-apology-rufinus, locus lines 55425-55431, license public-domain) is left for the project lead.
+- Readability of means: fk 11.8, fre 51 (one word longer than the base text, which carried the same words).
+- Ruling on hal.force.clerical-precarity and hal.source.jerome-ep45: their month "August" is supported by the same passage, so the "Outside this set" line above asks for no fix there.

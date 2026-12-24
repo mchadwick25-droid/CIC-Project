@@ -40,3 +40,10 @@ C-P: "I want to believe in Jesus, but I can't" - the one story this world tells 
 - Dates: `use_note.years` 384 (OG-24: 384 or 374; the passage gives no year). Left.
 - Ep. 70 (to Magnus) answers the same critic on quoting the classics; it is vendored in npnf206 but has no hal source record. Not used.
 - Jerome's Ep. 22 says "that this was no sleep nor idle dream" (lines 6505-6506), while his Apology I.31 calls it "a mere dream". The record's "dream" wording and "cannot be established" are consistent with both; noted only.
+
+## Round 1 review fixes
+Passages are in cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml.
+1. Finding 4 (part 9, non-blocking), applied as worded. `modern_contrast`: "(his own pages never stopped quoting the classics he swore off)" -> "(his own pages went on naming the classics he swore off, as Rufinus charged and Jerome owned)". Rufinus, Apology II.7 (lines 49126-49130): "tell me whether there is a single page of it in which he does not again declare himself a Ciceronian". Jerome, Apology I.30 (lines 52447-52452): "I have sometimes made mention of the learning which I then condemned".
+2. Same fault in another field, and shared matter 10. `text`: "His enemy Rufinus later pointed out that his pages never did stop quoting the classics." -> "His enemy Rufinus later charged that his pages never did stop quoting the classics." "Pointed out" gave the charge as fact. Same passages.
+
+Left for the project lead: the recorded `telling` closes "He pointed out that his pages never stopped quoting the classics." No blocking finding names it, so it was not changed; "He charged that ..." would match `text`. Also Ep. 70 (unregistered) on the same critic, and `use_note.years` 384 (OG-24).

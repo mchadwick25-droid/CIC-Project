@@ -38,3 +38,6 @@ The spoken form is a modern-English translation, not a summary; the original wor
 
 ## Not settled
 - Dates: use_note.means "Jerome's 384 letter"; years 374-384 (374 is the editor's dating of the dream; WORLD file lists it as editor's; OG-24 open). Left as is.
+
+## Round 1 review fixes
+- Part 14 review raised no finding on this record. Checked against the shared matters in the fix brief (leaving Rome, Blaesilla, the sack, the dream, Paula, Fabiola): no spoken field crosses them. No change.

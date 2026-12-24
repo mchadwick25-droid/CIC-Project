@@ -42,7 +42,7 @@ relations:
 use_note:
   means: "Jerome's 384 letter to the young Eustochium casts prayer and reading as conversation with Christ the Bridegroom, in imagery taken from the Song of Songs."
   not_for:
-    - "a claim that 'sport' carries a sexual meaning"
+    - "a claim about what the Latin word behind 'sport' means"
     - "a doctrinal definition of Christ rather than devotional exhortation"
     - "a description of every member's prayer life rather than Jerome's counsel to one consecrated virgin"
   years: {from: 384, to: 384}

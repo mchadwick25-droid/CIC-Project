@@ -36,3 +36,12 @@ the dispute is that cell's most direct real-world content).
 ## Not settled
 - Dates: manifestations[2] "the exchange's quarter-century span" rests on the source record's dating (c. 394-419), not on an ancient passage. Kept.
 - The hal.source.jerome-augustine-letters entry cites "Ep. 112 (the answer)", but npnf206 prints Ep. 112 as a headnote only (lines 22428-22440). The answer itself is in npnf101 Ep. 75, now named in the augustine-letters locus. The npnf206 entry was not removed.
+
+## Round 1 review fixes
+
+Review: hal_full_read_review_round1_part6_2026-12-20.md.
+
+- Finding 3 (non-blocking, optional), applied as worded. description, last sentence. Old: "Yet he still did not want that translation read aloud in church." New: "Yet he said he had objected to reading it aloud in church, so as not to trouble the flock." The locus words "still against its public reading in church" became "his reason for objecting to its public reading in church". Passage: cic/texts/npnf101_augustine-confessions-letters.xml, Ep. 82 sec. 35, lines 35736-35744, "my only reason for objecting to the public reading of your translation from the Hebrew in our churches was, lest ... we should trouble by serious cause of offence the flocks of Christ".
+- Ruling on "quarter-century span": fair under the dates rule; left as it is.
+- Left for the build thread: the Ep. 112 entry (headnote only in npnf206).
+- Dates restored: none. Sources added or removed: none.

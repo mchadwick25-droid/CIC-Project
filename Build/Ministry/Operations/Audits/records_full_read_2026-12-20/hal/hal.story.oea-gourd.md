@@ -28,3 +28,9 @@ foil). Serves F2-T.
 - Not settled: dates. `use_note.years` 403-405 and "for years" in text and telling rest on the editor's chronology; kept.
 - The second source entry cites npnf206 Ep. 112 "headnote only"; no sentence I changed rests on it; left.
 - Ep. 82 (npnf101 35743-35751) is cited by no locus in this record; it supports "Neither man gave way". Not added (the augustine-letters entry's locus could name it if the lead wants).
+
+## Round 1 review fixes
+- Finding 8 (applied in other words). Field text. OLD: "Neither man conceded. The letters kept crossing for years, courteous and unyielding." NEW: "Neither man gave way on the word. Their courteous letters kept crossing for years." "Unyielding" came out with "conceded", since it too spoke of the whole argument. Passages: cic/texts/npnf101_augustine-confessions-letters.xml, lines 35700-35704 (Ep. 82 sec. 34): "you have now convinced me of the benefits to be secured by your proposal to translate the Scriptures from the original Hebrew"; lines 35743-35751 (sec. 35): "I would prefer to call it" gourd "in all our Latin versions".
+- Ruling on Ep. 82 (applied). Ep. 82 sec. 35, lines 35743-35751, added inside the existing augustine-letters locus. No new entry.
+- Telling: not changed ("Neither man gave way" follows the gourd exchange and is true of it).
+- Dates: none to restore; no year or span was changed.

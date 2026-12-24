@@ -40,3 +40,6 @@ This quote is spoken by a demonstration; its spoken form is rendered at the regi
 
 ## Not settled
 - Dates: years 416-417 and not_for[2] "who died in 404" rest on the editor's chronology; left as they are.
+
+## Round 1 review fixes
+- Finding 1 (part 15, non-blocking), use_note.means. OLD: "reports Eustochium and the younger Paula's complaint of murders, fires and outrages in their church's district, perpetrator unnamed." NEW: "reports what Eustochium and the younger Paula told him of murders, fires and outrages in their church's district, perpetrator unnamed." Passage: Ep. 137, cic/texts/npnf206_jerome-principal-works.xml, lines 28468-28474: "have deplored to me the ravages, murders, fires and outrages"; lines 28490-28492: "These ladies tell me that up to the present they have been in a state of too great apprehension to complain of what they have already suffered." Applied as worded. It agrees with world matter 3 (they told him; no letter, report or complaint of theirs).

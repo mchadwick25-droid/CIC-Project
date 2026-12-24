@@ -45,3 +45,10 @@ The spoken field is written in plain modern English (mostly sentence-splitting -
 
 ## Not settled
 - Dashes as sentence punctuation stand in the unchanged wording.
+
+## Round 1 review fixes
+- Part 1, "For the build thread: same fault elsewhere", and world matter 13 (exchange[1].text). OLD: "Here is what we held, without softening." NEW: "Here is what we held." The old words contradict the record's own next lines. Passage: cic/texts/npnf206_jerome-principal-works.xml, lines 43850-43851 (Against the Pelagians Book I sec. 28): "Do you not know that mercy is sometimes blended with the threatenings of God?"
+- World matter 13 (exchange[1].text). OLD: "It would not sit in judgment on the Judge's sentence before the day of judgment." NEW: "It said no one may forbid God's mercy before the day of judgment." Passage: same section, lines 43839-43846: "Who can bear this, and suffer you to prohibit the mercy of God, and to sit in judgment on the sentence of the Judge before the day of judgment". The same section (line 43878) says the impious "are already sentenced to destruction", so the sentence speaks of forbidding mercy, not of no one being judged yet.
+- `sources`, hal.source.jerome-against-pelagians locus. OLD: "Book I sec. 28 (he will not sit in judgment on the Judge's sentence before the day of judgment; ...". NEW: "Book I sec. 28 (who can suffer you to prohibit the mercy of God and to sit in judgment on the sentence of the Judge before the day of judgment; ...". Same passage; the lines are unchanged.
+- The two held claims ("We did not draw up lists of the lost", "The one certainty ... was hope") stay out: part 11 found the removal warranted, and world matter 13 says the same.
+- Ruling on dashes: for the project lead. No change.

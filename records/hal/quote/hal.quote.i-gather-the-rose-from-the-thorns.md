@@ -29,7 +29,7 @@ modern_rendering: >-
 speaker_or_author: Jerome, Letter XXII to Eustochium
 license: verbatim
 modern_lens_note: >-
-  Read quickly this sounds like a defense of marriage. It is a narrow one: marriage is praised for what it produces, and the three images all rank the product above the source. Jerome's ranking of virginity above marriage drew attack in his own lifetime. This sentence is the honest shape of this world's answer about where its way of life came from.
+  Read quickly this sounds like a defense of marriage. It is a narrow one: marriage is praised for what it produces, and the three images all rank what is gathered above what it is gathered from. Jerome's ranking of virginity above marriage drew attack in his own lifetime. This sentence is the honest shape of this world's answer about where its way of life came from.
 retrieval:
   tier: 1
   retrieve_when:

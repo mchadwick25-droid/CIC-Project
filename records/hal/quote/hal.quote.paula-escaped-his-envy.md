@@ -44,8 +44,8 @@ modern_rendering: >-
 speaker_or_author: Palladius, reporting Possidonius, in the Syriac recension of the Paradise
 license: verbatim
 modern_lens_note: >-
-  "Evil-eyedness" is named beside envy as a vice. The Greek speaks of temper; here the charge is
-  envy and evil-eyedness, and the sentence makes Paula's death an escape from that envy. "Free-woman" marks her legal and social standing, not her
+  "Evil-eyedness" is named beside envy as a vice. In the Greek, Paula is freed from his bad
+  temper; here she escapes his envy. "Free-woman" marks her legal and social standing, not her
   temperament; she was a Roman aristocrat, and the word is doing the work "the noble Paula" does in
   the Greek. Note what is conceded in the same breath: grammar, eloquence, Latin, "very great skill
   and ability". The charge is that the envy hid the excellence, not that there was none.

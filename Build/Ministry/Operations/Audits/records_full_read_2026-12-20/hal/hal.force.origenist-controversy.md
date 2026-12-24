@@ -47,3 +47,10 @@ hal.figure.rufinus's own parallel entry.
 
 ## Not settled
 - Dates kept: "about 393 to 403", "397", "401-403" (standard chronology and editor; not contradicted by an ancient text).
+
+## Round 1 review fixes
+Part 7 finding 3 (non-blocking), applied in other words.
+- `manifestations[3]`. OLD: "whose letters pressed Jerome to answer". NEW: "whose letters pressed Jerome to translate Origen's Peri Archon himself". The review wrote "Origen's book"; the title is used because `manifestations[0]` already names the book so.
+- Passage: Jerome's Apology I.6 (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 51278-51286): "that I have translated into the Latin tongue the books of Origen ... Your letters, my brother Pammachius, and those of your friends, have compelled me. You declared that these books had been falsely translated by another".
+- `sources` jerome-apology-rufinus locus: "compelled him", lines 51282-51283, is now "compelled him to translate the Peri Archon", lines 51278-51286 (printed and checked).
+- Rulings: "about 393 to 403", "397", "401-403" stay as they stood.

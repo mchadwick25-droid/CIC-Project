@@ -40,3 +40,6 @@ of that answer).
 - Dates: `use_note.years` 385-404 rests on the standard chronology; kept.
 - OG-24 lists "nineteen years" as waiting on the lead; I followed the world file's later shape (b) and FULL_ADD's rule that a span a vendored ancient text contradicts is fixed. Flag for the lead in case OG-24 meant to hold this.
 - Possible widening for the project lead: Palladius ch. 46 (cic/texts/palladius_lausiac-history_clarke1918.txt, line 501, praise of Rufinus) and Clarke's endnote 292.4 (line 1223, "Palladius takes Rufinus' part unhesitatingly") would carry "a milieu friendly to Rufinus"; both lie outside the source record's scope (chs. 36 and 41). Not used.
+
+## Round 1 review fixes
+- No finding or ruling in the part 13 review asks for a change to this record, and the other part reviews raise nothing about it that calls for one (grep of all part files). Shared matters it touches were checked against the passage and agree; no change made.

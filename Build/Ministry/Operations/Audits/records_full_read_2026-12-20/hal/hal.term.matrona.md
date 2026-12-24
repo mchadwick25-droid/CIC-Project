@@ -29,3 +29,6 @@ no-flattening caution is carried in false_friend.
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+- No finding on this record. The reviewer confirmed that the held claim (senatorial wealth "independently well established") was rightly removed. No change.

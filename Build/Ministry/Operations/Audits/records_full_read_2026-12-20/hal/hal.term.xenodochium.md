@@ -31,3 +31,6 @@ distinct). Reciprocal associated-with hal.term.nosocomium.
 
 ## Not settled
 - None.
+
+## Round 1 review fixes
+- No finding, date or ruling names this record. It was read again against the shared matters (Paula, Fabiola) and agrees with them. No change.

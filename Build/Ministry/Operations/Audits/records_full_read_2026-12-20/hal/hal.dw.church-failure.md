@@ -41,3 +41,12 @@ The text is written at the register bar: short sentences, everyday words; every 
 ## Not settled
 - Records outside this set still say the house was burned: `hal.dw.suffering` text ("partly burned by fellow Christians") and its locus ("their own house burned").
 - `use_note.status` set from reviewed to provisional.
+
+## Round 1 review fixes
+
+Review file: `hal_full_read_review_round1_part1_2026-12-20.md` unless another part is named. Where these entries differ from the sections above, these are later and stand.
+
+1. Part 1 finding 1 (also raised in parts 6 and 8), `text`. Applied as worded. OLD: "He was driven out of Rome by slander, as he told it." NEW: "He left Rome under slander, as he told it." Passages: Ep. 45 sec. 2, `cic/texts/npnf206_jerome-principal-works.xml`, lines 8605-8607 ("I am said to be an infamous turncoat, a slippery knave, one who lies and deceives others by Satanic arts"); sec. 6, lines 8695-8697 ("as I go on board, overwhelmed with grief and tears"); Jerome, Apology Book III sec. 22, `cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml`, from line 55428 ("In the month of August ... I went on board ship at the port of Rome, choosing my own time").
+2. `sources`, `hal.source.jerome-ep45` locus. OLD: "Ep. 45 (Jerome's account of leaving Rome)". NEW: "Ep. 45 secs. 2, 6 (Jerome's account of leaving Rome under slander; I am said to be an infamous turncoat; as I go on board)". Same passages.
+3. Part 1 finding 2, `tensions[0]`. Applied as worded. OLD: "His own faults are told mostly by his enemies, and we keep both". NEW: "His own faults are told mostly by his enemies". The tellers are Rufinus and Palladius; the community did not keep their books, and "keep both" speaks as an archive.
+4. Rulings: the scorpion sentence and the attack sentence are fair as they stand; no change. Ep. 137 (28468-28474) and Ep. 139 (28596-28600) bear out "fires and killings in our district" and the loss of "our house's goods".

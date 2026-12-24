@@ -36,3 +36,8 @@ this build's own, not an identified external scholarly contest.
 - Dates: quick_meaning and use_note.means "in 416"; use_note.years 416; informational "in his last years". Left; they rest on the standard chronology and the editor's notes.
 - "Paula the younger": the identification is the NPNF endnote's (line 28469); kept as the lead's wording (OG-19).
 - retrieval.retrieve_when "the violence at the monastery gates": "gates" has no passage; left (retrieve_when is not to be touched).
+
+## Round 1 review fixes
+- Shared matter 3 of the fix brief, use_note.not_for[2]. OLD: "quoting the women's own report to Rome" NEW: "quoting the women's own words to Innocent". Passage: cic/texts/npnf206_jerome-principal-works.xml, lines 28468-28472 and 28490 (Ep. 137): "have deplored to me the ravages" and "These ladies tell me"; no report of theirs is named.
+- Shared matter 3, false_friend[0]. OLD: "(this world experienced it as fire at its own door)" NEW: "(for us it came to our own house as an attack)". Passages: Ep. 137, lines 28470-28472, sets the fires "in the district belonging to their church", not at the monastery door; Ep. 139, lines 28596-28600: "As for our house" ... "completely destroyed by the onslaughts of the heretics". "This world" was also build talk.
+- Rulings: "Paula the younger" kept (pinned, OG-19); retrieve_when "gates" left for the project lead. No date to restore.

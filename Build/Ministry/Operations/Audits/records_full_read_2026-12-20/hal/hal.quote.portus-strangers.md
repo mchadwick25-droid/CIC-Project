@@ -40,3 +40,6 @@ This quote is spoken by a demonstration; its spoken form is rendered at the regi
 ## Not settled
 - retrieval.retrieve_when[0] still says "travelers, pilgrims and the poor"; left alone, since the world file keeps retrieve_when unchanged.
 - Dates: use_note.years 395-400 left as they are.
+
+## Round 1 review fixes
+No fix is asked of this record in the part 16 review or in any other part's review. Rulings: retrieve_when[0] "pilgrims" is not a spoken field and is left by rule, for the project lead; years 395-400 kept under the dates rule. Its spoken fields agree with the shared matters in the brief. No change to the record.

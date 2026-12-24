@@ -42,3 +42,14 @@ event, and its grief survives in its own words).
 - `name` "The 410 Gothic sack of Rome": "Gothic" rests on editor's notes; name field not mine.
 - Possible widening for the project lead: Ep. 47 sec. 3 (lines 9223-9224), Marcella's "abode upon the Aventine".
 - Outside my set: `hal.figure.marcella` dates.died ("the Gothic sack"), `hal.figure.rufinus` dates.died ("the Gothic invasion"), `hal.quote.the-city-which-had-taken-the-whole-world` locus (Alaric, unvoiced) still carry the editor's Goths/Alaric. `hal.story.marcella-death` and `hal.story.marcella-standing` no longer say "Aventine" in the working tree.
+
+## Round 1 review fixes
+Part 7 finding 5 (non-blocking), applied as worded.
+- `manifestations[2]`. OLD: "the wider shock reaching Bethlehem - the world's own scholar mourning the city across the sea". NEW: "the shock reaching Bethlehem, where Jerome mourned the city across the sea".
+- Passage: Ep. 127 sec. 12 (cic/texts/npnf206_jerome-principal-works.xml, lines 26314-26321): "a dreadful rumour came from the West ... My voice sticks in my throat; and, as I dictate, sobs choke my utterance."
+
+Fix brief, matter 5 (Marcella died "after a few days").
+- `description` S4. OLD: "She died soon after." NEW: "She died a few days later."
+- `manifestations[1]`. OLD: "her death shortly after". NEW: "her death a few days later".
+- Passage: Ep. 127 sec. 14 (line 26376): "After a few days she fell asleep in the Lord".
+- Ruling: "410" stays. Left for the lead: `name` ("Gothic"); Ep. 47 sec. 3 as a possible widening.

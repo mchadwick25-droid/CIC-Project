@@ -33,3 +33,6 @@ companion source. Serves F2-T.
 
 ## Not settled
 - Dates: use_note.years 403 rests on the NPNF editor's "(a.d. 403.)" under the letter title (line 32442). Left as it is.
+
+## Round 1 review fixes
+No fix is asked of this record in the part 16 review or in any other part's review. Ruling (year 403, the editor's, npnf101 line 32442): dates rule, kept, for the project lead. Part 3 (line 135) names the record only as agreeing on "tumult"; confirmed at npnf101 lines 32546-32550. Its spoken fields agree with the shared matters in the brief. No change to the record.

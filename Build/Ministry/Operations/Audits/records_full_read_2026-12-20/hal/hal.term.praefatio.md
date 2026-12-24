@@ -28,3 +28,7 @@ finding at hal.force.transmission-ending.
 
 ## Not settled
 - hal.force.transmission-ongoing (outside my set) still says "the preface attached to nearly every translated book".
+
+## Round 1 review fixes
+- Finding 5 (part 4), quick_meaning. OLD: "the case for each book he translated" NEW: "the case for the books he translated". senses.translational. OLD: "at the front of each volume" NEW: "at the front of a volume". Passage: cic/texts/npnf206_jerome-principal-works.xml, division vii.iii (from the preface to Genesis on): one preface serves Joshua, Judges and Ruth; one Samuel and Kings; one Proverbs, Ecclesiastes and the Song of Songs; one the twelve Minor Prophets. Applied as worded.
+- Same fault, plain_meaning. OLD: "In them he defends his whole method, book by book, against real critics." NEW: "In them he defends the way he works against real critics." Passage: cic/texts/npnf206_jerome-principal-works.xml, lines 46942-46944 (preface to Samuel and Kings): "the mad dogs who bark and rage against me". "Way he works" for "method" keeps the field above the reading-ease floor.

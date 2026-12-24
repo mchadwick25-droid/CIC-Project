@@ -17,8 +17,8 @@ sources:
   - {source_id: hal.term.nosocomium, locus: "the hospital open to any of the sick poor", license: public-domain}
   - {source_id: hal.quote.portus-strangers, locus: "paraphrase source (the Portus hospice's reach)", license: public-domain}
   - {source_id: hal.quote.detestable-monks, locus: "paraphrase source - the cost of the narrower door", license: public-domain}
-  - {source_id: hal.dw.suffering, locus: "the fasting-death claim this quote's crowd is reacting to", license: public-domain}
-  - {source_id: hal.figure.blaesilla, locus: "the young woman whose death from fasting the crowd is reacting to", license: public-domain}
+  - {source_id: hal.dw.suffering, locus: "the crowd's charge that fasting killed her, which this quote's crowd voices", license: public-domain}
+  - {source_id: hal.figure.blaesilla, locus: "the young woman whose death the crowd blamed on fasting", license: public-domain}
   - {source_id: hal.source.jerome-ep108, locus: "sec. 14 (a guest house for passing travellers at Bethlehem; cic/texts/npnf206_jerome-principal-works.xml, lines 21406-21411)", license: public-domain}
 canon_question_id: _fleet.canon.f6-p-01
 tags: [identity-collision]

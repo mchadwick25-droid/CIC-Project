@@ -33,3 +33,8 @@ C-E: "What did your people actually have about Jesus - writings... How did it re
 ## Not settled
 - Horizon statements resting only on the editor: "Its later standard status belongs to centuries after this world's close" (evidential) and "the Latin Bible that later people read" (translational; old wording "later generations received"). No registered ancient passage carries the later standard status; the NPNF introduction does (for example cic/texts/npnf206_jerome-principal-works.xml line 2455). Left as statements of the voice's horizon for the project lead.
 - world_word "(later called the Vulgata)" is a code-like field and unchanged.
+
+## Round 1 review fixes
+- Part 5, finding 5 and the first ruling (applied as worded). senses.evidential. OLD: "Its later standard status belongs to centuries after this world's close." NEW: "In our day it was not yet the one Latin Bible of the whole church." Passage: Augustine, Letter LXXI sec. 5 (cic/texts/npnf101_augustine-confessions-letters.xml, lines 32540-32558): "The man was compelled to correct your version in that passage as if it had been falsely translated, as he desired not to be left without a congregation". This settles the first "Not settled" item above for this field.
+- Parts 2 and 3 name this record only as agreeing with others ("translating and correcting"; "tumult"). No change.
+- Left for the project lead: `world_word` "(later called the Vulgata)" and senses.translational "the Latin Bible that later people read" (ruled fair).

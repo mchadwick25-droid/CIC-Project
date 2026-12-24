@@ -50,3 +50,6 @@ punishment moment, not its resolution.
 - Dates: `use_note.means` "writing to Eustochium in 384" and `use_note.years` 374-384 rest on the editor's dating; kept.
 - `sources[0].locus` (unvoiced) still says "the dream at Antioch during the illness of 374": the town and year are the editor's (world file, line 606), not Jerome's, who says only "on my way to Jerusalem". Left under the dates rule; flag for the lead.
 - The divergence_note cites Jerome's Apology, but the record has no `sources` entry for `hal.source.jerome-apology-rufinus`. I added none, since that sentence was not changed.
+
+## Round 1 review fixes
+- No finding or ruling in the part 13 review asks for a change to this record, and the other part reviews raise nothing about it that calls for one (grep of all part files). Shared matters it touches were checked against the passage and agree; no change made.

@@ -45,3 +45,11 @@ to how much of this world's record would hold up under scrutiny.
 ## Not settled
 
 - The name "Baranina" for his teacher stands in the editor's note to Rufinus (npnf203 lines 49454-49456) and in unregistered Ep. 84 (npnf206 line 19008); only Rufinus's "Barabbas" is in a registered division. No record sentence was changed for it.
+
+## Round 1 review fixes
+
+Review: hal_full_read_review_round1_part12_2026-12-20.md. No finding on this record. No other part names it.
+
+- Ruling on "Baranina": the fixer's account was wrong (Jerome's own Apology I.13, npnf203 lines 51609-51611, gives the name). No field of this record uses either name, so nothing to change. The claim's "named Jewish teachers" stands on that passage.
+- "Megan Hale Williams" and "2006" in held_against[0]: etic field, left for the lead (policy).
+- No change to this record in this round. Dates restored: none.

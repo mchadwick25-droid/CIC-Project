@@ -25,8 +25,8 @@ exchange:
     text: >-
       In the offices we can show you - teacher, presbyter, bishop - we cannot show
       you a woman, and we will not invent one. That is our first answer. But
-      authority among us did not live only in those offices. The one account we
-      have says that after our teacher Jerome left Rome for Bethlehem, disputed
+      authority among us did not live only in those offices. Our teacher Jerome
+      tells that after he left Rome for Bethlehem, disputed
       questions of scripture went to Marcella. He wrote that whenever a dispute
       came up about what scripture said on any subject, people turned to her to
       settle it. For years before that, she had refused to simply accept his

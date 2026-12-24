@@ -23,3 +23,6 @@ No body text removed (record unchanged).
 
 ## Not settled
 - Dates: "around 386", "404", years 386-404 rest on the standard chronology. Left as is.
+
+## Round 1 review fixes
+- Part 14 review raised no finding on this record. Checked against the shared matters in the fix brief (leaving Rome, Blaesilla, the sack, the dream, Paula, Fabiola): no spoken field crosses them. No change.

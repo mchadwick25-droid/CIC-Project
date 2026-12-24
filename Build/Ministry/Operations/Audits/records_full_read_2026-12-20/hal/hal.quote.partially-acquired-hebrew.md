@@ -26,3 +26,6 @@ No body text removed (record unchanged).
 ## Not settled
 - Dates: use_note.means "his 404 memorial" and years 404 rest on the source record's dating of Ep. 108, not on the letter's own words. Left as it is.
 - The body (untouched because the record is unchanged) still carries build talk and names a modern scholar ("the Williams analysis"); it is not a spoken field.
+
+## Round 1 review fixes
+No fix is asked of this record in the part 16 review or in any other part's review. The reviewer's second read found it sound. The build talk in the body is noted for the project lead. Its spoken fields agree with the shared matters in the brief. No change to the record.

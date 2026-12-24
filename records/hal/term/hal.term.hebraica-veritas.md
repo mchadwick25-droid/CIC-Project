@@ -17,10 +17,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.vulgate-prefaces
-  locus: "passim (the principle argued book by book); Hebrew Questions preface, to correct the Greek and Latin copies 'by a reference to the original authority' (cic/texts/npnf206_jerome-principal-works.xml, lines 46511-46515); Gospels preface, the Gospels revised against the Greek and the charge of 'a forger' (lines 46640-46644, 46714-46716)"
+  locus: "passim (the principle argued book by book); Hebrew Questions preface, to correct the Greek and Latin copies 'by a reference to the original authority' (cic/texts/npnf206_jerome-principal-works.xml, lines 46511-46515); Gospels preface, the Gospels revised against the Greek and the charge of 'a forger' (lines 46640-46644, 46714-46716); Job preface, the paid teacher from Lydda 'amongst the Hebrews' (lines 47034-47036); Daniel preface, 'a certain Hebrew who encouraged me' (lines 47205-47206)"
   license: public-domain
 - source_id: hal.source.jerome-augustine-letters
-  locus: Ep. 112 (the defense against Augustine)
+  locus: Ep. 112 (the defense against Augustine; headnote only in this edition)
   license: public-domain
 - source_id: hal.source.augustine-letters
   locus: "Ep. 71 (Augustine's numbering), secs. 4-5, his plea for the Seventy and the tumult at Oea over a word in Jonah (cic/texts/npnf101_augustine-confessions-letters.xml, lines 32516-32556); Ep. 75 (Jerome's reply), sec. 20, 'rendered the divine words as I found them understood by those who speak the Hebrew language' (lines 33929-33933); Ep. 82, sec. 35, his objection to public reading of the translation from the Hebrew (lines 35735-35742)"
@@ -40,13 +40,14 @@ false_friend:
 senses:
   informational: The conviction that when scripture passed from Hebrew into Greek, precision was
     lost - and that a scholar who returns to the Hebrew recovers what the Greek cannot fully carry.
-    The Greek is loved and quoted constantly; but when the two disagree, the Hebrew is heard first.
+    The Greek is loved and quoted often. But in Jerome's work, when the two disagree, the Hebrew is
+    heard first.
   evidential: Jerome argues for the principle in his own prefaces and in his letters to Augustine.
     Augustine's letters push back against it in his own hand. A congregation at Oea broke into a tumult
     over one changed word.
-  personal: To hold this was costly. It meant years with teachers outside the faith. It met the
-    anger of a congregation used to the old words. It drew the standing charge of tampering with what
-    the church already trusted.
+  personal: To hold this was costly. It meant long, hard years of Hebrew. Some of his teachers were
+    Jews. This view met the anger of a congregation used to the old words. It drew the standing charge
+    of tampering with what the church already trusted.
   translational: '"Did you believe the Bible was the only authority?" - this world fought about which
     TEXT of the Bible carried authority: the Hebrew original or the Greek translation tradition.'
 quick_meaning: "Jerome held that the Hebrew text of scripture was the truest. That conviction drove his translation of the Old Testament."

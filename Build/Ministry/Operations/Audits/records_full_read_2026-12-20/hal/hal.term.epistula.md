@@ -32,3 +32,8 @@ medium organized formation; the dependency and explanatory evidence does.
 
 ## Not settled
 - Dates: senses.personal "After 385" and use_note.years 385 rest on the standard chronology, not a passage read here. Left under the dates rule.
+
+## Round 1 review fixes
+- Date 1. Field senses.evidential. OLD (pass): "We taught and held together by letter." NEW: "We taught and held together by letter for decades." Restores "for decades" from the base text ("hold the two poles together for decades") under the dates rule. No vendored text contradicts it: Ep. 108 sec. 35, cic/texts/npnf206_jerome-principal-works.xml, lines 22237-22238, gives Paula "five years at Rome and twenty years at Bethlehem". This corrects Changes item 1 above, which had called the span a stretch.
+- Ruling 3 ("After 385", senses.personal): stays under the dates rule; no change.
+- not_for[0] ("the mere fact that we hold the letters"): the review lists it for the lead; not touched.

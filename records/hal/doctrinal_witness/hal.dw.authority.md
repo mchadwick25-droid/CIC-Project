@@ -20,6 +20,9 @@ sources:
 - source_id: hal.source.rufinus-apology
   locus: whole work (the other side's appeal to the same authorities)
   license: public-domain
+- source_id: hal.source.jerome-de-viris
+  locus: Chapter XCV, Lucifer the bishop (the Nicene faith as represented by Athanasius)
+  license: public-domain
 text: >-
   When belief was disputed among us, no single court decided it. Our
   letters show how messy that was. In our great internal fight, both
@@ -33,7 +36,7 @@ text: >-
 positions:
 - disputed belief was contested before overlapping authorities - scripture, councils,
   bishops, and learned opinion - with no single deciding court
-- the faith in a Trinity in one Godhead was received as the church's settled confession
+- we received the Nicene faith, a Trinity in one Godhead, as the settled faith of the church
 tensions:
 - the two Apologies, Jerome's and Rufinus's, argue both ways on how much belief and how
   much temper drove our great quarrel. Our writings cannot settle a fight they carry

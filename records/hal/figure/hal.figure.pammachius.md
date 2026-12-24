@@ -17,13 +17,13 @@ sources:
   locus: "secs. 1, 13 (Jerome sends him his defence and calls him one of his dearest friends) (cic/texts/npnf206_jerome-principal-works.xml, lines 13190-13200, 13770-13780)"
   license: public-domain
 - source_id: hal.source.jerome-ep77
-  locus: "sec. 10 (Christ's servant after Paulina's death; the Portus hospice, founded with Fabiola) (cic/texts/npnf206_jerome-principal-works.xml, lines 17691-17718)"
+  locus: "sec. 10 (Christ's servant after Paulina's death; the poor now hold his inheritance; the Portus hospice, founded with Fabiola) (cic/texts/npnf206_jerome-principal-works.xml, lines 17691-17718)"
   license: public-domain
 - source_id: hal.source.jerome-apology-rufinus
   locus: "Book I, secs. 3, 6 (Jerome answers Pammachius's letter in his own defence) (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 51135-51144, 51282-51286)"
   license: public-domain
 - source_id: hal.source.rufinus-apology
-  locus: "Book I.1 and Book II.44 (a member of the Senate who counted his rank as nothing worth) (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 46470-46472, 50761-50763)"
+  locus: "Book I.1 and Book II.44 (a member of the Senate who counted his rank as nothing worth) (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 46470-46472, 50761-50764)"
   license: public-domain
 names:
 - name: Pammachius
@@ -38,7 +38,7 @@ dates:
     Jerome''s most consequential defenses (Ep. 57, the Apology)'
 narratable: true
 bridge_line: >-
-  the senator who set his rank aside to serve Christ. He was Paula's
+  the senator who gave his inheritance to the poor to serve Christ. He was Paula's
   son-in-law, the Roman friend to whom Jerome addressed his defenses, and
   Fabiola's partner in founding the hospice at the harbor of Portus
 ---

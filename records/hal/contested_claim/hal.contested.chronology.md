@@ -17,7 +17,7 @@ sources:
   locus: (Fabiola's death - the letter's own dating is the contest's input)
   license: public-domain
 - source_id: hal.source.jerome-ep127
-  locus: "sec. 5 (Marcella hears of Antony, then still alive, from Athanasius's priests and Peter; many years after, Sophronia and others follow her; cic/texts/npnf206_jerome-principal-works.xml, lines 26084-26097)"
+  locus: "sec. 5 (Marcella hears of Antony, then still alive, from priests of Alexandria, from Athanasius himself, and later from Peter; many years after, Sophronia and others follow her; cic/texts/npnf206_jerome-principal-works.xml, lines 26084-26097)"
   license: public-domain
 claim: 'The exact dates given for our people are settled facts. Jerome was born c. 347 and died on 30 September 420. Eustochium died in 419, and Fabiola in 399. Marcella''s household was a place of formation from the 340s.'
 held_against:
@@ -30,7 +30,8 @@ held_against:
   Prosper''s chronicle, not a contemporary record; only the year 420 is widely accepted'
 - 'no source dates the Aventine household''s transition from one widow''s discipline to a
   functioning multi-woman formation site: Ep. 127 sec. 5 says only that Marcella learned
-  of Antony, then still alive, from Athanasius''s priests and later from Peter, and that
+  of Antony, then still alive, from priests of Alexandria, from Athanasius himself, and
+  later from Peter, and that
   many years after her, Sophronia and then others followed her example, with no year
   given; the 340s placement, like the 360s-370s one, is modern reconstruction'
 concedes: The relative sequence - Blaesilla 384, Damasus December 384, departure 385,

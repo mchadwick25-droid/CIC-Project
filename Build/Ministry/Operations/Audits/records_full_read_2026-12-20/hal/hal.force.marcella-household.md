@@ -37,3 +37,7 @@ daily life - this force's own content is the practice of that household).
 - Possible widening for the project lead: Ep. 47 (to Desiderius) sec. 3, cic/texts/npnf206_jerome-principal-works.xml, lines 9223-9224: "our holy sister, Marcella, who has her abode upon the Aventine". Not registered by any hal source record; I added nothing from it.
 - `name` keeps "reading practice, pre-Jerome"; not changed (name field).
 - Other records outside my set still say "Aventine": `hal.figure.marcella` dates.floruit, `hal.figure.jerome` dates.floruit, `hal.contested.chronology` (held_against and claim_guards lines). Code-like or etic fields; not mine to change.
+
+## Round 1 review fixes
+No finding, date or ruling asks for a change here, and the record is as the pass left it. Checked against matter 4 of the fix brief: no house is named as a place of study, "Aventine" is not voiced, and she learned the life from priests of Alexandria and Athanasius (cic/texts/npnf206_jerome-principal-works.xml, lines 26087-26096).
+- Left for the lead: `name` ("pre-Jerome"); possible widening to Ep. 47 sec. 3 (lines 9223-9224).

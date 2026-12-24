@@ -25,3 +25,7 @@ No body text.
 
 ## Not settled
 - Other records still carrying the "house" wording named in OG-20 should be checked by their fixers; `hal.gravity.marcella-authority` now reads differently in its locus and was not touched by me.
+
+## Round 1 review fixes
+- No finding on this record. Ruling 6 (Marcella's "house"): checked; no field here names a house. Ep. 127 sec. 7, cic/texts/npnf206_jerome-principal-works.xml, lines 26174-26189, read again: "recourse was had to her to settle it", "(including sometimes priests)", which the record follows. No change.
+- divergence_note ("a genre modern scholarship reads as partly self-vindicating"): the review lists it for the lead; not touched.

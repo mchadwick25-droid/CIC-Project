@@ -44,3 +44,7 @@ discipline, renunciation as practice), F5-T (money and poverty), F5-P
 
 ## Not settled
 - Possible widening for the project lead: Ep. 47 sec. 3 (cic/texts/npnf206_jerome-principal-works.xml, 9219-9224): "our holy sister, Marcella, who has her abode upon the Aventine". Unregistered, so not used.
+
+## Round 1 review fixes
+- Part 5, finding 6 (applied as worded). description, last two sentences. OLD: "Yet he says that giving alone is not the highest virtue. It is harder to master the body and to part with pride." NEW: "Yet in his letter on Paula he says that alms alone are not the highest virtue, and the body is the harder test. Of Fabiola he says it is harder to part with pride than with gold." Passages (cic/texts/npnf206_jerome-principal-works.xml): Ep. 108 sec. 17, lines 21506-21518, "it is not in these that the highest virtue consists" and "many persons while they have given alms have yet given nothing which touches their bodily comfort"; Ep. 77 sec. 2, lines 17372-17374, "It is harder for us to part with arrogance than with gold and gems". Ep. 77 also says "Shall I praise her fasts? Her alms are greater still" (line 17368), so each ranking is now tied to its own letter.
+- Left for the project lead: Ep. 47 sec. 3, "Aventine" (possible widening).

@@ -26,11 +26,11 @@ relations:
   target: hal.story.marcella-death
 name: The 410 Gothic sack of Rome [3A - ending/external]
 kind: ending
-description: "Rome was taken in 410. Soldiers broke into Marcella's house and handled her roughly. They demanded treasure that the household had given away years before. She died soon after. It was an ending in our own years. With her death, Rome lost the woman to whom many there, priests among them, had turned on hard points of scripture."
+description: "Rome was taken in 410. Soldiers broke into Marcella's house and handled her roughly. They demanded treasure that the household had given away years before. She died a few days later. It was an ending in our own years. With her death, Rome lost the woman to whom many there, priests among them, had turned on hard points of scripture."
 manifestations:
 - the soldiers in the house, and the calm she is said to have shown, as Jerome heard it
   from holy men who were there
-- her death shortly after, with Principia beside her
-- the wider shock reaching Bethlehem - the world's own scholar mourning the city across the sea
+- her death a few days later, with Principia beside her
+- the shock reaching Bethlehem, where Jerome mourned the city across the sea
 matrix_cell: 3A
 ---

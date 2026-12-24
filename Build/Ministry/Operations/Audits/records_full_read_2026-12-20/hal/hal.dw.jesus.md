@@ -36,3 +36,7 @@ the story record keep that audible.
 
 ## Not settled
 - `use_note.years` 384-404 rests on the editor's dating of Ep. 22 and Ep. 108; left as it is (dates rule).
+
+## Round 1 review fixes
+- No finding, date or ruling names a fault in this record in any part's file (part 15 names it only as free of the "house of bread" fault). Read again against the shared matters; no change.
+- Left for the lead: `use_note.years`.

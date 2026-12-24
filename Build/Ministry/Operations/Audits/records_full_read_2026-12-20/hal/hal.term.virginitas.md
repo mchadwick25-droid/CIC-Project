@@ -32,3 +32,11 @@ caution (Doc_05 section 9) is carried in the evidential sense.
 
 ## Not settled
 - Possible widening for the project lead: Epp. 48-50 (to Pammachius, cic/texts/npnf206_jerome-principal-works.xml from line 9245) carry Jerome's own side of the withdrawal; unregistered, so not used. The source record hal.source.jerome-against-jovinianus names them in its work line.
+
+## Round 1 review fixes
+- Part 5, finding 4. Passages (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml): Rufinus's Apology, Book II, sec. 38, lines 50530-50540, "They were read by a great many people, and almost every one was offended by them"; sec. 44, lines 50742-50749, "men were already reading them and finding fault with them, he withdrew them from the hands of the readers".
+  - false_friend[0] (applied as worded). OLD: "even at Rome, where a friend withdrew the copies from sale". NEW: "even at Rome, where, as Rufinus tells, a friend withdrew the copies from sale".
+  - use_note.means (applied in other words). OLD: "Virginity kept for God for life, which Jerome set above marriage in hard words that upset many at Rome." NEW: "A virgin's life kept for God, which Jerome set above marriage in hard words that, Rufinus says, upset many at Rome." The reviewer's "Rufinus says" is used; the opening is reworded because the old opening with those two words added grades FK 10.02, over the limit of 10.
+  - senses.evidential (same fault, not named by the reviewer). OLD: "So many readers had taken offense at them." NEW: "He says that many readers had taken offense at them." The offense also rests on Rufinus alone.
+  - sources: the second telling (sec. 44, lines 50742-50749) added inside the existing Rufinus locus, as the reviewer suggested. No new entry.
+- Left for the project lead: Epp. 48-50 (possible widening).

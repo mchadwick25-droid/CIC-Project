@@ -32,3 +32,8 @@ languages are worth more to a participant than the absence is.
 ## Not settled
 - Dates: use_note.means "Jerome's 404 memorial" and years 404 rest on the standard chronology, not on the letter's own words. Left as is.
 - confidence.divergence_note says the letter, "in this circle", is "a public document with an argument to win". This is an unvoiced metadata field outside the graded list; it generalizes beyond any passage I read. Left for the project lead.
+
+## Round 1 review fixes
+- Finding 1 (part 14), declined. The reviewer asks for "lines 22129-22132". grep -n shows "One after another they chanted the psalms, now in Greek," on line 22130 and "cave of the Lord, but throughout the remainder of the week. All who" on line 22133; line 22129 is blank and 22128 is "dead but asleep.</p>". The existing locus "lines 22130-22133" is right and stays.
+- For the project lead (left): divergence_note generalization; retrieval.retrieve_when "what physically survives of this community" (retrieval trigger, not edited by rule).
+- No other change.

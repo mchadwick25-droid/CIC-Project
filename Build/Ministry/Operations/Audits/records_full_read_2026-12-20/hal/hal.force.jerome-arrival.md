@@ -36,3 +36,13 @@ same ground as 1A-1.
 ## Not settled
 - Possible widening for the project lead: Ep. 123 sec. 10, npnf206 lines 24188-24191: "A great many years ago when I was helping Damasus bishop of Rome with his ecclesiastical correspondence, and writing his answers to the questions referred to him by the councils of the east and west". Ep. 123 is not registered.
 - The record's confidence is citation_specificity B / verified-via-authority; left as it is.
+
+## Round 1 review fixes
+
+Review: hal_full_read_review_round1_part6_2026-12-20.md.
+
+- Finding 4 (non-blocking, optional), applied in other words. description. Old: "This meeting began the bond between Jerome and the women of Marcella's circle." New: "This meeting began his bond with Marcella. Paula was her friend, and Eustochium was trained in her cell." Two short sentences read more easily than the reviewer's one, and they keep to the passage: cic/texts/npnf206_jerome-principal-works.xml, Ep. 127 sec. 7, lines 26157-26168 (her pleading and her questions); sec. 5, lines 26107-26109, "My revered friend Paula was blessed with Marcella's friendship, and it was in Marcella's cell that Eustochium ... was gradually trained".
+- description, last sentence, reworded because the new sentences left "It" unclear. Old: "It came from outside the circle, which had begun before him." New: "He came from outside the circle, which had begun before him." Passage: Ep. 127 sec. 5, lines 26084-26110 (her profession, long before he came).
+- Finding 5 (non-blocking, optional), applied as worded. vulgate-prefaces locus, added: "Preface to Origen's homilies on the Song (Jerome to the most holy Pope Damasus) (line 46343)". Passage: line 46343, "Jerome to the most holy Pope Damasus:".
+- Left for the lead: Ep. 123 sec. 10 as a possible widening. Confidence B / verified-via-authority left as it is.
+- Dates restored: none. Sources added or removed: none; one locus lengthened.

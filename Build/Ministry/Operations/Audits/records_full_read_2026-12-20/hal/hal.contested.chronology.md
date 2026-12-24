@@ -46,3 +46,11 @@ Dates (all kept as they stand; listed for the project lead):
 - held_against[3]: "Jerome's death DAY (30 September) descends from liturgical feast tradition and Prosper's chronicle". The vendored editor's prolegomena (lines 1769-1770) say Prosper gives September 20, not 30. The prolegomena are an editor's text with no source record, so this cannot be fixed from them here; the project lead should check the line.
 - held_against[0]: "c. 331 Kelly, c. 347 Rebenich". These scholars and years stand in no vendored text; the source records hal.source.jerome-de-viris and hal.source.jerome-vita-malchi carry the span "c. 331/347-420" in their author lines.
 - concedes: "Blaesilla 384, Damasus December 384, departure 385, Fabiola 399/400, Paula 404, Marcella 410, the attack 416". These are editor's years (Ep. 108 sec. 35 gives Paula's death by consuls, lines 22233-22237); the editor dates Innocent's letters on the attack to 417 (lines 28394, 28415, 28462).
+
+## Round 1 review fixes
+
+Review: hal_full_read_review_round1_part12_2026-12-20.md; parts 7, 8 and 10 name this record only for "Aventine".
+
+- Finding 3 (non-blocking), applied as worded. held_against[4]. Old: "Marcella learned of Antony, then still alive, from Athanasius's priests and later from Peter". New: "Marcella learned of Antony, then still alive, from priests of Alexandria, from Athanasius himself, and later from Peter". Same change in the hal.source.jerome-ep127 locus label (old "from Athanasius's priests and Peter"). Passage: cic/texts/npnf206_jerome-principal-works.xml, Ep. 127 sec. 5 (begins 26084), lines 26087-26092, "It was from some priests of Alexandria, and from pope Athanasius, and subsequently from Peter ... it was from these that Marcella heard of the life of the blessed Antony, then still alive". Line range 26084-26097 kept.
+- Left for the lead: "Aventine" in held_against[4] and not_for (parts 7, 8, 10, 12: editor and unregistered Ep. 47 only; etic field); held_against[3] on the death day (ruling marked for the lead); every year in claim, held_against and concedes (dates rule).
+- Dates restored: none. Sources added or removed: none.

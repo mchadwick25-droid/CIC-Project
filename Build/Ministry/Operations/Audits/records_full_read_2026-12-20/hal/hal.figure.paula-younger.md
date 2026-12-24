@@ -33,3 +33,8 @@ three-generation institution within the window itself.
 - Dates: `names[1]` "(born c. 397/400)"; `dates.born` "c. 397/400 ... Ep. 107 addresses her infancy c. 403" (403 is the Ep. 107 headnote, line 20280, editor's). Left as they are.
 - `dates.floruit` "at Bethlehem by 416, when she and her aunt Eustochium reported the attack to Pope Innocent": "reported" is fair; the year rests on the record set's dating. Not changed.
 - Jerome's Ep. 202 in npnf101 (registered via npnf101's own list), Chap. II, has "Your niece Paula piteously entreats you to remember her" from Bethlehem (cic/texts/npnf101_augustine-confessions-letters.xml, lines 54195-54196). Not used; noted only.
+
+## Round 1 review fixes
+No finding, date or ruling in the part 9 review asks a fix, and no other part names this record. Rulings on `dates.floruit` ("reported") and on who Ep. 137's Paula is: fair, no change. "told the pope of the attack" agrees with shared matter 3 (cic/texts/npnf206_jerome-principal-works.xml, lines 28468-28472, "have deplored to me"; 28490-28491, "These ladies tell me"). No change to the record.
+
+Left for the project lead: `dates.born` ("c. 403" is the Ep. 107 headnote).

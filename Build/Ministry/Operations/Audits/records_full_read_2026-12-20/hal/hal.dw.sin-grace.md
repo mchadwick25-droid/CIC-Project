@@ -36,3 +36,7 @@ sourced to the Dialogue (417), this world's own late text.
 ## Lead edit after the first pass
 
 - `positions[3]`: the line was put in quotation marks, because its colon made the schema read it as a mapping. No word changed.
+
+## Round 1 review fixes
+- No finding, date or ruling names a fault in this record in any part's file. Read again against the shared matters; no change.
+- Left for the lead: whether "last" ("Our last great argument") comes back under the dates ruling; `use_note.years`.

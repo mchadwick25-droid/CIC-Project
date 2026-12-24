@@ -46,3 +46,11 @@ Sulpitius verbatim-verified material. Serves F5-I and F4-I.
 ## Not settled
 - Dates: `use_note.years` 386 to 420. Left.
 - `modern_contrast` keeps the template phrase "This world''s own record frames it differently". Not changed.
+
+## Round 1 review fixes
+Passages are in cic/texts/npnf206_jerome-principal-works.xml unless a file is named.
+1. Finding 5 (part 9, non-blocking), applied in other words. `absent_detail`: "for the women the letter names only the hours of the psalter" -> "for the women the letter names the hours of the psalter, the Alleluia that called them together, and the Lord's-day walk to church". The review's "and no more" was not used, because the letter also gives the Alleluia. Ep. 108 sec. 20 (lines 21702-21716): "After the chanting of the Alleluia, the signal by which they were summoned to the Collect, no one was permitted to remain behind" (the file has dashes around the clause); "At dawn, at the third, sixth, and ninth hours, at evening, and at midnight they recited the psalter each in turn"; "On the Lord's day only they proceeded to the church beside which they lived".
+2. Finding 5, `modern_contrast`, applied in other words: "the letter names the women's hours of the psalter but no psalms and no fuller schedule" -> "the letter names the women's hours of the psalter, their call to prayer and their Lord's-day walk to church, but no psalms and no fuller schedule". Same passage.
+3. Part 3, ruling 10, and shared matter 7, applied as worded. `absent_detail`: "The unnamed members of both houses - their number aside from one outsider's count, their names, their own days - we do not tell, and we will not invent them." -> "Besides Jerome, we name few of the Bethlehem men, and we tell little of any one of them. How many lived in the women's houses we give only as one outsider's count. How many the men were, and how any one member spent a day, we do not tell, and we will not invent it." Some men are named: cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 55562-55564 and 51987 (Jerome's Apology III.24, I.21), and Ep. 138 (lines 28543-28544), "the deacon Alentius". The one count is of Eustochium's women, not of the men: Palladius ch. 41 (cic/texts/palladius_lausiac-history_clarke1918.txt, line 475), "she has a convent of fifty virgins".
+
+Left for the project lead: the `modern_contrast` template phrase.

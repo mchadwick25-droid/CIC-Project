@@ -42,3 +42,13 @@ question is a near-paraphrase of this gravity's own content).
 
 ## Not settled
 - Most of the Rome-period Marcella letters (Epp. 25, 26, 28, 29, 37, 44) are printed in npnf206 as the editor's headnotes only. Records that count or describe them rely on the editor. See the return message for records outside this set that still say "dozen".
+
+## Round 1 review fixes
+
+Review: hal_full_read_review_round1_part6_2026-12-20.md.
+
+- Finding 1 (blocking), applied as worded. manifestations[2]. Old: "the commentaries from Bethlehem, written for Paula and her daughter. One of them was meant to help Marcella, far off in Rome, in her grief." New: "the commentaries from Bethlehem. Many were written for Paula and her daughter. One of them was meant to help Marcella, far off in Rome, in her grief." Passage: cic/texts/npnf206_jerome-principal-works.xml, Preface to the Commentary on Amos, Book III, lines 48128-48139, "Nahum, Micah, Zephaniah, Haggai, I first addressed to Paula and Eustochium, her daughter ... two books on Habakkuk to Chromatius ... at your command, Pammachius ... Malachi for Exsuperius"; Preface to Galatians, lines 47602-47611. The existing vulgate-prefaces locus now also names the Amos preface with lines 48128-48139.
+- Finding 2 (blocking), applied as worded. manifestations[1]. Old: "the Marcella letters. In his Rome years Jerome wrote them to answer her questions on scripture." New: "the Marcella letters. In his Rome years Jerome wrote many of them to answer her questions on scripture." Passage: Ep. 42 sec. 1, lines 8399-8400, "The question you send is short"; Ep. 127 sec. 7, lines 26165-26166, "she never came to see me that she did not ask me some question concerning them"; against "all", Ep. 38 (from line 7650, on Blaesilla) and Ep. 43 (from line 8477, on Origen's working days).
+- Finding 6 (non-blocking), applied as worded. augustine-letters locus. Old: "Augustine writes across the sea". New: "Augustine writes from far away". Passage: cic/texts/npnf101_augustine-confessions-letters.xml, Ep. 71 secs. 1-2, lines 32450-32483, "I suppose that they never reached you", "the remote separation which prevents my mind from having access to yours".
+- Correction to the Changes section above: entries 5 and 6 give the pass's words for manifestations[1] and [2]; the words given here replace them.
+- Dates restored: none ("two Rome years" is not a date to restore; the reviewer says so). Sources added or removed: none; one locus lengthened.

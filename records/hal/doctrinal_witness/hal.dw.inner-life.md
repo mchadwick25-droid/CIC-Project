@@ -21,7 +21,7 @@ sources:
   locus: whole letter (prayer under grief and silence); sec. 6 (the crowd's charge over Blaesilla)
   license: public-domain
 - source_id: hal.source.jerome-apology-rufinus
-  locus: Book I sec. 1 (an old friend, once reconciled, now attacking); Book I sec. 31 (a slight and pretended reconciliation)
+  locus: Book I sec. 1 (our previous misunderstanding and our reconciliation); Book I sec. 11 (one who was formerly your friend); Book I sec. 31 (a slight and pretended reconciliation)
   license: public-domain
 - source_id: hal.source.vulgate-prefaces
   locus: Preface to the Commentary on Ezekiel, Book I (the scorpion beneath the ground)

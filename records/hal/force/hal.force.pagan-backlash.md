@@ -34,7 +34,7 @@ description: "Roman society, Christians among it, saw a noble's renunciation as 
 manifestations:
 - Paula's brother, kin and children at Portus, pleading by their affection that she not sail
 - the crowd's anger at Blaesilla's funeral, turned on the monks
-- the ladies of Rome who would have hailed Paula and Melanium as women of rank, had they
-  enjoyed their wealth; their renunciation was the scandal
+- Paula and Melanium, who would have been hailed as ladies of high rank had they enjoyed
+  their wealth; their giving it up was the scandal
 matrix_cell: 2A
 ---

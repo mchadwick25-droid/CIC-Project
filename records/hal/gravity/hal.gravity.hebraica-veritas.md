@@ -55,7 +55,7 @@ description: "The conviction that the Hebrew text of scripture carries the truth
 manifestations:
 - the translation project itself, from the Damasus-commissioned Gospels revision to the Hebrew Old
   Testament rendered book by book at Bethlehem
-- the praefatio practice - each book defended on arrival against live objection
+- the prefaces he set before the books he translated. In them he defended his work against live objection.
 - the letters with Augustine, and the tumult at Oea over one changed word
 - Hebrew study with Jewish teachers, one of whom Jerome says he paid a large sum himself
 classification: primary

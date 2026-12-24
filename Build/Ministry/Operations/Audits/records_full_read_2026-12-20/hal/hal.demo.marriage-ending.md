@@ -23,3 +23,7 @@ No body text removed (record unchanged).
 
 ## Not settled
 - Dashes as sentence punctuation stand in the wording.
+
+## Round 1 review fixes
+No finding, date or ruling asks for a change. Record unchanged, body kept.
+- Ruling on dashes: for the project lead (style policy). No change.

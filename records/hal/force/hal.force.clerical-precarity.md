@@ -18,7 +18,7 @@ sources:
   locus: "whole letter (the departure defense); secs. 2-3 (the slander, the accuser who took back his charge, the talk of Paula going to Jerusalem, all Rome's praise and Damasus's) (cic/texts/npnf206_jerome-principal-works.xml, lines 8605-8640)"
   license: public-domain
 - source_id: hal.source.jerome-ep39
-  locus: "sec. 6 (the funeral hostility: killed with fasting, driving the monks out of Rome) (cic/texts/npnf206_jerome-principal-works.xml, lines 8109-8118)"
+  locus: "sec. 6 (the funeral crowd's charge that she was killed with fasting; their talk of driving the monks out of Rome) (cic/texts/npnf206_jerome-principal-works.xml, lines 8109-8118)"
   license: public-domain
 - source_id: hal.source.jerome-apology-rufinus
   locus: "Book III sec. 22 (he sails from the port of Rome in August, choosing his own time; he dares Rufinus to show any record of the bishop of Rome or any church against him) (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 55428-55434, 55456-55462)"

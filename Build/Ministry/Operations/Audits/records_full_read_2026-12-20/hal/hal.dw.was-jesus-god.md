@@ -35,3 +35,12 @@ anachronistic yes.
 ## Not settled
 - Possible widening for the project lead: Ep. 15 to Damasus (unregistered), npnf206 lines 5088-5089, the creed of Nicaea and "of one substance"; Ep. 84 (unregistered), line 19422, the Nicene council named.
 - `use_note.years` 384-403 rests on the editor's dating; left (dates rule).
+
+## Round 1 review fixes
+- Date to restore 1 (also part 1, matter 12; shared matter 11), restored in the reviewer's words. `text`. Before the pass: "We were born after the great council had settled that, and we never treated it as negotiable." After the pass: "In our day the whole world confessed it, and we never treated it as negotiable." Now: "We were born after the great council. In our day the whole world confessed it, and we never treated it as negotiable." "had settled that" stays out: no registered passage says what the council settled, and the next sentence carries the settled faith from Jerome's own words. Passage: Jerome's Apology II.4, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 52880-52881 ("You confess a Trinity in one Godhead. The whole world now confesses this").
+- Finding 1, applied in other words. Passage: De Viris Illustribus (div v.iii), chapter on Lucifer, headed "Chapter XCV", cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, line 41269 ("When he would not condemn the Nicene faith as represented by Athanasius"), registered by hal.source.jerome-de-viris; with Apology II.4 as above. This corrects the held claim above on "Nicene faith".
+  - `positions[0]`. After the pass: "Jesus is God the Son, of one substance with the Father; the Trinity is the church's settled faith". Now: "Jesus is God the Son, of one substance with the Father. The Trinity and the Nicene faith are the church's settled faith." The reviewer's wording dropped the Trinity, which the passages support, so it is kept.
+  - `use_note.means`. After the pass: "... held the Trinity as the faith of the church, and saw his death as redemption." Now: "... held the Trinity and the Nicene faith, and saw his death as redemption."
+  - `sources`: NEW entry hal.source.jerome-de-viris (public-domain, the value its other hal entries carry).
+- "healing" stays held; no review asks for it.
+- Left for the lead: `use_note.years`; Epp. 15 and 84 (unregistered).

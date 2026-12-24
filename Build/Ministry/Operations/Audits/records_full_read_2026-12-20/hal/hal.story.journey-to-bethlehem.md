@@ -37,3 +37,11 @@ witness) and F4-I (pilgrimage as lived practice).
 ## Not settled
 - Not settled: dates. `narrative_tier_justification` "composed 404, describing 385-386" and `use_note.years` 385-386 rest on the editor's chronology; left as they are.
 - `tellable_as` "as her community wrote it down": Jerome wrote it; left as fair (he writes as one of the circle).
+
+## Round 1 review fixes
+- Finding 4 (applied as worded). Field modern_contrast. OLD: "At Nitria he only asks whether he need speak of the famous fathers. He does not list them as men who met her." NEW: "At Nitria he names the famous fathers in passing and says she entered every cell. He does not say they came out to meet her." Passage: cic/texts/npnf206_jerome-principal-works.xml, lines 21393-21396 (Ep. 108 sec. 14): "Need I speak of the Macarii, Arsenius, Serapion, or other pillars of Christ! Was there any cell that she did not enter?" (an endnote stands after "Serapion"). Those who "came to meet her" are Isidore and the monks, lines 21386-21390.
+- Finding 4, same fault repeated. Field absent_detail. OLD: "are said to have met her" NEW: "are said to have come out to meet her". Same passage.
+- Finding 4, locus. OLD: "Need I speak of the Macarii", lines 21393-21395. NEW: the same with "and no cell that she did not enter, lines 21393-21396".
+- Ruling on tellable_as ("as her community wrote it down"): found fair; no change. The stronger wording is optional.
+- Telling: not changed.
+- Dates: none to restore; no year or span was changed.

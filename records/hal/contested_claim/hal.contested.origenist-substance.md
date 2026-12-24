@@ -15,10 +15,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.rufinus-apology
-  locus: "whole work; the three teachings charged, Book I ch. 10 (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 46795-46802); his charge that Jerome's attack is rivalry, malice and envy, Book II ch. 29 (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 50142-50147)"
+  locus: "whole work; two of the teachings charged, Book I ch. 10 (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 46795-46802); his charge that Jerome's attack is rivalry, malice and envy, Book II ch. 29 (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 50142-50147)"
   license: public-domain
 - source_id: hal.source.jerome-apology-rufinus
-  locus: "whole work; the souls, the resurrection and the restitution named, Book I ch. 7 (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 51291-51296); his charge that Rufinus accuses him from malice and anger, Book I ch. 15 (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 51668-51676)"
+  locus: "whole work; the souls, the resurrection and the restitution named, Book I sec. 6 (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 51291-51296); his charge that Rufinus accuses him from malice and anger, Book I sec. 14 (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 51668-51676)"
   license: public-domain
 claim: The Origenist quarrel that broke the friendship of Jerome and Rufinus was, at bottom, a serious dispute about doctrine. It was about Origen's disputed teachings. One was that souls lived before birth. Another was what the risen body is like. A third was that all things would be restored.
 held_against:

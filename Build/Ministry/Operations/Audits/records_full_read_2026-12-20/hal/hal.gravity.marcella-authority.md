@@ -53,3 +53,12 @@ subject), F3-I (who held authority).
 ## Not settled
 - `name` field "Independent female exegetical authority - Marcella [TENSIONAL]": "Independent" says more than Ep. 127 sec. 7, where she gave her answers as from Jerome or others. Not changed (name is not edited).
 - Dates: "after 385" was removed with the rewritten sentence; "410" kept.
+
+## Round 1 review fixes
+
+Review: hal_full_read_review_round1_part6_2026-12-20.md. Parts 3 and 13 also name this record for the house and the clergy; both faults are already gone.
+
+- Date to restore 1, applied as worded. description. Old: "After Jerome left Rome, people there brought disputed questions of scripture to a woman, Marcella, to settle." New: "After Jerome left Rome in 385, people there brought disputed questions of scripture to a woman, Marcella, to settle." Before the pass the sentence ended "after 385". The year rests on the dates rule; no vendored ancient text contradicts it. The event is cic/texts/npnf206_jerome-principal-works.xml, Ep. 127 sec. 7, lines 26176-26188, "after my departure from Rome ... recourse was had to her to settle it", "including sometimes priests". This replaces the remark on "after 385" under "Not settled" above.
+- Checked against the fix brief's matter 4: no house is named as the place of study, the questioners are "sometimes priests", and she answers as from him or others. Agrees.
+- Left for the lead: `name` ("Independent").
+- Dates restored: one. Sources added or removed: none.

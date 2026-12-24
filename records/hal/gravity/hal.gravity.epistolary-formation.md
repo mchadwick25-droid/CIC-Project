@@ -21,10 +21,10 @@ sources:
   locus: whole letter (direction by letter)
   license: public-domain
 - source_id: hal.source.vulgate-prefaces
-  locus: "Preface to the Commentary on Galatians (letters from Rome tell of Albina's death; the commentary written to Paula and Eustochium to bring scripture's comfort to the grieving Marcella) (cic/texts/npnf206_jerome-principal-works.xml, lines 47602-47611)"
+  locus: "Preface to the Commentary on Galatians (letters from Rome tell of Albina's death; the commentary written to Paula and Eustochium to bring scripture's comfort to the grieving Marcella) (cic/texts/npnf206_jerome-principal-works.xml, lines 47602-47611); Preface to the Commentary on Amos, Book III (Nahum, Micah, Zephaniah and Haggai addressed to Paula and Eustochium; others to Chromatius, Pammachius and Exsuperius) (lines 48128-48139)"
   license: public-domain
 - source_id: hal.source.augustine-letters
-  locus: "Ep. 71 secs. 1-2 (Augustine writes across the sea; earlier letters that never reached Jerome; the distance that keeps them apart) (cic/texts/npnf101_augustine-confessions-letters.xml, lines 32450-32483)"
+  locus: "Ep. 71 secs. 1-2 (Augustine writes from far away; earlier letters that never reached Jerome; the distance that keeps them apart) (cic/texts/npnf101_augustine-confessions-letters.xml, lines 32450-32483)"
   license: public-domain
 relations:
 - type: associated-with
@@ -45,8 +45,8 @@ name: Letter-writing as formation medium [SUPPORTING]
 description: "Letters were one of the ways this community formed people. Spiritual direction came by letter. So did arguments over scripture. Letters held our group together for decades, though it was split between Rome and Bethlehem. Pressures on us came by letter too, like the long dispute with Augustine. The letter carried them but was not a pressure of its own. We kept our letters, and that is part of why they fill our account of ourselves. They mattered, but that is not the only reason."
 manifestations:
 - Ep. 22's direction of Eustochium's formation, delivered as a letter
-- the Marcella letters. In his Rome years Jerome wrote them to answer her questions on scripture.
-- the commentaries from Bethlehem, written for Paula and her daughter. One of them was meant to help Marcella, far off in Rome, in her grief.
+- the Marcella letters. In his Rome years Jerome wrote many of them to answer her questions on scripture.
+- the commentaries from Bethlehem. Many were written for Paula and her daughter. One of them was meant to help Marcella, far off in Rome, in her grief.
 - the Augustine dispute, conducted entirely by letter across the sea
 classification: supporting
 use_note:

@@ -39,3 +39,6 @@ your people treat as scripture - was your Bible the same as ours?").
 ## Not settled
 - Dates: use_note.years 391-392 rest on standard chronology; left as they are.
 - The removed body said the later Latin church carried the disputed books in Jerome's translation; no field voices it now, so nothing was decided about it.
+
+## Round 1 review fixes
+- No finding, date or ruling in the part 15 review names this record, and no other part's file does. Nothing changed.

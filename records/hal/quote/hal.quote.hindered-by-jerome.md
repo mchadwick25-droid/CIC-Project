@@ -55,15 +55,4 @@ use_note:
   years: {from: 386, to: 420}
   status: reviewed
 ---
-Verified verbatim against the vendored Clarke translation (a
-footnote-number artifact in the raw file, 'Paula,276', is elided from the
-quoted text). THE COUNTER-WITNESS QUOTE: the one independent near-contemporary
-characterization of the world's central relationship, and it contradicts
-Jerome's own. Register etic - this is testimony ABOUT the world from
-outside and against it, never the world's own voice; its use is honesty
-under pressure (F2-E: what would hold up; F6-I: the hardest true things),
-always paired with its own bias (Palladius writes from an
-Origenist-adjacent milieu hostile to Jerome -
-hal.contested.paula-jerome-relationship carries the full contest).
-Speaker given as a source-string: Palladius has no figure record, as an
-outside author, matching the corpus's outside-witness discipline.
+The text is Lausiac History ch. XLI, at cic/texts/palladius_lausiac-history_clarke1918.txt, line 475.

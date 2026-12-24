@@ -16,8 +16,8 @@ sources:
   - {source_id: hal.dw.practices, locus: "the datable turning, used directly", license: public-domain}
   - {source_id: hal.story.paula-epitaph, locus: "Paula's turning, used directly", license: public-domain}
   - {source_id: hal.story.ciceronian-dream, locus: "text used directly", license: public-domain}
-  - {source_id: hal.source.rufinus-apology, locus: "Book II sec. 7 (Rufinus on the oath: hardly a page of that same work does not speak of our Tully; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 49121-49130)", license: public-domain}
-  - {source_id: hal.source.jerome-apology-rufinus, locus: "Book I sec. 30 (Jerome owns that he has sometimes made mention of the learning he then condemned; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 52447-52453)", license: public-domain}
+  - {source_id: hal.source.rufinus-apology, locus: "Book II sec. 7 (Rufinus on the oath: hardly a page of that same work does not speak of our Tully; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 49121-49130); Book II sec. 37 (my brother and my brother presbyter; friendship had been restored between us; lines 50495-50499)", license: public-domain}
+  - {source_id: hal.source.jerome-apology-rufinus, locus: "Book I sec. 30 (the charge, and his answer that the oath was a promise for the future, not the abolition of his memory of the past; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 52447-52464)", license: public-domain}
 canon_question_id: _fleet.canon.f4-t-01
 exchange:
 - speaker: participant

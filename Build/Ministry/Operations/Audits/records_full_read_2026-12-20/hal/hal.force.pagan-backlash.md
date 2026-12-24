@@ -33,3 +33,9 @@ formation impact).
 
 ## Not settled
 - `name` reads "Pagan-aristocratic and social backlash against renunciation". Its own cited Ep. 45 sec. 4 names Christians, not pagans, as the assailants. The name field is not mine to change; the lead may wish to rename it.
+
+## Round 1 review fixes
+Part 7 finding 1 (blocking), applied as worded.
+- `manifestations[2]`. OLD: "the ladies of Rome who would have hailed Paula and Melanium as women of rank, had they enjoyed their wealth; their renunciation was the scandal". NEW: "Paula and Melanium, who would have been hailed as ladies of high rank had they enjoyed their wealth; their giving it up was the scandal".
+- Passage: Ep. 45 sec. 4 (cic/texts/npnf206_jerome-principal-works.xml, lines 8657-8664): "Of all the ladies in Rome, the only ones that caused scandal were Paula and Melanium ... they would have been saluted as ladies of high rank and saintliness." The passage does not say who would salute them.
+- No other field carried the fault. Left for the lead: `name` ("Pagan-aristocratic").

@@ -27,7 +27,7 @@ sources:
   locus: Preface to the Commentary on Ezekiel, Book I (the scorpion beneath the ground)
   license: public-domain
 - source_id: hal.source.jerome-ep45
-  locus: Ep. 45 (Jerome's account of leaving Rome)
+  locus: Ep. 45 secs. 2, 6 (Jerome's account of leaving Rome under slander; I am said to be an infamous turncoat; as I go on board)
   license: public-domain
 - source_id: hal.source.jerome-ep127
   locus: sec. 10 (Marcella began the condemnation of the heretics and called them to answer; the scorpion's hand on the books On First Principles)
@@ -43,7 +43,7 @@ text: >-
   went after his opponents in print without mercy. He told his critic to
   rejoice in his sharp attacks on heretics. He wrote a preface that seems
   to mock a former friend after the man had died. And he suffered the
-  same in return. He was driven out of Rome by slander, as he told it.
+  same in return. He left Rome under slander, as he told it.
   At the end our women told of fires and killings in our district, and
   he wrote that the attacks of heretics had destroyed all our house's
   goods. We can only report that the wounds Christians dealt each other
@@ -55,7 +55,7 @@ positions:
 - no claim of a clean church is available from our own testimony
 tensions:
 - our honesty about failure is mostly one fierce man's honesty about the faults of OTHER
-  people. His own faults are told mostly by his enemies, and we keep both
+  people. His own faults are told mostly by his enemies
 relations:
 - type: associated-with
   target: hal.quote.those-of-my-own-order

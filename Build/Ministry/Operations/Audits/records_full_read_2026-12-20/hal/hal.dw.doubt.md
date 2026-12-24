@@ -36,3 +36,9 @@ stated inside the witness rather than smoothed.
 
 ## Not settled
 - `use_note.status` set from reviewed to provisional.
+
+## Round 1 review fixes
+
+Review file: `hal_full_read_review_round1_part1_2026-12-20.md` unless another part is named. Where these entries differ from the sections above, these are later and stand.
+
+1. Part 1 finding 10, `text`. Applied as worded. OLD: "What we wrote were answers to questioners, and comfort to the grieving, and we kept both." NEW: "What we wrote were answers to questioners, and comfort to the grieving, and we gave both." Passages: Ep. 127 sec. 7, `cic/texts/npnf206_jerome-principal-works.xml`, lines 26165-26170 (Marcella's questions answered); Ep. 39 sec. 5, lines 8058-8059 ("I pardon you the tears of a mother, but I ask you to restrain your grief").

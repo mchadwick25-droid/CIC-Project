@@ -36,3 +36,8 @@ the places gave. Companion story: hal.story.journey-to-bethlehem.
 ## Not settled
 - The world file says `test_live11_retest_fixes` (line 52) pins hal wording "The gospels we spent our lives translating and correcting". That phrase stands in hal.term.vulgata, not in this record, and none of my edits touch it. I could not run the test: it imports the `anthropic` package, which is not installed here (no installs allowed).
 - `use_note.years` 383-405 rests on the editor's dating; left (dates rule).
+
+## Round 1 review fixes
+- Finding 3, applied (locus only; the reviewer asks no spoken change). `sources`, vulgate-prefaces locus. Old: "Preface to the Four Gospels (the copies compared and corrected against the Greek original, and the errors of copyists; ...)". New: "Preface to the Four Gospels (the copies of the Scriptures now scattered throughout the whole world, compared and corrected against the Greek original, and the errors of copyists; ...)". Passage: div vii.ii.viii, cic/texts/npnf206_jerome-principal-works.xml, lines 46631-46633 ("to sit in judgment on the copies of the Scriptures which are now scattered throughout the whole world"), inside the range already given (46631-46656).
+- No spoken field changed. No `sources` entry added or removed.
+- Left for the lead or build thread: `use_note.years`; the world file's pin, whose words stand in hal.term.vulgata and not here.

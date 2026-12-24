@@ -42,3 +42,8 @@ honest answer.
 
 ## Not settled
 - None.
+
+## Round 1 review fixes
+- Finding 3 (part 11), `sources`, hal.figure.blaesilla locus. OLD: "the young woman whose death from fasting the crowd is reacting to". NEW: "the young woman whose death the crowd blamed on fasting". Passage: cic/texts/npnf206_jerome-principal-works.xml, lines 8109-8112 (Ep. 39 sec. 6): "whispers such as these were audible in the crowd ... She weeps for her daughter, killed with fasting."
+- Finding 3 (part 11), `sources`, hal.dw.suffering locus. OLD: "the fasting-death claim this quote's crowd is reacting to". NEW: "the crowd's charge that fasting killed her, which this quote's crowd voices". Same passage: the crowd makes the charge; it does not react to one.
+- No spoken change. The spoken text already gives fasting as what "voices in the crowd said".

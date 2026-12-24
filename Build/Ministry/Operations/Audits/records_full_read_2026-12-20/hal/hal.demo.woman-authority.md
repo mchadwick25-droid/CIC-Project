@@ -36,3 +36,8 @@ picture.
 
 ## Not settled
 - Dashes as sentence punctuation stand in the unchanged wording.
+
+## Round 1 review fixes
+- World matter 14 (also raised by part 11 under "For the project lead"; the build thread's brief settles the phrase), exchange[1].text. OLD: "The one account we have says that after our teacher Jerome left Rome for Bethlehem, disputed questions of scripture went to Marcella." NEW: "Our teacher Jerome tells that after he left Rome for Bethlehem, disputed questions of scripture went to Marcella." Passage: cic/texts/npnf206_jerome-principal-works.xml, lines 26177-26179 (Ep. 127 sec. 7): "after my departure from Rome, in case of a dispute arising as to the testimony of scripture on any subject, recourse was had to her to settle it."
+- Checked against world matter 4: the record names no house and no "Roman clergy". She disputed "to learn the answers to those objections" (lines 26168-26170), and gave her opinion "not as her own but as from me or some one else" (lines 26182-26183). No change.
+- Ruling on dashes: for the project lead. No change.

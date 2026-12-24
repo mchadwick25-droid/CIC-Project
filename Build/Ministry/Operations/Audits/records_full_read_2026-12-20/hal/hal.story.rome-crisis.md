@@ -35,3 +35,11 @@ F5-P (cost) and F6-I (hardest true things).
 ## Not settled
 - Not settled: dates. "That winter" (text, telling), "Within the year" (text, telling), "in 385" (use_note.means), use_note.years 384-385 and the tier justification's 385 rest on the chronology and the Ep. 45 headnote; kept. "That winter" names Damasus's death season; no ancient registered passage gives it.
 - "the old pope" (no passage gives his age); left as color.
+
+## Round 1 review fixes
+- Finding 1 (applied as worded, one word different). Field tellable_as. OLD: "the crisis that drove the circle from Rome" NEW: "the crisis before the circle left Rome". Field use_note.means. OLD: "The crisis that drove Jerome from Rome in 385, told only in his own letters, which carry every voice in the story." NEW: "The crisis in Rome before Jerome left in 385, told only in his own writings, which carry every voice in the story." ("Writings", because the port below comes from his Apology, not a letter.) Passage: cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 55428-55434 (Apology III.22): "I went on board ship at the port of Rome, choosing my own time".
+- Finding 3 and shared matter 1 (applied to text). OLD: "Jerome stood on a ship, writing" NEW: "Jerome stood on a ship at the port of Rome, writing". Same passage. New sources entry: hal.source.jerome-apology-rufinus, Book III sec. 22, lines 55428-55434, license public-domain as in the other hal records.
+- Ruling on "the old pope" and shared matter 1 (applied to text). OLD: "That winter the old pope died." NEW: "That winter the pope died." No registered passage gives his age.
+- Left for the project lead: the recorded telling still says "the old pope, Damasus" and "stood on a ship" with no port. Neither point is a blocking finding, so the telling was not changed.
+- For the project lead: absent_detail says "Jerome does not say whether any church court judged his conduct." It is true as worded, but in Apology III.22 (lines 55456-55462) he dares Rufinus to produce "a single record of the Bishop of Rome or of any other church" against him. No review item names the sentence; not changed.
+- Dates: none to restore; no year or span was changed.

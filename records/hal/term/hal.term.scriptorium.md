@@ -34,7 +34,7 @@ relations: []
 plain_meaning: "A guessed space for copying books at Bethlehem. No text of ours names it."
 world_word: scriptorium
 false_friend:
-- a formally documented, named institution
+- a formal, named institution
 - certainty about a distinct building or office for this purpose
 senses:
   informational: Jerome kept secretaries and copyists at work, and two bishop friends sent help for

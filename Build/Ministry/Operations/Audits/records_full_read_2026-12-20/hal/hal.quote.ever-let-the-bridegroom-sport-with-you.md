@@ -48,3 +48,9 @@ conversation with Christ, complete at "I am sick of love".
 ## Not settled
 - Dates: use_note.means "Jerome's 384 letter", years 384. Left as is.
 - confidence.divergence_note ("in this circle means a public document with an argument to win") is unvoiced metadata and generalizes beyond a passage. Left for the project lead.
+
+## Round 1 review fixes
+- Finding 2 (part 14), applied as worded. Field use_note.not_for[0]. Old words: "a claim that 'sport' carries a sexual meaning". New words: "a claim about what the Latin word behind 'sport' means". Passage: cic/texts/npnf206_jerome-principal-works.xml, line 6223, Ep. 22 sec. 25: "let the Bridegroom sport with you within." with the editor's note "Cf. Gen. xxvi. 8". No vendored Latin of Ep. 22 with a source record in this world, so the voice may claim nothing about the word's sense either way; the old line ruled out a sense while the lens note says "The erotic charge is real".
+- Finding 3 (part 14), declined. The reviewer asks for "lines 6221-6227". grep -n shows "Ever let the privacy of your chamber guard you" stands on line 6222 and "of love.” ... Then He will reply:" on line 6228. Line 6221 is a blank line and line 6220 ends sec. 24 ("heavenly Jerusalem."). The existing locus "lines 6222-6228" is right and stays.
+- Dates to restore (part 14): not restored, per the task message. Old words in modern_lens_note: "Written by a man in his forties to a girl in her teens, which is part of what a reader should see." No passage gives either age (Ep. 22, lines 5417-6971, has "my Eustochium, daughter", 6269, and "I am a girl delicately reared", 6532, no ages), and the reviewer notes the usual chronology would make Jerome under forty in 384. Left for the project lead; "Jerome wrote this as counsel to a young girl" stands.
+- divergence_note generalization: left for the project lead.

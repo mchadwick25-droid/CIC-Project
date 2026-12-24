@@ -47,3 +47,12 @@ F2-T (which Bible / whose authority).
 ## Not settled
 - The jerome-augustine-letters entry "Ep. 112 (the defense under contest)" points to an npnf206 letter printed as a headnote only (lines 22428-22440); the defense is npnf101 Ep. 75, now in the augustine-letters locus. Entry left in place.
 - The relation `tension-with hal.quote.no-one-preferred-to-the-seventy` points to City of God XVIII.43 (c. 426, outside the window; OG-12, OG-36). Relations are not edited.
+
+## Round 1 review fixes
+
+Review: hal_full_read_review_round1_part6_2026-12-20.md. No finding on this record.
+
+- Fix brief, matter 15 (prefaces stand before the books he translated, not before "each book"). manifestations[1]. Old: "the praefatio practice - each book defended on arrival against live objection". New: "the prefaces he set before the books he translated. In them he defended his work against live objection." Passage: cic/texts/npnf206_jerome-principal-works.xml, Gospels preface, lines 46646-46650, "even on the showing of those who revile us"; cic/texts/npnf101_augustine-confessions-letters.xml, Ep. 75 sec. 20, lines 33905-33935 (the introductions Jerome says he prefixed). This replaces the "Checked and left as it is" entry above for manifestations[1].
+- Part 3, matter 8 (Oea): this record already says "tumult" (cic/texts/npnf101_augustine-confessions-letters.xml, Ep. 71 sec. 5, lines 32546-32547, "arose such a tumult in the congregation"). No edit.
+- Left for the lead or the build thread: the Ep. 112 entry (headnote only in npnf206) and the relation to hal.quote.no-one-preferred-to-the-seventy.
+- Dates restored: none. Sources added or removed: none.

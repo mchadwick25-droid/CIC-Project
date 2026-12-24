@@ -24,3 +24,6 @@ No body text removed (record unchanged).
 
 ## Not settled
 - Dates: use_note.means "in 412" and "in 410", years 410-412, rest on the editor's notes and chronology (the 410 is the editor's endnote "By Alaric, 410 a.d.", line 26322-26323). Left as is per the dates rule.
+
+## Round 1 review fixes
+- Part 14 review raised no finding on this record. Checked against the shared matters in the fix brief (leaving Rome, Blaesilla, the sack, the dream, Paula, Fabiola): no spoken field crosses them. No change.

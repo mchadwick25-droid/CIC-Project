@@ -38,3 +38,6 @@ challenged.
 
 ## Not settled
 - Dates: use_note.means "in 384" and years 384 rest on standard chronology (no ancient text in the world gives the year); left as they are.
+
+## Round 1 review fixes
+- Finding 3 (part 15, non-blocking), modern_lens_note. OLD: "the three images all rank the product above the source". NEW: "the three images all rank what is gathered above what it is gathered from". Passage: Letter XXII sec. 20, cic/texts/npnf206_jerome-principal-works.xml, lines 6021-6023: "I gather the rose from the thorns, the gold from the earth, the pearl from the shell." Applied in other words: the reviewer's "above what it grows from" fits the rose but not gold or pearl, while "gather" is Jerome's own verb over all three.

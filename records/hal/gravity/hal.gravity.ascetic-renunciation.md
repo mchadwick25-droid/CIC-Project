@@ -51,7 +51,7 @@ relations:
 - type: illustrated-by
   target: hal.story.desert-romances
 name: Voluntary ascetic self-impoverishment [PRIMARY]
-description: "Wealth, the chance of marriage, and social rank were given up on purpose for Christ. Jerome praises it in Paula, Fabiola, and Marcella. It was also the money behind all we built. Yet he says that giving alone is not the highest virtue. It is harder to master the body and to part with pride."
+description: "Wealth, the chance of marriage, and social rank were given up on purpose for Christ. Jerome praises it in Paula, Fabiola, and Marcella. It was also the money behind all we built. Yet in his letter on Paula he says that alms alone are not the highest virtue, and the body is the harder test. Of Fabiola he says it is harder to part with pride than with gold."
 manifestations:
 - Paula's divestment and her funding of the Bethlehem monasteries and hospice
 - Fabiola's fortune spent on the sick (the Roman hospital) and on the harbor hospice

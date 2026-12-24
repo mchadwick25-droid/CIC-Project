@@ -36,3 +36,8 @@ label is a flagged false_friend rather than the headword.
 ## Not settled
 - "two linked households" in use_note.means: WORLD_hal lists OG-20's "two linked houses" as waiting on the project lead; left as it is.
 - Dates: use_note.years from 386 (unchanged; rests on the standard chronology).
+
+## Round 1 review fixes
+- Finding 3 (part 4), sources, hal.source.jerome-apology-rufinus locus. OLD: "Book III, ch. 18" NEW: "Book III, ch. 17". Passage: cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 55229-55231: "Our duties in our monastery are those of hospitality". Chapter 17 opens at line 55195 ("17. Now,") and chapter 18 at line 55247 ("18. I"). Applied as worded. The "ch. 18" in the Changes section above is wrong in the same way.
+- Finding 6 (part 4), claim_guards[0]. OLD: "what Jerome tells of Paula's rule" NEW: "what Jerome tells of the order of Paula's monastery". Passage: cic/texts/npnf206_jerome-principal-works.xml, line 21691 (Ep. 108 sec. 20): "I shall now describe the order of her monastery". Applied as worded.
+- Ruling on "two linked households" (use_note.means): left for the project lead (OG-20). No date to restore.

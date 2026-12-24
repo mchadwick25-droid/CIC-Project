@@ -24,3 +24,8 @@ No body text removed (record unchanged).
 ## Not settled
 - Dates: `names[1]` "(347-404)"; `dates.born` "347"; `dates.died` "404"; `dates.floruit` "Rome until 385 (widowed 379/380 ...); the 385-386 journey; Bethlehem 386-404". Left as they are under the dates rule. Note: Ep. 108 sec. 35 (lines 22233-22239) gives "five years at Rome and twenty years at Bethlehem", while "Bethlehem 386-404" spans eighteen years; the dates field is code-like and was not changed. Listed for the project lead with OG-24.
 - The removed-body rule did not apply; the body still holds build notes (Palladius quotation, "Contested" pointers). Unchanged record, so left alone.
+
+## Round 1 review fixes
+The part 9 second read found no fault, and no other part asks a fix. `bridge_line` agrees with shared matter 6. No change to the record; its body stays because the record is unchanged.
+
+Left for the project lead: `dates.floruit` "Bethlehem 386-404" against Ep. 108 sec. 35, "twenty years at Bethlehem" (cic/texts/npnf206_jerome-principal-works.xml, lines 22233-22239).

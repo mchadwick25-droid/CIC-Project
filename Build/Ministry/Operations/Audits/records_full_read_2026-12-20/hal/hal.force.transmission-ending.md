@@ -36,3 +36,7 @@ fabrication by taxonomy.
 ## Not settled
 - `name` keeps build vocabulary ("the defense mechanism dies with its one practitioner [3B ...]"); name field not mine.
 - `sources[0].locus` keeps "no successor's preface exists" (unvoiced field; old words kept).
+
+## Round 1 review fixes
+No finding asks for a change here, and the record is as the pass left it.
+- Left for the lead: `name`; whether a record marked `voice: analytic` should speak in the first person.

@@ -37,3 +37,6 @@ This quote is spoken by a demonstration; its spoken form is rendered at the regi
 
 ## Not settled
 - Dates: use_note.means "Jerome's 404 epitaph" rests on the NPNF headnote ("The date of the letter is 404", line 20807); not_for[2] "her arrival around 386" and years 386-404 rest on standard chronology. Left as they are.
+
+## Round 1 review fixes
+- No finding, date or ruling in the part 15 review names this record, and no other part's file does. Nothing changed. The cry stays at Paula's arrival (Ep. 108 sec. 10), as the world decided.

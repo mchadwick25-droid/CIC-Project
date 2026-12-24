@@ -16,7 +16,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep108
-  locus: "whole letter (formally titled Epitaphium Sanctae Paulae); sec. 34, 'In this letter I have built' a monument to her memory, with the inscription cut on her tomb (cic/texts/npnf206_jerome-principal-works.xml, lines 22188-22195)"
+  locus: "whole letter (headed 'To Eustochium' in this edition; a memorial for Paula); sec. 34, the letter built to her memory as 'a monument more lasting than bronze', with the inscription cut on her tomb (cic/texts/npnf206_jerome-principal-works.xml, lines 22188-22195)"
   license: public-domain
 - source_id: hal.source.jerome-ep127
   locus: whole letter (epitaph-genre in function)
@@ -49,7 +49,7 @@ quick_meaning: The letter for the dead, which mourned them and taught the living
   life looked like.
 distortion_risk: high
 use_note:
-  means: "The commemorative letter for the dead, which fused mourning with a lesson in holy living, and which we have mainly in Jerome's hand."
+  means: "The letter for the dead, which joined grief with a lesson in holy living, and which Jerome mainly wrote."
   not_for:
     - "treating an epitaphium as neutral biography"
     - "quoting its scene-level detail or reported words as known fact"

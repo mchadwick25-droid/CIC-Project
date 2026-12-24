@@ -33,7 +33,7 @@ senses:
     of Egypt before settling at Bethlehem - and pilgrims kept coming afterward, sheltered at the
     hospice the community built for them.
   evidential: "Jerome tells the journey in his letter on Paula's death. He tells what she saw at the holy places as seen with the eyes of faith."
-  personal: "At the holy places, in the telling this world kept, Paula saw with the eyes of faith what the places had held. So it was at the cross and at the manger."
+  personal: "As Jerome tells it, Paula saw with the eyes of faith what the places had held. So it was at the cross and at the manger."
   translational: "This was the journey of a wealthy woman, her daughter, and their companions. What marked it was the decision to stay at Bethlehem after the visit."
 quick_meaning: Pilgrimage, or devout travel to the holy places; for us it ended in the choice
   to stay.

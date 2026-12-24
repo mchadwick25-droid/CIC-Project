@@ -40,3 +40,6 @@ what moved was a report.
 - confidence.divergence_note (unvoiced) still quotes the editor's "was not what it afterwards became"; it names the editor as its speaker, so it was left.
 - Dates: use_note.means "around 400" and years 400-401 rest on the editor's note (line 45938, "400 a.d."). Left as they are.
 - Already waiting on the project lead: a source record for Rufinus to Anastasius.
+
+## Round 1 review fixes
+No fix is asked of this record in the part 16 review or in any other part's review. Rulings: the lens clause on his reasons is SUPPORTED as Rufinus's own words (npnf203 lines 45949-45958); widening the locus is for the project lead. The divergence_note is fair as it stands. "Around 400" and years 400-401 kept under the dates rule. Its spoken fields agree with the shared matters in the brief. No change to the record.

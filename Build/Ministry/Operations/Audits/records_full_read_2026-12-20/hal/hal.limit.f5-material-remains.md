@@ -40,3 +40,8 @@ the prior build's Doc_02 section 6 finding, carried without smoothing.
 
 - why_sources_cannot_answer says no papyri, inscriptions or excavated structures "have been identified" and that "later building at the Nativity site complicates its archaeology". No vendored text speaks to archaeology either way; these rest on the prior build's research note, not on a passage. Left in the unvoiced review field.
 - hal.core.hieronymian (outside this set) has a note "Beyond the texts, I cannot point you to any building, inscription, or document of ours that can be tied to these communities." With "Beyond the texts" it is not false, but it should be read with Ep. 108 sec. 34 in mind.
+
+## Round 1 review fixes
+
+Review: hal_full_read_review_round1_part12_2026-12-20.md. The review passes this record with no finding; no other part names it. Shared matters checked in spoken fields (attack: "our house", "heretics", no "burned", "Pelagian", "monasteries"; sack: "a few days after", "said to"). No change in this round. Dates restored: none.
+- Left for the lead: archaeology wording in why_sources_cannot_answer (review field; ruling marked for the lead).

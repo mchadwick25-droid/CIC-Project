@@ -28,3 +28,7 @@ about the voice's own nature).
 
 ## Not settled
 - The double space in "labor  to translate" stands in unchanged wording.
+
+## Round 1 review fixes
+- Ruling (part 11), exchange[1].text. OLD: "labor  to translate" (two spaces). NEW: "labor to translate" (one space). No change of content.
+- Ruling on dashes: for the project lead. No change.

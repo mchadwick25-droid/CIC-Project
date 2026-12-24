@@ -20,11 +20,10 @@ sources:
 statement: You ask what it was to be enslaved among us. Of those enslaved in our own households,
   our writings say almost nothing. The great households had enslaved and dependent people,
   and our writings mention them only in passing. None of them speaks, and none is named.
-why_sources_cannot_answer: 'The senatorial households at the center of this world -
-  Paula''s and Marcella''s - included enslaved and dependent people (Ep. 108 secs. 2 and 6,
-  Paula''s small household and her servants; Ep. 127 sec. 3, the maids of Marcella''s
-  large house; Ep. 107 sec. 11, the slaves of Laeta''s household), and their patrons''
-  renunciations reached them: Paula left those dependent on her poor, though not so poor
+why_sources_cannot_answer: 'The noble households of this world included enslaved and
+  dependent people: Paula''s small household and her servants (Ep. 108 secs. 2 and 6),
+  and the slaves of Laeta''s household (Ep. 107 sec. 11). Their patrons'' renunciations
+  reached them: Paula left those dependent on her poor, though not so poor
   as herself (Ep. 108 sec. 2). Beyond such passing lines, not one such person appears in
   the sources as a subject: no name, no voice, no account in their own words of what a
   mistress''s conversion meant for those she owned. Jerome''s Life of Malchus does tell a

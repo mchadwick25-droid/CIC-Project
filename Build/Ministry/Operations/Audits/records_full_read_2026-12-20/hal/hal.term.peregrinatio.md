@@ -25,3 +25,6 @@ Re-derived from cleared Doc_06 Part B entry 4.
 
 ## Not settled
 - Dates: use_note.years from 385 (standard chronology); left.
+
+## Round 1 review fixes
+- Finding 4 (part 4), senses.personal. OLD: "At the holy places, in the telling this world kept, Paula saw with the eyes of faith" NEW: "As Jerome tells it, Paula saw with the eyes of faith". Passages: cic/texts/npnf206_jerome-principal-works.xml, lines 21098-21100 (Ep. 108 sec. 9): "as though she beheld the Lord hanging upon it"; lines 21139-21141 (sec. 10): "she protested in my hearing that she could behold with the eyes of faith the infant Lord". Applied as worded.

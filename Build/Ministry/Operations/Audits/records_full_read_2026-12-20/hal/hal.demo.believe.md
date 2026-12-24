@@ -27,3 +27,7 @@ We-voice throughout, including the promise at the close; no self-naming
 
 ## Not settled
 - Dashes as sentence punctuation stand in the unchanged wording; not touched.
+
+## Round 1 review fixes
+No finding, date or ruling asks for a change. Record left as the pass left it.
+- Ruling on dashes: for the project lead (style policy). No change.

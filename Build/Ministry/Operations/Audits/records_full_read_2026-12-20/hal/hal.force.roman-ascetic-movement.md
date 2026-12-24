@@ -31,3 +31,9 @@ which does ground F5-I.
 
 ## Not settled
 None.
+
+## Round 1 review fixes
+Part 7 finding 2 (blocking), applied as worded.
+- `manifestations[1]`. OLD: "the wider pattern at Rome, where houses for virgins grew many and the monastic life, once a term of reproach, became one of honor". NEW: "the wider pattern at Rome after Jerome left, when houses for virgins grew many and the monastic life, once a term of reproach, became one of honor".
+- Passage: Ep. 127 sec. 7 (cic/texts/npnf206_jerome-principal-works.xml, line 26177) "after my departure from Rome"; sec. 8 (lines 26190-26203) "my place with her was immediately taken by you ... Monastic establishments for virgins became numerous ... became subsequently one of honour."
+- `sources[0].locus`: "sec. 8 (many ladies following ...)", lines 26198-26203, is now "secs. 7-8 (after Jerome's departure from Rome, many ladies following ...)", lines 26177-26178, 26190-26203 (printed and checked).

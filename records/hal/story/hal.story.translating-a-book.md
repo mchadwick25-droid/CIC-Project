@@ -21,6 +21,9 @@ sources:
 - source_id: hal.source.jerome-ep57
   locus: 'whole letter (the theory of the practice; sec. 5, sense for sense except in scripture, lines 13312-13315)'
   license: public-domain
+- source_id: hal.source.augustine-letters
+  locus: 'Ep. 71 sec. 5 (the tumult in the congregation at Oea over a word in Jonah, lines 32540-32558); Ep. 75 sec. 22 (Jerome''s answer, lines 33966-34003)'
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -49,7 +52,9 @@ text: 'Reconstructed from the prefaces, the shape of the labor was this. A reque
   the order of the words is a mystery. Then the defense is written: a short fierce preface,
   answering the barking critics before they bark. It is dedicated to the friends whose requests
   commissioned the work. Then the copies are made and corrected, and sent to the friends who
-  asked. Critics would find fault with a changed word, and the answers would be written too.
+  asked. Critics would find fault with a changed word. Once a congregation rose in tumult
+  over one, and Augustine wrote across the sea to say so. The answers would be
+  written too.
   Book by book, for more than a decade, that was the work.'
 absent_detail: 'We cannot tell you one actual instance of this process end to end. The hired
   teacher belongs to Jerome''s own prefaces and is his own account of himself. In that same

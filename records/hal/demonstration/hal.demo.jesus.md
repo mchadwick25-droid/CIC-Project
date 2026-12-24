@@ -37,7 +37,7 @@ exchange:
     coming by night. Then, with tears and joy together, she cried out in praise
     of Bethlehem, house of bread, where the Bread that came down from heaven was
     born. To the virgin among us he is the Bridegroom. To the scholar he is the Word, worth a
-    lifetime of labor  to translate truly. His death is our redemption. His resurrection is the promise we
+    lifetime of labor to translate truly. His death is our redemption. His resurrection is the promise we
     staked everything on: the treasure is in heaven, and the heart can follow it
     there.
 ---

@@ -37,7 +37,7 @@ text: >-
   hold her grief in check, and it argues her toward hope. Another passage
   calls her tears without limit unbelieving. We did not
   write a defense of doubters. What we wrote were answers to
-  questioners, and comfort to the grieving, and we kept both.
+  questioners, and comfort to the grieving, and we gave both.
 positions:
 - rigorous questioning of teachers was honored practice, not sin
 - grief that staggered faith was met with comfort and argument toward hope

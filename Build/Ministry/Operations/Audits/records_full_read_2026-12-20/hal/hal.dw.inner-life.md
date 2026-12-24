@@ -46,3 +46,10 @@ The text is written at the register bar: short sentences, everyday words; every 
 - `positions[0]` keeps its pre-existing readability failure (FK 13.9, FRE 25.4); content sound, not changed.
 - The scorpion of the Ezekiel preface is left unnamed here ("one enemy"); `hal.dw.church-failure` reads it as a former friend with "seems".
 - `use_note.status` set from reviewed to provisional.
+
+## Round 1 review fixes
+
+Review file: `hal_full_read_review_round1_part1_2026-12-20.md` unless another part is named. Where these entries differ from the sections above, these are later and stand.
+
+1. Part 4, "same fault elsewhere", `sources` locus for Jerome's Apology. OLD: "Book I sec. 1 (an old friend, once reconciled, now attacking)". NEW: "Book I sec. 1 (our previous misunderstanding and our reconciliation); Book I sec. 11 (one who was formerly your friend)". The old label rested on the editor's chapter title (`cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml`, line 51018). Jerome's own lines: 51077-51080 ("A true friend who knew what he was about would, after our previous misunderstanding and our reconciliation, have avoided all appearance of suspicious conduct") and 51509-51510 ("the expostulation of one who was formerly your friend"). The text's "He was reconciled once with an old friend" stands on these; unchanged.
+2. Rulings (the scorpion as "one enemy"; the crowd's charge over Blaesilla; "an old friend"): fair, no change.

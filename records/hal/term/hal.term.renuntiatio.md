@@ -17,13 +17,13 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep108
-  locus: "secs. 5-6, 15-16 (Paula's divestment and giving); sec. 15, she died leaving her daughter in debt (cic/texts/npnf206_jerome-principal-works.xml, lines 21480-21483)"
+  locus: "secs. 5-6, 15-16 (Paula's divestment and giving); sec. 5, all the riches of her house spent upon the poor (cic/texts/npnf206_jerome-principal-works.xml, lines 20936-20938); sec. 14, cells, monastic buildings and a guest house built at Bethlehem (lines 21406-21409); sec. 15, she died leaving her daughter in debt (cic/texts/npnf206_jerome-principal-works.xml, lines 21480-21483)"
   license: public-domain
 - source_id: hal.source.jerome-ep22
   locus: passim (the exhortation to renounce)
   license: public-domain
 - source_id: hal.source.jerome-ep77
-  locus: "secs. 6-10 (Fabiola's giving); sec. 8, she lived in poverty where she had once been rich (cic/texts/npnf206_jerome-principal-works.xml, lines 17663-17669)"
+  locus: "secs. 6-10 (Fabiola's giving); sec. 6, her property sold for the poor and the first hospital founded (cic/texts/npnf206_jerome-principal-works.xml, lines 17539-17542); sec. 8, she lived in poverty where she had once been rich (cic/texts/npnf206_jerome-principal-works.xml, lines 17663-17669)"
   license: public-domain
 - source_id: hal.source.jerome-ep39
   locus: "sec. 6, the crowd at Blaesilla's funeral says she was killed with fasting (cic/texts/npnf206_jerome-principal-works.xml, lines 8109-8117)"
@@ -49,8 +49,8 @@ senses:
   personal: It was not private. Family protested; Rome judged; and at Blaesilla's funeral the crowd
     said she had been killed with fasting.
   translational: '"How did you look at money - would you call anyone among you rich?" - the same
-    women who gave until they were called poor had spent great fortunes raising monasteries and a
-    hospital. Paula gave so freely that she died in debt.'
+    women who gave until they were called poor had given great fortunes to the poor, and raised monasteries
+    and a hospital. Paula gave so freely that she died in debt.'
 quick_meaning: The deliberate, public giving-up of wealth, marriage, and rank for Christ.
 distortion_risk: high
 relations:

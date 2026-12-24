@@ -25,3 +25,6 @@ No body text removed (record unchanged).
 
 ## Not settled
 - Dates: use_note.means "Jerome's 404 memorial" and years 386-404 left as they are.
+
+## Round 1 review fixes
+No fix is asked of this record in the part 16 review or in any other part's review. The reviewer's second read found it sound. The build talk in the body is noted for the project lead. Its spoken fields agree with the shared matters in the brief. No change to the record.

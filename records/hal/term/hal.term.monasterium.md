@@ -22,7 +22,7 @@ sources:
   locus: Dialogue I.8-9 (the community seen from outside)
   license: public-domain
 - source_id: hal.source.jerome-apology-rufinus
-  locus: Book III, ch. 18 (Jerome speaks of 'our monastery' and its duty of hospitality; npnf203 lines 55229-55231)
+  locus: Book III, ch. 17 (Jerome speaks of 'our monastery' and its duty of hospitality; npnf203 lines 55229-55231)
   license: public-domain
 retrieval:
   tier: 2
@@ -30,7 +30,7 @@ retrieval:
   - the Bethlehem communities' shape and organization
   - who led whom at Bethlehem
 claim_guards:
-- we must not add daily detail to what Jerome tells of Paula's rule
+- we must not add daily detail to what Jerome tells of the order of Paula's monastery
 plain_meaning: "The monastery. At Bethlehem it meant a men's house and a women's house under one project. The women lived in three companies that met to pray. Paula, then Eustochium, led the women."
 world_word: monasterium
 false_friend:

@@ -38,3 +38,10 @@ hal.search.womens-own-texts and hal.limit.f5-women-own-words.
 ## Not settled
 
 - Dates: years {from: 386, to: 404}; 386 is the editor's headnote date (line 8740). Kept.
+
+## Round 1 review fixes
+
+Review: hal_full_read_review_round1_part12_2026-12-20.md (no finding on this record; means passed). Part 13's "same fault elsewhere" names held_against[0], "the scholarly consensus (Nautin's stylistic analysis; Cain)".
+
+- Part 13 item: declined. The field is etic `held_against`, where FULL.md lets a contested record name scholars' positions where the record's own sources carry them. The record's one source, records/hal/source/hal.source.jerome-ep46.md, `work` line, carries exactly this: "widely accepted in modern scholarship (Nautin's stylistic analysis; Cain) as Jerome's own composition". The part 12 reviewer lists these names as a policy question for the project lead ("By design these are etic"). Left for the lead, unchanged.
+- Years 386 to 404 (use_note.years): dates rule, left. Dates restored: none. No change to this record in this round.

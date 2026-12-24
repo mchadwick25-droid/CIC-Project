@@ -16,7 +16,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep108
-  locus: 'secs. 6-14 (sec. 8, the places named in the sacred books, lines 21036-21039; sec. 14, Isidore and the monks meet her, lines 21386-21390; "Need I speak of the Macarii", lines 21393-21395; she desired to dwell among the thousands of monks, lines 21399-21404)'
+  locus: 'secs. 6-14 (sec. 8, the places named in the sacred books, lines 21036-21039; sec. 14, Isidore and the monks meet her, lines 21386-21390; "Need I speak of the Macarii", and no cell that she did not enter, lines 21393-21396; she desired to dwell among the thousands of monks, lines 21399-21404)'
   license: public-domain
 retrieval:
   tier: 2
@@ -48,9 +48,9 @@ text: Paula went down to the harbor at Portus, with her children
   first, then in the monasteries her fortune built, for the rest of her life.
 telling: "Paula went down to the harbor at Portus, and her children stood on the shore. Jerome's memorial of her says her eyes were dry and lifted toward heaven as the ship pulled out. Her little son stretched out his hands from the beach.\n\nShe sailed east by way of Cyprus, where the bishop Epiphanius kept her for ten days. She went on to Antioch. Then she traveled the whole length of the holy places, with scripture in mind at every stop. At the cave in Bethlehem she wept, Jerome says. In his telling, she greeted the town by name, the house of bread, where the Bread from heaven was born.\n\nShe went on into Egypt, to Nitria. There the bishop Isidore came out to meet her with a great crowd of monks. Paula wished to make her home there among the monks. Instead she turned back to Bethlehem. She lived in a poor lodging at first. Then, Jerome writes, she lived in the monasteries her fortune built, for the rest of her life."
 absent_detail: 'The telling is Jerome''s epitaph for Paula, written for her daughter -
-  idealizing by genre; her dry eyes and her words at the manger are his report. In the Nitria passage Jerome names famous desert fathers, but only Bishop Isidore and an unnamed crowd of monks are said to have met her. No
+  idealizing by genre; her dry eyes and her words at the manger are his report. In the Nitria passage Jerome names famous desert fathers, but only Bishop Isidore and an unnamed crowd of monks are said to have come out to meet her. No
   itinerary date, ship, or route detail beyond the letter''s sequence is given.'
-modern_contrast: 'A modern reader often hears the scene-level detail - dry eyes at the harbor, the famous desert fathers named as if lined up to receive her at Nitria - as precise eyewitness reportage. We tell it differently. It is Jerome''s epitaph for Paula, and it praises by design. At Nitria he only asks whether he need speak of the famous fathers. He does not list them as men who met her. Only Bishop Isidore and a crowd of monks are said to have come out to meet her.'
+modern_contrast: 'A modern reader often hears the scene-level detail - dry eyes at the harbor, the famous desert fathers named as if lined up to receive her at Nitria - as precise eyewitness reportage. We tell it differently. It is Jerome''s epitaph for Paula, and it praises by design. At Nitria he names the famous fathers in passing and says she entered every cell. He does not say they came out to meet her. Only Bishop Isidore and a crowd of monks are said to have come out to meet her.'
 use_note:
   means: "Paula's journey from Rome through the holy places and Egypt to a life at Bethlehem, as Jerome's idealizing epitaph for her tells it."
   not_for:

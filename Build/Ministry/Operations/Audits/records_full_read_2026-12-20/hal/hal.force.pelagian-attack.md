@@ -45,3 +45,9 @@ Ep. 137's addressee is John of Jerusalem, not the women.
 ## Not settled
 - `name` reads "The 416 attack on the Bethlehem monasteries": the year and "monasteries" rest on the editor (headnotes; OG-20 lists the year 417 as editor's). Name field not mine to change. Dates: name's "416" kept under the dates rule.
 - Outside my set: `hal.dw.suffering` still says "partly burned" (positions) and its locus says "their own house burned".
+
+## Round 1 review fixes
+Part 7 finding 4 (non-blocking), applied as worded (the first of the two fixes offered).
+- `manifestations[1]`. OLD: "Jerome's brief notices (Epp. 138-139)". NEW: "Jerome's brief notice (Ep. 139)".
+- Passage: Ep. 139 (cic/texts/npnf206_jerome-principal-works.xml, lines 28596-28601): "so far as fleshly wealth is concerned, it has been completely destroyed by the onslaughts of the heretics". Ep. 138 (lines 28528-28530) says only that he thought it better to change his abode "than to surrender the true faith".
+- Left for the lead: `name` ("416", "monasteries").

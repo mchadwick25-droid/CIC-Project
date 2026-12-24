@@ -15,7 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.vulgate-prefaces
-  locus: "the Gospels-revision preface and the OT prefaces; Preface to the Four Gospels (the copies compared and corrected against the Greek original, and the errors of copyists; cic/texts/npnf206_jerome-principal-works.xml, lines 46631-46656); Preface to Daniel (the version read by the Churches; lines 47184-47186)"
+  locus: "the Gospels-revision preface and the OT prefaces; Preface to the Four Gospels (the copies of the Scriptures now scattered throughout the whole world, compared and corrected against the Greek original, and the errors of copyists; cic/texts/npnf206_jerome-principal-works.xml, lines 46631-46656); Preface to Daniel (the version read by the Churches; lines 47184-47186)"
   license: public-domain
 - source_id: hal.source.jerome-ep108
   locus: secs. 9-10 (the holy places received as witness)

@@ -69,3 +69,7 @@ findings for this record.
 ## Not settled
 - `flavor_notes[1]` example "we called it hebraica veritas" and `characteristic_concerns[1]` label "Hebraica veritas": the Latin phrase stands only in editor's matter in the vendored files (npnf206 lines 1323, 46519, 46676); OG-15/OG-30 say it is "which Jerome held truest", not our consensus. Left (a voice-prompt example, not a claim); for the project lead.
 - Not settled: dates. `identity` "from 382 to 420"; kept under the dates rule.
+
+## Round 1 review fixes
+- No finding in any review file. Shared matter 6 of the fix brief (no "never by office" without the visitor's word). `characteristic_concerns[2]`. OLD: "It never came from episcopal office. It never came from ruling a territory." NEW: "It did not come from a bishop's seat or from rule over land. A guest of ours says that Jerome, a presbyter, ruled the church at Bethlehem." Passage: "The presbyter Jerome rules the church of this place; for it is a parish of the bishop who has possession of Jerusalem" (Sulpitius Severus, Dialogue I.8, cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 2889-2892; registered by hal.source.sulpitius-dialogues). Now agrees with `hal.gravity.patronage-authority`. The record keeps `sources: []`; no entry added.
+- Left for the project lead: "hebraica veritas" as a label; "Honesty about what our writings leave silent".

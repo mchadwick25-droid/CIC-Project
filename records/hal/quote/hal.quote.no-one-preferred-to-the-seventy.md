@@ -20,7 +20,7 @@ confidence:
     the position this world's commitment was argued against, never as an adjudication of it.
 sources:
 - source_id: hal.source.augustine-city-of-god
-  locus: "City of God XVIII.43 (cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 36723-36755)"
+  locus: "City of God XVIII.43 (cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 36721-36755)"
   license: public-domain
 text: >-
   Our times, however, have enjoyed the advantage of the presbyter Jerome, a man most learned, and

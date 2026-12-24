@@ -48,3 +48,11 @@ near-paraphrase match to the cell's own question).
 ## Not settled
 - Dates: manifestations[1] "384-385"; use_note years 382 to 404 (not spoken). Kept.
 - The body cited "modern scholarship" for the interpretive frame; that is not voiced and was removed with the body.
+
+## Round 1 review fixes
+
+Review: hal_full_read_review_round1_part6_2026-12-20.md. No finding on this record. Part 4 asks that its wording be looked at beside hal.term.patrocinium.
+
+- Fix brief, matter 6 (never "on a bishop's seat" without the visitor's word that Jerome ruled the church there). description, sentence added after "It did not run through a bishop's seat.": "A visitor said that Jerome, a presbyter, ruled the church at Bethlehem, but it was a parish of Jerusalem's bishop." manifestations[2]. Old: "Jerome a presbyter only, under Jerusalem's bishop. His standing rested on ..." New: "Jerome a presbyter only, under Jerusalem's bishop, though a visitor said he ruled the church at Bethlehem. His standing rested on ..." sources, Sulpitius locus. Old: "presbyter under Jerusalem's bishop - no office of his own". New: "the presbyter Jerome rules the church of Bethlehem, a parish of Jerusalem's bishop". Passage: cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, Dialogue I.8, lines 2889-2891, "The presbyter Jerome rules the church of this place; for it is a parish of the bishop who has possession of Jerusalem".
+- description, next sentence, reworded because the added sentence left "it" unclear. Old: "Much else rested on it." New: "Much else rested on personal standing and gifts." The claim is the same (Preface to Proverbs, cic/texts/npnf206_jerome-principal-works.xml, lines 47123-47124, "you support my secretaries and copyists"; Ep. 108 sec. 14, lines 21406-21411).
+- Dates restored: none. Sources added or removed: none.

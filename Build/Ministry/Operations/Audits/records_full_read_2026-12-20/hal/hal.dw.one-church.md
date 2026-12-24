@@ -34,3 +34,8 @@ parish-under-Jerusalem sentence is ch. VIII.
 ## Not settled
 - The record still keeps `relations` to hal.quote.a-man-truly-catholic, whose locus is Dialogue I.7, outside the Sulpitius source record's scope (waiting on the project lead per the world file).
 - Possible widening for the project lead: Sulpitius Dialogue I.7, npnf211 lines 2859-2862 ("Hieronymus, a man truly Catholic and most skillful in the holy law"); Ep. 125 sec. 6, npnf206 line 25284 ("the flourishing schools of Gaul"), outside the registered sec. 12.
+
+## Round 1 review fixes
+- No finding, date or ruling names a fault in this record in any part's file. Read again against the shared matters; no change.
+- Correction to "Not settled" above: the source record hal.source.jerome-ep125 registers the whole letter (div v.CXXV), so Ep. 125 sec. 6 is in scope. It still names no letter of ours sent to Gaul, so the removal of "letters to ... Gaul" stands.
+- Left for the lead: `relations` to hal.quote.a-man-truly-catholic; Sulpitius I.7; `use_note.years`.

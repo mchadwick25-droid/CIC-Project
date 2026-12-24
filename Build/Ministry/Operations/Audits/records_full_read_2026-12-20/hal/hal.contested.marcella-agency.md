@@ -40,3 +40,8 @@ identity-collision answer.
 - Dates: `claim` "After 385" and `use_note.years` 385-410 rest on the standard chronology (the letter says "after my departure from Rome"); kept.
 - `held_against[1]`'s count leans partly on the editor's summaries of letters this edition does not print in full.
 - Other records still carry the house and "Roman clergy" wording: `hal.gravity.marcella-authority` description and manifestations[0]; `hal.figure.marcella` dates.floruit ("for Roman clergy", a dates key I may not touch).
+
+## Round 1 review fixes
+- Finding 5 (part 13; also raised in part 6, "For the build thread"), applied as worded. `held_against[1]`: old "(a dozen-plus scriptural questions answered by Jerome)"; new "(many scriptural questions answered by Jerome)". Passage: several letters counted print only as the editor's summaries (npnf206 Ep. 25 line 7176, Ep. 26 7189, Ep. 28 7296, Ep. 29 7315, Ep. 34 7527, Ep. 59 14174); her questions stand in a letter given in full, Ep. 42 sec. 1, line 8399 "The question you send is short". Agrees with shared matter 15 ("many", not all).
+- Shared matter 4 checked: the claim names no house, says "at times priests" (Ep. 127 sec. 7, 26177-26189, "including sometimes priests"), and held_against[0] gives her answers "as from him or someone else" (26182-26184). No change.
+- No body (already empty). No `sources` entry added or removed.

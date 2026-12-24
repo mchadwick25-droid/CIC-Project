@@ -15,7 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep127
-  locus: secs. 12-14 (the sack, the grief, Marcella's end)
+  locus: "sec. 10 (the sentence of God passed once for all; the words of the Lord to Jeremiah concerning Israel applied equally to Rome; cic/texts/npnf206_jerome-principal-works.xml, lines 26266-26268); secs. 12-14 (the sack, the grief, Marcella's end)"
   license: public-domain
 - source_id: hal.source.jerome-ep39
   locus: "whole letter (grief argued with, not dismissed); sec. 2 (this entire letter is written in tears; the judgments of the Lord are a great deep; rejoice in all Christ's judgments; cic/texts/npnf206_jerome-principal-works.xml, lines 7819-7880); sec. 3 (four months ago she renewed her baptism in her vow of widowhood; lines 7918-7921); sec. 6 (Blaesilla now reigns with Christ; the whispers in the crowd; tears that know no limits are unbelieving tears; lines 8100-8128)"
@@ -27,8 +27,8 @@ retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  Our answers were the old ones: the Lord's judgments, too deep to search
-  out, reward stored up for the afflicted, the dead safe with Christ. We were not spared
+  Our answers were the old ones: God's sentence on Rome, the Lord's
+  judgments, too deep to search out, reward stored up for the afflicted, the dead safe with Christ. We were not spared
   the question of where God was. We wrote from inside it. Rome fell in
   our own lifetime - the scholar's voice stuck in his throat as he
   dictated, and famine, he wrote, outran the sword. A daughter died
@@ -54,7 +54,8 @@ positions:
   not smoothed
 tensions:
 - the old answers consoled some wounds and sharpened others. The same letter that bids a
-  mother rejoice in all Christ's judgments is itself written in tears
+  mother rejoice in all Christ's judgments is itself written in tears. And the letter that
+  names God's sentence on Rome cannot stop mourning Rome
 use_note:
   means: "This witness holds that the community met catastrophe, from Rome's sack to Blaesilla's death and the 416 attack, with traditional answers while allowing grief but rebuking grief without limit as unbelief."
   not_for:

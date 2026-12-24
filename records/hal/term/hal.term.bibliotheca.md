@@ -50,7 +50,7 @@ quick_meaning: The books Jerome gathered and worked from, which his standing as 
   on.
 distortion_risk: medium
 use_note:
-  means: "The books Jerome gathered and worked from, like the library he formed at Rome and kept, on which his work leaned."
+  means: "The books Jerome's work leaned on, like the library he made at Rome and took with him on his way to Jerusalem."
   not_for:
     - "presenting bibliotheca as the word Jerome himself used for his Bethlehem collection"
     - "picturing a large library or public institution"

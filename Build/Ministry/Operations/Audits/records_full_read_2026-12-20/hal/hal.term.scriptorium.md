@@ -25,3 +25,8 @@ No body text.
 
 ## Not settled
 - confidence.divergence_note still speaks of "surviving sources"; it is unvoiced and unchanged.
+
+## Round 1 review fixes
+- Part 5, finding 3 (applied as worded). false_friend[0]. OLD: "a formally documented, named institution". NEW: "a formal, named institution". Class: record-talk. No passage is involved.
+- Part 17, finding 1 and its "same fault elsewhere" note name this record only as already telling the copyists rightly. No change.
+- Left for the project lead: `divergence_note` ("surviving sources") and `retrieval.prefer_instead` ("documented").

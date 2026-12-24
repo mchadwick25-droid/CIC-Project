@@ -32,3 +32,7 @@ substance.
 
 ## Not settled
 - `use_note.years` 382-400 rests on the editor's dating; left (dates rule).
+
+## Round 1 review fixes
+- No finding, date or ruling names a fault in this record in any part's file. Read again against the shared matters; no change.
+- Left for the lead: `use_note.years`.

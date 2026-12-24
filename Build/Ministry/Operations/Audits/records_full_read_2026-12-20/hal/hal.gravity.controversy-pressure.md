@@ -42,3 +42,11 @@ troubled it).
 
 ## Not settled
 - Dates: description "(393 to 403)" and "416" kept by the dates rule; 416 rests on the record's chronology (the NPNF headnotes date Epp. 135-137 to 417). OG-12 item 15 notes hal.term.origenism says "the 390s" against this record's 393-403.
+
+## Round 1 review fixes
+
+Review: hal_full_read_review_round1_part6_2026-12-20.md. No finding on this record. No change to the record in this round.
+
+- Ruling "(393 to 403)" and "416" kept: both stand as they were. No edit.
+- Checked against the fix brief's matter 3 (the attack): the record says "heretics attacked us, and our house lost all its goods" and names no attacker and no monastery. Passage: cic/texts/npnf206_jerome-principal-works.xml, Ep. 139, lines 28596-28600, "As for our house, so far as fleshly wealth is concerned, it has been completely destroyed by the onslaughts of the heretics"; Ep. 137, lines 28468-28482, "ravages, murders, fires". Agrees.
+- Dates restored: none. Sources added or removed: none.

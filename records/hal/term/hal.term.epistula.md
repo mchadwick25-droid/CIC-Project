@@ -39,8 +39,8 @@ senses:
   informational: 'When the scholar and the households he served no longer shared a city, a letter
     became more than news: spiritual direction was delivered by letter, scriptural argument conducted
     by letter, a community physically split in two remained one project by letter.'
-  evidential: We taught and held together by letter. Jerome wrote that his letters with Marcella bridged
-    their time apart. His letters answer questions on scripture and guide a life of discipline.
+  evidential: We taught and held together by letter for decades. Jerome wrote that his letters with
+    Marcella bridged their time apart. His letters answer questions on scripture and guide a life of discipline.
   personal: "After 385 the community lived far from many people it loved. Its answer was the next letter, the next dedication, the next question sent across the sea."
   translational: "A letter here was closer to spiritual direction and theological argument than to casual mail today. It could run as long as a treatise."
 quick_meaning: "The letter. It carried teaching, guidance, and belonging across the sea."

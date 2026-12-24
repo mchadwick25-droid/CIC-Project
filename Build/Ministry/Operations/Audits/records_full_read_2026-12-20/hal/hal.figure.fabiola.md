@@ -34,3 +34,7 @@ hal.dw.marriage-ending. Death year contested
 
 ## Not settled
 - dates.died "399 or 400 - contested; this record does not pick" is record-talk in a participant-facing field; dates.floruit "visited Bethlehem in 395" rests on the editor. `dates` may not be changed by rule.
+
+## Round 1 review fixes
+- Part 8 finding 4 (non-blocking), declined. The finding says "sold" stands on line 17538, outside the range 17539-17544. It does not. `grep -n` and `sed -n '17539p'` on cic/texts/npnf206_jerome-principal-works.xml give line 17539: "pierre à pierre-Goelzer.</p></note> and sold all that she could lay hands on" (the dash is the file's long dash), and line 17540: "of her property (it was large and suitable to her rank), and turning it". The hospital words are on 17541-17544. The range already holds every word it cites, so the locus stands.
+- dates.died "this record does not pick": left for the lead.

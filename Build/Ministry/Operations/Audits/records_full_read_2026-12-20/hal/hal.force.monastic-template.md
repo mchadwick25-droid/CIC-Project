@@ -40,3 +40,7 @@ and the day-at-the-monastery story, not by this force.
 - Dates: `manifestations[0]` keeps "385-386" (rests on the standard chronology and the editor; not contradicted). The held Pachomian manifestation carried "c. 404" (editor's chronology, line 3222); the year went out only because the claim it dated rests on no registered passage. The lead may wish to rule on that.
 - "two-household" is kept as it stood (OG-20 "two linked houses" waits on the lead). Ep. 108 sec. 20 has one monastery for men and three companies of virgins.
 - `name` says "Egyptian/Palestinian monastic movement as institutional template"; the name field is not mine to change, and no passage makes the Egyptian movement the template of the Bethlehem order.
+
+## Round 1 review fixes
+No finding asks for a change here, and the record is as the pass left it. The review upholds the removal of the Pachomian line with its "c. 404", so no date is restored.
+- Left for the lead: `name`; "two-household" (OG-20).

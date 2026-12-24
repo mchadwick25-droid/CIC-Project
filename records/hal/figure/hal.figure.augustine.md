@@ -14,7 +14,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.augustine-letters
-  locus: "the Jerome correspondence (his own hand); Letter LXXI, sec. 4 (he would rather have a translation from the Seventy) (cic/texts/npnf101_augustine-confessions-letters.xml, lines 32516-32530); Letter LXXXII, sec. 35 (his objection to reading the Hebrew translation in church, kept to the end) (cic/texts/npnf101_augustine-confessions-letters.xml, lines 35730-35751)"
+  locus: "the Jerome correspondence (his own hand); Letter LXXI, sec. 4 (he would rather have a translation from the Seventy) (cic/texts/npnf101_augustine-confessions-letters.xml, lines 32516-32530); Letter LXXXII, sec. 35 (his objection to reading the Hebrew translation in church, still kept in this letter) (cic/texts/npnf101_augustine-confessions-letters.xml, lines 35730-35751)"
   license: public-domain
 - source_id: hal.source.jerome-augustine-letters
   locus: Ep. 112 and the exchange

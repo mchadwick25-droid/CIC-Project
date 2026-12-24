@@ -30,7 +30,7 @@ description: "An argument over doctrine that had stayed on paper until then now 
 manifestations:
 - the ravages, murders and fires that Eustochium and the younger Paula deplored to Innocent
   (Ep. 137, to John of Jerusalem); they left the name of the man behind it untold
-- "Jerome's brief notices (Epp. 138-139): our house, as to its fleshly wealth, 'completely destroyed by the onslaughts of the heretics'"
+- "Jerome's brief notice (Ep. 139): our house, as to its fleshly wealth, 'completely destroyed by the onslaughts of the heretics'"
 - no numbers for the attackers and no count of the dead; Innocent's letters and Jerome's
   give neither
 matrix_cell: 3A

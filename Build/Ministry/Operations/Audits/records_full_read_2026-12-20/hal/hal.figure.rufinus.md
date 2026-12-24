@@ -25,3 +25,8 @@ No body text removed (record unchanged).
 ## Not settled
 - Dates: `names[1]` "(c. 344/345 - 411)"; `dates.born`; `dates.died` "411, Sicily, in flight from the Gothic invasion" (post-horizon, no passage read); `dates.floruit` "Peri Archon preface (397)", "the exchange of Apologies 401-403". Left as they are.
 - `dates.floruit` "monastic founder on the Mount of Olives with Melania the Elder": the only vendored passage found is Palladius, Lausiac History ch. 46 (cic/texts/palladius_lausiac-history_clarke1918.txt, line 501), outside hal.source.palladius-lausiac's registered chapters (36 and 41). Possible widening for the project lead; code-like field not changed.
+
+## Round 1 review fixes
+The part 9 second read found no fault. Part 4 asked whether "the old friend who became a bitter foe" rests on the editor's chapter heading. It does not need it: Jerome's own text has "A true friend who knew what he was about would, after our previous misunderstanding and our reconciliation" (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 51078-51079), and Rufinus calls Jerome "our friend and good brother" (line 46470). The record's locus is "whole work" and cites no heading. Correction to the note above under "Checked and left as it is": the chapter heading of Apology I.31 is not support for this sentence; the lines just given are. No change to the record; its body stays because the record is unchanged.
+
+Left for the project lead: `dates.floruit` ("close friend from their student days"; Mount of Olives), `dates.died` ("the Gothic invasion").

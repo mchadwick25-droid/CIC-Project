@@ -33,9 +33,9 @@ relations:
   target: hal.story.translating-a-book
 name: Transmission - the praefatio/epistula apparatus [2B - ongoing/internal; named force]
 kind: ongoing
-description: "How the circle passed itself on in its own years. A finished translation came with a preface that defended it. Jerome called this his customary word of warning by way of preface. It went first to the friends whose requests and gifts had brought the work about. Then it went out to all who wanted copies. This was the circle's own way of handing on its work, apart from its general habit of letter-writing."
+description: "How the circle passed itself on in its own years. A finished translation came with a preface that defended it. Jerome spoke of giving his customary word of warning by way of preface. It went first to the friends whose requests and gifts had brought the work about. Then it went out to all who wanted copies. This was the circle's own way of handing on its work, apart from its general habit of letter-writing."
 manifestations:
-- the preface attached to nearly every translated book - argument as transmission
+- the prefaces set before the books he translated, which argued for the work as they handed it on
 - the dedications that tie many books to Paula and Eustochium, with Marcella and their friends in view
 - the letters carrying direction, correction, and the community's own self-account from Bethlehem
   to Rome and beyond

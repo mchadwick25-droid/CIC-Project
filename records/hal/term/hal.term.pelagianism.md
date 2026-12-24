@@ -28,8 +28,8 @@ retrieval:
 plain_meaning: "The fight over grace, free will, and whether people can live without sin. For us it came to an attack on our own monastery."
 world_word: the Pelagian controversy
 false_friend:
-- an abstract debate about grace versus free will, disconnected from consequence (this world experienced
-  it as fire at its own door)
+- an abstract debate about grace versus free will, disconnected from consequence (for us it came
+  to our own house as an attack)
 senses:
   informational: "Those we call Pelagians held that a man can be without sin if he chooses, and that God's commands are easy. Jerome wrote against them in his last years, and the quarrel did not stay on paper."
   evidential: "Innocent's letters answer the attack, and Jerome speaks of it himself. They tell of ravages, murders and fires only in summary. We give no detail beyond theirs."
@@ -42,7 +42,7 @@ use_note:
   not_for:
     - "supplying precise casualties, attackers, or scene detail"
     - "treating it as only an abstract debate"
-    - "quoting the women's own report to Rome"
+    - "quoting the women's own words to Innocent"
   years: {from: 416, to: 416}
   status: provisional
 ---

@@ -47,3 +47,14 @@ restraint are the story's honest center.
 - Possible new source record for the project lead: Augustine, De Gestis Pelagii ch. 66 (cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 10582-10590), vendored but with no hal source record. It says followers of Pelagius "are said" to have beaten the servants and handmaidens under Jerome's care, "slain his deacon, and burnt his monastic houses", and that Jerome escaped to "a well-defended fortress". It would carry the Pelagian link, the burning and one death. Not used.
 - `modern_contrast` keeps the fleet's template phrase "This world''s own record frames it differently", which is record-talk if this field is ever voiced. Not changed (pattern shared by every story).
 - `absent_detail` "the attackers'' identity ... (the community declined to name them ...)": left; Jerome's "heretics" names a party, not a person.
+
+## Round 1 review fixes
+Passages are in cic/texts/npnf206_jerome-principal-works.xml.
+1. Finding 3 (part 9, non-blocking), applied as worded. `absent_detail`: "the attackers' identity and number (the community declined to name them - the pope's letter praises the restraint)" -> "the attackers' number and the name of the man behind them (the community declined to name him - the pope's letter praises the restraint)". Jerome names the party, Ep. 139 (lines 28596-28600): "completely destroyed by the onslaughts of the heretics"; what was held back is a man's name, Ep. 137 (lines 28472-28474): "with wonderful clemency and generosity they have left untold the name and motive of his human agent".
+2. Finding 3, second half, applied as worded. `modern_contrast`: "rather than filling the gap with a faction label" -> "rather than filling the gap with a name".
+3. Same fault in another field. `narrative_tier_justification`: "attackers unnamed by the community itself" -> "the man behind the attack unnamed by the community itself". Same passages.
+4. Part 12, "same fault elsewhere", and shared matter 3, applied as worded. `text`: "We tell the women's report only as the pope gave it." -> "We tell what the women said only as the pope gave it." Also `text`: "that the women, in their own report, had declined" -> "that the women, in what they told him, had declined". Ep. 137 (lines 28468-28470, 28490-28491): "have deplored to me"; "These ladies tell me". No written report is named.
+
+The recorded `telling` was not touched.
+
+Left for the project lead: De Gestis Pelagii ch. 66 as a possible new source; the `modern_contrast` template phrase.

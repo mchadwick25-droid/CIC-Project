@@ -36,3 +36,7 @@ already covered by these substantive records.
 ## Not settled
 - Outside my set, the same limit still stands in `hal.core.hieronymian` (a note at line 55: "The unnamed members of both Bethlehem communities are never individuated; no text of ours tells of their catechumenate or ordinary-lay formation") and `hal.story.day-at-monastery` (line 54, "The unnamed members of ..."). Read narrowly ("the unnamed members") these are true; if read as "no member is named" they are contradicted by the passages above.
 - Possible widening for the project lead: Against John of Jerusalem (npnf203 vi.viii) on Paulinian's ordination has no hal source record.
+
+## Round 1 review fixes
+- No finding that asks for a change here. Ruling 10 concerns hal.core.hieronymian and hal.story.day-at-monastery, outside this set. This record already says "Besides Jerome himself, we name few of the Bethlehem men, and we tell little of any one of them", which agrees with shared matter 7. Passages: Jerome's Apology III.24, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 55562-55564, "I sent the presbyters, Vincentius, Paulinianus, Eusebius, Rufinus"; I.21, line 51987, "My brother Paulinian". No change.
+- Ruling 11 (Against John of Jerusalem, possible widening): left for the lead; nothing added.

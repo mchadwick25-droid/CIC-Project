@@ -47,3 +47,8 @@ discipline applied to a canon cell.
 
 - Dates: use_note.means and not_for say "416" for the attack; the NPNF editor dates Innocent's letters to 417 (headnotes, lines 28394, 28415, 28462). Year kept as the rules say.
 - Other records that say the attack's dead were the community's "only" violent deaths, or that this world has no martyrdom of any kind, were searched for with grep ("only violent death", "no martyr"); none found outside this record.
+
+## Round 1 review fixes
+
+Review: hal_full_read_review_round1_part12_2026-12-20.md. The review passes this record with no finding; no other part names it. Shared matters checked in spoken fields (attack: "our house", "heretics", no "burned", "Pelagian", "monasteries"; sack: "a few days after", "said to"). No change in this round. Dates restored: none.
+- Left for the lead: "416" against the editor's 417 (headnotes, lines 28394, 28415, 28462); dates rule, stays.

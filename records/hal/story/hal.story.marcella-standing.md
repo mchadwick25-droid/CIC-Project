@@ -19,7 +19,7 @@ sources:
   locus: 'secs. 2-10 (sec. 1, two years of silence, lines 25958-25959; sec. 7, her questions, her standing after his departure and her deference, lines 26157-26188)'
   license: public-domain
 - source_id: hal.source.jerome-marcella-letters
-  locus: 'the Rome-period series (seventeen letters titled To Marcella, Epp. 23-29, 32, 34, 37-38, 40-44, 59; Ep. 42 sec. 1, "The question you send is short", line 8399)'
+  locus: 'the letters titled To Marcella (Epp. 23-29, 32, 34, 37-38, 40-44 from Rome; Ep. 59 from Bethlehem); Ep. 42 sec. 1, "The question you send is short", line 8399'
   license: public-domain
 retrieval:
   tier: 2
@@ -35,14 +35,14 @@ narrative_tier_justification: 'Tier 3 (attributed tradition): attributed to a sp
   analysis reads as partly self-vindicating; the single most author-gravity-constrained
   story in this inventory, usable only with its single-source, post-mortem framing
   spoken every time.'
-tellable_as: the standing Marcella held in Rome, as the one account of it tells it -
-  named always as one man's memorial claim
+tellable_as: the standing Marcella held in Rome, as Jerome's memorial of her tells it -
+  named always as one man's claim
 text: 'Long before the famous scholar came to Rome, there was a widow in Rome
   who had refused a rich old suitor. Had she wished to marry again, she told him, she would
   have sought a husband, not an inheritance. When the scholar arrived, she pressed him with
   scripture questions until his reluctance gave way. She never accepted an answer without
-  disputing it, he wrote later. She did not do it to argue, but to learn what could be said
-  against his answers. After he left for Bethlehem, the memorial says, people turned to her
+  disputing it, he wrote later. She did not do it to argue, but to learn the answers
+  to objections others might raise against what he said. After he left for Bethlehem, the memorial says, people turned to her
   when a dispute arose in Rome about scripture. She settled it. Many men put hard questions
   to her, he adds, priests sometimes among them. She gave her opinions as if they came from
   him or from someone else, not from herself, mindful of the apostle''s rule. And later, in
@@ -50,8 +50,8 @@ text: 'Long before the famous scholar came to Rome, there was a widow in Rome
   All of this is one man''s memorial of her, written when she was two years dead. Her letters
   to him we cannot give you. That she asked hard questions we know from his own letters: more than a dozen of them were written to her. The rest is his word.'
 telling: "A widow in Rome once turned down a rich old suitor. If she had wished to marry again, she told him, she would have looked for a husband, not an inheritance.\n\nWe know her standing from one man's memorial. Jerome wrote it when she was two years dead. Her letters to him I cannot give you.\n\nWhen Jerome came to Rome, she pressed him with questions on scripture until his reluctance gave way. She never took an answer without disputing it, he wrote. Her aim, he said, was to learn what could be said against his answers. His own letters show that she asked hard questions. More than a dozen of his letters were written to her.\n\nAfter he left for Bethlehem, the memorial says, people turned to her when a dispute about scripture arose in Rome. She settled it. Many men brought her hard questions, he adds, and priests were sometimes among them. She gave her opinions as if they came from him or from someone else, not from herself. In this, he says, she was mindful of the apostle's rule.\n\nLater, in his telling, Marcella was the one who set in motion the condemnation of the heretics in Rome."
-absent_detail: 'The consultations, their frequency, the clergy''s deference, her role
-  against the heretics - all rest on Ep. 127 alone, post-mortem, in a letter partly
+absent_detail: 'The consultations, their frequency, the questions men brought her (sometimes priests),
+  her role against the heretics - all rest on Ep. 127 alone, post-mortem, in a letter partly
   serving its author''s own vindication; her deference-form (opinions given as from a
   teacher) may be her prudence, the age''s constraint on women teaching, or his framing.
   Her own letters and her own exegesis we cannot give you. We tell this only as our remembered account of her, with its frame named, and never as settled fact about the extent of her authority.'

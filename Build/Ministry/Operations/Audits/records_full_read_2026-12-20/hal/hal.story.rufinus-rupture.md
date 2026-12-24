@@ -34,3 +34,8 @@ absent_detail per the tier discipline. Serves F1-I and F6-I.
 - Not settled: dates. `use_note.years` 393-403 rest on the editor's chronology; kept.
 - "and we have both defenses" in the recorded telling is a plain statement, not on the record-talk list; left.
 - `hal.figure.rufinus` (outside my set) `dates.floruit` still says "Jerome''s close friend from their student days"; a dates key, not mine to change.
+
+## Round 1 review fixes
+- Finding 5 (applied as worded). Apology locus. OLD: "Book I sec. 2, their earlier misunderstanding and reconciliation" NEW: "Book I sec. 1, ...". Passage: cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml: chapter 1 opens at line 51018 and section 2 at line 51100; the words "after our previous misunderstanding and our reconciliation" stand at lines 51078-51079.
+- Ruling on "and we have both defenses": found fair; no change. Shared matter 9: "friends for many years" agrees. Telling: not changed.
+- Dates: none to restore; no year or span was changed.

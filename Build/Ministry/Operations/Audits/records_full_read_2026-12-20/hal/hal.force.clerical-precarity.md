@@ -45,3 +45,12 @@ negative proof: what authority-without-office costs when favor fails).
 - Dates: description "The danger became sharp in 384", "Damasus died that December", "August 385"; manifestations "December 384", "August 385". 384 and December rest on the standard chronology and the NPNF editor (npnf206 line 2929, chronological table "384. Death of Damasus (December)"). Note the Ep. 39 headnote dates the letter 389 (lines 7772-7773); the record's 384 was kept. "August" rests on Jerome's own Apology III.22 (npnf203 lines 55428-55430), an ancient text; the world file's SHAPE (c) says "no month" and "no port is named for him" for leaving Rome, but Apology III.22 names the month of August and "the port of Rome". The project lead should settle whether SHAPE (c) is revised.
 - `name` field: "Clerical-reputational precarity of Rome standing - the 384-385 crisis" carries "clerical", which no registered passage grounds for Rome in 385. Not changed (name is not edited).
 - Possible widening for the project lead: Ep. 123 sec. 10 (unregistered), npnf206 lines 24188-24191, "when I was helping Damasus bishop of Rome with his ecclesiastical correspondence". Used for nothing here.
+
+## Round 1 review fixes
+
+Review: hal_full_read_review_round1_part6_2026-12-20.md. No finding on this record. Parts 8 and 16 confirm its "favor" and its "August".
+
+- Fix brief, matter 2 (fasting is the crowd's charge, in locus labels too). sources, Ep. 39 locus. Old: "the funeral hostility: killed with fasting, driving the monks out of Rome". New: "the funeral crowd's charge that she was killed with fasting; their talk of driving the monks out of Rome". Passage: cic/texts/npnf206_jerome-principal-works.xml, Ep. 39 sec. 6, lines 8109-8118, "whispers such as these were audible in the crowd ... killed with fasting ... How long must we refrain from driving these detestable monks out of Rome?"
+- Rulings on "384", "December" and "August 385": all stand as they were. "August" and "choosing his own time" are Jerome's own: cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, Apology III.22, lines 55428-55434, "In the month of August ... I went on board ship at the port of Rome, choosing my own time". The review and the fix brief withdraw the world file's shape (c), so the question under "Not settled" above is closed.
+- Left for the lead: `name` ("Clerical-reputational"); Ep. 123 sec. 10 as a possible widening.
+- Dates restored: none. Sources added or removed: none in this round.

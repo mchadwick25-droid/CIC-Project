@@ -65,3 +65,12 @@ The representative turn speaks at the register bar; embedded quotations speak th
 
 - The participant turn says "where your record has them" and uses a dash; it is visitor speech, not the voice, and was left as it is.
 - None else. (hal.story.marcella-standing, outside this set, no longer says "house"; checked with grep.)
+
+## Round 1 review fixes
+
+Review: hal_full_read_review_round1_part12_2026-12-20.md. No other part's review names this record.
+
+- Finding 1 (non-blocking), applied as worded. exchange[1].text. Old: "Eustochium and the younger Paula told the pope what they had suffered." New: "Eustochium and the younger Paula told the pope of the ravages in their district." Passage: cic/texts/npnf206_jerome-principal-works.xml, Ep. 137, lines 28470-28472, "have deplored to me the ravages, murders, fires and outrages of all kinds, which they say that the devil has perpetrated in the district belonging to their church"; lines 28490-28492, "These ladies tell me that up to the present they have been in a state of too great apprehension to complain of what they have already suffered." Locus of hal.source.attack-letters-416 relabeled: "deplored the ravages in the district of their church to Innocent" (same lines 28468-28473).
+- Finding 2 (non-blocking), applied as worded. exchange[1].text. Old: "She did it not for argument's sake, he said, but to learn what could be said against every answer." New: "She did it not for argument's sake, he said, but to learn how to answer the objections that might be raised against what he said." Passage: Ep. 127 sec. 7, lines 26168-26170, "not, however, for argument's sake but to learn the answers to those objections which might, as she saw, be made to my statements." Locus of hal.source.jerome-ep127 widened from 26165-26169 to 26165-26170 (the words stand on line 26170) and relabeled "to learn the answers to objections".
+- Shared matters checked: 3 (attack: "our house", "told", no "wrote", "letter of theirs", "burned" or "Pelagian"), 4 (no house of Marcella named; disputes "went to her to be settled", Ep. 127 sec. 7, 26176-26178), 14 (no archivist wording). No other change.
+- Dates restored: none. Sources added or removed: none. Readability of exchange[1]: FK 5.5, FRE 83.1.

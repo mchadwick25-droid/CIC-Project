@@ -26,3 +26,6 @@ Imported from the old system's fuller lexicon development document (Doc_06, Tier
 
 ## Not settled
 - De Viris ch. 135 (the record's first locus) supports nothing in the record's prose; it is Jerome's works list. Left.
+
+## Round 1 review fixes
+- No finding or date asks for a change; the record is unchanged in this round. The ruling on De Viris ch. 135 (a locus that supports no sentence), and the wording of divergence_note and use_note.means ("only reconstructed"), are left for the project lead.

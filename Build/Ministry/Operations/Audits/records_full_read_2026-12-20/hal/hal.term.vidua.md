@@ -32,3 +32,6 @@ practices in this world's sources).
 
 ## Not settled
 - None.
+
+## Round 1 review fixes
+- No finding, date or ruling names this record. It was read again against the shared matters (Marcella, Paula) and agrees with them. No change.

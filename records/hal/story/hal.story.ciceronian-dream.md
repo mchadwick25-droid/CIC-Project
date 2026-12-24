@@ -49,13 +49,13 @@ text: 'He told the story against himself, in a letter meant to teach. On the roa
   said, and his conscience burned worse than the lash. He swore an oath that if he ever again
   possessed worldly books, he would have denied his Lord. He woke with his eyes drenched.
   From then on, he tells us, he read the divine books with more zeal than he had ever given
-  to the books of men. His enemy Rufinus later pointed out that his pages never did stop quoting
+  to the books of men. His enemy Rufinus later charged that his pages never did stop quoting
   the classics.'
 telling: "On the road to Jerusalem, Jerome could give up everything except his library. So he said in a letter meant to teach. He told the story against himself.\n\nHe fasted, and then he read Cicero. He wept over his sins, and then he took up Plautus again. When he made himself go back to the prophets, their style seemed crude to him, and it repelled him.\n\nThen a fever took him, so deep that his funeral was being prepared. In spirit, he said, he was dragged before the judgment seat. Asked who he was, he answered that he was a Christian. The Judge told him that he lied. You are a follower of Cicero and not of Christ, the Judge said, for where your treasure is, there your heart will be also.\n\nJerome said he was flogged, and his conscience burned worse than the lash. He swore an oath that if he ever again owned worldly books, he would have denied his Lord. He woke with his eyes drenched. From then on, he tells us, he read the divine books with more zeal than he had ever given to the books of men.\n\nHis enemy Rufinus later mocked him over the dream and the oath. He pointed out that his pages never stopped quoting the classics."
 absent_detail: 'Whether the dream happened as told, or at all, cannot be established; Rufinus later mocked him
   over the oath''s apparent breach. What the story reliably shows is the
   tension it dramatizes: Jerome loved the polish of pagan letters, found the plain style of the prophets hard, and went on naming the classics after his oath.'
-modern_contrast: 'A modern reader often hears this as either a literal supernatural event or a joke not to be taken seriously. This world''s own record frames it differently: a story told to teach, dramatizing a real, lived tension - between a trained love of classical style and a duty to scripture''s plainer prose - that Jerome himself never resolved (his own pages never stopped quoting the classics he swore off).'
+modern_contrast: 'A modern reader often hears this as either a literal supernatural event or a joke not to be taken seriously. This world''s own record frames it differently: a story told to teach, dramatizing a real, lived tension - between a trained love of classical style and a duty to scripture''s plainer prose - that Jerome himself never resolved (his own pages went on naming the classics he swore off, as Rufinus charged and Jerome owned).'
 use_note:
   means: "Jerome's self-told dream of the Judge, which shows a lived tension between classical style and scripture rather than a known event."
   not_for:

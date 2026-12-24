@@ -33,3 +33,8 @@ the rare fully two-sided evidence in this world's record.
 - dates.floruit says "reporting the Oea congregation's revolt over one changed word in Jonah". Ep. 71 sec. 5 calls it a "tumult" (world file shape f: never "revolt"). `dates` may not be changed by rule; the project lead should decide.
 - Not settled: dates. dates.floruit "across roughly twenty-five years" and "from 395/396" rest on the standard chronology, not an ancient line; left as is.
 - The jerome-augustine-letters locus "Ep. 112 and the exchange": npnf206 Ep. 112 is headnote only (world file). Unchanged sentence; locus not rewritten.
+
+## Round 1 review fixes
+- Part 8 finding 3 (non-blocking), applied as worded. Field sources[0].locus. OLD: "his objection to reading the Hebrew translation in church, kept to the end". NEW: "his objection to reading the Hebrew translation in church, still kept in this letter". Passage: Letter LXXXII sec. 35, cic/texts/npnf101_augustine-confessions-letters.xml, lines 35730-35751: "my only reason for objecting to the public reading of your translation from the Hebrew in our churches". The letter is not the last of the exchange.
+- Same finding, optional sentence for bridge_line ("He came to grant the worth of a translation from the Hebrew. But he would not have it read in church."): not added, because it is optional and adds a new claim. It is true to sec. 34 (lines 35700-35702: "you have now convinced me of the benefits to be secured by your proposal to translate the Scriptures from the original Hebrew") and sec. 35. Listed for the project lead.
+- dates.floruit "revolt" (also part 3) and the Ep. 112 locus: left for the lead and the build thread.

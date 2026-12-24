@@ -36,3 +36,11 @@ The text is written at the register bar: short sentences, everyday words; every 
 ## Not settled
 - `positions[2]` keeps its pre-existing readability failure (FK 10.4, FRE 44.0); content sound, not changed.
 - `use_note.status` set from reviewed to provisional.
+
+## Round 1 review fixes
+
+Review file: `hal_full_read_review_round1_part1_2026-12-20.md` unless another part is named. Where these entries differ from the sections above, these are later and stand.
+
+No finding, date or ruling names this record. The full-read text stands; nothing was changed.
+
+Seen in passing, not changed: the text says "After that dream he swore off the old books". In Ep. 22 sec. 30 (`cic/texts/npnf206_jerome-principal-works.xml`, lines 6500-6504) the oath is made before the judge, inside the dream ("Dismissed, then, on taking this oath, I returned to the upper world"). Listed for the lead.

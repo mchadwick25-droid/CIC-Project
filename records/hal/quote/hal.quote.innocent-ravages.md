@@ -35,7 +35,7 @@ retrieval:
   - "participant asks whether they were ever attacked, and who intervened"
   - "participant asks what happened to the women of the household in a raid"
 use_note:
-  means: "Pope Innocent's letter to John of Jerusalem reports Eustochium and the younger Paula's complaint of murders, fires and outrages in their church's district, perpetrator unnamed."
+  means: "Pope Innocent's letter to John of Jerusalem reports what Eustochium and the younger Paula told him of murders, fires and outrages in their church's district, perpetrator unnamed."
   not_for:
     - "the women's own account, which is given only in Innocent's summary"
     - "a claim identifying who led or carried out the attack"

@@ -33,3 +33,7 @@ protection failed; Paula's funding did not.
 - dates.floruit still says "employed him as secretary and scriptural adviser from 382; his death removed the clerical protection that had made Jerome's Roman position tenable". The protection-and-tenability link is the same stretch fixed in bridge_line; "secretary" rests on unregistered passages (Ep. 123 "helping Damasus", line 24189) and the editor's prolegomena. `dates` may not be changed by rule; the project lead should decide.
 - Not settled: dates. "December 384" and "in the same season as Blaesilla" rest on the editor's chronology (line 2929 "384. Death of Damasus (December)"). Kept.
 - The marcella-letters locus mentions the Damasus correspondence (Epp. 15-36), which is not registered in this world. Waiting on the lead (world file).
+
+## Round 1 review fixes
+- No finding, date or ruling asks for a change to a field this round may touch; none made. Shared matter 1 checked: bridge_line says "favor" (Ep. 45 sec. 3, cic/texts/npnf206_jerome-principal-works.xml, lines 8636-8641), never "protection" or "secretary".
+- dates.floruit "secretary" and "clerical protection" (also part 6), and the marcella-letters locus naming Epp. 15-36: left for the lead.

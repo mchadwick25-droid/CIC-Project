@@ -30,3 +30,8 @@ F5-I.
 ## Not settled
 - Not settled: dates. `use_note.years` 382-404 rest on the editor's chronology; kept.
 - "cave-town" for Bethlehem is the record's own color; left.
+
+## Round 1 review fixes
+- No finding names a fault here. Rulings: dates are for the project lead; "cave-town" is fair. Checked again against shared matter 6: her fortune building the houses, the debt, the bishops who carried her and the burial place agree with the other records. Record not changed.
+- Left for the project lead: the telling's opening line "Paula's voice was not kept".
+- Dates: none to restore; no year or span was changed.

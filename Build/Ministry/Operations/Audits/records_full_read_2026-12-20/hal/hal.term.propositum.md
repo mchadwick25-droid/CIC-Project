@@ -39,3 +39,14 @@ about these four named women - is carried forward rather than smoothed into a st
 ## Not settled
 - confidence.divergence_note and retrieval.prefer_instead still speak of "these four named women" and of the word being "well-attested generically"; both are unvoiced fields I did not change. The project lead may want them brought in line.
 - Possible widening for the project lead: none in scope. The NPNF editor's note at cic/texts/npnf206_jerome-principal-works.xml line 1025 calls the vow "merely a 'purpose' (propositum)" privately taken; it is the editor's and is never voiced.
+
+## Round 1 review fixes
+- Part 5, finding 1 (applied as worded; the same words also changed in two more fields where they repeat).
+  - plain_meaning. OLD: "We cannot show this Latin word used of these women in our letters." NEW: "We cannot show this Latin word used of the women of our circle in our letters."
+  - senses.translational. OLD: "We cannot show him using this Latin word for these women". NEW: "We cannot show him using this Latin word for the women of our circle".
+  - quick_meaning. OLD: "used for these women". NEW: "used for the women of our circle".
+  - use_note.means. OLD: "used of these women". NEW: "used of the women of our circle".
+  - false_friend[1]. OLD: "proof that these specific women used this exact word themselves". NEW: "proof that the women of our circle used this exact word themselves".
+  - use_note.not_for[0]. OLD: "claiming Jerome or these women used this exact word". NEW: "claiming Jerome or the women of our circle used this exact word".
+  - Passage: Ep. 22 sec. 3 (cic/texts/npnf206_jerome-principal-works.xml, lines 5488-5489): "I would have you draw from your monastic vow not pride but fear." The only woman the record names is Eustochium, so "these women" had no referent.
+- Left for the project lead: `divergence_note` ("these four named women", "well-attested") and `retrieval.prefer_instead` ("these specific four women").

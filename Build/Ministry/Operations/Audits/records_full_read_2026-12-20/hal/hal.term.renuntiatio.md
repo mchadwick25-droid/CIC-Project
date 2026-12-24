@@ -32,3 +32,7 @@ hal.contested.paula-renunciation-totality, not resolved here.
 
 ## Not settled
 - None beyond the matters listed in the return message.
+
+## Round 1 review fixes
+- Part 5, finding 2 (applied as worded). senses.translational. OLD: "had spent great fortunes raising monasteries and a hospital." NEW: "had given great fortunes to the poor, and raised monasteries and a hospital." Passages (cic/texts/npnf206_jerome-principal-works.xml): Ep. 108 sec. 5, lines 20936-20938, "all the riches of which she spent upon the poor"; Ep. 108 sec. 14, lines 21406-21409, "till she could build the requisite cells and monastic buildings"; Ep. 77 sec. 6, lines 17539-17542, "turning it into money she laid out this for the benefit of the poor. She was the first person to found a hospital".
+- sources: those lines added inside the existing Ep. 108 and Ep. 77 loci. No new entry.

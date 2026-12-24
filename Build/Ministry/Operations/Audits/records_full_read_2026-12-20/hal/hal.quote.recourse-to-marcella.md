@@ -26,3 +26,6 @@ No body text removed (record unchanged).
 
 ## Not settled
 - Dates: use_note.means "412 memorial" and years 385-410 left as they are.
+
+## Round 1 review fixes
+No fix is asked of this record in the part 16 review or in any other part's review. The reviewer's second read found it sound; confirmed at npnf206 lines 26176-26190 (Ep. 127 sec. 7). The build talk in the body is noted for the project lead. Its spoken fields agree with the shared matters in the brief. No change to the record.

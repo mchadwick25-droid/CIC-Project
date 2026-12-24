@@ -37,3 +37,9 @@ down - is carried forward rather than resolved.
 ## Not settled
 - not_for[2] bars "stating the collection's ... holdings". Ep. 22 sec. 30 (lines 6466-6469) shows he read Cicero and Plautus on the journey, and the Job preface names Philo, Josephus, Origen and Eusebius (47057-47058). The line forbids no false statement, so it stays; the lead may wish to narrow it.
 - Possible widening for the project lead (not used): Rufinus's Apology II (npnf203, vi.xi, lines 49298-49306) tells of a book with a dialogue of Cicero and one of Plato brought "from Bethlehem", and of Jerome teaching Virgil and the comedians to boys at the Bethlehem monastery. It is hostile witness inside a registered division; I added nothing from it.
+
+## Round 1 review fixes
+- Finding 4. Field use_note.means. OLD: "The books Jerome gathered and worked from, like the library he formed at Rome and kept, on which his work leaned." NEW: "The books Jerome's work leaned on, like the library he made at Rome and took with him on his way to Jerusalem." Applied in other words: the reviewer's sentence scores grade 11.8; this one scores 9.1 and says the same. Passage: Ep. 22 sec. 30, cic/texts/npnf206_jerome-principal-works.xml, lines 6462-6465, "when I was on my way to Jerusalem to wage my warfare, I still could not bring myself to forego the library which I had formed for myself at Rome with great care and toil". The oath in the same section (lines 6499-6502, "if ever again I possess worldly books") is why "kept" with no time came out.
+- Ruling 1 (not_for[2], "size or holdings"): left for the lead; the guard forces no false statement.
+- Ruling 2 (Rufinus's Apology II, possible widening): left for the lead; nothing added.
+- divergence_note ("attested throughout his prefaces"): the review lists it for the lead; not touched.

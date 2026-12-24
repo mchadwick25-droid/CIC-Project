@@ -33,3 +33,10 @@ fleet level, unlike several of this world's other F6-P turns.
 ## Not settled
 - "When Rome fell in our own lifetime" carries no year; nothing to list under dates.
 - Dashes as sentence punctuation stand in the unchanged wording.
+
+## Round 1 review fixes
+- Finding 1 (part 11, blocking; also part 7 and world matter 5), exchange[1].text. OLD: "judgment on a proud city". NEW: "God's sentence on the city". Applied in other words than part 11 proposed ("the Lord's judgments, too deep to search out"). Part 11 did not cite Ep. 127 sec. 10, where Jerome does read Rome's fall as God's sentence: cic/texts/npnf206_jerome-principal-works.xml, lines 26266-26268: "that he might not seek to turn away by his prayers the sentence of God passed once for all. For the words of the Lord to Jeremiah concerning Israel applied equally to Rome". "Proud" has no passage and is out. New `sources` entry: hal.source.jerome-ep127, sec. 10, lines 26263-26268 (license public-domain, as the other hal entries for that source carry). The source record registers the whole letter (div v.CXXVII).
+- World matter 3, exchange[1].text. OLD: "from the women who reported it". NEW: "from the women who told him of it". Passage: cic/texts/npnf206_jerome-principal-works.xml, lines 28468-28473 and 28490-28492 (Ep. 137): "have deplored to me the ravages, murders, fires and outrages"; "These ladies tell me".
+- World matter 14, exchange[1].text. OLD: "The account says that before she died". NEW: "Jerome tells that before she died". Jerome is the teller of Ep. 127 secs. 13-14.
+- World matter 14, exchange[1].text. OLD: "We kept both on purpose." NEW: "We give you both on purpose." The voice's own stance, not an archivist's word.
+- Rulings: "When Rome fell in our own lifetime" found supported, no change. Dashes: for the project lead.

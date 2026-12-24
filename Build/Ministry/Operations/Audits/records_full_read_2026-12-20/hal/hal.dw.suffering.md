@@ -35,3 +35,11 @@ hal.story.marcella-death, hal.story.attack-416, hal.story.rome-crisis.
 ## Not settled
 - Dates: `use_note.means` and `not_for[1]` say "the 416 attack". The year rests on the source record's `work` line and the standard chronology (the editor dates the letters 417). Left as it is (dates rule).
 - Possible widening for the project lead: Ep. 60 to Heliodorus (unregistered), npnf206 lines 14829-14834 ("it is our sins which make the barbarians strong"), the nearest passage to a judgment reading of the invasions.
+
+## Round 1 review fixes
+- Part 2 has no finding on this record. Shared matter 5 applies: the pass took out the reading of Rome's fall as God's sentence as unsupported, in two fields. It is put back in the passage's terms; "a proud city" has no passage and stays out. Part 11's contrary line rests on secs. 12-13 only and did not weigh sec. 10. Passage: Ep. 127 sec. 10 (div v.CXXVII), cic/texts/npnf206_jerome-principal-works.xml, lines 26266-26268 ("the sentence of God passed once for all. For the words of the Lord to Jeremiah concerning Israel applied equally to Rome").
+  - `text`. Before the pass: "Our answers were the old ones: judgment on a proud city, reward stored up ...". After the pass: "Our answers were the old ones: the Lord's judgments, too deep to search out, reward stored up ...". Now: "Our answers were the old ones: God's sentence on Rome, the Lord's judgments, too deep to search out, reward stored up ...". This agrees with hal.demo.suffering and hal.dw.practices.
+  - `tensions[0]`. Added at the end (before the pass: "the same letter that calls Rome judged cannot stop mourning Rome"): "And the letter that names God's sentence on Rome cannot stop mourning Rome". Passage: as above, and sec. 12, lines 26320-26322 ("My voice sticks in my throat; and, as I dictate, sobs choke my utterance. The City which had taken the whole world was itself taken").
+  - `sources`, Ep. 127 locus. Old: "secs. 12-14 (the sack, the grief, Marcella's end)". New: sec. 10 with its lines put before it. No entry added.
+- Shared matter 2: the fasting charge is the crowd's here. Shared matter 3: "our own house", "the heretics", "told" agree with Epp. 137 and 139. No change.
+- Dates: "the 416 attack" stands. Left for the lead: `use_note.years`; Ep. 60 (unregistered).

@@ -35,3 +35,7 @@ heard' distancing is the letter's own and is kept audible. Serves F6-P.
 ## Not settled
 - Not settled: dates. `use_note.means` "in 410" and `use_note.years` 410 rest on the editor's endnotes (lines 26317-26322); kept.
 - Possible widening for the project lead: unregistered Ep. 47 (npnf206, lines 9221-9224) says Marcella "has her abode upon the Aventine".
+
+## Round 1 review fixes
+- No finding names a fault here; both rulings (dates; Ep. 47 "Aventine") are for the project lead. Checked again against the shared matters: "barbarians", "After a few days she died" and no house on the Aventine all stand (cic/texts/npnf206_jerome-principal-works.xml, lines 26360-26377). Record not changed.
+- Dates: none to restore; no year or span was changed.

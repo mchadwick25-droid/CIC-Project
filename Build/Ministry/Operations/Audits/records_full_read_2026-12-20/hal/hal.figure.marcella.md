@@ -41,3 +41,8 @@ year).
 - Possible widening for the project lead: Ep. 47 sec. 3, cic/texts/npnf206_jerome-principal-works.xml, lines 9222-9224 ("borrow copies of them ... from our holy sister, Marcella, who has her abode upon the Aventine").
 - dates.floruit still says "the Aventine household" and "modern reconstruction"; dates.born "modern reconstruction; no source gives a year" (horizon word and record-talk); dates.died "no independent corroboration" (record-talk). `dates` may not be changed by rule.
 - Many records outside this set say "Aventine" (listed in the return message); told one way, they would need the same ruling.
+
+## Round 1 review fixes
+- Part 8 finding 1 (blocking), declined after opening the passage. The finding says "after my departure from Rome" stands on line 26176 and that line 26188 begins sec. 8. In cic/texts/npnf206_jerome-principal-works.xml `grep -n` and `sed -n` give line 26177: "Consequently after my departure from Rome, in case of a dispute arising"; line 26187: "whom (including sometimes priests) questioned her concerning obscure"; line 26188: "and doubtful points.</p>" (the end of sec. 7); line 26190: "8. I am told that my place with her was immediately". The range 26177-26188 is exact. The proposed 26176-26187 would start one line early and cut off the last words, so the locus stands.
+- Shared matter 4 checked: bridge_line names no house as the place of study, says "priests sometimes among them", and does not say "Aventine".
+- dates fields ("Aventine", "Roman clergy", "modern reconstruction", "Gothic sack"; also parts 7, 10 and 13): left for the lead.

@@ -26,7 +26,7 @@ why_sources_cannot_answer: 'This world''s span falls after the persecutions: no 
   outside-account-under-torture question (Pliny''s interrogation of the two enslaved
   women) concerns the church of three centuries earlier, about which this world is not a
   witness. The desire-for-martyrdom question meets words, not deaths, here: Jerome writes
-  that we shall be glad freely to shed our blood in defence of the faith (Ep. 139), and he
+  that we shall be glad freely to shed our blood in defense of the faith (Ep. 139), and he
   calls Paula''s devout life a long martyrdom won without blood (Ep. 108 sec. 32). This
   world''s costly deaths were an ascetic daughter''s, Marcella''s a few days after the
   soldiers beat her in the sack of Rome (Ep. 127 secs. 13-14, told as hearsay, and not

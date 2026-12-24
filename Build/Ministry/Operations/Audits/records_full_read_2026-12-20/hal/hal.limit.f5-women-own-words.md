@@ -48,3 +48,11 @@ constitutive not_found) and hal.contested.ep46-authorship.
 
 - why_sources_cannot_answer keeps archive words ("survives", "transmission", "kept"); it is a review field stripped from the package, so it was left in that register.
 - Other records still telling the attack as a written report: hal.term.pelagianism senses.translational ("The report that reached Rome came from the women ... Only the pope's letter about their report"), and the records the world file lists (hal.story.attack-416, hal.force.pelagian-attack, hal.core.hieronymian thinness). Not in this set.
+
+## Round 1 review fixes
+
+Review: hal_full_read_review_round1_part12_2026-12-20.md. No other part's review names this record.
+
+- Finding 1 (non-blocking), applied as worded. statement. Old: "Eustochium and the younger Paula told the pope what they had suffered, and it is his letter that tells it." New: "Eustochium and the younger Paula told the pope of the ravages in their district, and it is his letter that tells it." Passage: cic/texts/npnf206_jerome-principal-works.xml, Ep. 137, lines 28470-28472, "have deplored to me the ravages, murders, fires and outrages of all kinds, which they say that the devil has perpetrated in the district belonging to their church"; lines 28490-28492, "too great apprehension to complain of what they have already suffered". The existing locus (28468-28473, 28490-28492) already covers it.
+- Left for the lead (review's "For the project lead"): "The one letter sent in their names reads in Jerome's own style" against OG-30's "is held to be Jerome's own work". Not changed.
+- Shared matters checked: 3 (attack), 4 (Marcella), 14. Dates restored: none. Sources added or removed: none. Statement readability: FK 5.0, FRE 85.2.

@@ -38,3 +38,6 @@ re-checked offline here).
 
 ## Not settled
 - Possible widening for the project lead: none.
+
+## Round 1 review fixes
+- No finding, date or ruling in any part's review file asks for a change. The record is unchanged in this round.

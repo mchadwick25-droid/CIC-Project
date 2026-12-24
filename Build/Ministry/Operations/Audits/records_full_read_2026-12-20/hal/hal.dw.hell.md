@@ -38,3 +38,16 @@ under it.
 ## Not settled
 - `hal.demo.hell` (outside this set) was matched to this record's earlier text by an earlier pass; it may still carry "without softening" or "hope" wording. Not checked here beyond a grep for "every particular case" and "every living person" (no other hits).
 - `use_note.status` set from reviewed to provisional.
+
+## Round 1 review fixes
+
+Review file: `hal_full_read_review_round1_part1_2026-12-20.md` unless another part is named. Where these entries differ from the sections above, these are later and stand.
+
+1. Part 1 finding 4, `positions[1]`. Applied as worded, split into two sentences for the readability gate. OLD: "stern in principle, yet penance and mercy stay open to those who fall, and no one is judged before the day of judgment". NEW: "stern in principle, yet penance and mercy stay open to sinners who believe. No one may forbid God's mercy before the day of judgment". Passage: Against the Pelagians Book I sec. 28, `cic/texts/npnf206_jerome-principal-works.xml`, lines 43840-43846 ("suffer you to prohibit the mercy of God, and to sit in judgment on the sentence of the Judge before the day of judgment"), 43877-43878 ("they are already sentenced to destruction"), 43887-43890 ("Under the law is the sinner who believes in God, and who ... will not perish").
+2. Same fault, `text`. OLD: "He refused to sit in judgment before the day of judgment." NEW: "He let no one forbid God's mercy before the day of judgment." Same passage; Jerome rebukes the one who forbids mercy, while he himself calls the impious already sentenced.
+3. Same fault, `use_note.means`. OLD: "turned from the teaching that all will be restored, and left each sentence to the Judge." NEW: "renounced the teaching that all will be restored, and let no one forbid God's mercy before the day of judgment." Same passage, and entry 5 for "renounced".
+4. Same fault, `sources` locus for Against the Pelagians. OLD: "no judging before the day of judgment". NEW: "no one to prohibit God's mercy before the day of judgment".
+5. Part 1 finding 5, `tensions[0]`. Applied in other words (the clause order changed so that "in the heat of the quarrel" cannot be read with "restored"). OLD: "Jerome turned from the teaching that all will be restored in the heat of the quarrel. How far he leaned toward it before is what the two Apologies fight about. We keep the fight, not an answer". NEW: "in the heat of the quarrel Jerome renounced the teaching that all will be restored. Whether he had leaned toward it before is what the two Apologies fight about. We give no answer to that". Passages: Apology Book I sec. 27, `cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml`, lines 52281-52296 ("the things which I put forward for discussion are heretical ... it was not my own opinion which I was developing"); Book II sec. 12, from line 53373 ("the following most distinctly heretical").
+6. Part 11, "same fault elsewhere" (and world file matter 13), `positions[2]`. OLD: "one way, held without apology; no census of the lost". NEW: "one way, Christ, held without apology". No registered passage speaks of a count or list of the lost.
+
+Left for the project lead: `not_for[1]` ("a claim that Jerome never sympathized with universal restoration; he renounced it under controversy") guards against Jerome's own account in Apology Book I sec. 27.

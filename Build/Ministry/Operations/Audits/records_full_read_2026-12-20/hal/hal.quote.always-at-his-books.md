@@ -26,3 +26,6 @@ No body text removed (record unchanged).
 
 ## Not settled
 - Dates: `use_note.means` "around 400" and `use_note.years` 400-404 rest on the standard chronology; kept.
+
+## Round 1 review fixes
+- No finding or ruling in the part 13 review asks for a change to this record, and the other part reviews raise nothing about it that calls for one (grep of all part files). Shared matters it touches were checked against the passage and agree; no change made.

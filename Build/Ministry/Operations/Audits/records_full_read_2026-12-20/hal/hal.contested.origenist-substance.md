@@ -34,3 +34,9 @@ half of that cell for this world's central dispute.
 ## Not settled
 - Dates: `use_note.years` 393-403 rests on the standard chronology; kept.
 - The `relations` entry to `hal.source.origen-philocalia` was not touched.
+
+## Round 1 review fixes
+- Finding 1 (part 13), applied as worded. `sources[1].locus`: old "Book I ch. 7" and "Book I ch. 15"; new "Book I sec. 6" and "Book I sec. 14". Passage: cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, line 51265 "6. His followers object to" (div vi.xii.i.vii) over lines 51291-51296 "the lapse of human souls, his prevarications about the resurrection ... on the restitution of all to a state of equality"; line 51650 "14. It is said that on a recent occasion" (div vi.xii.i.xv) over lines 51674-51676 "due to sheer malice ... now that he is angry with me". Line ranges unchanged.
+- Finding 2 (part 13), applied as worded. `sources[0].locus`: old "the three teachings charged, Book I ch. 10"; new "two of the teachings charged, Book I ch. 10". Passage: same file, lines 46795-46801 (Rufinus, Apology Book I sec. 10, printed "10." at 46795): "there is to be a restitution of all things" and "souls have been made before their bodies". The risen body is not in these lines.
+- Shared matter 9 checked: the claim says "broke the friendship" (Jerome's Apology I sec. 15, line 51680, "This abandonment of friendship"); no "oldest", no "student days". No change needed.
+- No body (already empty). No `sources` entry added or removed. No spoken sentence changed.

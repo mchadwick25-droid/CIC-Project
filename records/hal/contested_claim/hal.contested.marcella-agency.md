@@ -28,7 +28,7 @@ held_against:
   ill-natured readers might think he praises a woman to vent his own grudge - so it serves
   his own standing as well as hers'
 - 'no independent witness attests her consultations; the volume evidence of the surviving
-  letters shows her LEARNING (a dozen-plus scriptural questions answered by Jerome), which
+  letters shows her LEARNING (many scriptural questions answered by Jerome), which
   is related but not the same claim'
 concedes: Documented that Jerome makes this specific claim, in detail, about a woman whose
   scriptural seriousness his own earlier letters independently show; the claim is neither

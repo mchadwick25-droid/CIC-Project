@@ -44,7 +44,7 @@ senses:
     Donatus" and his notes on Virgil.
   evidential: Jerome speaks of this classical training himself, in more than one place. The standard
     accounts place his rhetoric training at Rome in general, not with Donatus himself.
-  personal: His ear for a word's exact weight, and his habit of defending a rendering word by word,
+  personal: His ear for a word's exact weight, and his habit of defending a rendering point by point,
     were first formed on Virgil and Cicero, not on scripture. That debt became a deep inner conflict
     for us.
   translational: 'Roughly: elite schooling in language and books. This world''s scholarly work, joined

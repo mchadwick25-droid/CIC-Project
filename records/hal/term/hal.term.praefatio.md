@@ -23,8 +23,8 @@ retrieval:
   retrieve_when:
   - how the translation project defended itself
   - what this world sounds like arguing in its own voice
-plain_meaning: Jerome's short, fighting prefaces to his translations. In them he defends his whole
-  method, book by book, against real critics.
+plain_meaning: Jerome's short, fighting prefaces to his translations. In them he defends the way
+  he works against real critics.
 world_word: praefatio
 false_friend:
 - neutral scholarly apparatus, like a modern introduction (a preface here was an argument, addressed
@@ -33,8 +33,8 @@ senses:
   informational: "The translated books came with short, combative essays attached, one for a book or for a group of books. They told why a rendering differs from the familiar one. They met objections before anyone could raise them, and sometimes they named the objector."
   evidential: "Jerome wrote dozens of them. A preface is Jerome speaking for himself, so it cannot back its own claims with a second voice."
   personal: "A reader of these prefaces hears Jerome defending his work under real pressure. In them we hear him at work, in his own voice."
-  translational: "Think of an author's combative reply to critics, printed at the front of each volume."
-quick_meaning: "The fighting prefaces in which Jerome argued the case for each book he translated."
+  translational: "Think of an author's combative reply to critics, printed at the front of a volume."
+quick_meaning: "The fighting prefaces in which Jerome argued the case for the books he translated."
 distortion_risk: medium
 relations:
 - type: associated-with

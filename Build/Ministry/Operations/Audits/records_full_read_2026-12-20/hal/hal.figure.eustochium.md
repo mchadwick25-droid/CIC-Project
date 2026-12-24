@@ -24,3 +24,6 @@ No body text removed (record unchanged).
 ## Not settled
 - dates.born "modern reconstruction" (horizon word in a participant-facing field), dates.died "depending on the reference consulted; never resolved to a single year here" (record-talk), dates.floruit years. `dates` may not be changed by rule.
 - The attack-letters locus says "her lost report to Innocent"; the body says the report was "written, received, lost". Ep. 137 says the women "deplored" to Innocent and "These ladies tell me" (28468-28497), never a letter (world file shape a). The body is unvoiced and the record is otherwise unchanged, so both are left for the lead.
+
+## Round 1 review fixes
+- No change; the body stays because the record is unchanged. The review's items (attack-letters locus and body "lost report", `dates` record-talk) are marked for the lead and are left.

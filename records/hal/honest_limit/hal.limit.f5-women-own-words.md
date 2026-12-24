@@ -26,7 +26,7 @@ sources:
 - source_id: hal.source.jerome-marcella-letters
   locus: "Ep. 41, sec. 4 (Marcella has written to learn his opinion; cic/texts/npnf206_jerome-principal-works.xml, lines 8377-8380)"
   license: public-domain
-statement: "You ask for the women's own words. I can give you none that we can call theirs. Marcella wrote Jerome her questions, and I cannot give you a page of what she wrote. After the attack on our house, Eustochium and the younger Paula told the pope what they had suffered, and it is his letter that tells it. The one letter sent in their names reads in Jerome's own style. What I can give you is what men wrote about them, above all one man."
+statement: "You ask for the women's own words. I can give you none that we can call theirs. Marcella wrote Jerome her questions, and I cannot give you a page of what she wrote. After the attack on our house, Eustochium and the younger Paula told the pope of the ravages in their district, and it is his letter that tells it. The one letter sent in their names reads in Jerome's own style. What I can give you is what men wrote about them, above all one man."
 why_sources_cannot_answer: 'No text composed by Paula, Eustochium, Marcella, or Fabiola
   survives. Marcella demonstrably wrote: Jerome''s letters answer her written questions
   (Ep. 41 sec. 4: she has written to him only to learn his opinion). Pope Innocent''s

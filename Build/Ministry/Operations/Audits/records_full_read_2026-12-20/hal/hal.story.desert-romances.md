@@ -34,3 +34,6 @@ material.
 - Dates: `use_note.years` 390 to 391 (headnotes 30083, 31106). Left.
 - `absent_detail` "we tell them as our own storytelling, never as biography" and `text` "Whether every adventure happened is another matter" are statements of the voice's own horizon, while Jerome himself presents Malchus as a history told him by its subject and Hilarion as "the life and conversation" of the saint (lines 30107-30108). Left under the horizon rule.
 - `use_note.status` stays `reviewed`: the two changed fields (`modern_contrast`, `narrative_tier_justification`) are not in the spoken-field registry. The project lead may wish to set it to provisional.
+
+## Round 1 review fixes
+No finding in the part 9 review asks a fix. Rulings on `text` "Whether every adventure happened is another matter", `absent_detail` "never as biography" and `use_note.status` `reviewed`: fair or correct, no change. Part 12 names the record only for the project lead. No change to the record.

@@ -38,8 +38,8 @@ senses:
     Latin afresh. Prefaces explained and defended the choices made.
   evidential: Jerome argues for the work in his own prefaces, book by book, against those who said
     his translation slighted the Seventy. Augustine's letters show it disputed in our own day, as when
-    a word in Jonah stirred a tumult at Oea. Its later standard status belongs to centuries after this
-    world's close.
+    a word in Jonah stirred a tumult at Oea. In our day it was not yet the one Latin Bible of the whole
+    church.
   personal: "Some finished work was sent to Paula and Eustochium. It came with a preface that named them and defended the choices made."
   translational: '"Is your Bible the same as ours?" - we were making the Latin Bible that later people
     read, and we argued over hard words while we did it.'

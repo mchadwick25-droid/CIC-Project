@@ -48,3 +48,8 @@ specifically about the concession-then-refusal structure, complete at
 ## Not settled
 - "Augustine gives away every point of scholarship" is one of the OG-24 items waiting on the project lead; left as it is. Read strictly, the corrected sentence before it now shows the Septuagint's error as the Jews' claim, not a point Augustine gives away.
 - Dates: divergence_note "c. 426" and "Jerome was dead by seven years" rest on the editor's chronology (endnote 1217 gives 419); left as they are.
+
+## Round 1 review fixes
+- Finding 2 (part 15, non-blocking), sources[0].locus. OLD: "lines 36723-36755". NEW: "lines 36721-36755". Line 36721 opens the chapter's text: "For while there were other interpreters who translated these sacred oracles out of the Hebrew tongue into Greek" (chapter 43 opens at line 36715; in scope, XVIII.42-44). Applied as worded.
+- Ruling on "Augustine gives away every point of scholarship" (part 15: a stretch): not acted on. It waits on the project lead (OG-24), and the sentence stands as it was. Reviewer's proposed words: "Augustine grants Jerome's learning and reports the Jews' praise of his work, and then declines the conclusion."
+- divergence_note dates ("c. 426", "dead by seven years"): left under the dates rule, for the project lead.

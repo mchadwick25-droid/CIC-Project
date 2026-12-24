@@ -23,3 +23,7 @@ No body text removed (record unchanged).
 
 ## Not settled
 - Dates: use_note.means "his 412 memorial" and years 382-412 (382 is the editor's endnote "In 382 a.d.", line 26158). Left as is.
+
+## Round 1 review fixes
+- Part 12, "same fault elsewhere": the phrasing of its finding 2 ("to learn what could be said against every answer") was checked here. This record's text is verbatim at npnf206 lines 26166-26170 ("not, however, for argument's sake but to learn the answers to those objections which might, as she saw, be made to my statements"); modern_rendering says "to learn the answers to objections she saw might be raised against my statements" and means says "to learn the answers". Neither carries the fault. No change; body left as it is (record unchanged).
+- Part 14 second read: sound. "412" in means is a date left by rule.

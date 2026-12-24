@@ -35,3 +35,7 @@ Jerome's report. Everything is single-sourced to Jerome's letters.
 ## Not settled
 - Not settled: dates. bridge_line "Jerome left Rome in 385" and dates.died "384, Rome" rest on the editor's headnotes (Ep. 45 "August, 385"; Ep. 39 headnote) and the standard chronology. Kept.
 - dates.born carries "modern reconstruction" in a participant-facing field (horizon word "modern"). `dates` may not be changed by rule.
+
+## Round 1 review fixes
+- No finding, date or ruling asks for a change; none made in this round. Part 11 names this record only for the wording of another record. Shared matters 1 and 2 checked: bridge_line does not tie her death to the departure and does not state fasting as the cause (that is the crowd's charge, cic/texts/npnf206_jerome-principal-works.xml, lines 8110-8117). The year 385 stays.
+- dates.born "modern reconstruction": left for the lead.

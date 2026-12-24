@@ -35,3 +35,8 @@ Hebrew-fluency contest applies (hal.contested.hebrew-fluency).
 ## Not settled
 - Not settled: dates. "Book by book, for more than a decade" (text) and `use_note.years` 386-420 rest on the editor's chronology; kept.
 - Possible widening for the project lead: unregistered Ep. 84 (npnf206, lines 19008-19013) for the teacher who came by night.
+
+## Round 1 review fixes
+- Finding 7 (applied in other words). Field text. OLD: "Critics would find fault with a changed word, and the answers would be written too." NEW: "Critics would find fault with a changed word. Once a congregation rose in tumult over one, and Augustine wrote across the sea to say so. The answers would be written too." The reviewer's "wrote to ask about it" is not what the letter does: Augustine reports the case and says it leads him to think Jerome "may be occasionally mistaken". Passage: cic/texts/npnf101_augustine-confessions-letters.xml, lines 32540-32558 (Ep. 71 sec. 5): "Thereupon arose such a tumult in the congregation"; Jerome's answer, Ep. 75 sec. 22, lines 33966-34003.
+- New sources entry: hal.source.augustine-letters, Ep. 71 sec. 5 and Ep. 75 sec. 22, license public-domain as in the other hal records.
+- Dates: none to restore; no year or span was changed.

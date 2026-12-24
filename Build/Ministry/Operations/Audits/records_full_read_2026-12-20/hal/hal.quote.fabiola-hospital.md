@@ -35,3 +35,6 @@ per that standing caution. Serves F5-I (the sick and the dying).
 ## Not settled
 - Dates: use_note.means "written in 399 or 400", years 382-400. Left as is.
 - modern_lens_note keeps the word "modern" (existing, in a field named for it); the horizon gate did not flag it.
+
+## Round 1 review fixes
+- Part 14 review raised no finding on this record. Checked against the shared matters in the fix brief (leaving Rome, Blaesilla, the sack, the dream, Paula, Fabiola): no spoken field crosses them. No change.

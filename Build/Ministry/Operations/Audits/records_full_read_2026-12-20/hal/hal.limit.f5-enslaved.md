@@ -40,3 +40,10 @@ answers the specific enslavement question inside it, as data.
 
 - Ep. 107 (Laeta's household) and Ep. 127 are named in why_sources_cannot_answer, a review field, without new `sources` entries; no voiced sentence rests on them.
 - No positive sentence about Malchus was added to the statement (scope). A visitor who asks about slavery in general may be served by hal.story.desert-romances; the project lead may want it in nearest_material.
+
+## Round 1 review fixes
+
+Review: hal_full_read_review_round1_part12_2026-12-20.md. No other part's review names this record.
+
+- Finding 4 (non-blocking; review field, unvoiced), applied in other words. why_sources_cannot_answer. Old: "The senatorial households at the center of this world - Paula's and Marcella's - included enslaved and dependent people (Ep. 108 secs. 2 and 6, Paula's small household and her servants; Ep. 127 sec. 3, the maids of Marcella's large house; Ep. 107 sec. 11, the slaves of Laeta's household), and their patrons' renunciations reached them:" New: "The noble households of this world included enslaved and dependent people: Paula's small household and her servants (Ep. 108 secs. 2 and 6), and the slaves of Laeta's household (Ep. 107 sec. 11). Their patrons' renunciations reached them:". Why other words: the reviewer's wording still says Marcella's household included enslaved people; once the Ep. 127 sec. 3 clause is dropped (it is a maxim, lines 26040-26043, "the levity of the maids speaks ill for the mistress"), no registered passage shows that of her household, so I named only the households the passages show. "Senatorial" dropped: npnf206 has "senator" only in the editor's prolegomena and headnotes or unregistered letters; Ep. 108 sec. 2 says "her noble family" (line 20866). Passages: Ep. 108 sec. 2, lines 20861-20864, "the men and women of her small household—her brothers and sisters rather than her servants"; sec. 6, line 20963, "her servants"; Ep. 107 sec. 11 (begins 20666), line 20671, "the weddings of your slaves". No `sources` entry added (unvoiced field; Ep. 107 has no entry in this record).
+- Statement unchanged. Dates restored: none.

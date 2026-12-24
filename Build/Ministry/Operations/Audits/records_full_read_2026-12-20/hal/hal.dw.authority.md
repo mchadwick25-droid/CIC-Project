@@ -36,3 +36,11 @@ wrong-witness limit rather than an anachronistic eyewitness claim.
 - `positions[0]` keeps its pre-existing readability failure (FK 17.0, FRE 5.3); content sound, not changed.
 - The text was rewrapped (line breaks only) where the edited sentence sat.
 - `use_note.status` set from reviewed to provisional.
+
+## Round 1 review fixes
+
+Review file: `hal_full_read_review_round1_part1_2026-12-20.md` unless another part is named. Where these entries differ from the sections above, these are later and stand.
+
+1. Part 1 finding 9, `positions[1]`. Applied in other words (the review's sentence fails the readability floor, FRE 56.3). OLD: "the faith in a Trinity in one Godhead was received as the church's settled confession". NEW: "we received the Nicene faith, a Trinity in one Godhead, as the settled faith of the church". Passages: De Viris Illustribus, Chapter XCV, Lucifer the bishop, `cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml`, line 41269: "would not condemn the Nicene faith as represented by Athanasius" (the review says XCVII, which is the division's id number; the printed chapter is XCV, line 41264); Jerome, Apology Book II sec. 4, lines 52880-52881: "You confess a Trinity in one Godhead. The whole world now confesses this".
+2. `sources`: new entry `hal.source.jerome-de-viris`, "Chapter XCV, Lucifer the bishop (the Nicene faith as represented by Athanasius)", required by finding 9.
+3. Ruling on "We were born after Nicaea." and `means`: fair, kept under the dates rule. Part 2's ruling agrees. The note above that no registered passage names Nicaea is corrected by entry 1 so far as the Nicene faith goes; the council itself is named in none.

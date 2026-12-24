@@ -38,3 +38,12 @@ Serves F6-P (woman-authority) and F3-I. The Tensional gravity's telling.
 - Not settled: dates. `use_note.years` 382-410 rest on the editor's chronology; kept.
 - `narrative_tier_justification` names "modern analysis" in an unvoiced field; left.
 - Possible widening for the project lead: unregistered Ep. 47 (npnf206, lines 9221-9224) places her "upon the Aventine".
+
+## Round 1 review fixes
+- Finding 2 (applied as worded). Field absent_detail. OLD: "The consultations, their frequency, the clergy''s deference, her role against the heretics" NEW: "The consultations, their frequency, the questions men brought her (sometimes priests), her role against the heretics". Passage: cic/texts/npnf206_jerome-principal-works.xml, lines 26180-26188 (Ep. 127 sec. 7): "the male sex many of whom (including sometimes priests) questioned her concerning obscure and doubtful points".
+- Finding 6 (applied as worded). Marcella-letters locus. OLD: "the Rome-period series (seventeen letters titled To Marcella, Epp. 23-29, 32, 34, 37-38, 40-44, 59; Ep. 42 sec. 1, ...)" NEW: "the letters titled To Marcella (Epp. 23-29, 32, 34, 37-38, 40-44 from Rome; Ep. 59 from Bethlehem); Ep. 42 sec. 1, ...". The source record's work line places Ep. 59 in the Bethlehem period.
+- Shared matter 4, and part 12's note on this record (applied in other words). Field text. OLD: "but to learn what could be said against his answers." NEW: "but to learn the answers to objections others might raise against what he said." Passage: cic/texts/npnf206_jerome-principal-works.xml, lines 26166-26170: "not, however, for argument's sake but to learn the answers to those objections which might, as she saw, be made to my statements".
+- Shared matter 14. Field tellable_as. OLD: "as the one account of it tells it - named always as one man's memorial claim" NEW: "as Jerome's memorial of her tells it - named always as one man's claim".
+- Left for the project lead: the recorded telling still says "Her aim, he said, was to learn what could be said against his answers." Part 12's finding on that wording is non-blocking, so the telling was not changed. Also retrieval.retrieve_when "among the Roman clergy".
+- Part 6's note on "more than a dozen of them were written to her": sixteen letters from Rome and one from Bethlehem are titled To Marcella, and the record does not say that all answer questions. True; no change.
+- Dates: none to restore; no year or span was changed.
