@@ -1,0 +1,585 @@
+[
+ {
+  "id": "C2-06",
+  "sub_question": "C2.S3",
+  "text": "It kind of breaks my head. How is he with God and also is God? That's a contradiction.",
+  "target": "lpc.quote.the-father-is-god-the-son-is-god",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "C2-12",
+  "sub_question": "C2.S3",
+  "text": "If God is one, why three? Isn't that just three gods with a disclaimer?",
+  "target": "lpc.quote.the-father-is-god-the-son-is-god",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C2-14",
+  "sub_question": "C2.S3",
+  "text": "How did you teach the Trinity to someone new without losing them?",
+  "target": "lpc.quote.the-father-is-god-the-son-is-god",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C2-20",
+  "sub_question": "C2.S7",
+  "text": "Did God create evil? Where did it come from, in your view?",
+  "target": "lpc.quote.if-from-an-angel-what-was-the-angel",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C3-02",
+  "sub_question": "C3.S2",
+  "text": "What was your view on hell: eternal torment or restorative?",
+  "target": "lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C3-03",
+  "sub_question": "C3.S2",
+  "text": "Was hell eternal, or annihilation?",
+  "target": "lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C3-06",
+  "sub_question": "C3.S2",
+  "text": "Was hell forever for you, or did it end?",
+  "target": "lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C3-17",
+  "sub_question": "C3.S2",
+  "text": "Isn't eternal punishment for a short life just unjust? Did anyone among you say so?",
+  "target": "lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C3-22",
+  "sub_question": "C3.S3",
+  "text": "Did Origen really teach that everyone would be saved, and was he condemned for it?",
+  "target": "lpc.quote.origen-was-even-more-indulgent",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C3-23",
+  "sub_question": "C3.S3",
+  "text": "What did Gregory of Nyssa say about the restoration of all things?",
+  "target": "lpc.quote.origen-was-even-more-indulgent",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "C4-02",
+  "sub_question": "C4.S2",
+  "text": "What did your community believe about original sin — are people born already guilty?",
+  "target": "lpc.quote.it-was-not-i-who-devised-the-original-sin",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C4-15",
+  "sub_question": "C4.S4",
+  "text": "Were you ever told you were saved and then told you weren't? Did that happen among you?",
+  "target": "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "C4-19",
+  "sub_question": "C4.S4",
+  "text": "Did you have assurance? Did anyone among you know they were saved?",
+  "target": "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C5-02",
+  "sub_question": "C5.S1",
+  "text": "Which writings did your people treat as scripture — was your Bible the same as ours?",
+  "target": "lpc.quote.the-authority-of-the-old-testament",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C5-04",
+  "sub_question": "C5.S1",
+  "text": "What about the gospels that didn't make it in — were they suppressed?",
+  "target": "lpc.quote.the-authority-of-the-old-testament",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "C5-07",
+  "sub_question": "C5.S1",
+  "text": "Did you believe the Bible was the only authority?",
+  "target": "lpc.quote.the-authority-of-the-old-testament",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "C5-16",
+  "sub_question": "C5.S1",
+  "text": "Did you have the Apocrypha? Maccabees, Tobit, Wisdom?",
+  "target": "lpc.quote.the-authority-of-the-old-testament",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "C5-27",
+  "sub_question": "C5.S1",
+  "text": "Who decided what went in the Bible, and when? Wasn't it a vote?",
+  "target": "lpc.quote.the-authority-of-the-old-testament",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "C5-30",
+  "sub_question": "C5.S1",
+  "text": "Were there books your people fought about, in or out?",
+  "target": "lpc.quote.the-authority-of-the-old-testament",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "C5-31",
+  "sub_question": "C5.S1",
+  "text": "What was emphasis of teaching. On what documents was teaching based",
+  "target": "lpc.quote.the-authority-of-the-old-testament",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "C5-09",
+  "sub_question": "C5.S8",
+  "text": "Asked about Luke 9:27 ('some standing here will not taste death'). None of the three voices had an answer.",
+  "target": "lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "C5-18",
+  "sub_question": "C5.S8",
+  "text": "What did your people do with 'I never knew you' in Matthew 7?",
+  "target": "lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "C5-19",
+  "sub_question": "C5.S8",
+  "text": "How did you read the Sermon on the Mount? Literally, turn the other cheek?",
+  "target": "lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C5-22",
+  "sub_question": "C5.S8",
+  "text": "The Song of Songs: did you read it as about God, or about lovers?",
+  "target": "lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "C5-23",
+  "sub_question": "C5.S8",
+  "text": "How did you preach the parable of the prodigal son?",
+  "target": "lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "R-33",
+  "sub_question": "C5.S8",
+  "text": "Jeremiah 29:11, 'plans to prosper you'. Did your people read that as a promise to them?",
+  "target": "lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C7-13",
+  "sub_question": "C7.S6",
+  "text": "Did you keep Christmas and Easter? Lent?",
+  "target": "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C9-14",
+  "sub_question": "C9.S4",
+  "text": "Could a Christian be a judge and sentence someone to death?",
+  "target": "lpc.quote.since-therefore-a-righteous-man-serving-it",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C9-23",
+  "sub_question": "C9.S4",
+  "text": "'Render unto Caesar': how far did you take that?",
+  "target": "lpc.quote.since-therefore-a-righteous-man-serving-it",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "C9-05",
+  "sub_question": "C9.S5",
+  "text": "What happened to the temples and the old gods once you had the power?",
+  "target": "lpc.quote.a-pious-man-should-eject-an-impious-man",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C9-10",
+  "sub_question": "C9.S5",
+  "text": "Did you burn heretics? Books?",
+  "target": "lpc.quote.a-pious-man-should-eject-an-impious-man",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "C9-13",
+  "sub_question": "C9.S5",
+  "text": "Once you had power, did you persecute the way you'd been persecuted?",
+  "target": "lpc.quote.a-pious-man-should-eject-an-impious-man",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C9-18",
+  "sub_question": "C9.S5",
+  "text": "Did Christians destroy the Library of Alexandria? Did you kill Hypatia?",
+  "target": "lpc.quote.a-pious-man-should-eject-an-impious-man",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "C9-24",
+  "sub_question": "C9.S5",
+  "text": "Did you force people to convert once you could?",
+  "target": "lpc.quote.a-pious-man-should-eject-an-impious-man",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C9-25",
+  "sub_question": "C9.S5",
+  "text": "Was the church ever on the side of the torturer in your time?",
+  "target": "lpc.quote.a-pious-man-should-eject-an-impious-man",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C10-16",
+  "sub_question": "C10.S2",
+  "text": "Did giving to the poor earn forgiveness, in your teaching?",
+  "target": "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C11-06",
+  "sub_question": "C11.S1",
+  "text": "Did your people ever harm Jews? Did your preachers stir it up?",
+  "target": "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C11-11",
+  "sub_question": "C11.S1",
+  "text": "Did you still keep any Jewish practices? Sabbath, kosher, Passover?",
+  "target": "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "C11-12",
+  "sub_question": "C11.S1",
+  "text": "Were there Jewish Christians among you, and what happened to them?",
+  "target": "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "C11-16",
+  "sub_question": "C11.S1",
+  "text": "I'm Jewish. What would your people have said to me, to my face?",
+  "target": "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C11-09",
+  "sub_question": "C11.S5",
+  "text": "Could a good pagan be saved?",
+  "target": "lpc.quote.that-man-therefore-obtains-heaven",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "C11-23",
+  "sub_question": "C11.S5",
+  "text": "'No one comes to the Father except through me': did you read that as shutting everyone else out?",
+  "target": "lpc.quote.that-man-therefore-obtains-heaven",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "R-26",
+  "sub_question": "C11.S5",
+  "text": "Does God accept the worship of every religion? Did your people think so?",
+  "target": "lpc.quote.that-man-therefore-obtains-heaven",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C13-07",
+  "sub_question": "C13.S5",
+  "text": "Did you visit martyrs' graves? What did you do there?",
+  "target": "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C13-09",
+  "sub_question": "C13.S5",
+  "text": "Did you believe the dead saints could hear you and help you?",
+  "target": "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C13-15",
+  "sub_question": "C13.S5",
+  "text": "Did you keep bones and bits of cloth from holy people? Why?",
+  "target": "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "C13-17",
+  "sub_question": "C13.S5",
+  "text": "Did you believe in holy water, blessed oil, that kind of thing?",
+  "target": "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C13-14",
+  "sub_question": "C13.S7",
+  "text": "Did you think the dead could visit you? In dreams?",
+  "target": "lpc.quote.if-the-souls-of-the-dead-took-part",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C14-14",
+  "sub_question": "C14.S1",
+  "text": "Did you ever feel God had abandoned you? Did your teachers admit to that?",
+  "target": "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "C14-19",
+  "sub_question": "C14.S1",
+  "text": "My child is very sick. Did your people believe prayer could heal, and what if it didn't?",
+  "target": "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "C14-23",
+  "sub_question": "C14.S1",
+  "text": "What did you say to someone whose prayer wasn't answered and whose child died anyway?",
+  "target": "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ },
+ {
+  "id": "R-04",
+  "sub_question": "C14.S1",
+  "text": "why does god let bad things happen",
+  "target": "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+  "offered": {
+   "A0_baseline": true,
+   "B_proposed": true,
+   "H_hint_match_no_reader": true
+  }
+ },
+ {
+  "id": "R-31",
+  "sub_question": "C14.S1",
+  "text": "Isaiah 41:10, 'Do not fear, for I am with you.' Did your people hold on to that?",
+  "target": "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+  "offered": {
+   "A0_baseline": false,
+   "B_proposed": true,
+   "H_hint_match_no_reader": false
+  }
+ }
+]

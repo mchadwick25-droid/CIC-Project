@@ -1,0 +1,26 @@
+# One reader's judgment (the experimenter's), made from each record's own text, use_note and guards, over the union of
+# records any arm offered, listed alphabetically with no arm shown. Not blind to the experiment's aim. A record not
+# listed for a question was judged not relevant to what it asks.
+#   direct        speaks to the question actually asked
+#   complementary other evidence from this world that bears on it (another voice, practice, or period)
+#   qualification a limit or recorded disagreement that should govern the answer
+lpc-pf-01: {direct: [quote.cut-off-then-and-prune-off-some-fixed-sum], complementary: [witness.almsgiving-quenches-sin, story.hundred-thousand-sesterces, quote.a-hundred-thousand-sesterces, story.the-plague-and-the-enemies]}
+lpc-pf-02: {direct: [quote.if-thou-hast-lent-thy-money-on-usury-to-man], complementary: [witness.almsgiving-quenches-sin]}
+lpc-pf-03: {direct: [quote.who-should-despair-of-the-forgiveness-of-his-sins]}
+lpc-pf-04: {direct: [quote.that-man-therefore-obtains-heaven], complementary: [witness.no-salvation-outside-the-church, quote.no-repentance-is-too-late]}
+lpc-pf-05: {direct: [quote.it-is-true-that-christians-pay-religious-honor]}
+lpc-pf-06: {direct: [quote.if-the-souls-of-the-dead-took-part], complementary: [quote.all-the-merit-or-demerit-is-acquired-in-this-life]}
+lpc-pf-07: {direct: [quote.one-principal-reason-why-the-good-are-chastised], complementary: [witness.heard-for-salvation-not-for-wish, story.the-plague-and-the-enemies, force.plague-of-cyprian, quote.o-blessed-people-of-the-church]}
+lpc-pf-08: {direct: [quote.the-father-is-god-the-son-is-god, witness.the-only-son-and-the-trinity]}
+lpc-pf-09: {direct: [quote.origen-was-even-more-indulgent, witness.punishment-without-end], complementary: [quote.an-ever-burning-gehenna, quote.the-life-and-the-death-shall-both-be-without-end, witness.no-salvation-outside-the-church]}
+lpc-pf-10: {direct: [quote.but-since-no-one-has-perseverance-to-the-end], complementary: [term.the-lapsed, term.reconciliation-penitential-discipline, quote.no-repentance-is-too-late, quote.david-himself-hath-been-sent-to-thee, witness.no-salvation-outside-the-church, term.grace], qualification: [gravity.grace-and-human-incapacity]}
+lpc-pf-11: {direct: [quote.all-sins-then-are-forgiven-to-them], complementary: [quote.no-place-for-a-healing-penitence, quote.who-should-despair-of-the-forgiveness-of-his-sins, witness.almsgiving-quenches-sin]}
+lpc-pf-12: {direct: [quote.in-the-beginning-was-the-word-o-glorious-preaching], complementary: [quote.believe-and-thou-hast-eaten-already]}
+lpc-pf-13: {direct: [quote.what-you-call-sunday-we-call-the-lords-day]}
+lpc-pf-14: {direct: [quote.since-therefore-a-righteous-man-serving-it]}
+lpc-pf-15: {direct: [quote.a-pious-man-should-eject-an-impious-man, term.compel-them-to-come-in], complementary: [force.donatist-schism, witness.constantine-did-not-corrupt, gravity.collegial-communion-preserved, quote.bishop-of-bishops], qualification: [contested.compel-coercion-development]}
+lpc-pf-16: {direct: [witness.the-pattern-we-are-modelled-on], complementary: [quote.many-have-learned-to-offer-the-other-cheek, quote.the-wretched-woman-and-mercy], qualification: [limit.no-chain-of-witnesses]}
+lpc-pf-17: {direct: [witness.grant-me-chastity-but-not-yet], complementary: [quote.two-hear-one-scorns-one-rises, quote.peter-the-sick-man-and-the-physician, term.catechesis], qualification: [gravity.grace-and-human-incapacity]}
+lpc-pf-18: {direct: [quote.the-old-man-nailed-to-the-cross-speaks]}
+lpc-pf-19: {direct: [], complementary: [term.communion, witness.communion-over-separation]}
+lpc-pf-20: {direct: [quote.remember-me-at-the-lords-altar], complementary: [witness.remembered-at-the-altar, story.celerinus-writes-to-lucian], qualification: [limit.womens-own-voice, limit.ordinary-interior-life]}

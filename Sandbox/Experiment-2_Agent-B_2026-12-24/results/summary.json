@@ -1,0 +1,2140 @@
+{
+ "summary": {
+  "A0_baseline": {
+   "direct": 20,
+   "complementary": 18,
+   "qualification": 4,
+   "irrelevant": 163,
+   "questions_with_a_direct_record": 17,
+   "direct_first": 1,
+   "relevant_lost": 0,
+   "relevant_gained": 0,
+   "irrelevant_gained": 0,
+   "records": 205,
+   "block_chars": 255237,
+   "relevant_share": 0.205
+  },
+  "A1_routing_existing_map": {
+   "direct": 21,
+   "complementary": 35,
+   "qualification": 5,
+   "irrelevant": 174,
+   "questions_with_a_direct_record": 18,
+   "direct_first": 4,
+   "relevant_lost": 1,
+   "relevant_gained": 20,
+   "irrelevant_gained": 18,
+   "records": 235,
+   "block_chars": 283855,
+   "relevant_share": 0.26
+  },
+  "A2_routing_plus_19": {
+   "direct": 22,
+   "complementary": 33,
+   "qualification": 6,
+   "irrelevant": 179,
+   "questions_with_a_direct_record": 19,
+   "direct_first": 4,
+   "relevant_lost": 1,
+   "relevant_gained": 20,
+   "irrelevant_gained": 26,
+   "records": 240,
+   "block_chars": 296498,
+   "relevant_share": 0.254
+  },
+  "A3_existing_map_no_fill": {
+   "direct": 21,
+   "complementary": 32,
+   "qualification": 5,
+   "irrelevant": 158,
+   "questions_with_a_direct_record": 18,
+   "direct_first": 6,
+   "relevant_lost": 2,
+   "relevant_gained": 18,
+   "irrelevant_gained": 1,
+   "records": 216,
+   "block_chars": 260735,
+   "relevant_share": 0.269
+  },
+  "B_proposed": {
+   "direct": 22,
+   "complementary": 32,
+   "qualification": 5,
+   "irrelevant": 155,
+   "questions_with_a_direct_record": 19,
+   "direct_first": 15,
+   "relevant_lost": 1,
+   "relevant_gained": 18,
+   "irrelevant_gained": 1,
+   "records": 214,
+   "block_chars": 258759,
+   "relevant_share": 0.276
+  },
+  "C_proposed_one_word_cell": {
+   "direct": 22,
+   "complementary": 26,
+   "qualification": 6,
+   "irrelevant": 136,
+   "questions_with_a_direct_record": 19,
+   "direct_first": 15,
+   "relevant_lost": 6,
+   "relevant_gained": 18,
+   "irrelevant_gained": 13,
+   "records": 190,
+   "block_chars": 233730,
+   "relevant_share": 0.284
+  },
+  "H_hint_match_no_reader": {
+   "direct": 21,
+   "complementary": 18,
+   "qualification": 4,
+   "irrelevant": 162,
+   "questions_with_a_direct_record": 18,
+   "direct_first": 13,
+   "relevant_lost": 0,
+   "relevant_gained": 1,
+   "irrelevant_gained": 0,
+   "records": 205,
+   "block_chars": 255429,
+   "relevant_share": 0.21
+  },
+  "misrouted": {
+   "runs": 98,
+   "baseline_relevant_kept": "186/195",
+   "baseline_direct_kept": "89/91"
+  },
+  "labelled": {
+   "direct": 22,
+   "complementary": 38,
+   "qualification": 6
+  }
+ },
+ "by_question": {
+  "lpc-pf-01": {
+   "A0_baseline": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 5,
+    "direct_known": 1,
+    "first_direct_rank": 5,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 7,
+    "block_chars": 10985
+   },
+   "A1_routing_existing_map": {
+    "direct": 1,
+    "complementary": 4,
+    "qualification": 0,
+    "irrelevant": 6,
+    "direct_known": 1,
+    "first_direct_rank": 11,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "witness.almsgiving-quenches-sin",
+     "story.hundred-thousand-sesterces",
+     "quote.a-hundred-thousand-sesterces"
+    ],
+    "irrelevant_gained": 1,
+    "records": 11,
+    "block_chars": 14741
+   },
+   "A2_routing_plus_19": {
+    "direct": 1,
+    "complementary": 3,
+    "qualification": 0,
+    "irrelevant": 6,
+    "direct_known": 1,
+    "first_direct_rank": 3,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "witness.almsgiving-quenches-sin",
+     "story.hundred-thousand-sesterces"
+    ],
+    "irrelevant_gained": 1,
+    "records": 10,
+    "block_chars": 14178
+   },
+   "A3_existing_map_no_fill": {
+    "direct": 1,
+    "complementary": 4,
+    "qualification": 0,
+    "irrelevant": 5,
+    "direct_known": 1,
+    "first_direct_rank": 8,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "witness.almsgiving-quenches-sin",
+     "story.hundred-thousand-sesterces",
+     "quote.a-hundred-thousand-sesterces"
+    ],
+    "irrelevant_gained": 0,
+    "records": 10,
+    "block_chars": 13436
+   },
+   "B_proposed": {
+    "direct": 1,
+    "complementary": 3,
+    "qualification": 0,
+    "irrelevant": 5,
+    "direct_known": 1,
+    "first_direct_rank": 3,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "witness.almsgiving-quenches-sin",
+     "story.hundred-thousand-sesterces"
+    ],
+    "irrelevant_gained": 0,
+    "records": 9,
+    "block_chars": 12873
+   },
+   "C_proposed_one_word_cell": {
+    "direct": 1,
+    "complementary": 3,
+    "qualification": 0,
+    "irrelevant": 5,
+    "direct_known": 1,
+    "first_direct_rank": 3,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "witness.almsgiving-quenches-sin",
+     "story.hundred-thousand-sesterces"
+    ],
+    "irrelevant_gained": 0,
+    "records": 9,
+    "block_chars": 12873
+   },
+   "H_hint_match_no_reader": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 5,
+    "direct_known": 1,
+    "first_direct_rank": 5,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 7,
+    "block_chars": 10985
+   }
+  },
+  "lpc-pf-02": {
+   "A0_baseline": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 4,
+    "direct_known": 1,
+    "first_direct_rank": 5,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 6,
+    "block_chars": 5769
+   },
+   "A1_routing_existing_map": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 4,
+    "direct_known": 1,
+    "first_direct_rank": 5,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 6,
+    "block_chars": 5769
+   },
+   "A2_routing_plus_19": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 4,
+    "direct_known": 1,
+    "first_direct_rank": 4,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 6,
+    "block_chars": 5769
+   },
+   "A3_existing_map_no_fill": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 4,
+    "direct_known": 1,
+    "first_direct_rank": 5,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 6,
+    "block_chars": 5769
+   },
+   "B_proposed": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 4,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 6,
+    "block_chars": 5769
+   },
+   "C_proposed_one_word_cell": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 4,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 6,
+    "block_chars": 5769
+   },
+   "H_hint_match_no_reader": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 4,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 6,
+    "block_chars": 5769
+   }
+  },
+  "lpc-pf-03": {
+   "A0_baseline": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 6,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 12634
+   },
+   "A1_routing_existing_map": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 6,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 12634
+   },
+   "A2_routing_plus_19": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 12,
+    "direct_known": 1,
+    "first_direct_rank": 6,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 2,
+    "records": 13,
+    "block_chars": 14788
+   },
+   "A3_existing_map_no_fill": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 6,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 12634
+   },
+   "B_proposed": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 12634
+   },
+   "C_proposed_one_word_cell": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 12634
+   },
+   "H_hint_match_no_reader": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 12634
+   }
+  },
+  "lpc-pf-04": {
+   "A0_baseline": {
+    "direct": 1,
+    "complementary": 2,
+    "qualification": 0,
+    "irrelevant": 4,
+    "direct_known": 1,
+    "first_direct_rank": 5,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 7,
+    "block_chars": 10231
+   },
+   "A1_routing_existing_map": {
+    "direct": 1,
+    "complementary": 2,
+    "qualification": 0,
+    "irrelevant": 4,
+    "direct_known": 1,
+    "first_direct_rank": 5,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 7,
+    "block_chars": 10231
+   },
+   "A2_routing_plus_19": {
+    "direct": 1,
+    "complementary": 2,
+    "qualification": 0,
+    "irrelevant": 9,
+    "direct_known": 1,
+    "first_direct_rank": 5,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 5,
+    "records": 12,
+    "block_chars": 18240
+   },
+   "A3_existing_map_no_fill": {
+    "direct": 1,
+    "complementary": 2,
+    "qualification": 0,
+    "irrelevant": 4,
+    "direct_known": 1,
+    "first_direct_rank": 5,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 7,
+    "block_chars": 10231
+   },
+   "B_proposed": {
+    "direct": 1,
+    "complementary": 2,
+    "qualification": 0,
+    "irrelevant": 4,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 7,
+    "block_chars": 10231
+   },
+   "C_proposed_one_word_cell": {
+    "direct": 1,
+    "complementary": 2,
+    "qualification": 0,
+    "irrelevant": 4,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 7,
+    "block_chars": 10231
+   },
+   "H_hint_match_no_reader": {
+    "direct": 1,
+    "complementary": 2,
+    "qualification": 0,
+    "irrelevant": 4,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 7,
+    "block_chars": 10231
+   }
+  },
+  "lpc-pf-05": {
+   "A0_baseline": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 3,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 13898
+   },
+   "A1_routing_existing_map": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 3,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 13898
+   },
+   "A2_routing_plus_19": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 13,
+    "direct_known": 1,
+    "first_direct_rank": 5,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 2,
+    "records": 14,
+    "block_chars": 15478
+   },
+   "A3_existing_map_no_fill": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 3,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 13898
+   },
+   "B_proposed": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 13898
+   },
+   "C_proposed_one_word_cell": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 3,
+    "records": 12,
+    "block_chars": 13300
+   },
+   "H_hint_match_no_reader": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 3,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 13898
+   }
+  },
+  "lpc-pf-06": {
+   "A0_baseline": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 10,
+    "direct_known": 1,
+    "first_direct_rank": 11,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 13401
+   },
+   "A1_routing_existing_map": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 10,
+    "direct_known": 1,
+    "first_direct_rank": 11,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 13401
+   },
+   "A2_routing_plus_19": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 10,
+    "direct_known": 1,
+    "first_direct_rank": 6,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 13401
+   },
+   "A3_existing_map_no_fill": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 10,
+    "direct_known": 1,
+    "first_direct_rank": 11,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 13401
+   },
+   "B_proposed": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 10,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 13401
+   },
+   "C_proposed_one_word_cell": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 10,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 1,
+    "records": 12,
+    "block_chars": 14019
+   },
+   "H_hint_match_no_reader": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 10,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 13401
+   }
+  },
+  "lpc-pf-07": {
+   "A0_baseline": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 8,
+    "direct_known": 1,
+    "first_direct_rank": 6,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 10,
+    "block_chars": 11810
+   },
+   "A1_routing_existing_map": {
+    "direct": 1,
+    "complementary": 4,
+    "qualification": 0,
+    "irrelevant": 7,
+    "direct_known": 1,
+    "first_direct_rank": 11,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "witness.heard-for-salvation-not-for-wish",
+     "story.the-plague-and-the-enemies",
+     "force.plague-of-cyprian"
+    ],
+    "irrelevant_gained": 2,
+    "records": 12,
+    "block_chars": 13201
+   },
+   "A2_routing_plus_19": {
+    "direct": 1,
+    "complementary": 4,
+    "qualification": 0,
+    "irrelevant": 7,
+    "direct_known": 1,
+    "first_direct_rank": 4,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "witness.heard-for-salvation-not-for-wish",
+     "story.the-plague-and-the-enemies",
+     "force.plague-of-cyprian"
+    ],
+    "irrelevant_gained": 2,
+    "records": 12,
+    "block_chars": 14712
+   },
+   "A3_existing_map_no_fill": {
+    "direct": 1,
+    "complementary": 4,
+    "qualification": 0,
+    "irrelevant": 7,
+    "direct_known": 1,
+    "first_direct_rank": 8,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "witness.heard-for-salvation-not-for-wish",
+     "story.the-plague-and-the-enemies",
+     "force.plague-of-cyprian"
+    ],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 13700
+   },
+   "B_proposed": {
+    "direct": 1,
+    "complementary": 4,
+    "qualification": 0,
+    "irrelevant": 7,
+    "direct_known": 1,
+    "first_direct_rank": 3,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "witness.heard-for-salvation-not-for-wish",
+     "story.the-plague-and-the-enemies",
+     "force.plague-of-cyprian"
+    ],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 13700
+   },
+   "C_proposed_one_word_cell": {
+    "direct": 1,
+    "complementary": 3,
+    "qualification": 0,
+    "irrelevant": 6,
+    "direct_known": 1,
+    "first_direct_rank": 3,
+    "relevant_lost": [
+     "quote.o-blessed-people-of-the-church"
+    ],
+    "relevant_gained": [
+     "witness.heard-for-salvation-not-for-wish",
+     "story.the-plague-and-the-enemies",
+     "force.plague-of-cyprian"
+    ],
+    "irrelevant_gained": 0,
+    "records": 10,
+    "block_chars": 12086
+   },
+   "H_hint_match_no_reader": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 8,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 10,
+    "block_chars": 11810
+   }
+  },
+  "lpc-pf-08": {
+   "A0_baseline": {
+    "direct": 2,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 8,
+    "direct_known": 2,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 10,
+    "block_chars": 14303
+   },
+   "A1_routing_existing_map": {
+    "direct": 2,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 10,
+    "direct_known": 2,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 2,
+    "records": 12,
+    "block_chars": 15945
+   },
+   "A2_routing_plus_19": {
+    "direct": 2,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 8,
+    "direct_known": 2,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 10,
+    "block_chars": 14303
+   },
+   "A3_existing_map_no_fill": {
+    "direct": 2,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 8,
+    "direct_known": 2,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 10,
+    "block_chars": 14303
+   },
+   "B_proposed": {
+    "direct": 2,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 8,
+    "direct_known": 2,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 10,
+    "block_chars": 14303
+   },
+   "C_proposed_one_word_cell": {
+    "direct": 2,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 8,
+    "direct_known": 2,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 10,
+    "block_chars": 14303
+   },
+   "H_hint_match_no_reader": {
+    "direct": 2,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 8,
+    "direct_known": 2,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 10,
+    "block_chars": 14303
+   }
+  },
+  "lpc-pf-09": {
+   "A0_baseline": {
+    "direct": 2,
+    "complementary": 3,
+    "qualification": 0,
+    "irrelevant": 7,
+    "direct_known": 2,
+    "first_direct_rank": 6,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 15986
+   },
+   "A1_routing_existing_map": {
+    "direct": 2,
+    "complementary": 3,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 2,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 4,
+    "records": 16,
+    "block_chars": 19476
+   },
+   "A2_routing_plus_19": {
+    "direct": 2,
+    "complementary": 3,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 2,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 4,
+    "records": 16,
+    "block_chars": 19476
+   },
+   "A3_existing_map_no_fill": {
+    "direct": 2,
+    "complementary": 3,
+    "qualification": 0,
+    "irrelevant": 7,
+    "direct_known": 2,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 1,
+    "records": 12,
+    "block_chars": 15787
+   },
+   "B_proposed": {
+    "direct": 2,
+    "complementary": 3,
+    "qualification": 0,
+    "irrelevant": 7,
+    "direct_known": 2,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 1,
+    "records": 12,
+    "block_chars": 15787
+   },
+   "C_proposed_one_word_cell": {
+    "direct": 2,
+    "complementary": 2,
+    "qualification": 0,
+    "irrelevant": 8,
+    "direct_known": 2,
+    "first_direct_rank": 1,
+    "relevant_lost": [
+     "quote.the-life-and-the-death-shall-both-be-without-end"
+    ],
+    "relevant_gained": [],
+    "irrelevant_gained": 1,
+    "records": 12,
+    "block_chars": 15496
+   },
+   "H_hint_match_no_reader": {
+    "direct": 2,
+    "complementary": 3,
+    "qualification": 0,
+    "irrelevant": 7,
+    "direct_known": 2,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 15986
+   }
+  },
+  "lpc-pf-10": {
+   "A0_baseline": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 1,
+    "irrelevant": 2,
+    "direct_known": 1,
+    "first_direct_rank": 3,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 5,
+    "block_chars": 7578
+   },
+   "A1_routing_existing_map": {
+    "direct": 1,
+    "complementary": 6,
+    "qualification": 1,
+    "irrelevant": 3,
+    "direct_known": 1,
+    "first_direct_rank": 9,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "witness.no-salvation-outside-the-church",
+     "term.reconciliation-penitential-discipline",
+     "term.the-lapsed",
+     "quote.david-himself-hath-been-sent-to-thee",
+     "quote.no-repentance-is-too-late"
+    ],
+    "irrelevant_gained": 1,
+    "records": 11,
+    "block_chars": 14186
+   },
+   "A2_routing_plus_19": {
+    "direct": 1,
+    "complementary": 5,
+    "qualification": 1,
+    "irrelevant": 3,
+    "direct_known": 1,
+    "first_direct_rank": 5,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "witness.no-salvation-outside-the-church",
+     "term.reconciliation-penitential-discipline",
+     "term.the-lapsed",
+     "quote.david-himself-hath-been-sent-to-thee"
+    ],
+    "irrelevant_gained": 1,
+    "records": 10,
+    "block_chars": 12866
+   },
+   "A3_existing_map_no_fill": {
+    "direct": 1,
+    "complementary": 5,
+    "qualification": 1,
+    "irrelevant": 2,
+    "direct_known": 1,
+    "first_direct_rank": 7,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "term.reconciliation-penitential-discipline",
+     "term.the-lapsed",
+     "quote.david-himself-hath-been-sent-to-thee",
+     "quote.no-repentance-is-too-late"
+    ],
+    "irrelevant_gained": 0,
+    "records": 9,
+    "block_chars": 11071
+   },
+   "B_proposed": {
+    "direct": 1,
+    "complementary": 4,
+    "qualification": 1,
+    "irrelevant": 2,
+    "direct_known": 1,
+    "first_direct_rank": 3,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "term.reconciliation-penitential-discipline",
+     "term.the-lapsed",
+     "quote.david-himself-hath-been-sent-to-thee"
+    ],
+    "irrelevant_gained": 0,
+    "records": 8,
+    "block_chars": 9751
+   },
+   "C_proposed_one_word_cell": {
+    "direct": 1,
+    "complementary": 4,
+    "qualification": 1,
+    "irrelevant": 2,
+    "direct_known": 1,
+    "first_direct_rank": 3,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "term.reconciliation-penitential-discipline",
+     "term.the-lapsed",
+     "quote.david-himself-hath-been-sent-to-thee"
+    ],
+    "irrelevant_gained": 0,
+    "records": 8,
+    "block_chars": 9751
+   },
+   "H_hint_match_no_reader": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 1,
+    "irrelevant": 2,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 5,
+    "block_chars": 7578
+   }
+  },
+  "lpc-pf-11": {
+   "A0_baseline": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 9,
+    "direct_known": 1,
+    "first_direct_rank": 10,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 11,
+    "block_chars": 15192
+   },
+   "A1_routing_existing_map": {
+    "direct": 1,
+    "complementary": 3,
+    "qualification": 0,
+    "irrelevant": 8,
+    "direct_known": 1,
+    "first_direct_rank": 12,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "witness.almsgiving-quenches-sin",
+     "quote.no-place-for-a-healing-penitence"
+    ],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 15216
+   },
+   "A2_routing_plus_19": {
+    "direct": 1,
+    "complementary": 3,
+    "qualification": 0,
+    "irrelevant": 8,
+    "direct_known": 1,
+    "first_direct_rank": 5,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "witness.almsgiving-quenches-sin",
+     "quote.no-place-for-a-healing-penitence"
+    ],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 15216
+   },
+   "A3_existing_map_no_fill": {
+    "direct": 1,
+    "complementary": 2,
+    "qualification": 0,
+    "irrelevant": 9,
+    "direct_known": 1,
+    "first_direct_rank": 11,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "quote.no-place-for-a-healing-penitence"
+    ],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 16253
+   },
+   "B_proposed": {
+    "direct": 1,
+    "complementary": 2,
+    "qualification": 0,
+    "irrelevant": 9,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "quote.no-place-for-a-healing-penitence"
+    ],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 16253
+   },
+   "C_proposed_one_word_cell": {
+    "direct": 1,
+    "complementary": 2,
+    "qualification": 0,
+    "irrelevant": 5,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "quote.no-place-for-a-healing-penitence"
+    ],
+    "irrelevant_gained": 0,
+    "records": 8,
+    "block_chars": 10247
+   },
+   "H_hint_match_no_reader": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 9,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 11,
+    "block_chars": 15192
+   }
+  },
+  "lpc-pf-12": {
+   "A0_baseline": {
+    "direct": 0,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": null,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 14238
+   },
+   "A1_routing_existing_map": {
+    "direct": 0,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": null,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 14238
+   },
+   "A2_routing_plus_19": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 5,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "quote.in-the-beginning-was-the-word-o-glorious-preaching"
+    ],
+    "irrelevant_gained": 1,
+    "records": 13,
+    "block_chars": 15071
+   },
+   "A3_existing_map_no_fill": {
+    "direct": 0,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": null,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 14238
+   },
+   "B_proposed": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 10,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "quote.in-the-beginning-was-the-word-o-glorious-preaching"
+    ],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 14430
+   },
+   "C_proposed_one_word_cell": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 8,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [
+     "quote.believe-and-thou-hast-eaten-already"
+    ],
+    "relevant_gained": [
+     "quote.in-the-beginning-was-the-word-o-glorious-preaching"
+    ],
+    "irrelevant_gained": 3,
+    "records": 9,
+    "block_chars": 10499
+   },
+   "H_hint_match_no_reader": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 10,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "quote.in-the-beginning-was-the-word-o-glorious-preaching"
+    ],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 14430
+   }
+  },
+  "lpc-pf-13": {
+   "A0_baseline": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 10,
+    "direct_known": 1,
+    "first_direct_rank": 4,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 11,
+    "block_chars": 13697
+   },
+   "A1_routing_existing_map": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 10,
+    "direct_known": 1,
+    "first_direct_rank": 4,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 11,
+    "block_chars": 13697
+   },
+   "A2_routing_plus_19": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 10,
+    "direct_known": 1,
+    "first_direct_rank": 3,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 11,
+    "block_chars": 13697
+   },
+   "A3_existing_map_no_fill": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 10,
+    "direct_known": 1,
+    "first_direct_rank": 4,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 11,
+    "block_chars": 13697
+   },
+   "B_proposed": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 10,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 11,
+    "block_chars": 13697
+   },
+   "C_proposed_one_word_cell": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 10,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 11,
+    "block_chars": 13697
+   },
+   "H_hint_match_no_reader": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 10,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 11,
+    "block_chars": 13697
+   }
+  },
+  "lpc-pf-14": {
+   "A0_baseline": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 5,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 14840
+   },
+   "A1_routing_existing_map": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 5,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 14840
+   },
+   "A2_routing_plus_19": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 5,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 1,
+    "records": 12,
+    "block_chars": 16042
+   },
+   "A3_existing_map_no_fill": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 5,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 14840
+   },
+   "B_proposed": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 14840
+   },
+   "C_proposed_one_word_cell": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 5,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 6,
+    "block_chars": 7137
+   },
+   "H_hint_match_no_reader": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 14840
+   }
+  },
+  "lpc-pf-15": {
+   "A0_baseline": {
+    "direct": 2,
+    "complementary": 2,
+    "qualification": 0,
+    "irrelevant": 8,
+    "direct_known": 2,
+    "first_direct_rank": 4,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 14743
+   },
+   "A1_routing_existing_map": {
+    "direct": 2,
+    "complementary": 3,
+    "qualification": 0,
+    "irrelevant": 8,
+    "direct_known": 2,
+    "first_direct_rank": 3,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "quote.bishop-of-bishops"
+    ],
+    "irrelevant_gained": 1,
+    "records": 13,
+    "block_chars": 15754
+   },
+   "A2_routing_plus_19": {
+    "direct": 2,
+    "complementary": 3,
+    "qualification": 1,
+    "irrelevant": 7,
+    "direct_known": 2,
+    "first_direct_rank": 3,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "force.donatist-schism",
+     "contested.compel-coercion-development"
+    ],
+    "irrelevant_gained": 0,
+    "records": 13,
+    "block_chars": 16633
+   },
+   "A3_existing_map_no_fill": {
+    "direct": 2,
+    "complementary": 3,
+    "qualification": 1,
+    "irrelevant": 6,
+    "direct_known": 2,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "force.donatist-schism",
+     "contested.compel-coercion-development"
+    ],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 14783
+   },
+   "B_proposed": {
+    "direct": 2,
+    "complementary": 3,
+    "qualification": 1,
+    "irrelevant": 6,
+    "direct_known": 2,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "force.donatist-schism",
+     "contested.compel-coercion-development"
+    ],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 14783
+   },
+   "C_proposed_one_word_cell": {
+    "direct": 2,
+    "complementary": 2,
+    "qualification": 1,
+    "irrelevant": 4,
+    "direct_known": 2,
+    "first_direct_rank": 1,
+    "relevant_lost": [
+     "witness.constantine-did-not-corrupt"
+    ],
+    "relevant_gained": [
+     "force.donatist-schism",
+     "contested.compel-coercion-development"
+    ],
+    "irrelevant_gained": 0,
+    "records": 9,
+    "block_chars": 11933
+   },
+   "H_hint_match_no_reader": {
+    "direct": 2,
+    "complementary": 2,
+    "qualification": 0,
+    "irrelevant": 8,
+    "direct_known": 2,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 14743
+   }
+  },
+  "lpc-pf-16": {
+   "A0_baseline": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 1,
+    "irrelevant": 9,
+    "direct_known": 1,
+    "first_direct_rank": 9,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 13939
+   },
+   "A1_routing_existing_map": {
+    "direct": 1,
+    "complementary": 2,
+    "qualification": 1,
+    "irrelevant": 8,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "quote.many-have-learned-to-offer-the-other-cheek"
+    ],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 12776
+   },
+   "A2_routing_plus_19": {
+    "direct": 1,
+    "complementary": 2,
+    "qualification": 1,
+    "irrelevant": 8,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "quote.many-have-learned-to-offer-the-other-cheek"
+    ],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 12776
+   },
+   "A3_existing_map_no_fill": {
+    "direct": 1,
+    "complementary": 2,
+    "qualification": 1,
+    "irrelevant": 8,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "quote.many-have-learned-to-offer-the-other-cheek"
+    ],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 12175
+   },
+   "B_proposed": {
+    "direct": 1,
+    "complementary": 2,
+    "qualification": 1,
+    "irrelevant": 8,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "quote.many-have-learned-to-offer-the-other-cheek"
+    ],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 12175
+   },
+   "C_proposed_one_word_cell": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 1,
+    "irrelevant": 7,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [
+     "quote.the-wretched-woman-and-mercy"
+    ],
+    "relevant_gained": [
+     "quote.many-have-learned-to-offer-the-other-cheek"
+    ],
+    "irrelevant_gained": 0,
+    "records": 10,
+    "block_chars": 10153
+   },
+   "H_hint_match_no_reader": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 1,
+    "irrelevant": 9,
+    "direct_known": 1,
+    "first_direct_rank": 9,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 13939
+   }
+  },
+  "lpc-pf-17": {
+   "A0_baseline": {
+    "direct": 0,
+    "complementary": 2,
+    "qualification": 1,
+    "irrelevant": 9,
+    "direct_known": 1,
+    "first_direct_rank": null,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 13766
+   },
+   "A1_routing_existing_map": {
+    "direct": 1,
+    "complementary": 3,
+    "qualification": 1,
+    "irrelevant": 9,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "witness.grant-me-chastity-but-not-yet",
+     "quote.peter-the-sick-man-and-the-physician"
+    ],
+    "irrelevant_gained": 0,
+    "records": 14,
+    "block_chars": 15660
+   },
+   "A2_routing_plus_19": {
+    "direct": 1,
+    "complementary": 3,
+    "qualification": 1,
+    "irrelevant": 9,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "witness.grant-me-chastity-but-not-yet",
+     "quote.peter-the-sick-man-and-the-physician"
+    ],
+    "irrelevant_gained": 0,
+    "records": 14,
+    "block_chars": 15660
+   },
+   "A3_existing_map_no_fill": {
+    "direct": 1,
+    "complementary": 3,
+    "qualification": 0,
+    "irrelevant": 8,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [
+     "gravity.grace-and-human-incapacity"
+    ],
+    "relevant_gained": [
+     "witness.grant-me-chastity-but-not-yet",
+     "quote.peter-the-sick-man-and-the-physician"
+    ],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 11873
+   },
+   "B_proposed": {
+    "direct": 1,
+    "complementary": 3,
+    "qualification": 0,
+    "irrelevant": 8,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [
+     "gravity.grace-and-human-incapacity"
+    ],
+    "relevant_gained": [
+     "witness.grant-me-chastity-but-not-yet",
+     "quote.peter-the-sick-man-and-the-physician"
+    ],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 11873
+   },
+   "C_proposed_one_word_cell": {
+    "direct": 1,
+    "complementary": 2,
+    "qualification": 1,
+    "irrelevant": 7,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [
+     "quote.two-hear-one-scorns-one-rises"
+    ],
+    "relevant_gained": [
+     "witness.grant-me-chastity-but-not-yet",
+     "quote.peter-the-sick-man-and-the-physician"
+    ],
+    "irrelevant_gained": 0,
+    "records": 11,
+    "block_chars": 11428
+   },
+   "H_hint_match_no_reader": {
+    "direct": 0,
+    "complementary": 2,
+    "qualification": 1,
+    "irrelevant": 9,
+    "direct_known": 1,
+    "first_direct_rank": null,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 13766
+   }
+  },
+  "lpc-pf-18": {
+   "A0_baseline": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 4,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 13349
+   },
+   "A1_routing_existing_map": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 15,
+    "direct_known": 1,
+    "first_direct_rank": 6,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 4,
+    "records": 16,
+    "block_chars": 19582
+   },
+   "A2_routing_plus_19": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 15,
+    "direct_known": 1,
+    "first_direct_rank": 6,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 4,
+    "records": 16,
+    "block_chars": 19582
+   },
+   "A3_existing_map_no_fill": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 13349
+   },
+   "B_proposed": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 13349
+   },
+   "C_proposed_one_word_cell": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 1,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 4,
+    "records": 12,
+    "block_chars": 15408
+   },
+   "H_hint_match_no_reader": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 11,
+    "direct_known": 1,
+    "first_direct_rank": 4,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 13349
+   }
+  },
+  "lpc-pf-19": {
+   "A0_baseline": {
+    "direct": 0,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 6,
+    "direct_known": 0,
+    "first_direct_rank": null,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 6,
+    "block_chars": 8921
+   },
+   "A1_routing_existing_map": {
+    "direct": 0,
+    "complementary": 2,
+    "qualification": 0,
+    "irrelevant": 8,
+    "direct_known": 0,
+    "first_direct_rank": null,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "witness.communion-over-separation",
+     "term.communion"
+    ],
+    "irrelevant_gained": 2,
+    "records": 10,
+    "block_chars": 14826
+   },
+   "A2_routing_plus_19": {
+    "direct": 0,
+    "complementary": 2,
+    "qualification": 0,
+    "irrelevant": 8,
+    "direct_known": 0,
+    "first_direct_rank": null,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "witness.communion-over-separation",
+     "term.communion"
+    ],
+    "irrelevant_gained": 2,
+    "records": 10,
+    "block_chars": 14826
+   },
+   "A3_existing_map_no_fill": {
+    "direct": 0,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 6,
+    "direct_known": 0,
+    "first_direct_rank": null,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "term.communion"
+    ],
+    "irrelevant_gained": 0,
+    "records": 7,
+    "block_chars": 9509
+   },
+   "B_proposed": {
+    "direct": 0,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 6,
+    "direct_known": 0,
+    "first_direct_rank": null,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "term.communion"
+    ],
+    "irrelevant_gained": 0,
+    "records": 7,
+    "block_chars": 9509
+   },
+   "C_proposed_one_word_cell": {
+    "direct": 0,
+    "complementary": 1,
+    "qualification": 0,
+    "irrelevant": 6,
+    "direct_known": 0,
+    "first_direct_rank": null,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "term.communion"
+    ],
+    "irrelevant_gained": 0,
+    "records": 7,
+    "block_chars": 9509
+   },
+   "H_hint_match_no_reader": {
+    "direct": 0,
+    "complementary": 0,
+    "qualification": 0,
+    "irrelevant": 6,
+    "direct_known": 0,
+    "first_direct_rank": null,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 6,
+    "block_chars": 8921
+   }
+  },
+  "lpc-pf-20": {
+   "A0_baseline": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 1,
+    "irrelevant": 9,
+    "direct_known": 1,
+    "first_direct_rank": 5,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 15957
+   },
+   "A1_routing_existing_map": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 2,
+    "irrelevant": 9,
+    "direct_known": 1,
+    "first_direct_rank": 11,
+    "relevant_lost": [
+     "witness.remembered-at-the-altar"
+    ],
+    "relevant_gained": [
+     "limit.womens-own-voice"
+    ],
+    "irrelevant_gained": 1,
+    "records": 12,
+    "block_chars": 13784
+   },
+   "A2_routing_plus_19": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 2,
+    "irrelevant": 9,
+    "direct_known": 1,
+    "first_direct_rank": 11,
+    "relevant_lost": [
+     "witness.remembered-at-the-altar"
+    ],
+    "relevant_gained": [
+     "limit.womens-own-voice"
+    ],
+    "irrelevant_gained": 1,
+    "records": 12,
+    "block_chars": 13784
+   },
+   "A3_existing_map_no_fill": {
+    "direct": 1,
+    "complementary": 0,
+    "qualification": 2,
+    "irrelevant": 9,
+    "direct_known": 1,
+    "first_direct_rank": 5,
+    "relevant_lost": [
+     "witness.remembered-at-the-altar"
+    ],
+    "relevant_gained": [
+     "limit.womens-own-voice"
+    ],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 15788
+   },
+   "B_proposed": {
+    "direct": 1,
+    "complementary": 2,
+    "qualification": 2,
+    "irrelevant": 7,
+    "direct_known": 1,
+    "first_direct_rank": 7,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "limit.womens-own-voice",
+     "story.celerinus-writes-to-lucian"
+    ],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 15503
+   },
+   "C_proposed_one_word_cell": {
+    "direct": 1,
+    "complementary": 2,
+    "qualification": 2,
+    "irrelevant": 4,
+    "direct_known": 1,
+    "first_direct_rank": 7,
+    "relevant_lost": [],
+    "relevant_gained": [
+     "limit.womens-own-voice",
+     "story.celerinus-writes-to-lucian"
+    ],
+    "irrelevant_gained": 1,
+    "records": 9,
+    "block_chars": 13257
+   },
+   "H_hint_match_no_reader": {
+    "direct": 1,
+    "complementary": 1,
+    "qualification": 1,
+    "irrelevant": 9,
+    "direct_known": 1,
+    "first_direct_rank": 5,
+    "relevant_lost": [],
+    "relevant_gained": [],
+    "irrelevant_gained": 0,
+    "records": 12,
+    "block_chars": 15957
+   }
+  }
+ }
+}

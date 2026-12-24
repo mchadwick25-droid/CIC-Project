@@ -1,0 +1,9 @@
+--- a/engine/m4/evidence.py
++++ b/engine/m4/evidence.py
+@@ -937,3 +937,5 @@
+         cov_ids = coverage_entry.get(cov_key) or []
+-        retrieval_fill = not cov_ids
++        # A sub-question's list is reviewed record by record: a type it does not hold is an answer
++        # ("nothing of this kind speaks to it"), not a hole to fill by shared words from the whole world.
++        retrieval_fill = not cov_ids and not subquestion_routing.SUB_QUESTION_ID.fullmatch(cell)
+         if retrieval_fill:
