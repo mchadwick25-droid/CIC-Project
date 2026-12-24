@@ -1,0 +1,63 @@
+# One reader's judgement of each record against the visitor's actual question. Any record not listed is irrelevant to it (0).
+# direct: speaks to what was asked. beside: context, qualification or disagreement a good answer could use.
+# Read from each record's rendering, "means" and "not_for", over all records of the world, offered or not. Single reader, not blind.
+lpc-pf-01:
+  direct: [lpc.quote.cut-off-then-and-prune-off-some-fixed-sum]
+  beside: [lpc.witness.almsgiving-quenches-sin, lpc.story.hundred-thousand-sesterces, lpc.quote.a-hundred-thousand-sesterces, lpc.quote.not-to-purchase-impunity, lpc.story.the-plague-and-the-enemies]
+lpc-pf-02:
+  direct: [lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man]
+  beside: [lpc.witness.almsgiving-quenches-sin]
+lpc-pf-03:
+  direct: [lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins]
+  beside: []
+lpc-pf-04:
+  direct: [lpc.quote.that-man-therefore-obtains-heaven, lpc.witness.no-salvation-outside-the-church]
+  beside: [lpc.quote.no-salvation-out-of-the-church, lpc.quote.no-repentance-is-too-late]
+lpc-pf-05:
+  direct: [lpc.quote.it-is-true-that-christians-pay-religious-honor]
+  beside: []
+lpc-pf-06:
+  direct: [lpc.quote.if-the-souls-of-the-dead-took-part]
+  beside: [lpc.witness.remembered-at-the-altar, lpc.quote.remember-me-at-the-lords-altar, lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life, lpc.quote.thank-offerings-for-the-very-good]
+lpc-pf-07:
+  direct: [lpc.quote.one-principal-reason-why-the-good-are-chastised, lpc.witness.heard-for-salvation-not-for-wish]
+  beside: [lpc.force.plague-of-cyprian, lpc.story.the-plague-and-the-enemies, lpc.quote.a-dreadful-plague-broke-out, lpc.quote.shepherd-wounded-in-the-flock, lpc.quote.the-old-man-nailed-to-the-cross-speaks]
+lpc-pf-08:
+  direct: [lpc.quote.the-father-is-god-the-son-is-god, lpc.witness.the-only-son-and-the-trinity]
+  beside: []
+lpc-pf-09:
+  direct: [lpc.quote.origen-was-even-more-indulgent, lpc.witness.punishment-without-end, lpc.quote.the-life-and-the-death-shall-both-be-without-end]
+  beside: [lpc.quote.an-ever-burning-gehenna, lpc.quote.very-many-make-moan-over-the-eternal-punishment, lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless, lpc.quote.a-respite-from-their-torments, lpc.witness.no-salvation-outside-the-church]
+lpc-pf-10:
+  direct: [lpc.quote.but-since-no-one-has-perseverance-to-the-end, lpc.term.the-lapsed, lpc.term.reconciliation-penitential-discipline]
+  beside: [lpc.quote.david-himself-hath-been-sent-to-thee, lpc.quote.no-repentance-is-too-late, lpc.quote.peter-the-sick-man-and-the-physician, lpc.term.grace, lpc.gravity.grace-and-human-incapacity, lpc.term.communion, lpc.witness.no-salvation-outside-the-church, lpc.force.recurring-contest-failed-member]
+lpc-pf-11:
+  direct: [lpc.quote.all-sins-then-are-forgiven-to-them]
+  beside: [lpc.quote.no-place-for-a-healing-penitence, lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins, lpc.quote.no-repentance-is-too-late, lpc.term.the-lapsed, lpc.term.reconciliation-penitential-discipline, lpc.force.recurring-contest-failed-member, lpc.witness.peace-for-the-dying-penitent]
+lpc-pf-12:
+  direct: [lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching]
+  beside: [lpc.witness.the-only-son-and-the-trinity, lpc.quote.the-sermon-and-the-readings-are-daily-bread]
+lpc-pf-13:
+  direct: [lpc.quote.what-you-call-sunday-we-call-the-lords-day]
+  beside: []
+lpc-pf-14:
+  direct: [lpc.quote.since-therefore-a-righteous-man-serving-it]
+  beside: [lpc.witness.violence-commanded-not-cruel]
+lpc-pf-15:
+  direct: [lpc.quote.a-pious-man-should-eject-an-impious-man, lpc.term.compel-them-to-come-in, lpc.contested.compel-coercion-development]
+  beside: [lpc.force.donatist-schism, lpc.gravity.collegial-communion-preserved, lpc.witness.communion-over-separation, lpc.quote.bishop-of-bishops, lpc.force.illegal-to-established-shift]
+lpc-pf-16:
+  direct: [lpc.witness.the-pattern-we-are-modelled-on, lpc.witness.the-only-son-and-the-trinity]
+  beside: [lpc.quote.many-have-learned-to-offer-the-other-cheek, lpc.limit.no-chain-of-witnesses, lpc.quote.the-wretched-woman-and-mercy, lpc.quote.the-father-is-god-the-son-is-god, lpc.quote.peter-the-sick-man-and-the-physician]
+lpc-pf-17:
+  direct: [lpc.witness.grant-me-chastity-but-not-yet]
+  beside: [lpc.quote.two-hear-one-scorns-one-rises, lpc.quote.peter-the-sick-man-and-the-physician, lpc.gravity.grace-and-human-incapacity, lpc.term.grace, lpc.term.catechesis, lpc.witness.restless-heart-and-the-unrepentant-enemy]
+lpc-pf-18:
+  direct: []
+  beside: [lpc.quote.the-old-man-nailed-to-the-cross-speaks, lpc.witness.heard-for-salvation-not-for-wish, lpc.quote.shepherd-wounded-in-the-flock]
+lpc-pf-19:
+  direct: []
+  beside: [lpc.term.communion, lpc.quote.it-is-true-that-christians-pay-religious-honor, lpc.term.reconciliation-penitential-discipline, lpc.term.the-lapsed, lpc.witness.peace-for-the-dying-penitent, lpc.gravity.penitential-discipline, lpc.witness.remembered-at-the-altar, lpc.quote.thank-offerings-for-the-very-good]
+lpc-pf-20:
+  direct: [lpc.limit.womens-own-voice, lpc.story.celerinus-writes-to-lucian, lpc.quote.remember-me-at-the-lords-altar]
+  beside: [lpc.story.numidicus, lpc.witness.remembered-at-the-altar, lpc.quote.grieve-with-me-for-my-sister, lpc.quote.the-case-set-before-the-bishop, lpc.quote.the-whole-people-of-the-brethren-came, lpc.limit.ordinary-interior-life]
