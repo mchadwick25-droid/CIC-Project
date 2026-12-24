@@ -11,7 +11,7 @@ confidence:
   verification_state: verified-via-authority
   evidentiary_weight: illustrative
   formation_confidence: Contested
-  divergence_note: "Each silence named is this world's own declared absence, carried at the force records' own confidence: Contested for the visitation evidence's own scholarly reading (witt.force.parishes-state-as-reported); UNTAGGED for the Reformed break's own organizing weight (witt.force.reformed-rival-by-absence); carried at that record's own confidence for the 1555 absent input (witt.force.absent-inputs-1525-and-1555)."
+  divergence_note: "Each silence named is this world's own declared absence, carried at the force records' own confidence: Contested for the visitation evidence's own scholarly reading (witt.force.parishes-state-as-reported); UNTAGGED for the Reformed break's own organizing weight (witt.force.reformed-rival-by-absence); for the 1555 peace, a limit of the world's own horizon, not of the Library, which holds the Peace's text (Kidd No. 149; witt.force.absent-inputs-1525-and-1555)."
 sources:
 - source_id: witt.force.parishes-state-as-reported
   locus: >-
@@ -24,7 +24,7 @@ sources:
   license: public-domain
 - source_id: witt.force.absent-inputs-1525-and-1555
   locus: >-
-    the Peace of Augsburg (1555), one of the most consequential moments, is in Kidd No. 149 and is not drawn on here
+    the Peace of Augsburg (1555), whose text is in Kidd No. 149 (file lines 20568-20638); it falls after the founder's life closed, and the voice does not describe it
   license: public-domain
 - source_id: witt.figure.katharina-von-bora
   locus: her one recorded question, the only trace of a woman's own voice in our record

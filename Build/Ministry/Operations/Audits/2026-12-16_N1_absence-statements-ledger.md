@@ -578,3 +578,5 @@ Mark: "approve all the recommendations". Outcomes:
 10. Book VIII of Augustine's Confessions is mapped to ijc as `context`, in the same form as the Book IX ch. 7 row. The generated bucket, ATLAS-TARGETS and the coverage feed were regenerated; the map's own check passes.
 12. Confirmed: the cappadocian waiver transfer stands. Log only.
 13. The three readability splits (`pahc.witness.hard-texts`, `pahc.witness.prayer-and-struggle`, `witt.dw.true-priests-of-gods-own-making`) get one independent check.
+
+Items 3, 4, 5, 6 and 11 were built on 2026-12-17; see the System Hub Decision Log entry "2026-12-17 - N1 follow-ups 3, 4, 5, 6 and 11 built".

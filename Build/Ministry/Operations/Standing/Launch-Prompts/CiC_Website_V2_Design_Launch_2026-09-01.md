@@ -41,10 +41,10 @@ it, is key.
   Messiness is allowed there and only there; nothing in `Sandbox/` is
   ever compiled, served, or merged into deliverable documents.
 - Everything outside `Sandbox/` follows the standing file discipline
-  (CLAUDE.md 2.1): files carry only what they exist to carry.
+  (CLAUDE.md, "Keep the live/canonical surfaces clean"): files carry only what they exist to carry.
 - Never touch the branch `claude/pilot-launch-website-access-j640i1`.
   Push with `git push -u origin claude/website-v2-sandbox`; merge
-  commits only, never squash or rebase shared history; PRs follow CLAUDE.md Part 5; in this workstream a merge still waits on Mark's reading.
+  commits only, never squash or rebase shared history; PRs are batched as CLAUDE.md, "Usage/credit discipline", sets out; in this workstream a merge still waits on Mark's reading.
 
 ## Model routing (Mark's ruling)
 
@@ -165,12 +165,12 @@ noted in the workstream decision log).
   reasoning: this site exists to draw people into the story of the
   church and Jesus' faithfulness, and design choices should be argued
   in those terms as well as craft terms.
-- Ask decisions as CLAUDE.md 4.2 sets out.
+- Ask decisions as CLAUDE.md, "How we work", sets out.
 - Dated ledger entries in `Ministry/Features/Website-V2/Decision-Log.md`
   for every gate and ruling; cross-link to
   `Ministry/Technology/CiC_FrontEnd_Decision_Log.md` for anything that
   binds beyond this workstream.
-- Model calls outside a conversation follow CLAUDE.md 3.2. Probing the live site's conversation engine still needs Mark's explicit per-run authorization. (Design subagent work inside
+- Model calls outside a conversation follow CLAUDE.md, "Usage/credit discipline". Probing the live site's conversation engine still needs Mark's explicit per-run authorization. (Design subagent work inside
   the thread is not a billed engine call; probing the live site's
   conversation engine is.)
 - Report costs as labeled rate-card estimates when asked; never present

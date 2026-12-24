@@ -14,14 +14,14 @@ confidence:
   divergence_note: "Widely Accepted as an authentic early cult and liturgical tradition, per Doc_09's own confidence column; the passion details themselves (the pond, the one who broke, the guard who took his place) are traditional, not independently verified reporting. cappadocian.source.basil-martyr-homilies-forty-gordius-julitta-mamas is one of the three sources this build already caught as falsely-claimed-verified and corrected to verification_state: unverified - carried forward honestly here rather than repeated as settled."
 sources:
 - source_id: cappadocian.source.basil-martyr-homilies-forty-gordius-julitta-mamas
-  locus: "the homily on the Forty of Sebaste; the homily has no vendored file"
+  locus: "the homily on the Forty of Sebaste; its Greek is vendored in PG 31 (cic/texts/basil_opera-omnia-pg31-grc-lat_migne1857.txt, file line 38427) and is not read here"
 - source_id: cappadocian.source.basil-letters-general-corpus
   locus: "npnf208 Prolegomena, the editor's summary of Homily XIX: forty soldiers under Licinius, a.d. 320, 'plunged for a whole night into a frozen pond in the city' in sight of a hot bath; and the editors' report that Emmelia erected the Annesi chapel for the Forty, with their relics"
   license: public-domain
 - source_id: cappadocian.source.gregory-nyssa-forty-martyrs-theodore-recruit-homilies
   locus: "Gregory of Nyssa's own homilies on the Forty"
 - source_id: cappadocian.source.gregory-nyssa-in-xl-martyres-ii
-  locus: "the homily the editors cite for the Annisa chapel; the homily itself is not held"
+  locus: "the homily the editors cite for the Annisa chapel; its Greek is vendored in PG 46 (cic/texts/gregory-nyssa_opera-omnia-pg46-grc-lat_migne1863.txt, heading at file line 56701; see cappadocian.source.gregory-nyssa-in-xl-martyres-ii) and is not checked for this story"
 retrieval:
   tier: 1
   retrieve_when:
@@ -80,8 +80,9 @@ use_note:
 Derived from Doc_09 entry #11 (Tier 2). The family-relic thread (Emmelia)
 is included directly in the text per Doc_09's own explicit usage guidance
 ("the family relic-connection may be added with its source named") -
-sourced to the npnf208 editors' report, because
-cappadocian.source.gregory-nyssa-in-xl-martyres-ii is not held. See
+sourced to the npnf208 editors' report, because the Greek of
+cappadocian.source.gregory-nyssa-in-xl-martyres-ii (PG 46) has not been
+checked for it. See
 cappadocian.figure.emmelia for the boundary-figure reasoning on why she
 gets a figure record but not her own protagonist story.
 

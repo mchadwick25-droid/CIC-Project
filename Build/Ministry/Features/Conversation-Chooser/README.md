@@ -19,7 +19,7 @@ Artifacts shown to Mark (private pages): research plan `https://claude.ai/artifa
 
 ## What binds this feature
 
-- CLAUDE.md 1.1 and 1.2: every word on a card traces to the world's records and is written for the participant. The eleven intro lines are drafts under their own review; Donatism's card is provisional.
-- CLAUDE.md 1.3: every path lands on the existing talk page, so the room's welcome, disclosure and the Facilitator's safety handling are unchanged.
+- CLAUDE.md, "Trust and source fidelity" and "Accessible and rigorous": every word on a card traces to the world's records and is written for the participant. The eleven intro lines are drafts under their own review; Donatism's card is provisional.
+- CLAUDE.md, "Safety": every path lands on the existing talk page, so the room's welcome, disclosure and the Facilitator's safety handling are unchanged.
 - Pilot feedback Theme D (`Build/Ministry/Operations/Pilot-Feedback/Pilot_Feedback_Decisions.md`): a clean landing page, a rotating few, not everything on the first page.
 - Website V2 briefs 05 and 06 (`Build/Ministry/Features/Website-V2/Research/`): one action per face; a contained row, never a takeover.

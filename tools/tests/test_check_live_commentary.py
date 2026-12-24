@@ -1661,6 +1661,54 @@ def test_method_files_still_flag_dates_and_provenance(tmp_path, rel):
         assert set(cats) & _BLOCKING, line
 
 
+@pytest.mark.parametrize("rel", _METHOD_PATHS)
+def test_method_files_keep_change_order_as_policy(tmp_path, rel):
+    for line in (
+        "A change to a frozen or settled item is a named, reasoned change order, never a quiet edit.",
+        "## 12. Process version and change orders",
+        "Changes to this standard are Change Orders, never silent edits.",
+        "A settled text is changed only by a named change order.",
+        "21. **Change orders.** Once something is frozen or otherwise settled, a real",
+        "A document edited without a change order goes back to review.",
+        "Any text that has been changed after freeze needs a change order.",
+        "Work done under the named change order is logged.",
+    ):
+        cats = [h.category for h in _hits_for(line + "\n", tmp_path, rel)]
+        assert cats and not set(cats) & _BLOCKING, line
+
+
+@pytest.mark.parametrize("rel", _METHOD_PATHS)
+def test_method_files_still_flag_a_change_order_as_provenance(tmp_path, rel):
+    for line in (
+        "This step was added by change order CO-P2-10(c).",
+        "Governed by Change Order CO-013.",
+        "The field is optional under the accounts change order.",
+        "This paragraph was added by change order.",
+        "Added by change order.",
+        "Introduced by Change Order 7.",
+        "## Change order 7",
+        "The accounts change order made this field optional.",
+        "The field is optional since the accounts change order.",
+        "A change order removed the second reviewer.",
+        "The cap was raised to three by a change order.",
+        "Mark approved this change order.",
+        "Reworded under a change order last autumn.",
+        "Per change order, the field is optional.",
+        "The field is optional (change order).",
+        "See the change order for why the cap is three.",
+        "This line was reworded by a named change order.",
+        "A change order of 2026-09-08 set this limit.",
+    ):
+        cats = [h.category for h in _hits_for(line + "\n", tmp_path, rel)]
+        assert set(cats) & _BLOCKING, line
+
+
+def test_change_order_policy_wording_is_still_flagged_outside_method_files(tmp_path):
+    for rel in ("Build/worlds/syr/Doc_01.md", "engine/x.md"):
+        cats = [h.category for h in _hits_for("A change to a frozen item is a change order.\n", tmp_path, rel)]
+        assert set(cats) & _BLOCKING, rel
+
+
 def test_method_rule_does_not_reach_other_paths(tmp_path):
     for rel in ("Build/reference/other/Doc.md", "Build/reference/method/CiC_Voice_Style_Guide_and_Scaling_Plan.md", "Build/worlds/syr/Doc_01.md", "engine/x.md"):
         cats = [h.category for h in _hits_for("The reviewer reads it at the era gate.\n", tmp_path, rel)]

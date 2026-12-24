@@ -121,6 +121,36 @@ def test_fetch_treats_a_404_as_a_build_without_the_route(monkeypatch):
     assert live_watch.fetch_deep_health("https://x.test", attempts=1) == {}
 
 
+def test_fetch_treats_the_front_end_page_as_a_build_without_the_route(monkeypatch):
+    """Production's SPA catch-all answers an unrouted /health/deep with
+    index.html and status 200, not a 404."""
+    import email.message
+    import io
+
+    class Page(io.BytesIO):
+        def __init__(self):
+            super().__init__(b"<!doctype html><html><body>Church in Conversation</body></html>")
+            self.headers = email.message.Message()
+            self.headers["Content-Type"] = "text/html; charset=utf-8"
+
+    monkeypatch.setattr(live_watch.urllib.request, "urlopen", lambda request, timeout: Page())
+    assert live_watch.fetch_deep_health("https://x.test", attempts=1) == {}
+
+
+def test_fetch_reads_a_json_200(monkeypatch):
+    import email.message
+    import io
+
+    class Body(io.BytesIO):
+        def __init__(self):
+            super().__init__(b'{"status": "ok", "worlds_failed": []}')
+            self.headers = email.message.Message()
+            self.headers["Content-Type"] = "application/json"
+
+    monkeypatch.setattr(live_watch.urllib.request, "urlopen", lambda request, timeout: Body())
+    assert live_watch.fetch_deep_health("https://x.test", attempts=1)["status"] == "ok"
+
+
 def test_fetch_gives_none_when_nothing_answers(monkeypatch):
     import urllib.error
 

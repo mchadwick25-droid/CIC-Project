@@ -88,7 +88,7 @@ def synthesize(text, *, api_key, voice_id, model, output_format, settings):
 
 def require_approved_run(approved_run, char_cap, planned_chars):
     """A paid run names, on the command, the run Mark approved after hearing its
-    sample and that run's character cap (CLAUDE.md 3.2, paid bulk runs). Without
+    sample and that run's character cap (CLAUDE.md, "Usage/credit discipline"). Without
     both, or when the run plans more characters than its cap, it refuses to
     start: before the key is read and before any request is sent."""
     if not approved_run or approved_run.startswith("--"):

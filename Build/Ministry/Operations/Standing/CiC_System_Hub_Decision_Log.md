@@ -8008,3 +8008,70 @@ In-world uses are exempt: a hearing's minutes "read into the record", "faith is 
 - ijc: one of Leo's letters in the Library is from Pulcheria, which needs checking against the voice's "Neither left us her own voice".
 
 **Cost of the blocking check (estimate, no spend).** Run offline over 390 recorded stand-in and live replies, the widened check would flag 54% of them. On the two most recent engine arms (L, Lb) it flags 23 to 25%. Every one of those replies was written before the voice was told to state its limits in-world, so the rate after this change should be lower. Measuring it would need a live test. Of 30 sampled hits, 29 are true record-talk.
+
+## 2026-12-17 - N1 follow-ups 3, 4, 5, 6 and 11 built
+
+Mark said on 2026-12-17 to start the five N1 follow-ups approved on 2026-12-16 ("start now in duete"). They were built, reviewed by independent Opus reviewers (round 1 FAIL with 10 blocking findings across the three worlds, all applied; round 2 targeted recheck PASS in all three), and the packages were rebuilt and repinned.
+
+1. Items 3 and 4 (rzg): Calvin's and Zwingli's teaching on marriage and goods, the 1545 draft marriage ordinance, and the Berthelier case from Calvin's Letters are carried by new records; `rzg.limit.no-teaching-on-wealth-or-marriage` and `rzg.limit.consistory-case-narrative` are narrowed to what is still missing. Five new quotes passed an Opus rendering review (`Rendering_Review_Log_7_2026-12-17.md`). Gap entries: rzg 101, 102.
+2. Items 5 and 6 (witt): `witt.force.the-turk` and the 1525 and 1555 records are rebuilt on the Library's own texts (Currie's letters, Kidd No. 149, the Twelve Articles, the founder's 1525 writings); Blickle's frame is dropped. The voiced fields keep the 1555 peace as a limit of the world's horizon, so `witt.voice.craft` stays true as written; the Peace's text is carried in analytic fields. Gap entries: witt OG-110, OG-111, OG-112.
+3. Item 11 (cappadocian): Basil's Against Eunomius is marked held (PG 29). Gate B in `engine/m1/absence.py` now reads only the first clause of `rights_status`, and counts a person's name only where the record and row share that author and the title is that one name; tests added. `m9:emic-vendored-only/cappadocian` 31 to 28. Gap entries: cappadocian OG-76, OG-77.
+
+Review files: `Build/worlds/{rzg,witt,cappadocian}/Review-Artifacts/N1_Followups_Review_Round{1,2}_2026-12-17.md`.
+
+Open for the project lead, logged in witt OG-111: whether Doc_04's G6 (two governments) stays Supporting now that the Library holds texts for 1525 and 1555.
+
+## 2026-12-24 - The 21 October restoration of CLAUDE.md, recorded late
+
+This log carried no entry for the restoration. It is recorded now from the commits.
+
+**What happened.** On 2026-10-21 at 19:18 UTC, commit `1c29a6e6` put `CLAUDE.md` back to its 2026-10-17 version, at the project lead's direction. The commit message gives the reason: the 2026-10-19 reorganization and the later additions "grew the rules and the friction". The restored file was byte-identical to the version at `f59e427e` (checked by hash, 2026-12-24). The restored text again told a thread to merge "into `live` first, then `main`". Commit `dcf2cdd4`, about two hours later (21:24 UTC), put back the 2026-10-19 ruling: threads merge into `main`, and promotion to `live` is Mark's.
+
+**What it removed.** The numbered sections (Parts 1 to 5), and with them these rules, which the 2026-10-19 and 2026-10-21 entries above still describe as in `CLAUDE.md`:
+- 3.2, "Asking for any spend": the explanation before a request, the $5 say-back, and the "Approve" and "Not now" box.
+- 3.5: the session handoff rule. The template and the handoffs folder remain.
+- 3.6: "Check, then say".
+- 4.2: asking through the `AskUserQuestion` tool.
+- 4.4: the independent review of a change to `CLAUDE.md`, a skill, a launch prompt or a governance document.
+- Part 5: the finishing checklist.
+
+The same day the project lead also had the `block_live_pr` hook removed (commits `d3019ff3` and `4a7d7e15`).
+
+**What it did not touch.** Approval by name with a cap for metered runs, the sample-first rule for paid bulk runs, the review cap with its Cap ruling exception, and the governance vocabulary. The files that cited the numbered sections were not changed, so they pointed at sections that no longer existed until the entry below.
+
+Which removed rules return, and in what form, is in the entry below.
+
+## 2026-12-24 - Instruction repair, Phase 1 (project lead)
+
+An audit of the instructions that govern development threads found references to deleted sections and rules that contradicted each other. The project lead accepted its findings and approved the repair in two sets of decisions the same day, with no rewrite or reorganization (PR #2056).
+
+**Rules brought back in short form, in `CLAUDE.md`.**
+- Before a request for metered spending: its purpose, estimated cost and maximum authorized exposure. This takes the place of the longer 2026-10-21 step and its $5 say-back.
+- One handoff when work passes to another session: completed work, open decisions, next action.
+- "Check, then say": claims are verified before they are reported, and observations, estimates and interpretations are kept apart.
+- One independent review of a consequential change to governance, safety or architectural instructions. Routine wording, formatting and reference repairs need none.
+
+**Rules changed in `CLAUDE.md`.**
+- Merging to `main` needs the project lead's separate authorization, as promotion to `live`, Frozen status and metered spending do. This replaces the self-merge rulings of 2026-10-02, 2026-10-17 and 2026-10-19. Approved work is committed and pushed to an isolated branch without asking again.
+- The review cap is three review files, as `roundcount` counts them. The "three rounds of substantial revision" wording is gone.
+- Review files of a world's documents live in `Build/worlds/<code>/` or its `Review-Artifacts/`, where the gates in `engine/m10/` read them. Process V2.0 rule 20 now says the same, and its rule 9 follows the push and merge rule above.
+- Commentary cleanup stops at the files an assignment already edits, which is what CI enforces. Anything else is reported.
+- The Kaner process covers consequential design, architectural and strategic choices. Routine technical decisions use engineering judgment. Approving a specific implementation is a convergence signal.
+- Temporary, reversible containment is allowed once the underlying defect is documented and tracked.
+- The safety design stays settled. A defect in the working protections is always reported and corrected.
+
+**Church Family Tree.** The brief engine governs new work and substantive rewrites. A narrow factual correction has its own short process (engine change orders M36 and M37, in the tree's Decision-Log).
+
+**Facilitator Governance V3.6: one current reference.** Two different files carried this name. The three paragraphs approved on 2026-10-27 had gone into the copy under `Archive/Syriac-Build-2026-07/`, which `CLAUDE.md` then named. The copy in `Build/reference/L3D-Encounter-Methodology/`, which Process V2.0 names, lacked them and held an approved sentence of 2026-07-27 that the archive copy lacks. The three paragraphs are now in the `Build/reference/` copy word for word, in the same place, with nothing else changed. `CLAUDE.md` names that copy. The archive file is untouched. The protocol is not redesigned.
+
+One defect stays open in that document. Its 2026-07-27 sentence sends the reader to `cic-poc/backend/wrs/parameters.yaml` for the count of drift signals, and that file is no longer in the repo (already finding R16 of `Build/Ministry/Operations/Audits/2026-10-23_full-system-review_engineering-safety.md`). It touches no crisis, loss or coercion protection. The wording is approved, so it waits for the project lead.
+
+**The commentary checker.** `tools/check_live_commentary.py` flagged "change order" as commentary in the method files, against its own stated intent. It now keeps wording that states the policy or heads a section on it, and still flags every other use, a change order cited by id, by number or as the author of an edit included. Regression tests cover both sides.
+
+**References.** Citations of numbered `CLAUDE.md` sections now use section titles in the `cic-build-cycle` skill, three launch prompts, the Promotion Runbook, two standing pages, the Conversation Chooser's README and plan, and two code comments. Dated records keep the references they were written with. The Settled Items Register gains rows 26 to 28.
+
+**Unchanged.** The five `formation_confidence` levels and "Not Attested" as an absent claim; source fidelity; the Facilitator's sole responsibility for distress; named approval and caps for paid runs. No engine code, record, package or site changed.
+
+**Review.** One independent review of the whole change (Opus, 2026-12-24): approve with fixes, three material findings, none on a safety protection. The checker let provenance through, this log misstated the October restoration, and the dead pointer above was not reported. All three are dealt with here. By the project lead's instruction there was no second round.
+
+**Skills.** The repo copies of the six build skills are authoritative. The copies installed on claude.ai are updated by the project lead there.

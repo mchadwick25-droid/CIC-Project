@@ -16,7 +16,7 @@ sources:
 - source_id: cappadocian.source.eunomius-first-apology
   locus: "the self-voiced exception among this world's adversaries"
 - source_id: cappadocian.source.basil-against-eunomius
-  locus: "the refutation that transmits, and answers, the Apology's own claim; the work is named, not held (no vendored file)"
+  locus: "the refutation that transmits, and answers, the Apology's own claim; its Greek is vendored in PG 29 and is not read here"
 - source_id: cappadocian.source.gregory-nyssa-against-eunomius
   locus: "editor's prolegomena: Basil's refutation answered Eunomius' Apology, and Gregory's twelve books reply to the second pamphlet; Eunomius' birthplace Corniaspa and half-Galatian descent, in the editor's notes"
   license: public-domain
