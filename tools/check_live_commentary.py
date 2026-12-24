@@ -1700,15 +1700,26 @@ _METHOD_STATUS = re.compile(
     re.I,
 )
 _MARKS_ROLE = re.compile(r"\bMark'?s\s+(?:word|call)\b", re.I)
-# "A change to a frozen item is a named change order" states the policy. A
-# change order cited by its id, a particular one ("under the accounts change
-# order"), or an edit one made ("was added by change order") is provenance and
-# is still flagged.
+# "Change order" is kept only in wording that states the policy ("a change to a
+# frozen item is a named change order") or heads a section on it. Any other use
+# is still flagged, and so is policy wording that also cites a change order by
+# id or number, points at a particular one, or says what one did.
+_CHANGE_ORDER_POLICY = re.compile(
+    r"\bnamed\b[^.]{0,30}\bchange[- ]orders?\b"
+    r"|\bchanges?\b[^.]{0,60}\b(?:is|are|needs?)\b[^.]{0,30}\bchange[- ]orders?\b"
+    r"|\b(?:without|needs?|only by)\s+an?\s+change[- ]order\b"
+    r"|^\s*#+\s.*\bchange[- ]orders\b"
+    r"|^\s*(?:\d+\.\s+)?\*\*change[- ]orders\.\*\*"
+    r"|\bchange-order decisions\b"
+    r"|\blogged in\b[^.]*\bas \"change order: ",
+    re.I,
+)
 _CHANGE_ORDER_PROVENANCE = re.compile(
     r"\bCO-[A-Z0-9]"
-    r"|\b(?:by|in|per|under)\s+(?:the|this|that)\s+(?:[\w'-]+\s+){1,3}change[- ]orders?\b"
+    r"|\bchange[- ]orders?\s+(?:no\.?\s*|#)?\d"
+    r"|\b(?:by|following|in|per|since|under)\s+(?:the|this|that)\s+(?!named\b)(?:[\w'-]+\s+){0,3}change[- ]orders?\b"
     r"|\b(?:was|were|been)\s+(?:added|adopted|amended|changed|corrected|fixed|introduced|moved|removed|replaced|revised|reworded|updated)\b"
-    r"[^.]{0,60}\bchange[- ]orders?\b",
+    r"(?:(?!\b(?:needs?|only|without)\b)[^.]){0,60}\bchange[- ]orders?\b",
     re.I,
 )
 
@@ -1720,7 +1731,9 @@ def _method_vocabulary_category(rel: Path, line: str, matched: list[str], catego
         return category
     if "marks-word" in matched and not _MARKS_ROLE.search(line):
         return category
-    if "change-order" in matched and _CHANGE_ORDER_PROVENANCE.search(line):
+    if "change-order" in matched and (
+        not _CHANGE_ORDER_POLICY.search(line) or _CHANGE_ORDER_PROVENANCE.search(line)
+    ):
         return category
     if _METHOD_HISTORY.search(line) or _METHOD_STATUS.search(line):
         return category

@@ -8025,7 +8025,7 @@ Open for the project lead, logged in witt OG-111: whether Doc_04's G6 (two gover
 
 This log carried no entry for the restoration. It is recorded now from the commits.
 
-**What happened.** On 2026-10-21 at 19:18 UTC, commit `1c29a6e6` put `CLAUDE.md` back to its 2026-10-17 version, at the project lead's direction. The commit message gives the reason: the 2026-10-19 reorganization and the later additions "grew the rules and the friction". The restored file was byte-identical to the version at `f59e427e` (checked by hash, 2026-12-24). Commit `dcf2cdd4` then put back one ruling: threads merge into `main`, and promotion to `live` is Mark's.
+**What happened.** On 2026-10-21 at 19:18 UTC, commit `1c29a6e6` put `CLAUDE.md` back to its 2026-10-17 version, at the project lead's direction. The commit message gives the reason: the 2026-10-19 reorganization and the later additions "grew the rules and the friction". The restored file was byte-identical to the version at `f59e427e` (checked by hash, 2026-12-24). The restored text again told a thread to merge "into `live` first, then `main`". Commit `dcf2cdd4`, about two hours later (21:24 UTC), put back the 2026-10-19 ruling: threads merge into `main`, and promotion to `live` is Mark's.
 
 **What it removed.** The numbered sections (Parts 1 to 5), and with them these rules, which the 2026-10-19 and 2026-10-21 entries above still describe as in `CLAUDE.md`:
 - 3.2, "Asking for any spend": the explanation before a request, the $5 say-back, and the "Approve" and "Not now" box.
@@ -8037,7 +8037,7 @@ This log carried no entry for the restoration. It is recorded now from the commi
 
 The same day the project lead also had the `block_live_pr` hook removed (commits `d3019ff3` and `4a7d7e15`).
 
-**What it did not touch.** Approval by name with a cap for metered runs, the sample-first rule for paid bulk runs, the review cap with its Cap ruling exception, the governance vocabulary, and promotion as Mark's alone. The files that cited the numbered sections were not changed, so they pointed at sections that no longer existed until the entry below.
+**What it did not touch.** Approval by name with a cap for metered runs, the sample-first rule for paid bulk runs, the review cap with its Cap ruling exception, and the governance vocabulary. The files that cited the numbered sections were not changed, so they pointed at sections that no longer existed until the entry below.
 
 Which removed rules return, and in what form, is in the entry below.
 
@@ -8064,10 +8064,14 @@ An audit of the instructions that govern development threads found references to
 
 **Facilitator Governance V3.6: one current reference.** Two different files carried this name. The three paragraphs approved on 2026-10-27 had gone into the copy under `Archive/Syriac-Build-2026-07/`, which `CLAUDE.md` then named. The copy in `Build/reference/L3D-Encounter-Methodology/`, which Process V2.0 names, lacked them and held an approved sentence of 2026-07-27 that the archive copy lacks. The three paragraphs are now in the `Build/reference/` copy word for word, in the same place, with nothing else changed. `CLAUDE.md` names that copy. The archive file is untouched. The protocol is not redesigned.
 
-**The commentary checker.** `tools/check_live_commentary.py` flagged "change order" as commentary in the method files, against its own stated intent. It now keeps the policy use there, and still flags a change order cited by id, by date, as a particular order, or as the author of an edit. Regression tests cover both sides.
+One defect stays open in that document. Its 2026-07-27 sentence sends the reader to `cic-poc/backend/wrs/parameters.yaml` for the count of drift signals, and that file is no longer in the repo (already finding R16 of `Build/Ministry/Operations/Audits/2026-10-23_full-system-review_engineering-safety.md`). It touches no crisis, loss or coercion protection. The wording is approved, so it waits for the project lead.
+
+**The commentary checker.** `tools/check_live_commentary.py` flagged "change order" as commentary in the method files, against its own stated intent. It now keeps wording that states the policy or heads a section on it, and still flags every other use, a change order cited by id, by number or as the author of an edit included. Regression tests cover both sides.
 
 **References.** Citations of numbered `CLAUDE.md` sections now use section titles in the `cic-build-cycle` skill, three launch prompts, the Promotion Runbook, two standing pages, the Conversation Chooser's README and plan, and two code comments. Dated records keep the references they were written with. The Settled Items Register gains rows 26 to 28.
 
 **Unchanged.** The five `formation_confidence` levels and "Not Attested" as an absent claim; source fidelity; the Facilitator's sole responsibility for distress; named approval and caps for paid runs. No engine code, record, package or site changed.
+
+**Review.** One independent review of the whole change (Opus, 2026-12-24): approve with fixes, three material findings, none on a safety protection. The checker let provenance through, this log misstated the October restoration, and the dead pointer above was not reported. All three are dealt with here. By the project lead's instruction there was no second round.
 
 **Skills.** The repo copies of the six build skills are authoritative. The copies installed on claude.ai are updated by the project lead there.
