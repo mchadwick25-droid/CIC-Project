@@ -1,0 +1,29 @@
+{
+ "workstream": "review2",
+ "updated_utc": "2026-12-25T06:23Z",
+ "reviewed_commits": {
+  "W1c": "1e136645",
+  "W2": "9eab2a42"
+ },
+ "done": [
+  "W1c: 23 blocking, 10 of 39 major, 20 controls",
+  "W2: 40 passages, 6 findings, 8 controls"
+ ],
+ "in_progress": [],
+ "remaining": [
+  "W1c: 29 major and 7 minor findings not examined",
+  "W2: 104 passages matched by script only; anything pushed after 9eab2a42"
+ ],
+ "blockers": [],
+ "counts": {
+  "independently_checked": 104,
+  "examined": 3,
+  "screened": 104
+ },
+ "paths": [
+  "Build/Ministry/Operations/Audits/2026-12-25_overnight-operation/review2/SUMMARY.md",
+  "Build/Ministry/Operations/Audits/2026-12-25_overnight-operation/review2/sample.md",
+  "Build/Ministry/Operations/Audits/2026-12-25_overnight-operation/review2/verdicts.jsonl",
+  "Build/Ministry/Operations/Audits/2026-12-25_overnight-operation/review2/controls.jsonl"
+ ]
+}
