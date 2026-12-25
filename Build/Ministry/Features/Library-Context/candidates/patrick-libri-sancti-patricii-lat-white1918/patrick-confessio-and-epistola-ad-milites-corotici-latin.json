@@ -1,0 +1,558 @@
+{
+ "schema_version": 1,
+ "work_key": "patrick-libri-sancti-patricii-lat-white1918/patrick-confessio-and-epistola-ad-milites-corotici-latin",
+ "file": "patrick_libri-sancti-patricii-lat_white1918.txt",
+ "title": "Patrick's Confession and Letter to the soldiers of Coroticus (Latin)",
+ "row_ids": [
+  "patrick_libri-sancti-patricii-lat_white1918--patrick-latin"
+ ],
+ "work_lines": [
+  193,
+  1755
+ ],
+ "in_brief": "Two Latin works by Patrick, who says he is a bishop in Ireland. The Confession tells of his captivity, escape and mission, and answers criticism. The Letter condemns Coroticus's soldiers for killing and seizing new Christians. This 1918 text is scanned with many errors.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer calls himself Patricius, a sinner. His father was Calpornius, a deacon, son of Potitus, a presbyter. In the Letter he says he is a bishop in Ireland.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 195,
+     "words": "Ego Patricius peccator, rusticissimus"
+    },
+    {
+     "line": 198,
+     "words": "Patrem habui Calpornum 2 diaconum"
+    },
+    {
+     "line": 1427,
+     "words": "episcopum me esse fateor"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Duchesne (1910) and White (1920) took both works as Patrick's own. White argued that their Bible text and historical details suit the fifth century, and that a later forger would hardly write so.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 240,
+     "words": "These documents bear the stamp of genuineness upon",
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt"
+    },
+    {
+     "line": 445,
+     "words": "over, are convincing proofs of the genuineness",
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt"
+    },
+    {
+     "line": 446,
+     "words": "No forger, of the seventh century, say",
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt"
+    },
+    {
+     "line": 22822,
+     "words": "documents contemporains",
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Patrick writes the Confession in old age. White dated it probably not earlier than 454. Duchesne held that Patrick's letters fit the fifth century but allow no precise date for his mission.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 351,
+     "words": "senectute mea quod in iuuentute"
+    },
+    {
+     "line": 645,
+     "words": "Confession was written towards",
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt"
+    },
+    {
+     "line": 646,
+     "words": "probably not earlier than a.d. 454",
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt"
+    },
+    {
+     "line": 22984,
+     "words": "assigner une date précise",
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "For the Letter, White reports Bury's conjecture that Coroticus's raid was in 459, while giving Coroticus's rule as about 420-450 or later. White thought one word may show the Letter followed the Confession.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2807,
+     "words": "about A.D. 420-450, or later",
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt"
+    },
+    {
+     "line": 2810,
+     "words": "Prof. Bury conjectures that the date",
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt"
+    },
+    {
+     "line": 6123,
+     "words": "But in Letter, 2, the",
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "Patrick ties his family to the village Banavem Taberniae and later mentions relatives in Britain. Bury placed the village perhaps near the lower Severn; White thought the case against Dumbarton not proven.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 199,
+     "words": "qui fuit uico Banauem5 Taberniae"
+    },
+    {
+     "line": 657,
+     "words": "Et iterum post paucos annos in Britanniis eram"
+    },
+    {
+     "line": 5796,
+     "words": "case against Dumbarton is not proven",
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt"
+    },
+    {
+     "line": 5781,
+     "words": "perhaps in the",
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "In the Confession, his own name for it, Patrick tells of his captivity, escape and mission, with thanks to God and self-defence. The second work is a letter meant to be read aloud.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1420,
+     "words": "Et hsec est confessio mea antequam"
+    },
+    {
+     "line": 203,
+     "words": "in captiuitate adductus sum"
+    },
+    {
+     "line": 518,
+     "words": "conuersus sum in fugam"
+    },
+    {
+     "line": 1749,
+     "words": "potius legatur coram cunctis plebibus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The Confession speaks to brothers and kinsfolk, and to converts Patrick baptized. The Letter is for Coroticus's soldiers, to be read before all the people and Coroticus himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 297,
+     "words": "opto fratribus"
+    },
+    {
+     "line": 423,
+     "words": "post obitum meum exagallias"
+    },
+    {
+     "line": 1437,
+     "words": "Manu mea scripsi atque condidi uerba ista"
+    },
+    {
+     "line": 1749,
+     "words": "potius legatur coram cunctis plebibus, et prsesente"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "place",
+   "statement": "At the end of the Confession Patrick says he wrote it in Ireland.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1416,
+     "words": "indoctus scilicet Hiberione"
+    },
+    {
+     "line": 2766,
+     "words": "writing which Patrick the sinner, unlearned verily",
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Patrick tells how elders brought an old sin against his work as bishop, and defends his handling of gifts and payment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 718,
+     "words": "Et quando temptatus sum ab aliquantis senioribus"
+    },
+    {
+     "line": 1222,
+     "words": "mulieribus religiosis quae mihi ultronea"
+    },
+    {
+     "line": 1231,
+     "words": "Forte autem quando baptizaui tot milia hominum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "The Letter follows a raid in which newly baptized Christians were killed or carried off. A first letter, taken by a presbyter to ask for captives and some of the booty, was jeered at.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2866,
+     "words": "On the day following that on which the newly",
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt"
+    },
+    {
+     "line": 2886,
+     "words": "I sent a letter with a holy presbyter",
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt"
+    },
+    {
+     "line": 1467,
+     "words": "aancto pretbytero quem infantia dooui"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Both works give Patrick's own side. The Letter calls Coroticus's men fellow-citizens of demons; the Confession answers those who opposed his mission or attacked him as bishop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1440,
+     "words": "ciuibus demoniorum ob mala opera ipsorum"
+    },
+    {
+     "line": 1173,
+     "words": "inulti hanc legationem prohibebant"
+    },
+    {
+     "line": 718,
+     "words": "Et quando temptatus sum ab aliquantis senioribus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Both are in Latin. Patrick says his own speech was turned into a foreign tongue, and that the flavour of his writing shows it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 319,
+     "words": "loquela nostra translata est in linguam alienam"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is White's 1918 Latin text, revised from his 1905 edition, with conjectural changes used very sparingly. Section numbers match his 1920 English translation, also held.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "The text of the Libri Sancti Patricii here presented is a"
+    },
+    {
+     "line": 164,
+     "words": "used very sparingly in this edition"
+    },
+    {
+     "line": 13,
+     "words": "Sections: the Confession and the Letter by the same section numbers"
+    },
+    {
+     "line": 1612,
+     "words": "the revised critical text, published in 1918",
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "White lists seven manuscripts. The Book of Armagh (807 to 846) has only the Confession, with five long gaps; its text he called best, blunders apart, but a tenth-century Paris copy most satisfactory overall.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "A is a copy of the Confessio only"
+    },
+    {
+     "line": 99,
+     "words": "Armagh, now in Trinity College, Dublin"
+    },
+    {
+     "line": 148,
+     "words": "It is of the tenth century, and is, on the whole"
+    },
+    {
+     "line": 102,
+     "words": "the text of A is the best"
+    },
+    {
+     "line": 149,
+     "words": "most satisfactory of the seven MSS"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "White found Patrick's Old Testament text older than Jerome's version from the Hebrew, some use of Jerome's Gospels, and a creed (Confession 4) borrowed from Victorinus of Pettau on the Apocalypse.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 259,
+     "words": "fifth century. The text of the Latin Bible used is",
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt"
+    },
+    {
+     "line": 358,
+     "words": "Patrick was at least acquainted with Jerome",
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt"
+    },
+    {
+     "line": 5816,
+     "words": "The wording of this creed passage is borrowed unmistakably",
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan of this Latin edition is damaged in many places, with footnotes and variant readings mixed into the text. Check any quotation against the page image or another witness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 399,
+     "words": "Undo ego primus rusticus profuga"
+    },
+    {
+     "line": 1464,
+     "words": "Poatera die qua oriemati naophyti"
+    },
+    {
+     "line": 1592,
+     "words": "[nuidetur mihi. Quid faeiam"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the Letter was written: Latin Letter, lines 1426-1755; White's 1920 introduction to the Letter, lines 2780-2833, and notes, lines 6229-6311"
+  },
+  {
+   "field": "relationship",
+   "looked_in": "who the friend and the elders who opposed Patrick were: Confession 26-32, lines 718-844; White 1920, introduction, lines 808-899, and notes, lines 6023-6093"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Prayer as a herdsman, and the escape",
+   "ref": "Confession 16-18",
+   "lines": [
+    502,
+    556
+   ],
+   "anchor": {
+    "line": 506,
+    "words": "centum orationes et in nocte prope similiter"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Patrick says that as a herdsman in Ireland he prayed many times day and night, rising before light in snow, frost and rain. A voice in sleep told him of a ship, and he fled.",
+   "limit": "His own memory, told in old age. It describes one captive's prayer, not a rule for others.",
+   "read_with": "Confession 1-2"
+  },
+  {
+   "id": "p2",
+   "label": "A summary of faith in Father, Son and Spirit",
+   "ref": "Confession 4",
+   "lines": [
+    251,
+    291
+   ],
+   "anchor": {
+    "line": 251,
+    "words": "Quia non est alius Deus"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "Patrick confesses one unbegotten Father, the Son always with him and begotten before all beginning, Jesus Christ as Lord and God, the coming judge, and the Spirit poured out: one God in Trinity.",
+   "limit": "One bishop's statement of belief inside his own account. White's note finds the wording borrowed from Victorinus of Pettau, so it is not all Patrick's own phrasing."
+  },
+  {
+   "id": "p3",
+   "label": "Night visions: the Irish voice and the one praying within",
+   "ref": "Confession 23-25",
+   "lines": [
+    657,
+    716
+   ],
+   "anchor": {
+    "line": 660,
+    "words": "uisu noctis uirum uenientem"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C2.S6",
+    "C2.S4"
+   ],
+   "establishes": "Patrick tells of a dream letter and Irish voices asking him to come and walk among them, and of hearing prayer within himself, which was made known to him as the Spirit's.",
+   "limit": "Patrick's reports of his own visions. White notes that 'adhuc' in the Irish plea may mean 'hither' or 'once more'. Some manuscripts read 'bishop' where White prints 'Spirit'."
+  },
+  {
+   "id": "p4",
+   "label": "An old sin raised against his work as bishop",
+   "ref": "Confession 26-32",
+   "lines": [
+    718,
+    844
+   ],
+   "anchor": {
+    "line": 728,
+    "words": "aduersus uerbum quod confessus fueram"
+   },
+   "speaker": "Patrick",
+   "questions": [],
+   "establishes": "After thirty years elders brought against him a sin from about age fifteen, confessed before he became deacon. A close friend, who had told him he would be made bishop, later shamed him publicly.",
+   "limit": "Only Patrick's side of the dispute, told briefly and allusively. White's suggestion that the friend was Germanus is a guess he himself hedges."
+  },
+  {
+   "id": "p5",
+   "label": "Converts, virgins and enslaved women",
+   "ref": "Confession 41-42",
+   "lines": [
+    1070,
+    1109
+   ],
+   "anchor": {
+    "line": 1106,
+    "words": "maxime laborant quae seruitio detinentur"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C8.S1",
+    "C8.S3",
+    "C8.S5"
+   ],
+   "establishes": "Patrick reports sons and daughters of Irish rulers becoming monks and virgins of Christ, virgins persisting against their fathers' will, and enslaved women suffering threats yet holding on.",
+   "limit": "A bishop's report of his own mission, not the women's own words. The scan is damaged here; read it with the English."
+  },
+  {
+   "id": "p6",
+   "label": "Refusing gifts and payment",
+   "ref": "Confession 49-53",
+   "lines": [
+    1220,
+    1280
+   ],
+   "anchor": {
+    "line": 1231,
+    "words": "Forte autem quando baptizaui tot milia hominum"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Patrick says he returned gifts women laid on the altar, took nothing for baptisms or ordinations, gave presents to kings, and paid those who judged in the districts he visited.",
+   "limit": "His own defence of his conduct with money. The scan is rough, so check the figures."
+  },
+  {
+   "id": "p7",
+   "label": "The raid and how to treat the raiders",
+   "ref": "Letter 2-7",
+   "lines": [
+    1437,
+    1522
+   ],
+   "anchor": {
+    "line": 1518,
+    "words": "Adulari talibus non licet"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Patrick denounces the soldiers who killed and seized his newly baptized people, and tells believers not to eat with them or accept their alms until they repent and free captives.",
+   "limit": "One bishop's ruling in one crisis. It shows what he demanded, not whether anyone obeyed. Section 3 is badly scanned; read it with the English."
+  },
+  {
+   "id": "p8",
+   "label": "Ransoming captives, and grief for those sold",
+   "ref": "Letter 14-16",
+   "lines": [
+    1630,
+    1683
+   ],
+   "anchor": {
+    "line": 1630,
+    "words": "Consuetudo Romanorum Gallorum"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Patrick says the Roman Gauls send holy men with money to the Franks and other heathen to redeem baptized captives, while Coroticus kills and sells them; he laments those carried into slavery.",
+   "limit": "His report of another region's custom, used to shame Coroticus. His protest here is for baptized captives and freeborn Christians, not a ruling on all slavery. Section 16 is badly scanned."
+  }
+ ]
+}

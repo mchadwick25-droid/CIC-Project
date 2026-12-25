@@ -1,0 +1,410 @@
+{
+ "schema_version": 1,
+ "work_key": "nil-sorsky-predanie-i-ustav-chu-borovkova-maikova1/nil-sorsky-the-tradition-and-the-rule-for-the-skete-borovkov",
+ "file": "nil-sorsky_predanie-i-ustav-chu_borovkova-maikova1912.txt",
+ "title": "Nil Sorsky: the Tradition to his disciples and the Rule for skete life",
+ "row_ids": [
+  "nil-sorsky_predanie-i-ustav-chu_borovkova-maikova1912--nil-sorsky-the-tradition-and-the-rule-for-the-skete",
+  "nil-sorsky_predanie-i-ustav-chu_borovkova-maikova1912--nil-sorsky-the-tradition-and-the-rule-for-the-skete-2"
+ ],
+ "work_lines": [
+  1879,
+  5870
+ ],
+ "in_brief": "Two works in Church Slavonic by the elder Nil for monks in small hermitages: a short Tradition on how to live and a longer Rule on the inner struggle and prayer. A 1912 Russian editor prints them with introduction and variants. The scan needs checking against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Both works are presented as by Nil the hermit elder; the editor treats the short Tradition and the longer Rule as his, and independent of each other.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1879,
+     "words": "пустыннина ученикомъ своимъ"
+    },
+    {
+     "line": 1626,
+     "words": "вершенно самостоятельный характеръ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A note printed after his testament says Nil gathered the eleven chapters and died on 7 May of the year 7016 from creation, that is 1508.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2365,
+     "words": "11 главъ духовною"
+    },
+    {
+     "line": 2368,
+     "words": "святыхъ мироносиць лЪта 7016"
+    },
+    {
+     "line": 2,
+     "words": "host dates c. 1433-1508"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The Tradition is written for Nil's own disciples and brothers of like mind.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1879,
+     "words": "ученикомъ своимъ и воъмъ"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Nil says devout brothers kept coming to live with him, that he refused as a sinner, and that he then set down the holy rules for them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1975,
+     "words": "хотящи жительствовати у нась"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He says he wrote the longer Rule as a reminder to himself and those like him, not as one who had practised these things.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2500,
+     "words": "написахъ на воспоминан!е себЪ"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The longer work is a preface and eleven chapters on inner warfare, prayer, food, thoughts of death, tears and right measure; the short one sets rules of life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2538,
+     "words": "СКАЗАНИЕ ГЛАВАМЪ"
+    },
+    {
+     "line": 5593,
+     "words": "О вже НЕ ПРЕЖДЕ ВРЕМЕНИ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Nil says he gathered what he writes from the holy writings, and in the passages read he cites Climacus, Isaac the Syrian, Gregory of Sinai and Symeon the New Theologian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2509,
+     "words": "оть святыхъь писаши мала"
+    },
+    {
+     "line": 2602,
+     "words": "Тоаннъ Лфствичникъ"
+    },
+    {
+     "line": 2859,
+     "words": "Гргоре Синаить. Не подобаеть"
+    },
+    {
+     "line": 2868,
+     "words": "Новыи Богословъ"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It speaks for a life of small hermitage and inner prayer, giving inner work more weight than bodily observance alone.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2386,
+     "words": "аще не внутренее"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The works are in Church Slavonic, with the editor's introduction in Russian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Language: chu"
+    },
+    {
+     "line": 79,
+     "words": "Приступая къ печатанио"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The 1912 Saint Petersburg edition by Borovkova-Maikova takes its main text from a Kirillo-Belozersk manuscript of the fifteenth to sixteenth century and prints variants below.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1223,
+     "words": "Лля основного текста мы взяли"
+    },
+    {
+     "line": 3,
+     "words": "Typography of M. A. Aleksandrov"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editor counts almost two hundred manuscripts with Nil's writings, mostly seventeenth and eighteenth century, and says all copies of the Rules give one redaction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1208,
+     "words": "доходить почти до 200"
+    },
+    {
+     "line": 1218,
+     "words": "Всв списки Уставовъ"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The editor's survey reports scholars linking Nil to the quarrels over heresy and monastic landholding and to differences with Joseph of Volokolamsk.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 313,
+     "words": "мопастырекомъ землевладёнш"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The editor prints a later tale of Nil's life (born in Moscow, a clerk, on Athos) and calls a version making him Cyprus-born without serious grounds.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 623,
+     "words": "указаше на происхождеше"
+    },
+    {
+     "line": 625,
+     "words": "не имбющую серьезныхь оснований"
+    },
+    {
+     "line": 6945,
+     "words": "въ царствующемь градв_Москвз"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The text read here is a scan with old-spelling letters often misread and variant footnotes mixed in; quote only after checking the page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "often misread and some line-end hyphens"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's introduction, lines 62-1850; Tradition and preface, lines 1879-2537"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Nil writes, his confession of faith, and heretics",
+   "ref": "Tradition, opening",
+   "lines": [
+    1879,
+    2093
+   ],
+   "anchor": {
+    "line": 1968,
+    "words": "ныхь же учителеи"
+   },
+   "speaker": "Nil, to his disciples",
+   "questions": [
+    "C6.S5",
+    "C6.S4"
+   ],
+   "establishes": "Nil confesses the Trinity and Incarnation, holds to the church's councils and fathers, curses false teachers and their teachings, and explains why he accepts disciples.",
+   "limit": "A short statement of loyalty; it names no particular heretics in these lines and prescribes no punishment."
+  },
+  {
+   "id": "p2",
+   "label": "Living by one's own handwork, alms and fair dealing",
+   "ref": "Tradition, on work and goods",
+   "lines": [
+    2094,
+    2175
+   ],
+   "anchor": {
+    "line": 2111,
+    "words": "оть чюжихь трудовъ"
+   },
+   "speaker": "Nil",
+   "questions": [
+    "C10.S7",
+    "C10.S6"
+   ],
+   "establishes": "Monks should live by their own work, take only necessary alms when unable, reject property gathered by force from others' labour, and not shortchange hired workers.",
+   "limit": "A rule for Nil's small skete, not a statement about all monasteries."
+  },
+  {
+   "id": "p3",
+   "label": "No rich vessels, plain cells, no women in the skete",
+   "ref": "Tradition, on church ornament and dwellings",
+   "lines": [
+    2195,
+    2296
+   ],
+   "anchor": {
+    "line": 2216,
+    "words": "украшенно быти не хотяше"
+   },
+   "speaker": "Nil, citing earlier saints",
+   "questions": [
+    "C10.S6",
+    "C7.S4"
+   ],
+   "establishes": "Nil would have no gold or silver vessels, quoting that gifts should go to the poor, wants plain cells, and bars women and boys from the skete.",
+   "limit": "Rules for his own hermitage; the sayings on ornament are Chrysostom and Pachomius as Nil reports them."
+  },
+  {
+   "id": "p4",
+   "label": "His last wishes about his body",
+   "ref": "Testament, inserted from a Trinity manuscript",
+   "lines": [
+    2298,
+    2355
+   ],
+   "anchor": {
+    "line": 2306,
+    "words": "повергнете тёло мое"
+   },
+   "speaker": "Nil, in the first person",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "He asks that his body be thrown to beasts and birds or buried without honour, asks prayers for his soul, and disposes of books and goods.",
+   "limit": "Printed by the editor from one manuscript to complete the text; a personal wish of humility, not a burial custom."
+  },
+  {
+   "id": "p5",
+   "label": "Outward work without inner prayer is not enough",
+   "ref": "Preface to the Rule",
+   "lines": [
+    2376,
+    2537
+   ],
+   "anchor": {
+    "line": 2386,
+    "words": "аще не внутренее"
+   },
+   "speaker": "Nil, quoting the fathers",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Nil argues from Scripture and fathers that the heart must be guarded in mental prayer, and that where no guide is found one should learn from the divine writings.",
+   "limit": "Addressed to monks seeking inner prayer; the quoted sayings are as Nil gives them."
+  },
+  {
+   "id": "p6",
+   "label": "How to pray the Jesus prayer in stillness",
+   "ref": "Rule, chapter 2",
+   "lines": [
+    2779,
+    2960
+   ],
+   "anchor": {
+    "line": 2859,
+    "words": "Гргоре Синаить. Не подобаеть"
+   },
+   "speaker": "Nil, following Gregory of Sinai and others",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He teaches cutting off thoughts at once, saying 'Lord Jesus Christ, Son of God, have mercy on me' with the mind in the heart, breathing restrained.",
+   "limit": "A method for monks practising stillness; the chapter goes on with further counsel beyond these lines."
+  },
+  {
+   "id": "p7",
+   "label": "Do not despair when evil thoughts attack",
+   "ref": "Rule, chapter 3",
+   "lines": [
+    3347,
+    3462
+   ],
+   "anchor": {
+    "line": 3352,
+    "words": "да не омалодушимся"
+   },
+   "speaker": "Nil",
+   "questions": [
+    "C14.S8"
+   ],
+   "establishes": "Under fierce thoughts one should not lose heart or give up, but keep repenting and praying; even the advanced fall, and grace returns.",
+   "limit": "Counsel about temptation in the monastic struggle, not about illness or modern depression."
+  },
+  {
+   "id": "p8",
+   "label": "Remember death and the last judgement",
+   "ref": "Rule, chapter 7",
+   "lines": [
+    4595,
+    4970
+   ],
+   "anchor": {
+    "line": 4603,
+    "words": "память смертную имфти"
+   },
+   "speaker": "Nil, to his brothers and to the soul",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "Nil urges daily memory of death, recalls sudden deaths, quotes the Gospels on the judgement and eternal fire, and gives a prayer for mercy.",
+   "limit": "A meditation to move the reader to repentance; vivid warning, not a worked-out doctrine of hell."
+  }
+ ]
+}

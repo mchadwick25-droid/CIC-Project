@@ -1,0 +1,339 @@
+{
+ "schema_version": 1,
+ "work_key": "corwin-dubbs-hamilton-american-church-history-v8-r/hamilton-a-history-of-the-unitas-fratrum-or-moravian-church",
+ "file": "corwin-dubbs-hamilton_american-church-history-v8-reformed-and-moravian_1895.txt",
+ "title": "J. Taylor Hamilton's history of the Moravian Church in the United States (1895)",
+ "row_ids": [
+  "corwin-dubbs-hamilton_american-church-history-v8-reformed-and-moravian_1895--hamilton-history-of-the-unitas-fratrum-in-the-united-states"
+ ],
+ "work_lines": [
+  17827,
+  21140
+ ],
+ "in_brief": "A Moravian seminary professor tells how his church took root and grew in the United States, from its Bohemian origins and the Herrnhut refuge to about 1893. It is a history written from inside the church. He says he can give no account of its wide foreign missions.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "J. Taylor Hamilton wrote it; the title page calls him Professor of Church History in the Moravian Theological Seminary at Bethlehem, Pennsylvania.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17841,
+     "words": "J.   TAYLOR    HAMILTON,"
+    },
+    {
+     "line": 17843,
+     "words": "Pkofessor  of  Church  History  in  thb  Moravian  Thbological  Skminary"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "It is printed in volume VIII of the American Church History Series, by the Christian Literature Company, with two Reformed church histories by other authors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "Volume  VIII"
+    },
+    {
+     "line": 146,
+     "words": "By  Thb  Christian  Literature  Company."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "A narrative from the church's Bohemian origins and the Herrnhut refuge to its progress in the United States; the author says it gives no account of the wider foreign missions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18108,
+     "words": "account,  their  purpose  being  confined  to  a  narration  of  the"
+    },
+    {
+     "line": 18120,
+     "words": "its  origin  in  a  revival  of  personal,  experimental  religion."
+    },
+    {
+     "line": 18391,
+     "words": "a  powerful  experience  of  the  presence  and  baptism  of  the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "The author sends readers to volume I of the series for doctrine, worship and polity, and updates it: the General Synod of 1889 ended all obligatory use of the lot.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18075,
+     "words": "All  obligatory  use  of  the  lot  was"
+    },
+    {
+     "line": 18074,
+     "words": "summary  there  given  must,  however,  be  supplemented  by"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "The title page is dated 1895 and the copyright notice 1894. The narrative reports events and figures as late as 1893.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 127,
+     "words": "fetterafure Co. MDCCCXCV"
+    },
+    {
+     "line": 145,
+     "words": "Copyright,  1894,"
+    },
+    {
+     "line": 20978,
+     "words": "of  1893  saw  the  consecration"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "The author lists manuscript and printed sources, including the church archives at Bethlehem; for the history before 1722 he refers readers to Edmund de Schweinitz.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17859,
+     "words": "The  very  extensive  Archives  of  the  Moravian  Church  at  Bethlehem,"
+    },
+    {
+     "line": 18140,
+     "words": "For  the  history  of  the  Moravian  Church  previous  to  1722"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He writes as a churchman who judges his own tradition: he calls one mid-eighteenth-century phase of its piety sentimental and fanatical.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 19233,
+     "words": "exponent  of  the  fanatical  type  of  thought"
+    },
+    {
+     "line": 19223,
+     "words": "had  led  to  an  unwarranted  sentimentalism"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He argues that European control, holding American congregations without their own provincial synod for about eighty years, was harmful in a land of independent spirit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19622,
+     "words": "period  of  about  eighty  years  from  this  time"
+    },
+    {
+     "line": 19628,
+     "words": "by  the  just  spirit  of  independence"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The history is written in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18108,
+     "words": "account,  their  purpose  being  confined  to  a  narration  of  the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The scan damages many names and mixes running heads and footnotes into the prose. On some pages the first letters of each line are cut off, as in the account of the 1755 attack.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18204,
+     "words": "in  the  resuscitation  of  thisalmost  extinct  evangelical  church"
+    },
+    {
+     "line": 19369,
+     "words": "worst  fears  were  realized  at  the  mission  station"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "title pages, lines 85-135; bibliography and prefatory note, lines 17838-18110"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "title pages, lines 85-135; prefatory note, lines 18068-18110; chapter XII opening, lines 20921-20940"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Bohemian origins, persecution and near disappearance",
+   "ref": "Chapter I, opening",
+   "lines": [
+    18116,
+    18201
+   ],
+   "anchor": {
+    "line": 18175,
+    "words": "Thousands  lost"
+   },
+   "speaker": "Hamilton",
+   "questions": [
+    "C6.S9",
+    "C9.S1"
+   ],
+   "establishes": "Hamilton traces the Unity of the Brethren from 1457, its own ordinations from 1467, its near destruction in the homelands after 1620, and secret adherents who remained.",
+   "limit": "A short summary in an 1895 church history, not an original source; its figures are given without a source here."
+  },
+  {
+   "id": "p2",
+   "label": "Refugees at Herrnhut and the renewal of 1727",
+   "ref": "Chapter I",
+   "lines": [
+    18203,
+    18442
+   ],
+   "anchor": {
+    "line": 18216,
+    "words": "contemplate  emigration  from  priest-ridden  Moravia"
+   },
+   "speaker": "Hamilton",
+   "questions": [
+    "C6.S9",
+    "C6.S4"
+   ],
+   "establishes": "Moravian families took refuge on Zinzendorf's estate from 1722. Hamilton describes a powerful experience of the Spirit at communion on 13 August 1727, and bishops of the old Unity passing on their office in 1735.",
+   "limit": "A later, sympathetic account from inside the church. That Herrnhut rightfully continued the old Unity is the church's own claim, reported as Hamilton gives it."
+  },
+  {
+   "id": "p3",
+   "label": "Religious life in Pennsylvania and Zinzendorf's union synods",
+   "ref": "Chapter III",
+   "lines": [
+    18649,
+    18838
+   ],
+   "anchor": {
+    "line": 18719,
+    "words": "closes :  \"  Thus  there  is  now  a  twofold  work  for  the  Brethren"
+   },
+   "speaker": "Hamilton, quoting Spangenberg's report",
+   "questions": [],
+   "establishes": "German settlers had few pastors or schools. Seven synods seeking Protestant union met between January and June 1742, with Zinzendorf active in them; most groups withdrew after the fourth, and the project failed.",
+   "limit": "Hamilton's narrative and judgment; Spangenberg's words are a missionary's report to his superiors."
+  },
+  {
+   "id": "p4",
+   "label": "Settlement life: shared labour, the lot and oversight",
+   "ref": "Chapter IV, the \"Economy\"",
+   "lines": [
+    19079,
+    19151
+   ],
+   "anchor": {
+    "line": 19132,
+    "words": "men  and  women  who  had  the  special"
+   },
+   "speaker": "Hamilton",
+   "questions": [
+    "C10.S3",
+    "C8.S2",
+    "C12.S1"
+   ],
+   "establishes": "At Bethlehem and Nazareth members gave time and labour, not personal property, for the necessities of life. Offices were largely filled by lot; the Elders' Conference included women with oversight of groups.",
+   "limit": "Hamilton's summary, and he admires it while faulting its neglect of the family unit. It describes the settlements after 1744, not Moravian life everywhere."
+  },
+  {
+   "id": "p5",
+   "label": "The attack on Gnadenhutten, 1755",
+   "ref": "Chapter V",
+   "lines": [
+    19363,
+    19404
+   ],
+   "anchor": {
+    "line": 19372,
+    "words": "gathered  for  the  evening  meal  war-whoops  rang  out"
+   },
+   "speaker": "Hamilton",
+   "questions": [
+    "C9.S1",
+    "C9.S4"
+   ],
+   "establishes": "During the frontier war eleven of fifteen at the mission station were killed, converts were urged to flee rather than retaliate, and the Brethren were suspected.",
+   "limit": "Told from the Moravian side, which calls the deaths a martyrdom. The scan cuts off the beginnings of some lines here."
+  },
+  {
+   "id": "p6",
+   "label": "The massacre of Christian Indians, 1782",
+   "ref": "Chapter VIII",
+   "lines": [
+    20018,
+    20094
+   ],
+   "anchor": {
+    "line": 20081,
+    "words": "visitors,  offering  no  resistance,  whatever,  were  butchered  in"
+   },
+   "speaker": "Hamilton",
+   "questions": [
+    "C9.S4",
+    "C9.S1"
+   ],
+   "establishes": "Militia killed ninety Christians and six visitors at Gnadenhutten, though the converts had kept non-combatant principles.",
+   "limit": "An 1895 church account relying on the church's own diaries and histories; it speaks for one side."
+  },
+  {
+   "id": "p7",
+   "label": "Ending the lot for marriages and the closed settlements",
+   "ref": "Chapter IX",
+   "lines": [
+    20298,
+    20415
+   ],
+   "anchor": {
+    "line": 20318,
+    "words": "it  abrogated  in  connection  with  the  approval  of  marriages  of"
+   },
+   "speaker": "Hamilton",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "From 1818 American members' marriages no longer needed the lot's approval; foot-washing was abolished; and Bethlehem's church council voted in 1844 to end the exclusive religious settlement.",
+   "limit": "Institutional history; it does not show how members felt about these changes."
+  }
+ ]
+}

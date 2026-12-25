@@ -1,0 +1,446 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-opera-pars1-lat-reifferscheid-wissowa-c/ad-nationes",
+ "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+ "title": "To the Nations (Tertullian, Ad nationes), two books, Latin text",
+ "row_ids": [
+  "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20--ad-nationes"
+ ],
+ "work_lines": [
+  3697,
+  8005
+ ],
+ "in_brief": "Tertullian's two-book Latin reply to the pagan 'nations'. Book One answers the charges against Christians and turns them back on the accusers. Book Two attacks their gods. It survives in one manuscript, badly damaged, so many words are editors' restorations.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The manuscript closes Book One by naming the work as Tertullian's To the Nations, and then opens Book Two.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5658,
+     "words": "ADNATIONES LIB I EXPLICIT"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The work addresses the pagan peoples directly, calling them wretched nations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5640,
+     "words": "Nunc de deis uestris, miserandae nationes"
+    },
+    {
+     "line": 4306,
+     "words": "miserae atque miserandae"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Christians are condemned for the name alone, without the inquiry into deeds that other accused people receive; the author writes against this.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3864,
+     "words": "nomen in causa est, quod quaedam occulta uis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a defence that turns accusations back on the accusers, and then argues against the pagan gods.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4526,
+     "words": "eadem ipsa de nostro corpore uulsa in uos retorquebo"
+    },
+    {
+     "line": 5640,
+     "words": "Nunc de deis uestris, miserandae nationes"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The author speaks as one of the accused Christians, saying 'we' and 'us', and argues their side.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4255,
+     "words": "itaque et obsidemur et opprimi"
+    },
+    {
+     "line": 4526,
+     "words": "eadem ipsa de nostro corpore"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The author says Christians' age is not yet 250 years, and later not yet 300; the English edition's introduction reads such figures as round numbers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4200,
+     "words": "nondum anni ccl"
+    },
+    {
+     "line": 4479,
+     "words": "aetatis nostrae nondum anni"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 987,
+     "words": "that 250, and then"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The date is disputed. The English edition's introduction takes a line about blood on the Rhone to mean no earlier than 197; a note there reports Allix's conjecture of about 217.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5401,
+     "words": "Galliae Rhodano suo non lauant"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 974,
+     "words": "as not certainly earlier than 197"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 8984,
+     "words": "conjectures the date of this treatise to be about"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The English edition's introduction leans towards those who date this work before the Apology and call the Apology a new edition of it. A note there says some think it a first draft.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 970,
+     "words": "favour the idea of those who date"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 8980,
+     "words": "been thought by some to have been a first draft"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "For the pagan gods the author chooses to follow Varro's work on divine matters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5695,
+     "words": "elegi ad compendium Varronis opera"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "He answers the story that Christians worship an ass's head by tracing it to Tacitus, whom he calls a great liar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4886,
+     "words": "Cornelius Tacitus suspicionem fecit"
+    },
+    {
+     "line": 4883,
+     "words": "Nec tantum in hoc nomine rei"
+    },
+    {
+     "line": 4919,
+     "words": "mendaciorum lo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is written in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3697,
+     "words": "AD NATIONES LIBRI DUO"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Reifferscheid and Wissowa's Latin text (CSEL 20, 1890). Square-hook brackets mark letters no longer visible in the manuscript. The held file is uncorrected scan text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 243,
+     "words": "Reifferscheidius his uncinis LJ"
+    },
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "It reaches us through the Agobardinus manuscript; Gothofredus first printed it in 1625.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 545,
+     "words": "III. Ad nationes libri duo (A)"
+    },
+    {
+     "line": 512,
+     "words": "librorum ad nationes editio princeps a. 1625"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The manuscript is badly damaged: letters at the line edges are lost throughout, and in Book Two often half a line or more. Check any wording against the editors' brackets.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 251,
+     "words": "ubique in singulis uer"
+    },
+    {
+     "line": 254,
+     "words": "inprimis in secundo libro multis locis"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "The English edition's introduction reports that Neander places both books before Tertullian became a Montanist, while Kaye lists them among works about which nothing certain can be pronounced.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1069,
+     "words": "10. 11. Ad Nationes i. ii."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1153,
+     "words": "Works respecting which nothing certain can"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1180,
+     "words": "34. Ad Nationes i."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the opening (lines 3697-3825), chapter 17 (5364-5430), the end of Book Two (7808-8005) and the English edition's introduction (anf03 lines 940-992)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Condemned for the name alone",
+   "ref": "Ad nationes I.1-3",
+   "lines": [
+    3697,
+    3911
+   ],
+   "anchor": {
+    "line": 3864,
+    "words": "nomen in causa est, quod quaedam occulta uis"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He complains that Christians who confess are tortured to deny, that no crimes are investigated, and that sentences record only that the condemned confessed to being Christian.",
+   "limit": "An advocate's account of trials, written to shame the accusers. It gives no single case."
+  },
+  {
+   "id": "p2",
+   "label": "Bad members and those who denied under force",
+   "ref": "Ad nationes I.5",
+   "lines": [
+    4018,
+    4091
+   ],
+   "anchor": {
+    "line": 4019,
+    "words": "non negabimus quosdam"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C14.S5",
+    "C9.S2"
+   ],
+   "establishes": "He grants that some bearing the name are wicked, says these are not gathered with the rest, and notes that those forced to deny are kept apart too.",
+   "limit": "His defence of the community to outsiders; it is his claim about discipline, not a record of how every case was handled."
+  },
+  {
+   "id": "p3",
+   "label": "The rumour of ritual murder and incest",
+   "ref": "Ad nationes I.7",
+   "lines": [
+    4131,
+    4356
+   ],
+   "anchor": {
+    "line": 4255,
+    "words": "itaque et obsidemur et opprimi"
+   },
+   "speaker": "The author, parodying an imagined initiation",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He attacks rumour as the only proof of secret crimes, says Christians' meetings are known, raided and interrupted, and asks who has ever caught such things.",
+   "limit": "The initiation with a slain infant is his satire of the charge. It must not be read as anything Christians did."
+  },
+  {
+   "id": "p4",
+   "label": "Blamed for floods, famines and earthquakes",
+   "ref": "Ad nationes I.9",
+   "lines": [
+    4466,
+    4522
+   ],
+   "anchor": {
+    "line": 4471,
+    "words": "Si Tiberis redundaverit, si Nilus"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He reports that people blame Christians for flood, drought, earthquake and famine, and answers with disasters that struck before Christians existed.",
+   "limit": "A polemical list; its historical examples are used for argument and the text has damaged places."
+  },
+  {
+   "id": "p5",
+   "label": "Infant exposure turned back on pagans",
+   "ref": "Ad nationes I.16",
+   "lines": [
+    5224,
+    5362
+   ],
+   "anchor": {
+    "line": 5286,
+    "words": "infantes uestros alienae misericordiae exponitis"
+   },
+   "speaker": "The author, addressing pagans",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "He charges pagans with exposing their children or giving them to adoption, so that unknowing incest may follow, and tells a case he says a city prefect judged.",
+   "limit": "Accusation aimed at opponents to answer the incest charge. It is not a measured account of pagan practice, and the text is damaged."
+  },
+  {
+   "id": "p6",
+   "label": "Refusing emperor worship, and mocking Roman loyalty",
+   "ref": "Ad nationes I.17",
+   "lines": [
+    5364,
+    5413
+   ],
+   "anchor": {
+    "line": 5392,
+    "words": "neque imagines eorum ture propitiando"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "He admits Christians offer emperors' images no incense, do not swear by their genius and do not call the emperor a god, and answers with irony that conspiracies and rebellions against Caesars are Roman work.",
+   "limit": "His praise of Roman loyalty here is sarcasm and must not be read straight. The wording is partly restored by editors."
+  },
+  {
+   "id": "p7",
+   "label": "Courage in death, resurrection and judgment",
+   "ref": "Ad nationes I.18-19",
+   "lines": [
+    5414,
+    5572
+   ],
+   "anchor": {
+    "line": 5513,
+    "words": "mortuorum enim prae"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C9.S2",
+    "C3.S1",
+    "C3.S6"
+   ],
+   "establishes": "He sets Christian endurance beside pagan heroes, grounds it in hope of resurrection, and speaks of God's judgment with eternal fire or a pleasant place.",
+   "limit": "A short statement to pagans, using their own poets and philosophers for comparison. It does not work out the details."
+  },
+  {
+   "id": "p8",
+   "label": "Who gives empires their power",
+   "ref": "Ad nationes II.17",
+   "lines": [
+    7808,
+    8005
+   ],
+   "anchor": {
+    "line": 7978,
+    "words": "idem regna dispensat"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "He denies that Rome rose through its piety to its gods, and says that the one who orders the times also hands out kingdoms.",
+   "limit": "Closing argument of Book Two; heavily restored where the manuscript has lost words."
+  }
+ ]
+}

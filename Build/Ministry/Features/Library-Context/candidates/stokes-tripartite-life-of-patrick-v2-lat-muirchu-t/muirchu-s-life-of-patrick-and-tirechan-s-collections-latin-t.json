@@ -1,0 +1,497 @@
+{
+ "schema_version": 1,
+ "work_key": "stokes-tripartite-life-of-patrick-v2-lat-muirchu-t/muirchu-s-life-of-patrick-and-tirechan-s-collections-latin-t",
+ "file": "stokes_tripartite-life-of-patrick-v2-lat-muirchu-tirechan-confession_1887.txt",
+ "title": "Muirchu's Life of Patrick, Tirechan's Collections and the Book of the Angel, in Latin",
+ "row_ids": [
+  "stokes_tripartite-life-of-patrick-v2-lat-muirchu-tirechan-confession_1887--muirchu-tirechan-latin"
+ ],
+ "work_lines": [
+  225,
+  5934
+ ],
+ "in_brief": "Stokes's 1887 text of Muirchu's Life of Patrick, Tirechan's Collections on Patrick's churches, and the Book of the Angel, which claims wide authority for Armagh. These are later accounts and claims, not Patrick's own words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Stokes heads these pages as notes by Muirchu maccu Machtheni. A note in White's English says Muirchu drew up the first book's particulars under the direction of Aedh, bishop of Slebte.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 668,
+     "words": "NOTES BY MUIRCHU MACCU-MACHTHENI"
+    },
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 5234,
+     "words": "did Muirchu-maccu-Machtheni draw up under"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Tirechan's Collections open by saying that bishop Tirechan wrote them from the mouth or book of bishop Ultan, whose pupil he was.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2212,
+     "words": "Tirechan episcopus hacc scripsit ex ore ucl libro"
+    },
+    {
+     "line": 2213,
+     "words": "Ultani episcopi cuius ipsc alumpnus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "White (1920) dates Muirchu's first book, at least, before 699, when Bishop Aedh, its dedicatee, died. Duchesne gives that bishop's death as 698.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 3594,
+     "words": "The first book, at least, must have been"
+    },
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 3595,
+     "words": "died in that year"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 22837,
+     "words": "mourut en 698"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "White reports Bury's date of 664 to 668 for Tirechan. Another of White's introductions says it was written not earlier than 664, possibly about 670.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 3598,
+     "words": "Memoranda of Bishop Tirechan, dated by Prof. Bury"
+    },
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 1389,
+     "words": "This was written not earlier than a.d. 664"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "White reads Tirechan's purpose as a formal record of the See of Armagh's sphere of authority against the rival claims of other religious centres.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 1402,
+     "words": "The avowed purpose of"
+    },
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 1404,
+     "words": "sphere of authority of the See of Armagh"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Tirechan writes for Patrick's side: he complains that some hate Patrick's jurisdiction because they have taken what was his, and fear Patrick's heir could reclaim almost the whole island.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3012,
+     "words": "paruchiani2 Patricii quia substraxerunt ab eo"
+    },
+    {
+     "line": 3014,
+     "words": "potest pene totam insolam sibi"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "White says Tirechan wrote primarily for the men of Meath. At the turn to his second book, Tirechan tells readers that what he has written happened in their regions.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 1403,
+     "words": "primarily for the men of Meath"
+    },
+    {
+     "line": 2971,
+     "words": "in uestris regionibus gcsta sunt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The Book of the Angel presents an angel giving Patrick all the Irish peoples as his jurisdiction, with Armagh as his city. It speaks for Armagh's claims.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5699,
+     "words": "uit tibi Dominus Dcus uniuersas Scotorum gentcs"
+    },
+    {
+     "line": 5791,
+     "words": "Ista quippe ciuitas summa et libera a Deo"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "White says Tirechan's work is not a Life in the strict sense: it goes through churches and clergy as an itinerary, mixed with stories drawn from Irish legend.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 3600,
+     "words": "is not a Life in the strict sense"
+    },
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 1406,
+     "words": "enumeration, in the form of an itinerary"
+    },
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 1433,
+     "words": "connected with the various places, derived from Irish"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "White says the Book of Armagh, Muirchu's chief witness, has lost a leaf, and that its text never held chapters 27 to 29; some chapters survive only in a Brussels manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 3721,
+     "words": "The Book of Armagh never contained the text of chapters"
+    },
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 3724,
+     "words": "chapters 1-6, B is our sole authority"
+    },
+    {
+     "line": 13159,
+     "words": "EXTRACTS FROM THE BRUSSELS CODEX OF"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Duchesne (1910) credits Tirechan with nothing beyond page 331, line 9. Stokes thinks a later section of additions, printed down to page 336, was gathered by the scribe Ferdomnach.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 22844,
+     "words": "compte de Tirechan je ne saurais mettre"
+    },
+    {
+     "line": 4529,
+     "words": "Incipiunt alia pauca"
+    },
+    {
+     "line": 4567,
+     "words": "seem gathered by Ferdomnach"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The works are mainly Latin. A closing note says some things were set down imperfectly in Irish, not for lack of Latin, and mentions the mass of Irish names.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5365,
+     "words": "Finiunt hacc pauca per Scotticam inperfecte scripta"
+    },
+    {
+     "line": 5366,
+     "words": "non quod ego non potui Romana"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Whitley Stokes's edition of 1887 in the Rolls Series. Duchesne says it reproduces the Patrick dossier as the Book of Armagh, a manuscript made in 807, contains it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 22840,
+     "words": "rum lirUa/tn. SS.). Dans cette édition"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 22841,
+     "words": "contient le livre d'Annagh"
+    },
+    {
+     "line": 5,
+     "words": "London, printed for H. M. Stationery Office"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Duchesne says Tirechan offers little but local traditions, already much embellished by two centuries of oral memory, about a subject where Armagh's interests were at stake.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 22847,
+     "words": "embellies par deux siècles de conservation"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 22850,
+     "words": "des intérêts de l'église"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Stokes says two of Tirechan's pages are so rubbed and faded in the manuscript that an earlier editor omitted them; words in parentheses are now illegible.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3351,
+     "words": "This and the following page are"
+    },
+    {
+     "line": 3352,
+     "words": "so rubbed and faded"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan is raw OCR and often damages the Latin, with margin words and footnotes run into the text, so check quotations against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13,
+     "words": "Raw, uncorrected djvu OCR"
+    },
+    {
+     "line": 2255,
+     "words": "boribus desudabam"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "For the Book of the Angel: its text, lines 5660-5929, and searches of White 1920 and White 1918 for its title; nothing found dating it."
+  },
+  {
+   "field": "authorship",
+   "looked_in": "For the Book of the Angel: its text, lines 5660-5929, and searches of White 1920 and White 1918 for its title; no writer found."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The paschal fire and the clash at Tara",
+   "ref": "Muirchu, Book I (Stokes pp. 277-282)",
+   "lines": [
+    541,
+    894
+   ],
+   "anchor": {
+    "line": 544,
+    "words": "Adpropinquauit liautem pasca in diobus illis quod"
+   },
+   "speaker": "Narrator, with speeches of the king, his magicians and Patrick",
+   "questions": [
+    "C13.S3",
+    "C13.S6",
+    "C11.S2"
+   ],
+   "establishes": "Muirchu tells how Patrick lit the Easter fire before the king's festival fire; in the clash a magician is killed at Patrick's prayer, the king's force is scattered and he kneels in pretence.",
+   "limit": "A later miracle story cast in biblical terms. It shows how a seventh-century Irish writer pictured Patrick against royal and magical power, not what happened."
+  },
+  {
+   "id": "p2",
+   "label": "Daire's horse and the gift of Armagh",
+   "ref": "Muirchu, Book I (Stokes pp. 290-292)",
+   "lines": [
+    1395,
+    1535
+   ],
+   "anchor": {
+    "line": 1396,
+    "words": "cui nomcn crat Daire"
+   },
+   "speaker": "Narrator, with speeches of Daire and Patrick",
+   "questions": [
+    "C10.S6",
+    "C13.S3"
+   ],
+   "establishes": "Daire refuses Patrick the high ground and gives a lower site. His horse dies and revives, he gives a bronze vessel, and at last grants the height that became Armagh.",
+   "limit": "A foundation story about Armagh's own site, told long after the events. It is not a record of any grant."
+  },
+  {
+   "id": "p3",
+   "label": "Patrick's death, burial and the quarrel over his body",
+   "ref": "Muirchu, Book II (Stokes pp. 295-299)",
+   "lines": [
+    1737,
+    2038
+   ],
+   "anchor": {
+    "line": 1971,
+    "words": "dira contensio 5 ad bellum usque pcrueniens"
+   },
+   "speaker": "Narrator, with speeches of an angel",
+   "questions": [
+    "C13.S5",
+    "C13.S4"
+   ],
+   "establishes": "An angel directs Patrick's death and burial. Rival peoples come near to war over his remains, until a rising sea and a vision of the oxen and wagon hold them back.",
+   "limit": "A legend about relics and rival peoples, told long after Patrick."
+  },
+  {
+   "id": "p4",
+   "label": "Tirechan's sketch of Patrick's life",
+   "ref": "Tirechan, Book I, opening (Stokes pp. 302-303)",
+   "lines": [
+    2212,
+    2250
+   ],
+   "anchor": {
+    "line": 2212,
+    "words": "Tirechan episcopus hacc scripsit ex ore ucl libro"
+   },
+   "speaker": "Tirechan, citing bishop Ultan and a book",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "Tirechan names his source, lists four names of Patrick, and tells of captivity, escape, travels in Gaul, Italy and islands, and thirty years in one island on Ultan's word.",
+   "limit": "A later compiler's report at second hand. It gives seven years of slavery, where Patrick's Confession gives six."
+  },
+  {
+   "id": "p5",
+   "label": "Patrick arrives, baptises and ordains",
+   "ref": "Tirechan, Book I (Stokes pp. 303-304)",
+   "lines": [
+    2279,
+    2372
+   ],
+   "anchor": {
+    "line": 2367,
+    "words": "Do prespiteris non possimus"
+   },
+   "speaker": "Tirechan",
+   "questions": [
+    "C7.S1",
+    "C6.S1"
+   ],
+   "establishes": "Patrick comes with many clergy; a boy Benignus clings to him. He baptised daily, taught letters and made bishops and priests of men baptised as adults.",
+   "limit": "Tirechan's later picture. He numbers 450 bishops and says the priests could not be counted."
+  },
+  {
+   "id": "p6",
+   "label": "The king's two daughters ask who God is",
+   "ref": "Tirechan, Book II (Stokes pp. 314-317)",
+   "lines": [
+    3192,
+    3404
+   ],
+   "anchor": {
+    "line": 3246,
+    "words": "Quis est Dcus '. Et ubi est"
+   },
+   "speaker": "Narrator, with speeches of the two daughters and Patrick",
+   "questions": [
+    "C7.S1",
+    "C2.S3",
+    "C4.S5"
+   ],
+   "establishes": "At a well the daughters question Patrick about God. He answers, they assent point by point, are baptised, receive the eucharist so as to see Christ, and die.",
+   "limit": "A story, printed from a rubbed and partly illegible page. It shows how Tirechan imagined catechesis, not a transcript of any baptism."
+  },
+  {
+   "id": "p7",
+   "label": "Tirechan's complaint about Patrick's lost rights",
+   "ref": "Tirechan, end of Book I and start of Book II (Stokes pp. 311-312)",
+   "lines": [
+    2964,
+    3040
+   ],
+   "anchor": {
+    "line": 3012,
+    "words": "paruchiani2 Patricii quia substraxerunt ab eo"
+   },
+   "speaker": "Tirechan",
+   "questions": [],
+   "establishes": "Tirechan says some things he learned from many elders and Ultan, and argues that God gave Patrick the whole island, against those who do not love his community.",
+   "limit": "A partisan argument for Armagh's rights, not neutral evidence of who held which churches."
+  },
+  {
+   "id": "p8",
+   "label": "The angel grants Armagh its primacy",
+   "ref": "Book of the Angel (Stokes pp. 352-356)",
+   "lines": [
+    5660,
+    5929
+   ],
+   "anchor": {
+    "line": 5904,
+    "words": "sedem apostolicam decreuimus esse mittcndam"
+   },
+   "speaker": "Narrator, with speeches of an angel and Patrick, then rulings",
+   "questions": [
+    "C6.S2",
+    "C13.S5"
+   ],
+   "establishes": "An angel grants Armagh wide territory and authority. Later rules cover hospitality to its bishop, its relics, and hard cases, which may finally go to Peter's see in Rome.",
+   "limit": "A document making Armagh's claims in Patrick's name. Its attribution of the rulings to Patrick and companions is its own."
+  }
+ ]
+}

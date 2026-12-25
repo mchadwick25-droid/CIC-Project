@@ -1,0 +1,457 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-32-1438/mansi-tomus-32-the-maronite-patriarch-s-letter-to-leo-x-and",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-32-1438-1549-lat_welter-facsimile1901.txt",
+ "title": "The Maronite patriarch's letters to Leo X and the Maronite obedience at the Fifth Lateran Council",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-32-1438-1549-lat_welter-facsimile1901--mansi-tomus-32-the-maronite-patriarch-s-letter-to-leo-x-and"
+ ],
+ "work_lines": [
+  92185,
+  99407
+ ],
+ "in_brief": "Latin documents from the Maronites of Mount Lebanon to Pope Leo X: a mandate of obedience read at the Fifth Lateran Council and letters from the patriarch Peter and a leader named Elias. They state faith and customs, ask for help and describe hardship.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The matter falls in two places: a mandate of obedience inside the acts of the council's eleventh session, and letters to Leo X printed later in the volume.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92203,
+     "words": "MANDATUM PATRIARCH"
+    },
+    {
+     "line": 98365,
+     "words": "LITERA MARONITARUM AD LEONEM X"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The mandate and two of the letters are in the name of Peter, patriarch of the Maronites. A third letter is from Elias, who calls himself Mechadem of Mount Lebanon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92386,
+     "words": "difcipuli fui Petri patriarche"
+    },
+    {
+     "line": 98848,
+     "words": "Ego humilis derelidtus ab infide"
+    },
+    {
+     "line": 98979,
+     "words": "Difcipulas minimas Petrus patriarcha Maronitarum"
+    },
+    {
+     "line": 99296,
+     "words": "humili ego pauper ferviis Elias"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "One letter is dated 8 March 1514. The mandate, the second letter and Elias's letter carry February 1515; the mandate's day number is damaged in this scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98967,
+     "words": "Scripta eft epiftola in edibus noftris anno ine"
+    },
+    {
+     "line": 92379,
+     "words": "Seripta funt hee anno dominice"
+    },
+    {
+     "line": 99128,
+     "words": "{unt hee anno incarnationis domini noftri Jefu"
+    },
+    {
+     "line": 99394,
+     "words": "Alexandri vero Macedonis 1827. die 14. menfis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The acts place the eleventh session, where the Maronite envoys appeared, on 19 December 1516.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63557,
+     "words": "Undecima felfio inchoatur decimanona"
+    },
+    {
+     "line": 92191,
+     "words": "tarum montis Libani preftiterunt obedientiam"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The mandate says Leo sent the friar John Francis of Potenza to the Maronites; in reply they sent envoys to swear obedience and to learn Roman teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92218,
+     "words": "tium fuum fratrem Joannem Francilcum de"
+    },
+    {
+     "line": 92338,
+     "words": "cum prelibato fratre Joanne Francifco quofdam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The envoys presented the mandate in Chaldean or Arabic. One read it in their own tongue, and the council secretary then read it in Latin, the form printed here.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92194,
+     "words": "tum in lingua Chaldea feu Arabica."
+    },
+    {
+     "line": 92197,
+     "words": "lingua Latina , cujus tenor fequitur"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The letters and the mandate are addressed to Pope Leo X; the patriarch also asks him to write on the Maronites' behalf to others, including the doge of Venice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98371,
+     "words": "patriarche Maronitarum ad Leonem X."
+    },
+    {
+     "line": 98929,
+     "words": "Dei ad Venetorum ducem literas dare"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "These are Maronite leaders presenting their faith and needs to the pope while seeking his favour. They profess obedience, ask for confirmation, vestments and help, and complain of harsh rule.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 98853,
+     "words": "Itaque contirmationem meam ipfe"
+    },
+    {
+     "line": 99030,
+     "words": "erfecta obedientia fanctitatis veftre patris"
+    },
+    {
+     "line": 98920,
+     "words": "ut in dicbus veltris ab infidelium"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The appended letters are headed as coming from the library of Latino Latini at Viterbo cathedral. A margin note, damaged in the scan, thanks Dominic Magri for sending them on from Rome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98368,
+     "words": "Ex Bibliotheca Latini Latinii Virerbii"
+    },
+    {
+     "line": 98289,
+     "words": "humanitati V. C. Dominici Magri Mefitenfis"
+    },
+    {
+     "line": 98294,
+     "words": "qui eas ad nos Rema tranf"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Mansi's collection, volume 32, in the facsimile reprint issued for H. Welter in Paris. The held text is an uncorrected scan that often reads long s as f.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 155,
+     "words": "TOMUS TRIGESIMUS SECUNDUS."
+    },
+    {
+     "line": 166,
+     "words": "EXPENSIS HUBERTI WELTER"
+    },
+    {
+     "line": 9,
+     "words": "OCR text follows unchanged apart from this header"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The patriarch says two Franciscan friars had recently instructed and reformed the Maronites, and that earlier popes, Eugenius and Innocent among them, had sent the pontifical gifts he now asks for.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98881,
+     "words": "Non multum temporiselapfum elt"
+    },
+    {
+     "line": 98871,
+     "words": "res fan@titatis veltre , quorum unus"
+    },
+    {
+     "line": 98875,
+     "words": "fcimus , nobis ea omnia donarunt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The patriarch's explanation of liturgical vestments blames Jews for the binding and crucifying of Christ, calling them accursed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98830,
+     "words": "‘Stola igaum"
+    },
+    {
+     "line": 98831,
+     "words": "eft funis , quo malediGi Judzi collum domini"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The second letter says they follow Rome in all, except perhaps in things they do not know, and that life among non-Christians and heretics forces some concessions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99028,
+     "words": "tenet, && pradicae , in nullo deviemus, nifi in"
+    },
+    {
+     "line": 99037,
+     "words": "fuetudinem propter hzreticorum inevitabile"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The mandate is printed a second time among the appended letters, where its closing date reads 14 February 1515.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99143,
+     "words": "Gratias Dep reverenter agimus"
+    },
+    {
+     "line": 99271,
+     "words": "anno dominice incarnationis 1515. menfe"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The first letter says the Maronites always held the faith in obedience to Rome. The mandate admits that until lately, in the darkness of error, they waited until the fortieth day to baptize infants.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98662,
+     "words": "tenet pauperes , & dereli€tos Maranitas"
+    },
+    {
+     "line": 92239,
+     "words": "non fitque quadragefimus"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The 1514 letter describes a chrism of oil boiled with many spices and balsam. The 1515 mandate reports the friar's teaching that it be made of pure oil and balsam only.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98567,
+     "words": "Canabra perfecte menfuras quindecim"
+    },
+    {
+     "line": 92222,
+     "words": "fanétum conficiatur chrifma , ex puro videlicet"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "subscriptions of the four documents, lines 92379-92388 and 98967-99407 (some name Cannubin, Mount Lebanon and Besharri; the first letter's place of writing was not settled)"
+  },
+  {
+   "field": "language",
+   "looked_in": "headings and subscriptions of the appended letters, lines 98365-99407, for the original language of the letters"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "mandate and letters, lines 92203-92388 and 98365-99407"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Obedience at the council and the patriarch's mandate",
+   "ref": "Eleventh session, mandate of the patriarch",
+   "lines": [
+    92185,
+    92399
+   ],
+   "anchor": {
+    "line": 92203,
+    "words": "MANDATUM PATRIARCH"
+   },
+   "speaker": "The council's record, then the patriarch Peter's mandate in Latin",
+   "questions": [
+    "C6.S2",
+    "C2.S5",
+    "C3.S5",
+    "C7.S1"
+   ],
+   "establishes": "What the Maronite envoys put before the council: obedience to Leo, and acceptance of points on chrism, infant baptism by the eighth day, marriage, the Spirit's procession, purgatory, yearly confession and communion.",
+   "limit": "A formal Latin rendering of a submission; it shows what was professed, not how widely Maronites practised it. Two-column scan mixes in attendance names."
+  },
+  {
+   "id": "p2",
+   "label": "The patriarch's statement of faith and the chrism",
+   "ref": "Letter of 8 March 1514, first part",
+   "lines": [
+    98365,
+    98632
+   ],
+   "anchor": {
+    "line": 98371,
+    "words": "patriarche Maronitarum ad Leonem X."
+   },
+   "speaker": "Patriarch Peter",
+   "questions": [
+    "C2.S3",
+    "C4.S5"
+   ],
+   "establishes": "A creed on the Trinity, Christ and judgment, the saying on baptism, a detailed account of making holy oil, and prayer for the pope.",
+   "limit": "The patriarch's own account, sent to Rome, in Latin. The scan is rough, especially in the recipe."
+  },
+  {
+   "id": "p3",
+   "label": "Choosing and installing a Maronite patriarch",
+   "ref": "Letter of 8 March 1514, election and rite",
+   "lines": [
+    98633,
+    98802
+   ],
+   "anchor": {
+    "line": 98638,
+    "words": "Sede patriarchatus vacante duodecim"
+   },
+   "speaker": "Patriarch Peter, answering the pope's request",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Twelve priests shut apart name a candidate daily until they agree; the patriarch is later confirmed, sworn and installed, and warned of the account he must give.",
+   "limit": "A described ideal of procedure from one patriarch; it does not show how any particular election went."
+  },
+  {
+   "id": "p4",
+   "label": "Requests, hardships and taxes in Cyprus",
+   "ref": "Letter of 8 March 1514, requests",
+   "lines": [
+    98848,
+    98968
+   ],
+   "anchor": {
+    "line": 98886,
+    "words": "que . Supplico etiam, fan@itas veftra epifcopo"
+   },
+   "speaker": "Patriarch Peter",
+   "questions": [
+    "C6.S2",
+    "C11.S4"
+   ],
+   "establishes": "Requests for confirmation and vestments, canonries in Cyprus, relief from Venetian taxes for Maronites there, and complaints of harsh treatment under non-Christian rule.",
+   "limit": "A petitioner's account of grievances, written to win help; the other side is not heard. He calls the rulers 'infidels'."
+  },
+  {
+   "id": "p5",
+   "label": "Gifts received and limits on conformity",
+   "ref": "Second letter, February 1515",
+   "lines": [
+    98979,
+    99141
+   ],
+   "anchor": {
+    "line": 99014,
+    "words": "Pauperes {umus , gratias Deo indelinenter"
+   },
+   "speaker": "Patriarch Peter",
+   "questions": [
+    "C6.S2",
+    "C11.S4"
+   ],
+   "establishes": "Thanks for the friar's teaching and the gifts, obedience to Rome, the pressures of living among others, and a plea for frequent envoys.",
+   "limit": "The patriarch's own admission, briefly stated; he says the envoy knows the matter better and will report it."
+  },
+  {
+   "id": "p6",
+   "label": "Elias of Mount Lebanon writes to Leo",
+   "ref": "Letter of Elias, February 1515",
+   "lines": [
+    99288,
+    99407
+   ],
+   "anchor": {
+    "line": 99296,
+    "words": "humili ego pauper ferviis Elias"
+   },
+   "speaker": "Elias, Mechadem of Mount Lebanon, of Besharri",
+   "questions": [
+    "C6.S2",
+    "C11.S4"
+   ],
+   "establishes": "Elias pledges obedience and reports living under Muslim rule, with goods plundered and attacks on the roads, which he says they resist.",
+   "limit": "One leader's view in a petition to the pope; the Latin calls the rule he lives under detestable."
+  }
+ ]
+}

@@ -159,7 +159,7 @@
   {
    "id": "c9",
    "field": "occasion",
-   "statement": "Bod says that while studying far from home he longed to know the fate of his country's church. Several earlier scholars' labours on it had never reached print.",
+   "statement": "Bod says that while studying far from home he longed to know the fate of his country's church. He names earlier histories, some never printed and others published.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -170,6 +170,10 @@
     {
      "line": 704,
      "words": "labores  in  publicum  minime  prodierunt"
+    },
+    {
+     "line": 720,
+     "words": "Trajecti  ad  Rhenum  anno  1728  pubUcavit."
     }
    ]
   },
@@ -330,7 +334,8 @@
     "C9.S5"
    ],
    "establishes": "The decree lets each embrace the religion he prefers without compulsion, support his preachers and use the sacraments, and forbids either party to attack the other.",
-   "limit": "A diet's decree as Bod quotes it; it speaks of two parties and does not show how it was kept."
+   "limit": "A diet's decree as Bod quotes it, speaking of two parties; it does not show how it was kept. Just before, in § 8, Bod reports Catholic religion put out of Transylvania in 1556.",
+   "read_with": "Lib. II, cap. 3, § 8, just above"
   },
   {
    "id": "p4",

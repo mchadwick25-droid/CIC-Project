@@ -163,9 +163,9 @@
   {
    "id": "c9",
    "field": "date",
-   "statement": "Bardy dates the council that deposed Paul to late 268. He sets aside Eusebius's apparent placing of it under Aurelian. Loofs, in 1924, also speaks of the synod of 268.",
+   "statement": "Bardy dates the council that deposed Paul to late 268, setting aside Eusebius's apparent placing of it under Aurelian. Loofs (1924) also gives 268; Hefele's history of the councils gives 269.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 11193,
@@ -179,6 +179,11 @@
      "line": 6449,
      "words": "die Synodalen von 268 haben",
      "file": "paul-samosata_paulus-von-samosata-fragmente-tu44-5-deu-grc_loofs1924.txt"
+    },
+    {
+     "line": 27342,
+     "words": "a great Synod in 269",
+     "file": "hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt"
     }
    ]
   },
@@ -339,7 +344,7 @@
    "ref": "Fragment II a",
    "lines": [
     15871,
-    15985
+    16029
    ],
    "anchor": {
     "line": 15934,

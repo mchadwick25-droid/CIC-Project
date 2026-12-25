@@ -1,0 +1,364 @@
+{
+ "schema_version": 1,
+ "work_key": "passiones-vitaeque-sanctorum-merovingici-mgh-srm-3/the-other-lives-in-the-volume-passiones-and-vitae-of-the-mer",
+ "file": "passiones-vitaeque-sanctorum-merovingici-mgh-srm-3-lat_krusch1896.txt",
+ "title": "Passions and Lives of saints of the Merovingian age (the rest of Krusch's volume, Latin)",
+ "row_ids": [
+  "passiones-vitaeque-sanctorum-merovingici-mgh-srm-3-lat_krusch1896--other-merovingian-lives"
+ ],
+ "work_lines": [
+  530,
+  51625
+ ],
+ "in_brief": "A large Latin collection of saints' Passions and Lives by many writers, named and unnamed, from widely different dates. The 1896 preface says a great part deserves little or no trust, and the editor calls several of the writers forgers. Some of those verdicts were disputed by other scholars.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume gathers Passions and Lives of saints from the Merovingian age, with some older ones.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Passiones vitaeque sanctorum aevi merovingici et antiquiorum aliquot"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The works are by many hands. Many are anonymous; others carry names such as Eucherius, Jonas, King Sisebut and Hincmar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2063,
+     "words": "AUCTORE EUCHERIO EPISCOPO LUGDUNENSI"
+    },
+    {
+     "line": 40066,
+     "words": "AUCTORE IONA"
+    },
+    {
+     "line": 49447,
+     "words": "A SISEBUTO REGE"
+    },
+    {
+     "line": 19281,
+     "words": "AUCTORE HINCMARO"
+    },
+    {
+     "line": 3,
+     "words": "Anonymous and named Merovingian hagiographers"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The texts were written centuries apart. Krusch puts Eucherius's account in the fifth century, while the Passion of Quirinus carries a closing date of 921, which one of its manuscripts omits.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2340,
+     "words": "saec. V. compositus a monachis Acaunensibus"
+    },
+    {
+     "line": 2050,
+     "words": "nongentesimo vigesimo primo"
+    },
+    {
+     "line": 2057,
+     "words": "haec om. 1 b, ubi subscr."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Several subjects belong to the sixth and early seventh centuries: Krusch gives Nicetius's birth as 513, Desiderius's death as 606/7, and Gaugericus's end between 623 and 626.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40920,
+     "words": "a. 513. natus, ab Artemia matre"
+    },
+    {
+     "line": 48748,
+     "words": "fuste percussus a. 606/7. interiit"
+    },
+    {
+     "line": 50931,
+     "words": "inter a. 623"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "These are writings in honour of saints and they report wonders. The Life of Gaugericus, for one, says the blind receive sight at his tomb.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51597,
+     "words": "ut ad eius sepulchrum cotidie mereatur caecitas"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The preface to the volume says the editor became ever surer that a great part of these Lives deserves little or no trust.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 502,
+     "words": "magis magisque de fide vel parva vel nulla"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "Krusch dates the Life of the Jura abbots after about 800 and calls its author a forger. Others, and he himself earlier, had held the author a near contemporary.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10485,
+     "words": "manifestum est non ante"
+    },
+    {
+     "line": 10351,
+     "words": "idque opinati sunt non solum Tillemontius"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The Life of Genovefa claims to be written eighteen years after her death. Krusch calls that a lie and gives the Life no authority; he notes that L. Duchesne had tried to refute him.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16126,
+     "words": "nullius auctoritatis est"
+    },
+    {
+     "line": 16134,
+     "words": "Id vero credi non potest, homoque mendax deprehenditur"
+    },
+    {
+     "line": 16158,
+     "words": "Argumenta mea refellere conatus est L. Duchesne"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Krusch ranks the author of the Life of Eptadius among forgers. He reports that Binding and Kaufmann had treated the Life as early.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 14748,
+     "words": "falsariorum choro aggregandus est"
+    },
+    {
+     "line": 14697,
+     "words": "summam ei vindicavit antiquitatem"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Krusch says Eucherius's account of the Agaune martyrs was adapted by the monks there, and lists the insertions that entered several manuscript families.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2340,
+     "words": "compositus a monachis Acaunensibus adaptandus erat"
+    },
+    {
+     "line": 2342,
+     "words": "codices B. C. D interpola"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "Occasions differ. King Sisebut says he writes Desiderius's life for imitation and to build up people to come.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49451,
+     "words": "Pro imitatione praesentium, pro aedificatione hominum futurorum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "Audiences differ. The writer on the Jura abbots addresses two brothers, John and Armentarius, who had pressed him to write.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10685,
+     "words": "Iohannes atque Armentari, vehementius amicum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The texts are in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Language: lat"
+    },
+    {
+     "line": 597,
+     "words": "VITA LUCII CONFESSORIS CURIENSIS"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is volume III of the Monumenta's Merovingian series, edited by Krusch in 1896. The preface says about 300 manuscripts served this volume and those to follow.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "rerum Merovingicarum III"
+    },
+    {
+     "line": 508,
+     "words": "CCC fere numero"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The same volume holds the Life of Caesarius of Arles, which has its own record.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 408,
+     "words": "Vitae Caesarii episcopi Arelaiensis libri duo"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Krusch says Hincmar, writing the Life of Remigius, invented the story of an older, larger Life that had been damaged and lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19290,
+     "words": "ideoque fabulam sibi excogitavit satis ingeniosam"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the preface and contents, lines 200-530, and the introductions sampled; places differ from Life to Life"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Soldiers refuse to hunt down Christians",
+   "ref": "Passion of the Martyrs of Agaune, chs. 4-13",
+   "lines": [
+    3090,
+    3479
+   ],
+   "anchor": {
+    "line": 3297,
+    "words": "Milites sumus, imperator, tui"
+   },
+   "speaker": "Eucherius, giving the soldiers' message to the emperor",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "A legion refuses orders against Christians, says it serves the emperor but God first, will fight enemies but not kill the innocent, and accepts death without resisting.",
+   "limit": "A later bishop's account of martyrs under Maximian. Eucherius gives the soldiers' message only as what it is reported to have been; it shows how the story was told, not what was certainly said."
+  },
+  {
+   "id": "p2",
+   "label": "A bishop welcomes guests and leads prayer",
+   "ref": "Life of Nicetius of Lyon, chs. 4-6",
+   "lines": [
+    41164,
+    41215
+   ],
+   "anchor": {
+    "line": 41195,
+    "words": "pedes eorum fideli famulatu"
+   },
+   "speaker": "An anonymous writer",
+   "questions": [],
+   "establishes": "Nicetius lodges upright visitors near his own room and washes their feet at night, keeps the daily hours of psalms, gives to the poor and leads litanies in drought.",
+   "limit": "Praise of one bishop in the pattern of a saint's Life; it shows the conduct admired, not a rule others followed. Krusch thinks it was written a few years before 592."
+  },
+  {
+   "id": "p3",
+   "label": "A king's account of a bishop brought down",
+   "ref": "Life or Passion of Desiderius of Vienne, chs. 1-4",
+   "lines": [
+    49451,
+    49548
+   ],
+   "anchor": {
+    "line": 49459,
+    "words": "Hic vir de stimate claro Romanis a parentibus"
+   },
+   "speaker": "King Sisebut",
+   "questions": [],
+   "establishes": "Sisebut praises Desiderius's learning, mercy and preaching, then tells how a noblewoman was coached to accuse him of forcing her sexually (stuprum), and how he was deposed, exiled and replaced.",
+   "limit": "A Visigothic king's strongly hostile portrait of Theuderic and Brunhild. It is one side's account of the charge and the deposition."
+  },
+  {
+   "id": "p4",
+   "label": "A bishop pleads for bound youths being sold",
+   "ref": "Life of Gaugericus of Cambrai, ch. 12",
+   "lines": [
+    51436,
+    51499
+   ],
+   "anchor": {
+    "line": 51437,
+    "words": "ligatis manibus, in itinere duceret"
+   },
+   "speaker": "An anonymous writer",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Gaugericus asks a trader to free bound youths (pueri) being taken for sale and is refused. While the trader sleeps they get away to the church, and he finds them there unbound before the bishop.",
+   "limit": "A miracle story about one bishop, which credits the escape to God's will. It shows that such sales and pleas could be told of, not any general church stand on slavery."
+  }
+ ]
+}

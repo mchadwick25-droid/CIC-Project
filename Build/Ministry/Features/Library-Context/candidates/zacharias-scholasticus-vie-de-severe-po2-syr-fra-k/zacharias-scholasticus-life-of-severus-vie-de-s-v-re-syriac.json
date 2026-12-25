@@ -1,0 +1,392 @@
+{
+ "schema_version": 1,
+ "work_key": "zacharias-scholasticus-vie-de-severe-po2-syr-fra-k/zacharias-scholasticus-life-of-severus-vie-de-s-v-re-syriac",
+ "file": "zacharias-scholasticus_vie-de-severe-po2-syr-fra_kugener1903.txt",
+ "title": "Zacharias Scholasticus, Life of Severus up to his becoming patriarch (Syriac with French)",
+ "row_ids": [
+  "zacharias-scholasticus_vie-de-severe-po2-syr-fra_kugener1903--life-of-severus-zacharias"
+ ],
+ "work_lines": [
+  303,
+  7511
+ ],
+ "in_brief": "A fellow student defends Severus against a pamphlet accusing him of pagan sacrifice. He tells of their studies at Alexandria and Beirut, of actions against paganism and magic, and of Severus's baptism, monastic life and road to Antioch. The Greek is lost; this is a Syriac version with French.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Syriac heading names Zacharias Scholasticus as writer and says he studied grammar, rhetoric and law with Severus at Alexandria and Beirut.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 307,
+     "words": "ui a ele eerite par Zacharie le Scholastique"
+    },
+    {
+     "line": 307,
+     "words": "lequel Eetudia avee Severe"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The narrator says he shared Severus's teachers and occupations from early youth in Alexandria and Phoenicia, and that many fellow students still alive can confirm his account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 526,
+     "words": "avec lequel j’ai ete, des sa premiere jeunesse"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "A friend has read a pamphlet bought in the Royal Portico that attacks Severus, saying among other things that he was caught offering pagan sacrifices in Phoenicia. Zacharias writes in answer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 384,
+     "words": "libraires &tablis dans le Portique"
+    },
+    {
+     "line": 469,
+     "words": "On l’a aussi surpris offrant des sacrifices paiens"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The work is framed as a talk with an unnamed friend, who fears that simple readers may form a bad opinion of Severus from the pamphlet.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 458,
+     "words": "J’ai peur que des lecteurs"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a Life told in answer to a friend's request, and it stops at Severus's becoming patriarch. The narrator leaves later events to others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7498,
+     "words": "jusqu’ä son patriarcat"
+    },
+    {
+     "line": 7502,
+     "words": "sur ton invitation, pour la gloire"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The narrator stands against Chalcedon's side in his church: in Beirut he did not share communion with the bishops of Phoenicia, but with the fathers of Egypt and Palestine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5005,
+     "words": "Je ne communiais pas avec les"
+    },
+    {
+     "line": 5005,
+     "words": "mais avec les saints Peres d’Egypte et de Palestine"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "It was written after Severus became patriarch of Antioch, and apparently while the emperor who approved his election still reigned, since it calls him \"our pious emperor\".",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7249,
+     "words": "Notre pieux empereur approuva le choix"
+    },
+    {
+     "line": 7498,
+     "words": "jusqu’ä son patriarcat"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Hamilton and Brooks, in their 1899 introduction to another work, date this Life between 511 and 518.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "zachariah-rhetor_chronicle_hamiltonbrooks1899.txt",
+     "line": 365,
+     "words": "511 and 518 wrote a Life of Severus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Hamilton and Brooks (1899) identify the author with Zachariah of Gaza, who also wrote an Ecclesiastical History and, perhaps after accepting Chalcedon, became bishop of Mitylene.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "zachariah-rhetor_chronicle_hamiltonbrooks1899.txt",
+     "line": 350,
+     "words": "There can therefore be little"
+    },
+    {
+     "file": "zachariah-rhetor_chronicle_hamiltonbrooks1899.txt",
+     "line": 364,
+     "words": "Ecclesiastical History of the years"
+    },
+    {
+     "file": "zachariah-rhetor_chronicle_hamiltonbrooks1899.txt",
+     "line": 366,
+     "words": "made bishop of"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "place",
+   "statement": "The narrator says a trial that befell his father forced him to come to \"this imperial city\" and practise as an advocate there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6189,
+     "words": "me forca de venir dans cette ville"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The editor Kugener says the Life was first written in Greek, that the Greek is lost, and that a Syriac version preserves it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "primitivement en grec, mais le texte grec en est perdu"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Kugener says the Syriac of this Life has reached us in the Berlin manuscript Sachau 321.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 183,
+     "words": "litterature syriaque nous en a heureusement"
+    },
+    {
+     "line": 185,
+     "words": "ms. Sachau 321"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Kugener (1903) prints the Syriac with his French translation, correcting Spanuth's 1893 edition. He says some difficulties of the text remain unsolved.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 190,
+     "words": "La Vie composde par Zacharie a et6 publiee par M. Spanuth"
+    },
+    {
+     "line": 224,
+     "words": "Ge n’est pas que toutes les diffieultes du texte"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "Kugener's notice (lines 166-232) and the start and end of the Life: no year of writing found; the introduction Kugener announces for a third part is not in the notice's part of this file"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The pamphlet against Severus and why the story is told",
+   "ref": "Opening dialogue",
+   "lines": [
+    303,
+    532
+   ],
+   "anchor": {
+    "line": 458,
+    "words": "J’ai peur que des lecteurs"
+   },
+   "speaker": "Zacharias, in dialogue with an unnamed friend who has read the pamphlet",
+   "questions": [],
+   "establishes": "What the pamphlet is said to charge, what the friend fears, and the narrator's claim to have been with Severus from youth.",
+   "limit": "The pamphlet is known here only as reported by a defender. The dialogue is the frame the author chose."
+  },
+  {
+   "id": "p2",
+   "label": "Students and monks destroy the idols of Menouthis",
+   "ref": "Alexandria section",
+   "lines": [
+    1649,
+    2159
+   ],
+   "anchor": {
+    "line": 1923,
+    "words": "Nous passons done toute la nuit"
+   },
+   "speaker": "Zacharias as a participant",
+   "questions": [
+    "C9.S5",
+    "C11.S2"
+   ],
+   "establishes": "How students, clergy and monks, backed by the patriarch Peter, uncovered a hidden shrine, demolished the house, burned idols and paraded others in Alexandria.",
+   "limit": "A participant on the attacking side tells it, with hostility to the pagans. It is one episode at Alexandria, as he presents it.",
+   "read_with": "The beating of Paralios and the appeal to the prefect, lines 1396-1648."
+  },
+  {
+   "id": "p3",
+   "label": "Severus asks how to be saved; Zacharias answers",
+   "ref": "Beirut section",
+   "lines": [
+    2978,
+    3262
+   ],
+   "anchor": {
+    "line": 2978,
+    "words": "Dieu ta envoy& A cause de moi"
+   },
+   "speaker": "Zacharias instructing Severus, then not yet baptised",
+   "questions": [
+    "C4.S1",
+    "C1.S3",
+    "C4.S5"
+   ],
+   "establishes": "One student's account of creation, fall, law, incarnation, cross as ransom, resurrection and saving baptism, followed by advice on conduct and evening prayer.",
+   "limit": "Written years later by the speaker himself; it shows how he presented the faith, not a church's formal catechesis."
+  },
+  {
+   "id": "p4",
+   "label": "A law students' circle for reading and prayer",
+   "ref": "Beirut section",
+   "lines": [
+    3266,
+    3625
+   ],
+   "anchor": {
+    "line": 3541,
+    "words": "Evagrios etait le prösident de cette sainte association"
+   },
+   "speaker": "Zacharias as a member",
+   "questions": [
+    "C7.S3",
+    "C7.S5"
+   ],
+   "establishes": "How students set weekly times to read church writers, met for evening prayer, and admired their leader's daily fasting and vigils.",
+   "limit": "Describes one circle of devout students in Beirut, praised by a member; its leader's austerity is not shown as ordinary practice."
+  },
+  {
+   "id": "p5",
+   "label": "Magic books denounced and burned in Beirut",
+   "ref": "Beirut section",
+   "lines": [
+    4119,
+    4469
+   ],
+   "anchor": {
+    "line": 4397,
+    "words": "Chacun regardait brüler les livres de magie"
+   },
+   "speaker": "Zacharias as a participant",
+   "questions": [
+    "C13.S6",
+    "C9.S5"
+   ],
+   "establishes": "How the group reported students who held magic books, searched with the bishop's clergy, and burned the books before a church, with readings of their contents.",
+   "limit": "Told by one of the searchers. The list of what the books taught is his report of readings made as they were burned."
+  },
+  {
+   "id": "p6",
+   "label": "Severus puts off baptism, then is baptised",
+   "ref": "Beirut and Tripoli",
+   "lines": [
+    4869,
+    5306
+   ],
+   "anchor": {
+    "line": 5005,
+    "words": "Je ne communiais pas avec les"
+   },
+   "speaker": "Zacharias, with speeches by Evagrius and Severus",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "Why Severus hesitated, the pressure to receive baptism at once, the choice of sponsor, instruction by catechetical homilies, and the baptism at a martyr's shrine.",
+   "limit": "One man's baptism among devout students, told to clear him of the pamphlet's charge. The speeches are the author's rendering."
+  },
+  {
+   "id": "p7",
+   "label": "Daily life in the monastery founded by Peter the Iberian",
+   "ref": "Palestine section",
+   "lines": [
+    6045,
+    6133
+   ],
+   "anchor": {
+    "line": 6046,
+    "words": "genre de vie que l’on menait dans le couvent"
+   },
+   "speaker": "Zacharias, who had visited the monastery",
+   "questions": [
+    "C7.S3",
+    "C12.S1"
+   ],
+   "establishes": "The monks' vigils, prayer, little manual work to feed themselves and the needy, scripture meditation, and silence.",
+   "limit": "An admiring portrait of one monastery near Gaza, stressing its strictness."
+  },
+  {
+   "id": "p8",
+   "label": "Nephalius, the expulsion of monks and Severus's appeal to the emperor",
+   "ref": "Palestine and Constantinople",
+   "lines": [
+    6519,
+    6860
+   ],
+   "anchor": {
+    "line": 6649,
+    "words": "A la fin, Nephalios osa prendre la delense"
+   },
+   "speaker": "Zacharias",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "How a quarrel over Chalcedon led to monks being driven from their houses, and how Severus went to the emperor, who ordered them restored and wrote to them.",
+   "limit": "Sharply hostile to Nephalius and favourable to Severus and the emperor; the other side is not heard."
+  }
+ ]
+}

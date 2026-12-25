@@ -1,0 +1,511 @@
+{
+ "schema_version": 1,
+ "work_key": "sebeos-histoire-d-heraclius-fra-macler1904/sebeos-history-histoire-d-heraclius-french",
+ "file": "sebeos_histoire-d-heraclius-fra_macler1904.txt",
+ "title": "Sebeos, History of Heraclius (Macler's French translation of 1904)",
+ "row_ids": [
+  "sebeos_histoire-d-heraclius-fra_macler1904--histoire-d-heraclius"
+ ],
+ "work_lines": [
+  836,
+  9125
+ ],
+ "in_brief": "A seventh-century Armenian history credited to Bishop Sebeos, here in Macler's French of 1904. It follows Persia, Byzantium, Armenia and the first Arab conquests, and preserves church letters. It writes against the Council of Chalcedon. The scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Stephen of Taron, in a held German translation, lists among earlier Armenian histories one of Heraclius written by Bishop Sebeos.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "stepanos-taron_armenische-geschichte-deu_gelzer-burckhardt1907.txt",
+     "line": 201,
+     "words": "die  Geschichte  des  Herakl,  die  durch  Bischof  Sebeos"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Macler calls the title, History of Heraclius, rather inaccurate. The wars of Heraclius and Khosrau II are the pivot, but much else is told, ending with the Arab invasions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 291,
+     "words": "Histoire tfHeraclius, expression assez"
+    },
+    {
+     "line": 295,
+     "words": "H^raclius avec Xosrov II"
+    },
+    {
+     "line": 297,
+     "words": "La fin de I'ouvrage retrace"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "Macler judges this above all a priest's work, from which a historian of the church may perhaps glean more than a political historian.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 302,
+     "words": "L'ceuvre de Seb£os est avant tout celle d'un pr£tre"
+    },
+    {
+     "line": 304,
+     "words": "L'historien de TEglise aura peut-"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The narrative runs to Muawiya's victory, which Macler dates to 661. He places the writing in the third quarter of the seventh century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9123,
+     "words": "Moavia Cut devenu puissant et les eut tous vaincus"
+    },
+    {
+     "line": 324,
+     "words": "Seb£os ecrivit son histoire dans"
+    },
+    {
+     "line": 9130,
+     "words": "En 661 ; fonriation do la dvnaslio"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The work is Armenian. This is Frédéric Macler's French translation, which Meillet revised in manuscript and in proof.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 189,
+     "words": "TRADUITE DE L'ARMENIEN ET ANNOTEE"
+    },
+    {
+     "line": 502,
+     "words": "M. Meillet, qui voulut bien revoir"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Macler says both Armenian editions, Constantinople 1851 and Patkanian's of 1879, rest on a single Etchmiadzin manuscript. He translated from the 1879 one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 358,
+     "words": "ont ete faites sur un manuscrit unique de la bibliotheque"
+    },
+    {
+     "line": 423,
+     "words": "C'est sur celte edition qua oto failc la"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "The editions print three books. Macler translates only the third; he judges the first not by Sebeos and the second a compilation using a writer three centuries later.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 428,
+     "words": "elle n'est manifestement pas de Sebeos"
+    },
+    {
+     "line": 431,
+     "words": "deuxieme partie est une compilation de Moise de Xoren"
+    },
+    {
+     "line": 483,
+     "words": "Le livre III constitue & lui seul l'histoire de Seb"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The prologue says others have written of Vardan's war and its martyrs, then lists the later events the narrator means to tell in summary. Macler calls one clause there incomprehensible.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 877,
+     "words": "a 6t6 £crit de la main des autres"
+    },
+    {
+     "line": 906,
+     "words": "voiI& ce que j'ai voulu vous"
+    },
+    {
+     "line": 911,
+     "words": "Ce passage est incomprehensible"
+    },
+    {
+     "line": 915,
+     "words": "Ce passage est incomprehensible"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The narrative carries documents inside it, among them letters between Modestos of Jerusalem and the catholicos Kumitas, and an Armenian reply to the emperor it calls Constantine, grandson of Heraclius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4873,
+     "words": "Lettre du preHre Modestos au seigneur Kumitas"
+    },
+    {
+     "line": 7305,
+     "words": "Texte de la r^ponse k la lettre arriv^e en Arm&iie"
+    },
+    {
+     "line": 7278,
+     "words": "sous le roi Constantin, petit-fils"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Ter-Minassiantz (1904) says the Armenian letter to Constans, his source for Khosrau's church assembly, is preserved in Sebeos and, after him, in Stephen Asolik (Stephen of Taron).",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "ter-minassiantz_armenische-kirche-in-ihren-beziehungen-zu-den-syrischen-kirchen-tu26-deu_1904.txt",
+     "line": 32218,
+     "words": "Dieser  wichtige  Brief  ist  bei  Sebeos"
+    },
+    {
+     "file": "ter-minassiantz_armenische-kirche-in-ihren-beziehungen-zu-den-syrischen-kirchen-tu26-deu_1904.txt",
+     "line": 32219,
+     "words": "nach  ihm  bei  Stephanos  Asolik"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The narrator writes against Chalcedon. He calls the catholicos Nerses III virtuous in conduct, yet says he hid bitter poisons while planning to bring the Armenians to that council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8481,
+     "words": "homme k la conduite vertueuse"
+    },
+    {
+     "line": 8483,
+     "words": "faire adherer auconcile de Chalcedoine les Armeniens"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Braun and Ter-Minassiantz link Khosrau II's assembly here with an East Syrian record. Here the king orders Christians under him to hold the Armenians' faith; there the East Syrians' confession gets no answer.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7489,
+     "words": "Que tons les chretiens qui sont sous mon"
+    },
+    {
+     "file": "synodicon-orientale_das-buch-der-synhados-deu_braun1900.txt",
+     "line": 16142,
+     "words": "erhielten sie keine Antwort"
+    },
+    {
+     "file": "synodicon-orientale_das-buch-der-synhados-deu_braun1900.txt",
+     "line": 14984,
+     "words": "Diese Disputation ist viell. identisch mit jener Synode"
+    },
+    {
+     "file": "ter-minassiantz_armenische-kirche-in-ihren-beziehungen-zu-den-syrischen-kirchen-tu26-deu_1904.txt",
+     "line": 32383,
+     "words": "Vgl.  auch  Braun,  Synhados,  S.  307"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "It carries hostile material about Jews, in the narrator's account and in Modestos's letter, which welcomes their expulsion. Macler calls the text unintelligible where the letter sets 'the murderers of the Lord' beside 'the Jews'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4958,
+     "words": "meurtriers du Seigneur et les JuifsW"
+    },
+    {
+     "line": 6759,
+     "words": "Je dirai encore les desseins des Juifs insurg"
+    },
+    {
+     "line": 4962,
+     "words": "les bannir de sa sainte ville"
+    },
+    {
+     "line": 4987,
+     "words": "inintelligible mp"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held file is raw, uncorrected OCR with footnotes running into the text. Macler also marks places where the Armenian is corrupt. Check any quotation against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "Provenance note: Raw, uncorrected djvu OCR"
+    },
+    {
+     "line": 7457,
+     "words": "Passage corrompu, traduit d'apres"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Macler takes Sebeos for a contemporary who saw most of what he tells, but who reports events without critical examination and gives no sign of written sources.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 255,
+     "words": "d'un historien qui a assist"
+    },
+    {
+     "line": 257,
+     "words": "sans les soumettre k un examen critique"
+    },
+    {
+     "line": 263,
+     "words": "Sebeos ne donne aucune indication de sources ecrites"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The held studies date Khosrau's assembly differently. Ter-Minassiantz puts it after Jerusalem's fall in 614, perhaps in 616. The East Syrian record gives the king's twenty-third year, which Braun counts from June 612.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "ter-minassiantz_armenische-kirche-in-ihren-beziehungen-zu-den-syrischen-kirchen-tu26-deu_1904.txt",
+     "line": 32267,
+     "words": "angesetzt  werden  und  zwar  vielleicht  auf  616"
+    },
+    {
+     "file": "synodicon-orientale_das-buch-der-synhados-deu_braun1900.txt",
+     "line": 14954,
+     "words": "zigsten Jahre des Kosrav Bar Hormizd"
+    },
+    {
+     "file": "synodicon-orientale_das-buch-der-synhados-deu_braun1900.txt",
+     "line": 15073,
+     "words": "Beginnt 21. Juni 612"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Macler's introduction, lines 250-505; prologue, lines 836-908; ending, lines 8980-9125"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "Macler's introduction, lines 250-505; prologue, lines 836-908; ending, lines 8980-9125"
+  },
+  {
+   "field": "place",
+   "looked_in": "Macler's introduction, lines 250-505; prologue, lines 836-908"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Maurice orders Chalcedon preached in Armenia",
+   "ref": "ch. IX",
+   "lines": [
+    2794,
+    2815
+   ],
+   "anchor": {
+    "line": 2799,
+    "words": "Par un nouvel 6dit de lempereur"
+   },
+   "speaker": "Narrator",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "An imperial edict to preach Chalcedon; many clergy and faithful resist or leave, others join for ambition, and the Armenian patriarchate splits between Moses and John.",
+   "limit": "An anti-Chalcedonian Armenian account, brief, with its own judgment of those who accepted."
+  },
+  {
+   "id": "p2",
+   "label": "The Christian queen Shirin at the Persian court",
+   "ref": "ch. IV",
+   "lines": [
+    2334,
+    2361
+   ],
+   "anchor": {
+    "line": 2340,
+    "words": "tr&s belle, originaire du Xuzastan"
+   },
+   "speaker": "Narrator; includes decrees attributed to Khosrau II",
+   "questions": [],
+   "establishes": "Shirin, Khosrau II's Christian queen, builds a convent and church near the palace; the king forbids conversion either way; Christians bring the Gospel to his door at Palm Sunday.",
+   "limit": "One Armenian account. Macler judges the bracketed lines on magi martyrs an interpolation."
+  },
+  {
+   "id": "p3",
+   "label": "General Mzez presses the catholicos Ezr into communion",
+   "ref": "ch. XXIX",
+   "lines": [
+    6166,
+    6212
+   ],
+   "anchor": {
+    "line": 6168,
+    "words": "11 dit au catholicos Ezr d'aller"
+   },
+   "speaker": "Narrator",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Under threat of a rival catholicos, Ezr asks Heraclius for a confession of faith, receives one anathematising Nestorius but not Chalcedon, goes to the emperor and returns rewarded.",
+   "limit": "The narrator's account of one catholicos; the chapter summary at its head calls this accepting Chalcedon under pressure.",
+   "read_with": "The chapter summary, line 6108."
+  },
+  {
+   "id": "p4",
+   "label": "Muhammad and the first Arab conquests",
+   "ref": "ch. XXX",
+   "lines": [
+    6333,
+    6470
+   ],
+   "anchor": {
+    "line": 6375,
+    "words": "A cette £poque, il y avail un des enfants"
+   },
+   "speaker": "Narrator",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "An early Christian account: Muhammad, a merchant well versed in the story of Moses, preaches the God of Abraham, gives rules of life and claims the promised land for Ishmael's sons.",
+   "limit": "A Christian Armenian outsider's view through biblical categories, which gives Jews a role at the start; it is not a Muslim source. Macler says Sebeos sees the invasion as God's punishment of the Greeks."
+  },
+  {
+   "id": "p5",
+   "label": "Khosrau II's assembly on the councils",
+   "ref": "ch. XXXIII, inside the reply to the emperor",
+   "lines": [
+    7339,
+    7495
+   ],
+   "anchor": {
+    "line": 7351,
+    "words": "Xosrov fils d'Ormizd, apr^s la captivity"
+   },
+   "speaker": "The Armenian catholicos, bishops, nobles and general, writing to the emperor",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "As the Armenians tell it, the Persian king summons bishops, hears the claims for four councils, takes sworn testimony from the captive patriarch of Jerusalem and rules for the Armenian faith.",
+   "limit": "A party's own account in a letter defending its position, with passages Macler marks as corrupt or incomplete.",
+   "read_with": "Claims c12 and c16, on the East Syrian record of a disputation at Khosrau's court and on the date."
+  },
+  {
+   "id": "p6",
+   "label": "The Armenians' answer on the councils",
+   "ref": "ch. XXXIII, end of the reply to the emperor",
+   "lines": [
+    8038,
+    8135
+   ],
+   "anchor": {
+    "line": 8044,
+    "words": "Et pour les autres conciles"
+   },
+   "speaker": "The Armenian catholicos, bishops, nobles and general, writing to the emperor",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "They stand on Gregory's teaching and Nicaea, say they do not truly know the other councils, note that older teachers approved Constantinople, refuse Chalcedon and Leo's Tome, and confess one Christ.",
+   "limit": "The Armenian side of a dispute, stating opponents' teaching in its own terms. Macler calls part very obscure, and the sentence on Ephesus's leaders reads oddly as printed."
+  },
+  {
+   "id": "p7",
+   "label": "The emperor at Dvin: the bishop who would not commune",
+   "ref": "ch. XXXV",
+   "lines": [
+    8471,
+    8579
+   ],
+   "anchor": {
+    "line": 8486,
+    "words": "le concile de Chalc"
+   },
+   "speaker": "Narrator, with reported speech of the emperor and an unnamed bishop",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "A Chalcedonian liturgy before the emperor; one bishop withholds communion, defends himself by the signed document of four years before, then communes at the emperor's order.",
+   "limit": "Told by a narrator hostile to the catholicos; the bishop's humble speech and final obedience should both be kept."
+  },
+  {
+   "id": "p8",
+   "label": "The Persian capture of Jerusalem",
+   "ref": "ch. XXIV",
+   "lines": [
+    4719,
+    4869
+   ],
+   "anchor": {
+    "line": 4738,
+    "words": "Alors Xopeam,"
+   },
+   "speaker": "Narrator",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Jerusalem submits, then rises; Christians kill many Jews in the fighting. The Persians besiege it, slaughter inhabitants and carry off the patriarch Zacharias and the cross. The king then orders rebuilding and expels the Jews.",
+   "limit": "An Armenian account hostile to the Jews, whom it accuses of crimes against Christians. Its casualty figures are its own, and Macler notes that the two editions differ on the dead.",
+   "read_with": "The letters of Modestos and Kumitas, lines 4871-5263."
+  }
+ ]
+}

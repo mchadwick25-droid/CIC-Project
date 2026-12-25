@@ -1,0 +1,401 @@
+{
+ "schema_version": 1,
+ "work_key": "dallet-histoire-de-l-eglise-de-coree-t1-fra-1874/dallet-histoire-de-l-eglise-de-coree-tome-1-1874",
+ "file": "dallet_histoire-de-l-eglise-de-coree-t1-fra_1874.txt",
+ "title": "Dallet's History of the Church of Korea, volume 1 (1874)",
+ "row_ids": [
+  "dallet_histoire-de-l-eglise-de-coree-t1-fra_1874--dallet-histoire-de-l-eglise-de-coree-tome-1-1874"
+ ],
+ "work_lines": [
+  58,
+  33070
+ ],
+ "in_brief": "A French missionary's history of Korea's Catholics from 1784 to 1831, with a long introduction on the country. It draws on missionaries' letters and translated Korean accounts, quoting some at length. It writes from the Church's side and calls its dead martyrs.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author is Charles Dallet of the Paris Foreign Missions Society. He says a long illness kept him from his mission and that obedience set him this task.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100,
+     "words": "PAR CH. DA.LLET"
+    },
+    {
+     "line": 418,
+     "words": "Forcément éloigné de ma mission"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page is dated 1874. The preface says the Korean church had by then grown for eighty years under a persecution still going on.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1874"
+    },
+    {
+     "line": 190,
+     "words": "son Église, depuis quatre-vingts ans"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a mission history with a long introduction on Korea's land, government and customs, then a narrative built around the trials and deaths of Christians, often quoting letters at length.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 290,
+     "words": "L'histoire proprement dite est précédée"
+    },
+    {
+     "line": 404,
+     "words": "cité les lettres"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "This volume's history runs from 1784 to 1831, after an opening chapter on the sixteenth-century Japanese invasion and Korean Christians in Japan. The held file's header, which says it reaches 1866, is mistaken.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32950,
+     "words": "royaume en Vicariat apostolique. 1784-1831"
+    },
+    {
+     "line": 32963,
+     "words": "Invasion des Japonais en Corée"
+    },
+    {
+     "line": 9,
+     "words": "to the persecution of 1866"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Dallet says the history rests on missionaries' letters and translated Korean accounts. For the years before European priests, Bishop Daveluy gathered most documents from 1857, questioning eyewitnesses under oath.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 320,
+     "words": "est faite avec les lettres des"
+    },
+    {
+     "line": 336,
+     "words": "sous la foi du serment"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "He reports that Daveluy's Chinese and Korean originals burned in 1863, that local copies were destroyed in persecution, and that translations survive only in the seminary's archives.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 383,
+     "words": "originaux chinois et coréens recueillis"
+    },
+    {
+     "line": 380,
+     "words": "les traductions envoyées en"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "Dallet warns that hidden and hunted missionaries could not always check what they heard, and that what holds in one province may not hold in another.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 310,
+     "words": "Quant à l'exactitude de ces renseignements"
+    },
+    {
+     "line": 308,
+     "words": "de vérifier par"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "A footnote says Daveluy's accounts of the earliest period are mostly literal translations of Korean documents, which the writer uses to explain their ornate style.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15197,
+     "words": "traduction littérale des documents originaux"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Dallet writes for Catholic readers in Europe, hoping to correct doubts about missions, stir prayer and vocations, and also keep the martyrs' record for Korea's Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 218,
+     "words": "dissiper quel"
+    },
+    {
+     "line": 393,
+     "words": "pour les chrétiens de Corée"
+    },
+    {
+     "line": 435,
+     "words": "susciter quelques vocations"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "He tells the story as a struggle between Christ and Hell and calls Korean ancestor rites superstitious. Officials and Korean critics are seen through that judgement.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 199,
+     "words": "les angoisses de cette lutte"
+    },
+    {
+     "line": 16198,
+     "words": "le culte superstitieux rendu aux parents"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Dallet states that in calling people saints or martyrs he follows ordinary Catholic speech and does not prejudge the Church's official decision.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 163,
+     "words": "je déclare qu'en employant"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The book is in French. Dallet keeps the differing spellings of Korean names found in missionaries' letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 349,
+     "words": "J'ai cru devoir respecter ces différences"
+    },
+    {
+     "line": 6,
+     "words": "Language: fra"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held file is uncorrected scan text of the Paris 1874 volume. It also carries a letter of Pius IX to Dallet dated 27 September 1875, later than the title page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Histoire de l'Eglise de Coree"
+    },
+    {
+     "line": 500,
+     "words": "septembre de l'an 1875"
+    },
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Pius IX's letter, found in this copy, praises the two volumes as making known a Korean history unknown until then.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 455,
+     "words": "en deux volumes"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "dedication, preface and opening of Part One, lines 110-480 and 14600-14640, beyond the task laid on Dallet by obedience"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Dallet on where his facts come from",
+   "ref": "Preface",
+   "lines": [
+    299,
+    425
+   ],
+   "anchor": {
+    "line": 320,
+    "words": "est faite avec les lettres des"
+   },
+   "speaker": "Charles Dallet",
+   "questions": [
+    "C16.S3",
+    "C16.S4"
+   ],
+   "establishes": "He names his materials, their losses and limits, and Daveluy's work of collecting and translating, and says he often quotes letters rather than summarising them.",
+   "limit": "The author's own defence of his sources. Originals he reports lost cannot be checked through this book."
+  },
+  {
+   "id": "p2",
+   "label": "Scholars read Christian books, and one is baptised in Beijing",
+   "ref": "Part 1, Book I, ch. 2",
+   "lines": [
+    15270,
+    15560
+   ],
+   "anchor": {
+    "line": 15460,
+    "words": "Au printemps de l'année kap-tsin"
+   },
+   "speaker": "Dallet, quoting Korean accounts and a Beijing missionary's letter",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Korean scholars studied Christian books brought from China; Ni Seng-houn was baptised Peter in Beijing; after he brought books back in 1784, Piek-i began preaching.",
+   "limit": "A missionary history's account of origins, partly from translated Korean relations with, by its own note, an ornate style."
+  },
+  {
+   "id": "p3",
+   "label": "Lay Christians appoint their own bishop and priests",
+   "ref": "Book I, ch. 3",
+   "lines": [
+    15975,
+    16150
+   ],
+   "anchor": {
+    "line": 15977,
+    "words": "la hiérarchie"
+   },
+   "speaker": "Dallet, reporting the Korean converts and the bishop of Beijing's answer",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Believers chose a bishop and priests who preached, baptised and gave communion for nearly two years, then doubted, stopped, and wrote to Beijing, whose bishop confirmed they could not act as priests.",
+   "limit": "Dallet judges all but their baptisms null. He draws on what he calls memoirs of the time and on a later recollection by a relative of one of these priests."
+  },
+  {
+   "id": "p4",
+   "label": "Paul and Jacques refuse the ancestor rites and are beheaded",
+   "ref": "Book I, ch. 4",
+   "lines": [
+    16588,
+    17127
+   ],
+   "anchor": {
+    "line": 17116,
+    "words": "aux tablettes de leurs"
+   },
+   "speaker": "Paul Ioun's own account of the hearing, then Dallet",
+   "questions": [
+    "C9.S1",
+    "C12.S5"
+   ],
+   "establishes": "Questioned, both admit ending the sacrifices to their dead; Paul argues that tablets are only wood, admits burning his, and is beaten. Told at the end to honour the tablets, both refuse and die.",
+   "limit": "Read Paul's account with Dallet's note that the two at first concealed burning the tablets. It is told from the Christians' side.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p5",
+   "label": "Colombe Kang in prison and at execution",
+   "ref": "Book III, ch. 1",
+   "lines": [
+    22046,
+    22146
+   ],
+   "anchor": {
+    "line": 22050,
+    "words": "Colombe Kang, dont nous avons"
+   },
+   "speaker": "Dallet",
+   "questions": [
+    "C8.S2",
+    "C9.S2"
+   ],
+   "establishes": "Kang keeps silent under torture about the priest, argues from Confucius before judges, urges her stepson not to give up, and dies in 1801 with four women.",
+   "limit": "Admiring narrative by a missionary writing decades later; the priest's life she wrote in prison is reported lost."
+  },
+  {
+   "id": "p6",
+   "label": "A young woman writes to her sisters from prison",
+   "ref": "Book III, ch. 3, letter of Lutgarde Ni",
+   "lines": [
+    23395,
+    23912
+   ],
+   "anchor": {
+    "line": 23402,
+    "words": "A mes deux"
+   },
+   "speaker": "Lutgarde Ni, in a letter given by Dallet in French",
+   "questions": [
+    "C8.S1",
+    "C8.S5",
+    "C3.S6"
+   ],
+   "establishes": "She tells of her arrest, the wish for martyrdom, a marriage kept as brother and sister, grief for her family, counsel on her mother's care, and hope of meeting again in heaven.",
+   "limit": "Given from copies kept by Christian families, through translation. Dallet frames it with high praise."
+  },
+  {
+   "id": "p7",
+   "label": "Korean Christians beg the Pope for priests",
+   "ref": "Book IV, ch. 1, letter of 1811",
+   "lines": [
+    26924,
+    27237
+   ],
+   "anchor": {
+    "line": 26924,
+    "words": "Lettre des chrétiens de Corée au souverain"
+   },
+   "speaker": "'Francis and the other Christians of Korea', to the Pope",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "They say faith first came by books, a priest was later killed, over ten thousand know God, and they ask urgently for missionaries, by sea.",
+   "limit": "A petition, signed with a name Dallet thinks probably assumed; its numbers are the writers' own, and Dallet corrects one of them. It is read in translation."
+  }
+ ]
+}

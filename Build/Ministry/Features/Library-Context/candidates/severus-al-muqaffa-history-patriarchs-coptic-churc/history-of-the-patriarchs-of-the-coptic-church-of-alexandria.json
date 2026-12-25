@@ -1,0 +1,436 @@
+{
+ "schema_version": 1,
+ "work_key": "severus-al-muqaffa-history-patriarchs-coptic-churc/history-of-the-patriarchs-of-the-coptic-church-of-alexandria",
+ "file": "severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt",
+ "title": "History of the Patriarchs of the Coptic Church of Alexandria",
+ "row_ids": [
+  "severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904--history-of-the-patriarchs-of-the-coptic-church-of-alexandria"
+ ],
+ "work_lines": [
+  87,
+  48575
+ ],
+ "in_brief": "Lives of Alexandria's patriarchs, translated into Arabic from Coptic and Greek histories and compiled by Severus. It takes the side that rejected the council of Chalcedon. This file holds Mark to Theonas and Peter I to Benjamin I.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The third preface speaks as Severus, the compiler: he asked fellow Christians to help translate the histories they found, and added accounts of patriarchs he had himself seen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2002,
+     "words": "ol this history, Scverus, son of Al-Mukalfa, the compiler"
+    },
+    {
+     "line": 2134,
+     "words": "begged them to assist me in trans"
+    },
+    {
+     "line": 2252,
+     "words": "And 1 added to the rest what l knew of the histories"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "The opening of the first history says the author collected his material from the monastery of Saint Macarius and monasteries of Upper Egypt, and had a deacon, Michael, translate some documents from Coptic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2933,
+     "words": "histories of the holy Church. The author says"
+    },
+    {
+     "line": 2935,
+     "words": "the religious deacon, Michael, son of"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Evetts places Severus towards the end of the tenth century, and says the series of patriarchs' lives was continued to the twelfth, with appendices reaching the nineteenth.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 163,
+     "words": "la (in du dixieme siecle, mais la serie"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "Evetts says Severus, bishop of El-Eschmounein in Upper Egypt, wrote to refute the rival historian Eutychius, the Melkite patriarch of Alexandria.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 144,
+     "words": "vere, eveque d’El-Eschmounein dans la Haute-Egypte"
+    },
+    {
+     "line": 162,
+     "words": "Ce prelat qui a ecrit pour refuter"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "Evetts says the history of the first centuries rests above all on Eusebius and some early Acts.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 147,
+     "words": "C’est surtout sur Eusebe et sur quelques Actes"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Evetts calls it the Coptic book of pontiffs, with lives by contemporaries from the seventh century on, naming John the Deacon (under Michael I) and the archdeacon George (under Simon).",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 135,
+     "words": "est le Liber Pontifiealis Je"
+    },
+    {
+     "line": 156,
+     "words": "par des auteurs contemporains, tels"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The compiler says the histories were found in Coptic and Greek and put into Arabic, because most people in Egypt did not know Coptic or Greek.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2135,
+     "words": "lating the histories that we found written in the Coptic and Greek languages"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The preface aims the Arabic translation at present-day readers in Egypt, so that they might be satisfied with it when they read it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2136,
+     "words": "current among the people of the present day"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The second preface prays that its readers may understand the histories, obey the holy patriarchs, follow in their footsteps and stay attached to their faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 707,
+     "words": "that we may understand what we read"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Evetts says some lives were first written in Coptic, but that one cannot know how far the translating Severus speaks of extends.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 160,
+     "words": "Quelques-unes de ces biographies ont ete ecrites d’abord en copte"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "authorship",
+   "statement": "The second preface says a 'poor brother' put the documents into one volume, completed only at the end of his eightieth year. Whether this brother is Severus or a later hand is unclear.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 609,
+     "words": "of the celebrated father, Abba Scverus"
+    },
+    {
+     "line": 703,
+     "words": "poor brother into this single volume"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The history takes the side that rejected the council of Chalcedon: it calls that council impure and says Dioscorus, banished through it, preserved the orthodox faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35213,
+     "words": "lemory of the impure council of Chalcedon"
+    },
+    {
+     "line": 35108,
+     "words": "He preserved the orthodox faith"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Evetts prints the Arabic with English in the Patrologia Orientalis, basing it on two Paris manuscripts with variants from others; he notes that two manuscripts have an abridged text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 201,
+     "words": "Le texte est base sur les mss."
+    },
+    {
+     "line": 24880,
+     "words": "C, like E, contains an abridged text"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This file joins two parts, Mark to Theonas and Peter I to Benjamin I. Bound between them is a different work, Mina's Life of Isaac, in Coptic and French.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 87,
+     "words": "SAINT MARK TO THEONAS (300)"
+    },
+    {
+     "line": 19055,
+     "words": "La Patrologie Orientate publie une Ilistoire"
+    },
+    {
+     "line": 19197,
+     "words": "VIE O' ISAAC."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The text is uncorrected scan OCR: English pages have many misread letters and names, and Arabic pages are unreadable. Check any quotation against the page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt",
+     "line": 31,
+     "words": "the source is a raw OCR (djvu) text layer"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The Benjamin section ends with an account attributed to Agathon, who calls himself a son of Father Benjamin and says Benjamin told him of a vision at a church consecration.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46143,
+     "words": "I was the son of the Father Benjamin"
+    },
+    {
+     "line": 46146,
+     "words": "And he told me of the ureal mystery"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "prefaces, lines 290-2460, and Evetts's foreword, lines 139-210"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The compiler explains how he gathered and translated the lives",
+   "ref": "Third preface",
+   "lines": [
+    2002,
+    2264
+   ],
+   "anchor": {
+    "line": 2134,
+    "words": "begged them to assist me in trans"
+   },
+   "speaker": "Severus, the compiler, in the first person",
+   "questions": [
+    "C16.S1",
+    "C16.S4"
+   ],
+   "establishes": "How the compiler says the work was made: found Coptic and Greek histories, helpers translating into Arabic, and additions from tradition and his own knowledge.",
+   "limit": "His own account of method. It includes a prayer for pardon for the eloquent and beautified language that the histories contain."
+  },
+  {
+   "id": "p2",
+   "label": "Mark reaches Alexandria, wins the cobbler Annianus, and dies",
+   "ref": "Martyrdom of Mark",
+   "lines": [
+    6384,
+    7376
+   ],
+   "anchor": {
+    "line": 6583,
+    "words": "So Mark journeyed to the city of Alexandria"
+   },
+   "speaker": "The anonymous narrator of the life of Mark; Mark and others speak within it",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "The story this history tells of its church's beginning: Mark's preaching, the cobbler's healing and baptism, the first bishop, priests and deacons, and Mark's death.",
+   "limit": "A founding narrative in a compilation made centuries later, with miracles and visions. It shows what was told, not what can be checked."
+  },
+  {
+   "id": "p3",
+   "label": "Why a married patriarch, Demetrius, is defended",
+   "ref": "Life of Demetrius",
+   "lines": [
+    8523,
+    9350
+   ],
+   "anchor": {
+    "line": 8526,
+    "words": "was married, lie knew not his wife"
+   },
+   "speaker": "The narrator; an angel, Demetrius and critics speak within the story",
+   "questions": [
+    "C6.S6",
+    "C6.S1",
+    "C7.S2"
+   ],
+   "establishes": "The history defends a married bishop by the apostles' canons and by a story that he and his wife lived as virgins; it also tells of him refusing communion to sinners.",
+   "limit": "A later telling with fire miracle and visions. The defence shows that some thought a married patriarch needed explaining."
+  },
+  {
+   "id": "p4",
+   "label": "Demetrius casts out Origen",
+   "ref": "Life of Demetrius",
+   "lines": [
+    10035,
+    10102
+   ],
+   "anchor": {
+    "line": 10035,
+    "words": "And when Origen, whom Demetrius had cut off"
+   },
+   "speaker": "The narrator, hostile to Origen; Demetrius speaks briefly",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "How this history remembers Origen: cut off by Demetrius, accused of magic books and of teaching that the Son and Spirit were created, and refused on return.",
+   "limit": "Hostile account from the side that rejected him. It is not evidence of what Origen himself taught."
+  },
+  {
+   "id": "p5",
+   "label": "A mother baptizes her children in a storm with her blood",
+   "ref": "Life of Peter I",
+   "lines": [
+    25050,
+    25976
+   ],
+   "anchor": {
+    "line": 25394,
+    "words": "children who are become orphans"
+   },
+   "speaker": "The narrator; the mother, the patriarch Peter, her husband and Diocletian speak",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "In this story the patriarch holds that the mother's faith and act at sea were a true baptism that cannot be repeated; she is later burnt with her children.",
+   "limit": "A miracle story, told to explain Peter's martyrdom. It is not a rule for practice beyond what the patriarch says within it."
+  },
+  {
+   "id": "p6",
+   "label": "Benjamin goes into hiding as Cyrus presses Chalcedon",
+   "ref": "Life of Benjamin I",
+   "lines": [
+    43420,
+    43760
+   ],
+   "anchor": {
+    "line": 43573,
+    "words": "the Father Benjamin, the patriarch, and brought great trials"
+   },
+   "speaker": "The narrator of Benjamin's life",
+   "questions": [
+    "C9.S5",
+    "C9.S2"
+   ],
+   "establishes": "The narrator says Benjamin fled for ten years, many gave way through persecution, bribes or persuasion, and his brother Mennas was tortured and drowned for refusing Chalcedon.",
+   "limit": "One side's account of a church conflict, told wholly from the side that rejected Chalcedon."
+  },
+  {
+   "id": "p7",
+   "label": "The Arab conquest and Amr's welcome of Benjamin",
+   "ref": "Life of Benjamin I",
+   "lines": [
+    43762,
+    44844
+   ],
+   "anchor": {
+    "line": 44679,
+    "words": "brought before him with honour"
+   },
+   "speaker": "The narrator of Benjamin's life; Amr and a treaty formula are quoted",
+   "questions": [
+    "C11.S4",
+    "C9.S2"
+   ],
+   "establishes": "How this Coptic history tells the conquest: Muhammad's rise, Roman defeat as punishment, burnt churches, Amr's honour for Benjamin, and Benjamin inviting back bishops who had denied their faith.",
+   "limit": "A Coptic telling that reads events through its quarrel with Chalcedon. Its speeches and marvels are the narrator's presentation."
+  },
+  {
+   "id": "p8",
+   "label": "Why lives of the patriarchs stop after Dioscorus",
+   "ref": "After the life of Dioscorus",
+   "lines": [
+    35095,
+    35111
+   ],
+   "anchor": {
+    "line": 35105,
+    "words": "none was left to write histories"
+   },
+   "speaker": "The writer of the lives, reflecting on earlier historians",
+   "questions": [
+    "C16.S3",
+    "C16.S1"
+   ],
+   "establishes": "The writer says the split over Chalcedon interrupted the writing of patriarchs' histories, and that no life of Dioscorus after his banishment has been found.",
+   "limit": "An admission by the writer about one gap. It gives the writer's explanation of the gap, not independent proof of it."
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-quae-supersunt-t1-apologetica-lat-oehle/the-chaplet-de-corona",
+ "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+ "title": "The Chaplet, or On the Crown (Tertullian)",
+ "row_ids": [
+  "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853--the-chaplet-de-corona"
+ ],
+ "work_lines": [
+  40618,
+  45047
+ ],
+ "in_brief": "Tertullian defends a soldier who refused to wear a laurel crown and argues that no Christian may wear one. Along the way he lists church practices kept by custom and argues that military service is unlawful for Christians.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is a treatise arguing that a Christian may not wear a crown, prompted by one soldier who refused to wear one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40978,
+     "words": "Ubi anlem '^prohibemur coronari"
+    },
+    {
+     "line": 40657,
+     "words": "Proxime 'factuin est: Liberalitas"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "While an imperial bounty was being paid out in camp, a soldier held his laurel crown in his hand, declared himself a Christian, and was held in prison.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40658,
+     "words": "ratorum^ *exptmgebatnr in castris"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 7727,
+     "words": "rejected the prophecies of the Holy"
+    },
+    {
+     "line": 40746,
+     "words": "Christianus sum, respondit"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "He defends the soldier against Christians who thought him rash, and says those who murmur, having rejected the Holy Spirit's prophecies, are preparing to refuse martyrdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 7727,
+     "words": "rejected the prophecies of the Holy"
+    },
+    {
+     "line": 40862,
+     "words": "'^Musitant deoiqiia*"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The Ante-Nicene translator reports that both Neander and Kaye count this book among Tertullian's Montanist writings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1080,
+     "words": "25. De Cor. Mil."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1135,
+     "words": "20. De Corona Militis."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The Ante-Nicene editor says Kaye, apparently following Neander, assigns it to A.D. 204, the bounty then marking Severus's victories over the Parthians.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 7680,
+     "words": "Kaye, apparently"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 7682,
+     "words": "204. The bounty here spoken of"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He says the treatise is for those who ask in order to learn, not for those who have already given up the practice and want to debate it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41081,
+     "words": "£t ideo non ad eos erit iste"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "He writes in Latin and says he has already dealt with the public shows in a work in Greek.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42237,
+     "words": "Graeco quoque' stilo satisfecimus"
+    },
+    {
+     "line": 40657,
+     "words": "Proxime 'factuin est: Liberalitas"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "He argues from unwritten custom too: many shared practices around baptism, the eucharist and daily life rest on tradition without any written command.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41245,
+     "words": "baptisinate iogrediar, aquam ^adituri"
+    },
+    {
+     "line": 41723,
+     "words": "sequitor ut traditio"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Oehler's Latin text of 1853. The held header says that where a work also sits in CSEL 20 or 47, the CSEL text is the better base.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Leipzig: T. O. Weigel, 1853"
+    },
+    {
+     "line": 9,
+     "words": "where a work also sits in CSEL"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Oehler notes that the Codex Agobardinus titles the book simply On the Crown, against the common title On the Soldier's Crown.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40682,
+     "words": "DE CORONA.] Sic inscribitor hic"
+    },
+    {
+     "line": 40684,
+     "words": "DE CORONA MILITIS."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "authorship",
+   "statement": "Oehler's edition gives it as Tertullian's, and his note names Septimius as taking occasion to write from one soldier's deed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Creator: Tertullian"
+    },
+    {
+     "line": 40687,
+     "words": "oecasionem scribendi sompserit"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The held text is raw scan: apparatus and notes are mixed into the pages and many words are damaged. Check any wording before quoting it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "running heads, line numbers and apparatus left as found"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the opening chapters, lines 40657-41100, and the Ante-Nicene headnote and notes on chapter 1"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The soldier who would not wear the crown",
+   "ref": "ch. 1",
+   "lines": [
+    40657,
+    41000
+   ],
+   "anchor": {
+    "line": 40746,
+    "words": "Christianus sum, respondit"
+   },
+   "speaker": "Tertullian, also reporting the soldier and his critics",
+   "questions": [
+    "C9.S4",
+    "C9.S2"
+   ],
+   "establishes": "A soldier refuses the laurel, says he is a Christian and waits in prison. Other Christians complain that he has endangered a long peace.",
+   "limit": "Told by an admirer of the soldier, who is writing against his critics. Their view is known here only as he gives it."
+  },
+  {
+   "id": "p2",
+   "label": "Practices kept by tradition without scripture",
+   "ref": "chs. 3-4",
+   "lines": [
+    41170,
+    41750
+   ],
+   "anchor": {
+    "line": 41248,
+    "words": "Dehinc ter \"mergitamur"
+   },
+   "speaker": "Tertullian, answering a demand for written authority",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C3.S5",
+    "C7.S8",
+    "C5.S1d"
+   ],
+   "establishes": "Renunciation, triple immersion, milk and honey, eucharist before daybreak, yearly offerings for the dead, no fasting on the Lord's day, and the sign on the forehead.",
+   "limit": "He lists practices his readers share, to win an argument about crowns. It is one writer's report of custom around him."
+  },
+  {
+   "id": "p3",
+   "label": "May a Christian serve as a soldier?",
+   "ref": "ch. 11",
+   "lines": [
+    43515,
+    43835
+   ],
+   "anchor": {
+    "line": 43516,
+    "words": "an in totum* Cbristianis militia conveniat"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S4",
+    "C10.S7"
+   ],
+   "establishes": "He argues military service is unlawful for Christians. Those whom faith finds already serving must leave at once, as many have, or be ready to suffer; quibbling is not allowed.",
+   "limit": "His argument, not a rule shown to be in force. The same chapter shows that there were Christians serving."
+  },
+  {
+   "id": "p4",
+   "label": "Citizens of another city",
+   "ref": "ch. 13",
+   "lines": [
+    44231,
+    44465
+   ],
+   "anchor": {
+    "line": 44446,
+    "words": "^peregrinus mundi huius,"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S2",
+    "C12.S6"
+   ],
+   "establishes": "Public crowns mark civic rejoicing and office; Christians' own order, magistracy and assembly are Christ's. He adds that they do not marry pagans.",
+   "limit": "A preacher-like appeal by one writer about how Christians should stand apart. It does not show how far they did."
+  },
+  {
+   "id": "p5",
+   "label": "The soldiers of Mithras shame the Christians",
+   "ref": "ch. 15",
+   "lines": [
+    44900,
+    45047
+   ],
+   "anchor": {
+    "line": 45031,
+    "words": "Mithran esse"
+   },
+   "speaker": "Tertullian",
+   "questions": [],
+   "establishes": "A candidate for Mithras is offered a crown and must refuse it, saying Mithras is his crown. He calls this the devil imitating God's things.",
+   "limit": "A Christian opponent's account of another cult's rite."
+  }
+ ]
+}

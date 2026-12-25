@@ -1,0 +1,480 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-quae-supersunt-t2-polemica-lat-oehler18/the-prescription-against-heretics",
+ "file": "tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt",
+ "title": "The Prescription Against Heretics (Tertullian)",
+ "row_ids": [
+  "tertullian_quae-supersunt-t2-polemica-lat_oehler1853--the-prescription-against-heretics-2",
+  "tertullian_quae-supersunt-t2-polemica-lat_oehler1853--the-prescription-against-heretics"
+ ],
+ "work_lines": [
+  141,
+  2945
+ ],
+ "in_brief": "A Latin treatise by Tertullian against heresies as a whole. It argues that heretics have no right to argue from scripture, because the scriptures and the rule of faith belong to the churches descended from the apostles. It is one side of a quarrel.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition prints the work among Tertullian's writings. Jerome, quoted in the held English volume, calls Tertullian a presbyter from Carthage; Kaye notes that parts of Jerome's account have been questioned.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 77,
+     "words": "FLORENTIS TERTULLIANI"
+    },
+    {
+     "line": 621,
+     "words": "a native of the province of Africa and city",
+     "file": "anf03_tertullian.xml"
+    },
+    {
+     "line": 638,
+     "words": "Doubts have been entertained",
+     "file": "anf03_tertullian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Against Marcion, Book I, says another little book will maintain this argument. Noesselt, as reported, puts the Prescription between that book and Books II to IV; Allix thinks it not yet written then.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3113,
+     "words": "Sed  alius  libeliusP  hunc  gradum  susti"
+    },
+    {
+     "line": 720,
+     "words": "Book i. and Books ii.–iv. Tertullian issued",
+     "file": "anf03_tertullian.xml"
+    },
+    {
+     "line": 22591,
+     "words": "then already written? Dr. Allix thinks not.",
+     "file": "anf03_tertullian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Chapter 30 puts Marcion and Valentinus in the Roman church under bishop Eleutherus, and says people who remember them, their own disciples among them, are still living.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21337,
+     "words": "episcopate of the blessed Eleutherus",
+     "file": "anf03_tertullian.xml"
+    },
+    {
+     "line": 21374,
+     "words": "Persons are still living who remember them",
+     "file": "anf03_tertullian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "He was probably writing in Africa: he names the African churches as linked with Rome, and tells a reader near Italy that Rome's authority is at hand \"for us too\".",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2209,
+     "words": "cum  Africanis  quoque  ecclesiis"
+    },
+    {
+     "line": 2203,
+     "words": "habes  'Romam,  unde  nobis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It addresses Christians as brothers and ends by wishing peace and grace to those who read it believing the truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2389,
+     "words": "est  Dobis,  fratres,  merito"
+    },
+    {
+     "line": 2910,
+     "words": "perlegentibus  pax  et  gratia  dei"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He writes because people are shocked that heresies flourish and that trusted members, even a bishop or martyr, might go over to them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20062,
+     "words": "who are scandalized",
+     "file": "anf03_tertullian.xml"
+    },
+    {
+     "line": 20137,
+     "words": "if a bishop, if a deacon",
+     "file": "anf03_tertullian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It argues against all heresies at once by a praescriptio, which Holmes's edition explains as a legal demurrer: heretics may not appeal to scripture, which is not theirs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2277,
+     "words": "admittendos  baereticos"
+    },
+    {
+     "line": 2906,
+     "words": "adversus  baereses  omnes"
+    },
+    {
+     "line": 20037,
+     "words": "is a legal one,",
+     "file": "anf03_tertullian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The held Latin scan appears to lack page 31: it jumps from late in chapter 32 to the middle of chapter 33. The held English translation covers the gap.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2018,
+     "words": "probare  possunt  qtiod  non"
+    },
+    {
+     "line": 2076,
+     "words": "32  QUINTI   SEPTIMn   FLORENTIS"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 21508,
+     "words": "Besides all this, I add a review of the doctrines"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "He presents this as a general case and says that, God willing, he will answer some heresies one by one later.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2909,
+     "words": "specialiter  qoibusdam  ^respondebimus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "He speaks for the churches that claim descent from the apostles, against Marcion, Valentinus, Apelles and others. The American editor says it was written while Tertullian was still orthodox.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2289,
+     "words": "Ego  sum  haeres  apostolorum"
+    },
+    {
+     "line": 19938,
+     "words": "because, written in",
+     "file": "anf03_tertullian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "His picture of heretics is an opponent's: he calls their conduct frivolous and worldly, without seriousness or discipline, and their women forward.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2575,
+     "words": "conyersationis  haereticae  descriptio"
+    },
+    {
+     "line": 2597,
+     "words": "Ipsae  mulieres  haereticae,  quam  procaces"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The argument leans on apostolic writings, among them Paul's saying that there must be heresies and his warning against any other gospel, even from an angel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20237,
+     "words": "there must be heresies",
+     "file": "anf03_tertullian.xml"
+    },
+    {
+     "line": 20292,
+     "words": "angel from heaven",
+     "file": "anf03_tertullian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 941,
+     "words": "Regula  est  autem  fidei"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is Oehler's Latin text of 1853. The file is uncorrected scan text, with the textual apparatus and commentary notes mixed into the pages, so words are often damaged.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "FRANCISCUS  Ol^HLER"
+    },
+    {
+     "line": 8,
+     "words": "nothing was corrected, re-spaced or retyped"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Oehler's apparatus reports differing titles in manuscripts and editions, including one speaking of prescriptions against heretics; he adopts De praescriptione haereticorum.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "habent  DE  PRAESCRIPTIONIBVS  ADVERSUS"
+    },
+    {
+     "line": 20034,
+     "words": "the first is adopted by Oehler",
+     "file": "anf03_tertullian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Oehler notes that a spurious work against all heresies had been joined on so as to continue this one, and says he has moved it to the end of his edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2920,
+     "words": "liber  spurius  qui  wlgo"
+    },
+    {
+     "line": 2922,
+     "words": "relegaei  ad  ealeem  meae  editionis"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a year for the Prescription itself: the held English volume's introductions, lines 615-750 and 890-1000, and its note at Against Marcion I.1, line 22591"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Athens and Jerusalem: philosophy as the source of heresies",
+   "ref": "ch. 7",
+   "lines": [
+    513,
+    688
+   ],
+   "anchor": {
+    "line": 680,
+    "words": "quid  academiae  et  ecclesiae"
+   },
+   "speaker": "Tertullian, in his own voice",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "He traces heretical teachings to philosophical schools, blames dialectic, and asks what Athens has to do with Jerusalem.",
+   "limit": "A polemical argument by one writer. It links named heretics to named schools on his own say, and does not show how Christians generally treated philosophy."
+  },
+  {
+   "id": "p2",
+   "label": "The rule of faith, and how far inquiry may go",
+   "ref": "chs. 13-14",
+   "lines": [
+    941,
+    1090
+   ],
+   "anchor": {
+    "line": 941,
+    "words": "Regula  est  autem  fidei"
+   },
+   "speaker": "Tertullian, in his own voice",
+   "questions": [
+    "C5.S1e",
+    "C14.S4"
+   ],
+   "establishes": "He sets out the rule: one Creator, his Word born of Mary, crucified, risen, the Spirit sent, judgement. Within it one may inquire freely.",
+   "limit": "His wording of the rule, given in a controversy. He allows questions only where the rule itself is left untouched."
+  },
+  {
+   "id": "p3",
+   "label": "Heretics are not to be allowed to argue from scripture",
+   "ref": "chs. 15-19",
+   "lines": [
+    1091,
+    1223
+   ],
+   "anchor": {
+    "line": 1094,
+    "words": "Scripturas  obtendunt,"
+   },
+   "speaker": "Tertullian, in his own voice",
+   "questions": [
+    "C6.S5",
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Scripture debate, he says, wins nothing against those who cut or twist texts; first settle to whom the faith and scriptures belong.",
+   "limit": "A debating position urged on his own side. It shows that opponents argued from scripture, as he reports it."
+  },
+  {
+   "id": "p4",
+   "label": "Apostles, apostolic churches and the test of doctrine",
+   "ref": "chs. 20-21",
+   "lines": [
+    1225,
+    1352
+   ],
+   "anchor": {
+    "line": 1350,
+    "words": "Communicamus  cum  ecclesiis"
+   },
+   "speaker": "Tertullian, in his own voice",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Christ sent the apostles; they founded churches, from which others take the faith. Teaching that agrees with those churches counts as true.",
+   "limit": "His theory of how true teaching is known. The unity of the churches is asserted here, not surveyed."
+  },
+  {
+   "id": "p5",
+   "label": "The challenge to show a line of bishops",
+   "ref": "ch. 32",
+   "lines": [
+    1949,
+    2019
+   ],
+   "anchor": {
+    "line": 1951,
+    "words": "Edant  ergo  origines  ecclesiarum"
+   },
+   "speaker": "Tertullian, in his own voice",
+   "questions": [
+    "C6.S4",
+    "C6.S2"
+   ],
+   "establishes": "He challenges heretics to list bishops back to an apostle, citing Polycarp at Smyrna and Clement at Rome; newer churches qualify by shared teaching.",
+   "limit": "Used in argument; only Polycarp and Clement are named, not full lists. The scan lacks the next page, so the chapter's last words must be checked in another text."
+  },
+  {
+   "id": "p6",
+   "label": "The apostolic churches, and Rome with Africa",
+   "ref": "ch. 36",
+   "lines": [
+    2169,
+    2271
+   ],
+   "anchor": {
+    "line": 2170,
+    "words": "percurre  ecclesias  apostolicas"
+   },
+   "speaker": "Tertullian, in his own voice",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "He sends readers to Corinth, Philippi, Ephesus, Rome and others, praises Rome, where apostles gave their teaching with their blood, and summarises what Rome teaches.",
+   "limit": "One African writer's praise in this argument. The stories of the apostles' deaths are his report, not independent evidence."
+  },
+  {
+   "id": "p7",
+   "label": "Who owns the scriptures: Marcion's knife, Valentinus's readings",
+   "ref": "chs. 37-38",
+   "lines": [
+    2274,
+    2353
+   ],
+   "anchor": {
+    "line": 2347,
+    "words": "Marcion  enim  exerte  et"
+   },
+   "speaker": "Tertullian, in his own voice",
+   "questions": [
+    "C11.S7",
+    "C6.S5",
+    "C6.S4"
+   ],
+   "establishes": "He claims the scriptures as the church's inheritance and says Marcion cut them while Valentinus changed their sense by interpretation.",
+   "limit": "A hostile account of two opponents, from one side. Their own case is not set out here."
+  },
+  {
+   "id": "p8",
+   "label": "His complaint about heretics' church order",
+   "ref": "ch. 41",
+   "lines": [
+    2575,
+    2613
+   ],
+   "anchor": {
+    "line": 2597,
+    "words": "Ipsae  mulieres  haereticae,"
+   },
+   "speaker": "Tertullian, in his own voice",
+   "questions": [
+    "C8.S2",
+    "C6.S1",
+    "C11.S7"
+   ],
+   "establishes": "He faults mixed catechumens and faithful, women who teach, exorcise and perhaps baptise, hasty ordinations, changing offices and priestly work given to laymen.",
+   "limit": "Polemic against unnamed groups; it shows what he thought disorderly, and by contrast what order he expected, not how any group described itself."
+  }
+ ]
+}

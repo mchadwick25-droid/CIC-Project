@@ -1,0 +1,418 @@
+{
+ "schema_version": 1,
+ "work_key": "langlois-collection-historiens-armenie-tome2-fra-1/lazar-of-parp-history-of-armenia-french",
+ "file": "langlois_collection-historiens-armenie-tome2-fra_1869.txt",
+ "title": "Lazar of Parp, History of Armenia (Ghesarian's French)",
+ "row_ids": [
+  "langlois_collection-historiens-armenie-tome2-fra_1869--lazar-of-parp"
+ ],
+ "work_lines": [
+  35055,
+  49227
+ ],
+ "in_brief": "A history of Armenia from the division of the kingdom to Vahan Mamikonian's government, written at Vahan's order. It tells of nobles and priests who died or were imprisoned for the Church, and of others who left it. This is Samuel Ghesarian's French of 1869, from a text the editor calls faulty.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author names himself, Lazar of Parp, and says Vahan Mamikonian ordered him to write.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35734,
+     "words": "migoniens, nous obb'ge d'écrire rapidement"
+    },
+    {
+     "line": 35735,
+     "words": "l'ordre qu'il a adressé à moi Lazare de Pharbe"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "He says princes commanded and holy teachers urged the work, and that he did not dare refuse.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35416,
+     "words": "semblable travail par ordre des princes"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "He calls it a third history after Agathangelos and Faustus, from the kingdom's division to Vahan's government, telling of nobles and priests who died or were imprisoned for the Church, and others who renounced it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35413,
+     "words": "Le présent ouvrage, oeuvre de notre"
+    },
+    {
+     "line": 35424,
+     "words": "sa division en deux royaumes"
+    },
+    {
+     "line": 35446,
+     "words": "jour où Vahan, seigneur des Mamigonîens"
+    },
+    {
+     "line": 35435,
+     "words": "leurs âmes à la mort pour la sainte Église"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The 1869 introduction places Lazar at the end of the fifth century or the beginning of the sixth.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 35079,
+     "words": "quelquefois ses compatriotes. Il vécut à la fin du"
+    },
+    {
+     "line": 35080,
+     "words": "cinquième siècle ou au commencement du sixième"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The history reaches Vahan's appointment as governor, dated 486 in a note, so it was finished no earlier.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 48926,
+     "words": "la charge de marzban"
+    },
+    {
+     "line": 48959,
+     "words": "d'Arménie en 486 par Vagharsch"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Lazar says he saw some of the captive nobles with his own eyes, and often heard the martyrs' story from Arshavir Gamsaragan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43183,
+     "words": "niers, c'est-à-dire de ceux que j'ai vus de mes"
+    },
+    {
+     "line": 42832,
+     "words": "tendant souvent ces récits de la bouche"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "He writes at Vahan's order and praises him highly, so weigh his picture of Vahan and of Vahan's opponents with that in view.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 35537,
+     "words": "tion soutenue, le fort et courageux Vahan"
+    },
+    {
+     "line": 35539,
+     "words": "l'Arménie, qui pendant son gouyernemeni pro"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The introduction calls Vahan Lazar's childhood companion. It says Lazar ran Etchmiadzin, was accused of false doctrine, expelled, and later restored to favour.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35172,
+     "words": "A cette époque, l'ancien compagnon de Lazare"
+    },
+    {
+     "line": 35241,
+     "words": "Alors les ennemis de Lazare"
+    },
+    {
+     "line": 35259,
+     "words": "en attendait, car le marzban rappela"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Lazar praises Agathangelos, suspects that Faustus's book was tampered with, and says he has read Koriun's Life of Mashtots several times.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35458,
+     "words": "vrage composé par le bienheureux Agathange"
+    },
+    {
+     "line": 35715,
+     "words": "être un autre écrivain aura interpolé dans son"
+    },
+    {
+     "line": 36219,
+     "words": "histoire a été écrite véridiquement par le célèbre"
+    },
+    {
+     "line": 36222,
+     "words": "Nous aussi, l'ayant parcourue à plusieurs reprises"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The original is Armenian; the editor calls Lazar's style very elevated and marked by Greek studies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35269,
+     "words": "ère. Le style de Lazare est très -élevé"
+    },
+    {
+     "line": 35270,
+     "words": "de l'influence des études helléniques"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editor says manuscripts are rare, only one edition existed (Venice Mekhitarists), and the translator's only text was faulty.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35282,
+     "words": "Il n'existe qu'une seule édition de l'Histoire"
+    },
+    {
+     "line": 35348,
+     "words": "à sa disposition est malheureusement incorrect"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "The prologue says the history is to record the virtues of the just and brave so that the people, seeing them, may wish to imitate them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35551,
+     "words": "n dut écrire très-rapidement et rdater"
+    },
+    {
+     "line": 35553,
+     "words": "le peuple, en voyant"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Father Samuel Ghesarian's French translation; the editor says the history had not appeared in a European language, though a note mentions a free French version of the Vahan part.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35067,
+     "words": "LE P. SAMUEL D"
+    },
+    {
+     "line": 35288,
+     "words": "qu'à présent été traduite dans aucun idiome"
+    },
+    {
+     "line": 49237,
+     "words": "a été traduite librement en français"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Notes compare Lazar with Elisha. They find the two in complete agreement on the priests Khorene and Abraham, but not on the date of the captive nobles' pardon, which Lazar puts in 456.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 43010,
+     "words": "deux auteurs sont complètement"
+    },
+    {
+     "line": 34763,
+     "words": "Selon Lazare de Pharbe"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction, lines 35073-35357; prologue, lines 35387-35825; closing sermon and note, lines 48972-49275"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Worship in Syriac that people could not follow",
+   "ref": "Ch. 9, Mashtots's concern",
+   "lines": [
+    36225,
+    36265
+   ],
+   "anchor": {
+    "line": 36234,
+    "words": "syriennes. Les fonctions de l'Église"
+   },
+   "speaker": "Lazar narrating, with Patriarch Sahag speaking.",
+   "questions": [
+    "C5.S6b",
+    "C12.S2"
+   ],
+   "establishes": "Lazar says church services and study were in Syriac, so the people gained nothing. Mashtots wants to use Armenian letters, which Lazar says already existed, and Sahag encourages him and proposes telling the king.",
+   "limit": "Written decades later by one historian; his picture of the earlier church serves the story of the alphabet."
+  },
+  {
+   "id": "p2",
+   "label": "Obedient subjects, but not in matters of the soul",
+   "ref": "Ch. 23, reply to the edict",
+   "lines": [
+    38376,
+    38466
+   ],
+   "anchor": {
+    "line": 38391,
+    "words": "Toutefois , en ce qui regwle"
+   },
+   "speaker": "The Armenian bishops, priests and nobles, in the letter as Lazar gives it.",
+   "questions": [
+    "C9.S3",
+    "C6.S7"
+   ],
+   "establishes": "They offer obedience, tribute and even their blood, but refuse the king any say over their souls and worship one Creator, not elements or heavenly bodies.",
+   "limit": "A collective letter in Lazar's wording; compare Elisha's different version of the reply."
+  },
+  {
+   "id": "p3",
+   "label": "Care for captive clergy and the confessors",
+   "ref": "Ch. 50, Khorene and Abraham",
+   "lines": [
+    42900,
+    42987
+   ],
+   "anchor": {
+    "line": 42914,
+    "words": "« Non-seulement nous sommes prêts à souffrir"
+   },
+   "speaker": "Priests Khorene and Abraham, then Lazar narrating.",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Two priests refuse to worship the sun, lose their ears and are enslaved in Assyria; local Christians honour them and send gifts to the captive nobles.",
+   "limit": "Lazar's account of two priests and one region."
+  },
+  {
+   "id": "p4",
+   "label": "Gathering and sharing the martyrs' relics",
+   "ref": "Ch. 49, Khoudjig and the relics",
+   "lines": [
+    42693,
+    42755
+   ],
+   "anchor": {
+    "line": 42739,
+    "words": "les recurent comme une marque du salut"
+   },
+   "speaker": "Lazar narrating the deeds of the merchant Khoudjig.",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "A Christian recovers the martyred priests' bodies by night, later takes their bones to the city and shares them secretly; captive nobles trust these will free them.",
+   "limit": "A wonder story of a relic rescue as Lazar received it."
+  },
+  {
+   "id": "p5",
+   "label": "Patriarch Kiud: a bishop's order is not the king's to take",
+   "ref": "Ch. 56, Kiud at the Persian court",
+   "lines": [
+    43609,
+    43716
+   ],
+   "anchor": {
+    "line": 43648,
+    "words": "princes, ne peuvent me l'ôter; la mort"
+   },
+   "speaker": "Patriarch Kiud and the king's messenger, as Lazar gives the exchange.",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "The king demands sun worship and threatens Kiud's office. Kiud would gladly lose the post, but says his bishop's order is heavenly and no mortal can give or take it. The king then deposes him.",
+   "limit": "A confrontation as Lazar tells it; one patriarch's answer under one king."
+  },
+  {
+   "id": "p6",
+   "label": "Vahan's three conditions for peace",
+   "ref": "Ch. 76, Vahan's answer to Nikhor",
+   "lines": [
+    47573,
+    47690
+   ],
+   "anchor": {
+    "line": 47613,
+    "words": "garantir les lois de notre pays"
+   },
+   "speaker": "Vahan Mamikonian, as Lazar reports him, speaking for the Armenian allies.",
+   "questions": [
+    "C9.S3",
+    "C6.S7"
+   ],
+   "establishes": "Vahan asks first for free Christian worship, no forced conversion and removal of fire temples; then fair judgment of people; then a king who hears for himself.",
+   "limit": "A negotiating speech reported by a historian who wrote for Vahan."
+  },
+  {
+   "id": "p7",
+   "label": "A patriarch bids the church receive sinners back",
+   "ref": "Ch. 86, John Mandakuni's sermon",
+   "lines": [
+    49157,
+    49227
+   ],
+   "anchor": {
+    "line": 49173,
+    "words": "apostats, a Pienre, qui garde les portes"
+   },
+   "speaker": "Patriarch John Mandakuni, in the sermon as Lazar gives it.",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "He calls the faithful to bring in sinners, including apostates, to be healed by repentance and tears, without pride like the Pharisee's.",
+   "limit": "A sermon at Vahan's installation, in Lazar's wording."
+  }
+ ]
+}

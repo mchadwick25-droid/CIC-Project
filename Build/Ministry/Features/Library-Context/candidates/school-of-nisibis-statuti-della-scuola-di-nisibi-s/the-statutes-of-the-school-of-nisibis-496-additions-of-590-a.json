@@ -1,0 +1,406 @@
+{
+ "schema_version": 1,
+ "work_key": "school-of-nisibis-statuti-della-scuola-di-nisibi-s/the-statutes-of-the-school-of-nisibis-496-additions-of-590-a",
+ "file": "school-of-nisibis_statuti-della-scuola-di-nisibi-syr-ita_guidi1890.txt",
+ "title": "The Statutes of the School of Nisibis (496, with additions of 590, gathered in 602)",
+ "row_ids": [
+  "school-of-nisibis_statuti-della-scuola-di-nisibi-syr-ita_guidi1890--statutes-of-nisibis"
+ ],
+ "work_lines": [
+  9869,
+  10946
+ ],
+ "in_brief": "Rules of the East Syrian school at Nisibis: canons of 496, a later acceptance and additions of 590, gathered in 602. Guidi printed the Syriac in 1890 with an Italian introduction on their history. In this file the Syriac is not readable. The introduction is, and Labourt's 1904 French history reports some of the rules.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Guidi describes a document of 602 holding older pieces: the first statutes of 496, a later declaration accepting them, and new canons of 590, with historical passages around the canons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9879,
+     "words": "Questo testo è un documento del"
+    },
+    {
+     "line": 9884,
+     "words": "I primi statuti della scuola, promulgati nel 496"
+    },
+    {
+     "line": 9924,
+     "words": "I lunghi tratti che precedono o seguono i canoni"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "In Guidi's account, Metropolitan Osea told the zealous people who asked him for statutes to draw up their own. Relying especially on Narsai's work, they set out twenty-one canons with a long introduction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9936,
+     "words": "Per rimediare a tal male"
+    },
+    {
+     "line": 9938,
+     "words": "ma Osea li invitò a compilare essi stessi"
+    },
+    {
+     "line": 9940,
+     "words": "ciò che essi fecero, e stabilirono 21 canone"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Guidi dates the first statutes to 496 and the added canons to between February and June 590, when Simeon was metropolitan of Nisibis and Hnana taught at the school.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9884,
+     "words": "I primi statuti della scuola, promulgati nel 496"
+    },
+    {
+     "line": 9919,
+     "words": "I nuovi canoni aggiunti ai primi"
+    },
+    {
+     "line": 9921,
+     "words": "e il giugno dell'anno 590"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The day in 496 differs between later summaries: Labourt gives 2 October, Malech gives 21 October.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "labourt_le-christianisme-dans-l-empire-perse-sassanide-fra_1904.txt",
+     "line": 16515,
+     "words": "la première promulguée le 2 oc"
+    },
+    {
+     "file": "malech_history-of-the-syrian-nation-and-old-evangelical-apostolic-church-of-the-east_1910.txt",
+     "line": 10016,
+     "words": "Statutes written by Husha or Elisha"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "When the school accepted the canons again under Khosrow I is unsettled. Guidi says the year is not stated. Labourt doubts that it was 530, Khosrow's first year.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9977,
+     "words": "In quale anno del lungo regno di Cosroe"
+    },
+    {
+     "file": "labourt_le-christianisme-dans-l-empire-perse-sassanide-fra_1904.txt",
+     "line": 16523,
+     "words": "pas, par exemple, que le renouvellement des statuts"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Guidi reports that after Barsauma died many neglected his rules, to the school's harm. Some zealous people then asked his successor Osea for new statutes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9933,
+     "words": "Queste regole, finché visse"
+    },
+    {
+     "line": 9936,
+     "words": "Per rimediare a tal male"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Guidi says discipline had declined again by 602. Urged by the metropolitan, some zealous people sought the old rules, again missing, and made one body of them and Hnana's additions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9989,
+     "words": "perocché nel 602 le condizioni della scuola"
+    },
+    {
+     "line": 9992,
+     "words": "Perciò alcuni zelanti, esortati anche dal metropolita"
+    },
+    {
+     "line": 9994,
+     "words": "e di esse e di quelle aggiunte sotto"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Labourt reads the statutes as binding the school's students, who on admission had to acquaint themselves with them and swear to remain unmarried.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "labourt_le-christianisme-dans-l-empire-perse-sassanide-fra_1904.txt",
+     "line": 16502,
+     "words": "Les élèves, venus de toutes les provinces"
+    },
+    {
+     "file": "labourt_le-christianisme-dans-l-empire-perse-sassanide-fra_1904.txt",
+     "line": 16504,
+     "words": "prendre connaissance des statuts et jurer"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The historical passages take the side of the school driven from Edessa. As Guidi quotes them, they call the man then ruling its church a mad dog and teacher of lies; Guidi identifies Bishop Cyrus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9928,
+     "words": "Cacciata la scuola nestoriana da Edessa"
+    },
+    {
+     "line": 9929,
+     "words": "cane rabbioso e del maestro di menzogna"
+    },
+    {
+     "line": 9958,
+     "words": "S'intende certamente Ciro"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The statutes are in Syriac; the edition's introduction is in Italian. The scan's text layer does not recover the Syriac, so the canons cannot be read or quoted from this file.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10,
+     "words": "syr (Syriac text with Italian introduction"
+    },
+    {
+     "line": 10,
+     "words": "the Syriac is not recovered by"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Ignazio Guidi published the statutes in the Giornale della Società Asiatica Italiana, volume IV (1890), taking the text from the East Syrian Synodicon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Giornale della Societa Asiatica Italiana, vol. IV (1890)"
+    },
+    {
+     "line": 9877,
+     "words": "Gli statuti di essa che qui pubblico"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Guidi says Ibn at-Tayyib's Arabic version omits the narrative wholly and abridges more than translates the canons. Assemani, knowing only this version, wrote little and inaccurately about the school.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10004,
+     "words": "statuti della scuola di Nisibi furono tradotti in arabo"
+    },
+    {
+     "line": 10008,
+     "words": "parte narrativa è totalmente omessa"
+    },
+    {
+     "line": 10038,
+     "words": "più presto abbreviati che tradotti"
+    },
+    {
+     "line": 10040,
+     "words": "il quale non conosceva se non"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Guidi says Barsauma's own rules are now lost, but thinks Narsai's statutes substantially contain them. He argues this from the introduction's mention of statutes that had disappeared.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9886,
+     "words": "questi statuti sembra che sostanzial"
+    },
+    {
+     "line": 9945,
+     "words": "Se pertanto, siccome sembra"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Labourt reports that the first statutes forbade crossing into Roman territory, whether to trade, to venerate the holy places or to attend some famous teacher.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "labourt_le-christianisme-dans-l-empire-perse-sassanide-fra_1904.txt",
+     "line": 16557,
+     "words": "L'article 4 du premier Règlement"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Labourt reports later canons forbidding dealings with physicians, since secular books should not be studied alongside the holy books. Whether the school taught secular learning is disputed: Labourt doubts it; Scher insists Nestorian schools did.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "labourt_le-christianisme-dans-l-empire-perse-sassanide-fra_1904.txt",
+     "line": 16842,
+     "words": "xx de la deuxième série des statuts"
+    },
+    {
+     "file": "labourt_le-christianisme-dans-l-empire-perse-sassanide-fra_1904.txt",
+     "line": 16844,
+     "words": "pas d'étudier les livres des sciences humaines"
+    },
+    {
+     "file": "labourt_le-christianisme-dans-l-empire-perse-sassanide-fra_1904.txt",
+     "line": 16850,
+     "words": "sans laisser de traces. Il est plus probable que"
+    },
+    {
+     "file": "barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt",
+     "line": 21604,
+     "words": "que de nier que les sciences profanes"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Labourt warns that some details in the historical introduction, which he credits to the collectors of 602, may be unreliable. Guidi thinks its opening part is partly as old as Narsai's canons, partly from 602.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "labourt_le-christianisme-dans-l-empire-perse-sassanide-fra_1904.txt",
+     "line": 16521,
+     "words": "collecteurs les firent précéder"
+    },
+    {
+     "line": 9960,
+     "words": "Ciò che precede in parte sembra essere ugual"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What the 602 document contains",
+   "ref": "Guidi's introduction, pp. 165-166",
+   "lines": [
+    9875,
+    9922
+   ],
+   "anchor": {
+    "line": 9879,
+    "words": "Questo testo è un documento del"
+   },
+   "speaker": "Ignazio Guidi, the 1890 editor, writing in Italian",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "The layers Guidi finds in the document: statutes of 496, a declaration under Khosrow I, and canons of 590, with their officials.",
+   "limit": "An editor's outline from 1890, not the statutes' own words."
+  },
+  {
+   "id": "p2",
+   "label": "From Edessa to Nisibis, and the first statutes",
+   "ref": "Guidi's introduction, p. 166",
+   "lines": [
+    9924,
+    9961
+   ],
+   "anchor": {
+    "line": 9928,
+    "words": "Cacciata la scuola nestoriana da Edessa"
+   },
+   "speaker": "Guidi summarising the statutes' historical passages",
+   "questions": [],
+   "establishes": "How the document tells it: the expelled school moved to Nisibis, Barsauma gave rules, many neglected them after his death, and twenty-one canons were drawn up under Osea.",
+   "limit": "The document's own account, hostile to the bishop of Edessa, reached here through Guidi's Italian summary. Labourt doubts some details of the historical introduction."
+  },
+  {
+   "id": "p3",
+   "label": "Later acceptance, the additions and the 602 collection",
+   "ref": "Guidi's introduction, pp. 166-167",
+   "lines": [
+    9949,
+    10001
+   ],
+   "anchor": {
+    "line": 9949,
+    "words": "Sotto Cosroe I, ed essendo Paolo"
+   },
+   "speaker": "Ignazio Guidi",
+   "questions": [],
+   "establishes": "The acceptance of Narsai's canons, the 590 additions and the regathering in 602 after discipline declined; Guidi's view of the document's historical value.",
+   "limit": "Guidi's reconstruction; he suggests the introduction to the 590 canons is itself somewhat later, probably of 602."
+  },
+  {
+   "id": "p4",
+   "label": "The Arabic version and why older accounts err",
+   "ref": "Guidi's introduction, pp. 167-168",
+   "lines": [
+    10003,
+    10068
+   ],
+   "anchor": {
+    "line": 10004,
+    "words": "statuti della scuola di Nisibi furono tradotti in arabo"
+   },
+   "speaker": "Ignazio Guidi",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Guidi's judgment that the Arabic version is far from the original, and his correction of Assemani on who made which rules.",
+   "limit": "One editor's 1890 judgment. His note adds that other authorities make Gregory, not Ahadabuhi, metropolitan in 602. The Arabic quoted in the notes is damaged in this scan."
+  }
+ ]
+}

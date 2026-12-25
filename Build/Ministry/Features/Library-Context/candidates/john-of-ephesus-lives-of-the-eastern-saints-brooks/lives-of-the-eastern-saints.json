@@ -1,0 +1,478 @@
+{
+ "schema_version": 1,
+ "work_key": "john-of-ephesus-lives-of-the-eastern-saints-brooks/lives-of-the-eastern-saints",
+ "file": "john-of-ephesus_lives-of-the-eastern-saints_brooks1923.txt",
+ "title": "Lives of the Eastern Saints, by John of Ephesus",
+ "row_ids": [
+  "john-of-ephesus_lives-of-the-eastern-saints_brooks1923--lives-of-the-eastern-saints"
+ ],
+ "work_lines": [
+  859,
+  30584
+ ],
+ "in_brief": "John of Ephesus tells the lives of holy men and women of his time. He writes as a partisan of those who refused the Council of Chalcedon, often as a witness, and reports miracles as fact. Brooks dates the work to the 560s. It survives with gaps.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book's heading names its writer as John, a pilgrim and once a solitary, of the house of Mar John at Amida. Brooks identifies him as John of Ephesus, born about 507.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 860,
+     "words": "COMPILED AND WRITTEN DE JOUN THE PILGRIM"
+    },
+    {
+     "line": 157,
+     "words": "John of Ephesus (so called from his titular bishoprie) was born about 507"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "John writes from the side that refused the Council of Chalcedon. He calls its synod corrupt and counts its opponents' expulsions as persecution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21796,
+     "words": "defenders of the eorrupt synod of Chaleedon"
+    },
+    {
+     "line": 21797,
+     "words": "by a violent persecution expelled from"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Passages in the work give the present year as 877, 878 and 879 of the Greek era; Brooks places these between 565/6 and 567/8.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30522,
+     "words": "which is the year eight hundred and seventy-seven"
+    },
+    {
+     "line": 30541,
+     "words": "son of a wolf’, — 2. 565,6."
+    },
+    {
+     "line": 22570,
+     "words": "down to the present day which is the year eight hundred"
+    },
+    {
+     "line": 30576,
+     "words": "eight hundred and seveuty-nine"
+    },
+    {
+     "line": 30587,
+     "words": "567/8. This was clearly wrilten some"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Brooks, in 1923, says the work seems to have been written in 566 and enlarged in 567 and again in 568.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 346,
+     "words": "This seems to have"
+    },
+    {
+     "line": 347,
+     "words": "been written in 566%, and amplified in 567"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Brooks describes 58 short lives or stories of hermits and others of John's own time, after the style of Palladius and Theodoret, with a few general chapters on Monophysite life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 342,
+     "words": "58 short lives or stories of hermits and others"
+    },
+    {
+     "line": 343,
+     "words": "after the style of Palladius and Theodoret"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "John says Christ's words about letting light shine encouraged him to record holy people's lives, so that readers would glorify God and be moved to imitate them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 866,
+     "words": "When we considered the words of our Saviour"
+    },
+    {
+     "line": 875,
+     "words": "approach the task of compiling histories concerning their ways of life"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "John writes for later generations: he wants their likenesses kept in writing for posterity, to be read by souls entangled in worldly things.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 917,
+     "words": "the pattern of their likenesses for posterity"
+    },
+    {
+     "line": 923,
+     "words": "entangled in the vam"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "John says he will record only what he saw himself. Brooks notes this cannot be taken literally, since one subject, Abraham of Kalesh, died before John was born.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 969,
+     "words": "l have been an eye-witness in every one"
+    },
+    {
+     "line": 987,
+     "words": "This statement cannot be taken literally"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "John reports miracles as fact. Of bread multiplied at a convent supper, he says he was present, ate, and recorded it as an eyewitness rather than from report.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22260,
+     "words": "was there at the supper as the truth witnesses"
+    },
+    {
+     "line": 22295,
+     "words": "hut because we were eye-witnesses and partakers"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Brooks warns that John writes loosely, rambling and forgetting how he began, and that his statements about chronology are often loose or even wild.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 677,
+     "words": "llis chronological statements are aften loose or even wild"
+    },
+    {
+     "line": 624,
+     "words": "John is not a literary writer"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The original is Syriac, which Brooks says includes many Greek words. The held file gives his English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 637,
+     "words": "an extensive knowledge of colloquial Greek"
+    },
+    {
+     "line": 8,
+     "words": "this OCR carries the English and apparatus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Brooks's edition and translation in Patrologia Orientalis 17-19 (1923-1926). The held file is raw scan text, with garbled Syriac, footnotes and page heads mixed into the English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "1923-1926). Syriac text with facing English translation"
+    },
+    {
+     "line": 19,
+     "words": "the source is a raw OCR (djvu) text layer"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Brooks says one manuscript of 688 held the whole work. It has gaps: the life of Cosmo is lost altogether, and several others survive only in part.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 348,
+     "words": "one nis. only which contained the whole work"
+    },
+    {
+     "line": 576,
+     "words": "Of the whole 58 lives then that of Cosmo is altogether lost"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The longer Life of James printed as an appendix is not one of these lives. Though attributed to John, Brooks says its spuriousness was clearly proved.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 680,
+     "words": "As an appendix to the genuine lives Land published a longer life"
+    },
+    {
+     "line": 682,
+     "words": "spuriousness was clearly proved by Kleyn"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "John says he wrote another book, about the persecution, thirty years earlier. Brooks says it is lost, and that John doubtless worked it into his Ecclesiastical History.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21744,
+     "words": "thirty years ago also in another book about the persecution"
+    },
+    {
+     "line": 295,
+     "words": "His earliest work was a history of the perseeution"
+    },
+    {
+     "line": 298,
+     "words": "Both of these were doubtlessly"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "John says he finished his account of the Amida convents in the royal city, his name for Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22564,
+     "words": "we for our part having completed these"
+    },
+    {
+     "line": 22565,
+     "words": "things in the royal eity at the stated time"
+    },
+    {
+     "line": 25467,
+     "words": "THEODORA THE QUEEN GATHERED TOGETHER IN CONSTANIINOPLE"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "relationship",
+   "looked_in": "a direct statement by John linking these lives to his Ecclesiastical History: preface lines 859-1045 and histories 35 and 47; Brooks's introduction lines 92-700 discusses both works"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why and how John writes",
+   "ref": "Author's preface",
+   "lines": [
+    859,
+    1036
+   ],
+   "anchor": {
+    "line": 969,
+    "words": "l have been an eye-witness in every one"
+   },
+   "speaker": "John, in his own voice",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "John states his aim, his plain style without ornament, and his rule of recording what he witnessed, with others of his time as witnesses too.",
+   "limit": "His own claim about his method. Brooks's footnote says it cannot be taken literally. The pages mix Syriac scan noise with the English."
+  },
+  {
+   "id": "p2",
+   "label": "Habib and the debtors' bonds",
+   "ref": "History 1, Habib",
+   "lines": [
+    1180,
+    1358
+   ],
+   "anchor": {
+    "line": 1224,
+    "words": "Aud the blessed man went on continuing"
+   },
+   "speaker": "John, narrating",
+   "questions": [
+    "C10.S5"
+   ],
+   "establishes": "A holy man presses creditors to give up old debt deeds; creditors who resist or insult him are told of as struck down.",
+   "limit": "A saint's story about a man John calls his contemporary, with punishing miracles. It shows what John praised, not a church rule on lending. Leaves are lost just before and after it."
+  },
+  {
+   "id": "p3",
+   "label": "Two sisters and the care of the sick poor",
+   "ref": "History 12, Mary and Euphemia",
+   "lines": [
+    9311,
+    10293
+   ],
+   "anchor": {
+    "line": 9597,
+    "words": "the prisoners, while every day she would take cooked food"
+   },
+   "speaker": "John, with speeches he gives to Euphemia",
+   "questions": [
+    "C10.S4",
+    "C9.S5"
+   ],
+   "establishes": "Mary lives a life of fasting and prayer. Euphemia and her daughter work for their bread, feed the sick poor and shelter expelled monks; Euphemia is jailed for refusing communion.",
+   "limit": "A man's admiring portrait of two women, not their own writing. The persecution is told from the refusing side."
+  },
+  {
+   "id": "p4",
+   "label": "John of Tella ordains for the persecuted",
+   "ref": "History 24, John bishop of Tella",
+   "lines": [
+    16676,
+    17381
+   ],
+   "anchor": {
+    "line": 16967,
+    "words": "examination and test in reading the Scriptures"
+   },
+   "speaker": "John, narrating; speeches given to John of Tella",
+   "questions": [
+    "C6.S1",
+    "C9.S1",
+    "C9.S5"
+   ],
+   "establishes": "A banished bishop ordains clergy for those refusing Chalcedon, testing candidates in reading, psalms and writing, until he is arrested and dies under Ephraim of Antioch.",
+   "limit": "A partisan account by a man this bishop made deacon. The total of ordinations is damaged in the scan. Brooks says the tortures John reports are probably not meant literally."
+  },
+  {
+   "id": "p5",
+   "label": "Life and expulsions of the Amida convents",
+   "ref": "History 35, the convents of the Amidenes",
+   "lines": [
+    21736,
+    22575
+   ],
+   "anchor": {
+    "line": 21901,
+    "words": "on the law (vsus;) of the Lord as it is written"
+   },
+   "speaker": "John, narrating as a member",
+   "questions": [
+    "C7.S3",
+    "C12.S1",
+    "C9.S5",
+    "C9.S1",
+    "C13.S3"
+   ],
+   "establishes": "The convents' hours of prayer, weeping and ascetic feats, a supper miracle, and repeated expulsions under Chalcedonian authority.",
+   "limit": "One federation of convents, praised by a member who joined as a boy. Brooks's notes call some of the sums of years wrong."
+  },
+  {
+   "id": "p6",
+   "label": "Deacons who overthrew shrines in Asia",
+   "ref": "History 43, four deacons",
+   "lines": [
+    24478,
+    24585
+   ],
+   "anchor": {
+    "line": 24532,
+    "words": "thened to abolish paganism, and overthrow idolatry"
+   },
+   "speaker": "John, narrating his own mission",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "John praises fellow workers who destroyed altars and shrines, cut down trees, and helped build churches and monasteries in Asia.",
+   "limit": "The destroyers' own side, told with approval. Brooks says the emperor chose John for this mission on condition that converts join the Chalcedonian side. Chapter 47 gives different totals of churches and monasteries."
+  },
+  {
+   "id": "p7",
+   "label": "Sergius burns the village synagogue",
+   "ref": "History 5, Simeon and Sergius",
+   "lines": [
+    5484,
+    5636
+   ],
+   "anchor": {
+    "line": 5526,
+    "words": "and burnt their great synagogue-house"
+   },
+   "speaker": "John, narrating; speeches given to Sergius",
+   "questions": [
+    "C11.S1",
+    "C9.S5"
+   ],
+   "establishes": "Sergius leads a night raid that burns a village synagogue, builds a martyrs' chapel there, and wrecks attempts to rebuild. Members of Amida's church, which the Jews paid contributions to, oppose him.",
+   "limit": "One village, told with approval by a friend of the hermits. The Jews' motives, and their burning of the hermits' huts in return, are reported only through him."
+  },
+  {
+   "id": "p8",
+   "label": "James consecrated and always on the road",
+   "ref": "History 49, James the bishop",
+   "lines": [
+    26185,
+    26555
+   ],
+   "anchor": {
+    "line": 26274,
+    "words": "fifteen vears in these labours in the same royal city"
+   },
+   "speaker": "John, narrating",
+   "questions": [
+    "C6.S1",
+    "C9.S1",
+    "C9.S5"
+   ],
+   "establishes": "Theodora's urging brings James to be made bishop of Edessa; he travels on foot, ordaining widely while pursued.",
+   "limit": "Written while James still lived, by an ally who presents him as a hero. The pursuit and his escapes are told from his own side."
+  }
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-quae-supersunt-t1-apologetica-lat-oehle/on-repentance",
+ "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+ "title": "On Repentance (De paenitentia)",
+ "row_ids": [
+  "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853--on-repentance"
+ ],
+ "work_lines": [
+  59791,
+  61866
+ ],
+ "in_brief": "A Latin treatise on repentance. It urges learners to repent fully before baptism, and allows those who sin afterwards one further, public repentance, with fasting, sackcloth and pleading before the presbyters and brothers. The writer calls himself a sinner too.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Oehler's volume prints it as Tertullian's. A note by Rigault reports that Erasmus denied this, chiefly on style, and calls that argument weak.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 59832,
+     "words": "DE PAENITENTIA.] Honc HbrQm"
+    },
+    {
+     "line": 59833,
+     "words": "Erasmos noa etseTerlolliani"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The work is a moral treatise on repentance: what it is, which sins need it, repentance before baptism, and a second repentance afterwards.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59826,
+     "words": "Pa«niteRtiam* faoc geinis bominum"
+    },
+    {
+     "line": 61143,
+     "words": "permisit patere. Collocavit in vestibulo paenitentiam secundam"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It speaks to all who are given to the Lord, but especially to beginners who are only starting to hear the divine teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60663,
+     "words": "deo pelitores, sed praecipue novitiolis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The writer speaks as a sinner himself, telling the sinner that he is greater in faults than the person he addresses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60368,
+     "words": "Eam tu peccator, mei similis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He warns against presuming on baptism: some delay real repentance and treat the waiting time as leave to sin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60727,
+     "words": "et tergirersatioms erga paenitentiam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The nineteenth-century English edition held here counts it among the writer's best work and suggests it may be dated 192.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 55933,
+     "words": "product of our author’s best days, and may be dated",
+     "file": "anf03_tertullian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The work is in Latin, and names the outward act of the second repentance with a Greek word, exomologesis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59826,
+     "words": "Pa«niteRtiam* faoc geinis bominum"
+    },
+    {
+     "line": 61617,
+     "words": "Si de exomologesi retractas"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "On Modesty, printed in the same volume, reads the lost sheep as a pagan rather than a straying Christian, unlike chapter 8 here.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71645,
+     "words": "ethnico*perdito, de quo agebatur"
+    },
+    {
+     "line": 61277,
+     "words": "inTitat, noniie restituti peccatoris"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The text here is Oehler's Latin of 1853, scanned by machine, with variant readings and notes mixed among the lines.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Leipzig: T. O. Weigel, 1853"
+    },
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The scan is badly garbled in places, especially around chapter openings and notes; check wording against a clean edition before quoting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 59826,
+     "words": "Pa«niteRtiam* faoc geinis bominum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "He allows repentance after baptism only once more: the door stands open a second time, and never after that.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61144,
+     "words": "quae pulsantibus patefadat; sed iam semel"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the Latin of the work, lines 59791-61866, and the English heading in anf03_tertullian.xml, lines 55926-55936"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Sins of deed and will, and repentance as a plank",
+   "ref": "chs. 3-4",
+   "lines": [
+    60233,
+    60480
+   ],
+   "anchor": {
+    "line": 60369,
+    "words": "ego enim praestantiam in delictis meam agnosco"
+   },
+   "speaker": "Tertullian, to a sinner",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "He argues that sins of will as well as deed need repentance, and urges the sinner to seize it as a shipwrecked man seizes a plank.",
+   "limit": "One writer's teaching. The notes crowd the text in this scan."
+  },
+  {
+   "id": "p2",
+   "label": "Repent before baptism, do not rush to it",
+   "ref": "ch. 6",
+   "lines": [
+    60660,
+    61062
+   ],
+   "anchor": {
+    "line": 60952,
+    "words": "fides a paenitentiae fide indpitur"
+   },
+   "speaker": "Tertullian, to learners preparing for baptism",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "He argues that repentance must be shown before baptism, which seals a faith already begun, and that learners should desire baptism without presuming to receive it.",
+   "limit": "His counsel to learners; it shows that some delayed or presumed, as he sees it, not how common this was."
+  },
+  {
+   "id": "p3",
+   "label": "One more repentance after baptism",
+   "ref": "ch. 7",
+   "lines": [
+    61063,
+    61160
+   ],
+   "anchor": {
+    "line": 61143,
+    "words": "Collocavit in vestibulo paenitentiam secundam"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C4.S4",
+    "C4.S5"
+   ],
+   "establishes": "He reluctantly names a second and last repentance, which God has left open once for those who fall after baptism, and tells them not to despair.",
+   "limit": "His view here; it limits this to once. He worries it may seem to permit sinning."
+  },
+  {
+   "id": "p4",
+   "label": "What the public penitent does",
+   "ref": "ch. 9",
+   "lines": [
+    61296,
+    61459
+   ],
+   "anchor": {
+    "line": 61370,
+    "words": "tuum, presbyteris ad?olvi"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S5",
+    "C4.S4"
+   ],
+   "establishes": "Confession must be acted out: sackcloth and ashes, plain food, fasting and tears, bowing before the presbyters and asking all the brethren to plead with God.",
+   "limit": "A description of what he says the discipline requires, in one church he knew; not proof of how each penitent kept it."
+  },
+  {
+   "id": "p5",
+   "label": "Shame before the brothers, who are the church",
+   "ref": "ch. 10",
+   "lines": [
+    61460,
+    61560
+   ],
+   "anchor": {
+    "line": 61478,
+    "words": "et altero ecclesia est"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S5",
+    "C14.S5"
+   ],
+   "establishes": "He says many avoid or put off confession out of shame, and answers that fellow believers grieve with the penitent and that pleading with them is pleading with Christ.",
+   "limit": "An ideal of how brothers should respond; he also admits shame is heavy where people mock."
+  },
+  {
+   "id": "p6",
+   "label": "Fire of judgement as a reason to confess",
+   "ref": "chs. 11-12",
+   "lines": [
+    61561,
+    61866
+   ],
+   "anchor": {
+    "line": 61618,
+    "words": "et poenae prius magnitudinem"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S5",
+    "C3.S1"
+   ],
+   "establishes": "He mocks comfortable living by those who have sinned, then urges exomologesis as an aid against hell, pointing to volcanic fire as a sign of the judgement to come.",
+   "limit": "Persuasion by fear and example; its use of mountains and animals belongs to the writer's own argument."
+  }
+ ]
+}

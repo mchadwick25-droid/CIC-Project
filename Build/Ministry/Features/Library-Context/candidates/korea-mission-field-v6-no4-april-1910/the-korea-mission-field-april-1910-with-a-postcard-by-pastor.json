@@ -1,0 +1,360 @@
+{
+ "schema_version": 1,
+ "work_key": "korea-mission-field-v6-no4-april-1910/the-korea-mission-field-april-1910-with-a-postcard-by-pastor",
+ "file": "korea-mission-field_v6-no4-april-1910.txt",
+ "title": "The Korea Mission Field, April 1910 (with a post-card by Pastor Kil)",
+ "row_ids": [
+  "korea-mission-field_v6-no4-april-1910--the-korea-mission-field-april-1910-with-a-postcard-by-pastor"
+ ],
+ "work_lines": [
+  12,
+  1473
+ ],
+ "in_brief": "One April 1910 number of the missionaries' monthly in Seoul, reporting the campaign to win a million souls in Korea. It holds station reports, an article on schools and a translated post-card from Pastor Kil. Mostly missionary voices, with figures they report themselves.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is one number of a mission monthly: short news notes, station reports, signed articles, an article on mission schools, statistics and a subscription appeal.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63,
+     "words": "PUBLISHED MONTHLY at Seoul in the interest of all the Evangelical Missions"
+    },
+    {
+     "line": 280,
+     "words": "NOTES FROM STATIONS."
+    },
+    {
+     "line": 1381,
+     "words": "700 HELP TO MAKE IT 2500."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Many hands write it, several named in their reports or articles. The masthead block names an editor, H. Underwood; the scan garbles the first name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64,
+     "words": "EDITED by Litiias H. UNDERWOOD"
+    },
+    {
+     "line": 629,
+     "words": "By Rey. GEORGE T. B. DAVIS."
+    },
+    {
+     "line": 772,
+     "words": "By Miss TAYLOR, PreEsByt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The issue is dated April 1, 1910. The file header records that date from the page image; the scanned text does not carry the masthead line.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Vol. VI. Seoul, Korea, April 1, 1910. No. 4."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The monthly is published at Seoul for all the Evangelical missions in Korea.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63,
+     "words": "PUBLISHED MONTHLY at Seoul in the interest of all the Evangelical Missions"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The business manager says it is meant for mission workers in the field and supporters at home, and reports about 700 subscribers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1390,
+     "words": "is designed to assist both those"
+    },
+    {
+     "line": 1394,
+     "words": "Its 700 subscribers ought to"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The issue appears during the campaign to win a million souls in Korea in 1910. The business manager says the church ought to know of it and take part.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1400,
+     "words": "movement on foot here to win a million to Christ this year"
+    },
+    {
+     "line": 605,
+     "words": "And what was that hymn they sang"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The voice is mostly that of Protestant missionaries who are taking part in the campaign and welcome it; Korean words reach the reader through them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 622,
+     "words": "THE MILLION SOUL"
+    },
+    {
+     "line": 775,
+     "words": "It was a great privilege to be able to go"
+    },
+    {
+     "line": 1384,
+     "words": "The KOREA MISSION FIELD is the only English"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Pastor Kil's post-card is printed in English. George T. B. Davis says Mr. McCune gave him a translation of a card McCune had received.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 716,
+     "words": "Mr. McCune recently gave me a translation of a post-card he received"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The monthly is in English. It reports that a new Korean church paper, the Korean Church Recorder, has begun for Korean Christians in the vernacular.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "The need of a religious journal in the vernacular"
+    },
+    {
+     "line": 160,
+     "words": "the Korean Church Recorder"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The text is an uncorrected machine scan. Some words and figures are garbled, such as the year-equivalent of 22,150 days of preaching, and the host record notes text cut off at some margins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 701,
+     "words": "the equivalent of one man preaching for"
+    },
+    {
+     "line": 8,
+     "words": "The host record notes text cut off at the margins on some pages"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Figures of pledges, gospel orders and converts are the missionaries' own reports. The issue itself expects some readers to doubt the pledges will be kept, and answers them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 218,
+     "words": "may be doubtful"
+    },
+    {
+     "line": 223,
+     "words": "We beg the sceptical to read"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The opening page says no revival meetings have been held and credits Koreans' personal work; later pages report a revival spirit in classes and special church services.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "No revival meetings have been held"
+    },
+    {
+     "line": 691,
+     "words": "Glowing reports were also given me by Mr. Burdick"
+    },
+    {
+     "line": 465,
+     "words": "Korean pastor thought best to hold services at the Water Gate Church"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Pastor Kil's post-card on children and students preaching",
+   "ref": "Davis, 'The Million Souls Movement', pp. 84-85",
+   "lines": [
+    715,
+    745
+   ],
+   "anchor": {
+    "line": 721,
+    "words": "continually praying that you may always be filled with the Holy Spirit"
+   },
+   "speaker": "Kil Sŏn-ju, in an English translation given by McCune and printed by Davis",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Kil praises God that students, pupils and seven-year-olds are preaching and that men are confessing Christ in the churches of Pyeng Yang.",
+   "limit": "One pastor's joyful private card, translated and then printed by a missionary. It reports what he saw or heard and is not an outside check on the numbers."
+  },
+  {
+   "id": "p2",
+   "label": "A city's New Year evangelism and newcomers at Central Church",
+   "ref": "Notes from Stations, Pyeng Yang, pp. 77-78",
+   "lines": [
+    298,
+    362
+   ],
+   "anchor": {
+    "line": 344,
+    "words": "Just open your mouths and let whatever"
+   },
+   "speaker": "Miss Best, a missionary, quoting Pastor Kil",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "How Christians in Pyeng Yang studied, prayed and visited to win others; how hundreds publicly said they wished to become Christians; and how Kil urged newcomers to sing as worship.",
+   "limit": "A missionary's report from one city in one season. Kil's words come through her, in English."
+  },
+  {
+   "id": "p3",
+   "label": "Days of preaching given, a converted sorceress and a healed woman",
+   "ref": "Notes from Stations, Pyeng Yang M.E., pp. 79-80",
+   "lines": [
+    412,
+    455
+   ],
+   "anchor": {
+    "line": 439,
+    "words": "From Kobangko, Whanghai Province, a woman, seemingly"
+   },
+   "speaker": "Mrs. Noble of the Methodist Episcopal Church",
+   "questions": [
+    "C13.S2",
+    "C13.S6"
+   ],
+   "establishes": "A report of a woman, seemingly possessed, restored after a week of prayer and hymns, and of a blind woman who gave up sorceries.",
+   "limit": "Second-hand notes that had just reached one missionary. The healing is reported as the church people told it."
+  },
+  {
+   "id": "p4",
+   "label": "A week of searching and confession at Water Gate Church",
+   "ref": "Notes from Stations, Seoul, pp. 80-81",
+   "lines": [
+    458,
+    514
+   ],
+   "anchor": {
+    "line": 502,
+    "words": "The following morning the Pastor with his face on the floor began"
+   },
+   "speaker": "Miss Ivy's account",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "One Seoul church held morning and evening services of waiting, prayer and study of 1 Corinthians 13, and sins were confessed privately, publicly and to God.",
+   "limit": "One congregation, described by a missionary with a devout reading of what happened. It does not show how other churches practised confession."
+  },
+  {
+   "id": "p5",
+   "label": "Buying Gospels to give away and pledging days to preach",
+   "ref": "Davis, 'The Million Souls Movement', pp. 83-84",
+   "lines": [
+    640,
+    714
+   ],
+   "anchor": {
+    "line": 696,
+    "words": "Thank God the Koreans are sacrificing not only their money, but"
+   },
+   "speaker": "George T. B. Davis, a visiting worker",
+   "questions": [
+    "C10.S2"
+   ],
+   "establishes": "Audiences ordered Gospels of Mark by the thousand, some of them very poor men, and pledged days of preaching.",
+   "limit": "A visitor of three months who worked in the campaign and calls it marvellous. The figures are reported counts, not audited ones."
+  },
+  {
+   "id": "p6",
+   "label": "Christian schools and what they teach",
+   "ref": "'Mission Education in Korea', pp. 88-92",
+   "lines": [
+    952,
+    1197
+   ],
+   "anchor": {
+    "line": 960,
+    "words": "When Protestant missionaries came here, 26 years ago, nearly every"
+   },
+   "speaker": "An unsigned article in the monthly",
+   "questions": [
+    "C8.S7",
+    "C12.S3"
+   ],
+   "establishes": "The missions' account of older Korean schooling, the growth of Christian schools, their curriculum, their support and the missionaries' censoring of books.",
+   "limit": "The missions describing their own schools, with statistics the writer says are scarce. Censoring is stated as policy, not as Koreans saw it."
+  },
+  {
+   "id": "p7",
+   "label": "Churches handed from Presbyterians to Methodists",
+   "ref": "Miss Taylor, 'The Spirit of Unity', pp. 85-86",
+   "lines": [
+    768,
+    828
+   ],
+   "anchor": {
+    "line": 793,
+    "words": "When the news of the change first came, one of the Korean pastors"
+   },
+   "speaker": "Miss Taylor, reporting a Korean pastor's sermons",
+   "questions": [],
+   "establishes": "After a division of territory moved Presbyterian churches to Methodist care, Taylor reports a warm welcome and a Korean pastor preaching union.",
+   "limit": "A missionary's impression of harmony. The pastor's sermons reach us only in her summary, from one tour."
+  }
+ ]
+}

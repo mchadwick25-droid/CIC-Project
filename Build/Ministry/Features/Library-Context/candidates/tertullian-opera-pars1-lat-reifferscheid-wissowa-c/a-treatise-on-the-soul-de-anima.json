@@ -1,0 +1,426 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-opera-pars1-lat-reifferscheid-wissowa-c/a-treatise-on-the-soul-de-anima",
+ "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+ "title": "On the Soul (Tertullian, De anima), Latin text",
+ "row_ids": [
+  "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20--a-treatise-on-the-soul-de-anima"
+ ],
+ "work_lines": [
+  16764,
+  22330
+ ],
+ "in_brief": "A Latin treatise by Tertullian on the soul, taking up questions left after his dispute with Hermogenes about its origin. He argues mostly with philosophers and against heresy. He accepts a church sister's revelations as support.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editors record that the 1545 edition closes by naming this book On the Soul as Quintus Septimius Florens Tertullian's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22330,
+     "words": "TERTYLLIANI LIBRI DE ANIMA FINIS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a treatise arguing about the soul against philosophers, using scripture, medical writers and pagan learning.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16769,
+     "words": "plurimum uidebor cum philosophis dimicaturus"
+    },
+    {
+     "line": 16986,
+     "words": "sed et medicinam inspexi, sororem"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Having already disputed the soul's origin with Hermogenes, the author turns to the remaining questions about the soul.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16766,
+     "words": "De solo censu animae congressus Hermogeni"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "The author refers to earlier work of his against Hermogenes, and to a short book of his on paradise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17043,
+     "words": "congressione decisa aduersus Hermogenem"
+    },
+    {
+     "line": 21920,
+     "words": "habes etiam de paradiso a nobis libellum"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The author writes as a Christian who accepts present-day prophecy: a sister among his people receives revelations, which are carefully examined so that they may be tested.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17469,
+     "words": "est hodie soror apud nos reuelationum"
+    },
+    {
+     "line": 17479,
+     "words": "nam et diligentissime digeruntur"
+    },
+    {
+     "line": 17498,
+     "words": "probentur), inter cetera"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "A bracketed note in the 19th-century English edition says it is not safe to date the treatise before 203, and perhaps unsafe to date it later.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 15172,
+     "words": "It is not safe to date this treatise before"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The English edition's introduction reports that both Neander and Kaye count this work among those Tertullian wrote as a Montanist.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1077,
+     "words": "22. De Anima."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1122,
+     "words": "12. De Anima."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "He sets out to clear away for Christians the arguments of philosophy that capture pagans and shake believers through heresy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17039,
+     "words": "ea erunt Christianis enubilanda"
+    },
+    {
+     "line": 17043,
+     "words": "quibus fideles ab haeresi concutiuntur"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He defines the soul as born of God's breath, immortal, bodily, having shape, simple in substance and free in choice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18880,
+     "words": "definimus animam dei flatu"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is written in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16766,
+     "words": "De solo censu animae congressus Hermogeni"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Reifferscheid and Wissowa's critical Latin text (CSEL 20, 1890). The held file is uncorrected scan text with apparatus mixed into the pages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "vol. XX: Q. Sept. Florent. Tertulliani Opera"
+    },
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editors use the 9th-century Agobardinus manuscript, which lacks this work's opening and two leaves in chapters 26 to 28, and Gagneius's 1545 printed edition, which fills the gaps from another book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "codex Parisinus latinus 1622"
+    },
+    {
+     "line": 226,
+     "words": "de anima exordium"
+    },
+    {
+     "line": 207,
+     "words": "sed exstant reuera ducenta tria, cum exciderint folia duo 139"
+    },
+    {
+     "line": 295,
+     "words": "editio ab Ioanne Gangneio Parisiis"
+    },
+    {
+     "line": 320,
+     "words": "in B expleantur"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The claim that the soul is a body, with colour and human shape, is this author's argument; the 19th-century translator lists it among paradoxes startling to a modern reader.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 15186,
+     "words": "such as that of the soul’s"
+    },
+    {
+     "line": 17500,
+     "words": "tenera et lucida"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editors warn that Gagneius sometimes passed off bold conjectures of his own as manuscript readings, and that Gelenius probably trusted his own wit more than his manuscript. This bears most on the opening chapters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 346,
+     "words": "inter suspectae fidei auctores numerandum esse"
+    },
+    {
+     "line": 380,
+     "words": "ficauit Gelenius, quem tamen multo plus suo ingenio"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the opening (lines 16764-16900), chapter 9 (17420-17565), the ending (22224-22330) and the English edition's introductory note (anf03 lines 15166-15200)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Philosophy as the source of heresy",
+   "ref": "De anima 3",
+   "lines": [
+    17005,
+    17050
+   ],
+   "anchor": {
+    "line": 17036,
+    "words": "quam ex Graecia oriens"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "He calls philosophers the forefathers of heretics, recalls Paul's trouble at Athens, and says their arguments on the soul must be cleared away with the Lord's definitions.",
+   "limit": "A polemic by one writer. The line about divine teaching coming from Judaea rather than Greece is irony."
+  },
+  {
+   "id": "p2",
+   "label": "A sister's visions during Sunday worship",
+   "ref": "De anima 9",
+   "lines": [
+    17465,
+    17565
+   ],
+   "anchor": {
+    "line": 17469,
+    "words": "est hodie soror apud nos reuelationum"
+   },
+   "speaker": "The author, reporting a woman's vision",
+   "questions": [
+    "C2.S4",
+    "C7.S4"
+   ],
+   "establishes": "A woman among them sees visions during the Sunday rites, as scripture is read, psalms sung, addresses given and prayers offered; afterwards she reports them, and they are examined.",
+   "limit": "One writer's account of his own circle, used to support his argument about the soul. It does not show what other churches did."
+  },
+  {
+   "id": "p3",
+   "label": "The unborn child and the law on abortion",
+   "ref": "De anima 37",
+   "lines": [
+    20465,
+    20476
+   ],
+   "anchor": {
+    "line": 20473,
+    "words": "lex tunc aborsus reum talionibus"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "He holds that angels oversee the child's forming, and that it counts as a human once its form is complete, when Moses' law punishes causing a miscarriage.",
+   "limit": "One writer's argument, not a church rule. Read with chapter 27, where soul and body begin together at conception, and chapter 25 on surgery in the womb.",
+   "read_with": "De anima 25 and 27"
+  },
+  {
+   "id": "p4",
+   "label": "Birth, demons, original corruption and new birth",
+   "ref": "De anima 39-41",
+   "lines": [
+    20635,
+    20790
+   ],
+   "anchor": {
+    "line": 20683,
+    "words": "Ita omnis anima eo usque in Adam"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C4.S2",
+    "C4.S5"
+   ],
+   "establishes": "He says every soul counts in Adam until recounted in Christ; believers' children are marked for holiness, yet need water and spirit; the soul's good is obscured, not destroyed.",
+   "limit": "One theologian's account of inherited corruption. The pagan birth customs are described in a hostile way."
+  },
+  {
+   "id": "p5",
+   "label": "Where dreams come from",
+   "ref": "De anima 47",
+   "lines": [
+    21318,
+    21359
+   ],
+   "anchor": {
+    "line": 21318,
+    "words": "a daemoniis plurimum incuti somnia"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "He says demons send most dreams, but God also sends prophetic ones, even to pagans, and that almost the greater part of people learn of God from visions.",
+   "limit": "One writer's theory of dreams; he also allows kinds that come from the soul itself and from ecstasy."
+  },
+  {
+   "id": "p6",
+   "label": "The underworld, and paradise for martyrs",
+   "ref": "De anima 55",
+   "lines": [
+    21817,
+    21921
+   ],
+   "anchor": {
+    "line": 21891,
+    "words": "Perpetua fortissima martyr sub die"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C3.S5",
+    "C3.S6",
+    "C9.S2"
+   ],
+   "establishes": "He holds that souls wait below the earth until the Lord's day, that heaven stays shut until the world ends, and that only martyrs enter paradise at once.",
+   "limit": "His own position, argued against Christians who think believers' souls go up directly. He cites a martyr's vision as proof."
+  },
+  {
+   "id": "p7",
+   "label": "Ghosts, magic and exorcism",
+   "ref": "De anima 57",
+   "lines": [
+    22050,
+    22223
+   ],
+   "anchor": {
+    "line": 22103,
+    "words": "cum in exorcismis interdum aliquem"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C13.S6",
+    "C13.S2",
+    "C3.S5"
+   ],
+   "establishes": "He says that spirits raised by magic are demons posing as the dead, and that in exorcisms a demon sometimes claims to be a person's relative before being forced to confess.",
+   "limit": "One author's explanation of magic and apparitions, polemical against magicians and heretics. The report of exorcisms is his own."
+  },
+  {
+   "id": "p8",
+   "label": "Punishment and comfort before the judgment",
+   "ref": "De anima 58",
+   "lines": [
+    22224,
+    22328
+   ],
+   "anchor": {
+    "line": 22227,
+    "words": "cur enim non putes animam et"
+   },
+   "speaker": "The author, answering an imagined objector",
+   "questions": [
+    "C3.S5",
+    "C3.S1"
+   ],
+   "establishes": "He argues that souls are already punished or comforted below while awaiting judgment, since the soul can suffer without the body; that even small faults are paid for there; and that the Paraclete supports this.",
+   "limit": "His argument against an objector. The imagined objector's questions should not be read as his own view."
+  }
+ ]
+}

@@ -1,0 +1,352 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-opera-pars1-lat-reifferscheid-wissowa-c/on-fasting-in-opposition-to-the-psychics-de-jejunio",
+ "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+ "title": "On Fasting, against the 'Psychics' (Tertullian, De ieiunio), Latin text",
+ "row_ids": [
+  "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20--on-fasting-in-opposition-to-the-psychics-de-jejunio"
+ ],
+ "work_lines": [
+  15475,
+  16748
+ ],
+ "in_brief": "A sharp Latin treatise by Tertullian defending the extra fasts of the New Prophecy against other Christians whom he calls 'psychics'. He argues from scripture and mocks his opponents. It shows the fasting customs both sides kept, as told by one side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editors print this as a work of Tertullian, listing it among the treatises in their first volume of his writings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 557,
+     "words": "IX. De ieiunio aduersus psychicos"
+    },
+    {
+     "line": 1,
+     "words": "Q. Sept. Florent. Tertulliani Opera"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "It answers opponents whom the author calls 'psychics', who dispute the Paraclete and reject the new prophecies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15493,
+     "words": "quinam isti sint, semel nominabo"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The author speaks for those who follow the new prophecy of Montanus, Priscilla and Maximilla, and says these teach no other God and overturn no rule of faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15495,
+     "words": "propter hoc nouae prophetiae recusantur"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Opponents accused his side of keeping fasts of its own, often prolonging station fasts into the evening, eating dry food and avoiding the bath.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15515,
+     "words": "arguunt nos, quod"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a polemical treatise defending a discipline, arguing from scripture and attacking the opponents' appetites.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15477,
+     "words": "Mirarer psychicos istos, si sola luxuria"
+    },
+    {
+     "line": 16406,
+     "words": "Praescribitis constituta esse sollemnia"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "He says he has already published a defence of single marriage, and now turns to restraint in food.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15499,
+     "words": "de modo quidem nubendi iam edidimus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "A bracketed note in the 19th-century English edition places the writing at about 208.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 9735,
+     "words": "Written, say, circa a.d. 208"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The English edition's introduction reports that both Neander and Kaye count this among his Montanist works.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1084,
+     "words": "29. De Jejuniis."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1141,
+     "words": "25. De Jejuniis."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work is written in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15477,
+     "words": "Mirarer psychicos istos, si sola luxuria"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Reifferscheid and Wissowa's Latin text (CSEL 20, 1890). The held file is uncorrected scan text with the editors' notes mixed in.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "vol. XX: Q. Sept. Florent. Tertulliani Opera"
+    },
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editors say no surviving manuscript carries it; they rely on early printed editions, from Gagneius's of 1545, some of which used manuscripts now lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 321,
+     "words": "scripta (de baptismo, de pudicitia, de ieiunio aduersus psy"
+    },
+    {
+     "line": 376,
+     "words": "librum longe incorruptissimum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The author describes his opponents with open hostility, charging them with gluttony and worse, and states their objections himself in order to answer them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15477,
+     "words": "Mirarer psychicos istos, si sola luxuria"
+    },
+    {
+     "line": 15526,
+     "words": "certos dies a deo"
+    },
+    {
+     "line": 16692,
+     "words": "agape, quia per hanc adulescentes tui cum sororibus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The editors warn that Gagneius sometimes passed off bold conjectures of his own as manuscript readings, and that Gelenius probably trusted his own wit more than his manuscript. No manuscript survives to check them here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 346,
+     "words": "inter suspectae fidei auctores numerandum esse"
+    },
+    {
+     "line": 380,
+     "words": "ficauit Gelenius, quem tamen multo plus suo ingenio"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the opening (lines 15475-15625), chapter 13 (16406-16480, which speaks of councils in Greek lands), the ending (16684-16748) and the English edition's note (anf04 lines 9729-9736)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The quarrel and the charge of novelty",
+   "ref": "De ieiunio 1-2",
+   "lines": [
+    15475,
+    15622
+   ],
+   "anchor": {
+    "line": 15515,
+    "words": "arguunt nos, quod"
+   },
+   "speaker": "The author, reporting opponents' objections",
+   "questions": [
+    "C7.S5",
+    "C2.S4"
+   ],
+   "establishes": "Opponents hold that the gospel fixes only the days when the bridegroom was taken away, and that other fasting is free choice, not a command of a new discipline.",
+   "limit": "The opponents' case is stated by their critic in order to answer it."
+  },
+  {
+   "id": "p2",
+   "label": "Adam's eating and fasting as satisfaction",
+   "ref": "De ieiunio 3",
+   "lines": [
+    15623,
+    15684
+   ],
+   "anchor": {
+    "line": 15652,
+    "words": "satis deo faciat per quam"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C7.S5",
+    "C4.S7"
+   ],
+   "establishes": "He argues that Adam fell through appetite, and that by refusing food a person makes satisfaction to God through the same means by which God was offended.",
+   "limit": "A theological argument by one writer in a dispute; it is not a church rule."
+  },
+  {
+   "id": "p3",
+   "label": "Station fasts and the hours of prayer",
+   "ref": "De ieiunio 10",
+   "lines": [
+    16129,
+    16252
+   ],
+   "anchor": {
+    "line": 16148,
+    "words": "tres istas horas ut insigniores"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C7.S3",
+    "C7.S5"
+   ],
+   "establishes": "He discusses ending station fasts at the ninth hour or later, keeps Wednesday and Friday stations, and names the third, sixth and ninth hours as notable times of prayer.",
+   "limit": "Argument about practice in his circle and his opponents'. He says prayer is free at every time."
+  },
+  {
+   "id": "p4",
+   "label": "Fasting as training for prison",
+   "ref": "De ieiunio 12",
+   "lines": [
+    16354,
+    16405
+   ],
+   "anchor": {
+    "line": 16363,
+    "words": "ediscendus et fames ac sitis exercendae"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C9.S2",
+    "C7.S5"
+   ],
+   "establishes": "He urges fasting as preparation for prison and torture, and attacks opponents for feeding and giving wine to prisoners facing martyrdom, telling of one who failed when questioned.",
+   "limit": "Hostile satire. The story of Pristinus is the author's and is told to shame opponents."
+  },
+  {
+   "id": "p5",
+   "label": "Scripture, tradition, bishops' fasts and councils",
+   "ref": "De ieiunio 13-14",
+   "lines": [
+    16406,
+    16512
+   ],
+   "anchor": {
+    "line": 16468,
+    "words": "per Graecias illa certis in locis concilia"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C7.S5",
+    "C6.S3",
+    "C7.S6"
+   ],
+   "establishes": "He says opponents also fast by choice, bishops sometimes order general fasts, and councils from all the churches meet in Greek lands. He names yearly Easter, fifty days of joy, and Wednesday and Friday observances.",
+   "limit": "His picture of church practice, used against opponents. The reference to councils is brief, and he adds that opponents sometimes fast on Saturday, which he allows only at Easter."
+  },
+  {
+   "id": "p6",
+   "label": "How much the new discipline actually asks",
+   "ref": "De ieiunio 15",
+   "lines": [
+    16513,
+    16586
+   ],
+   "anchor": {
+    "line": 16518,
+    "words": "quantula est enim apud nos interdictio"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "He says his side offers only two incomplete weeks of dry food a year, leaving out Saturdays and Sundays, and postpones foods without rejecting them.",
+   "limit": "His own side's account, offered to deny the charge of heresy; he sets it apart from groups that forbid foods altogether."
+  }
+ ]
+}

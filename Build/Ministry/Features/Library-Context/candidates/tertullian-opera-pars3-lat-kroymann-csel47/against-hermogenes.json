@@ -1,0 +1,403 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-opera-pars3-lat-kroymann-csel47/against-hermogenes",
+ "file": "tertullian_opera-pars3-lat_kroymann-csel47.txt",
+ "title": "Against Hermogenes (Tertullian, Latin text, Kroymann's edition)",
+ "row_ids": [
+  "tertullian_opera-pars3-lat_kroymann-csel47--against-hermogenes"
+ ],
+ "work_lines": [
+  7179,
+  9468
+ ],
+ "in_brief": "Tertullian's Latin refutation of Hermogenes, a painter who taught that God made the world from eternal matter. It argues from reason and Genesis that God made everything from nothing. Kroymann judges the surviving text badly corrupted.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Kroymann prints the work as Tertullian's. His apparatus shows the manuscript F opening it under Tertullian's name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7199,
+     "words": "Q. Septimii Florentis"
+    },
+    {
+     "line": 7200,
+     "words": "incipit lib aduersus Hermogenem F"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The work answers Hermogenes' teaching that God made all things from matter that had always existed, neither born nor made, without beginning or end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7221,
+     "words": "inde sumpsit [a Stoicis] materiam"
+    },
+    {
+     "line": 7224,
+     "words": "postea fecerit"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "Tertullian speaks of Hermogenes as a man still living, a painter, who turned from Christians to the philosophers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7186,
+     "words": "denique ad hodiernum homo"
+    },
+    {
+     "line": 7228,
+     "words": "pictor ille argumentationibus colorauit"
+    },
+    {
+     "line": 7220,
+     "words": "a Christianis enim ad philosophos conuersus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The author is a fierce opponent: he attacks Hermogenes' character, painting and marriages as well as his doctrine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7187,
+     "words": "et natura quoque haereticus, etiam turbulentus"
+    },
+    {
+     "line": 7190,
+     "words": "praeterea pingit"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a point-by-point refutation: he reports Hermogenes' arguments and answers each. Of his readings of Genesis 1:2, he promises to defeat the opinions one by one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8342,
+     "words": "quidem opiniones eius singillatim reuincam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "He opens with the shortcut argument used against heretics: a later teaching stands condemned by the older rule of truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7181,
+     "words": "compendii gratia de posteritate"
+    },
+    {
+     "line": 7185,
+     "words": "ueritatis antiquiore regula praenuntiabantur"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "He says that for the sake of those who do not understand, he will turn Hermogenes' own reasoning back against him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7355,
+     "words": "ego propter non intellegentes"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Hermogenes' arguments reach the reader here inside his opponent's book, quoted or summarised in order to be answered.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9098,
+     "words": "sequentia ostendunt. 'unde,' inquis"
+    },
+    {
+     "line": 9186,
+     "words": "inquis, 'subiacens materia"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "A bracketed note in the Ante-Nicene Fathers translation says the reference to the prescription argument forbids dating this tract earlier than 207.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 40538,
+     "words": "reference here to the"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 40539,
+     "words": "date this tract earlier than 207"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 7179,
+     "words": "ADVERSVS HERMOGENEM"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Emil Kroymann's critical text (CSEL 47, 1906), here as uncorrected scan with apparatus mixed into the lines.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "ex recensione Aemilii Kroymann, Pars III"
+    },
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Kroymann lists the manuscripts P, N and F and Rhenanus's first and third editions as witnesses for this work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1553,
+     "words": "Adaersus Hermogenem (PNFR"
+    },
+    {
+     "line": 1501,
+     "words": "Paterniacensis 439 saec. XI"
+    },
+    {
+     "line": 1503,
+     "words": "Florentinus Magliabechianus Conu. soppr. VI, 9 saec. XV"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Kroymann judges this work and Against the Valentinians so wretchedly preserved that one can hardly believe any corrector had worked over them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 429,
+     "words": "Hermogenem  et  adiiersus  Valentinianos"
+    },
+    {
+     "line": 430,
+     "words": "quorum tam misera est condicio"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The manuscript F closes this work with a copyist's note: Brother Thomas of Lypham, a Friar Minor, finished it at Pforzheim. The scan of the year is damaged.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9466,
+     "words": "Iste liber finitus est per fratrem thomam de lypham"
+    },
+    {
+     "line": 9467,
+     "words": "minorum In pfortzen feria quarta"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the whole Latin text in the parts read, lines 7179-9465, the preface, and the translation's opening at anf03 lines 40521-40585; the guess there that Hermogenes was a Carthaginian is an editor's"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Hermogenes introduced and his teaching stated",
+   "ref": "ch. 1",
+   "lines": [
+    7181,
+    7224
+   ],
+   "anchor": {
+    "line": 7220,
+    "words": "a Christianis enim ad philosophos conuersus"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S3",
+    "C6.S5"
+   ],
+   "establishes": "He calls Hermogenes a new heretic who took eternal matter from the philosophers' schools and placed it beside God.",
+   "limit": "A hostile opening with personal abuse. It is evidence of the quarrel, not a fair portrait of Hermogenes."
+  },
+  {
+   "id": "p2",
+   "label": "Always God, not always Lord",
+   "ref": "ch. 3",
+   "lines": [
+    7275,
+    7363
+   ],
+   "anchor": {
+    "line": 7311,
+    "words": "o iudex ante delictum. fuit autem tempus"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S3",
+    "C5.S4"
+   ],
+   "establishes": "Against eternal matter, he argues that God was not always Lord or judge, and that there was a time when neither sin nor the Son existed.",
+   "limit": "One writer's argument in one dispute. Later creedal terms should not be read into it; chapter 18 on God's Wisdom belongs beside it."
+  },
+  {
+   "id": "p3",
+   "label": "Where evil comes from",
+   "ref": "chs. 10-11",
+   "lines": [
+    7652,
+    7742
+   ],
+   "anchor": {
+    "line": 7677,
+    "words": "ecce e-nim, etsi non auctor. sed adsentator"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "He answers that matter does not clear God of evil: if God tolerated evil in matter when he could remove it, he stands as its supporter.",
+   "limit": "A dialectical answer to Hermogenes. These lines expose the rival's difficulty; they do not give the author's full account of evil."
+  },
+  {
+   "id": "p4",
+   "label": "Making all from nothing",
+   "ref": "chs. 16-17",
+   "lines": [
+    7950,
+    8014
+   ],
+   "anchor": {
+    "line": 7995,
+    "words": "libertas, non necessitas, deo competit"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C5.S4",
+    "C2.S7"
+   ],
+   "establishes": "He lays out the alternatives for the origin of good and evil and concludes that God made all things from nothing, freely, needing no counsellor.",
+   "limit": "A philosophical argument joined to Isaiah and Paul. The point is God's sole rule; the account of evil is deferred."
+  },
+  {
+   "id": "p5",
+   "label": "God's Wisdom, born before the world",
+   "ref": "ch. 18",
+   "lines": [
+    8016,
+    8100
+   ],
+   "anchor": {
+    "line": 8059,
+    "words": "agnoscat ergo Hermogenes"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "If God needed any material it was his own Wisdom, his Word and Son, begotten when God began to plan the world, using Proverbs 8.",
+   "limit": "His reading of Proverbs for this argument, speaking of Wisdom as born and created. Later definitions should not be read into it."
+  },
+  {
+   "id": "p6",
+   "label": "Scripture does not say 'from matter'",
+   "ref": "ch. 22",
+   "lines": [
+    8278,
+    8333
+   ],
+   "anchor": {
+    "line": 8326,
+    "words": "adoro scripturae"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C5.S2a",
+    "C5.S4"
+   ],
+   "establishes": "He reasons that Genesis names the maker and the things made, and John adds the Word as agent. Had there been matter, Scripture would have said so.",
+   "limit": "An argument from what Scripture leaves unsaid. It shows his method in this dispute, not a general rule of the churches."
+  },
+  {
+   "id": "p7",
+   "label": "Reading the opening of Genesis",
+   "ref": "chs. 26-27",
+   "lines": [
+    8455,
+    8517
+   ],
+   "anchor": {
+    "line": 8467,
+    "words": "sic decet narrationem inire: praefari primo"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C5.S4",
+    "C5.S2a"
+   ],
+   "establishes": "Scripture first names what God made, then describes it: the unformed earth of Genesis 1:2 is the earth just mentioned. The word 'was' does not make it eternal.",
+   "limit": "A close grammatical reading against one rival interpretation, made to deny pre-existing matter."
+  }
+ ]
+}

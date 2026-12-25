@@ -57,7 +57,7 @@
   {
    "id": "c3",
    "field": "uncertainty",
-   "statement": "John of Damascus and the Second Council of Nicaea cite the book as Sophronius's. The Verona bishop Lipomanus, in a preface printed here, argues John wrote it and Sophronius shared the journeys.",
+   "statement": "Lipomanus of Verona, in a preface printed here, says John of Damascus and a council at Nicaea cite the book as Sophronius's. He argues John wrote it, but allows Sophronius may have shared the writing.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -72,6 +72,10 @@
     {
      "line": 3684,
      "words": "Nam is totius itineris libri hujus auetoris fuit individuus"
+    },
+    {
+     "line": 3694,
+     "words": "quoniam uns cum Joanne"
     }
    ]
   },
@@ -213,20 +217,20 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The Migne notice warns that the book is not free of fabulous stories. It tells visions and wonders, which show what was told and believed rather than confirm events.",
+   "statement": "The Migne notice says the book is not free of fabulous stories. Its visions and wonders are best read as what was told and believed.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 3384,
-     "words": "usque ad Heraelii 4 tempora fabulosis non destitutum"
+     "words": "fabulosis non destitutum"
     }
    ]
   },
   {
    "id": "c12",
    "field": "language",
-   "statement": "Written in Greek; this edition prints the Greek beside a Latin translation.",
+   "statement": "Written in Greek. This edition prints the Greek beside a Latin translation made by the monk Ambrose of Camaldoli.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -277,6 +281,27 @@
      "words": "Latin columns are what the OCR reads"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Copies differed in length. The Migne notice counts 219 chapters in the printed editions and reports that some older copies were fuller, with as many as 342 stories.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3408,
+     "words": "In editis codicibus absolvitur capitibus"
+    },
+    {
+     "line": 3469,
+     "words": "codices alios aliis"
+    },
+    {
+     "line": 3470,
+     "words": "narrationum capita 342"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -301,9 +326,9 @@
    "speaker": "John's narration; the elder Cyriacus and the brother Theophanes",
    "questions": [
     "C6.S4",
-    "C6.S5"
+    "C3.S7"
    ],
-   "establishes": "Theophanes objects that every sect claims to be the only way to salvation. The elder prays; Theophanes sees heretics in flames and joins the catholic church.",
+   "establishes": "Theophanes objects that every sect claims to be the only way to salvation. He is shown heretics in flames, told that virtue without right belief ends there, and joins the catholic church.",
    "limit": "A Chalcedonian monastic tale with a vision; it shows how one side argued, not how Nestorians saw themselves. Latin translation, uncorrected scan."
   },
   {
@@ -323,7 +348,7 @@
     "C6.S5"
    ],
    "establishes": "Ephrem urges a pillar-monk to join the church; challenged to a fire ordeal, he throws his vestment into the flames, it survives, and the monk renounces Severus.",
-   "limit": "A second-hand miracle story told by the winning side. It is not independent evidence that the event happened."
+   "limit": "A second-hand miracle story told from the patriarch's side. It is not independent evidence that the event happened."
   },
   {
    "id": "p3",
@@ -337,7 +362,7 @@
     "line": 12733,
     "words": "Severianus sum, et non communico Ecclesiz"
    },
-   "speaker": "Abbot Theodore, telling of a Syrian Severian monk in an Alexandrian hospice",
+   "speaker": "Abbot Theodore, telling of a Syrian Severian monk in a hospice near the Pharos",
    "questions": [
     "C6.S4",
     "C6.S5"
@@ -378,7 +403,7 @@
    "questions": [
     "C11.S1"
    ],
-   "establishes": "Cosmas owns many books and lends them freely; John says he never found him other than reading, or writing against Jews, eager to convert them.",
+   "establishes": "Cosmas owns many books and lends them freely. John says he always found him reading or writing against Jews, eager to convert them, and was often sent by him to speak with them.",
    "limit": "A friend's admiring portrait of one man. It reports the aim of conversion, not the content of the writings or Jewish replies."
   },
   {
@@ -400,7 +425,7 @@
     "C8.S4"
    ],
    "establishes": "The husband gives their savings to the poor at the church door; months later a found coin and a gem in a fish repay him, and he becomes Christian.",
-   "limit": "An edifying tale at third hand, with reward in money; it shows how almsgiving was commended, not what givers received."
+   "limit": "An edifying tale John heard from Maria, with reward in money. It shows how almsgiving was commended, not what those who received it thought."
   },
   {
    "id": "p7",
@@ -421,7 +446,7 @@
     "C8.S7"
    ],
    "establishes": "Boys know the offering prayer because children stood before the altar and received communion first after the clergy, and priests in some places prayed aloud; fire consumes their mock offering.",
-   "limit": "Customs are stated in passing for particular places; the fire from heaven is a wonder story told on one man's word."
+   "limit": "Customs are mentioned in passing: children near the altar as church habit, prayers aloud only in some places. The fire from heaven is a wonder story told on one man's word."
   },
   {
    "id": "p8",
@@ -435,10 +460,9 @@
     "line": 5902,
     "words": "aulem ambo Severiani dogmatis"
    },
-   "speaker": "The weeping monk Isidore, confessing his past in Cyprus",
+   "speaker": "The weeping monk Isidore, met at a monastery in Cyprus, confessing his past",
    "questions": [
-    "C7.S2",
-    "C6.S5"
+    "C7.S2"
    ],
    "establishes": "A Severian couple: the wife takes communion with a catholic neighbour, and her husband violently makes her cast it out, a deed he now mourns in penance.",
    "limit": "A Chalcedonian tale with visions, told as a confession; it shows the weight both sides gave to communion, through one side's telling."

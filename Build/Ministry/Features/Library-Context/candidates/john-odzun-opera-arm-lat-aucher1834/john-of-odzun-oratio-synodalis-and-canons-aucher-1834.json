@@ -10,7 +10,7 @@
   401,
   3856
  ],
- "in_brief": "A speech on church discipline by the Armenian Catholicos John of Odzun, with thirty-two canons of the bishops' council, which the 1834 editor dates to 719 at Tvin. It goes through faults in worship and practice. Read the Latin through a rough scan, with chapters missing.",
+ "in_brief": "A speech on church discipline by the Armenian Catholicos John of Odzun, with thirty-two canons of the bishops' council, which the 1834 editor dates to 719 at Tvin. It goes through faults in worship and practice. We read it in Latin translation through a rough scan, with some chapters lost. The editor's picture of John's doctrine was later disputed.",
  "claims": [
   {
    "id": "c1",
@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The 1834 editor says John delivered the speech in 719, at a national council of bishops in the city of Tvin, where the Catholicos then lived.",
+   "statement": "The 1834 editor says John gave the speech in 719, at a national council of bishops in Tvin, where the Catholicos then lived. Ormanian's 1912 history also puts the council at Dvin in 719.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -60,6 +60,11 @@
     {
      "line": 248,
      "words": "in nationali Episcopornm conyentn"
+    },
+    {
+     "file": "ormanian_church-of-armenia_gregory1912.txt",
+     "line": 9781,
+     "words": "presided  at  the  Councils  of  Douine"
     }
    ]
   },
@@ -121,10 +126,14 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "The council holds to one Armenian practice. A canon, citing Saint Gregory's tradition, orders unleavened bread and unmixed wine, and rejects turning to other Christian peoples' customs.",
+   "statement": "John complains that clergy taught by one preacher now follow many paths, and wants one settled practice. Canon 8 keeps Saint Gregory's unleavened bread and unmixed wine rather than other Christian peoples' customs.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 908,
+     "words": "Qni nna lingaa per nnnm praedicatorem"
+    },
     {
      "line": 3109,
      "words": "GoDgruam est etiam paoem azjmnm, et vinam"
@@ -138,7 +147,7 @@
   {
    "id": "c8",
    "field": "language",
-   "statement": "The edition prints the Armenian with a Latin translation made for Latin readers; the Armenian is garbled in this scan.",
+   "statement": "The edition prints the Armenian with a Latin translation made for Latin readers. The Latin wording is the translator's, and the Armenian is garbled in this scan.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -149,23 +158,33 @@
     {
      "line": 8,
      "words": "OCR quality: fair for the Latin; the Armenian garbled."
+    },
+    {
+     "line": 2,
+     "words": "Latin translation by J. B. Aucher"
     }
    ]
   },
   {
    "id": "c9",
-   "field": "language",
-   "statement": "John wrote in Armenian; the Latin that readers see here is a translator's version, not his words.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "field": "uncertainty",
+   "statement": "The 1834 editor says John firmly defended two natures in Christ. In 1904 Ter-Minassiantz answered that John was never a Chalcedonian and rejected the Mekhitarists' long effort to show he was.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 6,
-     "words": "Language: hye, lat"
+     "line": 308,
+     "words": "Dogma praesertim de doabas in"
     },
     {
-     "line": 2,
-     "words": "Latin translation by J. B. Aucher"
+     "file": "ter-minassiantz_armenische-kirche-in-ihren-beziehungen-zu-den-syrischen-kirchen-tu26-deu_1904.txt",
+     "line": 38709,
+     "words": "daß  Johann  Oznezi  niemals  ein  Chalcedoniker  gewesen  ist"
+    },
+    {
+     "file": "ter-minassiantz_armenische-kirche-in-ihren-beziehungen-zu-den-syrischen-kirchen-tu26-deu_1904.txt",
+     "line": 38721,
+     "words": "werden  hoffentlich  alle  Versuche"
     }
    ]
   },
@@ -189,7 +208,7 @@
   {
    "id": "c11",
    "field": "transmission",
-   "statement": "The editor knew only one manuscript of the speech, held in his library; he judges from a missing page that an envious or unfaithful hand mutilated it.",
+   "statement": "The editor had one manuscript of the speech. He blames a jealous or unfaithful hand for its mutilation, because the lost page is where John defended adding \"who was crucified for us\" to the Trisagion.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -200,6 +219,10 @@
     {
      "line": 269,
      "words": "deli mann foisse matilatam"
+    },
+    {
+     "line": 270,
+     "words": "gina ibi deest abi additionem in Trisagio"
     }
    ]
   },
@@ -223,7 +246,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The translator's footnotes judge by later Roman Catholic norms, for instance saying orthodox Armenians have since adopted the universal Church's custom on the chalice.",
+   "statement": "The footnotes measure John against later Roman Catholic practice. They say orthodox Armenians have since taken up the universal Church's custom on the chalice and, after the Council of Florence, dropped the Trisagion addition.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -296,7 +319,11 @@
  "gaps": [
   {
    "field": "date",
-   "looked_in": "editor's preface, lines 179-330, for any date for the manuscript itself; none was found there"
+   "looked_in": "the ground for the editor's year 719: his preface, lines 247-277"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "the age of the manuscript: editor's preface, lines 267-277 and 319-349"
   }
  ],
  "passages": [
@@ -315,9 +342,10 @@
    "speaker": "John of Odzun",
    "questions": [
     "C7.S8",
+    "C7.S4",
     "C11.S1"
    ],
-   "establishes": "John objects to wooden movable altars and makeshift baptisms. He reports the defenders' appeal to Christ, the apostles and the Illuminator, answers it, and notes that keeping Passover with Jews now brings anathema.",
+   "establishes": "John objects to wooden movable altars and makeshift baptisms. He answers defenders who cite Christ, the apostles and the Illuminator, noting that an Armenian who kept Passover with Jews would now fall under anathema.",
    "limit": "One Catholicos arguing for a rule. Part of the passage quotes the other side; do not read it as John's view. Latin translation from a rough scan."
   },
   {
@@ -381,7 +409,7 @@
   {
    "id": "p5",
    "label": "All-night vigil before Sunday, standing",
-   "ref": "Synodal speech, on Sunday",
+   "ref": "Synodal speech, end of section IX and section X",
    "lines": [
     2040,
     2232
@@ -396,27 +424,28 @@
     "C7.S4"
    ],
    "establishes": "John asks believers to keep watch from Saturday evening, giving glory to God until sunrise, standing rather than kneeling, and points to Christ's own night of prayer.",
-   "limit": "An ideal urged by the Catholicos; it does not show how many kept it. Latin translation, damaged scan."
+   "limit": "An ideal urged by the Catholicos; it does not show how many kept it. The manuscript breaks off soon after this passage. Latin translation, damaged scan."
   },
   {
    "id": "p6",
-   "label": "Weddings, Lent, and the bread and cup",
-   "ref": "Canons 5 to 8",
+   "label": "Weddings, Lent, the bread and cup, and the holy oils",
+   "ref": "Canons 5 to 11",
    "lines": [
     3014,
-    3160
+    3217
    ],
    "anchor": {
     "line": 3021,
     "words": "6. Decet in sacrä jejuniorum Quadragesimä in die"
    },
-   "speaker": "John of Odzun",
+   "speaker": "The assembled bishops under John of Odzun, in their canons",
    "questions": [
     "C7.S2",
     "C7.S6",
-    "C7.S5"
+    "C7.S5",
+    "C7.S7"
    ],
-   "establishes": "No weddings in the season from Easter to Pentecost; Mass on Lenten Saturdays and Sundays; fasting on those days left to each person; unleavened bread and unmixed wine at the altar.",
+   "establishes": "No weddings from Easter to Pentecost; Mass on Lenten Saturdays and Sundays, fasting then left to each person; unleavened bread and unmixed wine; separate oils, the priest blessing oil for the sick as needed.",
    "limit": "Rules passed by this council, showing what was ordered, not what every congregation did. Footnotes are the translator's."
   },
   {
@@ -431,7 +460,7 @@
     "line": 3738,
     "words": "Si quis Grucem fecerit ligneam vel ex quavis"
    },
-   "speaker": "John of Odzun",
+   "speaker": "The assembled bishops under John of Odzun, in their canons",
    "questions": [
     "C7.S4",
     "C13.S5"
@@ -451,7 +480,7 @@
     "line": 3804,
     "words": "Non deeet omnino cum baereticis"
    },
-   "speaker": "John of Odzun",
+   "speaker": "The assembled bishops under John of Odzun, in their canons",
    "questions": [
     "C6.S5",
     "C7.S6"

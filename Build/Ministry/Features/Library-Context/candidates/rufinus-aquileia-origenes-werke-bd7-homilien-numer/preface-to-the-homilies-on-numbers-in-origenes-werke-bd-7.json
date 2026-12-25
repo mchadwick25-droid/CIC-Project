@@ -1,0 +1,344 @@
+{
+ "schema_version": 1,
+ "work_key": "rufinus-aquileia-origenes-werke-bd7-homilien-numer/preface-to-the-homilies-on-numbers-in-origenes-werke-bd-7",
+ "file": "rufinus-aquileia_origenes-werke-bd7-homilien-numeri_baehrens1921.txt",
+ "title": "Rufinus's preface to Origen's Homilies on Numbers",
+ "row_ids": [
+  "rufinus-aquileia_origenes-werke-bd7-homilien-numeri_baehrens1921--preface-to-the-homilies-on-numbers-in-origenes-werke-bd-7"
+ ],
+ "work_lines": [
+  2421,
+  2493
+ ],
+ "in_brief": "Rufinus's Latin preface to Ursacius for his Numbers translation. He recalls a promise to translate Origen, speaks of the Barbarian burning Regium across the strait, and says he gathered homilies and Excerpts into one order.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Baehrens takes the preface to Ursacius as Rufinus's own and relies on it for the translation. Some manuscripts instead head it as a prologue of Jerome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 318,
+     "words": "durch die Praefatio ad Ursacium"
+    },
+    {
+     "line": 1585,
+     "words": "Die Numerihomilien übersetzte Rufin laut der Praefatio"
+    },
+    {
+     "line": 743,
+     "words": "prologus beati Hieronymi"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "It is written to Ursacius, whom Rufinus names as urging him on and helping him. The English translator says nothing more is known of Ursacius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2440,
+     "words": "Ursaci, nostri laborem"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 58971,
+     "words": "Addressed to Ursacius."
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 58971,
+     "words": "Nothing more is known of Ursacius"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "The opening 'Donate carissime' quotes the start of Cyprian's To Donatus, which Rufinus calls the words of the blessed Martyr. Donatus is not the person addressed.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2421,
+     "words": "beati Martyris loquar, bene admones, Donate"
+    },
+    {
+     "file": "cyprian_ad-donatum-lat_hartel1868-csel3-tei.txt",
+     "line": 109,
+     "words": "Bene admones, Donate carissime: nam et promisisse me memini"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Rufinus had promised to collect what the old Adamantius said on the law of Moses and put it into Latin for his own people to read.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2422,
+     "words": "si qua sint Adamantii"
+    },
+    {
+     "line": 2423,
+     "words": "colligerem atque ea latino sermone nostris"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The writer says the Barbarian was burning Regium within his sight, held off only by the narrow strait between Italy and Sicily.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2430,
+     "words": "Barbarus, qui Regini oppidi miscebat incendia"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The English translator dates the preface to 410, identifying the burning as Alaric's. Baehrens also puts the translation about 410.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 58973,
+     "words": "The date is fixed by the burning of Rhegium by Alaric"
+    },
+    {
+     "line": 1586,
+     "words": "etwa im J. 410"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "place",
+   "statement": "He writes on the Sicilian side of the strait, by his own description. Baehrens says a manuscript note placing the translation at Syracuse in Sicily confirms what the preface tells.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2431,
+     "words": "quod Italiae solum"
+    },
+    {
+     "line": 317,
+     "words": "translatae in Sieilia apud Syracusas"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a preface in letter form, addressed to a 'brother', which the edition and the English version both treat as a preface to the homilies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2442,
+     "words": "frater, quod haec lectio vias quidem aperiat intelligentiae"
+    },
+    {
+     "line": 318,
+     "words": "durch die Praefatio ad Ursacium"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "It is written in Latin, and describes its task as turning another's thought into Latin rather than expressing the writer's own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2433,
+     "words": "ubi non ita proprios expedire sensus ut alienos aptare"
+    },
+    {
+     "line": 2439,
+     "words": "voce ex diversis in unum ordinem collecta"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Rufinus writes as a man in flight. When a night brought less fear, he says, he worked as a comfort amid troubles and a relief in his wandering.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2434,
+     "words": "Tamen si qua nox"
+    },
+    {
+     "line": 2435,
+     "words": "breve saltem lucubrandi otium"
+    },
+    {
+     "line": 2435,
+     "words": "quasi ad solamen"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "He says he gathered what he found on Numbers, both homilies and so-called Excerpts, into one order, with Ursacius helping.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2436,
+     "words": "quaecumque in Numerorum"
+    },
+    {
+     "line": 2439,
+     "words": "in unum ordinem collecta digessimus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Rufinus calls Pinianus his most loving son and says he is travelling with his religious company in its flight. The English edition's life of Rufinus names Pinianus as husband of the younger Melania.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2482,
+     "words": "amantissimus filius noster Pinianus"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 44437,
+     "words": "her granddaughter the younger"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 59013,
+     "words": "my very loving son Pinianus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Rufinus says only the short addresses on Deuteronomy are, he thinks, still lacking, and hopes to add them if God heals his eyes. Baehrens judges he never did.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+     "line": 6304,
+     "words": "solae, ut puto, in Deutero"
+    },
+    {
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+     "line": 6305,
+     "words": "quas si Dominus juverit, et"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 59011,
+     "words": "short comments upon Deuteronomy alone are"
+    },
+    {
+     "line": 1973,
+     "words": "homilien selbst vermutete, zu der Übersetzung dieser Predigten nicht"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The preface's second page is badly damaged in the held Latin scan. Huet's older Latin quotes its sentence on Deuteronomy clearly, and a held English translation covers the whole.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2481,
+     "words": "verit ob sanitatem dederit"
+    },
+    {
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+     "line": 6303,
+     "words": "Jam enim ex omnibus"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 58967,
+     "words": "Preface to Origen's Homilies on Numbers."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The Latin is read here in Baehrens's edition, signed at Halle in March 1921. A held English volume of Theodoret, Jerome, Gennadius and Rufinus also translates this preface.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2151,
+     "words": "Halle (Saale) März 1921"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 58969,
+     "words": "Preface to Origen"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Translating while Regium burns",
+   "ref": "Preface, opening",
+   "lines": [
+    2421,
+    2441
+   ],
+   "anchor": {
+    "line": 2430,
+    "words": "Barbarus, qui Regini oppidi miscebat incendia"
+   },
+   "speaker": "Rufinus",
+   "questions": [],
+   "establishes": "Rufinus explains the delay: war, fear and flight left no quiet for writing, above all for translating. When nights were calmer he gathered Origen on Numbers, with Ursacius pressing and helping him.",
+   "limit": "His own account of his situation. 'Donatus' in the first line belongs to a quotation from Cyprian."
+  },
+  {
+   "id": "p2",
+   "label": "What this reading is for",
+   "ref": "Preface, end of first page and after",
+   "lines": [
+    2441,
+    2493
+   ],
+   "anchor": {
+    "line": 2442,
+    "words": "haec lectio vias quidem aperiat intelligentiae"
+   },
+   "speaker": "Rufinus",
+   "questions": [],
+   "establishes": "This work opens ways to understanding without explaining every clause, so the reader is not left idle. The damaged close hopes for healing, names Pinianus and asks for prayer and peace.",
+   "limit": "Rufinus's view of the book he is presenting. The later lines are badly damaged in the scan and need the held English translation beside them."
+  }
+ ]
+}

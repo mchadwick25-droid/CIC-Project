@@ -10,7 +10,7 @@
   2565,
   2805
  ],
- "in_brief": "Twenty-one rules agreed by King Vachagan, clergy and freemen of Albania after conflicts among them. They cover priests' dues, prayer for the dead, marriage, fasting, accusations against clergy and control of village churches. They survive inside a later Armenian history, read here in Manandian's 1897 German.",
+ "in_brief": "Twenty-one rules agreed by King Vachagan of Albania with clergy and freemen, after conflicts between laity and clergy and between freemen and common people. They cover priests' dues, the mass for the dead, marriage, fasting, accusations against clergy and village churches. They survive inside a later Armenian history, read here in Manandian's 1897 German.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Manandian says the History holding the canons is by Moses Kalankatuatsi, apparently an Albanian cleric from Uti, who mostly repeats his sources without sifting them.",
+   "statement": "Manandian says the History holding the canons is by Moses Kalankatuatsi, apparently an Albanian cleric from Uti, who only repeats his sources, uncritically, and often shortens them.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -43,13 +43,17 @@
     {
      "line": 462,
      "words": "£r wiederholt lediglich,"
+    },
+    {
+     "line": 511,
+     "words": "Moses J der nach Exzerptorenarl"
     }
    ]
   },
   {
    "id": "c3",
    "field": "date",
-   "statement": "Manandian argues that Moses compiled the History at the end of the tenth century. He reports that Shahnazarian and Zarbanalian had placed him in the seventh.",
+   "statement": "Manandian argues that Moses compiled the History at the end of the tenth century. He reports that Shahnazarian and Zarbanalian had placed him in the seventh, and Boré in the eighth.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -64,6 +68,10 @@
     {
      "line": 404,
      "words": "Auf den Standpunkt von Sahnazarian stellt sich"
+    },
+    {
+     "line": 302,
+     "words": "ihn ins VIII. Jahrhundert"
     }
    ]
   },
@@ -121,7 +129,7 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "The chapter is headed as canonical ordinances. It is a numbered set of church and social rules, closing as an agreement that bishops, priests and freemen made before the king and that was sealed.",
+   "statement": "The chapter is headed as canonical ordinances. It gives twenty-one numbered rules, on matters such as priests' dues, the mass for the dead, marriage, fasting, accusations against clergy and village churches.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -130,12 +138,12 @@
      "words": "Kanonische Verordnungen, (welche) vom albanischen Kdnig"
     },
     {
-     "line": 2795,
-     "words": "Diesen Vertrag schlossen ab die BischOfe, die Priester und"
+     "line": 2626,
+     "words": "die vom Volke (zu erhebende) Priestersteuer"
     },
     {
-     "line": 2803,
-     "words": "(Bekraftigung) des Schreibens wurde der Ring"
+     "line": 2785,
+     "words": "Wenn ein Freier in seiner Kirche einen Altar errichtet"
     }
    ]
   },
@@ -144,7 +152,7 @@
    "field": "audience",
    "statement": "The rules reach clergy, monks, freemen, peasants and other laypeople, so they appear meant for the whole Christian population under the king.",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 2610,
@@ -163,9 +171,9 @@
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "The text gives the settlement of clergy and freemen with the king. It shows what they ordered, and by itself not how far villagers obeyed.",
+   "statement": "The text gives a sealed agreement that clergy and freemen made before the king. It shows what they ordered, and by itself not how far villagers obeyed.",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 2752,
@@ -174,13 +182,17 @@
     {
      "line": 2795,
      "words": "Diesen Vertrag schlossen ab die BischOfe, die Priester und"
+    },
+    {
+     "line": 2803,
+     "words": "(Bekraftigung) des Schreibens wurde der Ring"
     }
    ]
   },
   {
    "id": "c10",
    "field": "language",
-   "statement": "Manandian translates from the Armenian History of the Albanians, whose Armenian text was first printed in 1860 at Moscow and Paris.",
+   "statement": "Manandian translates from the Armenian of the History of the Albanians, whose text was first published in 1860, at Moscow and then at Paris.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -226,7 +238,7 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "The canons come to us inside Moses's History. Manandian says its oldest manuscript dates from 1289, and reports an article claiming that some passages there are falsified.",
+   "statement": "The canons stand inside Moses's History. Manandian dates its oldest manuscript to 1289 and calls it the basis of the printed texts; he reports an article claiming some passages in it are falsified.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -247,9 +259,9 @@
   {
    "id": "c13",
    "field": "dependency",
-   "statement": "Some rules appeal to canons already written, so this assembly was adding to or applying earlier church law.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "Three rules refer to penalties or judgement under 'the canons', apparently church law already written down when the assembly met.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 2730,
@@ -286,8 +298,8 @@
    "id": "c15",
    "field": "caution",
    "statement": "The scan is damaged in places, including some numbers and a word in the priests' tax. The translator also marks doubts and adds words in brackets.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 2617,
@@ -296,6 +308,23 @@
     {
      "line": 2627,
      "words": "folgende Anordnung gelten: pnutubfilib (jahrlich?)"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "Manandian reports from Moses that Vachagan, set on the throne by the Persian king Balas, worked to win back people who had left Christianity and acted strictly against pagan elements among them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1622,
+     "words": "vom persischen KOnig Balas"
+    },
+    {
+     "line": 1655,
+     "words": "Moses, dass er bestrebt gewesen sei das vom Christenthum abge"
     }
    ]
   }
@@ -344,9 +373,10 @@
    },
    "speaker": "The king, the archbishop and the assembly, as given in Moses's History",
    "questions": [
-    "C10.S6"
+    "C10.S6",
+    "C10.S2"
    ],
-   "establishes": "Village priests visit and give to the bishop, ordination carries a fee, freemen and those of royal line give for their souls, and households owe a graded priest tax; those without field or vineyard give none of it.",
+   "establishes": "Village priests bring the bishop a yearly gift, ordination carries a fee, freemen and royals give for their souls, and households owe a graded priest tax, with nothing taken from those lacking field or vineyard.",
    "limit": "These are rules laid down, not a record of payment. Some figures and a word are damaged in the scan."
   },
   {
@@ -365,7 +395,7 @@
    "questions": [
     "C3.S5"
    ],
-   "establishes": "No layperson may omit the yearly memorial mass for the dead, and an animal offered for the dead goes to the church.",
+   "establishes": "No layperson may omit the yearly memorial mass for the dead, each doing what he can. A horse or sheep given for the dead goes to the church.",
    "limit": "It orders the practice and does not explain what the mass was thought to do for the dead."
   },
   {
@@ -374,7 +404,7 @@
    "ref": "Canons 6-12",
    "lines": [
     2662,
-    2693
+    2700
    ],
    "anchor": {
     "line": 2685,
@@ -387,7 +417,7 @@
     "C13.S6",
     "C12.S5"
    ],
-   "establishes": "Rules bar certain marriages, set death at the royal court for offences including leaving a wife without cause and consulting sorcerers, and punish households that hold mourning laments.",
+   "establishes": "Rules bar marrying a third-degree relative or a brother's wife, set death for offences including leaving a wife without cause and consulting sorcerers, and punish the householder and mourners who lament the dead.",
    "limit": "These are one assembly's penalties. The text does not show how often they were carried out. A footnote sends the reader to Strabo at the mourning rule."
   },
   {
@@ -428,8 +458,8 @@
     "C6.S1",
     "C7.S5"
    ],
-   "establishes": "Accused priests or deacons could be given penance or expelled from the village; a mass could stand as an oath, and accusers with old grudges were driven out.",
-   "limit": "A procedure on paper. The German is compressed in places, so who confesses what in canon 15 needs care."
+   "establishes": "A guilty priest or deacon who confesses does penance; one who does not is expelled from the village. If guilt is not shown, saying mass serves as his oath. Vengeful accusers are driven out.",
+   "limit": "A procedure laid down, not a record of cases. In canon 16 the pushing down from the platform is partly the translator's bracketed supply."
   },
   {
    "id": "p7",
@@ -449,7 +479,7 @@
     "C10.S6",
     "C10.S2"
    ],
-   "establishes": "Churches made into monasteries stay so but pay church dues to the main church; tithes are split; neither freemen nor bishop may dismiss a priest without the other.",
+   "establishes": "Churches made into monasteries stay so, but church dues go to the main church. Freemen's tithes are split. Neither freemen nor bishop may dismiss a priest alone, and the bishop needs their consent to ordain.",
    "limit": "This is a bargain between bishops, priests, freemen and king about property and control, not a general account of how priests were chosen."
   },
   {
@@ -468,7 +498,7 @@
    "questions": [
     "C6.S3"
    ],
-   "establishes": "Freemen's altars follow the bishop's direction, those who break these commands are excluded and fined, and the agreement is blessed, sealed by named lay leaders and with the king's ring.",
+   "establishes": "Freemen's altars, relics and offerings follow the bishop's direction. Those who break these commands are excluded and fined. The royal family is blessed; named lay leaders and the king's ring seal the agreement.",
    "limit": "The parties to the agreement are clergy and freemen. It is not a record of what peasants or women thought."
   }
  ]

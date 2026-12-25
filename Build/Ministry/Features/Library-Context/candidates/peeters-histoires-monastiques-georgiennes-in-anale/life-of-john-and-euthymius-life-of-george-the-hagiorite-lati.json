@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The title of the Life of John and Euthymius names George, a priest and monk, as its writer. Peeters takes him to be George the Hagiorite.",
+   "statement": "The title of the Life of John and Euthymius names George, a priest and monk, as writer. Peeters takes him for George the Hagiorite, whose own Life says he wrote Euthymius's.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -26,16 +26,7 @@
     {
      "line": 600,
      "words": "raison de melire en doute que cetle Vise soit"
-    }
-   ]
-  },
-  {
-   "id": "c2",
-   "field": "authorship",
-   "statement": "The Life of George says that George the Hagiorite himself wrote a life of Euthymius.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
+    },
     {
      "line": 4507,
      "words": "magni Euthymii vitam conscripsit"
@@ -43,19 +34,32 @@
    ]
   },
   {
-   "id": "c3",
+   "id": "c2",
    "field": "authorship",
-   "statement": "The Life of George is by another man, a disciple who saw and served him. A note Peeters quotes names this disciple George, priest and monk.",
-   "basis": "editor",
+   "statement": "The Life of George the Hagiorite is by a disciple of his, who travelled with him and tells parts of the story as \"we\".",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 4147,
-     "words": "qui colendum sanctumque patrem patrum Georgium Hagiori-"
-    },
+     "line": 7863,
+     "words": "Postridie ad palatium accersiti"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Peeters, less certainly, identifies this disciple with a George, priest and monk, who names himself in a manuscript note. Another scholar read the name as Gregory; Peeters blames a misread abbreviation.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
     {
      "line": 4123,
      "words": "Haec ego indignus presbyter"
+    },
+    {
+     "line": 4147,
+     "words": "La lecon « Grégoire » adoptée par M. Khakhanov"
     }
    ]
   },
@@ -109,7 +113,7 @@
   {
    "id": "c7",
    "field": "audience",
-   "statement": "The Life of George opens with a letter addressed to George the recluse, its author's former teacher according to Peeters.",
+   "statement": "The Life of George opens with a letter to George the recluse. Peeters calls him the saint's teacher, and thinks he had taught the author too.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -120,26 +124,17 @@
     {
      "line": 3906,
      "words": "qui avait été le maitre de S. Georges"
+    },
+    {
+     "line": 3955,
+     "words": "celus-ci, disciple de Georges le. Reclus"
     }
    ]
   },
   {
    "id": "c8",
-   "field": "audience",
-   "statement": "The long memorial that closes the Life of John and Euthymius was written for later generations of Georgians.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
-    {
-     "line": 3726,
-     "words": "ad nostrae gentis posteros transmi-"
-    }
-   ]
-  },
-  {
-   "id": "c9",
    "field": "perspective",
-   "statement": "That memorial gives the Georgian side of a fight with Greek monks over the monastery on Athos. The Georgian brothers wrote it so their wrongs would not be forgotten.",
+   "statement": "A memorial near the end of the Life of John and Euthymius gives the Georgian side of a struggle with Greek monks over the Athos monastery, so that later Georgians would not forget it.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -150,6 +145,35 @@
     {
      "line": 3472,
      "words": "communi consilio una congregati atque unanimi sententia"
+    },
+    {
+     "line": 3726,
+     "words": "ad nostrae gentis posteros transmi-"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The disciple's Life of George praises him as a translator of church books, a teacher of orphans, and a defender of the Georgian church before the patriarch of Antioch and the emperor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6272,
+     "words": "Epistulas catholicas"
+    },
+    {
+     "line": 7339,
+     "words": "Hi omnes in unum coetum collecti unaque congregati"
+    },
+    {
+     "line": 6604,
+     "words": "Atque unus ex duodecim sanctis"
+    },
+    {
+     "line": 7771,
+     "words": "nos et vos pane fermentato"
     }
    ]
   },
@@ -186,17 +210,17 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "The Lives are Georgian works; what is held here is Peeters's Latin translation, so wording is his, not the authors'.",
+   "statement": "The Lives were written in Georgian. What is held here is Peeters's Latin translation, so the wording is his, not the authors'.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 418,
-     "words": "publice deux fois dams le"
+     "line": 3869,
+     "words": "racontés en langue géorgienne"
     },
     {
-     "line": 305,
-     "words": "matériaux d'un Vitae"
+     "line": 320,
+     "words": "traduits. in angustia temporum"
     }
    ]
   },
@@ -220,7 +244,7 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "For John and Euthymius, Peeters's main manuscript was copied in 1074 by the monk Michael, not from the author's own supervision.",
+   "statement": "For John and Euthymius, Peeters's main text rests on a manuscript the monk Michael signed in 1074. Peeters warns that it is a copy, not made under the author's eye.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -237,7 +261,7 @@
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "For the Life of George, Peeters says the older manuscript could not be found by anyone. The printed text rests on a copy of 1733.",
+   "statement": "For the Life of George, Peeters says no one has managed to see the older manuscript once reported at the Athos monastery. His main text rests on a copy of 1733.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -254,7 +278,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "Its miracles include two Jewish disputants struck dumb when they insult the faith: one is healed and becomes Christian, the other dies.",
+   "statement": "The Life of John and Euthymius tells of two Jewish disputants struck dumb after insulting the faith: one is healed and becomes Christian, the other dies.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -282,7 +306,7 @@
    "ref": "Life of John and Euthymius, §§23-24",
    "lines": [
     1785,
-    1877
+    1878
    ],
    "anchor": {
     "line": 1843,
@@ -309,16 +333,16 @@
    "questions": [
     "C11.S1"
    ],
-   "establishes": "How this Life told Christian-Jewish argument: each Jew is pressed, insults the faith, and is struck dumb by the saint's word.",
+   "establishes": "How this Life told Christian-Jewish argument: each Jew is pressed, insults the faith, and is struck dumb at the saint's word. One is healed and becomes Christian; the other dies next day.",
    "limit": "A Christian hagiographer's account only; no Jewish voice survives in it beyond what he reports."
   },
   {
    "id": "p3",
    "label": "Meals, wine and discipline in the Georgian house on Athos",
-   "ref": "Life of John and Euthymius, §§41-45",
+   "ref": "Life of John and Euthymius, §§41-44",
    "lines": [
-    2412,
-    2560
+    2418,
+    2556
    ],
    "anchor": {
     "line": 2498,
@@ -328,7 +352,7 @@
    "questions": [
     "C12.S1"
    ],
-   "establishes": "Rules under Euthymius: beating and penance for quarrels, fasting days, a silent common table, wine for the brothers, and his checks on their food.",
+   "establishes": "House discipline under Euthymius: beating and penance for quarrels, silent common meals, wine for the brothers. He himself fasted on bread and water three days a week, and tasted their food to check it.",
    "limit": "One monastery's customs as its admirer remembered them; it does not speak for lay people or other houses."
   },
   {
@@ -336,7 +360,7 @@
    "label": "The Georgian monks' account of their struggle with the Greeks",
    "ref": "Life of John and Euthymius, §§82-89",
    "lines": [
-    3466,
+    3469,
     3768
    ],
    "anchor": {
@@ -347,7 +371,7 @@
    "questions": [
     "C6.S8"
    ],
-   "establishes": "An abbot favoured Greek monks, a later dispute went to the emperors, and the Georgians record beatings, appeals and curses on anyone who betrays their house.",
+   "establishes": "They say an abbot favoured the Greek monks. They record insults, beatings and appeals, two judgements by emperors in their favour, and a curse on anyone who betrays the house.",
    "limit": "One party's memorial in a live quarrel. The Greek monks are not heard."
   },
   {
@@ -356,7 +380,7 @@
    "ref": "Life of George the Hagiorite, §§50-52",
    "lines": [
     6538,
-    6700
+    6702
    ],
    "anchor": {
     "line": 6604,
@@ -364,9 +388,9 @@
    },
    "speaker": "The biographer, reporting George and the patriarch of Antioch",
    "questions": [
-    "C6.S2"
+    "C6.S4"
    ],
-   "establishes": "George argues that Andrew and Simon reached his people, that they never fell into heresy, and, half in jest, that Peter's see should obey Andrew's.",
+   "establishes": "Told that no apostle reached Georgia, so it should obey Antioch, George answers that Andrew converted it and Simon is buried there. Peter's see, he adds, should obey Andrew's.",
    "limit": "A Georgian disciple's account of a win for his side. The apostolic mission is George's argument, not proof of it."
   },
   {
@@ -406,7 +430,7 @@
     "C7.S2"
    ],
    "establishes": "George says Greeks and Georgians use leavened bread and mixed wine for set reasons, yet Romans, using unleavened bread and pure wine, also keep right faith.",
-   "limit": "A Georgian view in a disciple's telling. The same passage calls Armenian faith perverse."
+   "limit": "A Georgian view in a disciple's telling. George also calls Armenian faith perverse. Peeters thinks the words George credits to John Chrysostom are probably not his."
   },
   {
    "id": "p8",

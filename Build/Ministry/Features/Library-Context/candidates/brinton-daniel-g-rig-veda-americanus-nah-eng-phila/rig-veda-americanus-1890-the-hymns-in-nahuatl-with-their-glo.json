@@ -1,0 +1,358 @@
+{
+ "schema_version": 1,
+ "work_key": "brinton-daniel-g-rig-veda-americanus-nah-eng-phila/rig-veda-americanus-1890-the-hymns-in-nahuatl-with-their-glo",
+ "file": "brinton-daniel-g_rig-veda-americanus-nah-eng_philadelphia1890.txt",
+ "title": "Rig Veda Americanus: sacred songs of the ancient Mexicans, with a Nahuatl gloss",
+ "row_ids": [
+  "brinton-daniel-g_rig-veda-americanus-nah-eng_philadelphia1890--rig-veda-americanus"
+ ],
+ "work_lines": [
+  54,
+  2864
+ ],
+ "in_brief": "Daniel G. Brinton printed twenty Nahuatl sacred hymns in 1890, preserved through the friar Sahagun's work, with a Nahuatl gloss on most, an English paraphrase and notes. He warns that his translation is very tentative.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Brinton edits and paraphrases; he does not present the hymns as his own. He says their preservation is owed to Father Bernardino de Sahagun, an early missionary to Mexico.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 164,
+     "words": "We owe its preservation to the untiring industry of Father"
+    },
+    {
+     "line": 43,
+     "words": "EDITED, WITH A PARAPHRASE, NOTES AND"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "The title page is dated 1890. It announces the songs with a Nahuatl gloss, edited with a paraphrase, notes and vocabulary, as number VIII of Brinton's library of native American literature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43,
+     "words": "EDITED, WITH A PARAPHRASE, NOTES AND"
+    },
+    {
+     "line": 41,
+     "words": "WITH A GLOSS IN NAHUATL."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The hymns are in Nahuatl, mostly with a Nahuatl gloss; Brinton adds an English paraphrase and notes. He says they show the language in its most archaic form.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41,
+     "words": "WITH A GLOSS IN NAHUATL."
+    },
+    {
+     "line": 74,
+     "words": "ancient religion; they show us the language in its most archaic form;"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Brinton says he took his text from an incomplete Madrid manuscript of Sahagun's history, which he judged older, and gave the Florentine manuscript's variants after each hymn.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 196,
+     "words": "Florentine MS. As evidently the older of the two, I have adopted the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The Madrid manuscript supplies a gloss, a Nahuatl paraphrase, on most hymns, which the Florentine manuscript lacks. Brinton reproduces it as written, though he finds some passages plainly erroneous.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 192,
+     "words": "of the text, valuable for comparison, but as furnishing a gloss or"
+    },
+    {
+     "line": 234,
+     "words": "me from correcting the text of the Gloss, which in some passages is"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Brinton reports, from Sahagun, that ancient songs like these were preserved and passed on in native hieroglyphic books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 241,
+     "words": "copied from the native hieroglyphic books in which, as we learn from"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The contents list twenty pieces: hymns and songs for gods and goddesses, among them Huitzilopochtli and Tlaloc, a war song, and a hymn sung at a fast every eight years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "I. Hymn of Huitzilopochtli"
+    },
+    {
+     "line": 122,
+     "words": "XIV. Hymn Sung at a Fast every Eight Years"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The Nahuatl heading of Hymn XIV, as Brinton translates it, says it was sung every eight years when people fasted on bread and water.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1461,
+     "words": "This is the Hymn which they sang every eight years when they fasted on"
+    },
+    {
+     "line": 1414,
+     "words": "XIV. _Izcatqui yn cuicatl chicuexiuhtica meuaya iniquac atamalqualoya._"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Spanish remarks beside the hymns in the Florentine manuscript, which Brinton treats as Sahagun's, say the Devil composed these songs, understood only by those who know their language.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 206,
+     "words": "\"It is an old trick of our enemy the Devil to try to conceal himself in"
+    },
+    {
+     "line": 211,
+     "words": "abysses are the songs which he has inspired for his service to be sung"
+    },
+    {
+     "line": 230,
+     "words": "intimates in the passage quoted above that he had made none, on account"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Brinton offers his translation with the utmost reserve and hopes only to give a general idea of the originals, using the gloss but not always following it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64,
+     "words": "As for my attempted translation of these mystic chants I offer it with"
+    },
+    {
+     "line": 68,
+     "words": "hope to have achieved is, by the aid of the Gloss--and not always in"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Brinton says the series aims to furnish materials for study rather than completed studies, and he hopes these fragments will attract scholars.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "In accordance with the general object of this series of volumes--which"
+    },
+    {
+     "line": 78,
+     "words": "will, I trust, attract the attention of scholars to these fragments of a"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "date",
+   "statement": "Brinton calls the collection the most ancient authentic record of American religious lore. That is the 1890 editor's judgement, not a date of composition.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 58,
+     "words": "studies--I have prepared for this number the text of the most ancient"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Brinton finds verse 11 of Hymn XIV very obscure and obviously corrupt; it contains the Spanish word obispo, the only Spanish word in the hymns.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1532,
+     "words": "11. This verse is very obscure and is obviously corrupt. It contains"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Brinton calls Hymn XX extremely obscure and his rendering very doubtful; he thinks it seems to be a death song, probably chanted by victims about to be sacrificed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1949,
+     "words": "The hymn is extremely obscure, containing a number of archaic words, and"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The title Rig Veda Americanus is Brinton's own, chosen by analogy with the sacred hymns of the Aryans.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60,
+     "words": "character, I have ventured to call this little collection the RIG VEDA"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title pages, lines 17-52, for a place of publication"
+  },
+  {
+   "field": "date",
+   "looked_in": "preface and introduction, lines 54-251, for when the individual hymns were composed"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the hymns come down and which manuscript is printed",
+   "ref": "Introduction",
+   "lines": [
+    160,
+    249
+   ],
+   "anchor": {
+    "line": 186,
+    "words": "There is another Nahuatl MS. of Sahagun's history in the private"
+   },
+   "speaker": "Brinton, the editor",
+   "questions": [
+    "C16.S4",
+    "C16.S1"
+   ],
+   "establishes": "Sets out the two manuscripts of Sahagun's Nahuatl history Brinton examined, why he follows the Madrid one, where the gloss comes from and why he says no earlier translation is known to him.",
+   "limit": "An 1890 editor's account of the manuscripts; his judgement of which is older is his own."
+  },
+  {
+   "id": "p2",
+   "label": "A Spanish verdict that the songs are the Devil's",
+   "ref": "Introduction, quoted remarks",
+   "lines": [
+    199,
+    237
+   ],
+   "anchor": {
+    "line": 206,
+    "words": "\"It is an old trick of our enemy the Devil to try to conceal himself in"
+   },
+   "speaker": "Sahagun's remarks as quoted by Brinton",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Shows a hostile missionary-side view of the native songs as the Devil's hiding place, not understood by outsiders; Brinton adds Kingsborough's note about destruction by the Inquisition.",
+   "limit": "This is an opponent's view of the songs, not the singers'. The Inquisition report is Kingsborough's, which Brinton questions as to what it covered.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "The editor's warning on translation",
+   "ref": "Preface",
+   "lines": [
+    54,
+    88
+   ],
+   "anchor": {
+    "line": 64,
+    "words": "As for my attempted translation of these mystic chants I offer it with"
+   },
+   "speaker": "Brinton, the editor",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "Shows how little certainty Brinton claims for his English and why he thought the texts worth printing.",
+   "limit": "It concerns the 1890 paraphrase and vocabulary, not the Nahuatl itself."
+  },
+  {
+   "id": "p4",
+   "label": "Hymn to the Mother of the Gods, with gloss and notes",
+   "ref": "Hymn IV",
+   "lines": [
+    667,
+    775
+   ],
+   "anchor": {
+    "line": 722,
+    "words": "1. Hail to our mother, who caused the yellow flowers to blossom, who"
+   },
+   "speaker": "the hymn's singers; then Brinton in the notes",
+   "questions": [],
+   "establishes": "A hymn praising the goddess as mother who feeds beasts and causes them to live; Brinton's notes link her temple at Tepeyacac with the later site of Our Lady of Guadalupe.",
+   "limit": "The English is Brinton's paraphrase. The Guadalupe remark, which calls the apparition there an idea of the early missionaries, is Brinton's, not part of the hymn or gloss."
+  },
+  {
+   "id": "p5",
+   "label": "The eight-year fast hymn and its obscure Spanish word",
+   "ref": "Hymn XIV",
+   "lines": [
+    1414,
+    1540
+   ],
+   "anchor": {
+    "line": 1461,
+    "words": "This is the Hymn which they sang every eight years when they fasted on"
+   },
+   "speaker": "the hymn's voices; then Brinton in the notes",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "A hymn naming several deities, with Brinton's notes on the festival drawn from Sahagun and on a verse he finds corrupt, containing the Spanish word obispo.",
+   "limit": "There is no gloss; the translation and readings of the metaphors are Brinton's."
+  }
+ ]
+}

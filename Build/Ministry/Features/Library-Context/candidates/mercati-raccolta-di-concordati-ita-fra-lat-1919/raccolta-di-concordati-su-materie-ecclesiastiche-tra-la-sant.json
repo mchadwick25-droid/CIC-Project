@@ -10,7 +10,7 @@
   13,
   82030
  ],
- "in_brief": "Angelo Mercati's 1919 Vatican collection prints agreements between the popes and civil rulers, in date order, each in its own languages with source notes. It runs from medieval pacts to the early twentieth century. Its texts show what was agreed, chiefly on appointments, money and the church's legal place.",
+ "in_brief": "Angelo Mercati's 1919 Vatican collection prints agreements between the Holy See and states, in date order, each in its own languages with source notes. It runs from a grant of 1098 to a concordat of 1914. The texts show what was agreed, not by themselves whether it was carried out.",
  "claims": [
   {
    "id": "c1",
@@ -42,14 +42,14 @@
     },
     {
      "line": 38,
-     "words": "TIPOGRAFIA POLIGLOTTA VATICANA"
+     "words": "TIPOGRAFIA POLIGLOTTA VATICANA 1919"
     }
    ]
   },
   {
    "id": "c3",
    "field": "date",
-   "statement": "The documents listed run from a grant of Urban II in 1098 to a concordat with Serbia in 1914.",
+   "statement": "The list of documents runs from a grant of Urban II in 1098 to a concordat with Serbia in 1914.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -66,7 +66,7 @@
   {
    "id": "c4",
    "field": "genre",
-   "statement": "It gathers concordats between the Holy See and states, plus some agreements between local church and civil authorities that Rome approved, in date order.",
+   "statement": "It gathers concordats between the Holy See and states, plus some local agreements that Rome approved, in date order, with later interpreting or extending acts placed beside the main agreement.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -81,13 +81,17 @@
     {
      "line": 123,
      "words": "I concordati sono disposti in ordine cronologico"
+    },
+    {
+     "line": 123,
+     "words": "gli atti interpretativi, estensivi ecc. vennero uniti alla convenzione fondamentale"
     }
    ]
   },
   {
    "id": "c5",
    "field": "caution",
-   "statement": "For the seventeenth to twentieth centuries Mercati includes all acts generally recognised as concordats, but only samples of similar acts, such as erecting dioceses.",
+   "statement": "For the seventeenth to twentieth centuries Mercati includes all acts universally recognised as concordats, but only samples of similar acts. He leaves out a 1583 Salzburg and Bavaria agreement because he found no Roman approval.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -98,6 +102,10 @@
     {
      "line": 120,
      "words": "alcuni saggi di atti consimili relativi a erezioni"
+    },
+    {
+     "line": 138,
+     "words": "omesso il concordato del 5 settembre 1583"
     }
    ]
   },
@@ -138,13 +146,17 @@
   {
    "id": "c8",
    "field": "edition",
-   "statement": "He silently corrects obvious printing errors, records variants of interest in notes, and reproduces documents first published here exactly from their sources.",
+   "statement": "He usually corrects obvious printing errors without comment, though notes mark some serious ones. He gives variants of interest, and reproduces documents first published here exactly from their sources.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 79,
      "words": "evidenti errori di stampa"
+    },
+    {
+     "line": 85,
+     "words": "sono anche indicati gravi errori"
     },
     {
      "line": 106,
@@ -189,7 +201,7 @@
   {
    "id": "c11",
    "field": "perspective",
-   "statement": "This is a Vatican printing with church permissions to publish; its compiler compared texts with copies in the Secretariat of State archive.",
+   "statement": "This is a Vatican printing with church permission to publish. Its compiler compared texts with signed and sealed originals in the Secretariat of State archive, as with the 1859 Spanish agreement.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -198,21 +210,21 @@
      "words": "Albertus Lepidi, Ord. Praed."
     },
     {
-     "line": 61908,
-     "words": "nell'Archivio della Segreteria di Stato"
+     "line": 61907,
+     "words": "a firme autografe e sigilli dei plenipotenziarii in Busta 64 nell'Archivio della Segreteria di Stato"
     }
    ]
   },
   {
    "id": "c12",
    "field": "caution",
-   "statement": "A concordat states what two parties agreed on paper. It does not by itself show how, or whether, the terms were carried out.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "An agreed text does not by itself show that its terms were carried out. Mercati notes that the 1119 terms between pope and emperor came to nothing.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 65,
-     "words": "disposizioni concordate"
+     "line": 2135,
+     "words": "ma non se ne fece nulla"
     }
    ]
   },
@@ -232,23 +244,35 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "In the Worms texts Mercati keeps a phrase that some regard as an interpolation, giving a scholar's reasons in a note.",
+   "statement": "In the pope's Worms document Mercati keeps the phrase \"without any exaction\", which some regard as a later insertion. He cites an 1894 study for his reasons.",
    "basis": "text",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 2180,
      "words": "considerata da alcuni come un'interpolazione"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c15",
    "field": "place",
-   "looked_in": "title page and preface, lines 13-178; the documents come from many places and were not all read"
+   "statement": "The title page gives Rome and the Vatican Polyglot Press, and the preface is dated from Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36,
+     "words": "ROMA TIPOGRAFIA POLIGLOTTA VATICANA"
+    },
+    {
+     "line": 126,
+     "words": "Roma, giugno 1919"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -256,7 +280,7 @@
    "ref": "No. III, 1119-1122",
    "lines": [
     2096,
-    2215
+    2182
    ],
    "anchor": {
     "line": 2132,
@@ -266,7 +290,7 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "The emperor gives up investiture by ring and staff and grants canonical election and free consecration; the pope allows German elections in the emperor's presence, without simony or violence.",
+   "establishes": "The emperor gives up investiture by ring and staff and grants canonical election. The pope allows German elections in the emperor's presence, without simony or violence, and lets the emperor grant royal rights by sceptre.",
    "limit": "The terms of one settlement for one empire. The 1119 forms printed first were, the note says, never carried out."
   },
   {
@@ -275,7 +299,7 @@
    "ref": "No. LXXIV, 15 July 1801",
    "lines": [
     33939,
-    34320
+    34439
    ],
    "anchor": {
     "line": 34063,
@@ -286,8 +310,8 @@
     "C6.S1",
     "C10.S6"
    ],
-   "establishes": "Catholic worship is free but under police rules; the First Consul names bishops, the pope institutes them; bishops swear fidelity; the state pays bishops and parish priests.",
-   "limit": "The agreed terms only, in Latin and French; they do not show how France applied them."
+   "establishes": "Catholic worship is free, under police rules. The First Consul names bishops; the pope institutes them. Clergy swear fidelity. The pope accepts past sales of church property, and the state pays bishops and parish priests.",
+   "limit": "The agreed terms, in Latin and French. Mercati's note adds the ratification and the redrawing of dioceses, carried out by decree in April 1802; the terms do not show how France applied the rest."
   },
   {
    "id": "p3",
@@ -295,7 +319,7 @@
    "ref": "No. XCIX, articles 1-4",
    "lines": [
     48131,
-    48375
+    48382
    ],
    "anchor": {
     "line": 48227,
@@ -313,20 +337,20 @@
    "label": "The Concordat with Haiti, 1860",
    "ref": "No. CVIII, preamble and articles 1-18",
    "lines": [
-    61916,
-    62519
+    61913,
+    62514
    ],
    "anchor": {
-    "line": 62067,
-    "words": "Le Président d'Haiti jouira du pri-"
+    "line": 62074,
+    "words": "Le Président d'Haiti jouira du"
    },
    "speaker": "Pope Pius IX and President Fabre Geffrard, through their plenipotentiaries",
    "questions": [
     "C6.S1",
     "C10.S6"
    ],
-   "establishes": "Port-au-Prince becomes an archbishopric; the state pays bishops; the president nominates them and Rome institutes them; bishops and clergy swear obedience to the government.",
-   "limit": "Terms agreed by Rome and one government; it says nothing about how Haitian believers received them."
+   "establishes": "Port-au-Prince becomes an archbishopric and the state pays bishops. The president nominates them, and Rome institutes those it finds qualified. Bishops and clergy swear obedience to the government.",
+   "limit": "Terms agreed by Rome and one government, not a report of church life. Mercati's note adds that papal bulls of 3 October 1861 set up the archbishopric and four dioceses."
   },
   {
    "id": "p5",
@@ -334,7 +358,7 @@
    "ref": "Letters of Faubert and Antonelli, 28 March 1860",
    "lines": [
     62520,
-    62634
+    62630
    ],
    "anchor": {
     "line": 62526,
@@ -348,10 +372,10 @@
   {
    "id": "p6",
    "label": "Ecuador replaces the tithe with a land tax",
-   "ref": "No. CXXVI, 8 November 1890",
+   "ref": "No. CXXVI, 8 November 1890, articles I-IV",
    "lines": [
-    76348,
-    76560
+    76346,
+    76573
    ],
    "anchor": {
     "line": 76381,
@@ -361,25 +385,25 @@
    "questions": [
     "C10.S6"
    ],
-   "establishes": "The tithe becomes a yearly tax of three per thousand on rural property, the church's own, with the government promising to make up the shortfall for dioceses.",
+   "establishes": "The tithe becomes a yearly tax of three per thousand on rural property, belonging to the church alone. The government promises to cover shortfalls from an existing land tax and a cocoa export duty.",
    "limit": "One country's arrangement for church income; it shows the plan, not what was collected."
   },
   {
    "id": "p7",
    "label": "Catholic missions in the Congo, 1906",
-   "ref": "Convention of 26 May 1906",
+   "ref": "No. CXXXI, 26 May 1906",
    "lines": [
-    77662,
-    77762
+    77661,
+    77747
    ],
    "anchor": {
     "line": 77686,
     "words": "Chaque établissement de mission s'engage"
    },
-   "speaker": "The Holy See and the Congo Independent State",
+   "speaker": "The Holy See and the Congo Independent State, through their signatories",
    "questions": [],
-   "establishes": "Missions receive land free and in perpetuity and agree to run schools for local people, under government oversight, and to do scientific work for the state when competent.",
-   "limit": "An agreement between Rome and Leopold II's state; no Congolese voice appears in the text."
+   "establishes": "Missions receive land free and in perpetuity. As means allow, they run schools for local people on a programme agreed with the governor general, and do paid scientific work for the state.",
+   "limit": "An agreement signed in Brussels by the pope's nuncio and the chevalier de Cuvelier, authorised by Leopold II. It gives their aims and terms, not how the missions or schools worked."
   }
  ]
 }

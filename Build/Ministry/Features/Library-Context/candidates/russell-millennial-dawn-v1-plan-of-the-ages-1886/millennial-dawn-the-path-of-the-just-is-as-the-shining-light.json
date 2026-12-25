@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The preface is signed Charles T. Russell, of Allegheny, Pennsylvania, who speaks there as the author.",
+   "statement": "The preface is signed Charles T. Russell, of Allegheny, Pennsylvania, who speaks there as the author and credits his \"help-mate\" with valuable assistance.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -26,6 +26,10 @@
     {
      "line": 293,
      "words": "things  of  the  divine  plan  which,  for  the  past  fifteen  years,"
+    },
+    {
+     "line": 340,
+     "words": "have  afforded  the  author  (and  his  help-mate"
     }
    ]
   },
@@ -49,7 +53,7 @@
   {
    "id": "c3",
    "field": "edition",
-   "statement": "This copy is apparently a later printing: a footnote revises an earlier statement, the closing notices describe Volumes II and III, and the title page has a damaged 'thousand' line.",
+   "statement": "This copy is apparently a later printing: a footnote broadens an earlier statement, the closing notices offer Volumes II and III, and the title page has a damaged 'thousand' line.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -134,7 +138,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "He argues that Christ's ransom secures for every person a full individual trial for everlasting life, not everlasting life itself; the dead receive it in the Millennium.",
+   "statement": "He argues that Christ's ransom secures for everyone a full trial for everlasting life, not everlasting life itself. The church is tried now; the rest, the dead included, in the Millennium.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -145,13 +149,17 @@
     {
      "line": 3999,
      "words": "the  Millennial  age  upon  all  those  in  their  graves"
+    },
+    {
+     "line": 5880,
+     "words": "only  these  few,  the  Church,  called  out  and  tried  beforehand"
     }
    ]
   },
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "He rejects eternal torment: man is mortal, and wilful sin against full light ends in a second death without resurrection.",
+   "statement": "He rejects eternal torment: man is mortal, and the full penalty of wilful sin against full light is a second death, from which there is no release.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -162,6 +170,10 @@
     {
      "line": 7157,
      "words": "be  a  life  in  torment,  but  a  second  death."
+    },
+    {
+     "line": 5817,
+     "words": "no  release,"
     }
    ]
   },
@@ -202,7 +214,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "Figures and schemes such as a count of the human dead, six thousand years since Adam, and the Great Pyramid's witness are the author's own assertions.",
+   "statement": "Treat his numbers and proofs as claims of his time: about 143 billion people since Adam, six thousand years ago, and a Great Pyramid that some astronomers, he says, call divine in origin.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -230,6 +242,23 @@
     {
      "line": 5725,
      "words": "Thb  Rbstitution  Guarantbbd  by  the  Ransom."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "He says he is not a Universalist: he expects all to be offered a trial, not all to be saved.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4229,
+     "words": "ignored  except  by  Universalists"
+    },
+    {
+     "line": 5814,
+     "words": "receive  the  penalty  of  the  second  trial"
     }
    ]
   }
@@ -304,14 +333,14 @@
     "C3.S4"
    ],
    "establishes": "The ransom releases all from Adam's penalty and grants another trial; those wilfully disobedient in it die a second death.",
-   "limit": "His own doctrine, argued from selected texts. A footnote within these lines revises an earlier point."
+   "limit": "His own doctrine, argued from selected texts. A footnote within these lines broadens an earlier point."
   },
   {
    "id": "p4",
    "label": "Man is mortal; no eternal torment",
    "ref": "Chapter X",
    "lines": [
-    7095,
+    7043,
     7160
    ],
    "anchor": {
@@ -324,7 +353,7 @@
     "C3.S4"
    ],
    "establishes": "He reserves immortality for the divine nature and argues from this that the incorrigible cease to exist instead of suffering for ever.",
-   "limit": "His argument from the meaning of terms; the fuller discussion lies around these lines."
+   "limit": "His argument from his own definitions of mortal and immortal; it is one strand of his case."
   },
   {
    "id": "p5",
@@ -343,7 +372,7 @@
     "C3.S1"
    ],
    "establishes": "He rejects a single-day last judgment and reads the day as a long period in which mankind is tried, with earlier judgment days before it.",
-   "limit": "The common view is as he describes it. His reading of the parable of sheep and goats is as figure."
+   "limit": "The common view is as he describes it, partly from one sermon. He treats the parable of the sheep and goats as figurative."
   },
   {
    "id": "p6",
@@ -390,7 +419,7 @@
    "ref": "Chapter X",
    "lines": [
     6820,
-    6880
+    6912
    ],
    "anchor": {
     "line": 6843,
@@ -400,7 +429,7 @@
    "questions": [
     "C1.S2"
    ],
-   "establishes": "He distinguishes divine, angelic and human natures, and holds that Christ came down from a spirit nature to become a perfect man.",
+   "establishes": "He holds that Christ was a spirit being, became a perfect man and not a blend of two natures, and was raised to the divine nature after his death.",
    "limit": "A short stretch of a longer argument about natures; it does not set out his whole view of Christ."
   }
  ]

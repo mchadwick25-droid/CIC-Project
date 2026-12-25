@@ -1,0 +1,445 @@
+{
+ "schema_version": 1,
+ "work_key": "patrick-writings-and-life-with-muirchu-eng-white19/muirchu-life-of-patrick-english",
+ "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+ "title": "Muirchu's Life of Patrick, in English",
+ "row_ids": [
+  "patrick_writings-and-life-with-muirchu-eng_white1920--muirchu-life-of-patrick"
+ ],
+ "work_lines": [
+  3787,
+  5637
+ ],
+ "in_brief": "Muirchu, writing at the command of Bishop Aedh, who died about 699, tells of Patrick's life with visions, miracles and contests against magicians. He admits uncertain sources. White contrasts its saint with the man seen in Patrick's own writings.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The close of Book I says Muirchu maccu Machtheni drew up these particulars under the direction of Aedh, bishop of Slebte.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5234,
+     "words": "did Muirchu-maccu-Machtheni draw up under"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The preface addresses 'my Lord Aedh' and says the writer attempts the work in obedience to his command.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3790,
+     "words": "Forasmuch as many, my Lord"
+    },
+    {
+     "line": 3808,
+     "words": "command of thy holiness and authority"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "White dates Book I, at least, before 699, the year Bishop Aedh, its dedicatee, died; Duchesne gives the dedicatee's death as 698.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3594,
+     "words": "The first book, at least"
+    },
+    {
+     "line": 3595,
+     "words": "died in that year"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 22837,
+     "words": "mourut en 698"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The preface says earlier writers never reached one sure track of history, and that the writer now attempts a few of Patrick's many deeds at Aedh's command.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3796,
+     "words": "attained to one sure track of history"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a saint's life full of visions, contests with magicians and miracles; its own closing words speak of Patrick's skill and powers.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5233,
+     "words": "respecting the skill and the powers"
+    },
+    {
+     "line": 4622,
+     "words": "OF THE CONTEST OF PATRICK WITH THE MAGICIAN"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "The author calls his authorities uncertain (or anonymous) and his memory treacherous, and speaks of conflicting opinions and many people's surmises.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3798,
+     "words": "because of conflicting opinions"
+    },
+    {
+     "line": 3811,
+     "words": "my memory is treacherous"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The Life draws on Patrick's own words: it notes what Patrick tells us himself about his family and repeats episodes from the Confession.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3832,
+     "words": "as he tells us himself"
+    },
+    {
+     "line": 3871,
+     "words": "soon to go to thy native land"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "White says Muirchu misread the Confession, for instance in making Patrick sail to Britain when he escaped, and confused his dealings with the bishops Amator and Germanus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6342,
+     "words": "This is a mistake, due to a misunderstanding"
+    },
+    {
+     "line": 6424,
+     "words": "Muirchu has confused the relations of Patrick to Amator"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "White thinks it probably a literary tribute from Leinster to Armagh, whose claims Aedh had formally accepted; it deals almost only with Patrick's work in the north.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3772,
+     "words": "visited Armagh, and made"
+    },
+    {
+     "line": 3776,
+     "words": "a literary tribute from"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "White contrasts the Patrick of his own writings with what he calls the somewhat vindictive saint who was Muirchu's hero.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 463,
+     "words": "than the somewhat vindictive saint"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "On the Tara Easter story, White reports Bury's view that it merges two heathen festivals, neither possible at Easter, and Macalister's defence of its accuracy.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6752,
+     "words": "unites the features of two heathen"
+    },
+    {
+     "line": 6757,
+     "words": "defends the accuracy of Muirchu"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "It survives in two manuscripts, neither complete: the Book of Armagh (807-846) and a Brussels manuscript that its editor Hogan dates no earlier than the eleventh century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3604,
+     "words": "neither of which is perfect"
+    },
+    {
+     "line": 3615,
+     "words": "than the eleventh century"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The Life was written in Latin; Stokes printed the Latin text in 1887.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "stokes_tripartite-life-of-patrick-v2-lat-muirchu-tirechan-confession_1887.txt",
+     "line": 396,
+     "words": "Consummate igitur nauigio sancto perfectoque"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "White's 1920 English follows the Armagh manuscript as far as possible, sometimes silently adopting readings from the Brussels copy and later Lives.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3732,
+     "words": "The translation here given is based"
+    },
+    {
+     "line": 3735,
+     "words": "silently adopted"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Chapters 1-6 and 27-29 of Book I rest on the Brussels manuscript alone; White calls the opening clause of chapter 27 an interpolation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3721,
+     "words": "The Book of Armagh never contained the text of chapters"
+    },
+    {
+     "line": 3724,
+     "words": "chapters 1-6, B is our sole authority"
+    },
+    {
+     "line": 3725,
+     "words": "clause in chapter 27 is certainly an interpolation"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "White thinks the matter in Book II did not come from Aedh, but probably from an Ulster (Ulidian) source, above all for the account of Patrick's death and burial.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7234,
+     "words": "The note printed here at the end of Book I"
+    },
+    {
+     "line": 7236,
+     "words": "Book II was not derived from"
+    },
+    {
+     "line": 6686,
+     "words": "Ulidia, embraced the whole province"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The author on the difficulty of his task",
+   "ref": "Preface",
+   "lines": [
+    3787,
+    3822
+   ],
+   "anchor": {
+    "line": 3796,
+    "words": "attained to one sure track of history"
+   },
+   "speaker": "The author, Muirchu",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "The writer admits conflicting stories, uncertain sources and a weak memory before telling Patrick's deeds.",
+   "limit": "Partly the humble style of a dedication; it does not say which later stories are doubtful."
+  },
+  {
+   "id": "p2",
+   "label": "The paschal night confrontation with King Loiguire",
+   "ref": "Book I, ch. 16-18",
+   "lines": [
+    4426,
+    4574
+   ],
+   "anchor": {
+    "line": 4506,
+    "words": "let him now be taken up out of this"
+   },
+   "speaker": "Narrator, with speeches given to King Loiguire, magicians and Patrick",
+   "questions": [
+    "C13.S3",
+    "C13.S6"
+   ],
+   "establishes": "A story in which a magician is killed at Patrick's prayer and the king's men are struck down at his curse; the king then feigns to worship.",
+   "limit": "A later miracle story told with Bible verses and parallels, not evidence that these events happened. It is set by the paschal fire at the Graves of the Men of Fecc, outside Tara."
+  },
+  {
+   "id": "p3",
+   "label": "Contest of miracles with a magician",
+   "ref": "Book I, ch. 20",
+   "lines": [
+    4618,
+    4734
+   ],
+   "anchor": {
+    "line": 4640,
+    "words": "Let us bring snow upon the earth"
+   },
+   "speaker": "Narrator, with speeches of Patrick, the magician and the king",
+   "questions": [
+    "C13.S3",
+    "C13.S6"
+   ],
+   "establishes": "Patrick undoes a magician's snow and darkness. In a trial by fire the magician burns to death, and Patrick's lad Benineus is unharmed.",
+   "limit": "A later story, not a witness's report. It shows how Muirchu pictured holy power against magicians."
+  },
+  {
+   "id": "p4",
+   "label": "The penance and exile of Maccuil",
+   "ref": "Book I, ch. 23",
+   "lines": [
+    4779,
+    4921
+   ],
+   "anchor": {
+    "line": 4850,
+    "words": "confess thy sins and be baptized"
+   },
+   "speaker": "Narrator, with speeches of Maccuil and Patrick",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "A violent man confesses and is baptised. Patrick says God will judge him, but sends him out to sea fettered in a small boat; he later becomes a bishop on Man.",
+   "limit": "One miracle story about one man, not a general rule of penance. White reports Bury's suggestion that Maccuil was adapted from Irish mythology."
+  },
+  {
+   "id": "p5",
+   "label": "Daire and the grant of Armagh",
+   "ref": "Book I, ch. 24",
+   "lines": [
+    4922,
+    5035
+   ],
+   "anchor": {
+    "line": 5005,
+    "words": "I give it"
+   },
+   "speaker": "Narrator, with speeches of Daire and Patrick",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Daire first refuses Patrick the high ground and gives a lower site; after miracles and an exchange over a bronze pot he grants the place that became Armagh.",
+   "limit": "A foundation story; White says it embodies Armagh's own tradition about its see."
+  },
+  {
+   "id": "p6",
+   "label": "Moneisen refuses marriage and is baptised",
+   "ref": "Book I, ch. 27",
+   "lines": [
+    5092,
+    5151
+   ],
+   "anchor": {
+    "line": 5104,
+    "words": "she did not consent"
+   },
+   "speaker": "Narrator",
+   "questions": [
+    "C8.S4",
+    "C8.S5",
+    "C7.S1"
+   ],
+   "establishes": "A king's daughter from Britain refuses marriage, called here the lower life, seeks the Creator, professes belief, is baptised by Patrick and dies almost at once.",
+   "limit": "A miracle story, not a record of common practice. The text of this chapter comes from the Brussels manuscript alone."
+  },
+  {
+   "id": "p7",
+   "label": "Coroticus turned into a fox",
+   "ref": "Book I, ch. 29",
+   "lines": [
+    5196,
+    5236
+   ],
+   "anchor": {
+    "line": 5228,
+    "words": "took on the spot the form of a little fox"
+   },
+   "speaker": "Narrator",
+   "questions": [],
+   "establishes": "Muirchu's version of the Coroticus affair, ending in the king's transformation and disappearance.",
+   "limit": "Later legend, quite unlike Patrick's own Letter. White thinks Muirchu confuses the surviving letter with an earlier one.",
+   "read_with": "Patrick's Letter to the soldiers of Coroticus"
+  },
+  {
+   "id": "p8",
+   "label": "Four petitions, including judging the Irish",
+   "ref": "Book II, ch. 6",
+   "lines": [
+    5390,
+    5409
+   ],
+   "anchor": {
+    "line": 5403,
+    "words": "all the Irish shall be judged by"
+   },
+   "speaker": "An angel, telling Patrick that his petitions are granted",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "In the Life an angel grants Patrick four petitions: jurisdiction at Armagh, judging the repentance of those who sing his hymn, mercy for Dichu's descendants, and judging the Irish on the last day.",
+   "limit": "A claim made for Patrick and Armagh by a later writer, not Patrick's own words.",
+   "read_with": "Book II, ch. 5"
+  }
+ ]
+}

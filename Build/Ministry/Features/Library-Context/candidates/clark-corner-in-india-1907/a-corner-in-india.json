@@ -1,0 +1,360 @@
+{
+ "schema_version": 1,
+ "work_key": "clark-corner-in-india-1907/a-corner-in-india",
+ "file": "clark_corner-in-india_1907.txt",
+ "title": "A Corner in India, by Mary Mead Clark",
+ "row_ids": [
+  "clark_corner-in-india_1907--a-corner-in-india"
+ ],
+ "work_lines": [
+  54,
+  6298
+ ],
+ "in_brief": "Mary Mead Clark's 1907 account of the American Baptist mission among the Naga hill peoples of Assam. It draws on her own years there, her journal and others' letters. It tells of first converts, a new Christian village and British rule, in an outsider missionary's language.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Mary Mead Clark wrote the book. She says it depicts the tribes' habits, customs and possibilities from personal observation through many years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 137,
+     "words": "depicted  from  personal  observation  through  many  years"
+    },
+    {
+     "line": 143,
+     "words": "Mary  Mead  Clark."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The preface is dated 1907 at Amenia, New York. The American Baptist Publication Society published the book in May 1907.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 140,
+     "words": "Amenia,  N.  Y.,  1907."
+    },
+    {
+     "line": 95,
+     "words": "Published  May,  1907"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The preface hopes young men and women who read it will be moved to act for the tribes it describes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 133,
+     "words": "young  men  and  women  who  may  chance  to  read  it"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "An introduction dated June 1906 says Mrs. Clark, after sharing the perils of the frontier, is detained in America while her husband continues his ministry in Assam.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "is  now  detained  in  America"
+    },
+    {
+     "line": 167,
+     "words": "While  Doctor  Clark  continues  his  personal  ministry"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a missionary narrative in chapters, mixing her own telling with her journal and quotations from others' letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2989,
+     "words": "my  journal :"
+    },
+    {
+     "line": 4000,
+     "words": "We  will  let  him  speak  for  himself"
+    },
+    {
+     "line": 4967,
+     "words": "Mrs.  Perrine  writes  as  follows"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "She writes as a missionary's wife from America, calling the hill peoples savages and their rites heathen or demon worship. Her account of Naga life is an outsider's, in loaded terms.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5242,
+     "words": "Every  form  of  demon"
+    },
+    {
+     "line": 135,
+     "words": "in  behalf  of  the  savage"
+    },
+    {
+     "line": 1197,
+     "words": "ceremonies  to  propitiate  demons"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The Assamese evangelist Godhula made the first venture into the hills. She was at Sibsagor then and says they seldom heard from him during the rains.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 697,
+     "words": "Our  ardent  Godhula,  Assamese  evangelist"
+    },
+    {
+     "line": 786,
+     "words": "seldom  heard  from  them"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Speeches are not all verbatim records. The Christians' message to the threatening village of Sungdia is given only as its substance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1139,
+     "words": "in  substance,  the  following"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Not every first-person passage is hers. Chapter XVIII quotes Rev. C. D. King on his visit of November 1880 at length.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3999,
+     "words": "Rev.  C.  D.  King,  of  the  Assam  mission"
+    },
+    {
+     "line": 4000,
+     "words": "We  will  let  him  speak  for  himself"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The book is in English. It reports Naga converts first telling their faith in broken Assamese, with help in imperfect Naga from their teacher.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 810,
+     "words": "in  broken  Assamese"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held text is uncorrected optical scanning of an archive.org copy of the 1907 printing, with page heads and picture captions mixed into the running text.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 71,
+     "words": "American  Baptist  Publication  Society"
+    },
+    {
+     "line": 3582,
+     "words": "RIPENING  GRAIN"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The closing statement is her husband's, not hers. He says some twenty of fifty or more hill villages now held the banner of Christ, after thirty years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6289,
+     "words": "Thirty  years  ago  I  took  up  residence"
+    },
+    {
+     "line": 6293,
+     "words": "some  twenty  of  the  fifty  or  more  villages"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Godhula's first mission and the first nine baptisms",
+   "ref": "Ch. II",
+   "lines": [
+    697,
+    821
+   ],
+   "anchor": {
+    "line": 815,
+    "words": "come  to  his  aid.  Nine  were"
+   },
+   "speaker": "Mary Mead Clark, narrating",
+   "questions": [
+    "C6.S9",
+    "C7.S1"
+   ],
+   "establishes": "Her account of how an Assamese evangelist gained entry to Dekha Haimong village, and how nine men told their faith and were baptised by immersion at Sibsagor.",
+   "limit": "A missionary wife's telling; Godhula's time in the village is secondhand. It shows one beginning, among one Ao village, not Naga Christianity as a whole."
+  },
+  {
+   "id": "p2",
+   "label": "A new Christian village under threat",
+   "ref": "Ch. IV",
+   "lines": [
+    1083,
+    1210
+   ],
+   "anchor": {
+    "line": 1198,
+    "words": "It  was  determined  to"
+   },
+   "speaker": "Mary Mead Clark, narrating; a village message given in substance",
+   "questions": [
+    "C9.S1",
+    "C9.S4"
+   ],
+   "establishes": "Hostility to the new settlement, the Christians' refusal to go back, their appeal to Sungdia, and the choice to give up aggressive war while forcing no one to become Christian.",
+   "limit": "She was not yet there: she says she joined her husband on returning from America after this. The speeches are her report.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "Keeping Sunday, worship, and gifts of rice",
+   "ref": "Ch. XV",
+   "lines": [
+    3457,
+    3589
+   ],
+   "anchor": {
+    "line": 3457,
+    "words": "Our  Molung  village  gradually  grew  to  observe"
+   },
+   "speaker": "Mary Mead Clark, with a printed letter she quotes",
+   "questions": [
+    "C7.S6",
+    "C7.S4",
+    "C10.S2"
+   ],
+   "establishes": "How Molung came to rest on Sunday even at harvest, how services went, with singing and spoken assent, and how rice offerings began, drawing on an older habit of giving with worship.",
+   "limit": "One village as the missionaries saw it. The benefits claimed for Sunday rest are their judgment and the people's reported words."
+  },
+  {
+   "id": "p4",
+   "label": "Two deaths: a rich man's rites and a Christian child",
+   "ref": "Ch. XI",
+   "lines": [
+    2611,
+    2735
+   ],
+   "anchor": {
+    "line": 2662,
+    "words": "The  body  of  Seezing,  by  his  own  request"
+   },
+   "speaker": "Mary Mead Clark, narrating",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Sacrifices in a last illness, the display of a dead man's goods and skulls, smoke-drying of bodies, coffins and wailing, set beside a Christian family's prayer and reading.",
+   "limit": "An outsider's description, shaped to contrast 'darkness' with Christian hope. It is not a Naga account of what the rites meant."
+  },
+  {
+   "id": "p5",
+   "label": "Ao gods, the dead, and sin",
+   "ref": "Ch. X",
+   "lines": [
+    2383,
+    2504
+   ],
+   "anchor": {
+    "line": 2394,
+    "words": "The  three  important  deities  in  the  Naga  creed"
+   },
+   "speaker": "Mary Mead Clark, narrating",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Her summary of Ao belief: the soul survives, three chief deities, village sacrifice, sacred rocks, and ideas of sin as uncleanness, with her husband's walk past a feared boulder.",
+   "limit": "A missionary's summary of another religion, including mocking remarks. The passage does not name her informants for these beliefs."
+  },
+  {
+   "id": "p6",
+   "label": "Young reformers against rice beer",
+   "ref": "Ch. XXIV",
+   "lines": [
+    5232,
+    5343
+   ],
+   "anchor": {
+    "line": 5313,
+    "words": "Total  abstinence  from  all  intoxicants  is  required"
+   },
+   "speaker": "An unnamed letter-writer, quoted by Mary Mead Clark",
+   "questions": [
+    "C12.S1",
+    "C11.S2"
+   ],
+   "establishes": "Young Christians at Molung gave up rice beer, built their own dormitory, ate apart at harvest work and would have no pig killed in the field; abstinence was required.",
+   "limit": "The letter is from the mission side and praises the movement. It shows what was asked in one church at one period."
+  },
+  {
+   "id": "p7",
+   "label": "The mission alongside British armed expeditions",
+   "ref": "Ch. XXI",
+   "lines": [
+    4654,
+    4712
+   ],
+   "anchor": {
+    "line": 4688,
+    "words": "The  officers  in  command  of  these  armed"
+   },
+   "speaker": "Mary Mead Clark, narrating",
+   "questions": [
+    "C9.S3",
+    "C9.S6"
+   ],
+   "establishes": "A village forced to give up killers under threat of destruction, villages seen burning, and Mr. Clark travelling with the military, whom the mission welcomed and fed.",
+   "limit": "Her view approves British rule as opening the way for the gospel. It gives no Naga voice on the burnings.",
+   "read_with": "p2"
+  }
+ ]
+}

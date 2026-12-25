@@ -1,0 +1,517 @@
+{
+ "schema_version": 1,
+ "work_key": "tatian-oratio-ad-graecos-grc-lat-otto1851/address-to-the-greeks",
+ "file": "tatian_oratio-ad-graecos-grc-lat_otto1851.txt",
+ "title": "Tatian, Address to the Greeks (Greek with Latin, Otto's edition)",
+ "row_ids": [
+  "tatian_oratio-ad-graecos-grc-lat_otto1851--address-to-the-greeks"
+ ],
+ "work_lines": [
+  1572,
+  14352
+ ],
+ "in_brief": "Tatian, an Assyrian trained in Greek learning, defends the Christian \"barbarian\" teaching and attacks Greek culture. Its date is disputed. This Greek text, with Latin, is uncorrected scan and seems to lack pages; quote it only after checking.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author names himself Tatian, born in the land of the Assyrians, taught first in Greek learning and then in the teaching he now professes to proclaim.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14299,
+     "words": "Haec vobis, Graeci, ego barbarae philosophiae"
+    },
+    {
+     "line": 14300,
+     "words": "natus in Assyriorum terra"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The work speaks to \"Greeks\". The 1851 editor, Otto, reads the word as religious: all who stand outside the worship of the one God.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1663,
+     "words": "Ne infensum omnino animum gerito in barbaros, Graeci"
+    },
+    {
+     "line": 1621,
+     "words": "sed de religione) usurpata"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Tatian asks why Greeks want to set public institutions (the English translation says \"civil powers\") against Christians, and why he is hated for not following certain people's customs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2976,
+     "words": "sicut in pugilatu vultis instituta"
+    },
+    {
+     "line": 2978,
+     "words": "cur tamquam scelestissimus odio habeor"
+    },
+    {
+     "line": 5817,
+     "words": "the civil powers, as in a pugilistic",
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a defence of Christians that attacks Greek learning, sets out Christian teaching, mocks pagan practice, and argues that Moses is older than Homer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1376,
+     "words": "cos exagitat quod de praeclaris artibus"
+    },
+    {
+     "line": 1403,
+     "words": "lam in priori parte dogmata christianae"
+    },
+    {
+     "line": 1481,
+     "words": "Comparat scriptor cum institatis christianis nugas"
+    },
+    {
+     "line": 1514,
+     "words": "Tum in altera parte demonstrat"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "He writes as a convert who had professed Greek rhetoric, travelled widely, stayed in Rome, and then chose what he calls the barbarian philosophy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12131,
+     "words": "Haec equidem non ab alio accepta exposui"
+    },
+    {
+     "line": 12262,
+     "words": "tandem in Romanorum commoratus sum urbe"
+    },
+    {
+     "line": 12132,
+     "words": "partim professus sum vestra"
+    },
+    {
+     "line": 10459,
+     "words": "in quosdam libros barbaricos inciderem"
+    },
+    {
+     "line": 14299,
+     "words": "ego barbarae philosophiae"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Date and place are disputed. Otto says Rome, shortly after Justin's death. McGiffert, Eusebius's translator, following Harnack, says about 152-153, written in the East after Tatian first left Rome.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1374,
+     "words": "Tatianus in exordio Orationis suae, paullo post"
+    },
+    {
+     "line": 1375,
+     "words": "Iustini Martyris mortem in urbe Roma compositae"
+    },
+    {
+     "line": 26227,
+     "words": "holds that he was converted about 150",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 26228,
+     "words": "Orient, and while there wrote his",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 26494,
+     "words": "conversion. We may follow Harnack",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Tatian calls Justin most admirable, and says the philosopher Crescens tried to bring death on Justin and on Tatian too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8025,
+     "words": "valde admirandus Iustinus"
+    },
+    {
+     "line": 8188,
+     "words": "ut Iustino, non secus ac mihi, mortem"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Otto knew of six surviving manuscripts and built his text chiefly on a Paris one he dated to the tenth century. Eusebius also quotes chapter 31 and later chapters from 36 on.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 445,
+     "words": "Reperiuntur hodie, quod sciam, sex Orationis"
+    },
+    {
+     "line": 320,
+     "words": "petitus est ex antiquissimo"
+    },
+    {
+     "line": 471,
+     "words": "catur saeculo decimo"
+    },
+    {
+     "line": 733,
+     "words": "tianeo, cc. 31 et 36--43, Eusebius"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "McGiffert notes that Eusebius quotes the sentence on Crescens differently from the surviving text, and that the three Tatian manuscripts he speaks of also differ there.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23877,
+     "words": "Crescens, is stated by Tatian",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 23884,
+     "words": "is not given by him exactly as",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 23988,
+     "words": "present variations at this very point",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Otto's 1851 Jena edition: the Greek, notes, and a Latin version taken from Maranus and much corrected. McGiffert later calls Schwartz's 1888 edition the best critical one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Jena: prostat apud Frider. Mauke, 1851"
+    },
+    {
+     "line": 428,
+     "words": "Versio est Maraniana, permultis locis a me"
+    },
+    {
+     "line": 26498,
+     "words": "edition is that of Schwartz",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Greek. The Latin on facing pages is an editorial translation, not Tatian's own words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "mixed: Greek text with Otto's facing Latin translation"
+    },
+    {
+     "line": 428,
+     "words": "Versio est Maraniana"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The file's header warns that the Greek is uncorrected scan text, with wrong accents, breathings and letters, to be checked against the page image before quoting.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "read the Greek as a legible second witness to be checked against the page image"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan skips text: chapter 5 breaks off mid-sentence and the next words are already inside chapter 6. The torch comparison for the Word, present in the English translation, falls in the gap.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3519,
+     "words": "oeconomiae electione, non egenum reddit eum ex quo"
+    },
+    {
+     "line": 3604,
+     "words": "κάζουσι δὲ ἡμῖν οὐ Μίνως"
+    },
+    {
+     "line": 5894,
+     "words": "For just as from one torch many",
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The same file also holds, after the Address, fragments of Tatian's lost works quoted by others, and then Otto's separate volume of Athenagoras. Neither is part of this work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14359,
+     "words": "OPEBUM TATIANI DEPERDITORUM"
+    },
+    {
+     "line": 18646,
+     "words": "PHILOSOPHI ATHENIENSIS"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Irenaeus, quoted by Eusebius, says Tatian heard Justin, and after Justin's martyrdom left the Church with teaching of his own. The words are a later opponent's account.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26368,
+     "words": "He was a hearer of Justin",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 26370,
+     "words": "latter he left the Church",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Otto calls Tatian by far the hardest of the Greek apologists: brief, compressed remarks often leave the sense obscure.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 259,
+     "words": "omnium longe difficillimus graecorum"
+    },
+    {
+     "line": 1279,
+     "words": "nam alia cursim et"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Caesar, God alone, and the Word",
+   "ref": "ch. 4-5 (breaks off)",
+   "lines": [
+    2900,
+    3519
+   ],
+   "anchor": {
+    "line": 2983,
+    "words": "Hunc solum negare si iubear non parebo"
+   },
+   "speaker": "Tatian",
+   "questions": [
+    "C9.S3",
+    "C2.S3"
+   ],
+   "establishes": "Tatian says he will pay tribute and serve a master, but will die before denying God. He then begins to explain how the Logos came forth from the Father.",
+   "limit": "One apologist's defence and his own early account of the Father and the Logos, whom the Greek calls the Father's first-begotten work. The scan breaks off before chapter 5 ends.",
+   "read_with": "Read chapter 5 to its end in the ANF English, anf02, chapter V."
+  },
+  {
+   "id": "p2",
+   "label": "Resurrection and God as judge",
+   "ref": "ch. 6 (opening missing)",
+   "lines": [
+    3604,
+    3862
+   ],
+   "anchor": {
+    "line": 3713,
+    "words": "thesauris recondor divitis domini"
+   },
+   "speaker": "Tatian",
+   "questions": [
+    "C3.S6",
+    "C3.S1"
+   ],
+   "establishes": "Tatian argues that God, not Minos or Rhadamanthus, will judge, and that he can restore a body burned, lost at sea or torn by beasts.",
+   "limit": "His argument to pagan hearers. The opening of the chapter is missing from this scan.",
+   "read_with": "Chapter VI in the ANF English for the opening."
+  },
+  {
+   "id": "p3",
+   "label": "Free will, not fate",
+   "ref": "ch. 11",
+   "lines": [
+    5310,
+    5709
+   ],
+   "anchor": {
+    "line": 5705,
+    "words": "Non facti sumus ut moreremur"
+   },
+   "speaker": "Tatian",
+   "questions": [
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "Tatian rejects fate: humans were not made to die but die by their own fault, ruined by their free will. God made nothing evil; those who produced evil can reject it.",
+   "limit": "One writer's argument against fate read from one's birth, made in a few compressed lines.",
+   "read_with": "Chapter 7, on the free choice of angels and humans."
+  },
+  {
+   "id": "p4",
+   "label": "The soul is not immortal by itself",
+   "ref": "ch. 13",
+   "lines": [
+    6073,
+    6530
+   ],
+   "anchor": {
+    "line": 6338,
+    "words": "dissolvitur una cum Corpore quae veritatem ignorat"
+   },
+   "speaker": "Tatian",
+   "questions": [
+    "C3.S4",
+    "C3.S5"
+   ],
+   "establishes": "A soul ignorant of truth dies with the body, then rises at the world's end to punishment in immortality. A soul that knows God does not die, though dissolved for a time.",
+   "limit": "His own view. Otto's notes report scholars divided over its sense; Otto takes both kinds of soul to dissolve with the body until the resurrection, then unending punishment or blessed life.",
+   "read_with": "Chapter 14, on the punishment of demons and of people."
+  },
+  {
+   "id": "p5",
+   "label": "Amulets, drugs and demons",
+   "ref": "ch. 17-18",
+   "lines": [
+    7355,
+    8096
+   ],
+   "anchor": {
+    "line": 7702,
+    "words": "herbis et radicibus"
+   },
+   "speaker": "Tatian",
+   "questions": [
+    "C13.S6",
+    "C13.S2"
+   ],
+   "establishes": "Tatian holds that demons work through amulets, roots and remedies to win trust away from God, and that God made nothing evil. He urges turning to God's power for healing.",
+   "limit": "A sharp view from one writer, not a rule for all Christians. Chapter 20 allows, as a concession, that drugs may heal, with thanks to God.",
+   "read_with": "Chapters 16 and 20."
+  },
+  {
+   "id": "p6",
+   "label": "Theatre, athletes and gladiators",
+   "ref": "ch. 22-23",
+   "lines": [
+    8874,
+    9394
+   ],
+   "anchor": {
+    "line": 9393,
+    "words": "dives gladiatores emit ut occidantur"
+   },
+   "speaker": "Tatian",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Tatian condemns the actors' shows and athletes' contests, and attacks gladiator fights as buying people to be killed for spectators.",
+   "limit": "A critic's picture of pagan entertainment, written to shame it. It does not show what ordinary Christians actually did."
+  },
+  {
+   "id": "p7",
+   "label": "How Tatian came to believe",
+   "ref": "ch. 29-30",
+   "lines": [
+    10274,
+    10681
+   ],
+   "anchor": {
+    "line": 10459,
+    "words": "in quosdam libros barbaricos inciderem"
+   },
+   "speaker": "Tatian",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Tatian says he had joined mysteries, examined pagan rites and found gods honoured with human blood. Searching alone, he met barbarian writings whose plain style, foretelling and one ruler of all persuaded him.",
+   "limit": "His own account, shaped to persuade Greeks. It is one man's path, not a general pattern.",
+   "read_with": "Chapter 35, on his travels and Rome."
+  },
+  {
+   "id": "p8",
+   "label": "Rich, poor, old and young, and women",
+   "ref": "ch. 32-33",
+   "lines": [
+    11377,
+    11871
+   ],
+   "anchor": {
+    "line": 11445,
+    "words": "pauperes gratis doctrina perfruuntur"
+   },
+   "speaker": "Tatian",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "Tatian says rich and poor alike pursue the Christian philosophy, the poor free of charge, and that old women and youths are admitted and chaste maidens sing of divine things.",
+   "limit": "An apologist's claim made against mockery. It states an ideal and a defence, not a count of members."
+  }
+ ]
+}

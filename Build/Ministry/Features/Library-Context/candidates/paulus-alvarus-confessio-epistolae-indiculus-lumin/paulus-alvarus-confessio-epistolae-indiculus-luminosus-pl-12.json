@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "work_key": "paulus-alvarus-confessio-epistolae-indiculus-lumin/paulus-alvarus-confessio-epistolae-indiculus-luminosus-pl-12",
+ "file": "paulus-alvarus_confessio-epistolae-indiculus-luminosus-pl121-lat_migne1852.txt",
+ "title": "Paulus Alvarus of Cordoba: Confession, Letters and the Indiculus luminosus",
+ "row_ids": [
+  "paulus-alvarus_confessio-epistolae-indiculus-luminosus-pl121-lat_migne1852--paulus-alvarus-confessio-epistolae-indiculus-luminosus-pl"
+ ],
+ "work_lines": [
+  31788,
+  44560
+ ],
+ "in_brief": "Latin writings of Paulus Alvarus of Cordoba: a penitent's prayer, letters and a sharp defence of Christians who sought martyrdom under Muslim rule. The defence computes its own year as 854. It is a partisan voice against Islam and against Christians who disowned the martyrs.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1852 volume prints a Confession and a letter collection under Alvarus's name; an older notice reprinted there calls him Paulus Alvarus of Cordoba.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30867,
+     "words": "PAULUS ALVARUS CORDUBENSIS"
+    },
+    {
+     "line": 31788,
+     "words": "CONFESSIO ALVARI"
+    },
+    {
+     "line": 32815,
+     "words": "INCIPIT LIBER"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The notice gives the Indiculus to Alvarus on grounds of style and subject, while reporting that others have proposed bishops of Toledo.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 31112,
+     "words": "et verbis et compositione"
+    },
+    {
+     "line": 31125,
+     "words": "consulas, Bonitus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The letter book also holds other people's letters, among them John of Seville, the abbot Speraindeo, bishop Saul and the man it calls the transgressor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33347,
+     "words": "INCIPIT EPISTOLA JOANNIS SPALENSIS ALVARO DIRECTA"
+    },
+    {
+     "line": 36645,
+     "words": "ITEM EPISTOLA SPERAINDEI ALVARO DIRECTA"
+    },
+    {
+     "line": 37616,
+     "words": "ITEM RESCRIPTUM SAULI EPISCOPI"
+    },
+    {
+     "line": 40395,
+     "words": "ITEM EPISTOLA TRANSGRESSORIS ALVARO DIRECTA"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The Indiculus reckons its present as the year of the Lord 854, era 892.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42247,
+     "words": "Siquidem in hoc Incarnationis Domini anno"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The Indiculus is a polemical defence; the Confession is a long penitential prayer addressed to God.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 40473,
+     "words": "INDICULUS LUMINOSUS"
+    },
+    {
+     "line": 31791,
+     "words": "Excelse Deus, ineffabilis, invisibilis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The notice says the work defends those in Cordoba who offered themselves for martyrdom without being sought, and then explains prophecies about Muhammad.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31332,
+     "words": "illorum qui Cordube sese"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The Indiculus argues against Christians who belittled the martyrdoms of the time, addressing hearers as most reverend.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40665,
+     "words": "martyrium nostro"
+    },
+    {
+     "line": 40669,
+     "words": "admittant. Favor noster"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer sides with the voluntary martyrs and attacks Muslims and their prophet in abusive terms, reading him as a forerunner of Antichrist.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42144,
+     "words": "Nunc ad ea post discessum deſensionis nostre"
+    },
+    {
+     "line": 42146,
+     "words": "perſectionis imponant et præcursorem Antichristi"
+    },
+    {
+     "line": 41037,
+     "words": "impudicum, perjurum, rabidum et iniquum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The writings are in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Migne's Patrologia Latina volume 121 (Paris, 1852), read through a two-column OCR text rated fair, with many misread words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: fair: two columns"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The notice says a Cordoba manuscript preserved Alvarus's works, and that the Indiculus survives incomplete, lacking the end of one part and the whole second book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31016,
+     "words": "Opera hujus Alvari nobis"
+    },
+    {
+     "line": 31323,
+     "words": "Ulus certe Indiculus ad nos pervenit"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The notice quotes Alvarus's Life of Eulogius on their bond from youth, when they studied under the abbot Speraindeo.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30997,
+     "words": "Plura ex eodem Vitz Eulogii exordio"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "One letter in the collection, to a bishop with no name given, is judged by a note in the notice to be by another bishop, not Alvarus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31461,
+     "words": "Hac non Pauli Alvari est"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The notice says Alvarus's opponent Eleazar was a Gaul by birth who had passed from the Christian to the Jewish faith.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31482,
+     "words": "Gallus Eleazar"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "notice, lines 30867-31520; opening of the Indiculus, lines 40473-40750"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A penitent's prayer about falling after baptism",
+   "ref": "Confessio, section 2",
+   "lines": [
+    31912,
+    32157
+   ],
+   "anchor": {
+    "line": 31984,
+    "words": "ita et ego lavacro vitalis aque"
+   },
+   "speaker": "Alvarus, addressing God",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Alvarus confesses that though washed in baptism he fell by disobedience, was long held captive by the devil, and asks God to free and restore him.",
+   "limit": "One man's prayer in heavily rhetorical Latin; it names no particular sin in the lines read and is not a rule of penance."
+  },
+  {
+   "id": "p2",
+   "label": "A sick man's penance and his bishop's answer on readmission",
+   "ref": "Letters, to and from bishop Saul",
+   "lines": [
+    37521,
+    37669
+   ],
+   "anchor": {
+    "line": 37565,
+    "words": "et licet reconciliationem aliunde"
+   },
+   "speaker": "Alvarus to bishop Saul, then Saul's reply",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "After taking penance in grave illness Alvarus was still kept from communion and asked Saul's leave to return; Saul sent him to those who had given the penance.",
+   "limit": "One exchange between two people in Cordoba's church; the OCR is rough and the columns need care."
+  },
+  {
+   "id": "p3",
+   "label": "Perfectus and John: how the trouble began",
+   "ref": "Indiculus, sections 3 to 5",
+   "lines": [
+    40804,
+    41025
+   ],
+   "anchor": {
+    "line": 40854,
+    "words": "Et primum sacerdotem"
+   },
+   "speaker": "Alvarus",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Alvarus tells how the priest Perfectus was drawn into answering about the Muslims' prophet and executed, and how John was flogged and jailed over a similar charge.",
+   "limit": "A partisan account meant to show that persecution existed; it is one side's telling of the events."
+  },
+  {
+   "id": "p4",
+   "label": "Christians at court who hide their faith",
+   "ref": "Indiculus, section 9",
+   "lines": [
+    41265,
+    41320
+   ],
+   "anchor": {
+    "line": 41268,
+    "words": "Nunquid ipsi nostri"
+   },
+   "speaker": "Alvarus",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Alvarus charges that Christians in palace service avoid praying or signing themselves openly and attack those who speak against Muslim error.",
+   "limit": "A hostile description of fellow Christians by someone who disagreed with them; their reasons are not given in their own words."
+  },
+  {
+   "id": "p5",
+   "label": "Church leaders who disowned the martyrs",
+   "ref": "Indiculus, sections 14 and 15",
+   "lines": [
+    41648,
+    41794
+   ],
+   "anchor": {
+    "line": 41709,
+    "words": "gerent palmam juramentum extorsimus"
+   },
+   "speaker": "Alvarus, answering objectors",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Alvarus says bishops, abbots, priests and nobles publicly called the martyrs heretics, and that his own side forbade cursing the Muslims' errors and forced oaths against seeking martyrdom.",
+   "limit": "Alvarus's accusation against his own side of the church, written as self-reproach; the opponents' case appears only as he reports it."
+  },
+  {
+   "id": "p6",
+   "label": "Young Christians drawn to Arabic learning",
+   "ref": "Indiculus, final section",
+   "lines": [
+    43581,
+    43710
+   ],
+   "anchor": {
+    "line": 43671,
+    "words": "Arabico eloquio sublimati"
+   },
+   "speaker": "Alvarus",
+   "questions": [
+    "C12.S2",
+    "C5.S6b"
+   ],
+   "establishes": "Alvarus laments that gifted young Christians study Arabic books and neglect the church's writings, and that hardly one Christian in a thousand can write a decent Latin greeting.",
+   "limit": "A complaint meant to shame; its numbers (one in a thousand) are rhetoric, not a count."
+  },
+  {
+   "id": "p7",
+   "label": "Disputing with Eleazar: who is Israel",
+   "ref": "Letter XVIII, to Eleazar (the transgressor)",
+   "lines": [
+    39150,
+    39300
+   ],
+   "anchor": {
+    "line": 39172,
+    "words": "non nos gentes dicimus"
+   },
+   "speaker": "Alvarus to Eleazar, a convert to Judaism",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Alvarus argues that many Jews believed in Christ and claims descent from Israel himself, saying he is Hebrew by faith and by race but not called a Jew.",
+   "limit": "Polemic in a bitter exchange; Eleazar's convictions appear here mainly as Alvarus answers them."
+  }
+ ]
+}

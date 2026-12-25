@@ -87,13 +87,17 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The Ephesus minutes date the sitting to 8 August, under the consuls Zeno and Postumianus, in the church called Mary. An editor of Leo's letters also gives 8 August 449.",
+   "statement": "The Ephesus minutes date the sitting to 8 August, after the consulship of Zeno and Postumianus, in the church called Mary. An editor of Leo's letters gives 8 August 449.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 58018,
      "words": "nerabilium confulum, fub fexto Idus"
+    },
+    {
+     "line": 58070,
+     "words": "P. C. Zenonis Q' Poflumian? virorum"
     },
     {
      "line": 58026,
@@ -173,7 +177,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The wording itself is challenged. Basil of Seleucia says fear of Dioscorus made him ask for his statement to be amended; Dioscorus says his notary can show Basil asked secretly.",
+   "statement": "The wording itself is challenged. Basil of Seleucia says fear of Dioscorus made him ask for his earlier statement to be amended; Dioscorus says his notary can show Basil asked secretly.",
    "basis": "text",
    "confidence": "Contested",
    "anchors": [
@@ -190,7 +194,7 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "Whether Leo's letter was read is argued at Chalcedon. Several say it was never read; Dioscorus says the minutes show that he ruled it should be read.",
+   "statement": "Whether Leo's letter was read is argued at Chalcedon. Several say it was never read; Dioscorus says the minutes show that he twice ruled it should be read.",
    "basis": "text",
    "confidence": "Contested",
    "anchors": [
@@ -284,18 +288,22 @@
   },
   {
    "id": "c16",
-   "field": "relationship",
-   "statement": "When Dioscorus moves to depose Flavian and Eusebius, Flavian says \"I appeal from you\", and the Roman deacon Hilarus says \"It is opposed\".",
+   "field": "uncertainty",
+   "statement": "The older record inside is disputed too. At Ephesus Eutyches says the Constantinople minutes were shown to be falsified; Flavian answers that they were examined and nothing of the kind was proved.",
    "basis": "text",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 86470,
-     "words": "Appello a te."
+     "line": 78424,
+     "words": "oftendit, gefta priora effe falfata"
     },
     {
-     "line": 86471,
-     "words": "larus diaconus Romanz ecclefiz dixit:"
+     "line": 78607,
+     "words": "Secunda aĝa nihil habent falfum"
+    },
+    {
+     "line": 78625,
+     "words": "fada funt, & examinata funt, & nihil tale"
     }
    ]
   }
@@ -346,8 +354,8 @@
    "label": "Leo's letter offered and not read",
    "ref": "Actio I, Ephesus minutes with Chalcedon's questions",
    "lines": [
-    58700,
-    59200
+    58693,
+    59122
    ],
    "anchor": {
     "line": 58816,
@@ -358,7 +366,7 @@
     "C6.S2",
     "C6.S3"
    ],
-   "establishes": "Rome's deacon asks that Leo's letter be received and read, and Dioscorus says it should be received. At Chalcedon the bishops are questioned on why it was never read.",
+   "establishes": "Rome's deacon asks that Leo's letter be received and read, and Dioscorus says it should be received. At Chalcedon the leading bishops are questioned on why it was not read.",
    "limit": "The explanations are offered by people under question. The claim that an oath was sworn to have it read comes from opponents of Dioscorus. The Latin is in places interrupted by notes."
   },
   {
@@ -386,7 +394,7 @@
    "ref": "Actio I, Constantinople proceedings as read at Ephesus",
    "lines": [
     70190,
-    70490
+    70508
    ],
    "anchor": {
     "line": 70256,
@@ -405,7 +413,7 @@
    "ref": "Actio I, votes at Ephesus",
    "lines": [
     78640,
-    79100
+    79104
    ],
    "anchor": {
     "line": 78756,
@@ -426,18 +434,18 @@
    "ref": "Actio I, Basil of Seleucia",
    "lines": [
     77925,
-    78420
+    78398
    ],
    "anchor": {
     "line": 77951,
     "words": "epifcopum rogavi emendari interlocutionem i"
    },
-   "speaker": "Basil of Seleucia, Dioscorus and others",
+   "speaker": "Basil of Seleucia, Dioscorus, Onesiphorus of Iconium and Marinianus of Synnada",
    "questions": [
     "C6.S3"
    ],
-   "establishes": "Basil's Ephesus statement rejecting two natures is read. At Chalcedon he says fear of Dioscorus drove it, and describes armed men and monks in the church.",
-   "limit": "One bishop explaining his own vote before a council now hostile to Dioscorus, who denies it. Read it as his account."
+   "establishes": "Basil's Ephesus statement rejecting two natures is read. At Chalcedon he says fear of Dioscorus drove it, and describes armed men and monks. Onesiphorus and Marinianus tell of begging Dioscorus to spare Flavian.",
+   "limit": "Bishops explaining their own votes before a council now judging Dioscorus, who calls the account of threats a lie. Read it as their testimony."
   },
   {
    "id": "p8",
@@ -457,8 +465,8 @@
     "C6.S5",
     "C6.S3"
    ],
-   "establishes": "Hilarus says the Roman see holds the Nicene faith and asks that its letter be read. Dioscorus rules that anyone going beyond Nicaea is deposed, and applies this to Flavian and Eusebius.",
-   "limit": "The minutes of one council's act, which Chalcedon later examines. The words of appeal and objection are very brief and do not say to whom Flavian appeals."
+   "establishes": "Hilarus says the Roman see teaches the faith of Nicaea and Ephesus, and offers its letter for reading. Dioscorus cites the ban on any other faith, declares Flavian and Eusebius deposed, and Flavian appeals.",
+   "limit": "The minutes of one council's act, which Chalcedon later examines. The words of appeal and objection are very brief. A note by Rusticus says Flavian's words can also be put as \"I refuse you\"."
   }
  ]
 }

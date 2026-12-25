@@ -1,0 +1,363 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-quae-supersunt-t2-polemica-lat-oehler18/a-treatise-on-the-soul-de-anima",
+ "file": "tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt",
+ "title": "A Treatise on the Soul (De anima)",
+ "row_ids": [
+  "tertullian_quae-supersunt-t2-polemica-lat_oehler1853--a-treatise-on-the-soul-de-anima"
+ ],
+ "work_lines": [
+  36726,
+  43027
+ ],
+ "in_brief": "Tertullian's Latin treatise on what the soul is, where it comes from and what happens to it in sleep and death. He argues against philosophers and heretics, draws on medicine, and appeals to new prophecy. The held text is an 1853 edition in uncorrected scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition gives the work to Quintus Septimius Florens Tertullian of Carthage, under the heading De anima liber.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36756,
+     "words": "SEPTIMK FLORENTIS TERTVLUANI"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "It opens by saying an earlier round with Hermogenes dealt only with the soul's origin; the other questions about the soul now follow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36753,
+     "words": "De solo censu animae congressus Hermogeni"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "A bracketed editorial note in the 1885 English volume says it is not safe to date the treatise before 203, and perhaps unsafe to date it later.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 15173,
+     "words": "to date this treatise before a.d. 203"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "It says Tertullian has already answered Marcion on free choice. The same English volume dates his first book against Marcion to 207 or 208, which would put this later.",
+   "basis": "inference",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 39141,
+     "words": "Inesse autem nobis"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 901,
+     "words": "Pamelius, however, says Dr. Holmes, makes it"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Tertullian writes as one who accepts new prophecy: he says that after John, prophecy has been granted to his circle too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37664,
+     "words": "Nam quia spiritalia cbarismata"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He means to clear away philosophers' arguments that cloud the truth about the soul, and to beat back heresies drawn from them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37205,
+     "words": "Si qua igitur in hunc"
+    },
+    {
+     "line": 37209,
+     "words": "ut et illa, quibus ethnici"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A controversial treatise that takes questions in turn: the soul's body and form, its origin, the senses, sleep, dreams, death and the underworld.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36759,
+     "words": "Si substanlia animae, el an"
+    },
+    {
+     "line": 36773,
+     "words": "De soroniis, quomodo ea patiator anima"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Besides scripture and the philosophers, he draws on the physician Soranus, who, he says, wrote four volumes on the soul.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37409,
+     "words": "Ita \"etiam ipse Soranus plenissime super anima"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Oehler's notes report that the manuscript he calls A, the Agobard codex, lacks five chapters and half of a sixth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36778,
+     "words": "In A. quinque capUa desideranlur cum sexti dimidia"
+    },
+    {
+     "line": 36734,
+     "words": "A signiflcat codicem scriplum Agobardioam"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "A quoted note by Rigault says the Agobard copy often titles the work On the Origin of the Soul, wrongly, since that was the lost book against Hermogenes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36783,
+     "words": "Agobardi passim inscribitur DE"
+    },
+    {
+     "line": 36789,
+     "words": "alterios libri quem adversos"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Near the end he refers to his own small book on paradise, where he argued that every soul is held below until the Lord's day.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42569,
+     "words": "Habes eliam de paradiso a nobis libellum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37144,
+     "words": "autem paucis ad scientiam buius rei opus est"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Oehler's Leipzig edition of 1853, held as an uncorrected scan. Notes and variant readings are mixed into the text, so any quotation needs checking.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Leipzig: T. O. Weigel, 1853"
+    },
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the opening, lines 36753-37218, and the closing chapter, lines 42914-43027, for a named reader or group addressed"
+  },
+  {
+   "field": "place",
+   "looked_in": "the opening, lines 36753-37218, the chapter on the soul's form, lines 37640-37750, and the ANF introductory chronology, lines 520-1300"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Philosophy, heresy, and how little a Christian needs",
+   "ref": "De anima 2-3",
+   "lines": [
+    37131,
+    37218
+   ],
+   "anchor": {
+    "line": 37203,
+    "words": "Deliquit, opinor, divina doctrioa ex ludaea"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "He contrasts endless philosophical dispute with what is learned from God, calls philosophers the patriarchs of heretics, and says he will answer them with definitions from the Lord.",
+   "limit": "A polemical opening. The same work also cites philosophers and physicians when they support him, so this is not his whole practice."
+  },
+  {
+   "id": "p2",
+   "label": "A sister's vision of the soul during Sunday worship",
+   "ref": "De anima 9",
+   "lines": [
+    37640,
+    37750
+   ],
+   "anchor": {
+    "line": 37666,
+    "words": "hodie soror apud nos revelationum charismata sortita"
+   },
+   "speaker": "Tertullian, reporting what a woman in his assembly says she saw",
+   "questions": [
+    "C2.S4",
+    "C8.S2",
+    "C7.S4"
+   ],
+   "establishes": "A woman has visions during scripture reading, psalms, addresses and prayers. She reports them after the people are dismissed, they are carefully tested, and one showed a soul in bodily form.",
+   "limit": "One group's practice, told by a supporter to back his argument. It is not evidence for churches generally."
+  },
+  {
+   "id": "p3",
+   "label": "His definition of the soul",
+   "ref": "De anima 22",
+   "lines": [
+    39153,
+    39177
+   ],
+   "anchor": {
+    "line": 39167,
+    "words": "Definimus animam dei flatu natam"
+   },
+   "speaker": "Tertullian",
+   "questions": [],
+   "establishes": "He defines the soul as born of God's breath, immortal, bodily, shaped, simple, free in choice, changeable in its states, rational, and passed on from one source.",
+   "limit": "His own summary of the argument so far, not a shared church formula."
+  },
+  {
+   "id": "p4",
+   "label": "When the unborn child counts as a human being",
+   "ref": "De anima 37",
+   "lines": [
+    40888,
+    40945
+   ],
+   "anchor": {
+    "line": 40928,
+    "words": "utero homo a quo forma completa est"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "He says angels serve God in forming the child, that it is a human being once its form is complete, and that the law of Moses penalises causing miscarriage.",
+   "limit": "One writer's argument. The line it draws is completed form; elsewhere he argues the soul is there from conception."
+  },
+  {
+   "id": "p5",
+   "label": "Inherited corruption, demons, and new birth",
+   "ref": "De anima 39-41",
+   "lines": [
+    41075,
+    41281
+   ],
+   "anchor": {
+    "line": 41154,
+    "words": "omnis anima eo usque in Adam censetur"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C4.S2",
+    "C4.S5",
+    "C13.S2"
+   ],
+   "establishes": "Birth rites expose infants to demons. Every soul counts as in Adam and unclean until reborn in Christ; some good from God remains; water and power from above renew it.",
+   "limit": "His theology and his reading of pagan birth customs. Scan lines and notes interrupt the text."
+  },
+  {
+   "id": "p6",
+   "label": "Where the dead wait, and the martyrs' paradise",
+   "ref": "De anima 55",
+   "lines": [
+    42505,
+    42571
+   ],
+   "anchor": {
+    "line": 42534,
+    "words": "Quomodo Perpetua fortissima"
+   },
+   "speaker": "Tertullian, answering those who say faithful souls need not go below",
+   "questions": [
+    "C3.S5",
+    "C9.S2"
+   ],
+   "establishes": "He holds that souls wait below the earth until the resurrection, that heaven stays closed till the world ends, and that only martyrs enter paradise at once.",
+   "limit": "A position argued against other Christians, urged with an appeal to the Paraclete. It shows disagreement, not a settled teaching."
+  },
+  {
+   "id": "p7",
+   "label": "Punishment and comfort before the judgment",
+   "ref": "De anima 58",
+   "lines": [
+    42914,
+    43027
+   ],
+   "anchor": {
+    "line": 42915,
+    "words": "supplicia iam iUic et refrigeria"
+   },
+   "speaker": "Tertullian, with objections he answers",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "He argues that souls already taste punishment or comfort below while they await judgment, since the soul can sin, suffer and rejoice without the flesh.",
+   "limit": "His closing argument. Some sentences voice the objector; read the answers with them."
+  }
+ ]
+}

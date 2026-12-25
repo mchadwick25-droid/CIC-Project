@@ -10,7 +10,7 @@
   3438,
   6647
  ],
- "in_brief": "An account of African Christians condemned to the beasts, joining Perpetua's prison record and Saturus's vision to a narrator's frame. Robinson's 1891 edition prints Latin and Greek. Who compiled it is disputed, and the held scan is damaged in places.",
+ "in_brief": "An account of Christian martyrs, joining Perpetua's prison record and Saturus's vision to a narrator's frame that tells of the deaths in the amphitheatre. Robinson's 1891 edition prints Latin and Greek. Who compiled it is disputed, and the held scan is often damaged.",
  "claims": [
   {
    "id": "c1",
@@ -63,8 +63,8 @@
      "file": "anf03_tertullian.xml"
     },
     {
-     "line": 59476,
-     "words": "Some have assigned the work to Tertullian",
+     "line": 59475,
+     "words": "Who the writer of the remaining portion was, is not",
      "file": "anf03_tertullian.xml"
     }
    ]
@@ -72,13 +72,17 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The text's one note of time is that the fight was to be on the birthday of Geta Caesar. The ANF translator places the deaths under Septimius Severus, about 202.",
+   "statement": "Robinson calls Geta Caesar's birthday the text's only decisive note of time. The ANF translator dates the deaths about 202, under Septimius Severus. The Greek heading names Valerian and Gallienus, which Robinson calls a mistake.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 4763,
      "words": "natale tune Getae Caesaris"
+    },
+    {
+     "line": 984,
+     "words": "only decisive note of time"
     },
     {
      "line": 59461,
@@ -86,14 +90,14 @@
      "file": "anf03_tertullian.xml"
     },
     {
-     "line": 1736,
-     "words": "have given no locality and no date for the Martyrdom"
+     "line": 1078,
+     "words": "same mistake as to the emperors"
     }
    ]
   },
   {
    "id": "c5",
-   "field": "uncertainty",
+   "field": "place",
    "statement": "Robinson says the Monte Cassino Latin names no town and argues for Carthage, which the ANF translator calls the general opinion. The Greek version and some later notices say Thuburbo, which he doubts.",
    "basis": "editor",
    "confidence": "Contested",
@@ -157,6 +161,10 @@
     {
      "line": 855,
      "words": "Montanistic tendency, or to a desire to shorten the treatise for"
+    },
+    {
+     "line": 3089,
+     "words": "in a modified form in"
     }
    ]
   },
@@ -235,13 +243,17 @@
   {
    "id": "c12",
    "field": "perspective",
-   "statement": "Whether the work is Montanist is argued. Robinson calls its tone distinctly Montanistic; the ANF translator reports that some held this of the narrator, or of the martyrs too.",
+   "statement": "The work's Montanism is argued. Robinson calls its tone distinctly Montanistic, meaning its stress on the Spirit's present work. The ANF translator reports that some called the narrator, or the martyrs too, Montanists.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 3080,
      "words": "The distinctly Montanistic tone of the Martyrdom"
+    },
+    {
+     "line": 3093,
+     "words": "connoting the emphasis laid on the present work"
     },
     {
      "line": 59476,
@@ -300,6 +312,27 @@
      "words": "terial carries with it its own condemnation"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Robinson finds separate styles in the parts by Perpetua, Saturus and the compiler, and so accepts the martyrs as authors. He also thinks the compiler smoothed away Perpetua's rougher phrases.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2811,
+     "words": "Perpetua has a distinct style of her own"
+    },
+    {
+     "line": 2820,
+     "words": "a fair case may be made"
+    },
+    {
+     "line": 2816,
+     "words": "the rougher phrases"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -335,10 +368,10 @@
     "line": 3798,
     "words": "nisi quod sum, Christiana"
    },
-   "speaker": "The narrator, then Perpetua in the first person",
+   "speaker": "The narrator, then Perpetua in the first person, quoting her father",
    "questions": [
     "C8.S1",
-    "C7.S1"
+    "C9.S1"
    ],
    "establishes": "A young married mother tells how she called herself Christian to her father, was baptised, was jailed, and feared for her nursing child.",
    "limit": "Her own account as the compiler transmits it. It shows one household and one imprisonment, not prison or baptism in general."
@@ -425,7 +458,7 @@
    "label": "Felicitas gives birth; Perpetua challenges the tribune",
    "ref": "chs. XV-XVI",
    "lines": [
-    5548,
+    5554,
     5884
    ],
    "anchor": {

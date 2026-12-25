@@ -1,0 +1,455 @@
+{
+ "schema_version": 1,
+ "work_key": "padilla-esbozo-de-una-biografia-del-martir-luis-pa/esbozo-de-una-biografia-del-martir-luis-padilla-1929",
+ "file": "padilla_esbozo-de-una-biografia-del-martir-luis-padilla-spa_1929.txt",
+ "title": "Sketch of a life of the martyr Luis Padilla (1929)",
+ "row_ids": [
+  "padilla_esbozo-de-una-biografia-del-martir-luis-padilla-spa_1929--esbozo-de-una-biografia-del-martir-luis-padilla-1929"
+ ],
+ "work_lines": [
+  13,
+  3484
+ ],
+ "in_brief": "A Spanish pamphlet of 1929 on Luis Padilla of Guadalajara, shot on 1 April 1927. A former fellow seminarian presents him as a martyr, quoting his private notes on doubt and vocation. It is partisan, and the scan is badly damaged in places.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A short devotional life of Luis Padilla in chapters, mixing the writer's commentary with long extracts from Luis's private notes, and ending with his arrest, shooting and funeral.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13,
+     "words": "ESBOZO DE UNA BIOGRAFIA DEL MARTIR"
+    },
+    {
+     "line": 396,
+     "words": "Así pasaron los últimos años de su vida que consignó en los brevísimos"
+    },
+    {
+     "line": 3323,
+     "words": "Luis Padilla quiere que le concedan"
+    },
+    {
+     "line": 3388,
+     "words": "Diez mil personas los acompañaron al Panteón"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The repository's header lists the author as unnamed. The writer counts himself among Luis's fellow seminarians and close friends, and says he saw Luis's notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Creator: Unnamed author"
+    },
+    {
+     "line": 369,
+     "words": "Sus condiscípulos jamás olvidaremos"
+    },
+    {
+     "line": 1421,
+     "words": "T esto constaba escrito en sus apuntes, y yo doy testimonio"
+    },
+    {
+     "line": 1242,
+     "words": "sima amistad nos permitía el hacerlo con toda claridad"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The government declared Anacleto González Flores and his companions the planners of the kidnapping of an American, Edward Wilkins. The writer rejects this and blames Guadalupe Zuno and his followers.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3269,
+     "words": "El Gobierno por su yarte para justificarse"
+    },
+    {
+     "line": 3270,
+     "words": "cleto y a sus compañeros autores intelectuales del plagio"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The title page dates the pamphlet 1929 and Luis's death to 1 April 1927; the scan misprints the day of the month.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26,
+     "words": "DE ABRIL DE 1927. NSSIES 1929."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It seems meant for fellow Catholics who have known doubts about a calling: the writer expects them to understand and imitate Luis.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2241,
+     "words": "Pero aquellos que supieron de las dudas, y nostalgias"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The writer writes while, in his words, the nation's anguish still continues, and offers Luis as a model of faith, action, generosity and heroism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 286,
+     "words": "Y en aquel momento angustioso de la Patria, momento que aun persiste"
+    },
+    {
+     "line": 288,
+     "words": "viviente de fe, como ascendrado modelo de acción"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It speaks from inside the Catholic resistance, in the voice of members of the ACJM youth association, against the government and against rich Catholics who stood aside.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "nuestra mentalidad de acejotaemeros"
+    },
+    {
+     "line": 57,
+     "words": "medio de aquella máxima tensión; nosotros desde la tribuna"
+    },
+    {
+     "line": 72,
+     "words": "Los ricos!; éllos, práctica y efectivamente"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The first-person prologue supports armed struggle and says its side asked only for arms, ammunition and horses. The scan is damaged here.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "cha con las armas. e Lal"
+    },
+    {
+     "line": 211,
+     "words": "solamente €xigíamos Armas, parque y caballos"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The pamphlet is in Spanish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41,
+     "words": "D ESDE que los últimos gobiernos liberales rompieron"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held copy is uncorrected scan text, fair to poor, with columns and lines broken or missing. No place or publisher is printed on it, the repository reports.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: No place or publisher printed"
+    },
+    {
+     "line": 8,
+     "words": "Provenance note: The item's own djvu.txt follows this header"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Luis was a founding member and president of the ACJM in Guadalajara and prepared boys who later studied under Anacleto González Flores.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2419,
+     "words": "sido entusiasta socio fundador dela A. C. J. M. en Guadalajara"
+    },
+    {
+     "line": 2427,
+     "words": "los últimos retoques trascendentes en las aulas de Anacleto"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "By early 1927 Luis was secretary of the Unión Popular, which the writer says was the name in Jalisco of the League for the Defence of Religious Liberty.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2671,
+     "words": "Luis era entonces Secretario de la"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The writer draws on Luis's own notebooks, including mystical notes from 1919 and a later book of impressions; he says Luis destroyed an earlier private book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 318,
+     "words": "literarios, fué destruido por el Mártir para. sustituirle"
+    },
+    {
+     "line": 323,
+     "words": "Tal se proponía y lo ha expresado así al empezar gu nueyo libro"
+    },
+    {
+     "line": 421,
+     "words": "De su época de seminarista (1919)"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The writer reads Luis's whole life as God preparing a martyr. Yet he also quotes Luis saying he did not have the stature to be one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 399,
+     "words": "Hay caminos tan extraordinarios de la Providencia"
+    },
+    {
+     "line": 2602,
+     "words": "no he de escatimar mi sangre a Dios"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Quoted notes hold deep despair. One says that without faith death would be the solution, and goes on that he has faith and must begin to live.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2304,
+     "words": "Sino tuviera fe, la muerte, realidad suprema"
+    },
+    {
+     "line": 2306,
+     "words": "que seguir viviendo; digo mal: hay que empezar a viyir"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The prison scene and last words are narrated in vivid detail; at least one detail, about replaced soldiers, is given only as something said.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3341,
+     "words": "(Se asegura que los soldados reempl:"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the pamphlet was written and printed: header and title page, lines 1-35, and the closing pages, lines 3380-3484"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Prologue: the struggle, arms and the rich",
+   "ref": "Prólogo",
+   "lines": [
+    38,
+    281
+   ],
+   "anchor": {
+    "line": 211,
+    "words": "solamente €xigíamos Armas, parque y caballos"
+   },
+   "speaker": "The unnamed first-person writer of the prologue",
+   "questions": [
+    "C9.S4",
+    "C9.S6"
+   ],
+   "establishes": "He defends taking up arms, says the fighters lacked resources, and accuses wealthy Catholics of standing aside and so helping the government.",
+   "limit": "One activist's polemic in wartime, not church teaching. The scan is badly damaged, and whether he also wrote the whole biography is not certain."
+  },
+  {
+   "id": "p2",
+   "label": "Doubt drives Luis from the seminary",
+   "ref": "Cap. II",
+   "lines": [
+    356,
+    413
+   ],
+   "anchor": {
+    "line": 373,
+    "words": "Pero vino la racha de la duda"
+   },
+   "speaker": "The biographer, reporting what Luis confessed",
+   "questions": [
+    "C14.S4"
+   ],
+   "establishes": "Luis entered the Guadalajara seminary in 1916, excelled, then was driven out of it by doubt and lost his peace; the writer thinks God may have used the doubt.",
+   "limit": "A friend's account and his devout reading of it. Some lines are lost in the scan."
+  },
+  {
+   "id": "p3",
+   "label": "The happiest day: martyrdom or winning a soul",
+   "ref": "Cap. X, note \"El día más feliz\"",
+   "lines": [
+    1282,
+    1339
+   ],
+   "anchor": {
+    "line": 1310,
+    "words": "y es el día del Martirio"
+   },
+   "speaker": "Luis Padilla, in a note quoted by the biographer",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Luis praises first communion, priestly ordination and the day of martyrdom, then judges happier still the day he might bring a soul back to Christ.",
+   "limit": "One young man's private reflection on a piece he read. The biographer's account of his later death should not be read back into it."
+  },
+  {
+   "id": "p4",
+   "label": "A note on despair, faith and needing strength",
+   "ref": "Cap. XIX",
+   "lines": [
+    2288,
+    2323
+   ],
+   "anchor": {
+    "line": 2304,
+    "words": "Sino tuviera fe, la muerte, realidad suprema"
+   },
+   "speaker": "Luis Padilla, quoted",
+   "questions": [
+    "C14.S8"
+   ],
+   "establishes": "He says his life has lacked work and love, that faith makes him go on living, that no family or friend can understand, and that only God's arms are open.",
+   "limit": "A private note of acute distress. It is not guidance for anyone in danger, who needs living help."
+  },
+  {
+   "id": "p5",
+   "label": "Youth work, schools ban, boycott and campaigns",
+   "ref": "Cap. XXI",
+   "lines": [
+    2409,
+    2486
+   ],
+   "anchor": {
+    "line": 2441,
+    "words": "Corazón de Cristo en el momento actual del mundo, decretó la excomunión"
+   },
+   "speaker": "The biographer",
+   "questions": [
+    "C9.S6",
+    "C8.S7"
+   ],
+   "establishes": "Luis led the youth association, trained boys, campaigned after the archbishop decreed excommunication for parents using state schools, preached the boycott and toured for the Unión Popular.",
+   "limit": "An admirer's account of one activist in Jalisco. The page is broken in places."
+  },
+  {
+   "id": "p6",
+   "label": "Arrest, torture and shooting on 1 April 1927",
+   "ref": "Caps. XXVIII-XXIX",
+   "lines": [
+    3225,
+    3378
+   ],
+   "anchor": {
+    "line": 3307,
+    "words": "cidos de dolor en la tortura flaquean un punto"
+   },
+   "speaker": "The biographer",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Anacleto, Luis and the González Vargas brothers are seized by night; under torture Luis and the brothers waver briefly; Anacleto urges them on; Luis kneels in prayer and is shot.",
+   "limit": "A partisan narrative that quotes speeches from inside the barracks; treat them as this writer's telling. The government's charge of kidnapping appears only as he reports and rejects it. The scan is badly damaged here."
+  },
+  {
+   "id": "p7",
+   "label": "Funeral crowds and the writer's verdict on the persecutors",
+   "ref": "Cap. XXX",
+   "lines": [
+    3382,
+    3484
+   ],
+   "anchor": {
+    "line": 3388,
+    "words": "Diez mil personas los acompañaron al Panteón"
+   },
+   "speaker": "The biographer",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He says ten thousand went to the cemetery crying out for Christ the King and the martyrs, and foretells the ruin of persecutors and the rich.",
+   "limit": "The figure and the meaning are the writer's own. The closing pages are fierce polemic."
+  },
+  {
+   "id": "p8",
+   "label": "A programme for church and nation",
+   "ref": "Cap. XXVII",
+   "lines": [
+    2917,
+    3152
+   ],
+   "anchor": {
+    "line": 2970,
+    "words": "nales que nos incrustan la convicción; muy pocos son los que conocen"
+   },
+   "speaker": "The biographer, quoting his own speech of September in Mexico City",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He asks freedom of worship, blames church weakness on thin inner life and little knowledge of scripture, urges practical social work, and wants a chamber of social interests instead of egalitarian democracy.",
+   "limit": "The writer's own programme, sent to Luis, who the writer says accepted it. It is not Luis's composition."
+  }
+ ]
+}

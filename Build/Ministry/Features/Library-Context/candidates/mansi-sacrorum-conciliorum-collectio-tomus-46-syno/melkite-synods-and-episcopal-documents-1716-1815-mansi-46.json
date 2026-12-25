@@ -1,0 +1,457 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-46-syno/melkite-synods-and-episcopal-documents-1716-1815-mansi-46",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-46-synodi-melchitarum-lat_petit1911.txt",
+ "title": "Melkite synods and bishops' documents, 1716-1815 (Mansi, volume 46)",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-46-synodi-melchitarum-lat_petit1911--melkite-synods-and-episcopal-documents-1716-1815-mansi-46"
+ ],
+ "work_lines": [
+  2396,
+  90252
+ ],
+ "in_brief": "Letters, synod acts and Roman decisions on the Melkites in union with Rome, gathered from the Propaganda archive and elsewhere in a volume printed in 1911. They include Melkite, missionary and Roman voices. The 1806 synod's book was condemned by Gregory XVI in 1835.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "This is volume 46 of Mansi's collection of councils, printed at Paris in 1911, with Jean-Baptiste Martin and Louis Petit named as those in charge of the continuation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 173,
+     "words": "IOANNE BAPTISTA MARTIN"
+    },
+    {
+     "line": 179,
+     "words": "R. P. LUDOVICO PETIT"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "A collection of documents set in date order as far as possible: papers of Roman congregations, synod acts, papal letters, and letters and professions of faith by Melkites and missionaries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2414,
+     "words": "ea documenta in unum corpus redacta, servato,"
+    },
+    {
+     "line": 12508,
+     "words": "Clemens papa XI Cyrillum patriarcham Antiochenum"
+    },
+    {
+     "line": 60126,
+     "words": "SYNODUS IN CONVENTU SANCTI SALVATORIS CELEBRATA"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The collection holds voices from several sides: Melkite synods and clergy, Latin missionaries, papal delegates and Roman congregations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19039,
+     "words": "MARCUS ANTONIUS SEGURAN SOCIETATIS IESU AD CARDINALEM PETRA"
+    },
+    {
+     "line": 24483,
+     "words": "CLERI ET POPULI ALEPPENSIS EPISTOLA AD SACRAM CONGREGATIONEM DE"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The pages read for this record are in Latin and Italian, with some French; several are translations from Arabic.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 44046,
+     "words": "ex arabico sermone latine utcunque"
+    },
+    {
+     "line": 65472,
+     "words": "La traduzione letterale di questo sinodo"
+    },
+    {
+     "line": 44371,
+     "words": "Signé Kirillos le patriarche"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "For the 1751 synod the editors found nothing in the Propaganda archive. They give a Latin version of an Arabic text from the annals of the \"Seiorite\" monks, printed at Beirut in 1906.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44044,
+     "words": "in tabulario sacrae congregationis"
+    },
+    {
+     "line": 44048,
+     "words": "asservatus est in Annalibus"
+    },
+    {
+     "line": 44050,
+     "words": "in ephemeride Beritensi"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The acts of the 1756 synod could not be found, so the editors give only a summary taken from the 1790 synod and add an encyclical letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44390,
+     "words": "multas Syriae partes litteris diu quaesivi"
+    },
+    {
+     "line": 44393,
+     "words": "spes acta ipsa evulgandi"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The 1806 synod is given in an Italian translation from Arabic by a Maronite priest in Rome. Maximos Mazlum attested it in 1831; the editors infer he had not really compared it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65469,
+     "words": "haec auctorem habuit"
+    },
+    {
+     "line": 65486,
+     "words": "confrontato la presente traduzione letterale del"
+    },
+    {
+     "line": 65529,
+     "words": "fatendum est Maximum Mazlum, priusquam exemplar"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The editors' notes on the 1806 synod are hostile: they say it spread Jansenist or Gallican errors and borrowed from the synod of Pistoia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65372,
+     "words": "praecipui iansenistarum seu gallicanorum errores"
+    },
+    {
+     "line": 65390,
+     "words": "Multa inveniuntur in"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Pope Gregory XVI condemned the printed book of the 1806 synod on 16 September 1835, so its decrees are a text Rome later rejected.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83234,
+     "words": "BREVE CONDEMNATIONIS LIBRI CUI TITULUS: SYNODUS ANTIOCHENA"
+    },
+    {
+     "line": 83246,
+     "words": "apud monasterium Carcaphae"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "The national synod of 1730 at Saint Saviour's was called by the papal delegate and Patriarch-elect Cyril; its heading says Rome's approval of Cyril's election was given there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19312,
+     "words": "SYNODUS NATIONALIS IN QUA CYRILLI PATRIARCHAE ELECTIO A SANCTA"
+    },
+    {
+     "line": 19317,
+     "words": "Convocata fuit synodus nationalis Graecorum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "date",
+   "statement": "The main documents run from Clement XI's letter of January 1716 to Cyril of Damascus to acts of the 1810s, including a Roman congregation of July 1815.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12509,
+     "words": "1716 ianuarii 9."
+    },
+    {
+     "line": 2026,
+     "words": "13) 1815 iulii 25. Congregatio generalis de"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "In the 1790 synod the bishops received Trent's definitions on faith and sacraments, but held themselves not bound by its discipline where it clashed with their Greek rite.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60199,
+     "words": "Suscipiantur quaecunque a concilio Tridentino"
+    },
+    {
+     "line": 60208,
+     "words": "sacramentis, ea servare non tenemur"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The editors say a long search of the Propaganda archive had turned up many documents, which they print to throw clearer light on how the Catholic church among the Melkites was restored.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2408,
+     "words": "eum post diligentem longamque tabularii sacri"
+    },
+    {
+     "line": 2403,
+     "words": "Quae fuerint ecclesiae catholicae apud Melchi-"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "The documents are by many hands, among them popes, Melkite patriarchs, bishops and clergy, missionaries, papal delegates and Roman cardinals.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12513,
+     "words": "sceno ritus graeci Clemens papa XI"
+    },
+    {
+     "line": 12751,
+     "words": "Gerasimo arcivescovo di Sayednaya"
+    },
+    {
+     "line": 19101,
+     "words": "Marcus Antonius Seguran societatis Iesu"
+    },
+    {
+     "line": 90243,
+     "words": "Laurentius cardinalis Litta praefectus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The appendix to the 1729 congregations is a selection: the editors say there was no room for all the supporting papers and they chose some.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12529,
+     "words": "Illa repraesentare neque locus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the readers the 1911 editors had in mind: title pages, lines 138-231; the opening note, lines 2403-2443; the appendix note, lines 12526-12531"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A bishop of Saidnaya professes the Roman faith, 1716",
+   "ref": "Appendix of documents, Gerasimus of Saidnaya, July 1716",
+   "lines": [
+    12598,
+    12751
+   ],
+   "anchor": {
+    "line": 12606,
+    "words": "Quello che suponiamo a vostra santità si"
+   },
+   "speaker": "Gerasimus, metropolitan of Saidnaya",
+   "questions": [
+    "C3.S5",
+    "C6.S2",
+    "C2.S5"
+   ],
+   "establishes": "One bishop's letter and profession to Clement XI: obedience to the see of Peter, the Spirit proceeding from Father and Son, and purgatory, where Masses, prayers and alms help the dead.",
+   "limit": "A formal profession made to be received by Rome, on points Rome's envoys had set before him. It is one bishop's act, printed in an Italian translation from Arabic."
+  },
+  {
+   "id": "p2",
+   "label": "Aleppo's Catholics tell Rome what they have suffered, 1732",
+   "ref": "Letter of the Melkite clergy and people of Aleppo, 15 March 1732",
+   "lines": [
+    24483,
+    24676
+   ],
+   "anchor": {
+    "line": 24488,
+    "words": "Eminentissimi e reverendissimi signori."
+   },
+   "speaker": "the Melkite Catholic clergy and people of Aleppo",
+   "questions": [
+    "C12.S6",
+    "C9.S1"
+   ],
+   "establishes": "Their account of money paid, imprisonment, a contested formula of faith and the exile and return of their bishop under rival patriarchs.",
+   "limit": "A petition to Rome from one side of a dispute; its account of opponents is partisan. The letter is dated 15 March 1732 at its end; the scan garbles the date in the heading."
+  },
+  {
+   "id": "p3",
+   "label": "How to fast: confusion in Damascus, 1730",
+   "ref": "Seguran to Cardinal Petra, 8 February 1730",
+   "lines": [
+    19039,
+    19111
+   ],
+   "anchor": {
+    "line": 19078,
+    "words": "Mirum sane videbitur eminentiae vestrae, quo"
+   },
+   "speaker": "Marcus Antonius Seguran, a Jesuit missionary",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "One missionary reports that Greek Christians kept the Nativity fast for very different lengths, some following Latin custom, with quarrels in households.",
+   "limit": "A Latin missionary's view in a quarrel among missionaries; it reports Damascus at one season.",
+   "read_with": "The delegate's circular on keeping Greek rites, which follows."
+  },
+  {
+   "id": "p4",
+   "label": "Benedict XIV forbids passing from the Greek to the Latin rite, 1743",
+   "ref": "Demandatam, 24 December 1743",
+   "lines": [
+    33318,
+    33358
+   ],
+   "anchor": {
+    "line": 33320,
+    "words": "transire deinceps expresse vetamus."
+   },
+   "speaker": "Pope Benedict XIV",
+   "questions": [],
+   "establishes": "Melkite Catholics of the Greek rite may not pass to the Latin rite, nor may missionaries urge it. People of Greek parentage baptised as Latins must declare once which rite they will keep.",
+   "limit": "A papal decree stating the rule; it does not show how far it was obeyed."
+  },
+  {
+   "id": "p5",
+   "label": "The 1790 synod on faith, Trent and worship with the separated",
+   "ref": "Synod of Saint Saviour, 1790, sessions 1-3",
+   "lines": [
+    60126,
+    60271
+   ],
+   "anchor": {
+    "line": 60199,
+    "words": "Suscipiantur quaecunque a concilio Tridentino"
+   },
+   "speaker": "the patriarch and bishops in synod",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The synod orders a profession of faith, receives Trent's doctrine but not its discipline where it differs from Greek custom, and forbids worship with those it calls schismatics.",
+   "limit": "Church law as enacted by the bishops; it does not show parish practice."
+  },
+  {
+   "id": "p6",
+   "label": "Rules for baptism and godparents, 1790",
+   "ref": "Synod of 1790, session 4",
+   "lines": [
+    60274,
+    60391
+   ],
+   "anchor": {
+    "line": 60322,
+    "words": "Praecipit sancta synodus, ne quis"
+   },
+   "speaker": "the patriarch and bishops in synod",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Midwives are to be taught the form of baptism, baptism belongs in church unless necessity, godparents must be Catholic and at least fifteen, and delay is punished.",
+   "limit": "Rules of one synod; they point to practices the bishops wanted to correct, not how common these were."
+  },
+  {
+   "id": "p7",
+   "label": "Abuse in confession and the duties of confessors, 1790",
+   "ref": "Synod of 1790, session 5",
+   "lines": [
+    60394,
+    60511
+   ],
+   "anchor": {
+    "line": 60414,
+    "words": "Sacerdos sollicitans (utinam ne unus quidem"
+   },
+   "speaker": "the patriarch and bishops in synod",
+   "questions": [
+    "C7.S5",
+    "C14.S6",
+    "C6.S8"
+   ],
+   "establishes": "A priest who solicits a penitent is barred from hearing confessions for ever. The person solicited must report him to the bishop before being absolved; accusations need examination; some sins are reserved to the bishop.",
+   "limit": "Legislation only; it does not show that cases occurred or how they were handled."
+  },
+  {
+   "id": "p8",
+   "label": "Germanos Adam: a bishop's power is service",
+   "ref": "Synod of 1806, address on the duties of bishops",
+   "lines": [
+    66271,
+    66517
+   ],
+   "anchor": {
+    "line": 66297,
+    "words": "fatiche, e che non è un comando, un dominio, ma"
+   },
+   "speaker": "Germanos Adam, archbishop of Aleppo",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "The speaker says the bishop's office is humble service given for the faithful, and rebukes bishops who use it to gather money and honour.",
+   "limit": "One bishop's address, in an Italian translation from Arabic, within a synod book Rome condemned in 1835. Footnotes printed beneath it, many by a Roman consultor, dispute parts of it.",
+   "read_with": "The footnotes beneath it, and Gregory XVI's brief at lines 83231-83330."
+  }
+ ]
+}

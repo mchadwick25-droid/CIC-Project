@@ -1,0 +1,411 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-opera-pars1-lat-reifferscheid-wissowa-c/on-prayer",
+ "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+ "title": "On Prayer (Tertullian, De oratione), Latin text",
+ "row_ids": [
+  "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20--on-prayer"
+ ],
+ "work_lines": [
+  10348,
+  11480
+ ],
+ "in_brief": "A Latin treatise by Tertullian explaining the Lord's Prayer clause by clause to fellow Christians, then ruling on prayer customs such as washing, posture, fasting, veiling, kneeling and hours. It shows one teacher's judgments, including where Christians did things differently.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1890 editors print De oratione as the sixth work in their first volume of Tertullian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35,
+     "words": "Q. SEPT. FLORENT. TERTYLLIANI OPERA"
+    },
+    {
+     "line": 550,
+     "words": "VI. De oratione (ABD) 180"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "A teaching treatise: it expounds the Lord's Prayer clause by clause, then rules on customs of washing, posture, fasting, veiling, kneeling and hours.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10352,
+     "words": "nouam orationis formam"
+    },
+    {
+     "line": 10796,
+     "words": "Ceterum quae ratio est, manibus"
+    },
+    {
+     "line": 11302,
+     "words": "De tempore uero non erit"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The writer addresses Christians as \"blessed\" ones and speaks of them as new disciples of the new covenant who received a new form of prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10352,
+     "words": "nouis discipulis noui testamenti"
+    },
+    {
+     "line": 10391,
+     "words": "consideremus itaque, benedicti"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "Some customs, such as taking off cloaks to pray, rest on no precept of the Lord or the apostles. He counts these as superstition, not religion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10844,
+     "words": "siquidem sine ullius aut dominici aut"
+    },
+    {
+     "line": 10848,
+     "words": "quorundam expositis paenulis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "He reports differences: over veiling virgins among the churches, and over kneeling on the Sabbath. His rulings are one side of open disputes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11048,
+     "words": "quod promisce obseruatur per ecclesias"
+    },
+    {
+     "line": 11261,
+     "words": "per pauculos quosdam qui sabbato"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The treatise speaks harshly of Israel, saying its hands stay unclean, stained with the blood of the prophets and of the Lord.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10833,
+     "words": "Omnibus licet membris lauet quotidie Israel"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "He discusses a custom of sitting down after prayer, links it with the Hermas of The Shepherd, and says the book only narrates this and sets no rule.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10904,
+     "words": "Hermas ille, cuius scriptura"
+    },
+    {
+     "line": 10908,
+     "words": "ad ordinem narra"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "A 19th-century English edition's note dates the treatise to about AD 192. It is an editor's estimate.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 58044,
+     "words": "We may date it <i>circa</i>"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The same edition reports that Neander placed it before Tertullian's Montanism and Kaye probably so.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1061,
+     "words": "2. De Oratione."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1098,
+     "words": "2. De Oratione."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The treatise is in Latin, and at one point appeals to the Greek wording of Paul.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11102,
+     "words": "Graeco sermone, quo litteras apostolus"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the 1890 Vienna edition (CSEL 20) of Reifferscheid and Wissowa, held as an uncorrected scan in which apparatus and line numbers are mixed into the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "F. Tempsky; G. Freytag"
+    },
+    {
+     "line": 9,
+     "words": "Critical apparatus is interleaved with the text"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editors say the Agobardinus manuscript breaks off in chapter 21, and the 1545 and 1550 printings stop after chapter 19. The ending rests on one Ambrosian manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 414,
+     "words": "uerba de oratione ca"
+    },
+    {
+     "line": 419,
+     "words": "neutra editio ultra finem"
+    },
+    {
+     "line": 422,
+     "words": "Ambrosiano G 58 sup."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The end of the work was first added in print by Muratori in 1713, from a manuscript of the tenth or eleventh century that holds chapters 9 to the end.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 420,
+     "words": "exitum libri addidit primus anno 1713"
+    },
+    {
+     "line": 427,
+     "words": "libri de oratione capita"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the treatise, lines 10348-11480"
+  },
+  {
+   "field": "place",
+   "looked_in": "the treatise, lines 10348-11480"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A new and brief form of prayer",
+   "ref": "chs. 1-2",
+   "lines": [
+    10350,
+    10455
+   ],
+   "anchor": {
+    "line": 10350,
+    "words": "Dei spiritus et dei sermo"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Christ gave a new form of prayer, to be prayed in secret, in faith and few words, which sums up the whole Gospel; calling God Father expresses devotion and authority.",
+   "limit": "One Latin writer's exposition; the threefold pattern and the reading of the Church as mother are his."
+  },
+  {
+   "id": "p2",
+   "label": "Thy kingdom come: wanting the age to end",
+   "ref": "ch. 5",
+   "lines": [
+    10557,
+    10575
+   ],
+   "anchor": {
+    "line": 10564,
+    "words": "quidam per tractum quendam in saeculo postulant"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "He wants God's reign soon and questions those who pray for the world to last longer, joining the prayer to the martyrs' cry from under the altar.",
+   "limit": "It shows that some prayed for delay, without saying how many or who."
+  },
+  {
+   "id": "p3",
+   "label": "Daily bread as Christ and as food",
+   "ref": "ch. 6",
+   "lines": [
+    10577,
+    10622
+   ],
+   "anchor": {
+    "line": 10584,
+    "words": "Christus enim panis noster est"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S3",
+    "C7.S2"
+   ],
+   "establishes": "He reads daily bread first spiritually, as Christ and his body in the bread, while keeping the plain sense: bread is all believers need, while the nations seek other things.",
+   "limit": "His interpretation of one petition; it is not an account of how the meal was held."
+  },
+  {
+   "id": "p4",
+   "label": "Forgiving debts, and temptation",
+   "ref": "chs. 7-8",
+   "lines": [
+    10624,
+    10679
+   ],
+   "anchor": {
+    "line": 10666,
+    "words": "ne nos patiaris induci"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S3",
+    "C13.S1"
+   ],
+   "establishes": "Asking pardon is confession and obliges the asker to forgive; God does not tempt, and temptation belongs to the devil.",
+   "limit": "A short exposition of two petitions by one teacher."
+  },
+  {
+   "id": "p5",
+   "label": "The kiss of peace, fasting and Station days",
+   "ref": "chs. 18-19",
+   "lines": [
+    10963,
+    11037
+   ],
+   "anchor": {
+    "line": 10963,
+    "words": "Alia iam consuetudo inualuit"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S5",
+    "C7.S2"
+   ],
+   "establishes": "Some who fasted withheld the kiss of peace; he objects, except on the Paschal fast. Most avoided the sacrificial prayers on Station days; he proposes attending, then taking and reserving the Lord's body.",
+   "limit": "Advice against current habits; the text gives no places or numbers."
+  },
+  {
+   "id": "p6",
+   "label": "Should virgins be veiled?",
+   "ref": "chs. 21-22",
+   "lines": [
+    11048,
+    11258
+   ],
+   "anchor": {
+    "line": 11048,
+    "words": "Sed quod promisce obseruatur"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "Churches differed over veiling virgins. He answers those who exempt them: Paul's \"every woman\" includes virgins past childhood, and betrothed girls too should be veiled.",
+   "limit": "His side of an open dispute, built on his reading of Paul and Genesis; he also reports the other side's argument."
+  },
+  {
+   "id": "p7",
+   "label": "Kneeling and hours of prayer",
+   "ref": "chs. 23-25",
+   "lines": [
+    11260,
+    11361
+   ],
+   "anchor": {
+    "line": 11265,
+    "words": "solo die dominicae resurrectionis"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S3",
+    "C7.S4",
+    "C7.S6"
+   ],
+   "establishes": "No kneeling on the day of resurrection or through Pentecost; kneeling at fasts and Stations. Prayer is owed at dawn and nightfall, and he commends the third, sixth and ninth hours.",
+   "limit": "He says nothing is commanded about times beyond praying always; some differed over kneeling on the Sabbath."
+  },
+  {
+   "id": "p8",
+   "label": "What Christian prayer can do",
+   "ref": "ch. 29",
+   "lines": [
+    11410,
+    11474
+   ],
+   "anchor": {
+    "line": 11417,
+    "words": "nullum sensum passionis delegata gratia auertit"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S3",
+    "C14.S1",
+    "C9.S3"
+   ],
+   "establishes": "Prayer does not take away suffering but gives endurance, yet also heals and frees; it turns aside God's anger and pleads for enemies and persecutors.",
+   "limit": "Rhetorical praise closing a treatise; the effects claimed are his convictions."
+  }
+ ]
+}

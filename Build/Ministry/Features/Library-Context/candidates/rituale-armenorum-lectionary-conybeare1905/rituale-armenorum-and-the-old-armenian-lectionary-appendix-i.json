@@ -1,0 +1,511 @@
+{
+ "schema_version": 1,
+ "work_key": "rituale-armenorum-lectionary-conybeare1905/rituale-armenorum-and-the-old-armenian-lectionary-appendix-i",
+ "file": "rituale-armenorum-lectionary_conybeare1905.txt",
+ "title": "The Armenian church's rites, with its old lectionary (Conybeare's Rituale Armenorum)",
+ "row_ids": [
+  "rituale-armenorum-lectionary_conybeare1905--rituale-armenorum",
+  "rituale-armenorum-lectionary_conybeare1905--rituale-armenorum--voice"
+ ],
+ "work_lines": [
+  338,
+  39506
+ ],
+ "in_brief": "Conybeare's 1905 edition of the Armenian church's service books in English, with Greek and East Syrian rites and an old lectionary he traces to fourth-century Jerusalem. The manuscripts are much later, and his datings are arguments, not certainties. The central eucharistic liturgy is left out.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A collection of church rites: Armenian sacraments, animal sacrifices and other blessings, Greek rites of baptism and Epiphany, East Syrian Epiphany rites, and, as appendices, the Armenian Breviary and Old Armenian Lectionary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 345,
+     "words": "ADMINISTRATION OF THE SACRAMENTS"
+    },
+    {
+     "line": 6162,
+     "words": "CANONS OF ANIMAL SACRIFICE"
+    },
+    {
+     "line": 672,
+     "words": "East Syrian Epiphany Rite"
+    },
+    {
+     "line": 699,
+     "words": "The Old Armenian Lectionary"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "F. C. Conybeare edited the volume and translated the Armenian texts; he says A. J. Maclean did the whole printed translation of the Syriac rite.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 376,
+     "words": "TRANSLATED BY THE"
+    },
+    {
+     "line": 453,
+     "words": "task of translating them was light"
+    },
+    {
+     "line": 472,
+     "words": "entire translation as it stands in this volume is"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "A list copied with the Armenian ritual credits rites to named fathers, including Basil, Ephrem and John Mandakuni. Conybeare notes that Ephrem was never a patriarch, though the list speaks of his patriarchate.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2269,
+     "words": "composed by S. Basil"
+    },
+    {
+     "line": 2285,
+     "words": "composed by the blessed Ephrem"
+    },
+    {
+     "line": 2329,
+     "words": "Ephrem was never patriarch"
+    },
+    {
+     "line": 2459,
+     "words": "these John Mankakuni composed"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The main Armenian text follows an undated Venice uncial codex. Conybeare places it in the ninth or tenth century; the 1831 Venice editors gave reasons for about 700.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 858,
+     "words": "The main text of my book is a faithful rendering"
+    },
+    {
+     "line": 864,
+     "words": "written in the tenth or even"
+    },
+    {
+     "line": 1936,
+     "words": "give reasons for assigning to it a much higher antiquity"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "A Life of Mashtotz, who died about 897, says he collected the older rites and filled gaps. Conybeare suggests the Venice codex may be one of his collections, unless its earlier dating is right.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2554,
+     "words": "collected the rites appointed by the first saints"
+    },
+    {
+     "line": 1045,
+     "words": "rites made by the Catholicos Mashtotz towards the end of the ninth"
+    },
+    {
+     "line": 1937,
+     "words": "If so, the various rites must"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The Lectionary comes from two manuscripts: a burned Paris codex with leaves lost, placed by Conybeare in the ninth century, perhaps eighth, and a Bodleian codex written by 1359, which supplies the bracketed words.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 35728,
+     "words": "lectionary which follows is taken from two codices"
+    },
+    {
+     "line": 35741,
+     "words": "correct in assigning it to the ninth century"
+    },
+    {
+     "line": 1164,
+     "words": "written before or in A.D. 1359"
+    },
+    {
+     "line": 35731,
+     "words": "It has suffered from fire"
+    },
+    {
+     "line": 36281,
+     "words": "Words supplied from the MS Bd are bracketed"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Conybeare calls this clearly the lectionary used at Jerusalem in the later fourth century. He cites an early eighth-century Catholicos and its agreement with a pilgrim's account of Jerusalem.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14173,
+     "words": "clearly the lectionary there used in the last half of the fourth century"
+    },
+    {
+     "line": 35775,
+     "words": "states that the Armenian lectionary of his"
+    },
+    {
+     "line": 35777,
+     "words": "its contents closely agree with the narrative"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Conybeare judges some lessons later than the rest: those for the Epiphany octave in the Bodleian and many old copies, and the Bodleian copy's Lenten Saturday and Sunday lessons.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36042,
+     "words": "in the Bodley MS"
+    },
+    {
+     "line": 36044,
+     "words": "Epiphany Octave are a later insertion"
+    },
+    {
+     "line": 35765,
+     "words": "that these are a later addition"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Conybeare is certain the Lectionary's calendar joins at least two earlier ones. From its August feast of Mary he also reckons 464 to 468 a possible date for its arrangement.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36001,
+     "words": "That the calendar implied in the lectionary was already a conflation"
+    },
+    {
+     "line": 35960,
+     "words": "Navasard 15=August 15 held good"
+    },
+    {
+     "line": 35955,
+     "words": "The question then arises"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Conybeare judges that, apart from their monophysite doctrine, little separates the larger Armenian Church's rites from those of a conventional Byzantine orthodoxy.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 559,
+     "words": "apart from its monophysite"
+    },
+    {
+     "line": 561,
+     "words": "larger Armenian Church from those of a conventional"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "Conybeare says he began by gathering texts for a history of the Epiphany, baptism and animal sacrifice rites, then decided to edit the whole Armenian ritual.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 400,
+     "words": "originally began by collecting texts to illustrate a"
+    },
+    {
+     "line": 403,
+     "words": "three rites, it seemed"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "The rites are service books whose rubrics direct priest and deacon. Conybeare wanted to show his readers the rites as the oldest copies have them, and expected only a small sale.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10092,
+     "words": "The priest takes the saving mystery"
+    },
+    {
+     "line": 443,
+     "words": "set before my readers all these rites"
+    },
+    {
+     "line": 485,
+     "words": "must necessarily command a small sale"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The Armenian and Syriac rites appear in English translation, without the original texts. The Greek baptism texts are printed in Greek, which this scan renders roughly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 456,
+     "words": "Armenian and Syriac texts"
+    },
+    {
+     "line": 27464,
+     "words": "THE GREEK BAPTISMAL SERVICE FROM"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is the 1905 Clarendon Press edition. The held file is uncorrected scan text: the English is readable, the Armenian and Greek garbled, and variant footnotes interrupt the rites.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13,
+     "words": "Raw, uncorrected djvu OCR"
+    },
+    {
+     "line": 6,
+     "words": "Oxford, Clarendon Press, 1905"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The central eucharistic liturgy is not here. Conybeare left it out, saying it was adequately reproduced elsewhere and could not well be given apart from other old Armenian eucharistic liturgies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 488,
+     "words": "included the central rite of"
+    },
+    {
+     "line": 490,
+     "words": "is adequately reproduced in Mr. Brightman"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Conybeare argues the Venice codex deliberately dropped infant sealing rites and some baptismal questions, which he thinks old, because infant baptism was still opposed.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 997,
+     "words": "that they were intentionally"
+    },
+    {
+     "line": 1009,
+     "words": "infant baptism was far from universal"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a date of composition for each rite: preface and source descriptions, lines 397-1045, the history of the ritual, lines 2129-2466, and the rites cited in the passages"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What the old Lectionary is and where it came from",
+   "ref": "Appendix II, introduction",
+   "lines": [
+    35724,
+    35857
+   ],
+   "anchor": {
+    "line": 35775,
+    "words": "states that the Armenian lectionary of his"
+   },
+   "speaker": "Conybeare, quoting early Armenian writers",
+   "questions": [
+    "C7.S6",
+    "C7.S8"
+   ],
+   "establishes": "He describes the manuscripts and the few days covered, ties the book to Jerusalem, and quotes Khosrowik that only Epiphany and Resurrection were first appointed, with other feasts added later.",
+   "limit": "A 1905 editor's argument; further on he finds signs of later layers in the calendar. Khosrowik is an Armenian writer of the early eighth century defending his church's calendar, not a witness to the apostles."
+  },
+  {
+   "id": "p2",
+   "label": "Epiphany octave and lessons for those to be baptized",
+   "ref": "Lectionary, January 6 onward",
+   "lines": [
+    36292,
+    36470
+   ],
+   "anchor": {
+    "line": 36292,
+    "words": "record of the assemblies which are held in Jerusalem"
+   },
+   "speaker": "The lectionary's rubrics, with Conybeare's notes",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "It lists Epiphany on January 6, gatherings on the following days at named Jerusalem places, commemorations, the fortieth day of Christ's birth in mid-February, and nineteen lessons for those going to be baptized.",
+   "limit": "Its preface presents Jerusalem assemblies, not Armenian parish practice. Several octave lessons are supplied where Paris leaves are lost, and Conybeare thinks they may have entered late."
+  },
+  {
+   "id": "p3",
+   "label": "From Lazarus Saturday to Easter morning",
+   "ref": "Lectionary, Great Week",
+   "lines": [
+    36574,
+    36830
+   ],
+   "anchor": {
+    "line": 36599,
+    "words": "The fifth day of the week is of the old Zatik"
+   },
+   "speaker": "The lectionary's rubrics, with Conybeare's notes",
+   "questions": [
+    "C7.S6",
+    "C7.S4"
+   ],
+   "establishes": "Assemblies move between holy places; catechumens are dismissed before the Thursday offering; Friday brings the wood of the cross; on Saturday evening candles are lit and the vigil's lessons and prayers lead into Easter.",
+   "limit": "A list of lessons and movements for Jerusalem. In print, italics mark lessons an early commentary confirms; bracketed words come from the Bodleian copy, which differs in places, as footnotes show."
+  },
+  {
+   "id": "p4",
+   "label": "Preparing and renouncing before baptism",
+   "ref": "Canon of Baptism, opening",
+   "lines": [
+    8373,
+    8660
+   ],
+   "anchor": {
+    "line": 8377,
+    "words": "he shall have hands laid on him"
+   },
+   "speaker": "The rite's rubrics, priest and catechumen",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Hands are laid on the candidate three weeks or more beforehand, leaving time for instruction, whether adult or child. The candidate renounces Satan facing west, confesses the Trinity facing east, and recites the creed.",
+   "limit": "The rite as printed from one manuscript, with others' variants in footnotes. A prescription, not a record of how often adults or children came."
+  },
+  {
+   "id": "p5",
+   "label": "Water, anointing, communion and eight days in white",
+   "ref": "Canon of Baptism, the font onward",
+   "lines": [
+    8862,
+    9261
+   ],
+   "anchor": {
+    "line": 8887,
+    "words": "three times plunge the novice in the water"
+   },
+   "speaker": "The rite's rubrics and priest",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Water is poured on the head and the candidate plunged three times, then anointed on the senses and body, given the mysteries, and kept eight days in the church in white.",
+   "limit": "One manuscript's prescribed form. Footnotes show other copies differ, so details should not be spread to all Armenian practice."
+  },
+  {
+   "id": "p6",
+   "label": "Receiving a penitent",
+   "ref": "Canon of making a penitent",
+   "lines": [
+    14749,
+    15366
+   ],
+   "anchor": {
+    "line": 15328,
+    "words": "admonish the disciple not to return to the same courses"
+   },
+   "speaker": "The rite's priest and deacon, with Conybeare's footnotes",
+   "questions": [
+    "C7.S5",
+    "C4.S4",
+    "C4.S5"
+   ],
+   "establishes": "The sinner is received at the church door, confesses, and is prayed over; the priest declares remission, then warns that there will be no further healing for a return to the same ways.",
+   "limit": "The Venice codex's form with variants below; the Constantinople edition lacks the closing warning. Conybeare suspects it was altered to give the priest more power to absolve."
+  },
+  {
+   "id": "p7",
+   "label": "Communion for the sick, after confession to friends",
+   "ref": "Canon of giving Communion to the sick",
+   "lines": [
+    10085,
+    10261
+   ],
+   "anchor": {
+    "line": 10102,
+    "words": "hold converse with his intimate"
+   },
+   "speaker": "The rite's rubrics, priest and sick person",
+   "questions": [
+    "C7.S5",
+    "C7.S2"
+   ],
+   "establishes": "The sick person first speaks with close friends or anyone else and forgives grudges; the priest receives the confession and gives the mystery, Christ's body and blood.",
+   "limit": "The Venice codex's form, which Conybeare reads as confession first to friends. Some copies have confession to the priest, who gives absolution. Footnotes interrupt the text."
+  },
+  {
+   "id": "p8",
+   "label": "A sacrifice offered for the dead",
+   "ref": "Canon of the repose of souls",
+   "lines": [
+    6436,
+    6608
+   ],
+   "anchor": {
+    "line": 6507,
+    "words": "in memory of them that have fallen asleep in thy holy name"
+   },
+   "speaker": "The rite's priest and deacon",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The priest asks God to accept a sacrifice offered in memory of those who have died, and to give the departed rest and light.",
+   "limit": "An Armenian rite involving a communal banquet, placed among the canons of animal sacrifice; copies vary in wording. It shows prayer for the dead, not a developed account of their state."
+  }
+ ]
+}

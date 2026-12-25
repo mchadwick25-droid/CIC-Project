@@ -71,6 +71,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 54,
+     "words": "AT DAYTON, JULY 10 TO"
+    },
+    {
      "line": 55,
      "words": "21, 1925, INCLUDING SPEECHES"
     },
@@ -100,13 +104,17 @@
   {
    "id": "c6",
    "field": "occasion",
-   "statement": "The statute barred public-school teachers from teaching any theory denying the Bible's story of divine creation of man, and teaching instead descent from lower animals.",
+   "statement": "John Scopes was indicted under a law barring teachers in state-funded schools from teaching any theory that denied the Bible's story of man's divine creation, and teaching instead descent from lower animals.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 8507,
-     "words": "will be unlawful for any teacher in"
+     "line": 515,
+     "words": "John T. Scopes was"
+    },
+    {
+     "line": 553,
+     "words": "This act in part reads as fol"
     }
    ]
   },
@@ -233,6 +241,27 @@
      "words": "The host record notes text cut off at the inner margin on some pages"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The judge ruled out the defense's written statements from scientists and Bible scholars. The book prints statements that were read into the record for a higher court.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45120,
+     "words": "statements which were scientific"
+    },
+    {
+     "line": 33043,
+     "words": "ments now is to make up the record"
+    },
+    {
+     "line": 33100,
+     "words": "Mr. Hays—We expect to prove by"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -242,12 +271,12 @@
    "label": "Bryan argues that evolution cannot fit the Bible",
    "ref": "fifth day",
    "lines": [
-    26750,
+    26757,
     26990
    ],
    "anchor": {
-    "line": 26837,
-    "words": "Evolution Not Reconcilable with"
+    "line": 26843,
+    "words": "there, it does not make it harmon"
    },
    "speaker": "William Jennings Bryan, with a question from the judge",
    "questions": [
@@ -262,7 +291,7 @@
    "ref": "fifth day",
    "lines": [
     27534,
-    27900
+    27960
    ],
    "anchor": {
     "line": 27876,
@@ -273,7 +302,7 @@
     "C15.S2",
     "C5.S3d"
    ],
-   "establishes": "Malone argues theology and science differ, and that the Bible belongs to conscience and theology, not to a biology course.",
+   "establishes": "Malone argues theology and science differ, and that the Bible belongs to conscience and theology, not to a science course. He tells the judge evolution can be reconciled with the Bible's creation story.",
    "limit": "Courtroom advocacy. It gives the defense's case, not a neutral account of either science or the churches."
   },
   {
@@ -312,8 +341,8 @@
    "questions": [
     "C5.S2b"
    ],
-   "establishes": "Bryan says the Bible should be accepted as given, some of it illustratively; he accepts Jonah and Joshua's sun and reads the latter as language people then understood.",
-   "limit": "Cross-examination under hostile pressure, later expunged by the judge. It is Bryan's own reading, not a doctrine of a church."
+   "establishes": "Bryan says the Bible should be accepted as given, some of it illustratively. He accepts Jonah, the flood and Joshua's sun, and says of the last that God may have used language people then understood.",
+   "limit": "Answers under hostile questioning, which he had agreed to face; the judge later expunged them. It is Bryan's own reading, not a doctrine of a church."
   },
   {
    "id": "p5",
@@ -331,7 +360,7 @@
    "questions": [
     "C5.S4"
    ],
-   "establishes": "Bryan thinks the creation days were periods, perhaps millions of years long, while saying God could as easily have made the earth in six days.",
+   "establishes": "Bryan's impression is that the creation days were periods, and that creation might have gone on for millions of years. He says God could as easily have made the earth in six days.",
    "limit": "Shows Bryan's view under questioning; it does not show what other defenders of the statute held."
   },
   {
@@ -366,7 +395,7 @@
    "speaker": "Jury foreman, the judge and John T. Scopes",
    "questions": [],
    "establishes": "The jury finds Scopes guilty, the judge fines him $100, and Scopes says he will keep opposing what he calls an unjust law.",
-   "limit": "The result at trial only. It says nothing of any later appeal."
+   "limit": "The result at trial only. The bail that follows is set with the state supreme court's review in view."
   },
   {
    "id": "p8",

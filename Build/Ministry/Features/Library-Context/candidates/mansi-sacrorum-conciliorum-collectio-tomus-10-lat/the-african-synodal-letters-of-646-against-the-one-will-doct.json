@@ -1,0 +1,443 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-10-lat/the-african-synodal-letters-of-646-against-the-one-will-doct",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-10-lat_welter-facsimile1901.txt",
+ "title": "African church letters against the one-will teaching, 646 (in Mansi, volume 10)",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-10-lat_welter-facsimile1901--african-synods-646"
+ ],
+ "work_lines": [
+  93433,
+  96273
+ ],
+ "in_brief": "Four letters from African bishops against a new teaching from Constantinople about Christ's will, dated by Mansi to 646. They went to Pope Theodore, the emperor and Patriarch Paul. They are preserved in the acts of a Roman council, printed by Mansi in Latin and Greek. The scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "There are four letters: three councils to Pope Theodore, the Byzacena council to the emperor, the proconsular council to Paul of Constantinople, and Victor of Carthage to Theodore.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93435,
+     "words": "bus prime fedis epsfcopus concilii Numidia"
+    },
+    {
+     "line": 94108,
+     "words": "Domino clementiffimo terre marifque domino"
+    },
+    {
+     "line": 94570,
+     "words": "tri Paulo patriarche Gulofus , Probus"
+    },
+    {
+     "line": 95797,
+     "words": "bode Theodoro pape Victor"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The joint letter to Theodore speaks for Columbus of Numidia, Stephen of Byzacena, Reparatus of Mauretania and all the bishops of those three councils.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93438,
+     "words": "Stephanus prime Jfedss epifcopus concilis"
+    },
+    {
+     "line": 93441,
+     "words": "Byzaceni , © Reparstus epifcopus"
+    },
+    {
+     "line": 93441,
+     "words": "unrverfi epifcopi"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Mansi places these councils in the year 646. A notary at the Roman council says the joint letter went to Theodore in the fourth indiction just past.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79706,
+     "words": "CHRISTI 646."
+    },
+    {
+     "line": 93383,
+     "words": "ni concilii per nuper tranfa@am quartam"
+    },
+    {
+     "line": 79695,
+     "words": "herefim Conftantinopoli publice. promulgatam"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Victor tells Theodore he was consecrated bishop of Carthage on the seventeenth day before the Kalends of August (16 July), in the fourth indiction.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95920,
+     "words": "Quibus premiffis, fignificamus Deo"
+    },
+    {
+     "line": 95922,
+     "words": "mo Kalendarum Auguftarum"
+    },
+    {
+     "line": 95928,
+     "words": "Carthaginenfis civitatis ecclefia pontificalis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The joint letter complains of a hated novelty reported from Constantinople. The bishops had supposed Rome had ended it, and wrote to Patriarch Paul when they found it gaining strength.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93527,
+     "words": "ante hoc temporis fpatium exofum apud"
+    },
+    {
+     "line": 93530,
+     "words": "tum. Et ut ha&enus filuiffemus , putavimus"
+    },
+    {
+     "line": 93538,
+     "words": "Frattl Paulo , nunc Conftantinopolitanz"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Victor and the proconsular bishops teach that Christ has two natures, with two wills and two operations. Victor rejects preaching only one will or one operation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96024,
+     "words": "audeat predicare-, in domino noftro Jefu"
+    },
+    {
+     "line": 94770,
+     "words": "duas effe naturas , duafque voluntates"
+    },
+    {
+     "line": 94765,
+     "words": "Juntatem & operationem habere plenifimam"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The Byzacena letter addresses the emperor as Constantine Augustus. A note in Mansi says Theophanes calls this emperor Constans.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94109,
+     "words": "Conftantino Augufto , Stephanus prime fedis"
+    },
+    {
+     "line": 94205,
+     "words": "Theophanes Conftantem nominat"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The letters are read into the record of the Lateran council at Rome under Pope Martin, which Mansi dates to 649. Copies of at least some came from the Roman see's archive.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93892,
+     "words": "nis aliarum quoque duarum fuggeltionum"
+    },
+    {
+     "line": 88615,
+     "words": "anno Domini Dcxuix. tempore Martini pape I."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Mansi's headings say three of the letters appear in Greek and Latin for the first time. For two they name a Barberini manuscript. The held copy is Welter's 1901 facsimile.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79752,
+     "words": "Extat grace nunc primum & latine excufa"
+    },
+    {
+     "line": 79773,
+     "words": "nunc primum ex MS. Barberino"
+    },
+    {
+     "line": 79781,
+     "words": "nis fluenta redundaotem, &c. Extat nunc"
+    },
+    {
+     "line": 3,
+     "words": "1901 Welter facsimile reprint"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Mansi prints the letters in Latin and Greek side by side. In this scan the two columns run into each other and the Greek is badly garbled.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94569,
+     "words": "Domino beatifimo (© honorabili"
+    },
+    {
+     "line": 79785,
+     "words": "guoque primum grace ac latine edita"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Mansi's heading doubts whether three councils really met in three places. The joint letter says each province held a synod, then delegates of the councils met together. Hefele (1896) follows the letter.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 79729,
+     "words": "Severinus Binius, cujus, non fecus ac pracedentis"
+    },
+    {
+     "line": 79730,
+     "words": "men tria vere fuerunt concilia diftinctis tribus"
+    },
+    {
+     "line": 93742,
+     "words": "fuggerimus, quia nobis fpecialiter"
+    },
+    {
+     "line": 93753,
+     "words": "memoravimus , urgente neceflitate"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v5-626-787_clark1896.txt",
+     "line": 4768,
+     "words": "resolved  upon  at  a  general"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Victor says he could have written to Paul too, but learned that evil men had falsely accused his African province of wrongdoing. He asks Theodore to send on his fellow bishops' letter to Paul.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96254,
+     "words": "dem fratri & coepifcopo noftro Paulo"
+    },
+    {
+     "line": 96257,
+     "words": "mus falfis locutionibus"
+    },
+    {
+     "line": 96261,
+     "words": "ea qua epittolariter a coepifcopis noltris"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "A margin note in Mansi, apparently on Victor's words about false talk, refers to Gregory's disturbances. Hefele (1896) also links this suspicion of Africa to the revolt of Gregory, the imperial viceroy.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 96340,
+     "words": "Significat motus Gregorianos"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v5-626-787_clark1896.txt",
+     "line": 4911,
+     "words": "Both  in  the  letter  of  Victor"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v5-626-787_clark1896.txt",
+     "line": 4913,
+     "words": "This  evidently  refers  to  the  rebellion"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The joint letter says the bishops had read the statement Pyrrhus, former bishop of Constantinople, offered at Rome. Pope Martin later told the Lateran council that Pyrrhus had gone back to his error.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93533,
+     "words": "gnovimus invalefcere , relegentes videlicet"
+    },
+    {
+     "line": 93861,
+     "words": "corrigente tunc proprium errorem, licet"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "The letters to the emperor and to Paul carry lists of signing bishops. Mansi's heading counts 42 bishops at the Byzacena council; Hefele (1896) counts 68 signing for the proconsular province.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94238,
+     "words": "Stephanus prime fedis epifcopus , his piis"
+    },
+    {
+     "line": 95379,
+     "words": "Gulofus, gratia Dei epifcopus ecclefiz Pup-"
+    },
+    {
+     "line": 79743,
+     "words": "EPISCOPORUM XLII."
+    },
+    {
+     "file": "hefele_history-of-the-councils-v5-626-787_clark1896.txt",
+     "line": 4830,
+     "words": "subscribed  only  by  the  sixty-eight  bishops"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Hefele (1896) explains why Carthage's province is not named in the joint letter: its bishop Fortunatus held the one-will view and was not yet deposed, or his successor Victor was not yet elected.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "hefele_history-of-the-councils-v5-626-787_clark1896.txt",
+     "line": 4774,
+     "words": "is  not  named  in  it,  because  Fortunatus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "the four letters, lines 93433-96305, and Mansi's headings at lines 79690-79790, for which language each was first written in"
+  },
+  {
+   "field": "place",
+   "looked_in": "the four letters, lines 93433-96305, and Mansi's headings at lines 79690-79790, for the town where each council met"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Three African councils ask Pope Theodore to act",
+   "ref": "Joint synodal letter to Theodore",
+   "lines": [
+    93433,
+    93772
+   ],
+   "anchor": {
+    "line": 93472,
+    "words": "laudanda . Antiquis enim regulis fancitum"
+   },
+   "speaker": "Columbus, Stephen, Reparatus and the bishops of three councils",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "These bishops say old rules require even distant provinces' affairs to reach Rome first. They ask Theodore to send their report on to Paul and, if Paul will not reform, to consider cutting him off.",
+   "limit": "A petition to Rome from three African councils, preserved in a Roman council's record. It shows what these bishops wrote in this dispute, not what all African Christians held."
+  },
+  {
+   "id": "p2",
+   "label": "The Byzacena bishops ask the emperor to restrain Paul",
+   "ref": "Letter of the Byzacene council to the emperor",
+   "lines": [
+    94108,
+    94231
+   ],
+   "anchor": {
+    "line": 94137,
+    "words": "pietati veftre cunéi veftre Africe domini"
+   },
+   "speaker": "Stephen, primate of Byzacena, and his council",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "They say God set Roman rulers to protect the church, and ask the emperor to use royal authority to make Paul think with the orthodox.",
+   "limit": "Formal address to a reigning emperor, asking him to restrain Paul so that the faith is kept without addition or loss. It speaks for all Africa's bishops, but the signers are Byzacena's council."
+  },
+  {
+   "id": "p3",
+   "label": "The proconsular bishops' rebuke and teaching to Paul",
+   "ref": "Letter of the proconsular council to Paul",
+   "lines": [
+    94569,
+    94785
+   ],
+   "anchor": {
+    "line": 94696,
+    "words": "Nos ergo omnia, que adverfus definitio-"
+   },
+   "speaker": "Gulosus, Probus and the bishops of the proconsular council",
+   "questions": [
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "They grieve that Paul let a harmful paper stand, condemn what was taught against the councils' definitions in Sergius's time, and teach two natural wills in Christ.",
+   "limit": "One side of a live quarrel, addressed to the man accused. A collection of passages from the fathers follows, then the signatures."
+  },
+  {
+   "id": "p4",
+   "label": "Victor of Carthage writes to Theodore",
+   "ref": "Letter of Victor to Theodore",
+   "lines": [
+    95793,
+    96273
+   ],
+   "anchor": {
+    "line": 96023,
+    "words": "traria , Quis enim vecors facrilega voce"
+   },
+   "speaker": "Victor, bishop of Carthage",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Newly consecrated, Victor reports bishops' complaints about papers hung in Constantinople's churches, rejects one will or operation, quotes Leo, and asks Theodore to resist the error.",
+   "limit": "One new bishop's letter to Rome. Greek and Latin are interleaved in this scan, and a few words are out of place: the sentence about writing to Paul begins at line 96340."
+  }
+ ]
+}

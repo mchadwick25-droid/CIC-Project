@@ -36,10 +36,14 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Headings name writers, among them Naito, Oumemidono, Jean Ingoro, Melchior Bougendano, three Jifiaqua, Michel Fieoyemon, Jean Tingoro and Maria de Tocouan.",
+   "statement": "Headings name writers, among them Yafindgidono Jorge, Naito, Oumemidono, Joachim Vatanabe, Jean Ingoro, Melchior Bougendano, the three Jifiaqua, Michel Fieoyemon, Jean Tingoro, Maria de Tocouan, Antonio Sanga and Paulo Outchibori.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 1495,
+     "words": "Lettre d'Yafindgidono Jorge"
+    },
     {
      "line": 1529,
      "words": "Lettre de Naito Findadono Cami Joâo"
@@ -59,6 +63,10 @@
     {
      "line": 13355,
      "words": "Lettre de Maria"
+    },
+    {
+     "line": 16724,
+     "words": "Outchibori à son Père spirituel"
     }
    ]
   },
@@ -260,6 +268,40 @@
      "words": "Le il janvier 1609"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "These letters come to us through missionaries' printed relations and Pages's own choice. They are a selected witness to steadfast Christians, not a cross-section of Japanese believers.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1595,
+     "words": "Cette lettre et la suivante : Guerreiro"
+    },
+    {
+     "line": 16753,
+     "words": "Relatione di 1627"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Paulo Outchibori, a prisoner, says he belongs to a Confraternity of St Ignatius. He also writes to its members, urging them not to give up the faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16748,
+     "words": "étant de la Confrérie de"
+    },
+    {
+     "line": 16763,
+     "words": "Le même aux Confrères de S.-Ignace"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -324,8 +366,7 @@
    "speaker": "Melchior Bougendano",
    "questions": [
     "C9.S4",
-    "C11.S2",
-    "C9.S1"
+    "C11.S2"
    ],
    "establishes": "He sets out one God, obedience to prince and parents and love of others; he will obey his lord in all else but not abandon his law.",
    "limit": "A statement meant to be passed to his lord. He admits some zealous young Christians did violence to kami and Buddhas, and says other sects do likewise."
@@ -368,7 +409,7 @@
     "C7.S7",
     "C12.S6"
    ],
-   "establishes": "He recounts his conversion after a friend's death, his family's baptism, his temptation to leave, and his prayer to Mary before execution.",
+   "establishes": "He recounts his conversion while consoling the widow Lucia, whose husband had urged it, his family's baptism, his temptation to leave, his constant prayers to Mary, and his joy at coming death.",
    "limit": "A farewell written the day he expected to die, in translation. It is one man's self-account."
   },
   {
@@ -426,11 +467,10 @@
    },
    "speaker": "Antonio Sanga, former Jesuit brother",
    "questions": [
-    "C9.S2",
-    "C12.S6"
+    "C9.S2"
    ],
-   "establishes": "Outside the Society he encouraged Christians, taught non-Christians, raised the fallen and buried the dead; in prison he says he has made over thirty Christians.",
-   "limit": "His own account, addressed to the order he longs to rejoin; the numbers are his."
+   "establishes": "After leaving the Society through illness, he encouraged Christians, taught non-Christians, raised the fallen and buried the dead; in prison he says he has made over thirty Christians.",
+   "limit": "His own account, addressed to the order he longs to rejoin, though he is married. The numbers are his."
   }
  ]
 }

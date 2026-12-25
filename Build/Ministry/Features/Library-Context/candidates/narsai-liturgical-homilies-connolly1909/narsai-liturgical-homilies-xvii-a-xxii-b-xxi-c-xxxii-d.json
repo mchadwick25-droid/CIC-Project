@@ -1,0 +1,512 @@
+{
+ "schema_version": 1,
+ "work_key": "narsai-liturgical-homilies-connolly1909/narsai-liturgical-homilies-xvii-a-xxii-b-xxi-c-xxxii-d",
+ "file": "narsai_liturgical-homilies_connolly1909.txt",
+ "title": "Narsai's four homilies on the Eucharist, baptism and the priesthood",
+ "row_ids": [
+  "narsai_liturgical-homilies_connolly1909--liturgical-homilies"
+ ],
+ "work_lines": [
+  5149,
+  8878
+ ],
+ "in_brief": "Four Syriac verse homilies, in R. H. Connolly's 1909 English, on the Eucharist, baptism and the priesthood in the East Syrian church. Connolly is sure Narsai wrote three. He also accepts the first, on the Mysteries, though some late sources give it to a later writer.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Connolly, the translator, reports manuscripts ascribing the homilies to Narsai (for A, almost all copies). He holds that three, those lettered B, C and D, admit no reasonable doubt.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 159,
+     "words": "Homilies, written in Syriac and ascribed in the Manuscripts"
+    },
+    {
+     "line": 169,
+     "words": "Three of the present Homilies admit of no reasonable doubt"
+    },
+    {
+     "line": 612,
+     "words": "to Narsai in almost all Mss in which it is found"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Some late sources give homily A to a thirteenth-century bishop of Elam. Connolly argues from its style that it is Narsai's; the Syriac editor, Mingana, agreed but allowed later additions.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "has been ascribed by one or two"
+    },
+    {
+     "line": 531,
+     "words": "ascribed by some late writers to the 13th century bishop"
+    },
+    {
+     "line": 2416,
+     "words": "doubt that Homily xvii is a genuine work of Narsai"
+    },
+    {
+     "line": 466,
+     "words": "tamen admissa quarumdam interpolationum circa finem"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Connolly's introduction sees no sign of later touching up in A, but his closing notes conclude that the second recital of the Lord's Prayer, near its end, was inserted later.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2372,
+     "words": "any cause to suppose that the Homily has been to any extent"
+    },
+    {
+     "line": 9361,
+     "words": "In view of all the circumstances the natural conclusion"
+    },
+    {
+     "line": 9363,
+     "words": "is an interpolation in Narsai"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Connolly reckons that Narsai's literary work began about 437 and that he died about 502. These are limits for his life's work, not dates for these four homilies.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 301,
+     "words": "his death will fall in 502"
+    },
+    {
+     "line": 318,
+     "words": "literary activity must therefore have begun about 437"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Connolly thinks A comments on Narsai's own revision of an older liturgy, and that C may be much earlier. He judges B, and probably D, to date from about C's time.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6579,
+     "words": "A, I believe, is Narsai"
+    },
+    {
+     "line": 6580,
+     "words": "an older liturgy; and C may have been written long before"
+    },
+    {
+     "line": 6582,
+     "words": "obviously was composed about the same time"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "These are metrical discourses, homilies in verse. Connolly says A uses the twelve-syllable metre usual in Narsai; this translation sets them out as continuous prose.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 157,
+     "words": "four metrical discourses"
+    },
+    {
+     "line": 716,
+     "words": "usual twelve-syllable metre"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The homilies were written in Syriac; this is an English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 159,
+     "words": "Homilies, written in Syriac"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The homilies speak directly to church people: A to a \"son of the divine Mystery\" and to the priest, B to the baptised, D to people and priests.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5175,
+     "words": "Come, then, O son of the divine Mystery"
+    },
+    {
+     "line": 5322,
+     "words": "priest, whither thou hast been advanced"
+    },
+    {
+     "line": 6959,
+     "words": "Come, together, ye"
+    },
+    {
+     "line": 8659,
+     "words": "Hear the words of that interrogation, O"
+    },
+    {
+     "line": 8815,
+     "words": "Come, then, O men, let us beg"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Homily A speaks for a church it calls orthodox, which confesses two natures and two hypostases in one person. It names Diodore, Theodore and Nestorius as approved teachers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5857,
+     "words": "and two hypostases"
+    },
+    {
+     "line": 5861,
+     "words": "Diodorus, and Theodorus, and Mar Nestorius"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Connolly argues that B and C are a pair: B treats the earlier baptismal rites and anointing, C the water and first communion. He therefore prints B first, against the Syriac edition's order.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2698,
+     "words": "apparent: (1) that the two Homilies are complementary"
+    },
+    {
+     "line": 2700,
+     "words": "should stand before no. xxi"
+    },
+    {
+     "line": 662,
+     "words": "to their order as A, B, C, D"
+    },
+    {
+     "line": 664,
+     "words": "first on Baptism"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Connolly judges the liturgy explained in A closely related to the East Syrian Liturgy of Addai and Mari, though the wording largely parts from the Preface through the calling down of the Spirit.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 3945,
+     "words": "liturgy commented upon in A is closely related"
+    },
+    {
+     "line": 3966,
+     "words": "the Invocation of the Holy Spirit the literary correspondence"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Connolly's 1909 translation from the Syriac that Mingana published at Mosul in 1905, with an introduction, notes and an appendix by Edmund Bishop. The held file is uncorrected scan text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 256,
+     "words": "In 1905 Father Alphonsus Mingana"
+    },
+    {
+     "line": 195,
+     "words": "increased by the Appendix from the pen of Mr Edmund Bishop"
+    },
+    {
+     "line": 11,
+     "words": "Raw, uncorrected djvu OCR"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Mingana left some lines of A out of his printed Syriac, including a passage on the two natures; Connolly restores them between marks. Mingana also printed Barsamya where his manuscript had Nestorius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5404,
+     "words": "is omitted by the editor from the text"
+    },
+    {
+     "line": 5884,
+     "words": "are omitted from the text by the editor"
+    },
+    {
+     "line": 6194,
+     "words": "The editor has substituted in the text the name of Barsamya"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Connolly reports that Mingana printed only part of the manuscript copy he used: the part he thought held nothing un-Catholic.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 418,
+     "words": "He has, moreover, only published part of his"
+    },
+    {
+     "line": 420,
+     "words": "nil acatholicum sapit"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "A is a verse commentary that paraphrases the prayers of the rite, so its wording of a prayer or creed should not be taken as the exact text used in worship.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3947,
+     "words": "many of the prayers paraphrased in A"
+    },
+    {
+     "line": 157,
+     "words": "four metrical discourses"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "George of Arbel, in the tenth century, credits a deacon's address also found in A to the later patriarch Isho'yabh III. Connolly doubts that it was inserted and thinks Narsai may have introduced it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9241,
+     "words": "we find an address by the deacon"
+    },
+    {
+     "line": 9272,
+     "words": "ancients and of the apostles; but blessed"
+    },
+    {
+     "line": 9290,
+     "words": "I think it not improbable that the diaconal address"
+    },
+    {
+     "line": 9330,
+     "words": "not persuaded by the evidence of George"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the openings and endings of the four homilies; Connolly's preface and introduction, lines 150-700 and 2620-2710"
+  },
+  {
+   "field": "place",
+   "looked_in": "a place of composition for each homily: Connolly's introduction, lines 253-700 and 4420-4545, and the note at lines 6572-6586"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Who must leave before the Mysteries",
+   "ref": "Homily XVII (A), the dismissals",
+   "lines": [
+    5209,
+    5286
+   ],
+   "anchor": {
+    "line": 5222,
+    "words": "made to them: ‘Let every one that has not received baptism"
+   },
+   "speaker": "Narsai, explaining the deacons' proclamations",
+   "questions": [
+    "C7.S2",
+    "C7.S7"
+   ],
+   "establishes": "The unbaptised, the unsigned returning from heresy, the unabsolved who had denied the faith and those forbidden by the priesthood are sent out; hearers watch the doors.",
+   "limit": "One East Syrian preacher's account of his rite. It shows the rule as proclaimed and explained, not how strictly it was kept."
+  },
+  {
+   "id": "p2",
+   "label": "One God in three, and Christ as man and God",
+   "ref": "Homily XVII (A), the thanksgiving prayer",
+   "lines": [
+    5788,
+    5935
+   ],
+   "anchor": {
+    "line": 5857,
+    "words": "and two hypostases"
+   },
+   "speaker": "Narsai, giving the substance of the priest's prayer and the people's answer",
+   "questions": [
+    "C1.S2",
+    "C2.S3"
+   ],
+   "establishes": "Three hypostases in one Godhead; Christ two natures and two hypostases in one person; a long run of deeds done \"as Man\" and \"as God\".",
+   "limit": "An East Syrian statement, naming its own approved teachers. Some of these lines were omitted from the printed Syriac and restored by the translator."
+  },
+  {
+   "id": "p3",
+   "label": "The bread and wine as truly Body and Blood",
+   "ref": "Homily XVII (A), the words of institution",
+   "lines": [
+    5956,
+    6063
+   ],
+   "anchor": {
+    "line": 6025,
+    "words": "did not style them a type or a similitude"
+   },
+   "speaker": "Narsai, including words he credits to Theodore as Christ's thanksgiving",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He says Christ called the elements not a type or likeness but Body and Blood in reality. Their nature remains far from him; in power and by union the Body is one.",
+   "limit": "Narsai's teaching. The long thanksgiving put in Christ's mouth is a tradition from Theodore; Narsai says the apostles did not record those words."
+  },
+  {
+   "id": "p4",
+   "label": "Whom the priest prays for, living and dead",
+   "ref": "Homily XVII (A), the intercession",
+   "lines": [
+    6077,
+    6177
+   ],
+   "anchor": {
+    "line": 6108,
+    "words": "commemorates also the deceased in every place"
+   },
+   "speaker": "Narsai, listing the priest's commemorations",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The priest names the church's ranks, rulers, the departed in faith, sinners, outsiders, the sick, prisoners, exiles and enemies; the sacrifice is said to help all.",
+   "limit": "A preacher's summary of one rite's intercession, not the prayer's exact words. The departed have one sentence here; what the prayer does for them is put only generally."
+  },
+  {
+   "id": "p5",
+   "label": "The Spirit comes even through a sinful priest",
+   "ref": "Homily XVII (A), the calling down of the Spirit",
+   "lines": [
+    6179,
+    6295
+   ],
+   "anchor": {
+    "line": 6223,
+    "words": "priest, be he never so great a sinner"
+   },
+   "speaker": "Narsai, addressing the wicked priest in part",
+   "questions": [
+    "C6.S8",
+    "C7.S2",
+    "C6.S1"
+   ],
+   "establishes": "The rite does not depend on the priest's virtue, and only a priest can celebrate it; a wicked priest faces heavier punishment in the world to come.",
+   "limit": "Narsai's view of the priestly order. It concerns whether the rite takes effect, not whether such a priest should be removed."
+  },
+  {
+   "id": "p6",
+   "label": "Renouncing the Evil One, sponsor and anointing",
+   "ref": "Homily XXII (B), before the water",
+   "lines": [
+    7016,
+    7217
+   ],
+   "anchor": {
+    "line": 7016,
+    "words": "Renounce ye the Evil One"
+   },
+   "speaker": "Narsai, with the words of the priest, the candidate and the sponsor",
+   "questions": [
+    "C7.S1",
+    "C11.S7",
+    "C12.S1"
+   ],
+   "establishes": "Candidates renounce the Evil One; heretics such as Mani and Arius are called his angels, and circus, stadium, theatres and soothsaying his work. A sponsor vouches, and the priest signs with oil.",
+   "limit": "One preacher's polemic and exposition. The names of opponents and their descriptions are his. It is exposition and exhortation, not a record of how candidates lived."
+  },
+  {
+   "id": "p7",
+   "label": "Buried and raised in the water",
+   "ref": "Homily XXI (C), the baptism",
+   "lines": [
+    7691,
+    7784
+   ],
+   "anchor": {
+    "line": 7713,
+    "words": "In the grave of the water the priest buries the whole man"
+   },
+   "speaker": "Narsai, with the priest's baptismal formula",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "The priest consecrates the water with the three names, says \"is baptized\" rather than \"I baptize\", and the baptised comes up as a newborn and is clothed.",
+   "limit": "Narsai's interpretation of the rite as a figure of death, burial and resurrection.",
+   "read_with": "lines 7786-7800 on the first communion that follows"
+  },
+  {
+   "id": "p8",
+   "label": "Priests who have disgraced their office",
+   "ref": "Homily XXXII (D), rebuke of bad priests",
+   "lines": [
+    8701,
+    8813
+   ],
+   "anchor": {
+    "line": 8765,
+    "words": "The priests have wrested the word of"
+   },
+   "speaker": "Narsai in his own voice",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He complains that priests love the title and hate the labour, sell the gift for silver, rule ignorantly and tax the flock as kings do.",
+   "limit": "A preacher's rebuke in strong general terms. It names no person or event and does not measure how common the fault was."
+  }
+ ]
+}

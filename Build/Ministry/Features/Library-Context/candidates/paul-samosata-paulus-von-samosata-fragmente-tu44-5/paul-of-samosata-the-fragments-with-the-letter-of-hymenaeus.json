@@ -10,7 +10,7 @@
   1155,
   17892
  ],
- "in_brief": "Loofs gathers what survives from the dispute over Paul of Samosata, bishop of Antioch: a letter six bishops sent him, pieces of the synod's letter and of his debate with Malchion, and other sayings. Most of Paul's words come through opponents, and several pieces are disputed.",
+ "in_brief": "Loofs gathers what survives from the dispute over Paul of Samosata, bishop of Antioch: a letter six bishops sent him, pieces of the synod's letter and of his debate with Malchion, and other sayings. The synod's letter was written by his judges. Some pieces are disputed, and others survive badly mutilated.",
  "claims": [
   {
    "id": "c1",
@@ -78,17 +78,17 @@
      "words": "5. Der Hymenaeusbrief ist also zweifellos echt und"
     },
     {
-     "line": 6619,
-     "words": "8 Das machen Basnage und"
+     "line": 6548,
+     "words": "und Sam. Basnage (1706)? und noch von Bardenhewer"
     }
    ]
   },
   {
    "id": "c4",
    "field": "date",
-   "statement": "Loofs argues that the last synod against Paul met in autumn 268, probably in October, and that the Hymenaeus letter belongs to that synod's time.",
+   "statement": "Loofs puts the last synod against Paul in autumn 268, probably October, and the Hymenaeus letter in that synod's time. Eusebius, as Loofs reports him, sets the last synod under the emperor Aurelian.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 3615,
@@ -101,6 +101,10 @@
     {
      "line": 3620,
      "words": "die Synode mag im Oktober gehalten sein"
+    },
+    {
+     "line": 1222,
+     "words": "Aurelian als Kaiser gefolgt sei"
     }
    ]
   },
@@ -196,7 +200,7 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "Loofs prints the pieces from several sources: Eusebius, a protest of Eusebius of Dorylaeum, Leontius, Justinian, Syriac excerpts, a Latin text, and one manuscript of the Hymenaeus letter.",
+   "statement": "Loofs prints the pieces from several sources: Eusebius, a protest of Eusebius of Dorylaeum, Leontius, Justinian, Syriac excerpts and a Latin text. The Hymenaeus letter rests on one manuscript and the first printed edition.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -259,7 +263,7 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "Loofs judges that the passages from discourses to Sabinus, as they stand, cannot be taken as Paul's own words. He reports that Harnack and others had accepted them.",
+   "statement": "Loofs judges that the passages from discourses to Sabinus, as they stand, cannot be taken as Paul's own words, though a forger may have reworked genuine sayings. Harnack and others had accepted them.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -274,6 +278,10 @@
     {
      "line": 14895,
      "words": "geschichtliche Erwigungen ,,verbiirgt"
+    },
+    {
+     "line": 15328,
+     "words": "der Falscher ausgewihlte echte Au"
     }
    ]
   },
@@ -282,7 +290,7 @@
    "field": "uncertainty",
    "statement": "Loofs holds the synod letter and debate pieces basically genuine, yet says many survive badly mutilated.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 7661,
@@ -293,8 +301,54 @@
      "words": "erungen des PvS nur in arg verst"
     },
     {
-     "line": 7545,
-     "words": "zeugt schon ihre Uberlieferungsgeschichte"
+     "line": 7655,
+     "words": "Weder fiir ganze noch"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Reports from 358 onward say the synod against Paul rejected the word homoousios. Hilarius says Paul had taught it; Athanasius says he had not. Loofs accepts the rejection and sides with Hilarius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8472,
+     "words": "homousion repudiaverint"
+    },
+    {
+     "line": 8485,
+     "words": "richtig gehalten: octoginta episcopi respuerunt"
+    },
+    {
+     "line": 8490,
+     "words": "weit davon entfernt gewesen sei"
+    },
+    {
+     "line": 8655,
+     "words": "vertrat, muf als sichere geschichtliche"
+    },
+    {
+     "line": 8909,
+     "words": "Lapoodtwy Sedoypévors"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Loofs shuts out as forgeries a letter under the name of Dionysius of Alexandria and a letter answering ten questions of Paul.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6450,
+     "words": "Ebenso zweifellos unecht sind die"
+    },
+    {
+     "line": 6538,
+     "words": "Die ep. Dionysi"
     }
    ]
   }
@@ -320,7 +374,7 @@
     "C6.S5"
    ],
    "establishes": "Eusebius tells of repeated synods, a shorthand-recorded debate, excommunication, and Aurelian's ruling that the church house go to those in correspondence with the bishops of Italy and Rome.",
-   "limit": "A German summary of Eusebius's account, not Eusebius's own words. Eusebius wrote after the events. Loofs discusses what the church house and the expulsion mean."
+   "limit": "A German summary of Eusebius's account, not his own words; Eusebius wrote after the events. Aurelian's ruling, as told here, is about who gets a building."
   },
   {
    "id": "p2",
@@ -341,7 +395,7 @@
     "C6.S5",
     "C6.S1"
    ],
-   "establishes": "Paul's opponents charge him with gaining wealth, taking a high public office's style, a throne and audience room, having women sing his praises, keeping women companions, and teaching Artemas's doctrine; they depose him.",
+   "establishes": "Paul's opponents charge him with ill-gotten wealth, preferring the title ducenarius to bishop, a high throne, having women sing his praises, keeping women companions, and Artemas's teaching; they excommunicate and replace him.",
    "limit": "Hostile testimony, in Loofs's German; it shows what was alleged, not proved. The scan drops words near the charge about songs. Loofs thinks moral slander followed the deposition.",
    "read_with": "p1"
   },
@@ -398,8 +452,7 @@
    },
    "speaker": "Hymenaeus and five other bishops",
    "questions": [
-    "C1.S2",
-    "C1.S6"
+    "C1.S2"
    ],
    "establishes": "The Son came from heaven and took flesh; the same one is God and man, tempted in all things without sin, and called Christ before the flesh. Paul is asked if he agrees.",
    "limit": "The demand is put to one bishop by six. Greek is garbled and Loofs marks a gap in the text."
@@ -420,7 +473,7 @@
    "questions": [
     "C1.S2"
    ],
-   "establishes": "Paul is quoted that Mary bore a man like us and not the Word, and that the Word differs from Jesus Christ; the synod answers that he divides them like two.",
+   "establishes": "Paul is quoted that Mary bore not the Word but a man like us, though better in every way, and that the Word differs from Jesus Christ; the synod says he divides them like two.",
    "limit": "Excerpts chosen by opponents, partly in German from Syriac, partly garbled Greek. Loofs says some were cut from their context."
   },
   {
@@ -437,8 +490,7 @@
    },
    "speaker": "Malchion and Paul",
    "questions": [
-    "C1.S2",
-    "C1.S6"
+    "C1.S2"
    ],
    "establishes": "Malchion argues that the Word and the human body were joined in substance. Paul rejects a composition that would cost the Word its dignity, and refuses to speak of two sons.",
    "limit": "Fragments, partly German from Syriac and partly Latin, chosen and ordered by later excerptors and Loofs. Loofs thinks some are shortened versions of the record."

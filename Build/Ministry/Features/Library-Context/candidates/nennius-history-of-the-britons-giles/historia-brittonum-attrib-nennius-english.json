@@ -1,0 +1,464 @@
+{
+ "schema_version": 1,
+ "work_key": "nennius-history-of-the-britons-giles/historia-brittonum-attrib-nennius-english",
+ "file": "nennius_history-of-the-britons-giles.txt",
+ "title": "History of the Britons, attributed to Nennius (English translation by J. A. Giles)",
+ "row_ids": [
+  "nennius_history-of-the-britons-giles--historia-brittonum",
+  "nennius_history-of-the-britons-giles--historia-brittonum--voice"
+ ],
+ "work_lines": [
+  28,
+  1536
+ ],
+ "in_brief": "A Latin history of the Britons in English translation, gathering traditions and older writings. Its preface speaks as Nennius, but Mommsen judged him a reviser, and its dates conflict. It covers Roman rule, the Saxons, Germanus, Arthur and Patrick, from a British point of view.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The prologue and apology speak as Nennius, a disciple of St Elbotus. Another heading says the history was edited by Mark the anchorite, a bishop.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 42,
+     "words": "1. Nennius, the lowly minister"
+    },
+    {
+     "line": 170,
+     "words": "Here beginneth the history of the Britons, edited by Mark"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "An editor of Gildas notes that this history also circulated under Gildas's name.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gildas_de-excidio-britanniae-lorica-penitential-lat-eng_williams1899.txt",
+     "line": 23190,
+     "words": "the fact that the work of Nennius was also current under the name of Gildas"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The text gives differing dates for its writing: the 858th year of the Lord in the preface, and the fifth year of King Edmund elsewhere.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "from envy of those who are superior to me, in the 858th year"
+    },
+    {
+     "line": 143,
+     "words": "and seventy-six: being the fifth year of Edmund"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Older editors differ: one (1860) dates the first edition to 674; another (1899) reports Zimmer's argument that its list of cities was drawn up before 796.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "annales-cambriae-rolls-series-20-lat_williams-ab-ithel1860.txt",
+     "line": 1207,
+     "words": "The first edition of Nennius appeared in 674"
+    },
+    {
+     "file": "gildas_de-excidio-britanniae-lorica-penitential-lat-eng_williams1899.txt",
+     "line": 1076,
+     "words": "been drawn up some time before a.d. 796"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The writer calls it a history put together from ancestral traditions, ancient writings and monuments, Roman annals, church fathers' chronicles, and histories of the Scots and Saxons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52,
+     "words": "from traditions of our ancestors, partly from writings and monuments"
+    },
+    {
+     "line": 55,
+     "words": "Prosper, Eusebius, and from the histories of the Scots and Saxons"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The prologue greets all followers of truth and asks readers to hear the history with candour.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43,
+     "words": "the grace of God, disciple of St. Elbotus"
+    },
+    {
+     "line": 74,
+     "words": "listening with candour to my history"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "He says he wrote at his seniors' command, wounded and indignant that the once famous name of his own people should sink into oblivion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57,
+     "words": "best of my ability, obeying the commands of my seniors"
+    },
+    {
+     "line": 68,
+     "words": "distinguished, should sink into oblivion"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer speaks as a Briton. He calls the Scots and Saxons enemies, and says the Saxons ruled Britain because of the Britons' great sins, not their own strength.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "although our enemies"
+    },
+    {
+     "line": 1005,
+     "words": "victorious, and ruled Britain, not from their superior prowess"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The writer says he delivered these things in Latin. The held text is J. A. Giles's English translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "speech, I have presumed to deliver these things in the Latin tongue"
+    },
+    {
+     "line": 34,
+     "words": "Translated by J. A. Giles"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held text is a Project Gutenberg transcription of Giles's translation; it runs through section 66, with footnotes reporting variant readings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publisher: Project Gutenberg eBook #1972"
+    },
+    {
+     "line": 1517,
+     "words": "66. From the beginning of the world to Constantinus and Rufus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The footnotes show that manuscripts differ widely; on the opening chronology they say hardly two of them agree exactly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 146,
+     "words": "of this chronology is much contracted"
+    },
+    {
+     "line": 147,
+     "words": "manuscripts, and hardly two of them contain it exactly"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "For Vortigern's end the writer cites a life of St Germanus, and then gives other accounts of how the king died.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1073,
+     "words": "written in the life of St. Germanus."
+    },
+    {
+     "line": 1077,
+     "words": "47. Others assure us"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Much here is legendary in form, with wonders and large numbers, such as 940 enemies falling by Arthur's hand alone. It is late memory, not contemporary record.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1145,
+     "words": "engagement, nine hundred and forty fell by his hand alone"
+    },
+    {
+     "line": 722,
+     "words": "behold, early in the night, fire fell from heaven"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "It runs from the ages of the world through Britain's origins, Roman rule, the coming of the Saxons, Germanus, Arthur and Patrick to the genealogies of Anglo-Saxon kings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 132,
+     "words": "4, 5. From Adam to the flood"
+    },
+    {
+     "line": 446,
+     "words": "19.* The Romans, having obtained the dominion of the world"
+    },
+    {
+     "line": 1129,
+     "words": "Then it was, that the magnanimous Arthur"
+    },
+    {
+     "line": 1210,
+     "words": "In those days Saint Patrick was captive"
+    },
+    {
+     "line": 1321,
+     "words": "THE GENEALOGY OF THE KINGS OF BERNICIA"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Mommsen, editing the Latin in 1898, judged Nennius a reviser working about 800, not the author. He called the long prologue pseudo-Nennian and thought the headings naming Mark and Gildas mistaken.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bede_chronica-maiora-in-chronica-minora-3-mgh-aa-13-lat_mommsen1898.txt",
+     "line": 8484,
+     "words": "tum pseudo-Nenniaua (c. 1. 2)"
+    },
+    {
+     "file": "bede_chronica-maiora-in-chronica-minora-3-mgh-aa-13-lat_mommsen1898.txt",
+     "line": 8504,
+     "words": "ea omnia constat perperam ad auctorera relata esse"
+    },
+    {
+     "file": "bede_chronica-maiora-in-chronica-minora-3-mgh-aa-13-lat_mommsen1898.txt",
+     "line": 8511,
+     "words": "operis non auctorem esse, sed recognitorem"
+    },
+    {
+     "file": "bede_chronica-maiora-in-chronica-minora-3-mgh-aa-13-lat_mommsen1898.txt",
+     "line": 10271,
+     "words": "scripsisse eum anno fere 800 constat"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Mommsen held that the core was compiled before 800, perhaps in the seventh or early eighth century, and grew by stages. He dated the recension naming the year 945 no earlier than that.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bede_chronica-maiora-in-chronica-minora-3-mgh-aa-13-lat_mommsen1898.txt",
+     "line": 8709,
+     "words": "deteriores cum annum praesentem 945"
+    },
+    {
+     "file": "bede_chronica-maiora-in-chronica-minora-3-mgh-aa-13-lat_mommsen1898.txt",
+     "line": 8713,
+     "words": "scriptus est aut saeculo incipiente octavo aut septimo"
+    },
+    {
+     "file": "bede_chronica-maiora-in-chronica-minora-3-mgh-aa-13-lat_mommsen1898.txt",
+     "line": 8674,
+     "words": "historiam patet per gradus crevisse"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "prologue, apology and section headings, lines 28-175, and the closing chronology, lines 1517-1536"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why and from what the writer compiled",
+   "ref": "Prologue and apology, sections 1-3",
+   "lines": [
+    39,
+    126
+   ],
+   "anchor": {
+    "line": 42,
+    "words": "1. Nennius, the lowly minister"
+   },
+   "speaker": "The writer, naming himself Nennius",
+   "questions": [
+    "C16.S1",
+    "C16.S4"
+   ],
+   "establishes": "The writer names his sources, admits weak learning, and says earlier teachers had abandoned the task.",
+   "limit": "The writer's own modest account of his method, not proof of how faithfully he used each source. Mommsen in 1898 called sections 1-2 pseudo-Nennian."
+  },
+  {
+   "id": "p2",
+   "label": "King Lucius and the baptism of the Britons",
+   "ref": "Section 22",
+   "lines": [
+    492,
+    501
+   ],
+   "anchor": {
+    "line": 492,
+    "words": "22. After the birth of Christ"
+   },
+   "speaker": "The compiler",
+   "questions": [
+    "C6.S9",
+    "C16.S2"
+   ],
+   "establishes": "A claim that Lucius and the British chiefs were baptized in 167 after a mission from Roman emperors and pope Evaristus.",
+   "limit": "Told as a bare statement about events centuries earlier; the footnote quotes a manuscript's marginal note that the pope's name is wrong."
+  },
+  {
+   "id": "p3",
+   "label": "Germanus, the tyrant Benlli and the baptisms",
+   "ref": "Sections 32-35",
+   "lines": [
+    674,
+    742
+   ],
+   "anchor": {
+    "line": 699,
+    "words": "33. Early the same day"
+   },
+   "speaker": "The compiler",
+   "questions": [
+    "C13.S3",
+    "C7.S1"
+   ],
+   "establishes": "Stories of Germanus preaching and working wonders: a calf restored, a man baptized on professing the Trinity and then killed, a tyrant's city burned, a servant made king.",
+   "limit": "A saint's legend retold, with the origin of the Powys royal house attached; not eyewitness report."
+  },
+  {
+   "id": "p4",
+   "label": "Why the Saxons prevailed",
+   "ref": "Sections 45-47",
+   "lines": [
+    999,
+    1085
+   ],
+   "anchor": {
+    "line": 1005,
+    "words": "victorious, and ruled Britain, not from their superior prowess"
+   },
+   "speaker": "The compiler",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "The Saxon victories are explained as God permitting them for British sins, with treachery at a feast and Germanus pursuing Vortigern.",
+   "limit": "The compiler's religious reading of past defeat, with several conflicting stories of Vortigern's end."
+  },
+  {
+   "id": "p5",
+   "label": "Arthur's twelve battles",
+   "ref": "Section 50",
+   "lines": [
+    1120,
+    1208
+   ],
+   "anchor": {
+    "line": 1130,
+    "words": "were many more noble than himself"
+   },
+   "speaker": "The compiler",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "A list of twelve battles under Arthur, including his carrying an image of the Virgin and putting the Saxons to flight.",
+   "limit": "A later account of events long before; many places are uncertain, and the footnotes offer rival guesses for several."
+  },
+  {
+   "id": "p6",
+   "label": "Patrick's mission and labours",
+   "ref": "Sections 50-55",
+   "lines": [
+    1210,
+    1310
+   ],
+   "anchor": {
+    "line": 1210,
+    "words": "In those days Saint Patrick was captive"
+   },
+   "speaker": "The compiler",
+   "questions": [
+    "C6.S9",
+    "C16.S2"
+   ],
+   "establishes": "An epitome of Patrick: captivity, study at Rome, mission to Ireland, miracles, ordinations, petitions for the Irish, and likeness to Moses.",
+   "limit": "A hagiographic summary, with miracle totals and symbolic numbers; some details vary between manuscripts."
+  },
+  {
+   "id": "p7",
+   "label": "Baptism of Eanfled and Edwin",
+   "ref": "Section 63",
+   "lines": [
+    1435,
+    1466
+   ],
+   "anchor": {
+    "line": 1453,
+    "words": "expelled Cerdic, its king. Eanfled, his daughter, received baptism"
+   },
+   "speaker": "The compiler",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "A claim that Rum Map Urbgen (Rhun, son of Urien) baptized Edwin, Eanfled and their people, spending forty days baptizing all classes of the Saxons.",
+   "limit": "One British tradition; the footnote records that others infer Paulinus baptized the king."
+  }
+ ]
+}

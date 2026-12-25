@@ -1,0 +1,420 @@
+{
+ "schema_version": 1,
+ "work_key": "barnwell-priory-observances-in-use-at-barnwell-lat/the-observances-in-use-at-barnwell-priory-1295-1296",
+ "file": "barnwell-priory_observances-in-use-at-barnwell-lat-eng_clark1897.txt",
+ "title": "The Observances in use at Barnwell Priory (customs of a house of Augustinian canons)",
+ "row_ids": [
+  "barnwell-priory_observances-in-use-at-barnwell-lat-eng_clark1897--the-observances-in-use-at-barnwell-priory-1295-1296"
+ ],
+ "work_lines": [
+  6090,
+  14987
+ ],
+ "in_brief": "A rulebook for the daily life of Augustinian canons at Barnwell, near Cambridge, in Latin with J. W. Clark's English. Clark dates the manuscript to 1295-1296 and says the customs are in many places copied from Saint Victor in Paris. It shows how life was meant to run.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Clark describes the author of the Barnwell volume as a learned and cultivated person who wrote good Latin and knew the classics. He judges that the scribe was someone else.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 421,
+     "words": "must  have  been  a  learned  and  cultivated  person"
+    },
+    {
+     "line": 416,
+     "words": "of  the  MS.  was  evidently  not  the  author"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Clark concludes from dated entries that the manuscript was begun in 1295 and completed in July or August 1296. This dates the copy, not each custom's origin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 415,
+     "words": "in  1295,  and  completed  in  July  or  August"
+    },
+    {
+     "line": 404,
+     "words": "Internal evidence enables us"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It speaks to canons themselves. The opening says those living under a Rule should know its Observances, and the close calls on 'my dearest brethren', the regular canons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6388,
+     "words": "Those who live according to a Rule should know"
+    },
+    {
+     "line": 14923,
+     "words": "Hearken,  my  dearest  brethren"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The prologue says the Rule of Augustine needed traditions of the ancient fathers as well, so that those of one dress and profession might follow the same observances.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6657,
+     "words": "Augustine to his Canons Regular traditions of ancient fathers"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The work is a customary: chapters on officers, choir, novices, silence, Chapter, meals, the sick, the dead and lay-brethren, set beside the Rule of Augustine.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6171,
+     "words": "A  short  treatise  on  the  Observances"
+    },
+    {
+     "line": 6335,
+     "words": "What  a  lay-brother  is  to  say"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It states what officers and brethren ought to do, from inside the order. It is evidence for intended practice, not proof that any canon did these things.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6668,
+     "words": "which seem to be of more"
+    },
+    {
+     "line": 6986,
+     "words": "He ought, as far as possible"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Clark says the Barnwell customary was in many places copied almost word for word from that of the abbey of Saint Victor in Paris.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1473,
+     "words": "Custumary  in  use  at  Barnwell  was  in"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The Observances are in Latin. This edition prints Clark's English translation beside the Latin, on facing pages.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 338,
+     "words": "My first idea was to print the Latin text alone"
+    },
+    {
+     "line": 6351,
+     "words": "Regulariter  uiuentes  regulares"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "John Willis Clark edited and translated the book, with an introduction and glossary. His preface is dated 5 April 1897.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 340,
+     "words": "I  determined  to  translate  it"
+    },
+    {
+     "line": 132,
+     "words": "5  April,  1897"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The chapter on the Chapter meeting says some matters, such as how faults are punished, are deliberately left unwritten, so that strangers cannot learn Chapter secrets.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11152,
+     "words": "matters  that  ought  not  to  be"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Clark prints the Rule of Augustine from a separate fifteenth-century manuscript. He says it was adapted for men, at some unknown period, from Augustine's letter to devout women.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4893,
+     "words": "first  half  of  the  fifteenth  century"
+    },
+    {
+     "line": 4898,
+     "words": "addressed to a society of devout women"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Clark found the Observances as the eighth book of a Barnwell register in the British Museum. He says the copy has clerical errors, omitted words and odd misspellings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 365,
+     "words": "is a manuscript volume in the British Museum"
+    },
+    {
+     "line": 399,
+     "words": "The eighth book"
+    },
+    {
+     "line": 416,
+     "words": "of  the  MS.  was  evidently  not  the  author"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The book says Augustine himself instituted this Rule and began to live by it. Clark's account differs: the Rule was later adapted from a letter to women.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6576,
+     "words": "This  Rule  was  instituted  by  blessed"
+    },
+    {
+     "line": 4898,
+     "words": "addressed to a society of devout women"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Clark warns that the writer took much for granted, so many things are not set down, and one officer's duties may be scattered across the volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1489,
+     "words": "matters  that  were  perfectly  familiar  to  himself"
+    },
+    {
+     "line": 1498,
+     "words": "are  sometimes  scattered  over  the  whole  volume"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "place",
+   "statement": "Clark places the priory at Barnwell, near Cambridge. He says the canons moved there from Saint Giles's church in 1112.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 320,
+     "words": "Priory  at  Barnwell,  near"
+    },
+    {
+     "line": 497,
+     "words": "This  took  place  in  1112"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why canons need observances: the roads to Jerusalem",
+   "ref": "Chapters 1-5",
+   "lines": [
+    6385,
+    6670
+   ],
+   "anchor": {
+    "line": 6388,
+    "words": "Those who live according to a Rule should know"
+   },
+   "speaker": "The Barnwell Observances, in Clark's English",
+   "questions": [],
+   "establishes": "The book likens life under a Rule to roads to the heavenly Jerusalem and says observances help canons keep the straight way.",
+   "limit": "The prologue's own case for the customs, from inside the order."
+  },
+  {
+   "id": "p2",
+   "label": "Correcting the head of the house when he does wrong",
+   "ref": "Chapter 9",
+   "lines": [
+    7214,
+    7235
+   ],
+   "anchor": {
+    "line": 7216,
+    "words": "It is evident that Prelates"
+   },
+   "speaker": "The Barnwell Observances, in Clark's English",
+   "questions": [
+    "C6.S8",
+    "C6.S1",
+    "C14.S6"
+   ],
+   "establishes": "A Prelate at fault is not to be judged by those under him. Devout brethren admonish him humbly and secretly; a proven serious fault they cannot mend goes to the Pope or bishop.",
+   "limit": "The rule for this house's superior. It does not show that the procedure was ever used."
+  },
+  {
+   "id": "p3",
+   "label": "Choosing and receiving a novice",
+   "ref": "Chapter 24",
+   "lines": [
+    10238,
+    10336
+   ],
+   "anchor": {
+    "line": 10257,
+    "words": "the name of the Lord let them be"
+   },
+   "speaker": "The Barnwell Observances, in Clark's English",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "Candidates are questioned on family, skills, health, debts, ties to women and character, then told of chastity, poverty and obedience and received in Chapter.",
+   "limit": "Entry standards for one house of canons; it does not show who in fact joined."
+  },
+  {
+   "id": "p4",
+   "label": "The Chapter meeting and the correction of faults",
+   "ref": "Chapter 29",
+   "lines": [
+    11139,
+    11339
+   ],
+   "anchor": {
+    "line": 11141,
+    "words": "The  Chapter-House  is  a  place"
+   },
+   "speaker": "The Barnwell Observances, in Clark's English",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Open faults are amended daily in a closed Chapter, hidden ones more privately. Nobody may defend an accused brother or speak unless called on. Business, elections and officers' powers are also set out.",
+   "limit": "A rule for internal discipline; details of penances are expressly withheld."
+  },
+  {
+   "id": "p5",
+   "label": "The Almoner and the care of the poor",
+   "ref": "Chapters 35-36",
+   "lines": [
+    12449,
+    12777
+   ],
+   "anchor": {
+    "line": 12459,
+    "words": "ashamed to sit down among the rest"
+   },
+   "speaker": "The Barnwell Observances, in Clark's English",
+   "questions": [
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "The Almoner is to aid pilgrims, lepers, the old and the sick, help privately those fallen from wealth into poverty, never strike or abuse anyone, and keep regular distributions of food.",
+   "limit": "What the house required of one officer; it does not record how much was given or how faithfully."
+  },
+  {
+   "id": "p6",
+   "label": "Caring for sick brothers",
+   "ref": "Chapters 44-45",
+   "lines": [
+    13746,
+    14014
+   ],
+   "anchor": {
+    "line": 13751,
+    "words": "ought to have the care of the sick"
+   },
+   "speaker": "The Barnwell Observances, in Clark's English",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "The infirmary master is to be gentle, keep remedies and a servant, provide Mass, comfort, warmth and light. Three grades of sickness are distinguished, and the gravest is freed from the rules.",
+   "limit": "Duties prescribed for the care of the community's own members; it does not record how the sick were in fact treated."
+  },
+  {
+   "id": "p7",
+   "label": "Anointing a dying brother",
+   "ref": "Chapter 46",
+   "lines": [
+    14015,
+    14172
+   ],
+   "anchor": {
+    "line": 14017,
+    "words": "The whole convent is to be present"
+   },
+   "speaker": "The Barnwell Observances, in Clark's English",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "The whole community is to attend the anointing where possible; the sick man and the brethren ask and give forgiveness, and he is to receive communion.",
+   "limit": "The rite as prescribed for canons of this house, not for lay parishioners."
+  },
+  {
+   "id": "p8",
+   "label": "Death of a brother and prayers for him",
+   "ref": "Chapters 48-50",
+   "lines": [
+    14273,
+    14500
+   ],
+   "anchor": {
+    "line": 14275,
+    "words": "To a dying brother"
+   },
+   "speaker": "The Barnwell Observances, in Clark's English",
+   "questions": [
+    "C12.S5",
+    "C3.S5"
+   ],
+   "establishes": "Brethren gather at a death, pray and read the Passion; afterwards Masses, psalters and prayers are owed for the dead canon, and a year's daily food allowance is set.",
+   "limit": "Prescribed suffrages for members of the house; the passage gives rules rather than an explanation of them."
+  }
+ ]
+}

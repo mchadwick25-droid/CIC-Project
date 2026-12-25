@@ -1,0 +1,443 @@
+{
+ "schema_version": 1,
+ "work_key": "stokes-tripartite-life-of-patrick-v2-lat-muirchu-t/patrick-confession-latin-stokes-s-text",
+ "file": "stokes_tripartite-life-of-patrick-v2-lat-muirchu-tirechan-confession_1887.txt",
+ "title": "Patrick's Confession, in Latin (Stokes 1887)",
+ "row_ids": [
+  "stokes_tripartite-life-of-patrick-v2-lat-muirchu-tirechan-confession_1887--patrick-confession-latin-stokes"
+ ],
+ "work_lines": [
+  5936,
+  7237
+ ],
+ "in_brief": "Patrick's own account, in Latin, of his captivity, return to Ireland and work there, written in old age and answering attacks by elders. Stokes prints the Book of Armagh's text and fills its gaps from a later manuscript.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer calls himself Patrick, a sinner, son of the deacon Calpornus, who was son of Potitus; this text then adds Odissus, a presbyter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5944,
+     "words": "Ego Patricius, peccator rusticissimus et minimus"
+    },
+    {
+     "line": 5948,
+     "words": "patrem habui Calpornum diaconum filium quendam"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "He says he was taken captive to Ireland at about sixteen, from near the village of Bannauem Taberniae, where his father had a small estate.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5950,
+     "words": "qui fuit [in] uico Bannauem"
+    },
+    {
+     "line": 5954,
+     "words": "turam dedi.3 Annorum eram tune fere sedecim"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The work speaks of the writer's old age and ends by calling itself his confession before he dies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6134,
+     "words": "Quatinus modo ipse adpcto in"
+    },
+    {
+     "line": 7233,
+     "words": "haec est Confessio mea antequam morior"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Dates differ. White, following Bury, gives Patrick's life as 389 to 461 and writing after 454; Duchesne finds nothing closer than the fifth century for the mission.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 251,
+     "words": "a man who lived between a.d. 389 and a.d, 461"
+    },
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 646,
+     "words": "the close of his career, probably not earlier than"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 22984,
+     "words": "assigner une date précise"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He says he wants his brothers and kinsfolk to know what kind of man he is, and at the close addresses whoever believing and God-fearing may read the writing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6102,
+     "words": "scirc qualitatem incani"
+    },
+    {
+     "line": 7205,
+     "words": "Sed prascor crtdcntibus et timentibus Deum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He says some elders used his sins against his work as bishop, including a boyhood fault he had confided to a dear friend before becoming a deacon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6539,
+     "words": "Et quando tomptatus sum ab"
+    },
+    {
+     "line": 6549,
+     "words": "ginta inuenerunt me, et aduersus uurbum, quod confessus"
+    },
+    {
+     "line": 6551,
+     "words": "mesto animo insinuani amicissimo mco"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "White says 'confession' here carries no sense of penitence: it is a grateful acknowledgment of God's goodness.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 1621,
+     "words": "confession has not here any penitential association"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It is Patrick's own first-person defence of his life and mission, so it gives his side of the quarrel with his critics.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6619,
+     "words": "non me reprehendit"
+    },
+    {
+     "line": 6546,
+     "words": "Deum oro, ut non. illis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "He writes in Latin, says he did not learn as others did, and that his speech had been turned into a foreign tongue, as his writing shows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6121,
+     "words": "derem 8 in linguam hominum, quia non dedici9"
+    },
+    {
+     "line": 6127,
+     "words": "mea translata est in linguum alienam"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Stokes prints the Book of Armagh's text and supplies what it omits from the Cotton manuscript Nero E.I, marking it in the margin and noting variant readings below.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6579,
+     "words": "2 See 1 John ii. I. Here A. omits"
+    },
+    {
+     "line": 5985,
+     "words": "(/.<•., Cotton MS."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "White (1918) says the Book of Armagh, written between 807 and 846, has the Confession only, with five long omissions, though apart from blunders its text is the best.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "patrick_libri-sancti-patricii-lat_white1918.txt",
+     "line": 97,
+     "words": "A is a copy of the Confessio only"
+    },
+    {
+     "file": "patrick_libri-sancti-patricii-lat_white1918.txt",
+     "line": 98,
+     "words": "omissions of considerable length"
+    },
+    {
+     "file": "patrick_libri-sancti-patricii-lat_white1918.txt",
+     "line": 102,
+     "words": "the text of A is the best"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "White finds the creed passage near the start unmistakably borrowed from Victorinus of Pettau's commentary on the Apocalypse.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+     "line": 5816,
+     "words": "borrowed unmistakably"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Where this text says the one praying within him was the Spirit, a footnote records that the Book of Armagh reads 'bishop', and cites Todd that the abbreviations were easily confused.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6527,
+     "words": "eps (i.e. episcopus), A.and"
+    },
+    {
+     "line": 6529,
+     "words": "The contractions cps. and spa. were"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "A note after the text says that up to here is the book Patrick wrote with his own hand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7235,
+     "words": "Hue usque uolumen quod Patricius manu conscrip"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The scan is raw OCR: page headings, footnotes and margin words run into the Latin, so quotations should be checked against page images or White's 1918 text.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6428,
+     "words": "die presume meae, sicut in jmianguelio"
+    },
+    {
+     "line": 13,
+     "words": "Raw, uncorrected djvu OCR"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Captivity at sixteen and turning to God",
+   "ref": "Confession, opening (Stokes pp. 357-358)",
+   "lines": [
+    5942,
+    6036
+   ],
+   "anchor": {
+    "line": 5954,
+    "words": "turam dedi.3 Annorum eram tune fere sedecim"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Patrick says he did not know the true God when captured, that the captivity was deserved for leaving God, and that in Ireland God opened his heart and cared for him.",
+   "limit": "His own memory, written late in life and shaped by a religious reading of events."
+  },
+  {
+   "id": "p2",
+   "label": "His statement of faith",
+   "ref": "Confession (Stokes p. 358)",
+   "lines": [
+    6038,
+    6063
+   ],
+   "anchor": {
+    "line": 6045,
+    "words": "praetcr Deum Patrem"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "A confession of one God the Father, the Son always with the Father and Lord, the outpoured Spirit, and the Trinity to be adored, with Christ coming as judge.",
+   "limit": "A set creed-like passage; White finds its wording borrowed from Victorinus, so it is not wholly Patrick's own phrasing.",
+   "read_with": "The creed note in White's 1920 edition"
+  },
+  {
+   "id": "p3",
+   "label": "Prayer as a herdsman and the dream of the ship",
+   "ref": "Confession (Stokes pp. 361-362)",
+   "lines": [
+    6276,
+    6357
+   ],
+   "anchor": {
+    "line": 6295,
+    "words": "audiui uocem dicentem mihi"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C7.S3",
+    "C6.S9"
+   ],
+   "establishes": "He prayed up to a hundred times a day while herding, heard in sleep that a ship was ready, fled, was first refused passage and then taken aboard.",
+   "limit": "His own account of dreams and prayer; it cannot be checked from outside."
+  },
+  {
+   "id": "p4",
+   "label": "The voice of the Irish calls him back",
+   "ref": "Confession (Stokes pp. 364-365)",
+   "lines": [
+    6470,
+    6539
+   ],
+   "anchor": {
+    "line": 6480,
+    "words": "legi principium epistolae continentem"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C6.S9",
+    "C2.S4"
+   ],
+   "establishes": "In Britain he dreamed that Victoricius (the Cotton manuscript's spelling) brought letters; he heard the Irish call him back, and later an inward voice praying, which he understood as the Spirit.",
+   "limit": "A dream and prayer experience told by the one who had it."
+  },
+  {
+   "id": "p5",
+   "label": "Elders bring an old sin against him",
+   "ref": "Confession (Stokes pp. 365-366)",
+   "lines": [
+    6538,
+    6640
+   ],
+   "anchor": {
+    "line": 6549,
+    "words": "ginta inuenerunt me, et aduersus uurbum, quod confessus"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C14.S5",
+    "C6.S8"
+   ],
+   "establishes": "He was attacked by elders over his episcopate for a boyhood fault told years before to a friend, who had earlier favoured his being made bishop and then disgraced him publicly.",
+   "limit": "Only Patrick's side. He does not give his critics' own words. Part comes from the Cotton manuscript because the Book of Armagh omits it."
+  },
+  {
+   "id": "p6",
+   "label": "Monks, virgins and enslaved women among the converts",
+   "ref": "Confession (Stokes pp. 369-370)",
+   "lines": [
+    6842,
+    6912
+   ],
+   "anchor": {
+    "line": 6847,
+    "words": "Filii Scottorum"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C8.S3",
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "Sons of the Irish and daughters of petty kings became monks and virgins of Christ, some against their fathers' wishes; women held in slavery suffered most, yet kept on.",
+   "limit": "A missionary's report of his own converts, with no figures for how many."
+  },
+  {
+   "id": "p7",
+   "label": "Gifts returned, payments to kings and arrest",
+   "ref": "Confession (Stokes pp. 371-373)",
+   "lines": [
+    7000,
+    7085
+   ],
+   "anchor": {
+    "line": 7042,
+    "words": "dabam mercedem filiis ipsorum"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "He returned gifts laid on the altar, asked nothing for baptisms or ordinations, paid kings and judges, was seized, bound and freed after fourteen days.",
+   "limit": "His own defence against suspicion about money, so it argues a case."
+  },
+  {
+   "id": "p8",
+   "label": "Readiness for martyrdom and hope of resurrection",
+   "ref": "Confession, end (Stokes pp. 374-375)",
+   "lines": [
+    7165,
+    7237
+   ],
+   "anchor": {
+    "line": 7183,
+    "words": "Incratus sum animam cum corpore mco"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C9.S2",
+    "C3.S6",
+    "C11.S2"
+   ],
+   "establishes": "He asks to remain faithful to death even without burial, hopes to rise in Christ's glory, and contrasts the sun its worshippers adore with Christ the true sun.",
+   "limit": "The contrast with sun worship is a brief argument, not a description of Irish religion."
+  }
+ ]
+}

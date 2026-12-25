@@ -1,0 +1,395 @@
+{
+ "schema_version": 1,
+ "work_key": "philadelphia-yearly-meeting-declaration-respecting/a-declaration-of-the-yearly-meeting-of-friends-held-in-phila",
+ "file": "philadelphia-yearly-meeting_declaration-respecting-those-who-have-separated_1828.txt",
+ "title": "Declaration of Philadelphia Yearly Meeting on the Friends who separated (1828)",
+ "row_ids": [
+  "philadelphia-yearly-meeting_declaration-respecting-those-who-have-separated_1828--a-declaration-of-the-yearly-meeting-of-friends-held-in"
+ ],
+ "work_lines": [
+  70,
+  1846
+ ],
+ "in_brief": "Philadelphia Yearly Meeting of Friends gives its own account, in 1828, of the split in its membership. It blames the teaching of Elias Hicks, sets extracts from Hicks and his supporters against earlier Quaker writers, and declares it cannot hold fellowship with them. It speaks for one side only.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Meeting for Sufferings prepared the declaration; the Yearly Meeting united with it, and it was signed for the meeting by its clerk, Samuel Bettle.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 121,
+     "words": "The Meeting for Sufferings having been engaged in preparing a"
+    },
+    {
+     "line": 1846,
+     "words": "SAMUJETL^BETTLE, Clerk."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The minute adopting it belongs to the Yearly Meeting of the Fourth month, 1828, and the title page is dated 1828.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118,
+     "words": "ments from the ^i St of the Fourth month,"
+    },
+    {
+     "line": 119,
+     "words": "elusive, 1828 —"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The meeting ordered it published, as its testimony to the world, for the sake of Christianity and the Society's reputation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 131,
+     "words": "testimony to the world, against the antiscrjptural doctHnes"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "It was written to record the schism among some under the Society's name, which it says antichristian opinions chiefly caused.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122,
+     "words": "declaration of the principal causes and progress of the schism"
+    },
+    {
+     "line": 640,
+     "words": "It must be obvious to every one who reads this narrative"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a narrative of events, followed by extracts from the Separatists set against extracts from earlier Friends, and a closing declaration of disunity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 808,
+     "words": "Having endeavoured to give a faithful narrative"
+    },
+    {
+     "line": 1803,
+     "words": "The contrast between the^ christian principles"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It speaks for the meeting that stayed, calls the others Separatists, and calls their doctrines unsound and antichristian. It is one side of a dispute.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 131,
+     "words": "testimony to the world, against the antiscrjptural doctHnes"
+    },
+    {
+     "line": 1803,
+     "words": "The contrast between the^ christian principles"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "It names Elias Hicks, a minister of Jericho on Long Island, as the source of the teaching that caused great uneasiness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 265,
+     "words": "Sentiments promulgated at diflferent periods by"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "It names John Comly, the assistant clerk, as a principal leader of the Separatists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 555,
+     "words": "Early after the meeting convened on the following morning, John"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "For the Separatists' views it draws chiefly on printed discourses of Elias Hicks, with extracts from their periodical, the Berean.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 872,
+     "words": "The seleptions are chiefly taken from"
+    },
+    {
+     "line": 875,
+     "words": "Extracts are also made"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "For earlier Friends it quotes George Fox, Robert Barclay, William Penn and a 1693 declaration, among others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1031,
+     "words": "we shall adduce the testifaony of Robert Barclay"
+    },
+    {
+     "line": 1755,
+     "words": "See Sewall's History, p. 499."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Long stretches are the Separatists' own words, quoted in order to be rejected. Do not read them as the meeting's teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 862,
+     "words": "We shall not attempt to trace their unsoundness"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The meeting says it kept to a few printed discourses. The extracts are its selection, so check them against the full discourses before citing Hicks.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 873,
+     "words": "the discourses of £IiaB Hicks. Most of their ministers"
+    },
+    {
+     "line": 874,
+     "words": "opinions, but we have confined ourselves to a few"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The declaration is in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 138,
+     "words": "In taking a view of the situation of our Religious Society"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held text is an uncorrected, noisy scan of the 1828 printing by Samuel Wood and Sons, bound with four later Friends' pamphlets.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "PRINTED BY SAMUEL WOOP AND SONS,"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "the printing and later history of the declaration: title page, lines 60-135, the close, lines 1800-1846, and the file header, lines 1-9"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Causes of weakness before the schism",
+   "ref": "The narrative's opening causes",
+   "lines": [
+    225,
+    264
+   ],
+   "anchor": {
+    "line": 232,
+    "words": "Lukewarmness respecting"
+   },
+   "speaker": "Philadelphia Yearly Meeting",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "It lists causes of weakness: lukewarmness, love of riches, easy admission to membership, and parents' neglect of their children's religious education.",
+   "limit": "The meeting's own diagnosis, given to explain the schism. It is not an independent account of the members' lives."
+  },
+  {
+   "id": "p2",
+   "label": "Elias Hicks's teaching and the elders' approach",
+   "ref": "The account of Hicks",
+   "lines": [
+    265,
+    362
+   ],
+   "anchor": {
+    "line": 289,
+    "words": "Under the plausible pretext of exalting"
+   },
+   "speaker": "Philadelphia Yearly Meeting",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "It says Hicks exalted the inward light over Scripture and held Christ's death atoned only for the Jews' legal sins, and that elders sought to confer with him.",
+   "limit": "Opponents' summary of his views and conduct; Hicks's side of these meetings is not given here."
+  },
+  {
+   "id": "p3",
+   "label": "The fight over the clerk in 1827",
+   "ref": "Yearly Meeting of 1827",
+   "lines": [
+    525,
+    600
+   ],
+   "anchor": {
+    "line": 544,
+    "words": "Yearly meeting at its next sitting ; and after it was given in"
+   },
+   "speaker": "Philadelphia Yearly Meeting",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "It tells how the two sides could not agree on a clerk, the old clerk was continued by custom, and Comly proposed an indefinite adjournment.",
+   "limit": "A participant body's account, written to answer the Separatists' claim that a clerk was imposed. It imputes motives to them."
+  },
+  {
+   "id": "p4",
+   "label": "Meeting houses, meetings and families divided",
+   "ref": "After the separation",
+   "lines": [
+    760,
+    796
+   ],
+   "anchor": {
+    "line": 778,
+    "words": "Wherever it has been in their power"
+   },
+   "speaker": "Philadelphia Yearly Meeting",
+   "questions": [
+    "C6.S8",
+    "C14.S7"
+   ],
+   "establishes": "It reports disorder in meetings, locked and seized meeting houses, Friends forced to find other rooms, and broken domestic peace.",
+   "limit": "One side's complaints about the other's conduct. The Separatists' account of the same events is not here."
+  },
+  {
+   "id": "p5",
+   "label": "How Friends should regard Scripture",
+   "ref": "Reply on the Holy Scriptures",
+   "lines": [
+    1010,
+    1075
+   ],
+   "anchor": {
+    "line": 1018,
+    "words": "do' contrary thereto, they reject as a delusion. Under a profession"
+   },
+   "speaker": "Philadelphia Yearly Meeting, quoting Robert Barclay and William Penn",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "It holds Scripture divinely given and the only fit outward test of doctrine, and quotes Barclay calling it a secondary rule under the Spirit.",
+   "limit": "A statement of one party's Quaker position in 1828, chosen to answer Hicks."
+  },
+  {
+   "id": "p6",
+   "label": "The meeting's confession about Christ",
+   "ref": "Statement of belief",
+   "lines": [
+    1513,
+    1547
+   ],
+   "anchor": {
+    "line": 1514,
+    "words": "Jesus Christ was miraculously conceived of the'"
+   },
+   "speaker": "Philadelphia Yearly Meeting",
+   "questions": [
+    "C1.S2",
+    "C1.S3",
+    "C1.S4"
+   ],
+   "establishes": "It professes the virgin birth, the fulness of the Godhead in Christ, his death for the sins of the whole world, his bodily resurrection and intercession.",
+   "limit": "This meeting's confession against the Separatists, not a statement every Friend of the time accepted."
+  },
+  {
+   "id": "p7",
+   "label": "Atonement, against Hicks",
+   "ref": "Reply on the offering on the cross",
+   "lines": [
+    1450,
+    1509
+   ],
+   "anchor": {
+    "line": 1451,
+    "words": "rents deny the propitiatory sacrifice"
+   },
+   "speaker": "Philadelphia Yearly Meeting",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "It says Hicks's party deny the cross as sacrifice for all, and answers that sins are remitted through Christ's death and the heart purified by his Spirit.",
+   "limit": "The first part restates opponents as their critics read them; the answer is this meeting's own."
+  },
+  {
+   "id": "p8",
+   "label": "Refusing fellowship, with hope of return",
+   "ref": "Conclusion",
+   "lines": [
+    1803,
+    1846
+   ],
+   "anchor": {
+    "line": 1811,
+    "words": "We believe it right to bear our decided"
+   },
+   "speaker": "Philadelphia Yearly Meeting",
+   "questions": [
+    "C6.S5",
+    "C14.S7"
+   ],
+   "establishes": "It refuses church fellowship with those who spread these principles, thinks many were misled, and prays that God will gather them back.",
+   "limit": "The act of one Yearly Meeting about its own members and the bodies set up against it."
+  }
+ ]
+}

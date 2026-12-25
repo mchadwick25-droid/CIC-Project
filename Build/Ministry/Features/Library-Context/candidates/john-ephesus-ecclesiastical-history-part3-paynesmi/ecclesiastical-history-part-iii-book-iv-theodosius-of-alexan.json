@@ -282,14 +282,26 @@
      "words": "the fact finally proves"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c16",
    "field": "place",
-   "looked_in": "a statement of where this book was written: Book IV, lines 10891-14157, and the preface, lines 88-280"
+   "statement": "John writes as someone in the capital: envoys \"returned hither to the capital\", and Paul had \"come to this city\".",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12547,
+     "words": "and so they returned hither"
+    },
+    {
+     "line": 13881,
+     "words": "he had come to this city"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -326,7 +338,7 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "Longinus and two bishops force the abbot Theodore to become patriarch without the Alexandrians' knowledge; the Alexandrian clergy answer by consecrating the old deacon Peter.",
+   "establishes": "Invited by two senior Alexandrian clergy, Longinus and two bishops force the abbot Theodore to become patriarch. John says the Alexandrians did not know. The Alexandrian clergy answer by consecrating the old deacon Peter.",
    "limit": "John's judgement of motives, especially the Alexandrians', is his own and hostile."
   },
   {
@@ -435,7 +447,7 @@
     "C12.S5"
    ],
    "establishes": "Paul's body is carried by night, face covered, to a convent, and its identity is hidden. The nuns ask to hold the proper service for the dead and see his face, and are refused.",
-   "limit": "One irregular burial under fear of the authorities; it shows the nuns' expectation in this case. John says he himself learned the secret only at Paul's death."
+   "limit": "One irregular burial under fear of the authorities; it shows the nuns' expectation in this case. In ch. 54 (lines 13806-13809) John says no one told him Paul was near the capital until Paul's death."
   }
  ]
 }

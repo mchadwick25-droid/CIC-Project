@@ -1,0 +1,508 @@
+{
+ "schema_version": 1,
+ "work_key": "monastery-of-epiphanius-thebes-pt2-coptic-ostraca/coptic-and-greek-ostraca-and-papyri-of-the-monastery-of-epip",
+ "file": "monastery-of-epiphanius-thebes-pt2-coptic-ostraca_crum1926.txt",
+ "title": "Coptic and Greek texts on pottery, stone and papyrus from the Monastery of Epiphanius at Thebes",
+ "row_ids": [
+  "monastery-of-epiphanius-thebes-pt2-coptic-ostraca_crum1926--ostraca-and-papyri"
+ ],
+ "work_lines": [
+  155,
+  47398
+ ],
+ "in_brief": "Letters, contracts, a will and copied religious texts linked with ruined Christian buildings at the Tomb of Daga, Thebes. Crum translated the Coptic and Evelyn White the Greek, in a volume of 1926. Evelyn White places the monastery in the late sixth and early seventh century. Many pieces are broken, and the preface says much in them is unintelligible.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume prints short texts on papyrus, pottery and stone. Its Coptic sections cover biblical, liturgical, sermon, legal, letter and account texts, with Greek texts and graffiti besides.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 224,
+     "words": "HE texts published in this volume are those written upon the papyri and ostraca"
+    },
+    {
+     "line": 347,
+     "words": "IV. Legal and Financial Texts"
+    },
+    {
+     "line": 19180,
+     "words": "Original Monastery. Limestone. By scribe of I."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "These are many writers, not one. Letter senders include an archdeacon, a local official called the lashane, a widow, and two women who, Crum says, each write in their own hand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22192,
+     "words": "this humblest archdeacon"
+    },
+    {
+     "line": 22226,
+     "words": "From Shenoute, lashane of Jéme?, and others to Epiphanius."
+    },
+    {
+     "line": 26257,
+     "words": "widow?, Thelld, (widow) of the deceased Peter"
+    },
+    {
+     "line": 22612,
+     "words": "Each writes in her own hand."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Evelyn White places the monastery's whole history between the close of the sixth and the beginning of the seventh century. Crum says the dates of Epiphanius's own life are uncertain.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 33582,
+     "words": "Since the whole history of the Monastery extends only from the close of"
+    },
+    {
+     "line": 36894,
+     "words": "But the dates of Epiphanius"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "One letter speaks of a time before the Persians came south. Crum reckons that, if their conquest of Egypt took three years, this points to about 621-2.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 26282,
+     "words": "ere ever the Persians were come south"
+    },
+    {
+     "line": 26289,
+     "words": "If the Persian conquest took"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Much of the writing is practical business: a camel herder's contract, an agreement to sow flax, a will, a plea on behalf of confined people, requests for books and goods.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19959,
+     "words": "Contract with a camel herd."
+    },
+    {
+     "line": 20007,
+     "words": "Sowing contract."
+    },
+    {
+     "line": 22226,
+     "words": "From Shenoute, lashane of Jéme"
+    },
+    {
+     "line": 28592,
+     "words": "bring my father Daniel! (5) and the Little Prophets"
+    },
+    {
+     "line": 36854,
+     "words": "of the following Will is obviously appropriate"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Letters go to particular people, often to hermits. Writers address Epiphanius as a holy father and anchorite and ask his prayers or help.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22191,
+     "words": "Abba Epiphanius, the prophet"
+    },
+    {
+     "line": 22393,
+     "words": "Apa Epiphanius, the anchorite; from Paul, thy humblest son."
+    },
+    {
+     "line": 23489,
+     "words": "Farewell in the Lord, my beloved holy father and revered"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Some sherds copy extracts from church writers, among them a homily under Athanasius's name, a letter of Severus of Antioch and passages of Shenoute.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19074,
+     "words": "A Homily by Athanasius, whereof no Greek original is known."
+    },
+    {
+     "line": 19267,
+     "words": "From an Epistle of Severus of Antioch"
+    },
+    {
+     "line": 19250,
+     "words": "Extracts from Shenoute: the end of one"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The originals are Coptic and Greek, with one wall copy of the Lord's Prayer in Syriac. Crum translated the Coptic and Evelyn White the Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 300,
+     "words": "The translations of the Greek texts are by"
+    },
+    {
+     "line": 194,
+     "words": "EDITED WITH TRANSLATIONS AND COMMENTARIES BY"
+    },
+    {
+     "line": 36829,
+     "words": "As to the text, which is that of The Lord"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "A discourse painted on a vestibule wall, headed with Archbishop Damian's name, anathematizes the Council of Chalcedon and everyone who proclaims two natures in Christ after the union.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36060,
+     "words": "of our holy father Apa Damianus"
+    },
+    {
+     "line": 36320,
+     "words": "for this cause do we anathematize"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The wall texts of Appendix I were copied in 1883 and had since vanished, except the Damian discourse, moved to Cairo. Crum calls his translations of the rest, inscription D apart, scarcely more than sketches.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35939,
+     "words": "following pieces were copied in 1883 by U. Bouriant"
+    },
+    {
+     "line": 35943,
+     "words": "one alone having been saved by transport"
+    },
+    {
+     "line": 35948,
+     "words": "as scarcely more than sketches"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Crum identifies the painted Damian text with a Synodical Epistle also known in Syriac. The Coptic differs, leaving out some passages and changing the opening and close.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35957,
+     "words": "The Synodical Epistle of Damianus is, in the Syriac version"
+    },
+    {
+     "line": 35963,
+     "words": "It will be seen that the Coptic differs not seldom"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Two pieces are headed as Festal Letters of Archbishop Damian. No. 53 keeps only a few broken lines, on entering by the strait gate; No. 55 is only a title.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19147,
+     "words": "From a Festal Letter"
+    },
+    {
+     "line": 19148,
+     "words": "to enter in [at the] strait"
+    },
+    {
+     "line": 19174,
+     "words": "Merely the title of the Letter"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Dots mark lost words and lines mark words not understood. The preface says the Coptic is often obscure and its subject matter too often unintelligible to the translators.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 290,
+     "words": "Words lost or illegible are in the translations represented by dots"
+    },
+    {
+     "line": 283,
+     "words": "yet presents many problems. For not only is the language often obscure"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is the 1926 Metropolitan Museum volume, Part II. Some texts are given only in translation, marked with an asterisk. The held file is uncorrected scan text with garbled Coptic and Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 241,
+     "words": "been used in the commentary, under the term"
+    },
+    {
+     "line": 245,
+     "words": "translations are preceded by an asterisk"
+    },
+    {
+     "line": 14,
+     "words": "Raw, uncorrected djvu OCR"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "place",
+   "statement": "The papyri and sherds were found in 1911-14 around ruined Christian buildings at the Tomb of Daga, Thebes. Seven pieces from a distant site were included by oversight.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "found in and about the ruined Christian buildings at the Tomb of Daga"
+    },
+    {
+     "line": 233,
+     "words": "That a group of pieces from one distant site"
+    },
+    {
+     "line": 33573,
+     "words": "convent at Thebes, remarkable as still preserving some fragments"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The finds were divided between New York and Cairo. The preface warns that readings of the Cairo pieces are more often questionable, since few could be checked against photographs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 259,
+     "words": "several of the papyri assigned to New York photographs"
+    },
+    {
+     "line": 261,
+     "words": "the readings are more often questionable"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a full account of the site and its boundaries: preface, lines 224-305, and Appendix III, line 36919, which refers to Part I; Part I is not held"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Damian on the Trinity: one Godhead, three substances",
+   "ref": "Appendix I, Inscription A",
+   "lines": [
+    36057,
+    36236
+   ],
+   "anchor": {
+    "line": 36162,
+    "words": "do we proclaim [three] coessential"
+   },
+   "speaker": "The discourse headed as Damianus, archbishop of Alexandria",
+   "questions": [
+    "C2.S3",
+    "C2.S5"
+   ],
+   "establishes": "The text confesses Father, Son and Holy Ghost as three substances in one Godhead and essence, rejecting three essences or three Gods, and says only the Word took flesh.",
+   "limit": "A patriarch's doctrinal statement, painted on a wall here. It is broken, Crum says earlier columns are missing, and it argues against Arius's followers and John the Grammarian."
+  },
+  {
+   "id": "p2",
+   "label": "Damian on Christ, the Virgin and Chalcedon",
+   "ref": "Appendix I, Inscription A",
+   "lines": [
+    36236,
+    36453
+   ],
+   "anchor": {
+    "line": 36237,
+    "words": "concerning the manhood of God the Word"
+   },
+   "speaker": "The discourse headed as Damianus, archbishop of Alexandria",
+   "questions": [
+    "C1.S2",
+    "C6.S3",
+    "C6.S5",
+    "C11.S1"
+   ],
+   "establishes": "Christ is confessed as born of the Father and of the Virgin, one nature of God the Word. Chalcedon, Leo's Tome and others are anathematized. The close speaks of prayers for the rulers.",
+   "limit": "One side of a church split, in polemic; it calls Jews slayers of God. The wall text is damaged, and Crum notes rewritten words in the closing prayer for the rulers.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "An archdeacon asks Epiphanius for prayer and guidance",
+   "ref": "No. 162",
+   "lines": [
+    22130,
+    22197
+   ],
+   "anchor": {
+    "line": 22167,
+    "words": "not to serve (longer) in the priesthood"
+   },
+   "speaker": "Joseph, an archdeacon, writing to Epiphanius",
+   "questions": [
+    "C7.S3",
+    "C12.S4"
+   ],
+   "establishes": "Joseph, ill and, he says, robbed of property, wishes to leave priestly service and think on his sins. He asks for prayers and a rule, possibly of fasting, suited to sickness and age.",
+   "limit": "One man's letter, with gaps and unclear places; Crum is unsure of some readings. It shows how this writer saw the anchorite, not a general rule."
+  },
+  {
+   "id": "p4",
+   "label": "A widow seeks payment for corn her husband gave",
+   "ref": "No. 300",
+   "lines": [
+    26254,
+    26287
+   ],
+   "anchor": {
+    "line": 26282,
+    "words": "ere ever the Persians were come south"
+   },
+   "speaker": "Thello, a widow, writing to a revered father",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "A widow says corn her husband gave a priest and another man, before the Persians came, is still unpaid. She has visited them often, and they have gone to law with each other.",
+   "limit": "A single petition that breaks off. We hear only her side, and the recipient's name is lost."
+  },
+  {
+   "id": "p5",
+   "label": "Eudoxia begs a hermit to pray for her",
+   "ref": "No. 199",
+   "lines": [
+    23464,
+    23500
+   ],
+   "anchor": {
+    "line": 23486,
+    "words": "For my iniquities and my sins are very, very many"
+   },
+   "speaker": "Eudoxia, writing to the hermit Pson",
+   "questions": [
+    "C8.S1",
+    "C7.S3",
+    "C14.S1"
+   ],
+   "establishes": "Eudoxia says God has given her over to her enemies because of her many sins. She begs Pson to entreat God for mercy, forgiveness and relief from the scourge upon her.",
+   "limit": "One woman's view of her own trouble, in one letter. That the scourge was a bodily illness is Crum's note, not her stated word."
+  },
+  {
+   "id": "p6",
+   "label": "Fetching prophet books to read at church",
+   "ref": "No. 378",
+   "lines": [
+    28589,
+    28596
+   ],
+   "anchor": {
+    "line": 28593,
+    "words": "we have not been suffered to read Apa Zacharias"
+   },
+   "speaker": "An unnamed writer asking others for books",
+   "questions": [
+    "C5.S6"
+   ],
+   "establishes": "A writer asks for Daniel and the Little Prophets, saying they were not allowed to read Zacharias and Malachias. If 'the Blessing' is read in them at evening, the recipients must come to church.",
+   "limit": "A short note with a broken opening. The reading 'if we read' is uncertain, and Crum only suggests that 'the Blessing' means the church office, perhaps the Mass."
+  },
+  {
+   "id": "p7",
+   "label": "Two monastery dwellers will the place to a chosen monk",
+   "ref": "Appendix III, A Will",
+   "lines": [
+    36929,
+    37149
+   ],
+   "anchor": {
+    "line": 37071,
+    "words": "thou mayest not give them unto any kinsman"
+   },
+   "speaker": "Jacob, a monk, and Elias, called a believer, addressing the monk Stephen",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The caves and tower passed by will from Epiphanius to Psan to Jacob, and now to Stephen. He must pass them to monks, never to kinsmen, and take in nobody under twenty.",
+   "limit": "One small house's rule for handing on its property, not how bishops or clergy were chosen. Crum assigns the will to the earlier seventh century but says its date can hardly be settled."
+  },
+  {
+   "id": "p8",
+   "label": "The Abgar letter copied as an amulet text",
+   "ref": "No. 50",
+   "lines": [
+    19059,
+    19071
+   ],
+   "anchor": {
+    "line": 19062,
+    "words": "Christ’s reply to the Letter of Abgar"
+   },
+   "speaker": "A short letter presented as Christ's reply to Abgar",
+   "questions": [
+    "C13.S6"
+   ],
+   "establishes": "The sherd carries a short blessing on Edessa in Christ's name; Crum notes that this text is frequent on potsherds as an amulet.",
+   "limit": "The amulet use is Crum's note about the text in general, not proof of how this sherd was used; the reply's authenticity is not shown here."
+  }
+ ]
+}

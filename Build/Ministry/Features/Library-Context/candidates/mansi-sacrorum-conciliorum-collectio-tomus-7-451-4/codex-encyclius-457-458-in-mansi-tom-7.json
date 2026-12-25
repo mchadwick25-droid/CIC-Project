@@ -1,0 +1,506 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-7-451-4/codex-encyclius-457-458-in-mansi-tom-7",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-7-451-492-lat_welter-facsimile1901.txt",
+ "title": "The Codex Encyclius: letters to the emperor Leo on Chalcedon and Timothy Aelurus (in Mansi, volume 7)",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-7-451-492-lat_welter-facsimile1901--codex-encyclius"
+ ],
+ "work_lines": [
+  51122,
+  62668
+ ],
+ "in_brief": "Letters to the emperor Leo after Proterius of Alexandria was killed and Timothy Aelurus held the see. Bishops and a monk answer about Timothy and the Council of Chalcedon; Timothy's side rejects the council. Baluze's heading calls them letters in defence of Chalcedon, though the replies are not all alike.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A collection of letters sent to the emperor Leo about Timothy Aelurus, who had taken the see of Alexandria, printed with the emperor's inquiry and petitions from Egypt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79059,
+     "words": "ancyclium voco colleff;ionem"
+    },
+    {
+     "line": 51122,
+     "words": "EXEMPLAR EPISTOLÆ LEONIS"
+    },
+    {
+     "line": 51381,
+     "words": "oblate preces ab univevfis epifcopis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Many hands wrote the pieces: the emperor, Anatolius of Constantinople, bishops of the provinces, the monk Varadatus, Egyptian bishops and clergy loyal to Proterius, and envoys of Timothy's side.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52827,
+     "words": "EPISTOLA ANATOLII EPISCOPI"
+    },
+    {
+     "line": 51381,
+     "words": "oblate preces ab univevfis epifcopis"
+    },
+    {
+     "line": 52678,
+     "words": "fcopi O clerici ZEgyptiace diecefis"
+    },
+    {
+     "line": 62159,
+     "words": "VARADATI MONACHI"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The editor Baluze says a Greek put the collection together on Leo's authority, and Epiphanius Scholasticus later turned it into Latin at Cassiodorus's order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79063,
+     "words": "toritate O imperio compofitam"
+    },
+    {
+     "line": 79065,
+     "words": "natoris verfam ab Epipban:o"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Baluze prefers 458, following the chronicler Marcellinus, over Baronius's earlier year and Victor of Tunnuna's 468. Varadatus's letter, dated 27 August in Leo's second year, supports him, he says.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 79300,
+     "words": "Conf/ulibus , id efl, anno Chrifti"
+    },
+    {
+     "line": 79376,
+     "words": "Huic tamen Baronii"
+    },
+    {
+     "line": 79419,
+     "words": "Juvat banc opinionem epiflola Varadati"
+    },
+    {
+     "line": 62660,
+     "words": "feptima & vicefima die"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Both sides petitioned Leo after Proterius was killed and Timothy put in his place. The preface Baluze assigns to Epiphanius says Leo declined to gather a council and asked each bishop to write.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79950,
+     "words": "crudeli vero & feroci morte perimentes"
+    },
+    {
+     "line": 79969,
+     "words": "tempore Imperatorem adirent etiam hi qui"
+    },
+    {
+     "line": 79977,
+     "words": "colligere quidem rur"
+    },
+    {
+     "line": 79870,
+     "words": "titulus epifloiarum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Most pieces address the emperor Leo; one Egyptian petition goes to Anatolius. Leo's question went to Anatolius and, with the petitions, to other metropolitans, Rome's bishop among them, and some monks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51277,
+     "words": "Huic fubjefie [unt O fequentes preces"
+    },
+    {
+     "line": 51283,
+     "words": "Leoni reverendiffimo urbis Romz"
+    },
+    {
+     "line": 52191,
+     "words": "DIOECESIS, AD ÁNATOLIUM"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Baluze's heading calls these letters written in defence of Chalcedon; an old title he quotes makes the book a witness to that council. It also carries a petition from Timothy's side, which rejects the council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79760,
+     "words": "fione Concilii Chalcedonenfis"
+    },
+    {
+     "line": 79565,
+     "words": "fis fynodi teftis eft hic codex"
+    },
+    {
+     "line": 52813,
+     "words": "nodum enim Chalcedoneníem"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Baluze reports that only Amphilochius of Side, while faulting Timothy's ordination, did not accept Chalcedon, citing Evagrius; Eulogius says he soon agreed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79207,
+     "words": "Solus Amphbilochius"
+    },
+    {
+     "line": 79213,
+     "words": "paulo pofl Concilii fententia"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The replies are not all alike. The Pamphylian bishops condemn Timothy if the charges prove true and call Chalcedon a shield, not a baptismal creed. Crete sets conditions his ordination had to meet.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56885,
+     "words": "quia fi ea quz de eo"
+    },
+    {
+     "line": 56699,
+     "words": "quoque fufcipimus , veluti fcutum"
+    },
+    {
+     "line": 62023,
+     "words": "a tribus tamen ut"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The letters are mostly held here in Latin translated from Greek. Baluze quotes Valois wishing the Greek survived; an appendix gives Greek beside Latin for an Egyptian petition and the emperor's letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79995,
+     "words": "ipfis fermonibus in Grzco"
+    },
+    {
+     "line": 79072,
+     "words": "utinam Grece quoque extaret"
+    },
+    {
+     "line": 80517,
+     "words": "Libellus precum, quem Epifcopi"
+    },
+    {
+     "line": 80737,
+     "words": "Exemplar epifole [acre piifimi Imperatoris"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "In this Mansi volume the letters mostly stand in full among the Chalcedon documents. A later appendix gives Baluze's preface and chapter list, often by opening words with a pointer back.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79740,
+     "words": "Mihi tamen vifum eft"
+    },
+    {
+     "line": 80272,
+     "words": "ut ibid. cap. XXVII"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Baluze says Surius first printed the collection; the Roman editors later placed it in the Chalcedon acts and changed its order. He checked it against two old manuscripts from Beauvais and Corbie.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79075,
+     "words": "abfque ulla mentione"
+    },
+    {
+     "line": 79078,
+     "words": "donec Romana Conciliorum"
+    },
+    {
+     "line": 79709,
+     "words": "Corbejenfium"
+    },
+    {
+     "line": 79649,
+     "words": "Denique mutarunt ordinem"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Baluze judges the collection incomplete: it lacks replies by Amphilochius of Side, Symeon Stylites and Jacob of Nisibis, which Evagrius mentions. He doubts Epiphanius's copies ever held them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79443,
+     "words": "X. Imperfetlam"
+    },
+    {
+     "line": 79446,
+     "words": "quia defunt iflbic"
+    },
+    {
+     "line": 79470,
+     "words": "arbitror epiflolas illas nunquam extitifse"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Baluze says there were two old Latin versions: one used by Facundus of Hermiane and the bishops of Istria, and Epiphanius's, made for Cassiodorus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79497,
+     "words": "Dus antiquitus fuere editiones Latine"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Pope Leo's reply to the emperor is not printed in full here. Only its opening words appear, with a number in the collection of Leo's letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52824,
+     "words": "Efl inter Leon. num. CLVI"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text: the long s reads as f and the Greek is only partly recovered. Check page images before quoting.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Latin, with the Greek of the conciliar acts"
+    },
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the collection was put together: Baluze's preface, lines 79055-79750"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The emperor asks the bishops about Timothy and Chalcedon",
+   "ref": "ch. XXI",
+   "lines": [
+    51078,
+    51187
+   ],
+   "anchor": {
+    "line": 51169,
+    "words": "quid in commune fapitis"
+   },
+   "speaker": "Emperor Leo, writing to Anatolius and, in the same form, to other bishops",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "Leo sends both sides' petitions and asks for a joint judgment on Timothy and Chalcedon, without fear, favour or hatred, so that he can give a suitable ruling.",
+   "limit": "The emperor's own framing, in Latin translation. The scan mixes columns: the letter's middle stands at lines 51078-51094, before the heading. It shows what was asked, not how freely bishops answered."
+  },
+  {
+   "id": "p2",
+   "label": "Egyptian bishops and clergy describe Proterius's death",
+   "ref": "ch. XXII",
+   "lines": [
+    51369,
+    52187
+   ],
+   "anchor": {
+    "line": 51677,
+    "words": "percufferunt inculpabilem"
+   },
+   "speaker": "Egyptian bishops and Alexandrian clergy who held with Proterius, petitioning Leo",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "They say two condemned bishops ordained Timothy without the customary Egyptian bishops, that Proterius was killed in the baptistery at Easter, and ask that Timothy be removed.",
+   "limit": "One side's accusation in a petition. It blames Timothy for the killing; this is their charge, not a court finding."
+  },
+  {
+   "id": "p3",
+   "label": "Timothy's supporters state their faith and refuse Chalcedon",
+   "ref": "ch. XXIV",
+   "lines": [
+    52666,
+    52817
+   ],
+   "anchor": {
+    "line": 52695,
+    "words": "nos trecentorum decem"
+   },
+   "speaker": "Egyptian bishops and clergy sent to Leo by Timothy Aelurus",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "They hold the Nicene creed of the 318 without addition or change, and accept the councils at Ephesus. They do not know the council of the 150, and say Alexandria's church rejects Chalcedon.",
+   "limit": "The voice of Timothy's party, kept among letters that mostly uphold Chalcedon. The closing lines are uncertain: this print ends in asterisks, while Baluze's note gives a different reading from old manuscripts, which end there."
+  },
+  {
+   "id": "p4",
+   "label": "Anatolius answers on Timothy and on Chalcedon",
+   "ref": "ch. XXVI",
+   "lines": [
+    52827,
+    53011
+   ],
+   "anchor": {
+    "line": 52891,
+    "words": "hominum eft infidiantium"
+   },
+   "speaker": "Anatolius, bishop of Constantinople, writing to Leo",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "He holds Timothy unfit for priesthood, says Chalcedon added no new faith and must not be reopened, and asks the emperor to act under the laws.",
+   "limit": "One bishop's answer, in Latin translation. He relies on the accusations sent to the emperor and to himself."
+  },
+  {
+   "id": "p5",
+   "label": "Bishops of Europe count Proterius among the martyrs",
+   "ref": "ch. XXVII",
+   "lines": [
+    53012,
+    53227
+   ],
+   "anchor": {
+    "line": 53137,
+    "words": "martyrum ponimus"
+   },
+   "speaker": "Four bishops of the province of Europe, writing to Leo",
+   "questions": [
+    "C13.S5",
+    "C6.S3"
+   ],
+   "establishes": "They list the councils they follow, place Proterius among the holy martyrs and ask his intercession, reject Timothy, and keep communion with those he excommunicated.",
+   "limit": "Four bishops of one province, answering the emperor's question. This is their judgment on reports put before them, not their own investigation."
+  },
+  {
+   "id": "p6",
+   "label": "Pamphylian bishops: Chalcedon a shield, not a creed",
+   "ref": "ch. XLIII",
+   "lines": [
+    56567,
+    56908
+   ],
+   "anchor": {
+    "line": 56699,
+    "words": "quoque fufcipimus , veluti fcutum"
+   },
+   "speaker": "Epiphanius of Perge and other bishops of Pamphylia, writing to Leo",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "They baptise into the Nicene faith alone and receive Chalcedon as a shield against heretics, written for priests, not the people. They suggest Pope Leo declare that his letter to Flavian is no creed.",
+   "limit": "One province's answer, seeking to calm people troubled by the council. Its verdict on Timothy depends on the charges proving true. The scan mixes columns and notes."
+  },
+  {
+   "id": "p7",
+   "label": "Crete's bishop on what makes an ordination valid",
+   "ref": "ch. LX",
+   "lines": [
+    61962,
+    62157
+   ],
+   "anchor": {
+    "line": 62023,
+    "words": "a tribus tamen ut"
+   },
+   "speaker": "Martyrius of Gortyn, with other Cretan bishops signing",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "Timothy's see would stand only if the church was vacant and he was lawfully chosen and ordained by at least three bishops in communion; otherwise the ordination must be judged.",
+   "limit": "A conditional answer from one island's bishops. The same letter condemns what was done to Proterius and upholds Chalcedon."
+  },
+  {
+   "id": "p8",
+   "label": "A monk urges the emperor to act against Timothy's followers",
+   "ref": "ch. LXI",
+   "lines": [
+    62158,
+    62668
+   ],
+   "anchor": {
+    "line": 62214,
+    "words": "rugies , 4 ficfque illis"
+   },
+   "speaker": "Varadatus, a monk, writing to Leo",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "He calls on Leo to roar like a lion at those harming the churches, argues for Chalcedon with images from Isaiah and Paul, and asks firm decrees against them.",
+   "limit": "One monk's appeal for imperial severity, in Latin translation and a rough scan. It shows what he asked for, not what was done."
+  }
+ ]
+}

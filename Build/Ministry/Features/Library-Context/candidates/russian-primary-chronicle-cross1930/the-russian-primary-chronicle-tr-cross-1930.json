@@ -11,12 +11,12 @@
   4310,
   16373
  ],
- "in_brief": "A year-by-year history of Rus from its legendary origins to the early twelfth century, told from a Christian, monastic viewpoint. It narrates Olga's and Vladimir's conversions, Boris and Gleb, and the Crypt Monastery. Cross's 1930 introduction argues about who compiled it; early sections need care.",
+ "in_brief": "A year-by-year history of Rus down to the early twelfth century, told from a Christian, monastic viewpoint. It includes the conversions of Olga and Vladimir, Boris and Gleb, and the Crypt Monastery. Cross's 1930 introduction argues about who compiled it, and warns about early dates and legends.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "Cross describes an annal covering the period from 852, the conventional start of Russian history, to the second decade of the twelfth century. Entries are dated by year.",
+   "statement": "Cross describes an annal covering the period from 852, the conventional start of Russian history, to the second decade of the twelfth century. After an undated opening, entries go year by year.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -27,6 +27,10 @@
     {
      "line": 7723,
      "words": "6367 (859). The Varangians"
+    },
+    {
+     "line": 7312,
+     "words": "These are the narratives of bygone years"
     }
    ]
   },
@@ -105,7 +109,7 @@
   {
    "id": "c6",
    "field": "transmission",
-   "statement": "The oldest form used here is the Laurentian manuscript, copied by the monk Lawrence in 1377. The Hypatian redaction, from the mid-fifteenth century, differs.",
+   "statement": "Cross names two chief copies: the Laurentian, copied by the monk Lawrence in 1377 and translated here, and the Hypatian, from the mid-fifteenth century, whose text differs in places.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -116,6 +120,10 @@
     {
      "line": 4373,
      "words": "patian redaction, dating from the middle"
+    },
+    {
+     "line": 4392,
+     "words": "The Hypatian redaction does not contain this colophon"
     }
    ]
   },
@@ -161,7 +169,7 @@
   {
    "id": "c9",
    "field": "dependency",
-   "statement": "Cross finds many borrowings from the Byzantine chronicle of George Hamartolus, which the text itself twice names, already translated into Slavic.",
+   "statement": "Cross finds many borrowings from the Byzantine chronicle of George Hamartolus, already translated into Slavic. He counts two places where the text itself refers to that chronicle.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -178,9 +186,9 @@
   {
    "id": "c10",
    "field": "dependency",
-   "statement": "Cross reports that the creed taught to Vladimir is a Greek work in translation, and that most of the discussion of foreign religions also occurs in the Palea.",
+   "statement": "Cross reports that the creed taught to Vladimir is a translated Greek work. The discussion of foreign religions largely matches the Palea, though Istrin dated that book too late to be the source.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 5464,
@@ -189,13 +197,17 @@
     {
      "line": 5558,
      "words": "the major portion of the discussion"
+    },
+    {
+     "line": 5618,
+     "words": "clude its use as a source"
     }
    ]
   },
   {
    "id": "c11",
    "field": "caution",
-   "statement": "Cross shows that the opening year 852 is a miscalculation, and that dates before 945 are partly drawn or computed from Greek sources.",
+   "statement": "Cross shows that the opening year 852 is a miscalculation, that dates before 945 were computed from Greek sources or fitted among them, and that much from 945 to 964 is legendary.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -206,19 +218,27 @@
     {
      "line": 6021,
      "words": "dates in the Povest prior to 945"
+    },
+    {
+     "line": 6015,
+     "words": "legendary in nature."
     }
    ]
   },
   {
    "id": "c12",
-   "field": "caution",
-   "statement": "Cross judges the material from 945 to 964, on Igor's campaign and Olga's revenge, to be largely legendary.",
+   "field": "uncertainty",
+   "statement": "Cross notes that another early work, attributed to the monk James, puts Vladimir's baptism before his campaign against Kherson. He thinks that version rests on an earlier tradition than the chronicle's.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 6015,
-     "words": "legendary in nature."
+     "line": 5818,
+     "words": "baptism of Vladimir is reported as occurring prior"
+    },
+    {
+     "line": 5821,
+     "words": "would seem to rest upon an earlier tradition"
     }
    ]
   },
@@ -238,7 +258,7 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "Speeches put to Vladimir carry sharp attacks on Jews and on Latin Christians. They are the speakers' teaching as the chronicle presents it.",
+   "statement": "Speeches addressed to Vladimir attack Jews and Latin Christians sharply. They are the speakers' teaching as the chronicle presents it. Cross says the prophecies used against Jews were borrowed from Hilarion's sermon.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -249,6 +269,10 @@
     {
      "line": 10523,
      "words": "Do not accept the teachings of the Latins"
+    },
+    {
+     "line": 5810,
+     "words": "but borrowed bodily from the Slovo"
     }
    ]
   },
@@ -318,7 +342,7 @@
   {
    "id": "p2",
    "label": "Vladimir's envoys report on the faiths",
-   "ref": "Years 6495 (987)",
+   "ref": "Year 6495 (987)",
    "lines": [
     10273,
     10351
@@ -330,9 +354,10 @@
    "speaker": "The chronicler, with speeches of Vladimir's envoys and vassals",
    "questions": [
     "C6.S9",
-    "C7.S4"
+    "C7.S4",
+    "C11.S4"
    ],
-   "establishes": "Envoys compare Bulgarian, German and Greek worship and praise the beauty of the Greek service; counsellors point to Olga's faith.",
+   "establishes": "Envoys compare Bulgarian mosque worship, German and Greek rites, and praise the beauty of the Greek service; counsellors point to Olga's faith.",
    "limit": "A story of choosing a faith, told from the winning side. Its description of other worship is polemical."
   },
   {
@@ -394,7 +419,7 @@
     "C13.S5"
    ],
    "establishes": "Boris will not fight his elder brother, prays and is killed; Gleb is killed after him. The account ends by invoking both as intercessors.",
-   "limit": "Hagiographic telling with long prayers. Cross finds it differs in detail from Nestor's Life of the same brothers."
+   "limit": "A devotional telling with long prayers, by an admirer. Cross finds it differs in detail from Nestor's Life of the same brothers."
   },
   {
    "id": "p6",
@@ -413,7 +438,7 @@
     "C5.S6",
     "C10.S6"
    ],
-   "establishes": "Yaroslav builds St Sophia, gathers scribes to translate from Greek into Slavic, praises books, and pays priests from his own fortune to teach.",
+   "establishes": "Yaroslav builds St Sophia, gathers scribes to translate from Greek into Slavic, and pays priests from his own fortune to teach. The chronicler praises the profit of books.",
    "limit": "Praise of a prince by a writer who values learning. It does not show how many people could read."
   },
   {
@@ -430,9 +455,10 @@
    },
    "speaker": "The chronicler, partly in the first person",
    "questions": [
-    "C6.S9"
+    "C6.S9",
+    "C6.S1"
    ],
-   "establishes": "Hilarion digs a small crypt and becomes metropolitan; Antonius returns from Athos, gathers monks, and Theodosius adopts the Studion rule.",
+   "establishes": "Hilarion digs a small crypt and is appointed metropolitan by Yaroslav; Antonius returns from Athos and gathers monks; the brethren ask him for a prior, and Theodosius adopts the Studion rule.",
    "limit": "The monastery's own story, from one of its members. Cross reports it differs from Nestor's Life of Theodosius."
   },
   {
@@ -447,14 +473,13 @@
     "line": 12151,
     "words": "Do we not live like pagans as long as we"
    },
-   "speaker": "The chronicler, preaching",
+   "speaker": "The chronicler, preaching with borrowed material",
    "questions": [
     "C14.S1",
-    "C12.S1",
-    "C13.S6"
+    "C12.S1"
    ],
-   "establishes": "Defeat by the Polovcians is read as God's punishment for sin; omens, sneezing lore, games and empty churches are condemned as pagan living.",
-   "limit": "A sermon inside the annal. It shows what one churchman blamed, and indirectly what people did; it is not a neutral survey."
+   "establishes": "Defeat by the Polovcians is read as God's punishment for sin. Reading omens, sneezing lore, music and festivals are condemned as pagan, and churches are said to be nearly empty.",
+   "limit": "A sermon inside the annal. Cross reports it derives from a Bulgarian anthology of Chrysostom's writings, so its complaints may not all describe Rus directly."
   }
  ]
 }

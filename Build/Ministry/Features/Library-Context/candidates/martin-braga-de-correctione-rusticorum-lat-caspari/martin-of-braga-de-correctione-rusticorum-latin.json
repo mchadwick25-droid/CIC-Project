@@ -1,0 +1,507 @@
+{
+ "schema_version": 1,
+ "work_key": "martin-braga-de-correctione-rusticorum-lat-caspari/martin-of-braga-de-correctione-rusticorum-latin",
+ "file": "martin-braga_de-correctione-rusticorum-lat_caspari1883.txt",
+ "title": "Martin of Braga, On the Correction of Country People (Latin)",
+ "row_ids": [
+  "martin-braga_de-correctione-rusticorum-lat_caspari1883--de-correctione-rusticorum"
+ ],
+ "work_lines": [
+  3700,
+  5533
+ ],
+ "in_brief": "Bishop Martin sends bishop Polemius a plain Latin sermon for country people still following pagan customs. It tells how demons came to be worshipped, sketches Christ and the judgment, and calls hearers back to their baptismal promises. Caspari dates it to 572-574. This scan lacks some pages of the Latin.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The covering letter names the writer as Martin, a bishop, and addresses bishop Polemius. The sermon to be preached follows the letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3700,
+     "words": "Domino beatissimo ac mihi"
+    },
+    {
+     "line": 3701,
+     "words": "Polemio episcopo*) Martinus episcopus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Caspari says Martin came from Pannonia, travelled in the East, reached Gallaecia about 550, and became bishop of Dumio and later metropolitan of Braga.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 256,
+     "words": "aus Pannonien"
+    },
+    {
+     "line": 261,
+     "words": "Gelehrsamkeit?), Um 550"
+    },
+    {
+     "line": 154,
+     "words": "Martin wird Bischof von Dumio"
+    },
+    {
+     "line": 155,
+     "words": "Martin wird Metropolitanbischof von"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Polemius had written asking for something on the origin of idols and their crimes, to correct country people still held by pagan superstition. Martin's letter answers that request.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3703,
+     "words": "Epistolam tus sanct"
+    },
+    {
+     "line": 3704,
+     "words": "pro castigatione rusticorum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Caspari takes Polemius to be bishop of Astorga, and the sermon to be meant for him to preach to lay people, especially peasants, on his church visitations.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3724,
+     "words": "Bischof von Asturica (Astorga)"
+    },
+    {
+     "line": 2552,
+     "words": "von Polemius bei seinen Kirchenvisitationen"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Caspari dates the work between 572 and 574, reasoning that Polemius would have wanted such a sermon very soon after the second council of Braga.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2556,
+     "words": "sehr bald nach der zweiten bracarensischen Synode"
+    },
+    {
+     "line": 2560,
+     "words": "die Zeit zwischen 572 und 5/4"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The work is a short letter followed by a model sermon. It tells the biblical story from the fall of the angels to the judgment, then turns to the hearers' baptismal promises.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3711,
+     "words": "erit tus pradicationis exordium"
+    },
+    {
+     "line": 3747,
+     "words": "Cum fecisset deus in principio"
+    },
+    {
+     "line": 4725,
+     "words": "Uos ergo, fideles"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The sermon holds that demons, fallen angels, took the names of wicked people of the past, such as Jupiter and Venus, and so got themselves worshipped.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3941,
+     "words": "Tune diabolus uel wministri ipsius"
+    },
+    {
+     "line": 3946,
+     "words": "inponentes!?) sibi uocabula sceleratorum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Martin says he will season food for country people with country speech. Caspari describes the sermon's Latin as simple and popular.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3710,
+     "words": "cibum rusticis rustico sermone"
+    },
+    {
+     "line": 2655,
+     "words": "sondern die einfache, populäre"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The sermon names Roman gods and customs. Caspari argues the Suevic hearers had largely forgotten Germanic paganism; do not read the sermon as a report of Germanic religion.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2634,
+     "words": "Hiezu kommt noch, dass die Sueven"
+    },
+    {
+     "line": 2637,
+     "words": "ihr ehemaliges germanisches Heidenthum"
+    },
+    {
+     "line": 2607,
+     "words": "eingewendet werden, dass ein Theil der Zuhörer Sueven waren"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Caspari's 1883 text rests mainly on a Vatican and a Bern manuscript in the first half and on the Bern one in the second; for the creed he mostly follows the Toledo manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2197,
+     "words": "stituirung in Betreff der ersten Hälfte auf Cod. Vaticanus und Cod."
+    },
+    {
+     "line": 2199,
+     "words": "während ich in Bezug auf das Symbol wesentlich dem"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scan mixes Caspari's footnotes of variant readings into the Latin, often mid-sentence. Words from the notes must not be quoted as Martin's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3747,
+     "words": "Cum fecisset deus in principio"
+    },
+    {
+     "line": 4430,
+     "words": "So weit reicht, was Cod, Vat"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Whole printed pages of the sermon are missing from this scan. The gaps fall in chapters 5-6, 8, 10-11, 13 (Christ's death), 15 (much of the creed), 17 and 18.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3896,
+     "words": "Pro qua re"
+    },
+    {
+     "line": 4102,
+     "words": "Non tamen sine permissione dei nocent"
+    },
+    {
+     "line": 4217,
+     "words": "ut homo Christianus pro deo mures"
+    },
+    {
+     "line": 4527,
+     "words": "ueram carnem suam"
+    },
+    {
+     "line": 4830,
+     "words": "passus sub Pontio Pilato"
+    },
+    {
+     "line": 5324,
+     "words": "Quia sic?!) dicit deus per"
+    },
+    {
+     "line": 5423,
+     "words": "longingvi itineris"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Caspari traces reuse of the sermon in Pirmin, in an Anglo-Saxon homily of Aelfric and, very probably, in Eligius's preaching. Its last third also served as an admonition to sponsors at baptism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3158,
+     "words": "in der Predigt des Eligius"
+    },
+    {
+     "line": 3160,
+     "words": "literirenden angelsächsischen Predigt des Abts Älfric"
+    },
+    {
+     "line": 3163,
+     "words": "Drittels bei der Taufe als Admonition"
+    },
+    {
+     "line": 3212,
+     "words": "aller Wahrscheinlichkeit nach schon in einem Werk des sie"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Caspari notes that the sermon closely matches what the first canon of the second council of Braga told bishops to preach to lay people on visitation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2574,
+     "words": "Passus im ersten Canon der zweiten"
+    },
+    {
+     "line": 2575,
+     "words": "ihren Kirchenvisitationen vor den Laien zu haltenden Predigt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Caspari says Martin gave the work no title and manuscripts title it in various ways. He keeps the title Florez took from Portuguese breviaries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2463,
+     "words": "wen Tite) gegeben"
+    },
+    {
+     "line": 2507,
+     "words": "Ich habe den Titel, den ihr Florez nach den portugiesisch"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Caspari knows five copies containing the work, one complete and four more or less incomplete. He judges the text good overall but uncertain in many places, because scribes treated its wording freely.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3179,
+     "words": "Fünf Exemplare von ihr, ein vollständiges und"
+    },
+    {
+     "line": 2178,
+     "words": "Grossen wohl als gut bezeichnet werden"
+    },
+    {
+     "line": 2185,
+     "words": "etwas freieren Behandlung des Wortiauts"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why and how Martin wrote for country people",
+   "ref": "chapters 1-2",
+   "lines": [
+    3700,
+    3745
+   ],
+   "anchor": {
+    "line": 3710,
+    "words": "cibum rusticis rustico sermone"
+   },
+   "speaker": "Martin, writing to Polemius and then opening the sermon Polemius is to preach",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Martin answers a bishop's request with a compressed account in plain speech, picking a few things from the long course of scripture so hearers can keep them in memory.",
+   "limit": "One bishop's account of his own method; it does not show how the sermon was received."
+  },
+  {
+   "id": "p2",
+   "label": "Where the pagan gods came from, and the names of the weekdays",
+   "ref": "chapters 7-9",
+   "lines": [
+    3941,
+    4170
+   ],
+   "anchor": {
+    "line": 3941,
+    "words": "Tune diabolus uel wministri ipsius"
+   },
+   "speaker": "Martin, writing a sermon for another bishop to preach",
+   "questions": [
+    "C11.S2",
+    "C7.S6",
+    "C13.S1"
+   ],
+   "establishes": "The sermon says demons took the names of wicked humans to be worshipped, and rebukes baptised people who name days for them and do not honour the Lord's day.",
+   "limit": "A Christian preacher's polemic, not pagans' own account of their gods. Part of chapter 8 is missing from this scan.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p3",
+   "label": "New Year, mice and moths, and omens",
+   "ref": "chapters 10-12",
+   "lines": [
+    4171,
+    4469
+   ],
+   "anchor": {
+    "line": 4172,
+    "words": "ut Kalendas Ianuarias putent anni"
+   },
+   "speaker": "Martin, writing a sermon for another bishop to preach",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Martin attacks the January New Year, observances for moths and mice, and reading omens, and says demons deceive people through them.",
+   "limit": "One preacher's view of what needed correcting. Caspari thinks he misunderstood the moth and mouse custom as worship of the animals. Pages from chapters 10 and 11 are missing from this scan.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p4",
+   "label": "Christ, resurrection, judgment and hell",
+   "ref": "chapters 13-14",
+   "lines": [
+    4470,
+    4724
+   ],
+   "anchor": {
+    "line": 4539,
+    "words": "Cum autem finis"
+   },
+   "speaker": "Martin, writing a sermon for another bishop to preach",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S4",
+    "C3.S6",
+    "C3.S7",
+    "C1.S1",
+    "C1.S2",
+    "C4.S3"
+   ],
+   "establishes": "God's Son takes flesh from Mary to turn people from demons. All rise bodily: the good to eternal rest, unbelievers, the unbaptised and unrepentant lapsed to unending fire. Each person chooses eternal life or death.",
+   "limit": "A short popular summary for preaching, not an argued doctrine. The page on Christ's death is missing from this scan."
+  },
+  {
+   "id": "p5",
+   "label": "The hearers' baptismal promises recalled",
+   "ref": "chapter 15",
+   "lines": [
+    4725,
+    4880
+   ],
+   "anchor": {
+    "line": 4725,
+    "words": "Uos ergo, fideles"
+   },
+   "speaker": "Martin, writing a sermon for another bishop to preach",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Martin recalls the questions put at the font: the hearer's name, the renouncing of the devil and his works, and the profession of faith, answered by a sponsor for those who could not speak.",
+   "limit": "The creed's opening and closing questions are missing from this scan, and footnotes on variant wordings are mixed in.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p6",
+   "label": "Stones, trees, springs, spells: what had to stop",
+   "ref": "chapter 16",
+   "lines": [
+    4881,
+    5264
+   ],
+   "anchor": {
+    "line": 4884,
+    "words": "Nam ad petras"
+   },
+   "speaker": "Martin, writing a sermon for another bishop to preach",
+   "questions": [
+    "C13.S6",
+    "C11.S2"
+   ],
+   "establishes": "Martin lists candles at stones, trees, springs and crossroads, omens, Vulcanalia, wedding days and herb spells as devil worship, against the sign of the cross, the creed and the Lord's Prayer.",
+   "limit": "A preacher's list of things condemned. He says some of his baptised hearers do them; that alone does not show how common each was.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p7",
+   "label": "Hope for those who broke their baptism",
+   "ref": "chapter 17",
+   "lines": [
+    5265,
+    5324
+   ],
+   "anchor": {
+    "line": 5265,
+    "words": "ergo agnouistis, dilectissimi filii"
+   },
+   "speaker": "Martin, writing a sermon for another bishop to preach",
+   "questions": [
+    "C4.S4",
+    "C7.S5"
+   ],
+   "establishes": "Martin tells baptised hearers who have done these things not to despair of God's mercy but to make a pact in their hearts, stop, and hope for pardon.",
+   "limit": "The held text breaks off before the chapter's scripture and account of true repentance; Caspari's summary (p. LXXXIII) reports them."
+  },
+  {
+   "id": "p8",
+   "label": "Sunday, good works and the closing charge",
+   "ref": "chapters 18-19",
+   "lines": [
+    5373,
+    5533
+   ],
+   "anchor": {
+    "line": 5423,
+    "words": "longingvi itineris"
+   },
+   "speaker": "Martin, writing a sermon for another bishop to preach",
+   "questions": [
+    "C7.S6",
+    "C3.S6"
+   ],
+   "establishes": "The close asks hearers to keep the resurrection and eternal life in mind, allows Sunday journeys nearby for good ends such as visiting the sick, and leaves them accountable at judgment.",
+   "limit": "Part of the Sunday rule is missing from this scan, so the passage cannot show all that was forbidden."
+  }
+ ]
+}

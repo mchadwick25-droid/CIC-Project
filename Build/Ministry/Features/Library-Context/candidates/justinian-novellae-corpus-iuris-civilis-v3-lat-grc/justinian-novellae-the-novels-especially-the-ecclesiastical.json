@@ -10,12 +10,12 @@
   174,
   151730
  ],
- "in_brief": "Justinian's later laws, printed by Schoell and Kroll in Greek and Latin, include many on bishops, clergy, monks, heretics and Jews. They show what an emperor ordered for the church. The 168-law collection was assembled after him and includes some later emperors' and officials' texts.",
+ "in_brief": "Justinian's later laws, printed by Schoell and Kroll in Greek and Latin, include many on bishops, clergy, monks, heretics and Jews. They show what an emperor ordered for the church, not how far he was obeyed. The 1895 editor says the 168-law collection was made under Tiberius; it includes some texts by later emperors and by officials.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The laws speak in Justinian's name, as emperor, to a patriarch such as Epiphanius of Constantinople or to officials such as Peter, master of the offices.",
+   "statement": "Most of the laws speak in Justinian's name, as emperor, to a patriarch such as Epiphanius of Constantinople or to officials such as Peter, master of the offices.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -34,7 +34,7 @@
    "field": "transmission",
    "statement": "Kroll says the collection of 168 was made at Constantinople under Tiberius. It builds on an older set and includes laws of Justin and Tiberius and forms of praetorian prefects.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 293,
@@ -66,21 +66,21 @@
   {
    "id": "c4",
    "field": "edition",
-   "statement": "Rudolf Schoell died leaving the edition unfinished. Wilhelm Kroll completed it and signed the preface in November 1894.",
+   "statement": "This is the Schoell-Kroll edition of 1895. Schoell died before finishing it and Kroll completed it. The held file is raw scan text: its Latin is readable, its Greek mostly garbled.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 219,
+     "line": 223,
      "words": "Baaottus Sehoell eum praematura morte"
     },
     {
-     "line": 2420,
-     "words": "Vratislaviae d. 17 m. Nov. 1894."
+     "line": 230,
+     "words": "qui non sine aliqua dubitatione opus suscepi"
     },
     {
-     "line": 2439,
-     "words": "Guilelmus Kroll."
+     "line": 16,
+     "words": "Raw djvu OCR of a dense critical edition"
     }
    ]
   },
@@ -125,10 +125,14 @@
   {
    "id": "c7",
    "field": "uncertainty",
-   "statement": "The printed versions can disagree. In Novel 123, one Latin column gives thirty-five as the lowest age for a presbyter; the other Latin version gives thirty.",
+   "statement": "The printed versions can disagree. In Novel 123, the old Latin column gives thirty-five as the lowest age for a presbyter; the Greek and the editors' Latin give thirty.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 124417,
+     "words": "Πρεσβύτερον δὲ ἐλάττονα τῶν τριάκοντα ἐνιαυτῶν"
+    },
     {
      "line": 124423,
      "words": "Presbyterum autem minorem XXXV annorum"
@@ -151,7 +155,7 @@
      "words": "Dat. kal. Aug. CP. Belisario v. c. cons."
     },
     {
-     "line": 134561,
+     "line": 136648,
      "words": "anno XVIII. post cons. Basilii vc. anno IV. ind. VIII."
     },
     {
@@ -163,7 +167,7 @@
   {
    "id": "c9",
    "field": "occasion",
-   "statement": "Particular laws name their prompts: Novel 137 cites complaints against clergy and monks, and Novel 146 a long dispute among Jews over the language of synagogue reading.",
+   "statement": "Particular laws name their prompts: Novel 137 cites complaints against clergy, monks and some bishops, and Novel 146 a long dispute among Jews over the language of synagogue reading.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -180,24 +184,24 @@
   {
    "id": "c10",
    "field": "audience",
-   "statement": "The emperor orders recipients to publish his laws. Novel 6 tells the patriarch to make it known to the metropolitans, who are to pass it to bishops and monasteries.",
+   "statement": "The emperor orders recipients to publish his laws. Novel 5, on monasteries, tells Constantinople's patriarch to inform the metropolitans, who are to tell their bishops, who are to tell the monasteries.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 10378,
-     "words": "ditis manifesta reddant, ii vero deo carissimos episcopos ipsis subditos certiores faciant"
+     "line": 10290,
+     "words": "politis manifesta faciant, at illi subiectis sibi deo"
     },
     {
-     "line": 10384,
-     "words": "sanctitatem his obsequentem omnibus metropolitanis sub ipsa constitutis haec nota facere decet."
+     "line": 10306,
+     "words": "tem haec tuam sanctitatem decet omnibus sub se"
     }
    ]
   },
   {
    "id": "c11",
    "field": "perspective",
-   "statement": "Novel 6 calls priesthood and empire God's greatest gifts, one serving divine things and one ruling human things, and makes clergy's good conduct a chief imperial concern.",
+   "statement": "Novel 6 calls priesthood and empire God's greatest gifts, one serving divine things and one ruling human things. It makes true doctrine and priests' good conduct the emperor's greatest care.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -206,8 +210,8 @@
      "words": "Praefatio. Mazima inter homines dei dona a supera benignitate data sunt sacerdotium et imperium,"
     },
     {
-     "line": 10603,
-     "words": "que ab uno eodemque principio proficiscitur"
+     "line": 10607,
+     "words": "igitur macimae curae sunt et vera dei dogmata et sacerdotum honestas"
     }
    ]
   },
@@ -223,6 +227,10 @@
      "words": "Sequentes igitur ea quae a sacris canonibus statuta sunt, praesentem legem facimus"
     },
     {
+     "line": 142740,
+     "words": "sacerdotum oportere cum omni diligentia fieri docet nos etiam Gregorius theologus"
+    },
+    {
      "line": 142757,
      "words": "secundam uxorem duxerint etiam in. sanctis habitus Basilius"
     }
@@ -231,7 +239,7 @@
   {
    "id": "c15",
    "field": "genre",
-   "statement": "The work is a body of imperial laws, usually with a preface giving the reason, numbered chapters, penalties and a closing order to publish. The church laws sit among others.",
+   "statement": "The work is a body of imperial laws, usually with a preface, numbered chapters and a closing order to publish. Laws on clergy, monks, heretics and Jews sit among others, such as tax.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -242,6 +250,10 @@
     {
      "line": 134549,
      "words": "9subiectis in unaquaque provincia et civitate palam"
+    },
+    {
+     "line": 52624,
+     "words": "non inquinatis coluntur hominibus. Omnes autem haereticos secundum leges nostras"
     },
     {
      "line": 146118,
@@ -282,6 +294,23 @@
      "words": "emendatio procedat contra eos qui synodos celebrare differant."
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Kroll warns that in the Greek laws one often cannot tell whether the recovered words are Justinian's own, those of an editor of some collection, or a later interpolator's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2383,
+     "words": "summae obstant diffieultates; illie saepe"
+    },
+    {
+     "line": 2384,
+     "words": "neseis utrum ipsius lustiniani an redaetoris"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -296,8 +325,8 @@
    "label": "Priesthood and empire; who may be made bishop",
    "ref": "Novel 6, preface and chapter 1",
    "lines": [
-    10331,
-    10843
+    10328,
+    11332
    ],
    "anchor": {
     "line": 10364,
@@ -310,8 +339,8 @@
     "C6.S1",
     "C6.S6"
    ],
-   "establishes": "The emperor sets priesthood beside empire, both from God, and rules on a bishop's fitness: background, being unmarried or once married and not living with a wife as husband, training, and knowledge of the canons.",
-   "limit": "An emperor's law of 535 stating what should be done, addressed to Constantinople's patriarch. Its view of the two powers is the lawgiver's own."
+   "establishes": "Priesthood and empire both come from God. A bishop must be unmarried or once married, childless, not living with a wife, tried as monk or cleric, versed in the canons, and must not buy office.",
+   "limit": "An emperor's law of 535, sent to Constantinople's patriarch, stating what should be done. Its view of the two powers is his own. Part of Novel 5's ending is printed among the opening lines."
   },
   {
    "id": "p2",
@@ -338,7 +367,7 @@
    "ref": "Novel 6, chapter 6",
    "lines": [
     11885,
-    12200
+    12386
    ],
    "anchor": {
     "line": 11948,
@@ -349,7 +378,7 @@
     "C6.S6",
     "C8.S2"
    ],
-   "establishes": "Deaconesses are to be about fifty, virgins or once married, serving at baptisms and other sacred rites, living alone or with close kin, and facing death if they leave to marry.",
+   "establishes": "Deaconesses are to be about fifty, virgins or once married, serving at baptisms and other sacred rites, living alone or with close kin, and facing death and loss of property if they leave to marry.",
    "limit": "One law of 535 on ordination standards, with an exception for younger women. It is not a description of deaconesses' daily work.",
    "read_with": "Novel 123, chapter 13, which gives a minimum age of forty."
   },
@@ -389,9 +418,10 @@
    "speaker": "Justinian, as emperor",
    "questions": [
     "C9.S5",
-    "C6.S5"
+    "C6.S5",
+    "C6.S7"
    ],
-   "establishes": "The emperor confirms church sentences against Anthimus and Severus, bars them from the capital, and orders Severus's writings burned, with loss of a hand for copying them.",
+   "establishes": "The emperor confirms church sentences against Anthimus and Severus, bars them from the capital and other leading cities, and orders Severus's writings burned, with loss of a hand for copying them.",
    "limit": "Written by the winning side of a doctrinal quarrel; its account of the condemned is hostile. It shows the penalties decreed, not how far they were carried out."
   },
   {
@@ -412,7 +442,7 @@
     "C11.S1",
     "C6.S5"
    ],
-   "establishes": "Church property is to be restored; Arians, Donatists, Jews and others are barred from church rites, heretics also from public office; synagogues are to be turned into churches.",
+   "establishes": "Church property is to be restored; Arians, Donatists, Jews and others are barred from church rites, heretics also from public office; Jews may not own Christian slaves, and synagogues are to be turned into churches.",
    "limit": "A law for the African provinces, extant only in Latin, beginning with a plea from Carthage's bishop and others. It records orders, not their results."
   },
   {
@@ -429,11 +459,12 @@
    },
    "speaker": "Justinian, as emperor",
    "questions": [
+    "C7.S2",
     "C7.S4",
     "C6.S8"
    ],
    "establishes": "Provincial synods are to meet yearly and hear complaints against bishops, clergy and monks; bishops and presbyters are to say the offering and baptismal prayers aloud so the people hear.",
-   "limit": "A law of 565 correcting what it calls neglect. That an order was needed suggests practice varied, but it does not say how widely."
+   "limit": "A law of 565 correcting neglect of synods; it does not say how widely prayers were said silently. The law survives only in Greek, so the Latin here is the editors' own."
   },
   {
    "id": "p8",
@@ -452,7 +483,7 @@
     "C11.S1",
     "C5.S6"
    ],
-   "establishes": "Jews may read scripture in Greek or other languages, preferably the Septuagint; the Deuterosis (their further tradition) is forbidden, and some denials of doctrine draw the severest penalties.",
+   "establishes": "Jews may read scripture in Greek or other languages, in Greek by the Septuagint or Aquila. The Deuterosis (their further tradition) is forbidden, and denying resurrection, judgement or angels' creation draws the severest penalties.",
    "limit": "A Christian emperor legislating for Jews, with open hostility and a wish for their conversion. It is not a Jewish account of their worship or dispute."
   }
  ]

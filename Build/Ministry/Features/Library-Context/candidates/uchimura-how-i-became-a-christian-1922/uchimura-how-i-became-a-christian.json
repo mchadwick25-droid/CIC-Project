@@ -28,8 +28,8 @@
      "words": "Jonathan  X.,  the  Author."
     },
     {
-     "line": 822,
-     "words": "Frederick,  A.,  Edwdn,  H.,  Charles,  M.,  Francis,  and  I"
+     "line": 823,
+     "words": "named  myself  Jonathan"
     }
    ]
   },
@@ -66,8 +66,8 @@
      "words": "May  1,  1895."
     },
     {
-     "line": 42,
-     "words": "Sixth  Thousandth"
+     "line": 45,
+     "words": "KEISEISH  A  TOKYO,  JAPAN  1922"
     }
    ]
   },
@@ -164,9 +164,9 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "As scanned, diary years are unreliable: an entry headed June 19, 1877 follows the June 2 baptism entry, and one headed Feb. 10, 1848 sits among 1877 entries.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "Some diary years are unreliable: the entry headed June 19, 1877 falls after the baptism on June 2 of the following year, and one headed 1848 here reads 1878 in the 1895 Revell edition.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 732,
@@ -175,6 +175,15 @@
     {
      "line": 1109,
      "words": "June  19,  1877. — Went  to  theatre  with  the"
+    },
+    {
+     "line": 860,
+     "words": "Feb.  10,  1878,  Sunday.",
+     "file": "uchimura_diary-of-a-japanese-convert_1895.txt"
+    },
+    {
+     "line": 726,
+     "words": "Entered  the  gate  of  the"
     }
    ]
   },
@@ -248,20 +257,20 @@
    "label": "Pressed by classmates into a Christian covenant",
    "ref": "Chapter Second",
    "lines": [
-    495,
-    720
+    482,
+    714
    ],
    "anchor": {
     "line": 565,
     "words": "They  forced  me  to  sign  the  covenant  given  below,"
    },
-   "speaker": "Uchimura as narrator; the covenant text is the students' document",
+   "speaker": "Uchimura as narrator; the covenant was drafted by an American teacher and signed by the students",
    "questions": [
     "C7.S1",
     "C11.S6"
    ],
-   "establishes": "How older students pressed him at sixteen to sign, what the covenant confessed, and the relief he found afterwards in belief in one God.",
-   "limit": "One convert's memory of a student circle in one college. The covenant's words are the students' pledge, not his later summary."
+   "establishes": "How older students pressed him at sixteen to sign, what the covenant confessed, and the relief he then found in belief in one God.",
+   "limit": "One convert's memory of a student circle in one college. The covenant's words are its American drafter's, adopted by those who signed."
   },
   {
    "id": "p2",
@@ -307,8 +316,8 @@
    "label": "Why the young church became independent",
    "ref": "Chapter Fourth",
    "lines": [
-    2843,
-    2920
+    2826,
+    2896
    ],
    "anchor": {
     "line": 2870,
@@ -327,8 +336,8 @@
    "label": "The atonement seen clearly",
    "ref": "Chapter Eighth, diary for March 8",
    "lines": [
-    5370,
-    5425
+    5378,
+    5406
    ],
    "anchor": {
     "line": 5378,
@@ -339,7 +348,7 @@
     "C4.S1",
     "C1.S3"
    ],
-   "establishes": "He records that the crucifixion of the Son of God answered the difficulties that had troubled him, and defends this against a philosophical objector.",
+   "establishes": "He records that the crucifixion of the Son of God answered the difficulties that had troubled him, then replies to readers who would call this a worn-out tradition.",
    "limit": "His personal experience and his own defence of it, not a general account of Japanese Christians."
   },
   {
@@ -367,7 +376,7 @@
    "ref": "Chapter Tenth",
    "lines": [
     7343,
-    7445
+    7475
    ],
    "anchor": {
     "line": 7376,
@@ -385,8 +394,8 @@
    "label": "Preaching to his own family",
    "ref": "Chapter Third, summer 1879",
    "lines": [
-    1357,
-    1390
+    1359,
+    1393
    ],
    "anchor": {
     "line": 1375,
@@ -397,8 +406,8 @@
     "C3.S7",
     "C12.S6"
    ],
-   "establishes": "As a young convert he believed unbaptized souls were in danger of hell, and worked to convert a mother, father and brother who resisted.",
-   "limit": "States what he believed then. It should not be taken as his view when he wrote."
+   "establishes": "As a young convert he believed unbaptized souls were in danger of hell. His mother was indifferent, his father opposed and a brother scornful, though his father at last promised to examine the faith.",
+   "limit": "States what he believed as a student in 1879, recalled years later. Do not assume it was still his view when he wrote."
   }
  ]
 }

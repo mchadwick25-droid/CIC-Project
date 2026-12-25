@@ -1,0 +1,419 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-opera-pars1-lat-reifferscheid-wissowa-c/on-baptism",
+ "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+ "title": "On Baptism (Tertullian, De baptismo), Latin text",
+ "row_ids": [
+  "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20--on-baptism"
+ ],
+ "work_lines": [
+  11486,
+  12446
+ ],
+ "in_brief": "A short Latin treatise by Tertullian defending water baptism and answering objections. It was prompted by a woman teacher who turned many away from baptism. It also deals with anointing, who may baptise, delaying baptism, and the best days and preparation for it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "At the close the writer asks those about to be baptised to remember 'Tertullian the sinner' in their prayers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12432,
+     "words": "tulliani peccatoris memineritis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "He writes to instruct people still being formed for baptism, and those who believed simply without examining the reasons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11490,
+     "words": "instruens tam eos qui cum maxime"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "A woman teacher of a sect the Latin calls 'Gaian' had recently carried many away with teaching that did away with baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11493,
+     "words": "atque adeo nuper conuersata"
+    },
+    {
+     "line": 11500,
+     "words": "monstrosissima, cui nec integrae quidem docendi ius erat"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "The 19th-century translation reads the sect's name as Cainite; the Latin in this edition has 'Gaiana', and some early editions give the woman the name Quintilla.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11494,
+     "words": "quaedam de Gaiana haeresi"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 56957,
+     "words": "a viper of the Cainite heresy"
+    },
+    {
+     "line": 11513,
+     "words": "DE BAPTISMO ADVERSVS QVINTILLAM"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a short treatise that explains baptism and then answers objections and practical questions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12164,
+     "words": "Nescio si quid amplius ad controuersiam baptismi"
+    },
+    {
+     "line": 12222,
+     "words": "Superest ad concludendam materiolam de obseruatione"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The author is a defender of the church's baptism against those he counts outside it, and he puts heretics' baptism outside as no true baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12170,
+     "words": "haeretici autem nullum habent consortium"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "He says he had already treated the baptism of heretics more fully in a work written in Greek.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12201,
+     "words": "sed de isto plenius iam nobis in Graeco"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "He answers appeals to Thecla from a writing falsely bearing Paul's name: an Asian presbyter composed it, was convicted, confessed, and left office.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12262,
+     "words": "sciant in Asia presbyterum, qui eam scripturam"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "A bracketed note in the 19th-century English edition dates the treatise to about 193, and disputes a suggestion that it shows Montanism.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 56972,
+     "words": "Allix suspects Montanism here"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "The English edition's introduction reports that Neander counts it among the works written before Tertullian became a Montanist, and that Kaye thinks this probable.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1062,
+     "words": "3. De Baptismo."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1099,
+     "words": "3. De Baptismo."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1095,
+     "words": "Pre-Montanist</i> (probably)"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is written in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11488,
+     "words": "Felix sacramentum aquae nostrae"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Reifferscheid and Wissowa's Latin text (CSEL 20, 1890). The held file is uncorrected scan text with the editors' notes mixed in.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "vol. XX: Q. Sept. Florent. Tertulliani Opera"
+    },
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editors say no surviving manuscript carries it; it rests on Gagneius's 1545 edition and Gelenius's of 1550, for which each used a manuscript now lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 321,
+     "words": "scripta (de baptismo, de pudicitia, de ieiunio aduersus psy"
+    },
+    {
+     "line": 322,
+     "words": "neque in A umquam fuisse constat"
+    },
+    {
+     "line": 370,
+     "words": "editionis Basileae a. 1550"
+    },
+    {
+     "line": 376,
+     "words": "librum longe incorruptissimum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editors warn that Gagneius sometimes passed off bold conjectures of his own as manuscript readings, and that Gelenius probably trusted his own wit more than his manuscript. No manuscript survives to check them here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 346,
+     "words": "inter suspectae fidei auctores numerandum esse"
+    },
+    {
+     "line": 380,
+     "words": "ficauit Gelenius, quem tamen multo plus suo ingenio"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the opening (lines 11488-11520, 'istic' with no city named there), chapters 17-20 (12222-12440) and the English edition's notes (anf03 lines 56936-57000)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A teacher against baptism, and why plain water offends",
+   "ref": "De baptismo 1-2",
+   "lines": [
+    11486,
+    11554
+   ],
+   "anchor": {
+    "line": 11493,
+    "words": "atque adeo nuper conuersata"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "He says a woman teacher has turned many from baptism, and argues that people disbelieve it because it is so simple: a dip in water and a few words.",
+   "limit": "An opponent described by a hostile writer; her own teaching is not given in her words."
+  },
+  {
+   "id": "p2",
+   "label": "Water, the Spirit and the washing of sins",
+   "ref": "De baptismo 4-6",
+   "lines": [
+    11608,
+    11773
+   ],
+   "anchor": {
+    "line": 11659,
+    "words": "ideoque nulla distinctio est"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Any water will do, sea, pool or river; once God is invoked the Spirit sanctifies it; in it sins are washed and the person is prepared to receive the Holy Spirit.",
+   "limit": "One theologian's explanation of the rite. He says the Spirit is not received in the water itself."
+  },
+  {
+   "id": "p3",
+   "label": "Anointing and laying on of hands",
+   "ref": "De baptismo 7-8",
+   "lines": [
+    11774,
+    11866
+   ],
+   "anchor": {
+    "line": 11774,
+    "words": "perungimur benedicta unctione"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "After coming up from the water the baptised are anointed with blessed oil, then hands are laid on with a blessing that calls on the Holy Spirit.",
+   "limit": "Describes the practice he knows and argues from Old Testament figures. It does not show what every church did."
+  },
+  {
+   "id": "p4",
+   "label": "Is baptism necessary?",
+   "ref": "De baptismo 12-13",
+   "lines": [
+    12002,
+    12150
+   ],
+   "anchor": {
+    "line": 12113,
+    "words": "scelestissimi illi prouocant quaestiones"
+   },
+   "speaker": "The author, answering objectors",
+   "questions": [
+    "C4.S5",
+    "C4.S1"
+   ],
+   "establishes": "Objectors say faith is enough and ask about unbaptised apostles; he answers that since Christ's death and resurrection a law of baptising has been given.",
+   "limit": "The claim that faith alone suffices belongs to the objectors, not to him."
+  },
+  {
+   "id": "p5",
+   "label": "One baptism, heretics, and baptism of blood",
+   "ref": "De baptismo 15-16",
+   "lines": [
+    12164,
+    12221
+   ],
+   "anchor": {
+    "line": 12210,
+    "words": "Est quidem nobis etiam secundum"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C4.S5",
+    "C9.S2"
+   ],
+   "establishes": "There is one washing, not repeated; heretics do not truly have it; martyrdom is a second washing that stands in for baptism or restores it when lost.",
+   "limit": "His own position, stated briefly here. He points to his fuller treatment of heretics' baptism in Greek."
+  },
+  {
+   "id": "p6",
+   "label": "Who may baptise",
+   "ref": "De baptismo 17",
+   "lines": [
+    12222,
+    12268
+   ],
+   "anchor": {
+    "line": 12228,
+    "words": "etiam laicis ius est"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C6.S1",
+    "C8.S2"
+   ],
+   "establishes": "The bishop has the right, then presbyters and deacons with his authority; laymen may in necessity; women may not teach or baptise.",
+   "limit": "One writer's ruling, argued against claims made for women; that such claims existed is shown only through his reply."
+  },
+  {
+   "id": "p7",
+   "label": "Delaying baptism, especially for little children",
+   "ref": "De baptismo 18",
+   "lines": [
+    12269,
+    12337
+   ],
+   "anchor": {
+    "line": 12322,
+    "words": "cunctatio baptismi"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C7.S1",
+    "C4.S2",
+    "C4.S5"
+   ],
+   "establishes": "He advises delay according to a person's condition and age, chiefly for little children, and also for the unmarried and widowed, given the weight of baptism.",
+   "limit": "Advice from one writer, arguing against haste. It implies some were baptising little children."
+  },
+  {
+   "id": "p8",
+   "label": "Easter, Pentecost and preparing for the water",
+   "ref": "De baptismo 19-20",
+   "lines": [
+    12356,
+    12444
+   ],
+   "anchor": {
+    "line": 12373,
+    "words": "Ingressuros baptismum orationibus crebris"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C7.S6",
+    "C7.S1",
+    "C7.S5"
+   ],
+   "establishes": "Easter and then Pentecost are the chief days, though any time will serve; candidates prepare with prayer, fasting, kneeling, night vigils and confession of past sins.",
+   "limit": "His account of good practice, addressed partly to those about to be baptised."
+  }
+ ]
+}

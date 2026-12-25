@@ -1,0 +1,455 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-opera-pars1-lat-reifferscheid-wissowa-c/on-idolatry",
+ "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+ "title": "On Idolatry (Tertullian, De idololatria), Latin text",
+ "row_ids": [
+  "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20--on-idolatry"
+ ],
+ "work_lines": [
+  2166,
+  3692
+ ],
+ "in_brief": "A Latin treatise by Tertullian arguing that idolatry reaches far beyond sacrifice, into crafts, teaching, trade, festivals, public office, army service and speech. It gives one writer's strict rulings, often against Christians who judged differently.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1890 editors print De idololatria as the second treatise in their first volume of Tertullian's works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35,
+     "words": "Q. SEPT. FLORENT. TERTYLLIANI OPERA"
+    },
+    {
+     "line": 542,
+     "words": "II. De idololatria (AB) 80"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a moral treatise that defines idolatry broadly and then warns against the many ways, open and hidden, in which God's servants fall into it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2222,
+     "words": "quot modis nobis praecauenda sit idololatriae latitudo"
+    },
+    {
+     "line": 2224,
+     "words": "nec tantum ignorata, sed etiam dissimulata subuertit"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The closing chapter says this rule is to be set before those approaching the faith and impressed on those entering it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3681,
+     "words": "haec accedentibus ad fidem proponenda"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "He writes against a narrow view. Most people, he says, think idolatry means only burning incense, sacrificing, or being bound to pagan rites or priesthoods.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2225,
+     "words": "idololatrian simpliciter existimant his solis modis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The writer takes a strict line: no craft, profession or trade that helps equip or form idols can escape the name of idolatry.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2842,
+     "words": "nulla igitur ars, nulla professio"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He still allows some things: living alongside pagans, and attending certain family ceremonies when invited for the person's sake and not for a sacrifice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3045,
+     "words": "licet conuiuere cum ethnicis"
+    },
+    {
+     "line": 3252,
+     "words": "licebit adesse in quibusdam"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Other Christians judged differently. The writer says many have come to think it pardonable to do what pagans do at times, so that God's name is not blasphemed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2983,
+     "words": "plerique iam induxerunt animo ignoscendum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The writer says he has already filled a whole volume of his own on spectacles and pleasures of that kind.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2930,
+     "words": "de spectaculis autem et uoluptatibus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "A 19th-century English edition reports that Neander counted this work as written before Tertullian's Montanism, while Kaye listed it among probably Montanist works.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1068,
+     "words": "9. De Idololatria."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1150,
+     "words": "30. De Idololatria."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1143,
+     "words": "III. Montanist (probably)."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The treatise is in Latin. To explain the word for idol it goes back to the Greek, and compares a similar Latin diminutive \"among us\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2305,
+     "words": "uocabuli interpretatio"
+    },
+    {
+     "line": 2323,
+     "words": "apud nos forma formulam fecit"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The writer quotes Enoch, whom he calls a most ancient prophet, as foretelling that demons and fallen angels' spirits would turn all creation to idolatry.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2336,
+     "words": "antecesserat Enoch praedicens"
+    },
+    {
+     "line": 3158,
+     "words": "antiquissimum propheten Enoch"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editors say the ninth-century Agobardinus manuscript lacks the end of this work from chapter 18; there they rest on the 1545 Paris edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 226,
+     "words": "lolcitria exitus (inde a c. 18"
+    },
+    {
+     "line": 319,
+     "words": "librorum de idololatria et de anima lacunae"
+    },
+    {
+     "line": 3445,
+     "words": "reliqua in A desunt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is the 1890 Vienna edition (CSEL 20) of Reifferscheid and Wissowa, held as an uncorrected scan in which apparatus and line numbers are mixed into the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "F. Tempsky; G. Freytag"
+    },
+    {
+     "line": 9,
+     "words": "Critical apparatus is interleaved with the text"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The argument is heated: idol-makers who handle the Lord's body are set beside the Jews, who laid hands on Christ only once, while these harm his body daily.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2515,
+     "words": "semel Iudaei Christo manus intulerunt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "The chapters take up particular cases in turn, among them crafts, schoolteaching, trade, festivals, door lamps, public office, soldiering and speech.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2673,
+     "words": "Quaerendum autem est etiam de ludimagistris"
+    },
+    {
+     "line": 2932,
+     "words": "de festis diebus et aliis"
+    },
+    {
+     "line": 3421,
+     "words": "Possit in isto capitulo etiam de militia"
+    },
+    {
+     "line": 3468,
+     "words": "meminisse debemus etiam in uerbis"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The editors bracket letters no longer legible in the damaged Agobardinus manuscript. In this scan those brackets often appear as stray capital L and J inside words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 243,
+     "words": "Reifferscheidius his uncinis"
+    },
+    {
+     "line": 244,
+     "words": "quibus inclusit litteras in A non iam"
+    },
+    {
+     "line": 2178,
+     "words": "qui falsis deis seruit, siLne dubjio"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the treatise, lines 2166-3692"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Idol-makers received into the church",
+   "ref": "chs. 6-7",
+   "lines": [
+    2458,
+    2519
+   ],
+   "anchor": {
+    "line": 2507,
+    "words": "Ad hanc partem zelus fidei"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "He rejects the plea of making idols without worshipping them, and laments that idol-makers receive the Lord's body, give it to others and enter the church's order.",
+   "limit": "One writer's protest. It shows that such people were admitted where he objects, not how often or where."
+  },
+  {
+   "id": "p2",
+   "label": "May a Christian teach or learn pagan literature?",
+   "ref": "ch. 10",
+   "lines": [
+    2673,
+    2767
+   ],
+   "anchor": {
+    "line": 2729,
+    "words": "fideles magis discere quam docere"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C10.S7",
+    "C11.S3",
+    "C12.S3"
+   ],
+   "establishes": "Schoolteachers must proclaim the gods and keep their festivals, so believers should not teach. Learning letters is allowed out of necessity, refusing the idolatry in them.",
+   "limit": "His ruling, answering an objection he reports. It does not show what Christian teachers or pupils actually did."
+  },
+  {
+   "id": "p3",
+   "label": "\"I have nothing to live on\"",
+   "ref": "ch. 12",
+   "lines": [
+    2848,
+    2928
+   ],
+   "anchor": {
+    "line": 2886,
+    "words": "fides famem non timet"
+   },
+   "speaker": "Tertullian, quoting objections from believers",
+   "questions": [
+    "C10.S7",
+    "C12.S6"
+   ],
+   "establishes": "He answers pleas of poverty and family need with sayings of Jesus and the apostles' example: faith does not fear hunger, and trades and family are to be left.",
+   "limit": "An exhortation. It shows the cost some pleaded, not how many gave up their work; he admits few have fulfilled it."
+  },
+  {
+   "id": "p4",
+   "label": "Pagan festivals and Christian feast days",
+   "ref": "chs. 13-14",
+   "lines": [
+    2930,
+    3089
+   ],
+   "anchor": {
+    "line": 3045,
+    "words": "licet conuiuere cum ethnicis"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S2",
+    "C7.S6"
+   ],
+   "establishes": "He blames Christians who keep Saturnalia, New Year and other pagan feasts, allows living among pagans, and points to Sunday and Pentecost as Christians' own days.",
+   "limit": "His complaint implies that some Christians joined these festivals; the strictness is his own."
+  },
+  {
+   "id": "p5",
+   "label": "Lamps and laurels, and what is Caesar's",
+   "ref": "ch. 15",
+   "lines": [
+    3091,
+    3204
+   ],
+   "anchor": {
+    "line": 3102,
+    "words": "reddenda sunt Caesari quae sunt"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S3",
+    "C9.S4",
+    "C11.S2"
+   ],
+   "establishes": "Lamps and laurels on doors are idolatry. Caesar gets the coin and God the person; obedience to rulers holds within the limits that keep Christians from idolatry.",
+   "limit": "A strict reading of a disputed custom. The brother rebuked in a vision is a report he says he knows."
+  },
+  {
+   "id": "p6",
+   "label": "Family ceremonies, slaves and officials at sacrifices",
+   "ref": "chs. 16-17",
+   "lines": [
+    3206,
+    3304
+   ],
+   "anchor": {
+    "line": 3255,
+    "words": "ad sacerdotium et sacrificium uocatus non ibo"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S2",
+    "C8.S3"
+   ],
+   "establishes": "He permits attending private ceremonies, but not helping at sacrifice; believing slaves, freedmen and officials attending their superiors must not hand over wine or assist.",
+   "limit": "One teacher's casuistry about duties to others; it does not show how slaves in fact managed."
+  },
+  {
+   "id": "p7",
+   "label": "Can a believer hold public office?",
+   "ref": "chs. 17-18",
+   "lines": [
+    3269,
+    3419
+   ],
+   "anchor": {
+    "line": 3269,
+    "words": "hinc proxime disputatio oborta est"
+   },
+   "speaker": "Tertullian, reporting a recent dispute",
+   "questions": [
+    "C9.S3",
+    "C9.S4"
+   ],
+   "establishes": "He reports a recent dispute, doubts office can be held without idolatry, rejects appeals to Joseph and Daniel, and argues that Christ refused worldly rank and power.",
+   "limit": "His side of a live argument. The end of chapter 18 survives only through the 1545 printing."
+  },
+  {
+   "id": "p8",
+   "label": "Can a Christian be a soldier?",
+   "ref": "ch. 19",
+   "lines": [
+    3421,
+    3436
+   ],
+   "anchor": {
+    "line": 3432,
+    "words": "omnem postea militem dominus"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "He denies that a believer may serve, even in the lower ranks without sacrifice or death sentences: the Lord, disarming Peter, unbelted every soldier.",
+   "limit": "One short ruling by one writer. It answers a question and appeals to biblical soldiers that show the matter was argued."
+  }
+ ]
+}

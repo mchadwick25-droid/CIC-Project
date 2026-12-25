@@ -1,0 +1,368 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-quae-supersunt-t1-apologetica-lat-oehle/apology-apologeticus",
+ "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+ "title": "The Apology (Apologeticum)",
+ "row_ids": [
+  "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853--apology-apologeticus"
+ ],
+ "work_lines": [
+  10970,
+  31055
+ ],
+ "in_brief": "A Latin defence of Christians addressed to Roman officials. It attacks condemnation for the name alone, answers charges, explains belief and describes the gatherings, gifts and daily life of Christians. Its date is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Oehler's 1853 edition prints the Apologeticum among the works of Tertullian.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Quinti Septimii Florentis Tertulliani quae supersunt omnia, Tomus I"
+    },
+    {
+     "line": 1202,
+     "words": "4.  Apologeticum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The work addresses the rulers of the Roman empire who sit publicly to give judgment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11034,
+     "words": "Romani  imperii  antistites"
+    },
+    {
+     "line": 11035,
+     "words": "praesidentibus   ad  iudicandum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The writer complains that Christians alone are not allowed to speak in their own defence, and that only the confession of the name is wanted, not an inquiry into crimes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11589,
+     "words": "Sed  Christianis  solis"
+    },
+    {
+     "line": 11595,
+     "words": "confessio  nominis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a defence of Christians, answering charges against them and describing what their gatherings actually do.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25955,
+     "words": "negotia  Christianae  factionis"
+    },
+    {
+     "line": 25956,
+     "words": "bona  ^ostendam"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The writer speaks as one of the Christians, saying 'we', and argues their side against Roman officials.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25956,
+     "words": "Corpus  sumus  de  conscientia"
+    },
+    {
+     "line": 20863,
+     "words": "et  vobis  torquentibus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The writer reports that Pliny, governing a province, consulted the emperor Trajan about Christians, and quotes the sense of Trajan's reply.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11654,
+     "words": "Plinius  enim  Secundus  cum  provinciam  regeret"
+    },
+    {
+     "line": 11726,
+     "words": "Tunc  Traianus  rescripdt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The English edition held here calls the date much disputed: proposals run from 198 to 217.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 959,
+     "words": "The date of the <i>Apology</i>, however, is"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 964,
+     "words": "different authorities vary from"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The same editor notes a view that To the Nations is earlier and the Apology a kind of new edition of it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 968,
+     "words": "consider the latter as a kind of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11034,
+     "words": "Si  non  licet  vobis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Oehler's 1853 Latin text with a list of manuscript and printed witnesses; its scan mixes the apparatus and commentary into the lines.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10978,
+     "words": "codicem  scriptani  Parisiensem"
+    },
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The charges of child killing and other crimes appear here as things said against Christians, which the writer is answering. They are not admissions.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11649,
+     "words": "nihil  tale,  cum  aeque"
+    },
+    {
+     "line": 11650,
+     "words": "quot  quisque  iam  infanticidia  degustasset"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the opening and the end of the Latin, lines 10970-11150 and 30850-31055, and the English editor's notes near its date"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Condemned for the name alone",
+   "ref": "chs. 1-2",
+   "lines": [
+    11034,
+    11960
+   ],
+   "anchor": {
+    "line": 11654,
+    "words": "Plinius  enim  Secundus  cum  provinciam  regeret"
+   },
+   "speaker": "Tertullian, writing to Roman officials",
+   "questions": [
+    "C9.S1",
+    "C9.S3"
+   ],
+   "establishes": "The writer argues that Christians are condemned unheard, and cites Trajan's reply to Pliny: not to seek them out, but to punish those brought forward.",
+   "limit": "An advocate's account of legal practice, written to expose it as inconsistent. The scan is rough."
+  },
+  {
+   "id": "p2",
+   "label": "The soul's own witness to one God",
+   "ref": "ch. 17",
+   "lines": [
+    18651,
+    18866
+   ],
+   "anchor": {
+    "line": 18864,
+    "words": "testimonium  animae"
+   },
+   "speaker": "Tertullian, writing to Roman officials",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "God is called invisible and beyond grasp, yet the soul's everyday exclamations are offered as witness to the one God.",
+   "limit": "An argument to outsiders from common speech. It is one writer's reasoning."
+  },
+  {
+   "id": "p3",
+   "label": "Jesus: death under Pilate and rising",
+   "ref": "ch. 21",
+   "lines": [
+    20540,
+    20870
+   ],
+   "anchor": {
+    "line": 20760,
+    "words": "tertia  die  concassa  repente  terra"
+   },
+   "speaker": "Tertullian, writing to Roman officials",
+   "questions": [
+    "C1.S3",
+    "C1.S4"
+   ],
+   "establishes": "The writer tells outsiders how Jesus was handed to Pilate, buried under guard, found gone from the tomb on the third day, and taken up to heaven.",
+   "limit": "A retelling for Roman officials by a believer, not an independent record of the events."
+  },
+  {
+   "id": "p4",
+   "label": "Prayer for emperors",
+   "ref": "chs. 30-32",
+   "lines": [
+    23355,
+    24030
+   ],
+   "anchor": {
+    "line": 23998,
+    "words": "maior  necessitas  nobis  orandi  pro  impefatoribus"
+   },
+   "speaker": "Tertullian, writing to Roman officials",
+   "questions": [
+    "C9.S3",
+    "C7.S3"
+   ],
+   "establishes": "Christians pray to the true God for the emperors' long life and the empire's safety, partly because they believe the empire holds back the world's violent end.",
+   "limit": "A statement made to rulers to answer the charge of disloyalty."
+  },
+  {
+   "id": "p5",
+   "label": "How many Christians there are",
+   "ref": "ch. 37",
+   "lines": [
+    25540,
+    25730
+   ],
+   "anchor": {
+    "line": 25647,
+    "words": "urbes,  insolas,  .castella"
+   },
+   "speaker": "Tertullian, writing to Roman officials",
+   "questions": [
+    "C9.S1",
+    "C12.S3"
+   ],
+   "establishes": "The writer claims Christians have filled cities, towns, camps and the senate, leaving only the temples, yet do not take up arms against their enemies.",
+   "limit": "A rhetorical claim of numbers made to impress officials, not a count."
+  },
+  {
+   "id": "p6",
+   "label": "What a Christian gathering does",
+   "ref": "ch. 39",
+   "lines": [
+    25955,
+    27512
+   ],
+   "anchor": {
+    "line": 26591,
+    "words": "stipem  menstnia  die"
+   },
+   "speaker": "Tertullian, writing to Roman officials",
+   "questions": [
+    "C7.S4",
+    "C6.S1",
+    "C10.S2",
+    "C10.S4"
+   ],
+   "establishes": "Gatherings pray, read scripture and admonish; approved elders preside; voluntary monthly gifts feed and bury the poor and help orphans, the old and prisoners; a modest common meal follows.",
+   "limit": "One writer's favourable picture for outsiders, written to show the group is harmless."
+  },
+  {
+   "id": "p7",
+   "label": "Living among everyone else",
+   "ref": "ch. 42",
+   "lines": [
+    28136,
+    28330
+   ],
+   "anchor": {
+    "line": 28145,
+    "words": "Navigamus  et  nos"
+   },
+   "speaker": "Tertullian, writing to Roman officials",
+   "questions": [
+    "C12.S1",
+    "C10.S7",
+    "C11.S2"
+   ],
+   "establishes": "Christians use the same markets, baths and trades as others and sail, serve as soldiers and farm with them, while keeping away from certain festivals and shows.",
+   "limit": "An answer to the charge of being useless to society; it describes what the writer defends."
+  },
+  {
+   "id": "p8",
+   "label": "The blood of Christians is seed",
+   "ref": "ch. 50",
+   "lines": [
+    30900,
+    31055
+   ],
+   "anchor": {
+    "line": 30954,
+    "words": "semen  est  sanguis"
+   },
+   "speaker": "Tertullian, writing to Roman officials",
+   "questions": [
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "The writer says Christians multiply whenever they are cut down, and that their endurance draws onlookers to ask what lies behind it.",
+   "limit": "A closing challenge to persecutors, a claim about effect rather than a measured fact."
+  }
+ ]
+}

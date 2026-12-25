@@ -10,7 +10,7 @@
   57,
   21517
  ],
- "in_brief": "G. G. Coulton's 1907 English selection from the chronicle of Salimbene, a Franciscan writing in 1284, woven into Coulton's own argument and other sources. Check who is speaking, and remember that Coulton reorders and trims the friar's text.",
+ "in_brief": "G. G. Coulton's 1907 English selection from the chronicle of Salimbene, a Franciscan writing in the 1280s, woven into Coulton's own argument and other sources. Check who is speaking, and remember that Coulton reorders and trims the friar's text.",
  "claims": [
   {
    "id": "c1",
@@ -49,13 +49,21 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "In the passages Coulton translates, Salimbene says he is writing in 1284, forty-six years after he entered the Order.",
+   "statement": "Salimbene says he is writing in 1284, forty-six years after he entered the Order. Other entries are dated 1287, and Coulton says the last event referred to belongs to May 1288.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 2832,
      "words": "say  :  for  it  is  46  years  to-day,  Saturday  the  Feast  of  St.  Gilbert,"
+    },
+    {
+     "line": 11710,
+     "words": "in  this  year  1287"
+    },
+    {
+     "line": 9993,
+     "words": "is  a  Papal  Bull  of  May  14,  1288"
     }
    ]
   },
@@ -194,7 +202,7 @@
   {
    "id": "c12",
    "field": "perspective",
-   "statement": "Coulton judges that Salimbene is often partial but shows it naively, and that he stands comparison with independent documents.",
+   "statement": "Coulton judges that Salimbene is partial here and there but shows it naively, and that he stands comparison with independent documents.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -220,12 +228,38 @@
      "words": "end  in  Joachim  as  a  prophet,  even  after  he  had  long  given  up"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "Coulton says Salimbene spent his old age in his native Emilia, mainly at Reggio and Montefalcone, near Parma.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9987,
+     "words": "native  province  of  Emilia"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Coulton reports that the present manuscript breaks off, and that the author's own heading shows it once held more.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11756,
+     "words": "present  manuscript  breaks  off"
+    }
+   ]
   }
  ],
  "gaps": [
   {
-   "field": "place",
-   "looked_in": "preface, chapter I and the entry-anniversary passage, lines 112-1090 and 2800-2839, for where Salimbene was when he wrote"
+   "field": "date",
+   "looked_in": "lines 9985-9998 and 11755-11765, for when Salimbene stopped writing and died; Coulton reports only guesses, about 1288 to 1290"
   }
  ],
  "passages": [
@@ -299,13 +333,13 @@
     "line": 4840,
     "words": "be  noted  that  the  conservation  of  religious  Orders  lieth  in  the"
    },
-   "speaker": "Salimbene, in Coulton's translation",
+   "speaker": "Salimbene, in Coulton's translation, with some parts summarised by Coulton",
    "questions": [
     "C6.S1",
     "C6.S8"
    ],
-   "establishes": "He argues that religious orders are kept sound by changing superiors often, and attacks abbots and prelates who eat and drink apart from those under them.",
-   "limit": "A partisan Franciscan's complaint, aimed partly at other orders; it shows his view, not how all houses lived."
+   "establishes": "He argues that religious orders are kept sound by changing superiors often, and attacks abbots and other superiors who eat and drink better than those under them.",
+   "limit": "One Franciscan's complaint about his own order and others; it shows his view, not how all houses lived. \"Prelates\" here means officials of religious orders."
   },
   {
    "id": "p5",
@@ -321,11 +355,11 @@
    },
    "speaker": "Salimbene, in Coulton's translation",
    "questions": [
-    "C3.S8"
+    "C6.S5"
    ],
-   "establishes": "Friars pressed him to study Joachim and read prophecies of the crusade's failure from those books, while a learned friend told him to have no faith in them.",
-   "limit": "His retrospect on a movement he later left. The passage also reports a friar's imprisonment and death.",
-   "read_with": "Lines 8053-8062 for when he gave the doctrine up."
+   "establishes": "Two friars pressed him to study Joachim and foretold the crusade's failure from those books; a learned friend warned him off. One of the two, Gerardino, later died in the order's prison for his book.",
+   "limit": "His retrospect on a movement he later left. He defends the order's punishment of Gerardino, whose own side is not given.",
+   "read_with": "Lines 8059-8062 for when he gave the doctrine up."
   },
   {
    "id": "p6",
@@ -364,6 +398,25 @@
    ],
    "establishes": "After famine and plague, townspeople of all ranks scourged themselves in procession, made peace, restored goods and confessed; refusers were treated as limbs of Satan.",
    "limit": "An approving participant's account of towns he knew; some rulers kept the movement out."
+  },
+  {
+   "id": "p8",
+   "label": "Antichrist already born, says Gerard",
+   "ref": "Chapter XIII",
+   "lines": [
+    8069,
+    8199
+   ],
+   "anchor": {
+    "line": 8081,
+    "words": "to  him  '  My  question  is  of  Antichrist"
+   },
+   "speaker": "Salimbene, reporting his talk with Gerard of Borgo San Donnino, in Coulton's translation",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Gerard tells him Antichrist is already born and is the reigning King of Castile. Salimbene mocks this, and later advises burning Gerard's book.",
+   "limit": "One friar's prediction, told by a former sympathiser after it had failed. Salimbene still calls Gerard friendly, modest and devout."
   }
  ]
 }

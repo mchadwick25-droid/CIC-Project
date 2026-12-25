@@ -211,10 +211,14 @@
   {
    "id": "c13",
    "field": "perspective",
-   "statement": "The hero comes to hold that the gospel of love cannot be separated from material life, and says his principles are those of Christian Socialism.",
+   "statement": "The hero turns to Christ, comes to hold that the gospel of love cannot be separated from material life, and says his principles are those of Christian Socialism.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 12603,
+     "words": "to profess himself a disciple"
+    },
     {
      "line": 13695,
      "words": "the gospel of love must"
@@ -227,7 +231,7 @@
   },
   {
    "id": "c14",
-   "field": "relationship",
+   "field": "date",
    "statement": "The preface was written after Fukumoto's death in July 1923, and says a third volume of the story was then expected.",
    "basis": "editor",
    "confidence": "Documented",
@@ -239,6 +243,44 @@
     {
      "line": 568,
      "words": "engaged on a third volume"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "In two places a word is left blank. The notes say the blank is in the original and apparently refers to the Emperor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2914,
+     "words": "blank is in the original"
+    },
+    {
+     "line": 20122,
+     "words": "blank is in the original"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "The preface says Kagawa was secretary of the Japan Labour Federation, called himself a Guild Socialist and held strictly to non-resistance.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 524,
+     "words": "Labour Federation"
+    },
+    {
+     "line": 532,
+     "words": "Guild Socialist"
+    },
+    {
+     "line": 535,
+     "words": "principle of non-resistance"
     }
    ]
   }
@@ -271,7 +313,7 @@
    "ref": "ch. XXXII",
    "lines": [
     13465,
-    13542
+    13516
    ],
    "anchor": {
     "line": 13490,
@@ -281,7 +323,7 @@
    "questions": [
     "C2.S6"
    ],
-   "establishes": "Friends hold a farewell prayer meeting; Eiichi feels held and immersed in God, his fever leaves him, and he holds to his call to work among the poor.",
+   "establishes": "Friends hold a farewell prayer meeting. Sure that his call to work among the poor means he will not die, Eiichi feels held by and immersed in God, and his fever leaves him.",
    "limit": "One character's experience told in fiction; it shows how the novel pictures knowing God, not that healing happens."
   },
   {
@@ -360,7 +402,7 @@
    "questions": [
     "C15.S5"
    ],
-   "establishes": "Questioned about a match works strike, Eiichi says he stands for Christian socialism, fair pay and workers' organisations, denies wanting revolution, and returns to the slums.",
+   "establishes": "Questioned about a strike, Eiichi says he stands for Christian Socialism, fair pay and workers' organisations and does not necessarily want a revolution; he is let go for now and returns to the slums.",
    "limit": "A chapter taken from the continuation of the story; a fictional examination, not a court record."
   }
  ]

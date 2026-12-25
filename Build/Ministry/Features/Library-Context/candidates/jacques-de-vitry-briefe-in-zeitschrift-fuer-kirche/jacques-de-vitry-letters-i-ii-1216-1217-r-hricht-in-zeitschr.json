@@ -1,0 +1,461 @@
+{
+ "schema_version": 1,
+ "work_key": "jacques-de-vitry-briefe-in-zeitschrift-fuer-kirche/jacques-de-vitry-letters-i-ii-1216-1217-r-hricht-in-zeitschr",
+ "file": "jacques-de-vitry_briefe-in-zeitschrift-fuer-kirchengeschichte-14-lat-deu_rohricht1894.txt",
+ "title": "Jacques de Vitry, first two letters from the East, 1216-1217 (ed. Röhricht)",
+ "row_ids": [
+  "jacques-de-vitry_briefe-in-zeitschrift-fuer-kirchengeschichte-14-lat-deu_rohricht1894--jacques-de-vitry-letters-i-ii-1216-1217-r-hricht-in-zeitschrift"
+ ],
+ "work_lines": [
+  5856,
+  6813
+ ],
+ "in_brief": "Two Latin letters from a new bishop of Acre to friends. They tell of his journey through Italy, the crossing, and his preaching in Acre and along the coast. His judgements on Eastern Christians, Muslims and local Latins are sharp and one-sided.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Each letter is in the name of J., humble minister of the church of Acre. Röhricht's article identifies him as Jacques de Vitry.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5860,
+     "words": "Carissimis ^ sibi in Christo J(acobus), divina sustinente"
+    },
+    {
+     "line": 6124,
+     "words": "et conventui de Auuiria, J., divina ^ miseratione"
+    },
+    {
+     "line": 5625,
+     "words": "Briefe des Jacobas de Vitriaco"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Röhricht says Jacques began as a crusade preacher, was then bishop of Acre and last cardinal bishop of Frascati, and died in 1240.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5636,
+     "words": "der anfangs Kreuzprediger, dann Bischof von Accon und zuletzt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "These are personal letters to friends, with news of his journey through Italy, the crossing, and his preaching in Acre and along the coast, and requests for prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5919,
+     "words": "yeni in ciyitatem qaamdam Mediolanensem"
+    },
+    {
+     "line": 6516,
+     "words": "seribere volui, ut sit yobis commune gaudium de profectu meo"
+    },
+    {
+     "line": 6553,
+     "words": "mus etemal Prinsqoam autem per gratiam Dei toto tempore"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Röhricht dates the first letter to October 1216 and the second to the end of March 1217.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5856,
+     "words": "L Octob. 1216. Editio"
+    },
+    {
+     "line": 6116,
+     "words": "n. Sab finem Martii 1217"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "The first letter ends with him aboard ship at Genoa, asking prayers to reach Acre; the second is written from Acre.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6112,
+     "words": "som. Yos antem iostanter orate pro me et pro meis"
+    },
+    {
+     "line": 6732,
+     "words": "Nunc autem in civitate Acconensi frequenter ad mare"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The second letter is addressed to Lutgard of Saint-Trond, his special friend, and the convent the text calls Auuiria; the first to friends it calls dearest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6123,
+     "words": "Domine Lntgardi de Sancto Trudone, amice sue specialissime"
+    },
+    {
+     "line": 5860,
+     "words": "Carissimis ^ sibi in Christo J(acobus)"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "In the second letter he writes to keep friendship alive over distance, to tell how he fares, and to ask for his friends' prayers and news.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6126,
+     "words": "Tideant Denm deornm ^ in Syon. Mentes, quas Spiritns sanctns"
+    },
+    {
+     "line": 6517,
+     "words": "et de meis defectibus communis passio. Yos autem de statu"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer speaks as a new Latin bishop and crusade preacher who expects the pilgrim army and wants sinners converted and the Holy Land recovered.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6357,
+     "words": "crucis, facta confessione, receperunt"
+    },
+    {
+     "line": 6452,
+     "words": "mulieribus vero cruce signaüs injunxi"
+    },
+    {
+     "line": 6550,
+     "words": "tenebraa orientales illnminare dignetor et negotium Terre sancte"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "He condemns local Latins, clergy, Eastern Christians and Muslim teaching in strong terms, and reports his own preaching as widely successful. All of this is his own word.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6389,
+     "words": "pemiciosis exemplis totam civitatem cormmpobaui"
+    },
+    {
+     "line": 6391,
+     "words": "scribas et pbariseos inveni"
+    },
+    {
+     "line": 6554,
+     "words": "hyemali ?erbum Domini Acconensibus seminayi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Both letters are in Latin; the article around them is in German.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5860,
+     "words": "Carissimis ^ sibi in Christo J(acobus), divina sustinente"
+    },
+    {
+     "line": 5671,
+     "words": "sie eine Hauptquelle des fQnften Ereuzzuges"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Röhricht's 1894 printing gives the Latin with variant readings below. The scan is uncorrected: letters are often misread and the variant notes break into the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5675,
+     "words": "Paul Biant in den Stand gesetzt, die Texte mit einem"
+    },
+    {
+     "line": 5856,
+     "words": "L Octob. 1216. Editio"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Röhricht names a thirteenth-century Ghent manuscript for the first letter, and Brussels and Ghent manuscripts for the second. Saint-Genois had printed both before.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5856,
+     "words": "L Octob. 1216. Editio"
+    },
+    {
+     "line": 6119,
+     "words": "Codices: Bruxellensis"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "He calls Marie d'Oignies his mother and had put her finger in a chest, which, he reports, kept his mule from going under in a flooded river.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5913,
+     "words": "flaminis ferebator, alias, in qno matris mee, Marie de Oegnies"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "He frames his experience in Scripture, quoting the First Letter to Timothy on a bishop's qualities and Acts on the early church's one heart and soul.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5878,
+     "words": "episcopum esse irreprehensibilem"
+    },
+    {
+     "line": 6014,
+     "words": "multitndinis credentium erat cor unnm et anima nna"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "These two letters are the first instalment of Röhricht's edition. He speaks of seven letters and calls them a main source for the Fifth Crusade.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "this volume has the first instalment"
+    },
+    {
+     "line": 5671,
+     "words": "sie eine Hauptquelle des fQnften Ereuzzuges"
+    },
+    {
+     "line": 5677,
+     "words": "den sieben Briefen, welche die persönlichen Erlebnisse des Autors"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Röhricht notes that the Brussels manuscript lacks what follows the remark on Christians living among Muslims. Of his two manuscripts, only the Ghent one has the rest of the second letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6535,
+     "words": "Sequentia deuderantur in codice B"
+    },
+    {
+     "line": 6119,
+     "words": "Codices: Bruxellensis"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A river, a relic and the Humiliati of Milan",
+   "ref": "Letter I",
+   "lines": [
+    5905,
+    5935
+   ],
+   "anchor": {
+    "line": 5912,
+    "words": "Udus ex cophinis ' meis plenns libris inter nndas"
+   },
+   "speaker": "Jacques, to friends",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "A flood swept away a chest of his books, later recovered, while another holding Marie's finger kept his mule afloat. In Milan he found heresy strong and praises the Humiliati, who live by manual work.",
+   "limit": "His own story and judgement; the account of Milan comes from a few days there."
+  },
+  {
+   "id": "p2",
+   "label": "A dead pope stripped, a new pope, permissions won",
+   "ref": "Letter I",
+   "lines": [
+    5935,
+    5992
+   ],
+   "anchor": {
+    "line": 5938,
+    "words": "Corpus autem eins fere nudum et fetidum in ecclesia"
+   },
+   "speaker": "Jacques, eyewitness at Perugia",
+   "questions": [
+    "C6.S2",
+    "C8.S1"
+   ],
+   "establishes": "He saw Pope Innocent's body stripped and unburied; Honorius was elected; Jacques was consecrated and obtained preaching licence and leave for religious women to live together and encourage one another.",
+   "limit": "One new bishop's account of his dealings. The permissions are as he reports them."
+  },
+  {
+   "id": "p3",
+   "label": "Curial business and the Friars Minor",
+   "ref": "Letter I",
+   "lines": [
+    5992,
+    6033
+   ],
+   "anchor": {
+    "line": 5998,
+    "words": "banty qui fratres minores yocabantur"
+   },
+   "speaker": "Jacques, to friends",
+   "questions": [
+    "C8.S1",
+    "C10.S3"
+   ],
+   "establishes": "Tired of court business, he finds comfort in rich lay men and women who left all: men go into towns by day to win souls; women live by manual work near cities.",
+   "limit": "An outside admirer's picture, with his own hope about prelates and the end of the world. It is not the movement's own rule."
+  },
+  {
+   "id": "p4",
+   "label": "Jacobites and Syrian Christians in Acre",
+   "ref": "Letter II",
+   "lines": [
+    6285,
+    6350
+   ],
+   "anchor": {
+    "line": 6287,
+    "words": "Jacobite cum arcbiepiscopo ^ suo, qui more Judeorum parvulos"
+   },
+   "speaker": "Jacques, describing other Christians",
+   "questions": [
+    "C7.S2",
+    "C7.S5"
+   ],
+   "establishes": "He reports circumcision, confession practices, the one-finger sign, leavened bread and married clergy, and says both groups promised change after he preached through interpreters.",
+   "limit": "A Latin bishop's hostile outside view. It does not give these churches' own voice, and the promises are his report."
+  },
+  {
+   "id": "p5",
+   "label": "Vice in Acre, and enslaved Muslims refused baptism",
+   "ref": "Letter II",
+   "lines": [
+    6359,
+    6470
+   ],
+   "anchor": {
+    "line": 6419,
+    "words": "christiani Sarracenis servis ^^ baptismum negabant"
+   },
+   "speaker": "Jacques, describing Acre",
+   "questions": [
+    "C8.S3",
+    "C7.S1",
+    "C8.S4"
+   ],
+   "establishes": "He denounces broken marriages, murders, brothels and clergy; says masters refused baptism to enslaved Muslims so as to keep compelling them; then reports crowds confessing and some Muslims coming to baptism.",
+   "limit": "A preacher's indictment followed by his own success story. Figures such as one in a thousand are rhetoric."
+  },
+  {
+   "id": "p6",
+   "label": "A bishop's day in Acre",
+   "ref": "Letter II",
+   "lines": [
+    6511,
+    6553
+   ],
+   "anchor": {
+    "line": 6520,
+    "words": "citns, sie ordinayi, quod, summo diliculo missa celebrata"
+   },
+   "speaker": "Jacques, on himself",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Fear of Muslims has kept him from the holy places. He says mass at dawn, hears confessions, visits the sick, hears orphans' and widows' cases, and is often too tired to pray at night.",
+   "limit": "His arrangement while waiting for the army, not a general rule for bishops."
+  },
+  {
+   "id": "p7",
+   "label": "A preaching tour among Christians living under Muslim rule",
+   "ref": "Letter II",
+   "lines": [
+    6553,
+    6735
+   ],
+   "anchor": {
+    "line": 6558,
+    "words": "canteSy ut ipsos caritatis intuitu yisitarem"
+   },
+   "speaker": "Jacques, on his own journey",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "As Lent neared he travelled the coast, at times under armed escort, preached through interpreters, warned wavering Christians against Muhammad's teaching, baptised two Muslims and escaped an Assassin.",
+   "limit": "His own narrative of crowds and conversions. Much of the escort and welcome came from lords and military orders."
+  },
+  {
+   "id": "p8",
+   "label": "Muslim sects, other Christians and the hoped-for conversion",
+   "ref": "Letter II",
+   "lines": [
+    6747,
+    6813
+   ],
+   "anchor": {
+    "line": 6776,
+    "words": "norum et Sarracenorum, quum poteram, predicabam"
+   },
+   "speaker": "Jacques, to Lutgard and her community",
+   "questions": [
+    "C11.S4",
+    "C11.S6"
+   ],
+   "establishes": "He sketches divisions among Muslims, the Assassins and other groups, the beliefs he ascribes to Syrians, Nestorians, Jacobites and Maronites, and his preaching and Arabic letters.",
+   "limit": "Much is hearsay and polemic, partly from a merchant. It is not evidence of what these people held about themselves."
+  }
+ ]
+}

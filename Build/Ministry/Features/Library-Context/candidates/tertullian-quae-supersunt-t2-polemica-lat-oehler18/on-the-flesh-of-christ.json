@@ -1,0 +1,319 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-quae-supersunt-t2-polemica-lat-oehler18/on-the-flesh-of-christ",
+ "file": "tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt",
+ "title": "On the Flesh of Christ",
+ "row_ids": [
+  "tertullian_quae-supersunt-t2-polemica-lat_oehler1853--on-the-flesh-of-christ"
+ ],
+ "work_lines": [
+  24737,
+  27322
+ ],
+ "in_brief": "A Latin treatise arguing that Christ had a real human body, born of the virgin, against Marcion, Apelles and Valentinus. The author says this secures the resurrection of our own flesh and calls the work a preface to a second treatise on that.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work opens by saying that those who attack the resurrection of the flesh also put Christ's flesh in doubt, and asks whether it existed, where it came from and what it was like.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24742,
+     "words": "merito ^Christi quoque camem"
+    },
+    {
+     "line": 24748,
+     "words": "Caro quaeritur"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 44662,
+     "words": "that he might deny the flesh of Christ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The English edition's note says the author wrote against heretics who denied that Christ's flesh was real, or was the same as human flesh, fearing that it would prove the resurrection of the body.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 44626,
+     "words": "This was written by our author in"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 44627,
+     "words": "confutation of certain heretics who denied"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The writer says he had already answered Marcion elsewhere, putting Marcion's own gospel to the proof, and points to a larger treatise of rules against all heresies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 44748,
+     "words": "treatise availed ourselves more fully of these prescriptive rules"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 45208,
+     "words": "Apelles hear what was our answer to Marcion"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "It argues that Christ's flesh was real, was born of the virgin and was human in nature, and it argues this against Marcion, Apelles and Valentinus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24750,
+     "words": "nostrae resurrectioni. Marcion, ut"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 46519,
+     "words": "flesh was not. The resurrection"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The ending calls this work a general preface to a second one, on the resurrection of our own flesh.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 46519,
+     "words": "The resurrection, however, of our own flesh will have to"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 46521,
+     "words": "present one, which serves as a general preface"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "A scholar reported in the English volume argues that it appeared before Book V of Against Marcion, because it quotes Book IV and the work on the resurrection follows it. No year is given there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 729,
+     "words": "appears from its second chapter to have been"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 731,
+     "words": "he quotes a passage from the fourth book against"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 728,
+     "words": "affirm that Book v. appeared apart from the rest"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Marcion, Apelles and Valentinus appear here through their opponent's account. He calls Marcion a 'murderer of truth' and 'most wicked of men', so this is not their own statement of belief.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 25325,
+     "words": "hic ^^i^espoBde, interfector veritatis"
+    },
+    {
+     "line": 25331,
+     "words": "Scelestissime **bominum, qui interemptofes excusas dei"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work held here is in Latin. The English volume also holds a translation by Dr. Holmes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24740,
+     "words": "Qui fidem resurrectionis ante istos"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 44633,
+     "words": "[Translated by Dr. Holmes.]"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The Latin is Oehler's edition, tome II, which lists the manuscript and early editions behind its readings. The held scan is uncorrected, and variant notes are mixed with the text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24717,
+     "words": "A significat codicem mana ezaratam Parisiensem"
+    },
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the opening and conclusion (anf03 lines 44626-44700 and 46504-46585) and the general introduction (anf03 lines 610-1430)"
+  },
+  {
+   "field": "place",
+   "looked_in": "the note heading the treatise (anf03 lines 44626-44633) and the general introduction (anf03 lines 610-1430)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Christ's flesh matters for our resurrection",
+   "ref": "ch. 1",
+   "lines": [
+    24737,
+    24775
+   ],
+   "anchor": {
+    "line": 24748,
+    "words": "Caro quaeritur"
+   },
+   "speaker": "The treatise's writer",
+   "questions": [
+    "C3.S6",
+    "C11.S7"
+   ],
+   "establishes": "Sets out the dispute: if Christ's flesh was human and rose, our flesh can rise too, so opponents deny or recast his flesh.",
+   "limit": "The writer's framing of his opponents' motives. It announces the argument and does not yet prove it."
+  },
+  {
+   "id": "p2",
+   "label": "Whatever was handed down, believe",
+   "ref": "ch. 2",
+   "lines": [
+    24880,
+    24897
+   ],
+   "anchor": {
+    "line": 24890,
+    "words": "crede quod traditum est"
+   },
+   "speaker": "The writer, addressing Marcion",
+   "questions": [
+    "C6.S4",
+    "C11.S7"
+   ],
+   "establishes": "Challenges Marcion to show his authority for cutting out the birth stories, and tells an ordinary Christian to believe what was handed down.",
+   "limit": "One polemical challenge. It does not set out who hands down the teaching or how."
+  },
+  {
+   "id": "p3",
+   "label": "God loved human birth and flesh",
+   "ref": "ch. 4",
+   "lines": [
+    25109,
+    25163
+   ],
+   "anchor": {
+    "line": 25159,
+    "words": "Certe Christus dilexit hominem illum"
+   },
+   "speaker": "The writer, addressing Marcion",
+   "questions": [
+    "C1.S6"
+   ],
+   "establishes": "Against disgust at pregnancy and birth, says Christ loved the human being formed in the womb and loved his birth and flesh with him.",
+   "limit": "The vivid description of the womb is thrown back at Marcion's disgust. It is rhetoric in a quarrel, not medical teaching."
+  },
+  {
+   "id": "p4",
+   "label": "The Son of God was crucified and died",
+   "ref": "ch. 5",
+   "lines": [
+    25315,
+    25396
+   ],
+   "anchor": {
+    "line": 25378,
+    "words": "Crucifixus est ^dei fiiius"
+   },
+   "speaker": "The writer, addressing Marcion",
+   "questions": [
+    "C1.S3",
+    "C1.S4",
+    "C1.S2"
+   ],
+   "establishes": "Insists God was truly crucified, died and rose, calls this believable because it is foolish to the world, and speaks of two substances, God and man.",
+   "limit": "A paradox argued against an unreal Christ. 'Believable because inept' answers Marcion; by itself it is no general theory of faith."
+  },
+  {
+   "id": "p5",
+   "label": "A body of earth like ours, without beauty",
+   "ref": "ch. 9",
+   "lines": [
+    25976,
+    26045
+   ],
+   "anchor": {
+    "line": 26039,
+    "words": "Adeo nec humanae honeslatis"
+   },
+   "speaker": "The treatise's writer",
+   "questions": [
+    "C1.S6"
+   ],
+   "establishes": "Says Christ's flesh showed nothing strange, that people wondered only at his words and works, and that his body lacked even human beauty.",
+   "limit": "The remark on his looks rests on contempt shown him, the sufferings and, the writer says, the prophets. It is not an eyewitness description."
+  },
+  {
+   "id": "p6",
+   "label": "Mary's belief undoes what Eve believed",
+   "ref": "ch. 17",
+   "lines": [
+    26645,
+    26674
+   ],
+   "anchor": {
+    "line": 26665,
+    "words": "Crediderat Eva serpenti"
+   },
+   "speaker": "The treatise's writer",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Argues the virgin birth: as death's word entered Eve while a virgin, God's word of life entered a virgin; Eve believed the serpent, Mary believed Gabriel.",
+   "limit": "A figural argument by one writer, made to show why Christ was born of a virgin. It is not about praying to Mary."
+  }
+ ]
+}

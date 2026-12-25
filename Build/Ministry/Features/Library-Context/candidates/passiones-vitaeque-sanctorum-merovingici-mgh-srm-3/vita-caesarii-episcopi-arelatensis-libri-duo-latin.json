@@ -1,0 +1,439 @@
+{
+ "schema_version": 1,
+ "work_key": "passiones-vitaeque-sanctorum-merovingici-mgh-srm-3/vita-caesarii-episcopi-arelatensis-libri-duo-latin",
+ "file": "passiones-vitaeque-sanctorum-merovingici-mgh-srm-3-lat_krusch1896.txt",
+ "title": "The Life of Caesarius, bishop of Arles, in two books (Latin)",
+ "row_ids": [
+  "passiones-vitaeque-sanctorum-merovingici-mgh-srm-3-lat_krusch1896--vita-caesarii"
+ ],
+ "work_lines": [
+  36186,
+  39655
+ ],
+ "in_brief": "A Latin Life of Caesarius of Arles in two books, written after his death by bishops and clergy who had seen him at work, for Caesaria and her nuns. It is admiring, tells many wonders, and is hostile to Arians and Jews. Krusch traces all the manuscripts to one damaged copy.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The second book opens in the names of the priest Messianus and the deacon Stephanus, who credit bishops with the earlier part. The volume's contents list names these as Cyprian, Firminus and Viventius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 408,
+     "words": "libri duo auctoribus Cypriano"
+    },
+    {
+     "line": 38252,
+     "words": "presbyter et Stephanus diaconus» dixerunt"
+    },
+    {
+     "line": 38262,
+     "words": "et ea quae de ipso superius adscripta"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "In the first book a writer calls himself a sinner and a witness to the bishop's conduct. Krusch prints the name Cyprian there, noting that one manuscript supplies it and the rest omit it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37985,
+     "words": "testis sum ego peccator Cyprianus"
+    },
+    {
+     "line": 35807,
+     "words": "peccator (Cyprianus add. 3)"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The prologue addresses the virgin Caesaria and the company of nuns in her charge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36188,
+     "words": "reverenda nobis virgo Caesaria"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The writers say Caesaria asked them to set down the life and conduct of Caesarius, founder of her community, from the beginning.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36189,
+     "words": "institutoris vestri ab exordio"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a saint's Life in two books. The writers draw on what Caesarius told them, what they saw, and reports from his priests and deacons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36197,
+     "words": "ipsius beatissimi domni1 nobis narratione"
+    },
+    {
+     "line": 36199,
+     "words": "discipulorum suorum relatione prolata"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "genre",
+   "statement": "Messianus and Stephanus set out to tell the bishop's miracles in the second book, beginning with a deacon's daughter restored after his prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38327,
+     "words": "miracula quae a nobis sunt referenda"
+    },
+    {
+     "line": 38398,
+     "words": "reversa estk ad se puella"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writers are admiring disciples. They ask readers not to fault their plain style, since his works and virtues give light and ornament enough.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36205,
+     "words": "quod stilus noster videtur pompa verborum"
+    },
+    {
+     "line": 36207,
+     "words": "lux sufficit eius operum et ornamenta virtutum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The account is partisan: it speaks of the depravity of Arian teaching and of the savagery of the Jews.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36844,
+     "words": "Arriani dogmatis pravitatem"
+    },
+    {
+     "line": 37068,
+     "words": "saeva Iudaeorum immanitas"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The Life is in Latin. The writers say they chose simple, truthful speech over worldly display, out of regard for the nuns who would read it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36205,
+     "words": "quod stilus noster videtur pompa verborum"
+    },
+    {
+     "line": 36210,
+     "words": "ut nihil fucatum, nihil mundana"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The 1896 editor, Bruno Krusch, puts Caesarius's death in 542, on the day before Saint Augustine's commemoration.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35238,
+     "words": "30 anni pleni praeterierant 8, cum a. 542"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "The Life was written after his death, while a second Caesaria headed the convent and Arles was under King Childebert.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38054,
+     "words": "quae nunc superest Caesaria"
+    },
+    {
+     "line": 37201,
+     "words": "gloriosissimi regis Childeberti"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Krusch identifies Messianus as the notary who went with Caesarius to Italy in 513. The prologue says Messianus and Stephanus served him from their youth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35838,
+     "words": "Messianus presbyter, qui in Caesarii comitatu notarii officio"
+    },
+    {
+     "line": 36200,
+     "words": "quis ei ab adole"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Krusch thinks the three bishops wrote the first book outside Arles, though he supposes they had once belonged to its clergy.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 35830,
+     "words": "librum priorem extra"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Krusch reports few surviving manuscripts, none older than the eleventh century. Some passages stand in only one of them, whose copyist he says often changed the text; he still judged those passages genuine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35905,
+     "words": "pauci sunt neque saec. XI. superant"
+    },
+    {
+     "line": 36077,
+     "words": "librarium 3 frequenter proprio Marte textum immutasse"
+    },
+    {
+     "line": 36115,
+     "words": "locos illos aliosque minime recusandos esse duxi"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Krusch says the copy behind all the manuscripts was so damaged that in many places the true reading can only be guessed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35983,
+     "words": "Exemplar, ex quo omnes libri pendent, ita corruptum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is Krusch's Latin edition of 1896. The held file is uncorrected scan text, with introduction, footnotes and variant readings mixed into the work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36117,
+     "words": "quos praeter 1 b omnes ipse contuleram"
+    },
+    {
+     "line": 13,
+     "words": "Raw, uncorrected djvu OCR"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the prologue and chapters read in Books I and II, and Krusch's introduction, lines 34508-36180; only his supposition on Book I was found"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Daily office, preaching and lay people singing psalms",
+   "ref": "Book I, chs. 15-19",
+   "lines": [
+    36587,
+    36743
+   ],
+   "anchor": {
+    "line": 36687,
+    "words": "ut laicorum popularitas psalmos et hymnos"
+   },
+   "speaker": "Caesarius's disciples",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "He set up daily sung prayer in St Stephen's, handed care of church lands to stewards and deacons, preached, and pressed lay people to sing psalms and hymns, in Greek or Latin, instead of chatting.",
+   "limit": "Disciples praising one bishop's practice at Arles. It shows what he urged; it does not show how far lay people complied."
+  },
+  {
+   "id": "p2",
+   "label": "A house for the sick and help for the poor",
+   "ref": "Book I, ch. 20",
+   "lines": [
+    36744,
+    36800
+   ],
+   "anchor": {
+    "line": 36744,
+    "words": "eis et spatiosissimam"
+   },
+   "speaker": "Caesarius's disciples",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "He provided a large house with beds, costs and a carer who could treat the sick, and told his attendant to watch for poor people waiting at the door.",
+   "limit": "One bishop's provision, told in praise. Krusch's notes show the closing part, on King Alaric's gifts and tax relief, rests on one manuscript."
+  },
+  {
+   "id": "p3",
+   "label": "Accused of treason during the siege of Arles",
+   "ref": "Book I, chs. 29-31",
+   "lines": [
+    36990,
+    37116
+   ],
+   "anchor": {
+    "line": 37043,
+    "words": "Iudaeis praesertim et"
+   },
+   "speaker": "Caesarius's disciples",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "After a kinsman deserts to the besiegers, Caesarius is seized, with Jews and heretics leading the outcry. A Jew's letter to the enemy is then found, and the writers blame Jews generally.",
+   "limit": "A hostile account by the bishop's followers. It is evidence of their anti-Jewish speech, not an independent record of what Arles' Jews did."
+  },
+  {
+   "id": "p4",
+   "label": "Church silver spent to ransom captives",
+   "ref": "Book I, chs. 32-33",
+   "lines": [
+    37117,
+    37149
+   ],
+   "anchor": {
+    "line": 37140,
+    "words": "nolunt dare insensibile argentum aut"
+   },
+   "speaker": "Caesarius's disciples, quoting Caesarius",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Faced with crowds of captives, he spends church vessels to redeem them, argues that Christ gave himself to redeem people, and answers clergy who object.",
+   "limit": "The argument as his disciples report it, about ransoming captives rather than slavery in general. The writers say some praised it without imitating him. The scan of the opening lines is badly damaged."
+  },
+  {
+   "id": "p5",
+   "label": "A convent for his sister Caesaria",
+   "ref": "Book I, ch. 35",
+   "lines": [
+    37205,
+    37219
+   ],
+   "anchor": {
+    "line": 37216,
+    "words": "ita retrusae, ut usque"
+   },
+   "speaker": "Caesarius's disciples",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "He recalls his sister from a Marseilles convent to head a new one. Women join, give up property and family, and stay enclosed until death.",
+   "limit": "Men writing about the founder, though for the nuns. These are not the women's own words about their life."
+  },
+  {
+   "id": "p6",
+   "label": "Deacons read homilies; sermons against old customs",
+   "ref": "Book I, chs. 54-55",
+   "lines": [
+    37820,
+    37980
+   ],
+   "anchor": {
+    "line": 37897,
+    "words": "paganissimos ritus contraque"
+   },
+   "speaker": "Caesarius's disciples, quoting Caesarius",
+   "questions": [
+    "C7.S4",
+    "C13.S6"
+   ],
+   "establishes": "He had priests and deacons preach and read homilies, and wrote sermons against drunkenness, fortune-tellers, New Year rites and worship at trees and springs, sending them abroad.",
+   "limit": "His policy and his targets as disciples describe them. Condemnation shows the customs were a concern, not how common they were."
+  },
+  {
+   "id": "p7",
+   "label": "Dispute over grace and free will",
+   "ref": "Book I, ch. 60",
+   "lines": [
+    38073,
+    38154
+   ],
+   "anchor": {
+    "line": 38074,
+    "words": "gratia praedicandi"
+   },
+   "speaker": "Caesarius's disciples",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Opponents suspect his teaching on grace; bishops meet at Valence; his envoys argue that no one can advance unless God's grace calls first; Pope Boniface confirms his statement.",
+   "limit": "One side's telling of a disputed question, written to vindicate him. The opponents' case is not given in their words."
+  },
+  {
+   "id": "p8",
+   "label": "His last visit to the nuns, death and mourning",
+   "ref": "Book II, chs. 45-50",
+   "lines": [
+    39486,
+    39655
+   ],
+   "anchor": {
+    "line": 39501,
+    "words": "septuagesimum tertium gereret totius vitae"
+   },
+   "speaker": "Caesarius's disciples",
+   "questions": [
+    "C12.S5",
+    "C13.S5"
+   ],
+   "establishes": "Ill in his seventy-third year, he is carried to comfort the nuns and dies soon after. Crowds seize his clothes as relics, and Christians and Jews alike lament.",
+   "limit": "A devotional death scene by followers. The account of everyone's grief is praise, not a measured report."
+  }
+ ]
+}

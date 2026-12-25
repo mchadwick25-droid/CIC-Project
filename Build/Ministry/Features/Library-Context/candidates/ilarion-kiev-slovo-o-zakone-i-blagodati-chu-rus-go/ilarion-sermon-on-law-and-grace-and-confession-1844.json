@@ -10,18 +10,22 @@
   101,
   4209
  ],
- "in_brief": "A sermon setting Christian grace against the Mosaic law, praising Vladimir for bringing Rus' to Christ, and ending in prayer. The 1844 editor argues that Ilarion, later metropolitan of Kiev, wrote it. His signed confession of faith follows. The edition adds a Russian translation.",
+ "in_brief": "A sermon setting Christian grace against the Mosaic law, praising Vladimir for bringing Rus' to Christ, and ending in prayer. The 1844 editor argues that Ilarion, metropolitan of Kiev, wrote it. His signed confession of faith follows. The edition adds a Russian translation.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The 1844 editor argues the sermon should belong to Ilarion, metropolitan of Kiev, from its manuscript setting, its likeness to his confession, and its character.",
+   "statement": "The 1844 editor argues the sermon should belong to Ilarion, metropolitan of Kiev. He points to its closing prayer, known in 1555 under Ilarion's name, its likeness to his confession, and its quality.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 706,
      "words": "должно принадлежать Илар!ову Митрополиту"
+    },
+    {
+     "line": 694,
+     "words": "Митрополита Шларона Рус"
     }
    ]
   },
@@ -45,7 +49,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The editor dates the sermon to Yaroslav's lifetime, since it speaks of him and his wife Irina as living. He puts Irina's death in 1050.",
+   "statement": "The editor dates the sermon to Yaroslav's lifetime. It speaks of his wife Irina, who he says died in 1050, as living, and names a gate church that Nestor puts under 1037.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -56,6 +60,10 @@
     {
      "line": 206,
      "words": "Все с1е могло быть"
+    },
+    {
+     "line": 227,
+     "words": "упоминается о создани церкви"
     }
    ]
   },
@@ -183,6 +191,10 @@
     {
      "line": 146,
      "words": "роятно ‚ въ ХУТ в., разными почерками"
+    },
+    {
+     "line": 911,
+     "words": "водимъ разныя чтен!я"
     }
    ]
   },
@@ -206,7 +218,7 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "The editor reports that a later Volhynian chronicler borrowed the preacher's praise of Vladimir, with some changes, to praise Prince Vladimir Vasilkovich.",
+   "statement": "Others reused the sermon. The editor says a Volhynian chronicler borrowed its praise of Vladimir for a later prince; Cross, in 1930, says the Primary Chronicle took Biblical quotations from it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -217,6 +229,11 @@
     {
      "line": 235,
      "words": "воспользовался, съ нЪкоторою перемфною"
+    },
+    {
+     "file": "russian-primary-chronicle_cross1930.txt",
+     "line": 5810,
+     "words": "but borrowed bodily from the Slovo"
     }
    ]
   },
@@ -251,6 +268,10 @@
     {
      "line": 759,
      "words": "Вотъ все, чтб известно 0бъ Шлар!онз"
+    },
+    {
+     "line": 824,
+     "words": "Епископовъ. Долго ли"
     }
    ]
   },
@@ -268,6 +289,20 @@
     {
      "line": 143,
      "words": "Въ такомъ полномъ видЪ опо находится"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "Cross, in 1930, thought the sermon was apparently prompted by discussions about making Vladimir a saint, and whether his conversion came from Greek influence or his own initiative.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "russian-primary-chronicle_cross1930.txt",
+     "line": 5802,
+     "words": "apparently inspired by contemporary discussions regarding the canon"
     }
    ]
   }
@@ -422,8 +457,7 @@
    "speaker": "The preacher praying for his people (Ilarion, on the editor's argument)",
    "questions": [
     "C7.S3",
-    "C7.S7",
-    "C14.S3"
+    "C7.S7"
    ],
    "establishes": "A prayer as a flock newly gathered from idolatry: it confesses sin, asks protection from war, famine and captivity, and seeks help through Mary and the saints.",
    "limit": "A set prayer in the first person plural. The editor finds nearly the same prayer in an old New Year service."
@@ -442,6 +476,7 @@
    },
    "speaker": "Ilarion, by name in the signature",
    "questions": [
+    "C1.S2",
     "C2.S3",
     "C2.S8",
     "C13.S5"

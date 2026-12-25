@@ -1,0 +1,326 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-quae-supersunt-t1-apologetica-lat-oehle/on-the-apparel-of-women-de-cultu-feminarum",
+ "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+ "title": "On the Apparel of Women (De cultu feminarum)",
+ "row_ids": [
+  "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853--on-the-apparel-of-women-de-cultu-feminarum"
+ ],
+ "work_lines": [
+  64413,
+  67376
+ ],
+ "in_brief": "Two Latin books urging Christian women to dress simply and leave aside gold, gems, dyes and face paint. The writer roots his case in Eve's sin, the fallen angels of Enoch, modesty, humility and readiness for martyrdom.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Oehler prints these two books in his volume of Tertullian's works, under the title De cultu feminarum.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Quinti Septimii Florentis Tertulliani quae supersunt omnia, Tomus I"
+    },
+    {
+     "line": 64423,
+     "words": "DE CVLTV FEMINARVM LIBER I."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Oehler reports that the Agobard manuscript lacks the first part of Book 1, up to about the middle of chapter 5.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64424,
+     "words": "hoc ipto enim abett prior pars primi libri"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "His note says other manuscripts and printed editions head the book On Women's Dress (De habitu muliebri) instead.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64427,
+     "words": "inseriptionem huius libri praeferunt DE HABITV MVLIEBRI"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The books address Christian women as most beloved sisters and as handmaids of the living God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64417,
+     "words": "sorores dilectissimae"
+    },
+    {
+     "line": 65629,
+     "words": "Ancillae dei vivi"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Each book is a moral exhortation about women's dress and ornament, arguing from Scripture and from nature that a Christian woman should look plainly modest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64416,
+     "words": "Si tanta in terris moraretur fides"
+    },
+    {
+     "line": 65629,
+     "words": "Ancillae dei vivi"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He tells women that each of them is an Eve and the devil's gateway, so they should dress as mourners and penitents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64531,
+     "words": "Tu es diaboli ianua"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "He argues for accepting the writing of Enoch, though he says some do not receive it because it is outside the Jewish collection.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64796,
+     "words": "Sdo scripturam Enoch, quae hunc ordinem angelis dedit"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The writer says he has already issued a volume of his own about the pleasures of public shows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65383,
+     "words": "ODines istae profanae spectaculorum saecularium Toluptates"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The note Oehler prints suggests the occasion was the sense that the end was near, under very harsh imperial edicts against Christians.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 64462,
+     "words": "qood Tivendi tempora Cbristianis tonc"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "A note in the nineteenth-century English edition held here says the work was written about 202.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1485,
+     "words": "Written about",
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64416,
+     "words": "Si tanta in terris moraretur fides"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The text here is Oehler's Latin of 1853, scanned by machine, with variant readings and notes mixed among the lines.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Leipzig: T. O. Weigel, 1853"
+    },
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan is rough, breaks words and mixes notes into the text; check any wording against a clean edition before quoting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 64416,
+     "words": "Si tanta in terris moraretur fides"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the Latin of both books, lines 64413-67376, including the mention of Rome in Book 1, chapter 7, and the anf04 heading, lines 1485-1486"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Eve and the case for penitent dress",
+   "ref": "Book I, ch. 1",
+   "lines": [
+    64413,
+    64630
+   ],
+   "anchor": {
+    "line": 64531,
+    "words": "Tu es diaboli ianua"
+   },
+   "speaker": "Tertullian, to Christian women",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "He argues that women share Eve's guilt, so ornament is out of place for one who should live as a penitent.",
+   "limit": "One writer's harsh reading of Genesis, addressed to women; it is not a church rule."
+  },
+  {
+   "id": "p2",
+   "label": "The fallen angels and the writing of Enoch",
+   "ref": "Book I, chs. 2-3",
+   "lines": [
+    64631,
+    64902
+   ],
+   "anchor": {
+    "line": 64796,
+    "words": "Sdo scripturam Enoch"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C5.S1"
+   ],
+   "establishes": "He traces gems, dyes and cosmetics to angels who fell, and argues that Enoch should be accepted, pointing also to Jude's testimony.",
+   "limit": "His own argument for Enoch; he concedes that some do not receive it."
+  },
+  {
+   "id": "p3",
+   "label": "Pleasing only a husband, and face paint",
+   "ref": "Book II, chs. 4-5",
+   "lines": [
+    66022,
+    66190
+   ],
+   "anchor": {
+    "line": 66024,
+    "words": "solis maritis vestris placere debetis"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "He says wives need please only their husbands, that neither believing nor unbelieving husbands require beauty, and that painting the face offends the Creator.",
+   "limit": "His advice to married women; it does not show how women actually dressed."
+  },
+  {
+   "id": "p4",
+   "label": "Men too, and restraint for the rich",
+   "ref": "Book II, chs. 8-9",
+   "lines": [
+    66580,
+    66800
+   ],
+   "anchor": {
+    "line": 66642,
+    "words": "vestitum quoque et rdiqua"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C12.S2",
+    "C10.S1"
+   ],
+   "establishes": "He faults men's own grooming too, and asks women of wealth, birth or rank to limit display and use riches as though not using them.",
+   "limit": "He allows that some must dress richly; he asks for limits, not one plain garment for all."
+  },
+  {
+   "id": "p5",
+   "label": "Why a Christian woman goes out",
+   "ref": "Book II, ch. 11",
+   "lines": [
+    67008,
+    67140
+   ],
+   "anchor": {
+    "line": 67080,
+    "words": "aliqui ex frairibus"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "He says she has no temples or shows to attend, and goes out to visit a sick brother, for the sacrifice, or to hear God's word.",
+   "limit": "An ideal of conduct that he argues for; it lists serious reasons only, not every errand."
+  },
+  {
+   "id": "p6",
+   "label": "Dress and readiness for martyrdom",
+   "ref": "Book II, ch. 13",
+   "lines": [
+    67208,
+    67376
+   ],
+   "anchor": {
+    "line": 67265,
+    "words": "Timeo ceryicem , ne margaril"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S2",
+    "C12.S2"
+   ],
+   "establishes": "He argues that soft luxury unfits women for chains and sword, and that Christians are to prepare for hardship, now more than ever.",
+   "limit": "An exhortation using images of chains and sword in a time he sees as dangerous; not a report of events."
+  }
+ ]
+}

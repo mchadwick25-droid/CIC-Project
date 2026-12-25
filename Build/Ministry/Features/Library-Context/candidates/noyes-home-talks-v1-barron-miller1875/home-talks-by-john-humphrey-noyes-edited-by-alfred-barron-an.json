@@ -1,0 +1,378 @@
+{
+ "schema_version": 1,
+ "work_key": "noyes-home-talks-v1-barron-miller1875/home-talks-by-john-humphrey-noyes-edited-by-alfred-barron-an",
+ "file": "noyes_home-talks-v1_barron-miller1875.txt",
+ "title": "Home-Talks by John Humphrey Noyes, Volume I",
+ "row_ids": [
+  "noyes_home-talks-v1_barron-miller1875--home-talks-by-john-humphrey-noyes-edited-by-alfred-barron"
+ ],
+ "work_lines": [
+  133,
+  13551
+ ],
+ "in_brief": "Talks John Humphrey Noyes gave to his community, chosen by two editors and published at Oneida in 1875. The editors say they were informal home discourses, most later revised by Noyes. They treat the Bible, salvation from sin, prayer, and life held in common.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names John Humphrey Noyes as author of the talks, and Alfred Barron and George Noyes Miller as editors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 141,
+     "words": "JOHN HUMPHREY NOYES."
+    },
+    {
+     "line": 149,
+     "words": "ALFRED BARRON AND GEORGE NOYES MILLER."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editors' preface is dated February 1875 at the Oneida Community; the scan reads an impossible day, the 30th. The preface does not date each talk.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 357,
+     "words": "Community, February 30, 1875."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The editors call these familiar discourses, spoken at home without formality or pre-arrangement, and not to be pictured as pulpit sermons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 279,
+     "words": "The familiar discourses contained in this volume were"
+    },
+    {
+     "line": 282,
+     "words": "imagination to connect them with anything like a pulpit"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The editors say the talks began in Putney, Vermont, and continued at Oneida, in Brooklyn, at Wallingford, Connecticut, and at Joppa on Oneida Lake.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 285,
+     "words": "They began in Putney"
+    },
+    {
+     "line": 288,
+     "words": "there was nothing"
+    },
+    {
+     "line": 292,
+     "words": "then at Wallingford, Connecticut,"
+    },
+    {
+     "line": 295,
+     "words": "and last of all at Joppa"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The editors say the talks were first reported from memory and long-hand notes, and verbatim once phonography was in use.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 315,
+     "words": "They were at first reported from memory and from"
+    },
+    {
+     "line": 316,
+     "words": "such notes as could be taken in long hand"
+    },
+    {
+     "line": 317,
+     "words": "they have been reported verbatim"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The editors say Noyes had been revising the talks as they appeared in the Oneida Circular, and that the volume is mostly taken from these revised talks.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 318,
+     "words": "For two or three years past, Mr. Noyes has been revising"
+    },
+    {
+     "line": 321,
+     "words": "that the present volume has been mostly"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The editors say Noyes did not initiate the publication, and that the selection is a small part of all the talks.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 320,
+     "words": "which are but a small part"
+    },
+    {
+     "line": 324,
+     "words": "no wise due to its author"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The editors say the talks may seem like talk of the initiated to the initiated, though they hope other thoughtful readers will find meaning in them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 339,
+     "words": "fore seem like the talk of the initiated to the initiated"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The editors write as members and admirers: they say the spirit of the Home-Talks has always been the life of the Oneida Community.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 334,
+     "words": "The spirit of the Home-Talks has always been the life"
+    },
+    {
+     "line": 335,
+     "words": "of the Oneida Community."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Noyes calls himself wholly devoted to the administration, his figure for God's government of the world, and says he and his hearers call themselves Bible men.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1046,
+     "words": "I am wholly devoted to the administration."
+    },
+    {
+     "line": 1048,
+     "words": "We call ourselves Bible"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Noyes teaches that Christ has already come a second time, taking away the first church, while the Bible and the Holy Spirit remain in the world.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9207,
+     "words": "Christ at his Second Coming"
+    },
+    {
+     "line": 9210,
+     "words": "was withdrawn into the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The book is in English. The held copy is a Google scan with fair OCR, uncorrected, so words and headings are sometimes garbled.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 279,
+     "words": "The familiar discourses contained in this volume were"
+    },
+    {
+     "line": 1024,
+     "words": "g^ding it to salvation"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The editors say Noyes gave no talks from the start of 1854 to late 1863, after which they resumed in a somewhat different key.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 307,
+     "words": "the beginning of 1854 to the latter part of 1863"
+    },
+    {
+     "line": 308,
+     "words": "Noyes was silent, but not inactive"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Volume I, published by the Community at Oneida; the editors name it so in expectation of further selections from the same source.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 169,
+     "words": "PUBLISHED BY THE COMMUNITY."
+    },
+    {
+     "line": 323,
+     "words": "same source we call it Volume I."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "preface, lines 275-357; no place is given for the individual talks sampled"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Loyalty to God's government; what the Bible is for",
+   "ref": "Talk 'Our Party'",
+   "lines": [
+    1000,
+    1180
+   ],
+   "anchor": {
+    "line": 1011,
+    "words": "there have always been two opposing"
+   },
+   "speaker": "John Humphrey Noyes",
+   "questions": [],
+   "establishes": "Noyes sets an administration party of God against an opposition of idolatry, worldliness and unbelief, and asks each hearer to join the first.",
+   "limit": "One leader's picture of history, spoken to his own community."
+  },
+  {
+   "id": "p2",
+   "label": "The Bible as a present voice",
+   "ref": "Talk 'The Bible a Live Book'",
+   "lines": [
+    2951,
+    3055
+   ],
+   "anchor": {
+    "line": 2955,
+    "words": "but whether it is inspired now"
+   },
+   "speaker": "John Humphrey Noyes",
+   "questions": [
+    "C5.S3a"
+   ],
+   "establishes": "Noyes says the chief question is which spirit speaks through the Bible now; it may hold mistakes, even misplaced books, yet as a whole carry God's inspiration.",
+   "limit": "One leader's argument, using Spiritualist ideas of clairvoyance. It is not a rule of textual study."
+  },
+  {
+   "id": "p3",
+   "label": "What to do with the Bible's imperfections",
+   "ref": "Talk 'Imperfections of the Bible'",
+   "lines": [
+    5564,
+    5683
+   ],
+   "anchor": {
+    "line": 5566,
+    "words": "with the imperfections"
+   },
+   "speaker": "John Humphrey Noyes",
+   "questions": [
+    "C5.S3a"
+   ],
+   "establishes": "Noyes answers critics: the Bible's main history and its doctrine of God's present working are true, and outward imperfections guard against worshipping the book.",
+   "limit": "His own apologetic, answering objections he states for infidels, astronomers, geologists and literary critics."
+  },
+  {
+   "id": "p4",
+   "label": "Salvation from sin through baptism of the Spirit",
+   "ref": "Talk 'Salvation from Sin'",
+   "lines": [
+    8969,
+    9442
+   ],
+   "anchor": {
+    "line": 8972,
+    "words": "explained in the sixth chapter of Romans"
+   },
+   "speaker": "John Humphrey Noyes",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Noyes teaches that believers reckon themselves dead to sin, that the Spirit was poured on all humanity at Pentecost, and that Christ's Second Coming is past.",
+   "limit": "His reading of Romans 6 and Acts, as he understands Paul. It shows his teaching, not what members experienced."
+  },
+  {
+   "id": "p5",
+   "label": "Prayer as watching, lying down",
+   "ref": "Talk 'How and Where to Pray'",
+   "lines": [
+    9445,
+    9642
+   ],
+   "anchor": {
+    "line": 9449,
+    "words": "tempted to tell a little of my experience"
+   },
+   "speaker": "John Humphrey Noyes",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Noyes describes prayer as meditation and watching on the Lord more than petition, and recommends the bed as the place for it.",
+   "limit": "He offers it as his own experience, not as an example others must copy; it is not evidence of members' practice."
+  },
+  {
+   "id": "p6",
+   "label": "Communism as the principle of the family",
+   "ref": "Talk 'Family Communism'",
+   "lines": [
+    11072,
+    11151
+   ],
+   "anchor": {
+    "line": 11074,
+    "words": "COMMUNISM, dreadful bugbear"
+   },
+   "speaker": "John Humphrey Noyes",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "Noyes argues that every family lives by holding in common, that love between non-relatives founds it, and that in the spirit of Pentecost, science and inspiration can organize such communism on the grandest scale.",
+   "limit": "An argument for his community's way of life. It does not describe how property or households were arranged there."
+  }
+ ]
+}

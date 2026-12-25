@@ -10,7 +10,7 @@
   1420,
   15505
  ],
- "in_brief": "A dialogue on the soul's way to freedom in God, written in French by an unknown author and put into English by M.N. The translator inserted explanations. Its bold statements about virtues and prayer need care.",
+ "in_brief": "A dialogue on the soul's way to freedom in God, written in French by an author its 1927 editor calls unknown, and put into English by M.N. The translator inserted explanations. The editor warns that some passages can be read as Pantheism or Quietism.",
  "claims": [
   {
    "id": "c1",
@@ -32,18 +32,23 @@
   {
    "id": "c2",
    "field": "uncertainty",
-   "statement": "Condemned propositions printed by Langlois from Marguerite Porete's book closely resemble this book on leaving the virtues and on consolations. This suggests, without proving, one work.",
+   "statement": "Extracts printed by Langlois from the condemned book of Marguerite Porete, burnt at Paris in 1310, closely match this text on the virtues, nature and consolations. This suggests, without proving, one work.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 16162,
-     "words": "adniehilata dat licentiam virtutibus nec est amplius in earum servitute",
+     "line": 16061,
+     "words": "brûlée à Paris",
      "file": "porete_marguerite-in-revue-historique-54-fra_langlois1894.txt"
     },
     {
-     "line": 16119,
-     "words": "Quel était le livre dangereux",
+     "line": 16125,
+     "words": "quod anima adnihilata in amore Conditoris",
+     "file": "porete_marguerite-in-revue-historique-54-fra_langlois1894.txt"
+    },
+    {
+     "line": 16162,
+     "words": "adniehilata dat licentiam virtutibus nec est amplius in earum servitute",
      "file": "porete_marguerite-in-revue-historique-54-fra_langlois1894.txt"
     },
     {
@@ -53,13 +58,17 @@
     {
      "line": 6300,
      "words": "receive in love without desiring"
+    },
+    {
+     "line": 4014,
+     "words": "giveth to nature all that she asketh"
     }
    ]
   },
   {
    "id": "c3",
    "field": "date",
-   "statement": "The editor dates the work roughly from its approval by Godfrey of Fontaines, who appears to have died in 1306. She places M.N.'s English towards the end of the fourteenth century.",
+   "statement": "The editor puts the work at the end of the thirteenth century, from its approval by Godfrey of Fontaines, who appears to have died in 1306. She puts M.N.'s English late in the fourteenth.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -74,6 +83,10 @@
     {
      "line": 1952,
      "words": "towards the end of the fourteenth century"
+    },
+    {
+     "line": 1813,
+     "words": "belongs to the end of the thirteenth century"
     }
    ]
   },
@@ -125,6 +138,10 @@
     {
      "line": 1537,
      "words": "and it appears that they are"
+    },
+    {
+     "line": 1431,
+     "words": "together with a Latin translation made from"
     }
    ]
   },
@@ -142,6 +159,10 @@
     {
      "line": 2941,
      "words": "thereof have been mistaken, therefore, if"
+    },
+    {
+     "line": 1926,
+     "words": "sail from one unknown sea into another"
     }
    ]
   },
@@ -271,17 +292,17 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "Lines on giving nature all it asks or wanting no masses are glossed by the translator as no licence for sin or for abandoning these practices.",
+   "statement": "The editor says some passages verge on Pantheism and Quietism and may be read that way. She judges that the book as a whole tells against that reading, and annotates them.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 4096,
-     "words": "it should not be so taken that"
+     "line": 2790,
+     "words": "verges on Pantheism and on its corollary"
     },
     {
-     "line": 4137,
-     "words": "Now God forbid that"
+     "line": 2794,
+     "words": "The general impression is against this reading"
     }
    ]
   },
@@ -320,7 +341,7 @@
   },
   {
    "id": "p2",
-   "label": "Three readers approve but warn",
+   "label": "Three readers' verdicts on the book",
    "ref": "Author's Prologue",
    "lines": [
     3056,
@@ -332,7 +353,7 @@
    },
    "speaker": "The author, reporting John of Querayn, Dom Frank and Godfrey of Fontaines",
    "questions": [],
-   "establishes": "Three named churchmen are said to approve the book, while urging that it be guarded because readers might abandon their own way for one they cannot reach.",
+   "establishes": "Three named churchmen are said to have read the book without blame. The friar and Godfrey urge that few should see it; Godfrey fears readers might leave their own way for one they cannot reach.",
    "limit": "The prologue's own report; the editor draws some details about the three from the Latin version. It is no official church ruling."
   },
   {
@@ -348,9 +369,7 @@
     "words": "She taketh leave of virtues"
    },
    "speaker": "The soul, then translator M.N. explaining",
-   "questions": [
-    "C4.S1"
-   ],
+   "questions": [],
    "establishes": "The soul says she is free of her servitude to the virtues. M.N. explains that she now has them as their mistress, without the former painful struggle.",
    "limit": "A claim about souls far advanced in this book's scheme. The mild explanation is the translator's gloss, not the author's."
   },

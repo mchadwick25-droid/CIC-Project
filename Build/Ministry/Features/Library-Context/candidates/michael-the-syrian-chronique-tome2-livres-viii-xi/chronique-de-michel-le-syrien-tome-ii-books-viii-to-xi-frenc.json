@@ -11,7 +11,7 @@
   73,
   51297
  ],
- "in_brief": "A patriarch's compiled chronicle in French translation, Books VIII to XI, beginning with the accession of Arcadius. It gathers older writers and speaks for the side that rejected Chalcedon. Later columns, sources and copyists need watching.",
+ "in_brief": "Books VIII to XI of a universal chronicle by a patriarch of Antioch, in Chabot's French, beginning with the accession of Arcadius. It compiles older writers and speaks for the side that rejected Chalcedon. An 'I' may be a copied source's, some quoted letters are judged forged, and the scan mixes the page's columns.",
  "claims": [
   {
    "id": "c1",
@@ -43,7 +43,7 @@
   {
    "id": "c3",
    "field": "genre",
-   "statement": "This volume holds Books VIII to XI of a universal chronicle. Book VIII opens at the accession of Arcadius, Honorius and Yezdegerd.",
+   "statement": "This volume holds Books VIII to XI of a universal chronicle. Book VIII opens at the accession of Arcadius, Honorius and Yezdegerd; Book XI's closing note ends its span at the Greek year 1087.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -54,6 +54,10 @@
     {
      "line": 31186,
      "words": "Le Livre onzième commence"
+    },
+    {
+     "line": 40743,
+     "words": "puis Van 922 des Grecs, jusqu'à Van 1087"
     }
    ]
   },
@@ -144,7 +148,7 @@
   {
    "id": "c9",
    "field": "transmission",
-   "statement": "A scribe's note says Moses of Tyre copied the copy Michel wrote by hand, and that the scribe then copied Moses's copy.",
+   "statement": "A scribe's note says Moses of Tyre copied the copy Michel wrote by hand, and that the scribe then copied Moses's copy. Chabot identifies the scribe as the deacon Bar Çauma, of the Edessa manuscript.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -155,13 +159,17 @@
     {
      "line": 16235,
      "words": "le vénérable Moïse de Tyr a transcrit"
+    },
+    {
+     "line": 16259,
+     "words": "C'est le diacre Bar Çauma, auteur du ms. d'Édesse"
     }
    ]
   },
   {
    "id": "c10",
    "field": "edition",
-   "statement": "Chabot published this volume as a French translation of the Syriac; its Syriac text belongs to another volume, and his bold numbers follow the Syriac pages.",
+   "statement": "Chabot published this French translation in 1901. The Syriac text is in another volume, and his bold numbers follow the Syriac pages.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -171,12 +179,16 @@
     },
     {
      "line": 6,
-     "words": "the Syriac text is in Chabot's tome IV, not in this file"
+     "words": "French translation only; the Syriac text is in Chabot's tome IV"
     },
     {
      "file": "michael-the-syrian_chronique-tome1-livres-i-vii-fra_chabot1899.txt",
      "line": 141,
      "words": "dent aux pages du texte syriaque"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1901"
     }
    ]
   },
@@ -200,20 +212,22 @@
   },
   {
    "id": "c12",
-   "field": "dependency",
-   "statement": "Chabot says that from Book VI on the chronicle stops being mere translation and becomes a truly Syrian document, by its originality or its sources.",
+   "field": "caution",
+   "statement": "Some quoted letters are doubted. The chronicle quotes Simeon the Stylite's letter against Chalcedon, and another letter about him, as genuine; Chabot calls both apocryphal, agreeing with Torrey that an anti-Chalcedonian forged the first.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
-     "file": "michael-the-syrian_chronique-tome1-livres-i-vii-fra_chabot1899.txt",
-     "line": 185,
-     "words": "A partir de l'endroit oili la Chronique cesse"
+     "line": 6256,
+     "words": "lettre que Mar Siméon écrivit lui-même à l'empereur Léon"
     },
     {
-     "file": "michael-the-syrian_chronique-tome1-livres-i-vii-fra_chabot1899.txt",
-     "line": 187,
-     "words": "originalité, soit par ses sources"
+     "line": 6291,
+     "words": "cryphe et a été fabriquée par un monophysite"
+    },
+    {
+     "line": 9452,
+     "words": "est aussi apocryphe"
     }
    ]
   },
@@ -250,13 +264,38 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "Chabot warns that the chronicle's dating of the first Arab conquests is very confused.",
+   "statement": "Chabot warns that the chronicle's dating of the first Arab conquests is very confused, and that the chronological tables printed after Book XI carry many copyists' errors.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 32044,
      "words": "La chronologie de notre auteur est fort confuse"
+    },
+    {
+     "line": 40787,
+     "words": "un grand nombre de fautes"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The manuscript lacks two and a half pages in Book X, and the Arabic version breaks at the same point. Chabot thinks one chapter is probably missing and fills part from Bar Hebraeus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24743,
+     "words": "La lacune commence exactement au même point"
+    },
+    {
+     "line": 24788,
+     "words": "L'étendue de la lacune (deux pages et demie)"
+    },
+    {
+     "line": 24792,
+     "words": "produite par Bar Hébréus"
     }
    ]
   }
@@ -300,12 +339,12 @@
     "line": 2855,
     "words": "Tu désires donc, ô Euprakos"
    },
-   "speaker": "a writer to Euprakos, taken over from Zacharias the Rhetor",
+   "speaker": "an unnamed writer addressing Euprakos in Greek, copied by Zacharias the Rhetor and then here",
    "questions": [
     "C6.S3",
     "C6.S7"
    ],
-   "establishes": "Presents Leo, Marcian and Pulcheria as arranging the council to overturn Ephesus, with bishops made to sign Leo's Tome or be deposed.",
+   "establishes": "Presents Leo, Marcian and Pulcheria as arranging the council to undo the second council of Ephesus, held under Theodosius; says Leo had bishops sign the Tome or be deposed.",
    "limit": "One side's polemic, quoted through two compilers. Its charges of bribery and motive are accusations, not established facts.",
    "read_with": "The rest of chapter 10, and chapter 9 on Marcian."
   },
@@ -340,13 +379,13 @@
     "line": 18420,
     "words": "de deux évêques : les saints Jacques de"
    },
-   "speaker": "the chronicler, from earlier sources",
+   "speaker": "the chronicler, from earlier sources; Chabot thinks this part seems to come from a lost chapter of Zacharias",
    "questions": [
     "C6.S1",
     "C6.S9"
    ],
-   "establishes": "Says that, with the East lacking bishops, Pope Theodosius ordained Jacob of Pesilta and Theodorus in Constantinople, urged by Héret and empress Theodora; Jacob then ordained widely, dressed as a beggar.",
-   "limit": "Sympathetic memory written centuries later. Columns interleave with an earthquake report, so read only the church column."
+   "establishes": "Two notices: bishops in Constantinople consecrated Theodorus and Jacob for Arabia; then 'pope' Theodosius, urged by Héret and empress Theodora, ordained Jacob for Edessa and Theodorus for Hirta. Jacob ordained widely, dressed as a beggar.",
+   "limit": "A sympathetic account in a twelfth-century compilation, perhaps copied from the older Zacharias. Chabot corrects the first notice: Jacob became bishop of Edessa. Columns interleave with an earthquake report; read only the church column."
   },
   {
    "id": "p5",
@@ -354,7 +393,7 @@
    "ref": "Book XI, ch. 2",
    "lines": [
     31447,
-    31556
+    31557
    ],
    "anchor": {
     "line": 31447,
@@ -391,7 +430,7 @@
   },
   {
    "id": "p7",
-   "label": "Umar's measures against Christians",
+   "label": "The caliph Umar II's measures against Christians",
    "ref": "Book XI, ch. 19",
    "lines": [
     37574,
@@ -405,8 +444,8 @@
    "questions": [
     "C11.S4"
    ],
-   "establishes": "Says Umar pressed Christians to become Muslim: converts freed from poll tax; limits on Christians' testimony, office and prayer aloud; only a payment for killing a Christian.",
-   "limit": "A Christian chronicler's report, centuries after; it gives his reading of Umar's motives. 'Apostatised' shows his own judgement on converts."
+   "establishes": "Says this Umar pressed Christians to become Muslim: converts freed from poll tax; limits on Christians' testimony, office and prayer aloud; only a payment for killing a Christian; levies for churches ended.",
+   "limit": "This is the later Umar, Umar II in Chabot's table of caliphs, not the Umar of the first conquests. A Christian chronicler's report, centuries after; it gives his reading of Umar's motives."
   }
  ]
 }

@@ -61,9 +61,9 @@
   {
    "id": "c3",
    "field": "relationship",
-   "statement": "The Migne notice calls Sophronius a Damascene, a companion of John Moschus, once a sophist, then a monk of St Sabas, and finally patriarch of Jerusalem.",
+   "statement": "The Migne notice calls Sophronius a Damascene, companion of John Moschus, sophist, monk of St Sabas, then patriarch of Jerusalem. The heading to the Miracles places him in abbot Theodosius's monastery instead.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 24201,
@@ -72,6 +72,10 @@
     {
      "line": 24202,
      "words": "ac denique post Modestum"
+    },
+    {
+     "line": 44428,
+     "words": "MONASTERII ABBATIS | THEODOSII"
     }
    ]
   },
@@ -192,7 +196,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "In the same preface he says the martyrs appeared to him as he wrote, handing him ink and pen and correcting mistakes. The accounts are devotional advocacy.",
+   "statement": "In the same preface he says the martyrs often appeared to him as he wrote, handing him ink and pen and correcting his mistakes. This is a devotee's writing.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -205,24 +209,24 @@
   {
    "id": "c11",
    "field": "authorship",
-   "statement": "The miracle narrative is headed Sophronius the monk and sophist, which suggests he wrote it before he became patriarch.",
+   "statement": "Headings to the miracle collection call Sophronius a monk, and say he afterwards became bishop. This suggests he wrote it before he was patriarch.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 47841,
-     "words": "SOPHRONII MONACHI SOPHISTA"
+     "line": 44432,
+     "words": "QUI POSTMODUM EPISCOPUS FACTUS EST"
     },
     {
-     "line": 47842,
-     "words": "NARRATIO MIRACULORUM ss. CYRI ET JOANNIS"
+     "line": 47841,
+     "words": "SOPHRONII MONACHI SOPHISTA"
     }
    ]
   },
   {
    "id": "c12",
    "field": "dependency",
-   "statement": "The writer of Mary's Life says monks handed her story down by word of mouth; never having heard it was written, he wrote it so others could read it.",
+   "statement": "The writer of Mary's Life says monks handed her story down by word of mouth. He had not heard of any written account, and wrote down what he had received.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -256,17 +260,17 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "A poem on the Persians' destruction of Jerusalem survives here only as its title and opening words; the edition notes the rest is missing.",
+   "statement": "The Migne notice says Baronius knew a Greek copy of the Synodical Letter addressed to Pope Honorius, not Sergius. It says the letter stands complete in the acts of the sixth council, 680.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 75633,
-     "words": "In excidium sancte urbis a Persjs"
+     "line": 24365,
+     "words": "in codice alio Greco non ad Sergium"
     },
     {
-     "line": 75637,
-     "words": "Cœtera desunl"
+     "line": 24368,
+     "words": "Latine integra in Actis"
     }
    ]
   },
@@ -337,7 +341,7 @@
    "ref": "Synodical Letter, on the Trinity",
    "lines": [
     26557,
-    26720
+    26739
    ],
    "anchor": {
     "line": 26573,
@@ -355,8 +359,8 @@
    "label": "One Christ doing both divine and human things",
    "ref": "Synodical Letter, on the two operations",
    "lines": [
-    27880,
-    28215
+    27927,
+    28212
    ],
    "anchor": {
     "line": 27979,
@@ -375,7 +379,7 @@
    "label": "The councils accepted and teachers condemned",
    "ref": "Synodical Letter, on the councils",
    "lines": [
-    29120,
+    29099,
     29300
    ],
    "anchor": {
@@ -395,8 +399,8 @@
    "label": "Christmas with Bethlehem out of reach",
    "ref": "Christmas sermon",
    "lines": [
-    30668,
-    30760
+    30662,
+    30743
    ],
    "anchor": {
     "line": 30682,
@@ -407,7 +411,7 @@
     "C11.S4",
     "C14.S1"
    ],
-   "establishes": "Saracen swords keep the congregation at home though Bethlehem is near; the preacher says their many sins made them unworthy to go, and urges conversion.",
+   "establishes": "Fear of Saracen swords keeps the congregation at home though Bethlehem is near. The preacher says their many sins made them unworthy to go, and urges repentance.",
    "limit": "One sermon at a moment of invasion. In these lines the Saracens are an armed threat; their beliefs are not discussed."
   },
   {
@@ -415,8 +419,8 @@
    "label": "Faith needs works",
    "ref": "Christmas sermon, closing exhortation",
    "lines": [
-    30750,
-    30815
+    30757,
+    30818
    ],
    "anchor": {
     "line": 30772,
@@ -441,13 +445,13 @@
     "line": 44447,
     "words": "Propter zgritudinem oculorum ad Cyrum et"
    },
-   "speaker": "Sophronius as the healed writer",
+   "speaker": "Sophronius, in his own person",
    "questions": [
     "C13.S3",
     "C13.S5"
    ],
    "establishes": "He went to the martyrs' church for his eyes, wrote seventy miracles, contrasts them with pagan tales of demons, and says the martyrs helped him write.",
-   "limit": "A grateful devotee's preface to promote a shrine. It shows belief and practice, not independent proof of cures."
+   "limit": "A devotee's preface, written to fulfil a vow to the martyrs. It shows belief and practice, not independent proof of cures."
   },
   {
    "id": "p8",
@@ -465,7 +469,7 @@
    "questions": [
     "C16.S2"
    ],
-   "establishes": "Zosimas told the monks; they passed the story on orally; the writer put it in writing, adding nothing to the truth, he says.",
+   "establishes": "Zosimas told the monks; they passed the story on orally; the writer put it in writing, wishing, he says, to add nothing to the truth.",
    "limit": "The writer's own claim of faithfulness, standing after a span of oral retelling. It does not let us check the story."
   }
  ]

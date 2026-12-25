@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "genre",
-   "statement": "A short record of a hearing before the proconsul Saturninus: questions and answers, a sentence read from a tablet, a herald's list, and a closing line that they were crowned with martyrdom.",
+   "statement": "A short record of a hearing before the proconsul Saturninus: questions and answers, a sentence to the sword read from a tablet, a herald's list, and a closing line that they were crowned with martyrdom.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -28,6 +28,10 @@
      "words": "Saturninus proconsul decretum ex tabella recitauit"
     },
     {
+     "line": 7650,
+     "words": "gladio animaduerti placet"
+    },
+    {
      "line": 7659,
      "words": "Et ita omnes simul martyrio coronati sunt"
     }
@@ -36,22 +40,26 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The recorder is not named. The closing words, that the dead reign with Father, Son and Holy Spirit, show a Christian hand in the text as it stands.",
+   "statement": "The closing words, that the dead reign with Father, Son and Holy Spirit, show a Christian hand in the text as it stands. The held file lists the author as anonymous.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 7659,
      "words": "martyrio coronati sunt, et regnant cum"
+    },
+    {
+     "line": 2,
+     "words": "Anonymous (Passio Sanctorum Scillitanorum"
     }
    ]
   },
   {
    "id": "c3",
    "field": "date",
-   "statement": "The text names consuls and the sixteenth day before the Kalends of August. Robinson accepts Renier's reading of the consuls as Praesens and Condianus, which gives the year 180.",
+   "statement": "The text gives consuls and the sixteenth day before the Kalends of August, 17 July. Robinson follows Renier's reading of the consuls as Praesens and Condianus, so 180. Baronius had printed it under 202.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 7375,
@@ -66,8 +74,13 @@
      "words": "The ingenious conjecture of M. Renier has been completely"
     },
     {
-     "line": 7130,
-     "words": "The names of the Consuls only introduced fresh confusion"
+     "line": 7111,
+     "words": "THE Acts of the Scillitan Martyrs were printed by Baronius under"
+    },
+    {
+     "line": 19734,
+     "words": "condemned and executed at Carthage on the 17th July",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
     }
    ]
   },
@@ -123,6 +136,14 @@
     {
      "line": 7259,
      "words": "Although it is scarcely probable that the theory of a Greek"
+    },
+    {
+     "line": 7166,
+     "words": "Aubé contended that the original document"
+    },
+    {
+     "line": 7168,
+     "words": "Bonnet and Sittl pronounced the"
     }
    ]
   },
@@ -144,6 +165,10 @@
     {
      "line": 7221,
      "words": "I have also reprinted for the sake of reference the Latin recension"
+    },
+    {
+     "line": 7179,
+     "words": "30th of August, 1890, I found in the British Museum"
     }
    ]
   },
@@ -184,17 +209,25 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The later recensions printed after it add to the dialogue and name Severus and Antoninus or more than one emperor. Quote the short Latin text, not these.",
+   "statement": "Robinson also prints two later Latin recensions that rewrite the dialogue. Both speak of emperors in the plural, and one turns the 'books' into the four Gospels. Quote the short Latin text, not these.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 7118,
-     "words": "The recension of Baronius mentioned Severus and Antoninus"
-    },
-    {
      "line": 7256,
      "words": "form is preserved in one or other of these recensions, which have"
+    },
+    {
+     "line": 7762,
+     "words": "a dominis nostris imperatoribus"
+    },
+    {
+     "line": 7826,
+     "words": "dominis nostris impe"
+    },
+    {
+     "line": 7900,
+     "words": "Quatuor Huangelia Domini nostri"
     }
    ]
   },
@@ -212,6 +245,46 @@
     {
      "line": 7654,
      "words": "Saturninus proconsul per praeconem dici iussit"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Robinson restores the opening line with the consuls by the aid of the Vienna manuscript; his chief manuscript garbles it. He prints Claudianus, not Condianus, because all his witnesses give that name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7331,
+     "words": "we now read by the aid of"
+    },
+    {
+     "line": 7411,
+     "words": "In diebus illis presidente bis"
+    },
+    {
+     "line": 7347,
+     "words": "As to the second Consul, all our witnesses give"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The ANF volume 9 text is Robinson's own English of this Latin. Its introduction says the martyrs belonged to Scili, in the part of Numidia that lay in proconsular Africa.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19758,
+     "words": "translation which follows, is from the Latin which he",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    },
+    {
+     "line": 19734,
+     "words": "The martyrs belonged to Scili",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
     }
    ]
   }
@@ -246,10 +319,10 @@
    "speaker": "Proconsul Saturninus and the accused, chiefly Speratus",
    "questions": [
     "C9.S4",
-    "C5.S1",
+    "C9.S3",
     "C9.S1"
    ],
-   "establishes": "Urged to swear by the emperor's genius, Speratus does not recognise this world's rule, yet pays tax on purchases; Donata honours Caesar; they have books and Paul's letters.",
+   "establishes": "Urged to swear by the emperor's genius, Speratus does not recognise this world's rule, yet pays tax on purchases. Donata gives honour to Caesar but fear to God. They have books and Paul's letters.",
    "limit": "One hearing of a small group, recorded briefly. The books are not listed beyond these words; the Greek pages and apparatus are interleaved."
   },
   {

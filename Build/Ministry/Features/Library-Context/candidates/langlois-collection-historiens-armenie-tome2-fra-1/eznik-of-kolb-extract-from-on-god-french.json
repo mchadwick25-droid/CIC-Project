@@ -1,0 +1,289 @@
+{
+ "schema_version": 1,
+ "work_key": "langlois-collection-historiens-armenie-tome2-fra-1/eznik-of-kolb-extract-from-on-god-french",
+ "file": "langlois_collection-historiens-armenie-tome2-fra_1869.txt",
+ "title": "Eznik of Koghb, against the Persian religion (extract in French)",
+ "row_ids": [
+  "langlois_collection-historiens-armenie-tome2-fra_1869--eznik-extract"
+ ],
+ "work_lines": [
+  49315,
+  50622
+ ],
+ "in_brief": "A short French extract from Eznik's Armenian treatise against rival beliefs: the first part of the second chapter, on the Persian religion. It retells the story of Zurvan and his sons Ormizd and Arhmen and argues against two makers, good and evil.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1869 introduction names the author as Eznik of Goghp, bishop of Bagrevand and disciple of Sahag and Mashtots.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49352,
+     "words": "disciple de S. Sahag et de S. Mesrob"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The introduction sets Eznik among the writers of fifth-century Armenia and says he attended the council of Ashtishat under Patriarch Joseph, but that his birth and death dates are unknown.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49400,
+     "words": "assista au concile d'Âschdischad présidé par le"
+    },
+    {
+     "line": 49404,
+     "words": "ticulier sur la vie d'Kznig, et on ignore même"
+    },
+    {
+     "line": 49350,
+     "words": "rArménie au V"
+    },
+    {
+     "line": 49405,
+     "words": "l'époque de sa naissance"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The introduction says the book was written to guard Armenians against Magian teaching, philosophical sects and heresies while Persia sought to impose its religion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49411,
+     "words": "vue de prémunir les Arméniens contre les doc"
+    },
+    {
+     "line": 49419,
+     "words": "et voulaient imposer , par la violence"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The introduction presents Armenian Christians as those the book was meant to protect.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49411,
+     "words": "vue de prémunir les Arméniens contre les doc"
+    },
+    {
+     "line": 49420,
+     "words": "croyances religieuses aux populations chrétiennes"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a polemical treatise in four parts: against pagans and dualists, the fire-worshipping Persians, Greek philosophers, and Marcion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49468,
+     "words": "Le livre d'Eznig est divisé en quatre parties"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "Only the first part of chapter two, paragraphs 1 to 11 on the Persian religion, is translated here, not the whole book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49544,
+     "words": "donné seulement la traduction de"
+    },
+    {
+     "line": 49548,
+     "words": "phes I à 1 1 inclusivement"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "The French is by a member of the Armenian Academy of Saint-Lazare in Venice, based on the Mekhitarists' 1863 Armenian edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49330,
+     "words": "PAR VV MEMBRE DC"
+    },
+    {
+     "line": 49510,
+     "words": "Cette dernière édition est celle"
+    },
+    {
+     "line": 49516,
+     "words": "sur laquelle la traduction que nous"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The original is Armenian; the volume's editor calls its style very elevated, though full of Greek turns.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2440,
+     "words": "dans un style très-élevé, bien qu*il abonde"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The author reports the Magians' story as theirs and then attacks it as impious and self-contradicting. He argues as a Christian opponent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49639,
+     "words": "(les mages), ni cieux, ni terre"
+    },
+    {
+     "line": 49696,
+     "words": "A ces discours impies et fantastiques"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "What it says of Zoroaster's teaching and Persian morals comes from a hostile writer arguing a case, so check it against other witnesses.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 49912,
+     "words": "parce qu'ayant égard [à la nature] des Arik"
+    },
+    {
+     "line": 50403,
+     "words": "un certain Zoroastre"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Langlois says the chapter adds to what Elisha and Lazar tell about Mazdaism; Elisha's Persian edict gives a form of the same Zurvan story.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49356,
+     "words": "arméniens, et notamment Elisée et"
+    },
+    {
+     "line": 49605,
+     "words": "Lazare de^Pharbe, nous ont transmis sur la re"
+    },
+    {
+     "line": 27140,
+     "words": "terre n'existaient pas, le gnmd Dieu Zérouan"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The introduction calls the first printed edition (Constantinople, 1763) very faulty, and the earlier French translation by Le Vaillant de Florival (1853) very unfaithful.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49503,
+     "words": "Constantinople, en 1763"
+    },
+    {
+     "line": 49522,
+     "words": "Levaillant de Florival"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction, lines 49346-49621; extract, lines 49625-50622"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The story of Zurvan and his two sons",
+   "ref": "Against the Persians, §1",
+   "lines": [
+    49638,
+    49694
+   ],
+   "anchor": {
+    "line": 49641,
+    "words": "certain Zérouan, nom qui se"
+   },
+   "speaker": "Eznik reporting what the Magians say.",
+   "questions": [],
+   "establishes": "Zurvan sacrificed for a son Ormizd, doubted, and fathered Arhmen too; Arhmen came first and got a reign of nine thousand years, after which Ormizd would rule.",
+   "limit": "A Christian opponent's summary of another religion, told in order to refute it. Elisha's version of the story gives a reign of one thousand years, not nine.",
+   "read_with": "Elisha's Persian edict in the same volume, lines 27133-27202"
+  },
+  {
+   "id": "p2",
+   "label": "No rival maker: nothing evil by nature",
+   "ref": "Against the Persians, end of §10",
+   "lines": [
+    50458,
+    50496
+   ],
+   "anchor": {
+    "line": 50473,
+    "words": "mauvaise créature qui soit mauvaise par nature"
+   },
+   "speaker": "Eznik in his own voice.",
+   "questions": [
+    "C2.S7",
+    "C13.S1"
+   ],
+   "establishes": "Eznik argues that the true God has no opposing maker, that no creature, demons included, is evil by nature, and that evil is acquired conduct.",
+   "limit": "One theologian's argument against Persian dualism; the chapter's extract only."
+  },
+  {
+   "id": "p3",
+   "label": "Why one good Creator made harmful creatures",
+   "ref": "Against the Persians, §11",
+   "lines": [
+    50498,
+    50622
+   ],
+   "anchor": {
+    "line": 50558,
+    "words": "teur, mais bien par un créateur bon et unique"
+   },
+   "speaker": "Eznik in his own voice.",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "Eznik says one good God made wild and troublesome creatures for use, ornament and warning, to humble human pride and show providence; human malice is worse.",
+   "limit": "His answer to the dualist division of animals between a good and an evil maker."
+  }
+ ]
+}

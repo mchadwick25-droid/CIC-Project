@@ -10,12 +10,12 @@
   44271,
   53439
  ],
- "in_brief": "Four Latin martyr accounts, each with Ruinart's introduction: a bishop and a gardener at Sirmium, a reader at Cibalae, and a bishop of Siscia, with Prudentius's hymn on him. They give trial dialogues and stories of death. Dates and details rest partly on Ruinart's judgement.",
+ "in_brief": "Four Latin martyr accounts with Ruinart's introductions: a bishop and a gardener at Sirmium, a reader at Cibalae, and a bishop of Siscia, with Prudentius's hymn on him. They set trial dialogues inside a Christian narrator's telling. The death dates given here are Ruinart's judgement, and other sources differ on Quirinus.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "The four accounts set question-and-answer hearings before officials inside a Christian narrator's telling. Prudentius adds a verse hymn on Quirinus.",
+   "statement": "The accounts of bishop Irenaeus and the gardener Serenus at Sirmium, the reader Pollio at Cibalae and bishop Quirinus of Siscia set question-and-answer hearings in a Christian narrator's telling. Prudentius adds a hymn on Quirinus.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -28,6 +28,14 @@
      "words": "Apud Sirmiensium civitatem"
     },
     {
+     "line": 44515,
+     "words": "Pullio respondit: Primicerius"
+    },
+    {
+     "line": 53133,
+     "words": "Episcopus Siscianus"
+    },
+    {
      "line": 53313,
      "words": "AURELII PRUDENTII HYMNUS"
     }
@@ -36,7 +44,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The hymn is Prudentius's. Ruinart takes Pollio's account to be official court acts with a short preface added by some collector.",
+   "statement": "The hymn is Prudentius's. Ruinart thinks governors' court records lie behind the accounts of Irenaeus and Pollio, and notaries' notes, it seems, behind Serenus's hearing. He credits Pollio's preface to some collector.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -47,6 +55,14 @@
     {
      "line": 44471,
      "words": "praesidialia, cum brevi Praefatione ab aliquo Collectore adjuncta"
+    },
+    {
+     "line": 44279,
+     "words": "ex Praesidialibus Actis paene verbotenus exceptam"
+    },
+    {
+     "line": 52680,
+     "words": "prout a notariis"
     }
    ]
   },
@@ -104,6 +120,10 @@
      "words": "Perimentibus itaque eos Maximiani Imperatoris legibus"
     },
     {
+     "line": 53121,
+     "words": "Per Illyricum vero Diocletianus sacrilegis praeceptis"
+    },
+    {
      "line": 52732,
      "words": "Qui tempore persecutionis"
     },
@@ -116,7 +136,7 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "Ruinart judges that Irenaeus and Pollio died in 304 and Serenus about 307. He notes that the year of Irenaeus's death is nowhere stated.",
+   "statement": "Ruinart judges that Irenaeus and Pollio died in 304 and Serenus about 307, under Galerius Maximian. He notes that the year of Irenaeus's death is nowhere stated.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -209,7 +229,7 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "This is Ruinart's collection in the Ratisbon printing of 1859, after the Verona edition. The held file is an uncorrected scan with damaged readings and footnotes mixed in.",
+   "statement": "This is Ruinart's collection, with his introductions, in the Ratisbon printing of 1859, after the Verona edition. The held file is an uncorrected scan with damaged readings and notes mixed in.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -220,6 +240,14 @@
     {
      "line": 8,
      "words": "the Latin is good to fair, with marginal notes run into the text"
+    },
+    {
+     "line": 1,
+     "words": "juxta exemplar Veronense"
+    },
+    {
+     "line": 44271,
+     "words": "ADMONITIO IN PASSIONEM SANCTI IRENAEI"
     }
    ]
   },
@@ -243,13 +271,17 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "Ruinart says the Quirinus account and Prudentius disagree on the judge, the account naming Maximus and the hymn Galerius. He thinks one man could bear both names.",
+   "statement": "Ruinart says the account sets Quirinus's death under the governor Maximus, the hymn under a commander Galerius. Baronius took both for one Caesar; Ruinart thinks the governor could bear both names.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 53069,
      "words": "quod Quirinum sub Maximo Praeside statuant"
+    },
+    {
+     "line": 53071,
+     "words": "cum Baronio putant Galerium Maximinum Caesarem"
     },
     {
      "line": 53076,
@@ -260,7 +292,7 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "Irenaeus's account first shows children and relatives pleading with him, then has him answer that he has no wife, children or parents, citing Jesus's words on loving family more.",
+   "statement": "Children and relatives plead with Irenaeus. Later he answers that he has no wife, children or parents, citing Jesus's words on loving family more, yet then speaks of \"my sons\".",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -275,6 +307,10 @@
     {
      "line": 44361,
      "words": "Qui diligit patrem, aut matrem, aut uxorem"
+    },
+    {
+     "line": 44365,
+     "words": "Filii mei Deum"
     }
    ]
   },
@@ -292,6 +328,27 @@
     {
      "line": 52819,
      "words": "IN ACTA SS. PHILEAE ET PHILOROMI"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Ruinart quotes a short report of Quirinus's death from Eusebius's Chronicle. The longer account's drowning scene shares phrases with it almost word for word.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53084,
+     "words": "in fluvium diutissime supernatavit"
+    },
+    {
+     "line": 53085,
+     "words": "ne suo terrerentur exemplo, vix orans ut mergeretur"
+    },
+    {
+     "line": 53294,
+     "words": "cum spectantibus locutus est, ne suo terrerentur exemplo"
     }
    ]
   }
@@ -333,7 +390,7 @@
     "C9.S1"
    ],
    "establishes": "Under torture and pleading from children, family, household and neighbours, Irenaeus refuses to sacrifice, and puts Christ above family ties.",
-   "limit": "One martyr account's portrait of an exemplary bishop. His denial that he has a family sits uneasily with the pleading scene; footnotes record variant readings."
+   "limit": "One martyr account's portrait of an exemplary bishop. His denial that he has a family sits uneasily with the pleading scene; the footnotes that follow record variant readings."
   },
   {
    "id": "p2",
@@ -368,7 +425,7 @@
     "line": 44526,
     "words": "Quae unum Drum in caelis indicant intonantem"
    },
-   "speaker": "Pollio, chief of the readers, answering the governor Probus",
+   "speaker": "Pollio, chief of the readers, answering the governor Probus, whose questions are included",
    "questions": [
     "C5.S6",
     "C6.S1",
@@ -376,7 +433,7 @@
     "C9.S4"
    ],
    "establishes": "Readers read God's word to the people. Its commands include one God, chastity, kind rule of slaves, obedience to just orders, mercy to the poor and forgiving enemies.",
-   "limit": "A speech put in a trial record, showing how this account presents Christian teaching. It asks masters for kindness; these lines do not call for freeing slaves."
+   "limit": "A speech put in a trial record, showing how this account presents Christian teaching. On slavery it asks masters to rule kindly and slaves to serve from love more than fear."
   },
   {
    "id": "p4",
@@ -401,7 +458,7 @@
   },
   {
    "id": "p5",
-   "label": "A gardener betrayed by an offended woman",
+   "label": "A gardener's rebuke leads to his arrest and death",
    "ref": "Passio of Serenus, I-III",
    "lines": [
     52728,
@@ -416,7 +473,7 @@
     "C9.S1",
     "C9.S2"
    ],
-   "establishes": "Serenus hides for some months, returns to his garden, and rebukes a woman. Her husband complains; from Serenus's explanation the governor suspects he is Christian. He confesses and is beheaded.",
+   "establishes": "Serenus hides for a few months, returns to his garden, and rebukes a woman. Her husband complains; from Serenus's explanation the governor suspects he is Christian. He confesses and is beheaded.",
    "limit": "A single story from one manuscript Ruinart prefers to a shorter form. The woman's motives are the narrator's claim."
   },
   {
@@ -479,7 +536,7 @@
     "C9.S2"
    ],
    "establishes": "The stone will not sink him; he steadies his frightened flock from the river, then asks Christ to let him die, and sinks.",
-   "limit": "A poet's retelling. It names a different ruler from the prose account, and the last stanzas are printed in two columns the scan interleaves.",
+   "limit": "A poet's retelling. It sets the death under a commander Galerius, where the prose account names the governors Maximus and Amantius, and the last stanzas are printed in two columns the scan interleaves.",
    "read_with": "p7"
   }
  ]

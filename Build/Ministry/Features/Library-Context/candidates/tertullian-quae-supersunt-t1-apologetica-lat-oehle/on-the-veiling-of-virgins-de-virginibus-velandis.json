@@ -1,0 +1,363 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-quae-supersunt-t1-apologetica-lat-oehle/on-the-veiling-of-virgins-de-virginibus-velandis",
+ "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+ "title": "On the Veiling of Virgins (Tertullian)",
+ "row_ids": [
+  "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853--on-the-veiling-of-virgins-de-virginibus-velandis"
+ ],
+ "work_lines": [
+  78168,
+  80445
+ ],
+ "in_brief": "Tertullian argues in Latin that virgins should be veiled from puberty, in church as elsewhere. He appeals to scripture, nature and discipline, and to the Paraclete's continuing guidance. Churches differed on the practice, and he writes against those who defend going unveiled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is a treatise arguing one point of discipline: virgins should be veiled from the time they pass the turning point of their age.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78173,
+     "words": "Proprium iam oegotium passus meae"
+    },
+    {
+     "line": 78175,
+     "words": "'nostras velari oportere ex quo transitum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The tract's closing blessing names Septimius Tertullianus as the one whose little work this is.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80445,
+     "words": "TertuUiano, cuius hoc opusculum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "He writes in Latin, saying he will show his view in Latin also. Oehler's note explains that Tertullian had already treated the subject in Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 2683,
+     "words": "I will show in Latin also"
+    },
+    {
+     "line": 78214,
+     "words": "Scripserat Ter-"
+    },
+    {
+     "line": 78218,
+     "words": "bus Graeco sermone"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor of the Ante-Nicene volume says it was written possibly as early as A.D. 204.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 2673,
+     "words": "possibly, as early as"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "He holds that the Paraclete, whom the Lord sent, is still leading discipline towards maturity, and that those who have heard him prophesy bid virgins be veiled.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78269,
+     "words": "nunc per paradetnm"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 2747,
+     "words": "bid virgins be wholly"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The Ante-Nicene translator reports that both Neander and Kaye count this book among Tertullian's Montanist writings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1081,
+     "words": "26. De Virg. Vel."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1136,
+     "words": "21. De Virginibus Velandis."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Practice was disputed. He says that until very recently each virgin in his own church circle could choose to veil or not, and both customs were admitted to communion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78380,
+     "words": "Tamen tolerabiliDS apud -nos ad usque proxime"
+    },
+    {
+     "line": 78382,
+     "words": "aut tegi aut prostitui"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "He says most churches in Greece keep virgins veiled, and some in Africa. Those who differ still share one faith and one church with him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78301,
+     "words": "Ciraeciaio et 4)ua$dam"
+    },
+    {
+     "line": 78311,
+     "words": "Unat Dobis et illis fides, unus deus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "He argues against defenders of the unveiled custom, then turns to appeal to the virgins themselves and to married women.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80147,
+     "words": "ut ad ipsas oonvertamur"
+    },
+    {
+     "line": 80208,
+     "words": "Sed et tos adiiioiiemi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Oehler's Latin text of 1853. The held header calls it an older recension than the CSEL volumes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Leipzig: T. O. Weigel, 1853"
+    },
+    {
+     "line": 9,
+     "words": "An older recension than CSEL"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Oehler's apparatus compares manuscripts, among them a Vienna and a Leiden one, with printed editions from Rhenanus to Rigault.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78150,
+     "words": "A sigoificat libnim scriptQm"
+    },
+    {
+     "line": 78152,
+     "words": "- Leidensem."
+    },
+    {
+     "line": 78162,
+     "words": "Nic Rigaltii"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held text is raw scan: apparatus and notes are mixed into the pages and many words are damaged. Check any wording before quoting it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "running heads, line numbers and apparatus left as found"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the opening and closing of the treatise, lines 78168-78470 and 80135-80445, and the Ante-Nicene headnote"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Truth against custom, and growth in discipline",
+   "ref": "ch. 1",
+   "lines": [
+    78173,
+    78298
+   ],
+   "anchor": {
+    "line": 78201,
+    "words": "Regula quidem fidei una omnino est"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C6.S4",
+    "C2.S4"
+   ],
+   "establishes": "The rule of faith is fixed, but discipline admits correction. The Paraclete carries it forward, and custom cannot stand against truth.",
+   "limit": "One writer's argument for a disputed change, resting on his trust in new prophecy. It is not the view of those he opposes."
+  },
+  {
+   "id": "p2",
+   "label": "Churches that differ over the veil",
+   "ref": "chs. 2-3",
+   "lines": [
+    78299,
+    78470
+   ],
+   "anchor": {
+    "line": 78311,
+    "words": "Unat Dobis et illis fides"
+   },
+   "speaker": "Tertullian, also reporting what objectors say",
+   "questions": [],
+   "establishes": "Practice differed between churches. Choice had been tolerated; he calls unveiled virgins' exposure in church a violation and objects that it is pressed on others.",
+   "limit": "A partisan account of a quarrel. The other side is known here only as he reports it."
+  },
+  {
+   "id": "p3",
+   "label": "What a woman, and a virgin, may not do in church",
+   "ref": "ch. 9",
+   "lines": [
+    78980,
+    79166
+   ],
+   "anchor": {
+    "line": 78982,
+    "words": "mulieri in ecclesia loqui"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C8.S2",
+    "C6.S1"
+   ],
+   "establishes": "A woman may not speak, teach, baptize, offer or take priestly office, and a virgin likewise. He objects to a virgin under twenty placed among the widows.",
+   "limit": "One writer's statement of the rule. The case he reports shows that practice in one place differed."
+  },
+  {
+   "id": "p4",
+   "label": "Continent men and women compared",
+   "ref": "ch. 10",
+   "lines": [
+    79167,
+    79280
+   ],
+   "anchor": {
+    "line": 79274,
+    "words": "conttnentia vero virtute"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "He asks why male virgins get no mark of honour, and ranks the continence of the widowed or of consenting spouses above virginity.",
+   "limit": "A debating argument inside the case about veils, from one writer."
+  },
+  {
+   "id": "p5",
+   "label": "When a girl counts as a woman",
+   "ref": "ch. 11",
+   "lines": [
+    79281,
+    79568
+   ],
+   "anchor": {
+    "line": 79288,
+    "words": "se intellegere coeperit"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "The veil applies from puberty, not birth. He discusses betrothal, Rebecca's veil, and the ages of twelve and fourteen observed by pagans.",
+   "limit": "An argument about veiling age. It does not report when Christians actually married."
+  },
+  {
+   "id": "p6",
+   "label": "Pressures on unveiled virgins",
+   "ref": "ch. 14",
+   "lines": [
+    79785,
+    80069
+   ],
+   "anchor": {
+    "line": 79835,
+    "words": "'ettrum^ quia ^focile Tirgines"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "He says the brothers readily support virgins, and alleges that some who fall keep up the appearance and try to hide or end pregnancies.",
+   "limit": "Hostile allegations made to win the argument. The support of virgins is mentioned in passing; the misconduct should not be taken as measured fact."
+  },
+  {
+   "id": "p7",
+   "label": "Appeal to virgins and married women",
+   "ref": "chs. 16-17",
+   "lines": [
+    80135,
+    80445
+   ],
+   "anchor": {
+    "line": 80310,
+    "words": "etiam revelationibus velaminis spatia"
+   },
+   "speaker": "Tertullian, also reporting an angel's words to a woman",
+   "questions": [
+    "C2.S4",
+    "C12.S2"
+   ],
+   "establishes": "He sums up his case from scripture, nature and discipline, urges each to veil, and reports a sister rebuked by an angel about how far the veil should reach.",
+   "limit": "Exhortation by one writer. The revelation is his report of one woman's experience."
+  }
+ ]
+}

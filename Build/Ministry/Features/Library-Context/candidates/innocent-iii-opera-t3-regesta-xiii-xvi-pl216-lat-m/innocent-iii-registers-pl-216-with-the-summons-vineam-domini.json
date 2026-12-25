@@ -66,7 +66,7 @@
   {
    "id": "c4",
    "field": "genre",
-   "statement": "It is a papal register: Books XII to XVI, from the twelfth year of the pontificate (1209) to the sixteenth, followed by appendices.",
+   "statement": "It is a papal register: Books XII to XVI, from the twelfth year of the pontificate (1209) to the sixteenth, followed by a separate register on the Empire and an appendix of decretals.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -77,6 +77,10 @@
     {
      "line": 61413,
      "words": "LIBER  DEGIMUS  SEXTUS."
+    },
+    {
+     "line": 78506,
+     "words": "NEGOTIO  ROMANI  IMPEIIII"
     },
     {
      "line": 92270,
@@ -168,7 +172,7 @@
   {
    "id": "c10",
    "field": "perspective",
-   "statement": "The letters speak from the pope's chair. In the crusade letter Quia maior he grants pardon of sins by the power of binding and loosing given to him.",
+   "statement": "The letters speak from the pope's chair. In the crusade letter Quia maior (1213) he grants pardon of sins by the power of binding and loosing given to him.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -245,17 +249,42 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "The scan of the summons drops lines near its opening, breaking off at 'infe-' and resuming mid-sentence. Do not quote across the gap.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "In the scan of the summons, the sentence cut off at 'infe-' goes on higher up, above the letter's own heading, then resumes below. Those lines are displaced, not lost.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 64605,
      "words": "ipsae  jam  viles  proferant"
     },
     {
+     "line": 64519,
+     "words": "Illiusergotestimonium"
+    },
+    {
+     "line": 64540,
+     "words": "omnia  desiderabilia  cordis"
+    },
+    {
      "line": 64608,
      "words": "diligenti  tractatu,  prout  tanti"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "The separate register on the Empire opens after Emperor Henry's death, when the princes had split between Otto and Philip as king.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78547,
+     "words": "dam  imperatoris  decessum"
+    },
+    {
+     "line": 78549,
+     "words": "quidam  veroPhilippum"
     }
    ]
   }
@@ -267,7 +296,7 @@
    "label": "Vineam Domini: the summons to a general council, 1213",
    "ref": "Lib. XVI, ep. 30",
    "lines": [
-    64593,
+    64519,
     64804
    ],
    "anchor": {
@@ -278,8 +307,8 @@
    "questions": [
     "C6.S3"
    ],
-   "establishes": "The pope states the council's aims, has prudent men gather matters needing reform, sets 1215 as the date and tells bishops and chapters how to attend or send deputies.",
-   "limit": "A summons states what was planned, not what the council did. The scan has lost lines near the start and mixes columns."
+   "establishes": "The pope names his two chief wishes, recovering the Holy Land and reforming the Church; states the council's aims; sets it for November 1215; and tells bishops and chapters how to attend or send deputies.",
+   "limit": "A summons states what was planned, not what the council did. In the scan, part of its opening stands above the heading (from the words 'Illius ergo testimonium'), mixed with another letter."
   },
   {
    "id": "p2",
@@ -298,10 +327,11 @@
     "C4.S7",
     "C11.S4",
     "C5.S5",
-    "C10.S5"
+    "C10.S5",
+    "C11.S1"
    ],
-   "establishes": "The pope urges crusade, promises pardon to the contrite and confessed who go or pay, orders usury on crusaders remitted, calls Muhammad a false prophet and reads Revelation's number against him.",
-   "limit": "A call to war in the pope's own polemic; its statements about Muslims are his, not a description of their faith."
+   "establishes": "The pope urges crusade, promises pardon to the contrite and confessed who go or pay, orders crusaders freed from usury, with Jewish lenders compelled, calls Muhammad a false prophet and reads Revelation's number against him.",
+   "limit": "A call to war in the pope's own polemic; its statements about Muslims are his, not a description of their faith. It shows what he ordered about Jewish lenders, not what was done."
   },
   {
    "id": "p3",
@@ -338,7 +368,7 @@
    "questions": [
     "C6.S5"
    ],
-   "establishes": "The pope tells them to receive back companions of Durand of Osca on the same terms as Durand, but refuses to make a meadow a condition of reconciliation.",
+   "establishes": "Others linked with Durand of Osca wished to be reconciled if given a meadow for their preaching. The pope says to receive them on Durand's terms, but refuses to make the meadow a condition.",
    "limit": "One case of reconciliation; the meadow and its school may still be granted afterwards at the Milanese clergy's discretion."
   },
   {
@@ -378,7 +408,7 @@
     "C9.S5"
    ],
    "establishes": "The judges tell the pope why they would not let the count clear himself of heresy and a legate's death, and quote a council at Lavaur that advised the same.",
-   "limit": "The case against the count as his judges and local prelates put it; his own answer is not given in this report."
+   "limit": "The case against the count as his judges and local prelates put it. Of his side it reports only a letter asking for mercy rather than judgment."
   }
  ]
 }

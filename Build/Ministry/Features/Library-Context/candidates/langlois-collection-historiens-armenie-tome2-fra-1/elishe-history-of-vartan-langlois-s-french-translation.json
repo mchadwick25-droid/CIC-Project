@@ -1,0 +1,448 @@
+{
+ "schema_version": 1,
+ "work_key": "langlois-collection-historiens-armenie-tome2-fra-1/elishe-history-of-vartan-langlois-s-french-translation",
+ "file": "langlois_collection-historiens-armenie-tome2-fra_1869.txt",
+ "title": "Elishe, History of Vartan and the Armenian War (Langlois's French)",
+ "row_ids": [
+  "langlois_collection-historiens-armenie-tome2-fra_1869--elishe-french"
+ ],
+ "work_lines": [
+  25692,
+  35051
+ ],
+ "in_brief": "A history of the Armenian revolt against Persian pressure to adopt the Magian religion under Yazdegerd II, addressed to David Mamikonian. The author says he witnessed the events and writes for the loyal Christians. Langlois's French of 1869 keeps a supplementary eighth chapter whose authorship was questioned.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author says David Mamikonian ordered him to write of the Armenians' wars, and that he did so in seven chapters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26142,
+     "words": "J'ai termine TouTrage que ta m'as commandé"
+    },
+    {
+     "line": 26146,
+     "words": "chapitres : le premier traite"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Langlois reports biographers' traditions that Elisha served in Vartan Mamikonian's forces or as his secretary, and later became a hermit.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 25718,
+     "words": "toutefois les biographes rapportent que, dans sa"
+    },
+    {
+     "line": 25724,
+     "words": "rait été le secrétaire de Vartan"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The author says he was an eyewitness. He writes from the side of those who held to Christianity and treats Vasag and his party as apostates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26253,
+     "words": "puisque nous en avons été les témoins oculaires"
+    },
+    {
+     "line": 26780,
+     "words": "ou des récits brillants, j'ai été moi-même témoin"
+    },
+    {
+     "line": 30198,
+     "words": "11 fit parjurer tout son pays par l'apostasie"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "He writes so that readers may know the courage of the brave and the weakness of the cowardly, and reflect on God's providence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26158,
+     "words": "lecture assidue , tu connaisses les actes"
+    },
+    {
+     "line": 26161,
+     "words": "diter sur les vues de la céleste providence"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The work answers David's request and is also meant to console the faithful and encourage those who hope.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26205,
+     "words": "résignons de bon gré, pour la consolation des"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a war history in chapters, on the Armenian resistance to Yazdegerd II of Persia, whose minister demanded that they profess the Persian religion. A note says the war began about 451.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26144,
+     "words": "des Arméniens , dans lesquelles le plus grand"
+    },
+    {
+     "line": 26175,
+     "words": "Cette gnerre nationale et rèUgieuse"
+    },
+    {
+     "line": 26179,
+     "words": "roi sassanide de Perse"
+    },
+    {
+     "line": 27269,
+     "words": "Vous devez professer la"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Langlois reports a tradition that Elisha left his history unfinished and died soon after Barsauma's visit in King Peroz's time; some put his death in 480.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 25816,
+     "words": "L'époque de la mort d'Elisée est fixée"
+    },
+    {
+     "line": 25987,
+     "words": "Histoire, car presque aussitôt il mourut"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The eighth chapter is a supplement outside the author's own list. Some critics give it to an anonymous continuator; Langlois does not accept their reason.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 25917,
+     "words": "supplément de l'Histoire d'Elisée est"
+    },
+    {
+     "line": 25922,
+     "words": "Cette raison n'est pas suffisante"
+    },
+    {
+     "line": 32232,
+     "words": "Ce chapitre supplémentaire n"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "According to Thomas Artsruni, as Langlois reports him, the Nestorian Barsauma erased from the book all mentions of the Artsruni house.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 25981,
+     "words": "par esprit de yengeance"
+    },
+    {
+     "line": 25982,
+     "words": "tions relatives k la maison des Ardzrouni"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is a new French translation by Victor Langlois with notes. He calls Kabaradji's earlier French version very unfaithful, more a paraphrase.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25698,
+     "words": "TRADUCTION NOUVELLE"
+    },
+    {
+     "line": 26053,
+     "words": "même ouvrage en français; mais cette version"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The original is Armenian. Langlois praises it as a brilliant piece of classical Armenian that resisted Greek influence more than others of its school.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26076,
+     "words": "lants de leur littérature classique"
+    },
+    {
+     "line": 26119,
+     "words": "langage arménien exempt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Lazar of Parp's history, printed next in the volume, tells several of the same events; Langlois's notes point the reader to it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28519,
+     "words": "Lazare de Pharbe a rapporté, dans son Histoire"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "A note says Lazar dates the captive nobles' pardon to 456, while Elisha's account puts it later. The scan prints that later year as 468 here, and as a damaged '404' in another note.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 34763,
+     "words": "Selon Lazare de Pharbe"
+    },
+    {
+     "line": 34765,
+     "words": "graciés, c'est-à-dire en Tan 456"
+    },
+    {
+     "line": 34766,
+     "words": "ce gérait en 468"
+    },
+    {
+     "line": 34896,
+     "words": "s'accomplit l'an 404"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Long speeches and letters are set out in full inside the narrative. Read them as this history's wording, not as independently preserved documents.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30517,
+     "words": "Le général, d'accord avec les satrapes, harangua"
+    },
+    {
+     "line": 27356,
+     "words": "Joseph, évéque, avec le consentement de tons"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The text lists an Elisha, bishop of the Amaduni, among those who answered the Persian edict. Langlois says some take him for the author.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 27345,
+     "words": "Elisée , évéqae des Ama"
+    },
+    {
+     "line": 25729,
+     "words": "prétendent qu'il exerça les fonctions épiscopales"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Langlois's introduction, lines 25712-26130; author's preface, lines 26134-26253"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the author writes",
+   "ref": "Preface to David Mamikonian",
+   "lines": [
+    26134,
+    26253
+   ],
+   "anchor": {
+    "line": 26155,
+    "words": "Dans ces sept chapitres , j'ai disposé et consigné"
+   },
+   "speaker": "The author, addressing David Mamikonian.",
+   "questions": [],
+   "establishes": "The author sets out seven chapters, says David asked for them, and that he writes unwillingly and in tears as an eyewitness.",
+   "limit": "The author's own account of his purpose; the eyewitness claim is his."
+  },
+  {
+   "id": "p2",
+   "label": "Mihr-Nerseh's edict against Christianity",
+   "ref": "Chapter 2, the edict to Armenia",
+   "lines": [
+    27127,
+    27309
+   ],
+   "anchor": {
+    "line": 27133,
+    "words": "Mihr-Nersèh, gouverneur suprême"
+   },
+   "speaker": "The Persian minister Mihr-Nerseh, as this Christian history gives his edict.",
+   "questions": [],
+   "establishes": "The edict tells of Zurvan, Ormizd and Ahriman, attacks Christian teaching on death, incarnation, asceticism and the cross, and demands a refutation or appearance at court.",
+   "limit": "An opponent's words quoted to be answered, preserved by a Christian writer. It is not evidence for what Christians taught."
+  },
+  {
+   "id": "p3",
+   "label": "The bishops' answer: one Creator",
+   "ref": "Chapter 2, reply to the edict",
+   "lines": [
+    27349,
+    27901
+   ],
+   "anchor": {
+    "line": 27443,
+    "words": "qu'il n'y a qu'un seul Dieu"
+   },
+   "speaker": "Bishop Joseph with the bishops, clergy, satraps and people, as this history gives their letter.",
+   "questions": [
+    "C2.S1",
+    "C2.S7",
+    "C1.S2"
+   ],
+   "establishes": "The reply professes one eternal Creator who made all from nothing, answers the Persian account of evil, affirms free will, and defends the virgin birth.",
+   "limit": "A collective reply in this historian's wording, written against Persian religion."
+  },
+  {
+   "id": "p4",
+   "label": "Soldiers rebuke nobles who seemed to apostatise",
+   "ref": "Chapter 3, the union of the clergy",
+   "lines": [
+    28486,
+    28636
+   ],
+   "anchor": {
+    "line": 28508,
+    "words": "Vous étiez les docteurs de la prédication"
+   },
+   "speaker": "Believers in the Persian army, then the author narrating.",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Believers in the army rebuke nobles who seemed to have renounced Christ; then clergy gather men and women who resolve that none, even kin, may be spared for breaking God's law.",
+   "limit": "The rebuke is a speech in the narrative. The hard resolution belongs to this crisis as the author tells it."
+  },
+  {
+   "id": "p5",
+   "label": "Vartan's speech before battle",
+   "ref": "Chapter 5, Vartan's address",
+   "lines": [
+    30517,
+    30676
+   ],
+   "anchor": {
+    "line": 30539,
+    "words": "nous avons déployé tant de bravoure"
+   },
+   "speaker": "General Vartan Mamikonian, as the author reports him.",
+   "questions": [
+    "C9.S4",
+    "C4.S4"
+   ],
+   "establishes": "Vartan urges soldiers to fight for their divine laws, speaks of martyrdom as a grace, and says they have returned to life after their earlier appearance of apostasy.",
+   "limit": "A battle speech in the historian's wording; it gives one commander's religious case for fighting."
+  },
+  {
+   "id": "p6",
+   "label": "Baptism and Eucharist before battle",
+   "ref": "Chapter 5, end, before the battle",
+   "lines": [
+    31045,
+    31087
+   ],
+   "anchor": {
+    "line": 31076,
+    "words": "mystère. Ib préparèrent aussi les fonds"
+   },
+   "speaker": "The priest Leontius, then the author narrating.",
+   "questions": [
+    "C9.S4",
+    "C7.S1"
+   ],
+   "establishes": "Leontius says armed clergy will face the enemy with the soldiers, though they would rather receive death than give it. The mystery is celebrated; any catechumen receives baptism and the Eucharist.",
+   "limit": "One army on one occasion, told by a partisan of it."
+  },
+  {
+   "id": "p7",
+   "label": "Flight and hardship in mountains and caves",
+   "ref": "Chapter 7, refuge in the wild",
+   "lines": [
+    31509,
+    31563
+   ],
+   "anchor": {
+    "line": 31528,
+    "words": "férable d'habiter dans des caTernes"
+   },
+   "speaker": "The author narrating.",
+   "questions": [
+    "C9.S1",
+    "C12.S6"
+   ],
+   "establishes": "Men and women, old and young, fled to deserts and caves rather than renounce, living on herbs with psalms and scripture, stripped of goods and parted from kin.",
+   "limit": "An admiring, heightened picture of the refugees by the historian."
+  },
+  {
+   "id": "p8",
+   "label": "Wives of the prisoners and the fallen",
+   "ref": "Chapter 8, the noble women",
+   "lines": [
+    34855,
+    35051
+   ],
+   "anchor": {
+    "line": 34855,
+    "words": "Les femmes des bienheureux, des prisonniers"
+   },
+   "speaker": "The author narrating.",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "Wives and widows, noble and humble, lived austerely with their attendants, fasted, sang psalms, worked for their food, sent their court allowance to the captives and longed for them.",
+   "limit": "A man's praise of the women, in the supplementary chapter; it is not their own words."
+  }
+ ]
+}

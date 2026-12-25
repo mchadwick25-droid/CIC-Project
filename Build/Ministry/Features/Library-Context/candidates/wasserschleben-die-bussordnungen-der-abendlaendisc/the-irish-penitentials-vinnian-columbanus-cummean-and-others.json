@@ -1,0 +1,466 @@
+{
+ "schema_version": 1,
+ "work_key": "wasserschleben-die-bussordnungen-der-abendlaendisc/the-irish-penitentials-vinnian-columbanus-cummean-and-others",
+ "file": "wasserschleben_die-bussordnungen-der-abendlaendischen-kirche-lat-deu_1851.txt",
+ "title": "Irish and Irish-linked penance books: Vinnian, Columbanus, Cummean and Irish canons",
+ "row_ids": [
+  "wasserschleben_die-bussordnungen-der-abendlaendischen-kirche-lat-deu_1851--irish-penitentials"
+ ],
+ "work_lines": [
+  6164,
+  32904
+ ],
+ "in_brief": "Latin penance books linked to Irish Christians, set out sin by sin with a penance for each. Vinnian and Columbanus come first; the book under Cummean's name is later, and Wasserschleben thinks it was compiled on the Continent. The scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These are lists of penances for named sins of clergy, monks and lay people: fasting on bread and water, abstinence, exile, payments and prayers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6498,
+     "words": "Si quis clericus homicidium fecerit et occiderit proximum"
+    },
+    {
+     "line": 22468,
+     "words": "Postremo de minutis monachorum agen<jum est sanetionibus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The first of the longer books calls itself a little work put together by Vinnian for his spiritual sons, drawing on Scripture and some very learned men.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6906,
+     "words": "quod coaptavit Vinniaus suis visceralibus"
+    },
+    {
+     "line": 6899,
+     "words": "opinionem quorundam doctissimorum, pauca"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Wasserschleben thinks Vinnian is probably the Finian whom the Bollandists describe, born in 450, who founded the school of Clonard, though he knew no other notice of a penitential by him.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1446,
+     "words": "wahrscheinlich der Verfasser des vorliegenden Werks"
+    },
+    {
+     "line": 1437,
+     "words": "450 in Hibernien"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Wasserschleben places Vinnian after Patrick and before Columbanus, partly because much of his penitential passed into the one under Columbanus's name.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1454,
+     "words": "hiernach Vinniaus jünger als Patricius"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "Wasserschleben gives the second Columbanus text to Columbanus of Bangor (died 615). He thinks the twelve chapters printed first may be his too, but joined to it by chance.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3608,
+     "words": "Das Werk in vorliegender Fassung"
+    },
+    {
+     "line": 3611,
+     "words": "Jener hat vielleicht ebenfalls Kol um b an"
+    },
+    {
+     "line": 3564,
+     "words": "ging im Jahre 590"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "He argues that the main Columbanus penitential was written inside the Frankish church, not in Ireland, pointing to its mention of Bonosiac heretics and its use in Frankish collections.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3658,
+     "words": "Allein bestimmte Indizien weisen unmittelbar"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Wasserschleben counts thirteen of the thirty chapters of the Columbanus penitential as taken from Vinnian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3626,
+     "words": "von den 30 Kapiteln"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The book under Cummean's name was long taken as Irish or Scottish. Wasserschleben argues it was compiled on the Continent after Theodore of Canterbury (died 690), before about 750.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3996,
+     "words": "Wenn hiernach das Werk Kummean"
+    },
+    {
+     "line": 1551,
+     "words": "Dafür sprechen"
+    },
+    {
+     "line": 4029,
+     "words": "Der Verfasser war ohne Zweifel einer jener"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Which surviving book is really Cummean's cannot be fixed with certainty, Wasserschleben says; he holds the text first printed by Flemming the most likely.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3964,
+     "words": "ist mit Bestimmtheit nicht festzustellen"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The Cummean book opens with Columbanus's words on differing sins needing differing penances, and Wasserschleben says it also draws heavily on Theodore and Irish canons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30891,
+     "words": "culparum diversitatem facit poenitentiarum"
+    },
+    {
+     "line": 30921,
+     "words": "Golunib. B. praef."
+    },
+    {
+     "line": 3994,
+     "words": "Theil des letztern Werk"
+    },
+    {
+     "line": 4017,
+     "words": "zunächst hibernische"
+    },
+    {
+     "line": 3994,
+     "words": "Theil des letztern Werk"
+    },
+    {
+     "line": 4017,
+     "words": "zunächst hibernische"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Vinnian survives, whole or in part, in manuscripts at St Gall and Vienna and as unnamed extracts among Irish canons in Paris manuscripts; an Irish canon collection quotes it as Vinnian's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1433,
+     "words": "in dem Cod. Sangall. nr. 150, saec. IX"
+    },
+    {
+     "line": 1449,
+     "words": "Vinniavus dicit"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The penitentials are in Latin; Wasserschleben's history and footnotes are in German. The Irish canons section also carries Irish glosses, he says.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8318,
+     "words": "eine Reihe von hibernischen"
+    },
+    {
+     "line": 8319,
+     "words": "auch wegen der irischen"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Wasserschleben (Halle, 1851) says he followed the manuscripts closely, corrected only obvious copying errors, and added the chapter and paragraph numbers himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 465,
+     "words": "Ich habe übrigens den Text"
+    },
+    {
+     "line": 469,
+     "words": "und Paragraphen - Einteilungen"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This copy is raw, uncorrected scan text: words are garbled, and footnotes and page headings break into the Latin. Check any wording against the printed page.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14,
+     "words": "Raw, uncorrected djvu OCR"
+    },
+    {
+     "line": 30924,
+     "words": "Poenit. Ciimmcani"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Vinnian presents his rules as remedies offered out of love, leaving room for anyone who finds better teaching in Scripture to add to them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6900,
+     "words": "vestro amorc compulsus"
+    },
+    {
+     "line": 6904,
+     "words": "divine lectionis scrutatus"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "audience",
+   "statement": "Vinnian addresses his closing words to dearly loved brothers; the Cummean preface speaks to a brother and says priests who rule churches should learn these things.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6898,
+     "words": "Haec, amantissimi fratres"
+    },
+    {
+     "line": 30938,
+     "words": "sacri tibi eloquii"
+    },
+    {
+     "line": 30998,
+     "words": "Discant igitur sacerdotes Domini"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "introduction, lines 1140-1560 and 3490-4100; Vinnian's epilogue, lines 6898-6908; Columbanus and Cummean openings"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Sins of thought, word and blows, clergy and lay",
+   "ref": "Vinnian, paragraphs 1-9",
+   "lines": [
+    6164,
+    6287
+   ],
+   "anchor": {
+    "line": 6236,
+    "words": "Si quis ad scandalum surrexerit et disposuit"
+   },
+   "speaker": "The penitential under Vinnian's name",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Penance starts with sins of the heart; clergy get heavier penalties than lay people for plotting or striking, and a lay striker pays money the priest or a just person sets.",
+   "limit": "One Irish rule-book's tariffs. It shows what was prescribed, not how often anyone did it. Scan text is damaged."
+  },
+  {
+   "id": "p2",
+   "label": "A cleric who kills: exile, penance, making amends",
+   "ref": "Vinnian, paragraphs 23-24",
+   "lines": [
+    6495,
+    6517
+   ],
+   "anchor": {
+    "line": 6498,
+    "words": "Si quis clericus homicidium fecerit et occiderit proximum"
+   },
+   "speaker": "The penitential under Vinnian's name",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "A cleric who kills is exiled for years of penance, then returns to satisfy the dead man's friends and serve the dead man's parents; sudden unplanned killing gets a shorter term.",
+   "limit": "Applies to clerics only. A prescription in one book, not a record of a case."
+  },
+  {
+   "id": "p3",
+   "label": "Marriage, childlessness, adultery and continence",
+   "ref": "Vinnian, paragraphs 41-46",
+   "lines": [
+    6781,
+    6846
+   ],
+   "anchor": {
+    "line": 6782,
+    "words": "Si quis habuerit uxorem sterilem"
+   },
+   "speaker": "The penitential under Vinnian's name",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "A childless wife is not to be dismissed; separated spouses are not to remarry while the other lives; couples are told to abstain at set seasons and after conception.",
+   "limit": "One writer's rule for married lay people. The lines on an unfaithful wife's return are hard to read in this scan."
+  },
+  {
+   "id": "p4",
+   "label": "Children dying unbaptised, and who may baptise",
+   "ref": "Vinnian, paragraphs 47-50",
+   "lines": [
+    6847,
+    6870
+   ],
+   "anchor": {
+    "line": 6849,
+    "words": "Si quis fuerit cujus parvulus absque baptismum"
+   },
+   "speaker": "The penitential under Vinnian's name",
+   "questions": [
+    "C7.S1",
+    "C3.S7"
+   ],
+   "establishes": "If a child dies unbaptised through neglect, the parents do a year's penance; a cleric of the same community who does not receive the child does too. Monks are not to baptise.",
+   "limit": "It calls such neglect losing a soul, a great sin that penance can still redeem. One rule-book's view, not a full teaching on the child's fate."
+  },
+  {
+   "id": "p5",
+   "label": "Confess troubles of mind before coming to the altar",
+   "ref": "Columbanus B, chapter 30",
+   "lines": [
+    22503,
+    22515
+   ],
+   "anchor": {
+    "line": 22505,
+    "words": "Confessiones autem dari diligentius praecipitur"
+   },
+   "speaker": "The penitential under Columbanus's name",
+   "questions": [
+    "C7.S5",
+    "C7.S2"
+   ],
+   "establishes": "Confession, above all of stirrings of the mind, is ordered before mass; waiting is better than coming to the altar with an unclean heart.",
+   "limit": "Stands among rules on minor faults of monks. It is a command, not evidence of how it was kept."
+  },
+  {
+   "id": "p6",
+   "label": "Feasting at pagan shrines and joining with heretics",
+   "ref": "Columbanus B, chapters 24-25",
+   "lines": [
+    22447,
+    22467
+   ],
+   "anchor": {
+    "line": 22448,
+    "words": "Si quis autem laicus manducaverit aut bibcrit juxta fana"
+   },
+   "speaker": "The penitential under Columbanus's name",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Lay people who eat or drink by shrines, or take communion with Bonosiac heretics, get graded penances, heavier when done in contempt of a priest's warning.",
+   "limit": "Wasserschleben places this text in the Frankish church, not Ireland. It shows concern, not how common the acts were."
+  },
+  {
+   "id": "p7",
+   "label": "Twelve ways sins are forgiven, and curing by opposites",
+   "ref": "Cummean penitential, preface",
+   "lines": [
+    30889,
+    31008
+   ],
+   "anchor": {
+    "line": 30939,
+    "words": "antea medicamina compendii ratione intimemus"
+   },
+   "speaker": "The preface of the penitential under Cummean's name",
+   "questions": [
+    "C7.S5",
+    "C4.S7"
+   ],
+   "establishes": "Forgiveness is listed as coming through baptism, love, alms, tears, confession, affliction, amendment, saints' prayers, mercy, converting others, forgiving and martyrdom.",
+   "limit": "One preface, perhaps written on the Continent. The list is the writer's own gathering of Scripture texts."
+  },
+  {
+   "id": "p8",
+   "label": "Swapping fasts for psalms or money",
+   "ref": "Cummean penitential, on the modes of penance",
+   "lines": [
+    31009,
+    31131
+   ],
+   "anchor": {
+    "line": 31061,
+    "words": "psalmos non novit et jejunare non potest"
+   },
+   "speaker": "The penitential under Cummean's name",
+   "questions": [
+    "C4.S7",
+    "C7.S5",
+    "C10.S2"
+   ],
+   "establishes": "Years of penance may be exchanged for psalms, strokes or alms; one unable may have a just man do it for payment; the rich may redeem by large gifts.",
+   "limit": "Wasserschleben calls the substitute-faster rule a sign of corruption in penance. It is one book's provision, late seventh or early eighth century by his dating."
+  }
+ ]
+}
