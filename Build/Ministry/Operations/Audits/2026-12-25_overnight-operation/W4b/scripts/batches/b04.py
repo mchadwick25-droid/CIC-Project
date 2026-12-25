@@ -64,7 +64,7 @@ Q = 'iconophile-byzantine-monasticism#1'
 F(Q, 'minor', 'detail not in the source', 'carrying icons in full view of the palace', 'The Life says neighbors saw it, talk spread through the city and it reached the emperor.', TS, '23380-23392',
   'media in urbe ſamigerata, ad tyranni quoque aures pervenit', 'holding icons high. Neighbors saw it, and word reached the emperor')
 C(Q, 'The procession, Bonita, the letter, the hundred lashes, Nicholas and the knife', TS, '23370-23400; 24160-24205; 24430-24445', 'Apart from the finding.')
-C('cyrillo-methodian-slavic-christianity#0', 'Forty months, Venice, the ravens and the falcon, the reply, the churches in Rome, the death', 'vita-constantini_die-legende-vom-heiligen-cyrillus-in-denkschriften-wien-19-chu-lat-deu_duemmler-miklosich1870.txt', '20283-20430', 'Close throughout. Read in the Latin beside the Slavonic.')
+C('cyrillo-methodian-slavic-christianity#0', 'Forty months, Venice, the ravens and the falcon, the reply, the churches in Rome, the death', 'vita-constantini_die-legende-vom-heiligen-cyrillus-in-denkschriften-wien-19-chu-lat-deu_duemmler-miklosich1870.txt', '20283-20430', 'Apart from the finding. Read in the Latin beside the Slavonic.')
 Q = 'cyrillo-methodian-slavic-christianity#1'
 F(Q, 'major', 'speech given to the wrong man', 'When the bishops became heated, he told them they were sweating like men arguing round a stove.',
   'The king said it, about Methodius. Methodius answered with a joke: a philosopher was once asked why he was sweating, and said he had been arguing with fools.',

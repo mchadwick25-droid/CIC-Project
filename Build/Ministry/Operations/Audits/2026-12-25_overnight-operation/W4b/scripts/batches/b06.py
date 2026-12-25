@@ -66,4 +66,4 @@ F(Q, 'major', 'reason changed', 'and that he had chosen ‘an unlearned mouth’
   ME, '4975-5002', 'De der vngelerte munt Die gelerte zungen',
   'and that his grace, like water, runs down to the lowest place, so that ‘the unlearned mouth’ now teaches the learned tongues', unc='Middle High German, read without a modern translation.')
 C(Q, 'The warning, the prayer, the book held in God’s hand, the truth no one can burn, the stinking goats', ME, '4931-5002; 11690-11700', 'Apart from the finding and W4’s editorial note.')
-C('joachimite-current#0', 'Hugh of Digne at Hyères in 1248, the shock of 1250, the words after 1260', 'salimbene_from-st-francis-to-dante_coulton1907.txt', '7868-7900; 8034-8062', 'Holds so far as Coulton’s English extracts go. The place and cause of Frederick’s death were not found there.')
+C('joachimite-current#0', 'Hugh of Digne at Hyères in 1248, the shock of 1250, the words after 1260', 'salimbene_from-st-francis-to-dante_coulton1907.txt', '7868-7900; 8034-8062', 'Apart from the finding, holds so far as Coulton’s English extracts go. The place and cause of Frederick’s death were not found there.')

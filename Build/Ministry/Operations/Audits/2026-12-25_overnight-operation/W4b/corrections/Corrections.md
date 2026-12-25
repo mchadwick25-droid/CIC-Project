@@ -195,6 +195,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Now:** in a house crowded with fugitives, without proper books, at the urging of his patron Ursacius, who wanted the whole of Origen on the Pentateuch in Latin before either of them died
 - **Proposed:** on the quiet nights when they did not fear an attack, with his eyesight failing. A friend named Ursacius urged him on, and thought the secretary wrote too slowly. Rufinus was keeping a promise to put all of Origen’s work on the Law of Moses into Latin
 - **Source:** `cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml`, lines 58978-59015. “when there was a quiet night, and our minds were relieved from the fear of an attack”
+- **Reviewed:** third reviewer: major
 
 ### W4b-023, major: The Bodies Go Home to Spain
 
@@ -377,6 +378,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Now:** The Nobadian king received Julian, heard both cases, and, having been told that the emperor’s own wife had sent the first party, chose the Miaphysite faith and sent the imperial envoy home.
 - **Proposed:** Theodora had the emperor’s envoy held up at the border, so Julian arrived first. The Nobadian king accepted his faith, and Julian told him what to say when the envoy came. The king kept the emperor’s gift and sent the envoy home.
 - **Source:** `cic/texts/john-ephesus_ecclesiastical-history-part3_paynesmith1860.txt`, lines 10990-11085. “and what answer they should give”
+- **Reviewed:** third reviewer: major
 
 ### W4b-043, minor: The Deacon Who Could Not Sing
 
@@ -473,8 +475,9 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 `melkite-arabic-christianity#0`. Stephen gives other reasons, and no tower. The monks said they had left the world for Christ and would not run back to it, and they knew that if they left, their neighbors would burn the church and wreck the cells.
 
 - **Now:** they did not flee to the fortified tower, he says, because the fathers would not leave the sick and old, and they did not resist
-- **Proposed:** they did not flee to the towns, he says, because they had left the world for Christ and would not run back to it, and because their neighbors would burn the church and wreck the cells if they went
+- **Proposed:** they did not flee to the towns, he says. They had left the world for Christ and would not run back to it. Their neighbors, too, would have burned the church and wrecked the cells
 - **Source:** `cic/texts/acta-sanctorum_martii-tomus-3-lat-grc_palme1865.txt`, lines 50935-51020. “Non habemus muratas turritasque urbes … certum erat adfuturos cum omni diligentia ut ecclesiam comburerent”
+- **Reviewed:** third reviewer: major
 
 ### W4b-054, minor: Twenty Monks in the Cistern
 
@@ -847,6 +850,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Now:** Yahballaha, who had been held in the town during the assault, ‘wept and could not be comforted’; he went back to Maragha, gave up all further dealings with the court, and died in 1317.
 - **Proposed:** Yahballaha had been shut in the starving citadel himself. He came down in June past the bodies of his people. ‘There is none to console me,’ he said, in the words of Lamentations. He went to the king, who gave him the cup and asked him nothing. He went back to Maragha, said he was weary of serving the Mongols, and died in 1317.
 - **Source:** `cic/texts/yahballaha-sauma_monks-of-kublai-khan_budge1928.txt`, lines 11376-11384. “is none to console me”
+- **Reviewed:** third reviewer: major
 
 ### W4b-096, major: The Citadel of Erbil
 
@@ -900,6 +904,7 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Now:** Acre, he says, was ‘a monster with nine heads’: Latins, Greeks, Syrians, Jacobites, Armenians, Nestorians, Maronites, Georgians and Muslims, each with their own churches, rites and quarrels.
 - **Proposed:** Acre, he says, was ‘a monster with nine heads’, all at war with each other. He goes on to describe Jacobites, Syrians, Nestorians, Georgians and Armenians, the merchants of Genoa, Pisa and Venice, the Latins born in the East, foreign criminals, and the clergy.
 - **Source:** `cic/texts/jacques-de-vitry_briefe-in-zeitschrift-fuer-kirchengeschichte-14-lat-deu_rohricht1894.txt`, lines 6283-6420. “monstrum … Nestorianos, Georgianos … Hü soll, compunctis aliis”
+- **Reviewed:** third reviewer: major
 
 ### W4b-102, major: Jacques de Vitry Counts the Christians of Acre
 
@@ -1054,3 +1059,34 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Proposed:** (cut)
 - **Source:** `cic/texts/mechthild_fliessende-licht-der-gottheit-gmh_morel1869.txt`, lines . “”
 - **Limit:** A scan error could still hide it. Restore the sentence if a line can be given.
+
+## Era 3
+
+### W4b-119, minor: Radegund Walks Out of the Palace
+
+`merovingian-gallic-christianity#1`. Fortunatus says that others said it of the king.
+
+- **Now:** while the king complained that he had married a monacha
+- **Proposed:** while people said of the king that he had a nun for a wife, not a queen
+- **Source:** `cic/texts/fredegar-liber-historiae-francorum-vitae-mgh-srm-2-lat_krusch1888.txt`, lines 28700-28702. “dicebatur, habere se”
+
+## Era 4
+
+### W4b-120, minor: The Argument in Venice About Three Languages
+
+`cyrillo-methodian-slavic-christianity#0`. The Life says they set out to have their disciples ordained. It does not say where. The pope heard of Constantine and sent for him after Venice.
+
+- **Now:** They were traveling to Rome with disciples to be ordained when they stopped at Venice.
+- **Proposed:** They had set out to have their disciples ordained, and they stopped at Venice.
+- **Source:** `cic/texts/vita-constantini_die-legende-vom-heiligen-cyrillus-in-denkschriften-wien-19-chu-lat-deu_duemmler-miklosich1870.txt`, lines 20283-20286. “profectus est, ut consecraret discipulos suos”
+- **Limit:** A later sentence should then say that the pope heard of him and called him to Rome. The point about Pilate’s inscription is made in the chapter before, in Moravia; at Venice his opponents name only the three languages.
+
+## Era 5
+
+### W4b-121, minor: Salimbene Gives Up the Prophecy
+
+`joachimite-current#0`. He wrote it in old age, as the page itself says at the start. In two passages he gives the year in which he is writing as 1284.
+
+- **Now:** Salimbene kept the chronicle going for thirty more years, full of gossip, recipes and complaints.
+- **Proposed:** Salimbene wrote all this down in old age, in a chronicle full of gossip, recipes and complaints.
+- **Source:** `cic/texts/salimbene_from-st-francis-to-dante_coulton1907.txt`, lines 778-782; 846-848. “even to this present day, a.d. 1284”

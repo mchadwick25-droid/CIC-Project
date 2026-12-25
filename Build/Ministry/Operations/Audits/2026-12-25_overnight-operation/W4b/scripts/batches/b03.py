@@ -62,7 +62,7 @@ C('roman-church-gregorian#0', 'The seven processions, the eighty dead, the deaco
 C('roman-church-gregorian#1', 'The complaint, the image and cross, the order to restore, the answer to the zealots', NG, '1025-1066', 'Close throughout. Strong.')
 C('roman-church-gregorian#2', 'The temples, the relics, the feasts, the steps', NG, '8198-8240', 'Close throughout.')
 C('merovingian-gallic-christianity#0', 'People leaving after the Gospel; the doors', 'passiones-vitaeque-sanctorum-merovingici-mgh-srm-3-lat_krusch1896.txt', '35376-35384; 36923-36960', 'Only this scene was checked. The scan is broken at the key line. The habits listed from the sermons were not traced one by one.')
-C('merovingian-gallic-christianity#1', 'The brother’s death, the bishop of Noyon, the nobles in church, the habit, her words', 'fredegar-liber-historiae-francorum-vitae-mgh-srm-2-lat_krusch1888.txt', '28113-28128; 28700-28710; 28796-28808', 'Close to Fortunatus. Baudonivia was not reread.')
+C('merovingian-gallic-christianity#1', 'The brother’s death, the bishop of Noyon, the nobles in church, the habit, her words', 'fredegar-liber-historiae-francorum-vitae-mgh-srm-2-lat_krusch1888.txt', '28113-28128; 28700-28710; 28796-28808', 'Apart from the finding. Baudonivia was not reread.')
 Q = 'aksumite-christianity#1'
 F(Q, 'major', 'credited to the wrong source', 'assembled a fleet — Procopius says Justin sent ships from Egypt — and crossed in 525',
   'Procopius says only that the king collected ships and an army, and he does not mention Justin. The ships from the ports of Roman Egypt and the Red Sea are in the Martyrdom of Arethas.',
