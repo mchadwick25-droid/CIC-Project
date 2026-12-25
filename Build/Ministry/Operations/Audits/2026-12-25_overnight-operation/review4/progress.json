@@ -1,0 +1,22 @@
+{
+ "workstream": "review4",
+ "updated_utc": "2026-12-25T08:30Z",
+ "done": [
+  "W1e at 6ec22d4e",
+  "W1d at 725d5d2b"
+ ],
+ "in_progress": [],
+ "remaining": [],
+ "blockers": [],
+ "counts": {
+  "independently_checked": 112,
+  "unresolved": 1
+ },
+ "paths": [
+  "SUMMARY.md",
+  "verdicts.jsonl",
+  "controls.jsonl",
+  "counts.json",
+  "sample.md"
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "W1e": {
+  "rzg": {
+   "worker_serious": 13,
+   "after_minor": 3,
+   "after_major": 10,
+   "serious": 10,
+   "serious_new": 8,
+   "serious_repeat": 2
+  },
+  "all": {
+   "worker_serious": 36,
+   "after_minor": 8,
+   "verdict_severity_changed": 8,
+   "cand_sound": 29,
+   "after_major": 27,
+   "serious": 28,
+   "serious_new": 17,
+   "verdict_confirmed": 23,
+   "serious_repeat": 11,
+   "verdict_confirmed_with_changes": 5,
+   "cand_needs a change": 3,
+   "after_blocking": 1,
+   "cand_candidate_faulty": 4
+  },
+  "witt": {
+   "worker_serious": 23,
+   "after_blocking": 1,
+   "serious": 18,
+   "serious_new": 9,
+   "after_major": 17,
+   "serious_repeat": 9,
+   "after_minor": 5
+  }
+ },
+ "W1d": {
+  "hal": {
+   "worker_serious": 16,
+   "after_blocking": 1,
+   "serious": 12,
+   "serious_new": 8,
+   "after_major": 11,
+   "after_minor": 4,
+   "serious_repeat": 4
+  },
+  "all": {
+   "worker_serious": 41,
+   "after_blocking": 1,
+   "serious": 27,
+   "serious_new": 16,
+   "verdict_confirmed": 22,
+   "cand_sound": 31,
+   "after_major": 26,
+   "verdict_severity_changed": 16,
+   "serious_repeat": 11,
+   "after_minor": 14,
+   "verdict_confirmed_with_changes": 3,
+   "cand_candidate_faulty": 5,
+   "cand_needs a change": 3,
+   "cand_not checked (W1c file)": 1,
+   "cand_none": 1
+  },
+  "pahc": {
+   "worker_serious": 15,
+   "after_major": 10,
+   "serious": 10,
+   "serious_new": 6,
+   "serious_repeat": 4,
+   "after_minor": 5
+  },
+  "ijc": {
+   "worker_serious": 10,
+   "after_major": 5,
+   "serious": 5,
+   "serious_new": 2,
+   "after_minor": 5,
+   "serious_repeat": 3
+  }
+ }
+}
