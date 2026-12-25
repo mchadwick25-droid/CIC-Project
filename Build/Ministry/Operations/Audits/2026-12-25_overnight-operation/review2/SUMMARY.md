@@ -1,13 +1,15 @@
 # Second review: W1c, W2 and W4c (era 7)
 
-Proposed work for Mark. Nothing here is approved. Reviewed: W1c at `1e136645`, W2 at `9eab2a42`, W4c at `fcff6d57`. Details: `verdicts.jsonl`, `controls.jsonl`, `licence-check.md`, `sample.md`.
+Proposed work for Mark. Nothing here is approved. Reviewed: W1c to `d538184f`, W2 to `203617f6`, W4c at `fcff6d57`. Details: `verdicts.jsonl`, `controls.jsonl`, `licence-check.md`, `sample.md`.
 
 | | Checked | Confirmed | With changes | Severity lowered | Not a defect | Cannot tell |
 |---|---|---|---|---|---|---|
 | W1c blocking | 23 of 23 | 9 | 5 | 9 | 0 | 0 |
 | W1c major | 39 of 39 | 18 | 14 | 5 | 2 | 0 |
-| W2 passages | 40 of 144 | 35 | 5 | 0 | 0 | 0 |
-| W2 findings | 6 of 14 | 5 | 1 | 0 | 0 | 0 |
+| W1c third batch, blocking | 4 of 4 | 2 | 0 | 2 | 0 | 0 |
+| W1c third batch, major | 14 of 27 | 11 | 2 | 1 | 0 | 0 |
+| W2 passages | 65 of 222 | 57 | 8 | 0 | 0 | 0 |
+| W2 findings | 14 of 14 | 13 | 1 | 0 | 0 | 0 |
 | W4c blocking | 8 of 8 | 3 | 4 | 1 | 0 | 0 |
 | W4c major | 19 of 19 | 14 | 1 | 2 | 1 | 1 |
 
@@ -37,7 +39,7 @@ Mostly yes. Exceptions: Barnabas ch. 4 is barred (063). Chrysostom's Homilies VI
 - **One wrong author (W4c-023).** Its "later acceptance" by Afonso is a Portuguese official's letter.
 - **W2** is the most reliable. Its faults are one letter number, one conditional order told as done, and a few labels.
 
-**Most reliable W1c findings:** 001, 016, 017, 018, 035, 042, and the fault in 040 (its candidate needs work). `rzg.witness.triple-refusal` has the same fault as 040, and W1c missed it.
+**Most reliable W1c findings:** 001, 016, 017, 018, 035, 042, and the fault in 040 (its candidate needs work). `rzg.witness.triple-refusal` has the same fault as 040, and W1c missed it. From the third batch: 071 (Constantine "stopped hunting" a church he never hunted) and 097 (Zurich and Geneva did meet over church discipline).
 
 ## For Mark to decide
 - W1c-058: may the voice quote Luther's letters on banishing the Jews, given the ruling on the 1543 treatise?
@@ -48,4 +50,4 @@ Mostly yes. Exceptions: Barnabas ch. 4 is barred (063). Chrysostom's Homilies VI
 - Whether to widen the licences named above.
 
 ## Limits
-Not reviewed: 7 minor W1c findings, 16 minor W4c findings, 8 W2 findings, and 104 W2 passages whose wording was matched by script only. I saw each claim and its line numbers before opening the source. For the last 29 W1c majors and for W4c, I sometimes had the worker's reasoning open beside the source. I read passages in context, not whole books.
+Not reviewed: 13 major and all minor findings of W1c's third batch, 7 earlier minor W1c findings, 16 minor W4c findings, and 157 W2 passages (a script matched the wording of the first 144 only). One of my own controls was wrong at first: I passed `witt.story.worms-1521`, and W1c-103 then showed a fault in its last paragraph. I saw each claim and its line numbers before opening the source. For the last 29 W1c majors and for W4c, I sometimes had the worker's reasoning open beside the source. I read passages in context, not whole books.

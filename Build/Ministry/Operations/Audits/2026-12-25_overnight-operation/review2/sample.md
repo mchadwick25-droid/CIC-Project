@@ -21,3 +21,7 @@ Seed: `20261225` (Python `random.Random`), used once for W1c and once for W2.
 - W1c: a licence check of the sources behind the "nothing held" findings (`licence-check.md`). It changed W1c-004 and one control.
 - W4c era 7 (at `fcff6d57`): all 8 blocking and all 19 major findings. Ten majors were drawn by seed first; I then read the rest so that the fault rate could be tested.
 - W4c stories called correct: 8 were drawn by seed, but three of them also carry findings. I kept the other five and drew three more by the same seed from the 11 stories with no finding.
+
+**Third round**
+- W2: the 8 findings not yet reviewed, and 25 more "direct" passages from the 132 unread ones at `203617f6` (seed 2026122502).
+- W1c third batch (070 to 109, at `d538184f`): all 4 blocking findings and 14 of 27 major ones (seed 2026122503).
