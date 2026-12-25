@@ -1,0 +1,342 @@
+{
+ "schema_version": 1,
+ "work_key": "catholic-worker-v37-no2-june-1969/the-catholic-worker-june-1969",
+ "file": "catholic-worker_v37-no2-june-1969.txt",
+ "title": "The Catholic Worker, June 1969 (one issue of the paper)",
+ "row_ids": [
+  "catholic-worker_v37-no2-june-1969--the-catholic-worker-june-1969"
+ ],
+ "work_lines": [
+  12,
+  3809
+ ],
+ "in_brief": "One issue of the Catholic Worker movement's paper by many writers. Dorothy Day reports on farm workers on strike and on Indian fishing rights; others write on cooperative housing, a draft-file burning trial, the soup line, holiness and travels. The scan runs columns together.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A monthly movement newspaper calling itself the organ of the Catholic Worker Movement, carrying reports, columns, letters, a poem, notices and a serialised theological piece.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 421,
+     "words": "Published Monthly"
+    },
+    {
+     "line": 429,
+     "words": "ORGAN OF THE CATHOLIC WORKER MOVEMENT"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Many writers contribute. The masthead names Dorothy Day as editor and publisher, Martin Corbin as managing editor and Peter Maurin as founder.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 431,
+     "words": "PETER MAURIN, Founder"
+    },
+    {
+     "line": 433,
+     "words": "MARTIN J. CORBIN, Managing Editor"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The issue is Volume XXXVII, number 2, dated June 1969.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20,
+     "words": "XXXVII No. 2"
+    },
+    {
+     "line": 4,
+     "words": "masthead: \"Vol. XXXVII, No. 2, June, 1969"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It speaks to subscribers and readers who are asked to act, for example to boycott table grapes and send help to the farm workers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2875,
+     "words": "Remember these things, you whose"
+    },
+    {
+     "line": 2893,
+     "words": "So this story is written with an ap"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Day writes her farm workers story fresh from a West Coast journey, during a grape strike in the Coachella Valley.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "the strike began in 1965. It is going on"
+    },
+    {
+     "line": 2881,
+     "words": "only now arrived from the West Coast"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The paper takes sides: Day openly appeals for the striking farm workers, and writers report sympathetically on draft resisters and tenants facing removal.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2893,
+     "words": "So this story is written with an ap"
+    },
+    {
+     "line": 2351,
+     "words": "it is unthinkable that we could buy"
+    },
+    {
+     "line": 236,
+     "words": "Rarely are we treated to such"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Each piece speaks for its writer or signers. The issue also reprints other people's texts, such as Ho Chi Minh's Twelve Recommendations and an Indian bishop's peace message.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3055,
+     "words": "Ho Chi Minh"
+    },
+    {
+     "line": 2645,
+     "words": "Bishop of Baroda"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The held file is a scan's machine text in which newspaper columns run into one another, so a piece may break off and resume far away, with other writing between.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 166,
+     "words": "(Continued on page 6)"
+    },
+    {
+     "line": 2303,
+     "words": "Co-op Housing"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The issue is in English, with some Spanish strike slogans and hymn titles and a few Latin phrases.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54,
+     "words": "ON PILGRIMAGE"
+    },
+    {
+     "line": 1999,
+     "words": "De Colores had begun the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the issue as printed in 1969, held as unaltered text from an archive.org scan, with scanning errors left in place.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1969"
+    },
+    {
+     "line": 7,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Day at Delano with Cesar Chavez",
+   "ref": "On Pilgrimage, pp. 1 and 5",
+   "lines": [
+    1830,
+    2045
+   ],
+   "anchor": {
+    "line": 1936,
+    "words": "It was here at Forty Acres that"
+   },
+   "speaker": "Dorothy Day",
+   "questions": [],
+   "establishes": "Day describes the union's Forty Acres, Chavez's fast and nonviolent struggle, and a memorial Mass for Robert Kennedy.",
+   "limit": "A sympathetic visitor's report; the column begins at lines 175-213.",
+   "read_with": "lines 175-213"
+  },
+  {
+   "id": "p2",
+   "label": "On the picket line, and the appeal to readers",
+   "ref": "On Pilgrimage, pp. 5-7",
+   "lines": [
+    2794,
+    2945
+   ],
+   "anchor": {
+    "line": 2875,
+    "words": "Remember these things, you whose"
+   },
+   "speaker": "Dorothy Day, quoting a strike bulletin",
+   "questions": [],
+   "establishes": "Reports of violence against strikers, the bulletin's call for nonviolence, low pay in the fields, and Day's appeal for boycott and gifts.",
+   "limit": "The strikers' side as Day and their bulletin give it; the growers appear only briefly.",
+   "read_with": "lines 2189-2300"
+  },
+  {
+   "id": "p3",
+   "label": "A plan for cooperative housing in Chicago",
+   "ref": "Chicago Catholic Worker letter",
+   "lines": [
+    2303,
+    2438
+   ],
+   "anchor": {
+    "line": 2351,
+    "words": "it is unthinkable that we could buy"
+   },
+   "speaker": "Karl Meyer and co-signers",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Unwilling to evict poor tenants to house other poor people, the group proposes shared cooperative ownership and asks readers for interest-free loans.",
+   "limit": "A proposal from one local group, not a report that it happened.",
+   "read_with": "lines 59-166"
+  },
+  {
+   "id": "p4",
+   "label": "Trial of the Milwaukee draft-board raiders",
+   "ref": "Milwaukee 12",
+   "lines": [
+    2440,
+    2548
+   ],
+   "anchor": {
+    "line": 2476,
+    "words": "to two years’ confinement in the Wis"
+   },
+   "speaker": "Tom Cornell",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "The jury's guilty verdicts, two-year sentences, the dropping of federal charges and protest in the courtroom.",
+   "limit": "Told by a writer who admires the defendants; the opening at lines 216-321 gives their defence.",
+   "read_with": "lines 216-321"
+  },
+  {
+   "id": "p5",
+   "label": "A day at the New York house of hospitality",
+   "ref": "36 East First",
+   "lines": [
+    1138,
+    1340
+   ],
+   "anchor": {
+    "line": 1204,
+    "words": "for the 150-200 hungry men who visit"
+   },
+   "speaker": "Patrick May",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "The soup line for 150 to 200 men, the people who cook and serve, and the office and mailing work of the house.",
+   "limit": "One member's vivid account of one house; not a measure of the movement as a whole."
+  },
+  {
+   "id": "p6",
+   "label": "Holiness as life through death",
+   "ref": "Life and Holiness",
+   "lines": [
+    1378,
+    1776
+   ],
+   "anchor": {
+    "line": 1452,
+    "words": "the law of life-through-death in the"
+   },
+   "speaker": "Fr John J. Hugo",
+   "questions": [],
+   "establishes": "Hugo draws on John of the Cross, Francis de Sales and Teilhard to present dying with Christ as the law of Christian growth.",
+   "limit": "The concluding instalment of one priest's book, with his own judgment on Teilhard."
+  },
+  {
+   "id": "p7",
+   "label": "Indian fishing rights at Frank's Landing",
+   "ref": "Frank's Landing",
+   "lines": [
+    461,
+    640
+   ],
+   "anchor": {
+    "line": 498,
+    "words": "dians’ struggle to retain their"
+   },
+   "speaker": "Dorothy Day, quoting Mrs. Bridges",
+   "questions": [],
+   "establishes": "Day reports an Indian community's struggle over treaty fishing rights and the students who camped there to help.",
+   "limit": "One side's account. The columns around it interleave another writer's peace message.",
+   "read_with": "lines 2648-2794"
+  },
+  {
+   "id": "p8",
+   "label": "Hennacy on war, the state and the one-man revolution",
+   "ref": "Traveling",
+   "lines": [
+    3292,
+    3656
+   ],
+   "anchor": {
+    "line": 3521,
+    "words": "lence in the world: the state, which"
+   },
+   "speaker": "Ammon Hennacy",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Hennacy reports meetings and visits, and calls the state the source of violence while saying each person must remove violence from their own heart.",
+   "limit": "His own views as a pacifist in a travel column. A letter section is interleaved with it in the scan."
+  }
+ ]
+}

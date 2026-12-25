@@ -1,0 +1,482 @@
+{
+ "schema_version": 1,
+ "work_key": "council-of-ephesus-449-second-synod-of-ephesus-syr/the-second-synod-of-ephesus-449-the-syriac-acts-of-the-sessi",
+ "file": "council-of-ephesus-449_second-synod-of-ephesus-syriac-acts_perry1881.txt",
+ "title": "The Second Council of Ephesus (449): Syriac acts of the August session, in Perry's English",
+ "row_ids": [
+  "council-of-ephesus-449_second-synod-of-ephesus-syriac-acts_perry1881--ephesus-449-syriac-acts-cyrilline"
+ ],
+ "work_lines": [
+  700,
+  25595
+ ],
+ "in_brief": "A Syriac record of the August 449 council at Ephesus, under Dioscorus of Alexandria, in Perry's English. It shows Ibas, Daniel, Irenaeus, Theodoret, Domnus and others judged. Perry is openly hostile to the council's leaders. The manuscript has gaps and the scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The council part holds imperial letters, records read aloud, an edict, Dioscorus's circular, and cases against Ibas, Daniel, Irenaeus, Aquilinus, Sophronius, Theodoret and Domnus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1910,
+     "words": "Lerrers Imperiat"
+    },
+    {
+     "line": 2115,
+     "words": "Action RELATIVE TO SOPHRONIUS"
+    },
+    {
+     "line": 21559,
+     "words": "ENCYCLICAL LETTER OF THE ARCHBISHOP"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is S. G. F. Perry's English version of a Syriac manuscript in the British Museum, Additional 14530, with his own introductions, footnotes and extracts from other manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1328,
+     "words": "It is numbered 14,530 among the Additional MSS. in"
+    },
+    {
+     "line": 1795,
+     "words": "S. G. F. PERRY."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "Lietzmann's 1917 foreword says Perry printed the Syriac in 1875 and an English translation in 1881. That volume, also held, is Flemming's edition with Hoffmann's German.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 160,
+     "words": "gab  S.  G.  F.  Pekry  nochmals",
+     "file": "council-of-ephesus-449_akten-der-ephesinischen-synode-449-deu_flemming-hoffmann1917.txt"
+    },
+    {
+     "line": 162,
+     "words": "1881  eine  englische  Übersetzung",
+     "file": "council-of-ephesus-449_akten-der-ephesinischen-synode-449-deu_flemming-hoffmann1917.txt"
+    },
+    {
+     "line": 256,
+     "words": "Hans  Lietzmann",
+     "file": "council-of-ephesus-449_akten-der-ephesinischen-synode-449-deu_flemming-hoffmann1917.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Perry heads the record as business resumed on Monday 22 August 449, the second session. Lietzmann's foreword says it cannot be the second day's record, because it looks back to a sitting on 20 August.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3495,
+     "words": "RESUMPTION OF THE BUSINESS"
+    },
+    {
+     "line": 3530,
+     "words": "At this the Second Session"
+    },
+    {
+     "line": 237,
+     "words": "das  des  zweiten  Tages  sein  kann",
+     "file": "council-of-ephesus-449_akten-der-ephesinischen-synode-449-deu_flemming-hoffmann1917.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Lietzmann says the scribe's note shows this copy was written in 535, eighty-six years after the events. Perry also reckons 535, though the year numeral as it stands in this file does not fit.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 147,
+     "words": "im  Jahre  535,  also  nur  86  Jahre  nach  den  Ereignissen",
+     "file": "council-of-ephesus-449_akten-der-ephesinischen-synode-449-deu_flemming-hoffmann1917.txt"
+    },
+    {
+     "line": 21753,
+     "words": "brings it to the 535th year of"
+    },
+    {
+     "line": 21728,
+     "words": "This book was finished"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Perry judges the text most probably a Syriac version, made about a century after the events, of a lost Greek original. Lietzmann lists four of its documents that are also known in Greek.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1326,
+     "words": "most probably a Syriac version, made about a century after"
+    },
+    {
+     "file": "council-of-ephesus-449_akten-der-ephesinischen-synode-449-deu_flemming-hoffmann1917.txt",
+     "line": 222,
+     "words": "griechische  Wortlaut  bekannt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Lietzmann says Greek preserves only the first day's record, read out at Chalcedon; the last day's survives only in Syriac. Perry traces this manuscript to a monastery in Egypt's Nitrian desert.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "council-of-ephesus-449_akten-der-ephesinischen-synode-449-deu_flemming-hoffmann1917.txt",
+     "line": 138,
+     "words": "tokoll des  ersten  Verhandlungstages  im  griechischen  Original"
+    },
+    {
+     "file": "council-of-ephesus-449_akten-der-ephesinischen-synode-449-deu_flemming-hoffmann1917.txt",
+     "line": 144,
+     "words": "Das  Protokoll  des  letzten  Verhandlungstages"
+    },
+    {
+     "line": 1238,
+     "words": "from the Syrian Monastery of St. Mary Deipara"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The scribe's closing note says the book was acquired for the monastery of Mar Eusebius of Kafra d'Bartha, in the days of its archimandrite John.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21730,
+     "words": "in the Holy Monastery of"
+    },
+    {
+     "line": 21739,
+     "words": "acquired this book"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The emperors Theodosius and Valentinian summoned Dioscorus to Ephesus for 1 August to investigate a controversy over apostolic doctrine that was agitating people's minds.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2517,
+     "words": "Now, seeing that a certain"
+    },
+    {
+     "line": 2598,
+     "words": "on the Calends of August"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "An imperial letter gives Dioscorus, bishop of Alexandria, the presidency and chief authority, over Theodoret and all other bishops admitted to the synod.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2749,
+     "words": "assigned the Presidency and (Chief) Authority not"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The copy closes by placing the council in the days of the holy and God-loving Dioscorus, bishop of Alexandria, and of the victorious emperors Theodosius and Valentinian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21700,
+     "words": "LOVING DIOSCORUS, BISHOP OF ALEX"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Perry writes against the council's leaders: he calls Dioscorus infamous and endorses Leo's name for the meeting, the Latrocinium or robber council.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21185,
+     "words": "marvellously infamous Archbishop Dioscorus"
+    },
+    {
+     "line": 1377,
+     "words": "the Latrocinium of Ephesus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Much of the Ibas material is older Edessa records read into the session, including shouts by the citizens there. Keep these apart from the bishops' own shouts at Ephesus after the reading.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1970,
+     "words": "Records of Transactions at Edessa in April last"
+    },
+    {
+     "line": 6990,
+     "words": "these Documents are read, and discussed"
+    },
+    {
+     "line": 9067,
+     "words": "NOW, AFTER THESE DOCUMENTS HAD BEEN READ AT"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The manuscript has gaps. Perry counts five, and the breaks fall inside the acts, including in the case against Domnus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1338,
+     "words": "There are in all five"
+    },
+    {
+     "line": 3887,
+     "words": "first of the Lacune"
+    },
+    {
+     "line": 20972,
+     "words": "missing leaves in this hiatus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Eutyches's restoration and Flavian's deposition appear in Appendix D, from another manuscript. Perry says this is the first session, as given by Timothy Aelurus in a work against the Council of Chalcedon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22848,
+     "words": "EXTRACT FROM ONE OF THE ADDITIONAL MSS"
+    },
+    {
+     "line": 22377,
+     "words": "belongs to the first Session of the Second Synod"
+    },
+    {
+     "line": 24424,
+     "words": "these are the words of Timothy"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan is rough. The file header says its first 700 lines are damaged, and Perry's footnotes and page heads break into the text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "The first 700 lines are OCR of a damaged binding and endpapers"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "For who turned the Greek into Syriac: Perry's introduction, lines 1040-1900, the scribe's postscript, lines 21725-21800, and Flemming's introduction, lines 140-200"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Imperial letter making Dioscorus president",
+   "ref": "Ibas records, letter to Dioscorus",
+   "lines": [
+    2673,
+    2812
+   ],
+   "anchor": {
+    "line": 2749,
+    "words": "assigned the Presidency and (Chief) Authority not"
+   },
+   "speaker": "The emperors Theodosius and Valentinian, writing to Dioscorus",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "The emperors set who presides, keep Theodoret out until the council decides about him, and deny a hearing to anyone who would add to or subtract from the faith of Nicaea and Ephesus.",
+   "limit": "An imperial order for this council only. Perry's footnotes on the same pages are his own comment, not part of the letter."
+  },
+  {
+   "id": "p2",
+   "label": "Rome's representatives and Domnus stay away",
+   "ref": "Opening of 22 August",
+   "lines": [
+    3495,
+    3895
+   ],
+   "anchor": {
+    "line": 3557,
+    "words": "stayed away and did not come"
+   },
+   "speaker": "John the chief notary, Juvenal, the envoys sent out, and Thalassius",
+   "questions": [],
+   "establishes": "Envoys report a notary's word that Leo's representatives will not come, their commission covering only the Eutyches affair. Domnus, they say, pleads illness but ratifies the council's decisions. Thalassius urges going on.",
+   "limit": "Reports by the council's own envoys, as recorded by the side holding the council. The absent parties are heard only through them. Perry's long footnotes break into the text."
+  },
+  {
+   "id": "p3",
+   "label": "The bishops shout against Ibas",
+   "ref": "Cause of Ibas, after the Edessa documents",
+   "lines": [
+    9067,
+    9285
+   ],
+   "anchor": {
+    "line": 9098,
+    "words": "Let Ibas be burnt in the middle of the City"
+   },
+   "speaker": "The Holy Synod in acclamation, and Dioscorus",
+   "questions": [
+    "C6.S5",
+    "C6.S3",
+    "C9.S5"
+   ],
+   "establishes": "After the documents are read, the synod calls for Ibas to be burnt rather than exiled; Dioscorus says the Holy Spirit is shouting in them.",
+   "limit": "Acclamations as written down in this Syriac record. They are shouts, not the sentence passed, which was deposition and excommunication."
+  },
+  {
+   "id": "p4",
+   "label": "Eulogius tells how Ibas was accused",
+   "ref": "Cause of Ibas, deposition of Eulogius",
+   "lines": [
+    9286,
+    9560
+   ],
+   "anchor": {
+    "line": 9290,
+    "words": "After the occurrence of much mischief and sad"
+   },
+   "speaker": "Eulogius, presbyter of Edessa, one of Ibas's accusers",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "Accusers charged Ibas with melting church vessels and mishandling money raised to ransom captives; they say Domnus backed him and two of them were excommunicated.",
+   "limit": "One accuser's account of his own case. Ibas's and Domnus's side appears only as the accuser reports it, and the charges are claims, not findings shown here."
+  },
+  {
+   "id": "p5",
+   "label": "Sentences deposing Ibas",
+   "ref": "Cause of Ibas, sentences",
+   "lines": [
+    9562,
+    9722
+   ],
+   "anchor": {
+    "line": 9578,
+    "words": "Ibas, who has estranged"
+   },
+   "speaker": "Dioscorus, Juvenal, Thalassius, Stephen and Eusebius, giving sentence in turn",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Leading bishops one by one remove Ibas from the episcopate and from communion, and several require him to return church money.",
+   "limit": "The opening sentences only. They condemn him for impiety against Christ as this council judged it."
+  },
+  {
+   "id": "p6",
+   "label": "Dioscorus sentences Theodoret and his books",
+   "ref": "Cause of Theodoret",
+   "lines": [
+    15570,
+    15700
+   ],
+   "anchor": {
+    "line": 15582,
+    "words": "Theodoret, who has been aforetime"
+   },
+   "speaker": "Dioscorus, then the Holy Synod",
+   "questions": [
+    "C6.S5",
+    "C6.S7"
+   ],
+   "establishes": "Dioscorus removes Theodoret from office and communion, warns anyone who receives him, and says the emperors will be asked to have his treatises burned.",
+   "limit": "A president's sentence on an opponent of Cyril. Its description of Theodoret's teaching is the accuser's side."
+  },
+  {
+   "id": "p7",
+   "label": "Domnus condemned over Cyril's Twelve Chapters",
+   "ref": "Action against Domnus",
+   "lines": [
+    20955,
+    21180
+   ],
+   "anchor": {
+    "line": 20962,
+    "words": "Who (now) seems to your Reverences to reject the"
+   },
+   "speaker": "Dioscorus, the Holy Synod and bishops giving sentence",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Bishops depose Domnus, bishop of Antioch, citing letters just read. Some name his objection to Cyril's Twelve Chapters; others say he holds the views of Nestorius or opposes the earlier councils.",
+   "limit": "The manuscript has a gap inside these votes, and the end of the scan here is damaged. Domnus does not speak in these lines; the votes are his judges' view of him."
+  },
+  {
+   "id": "p8",
+   "label": "Dioscorus's circular enforcing the emperor's law",
+   "ref": "Encyclical letter, start missing",
+   "lines": [
+    21559,
+    21696
+   ],
+   "anchor": {
+    "line": 21613,
+    "words": "nobody who is a follower"
+   },
+   "speaker": "Dioscorus, writing to the bishops",
+   "questions": [
+    "C6.S5",
+    "C6.S7",
+    "C6.S3",
+    "C9.S5"
+   ],
+   "establishes": "Books of Nestorius and his partisans are to be burned, followers kept out of the priesthood, and those who assent are to sign a set form.",
+   "limit": "Dioscorus's instruction carrying out an imperial law. It shows what was ordered, not how far it was carried out. Its beginning is missing."
+  }
+ ]
+}

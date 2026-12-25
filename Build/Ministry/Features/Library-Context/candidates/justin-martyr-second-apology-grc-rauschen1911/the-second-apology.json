@@ -10,12 +10,12 @@
   95,
   443
  ],
- "in_brief": "A Christian's Greek protest to Roman rulers after Christians were condemned in Rome under Urbicus. It answers objections and asks for the work to be posted publicly. This is Rauschen's 1911 text; its chapter order differs from the older English.",
+ "in_brief": "A Christian's Greek protest to the Romans, prompted by condemnations under Urbicus in their city. It asks the rulers to post the work publicly so that others may learn the Christians' teaching. This is Rauschen's 1911 text; its chapter order differs from the older English.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Eusebius quotes this work's account of Ptolemaeus as Justin's. The Ante-Nicene translators, Dods and Reith, count both Apologies as unquestionably genuine.",
+   "statement": "Eusebius quotes this work's account of Ptolemaeus as Justin's, from what he calls the first Apology. The Ante-Nicene translators, Dods and Reith, count both Apologies as unquestionably genuine.",
    "basis": "other_source",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -39,7 +39,7 @@
   {
    "id": "c2",
    "field": "occasion",
-   "statement": "The writer says recent events in the Romans' city under Urbicus, and what governors were unreasonably doing everywhere, compelled him to write.",
+   "statement": "The writer says recent events in the Romans' city under Urbicus, where he reports three men condemned, and what governors were unreasonably doing everywhere, compelled him to write.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -50,16 +50,25 @@
     {
      "line": 98,
      "words": "ὑπὸ τῶν ἡγουμένων ἀλόγως πραττόμενα ἐξηνάγκασέ με"
+    },
+    {
+     "line": 158,
+     "words": "Καὶ ἄλλος δὲ τρίτος ἐπελθὼν κολασθῆναι προσετιμήθη"
     }
    ]
   },
   {
    "id": "c3",
    "field": "date",
-   "statement": "Eusebius's editor puts it before 161, under Antoninus Pius, with Ptolemaeus's death probably as early as 152. The Ante-Nicene translators report a dispute tied to a second Apology under Marcus Aurelius.",
+   "statement": "Eusebius's editor puts it before 161, under Antoninus Pius, probably about 152; he reports others dating Ptolemaeus's death about 166. The Ante-Nicene translators report disputes over a second Apology under Marcus Aurelius.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24138,
+     "words": "Tillemont, Ruinart, and others have fixed the date of his martyrdom as"
+    },
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
      "line": 24143,
@@ -80,7 +89,7 @@
   {
    "id": "c4",
    "field": "audience",
-   "statement": "The writer addresses \"Romans\", and in telling the woman's case speaks to \"you, the emperor\". This edition's heading says only \"Apology II\".",
+   "statement": "The writer addresses \"Romans\", and in telling the woman's case speaks to \"you, the emperor\". This edition's heading says only \"Apology II\"; the Ante-Nicene English adds \"Addressed to the Roman Senate\".",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -95,6 +104,11 @@
     {
      "line": 95,
      "words": "ΑΠΟΛΟΓΙΑ ΙΙ."
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 16728,
+     "words": "Christians Addressed to the Roman Senate"
     }
    ]
   },
@@ -156,7 +170,7 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "Chapter order differs. This edition prints the Crescens passage as chapter 8; the Ante-Nicene English has it as chapter 3, and Eusebius's editor says it directly follows the Ptolemaeus account.",
+   "statement": "Chapter order differs. This edition prints the Crescens passage as chapter 8; the Ante-Nicene English has it as chapter 3, and Eusebius quotes it as following the Ptolemaeus account.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -171,8 +185,8 @@
     },
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
-     "line": 24199,
-     "words": "follow immediately the long account quoted just"
+     "line": 24195,
+     "words": "and consistently adds the words which we quoted above"
     }
    ]
   },
@@ -289,9 +303,9 @@
   {
    "id": "c15",
    "field": "relationship",
-   "statement": "Saying \"as we said before\" of Heraclitus, named only here in this work, the writer apparently looks back to the First Apology, which names Heraclitus with Socrates.",
+   "statement": "Saying \"as we said before\" of Heraclitus, the writer apparently looks back to the First Apology, which names Heraclitus with Socrates.",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 259,
@@ -307,7 +321,7 @@
   {
    "id": "c16",
    "field": "dependency",
-   "statement": "The writer draws on Greek literature: he retells Xenophon's story of Heracles meeting Virtue and Vice, and quotes Socrates on how hard the Maker of all is to find.",
+   "statement": "The writer retells Xenophon's story of Heracles meeting Virtue and Vice. He also gives Socrates a saying on finding the Maker, which the Ante-Nicene notes trace to Plato's Timaeus, with one word changed.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -322,6 +336,11 @@
     {
      "line": 330,
      "words": "Τὸν δὲ πατέρα καὶ δημιουργὸν πάντων"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 17110,
+     "words": "C. (but “possible,” and not “safe,” is the word"
     }
    ]
   }
@@ -329,13 +348,13 @@
  "gaps": [
   {
    "field": "place",
-   "looked_in": "Greek text lines 95-443 (no statement of where it was written, beyond events in the addressees' city) and Ante-Nicene introductory note, ANF file lines 13848-13930"
+   "looked_in": "Greek text, lines 95-443; Ante-Nicene introductory note, ANF file lines 13848-13930"
   }
  ],
  "passages": [
   {
    "id": "p1",
-   "label": "A divorce, then three Christians condemned",
+   "label": "A divorce, then three men condemned",
    "ref": "chs. 1-2",
    "lines": [
     96,
@@ -345,7 +364,7 @@
     "line": 115,
     "words": "Γυνή τις συνεβίου ἀνδρὶ"
    },
-   "speaker": "The author; he reports words of the prefect Urbicus and of Lucius",
+   "speaker": "The author; he reports words of Urbicus and of Lucius",
    "questions": [
     "C9.S1",
     "C8.S4"
@@ -369,12 +388,12 @@
    "questions": [
     "C9.S2"
    ],
-   "establishes": "God made the world for humanity, so killing themselves would oppose his will. Yet when examined, Christians confess and do not deny.",
+   "establishes": "God made the world for humanity; if all Christians killed themselves, no one would be born or taught, against his will. Yet when examined, Christians confess and do not deny.",
    "limit": "The author's answer to an imagined taunt. It concerns self-killing and confession under examination, not volunteering for arrest."
   },
   {
    "id": "p3",
-   "label": "Why God lets the unjust rule: fallen angels",
+   "label": "Why the unjust have power over Christians: fallen angels",
    "ref": "ch. 4 (ANF ch. 5)",
    "lines": [
     178,
@@ -387,9 +406,10 @@
    "speaker": "The author, in his own voice",
    "questions": [
     "C2.S7",
-    "C11.S2"
+    "C11.S2",
+    "C14.S1"
    ],
-   "establishes": "Angels entrusted with care of humanity fell through unions with women and begot demons, who enslaved people and sowed evils; poets ascribed these deeds to gods.",
+   "establishes": "Angels entrusted with care of humanity fell through unions with women and fathered the demons. They enslaved people and sowed murder, war and every vice; poets ascribed these deeds to gods.",
    "limit": "One apologist's explanation of evil and of pagan gods, offered to outsiders."
   },
   {
@@ -409,7 +429,7 @@
     "C1.S2",
     "C13.S2"
    ],
-   "establishes": "The unbegotten Father has no given name. His Son, the Word, was with him before creation and became man. Christians in Rome drive out demons in Jesus' name.",
+   "establishes": "The unbegotten Father has no given name. His Son, the Word, was with him before creation and became man. Many Christians, in Rome and elsewhere, drive out demons in Jesus' name.",
    "limit": "The author's teaching and claim. The healings are asserted in general terms, without individual cases."
   },
   {
@@ -432,8 +452,8 @@
     "C14.S1",
     "C11.S3"
    ],
-   "establishes": "God delays the world's end for the Christians' sake. Angels and humans choose freely, not by fate, and wrongdoers will be punished in eternal fire.",
-   "limit": "Argument to a pagan audience. He calls the fire eternal, and also speaks of wicked beings ceasing to exist at the world's destruction."
+   "establishes": "God delays the world's end for the Christians' sake. Angels and humans choose freely, not by Stoic fate; demons have good people persecuted; wrongdoers will be punished in eternal fire.",
+   "limit": "Argument to outsiders. He calls the fire eternal, yet speaks of wicked beings ceasing to exist. The Ante-Nicene notes say editors differ over the clause on Christians as the cause of the delay."
   },
   {
    "id": "p6",
@@ -449,8 +469,7 @@
    },
    "speaker": "The author, in his own voice",
    "questions": [
-    "C11.S3",
-    "C4.S6"
+    "C11.S3"
    ],
    "establishes": "Philosophers and lawgivers grasped part of the Word; Christ is the whole Word. Craftsmen and unlearned people faced death for him, as none did for Socrates' teaching.",
    "limit": "A claim for Christianity's superiority, made to Romans. It speaks of partial knowledge of truth and does not rule on who is saved."
@@ -489,10 +508,9 @@
    },
    "speaker": "The author, in his own voice",
    "questions": [
-    "C11.S3",
-    "C4.S6"
+    "C11.S3"
    ],
-   "establishes": "Plato, Stoics, poets and prose writers each spoke well according to a share of the seed-like Word. Whatever was rightly said belongs to Christians, who worship the Word.",
+   "establishes": "Plato, Stoics, poets and prose writers each spoke well according to a share of the seed-like Word. Whatever was rightly said belongs to Christians, who worship the Word next after God.",
    "limit": "The author's view of partial knowledge. He also says their teachings are not wholly like Christ's and contradict themselves."
   }
  ]

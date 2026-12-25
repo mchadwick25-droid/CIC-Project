@@ -10,7 +10,7 @@
   93217,
   100193
  ],
- "in_brief": "A Latin Life of Norbert, founder of the Premonstratensians, headed as the work of a canon of the order in his own age. It praises him: conversion, poverty, preaching, a rule, the Antwerp church and the Magdeburg archbishopric. The scan is rough and notes break into it.",
+ "in_brief": "A Latin Life of Norbert, founder of the Premonstratensians, headed as the work of a canon of the order in his own age. It is written to commend him. It reports demons and visions as events, and the scan is rough, with notes breaking into the text.",
  "claims": [
   {
    "id": "c1",
@@ -32,23 +32,14 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The printed heading ascribes the Life to a Premonstratensian canon of Norbert's own age, and names no author.",
+   "statement": "The heading ascribes the Life to an unnamed Premonstratensian canon of Norbert's age. The commentator thinks he was probably of Prémontré, helped by several others and encouraged by Hugo, Norbert's first companion.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 93220,
      "words": "AUCTORE CANONICO PRUEMONSTRATENSI"
-    }
-   ]
-  },
-  {
-   "id": "c3",
-   "field": "authorship",
-   "statement": "The commentator thinks the author was a canon, probably of Prémontré, helped by several others, working with the encouragement of Hugo, Norbert's first companion and successor.",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
-   "anchors": [
+    },
     {
      "line": 92386,
      "words": "Auctor hujus Vita fuit Canonicus"
@@ -60,9 +51,26 @@
    ]
   },
   {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The commentator reports talk of another Life in France, written thirty years after Norbert's death. He does not believe it, and thinks the report was about this same Life.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 92456,
+     "words": "persuadere, veram esse"
+    },
+    {
+     "line": 92459,
+     "words": "Vila alia, « annis xxx ab excessu"
+    }
+   ]
+  },
+  {
    "id": "c4",
    "field": "authorship",
-   "statement": "A liturgical reading approved by Gregory XV treats the Life as Hugo's work. The commentator doubts this, partly because the text praises Hugo's holy conduct.",
+   "statement": "A liturgical reading approved by Gregory XV treats the Life as Hugo's own work. The commentator rejects this, partly because the text praises Hugo's holy conduct.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -79,7 +87,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "The prologue says many had written Norbert's deeds, but none fully and in order. Some who had been with him from the start therefore met to check the account.",
+   "statement": "The prologue says many had written Norbert's deeds, but none fully and in order. So some who had lived with him from the start met, and each thing was written as most agreed.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -96,13 +104,13 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "The author draws on things others had written, things he and others had seen, and what trustworthy people had told him.",
+   "statement": "The author says he will briefly tell what he has learned about Norbert from trustworthy reports by others.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 93248,
-     "words": "Horum nimirum quedam sunt qua preterita"
+     "line": 93296,
+     "words": "eorum que de ipso legitimo et"
     },
     {
      "line": 93297,
@@ -147,13 +155,21 @@
   {
    "id": "c9",
    "field": "date",
-   "statement": "The text says that the writer's witnesses, those who had seen the events, were still seeing when he put the work into writing.",
+   "statement": "The close says the writer saw these things or heard them from truthful witnesses, who were still seeing when he wrote. Some things, it adds, he learned from Norbert himself.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 100174,
+     "words": "veritate scriptor adhibet. Quia aut vidit"
+    },
+    {
      "line": 100177,
      "words": "et edhue videbant quando premissum opus"
+    },
+    {
+     "line": 100178,
+     "words": "quaedam qua ab ipso, didicit"
     }
    ]
   },
@@ -177,7 +193,7 @@
   {
    "id": "c11",
    "field": "language",
-   "statement": "The Life is written in Latin, with learned biblical phrasing.",
+   "statement": "The Life is written in Latin.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -246,25 +262,25 @@
      "words": "Satan ille in modum horribilis ursi"
     },
     {
-     "line": 98326,
-     "words": "Quid est hoc, fratres? Fera rabide rationis"
+     "line": 98309,
+     "words": "Illa, inqait, fera est qus pulsat"
     }
    ]
   },
   {
    "id": "c16",
    "field": "audience",
-   "statement": "The author seems to write first for members of the order: he asks successors to keep recording, and breaks off to address brothers.",
+   "statement": "The prologue speaks of any faithful and devout reader. The close turns to the author's successors in the order and asks them to go on recording its deeds.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 100181,
-     "words": "Vivant ergo succedantes, et que ab ipso"
+     "line": 93229,
+     "words": "dubio quisque fidelis piusque"
     },
     {
-     "line": 98326,
-     "words": "Quid est hoc, fratres? Fera rabide rationis"
+     "line": 100181,
+     "words": "Vivant ergo succedantes, et que ab ipso"
     }
    ]
   }
@@ -410,22 +426,22 @@
   },
   {
    "id": "p8",
-   "label": "How the author says he gathered the account",
+   "label": "How the author says the account was made",
    "ref": "Prologue, sections 1-2",
    "lines": [
     93229,
     93316
    ],
    "anchor": {
-    "line": 93248,
-    "words": "Horum nimirum quedam sunt qua preterita"
+    "line": 93304,
+    "words": "multi hujus Vitam el gesta"
    },
    "speaker": "The author, in the first person",
    "questions": [
     "C16.S1"
    ],
-   "establishes": "He lists his sources as writings, things seen and trusted reports, and says people who had lived with Norbert from the start checked the account together.",
-   "limit": "The author's own claim about his method. It cannot be checked from this Life alone. The two-column scan mixes in running heads."
+   "establishes": "He says he tells what trustworthy people reported to him about Norbert. Earlier accounts were incomplete, so people who had lived with Norbert from the start met and agreed how each thing should be written.",
+   "limit": "The author's own claim about his method. His words on things read and things seen are about holy people's examples in general. The two-column scan mixes in running heads."
   }
  ]
 }

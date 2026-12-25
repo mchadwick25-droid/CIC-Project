@@ -1,0 +1,479 @@
+{
+ "schema_version": 1,
+ "work_key": "justin-martyr-opera-addubitata-grc-lat-otto1879/epistle-to-diognetus",
+ "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+ "title": "Letter to Diognetus (Otto's Latin translation)",
+ "row_ids": [
+  "justin-martyr_opera-addubitata-grc-lat_otto1879--epistle-to-diognetus"
+ ],
+ "work_lines": [
+  15590,
+  20446
+ ],
+ "in_brief": "A Christian writer answers Diognetus's questions about the God Christians trust, how they love one another and why this way of life came so late. Otto denies it to Justin, and its date is disputed. Chapters 11 and 12 look like another writer's addition. This copy is readable only in Latin.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work is an answer to questions Diognetus has asked about the Christians' God, their scorn of the world and death, their love, and why this new way appeared only now.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15604,
+     "words": "Quandoquidem video te, praestantissime Diognete"
+    },
+    {
+     "line": 15774,
+     "words": "in vitam introiverit nunc ac non prius"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Otto, the 1879 editor, denies this letter to Justin, above all for its style. He reports that all the scholars he lists on its date do the same.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 212,
+     "words": "Iustino iustis de causis"
+    },
+    {
+     "line": 213,
+     "words": "maximeque ob stili differentiam censeo abiudicandos"
+    },
+    {
+     "line": 2522,
+     "words": "qui omnes eam Iustino recte abiudicant"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The Ante-Nicene translators say no ancient statement names the author. It was long ascribed to Justin after 1592, but they report that most critics no longer accept that.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 2484,
+     "words": "For a considerable period after its"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 2489,
+     "words": "statement as to the authorship of the Epistle having descended to us from"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 2492,
+     "words": "critics are now for the most part"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Otto reports that scholars disagree widely about the date, from about the year 110 to the Middle Ages. He recalls having placed it himself in 133 to 135.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2521,
+     "words": "mirum quantum inter se dis"
+    },
+    {
+     "line": 2537,
+     "words": "133—135, quibus bellum gerebatur iudaicum"
+    },
+    {
+     "line": 2574,
+     "words": "quarto quintove saeculo"
+    },
+    {
+     "line": 2577,
+     "words": "ootavo vel nono, facem praeferente"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The Ante-Nicene translators date it no later than the beginning of the second century; the volume's note heads it A.D. 130.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 2513,
+     "words": "genuine production of some apostolic man who lived not later than the"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 2450,
+     "words": "[<span class=\"sc\" id=\"iii.i-p1.2\">a.d.</span> 130.]"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "Otto marks chapters 11 and 12 as a spurious appendix by a later writer. The Ante-Nicene translators likewise report great suspicion about them.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 2692,
+     "words": "[Appendix (cc. 11. 12) subditicia"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 2498,
+     "words": "great suspicion that the two concluding chapters are spurious"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "It is addressed to Diognetus, called most excellent, who is eager to learn how Christians worship. The Ante-Nicene translators say nothing can be said about who he was.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15604,
+     "words": "Quandoquidem video te, praestantissime Diognete"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 2519,
+     "words": "Nor can a single word be said as to"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The author speaks for the Christians against both Greek worship of made gods and Jewish sacrifices and observances. The picture of each is his own argument.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16551,
+     "words": "Quae enim sensüs expertibus et surdis"
+    },
+    {
+     "line": 17123,
+     "words": "igitur vanitate et errore atque Iudaeorum curiositate"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Otto used a Strasbourg manuscript, collated for him in 1842 and again in 1861, which burned in 1870. That manuscript listed the letter among works under Justin's name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 545,
+     "words": "isto incendio d. 24. m."
+    },
+    {
+     "line": 660,
+     "words": "codice Argentoratensi anno 1861 in commodum huius"
+    },
+    {
+     "line": 514,
+     "words": "Epistulaad Diognetum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The Latin translation shows a break in the text in chapter 7, marked with asterisks, just after a question about who will endure his coming.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18418,
+     "words": "*** [Nonne vides] obiectos feris"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Otto prints the Greek with his own Latin translation. In this scan the Greek has come out as Latin-letter noise, so only the Latin and the notes can be read.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "TRANSLATIONE LATINA ORNAVIT"
+    },
+    {
+     "line": 9,
+     "words": "the OCR holds zero Greek-script characters"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "A separate held file gives the Greek of chapters 1 to 12 in Lake's 1917 edition, so the Greek should be read there.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "pseudo-justin_epistle-to-diognetus-grc_lake1917.txt",
+     "line": 9,
+     "words": "The Greek of the Epistle (chapters 1-12)"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Otto's third edition (Jena, 1879), with his Latin translation and notes. The volume gathers works whose Justinian origin is doubted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "EDITIO TERTIA"
+    },
+    {
+     "line": 207,
+     "words": "In adornanda hae tertia editione operum Iustini"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "The letter presents itself as a reply to Diognetus, whom the writer sees asking closely what God Christians trust and how they worship.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15604,
+     "words": "Quandoquidem video te, praestantissime Diognete"
+    },
+    {
+     "line": 15606,
+     "words": "et admodum perspicue accurateque de iis percontantem"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Harnack in 1904 judged chapters 11 and 12 very probably by Hippolytus. He allowed the guess that the letter itself was his too, but said it could not be made probable.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 13038,
+     "words": "Diese  Schlußkapitel"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 13058,
+     "words": "Sind  aber  die  Schlußkapitel  des  Briefs  an  den  Diognet  höchst"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 13062,
+     "words": "Zur  Wahrscheinlichkeit  läßt  sich  diese"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "Robinson, writing in 1893, noted many parallels with the Apology of Aristides and proposed that both writers drew on a lost work, the Preaching of Peter.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "aristides_apology-syriac-grc-eng_harris-robinson1893.txt",
+     "line": 5638,
+     "words": "Preaching lies behind both of these works"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Otto's preface, prolegomena and the Latin translation (lines 200-300, 2500-2700, 15600-20440), by reading the translation and searching the notes"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What Diognetus wants to know",
+   "ref": "ch. 1",
+   "lines": [
+    15600,
+    15778
+   ],
+   "anchor": {
+    "line": 15604,
+    "words": "Quandoquidem video te, praestantissime Diognete"
+   },
+   "speaker": "The author, to Diognetus",
+   "questions": [],
+   "establishes": "The author lists Diognetus's questions about the Christians' God, their scorn of death, their love and the lateness of their way of life.",
+   "limit": "The questions as the author frames them; no inquirer's own words are kept."
+  },
+  {
+   "id": "p2",
+   "label": "Gods made of stone and metal",
+   "ref": "ch. 2",
+   "lines": [
+    15780,
+    16357
+   ],
+   "anchor": {
+    "line": 15961,
+    "words": "lepis, ei similis qui calcatur"
+   },
+   "speaker": "The author, to Diognetus",
+   "questions": [
+    "C11.S2",
+    "C2.S8"
+   ],
+   "establishes": "The author mocks idols as ordinary material shaped by craftsmen and says Christians are hated for refusing to call them gods.",
+   "limit": "A Christian polemic against Greek worship, not a description of how its worshippers understood their images."
+  },
+  {
+   "id": "p3",
+   "label": "Against Jewish sacrifices and observances",
+   "ref": "chs. 3-4",
+   "lines": [
+    16527,
+    17128
+   ],
+   "anchor": {
+    "line": 16534,
+    "words": "utuntur puto de maxime cupidum"
+   },
+   "speaker": "The author, to Diognetus",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The author allows that Jews rightly worship one God but ridicules their sacrifices, food rules, Sabbath, circumcision and fasts.",
+   "limit": "Hostile Christian polemic against Judaism; it is no account of how Jews understood their own practice."
+  },
+  {
+   "id": "p4",
+   "label": "Christians as the soul in the world",
+   "ref": "chs. 5-6",
+   "lines": [
+    17131,
+    17859
+   ],
+   "anchor": {
+    "line": 17131,
+    "words": "Christiani enim neque regione neque sermone"
+   },
+   "speaker": "The author, to Diognetus",
+   "questions": [
+    "C12.S1",
+    "C12.S2",
+    "C8.S5",
+    "C9.S1"
+   ],
+   "establishes": "Christians share local dress, food and cities yet live as foreigners, keep their newborn children, are persecuted, and are like a soul in the body.",
+   "limit": "An idealised self-portrait written to persuade; it does not show how every Christian lived."
+  },
+  {
+   "id": "p5",
+   "label": "God sent his Son to save",
+   "ref": "ch. 7",
+   "lines": [
+    17860,
+    18424
+   ],
+   "anchor": {
+    "line": 18037,
+    "words": "sed ipse vere omnipotens et omnium con"
+   },
+   "speaker": "The author, to Diognetus",
+   "questions": [
+    "C1.S2",
+    "C9.S1"
+   ],
+   "establishes": "God sent the Maker of all things, not a servant or angel, gently and without force, and will send him as judge. Christians thrown to beasts are not overcome.",
+   "limit": "One writer's teaching; the text has a gap near the end of the chapter, just before the lines on the beasts."
+  },
+  {
+   "id": "p6",
+   "label": "Why so late, and the exchange",
+   "ref": "chs. 8-9",
+   "lines": [
+    18427,
+    19172
+   ],
+   "anchor": {
+    "line": 19156,
+    "words": "patiens fuit, ipse proprium filium pretium"
+   },
+   "speaker": "The author, to Diognetus",
+   "questions": [
+    "C1.S3",
+    "C4.S1",
+    "C11.S3"
+   ],
+   "establishes": "The author dismisses philosophers' ideas of God. God let people learn their own unworthiness, then gave his Son as ransom, so that one righteous man makes many sinners righteous.",
+   "limit": "One writer's account of salvation, read here through Otto's Latin translation of the Greek."
+  },
+  {
+   "id": "p7",
+   "label": "Imitating God by love",
+   "ref": "ch. 10",
+   "lines": [
+    19173,
+    19735
+   ],
+   "anchor": {
+    "line": 19173,
+    "words": "Hanc si tu quoque expetiveris fidem"
+   },
+   "speaker": "The author, to Diognetus",
+   "questions": [
+    "C10.S4",
+    "C10.S2",
+    "C3.S1"
+   ],
+   "establishes": "Knowing God's love leads to imitating him: not by power or wealth but by carrying a neighbour's burden and giving to the needy. The chapter ends by warning of eternal fire.",
+   "limit": "An exhortation to an inquirer; it shows the ideal urged, not the practice of any church."
+  },
+  {
+   "id": "p8",
+   "label": "The added ending: the Word and the two trees",
+   "ref": "chs. 11-12",
+   "lines": [
+    19738,
+    20446
+   ],
+   "anchor": {
+    "line": 19739,
+    "words": "instituo, sed apostolorum factus discipulus fio doctor gen"
+   },
+   "speaker": "The writer of chapters 11-12, whom Otto takes to be later than the letter's author",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "The writer calls himself a disciple of apostles and teacher of gentiles, says the apostles' tradition is kept in the church, and reads Eden's trees as knowledge joined to life.",
+   "limit": "Otto brackets these chapters as not part of the letter, so they should not be quoted as the letter author's own words."
+  }
+ ]
+}

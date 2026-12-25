@@ -45,8 +45,8 @@
      "words": "dieses Jahr ist (ferner) das 13te"
     },
     {
-     "line": 441,
-     "words": "brasse un laps de temps allant grosso modo de l'an 887",
+     "line": 864,
+     "words": "jusqu'à la fin, du récit d'Asohk, qui s'arrête en",
      "file": "stepanos-taron_histoire-universelle-deuxieme-partie-fra_macler1917.txt"
     }
    ]
@@ -54,7 +54,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "His birth and death dates are disputed. Macler reports that Emin had him die in 1041-1045, that Malkhasiants rejected this, and that the latter placed his birth after 927.",
+   "statement": "His birth and death dates are disputed. Macler reports that Emin had him die in 1041-1045, and that Malkhasiants rejected this, holding both dates unknown and only a birth after 927 likely.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -158,7 +158,7 @@
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "He includes a long letter written at the command of Catholicos Khachik (Hacik in this translation) to the metropolitan of Sebastia. That letter's arguments are not Stephanos's own narrative.",
+   "statement": "He includes a long letter written at the command of Catholicos Ter Hacik to the metropolitan of Sebastia. That letter's arguments are not Stephanos's own narrative.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -260,6 +260,25 @@
      "file": "stepanos-taron_histoire-universelle-deuxieme-partie-fra_macler1917.txt"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Macler's annotated French translation of the third book, printed in 1917, is also held. He says an earlier volume of 1883 gave the first part in French.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "(deuxième partie), traduite de l'arménien et annotée",
+     "file": "stepanos-taron_histoire-universelle-deuxieme-partie-fra_macler1917.txt"
+    },
+    {
+     "line": 397,
+     "words": "En 1883 parut la première partie de la traduction",
+     "file": "stepanos-taron_histoire-universelle-deuxieme-partie-fra_macler1917.txt"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -274,7 +293,7 @@
    "label": "Armenian synods against Chalcedon and on the eucharist",
    "ref": "Book II, ch. 2",
    "lines": [
-    3710,
+    3701,
     3741
    ],
    "anchor": {
@@ -288,7 +307,7 @@
     "C2.S5",
     "C7.S5"
    ],
-   "establishes": "He reports Catholicos John of Odzun's synod of Manazkert: one nature of the Word, eucharist with neither leaven nor water, and stricter fasting, eased at weekends for some.",
+   "establishes": "He reports Catholicos John of Odzun's synod of Manazkert: one nature of the incarnate Word, a eucharist without leaven or water, and full fasting, eased on Saturdays and Sundays except for clergy and hermits.",
    "limit": "A later Armenian account that approves the synod's decisions. It shows how Stephanos understood them, not the Chalcedonian side."
   },
   {
@@ -367,14 +386,15 @@
    },
    "speaker": "Stephanos as narrator",
    "questions": [
-    "C10.S4"
+    "C10.S4",
+    "C10.S2"
    ],
-   "establishes": "The king is said to seat the diseased, lame and blind at his table, share his cup with them and give until his treasury was empty; monasteries also rise.",
+   "establishes": "The king is said to seat the diseased, lame and blind at his table, share his cup with them and give until his treasury was empty, atoning for his sins by alms; monasteries also rise.",
    "limit": "Admiring portrait of one king by a churchman; it does not show general practice."
   },
   {
    "id": "p6",
-   "label": "A catholicos deposed and a teacher banished",
+   "label": "Two rival catholicoi, and one of them banished",
    "ref": "Book III, ch. 8",
    "lines": [
     6632,
@@ -388,19 +408,18 @@
    "questions": [
     "C6.S1",
     "C6.S3",
-    "C6.S7",
-    "C6.S5"
+    "C6.S7"
    ],
-   "establishes": "When Catholicos Vahanik sought agreement with Chalcedonians, a synod at Ani replaced him, with the king's approval. Both sides anathematised; the teacher Stephanos, protesting to Vahanik's protectors, was banished.",
-   "limit": "A brief account from the anti-Chalcedonian side. He says he does not know whether the banished teacher's death was foul play."
+   "establishes": "When Catholicos Vahanik sought agreement with Chalcedonians, a synod at Ani, with the king's approval, made Stephanos catholicos instead. Both sides anathematised. Stephanos, protesting to Vahanik and his protector, was banished.",
+   "limit": "A brief account from the anti-Chalcedonian side. The translation's index takes the banished teacher and the new catholicos as one man. The author does not know whether foul play caused his death."
   },
   {
    "id": "p7",
    "label": "Armenians in Macedonia and Sebastia pressed over faith",
    "ref": "Book III, ch. 20",
    "lines": [
-    7405,
-    7448
+    7397,
+    7442
    ],
    "anchor": {
     "line": 7416,
@@ -411,28 +430,28 @@
     "C9.S5"
    ],
    "establishes": "He says the metropolitan of Sebastia troubled Armenians: priests were tormented, a protopresbyter Gabriel was killed, two Armenian bishops accepted Chalcedon and church bells were stopped.",
-   "limit": "The persecuted side's account. It blames the metropolitan's intrigues; no Byzantine voice is given."
+   "limit": "The complaint of the Armenian side, which blames the metropolitan's intrigues for the two bishops' change."
   },
   {
    "id": "p8",
    "label": "The catholicos's confession of faith to a Byzantine metropolitan",
    "ref": "Book III, ch. 21",
    "lines": [
-    7547,
-    7598
+    7536,
+    7599
    ],
    "anchor": {
     "line": 7551,
     "words": "Durch ihn sind wir gelehrt worden zu bekennen und"
    },
-   "speaker": "Letter written at Catholicos Khachik's command, quoted by Stephanos",
+   "speaker": "Letter written at Catholicos Hacik's command, quoted by Stephanos",
    "questions": [
     "C2.S3",
     "C2.S5",
     "C6.S3"
    ],
    "establishes": "It confesses the Trinity, the Son born of the Virgin and united with the Godhead, and appeals to the councils of Nicaea, Constantinople and Ephesus.",
-   "limit": "A polemical letter's statement of Armenian teaching, not Stephanos's own words; only this part of a long letter is given."
+   "limit": "A polemical letter's statement of Armenian teaching, not Stephanos's own words. The letter goes on well past these lines to argue against two natures."
   }
  ]
 }

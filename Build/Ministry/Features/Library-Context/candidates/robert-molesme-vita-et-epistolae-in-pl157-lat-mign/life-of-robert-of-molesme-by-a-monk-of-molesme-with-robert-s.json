@@ -1,0 +1,382 @@
+{
+ "schema_version": 1,
+ "work_key": "robert-molesme-vita-et-epistolae-in-pl157-lat-mign/life-of-robert-of-molesme-by-a-monk-of-molesme-with-robert-s",
+ "file": "robert-molesme_vita-et-epistolae-in-pl157-lat_migne1899.txt",
+ "title": "Life of Robert of Molesme by a monk of Molesme, with Robert's letters (PL 157)",
+ "row_ids": [
+  "robert-molesme_vita-et-epistolae-in-pl157-lat_migne1899--life-of-robert-of-molesme-by-a-monk-of-molesme-with-robert-s"
+ ],
+ "work_lines": [
+  95376,
+  98322
+ ],
+ "in_brief": "A Latin life of Robert, first abbot of Molesme and of Cîteaux, by an unnamed Molesme monk writing about a century later, followed by canonisation papers and three letters. The old editor warns that it sides with Molesme against the Cistercians in places.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer of the Life says he withheld his name and wrote at the command of Abbot Ado of Molesme and at the brothers' urgent request.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96503,
+     "words": "lismensis abbatis, jussio, nec non et fratrum"
+    },
+    {
+     "line": 96517,
+     "words": "in hoc opere nomen meum subticui"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The Bollandist editor calls the author an unnamed monk of Molesme writing in the twelfth century, about a hundred years after Robert's death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96392,
+     "words": "aliam seculo duodecimo, centum fere post"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The editor says he prints the Life whole from a Bodeken manuscript; the Utrecht copy used by Surius lacked the prologue and was shorter in wording.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96422,
+     "words": "Nos integram invariatamque"
+    },
+    {
+     "line": 96420,
+     "words": "prologum, utpote istic defieientem"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A saint's life in Latin: a prologue, chapters on Robert's life and death, then miracles at his tomb. The writer says holiness lies in virtue rather than miracles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97405,
+     "words": "sanctitas in miraculorum"
+    },
+    {
+     "line": 97546,
+     "words": "Varii morbi curati"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The prologue says the writer meant to record the life and ways of holy people, Robert above all, the first abbot of Molesme.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96469,
+     "words": "vitam illorum"
+    },
+    {
+     "line": 96488,
+     "words": "Molismensis Ecclesie"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The editor warns that the author was sometimes led from the truth by trusting Molesme brothers who obscured history out of rivalry with the Cistercians.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 96403,
+     "words": "suis Molismensibus, ex cemulatione adversus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The Life says both Molesme and Cîteaux stayed under Robert's direction after his return. The editor calls this a clear error, citing the Cistercian Exordium's account that Alberic was regularly elected.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 96259,
+     "words": "Ex his prodit se manifestus error"
+    },
+    {
+     "line": 97174,
+     "words": "cum ad ejus arbitrium ulriusque"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The Life says monks who had left Molesme moved to Cîteaux under threat of excommunication from a bishop it calls Joceran. An editor's note faults the name and fears the story was invented.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 97032,
+     "words": "Lingonensi episcopo, nisi"
+    },
+    {
+     "line": 97059,
+     "words": "veremur, ne res tota"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The pages after the Life report an inquiry of about 1221 and a letter of Honorius III letting Molesme venerate Robert as a saint in its own church.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98166,
+     "words": "potestatem interim fecit Molismensibus eum"
+    },
+    {
+     "line": 98213,
+     "words": "pontificatus nostri anno sexto"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Three letters follow: Robert to Duke Odo of Burgundy, Odo's reply, and Robert to the brothers at Cîteaux.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98234,
+     "words": "AD ODONEM DUCEM."
+    },
+    {
+     "line": 98262,
+     "words": "ODONIS AD RKOBERTUM."
+    },
+    {
+     "line": 98286,
+     "words": "AD FRATRES CISTERCIENSES."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The commentary says a modern writer of the order copied one of Robert's letters from Brito's chronicle. The pages read do not settle whether the printed letters are genuine.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 96276,
+     "words": "earum unam, ex Chronico"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The text is in Migne's Patrologia Latina, volume 157, in a printing dated 1899, with a preliminary commentary taken from the Bollandists' Acta Sanctorum.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 308,
+     "words": "PATROLOGULE LATINZE TOMUS CLVII."
+    },
+    {
+     "line": 95386,
+     "words": "Acta sanctorum Bolland., Aprilis tom. III"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The text is Latin. The uncorrected OCR runs two printed columns in turn and garbles many words and numbers, so quotations need checking against the page.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 96458,
+     "words": "VITA S. ROBERTI"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "audience",
+   "statement": "The prologue addresses whoever reads it, asking forgiveness for plain style and asking the reader not to seek the writer's name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96510,
+     "words": "Quique igitur lector"
+    },
+    {
+     "line": 96521,
+     "words": "veniam precor humiliter a lectore"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "prologue and editor's commentary, lines 96380-96545"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The editor's warning about the Life",
+   "ref": "Preliminary commentary, on the writers of the Life",
+   "lines": [
+    96385,
+    96440
+   ],
+   "anchor": {
+    "line": 96393,
+    "words": "Molismensis quidam anonymus"
+   },
+   "speaker": "the Bollandist editor",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "The editor dates the Life, says who ordered it, and warns that its author, leaning on his Molesme brothers against Cîteaux, sometimes strayed from the truth.",
+   "limit": "The editor's judgement, not part of the Life."
+  },
+  {
+   "id": "p2",
+   "label": "Birth, youth and first offices",
+   "ref": "Life, chapter I",
+   "lines": [
+    96543,
+    96777
+   ],
+   "anchor": {
+    "line": 96547,
+    "words": "Robertus de Campanis"
+   },
+   "speaker": "the anonymous monk",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "The Life's account of Robert's noble birth, a vision of Mary before it, entry to monastic life at fifteen, and the hermits who asked for him.",
+   "limit": "Told in a saint's-life manner long after the events. The vision and motives are the author's telling, not verified facts."
+  },
+  {
+   "id": "p3",
+   "label": "Molesme: poverty, plenty and discord",
+   "ref": "Life, chapter II",
+   "lines": [
+    96868,
+    97010
+   ],
+   "anchor": {
+    "line": 96868,
+    "words": "In loco igitur"
+   },
+   "speaker": "the anonymous monk",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "The Life says the poor community at Molesme grew, then as goods abounded grew spiritually empty, so that Robert left them for a time.",
+   "limit": "A Molesme monk's account of his own house's early troubles. Its link of wealth with decline is his judgement.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p4",
+   "label": "Recall, Cîteaux and return",
+   "ref": "Life, chapter II",
+   "lines": [
+    97011,
+    97193
+   ],
+   "anchor": {
+    "line": 97011,
+    "words": "Molismenses aulem poenitentia"
+   },
+   "speaker": "the anonymous monk",
+   "questions": [],
+   "establishes": "Robert returns to Molesme, others leave for Cîteaux, Robert joins them, and the pope has him sent back to Molesme.",
+   "limit": "Disputed: the editor's notes reject parts of it, including the excommunication story and Robert ruling both houses.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p5",
+   "label": "Death, signs and burial",
+   "ref": "Life, chapter III",
+   "lines": [
+    97194,
+    97409
+   ],
+   "anchor": {
+    "line": 97198,
+    "words": "Qualiter autem vir sanetus"
+   },
+   "speaker": "the anonymous monk",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "The Life tells of Robert's death at eighty-three, wondrous lights in the sky, healings at his bier and his burial at Molesme.",
+   "limit": "Reports of wonders from a writer long afterwards, told to show his holiness."
+  },
+  {
+   "id": "p6",
+   "label": "Sworn witnesses to miracles",
+   "ref": "Canonisation inquiry, about 1221",
+   "lines": [
+    97945,
+    98161
+   ],
+   "anchor": {
+    "line": 97954,
+    "words": "Oddo Molismensis"
+   },
+   "speaker": "witnesses, as recorded by the bishops",
+   "questions": [
+    "C13.S3",
+    "C13.S5"
+   ],
+   "establishes": "Monks and others swear to cures and punishments at Robert's tomb, and bishops and abbots report them to the pope.",
+   "limit": "Testimony gathered to support sainthood. It shows what was reported and believed, not what happened."
+  },
+  {
+   "id": "p7",
+   "label": "Robert's letters and the duke's reply",
+   "ref": "Letters I to III",
+   "lines": [
+    98230,
+    98322
+   ],
+   "anchor": {
+    "line": 98237,
+    "words": "Illustrissimo duci"
+   },
+   "speaker": "Robert, and Duke Odo in the second",
+   "questions": [],
+   "establishes": "Robert tells the duke he means to leave with willing brothers to live the Rule in poverty; later he writes to Cîteaux that obedience holds his body at Molesme.",
+   "limit": "Printed letters whose authenticity these pages do not settle."
+  }
+ ]
+}

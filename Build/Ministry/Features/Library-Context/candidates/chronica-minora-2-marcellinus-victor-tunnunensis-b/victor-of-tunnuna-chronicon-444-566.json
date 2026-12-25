@@ -1,0 +1,416 @@
+{
+ "schema_version": 1,
+ "work_key": "chronica-minora-2-marcellinus-victor-tunnunensis-b/victor-of-tunnuna-chronicon-444-566",
+ "file": "chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894.txt",
+ "title": "Victor of Tunnuna, Chronicle (from 444 to the death of Justinian)",
+ "row_ids": [
+  "chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894--victor-tunnuna"
+ ],
+ "work_lines": [
+  17239,
+  19376
+ ],
+ "in_brief": "An African bishop's Latin year-by-year chronicle, continuing Prosper. It follows church disputes above all, especially the defence of the Three Chapters, for which Victor says he was jailed and exiled. It is partisan and has many dating problems.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The chronicler names himself in the third person: Victor, bishop of the church of Tunnuna, author of this work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19194,
+     "words": "Victor Tunnennensis ecclesiae episcopus huius auctor operis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a chronicle arranged year by year, under consuls and later emperors' regnal years, taking up where Prosper's account stopped.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17599,
+     "words": "ordiiicm praecedontium digcssit annorum"
+    },
+    {
+     "line": 17371,
+     "words": "Annos Victor nuncupat a 444 ad 563 secundum consules"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The surviving part begins in 444. The editor, citing Isidore, holds that Victor's work originally began at the creation of the world.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17335,
+     "words": "Victoris chronica quae habemus cura incipiant ab a. 444"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor thinks Victor composed it in exile. The account reaches Justinian's death, and records Theodore's death in exile, so he can hardly have returned home before finishing.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 17312,
+     "words": "exul videtur chronica dictavisse"
+    },
+    {
+     "line": 17313,
+     "words": "exilii Theodori Cebarsuscitani"
+    },
+    {
+     "line": 19349,
+     "words": "lustinianus vitae suscepit finem"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "At the head of the surviving part the stated aim is to add later events to Prosper's ordering of the years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17599,
+     "words": "IIuc usquc Prosper vir ruligiosus"
+    },
+    {
+     "line": 17600,
+     "words": "nos ista subiecimus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Victor defends the Three Chapters: he reports his own beating, confinement and exile for them, and calls opponents who yielded prevaricators.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19197,
+     "words": "pro praefatorum trium capitulorum"
+    },
+    {
+     "line": 19155,
+     "words": "Primosi praevaricatoris Carthaginis ecclesiae"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The editor says the narrative turns mostly on church controversies, with secular affairs touched on only rarely.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17315,
+     "words": "narratio vertitur potissinmm in"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The editor says the reckoning of years is disturbed near the end, and that Victor errs about Justinian's death, which the editor dates to November 565.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17384,
+     "words": "primum errat de obitu Justiniani, qui vere decessit a. 565"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The editor warns that the years attached to the bishops of the great sees are largely confused and often quite wrong, the Alexandrian list being an exception.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17443,
+     "words": "adscripti anni maioro ex parte perturbati sunt"
+    },
+    {
+     "line": 17443,
+     "words": "ceptionem tamen facit laterculus Alexandrinus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Victor quotes a letter as Pope Vigilius's, declaring one faith with leading opponents of Chalcedon. The editor says it is disputed whether Vigilius wrote it or it was foisted on him.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17578,
+     "words": "sive vere ea a Vigilio scripta"
+    },
+    {
+     "line": 18902,
+     "words": "epistulae illius tenor ita se habere probatur"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The editor says the right form of the name of Victor's see is uncertain; he places it in the province of Africa Proconsularis.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17264,
+     "words": "quomodo vere appellandum sit"
+    },
+    {
+     "line": 17297,
+     "words": "fuisse in provincia proconsulari"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The editor says Isidore of Seville used this chronicle, and drew from it two entries of his book On Famous Men.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17594,
+     "words": "Antiqua aetatc compilavit chronica haec Isidorus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The chronicle is written in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19194,
+     "words": "2. Victor Tunnennensis ecclesiae episcopus"
+    },
+    {
+     "line": 14,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is Mommsen's Latin edition (MGH Auctores antiquissimi 11, 1894), held as raw scan text with the critical notes mixed into the pages.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Title: Chronica minora saec. IV. V. VI. VII., vol. II"
+    },
+    {
+     "line": 18,
+     "words": "Raw djvu OCR of a critical edition"
+    },
+    {
+     "line": 19,
+     "words": "misreads in running heads"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "place",
+   "statement": "From the better dates in the Alexandrian list, the editor allows a guess that Victor, writing in exile, dictated most of the chronicle at Alexandria.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 17444,
+     "words": "ut conicere possis Victorem"
+    },
+    {
+     "line": 17445,
+     "words": "ea dictasse maiore ex parte Alexandreae"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The oldest surviving manuscript is of the thirteenth century. In one later copy, the editor reports, words that might offend the pope were struck out, perhaps by its collector, Perez.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17201,
+     "words": "antiquissimus libcr Matritensis"
+    },
+    {
+     "line": 16928,
+     "words": "Mutilavit librum fortasse ipse Perezius"
+    },
+    {
+     "line": 16929,
+     "words": "offendere potuit pontificem Romanum"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "editor's preface, lines 17239-17598, the opening entries from 17599, and the closing lines 19345-19376"
+  },
+  {
+   "field": "place",
+   "looked_in": "where the closing entries were written: editor's preface, lines 17300-17320 and 17438-17448, and the closing entries, lines 19300-19376"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Huneric's persecution of Catholics",
+   "ref": "a. 479",
+   "lines": [
+    18022,
+    18070
+   ],
+   "anchor": {
+    "line": 18024,
+    "words": "Hugnericus Wandalorum rex pcrsecutioni per totam Africam"
+   },
+   "speaker": "Victor",
+   "questions": [
+    "C9.S1",
+    "C9.S5",
+    "C13.S3"
+   ],
+   "establishes": "About four thousand clergy, monks and lay people are banished; confessors with cut tongues are said to have spoken perfectly to the end; Laetus is martyred; the next king recalls exiles.",
+   "limit": "Victor's own later Catholic account of Vandal rule. The speech of the tongueless is his report of what the imperial city attests."
+  },
+  {
+   "id": "p2",
+   "label": "Vigilius, Theodora and a letter Victor quotes",
+   "ref": "a. 542",
+   "lines": [
+    18886,
+    18958
+   ],
+   "anchor": {
+    "line": 18890,
+    "words": "Romanus episcopus exilio mittitur et pro eo Vigihus ordinatur"
+   },
+   "speaker": "Victor, quoting a letter in the name of Pope Vigilius",
+   "questions": [
+    "C6.S2",
+    "C6.S7"
+   ],
+   "establishes": "Victor says Theodora secretly got Vigilius's written promise against the Three Chapters, and quotes a letter, pressed on him by Antonina, sharing the faith of Chalcedon's opponents.",
+   "limit": "A hostile account. The editor reports dispute over whether the letter is genuine; the passage is evidence of what Victor's side charged."
+  },
+  {
+   "id": "p3",
+   "label": "African bishops break communion with Vigilius",
+   "ref": "a. 550-552",
+   "lines": [
+    19045,
+    19126
+   ],
+   "anchor": {
+    "line": 19047,
+    "words": "Africani antistites Vigilium Romanuni episcopum damnatorem"
+   },
+   "speaker": "Victor",
+   "questions": [
+    "C6.S2",
+    "C6.S7",
+    "C6.S1",
+    "C9.S5"
+   ],
+   "establishes": "African bishops exclude Vigilius; leaders are summoned; Reparatus is exiled and Primosus made bishop against the wishes of clergy and people; some yield.",
+   "limit": "One side's account. The charges of bribery and the fates of those who yielded are Victor's, told as judgments on them."
+  },
+  {
+   "id": "p4",
+   "label": "The council of 553 and its pressure on Africa",
+   "ref": "a. 553-554",
+   "lines": [
+    19128,
+    19162
+   ],
+   "anchor": {
+    "line": 19130,
+    "words": "Constantinopolim synodus lustiniani principis praecepto colligitur"
+   },
+   "speaker": "Victor",
+   "questions": [
+    "C6.S3",
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "Victor says the council condemned the chapters and their defenders; objectors were exiled; nearly all the bishops (sacerdotes) of proconsular Africa were tricked into communion with Primosus.",
+   "limit": "A defeated party's view of the council, in a few lines. Victor is not a neutral witness to its proceedings."
+  },
+  {
+   "id": "p5",
+   "label": "Victor's own prisons and exiles",
+   "ref": "a. 555-556",
+   "lines": [
+    19189,
+    19209
+   ],
+   "anchor": {
+    "line": 19194,
+    "words": "2. Victor Tunnennensis ecclesiae episcopus"
+   },
+   "speaker": "Victor, speaking of himself in the third person",
+   "questions": [
+    "C9.S5",
+    "C12.S6"
+   ],
+   "establishes": "He reports blows in the Balearic islands, further confinements, prison in Alexandria with bishop Theodore, fifteen days of disputing, and transfer to a monastery near Canopus.",
+   "limit": "Victor's brief record of his own treatment. 'Balearic' is the editor's correction of garbled manuscript words; the sequence is given, not daily life."
+  },
+  {
+   "id": "p6",
+   "label": "Summoned before Justinian, and the end",
+   "ref": "a. 565-567, as numbered in the margin",
+   "lines": [
+    19304,
+    19365
+   ],
+   "anchor": {
+    "line": 19306,
+    "words": "Musicus, Brumasius, Donatus et Chrysonius episcopi de Africa"
+   },
+   "speaker": "Victor",
+   "questions": [
+    "C9.S5",
+    "C6.S7"
+   ],
+   "establishes": "Bishops from Africa, with Victor and Theodore from Egypt, resist Justinian and bishop Eutychius in person and are held apart in monasteries; Justinian dies; Justin succeeds.",
+   "limit": "Victor's year numbers here are disturbed, as the editor shows. The work closes with a count of years from Adam."
+  }
+ ]
+}

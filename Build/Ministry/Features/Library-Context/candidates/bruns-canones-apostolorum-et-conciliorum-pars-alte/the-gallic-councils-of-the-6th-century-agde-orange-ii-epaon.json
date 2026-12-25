@@ -10,12 +10,12 @@
   10481,
   18604
  ],
- "in_brief": "Latin rulings of bishops who met in Gaul in the 500s. Orange II sets out a position on grace and free will, using chapters from the apostolic see. The volume's Clermont II largely repeats Orleans V, and the held scan is rough.",
+ "in_brief": "Latin rulings of bishops who met in Gaul in the 500s. Orange II sets out a position on grace and free will, using chapters from the apostolic see that the 1893 editor traces to Augustine. The volume's Clermont II largely repeats Orleans V, and the held scan is rough.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "These are canons, or numbered rulings, of church councils in Gaul, some with opening statements, subscriptions of agreement or letters attached.",
+   "statement": "These are canons, or numbered rulings, of church councils in Gaul, some with prefaces, a closing statement or a letter attached.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -26,6 +26,10 @@
     {
      "line": 12111,
      "words": "ad ClodoTeam"
+    },
+    {
+     "line": 13626,
+     "words": "Ac sic secundum suprascriptas"
     }
    ]
   },
@@ -62,12 +66,20 @@
      "words": "«AureliaBena&L a. 511"
     },
     {
+     "line": 22987,
+     "words": "V. a. 549"
+    },
+    {
      "line": 23045,
      "words": "^Epaonense a. 517"
     },
     {
      "line": 23091,
      "words": "Matisconense l. a* 581"
+    },
+    {
+     "line": 23104,
+     "words": "n. a. 585"
     },
     {
      "line": 23198,
@@ -77,38 +89,45 @@
   },
   {
    "id": "c4",
-   "field": "uncertainty",
-   "statement": "The index year for the second Council of Orange is damaged in this scan, so the record does not take a year for it from here.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "field": "date",
+   "statement": "The second Council of Orange met in 529, by the consul's name in its signed closing. That closing is in the 1893 edition; this volume's text stops before it, and its index year is damaged.",
+   "basis": "other_source",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 22961,
-     "words": "«Araaaicanuiii L a. 441"
+     "line": 4142,
+     "words": "CONCILIUM ARAUSICANUM A. 529",
+     "file": "concilia-aevi-merovingici-mgh-concilia-1-lat_maassen1893.txt"
+    },
+    {
+     "line": 4800,
+     "words": "Notavi sub die V. non. lulias, Decio iuniore",
+     "file": "concilia-aevi-merovingici-mgh-concilia-1-lat_maassen1893.txt"
+    },
+    {
+     "line": 22963,
+     "words": "n. a. 6se"
     }
    ]
   },
   {
    "id": "c5",
-   "field": "occasion",
-   "statement": "Agde says it met with the king's permission to treat discipline, ordinations of clergy and bishops, and the good of the churches.",
-   "basis": "text",
+   "field": "relationship",
+   "statement": "The 1893 editor says a letter of Pope Boniface II to Bishop Caesarius of Arles confirmed Orange II's acts, above all its confession of faith.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 10483,
-     "words": "ex permissu domini nostri"
-    },
-    {
-     "line": 10515,
-     "words": "sedimus de disciplina et ordinationibus"
+     "line": 4159,
+     "words": "confrmata sunt litteris Bonifacii papac II",
+     "file": "concilia-aevi-merovingici-mgh-concilia-1-lat_maassen1893.txt"
     }
    ]
   },
   {
    "id": "c6",
    "field": "relationship",
-   "statement": "The bishops at Orleans in 511 tell King Clovis they answered the headings he gave, and ask for his approval of their decisions.",
+   "statement": "The bishops at Orleans in 511 tell King Clovis they answered the headings he gave, and hope his judgement will approve. A footnote says many manuscripts lack this letter.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -119,13 +138,17 @@
     {
      "line": 12122,
      "words": "vestro recta esse judicio comproban"
+    },
+    {
+     "line": 12153,
+     "words": "Deest haec epistola in tribas"
     }
    ]
   },
   {
    "id": "c7",
    "field": "occasion",
-   "statement": "Orange II met at the dedication of a basilica built by the prefect Liberius. It heard that some held views on grace and free will through simplicity and without enough care.",
+   "statement": "Orange II met at the dedication of a basilica built by the prefect Liberius. It had heard that some, through simplicity, held incautious views on grace and free will, against the catholic rule of faith.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -142,7 +165,7 @@
   {
    "id": "c8",
    "field": "dependency",
-   "statement": "Orange II says it sets out a few chapters sent by the apostolic see, gathered by ancient fathers from scripture, for all to sign.",
+   "statement": "Orange II says it puts forward a few chapters sent by the apostolic see, gathered by ancient fathers from scripture, for all to observe, and that its members should sign them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -185,27 +208,38 @@
   {
    "id": "c11",
    "field": "dependency",
-   "statement": "Tours II repeats earlier rulings on forbidden marriages from the councils of Orleans, Epaon and Clermont, naming Avitus among Epaon's authors.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "The 1893 editor says Orange II did not compose its canons: 9 and 11 to 25 match Prosper's extracts from Augustine word for word, and the rest stay close to passages of Augustine.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
-     "line": 17171,
-     "words": "In synodo Aurelianensi"
+     "line": 4119,
+     "words": "canones vero non a patrihus concilii concepti",
+     "file": "concilia-aevi-merovingici-mgh-concilia-1-lat_maassen1893.txt"
     },
     {
-     "line": 17176,
-     "words": "a papa Avito vel reliquis episcopis"
+     "line": 4125,
+     "words": "cum nonnuUis 'sententiis' S. Prosperi",
+     "file": "concilia-aevi-merovingici-mgh-concilia-1-lat_maassen1893.txt"
+    },
+    {
+     "line": 4126,
+     "words": "cum locis ex variis S. Augustini scriptis",
+     "file": "concilia-aevi-merovingici-mgh-concilia-1-lat_maassen1893.txt"
     }
    ]
   },
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "A footnote reports that several old manuscripts give only part of Agde's canons, and that an earlier editor judged the later 25 mostly taken from Epaon.",
+   "statement": "A footnote says many of the oldest copies give Agde only 48 canons, and that Sirmond judged the other 25 added later, mostly from Epaon. The Spanish manuscripts have 71.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 10491,
+     "words": "extare tantum48"
+    },
     {
      "line": 10493,
      "words": "ut dabium ei minime vi"
@@ -213,6 +247,10 @@
     {
      "line": 10495,
      "words": "reliquos vero 25 alionde"
+    },
+    {
+     "line": 10497,
+     "words": "omnes exstant 71 canooes"
     }
    ]
   },
@@ -257,7 +295,7 @@
   {
    "id": "c15",
    "field": "language",
-   "statement": "The canons are in Latin, the only form held here.",
+   "statement": "The canons are in Latin.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -302,7 +340,7 @@
     "C4.S1"
    ],
    "establishes": "The council holds that Adam's sin harmed body and soul and passed to his descendants, and that even the first move toward faith is God's gift.",
-   "limit": "One Gallic council's ruling, in Latin, against views it rejects. The OCR is rough and footnotes cut across the canons.",
+   "limit": "One Gallic council's ruling, in Latin, against views it rejects; canon 1 names the error of Pelagius. The OCR is rough and footnotes cut across the canons.",
    "read_with": "p2"
   },
   {
@@ -322,7 +360,7 @@
     "C4.S3",
     "C4.S1"
    ],
-   "establishes": "Free will is so weakened that grace must come first; the baptised can, with Christ's help, keep what salvation needs; predestination to evil is rejected.",
+   "establishes": "No one can love God, believe or do good unless grace comes first; the baptised can and must, with Christ's help, do what salvation needs; predestination to evil is rejected.",
    "limit": "A summary signed at one gathering. It states a position; it does not give the other side's case.",
    "read_with": "p1"
   },
@@ -363,7 +401,7 @@
     "C11.S2",
     "C12.S5"
    ],
-   "establishes": "The council reports that some observe the January Kalends, offer food to the dead on the feast of Peter's chair, and perform rites at stones, trees or springs.",
+   "establishes": "Some, it says, keep the January Kalends or offer food to the dead on Peter's chair feast. Those who persist, or do pagan things at stones, trees or springs, are barred from the altar.",
    "limit": "A hostile report by bishops of practices they wanted stopped. It does not show how widespread they were or what those who did them meant."
   },
   {
@@ -421,7 +459,7 @@
     "C6.S6",
     "C8.S2"
    ],
-   "establishes": "The council abolishes in its whole region the consecration of widows called deaconesses, leaving them only a penitential blessing if they wish to convert.",
+   "establishes": "The council abolishes in its whole region the consecration of widows called deaconesses, leaving them only the blessing of penance if they seek to be 'converted'.",
    "limit": "One regional council's ruling. It implies the practice existed there, but not how common it was or what these women did."
   },
   {
@@ -441,7 +479,7 @@
     "C11.S1",
     "C7.S1"
    ],
-   "establishes": "Jews wishing to join the church are to spend eight months as catechumens before baptism, or be baptised sooner if dangerously ill.",
+   "establishes": "Jews wishing to join the church are to spend eight months among the catechumens, then be baptised if their faith seems pure, or be baptised sooner if desperately ill.",
    "limit": "Christian bishops speaking about Jews in contemptuous language; no Jewish voice is here, and nothing shows how many this affected."
   }
  ]

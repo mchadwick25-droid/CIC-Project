@@ -1,0 +1,372 @@
+{
+ "schema_version": 1,
+ "work_key": "collectio-avellana-epistulae-imperatorum-pontificu/letter-of-reparatus-of-carthage-and-the-council-of-217-afric",
+ "file": "collectio-avellana_epistulae-imperatorum-pontificum-v1-lat_guenther1895.txt",
+ "title": "Letter of Reparatus of Carthage and the African bishops to Pope John II",
+ "row_ids": [
+  "collectio-avellana_epistulae-imperatorum-pontificum-v1-lat_guenther1895--avellana-ep-85-carthage-535"
+ ],
+ "work_lines": [
+  24668,
+  24780
+ ],
+ "in_brief": "A Latin letter from a general council of African bishops in Carthage to John, bishop of Rome. Guenther dates it to about 535. It asks how Arian clergy should be received, and about clergy who travel abroad without the council's letter.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading names Reparatus, Florentinianus, Datianus and the other 217 bishops as senders. A reply in the collection calls Reparatus bishop of Carthage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24670,
+     "words": "REPARATUS FLORENTINIANUS DATIANUS ET"
+    },
+    {
+     "line": 24673,
+     "words": "CETERI DUCENTI DECEM ET SEPTEM EPISCOPI"
+    },
+    {
+     "line": 24922,
+     "words": "AGAPITUS REPARATO EPISCOPO CARTAGINENSI"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The letter is addressed to John, a fellow bishop, and speaks of him as holder of the see of Peter. It asks for the custom or ruling of the Roman church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24670,
+     "words": "SACERDOTI IOHANNIT REPARATUS"
+    },
+    {
+     "line": 24733,
+     "words": "qualem saneta sedes Petri merebatur habere"
+    },
+    {
+     "line": 24727,
+     "words": "nisi prius uel consuetudo"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Guenther, the 1895 editor, dates the letter to about May 535.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24706,
+     "words": "Dat. a. 535 mense fere Maio"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The bishops met in a general synod of all Africa in Carthage, reviving a custom that, they say, a violent captivity had taken away for a hundred years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24675,
+     "words": "consuetudinem praeteriti temporis, quam uiolenta captiuitas"
+    },
+    {
+     "line": 24679,
+     "words": "cupientes ad uniuersalem totius Africae synodum"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a letter from a council asking advice. After the Nicene decisions were read, the bishops agreed to seek Rome's judgement before ruling on how to receive Arian clergy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24716,
+     "words": "concilii publica lectione transcursis"
+    },
+    {
+     "line": 24720,
+     "words": "unanimiter subito placuit sceiseitari primitus beatitudinis"
+    },
+    {
+     "line": 24729,
+     "words": "nostrae salutationis epistolam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writers speak from the catholic, Nicene side. They call Huneric a tyrant who expelled their fathers from the basilica, and speak of heretics lately reconciled.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24682,
+     "words": "tyrannus Hunirieus expulerat"
+    },
+    {
+     "line": 24689,
+     "words": "antidotum fidei salutaris nuper"
+    },
+    {
+     "line": 24690,
+     "words": "reconciliatis haereticis propinare"
+    },
+    {
+     "line": 24717,
+     "words": "quomodo Arrianorum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The letter is in Latin, as printed in Guenther's critical edition of the collection.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24681,
+     "words": "congregationis nostrae primitias domino consecrantes"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The held text is Guenther's 1895 edition in a raw scan: the editor's notes are mixed into the pages and some words are misread, so wording should be checked against the printed page.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "(edited by Otto Guenther, Corpus Scriptorum"
+    },
+    {
+     "line": 15,
+     "words": "Raw djvu OCR of a critical edition"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Guenther counts letters 82 to 93, this one among them, as a block inserted by some chance into a run on church affairs under popes from Simplicius to Symmachus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 627,
+     "words": "quae exceptis epp. 82—93 casu quodam hie insertis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Agapetus answered, saying he had received the letter sent to his predecessor. Guenther dates the reply 9 September 535, and notes that Pagi preferred December.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24789,
+     "words": "cum litteras caritatis uestrae ad decessorem"
+    },
+    {
+     "line": 24811,
+     "words": "Data 9. Sept. 535.; respondet epistulae 85"
+    },
+    {
+     "line": 24936,
+     "words": "scribendum putat Pagius"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Agapetus's reply holds to earlier rulings that shut returning Arians out of clerical honours, and welcomes giving them at least material support.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24878,
+     "words": "ratiocinatione de ambitu honons exclusit"
+    },
+    {
+     "line": 24905,
+     "words": "saltem utilitatibus adiuuentur"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Guenther marks a loss of text just after the question about those baptised as children among the Arians. He thinks it held, among other things, a question about supporting reconciled Arian priests.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24759,
+     "words": "lacunam. indicawi: exciderunt"
+    },
+    {
+     "line": 24760,
+     "words": "cum alia tum aliqua de reconciliatis Arrianae fidei sacer dotibus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The bishops report that they sensed no one wished Arians received in their rank, yet they held the view back from public notice until Rome answered. It is not a published ruling.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24724,
+     "words": "tacitis motibus nemini placere sensimus"
+    },
+    {
+     "line": 24726,
+     "words": "ut quid habeat sensus noster, in"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The letter was sent to Rome with two bishops, Gaius and Petrus, and the deacon Liberatus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24730,
+     "words": "Gaium et Petrum et per filium nostrum Libe"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "One word in the closing request is damaged. Guenther restores one meaning a wanderer; a later hand in another manuscript has 'heretic', and Hefele's history gives that sense.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 24809,
+     "words": "8 erroni scripsi: erro V relicto"
+    },
+    {
+     "line": 24810,
+     "words": "litterarum spatio, heretico"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v4-451-680_clark1895.txt",
+     "line": 9528,
+     "words": "manner  as  a  heretic"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Hefele's history of the councils places this synod after Justinian's general Belisarius was sent to end the Vandal kingdom. It counts 217 bishops meeting under Reparatus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "hefele_history-of-the-councils-v4-451-680_clark1895.txt",
+     "line": 9485,
+     "words": "soldiers,  into  Africa,  to  put  an  end  to  the  Vandal  kingdom"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v4-451-680_clark1895.txt",
+     "line": 9487,
+     "words": "there  met  together  217  African"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "the sees of Florentinianus and Datianus and the names of the other bishops: letters 85 to 87, lines 24668-24996"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The African bishops gather again in Carthage",
+   "ref": "Ep. 85, heading and opening",
+   "lines": [
+    24668,
+    24690
+   ],
+   "anchor": {
+    "line": 24679,
+    "words": "cupientes ad uniuersalem totius Africae synodum"
+   },
+   "speaker": "Reparatus, Florentinianus, Datianus and 217 other bishops",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "The bishops met in the basilica called Faustus's, from which Huneric had expelled their fathers. It was marked by many martyrs' bodies, whose prayers, they say, God heard. They thank God with tears of joy.",
+   "limit": "The bishops' own account of their gathering, written to Rome. The hundred years of captivity is their figure."
+  },
+  {
+   "id": "p2",
+   "label": "How should Arian clergy and those they baptised be received?",
+   "ref": "Ep. 85, the consultation",
+   "lines": [
+    24690,
+    24743
+   ],
+   "anchor": {
+    "line": 24717,
+    "words": "quomodo Arrianorum"
+   },
+   "speaker": "Reparatus, Florentinianus, Datianus and 217 other bishops",
+   "questions": [
+    "C6.S2",
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "The council asks whether Arian priests keep their rank or join as laymen, and whether those baptised by Arians as small children may become clergy. None seems to favour keeping rank; Rome's answer comes first.",
+   "limit": "A question, not a ruling. It shows how one African council approached Rome in one case. Text is lost near the end of this part, as Guenther marks.",
+   "read_with": "Ep. 86, Agapetus's reply"
+  },
+  {
+   "id": "p3",
+   "label": "Clergy who sail abroad without letters",
+   "ref": "Ep. 85, closing request",
+   "lines": [
+    24743,
+    24780
+   ],
+   "anchor": {
+    "line": 24770,
+    "words": "fratres aliquantos ex nostro collegio"
+   },
+   "speaker": "Reparatus, Florentinianus, Datianus and 217 other bishops",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Some bishops had often left their people without cause to sail overseas. The council asks Rome to refuse communion to any cleric arriving without its letter and without proof he was sent on church business.",
+   "limit": "The council's complaint and request. It says the church long bore with such men because of the violent times. It shows what was asked, not how the rule was applied.",
+   "read_with": "Ep. 86, Agapetus's reply"
+  }
+ ]
+}

@@ -1,0 +1,520 @@
+{
+ "schema_version": 1,
+ "work_key": "council-of-ephesus-449-akten-der-ephesinischen-syn/akten-der-ephesinischen-synode-vom-jahre-449-syriac-acts-wit",
+ "file": "council-of-ephesus-449_akten-der-ephesinischen-synode-449-deu_flemming-hoffmann1917.txt",
+ "title": "Acts of the Second Council of Ephesus (449), Syriac record with German translation",
+ "row_ids": [
+  "council-of-ephesus-449_akten-der-ephesinischen-synode-449-deu_flemming-hoffmann1917--akten-449-cyrilline"
+ ],
+ "work_lines": [
+  36,
+  11907
+ ],
+ "in_brief": "A council record of accusations, speeches and votes under Dioscorus of Alexandria, kept in Syriac and read here in Hoffmann's German. It shows imperial backing and how bishops were deposed. It speaks from the council's own side, and the manuscript has gaps.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The record gathers imperial letters, speeches, petitions, city acclamations, bishops' votes and Dioscorus's circular letter, as proceedings of the second council at Ephesus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 365,
+     "words": "Zweite  in  Ephesus  versammelte  Synode"
+    },
+    {
+     "line": 922,
+     "words": "verlas  die  Akklamationen"
+    },
+    {
+     "line": 7608,
+     "words": "Rundschreiben  des  Erzbischofs   Dioskoros"
+    },
+    {
+     "line": 7712,
+     "words": "Zu  Ende    ist    die    zweite  Synode"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The speakers are many. John, a presbyter of Alexandria and chief of the notaries, introduces and reads documents. Bishops, petitioners, witnesses and emperors supply the rest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 642,
+     "words": "Presbyter  von  Alexandreia  und  Haupt  der  Notare"
+    },
+    {
+     "line": 922,
+     "words": "Presbyter  und  erster  Notar,  verlas"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The record dates this sitting 29 Mesore. Hoffmann reckons 22 August 449 and calls it the second, last session; Lietzmann argues it cannot be the second day.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 547,
+     "words": "am  neunundzwanzigsten  darin"
+    },
+    {
+     "line": 8003,
+     "words": "Der  29.Mesore  ist  der  22.  August"
+    },
+    {
+     "line": 240,
+     "words": "daß  unser  Protokoll  nicht,  wie  meist  angenommen"
+    },
+    {
+     "line": 8028,
+     "words": "Datum  der  zweiten  (und  letzten)  Sitzung"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The Syriac manuscript holding this last sitting was finished on 10 May 535, eighty-six years after the events, as the preface and the copyist's note show.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 147,
+     "words": "im  Jahre  535,  also  nur  86  Jahre"
+    },
+    {
+     "line": 7721,
+     "words": "Vollendet  ward  dieses  Buch  im  Jahre  Achthundertsechsundvierzig"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "The bishops sat at Ephesus, in the holy church called Maria.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 549,
+     "words": "heilige  Synode  in  der  Metropolis  Ephesos  versammelt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The surviving copy was made for a monastery: the copyist says its head, the presbyter John, acquired the book for the monastery of Eusebius at Kafra d-Barta.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7723,
+     "words": "heiligen  Kloster  des  seligen  Herrn  Eusebios"
+    },
+    {
+     "line": 7728,
+     "words": "byters und  Archimandriten  Jöhanuan  von  demselben  Kloster"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The emperors write that a dispute over the orthodox faith had arisen, and summon bishops to Ephesus by the first of August to examine it and settle the quarrel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 380,
+     "words": "eine  Streitfrage  plötzlich  aufgetaucht  ist"
+    },
+    {
+     "line": 394,
+     "words": "Kaienden  des"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The record speaks from the council's side. Its closing words call Dioscorus holy; the emperors give him presidency and bar Theodoret for now. Rome's envoys and Domnus of Antioch are recorded as staying away.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7712,
+     "words": "in  den  Tagen  des  heiligen  und  gött"
+    },
+    {
+     "line": 468,
+     "words": "Vorsitz  und  die  höchste  Gewalt"
+    },
+    {
+     "line": 458,
+     "words": "Theodoretos,  Bischof  der  Stadt  Kyrros,  die"
+    },
+    {
+     "line": 646,
+     "words": "ausblieben  und  nicht  kamen"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The preface says the last day's record survives only in Syriac, though the Greek of some documents in it is known. From these Hoffmann tried to reconstruct the text behind the Syriac.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 144,
+     "words": "ist  nur  in  syrischer"
+    },
+    {
+     "line": 221,
+     "words": "Von  einigen  der  in  diesen  Akten  erhaltenen  Urkunden"
+    },
+    {
+     "line": 235,
+     "words": "Hoffmann  hat  in  seinem  Buch  an  der  Hand  dieser  Texte  die  Vorlage"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Flemming edited the Syriac and reprinted Hoffmann's German of 1873 with its notes. Flemming died in 1914; Lietzmann's preface is dated 1917. Perry had published the Syriac in 1875 and an English translation in 1881.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 150,
+     "words": "eine  deutsche  Übersetzung  angefertigt"
+    },
+    {
+     "line": 174,
+     "words": "Eine  neue  Übersetzung  beizugeben"
+    },
+    {
+     "line": 190,
+     "words": "am  4.  September  1914"
+    },
+    {
+     "line": 250,
+     "words": "Jena  10.  Juni  1917"
+    },
+    {
+     "line": 161,
+     "words": "Im  Jahre  1875  gab  S.  G.  F.  Pekry  nochmals"
+    },
+    {
+     "line": 162,
+     "words": "1881  eine  englische  Übersetzung"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The manuscript has losses. The editor's footnotes report three leaves missing early on, leaves lost at several points in the Domnus section, and the opening of Dioscorus's circular gone.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 781,
+     "words": "fehlen  hier  3  Bl."
+    },
+    {
+     "line": 6920,
+     "words": "hier  ausgefallen"
+    },
+    {
+     "line": 7199,
+     "words": "der  folgenden  Lage  fehlen  hier"
+    },
+    {
+     "line": 7573,
+     "words": "Der  Anfang  des  Rundschreibens  fehlt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The first day's record survives in Greek because Chalcedon had it read. The book's supplement adds the council's letter to Theodosius, taken from Timothy Aelurus's work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 137,
+     "words": "des  ersten  Verhandlungstages  im  griechischen  Original"
+    },
+    {
+     "line": 140,
+     "words": "Einen  Nachtrag  dazu  bietet  das  Werk  des  Timotheos"
+    },
+    {
+     "line": 7824,
+     "words": "Als  dieses  alles  geschehn  war"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Domnus, absent through illness, is recorded agreeing through notaries to the depositions already passed, Theodoret's included. A later item deposes Domnus himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5607,
+     "words": "Bischof  von  Antiocheia:  Zwar  hatte  ich"
+    },
+    {
+     "line": 5616,
+     "words": "so  bin  ich,  nachdem  ich  eure"
+    },
+    {
+     "line": 7322,
+     "words": "Bischofsamtes  fremd  wird"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The 1917 preface calls this meeting the \"so-called Robber Synod\". The record itself calls it the second council assembled at Ephesus and a holy, ecumenical synod.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 137,
+     "words": "sogenannten  Räubersynode"
+    },
+    {
+     "line": 365,
+     "words": "Zweite  in  Ephesus  versammelte  Synode"
+    },
+    {
+     "line": 3715,
+     "words": "Die  heilige  ökumenische  Synode"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Much of the record is accusation read into the minutes. Claims of blasphemy, sorcery or immoral life are what accusers and judges said, not established facts.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2138,
+     "words": "Als  wir  zur  Sprache  brachten"
+    },
+    {
+     "line": 4084,
+     "words": "Becherwahrsagung"
+    },
+    {
+     "line": 3788,
+     "words": "heiligen  Synode  über  die  Absetzung"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The held file keeps only the German; the Syriac was not recovered by scanning, and nothing was corrected. Check names and figures against page images before quoting.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "the facing Syriac text was NOT recovered"
+    },
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "for whom the record of the sitting itself was first drawn up: preface, lines 137-256, and the opening and closing notes, lines 547-660 and 7690-7801"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The emperors summon the council and put Dioscorus in charge",
+   "ref": "Section I, letters 1-2",
+   "lines": [
+    365,
+    485
+   ],
+   "anchor": {
+    "line": 468,
+    "words": "Vorsitz  und  die  höchste  Gewalt"
+   },
+   "speaker": "Emperors Theodosius and Valentinian, writing to Dioscorus",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "The emperors call the council, bar Theodoret until his case is handled, and give Dioscorus presidency and highest authority over its business.",
+   "limit": "These are two imperial letters as entered in the record. They show what the court ordered, not how every bishop viewed it."
+  },
+  {
+   "id": "p2",
+   "label": "Rome's envoys and Domnus stay away",
+   "ref": "Section II, opening",
+   "lines": [
+    640,
+    798
+   ],
+   "anchor": {
+    "line": 720,
+    "words": "Es  sei  unmöglich,  daß  sie  sich"
+   },
+   "speaker": "Notary John, the delegations sent to fetch the absentees, and Thalassius",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "A notary of the Roman envoys reports that Leo's letter only commissioned them to attend while Eutyches's case was heard. Domnus pleads illness.",
+   "limit": "The refusal reaches us through the council's own messengers. Lietzmann notes that the Greek record of 8 August has these men present throughout, and concludes that the sitting they missed was a different one."
+  },
+  {
+   "id": "p3",
+   "label": "A city crowd shouts for Bishop Ibas to be removed",
+   "ref": "First report from Edessa",
+   "lines": [
+    920,
+    1177
+   ],
+   "anchor": {
+    "line": 1177,
+    "words": "Alles  dieses  tun  wir  um  Christi  willen"
+   },
+   "speaker": "Edessa's townspeople, clergy and monks, in acclamations read out by the notary John",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "The record shows crowds before Count Chaereas on two occasions, hailing the emperors, calling Ibas a Nestorian and a plunderer of church goods, and demanding another bishop.",
+   "limit": "These are his opponents' chants, sent in as a report and read at a council that was hearing the case against him. They are not proof of the charges."
+  },
+  {
+   "id": "p4",
+   "label": "Witnesses report Ibas saying he did not envy Christ",
+   "ref": "Evidence against Ibas",
+   "lines": [
+    2118,
+    2334
+   ],
+   "anchor": {
+    "line": 2239,
+    "words": "Ich  beneide  Christum  nicht,  daß  er  Gott  geworden"
+   },
+   "speaker": "The presbyter Samuel, an accuser of Ibas, then other clergy testifying before a judge",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Several clerics testify that Ibas said in an address, \"I do not envy Christ for having become God\", adding that Christ was of his own nature.",
+   "limit": "Accusers' evidence. The same pages report that Ibas had denied it before appointed judges, saying he would be anathema had he said it."
+  },
+  {
+   "id": "p5",
+   "label": "Tella clergy charge their bishop with divination",
+   "ref": "Section VI, Sophronius of Tella",
+   "lines": [
+    4043,
+    4258
+   ],
+   "anchor": {
+    "line": 4084,
+    "words": "Becherwahrsagung"
+   },
+   "speaker": "Presbyter Simeon and the deacons Cyrus and Eustathius of Tella, petitioning; then bishops deciding",
+   "questions": [
+    "C13.S6"
+   ],
+   "establishes": "The petition accuses Sophronius of cup-divination, astrology and a rite using a naked boy to see visions. The council leaves the case to a future bishop of Edessa and his provincial bishops.",
+   "limit": "Hostile allegations, partly learned from a household servant, in a petition that also speaks with contempt of Jews. The council does not rule on them here; it defers the hearing."
+  },
+  {
+   "id": "p6",
+   "label": "Irenaeus of Tyre condemned as a Nestorian and twice married",
+   "ref": "Section IV",
+   "lines": [
+    3720,
+    3875
+   ],
+   "anchor": {
+    "line": 3788,
+    "words": "Eirenaios,  welcher  zweimal  ein"
+   },
+   "speaker": "Notary John, then Dioscorus and other bishops voting",
+   "questions": [
+    "C6.S6",
+    "C6.S5"
+   ],
+   "establishes": "The notary says Irenaeus, already removed from Tyre, held Nestorius's teaching and had married twice. Bishops vote to exclude him; Thalassius says the teaching alone sufficed, and that a second marriage breaks the canons.",
+   "limit": "One council's verdict on a man it regarded as an ally of Nestorius. The words are those of his accuser and judges."
+  },
+  {
+   "id": "p7",
+   "label": "Domnus asks Dioscorus to leave the twelve chapters alone",
+   "ref": "Domnus section, his letter and the reply",
+   "lines": [
+    7112,
+    7245
+   ],
+   "anchor": {
+    "line": 7241,
+    "words": "Was  dünkt  eurer  Gottesfurcht?"
+   },
+   "speaker": "Domnus of Antioch by letter; then Dioscorus and the synod",
+   "questions": [
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "Domnus urges keeping the earlier peace terms and not reviving Cyril's twelve chapters. Dioscorus asks whether to reject them; the synod anathematizes whoever does.",
+   "limit": "Read out as evidence against its writer; leaves are lost after the synod's answer. The text says the chapters pleased the Easterners; Hoffmann's note (line 10085) says the sense requires \"did not please\"."
+  },
+  {
+   "id": "p8",
+   "label": "Dioscorus sends bishops the terms to sign",
+   "ref": "Final section, circular letter",
+   "lines": [
+    7608,
+    7714
+   ],
+   "anchor": {
+    "line": 7629,
+    "words": "Keiner  von  denen"
+   },
+   "speaker": "Dioscorus, writing to the other bishops",
+   "questions": [
+    "C6.S5",
+    "C6.S7",
+    "C6.S3",
+    "C9.S5"
+   ],
+   "establishes": "Bishops are to sign that Nicaea's faith and both Ephesus councils stand. Contrary writings are to be burned, and those who share Nestorius's views kept from the priesthood and shunned, as imperial law requires.",
+   "limit": "The letter's opening is lost. It states what was ordered and asked to be signed, not how far bishops complied."
+  }
+ ]
+}

@@ -58,7 +58,7 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "A dedication to Pope Pius X voices the wish to see Abbot Mechitar raised to the altars. It is signed for his humblest sons.",
+   "statement": "The dedication to Pope Pius X speaks of him as longing to see Abbot Mechitar raised to the altars. An end note gives the sale price to the beatification cause.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -67,21 +67,25 @@
      "words": "DI  •  VEDER  •  SV  •  GLI  •  ALTARI"
     },
     {
-     "line": 193,
-     "words": "I  •  PIV  •  VMILI  •  FIGLI"
+     "line": 17733,
+     "words": "va  a  benefizio  della  Causa  di  Beatificazione"
     }
    ]
   },
   {
    "id": "c5",
    "field": "genre",
-   "statement": "It is a religious life written for a cause of sainthood. The author states that, save what Rome has approved, he claims only human authority for it.",
+   "statement": "It is a religious life by the promoter of a sainthood cause. The author states that, save what Rome has approved, he claims only human authority for it.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 157,
      "words": "non  intende  di  dare  altra  autorità  che  puramente  umana"
+    },
+    {
+     "line": 34,
+     "words": "SCRISSE   IL   POSTULATORE"
     }
    ]
   },
@@ -152,7 +156,7 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "This digital text is uncorrected machine reading of a University of Toronto copy. Spelling is often garbled, and picture pages come through as noise.",
+   "statement": "This is the 1914 Italian printing, issued from Rome and Venice. The digital text is uncorrected machine reading of a Toronto copy, with garbled spelling and noise from picture pages.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -163,6 +167,10 @@
     {
      "line": 8,
      "words": "no OCR error corrected, nothing retyped"
+    },
+    {
+     "line": 53,
+     "words": "ROMA  VENEZIA"
     }
    ]
   },
@@ -195,12 +203,82 @@
      "words": "la nascita,  l' educazione  ed  un  lungo  contatto  col  mondo orientale"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "genre",
+   "statement": "It tells of Mechitar, born at Sebaste in 1676 and dead in 1749, founder of the Mechitarist congregation, from childhood to death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1094,
+     "words": "Il  Servo  di  Dio  Mechitar  nacque"
+    },
+    {
+     "line": 762,
+     "words": "essendo  Mechitar  morto  nel  1749"
+    },
+    {
+     "line": 60,
+     "words": "Fondatope    in    Venezia"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "A note says that in Mechitar's youth there was no official separation between Catholic and schismatic Armenians. The book's two labels should be read with that in mind.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1111,
+     "words": "non  c'era  una  separazione"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Nurikhan says the original of Mechitar's testament in his own hand could not be found. Its authenticity rests on the congregation's tradition and testimony in the first process.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 529,
+     "words": "originale  di  quest"
+    },
+    {
+     "line": 531,
+     "words": "ci  fu  impossibile  ancora  di  trovare"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "John McQuillan's English translation, printed at Venice in 1915, is also held. Its file header says it prints fifty of the documents, where the Italian has sixty.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "nurikhan_life-and-times-of-abbot-mechitar_mcquillan1915.txt",
+     "line": 1,
+     "words": "translated by Rev. John McQuillan"
+    },
+    {
+     "file": "nurikhan_life-and-times-of-abbot-mechitar_mcquillan1915.txt",
+     "line": 8,
+     "words": "with fifty of the documents (the Italian has sixty)"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "audience",
-   "looked_in": "title pages, dedication and introduction, lines 13-1078; no intended readership was fixed from them beyond 'the reader'"
+   "looked_in": "title pages, dedication, introduction and closing notice, lines 13-1078 and 17690-17768"
   },
   {
    "field": "place",
@@ -214,7 +292,7 @@
    "ref": "Introduction, sources",
    "lines": [
     299,
-    556
+    553
    ],
    "anchor": {
     "line": 299,
@@ -225,7 +303,7 @@
     "C16.S4"
    ],
    "establishes": "Nurikhan reviews the hymns, letters, rule and testament Mechitar left, and says the poems and letters are the most genuine witnesses to him.",
-   "limit": "The postulator's own appraisal of his community's sources. Most are manuscripts he reports, not texts printed here in full."
+   "limit": "The postulator's own appraisal of his community's sources. He also says some of Mechitar's writings are printed and some still unpublished, and that the testament's original was not found."
   },
   {
    "id": "p2",
@@ -243,7 +321,7 @@
    "questions": [
     "C12.S3"
    ],
-   "establishes": "Nurikhan says Armenia under Muslim rule had no public schools for Christians; learning came privately from celibate teacher-monks (vardapiet) in monasteries.",
+   "establishes": "Nurikhan says Armenia under Muslim rule had no public schools for Christians; literary and religious learning came privately from celibate teacher-monks (vardapiet), usually in monasteries outside the towns.",
    "limit": "A 1914 writer's general account of the late seventeenth century, not a witness of that time. He also says married town priests had very little training."
   },
   {
@@ -262,7 +340,7 @@
    "questions": [
     "C12.S1"
    ],
-   "establishes": "Mechitar's monks settle at Venetian Modon under the rule of Saint Antony, add a fourth vow of mission, and keep set hours of prayer and study.",
+   "establishes": "Mechitar's community settles at Venetian Modon under the rule of Saint Antony, with a fourth vow of mission added. Members have set hours of choir, prayer, meditation and study.",
    "limit": "A founder's community described by its own member. It shows one new congregation, not Armenian monks in general."
   },
   {
@@ -281,7 +359,7 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "Nurikhan describes why Catholic Armenians in Turkey were driven to the national churches for baptisms, marriages and burials, with galleys and forced Muslim rites as risks.",
+   "establishes": "Nurikhan says Catholic Armenians in Turkey were driven to the national churches for baptisms, marriages and burials. Those accused risked forced Muslim rites, and priests who served them secretly risked the galleys.",
    "limit": "One side's account of a church quarrel. The patriarchs and their clergy do not speak here."
   },
   {
@@ -298,10 +376,10 @@
    },
    "speaker": "Minas Nurikhan, printing a Roman decree",
    "questions": [
-    "C6.S4"
+    "C6.S3"
    ],
-   "establishes": "Missionaries were divided. Mechitar gave Rome an opinion, and the printed decree referred cases to learned local clergy while forbidding acts professing a false sect.",
-   "limit": "The decree is quoted by Nurikhan in Latin and Italian. His report of Mechitar's reasoning is brief, and he disputes a later printed version."
+   "establishes": "Missionaries were divided. Mechitar gave Rome an opinion. The 1719 decree told them to consult theologians and learned clergy experienced in those missions, avoiding any profession of a false sect, scandal or corruption of faith.",
+   "limit": "Nurikhan prints the decree, with its questions in Italian and its answer in Latin. His report of Mechitar's reasoning is brief, and he disputes a version printed in 1879."
   },
   {
    "id": "p6",
@@ -320,7 +398,7 @@
     "C6.S2"
    ],
    "establishes": "Facing death in 1749, Mechitar is quoted submitting to the Pope as Christ's vicar, withdrawing anything contrary to Rome, and charging disciples to spread Catholic faith among Armenians.",
-   "limit": "Given in Nurikhan's Italian as part of Mechitar's testament. It states one founder's conviction, not the belief of Armenians generally."
+   "limit": "Given in Nurikhan's Italian as part of Mechitar's testament, whose original he could not find. It states one founder's conviction, not the belief of Armenians generally."
   }
  ]
 }

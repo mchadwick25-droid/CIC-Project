@@ -1,0 +1,371 @@
+{
+ "schema_version": 1,
+ "work_key": "roberts-robert-ways-of-providence-1881/the-ways-of-providence-authentically-illustrated",
+ "file": "roberts-robert_ways-of-providence_1881.txt",
+ "title": "The Ways of Providence",
+ "row_ids": [
+  "roberts-robert_ways-of-providence_1881--the-ways-of-providence-authentically-illustrated"
+ ],
+ "work_lines": [
+  81,
+  15744
+ ],
+ "in_brief": "Robert Roberts of Birmingham, named on the title page as editor of The Christadelphian, argues from Bible histories that providence is God's unseen regulation of natural events through angels. Not everything is providence; some things are chance. Later chapters use Josephus to treat Jerusalem's destruction.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Robert Roberts of Birmingham, editor of The Christadelphian and author of other works, and the preface is signed as by the author.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "By ROBERT ROBERTS, op Birmingham"
+    },
+    {
+     "line": 96,
+     "words": "EdUor of \" The Christadelpkian"
+    },
+    {
+     "line": 196,
+     "words": "THE AUTHOR. Birmingham,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The preface is dated at Birmingham, 27 July 1881, and the title page gives 1881 as the year of publication by the author.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 200,
+     "words": "27th July, 1881."
+    },
+    {
+     "line": 105,
+     "words": "1881. Price Three Shillings."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The preface tells of a newspaper controversy over calling an escape from an accident providential, and offers the chapters as a contribution that stands apart from that dispute.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 139,
+     "words": "OME time ago, a newspaper account of an"
+    },
+    {
+     "line": 149,
+     "words": "The following chapters may be regarded as a"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The author assumes the Bible is divine and sets out to show only the Bible's teaching on providence, holding that nothing reliable can be learned about it elsewhere.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 173,
+     "words": "It proceeds on the assumption that the Bible is"
+    },
+    {
+     "line": 178,
+     "words": "the Bible doctrine of providence only"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The author says the work is out of harmony with the modern intellectual temper and popular taste, but expects it to be valued wherever the Bible is rightly esteemed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 188,
+     "words": "to a work which is entirely out of harmony with the"
+    },
+    {
+     "line": 191,
+     "words": "will be appreciated whenever and"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a book of chapters that teaches from Bible histories, from Abraham to the apostolic age, adds chapters on the fall of Jerusalem, and closes with a summary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15246,
+     "words": "Summary, — Nature of providence. — Importance of understanding it."
+    },
+    {
+     "line": 13374,
+     "words": "no scriptural narrative of the destruction of Jerusalem by"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Roberts defines providence as the divine regulation of natural circumstances by unseen angels, without apparent interference with natural ways; outside that control things are chance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15290,
+     "words": "Much that is talked of in a common way as providence"
+    },
+    {
+     "line": 15299,
+     "words": "the control of natural circumstances by angelic"
+    },
+    {
+     "line": 15302,
+     "words": "there is such a thing as"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He teaches that God is a personal being located in heaven yet present everywhere by his Spirit, which Roberts calls God's substance in diffusion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1082,
+     "words": "All things are in Him, and He, though personally"
+    },
+    {
+     "line": 1084,
+     "words": "the Spirit, which is His substance in diffusion"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Roberts quotes a definition of the Father from a scrap by Dr. Thomas, written just before Thomas's death and found among his papers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1313,
+     "words": "Dr. Thomas, in a scrap written just before his death"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The chapters on the siege of Jerusalem summarise Josephus, whom Roberts calls a contemporary eyewitness and a providential recorder.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13419,
+     "words": "seems a striking providence, Josephus, a contemporary"
+    },
+    {
+     "line": 13502,
+     "words": "shall only attempt a summary of Josephus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The book is written in English.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 139,
+     "words": "OME time ago, a newspaper account of an"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The title page shows a Birmingham edition of 1881 published by the author, printed in London by J. Davis, priced three shillings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 103,
+     "words": "Published by the Author"
+    },
+    {
+     "line": 105,
+     "words": "1881. Price Three Shillings."
+    },
+    {
+     "line": 121,
+     "words": "J. DAVIS, PRINTER, STEAM WORKS"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held text is an uncorrected scan with misread letters and page headers running through it, so quotations need checking against the page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "EdUor of \" The Christadelpkian"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "In treating the crucifixion and siege, Roberts says the Jews who rejected Christ reaped what they sowed and have wandered as outcasts since.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13141,
+     "words": "the effects of their blasphemous"
+    },
+    {
+     "line": 13144,
+     "words": "His blood has been none the less on them and on their"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What providence is, and where to learn it",
+   "ref": "Chapter I",
+   "lines": [
+    750,
+    1158
+   ],
+   "anchor": {
+    "line": 809,
+    "words": "Correct views on the subject are only to be obtained"
+   },
+   "speaker": "Robert Roberts",
+   "questions": [
+    "C5.S1d"
+   ],
+   "establishes": "Roberts holds that the Bible alone gives correct views of providence, that some things are God's doing and others chance, and that nature acts with a permitted independence.",
+   "limit": "One author's argument, resting on his stated premise that the Bible is divine; it is not a survey of other views."
+  },
+  {
+   "id": "p2",
+   "label": "Angels as God's agents in providence",
+   "ref": "Chapter II",
+   "lines": [
+    1600,
+    1787
+   ],
+   "anchor": {
+    "line": 1600,
+    "words": "The angels and Jehovah, for whom they act, are"
+   },
+   "speaker": "Robert Roberts",
+   "questions": [
+    "C13.S4"
+   ],
+   "establishes": "He reads Bible narratives to show that angels carry out providence on instructions from the Creator or the Son, while prayer is addressed to the Father in Jesus' name.",
+   "limit": "Roberts's reading of selected texts; the earlier part of the chapter on God's bodily form is not included here."
+  },
+  {
+   "id": "p3",
+   "label": "Pharaoh's hardened heart",
+   "ref": "Chapter X",
+   "lines": [
+    5844,
+    6022
+   ],
+   "anchor": {
+    "line": 5908,
+    "words": "to His works. If Pharaoh was immortal, and made"
+   },
+   "speaker": "Robert Roberts",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "He answers the difficulty of God hardening Pharaoh by denying that Pharaoh was immortal or liable to hell fire, quoting Paul's potter and clay, and applies the pattern to modern rulers.",
+   "limit": "His defence of one episode; it turns on his view of human nature, which this passage asserts rather than argues."
+  },
+  {
+   "id": "p4",
+   "label": "Why those God protects still suffer",
+   "ref": "Chapter VII",
+   "lines": [
+    4044,
+    4160
+   ],
+   "anchor": {
+    "line": 4153,
+    "words": "the very best experience at present is only a state of"
+   },
+   "speaker": "Robert Roberts",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "From the abduction of Jacob's daughter he argues that God's people still meet evil, that present life is exile from Eden, and that evil is used to develop saints.",
+   "limit": "A moral reading of one Old Testament family episode; he ties the hope of unmixed good to a future time."
+  },
+  {
+   "id": "p5",
+   "label": "The crucifixion as human crime and divine work",
+   "ref": "Chapter XXIII",
+   "lines": [
+    13060,
+    13200
+   ],
+   "anchor": {
+    "line": 13115,
+    "words": "It was all a perfectly natural transaction on the face"
+   },
+   "speaker": "Robert Roberts",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "He holds that Jesus' death came about by natural human action, that God was in it, and that the agents remain responsible; he applies this to the Jews in harsh terms.",
+   "limit": "Contains Roberts's own verdict of collective Jewish guilt and punishment; it is his view and must not be passed on as fact."
+  },
+  {
+   "id": "p6",
+   "label": "Summary of the doctrine",
+   "ref": "Chapter XXVII",
+   "lines": [
+    15243,
+    15744
+   ],
+   "anchor": {
+    "line": 15290,
+    "words": "Much that is talked of in a common way as providence"
+   },
+   "speaker": "Robert Roberts",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "He sums up providence as angelic control of natural events serving God's plan to save, with human effort required, present life a state of regulated evil, and European politics under it.",
+   "limit": "His own summary of the book's argument, including his reading of prophecy and current affairs."
+  }
+ ]
+}

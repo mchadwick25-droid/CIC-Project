@@ -1,0 +1,401 @@
+{
+ "schema_version": 1,
+ "work_key": "utraquist-consistory-jednani-a-dopisy-konsistore-p/jedn-n-a-dopisy-konsisto-e-pod-oboj-1562-1570-pa-out-1906",
+ "file": "utraquist-consistory_jednani-a-dopisy-konsistore-pod-oboji-1562-1570-ces_pazout1906.txt",
+ "title": "Acts and letters of the Utraquist consistory in Prague, 1562-1570 (Pažout's edition)",
+ "row_ids": [
+  "utraquist-consistory_jednani-a-dopisy-konsistore-pod-oboji-1562-1570-ces_pazout1906--jedn-n-a-dopisy-konsisto-e-pod-oboj-1562-1570-pa-out-1906"
+ ],
+ "work_lines": [
+  42,
+  29502
+ ],
+ "in_brief": "Records and letters of the church body that governed Bohemia's Utraquists, who received communion in both bread and cup, edited by Julius Pažout in 1906. They show discipline, appointments, marriage cases and complaints about married and dissenting priests. The file is a scan, so check wording and dates.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume gathers the consistory's proceedings and letters and other documents concerning the same party from 1562 to 1570, numbered one after another under Czech summary headings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86,
+     "words": "A JINÉ LISTINY TÉŽE STRANY SE TÝKAJÍCÍ"
+    },
+    {
+     "line": 5912,
+     "words": "Jednání konsistaře pod obojí 8 vydanými města Králové"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The pieces come from many hands: protocol entries of the consistory, its own petitions, rulers' orders, the archbishop's letters and letters from clergy and towns.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 237,
+     "words": "Ferdinand L obesílá k sobě na hrad Pražský kněze dole"
+    },
+    {
+     "line": 22890,
+     "words": "Antonius oc. Venérabiles devoti nobis in Ohristo dilécti"
+    },
+    {
+     "line": 23986,
+     "words": "Nojjasnéjší a nejnepřemoženější císaři, králi český, pane"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "Julius Pažout edited it in Prague in 1906 for the Historical Society, continuing Klement Borový's volume of 1868 on the years 1525 to 1562.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 152,
+     "words": "pokračování prvního dílu Akt konsÍ6ť)ře utrakvistické z let 1525"
+    },
+    {
+     "line": 153,
+     "words": "uveřejněného r. 1868 drem Klementem Borovým"
+    },
+    {
+     "line": 233,
+     "words": "Julius Pažout."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Pažout drew on copies in the land archive and on an archbishopric manuscript of 1564-1566, marked P, taking nearly all entries Borový had passed over, some only in summary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 162,
+     "words": "však, že opisy čerpané z rukopisů archivu arcibiskupského"
+    },
+    {
+     "line": 172,
+     "words": "ského, ^ laskavě zapůjčeného, skoro všecky zápisy, kterých dříve"
+    },
+    {
+     "line": 176,
+     "words": "a j.; několik méně důležitých zpráv podáno jen u výtahu"
+    },
+    {
+     "line": 208,
+     "words": "nání a dopisů konsistoře utrakvistické z téhož důvodu"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Editor Pažout reads the consistory's dealings with disobedient priests as evidence of a passage from Utraquism to Protestantism and of the old party breaking up.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 179,
+     "words": "Také pro dějiny přechodu z kališnictví"
+    },
+    {
+     "line": 189,
+     "words": "zjevech, rozklad původní strany kališnické připravujících,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The documents are chiefly Czech, with some pieces in Latin and German; the editor's preface and headings are in Czech.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 421,
+     "words": "Artikulové od kněží proti mistru Havlovi Gelastovi"
+    },
+    {
+     "line": 22829,
+     "words": "Venio ad Hus. Quinto Julii venit ad me quidam"
+    },
+    {
+     "line": 22590,
+     "words": "Ich mach mír nicht gern selbst in frembden Sachen zu thun"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The protocol entries record what the consistory said to people summoned before it and their answers; the petitions address the emperor and royal governors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5954,
+     "words": "Kněz Jiřík, farář od sv. HaStala. Dictum : Že za tů"
+    },
+    {
+     "line": 5983,
+     "words": "Na to : Že zná to, že žádná věc na světě bez řádu se"
+    },
+    {
+     "line": 24329,
+     "words": "VMt vysoce urobeni pdni, urození a stateční páni rytíH"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "In December 1569 the consistory told Maximilian II that error and division had grown, that priests married, and that it could not stop them; it asked for help.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23996,
+     "words": "oznamujeme, kterak těchto nešťasných časův v zemi této velicí"
+    },
+    {
+     "line": 23999,
+     "words": "lesná a rozpustilost, tak že i ženiti se a ty, kteříž by se"
+    },
+    {
+     "line": 24015,
+     "words": "ač úředníci mezi kněžstvem od VMti Cské jsme ustanoveni"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The documents run from 1562 to 1570. The editor warns that an undated letter of Gelastus, number 18, and number 30 are printed out of date order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88,
+     "words": "Z LET 1562—1570."
+    },
+    {
+     "line": 212,
+     "words": "Při odevzdání rukopisu do tisku stala se nehoda, že"
+    },
+    {
+     "line": 215,
+     "words": "nedatované č. 30. dle později mezi tiskem objevených zpráv"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The file is uncorrected scan text. Year figures are often misread, for example 1670 printed where the heading belongs to 1570, so check dates and wording against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 24120,
+     "words": "1670, 13. ledna."
+    },
+    {
+     "line": 24107,
+     "words": "v pátek v Ochtáb božího křtění léta oc 70"
+    },
+    {
+     "line": 9654,
+     "words": "1565, 6. dubna."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Accounts of opponents here are the consistory's or the accuser's own. Its list of errors names what it opposed, not how those people described themselves.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 24163,
+     "words": "Bludové pak tito vůbec mezi lidmi jsou a běží v tomto"
+    },
+    {
+     "line": 421,
+     "words": "Artikulové od kněží proti mistru Havlovi Gelastovi"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The consistory lists the errors it saw spreading",
+   "ref": "Petition to Maximilian II, 13 January 1570",
+   "lines": [
+    24116,
+    24275
+   ],
+   "anchor": {
+    "line": 24166,
+    "words": "První, že sama víra ospravedlňuje a skutkové dobří že"
+   },
+   "speaker": "The administrator and priests of the Utraquist consistory",
+   "questions": [
+    "C4.S1",
+    "C6.S6",
+    "C3.S5",
+    "C7.S2",
+    "C7.S6",
+    "C7.S4"
+   ],
+   "establishes": "The consistory counts as errors: faith alone saves, only two sacraments, mocking the mass, rejecting prayers for the dead and set feasts and fasts, new hymns, and married priests, several named.",
+   "limit": "A hostile summary sent to the emperor to win support. It shows what the leadership rejected and feared, not how widespread each view was."
+  },
+  {
+   "id": "p2",
+   "label": "A husband, a wife and separation for a time",
+   "ref": "Entries 331 and 342, the Kyndula marriage",
+   "lines": [
+    12765,
+    12826
+   ],
+   "anchor": {
+    "line": 12806,
+    "words": "rozkyselení jejich, že oddělení aby bylo"
+   },
+   "speaker": "Markéta and Václav Kyndula, and the consistory's ruling",
+   "questions": [
+    "C8.S4",
+    "C8.S8"
+   ],
+   "establishes": "The consistory refuses the lifelong divorce the husband asks for and allows only separation for a time, to protect life. In entry 331 the wife had alleged violent cruelty.",
+   "limit": "One couple's case. The violence is her allegation; in entry 331 he admits a slap and gives his own account. The ruling notes he did not contest her complaint.",
+   "read_with": "Entry 331, lines 12389-12494, for the wife's account and the husband's answer."
+  },
+  {
+   "id": "p3",
+   "label": "A married priest defends himself",
+   "ref": "Entries 458 and 459, January 1566",
+   "lines": [
+    17813,
+    17887
+   ],
+   "anchor": {
+    "line": 17854,
+    "words": "Na to : Že učinil podle zřízení Božského"
+   },
+   "speaker": "Priest Mikuláš of Strašecí, then priest Jan Červenka, answering the consistory",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "Mikuláš says he married by God's ordinance, as others do, to avoid sin, and names married colleagues. Jan says others married too and his cook insisted on it. Both are sent to punishment.",
+   "limit": "Statements made under discipline, with the consistory's questions. A week later entry 467 has Mikuláš and a Libeznice priest, there called Martin, undertake to separate.",
+   "read_with": "Entry 467, lines 18206-18263, where they undertake to separate."
+  },
+  {
+   "id": "p4",
+   "label": "No changing the missal; baptise the illegitimate",
+   "ref": "Entry 207, 20 October 1564",
+   "lines": [
+    6921,
+    6955
+   ],
+   "anchor": {
+    "line": 6935,
+    "words": "a oni jí obedientiam připověděli"
+   },
+   "speaker": "The consistory addressing the parish priests of Prague",
+   "questions": [
+    "C3.S5",
+    "C7.S1"
+   ],
+   "establishes": "The consistory forbids priests to alter the mass or drop the prayer for the dead, and orders priest Jan Sobolín to baptise children born outside marriage. He agrees.",
+   "limit": "One admonition in Prague. It shows the official rule and that some priests were departing from it."
+  },
+  {
+   "id": "p5",
+   "label": "A town asks for its chosen archdeacon",
+   "ref": "Entry 176, 1 September 1564",
+   "lines": [
+    5912,
+    6010
+   ],
+   "anchor": {
+    "line": 5930,
+    "words": "JMt pan sudí Českého ki-álovství"
+   },
+   "speaker": "Envoys of Hradec Králové, the consistory and priest Jiřík",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Town envoys ask for the priest they have chosen. The consistory consents on condition he keeps the rites as the Týn church does, and wants to settle with his present parish.",
+   "limit": "One appointment, shaped by noble and royal recommendations. It does not describe every parish."
+  },
+  {
+   "id": "p6",
+   "label": "Candidates for ordination are warned",
+   "ref": "Entry 272, 6 April 1565",
+   "lines": [
+    9648,
+    9722
+   ],
+   "anchor": {
+    "line": 9667,
+    "words": "že JMt p. arcibiskup, kdoby se konsistoří spraviti nechtěl"
+   },
+   "speaker": "The consistory addressing young men seeking ordination",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Candidates hear that the archbishop will ordain them if they obey the consistory, keep its rites and say mass; some are faulted for new teachers, dress or conduct.",
+   "limit": "One group on one day. The archbishop's condition is as the consistory reports it."
+  },
+  {
+   "id": "p7",
+   "label": "A priest at Rokycany refuses to honour Hus",
+   "ref": "Entry 569, July 1570",
+   "lines": [
+    22735,
+    22874
+   ],
+   "anchor": {
+    "line": 22836,
+    "words": "Negavi ego fuisse ante me talem consuetudinem"
+   },
+   "speaker": "Andreas Piessinus, parish priest of Rokycany, writing to the archbishop in Latin",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "He refuses to ring for Jan Hus; citizens ring anyway, sing Hussite songs and begin a service without a priest; urged by the mayor, he allows one mass. He asks to move.",
+   "limit": "One hostile priest's account of his own parishioners, written to a Roman Catholic archbishop. The townspeople do not speak here."
+  },
+  {
+   "id": "p8",
+   "label": "Charges of blasphemous preaching against a provost",
+   "ref": "Entry 4, 31 May 1562",
+   "lines": [
+    413,
+    480
+   ],
+   "anchor": {
+    "line": 447,
+    "words": "Znáte-li se, že jste mluvili před kněžími a lidmi světskými"
+   },
+   "speaker": "Priest Martin putting articles to Master Havel Gelastus",
+   "questions": [],
+   "establishes": "Martin demands that Gelastus answer thirteen charges, on what he preached about Christ, the pope, Philip and Luther, and on his conduct.",
+   "limit": "These are accusations put as questions. They do not show that Gelastus said or did any of it."
+  }
+ ]
+}

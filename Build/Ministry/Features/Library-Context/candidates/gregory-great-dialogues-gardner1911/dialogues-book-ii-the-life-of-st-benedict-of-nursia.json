@@ -1,0 +1,435 @@
+{
+ "schema_version": 1,
+ "work_key": "gregory-great-dialogues-gardner1911/dialogues-book-ii-the-life-of-st-benedict-of-nursia",
+ "file": "gregory-great_dialogues_gardner1911.txt",
+ "title": "Gregory the Great's Dialogues, Book II: the life of Benedict of Nursia",
+ "row_ids": [
+  "gregory-great_dialogues_gardner1911--book-ii-benedict"
+ ],
+ "work_lines": [
+  3393,
+  5706
+ ],
+ "in_brief": "Gregory the Great tells his deacon Peter about Benedict, abbot and founder of monasteries, mostly through miracle and prophecy stories. He names disciples of Benedict as his sources. The held English is a 1608 translation reissued in 1911.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1911 editor presents the four books of Dialogues as the work of Gregory the Great. Book II is Gregory's account of Benedict, told in answer to his deacon Peter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1023,
+     "words": "books of Dialogues of Saint Gregory the Great"
+    },
+    {
+     "line": 1174,
+     "words": "The second book of the Dialogues, De vita et miraculis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1911 editor dates the Dialogues to 593, three years after Gregory became pope.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1025,
+     "words": "were written in 593, three years after his elevation to the papacy"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Gregory writes after Lombards had spoiled Benedict's abbey, which he calls not long since. The editor's note puts its destruction in 589.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4658,
+     "words": "very Abbey to be now suppressed by the Lombards"
+    },
+    {
+     "line": 12752,
+     "words": "The Abbey of Monte Cassino was destroyed by the Lombards of the duchy of Beneventum in 589"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "Gregory speaks of Rome as this very city, where he and his hearer see houses and churches falling.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4500,
+     "words": "The mysteries of which prophecy we now behold as clear as the day"
+    },
+    {
+     "line": 4502,
+     "words": "for we see before our eyes in this very city"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Gregory speaks throughout to Peter, whom he calls his dear son and deacon and his companion in studying scripture. Peter asks questions and Gregory answers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1402,
+     "words": "my dear son and deacon, came unto me"
+    },
+    {
+     "line": 1404,
+     "words": "used him for my companion in the study of sacred"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The editor says the Dialogues were written at the request of monks of Gregory's household, and quotes Gregory's letter saying these brethren wanted an account of the miracles of the Italian fathers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1026,
+     "words": "at the request of certain monks of his household"
+    },
+    {
+     "line": 1029,
+     "words": "My brethren who dwell familiarly with me"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Book II is a saint's life told as a conversation: a chain of miracle and prophecy stories, broken by Peter's questions and Gregory's explanations from scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3428,
+     "words": "but those few, which I mind now to report"
+    },
+    {
+     "line": 3619,
+     "words": "Somewhat I understand of this testimony alleged"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Gregory says he could not learn all Benedict's deeds. What he reports came from four disciples: Constantinus, Valentinianus, Simplicius and Honoratus. He also credits others for particular stories.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3427,
+     "words": "All the notable things and acts of his life I could not learn"
+    },
+    {
+     "line": 3429,
+     "words": "had by the relation of four of his disciples"
+    },
+    {
+     "line": 5059,
+     "words": "which one of his disciples called Peregrinus used to tell"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Gregory writes in admiration, to show God's power at work in a holy man. He says he leaves some things out, being in haste to tell of other holy men.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3521,
+     "words": "example known to the world, that such a candle"
+    },
+    {
+     "line": 5561,
+     "words": "to tell you many things of this venerable father"
+    },
+    {
+     "line": 5562,
+     "words": "of purpose I let pass, because I make haste"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The editor says Gregory could not have viewed the Goths impartially, and that modern historians of his day painted King Totila far more favourably.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12737,
+     "words": "naturally impossible for St. Gregory to take an impartial view of"
+    },
+    {
+     "line": 12739,
+     "words": "modern historians depict Totila in far more favourable"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Gregory says Benedict wrote a rule for his monks, and sends anyone curious about his way of life to it, since he lived as he taught.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5566,
+     "words": "for he wrote a rule for his monks"
+    },
+    {
+     "line": 5569,
+     "words": "in the institution of that rule understand all his manner of life"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The editor calls Book II the earliest and most authoritative account of Benedict, and says that with the Rule it is the only source for his life and character.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1175,
+     "words": "is the earliest and most authoritative account of St. Benedict"
+    },
+    {
+     "line": 1177,
+     "words": "is our only source for the story ot his life"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "Gregory's text is Latin; the editor's notes compare the English with it, for example on the wording about Benedict's Rule.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12807,
+     "words": "both excellent for discretion and also eloquent for the style"
+    },
+    {
+     "line": 12809,
+     "words": "Latin runs : Nam scripsit monachorum regu"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The English is by a translator signing P.W., printed in 1608. Gardner's 1911 reissue follows it word for word except in spelling.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1318,
+     "words": "was published at Paris in 1 608"
+    },
+    {
+     "line": 1359,
+     "words": "present re-issue of the translation, save for the spelling"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The translation can be loose. The editor notes, for instance, that the courtier of chapter 11 hardly renders the Latin, which means a member of a town council.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12706,
+     "words": "is hardly the equivalent of cujusdam curtails films"
+    },
+    {
+     "line": 12707,
+     "words": "member of the municipal council of some provincial town"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Where Gregory got his stories",
+   "ref": "Book II, prologue",
+   "lines": [
+    3407,
+    3441
+   ],
+   "anchor": {
+    "line": 3429,
+    "words": "had by the relation of four of his disciples"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "Gregory says he reports only a few of Benedict's deeds, on the word of four named disciples.",
+   "limit": "Gregory's own statement about his sources. It does not test them, and some later stories rest on other tellers."
+  },
+  {
+   "id": "p2",
+   "label": "A temptation and how Benedict met it",
+   "ref": "Book II, ch. 2",
+   "lines": [
+    3573,
+    3632
+   ],
+   "anchor": {
+    "line": 3586,
+    "words": "with concupiscence the soul of God's"
+   },
+   "speaker": "Gregory, explaining to Peter",
+   "questions": [
+    "C13.S1",
+    "C8.S5"
+   ],
+   "establishes": "A story in which the devil stirs desire and Benedict rolls in thorns and nettles; Gregory then links age, temptation and fitness to teach others.",
+   "limit": "A holy man's act told as part of his virtue. It is not presented as a rule for monks or for ordinary Christians."
+  },
+  {
+   "id": "p3",
+   "label": "A shrine of Apollo made into a place of Christian prayer",
+   "ref": "Book II, ch. 8",
+   "lines": [
+    4163,
+    4225
+   ],
+   "anchor": {
+    "line": 4178,
+    "words": "beat in pieces the idol"
+   },
+   "speaker": "Gregory, answering Peter",
+   "questions": [
+    "C9.S5",
+    "C11.S2"
+   ],
+   "establishes": "Gregory praises Benedict for breaking the idol and altar, burning the woods, building oratories and preaching to the country people of Cassino.",
+   "limit": "Told by an admirer, who calls the worshippers foolish and simple and their sacrifice wicked. Their own view is not given."
+  },
+  {
+   "id": "p4",
+   "label": "Scholastica's prayer brings a storm",
+   "ref": "Book II, chs. 33-34",
+   "lines": [
+    5337,
+    5438
+   ],
+   "anchor": {
+    "line": 5389,
+    "words": "God forgive you, what have you done"
+   },
+   "speaker": "Gregory, with the words of Benedict and Scholastica",
+   "questions": [
+    "C8.S1",
+    "C7.S3"
+   ],
+   "establishes": "Scholastica, dedicated to God from infancy, prays so that her brother cannot leave; Gregory says she did more because she loved more.",
+   "limit": "Her words reach us only through Gregory's telling, decades after. It is a story about prayer and love, not a woman's own writing."
+  },
+  {
+   "id": "p5",
+   "label": "Two nuns, the eucharist and an offering for the dead",
+   "ref": "Book II, chs. 23-24",
+   "lines": [
+    4899,
+    5009
+   ],
+   "anchor": {
+    "line": 4950,
+    "words": "gave an oblation"
+   },
+   "speaker": "Gregory, answering Peter",
+   "questions": [
+    "C7.S2",
+    "C3.S5"
+   ],
+   "establishes": "Gregory tells of nuns barred from communion who were seen leaving church after death until an offering was made, and of a host laid on a dead boy.",
+   "limit": "Miracle stories and Gregory's explanation of binding and loosing by those who hold holy government. They show what he taught, not how widely it was done."
+  },
+  {
+   "id": "p6",
+   "label": "The whole world seen in one beam of light",
+   "ref": "Book II, ch. 35",
+   "lines": [
+    5444,
+    5546
+   ],
+   "anchor": {
+    "line": 5484,
+    "words": "the whole world, gathered as it were together"
+   },
+   "speaker": "Gregory, explaining to Peter",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Benedict at night sees a great light and the world gathered under it; Gregory explains that a soul seeing God's light grows larger than the world.",
+   "limit": "Gregory's account and explanation of one man's vision. Peter says he has never experienced anything like it."
+  },
+  {
+   "id": "p7",
+   "label": "Benedict's rule and his death",
+   "ref": "Book II, chs. 36-37",
+   "lines": [
+    5558,
+    5616
+   ],
+   "anchor": {
+    "line": 5586,
+    "words": "carry him into the oratory"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C7.S2",
+    "C12.S5"
+   ],
+   "establishes": "Benedict foretells his death, has his grave opened, receives the body and blood, dies standing in prayer and is buried in the oratory he built.",
+   "limit": "A saint's death told as an example, with a vision seen by two monks. It is not a description of ordinary monks' burials."
+  },
+  {
+   "id": "p8",
+   "label": "Healing at the cave, and why relics work at a distance",
+   "ref": "Book II, ch. 38",
+   "lines": [
+    5618,
+    5696
+   ],
+   "anchor": {
+    "line": 5635,
+    "words": "What is the reason that in the patronage of"
+   },
+   "speaker": "Peter asks and Gregory answers",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Gregory says martyrs can work miracles where their bodies lie, but show greater ones elsewhere so that weak believers will not doubt their presence.",
+   "limit": "Gregory's answer to one question of Peter's. It assumes that saints hear prayers and does not argue that point."
+  }
+ ]
+}

@@ -1,0 +1,401 @@
+{
+ "schema_version": 1,
+ "work_key": "french-reformed-synods-synodes-du-desert-t1-fra-hu/actes-et-r-glements-des-synodes-du-d-sert-1715-1750",
+ "file": "french-reformed-synods_synodes-du-desert-t1-fra_hugues1885.txt",
+ "title": "Acts and regulations of the Synods of the Desert, 1715-1750 (volume 1)",
+ "row_ids": [
+  "french-reformed-synods_synodes-du-desert-t1-fra_hugues1885--actes-et-reglements-des-synodes-du-desert-1715-1750"
+ ],
+ "work_lines": [
+  2862,
+  19574
+ ],
+ "in_brief": "French records of the rules that pastors, preachers and elders of the persecuted Reformed churches agreed in secret synods from 1715 to 1750, edited by Edmond Hugues in 1885. They show a church rebuilding its discipline, while professing loyalty to the king.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The acts are corporate: rules agreed by pastors, preachers and elders and signed by moderators and secretaries, such as those of the 1726 national synod.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5785,
+     "words": "Roger, pafteur, député des églifes du Dauphiné & modérateur"
+    },
+    {
+     "line": 5788,
+     "words": "A. Court, député des églifes du Languedoc & Cévennes"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "Edmond Hugues edited the volume, with a historical introduction, for the Paris publisher Fischbacher; the title page is dated 1885.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "EDMOND HUGUES"
+    },
+    {
+     "line": 104,
+     "words": "M DCCC LXXXV"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The acts printed here run from 1715 to 1750; the first records are of meetings in the Cévennes and Dauphiné in 1715 to 1717.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2865,
+     "words": "de 1715 à 1750."
+    },
+    {
+     "line": 2900,
+     "words": "Ce synode, le premier dont on possède les règlements"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The volume gathers rules and deliberations of provincial synods, colloquies and national synods: church discipline, ministry, worship and relief, with editor's notes among them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2883,
+     "words": "Règles & délibérations du fjnode"
+    },
+    {
+     "line": 5324,
+     "words": "Premier Synode national"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The first printed rules say they are to be observed in all Reformed churches where pastors preach, to sanctify both pastors and flocks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2885,
+     "words": "qui fe doivent obferver dans toutes les"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Hugues quotes Antoine Court: he called the preachers together on 21 August 1715, described the state of things, and urged restoring discipline and purging the sanctuary of fanaticism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2929,
+     "words": "J'avais convoqué»"
+    },
+    {
+     "line": 2935,
+     "words": "tion du sanctuaire de tout fanatisme"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The 1726 rules bind members to obey the king and his officers wherever God and conscience are not offended, and to pray for him publicly and privately.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5378,
+     "words": "dans toutes les chofes où Dieu"
+    },
+    {
+     "line": 5380,
+     "words": "au Roi Louis XV, notre Sire"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Hugues, writing as an admirer, says that in these acts the victims never tell their sufferings or cry out against oppressors; he notes one decision to support an executed preacher's family.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2740,
+     "words": "il n'eti est pas un seul oit les victimes"
+    },
+    {
+     "line": 2742,
+     "words": "Une seule fois, on"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Hugues says many synod records have vanished, leaving large gaps, while registers from the Vivarais and Haut-Languedoc alone were kept without interruption.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23684,
+     "words": "Les lacunes de cet ouvrage sont nombreuses"
+    },
+    {
+     "line": 23769,
+     "words": "Le Vivarais et le Haut-Languedoc, seuls,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Hugues says he copied original minutes word for word, compared period copies where originals were lost, corrected dates and names, and brought all spelling to modern orthography.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23829,
+     "words": "ramener à l'orthographe moderne"
+    },
+    {
+     "line": 23822,
+     "words": "mettant entre parenthèse les mots"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The held text is an uncorrected scan: the printed long s reads as f, and footnotes by the editor fall in the middle of the articles.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2883,
+     "words": "Règles & délibérations du fjnode"
+    },
+    {
+     "line": 2900,
+     "words": "I. Ce synode, le premier dont on possède"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The acts are in French; the editor's introduction and notes are also in French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2862,
+     "words": "des synodes nationaux et provinciaux"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The three meetings of 1715 and early 1716 are known from memoirs and letters of Antoine Court and Pierre Corteiz, which Hugues quotes, not from their regulations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2924,
+     "words": "Sur ces trois réunions, les mémoires et les lettres"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The 1726 national synod has members receive the Reformed confession of faith once presented to the kings, and follow the old church discipline as far as the times allow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5349,
+     "words": "Tous les pafteurs, propofants, anciens & fidèles recevront"
+    },
+    {
+     "line": 5370,
+     "words": "encore drefle une difcipline"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The acts speak from inside one side of a religious conflict: the 1726 rules call the Roman communion entirely anti-Christian because of its idolatries and superstitions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5512,
+     "words": "par les idolâtries & fuperltitions entièrement anti-chrétienne"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Court's account of the first meeting",
+   "ref": "Synod of 21 August 1715",
+   "lines": [
+    2924,
+    3015
+   ],
+   "anchor": {
+    "line": 2950,
+    "words": "il serait défendu aux femmes de prêcher"
+   },
+   "speaker": "Antoine Court, quoted by the editor",
+   "questions": [
+    "C8.S2",
+    "C5.S1d",
+    "C2.S4"
+   ],
+   "establishes": "Court says a small first meeting of preachers and some laymen appointed elders and voted by majority to forbid women to preach, hold to Scripture alone and reject claimed revelations.",
+   "limit": "One leader's memoir, printed in the editor's footnote among the articles of a later synod; the women and prophets concerned do not speak."
+  },
+  {
+   "id": "p2",
+   "label": "The first written rules",
+   "ref": "Dauphiné 1716 and Languedoc 1717",
+   "lines": [
+    2880,
+    3200
+   ],
+   "anchor": {
+    "line": 3022,
+    "words": "qu'on doit écouter la parole de Dieu comme la"
+   },
+   "speaker": "The pastors and elders in synod",
+   "questions": [
+    "C7.S3",
+    "C6.S1",
+    "C5.S1d"
+   ],
+   "establishes": "Rules for reading the commandments, catechism, household prayer, public rebuke, Scripture as the sole rule, oversight of pastors, and help for those who suffer after acting prudently, not for the reckless.",
+   "limit": "Early rules of a few preachers for their own provinces, in a damaged long-s scan with editor's footnotes interleaved."
+  },
+  {
+   "id": "p3",
+   "label": "The first national synod",
+   "ref": "National synod, Vivarais, May 1726",
+   "lines": [
+    5320,
+    5800
+   ],
+   "anchor": {
+    "line": 5376,
+    "words": "toutes perfonnes"
+   },
+   "speaker": "The deputies of the national synod",
+   "questions": [
+    "C9.S3",
+    "C5.S1d",
+    "C8.S2",
+    "C7.S1"
+   ],
+   "establishes": "National rules on the confession of faith, obedience and prayer for the king, Scripture alone, no women preaching, worship in secret, and marriage and baptism by their own pastors.",
+   "limit": "Prescriptive rules of one synod; they show what was ordered, not how widely it was kept."
+  },
+  {
+   "id": "p4",
+   "label": "Who may ordain and call ministers",
+   "ref": "Third national synod, September 1730",
+   "lines": [
+    7468,
+    7750
+   ],
+   "anchor": {
+    "line": 7495,
+    "words": "Sur la demande qui a été faite fi on devait limiter"
+   },
+   "speaker": "The deputies of the national synod",
+   "questions": [
+    "C6.S1",
+    "C7.S5"
+   ],
+   "establishes": "Ordination received abroad is recognised, a church needing a pastor must call a capable preacher in it, excommunication is restrained, and fast days are left flexible against enemy watchfulness.",
+   "limit": "Decisions of this synod on matters in dispute among the provinces at the time."
+  },
+  {
+   "id": "p5",
+   "label": "Loyalty, patience and order",
+   "ref": "Fourth national synod, August 1744",
+   "lines": [
+    11241,
+    11705
+   ],
+   "anchor": {
+    "line": 11408,
+    "words": "Les fidèles font exhortés à fouffrir patiemment"
+   },
+   "speaker": "The deputies of the national synod",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "The synod orders a fast for the king, yearly sermons on obedience, a petition and defence of their assemblies, patient suffering, no controversy in sermons, and registers of baptisms and marriages.",
+   "limit": "The editor notes the deliberations were meant to reach the royal intendant and court, so their wording addresses authority."
+  },
+  {
+   "id": "p6",
+   "label": "Those who conform to the Roman church",
+   "ref": "Colloquy of Haut-Languedoc, April 1737",
+   "lines": [
+    9521,
+    9610
+   ],
+   "anchor": {
+    "line": 9574,
+    "words": "Faire baptiser ses enfants dans"
+   },
+   "speaker": "The pastors and elders of the colloquy",
+   "questions": [
+    "C9.S2",
+    "C7.S1"
+   ],
+   "establishes": "Marrying in the Roman church means at least a year of penance before communion; parents who consent are suspended; Roman baptism of children is treated as sharing in idolatry.",
+   "limit": "One regional colloquy, printed in an editor's footnote in modern spelling; it shows discipline prescribed, not cases decided."
+  },
+  {
+   "id": "p7",
+   "label": "Hugues on the synods' silence",
+   "ref": "Introduction, on persecution",
+   "lines": [
+    2715,
+    2795
+   ],
+   "anchor": {
+    "line": 2715,
+    "words": "D'un mot, ce furent les souffrances"
+   },
+   "speaker": "Edmond Hugues",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Hugues lists executions, prisons and galleys, and says the acts touch these sufferings only to implore God, accusing their own faults rather than persecutors.",
+   "limit": "A nineteenth-century editor's admiring reading, not the words of the synods; it falls in the introduction, before the acts themselves."
+  }
+ ]
+}

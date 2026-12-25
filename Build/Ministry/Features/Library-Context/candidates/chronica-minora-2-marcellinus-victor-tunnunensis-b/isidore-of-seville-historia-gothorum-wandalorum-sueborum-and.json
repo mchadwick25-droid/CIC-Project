@@ -1,0 +1,466 @@
+{
+ "schema_version": 1,
+ "work_key": "chronica-minora-2-marcellinus-victor-tunnunensis-b/isidore-of-seville-historia-gothorum-wandalorum-sueborum-and",
+ "file": "chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894.txt",
+ "title": "Isidore of Seville, History of the Goths, Vandals and Sueves, and the Greater Chronicle",
+ "row_ids": [
+  "chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894--isidore-historia-gothorum"
+ ],
+ "work_lines": [
+  21865,
+  46113
+ ],
+ "in_brief": "Two Latin works by Isidore, bishop of Seville: a history of the Goths, Vandals and Sueves, and a world chronicle from creation. The history praises the Goths and the Catholic turn under Reccared. Both survive in differing versions, printed together with later hands' additions.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The works are printed under the name of Isidore, bishop of Seville. The editor says he held that see some forty years and died in 636.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21865,
+     "words": "ISIDORI IVNIORIS"
+    },
+    {
+     "line": 21945,
+     "words": "Isidorus, secundo vocabulo fortasse lunior"
+    },
+    {
+     "line": 21947,
+     "words": "eamque sedem cum per annos plus minus XL tenuisset"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The history treats Goths, then Vandals and Sueves, ruler by ruler with dates. In the longer form its Gothic part closes with a summing-up in praise of that people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26277,
+     "words": "Aera CCCCVII, anno V imperii Valentis"
+    },
+    {
+     "line": 28661,
+     "words": "RECAPITVLATIO."
+    },
+    {
+     "line": 28800,
+     "words": "HISTORIA WANDALORVM."
+    },
+    {
+     "line": 22013,
+     "words": "quae abcst a recensione breviore"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The Greater Chronicle sums up time from the beginning of the world to Heraclius and Sisebut. Beneath it the edition prints the Lesser Chronicle, which Isidore shortened from it for his Etymologies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39030,
+     "words": "Horum nos temporum summam ab exordio"
+    },
+    {
+     "line": 36908,
+     "words": "Chronica minora ex maioribus epitomata Isidorus inseruit"
+    },
+    {
+     "line": 36911,
+     "words": "ut maioribus minora subicerentur"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor dates the history to 624, against a view that it first appeared in 620. A shorter form ends at Sisebut's death in 619, a longer one in Suinthila's fifth year.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 25079,
+     "words": "edidit igitur historiam Isidorus anno p. Chr. ()24."
+    },
+    {
+     "line": 25082,
+     "words": "altera breviore in universum et finiente in morte Sisebuti"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editor holds that the Greater Chronicle was issued in 615, in Sisebut's fourth year, and apparently published again in 624.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 37054,
+     "words": "Chronica mundi maiora infra demonstrabimus edita esse anno Heraclii quiuto"
+    },
+    {
+     "line": 37069,
+     "words": "publicata anno ut videtur Suinthilae quinto"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Against Hertzberg, who argued for two editions by the author, the editor holds both forms are altered versions of one work of 624. One twelfth-century manuscript, with copies, keeps the shorter.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 25208,
+     "words": "Gravior quaestio, quaenam intercedat relatio inter formas duas"
+    },
+    {
+     "line": 25212,
+     "words": "auctam quinquennio postoriorem. sod erravit"
+    },
+    {
+     "line": 25087,
+     "words": "Breviorem unicus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The editor says the history uses only Christian-era writers, among them Orosius, Jerome, Prosper, Hydatius and John of Biclaro, and compiles them carelessly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22018,
+     "words": "Auctorcs episcopus Hispalensis nullos adhibuit nisi aetatis Christianac"
+    },
+    {
+     "line": 22029,
+     "words": "quam imperite et neglegenter Isidorus cos compilarit"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "For the chronicle, the editor says Isidore drew chiefly on Jerome, then on Prosper, Victor of Tunnuna and John of Biclaro, adding little from his own knowledge.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36983,
+     "words": "Chronica ita confecit, ut, quod ipsum praefatio declarat"
+    },
+    {
+     "line": 36986,
+     "words": "denique de Mauricio Phoca HeracUo pauca"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "A dedication says King Sisenand asked for the history. Only some witnesses carry it; the editor allows Isidore could have written it but judges it a late composition.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 29631,
+     "words": "Quia dc originc Gothorum Hispanorum Sucvorum Vandalorum"
+    },
+    {
+     "line": 25199,
+     "words": "eam quamquam non Lucas confinxit"
+    },
+    {
+     "line": 25202,
+     "words": "mihi quoque novicia creditur"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The history glories in the Goths: it opens with praise of Spain as won by them and traces them to Magog, son of Japheth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26084,
+     "words": "denuo tamen Gothorum florentissima gens"
+    },
+    {
+     "line": 28662,
+     "words": "Gothi de Magog lafeth filio orti"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "It writes as a Catholic: Arian belief is error and impiety that dimmed Leovigild's glory, while Reccared is praised for leading the Goths to the true faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28121,
+     "words": "sed offuscavit in eo error impietatis gloriam tantae virtutis"
+    },
+    {
+     "line": 28269,
+     "words": "cxordiis catlwlicam fulem udcptus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Both works are written in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26059,
+     "words": "Omnium teiTarum, quaequae sunt ab occiduo usque ad Indos"
+    },
+    {
+     "line": 38960,
+     "words": "I Brevem temporum -per generationes et regna"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Mommsen's 1894 Latin edition prints the history's two forms combined or side by side, marking the shorter readings; the held file is raw scan text with notes mixed in.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25085,
+     "words": "textui intorposuimus formato ad recensionem prolixiorem"
+    },
+    {
+     "line": 25086,
+     "words": "interposita intra parentheses breviore"
+    },
+    {
+     "line": 18,
+     "words": "Raw djvu OCR of a critical edition"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The edition's appendices include later continuations and a pseudo-Isidorian history; these are not Isidore's history and should not be cited as his.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 21882,
+     "words": "IV. CONTINVATIO BYZANTIA ARABICA A. DCCXLI."
+    },
+    {
+     "line": 21887,
+     "words": "VIII. HISTORIA PSEVDOISIDORIANA"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The editor says copyists more than Isidore brought the six ages of the world into the Greater Chronicle; elsewhere he thinks Isidore put them in the Lesser Chronicle and the Greater's fuller form.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37037,
+     "words": "maiora a librariis magis quam ab auctore introducta est"
+    },
+    {
+     "line": 38795,
+     "words": "aetates has videtur introduxisse Isidorus in minoribus chronicis"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The editor warns that the history's year numbers often conflict with one another, so dates taken from it need checking.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22092,
+     "words": "nam dubium non est saepenumero numeros ab ipso"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "why the history was written, apart from the disputed dedication: editor's preface, lines 21945-22060, and the opening, lines 26057-26089"
+  },
+  {
+   "field": "audience",
+   "looked_in": "readers of the Greater Chronicle: editor's preface, lines 36899-36913, and Isidore's preface, lines 38960-39033"
+  },
+  {
+   "field": "place",
+   "looked_in": "editor's account of Isidore, lines 21945-21968, and the chronicle's preface, lines 38960-39033"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Gothic persecution, Arian conversion and the Gothic Bible",
+   "ref": "Gothic history, under Valens",
+   "lines": [
+    26277,
+    26440
+   ],
+   "anchor": {
+    "line": 26278,
+    "words": "administrationem suscepit Athanaricus"
+   },
+   "speaker": "Isidore, in two versions printed side by side",
+   "questions": [
+    "C9.S1",
+    "C5.S6",
+    "C2.S5"
+   ],
+   "establishes": "Athanaric makes Christian martyrs; Valens sends Arian teachers; Ulfila devises Gothic letters and translates the scriptures; the Goths' Arian teaching on Son and Spirit is described, and said to have lasted 213 years.",
+   "limit": "A seventh-century Catholic's account of events long before him, compiled from earlier writers. The columns differ in wording."
+  },
+  {
+   "id": "p2",
+   "label": "Leovigild: conquests and pressure on Catholics",
+   "ref": "Gothic history, under Leovigild",
+   "lines": [
+    28101,
+    28211
+   ],
+   "anchor": {
+    "line": 28122,
+    "words": "Denique Arrianae perfidiae furore repletus in catholicos"
+   },
+   "speaker": "Isidore",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Isidore praises Leovigild's victories, then says he exiled bishops, seized church revenues, pushed many into Arianism by fear or gifts, rebaptised Catholics, and killed or exiled leading men.",
+   "limit": "A Catholic bishop's verdict on an Arian king, written some decades later. The shorter and longer forms differ."
+  },
+  {
+   "id": "p3",
+   "label": "Reccared turns the Goths to the Catholic faith",
+   "ref": "Gothic history, under Reccared",
+   "lines": [
+    28213,
+    28369
+   ],
+   "anchor": {
+    "line": 28269,
+    "words": "cxordiis catlwlicam fulem udcptus"
+   },
+   "speaker": "Isidore",
+   "questions": [
+    "C6.S7",
+    "C6.S3",
+    "C2.S5"
+   ],
+   "establishes": "Reccared takes the Catholic faith and gathers a synod to condemn Arianism; the longer form adds one God in three persons, the Spirit proceeding from Father and Son. He wins wars and restores seized property.",
+   "limit": "Warm praise from a churchman of the winning side; it presents the king's act as the people's conversion."
+  },
+  {
+   "id": "p4",
+   "label": "Sisebut compels the Jews, and Isidore's mixed verdict",
+   "ref": "Gothic history, under Sisebut",
+   "lines": [
+    28441,
+    28460
+   ],
+   "anchor": {
+    "line": 28445,
+    "words": "potestate enim conpulit"
+   },
+   "speaker": "Isidore",
+   "questions": [
+    "C11.S1",
+    "C9.S5",
+    "C6.S7"
+   ],
+   "establishes": "Sisebut forced to the faith those he should have persuaded by reason. Isidore calls this zeal without knowledge, yet adds the scripture that Christ is preached either way, and praises the king.",
+   "limit": "One bishop's brief judgment. The scan garbles the word naming the people forced; the Greater Chronicle, near line 44020, names Sisebut's Jewish subjects."
+  },
+  {
+   "id": "p5",
+   "label": "Vandal rule over African Catholics",
+   "ref": "Vandal history, Gaiseric to Guntamund",
+   "lines": [
+    29095,
+    29129
+   ],
+   "anchor": {
+    "line": 29112,
+    "words": "per totam Africam atrocior putre pcrsequitur"
+   },
+   "speaker": "Isidore",
+   "questions": [
+    "C9.S1",
+    "C9.S5"
+   ],
+   "establishes": "He reports churches taken, clergy exiled, monks and laity banished, tongues cut out, and peace restored to the church under Guntamund.",
+   "limit": "A Spanish retelling of African events from earlier writers; it is not independent evidence."
+  },
+  {
+   "id": "p6",
+   "label": "The chronicle's preface and its forerunners",
+   "ref": "Greater Chronicle, preface",
+   "lines": [
+    38960,
+    39033
+   ],
+   "anchor": {
+    "line": 39030,
+    "words": "Horum nos temporum summam ab exordio"
+   },
+   "speaker": "Isidore",
+   "questions": [],
+   "establishes": "He names earlier chroniclers from Julius Africanus to Victor of Tunnuna, and says he has briefly summed time from the beginning of the world to Heraclius and Sisebut.",
+   "limit": "A preface only. Between its two paragraphs the page prints manuscript variants and the opening of the separate Lesser Chronicle, on 'saecula'; do not read that as part of this preface."
+  },
+  {
+   "id": "p7",
+   "label": "The time left in the world is unknown",
+   "ref": "Greater Chronicle, c. 418",
+   "lines": [
+    44135,
+    44145
+   ],
+   "anchor": {
+    "line": 44135,
+    "words": "418 Residuum saeculi tempus humanae investigationis"
+   },
+   "speaker": "Isidore",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Isidore says no one can find out how long the world has left, cites Christ's words, and urges each to think of their own death.",
+   "limit": "One author's closing counsel. It states a refusal to calculate the end; it does not show how widely others agreed."
+  }
+ ]
+}

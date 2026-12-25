@@ -1,0 +1,467 @@
+{
+ "schema_version": 1,
+ "work_key": "gregory-great-moralia-in-job-books-i-x-bliss1844/morals-on-the-book-of-job-moralia-in-job-books-i-x",
+ "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt",
+ "title": "Gregory the Great, Morals on the Book of Job, Books 1-10",
+ "row_ids": [
+  "gregory-great_moralia-in-job-books-i-x_bliss1844--morals-on-the-book-of-job-moralia-in-job-books-i-x"
+ ],
+ "work_lines": [
+  372,
+  32119
+ ],
+ "in_brief": "Gregory's commentary on Job, Books 1-10, in an 1844 English translation. He reads the text historically, allegorically and morally, for monks who asked him, with long moral digressions. He composed it in sickness. The scan is uncorrected and carries editor's notes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The opening letter names the writer as Gregory, \"servant of God's servants\", and addresses his fellow bishop Leander.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 386,
+     "words": "my fellow Bishop"
+    },
+    {
+     "line": 387,
+     "words": "Gregory, the servant of God's servants"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "At Constantinople the brethren of Gregory's monastery, with Leander adding his influence, pressed him to expound Job, with allegory, moral lessons and supporting Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 389,
+     "words": "When I knew you long since at Constantinople"
+    },
+    {
+     "line": 654,
+     "words": "oblige me by the importunity of their requests"
+    },
+    {
+     "line": 690,
+     "words": "words of the history in allegorical senses"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Gregory spoke the early parts to the brethren, dictated later ones, then revised them into books. He says the third portion was left mostly as spoken.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 724,
+     "words": "brethren assembled before me"
+    },
+    {
+     "line": 726,
+     "words": "portion I used dictation"
+    },
+    {
+     "line": 751,
+     "words": "the third portion of this work"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor's note, citing Baronius, says the work was begun at Constantinople in 583 and finished in Gregory's first year as pope. That year appears as 690, an evident error in print or scan.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 731,
+     "words": "year of his Pontificate, A.D, 690"
+    },
+    {
+     "line": 733,
+     "words": "The work was begun while"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a commentary on Job in historical, allegorical and moral senses, with long moral digressions. The whole has thirty-five books; this volume holds the first ten.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 796,
+     "words": "in a threefold method"
+    },
+    {
+     "line": 759,
+     "words": "extending through thirty-five books"
+    },
+    {
+     "line": 363,
+     "words": "he closes the Second Part of this"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Gregory first gave it to monastic brethren, then sent it to Leander for his inspection, asking him to excuse what was weak.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 724,
+     "words": "brethren assembled before me"
+    },
+    {
+     "line": 925,
+     "words": "transmitted to your Blessedness for your inspection"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Gregory reads Job as a figure of the Redeemer and the Church, Job's wife as carnal church members, and his friends as heretics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1873,
+     "words": "conveys a type of the Redeemer"
+    },
+    {
+     "line": 1886,
+     "words": "are an express image"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He says he composed it in sickness, long afflicted with bowel pains and fevers, and that Providence perhaps meant a stricken man to set forth a stricken Job.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 938,
+     "words": "afflicted with frequent pains in the bowels"
+    },
+    {
+     "line": 950,
+     "words": "set forth Job stricken, and that by these"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Gregory writes in Latin, comments on the newer translation of the Bible, also quotes the older one, and says he ignores grammarians' rules.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1007,
+     "words": "Translation that I comment on"
+    },
+    {
+     "line": 1002,
+     "words": "neither are these observed by any"
+    },
+    {
+     "line": 1909,
+     "words": "is called in the Latin tongue"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is an 1844 Oxford English translation. The preface says the translator, a friend of the editors, withheld his name; the held file's header says catalogues credit James Bliss.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 270,
+     "words": "the Editors are indebted to a friend"
+    },
+    {
+     "line": 272,
+     "words": "who prefers concealing his name"
+    },
+    {
+     "line": 6,
+     "words": "Fathers set, and by Internet Archive's own metadata, under James Bliss"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The editor says Gregory follows Augustine closely on the latter part of Romans 7 and some other passages, and there differs from the Fathers generally.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 244,
+     "words": "he interprets some passages"
+    },
+    {
+     "line": 248,
+     "words": "he closely follows"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Some figurative readings set Jews in a harsh light: one makes Gilboa's mountains their proud hearts, mingled in Christ's death. He also expects the Church to receive Jews at the world's end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9940,
+     "words": "uplifted hearts of the Jews"
+    },
+    {
+     "line": 9955,
+     "words": "at the end of the world will receive into her"
+    },
+    {
+     "line": 2056,
+     "words": "herself the souls of the Jevvs likewise"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan is uncorrected, with page heads, margin glosses and editor's footnotes run into the text. The long note on senses of Scripture, citing Aquinas and Origen, is not Gregory's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33,
+     "words": "including its own OCR errors"
+    },
+    {
+     "line": 1051,
+     "words": "S. Thom. Aq. thus settles"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The covering letter to Leander was written when Gregory already presided over the Apostolic See; he looks back in it on their time together at Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1009,
+     "words": "that as the Apostolic See, over which I preside by ordinance"
+    },
+    {
+     "line": 389,
+     "words": "When I knew you long since at Constantinople"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The 1844 editor says many manuscripts of the whole work survive. He praises the Benedictine edition's text, and had variant readings from an Oxford collation at hand in revising the translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 256,
+     "words": "are many Mss. extant, and the Benedictine edition presents"
+    },
+    {
+     "line": 264,
+     "words": "Editor has had a copy of the various readings at hand"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The editor warns that the commentary is not founded on critical study of the original Bible text, and that criticism may contradict its reading of particular sentences.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 138,
+     "words": "not being founded on a critical examination of the original Text"
+    },
+    {
+     "line": 144,
+     "words": "Criticism may contradict the interpretation of a sentence"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the work came to be written",
+   "ref": "Letter to Leander, sections I-II",
+   "lines": [
+    386,
+    788
+   ],
+   "anchor": {
+    "line": 469,
+    "words": "I sought the haven of the monastery"
+   },
+   "speaker": "Gregory, writing to Leander",
+   "questions": [],
+   "establishes": "Gregory tells of his delayed turn to monastic life, his call to church office and to Constantinople, the brethren's request, and how the books were put together.",
+   "limit": "His own account, written to his fellow bishop Leander as the work was sent. The footnotes on dates and on Leander are the editor's."
+  },
+  {
+   "id": "p2",
+   "label": "Three senses, and when the letter will not serve",
+   "ref": "Letter to Leander, sections III-IV",
+   "lines": [
+    790,
+    922
+   ],
+   "anchor": {
+    "line": 796,
+    "words": "them in a threefold method"
+   },
+   "speaker": "Gregory, writing to Leander",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b"
+   ],
+   "establishes": "Some texts he treats historically, some by allegory, some morally. Some cannot be taken literally, while forcing others into allegory would empty Job's acts of mercy.",
+   "limit": "One expositor's stated method for this work. It does not show how others in his church read."
+  },
+  {
+   "id": "p3",
+   "label": "Why God strikes: several kinds of scourge",
+   "ref": "Preface, section 12",
+   "lines": [
+    1724,
+    1797
+   ],
+   "anchor": {
+    "line": 1724,
+    "words": "For of scourges there are sundry kinds"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Affliction may punish, correct, prevent a future sin, or show God's power and increase merit. Job's friends could not tell these apart.",
+   "limit": "Gregory's classification, built to explain Job's case. He adds that Job's friends, reading the blows as proof of guilt, judged him wrongly."
+  },
+  {
+   "id": "p4",
+   "label": "Job as the Redeemer's figure, his friends as heretics",
+   "ref": "Preface, sections 15-18",
+   "lines": [
+    1884,
+    2018
+   ],
+   "anchor": {
+    "line": 1958,
+    "words": "Now because it sometimes happens that heretics"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C5.S2c",
+    "C6.S4"
+   ],
+   "establishes": "Job's name and grief figure Christ and the Church; his friends figure heretics, who offend God while defending him. Those who return must come humbly, their offerings acceptable only through the universal Church.",
+   "limit": "A figurative reading by one side of the dispute. It is not a report of any particular case or group."
+  },
+  {
+   "id": "p5",
+   "label": "Four steps by which sin takes hold",
+   "ref": "Book IV, sections 49-53",
+   "lines": [
+    11752,
+    11987
+   ],
+   "anchor": {
+    "line": 11752,
+    "words": "sin is committed in the heart in four ways"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "The enemy suggests, the flesh takes pleasure, the spirit consents, pride defends. In act, sin moves from secrecy to openness, habit, then false hope or despair.",
+   "limit": "Moral teaching drawn figuratively from Job's cry and from Adam and Eve's fall. He says the fourth stage is corrected only with difficulty."
+  },
+  {
+   "id": "p6",
+   "label": "Those who die before doing good or evil",
+   "ref": "Book IX, sections 31-32",
+   "lines": [
+    26893,
+    26958
+   ],
+   "anchor": {
+    "line": 26915,
+    "words": "For there be some that are withdrawn"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C4.S2",
+    "C3.S7"
+   ],
+   "establishes": "Those not freed from birth sin by the sacraments of salvation, though they did nothing of their own, receive everlasting torment, by a judgement he calls just though hidden.",
+   "limit": "Gregory's view, stated in severe terms. The editor's note on Book IV cross-refers to it. It does not show what others in his church held."
+  },
+  {
+   "id": "p7",
+   "label": "Hell: darkness, degrees and no end",
+   "ref": "Book IX, sections 95-101",
+   "lines": [
+    29321,
+    29652
+   ],
+   "anchor": {
+    "line": 29324,
+    "words": "95. For what is denoted by"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C3.S1",
+    "C3.S2"
+   ],
+   "establishes": "Hell's fire burns without comforting light, showing the damned only their companions in torment. It punishes body and heart by each one's guilt, and does not end; the damned are never set free.",
+   "limit": "Gregory's exposition of Job 10:21-22. He presents these as real punishments, not a figure of speech; it is one teacher's account."
+  },
+  {
+   "id": "p8",
+   "label": "Active and contemplative life",
+   "ref": "Book VI, sections 57-61",
+   "lines": [
+    18799,
+    19064
+   ],
+   "anchor": {
+    "line": 19009,
+    "words": "And what is denoted by Rachel but the contempla"
+   },
+   "speaker": "Gregory",
+   "questions": [],
+   "establishes": "Souls differ; some are unfit for contemplation and fall into error by forcing it. Action comes first; contemplation is better; Leah and Rachel, Martha and Mary figure the two.",
+   "limit": "Advice from a figurative reading, addressed to those seeking perfection. It weighs the two lives but does not dismiss either."
+  }
+ ]
+}

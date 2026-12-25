@@ -1,0 +1,375 @@
+{
+ "schema_version": 1,
+ "work_key": "dorotheus-gaza-doctrinae-barsanuphius-climacus-aga/john-climacus-scala-paradisi-the-ladder-of-divine-ascent",
+ "file": "dorotheus-gaza_doctrinae-barsanuphius-climacus-agathias-grc-lat_migne-pg88.txt",
+ "title": "John Climacus: The Ladder of Divine Ascent",
+ "row_ids": [
+  "dorotheus-gaza_doctrinae-barsanuphius-climacus-agathias-grc-lat_migne-pg88--climacus-ladder"
+ ],
+ "work_lines": [
+  41320,
+  93800
+ ],
+ "in_brief": "A guide to monastic life in thirty steps by John, abbot on Mount Sinai, written when the abbot of Raithu asked for it. Migne prints Greek with Latin, with older introductions and notes. The front matter disagrees about when John lived.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The front matter names him John, abbot of Mount Sinai, also called John of Sinai and Scholasticus, and known as Climacus from his book of steps.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41327,
+     "words": "Joannes Climacus, ob librum 30 capitum"
+    },
+    {
+     "line": 41614,
+     "words": "Hic cognoscis eumdem esse 8. Joannem abbatem"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The front matter disagrees: Labbe's notice puts him in the late sixth century, about 580, while Rader accepts Bellarmine's placing around 530.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 41330,
+     "words": "Vixit extremo Christi seculo sexto circa annum 580"
+    },
+    {
+     "line": 41752,
+     "words": "Proiude vere Bellarminus (a) anno 530 collocavit."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The printed title presents the book as the work of the head of the monks on Mount Sinai, sent to the abbot of the monastery of Raithu.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44293,
+     "words": "Liber asceticus Joannis abbatis prasidis canobi"
+    },
+    {
+     "line": 44294,
+     "words": "in monte Sina, quem ad Joannem abbatem"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "A letter from John, abbot of Raithu, asks him to set down in writing instruction for the religious life for the Raithu monks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43693,
+     "words": "Ad sancitum Joannem virum admirandum"
+    },
+    {
+     "line": 43735,
+     "words": "acumine praepolleutem supplices convenimus, uti"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "In his reply John says he writes not to teach the abbot but for the community of disciples with him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43969,
+     "words": "meum non misi ad tc docendum"
+    },
+    {
+     "line": 43973,
+     "words": "informare) sed ad nostrum qui tecum est"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a book of thirty chapters on monastic life, arranged as steps by which one climbs to perfection, from renouncing the world to love, hope and faith.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41327,
+     "words": "ob librum 30 capitum, quibus tanquam gradibus"
+    },
+    {
+     "line": 44249,
+     "words": "30. De charitate, spe et fide, iliuminatione"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The author speaks as a monk to monks and, in his reply to Raithu, counts himself still among the learners.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43890,
+     "words": "perfectam cognitionem habent, cognoscere"
+    },
+    {
+     "line": 43891,
+     "words": "adbuc inter discipulos profitemur"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Rader says the title of the ladder comes from Jacob's ladder in Genesis, an image the abbot of Raithu had raised in asking for the book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41873,
+     "words": "quem :oípgaxa seu scalam appellavit, ex Geneseos"
+    },
+    {
+     "line": 41878,
+     "words": "Cujus occasionem videtur preebuisse Climaco"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "A shorter work to a shepherd of monks, the Liber ad Pastorem, is printed after the steps, with notes of its own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41451,
+     "words": "Accessit ejusdem sancti Climaci Liber ad Pastorem"
+    },
+    {
+     "line": 86685,
+     "words": "LIBER AD PASTOREM."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work was written in Greek. Here Greek and Latin stand together, but this scan's Greek is largely garbled, so this record rests on the Latin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17,
+     "words": "Language: grc (Greek with Latin; the Latin columns are what the OCR reads"
+    },
+    {
+     "line": 18,
+     "words": "garbled - SECOND WITNESS ONLY"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The Latin here appears to be Matthew Rader's, a seventeenth-century Jesuit whose introduction is printed and whose notes criticise an earlier Camaldolese translation.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 41442,
+     "words": "Raderi Soc. Jesu presbyteri Isagoge"
+    },
+    {
+     "line": 41445,
+     "words": "S. Joannis Climaci Scala Paradisi, ad Joannem abbatem"
+    },
+    {
+     "line": 54505,
+     "words": "(ua) Male transtulit. hunc locum Camaldulensis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Rader reports using a number of manuscripts, from Bavarian, Augsburg and other libraries, and says a Latin version was made about 1294.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43583,
+     "words": "Ex reipub!ica Augustanae bibliotheca tribus codicibus"
+    },
+    {
+     "line": 43682,
+     "words": "Latinis serius cognitus est, quod primum sub annum 1294"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Explanatory notes, called scholia, are printed after the steps. They are later comments, not John's words, and the scan's running heads mix the two.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 47304,
+     "words": "SCHOLIA AD GRADUM III."
+    },
+    {
+     "line": 89939,
+     "words": "SCHOLIA IN CLIMACUM."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The short Life printed here from the Greek Menaion is described as a summary taken from the Life by the monk Daniel.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43046,
+     "words": "SEQUITUR VITA EJUSDEM CLIMACI EX MEN.EIS"
+    },
+    {
+     "line": 43113,
+     "words": "Hzc Vite epitome est e Danielis vita extracta."
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Step I: who the monk is and why one leaves the world",
+   "ref": "Step 1",
+   "lines": [
+    44456,
+    44560
+   ],
+   "anchor": {
+    "line": 44488,
+    "words": "Monachus est, qui in terrestri et inquinato"
+   },
+   "speaker": "John Climacus",
+   "questions": [],
+   "establishes": "He says God is the life of all, defines the Christian and the monk, and names three worthy motives for leaving the world: the coming kingdom, the weight of sins, or love of God.",
+   "limit": "A monastic teacher's definitions, written for monks."
+  },
+  {
+   "id": "p2",
+   "label": "The house of the penitents",
+   "ref": "Step 5",
+   "lines": [
+    54339,
+    54640
+   ],
+   "anchor": {
+    "line": 54517,
+    "words": "meis ille inclytus coenobii antistes"
+   },
+   "speaker": "John Climacus, telling what he says he saw",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "He describes a separate house, called the prison, where monks who had sinned did severe penance, standing through nights, weeping and begging mercy.",
+   "limit": "One author's account of one house, offered as an example to imitate. It does not show what penance was elsewhere."
+  },
+  {
+   "id": "p3",
+   "label": "Despair after a fall",
+   "ref": "Step 5",
+   "lines": [
+    55476,
+    55640
+   ],
+   "anchor": {
+    "line": 55622,
+    "words": "Proinde qui desperat, sui ipsius parricida est."
+   },
+   "speaker": "John Climacus",
+   "questions": [
+    "C4.S4",
+    "C3.S3"
+   ],
+   "establishes": "He urges one who has fallen not to give up prayer, calls despair self-destruction, says God can heal old wounds, and warns against Origen's teaching on God's mercy.",
+   "limit": "Counsel to monks. The warning against Origen is brief and states his view without arguing it."
+  },
+  {
+   "id": "p4",
+   "label": "Remembering wrongs",
+   "ref": "Step 9",
+   "lines": [
+    60190,
+    60380
+   ],
+   "anchor": {
+    "line": 60251,
+    "words": "Injuriarum memoria cst"
+   },
+   "speaker": "John Climacus",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "He treats holding on to injuries as the end point of anger, an obstacle to prayer and forgiveness, and offers remedies such as thinking on Christ's suffering.",
+   "limit": "Moral teaching for monks living together."
+  },
+  {
+   "id": "p5",
+   "label": "Blasphemous thoughts that will not leave",
+   "ref": "Step 23",
+   "lines": [
+    71640,
+    71920
+   ],
+   "anchor": {
+    "line": 71671,
+    "words": "Nemo se propter hujuscemodi blasphemiae"
+   },
+   "speaker": "John Climacus, with a case he reports",
+   "questions": [
+    "C14.S8",
+    "C13.S1"
+   ],
+   "establishes": "He says unwanted blasphemous thoughts come from demons, not the soul, and are no sin in themselves, though pride invites them; they grow by being hidden and should be disregarded.",
+   "limit": "A spiritual diagnosis of the author's time, not medical advice about troubling thoughts."
+  },
+  {
+   "id": "p6",
+   "label": "Prayer",
+   "ref": "Step 28",
+   "lines": [
+    83995,
+    84118
+   ],
+   "anchor": {
+    "line": 83999,
+    "words": "Oratio, si ipsius naturam seu qualitatem spectes"
+   },
+   "speaker": "John Climacus",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He defines prayer as converse and union with God, advises thanksgiving, confession, then petition, and tells the one praying to use few and simple words.",
+   "limit": "Advice for monks who pray at length. It is not a record of what lay Christians did."
+  }
+ ]
+}

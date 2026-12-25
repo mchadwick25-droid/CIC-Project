@@ -146,6 +146,10 @@
     {
      "line": 169,
      "words": "δαίμονας εἶναι φαύλους θεοὺς προσωνόμαζον"
+    },
+    {
+     "line": 1423,
+     "words": "ἀνθρωπείου γένους εἰρῆσθαι ἀποδείκνυμεν κατ᾿ ἐνέργειαν τῶν φαύλων δαιμόνων"
     }
    ]
   },
@@ -186,7 +190,7 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "The held Greek is a hand-keyed transcription of Rauschen's 1911 Bonn edition, without its apparatus. A few places carry bracketed question marks, so check the words there.",
+   "statement": "The held Greek transcribes Rauschen's 1911 Bonn edition, without its apparatus. The header calls it hand-keyed and proofread, yet it has bracketed question marks and some visibly wrong letters; check wording before quoting.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -197,6 +201,10 @@
     {
      "line": 661,
      "words": "(??)να δὲ ἤδη καὶ τοῦτο"
+    },
+    {
+     "line": 1704,
+     "words": "λεγομένους υἱοὺς τοῦ Λιὸς"
     }
    ]
   },
@@ -397,7 +405,7 @@
     "C9.S3",
     "C9.S4"
    ],
-   "establishes": "Justin describes converts sharing goods and praying for enemies, quotes Jesus on chastity and remarriage, giving, patience and oaths, and says Christians pay taxes, worship God alone and pray for rulers.",
+   "establishes": "Converts, he says, share goods and pray for enemies. He quotes Jesus on chastity, remarriage, giving, patience, oaths, and doing, not only saying. Christians pay taxes, worship God alone and pray for rulers.",
    "limit": "An apologist's ideal picture, offered to win a hearing. It shows what was taught and claimed, not how every Christian lived."
   },
   {
@@ -416,7 +424,7 @@
    "questions": [
     "C8.S5"
    ],
-   "establishes": "Justin says Christians are taught not to expose newborn children, and either marry only to raise children or refrain from marriage altogether.",
+   "establishes": "Justin says Christians are taught not to expose newborns, who may be raised for prostitution or die. They marry only to raise children, or refrain from marriage altogether.",
    "limit": "Justin's account of Christian practice, set against Roman conduct. The story of the young man in Alexandria is one case, not a custom."
   },
   {
@@ -433,9 +441,10 @@
    },
    "speaker": "Justin",
    "questions": [
-    "C4.S3"
+    "C4.S3",
+    "C11.S3"
    ],
-   "establishes": "Foretelling does not mean fate: people act by free choice and are repaid by their deeds, and God knows beforehand what they will do.",
+   "establishes": "Foretelling does not mean fate: people act by free choice and are repaid by their deeds, which God knows beforehand. Justin adds that Plato took his saying on choice from Moses.",
    "limit": "One second-century teacher arguing against fate. It predates later disputes about grace and predestination and does not answer them."
   },
   {
@@ -499,8 +508,8 @@
     "C6.S1",
     "C10.S4"
    ],
-   "establishes": "The thanksgiving meal is only for baptised believers who live as taught. Sundays bring readings, a sermon, prayers, bread and wine with water, portions for the absent, and a collection.",
-   "limit": "One account of the gatherings Justin describes, written for Roman officials. It does not show that every congregation did the same."
+   "establishes": "Sundays bring readings, exhortation by the one presiding, prayers, thanksgiving over bread, wine and water, and a collection for the needy. Only baptised believers share the food, taught to be Jesus's flesh and blood.",
+   "limit": "One account, written for the emperor and other Romans; other congregations may have differed. Read it for what the one presiding does, not for how such a person was chosen."
   }
  ]
 }

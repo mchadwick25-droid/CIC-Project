@@ -1,0 +1,408 @@
+{
+ "schema_version": 1,
+ "work_key": "lactantius-de-opificio-de-ira-carmina-lat-brandt-c/on-the-workmanship-of-god",
+ "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+ "title": "On the Workmanship of God (Latin text, Brandt 1893)",
+ "row_ids": [
+  "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1--on-the-workmanship-of-god"
+ ],
+ "work_lines": [
+  3606,
+  6735
+ ],
+ "in_brief": "Lactantius writes to his former pupil Demetrianus on the human body and soul, to show God's providence. He writes amid hardship and promises a larger work against the philosophers. One passage found in some manuscripts is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jerome's list of Lactantius's works, printed in this volume, includes one book to Demetrianus on the workmanship of God or the forming of man.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11224,
+     "words": "De opificio dei uel fonnatione hominis librum unum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "It is written to Demetrianus, whom Lactantius taught in literature and now wishes to teach in better things.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3610,
+     "words": "ingenii mediocritas tulit, Demetriane,"
+    },
+    {
+     "line": 3612,
+     "words": "deessem tibi praeceptor etiam nunc"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Demetrianus is prospering, and public duties draw him away. Lactantius fears these comforts may slowly take hold of his mind.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3630,
+     "words": "nam licet te publicae rei"
+    },
+    {
+     "line": 3635,
+     "words": "prospere fluere, sed ita"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Lactantius says he writes amid great hardship, and speaks of the enemy who is often violent, \"as we now see\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3608,
+     "words": "Quam minime sim quietus etiam in summis"
+    },
+    {
+     "line": 3665,
+     "words": "sicuti nunc uidemus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Schanz (1922) and Harnack (1904) read the hardship as Diocletian's persecution and date the work after it began in 303; Harnack says 303 or 304.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 39190,
+     "words": "die Schrift nach Ausbruch der diocletianischen Verfolgung"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 23638,
+     "words": "Daher wird De opificio i. J. 303/4"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A short treatise on the human body and soul that sets out to show God's providence in the body. He says Cicero treated the subject only briefly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3714,
+     "words": "rationem quantum pusillitas intellegentiae meae"
+    },
+    {
+     "line": 3718,
+     "words": "De re publiea libro, eum id faeere"
+    },
+    {
+     "line": 4337,
+     "words": "sed ego de uno corpore hominis tantum institui dicere"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He calls his own side \"the philosophers of our sect\"; Schanz notes that Christian matters are almost wholly set aside.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3619,
+     "words": "philosophi sectae nostrae quam tuemur"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 39128,
+     "words": "Charakteristisch ist für die Schrift, daß Christliches fast ganz"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "At the end he announces a larger work, against the philosophers, on what leads to a happy life. Schanz (1922) takes this to be the Divine Institutes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6666,
+     "words": "statui enim quam multa potero litteris tradere quae"
+    },
+    {
+     "line": 6668,
+     "words": "ad beatae uitae statum spectent"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 39126,
+     "words": "gemeint sind die"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Jerome, quoted in this volume, names this book and On the Anger of God among Lactantius's works, and says readers of his books will find in them a digest of Cicero's dialogues.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11261,
+     "words": "quos si legere uolueris, dialogorum"
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 16721,
+     "words": "them an epitome of Cicero’s dialogues"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Some manuscripts add a long passage about an evil adversary spirit in chapter 19. Brandt's 1893 edition treats it as an interpolation and prints it only in the notes.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 491,
+     "words": "dualisticam post c. 19, 8 insertam"
+    },
+    {
+     "line": 6591,
+     "words": "haec inserta sunt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Brandt's prolegomena list manuscripts including one in Bologna of the sixth or seventh century and one in Paris of the ninth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 218,
+     "words": "Codex Bononiensis 701"
+    },
+    {
+     "line": 280,
+     "words": "Codex Parisinus 1662 saeculi IX"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 3608,
+     "words": "Quam minime sim quietus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held text is Brandt's 1893 critical edition (CSEL 27) as uncorrected scan text; letters are often misread and apparatus interrupts the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "title page MDCCCLXXXXIII"
+    },
+    {
+     "line": 8,
+     "words": "nothing was corrected, re-spaced or retyped"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held American English leaves chapter 12 and the first part of chapter 13, on the womb, conception and the sexes, in Latin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+     "line": 9699,
+     "words": "not to translate this and the first part of the next chapter"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Schanz (1922) holds the added passage genuine and later cut out, and reports that Brandt himself gave up his view in 1903. Harnack (1904) will not rule out Lactantius as author.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 39680,
+     "words": "Ansicht aufgegeben"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 39681,
+     "words": "ganz im Stil des Lactantius"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 23659,
+     "words": "Mit  Sicherheit  aber  kann"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Rufinus thought Lactantius perhaps held that souls pass on with the body's seed. Jerome, quoted in Brandt's notes, rejects this; chapter 19 says God alone gives souls.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6461,
+     "words": "legi quoedam dicentea quod pariter cum cor"
+    },
+    {
+     "line": 6477,
+     "words": "licet de Lactantio aper"
+    },
+    {
+     "line": 6509,
+     "words": "ex quo apparet non a parentibus dari animas"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work's opening and ending, lines 3606-3770 and 6660-6735, and Harnack's and Schanz's pages on it"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A teacher warns a prosperous former pupil",
+   "ref": "De opificio Dei 1",
+   "lines": [
+    3606,
+    3770
+   ],
+   "anchor": {
+    "line": 3665,
+    "words": "sicuti nunc uidemus"
+   },
+   "speaker": "Lactantius to Demetrianus",
+   "questions": [
+    "C13.S1",
+    "C10.S1"
+   ],
+   "establishes": "He writes in hardship. The adversary, sometimes violent, also snares through pleasant things, so earthly prosperity should not be counted a true blessing.",
+   "limit": "A teacher's warning in veiled wording. Reading the enemy's violence as Diocletian's persecution is an inference made by later scholars."
+  },
+  {
+   "id": "p2",
+   "label": "Human weakness is made good by reason",
+   "ref": "De opificio Dei 2-3",
+   "lines": [
+    3771,
+    4113
+   ],
+   "anchor": {
+    "line": 3906,
+    "words": "hominem nimis inbecillnm et fragilem"
+   },
+   "speaker": "Lactantius, answering complaints of Epicureans",
+   "questions": [
+    "C2.S1"
+   ],
+   "establishes": "Animals have natural defences; humans have reason instead, which is worth more. The body's frailty therefore does not show that no providence made it.",
+   "limit": "An argument from design against opponents, using the natural knowledge of its day."
+  },
+  {
+   "id": "p3",
+   "label": "Why people fall ill and die young",
+   "ref": "De opificio Dei 4",
+   "lines": [
+    4115,
+    4362
+   ],
+   "anchor": {
+    "line": 4120,
+    "words": "ostendo id ipsum magna ratione prouisum esse"
+   },
+   "speaker": "Lactantius, answering a complaint he puts in opponents' mouths",
+   "questions": [
+    "C14.S1",
+    "C12.S4"
+   ],
+   "establishes": "Mortal bodies must be open to disease and early death. Frailty and fear also bind people into society and make them humane.",
+   "limit": "A philosophical defence of providence, arguing about human beings in general. It is not written as comfort for a particular mourner."
+  },
+  {
+   "id": "p4",
+   "label": "Souls come from God, not from parents",
+   "ref": "De opificio Dei 19",
+   "lines": [
+    6454,
+    6589
+   ],
+   "anchor": {
+    "line": 6509,
+    "words": "ex quo apparet non a parentibus dari animas"
+   },
+   "speaker": "Lactantius",
+   "questions": [],
+   "establishes": "Parents supply only bodily matter; God alone makes each soul, forms the body and gives life. Wisdom too is his gift, to be used or not.",
+   "limit": "One writer's answer to a question he says can be raised. Some manuscripts continue with the disputed added passage."
+  },
+  {
+   "id": "p5",
+   "label": "A promise of a fuller work",
+   "ref": "De opificio Dei 20",
+   "lines": [
+    6660,
+    6735
+   ],
+   "anchor": {
+    "line": 6666,
+    "words": "statui enim quam multa potero litteris tradere quae"
+   },
+   "speaker": "Lactantius to Demetrianus",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "He has spoken briefly and obscurely because of the times. He intends to write against the philosophers, whose eloquence he thinks can easily deceive.",
+   "limit": "A statement of his own plans and hopes at the time of writing."
+  }
+ ]
+}

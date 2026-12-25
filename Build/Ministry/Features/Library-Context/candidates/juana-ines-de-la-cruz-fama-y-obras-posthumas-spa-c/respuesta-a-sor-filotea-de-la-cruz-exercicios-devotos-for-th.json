@@ -1,0 +1,445 @@
+{
+ "schema_version": 1,
+ "work_key": "juana-ines-de-la-cruz-fama-y-obras-posthumas-spa-c/respuesta-a-sor-filotea-de-la-cruz-exercicios-devotos-for-th",
+ "file": "juana-ines-de-la-cruz_fama-y-obras-posthumas-spa_castorena1700.txt",
+ "title": "Sor Juana Inés de la Cruz: the reply to Sor Filotea, her devotions and poems (Fama, 1700)",
+ "row_ids": [
+  "juana-ines-de-la-cruz_fama-y-obras-posthumas-spa_castorena1700--respuesta-a-sor-filotea-de-la-cruz-exercicios-devotos-for"
+ ],
+ "work_lines": [
+  6236,
+  12537
+ ],
+ "in_brief": "Writings of a nun of Mexico City, printed after her death. In the reply to Sor Filotea she tells of her hunger for learning and defends women's study. The volume also gives devotions for others to use, professions of faith and poems.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The reply is signed Juana Inés de la Cruz. In it she calls herself a poor nun and writes from the convent of Saint Jerome in Mexico City.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8253,
+     "words": ". ‘ Juana  Inés  de  ¡a  Cru^"
+    },
+    {
+     "line": 6307,
+     "words": "tanto  favor?  Por  ventura  foy  mas , que  vna  pobre"
+    },
+    {
+     "line": 8242,
+     "words": "Géronimó  de  México  , á primero  día  del  mes  de"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The reply is dated in 1691, on the first of a month the damaged scan seems to give as March. A profession of faith is dated 5 March 1694.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8242,
+     "words": "Géronimó  de  México  , á primero  día  del  mes  de"
+    },
+    {
+     "line": 8243,
+     "words": "M^^O'demilftifdentosyaoventay  vnaños,  j"
+    },
+    {
+     "line": 10696,
+     "words": "con  elia.En  cinco  de  Mar^o  del  año  de  mil  feifeien"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "She answers a letter signed Philotea de la Cruz, dated November 1690, which had her critique of a sermon by Vieyra printed, without her knowledge, and urged her toward sacred study.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6011,
+     "words": "impugna  las  finezas, que  de  Chrif"
+    },
+    {
+     "line": 6223,
+     "words": "Trinidad  de  la  Puebla  de  los  Angeles,  y Nouiembre"
+    },
+    {
+     "line": 6417,
+     "words": "que  quien  hizo  imprimir  laCarta  tan  fin  noticia  mia>"
+    },
+    {
+     "line": 6429,
+     "words": "neftacion,de  aplicar  el  eftudio  á Libros  Sagrados, que"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The volume itself identifies Philotea as a disguise: its contents list says the letter is by the bishop of Puebla under that name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14667,
+     "words": "La  Carta  del  Iluflrifsimo  ,y  Excelentifsimofe"
+    },
+    {
+     "line": 14669,
+     "words": ", nombre  de  Sor  Philotea  delaCruZj>pag.  i,"
+    },
+    {
+     "line": 349,
+     "words": "Philotea  de  la  CruZ;>  nornbre  en  que  fe  disfraza  Iluf"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Her writings here include a long prose letter of self-account, devotions for nine days before the Incarnation, offerings for the Rosary of the Sorrows, professions of faith and poems.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6244,
+     "words": "f^.SWESTA  EE  LATO  ET  ÍS  A"
+    },
+    {
+     "line": 8278,
+     "words": "EJERCICIOS  DEVOTOS , PARA"
+    },
+    {
+     "line": 10062,
+     "words": "OFRECIMIENTOS"
+    },
+    {
+     "line": 10613,
+     "words": "F\\Qi:nsF j ,ovR  %y%%ic  jhj  con"
+    },
+    {
+     "line": 11279,
+     "words": "ROMANCE  {EN  QJE  CJLIFICJ  DE"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The devotions, she says, were written chiefly for priests and nuns; she allows others to adapt them and gives substitutes for those who cannot read Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8377,
+     "words": "arbitrio  ; porque  como  fe  efcrive  principalmente  pa"
+    },
+    {
+     "line": 8477,
+     "words": "Los  que  no  faben  leer  Latín,  rezarán  nueve  Sali"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "In the reply she says Exercises on the Incarnation and Offerings of the Sorrows had been printed with her consent, out of public devotion, without her name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8181,
+     "words": "fuerce, que  folamente  vnos  Exercicios.de  laEncarna"
+    },
+    {
+     "line": 8183,
+     "words": "mieron con  gufto  mió,  por  lapublica. devoción  , pe"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "A note says her poem to the writers of Europe was found after her death as an unfinished draft, and it was thought unfitting to let others complete it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12438,
+     "words": "ros,  mueñra  en  la  Poetifa  Id  humilde  de  fu-genial  defeon"
+    },
+    {
+     "line": 12439,
+     "words": "han9a , le  hallo 'aísi , defpues  de  fu  muerte  Ven  borrador,"
+    },
+    {
+     "line": 12440,
+     "words": "y fin  mano  vieima.  .No  ha  parecido  conveniV,  que  de  mu"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "She writes as a professed nun, saying she writes this reply only to obey. She also defends her dissent from Vieyra while calling herself an obedient daughter of the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7639,
+     "words": "mifrno,  no  eferiviera : y proteílo , que  folo  lo  hago"
+    },
+    {
+     "line": 7640,
+     "words": "por  obedeceros  5 con  tanto  rezelo,  que  me  debeis"
+    },
+    {
+     "line": 7919,
+     "words": "¡masefnombrede  Catholica,  y de  obediente  hija  de"
+    },
+    {
+     "line": 7923,
+     "words": "bo  le  digo,  qüe  me  aplauda,  pues  como  yo  fui  libre"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the Madrid volume of 1700, collected by Juan Ignacio de Castorena. The held file is an uncorrected scan, so quotations need checking against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Madrid: en la Imprenta de Manuel Ruiz de Murga, 1700"
+    },
+    {
+     "line": 8,
+     "words": "Provenance note: Header prepended by the Library thread; nothing else altered, no OCR error corrected, nothing retyped. John Carter Brown Library scan; usable OCR with the long s read as f and some broken lines in the verse and in the prefatory poems. The third volume of her works, issued five years after her death."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The range also holds matter that is not hers, such as a poem by a gentleman of Peru to which she replies; approvals and eulogies by others surround her writings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14714,
+     "words": "Romance  de  vnC aualler o del  Perú  d la  Poetifa,"
+    },
+    {
+     "line": 14716,
+     "words": "Romance  de  la  Poetifa , refpondiendo  al  Caualle"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The volume does not reprint her critique of the sermon here, because it already stood at the start of the second volume of her works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6232,
+     "words": "I La  Crifis  al  Sermón , ó Carta  Athenagorica"
+    },
+    {
+     "line": 6233,
+     "words": "bofe  reimprime  aqui,por  andar  iniipreíTa  al  prin"
+    },
+    {
+     "line": 6234,
+     "words": "cipio del  Segundo  Tomo."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The writings are in Spanish, and the reply quotes often in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: spa"
+    },
+    {
+     "line": 6309,
+     "words": "indigna  de  ocupar  vueftra  atención?  Pues  quare  /o"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "when the devotions and offerings were composed: the reply's closing pages, lines 8181-8200, and the devotions' opening, lines 8278-8400"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Answering the letter and accepting its counsel",
+   "ref": "Reply to Sor Filotea, opening",
+   "lines": [
+    6244,
+    6490
+   ],
+   "anchor": {
+    "line": 6429,
+    "words": "neftacion,de  aplicar  el  eftudio  á Libros  Sagrados, que"
+   },
+   "speaker": "Sor Juana",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "She thanks and defers to her correspondent, accepts the advice to study sacred books, and says reverence and fear kept her from sacred subjects.",
+   "limit": "A deferential letter to a superior; her reasons are her own self-presentation."
+  },
+  {
+   "id": "p2",
+   "label": "A child's hunger to read, and the choice of the convent",
+   "ref": "Reply to Sor Filotea",
+   "lines": [
+    6515,
+    6668
+   ],
+   "anchor": {
+    "line": 6622,
+    "words": "mas  apetecible  adorno,  Entreme  Religiofa , porque"
+   },
+   "speaker": "Sor Juana",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "She tells of learning to read before age three was past, wanting the university, teaching herself, and becoming a nun rather than marry.",
+   "limit": "Her own memory, told years later to defend herself."
+  },
+  {
+   "id": "p3",
+   "label": "Why study everything to reach theology",
+   "ref": "Reply to Sor Filotea",
+   "lines": [
+    6668,
+    6793
+   ],
+   "anchor": {
+    "line": 6780,
+    "words": "ve,  que  no  es  fácil,  ni  aun  pofsible)  pide  otra  circimf"
+   },
+   "speaker": "Sor Juana",
+   "questions": [
+    "C5.S2a",
+    "C8.S1"
+   ],
+   "establishes": "She argues that logic, history, music and other studies help one understand Scripture, which also needs prayer and a pure life.",
+   "limit": "One writer's case for her own learning."
+  },
+  {
+   "id": "p4",
+   "label": "Forbidden to study; philosophy in the kitchen",
+   "ref": "Reply to Sor Filotea",
+   "lines": [
+    7226,
+    7405
+   ],
+   "anchor": {
+    "line": 7357,
+    "words": "podemos  íaber  las  mugeres,  fino  filofofias  de  cocina?"
+   },
+   "speaker": "Sor Juana",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "A prioress once forbade her books for about three months; she went on observing and reasoning, even while cooking.",
+   "limit": "Her account of one convent; the others involved are not heard."
+  },
+  {
+   "id": "p5",
+   "label": "Learned women, and Paul's command of silence",
+   "ref": "Reply to Sor Filotea",
+   "lines": [
+    7408,
+    7880
+   ],
+   "anchor": {
+    "line": 7726,
+    "words": "confiderar  los  q atados  ál  Mulleres  mSccle^a  taceant,"
+   },
+   "speaker": "Sor Juana, citing Arce and Saint Jerome",
+   "questions": [
+    "C8.S2",
+    "C8.S1"
+   ],
+   "establishes": "She lists learned women, holds that public preaching is barred to women but private study and teaching are not, and wants older women to teach girls.",
+   "limit": "An argument from one nun; she herself accepts the bar on pulpits and chairs."
+  },
+  {
+   "id": "p6",
+   "label": "Who the nine days of devotion are for",
+   "ref": "Devotions before the Incarnation, preface",
+   "lines": [
+    8278,
+    8400
+   ],
+   "anchor": {
+    "line": 8371,
+    "words": "genero  deperíbhas  ( aunque,  fean  de  poca  falud , y"
+   },
+   "speaker": "Sor Juana",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "A dedication to Mary and a preface explaining that the exercises were arranged for many kinds of people, the busy and weak included.",
+   "limit": "A devotional preface; it does not show how widely the exercises were used."
+  },
+  {
+   "id": "p7",
+   "label": "A profession of faith signed in blood",
+   "ref": "Profession of faith, 5 March 1694",
+   "lines": [
+    10613,
+    10699
+   ],
+   "anchor": {
+    "line": 10695,
+    "words": "mar la  faogre  en  defenfa  deftas  verdades , lo  firmo"
+   },
+   "speaker": "Sor Juana",
+   "questions": [],
+   "establishes": "She professes belief in the Trinity, Incarnation, Eucharist and Church, and vows to defend Mary's conception without sin, signing in her blood.",
+   "limit": "A personal devotional act in set theological language."
+  },
+  {
+   "id": "p8",
+   "label": "Praying through the Sorrows of Mary",
+   "ref": "Offerings for the Rosary of the Sorrows",
+   "lines": [
+    10062,
+    10112
+   ],
+   "anchor": {
+    "line": 10089,
+    "words": "Madre  Santifsimada  mas  dolorida^^y  aveN"
+   },
+   "speaker": "Sor Juana, in a prayer to Mary",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "Each offering recalls a sorrow of Mary at the Passion and asks her intercession, with ten Hail Marys and an Our Father.",
+   "limit": "A set devotion; this range shows only its opening."
+  }
+ ]
+}

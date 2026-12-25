@@ -31,18 +31,22 @@
     },
     {
       "id": "c2",
-      "field": "authorship",
-      "statement": "The 1888 editor calls Antony George's disciple and judges that the Life bears plain marks of being genuine.",
+      "field": "uncertainty",
+      "statement": "The 1888 editor finds plain marks of genuineness in the Life. A badly damaged editorial note at the second part seems, though, to suspect that some over-worked matter was sewn on there.",
       "basis": "editor",
-      "confidence": "Dominant Modern Reconstruction",
+      "confidence": "Inferential-Thin",
       "anchors": [
         {
           "line": 7942,
           "words": "sinceritatis characteres"
         },
         {
-          "line": 7943,
-          "words": "Antonius, quique di"
+          "line": 35385,
+          "words": "exqui itissimo studio"
+        },
+        {
+          "line": 35388,
+          "words": "Assuta A quoque fuisse capitulo"
         }
       ]
     },
@@ -96,21 +100,25 @@
     {
       "id": "c6",
       "field": "date",
-      "statement": "The Life was written after George's death and after the Persian invasion it narrates; it also refers to the patriarch Modestus of Jerusalem.",
+      "statement": "The Life was finished after George's death. It looks back on Abbot Dorotheus's later office under the patriarch Modestus, whom an editor's note places about 632, dying in 633 or 634.",
       "basis": "inference",
       "confidence": "Inferential-Thin",
       "anchors": [
         {
-          "line": 11738,
-          "words": "ἔφοδος τῶν Περσῶν"
+          "line": 10170,
+          "words": "qui postea staur ophylax"
         },
         {
           "line": 10174,
           "words": "patre nostro Modesto, patriarcha"
         },
         {
-          "line": 37797,
-          "words": "Georg oii a."
+          "line": 10208,
+          "words": "decessit a° 633 vel 634"
+        },
+        {
+          "line": 37800,
+          "words": "sanctus pater noster Geor gius in morbum"
         }
       ]
     },
@@ -223,7 +231,7 @@
     {
       "id": "c13",
       "field": "relationship",
-      "statement": "After the Life the volume prints a further piece under Antony's name, about the Virgin's miracles and the origin of the monastery. It is separate from the passages listed here.",
+      "statement": "After the Life the volume prints a separate piece under Antony's name, about the Virgin's miracles and the origin of the monastery.",
       "basis": "text",
       "confidence": "Documented",
       "anchors": [
@@ -266,6 +274,27 @@
           "words": "Antonio -calamitates"
         }
       ]
+    },
+    {
+      "id": "c16",
+      "field": "relationship",
+      "statement": "An editor's note explains that Choziba was both a common-life house and a cluster of cells: monks trained first in the house, then moved to cells once advanced.",
+      "basis": "editor",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "line": 8280,
+          "words": "auram simpliciter fuisse, nec simpliciter"
+        },
+        {
+          "line": 8286,
+          "words": "coenobium collocatum, monachi_ primo"
+        },
+        {
+          "line": 8289,
+          "words": "in cells laure collocabat"
+        }
+      ]
     }
   ],
   "gaps": [
@@ -281,7 +310,7 @@
       "ref": "Chapter I",
       "lines": [
         8095,
-        8474
+        8500
       ],
       "anchor": {
         "line": 8174,
@@ -290,7 +319,7 @@
       "speaker": "Antony, narrating",
       "questions": [],
       "establishes": "Orphaned, George slips away to his brother in the Calamon laura; still beardless, he is sent to Choziba. A master who strikes him has his hand wither, then healed at the saints' tomb.",
-      "limit": "A disciple's account of events from his abbot's youth, told as a saint's story. Editor's footnotes are mixed into these lines, and the scan is damaged."
+      "limit": "A disciple's account of events from an elder's youth, told as a saint's story. Editor's footnotes are mixed into these lines, and the scan is damaged."
     },
     {
       "id": "p2",
@@ -328,7 +357,7 @@
         "C13.S2"
       ],
       "establishes": "An evil spirit keeps trying to throw George down the rocks as he walks back at night; he orders it to carry him to his cell, and it obeys.",
-      "limit": "A miracle story from within the monastery, showing how its monks pictured evil spirits and a holy man's power over them."
+      "limit": "A miracle story told by a disciple. It shows how he pictured evil spirits and a holy man's power over them."
     },
     {
       "id": "p4",
@@ -347,8 +376,8 @@
         "C13.S6",
         "C13.S2"
       ],
-      "establishes": "A sick man's friends take him to magicians. George tells the brothers that such recourse breaks with Christ, since one cannot share the Lord's cup and that of demons, and urges Epiphanius to stay.",
-      "limit": "One abbot's teaching in one case, as a disciple reports it. The long passage is badly scanned; check the page before quoting."
+      "establishes": "Friends take Epiphanius, a wrestler poisoned by rivals, to magicians. George says such recourse breaks with Christ, since one cannot share the Lord's cup and that of demons, and urges Epiphanius to stay.",
+      "limit": "One elder's teaching in one case, as a disciple reports it. The long passage is badly scanned; check the page before quoting."
     },
     {
       "id": "p5",
@@ -364,10 +393,9 @@
       },
       "speaker": "Antony, narrating; George praying",
       "questions": [
-        "C9.S1",
         "C14.S1"
       ],
-      "establishes": "George foresees the people's severe chastisement and prays for them; when the Persians come, monks flee, the aged abbot Stephen is killed, and George is let go with bread and water.",
+      "establishes": "George foresees the people's severe chastisement and prays for them. When the Persians come, monks flee; the aged Stephen the Syrian is killed, others are captured, and George is freed with bread and water.",
       "limit": "A monk's account that reads the disaster as divine correction and includes visions. It shows one community's experience, not the whole war."
     },
     {
@@ -375,7 +403,7 @@
       "label": "George counsels Antony",
       "ref": "Antony's arrival at Choziba",
       "lines": [
-        11912,
+        11900,
         12070
       ],
       "anchor": {
@@ -407,7 +435,7 @@
         "C14.S5"
       ],
       "establishes": "George warns monks not to despise others, a layman included: years spent in a monastery do not make anyone clean of fault; he cites the speck and the beam.",
-      "limit": "A monastic superior's exhortation to his own brothers, reconstructed by a disciple."
+      "limit": "An elder's exhortation to his own brothers, as a disciple reports it."
     },
     {
       "id": "p8",
@@ -423,8 +451,7 @@
       },
       "speaker": "Antony",
       "questions": [
-        "C13.S5",
-        "C12.S5"
+        "C13.S5"
       ],
       "establishes": "George asks for Antony, blesses, turns east and dies peacefully. Antony speaks of George interceding for them and the world, and asks readers to pray for him.",
       "limit": "An admiring disciple's account of a holy death, showing this community's hope in the saint's prayers. Much of the Greek is unreadable in the scan."

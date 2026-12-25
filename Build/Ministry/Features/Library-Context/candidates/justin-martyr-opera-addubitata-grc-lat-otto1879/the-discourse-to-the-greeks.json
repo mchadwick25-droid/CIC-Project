@@ -1,0 +1,309 @@
+{
+ "schema_version": 1,
+ "work_key": "justin-martyr-opera-addubitata-grc-lat-otto1879/the-discourse-to-the-greeks",
+ "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+ "title": "Discourse to the Greeks (Otto's Latin translation)",
+ "row_ids": [
+  "justin-martyr_opera-addubitata-grc-lat_otto1879--the-discourse-to-the-greeks"
+ ],
+ "work_lines": [
+  2941,
+  4289
+ ],
+ "in_brief": "A short speech explaining why the writer left Greek religion: the poets show immoral gods and heroes, and the festivals are excessive. He invites Greeks to learn from the divine Word. Otto denies it to Justin. A Syriac version names an author called Ambrose.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The speaker explains to Greeks why he left their rites, attacks their poets, and ends by inviting them to be taught by the divine Word.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2947,
+     "words": "Ne existimate, Graeci, sine ratione aut sine iudicio"
+    },
+    {
+     "line": 4120,
+     "words": "Accedite in posterum, Graeci"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "It speaks as a convert, once like its hearers, who praises the divine Word for driving out the passions and making mortals immortal.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4278,
+     "words": "estote ut ego, nam et"
+    },
+    {
+     "line": 4131,
+     "words": "sed docens facit ex mortalibus immor"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The writer says he left the Greek rites because he found nothing holy or acceptable to God in them, and that this was not without reason or judgment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2948,
+     "words": "me a vestris ritibus descivisse"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It addresses Greeks directly, from its first line to its closing appeal.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2947,
+     "words": "Ne existimate, Graeci, sine ratione"
+    },
+    {
+     "line": 4120,
+     "words": "Accedite in posterum, Graeci"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "Otto, the 1879 editor, judges that this and the other doubted works should be denied to Justin, for just reasons and above all differences of style.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 212,
+     "words": "Iustino iustis de causis"
+    },
+    {
+     "line": 213,
+     "words": "maximeque ob stili differentiam censeo abiudicandos"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "McGiffert, translating Eusebius, calls this a later writer's work, not one of those Eusebius lists. He says Otto defends it, which Otto's 1879 preface does not.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24274,
+     "words": "to be regarded as the productions of later writers"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24276,
+     "words": "defends them both, and Semisch defends the latter"
+    },
+    {
+     "line": 212,
+     "words": "Iustino iustis de causis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "A seventh-century Syriac manuscript carries a version headed as memoirs by Ambrose, a leading man of Greece who became a Christian and fled his fellow senators.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1062,
+     "words": "num. 14658 (cod. 987"
+    },
+    {
+     "line": 1065,
+     "words": "culo exaratus septimo"
+    },
+    {
+     "line": 1084,
+     "words": "which Ambrose, a chief man of Greece"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Otto says the Syriac translator expanded, cut and reshaped the speech so freely that it can seem a new work and helps in few places.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1135,
+     "words": "Orationem non totidem verbis transtulit"
+    },
+    {
+     "line": 1140,
+     "words": "novum opus ut diei possit"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The Ante-Nicene Fathers introduction says the doubted works, this one among them, are early: the latest was probably written no later than the third century.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 13902,
+     "words": "They are: 1. An Address to the Greeks"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 13906,
+     "words": "treatises, there is but one opinion as to their earliness. The latest of"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Otto prints the Greek with his own Latin translation. In this scan the Greek has come out as Latin-letter noise, so only the Latin and the notes can be read.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "TRANSLATIONE LATINA ORNAVIT"
+    },
+    {
+     "line": 9,
+     "words": "the OCR holds zero Greek-script characters"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Otto's third edition (Jena, 1879), with his Latin translation and notes. The volume gathers works whose Justinian origin is doubted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "EDITIO TERTIA"
+    },
+    {
+     "line": 207,
+     "words": "In adornanda hae tertia editione operum Iustini"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Cureton took the Syriac heading's Ambrose to be Origen's friend of that name. Otto reports that no critic he knows agreed, and says that Ambrose was no senator.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1091,
+     "words": "Curetonus (p. XII) non diversum esse exi"
+    },
+    {
+     "line": 1097,
+     "words": "huie opinioni nemo unus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Otto lists the Greek speech in the Strasbourg manuscript, which was destroyed by fire in 1870.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 513,
+     "words": "4°. Oratio ad Gentiles"
+    },
+    {
+     "line": 545,
+     "words": "isto incendio d. 24. m."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Otto's preface and prolegomena (lines 200-2865) and the notes to this work (lines 2941-4291), by searching"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why he left the Greek rites",
+   "ref": "chs. 1-2",
+   "lines": [
+    2941,
+    3601
+   ],
+   "anchor": {
+    "line": 2947,
+    "words": "Ne existimate, Graeci, sine ratione aut sine iudicio"
+   },
+   "speaker": "The author, a convert, to Greeks",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "The writer says the poets show rage and lust in heroes and gods, so he will not believe Homer and Hesiod.",
+   "limit": "A hostile reading of Greek poetry, offered as a personal reason; it is not a neutral account of Greek religion."
+  },
+  {
+   "id": "p2",
+   "label": "Festivals and family",
+   "ref": "ch. 4",
+   "lines": [
+    3972,
+    3987
+   ],
+   "anchor": {
+    "line": 3972,
+    "words": "Vestros etiam sollemnes conventus odio"
+   },
+   "speaker": "The author, to Greeks",
+   "questions": [
+    "C11.S2",
+    "C12.S1"
+   ],
+   "establishes": "The writer rejects Greek festivals for their excess, music and perfumes, and asks why fathers blame sons who imitate Zeus.",
+   "limit": "A convert's polemic against festivals; it shows what he objected to, not what every festival was like."
+  },
+  {
+   "id": "p3",
+   "label": "Come and learn from the Word",
+   "ref": "ch. 5",
+   "lines": [
+    4120,
+    4289
+   ],
+   "anchor": {
+    "line": 4120,
+    "words": "Accedite in posterum, Graeci"
+   },
+   "speaker": "The author, to Greeks",
+   "questions": [],
+   "establishes": "The writer invites Greeks to the divine Word, which seeks pure souls, drives out desire and leads the soul back to its Maker.",
+   "limit": "One writer's appeal; it describes the hoped-for effect of the teaching, not measured results."
+  }
+ ]
+}

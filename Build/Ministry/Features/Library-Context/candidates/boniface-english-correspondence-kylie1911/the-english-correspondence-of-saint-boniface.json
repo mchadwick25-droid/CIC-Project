@@ -1,0 +1,491 @@
+{
+ "schema_version": 1,
+ "work_key": "boniface-english-correspondence-kylie1911/the-english-correspondence-of-saint-boniface",
+ "file": "boniface_english-correspondence_kylie1911.txt",
+ "title": "The English Correspondence of Saint Boniface (Kylie's translation, 1911)",
+ "row_ids": [
+  "boniface_english-correspondence_kylie1911--the-english-correspondence-of-saint-boniface"
+ ],
+ "work_lines": [
+  201,
+  8024
+ ],
+ "in_brief": "Letters between Boniface, the English missionary in Germany, and friends at home, with a few from his circle, translated by Edward Kylie in 1911. They ask for prayers, books and advice, report troubles and reforms, and mourn his death.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letters are by several hands: Boniface, born Wynfrith, and correspondents such as Daniel of Winchester, abbesses, Lioba, Lul, kings and bishops; some are unnamed or only tentatively identified.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2509,
+     "words": "To Boniface, honoured and beloved leader, Daniel,"
+    },
+    {
+     "line": 4514,
+     "words": "of kinship, Lioba, lowliest servant among those who bear"
+    },
+    {
+     "line": 4146,
+     "words": "Some one [ Lul] writes to an abbess and a nun"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Kylie dates many letters only approximately. His selection runs from a letter he puts before 706 to two he puts at the end of 755, after Boniface's death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2075,
+     "words": "He sends poems, one treating of Wynfrith"
+    },
+    {
+     "line": 7601,
+     "words": "his companions of the death of Boniface."
+    },
+    {
+     "line": 7866,
+     "words": "Milret, Bishop of Worcester,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Each letter has its own reader: a friend, abbess, bishop or king, or, in one appeal, all clergy, monastics and God-fearing Catholics of English race.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3126,
+     "words": "To the lady Bugga, abbess, dearest friend and sister"
+    },
+    {
+     "line": 7492,
+     "words": "To all the reverend bishops, venerable priests, deacons"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The letters ask for prayers, advice, books and help, send gifts, report mission troubles and synod decisions, and, after Boniface's death, mourn him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7504,
+     "words": "We beseech your parental clemency with most earnest"
+    },
+    {
+     "line": 4794,
+     "words": "Besides, if I may venture, I should like with earnest"
+    },
+    {
+     "line": 7874,
+     "words": "After I departed sadly and unwillingly from thy"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "These are personal and official letters, some with verses. Kylie calls his book a selection from Boniface's correspondence, translated with an introductory sketch of his life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2052,
+     "words": "consolations of pure love and friendship. If this selection"
+    },
+    {
+     "line": 4545,
+     "words": "These little verses below I tried to compose according"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The letters show one circle: English-born missionaries and their friends at home, loyal to Rome. Those they call false priests or heretics are seen through their opponents' eyes.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6933,
+     "words": "We decreed and acknowledged in our synod that we"
+    },
+    {
+     "line": 4679,
+     "words": "within as well as fears, due especially to false priests"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Kylie writes admiringly, as of a great man who brought the best of Western civilization to Germany and replaced immoral priests; his judgements are those of 1911.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1231,
+     "words": "Frank clergy, they created a Church in the German"
+    },
+    {
+     "line": 2022,
+     "words": "Boniface owed a large measure of his success to his"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The letters were written in Latin and appear here in Kylie's English; the translator's note corrects a Latin reading of the manuscripts.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2056,
+     "words": "The text upon which the translation is based is that"
+    },
+    {
+     "line": 7967,
+     "words": "Reading Porphyri merit for the pyrpyri metri"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Edward Kylie's translation, published by Chatto and Windus, London, 1911, from Dümmler's Latin text in the Monumenta Germaniae Historica.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 210,
+     "words": "BY EDWARD KYLIE, M.A."
+    },
+    {
+     "line": 213,
+     "words": "CHATTO & WINDUS, PUBLISHERS"
+    },
+    {
+     "line": 2056,
+     "words": "The text upon which the translation is based is that"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The held text is raw scan text with damaged words and page headings mixed into the letters; check any quotation against the page.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2670,
+     "words": "Boniface urges some one to bray to God"
+    },
+    {
+     "line": 2504,
+     "words": "Daniel, Bishop of Winchester, instvucts Boniface"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Boniface asked Abbess Eadburga to copy Saint Peter's Epistles in gold, so that the Scriptures would be honoured when a preacher held them before the heathen. She had already sent him books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3923,
+     "words": "Epistles of my lord, Saint Peter, that the Holy Scriptures"
+    },
+    {
+     "line": 3926,
+     "words": "them before the eyes of the heathen"
+    },
+    {
+     "line": 3920,
+     "words": "shown me, because, by helpful and consoling gifts"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Wiehtberht, an English priest, tells the monks of Glastonbury that Boniface came far to meet his party, and that life there is hard and dangerous.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4628,
+     "words": "also, beloved, that Boniface, our archbishop, when he"
+    },
+    {
+     "line": 4635,
+     "words": "in every respect dangerous and hard, from hunger and"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Daniel's reply on mixing with bad priests draws on scripture and quotes Augustine at length.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5014,
+     "words": "of good men and bad. And, as Augustine remarks"
+    },
+    {
+     "line": 4876,
+     "words": "To the most reverend lord, deserving of reverence"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The year of Boniface's death is disputed. Kylie gives 5 June 754; Willibald's Life says 755. Willibald's 1916 translator reports Tangl's widely accepted case for 754 but finds it far from conclusive.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1815,
+     "words": "on June 5, 754, a day appointed for confirmation"
+    },
+    {
+     "line": 3118,
+     "words": "against Tangl's contention",
+     "file": "willibald_life-of-saint-boniface_robinson1916.txt"
+    },
+    {
+     "line": 3184,
+     "words": "The Fulda tradition, supported by Tangl",
+     "file": "willibald_life-of-saint-boniface_robinson1916.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Willibald's 1916 translator says the letters survive in a collection holding letters by and to Boniface and Lul, with some earlier ones apparently kept as models of composition. They were first edited in 1605.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 305,
+     "words": "The letters were first edited by Nicolaus Serarius",
+     "file": "willibald_life-of-saint-boniface_robinson1916.txt"
+    },
+    {
+     "line": 329,
+     "words": "The collection in",
+     "file": "willibald_life-of-saint-boniface_robinson1916.txt"
+    },
+    {
+     "line": 334,
+     "words": "included as models of composition",
+     "file": "willibald_life-of-saint-boniface_robinson1916.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "The book is a selection, so it is not the whole correspondence. Kylie's side number beside each letter gives its number in the Monumenta edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2052,
+     "words": "If this selection"
+    },
+    {
+     "line": 2099,
+     "words": "This side-figure is in each case the number of the letter"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "letter headings and openings for where each was written; only some can be told from the sender"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How to argue with the heathen",
+   "ref": "Daniel to Boniface, 723-725",
+   "lines": [
+    2504,
+    2662
+   ],
+   "anchor": {
+    "line": 2539,
+    "words": "Hence, out of devotion and goodwill, I have sought to"
+   },
+   "speaker": "Daniel, Bishop of Winchester",
+   "questions": [
+    "C11.S6",
+    "C11.S2"
+   ],
+   "establishes": "He advises questioning the gods' origins calmly, without insult, comparing Christian teaching indirectly, and pointing to the prosperity and spread of Christian peoples.",
+   "limit": "One bishop's advice from England. It does not show how Boniface actually preached or how hearers replied."
+  },
+  {
+   "id": "p2",
+   "label": "An abbess's burdens and wish to see Rome",
+   "ref": "Eangyth and Bugga to Wynfrith, 719-722",
+   "lines": [
+    2865,
+    3112
+   ],
+   "anchor": {
+    "line": 3020,
+    "words": "have thee know, Boniface, our brother, that for a long"
+   },
+   "speaker": "Abbess Eangyth, writing also for her daughter Heaburg, called Bugga",
+   "questions": [
+    "C8.S1",
+    "C14.S8"
+   ],
+   "establishes": "She describes care for souls, poverty, the king's hostility and lost kin, says they are weary of life, and asks prayer about going to Rome, noting that many attack such journeys.",
+   "limit": "One abbess's own account in her own time of trouble. It follows learned letter style and is read here in translation.",
+   "read_with": "Boniface's later reply to Bugga about going abroad, lines 3118-3198"
+  },
+  {
+   "id": "p3",
+   "label": "Lioba's first letter to Boniface",
+   "ref": "Lioba to Boniface, after 732",
+   "lines": [
+    4508,
+    4563
+   ],
+   "anchor": {
+    "line": 4517,
+    "words": "I beseech thy clemency to be mindful of the friendship"
+   },
+   "speaker": "Lioba",
+   "questions": [
+    "C8.S1",
+    "C3.S5"
+   ],
+   "establishes": "Lioba asks prayers for her dead father's soul and her ailing mother, asks to have Boniface as a brother, and sends verses, an art she learned from Eadburga.",
+   "limit": "A single personal letter by one woman trained in verse. It does not speak for women generally."
+  },
+  {
+   "id": "p4",
+   "label": "False priests and the need of Frankish protection",
+   "ref": "Boniface to Daniel, 742-746",
+   "lines": [
+    4658,
+    4860
+   ],
+   "anchor": {
+    "line": 4766,
+    "words": "the protection of the King of the Franks I can neither"
+   },
+   "speaker": "Boniface",
+   "questions": [
+    "C6.S8",
+    "C9.S5"
+   ],
+   "establishes": "He complains of priests who mislead the people, and says that without the Frankish king's mandate and fear he cannot govern the church or check heathen rites.",
+   "limit": "Boniface's own view of rivals and of royal power, written to seek advice. The rivals do not speak here.",
+   "read_with": "Daniel's reply on tolerating evil men in the church, lines 4865-5149"
+  },
+  {
+   "id": "p5",
+   "label": "Synod decrees and reform counsel for England",
+   "ref": "Boniface to Cuthbert, 747 or later",
+   "lines": [
+    6866,
+    7406
+   ],
+   "anchor": {
+    "line": 6934,
+    "words": "wished to preserve to the end of our lives the Catholic"
+   },
+   "speaker": "Boniface",
+   "questions": [
+    "C6.S2",
+    "C13.S6",
+    "C6.S8"
+   ],
+   "establishes": "Their synod pledged submission to Rome and banned divinations and amulets; he urges preaching, and checks on women's pilgrimage, on laymen seizing monasteries, on showy dress and on drunkenness.",
+   "limit": "Decrees and advice, so they show aims and complaints, not what was kept. His remarks on pilgrim women are sweeping."
+  },
+  {
+   "id": "p6",
+   "label": "Marriage for a slave",
+   "ref": "Boniface to Denehard, 732-755",
+   "lines": [
+    7458,
+    7475
+   ],
+   "anchor": {
+    "line": 7466,
+    "words": "I bid thee, beloved, with regard to this slave Athalhere"
+   },
+   "speaker": "Boniface",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Boniface asks a priest to help a slave about to marry as one would a free man, so that he need not fear on account of his slavery.",
+   "limit": "One short note about one man. It still calls him a slave and states no general view of slavery."
+  },
+  {
+   "id": "p7",
+   "label": "Appeal to the English for the Saxons",
+   "ref": "Boniface to all the English, about 737",
+   "lines": [
+    7488,
+    7540
+   ],
+   "anchor": {
+    "line": 7521,
+    "words": "Catholic faith the hearts of the pagan Saxons"
+   },
+   "speaker": "Boniface",
+   "questions": [
+    "C3.S7",
+    "C11.S6"
+   ],
+   "establishes": "He asks God-fearing Catholics of English race to pray that the pagan Saxons, who say they share one blood with them, may turn to the Catholic faith, since none in hell will confess the Lord.",
+   "limit": "An appeal for prayer, naming the approval of two popes. The Saxons' saying comes through Boniface; no Saxon speaks."
+  },
+  {
+   "id": "p8",
+   "label": "News of Boniface's death received in England",
+   "ref": "Cuthbert to Lul, end of 755",
+   "lines": [
+    7600,
+    7855
+   ],
+   "anchor": {
+    "line": 7690,
+    "words": "Accordingly, in our general synod"
+   },
+   "speaker": "Archbishop Cuthbert, with fellow priests and abbots",
+   "questions": [
+    "C9.S2",
+    "C13.S5"
+   ],
+   "establishes": "An English synod fixed a yearly feast for Boniface and his companions, sought him as patron with Gregory and Augustine, and renewed mutual prayers for living and dead.",
+   "limit": "An official letter of condolence, which Kylie dates to the end of 755. It praises the death and does not narrate it."
+  }
+ ]
+}

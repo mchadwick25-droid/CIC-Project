@@ -10,18 +10,22 @@
   47117,
   104560
  ],
- "in_brief": "A Latin verse-by-verse commentary on the Psalms, printed under the name of Bruno, founder of the Carthusians. It reads the psalms chiefly of Christ and the Church. The scholar whose study is reprinted beside it judges it Bruno's, though others had questioned that. The scan is damaged in places.",
+ "in_brief": "A Latin verse-by-verse commentary on the Psalms, printed under the name of Bruno, founder of the Carthusians. It reads the psalms chiefly of Christ and the Church. The Bollandist study reprinted beside it judges it Bruno's, though others had questioned that. The scan is damaged in places.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The volume prints it as Bruno's. The Bollandist study reprinted with it holds this very likely or certain, and says some had wrongly denied it to him.",
+   "statement": "The volume prints it as the work of Bruno, founder of the Carthusians. The Bollandist study reprinted with it holds this very likely or certain, and says some had wrongly denied it to him.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 47117,
      "words": "DIVI    BRUI^Ol^IS"
+    },
+    {
+     "line": 204,
+     "words": "SS.  Bollnnd.    Oelubr"
     },
     {
      "line": 30844,
@@ -36,7 +40,7 @@
   {
    "id": "c2",
    "field": "uncertainty",
-   "statement": "That study reports that three men named Bruno commented on the Psalms: a bishop of Würzburg, the Carthusian, and a bishop of Segni.",
+   "statement": "The Bollandist, following the Literary History of France, reports that three men named Bruno commented on the Psalms: a bishop of Würzburg, the Carthusian, and a bishop of Segni.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -53,7 +57,7 @@
   {
    "id": "c3",
    "field": "authorship",
-   "statement": "The same scholar grants that shared names could have caused a wrong attribution, but finds it unlikely that this happened here.",
+   "statement": "The Bollandist grants that shared names could have caused a wrong attribution, but finds it unlikely that this happened here.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -70,7 +74,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "He cannot settle whether Bruno wrote it while still teaching at Reims or after withdrawing into solitude.",
+   "statement": "The Bollandist cannot settle whether Bruno wrote it while still teaching at Reims or after withdrawing into solitude.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -125,7 +129,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "The Bollandist describes the method: the literal sense is always referred on to a spiritual one, showing Christ and his Church almost everywhere.",
+   "statement": "The Literary History of France, reported with approval by the Bollandist, says the literal sense is always referred on to a spiritual one, showing Christ and his Church almost everywhere.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -142,7 +146,7 @@
   {
    "id": "c8",
    "field": "dependency",
-   "statement": "The Bollandist says the author had read earlier Fathers, naming Ambrose and Augustine at times, but recast what he took in his own words.",
+   "statement": "The Literary History says the author read earlier Fathers, sometimes naming Ambrose and Augustine, but made what he took his own. The Bollandist excepts this account of the work's sources from his approval.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -153,13 +157,17 @@
     {
      "line": 30976,
      "words": "evolverat,  eosque  intcrdum"
+    },
+    {
+     "line": 31048,
+     "words": "exceperis  quod  dc  Opere"
     }
    ]
   },
   {
    "id": "c9",
    "field": "language",
-   "statement": "The commentary is in Latin. The Bollandist judges from its handling of psalm titles and the Hebrew text that the author knew Hebrew.",
+   "statement": "The commentary is in Latin. The Literary History, as the Bollandist reports it, judges from its handling of psalm titles and the Hebrew text that the author knew Hebrew.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -176,7 +184,7 @@
   {
    "id": "c10",
    "field": "audience",
-   "statement": "The commentary often says what a psalm is meant to teach its hearers, which suggests instruction of Christian listeners or readers was in view.",
+   "statement": "Some psalm introductions say the psalm is meant to instruct its hearers, which suggests that teaching Christians was in view.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -261,6 +269,40 @@
      "words": "multiplexesse  Psulterium  lyrici  composuere pedcs"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "audience",
+   "statement": "The Bollandist finds nothing in the work aimed at teaching hermits rather than any of the faithful.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31062,
+     "words": "doceret,fecisse  queat.nce"
+    },
+    {
+     "line": 31081,
+     "words": "fulelium    instructionem"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "One manuscript headed as Bruno the Carthusian's Psalter commentary, drawn from the Fathers, is not this work. The Literary History, as the Bollandist reports it, gives that text to Odo, a monk of Asti.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30859,
+     "words": "Brunone,  Carlhusicnsc"
+    },
+    {
+     "line": 30876,
+     "words": "ab  Odone,Astendi"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -311,16 +353,16 @@
     "C4.S1",
     "C3.S7"
    ],
-   "establishes": "The blessed man is Christ, who succeeds where Adam failed. At judgment false Christians, heretics and Jews are condemned, and faith without works does not save.",
+   "establishes": "The blessed man is Christ, who succeeds where Adam failed. At judgment false Christians, heretics and Jews are condemned; pagans perish without being judged; faith without works does not save.",
    "limit": "One author's reading of one psalm. It speaks harshly of Jews and heretics; report it as his judgment only."
   },
   {
    "id": "p3",
    "label": "Psalm 50 (Miserere): David, original sin and baptism",
-   "ref": "Psalm 50",
+   "ref": "Psalm 50, title and opening verses",
    "lines": [
     63360,
-    63720
+    63719
    ],
    "anchor": {
     "line": 63634,
@@ -329,11 +371,12 @@
    "speaker": "The commentator, explaining words he takes as David's repentance.",
    "questions": [
     "C4.S2",
+    "C4.S4",
     "C4.S5",
     "C5.S2"
    ],
-   "establishes": "Original sin passes to all from Adam before birth and is cleansed by baptism; David's fall warns the strong and invites the fallen to repent.",
-   "limit": "The psalm number follows the Latin Bible. This is one commentator's doctrine as drawn from the verses."
+   "establishes": "Original sin passes to all from Adam before birth and leads to death unless baptism cleanses it. David's fall warns the weak not to trust themselves and shows the fallen how to repent.",
+   "limit": "The psalm number follows the Latin Bible, and the comment on this psalm runs on past these lines. This is one commentator's doctrine as drawn from the verses."
   },
   {
    "id": "p4",

@@ -10,7 +10,7 @@
   2072,
   11095
  ],
- "in_brief": "Adomnan, abbot of Iona, honours his patron Columba in three books of prophecies, miracles and angelic visions, at his brethren's request. He was born after Columba's death and draws on earlier writings and older witnesses. It is devoted saint's writing, read here in Huyshe's 1905 English; its date within Adomnan's lifetime is not firmly settled.",
+ "in_brief": "Adomnan, abbot of Iona, honours his patron Columba in three books of prophecies, miracles and angelic visions, at his brethren's request. He was born after Columba's death and draws on earlier writings and older witnesses. It is an admirer's life of a saint, read here in Huyshe's 1905 English. Huyshe dates it within Adomnan's years as abbot, 679-704; a closer date is not settled.",
  "claims": [
   {
    "id": "c1",
@@ -49,10 +49,14 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Huyshe reports, as something thought, that the Life was written between Adomnan's visits to Ireland in 692 and 697.",
+   "statement": "Huyshe dates the Life within Adomnan's abbacy, 679-704, and reports, as something thought, that it was written between his visits to Ireland in 692 and 697.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
+    {
+     "line": 10426,
+     "words": "Adamnan's abbacy was from 679 to 704, and thus this"
+    },
     {
      "line": 1998,
      "words": "is thought that he wrote the Life of St. Columba"
@@ -61,14 +65,18 @@
   },
   {
    "id": "c4",
-   "field": "date",
-   "statement": "A note quotes Reeves: if Cummian's Life is genuine and by Cuimine Ailbe, the drought chapter (II.44) was written between 679 and 683.",
-   "basis": "editor",
-   "confidence": "Contested",
+   "field": "place",
+   "statement": "Adomnan writes as one living on Iona: he calls it \"this our Island\" and its church the one he now serves. The name Iona stands in brackets in Huyshe's English.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 8855,
-     "words": "Now if this be a genuine work, and if the"
+     "line": 2298,
+     "words": "from this our Island (Iona) which now has the"
+    },
+    {
+     "line": 10365,
+     "words": "(OF IONA) WHICH I, THOUGH UNWORTHY,"
     }
    ]
   },
@@ -280,12 +288,7 @@
    ]
   }
  ],
- "gaps": [
-  {
-   "field": "place",
-   "looked_in": "introduction lines 1975-2002, both prefaces, lines 2072-2244, and the ending, lines 11083-11095"
-  }
- ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -382,7 +385,8 @@
     "C13.S5"
    ],
    "establishes": "In a spring drought the community had elders carry Columba's tunic and books round a sown field and read the books on a hill; rain fell that same day.",
-   "limit": "The author reports his own community's practice on one occasion and reads the rain as given for Columba's honour."
+   "limit": "The author reports his own community's practice on one occasion and reads the rain as given for Columba's honour.",
+   "read_with": "Huyshe's note after the chapter, from line 8850, which quotes Reeves: if Cummian's Life is genuine and by Cuimine Ailbe, this chapter was written between 679 and 683."
   },
   {
    "id": "p6",

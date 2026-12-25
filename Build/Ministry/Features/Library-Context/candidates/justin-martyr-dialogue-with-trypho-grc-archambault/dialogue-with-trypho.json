@@ -10,7 +10,7 @@
   69,
   6610
  ],
- "in_brief": "Justin narrates a long debate with Trypho, a Jew, and his companions, over the Law of Moses, who Christ is and who God's people are. It argues sharply against Jews and gives only Justin's account. This is the Greek text.",
+ "in_brief": "Justin narrates a long debate with Trypho, a Hebrew, and his companions, over the Law, the Christ and who is the true Israel. It argues sharply against Jews and gives only Justin's account. This is the Greek text.",
  "claims": [
   {
    "id": "c1",
@@ -70,9 +70,9 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "In the story, Trypho says he fled the recent war. The Ante-Nicene translation's note takes this to be the war raised by Bar Cochba.",
+   "statement": "In the story, Trypho, a Hebrew, says he fled the recent war. The Ante-Nicene translation's note takes this to be the war raised by Bar Cochba.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 88,
@@ -136,13 +136,25 @@
   {
    "id": "c8",
    "field": "genre",
-   "statement": "It is a narrated debate: Justin reports his exchanges with Trypho and Trypho's companions, and the talk carries into a second day with newcomers.",
+   "statement": "It is a narrated debate: Justin reports exchanges with Trypho and his companions about the Law, the Christ and who is the true Israel. The talk carries into a second day with newcomers.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 72,
      "words": "Περιπατοῦντί μοι ἕωθεν"
+    },
+    {
+     "line": 492,
+     "words": "ὅτι οὐ κατὰ τὸν νόμον βιοῦμεν"
+    },
+    {
+     "line": 564,
+     "words": "Ἰσραηλιτικὸν γὰρ τὸ"
+    },
+    {
+     "line": 3516,
+     "words": "ἀλλ᾿ εἰς τοῦτον τὸν ἐμὸν Χριστόν"
     },
     {
      "line": 5762,
@@ -187,7 +199,7 @@
   {
    "id": "c11",
    "field": "dependency",
-   "statement": "Justin argues from scripture. He trusts the Seventy elders' Greek translation over Jewish teachers' explanations, and says he will argue from texts his hearers still accept.",
+   "statement": "Justin argues from scripture. He holds to the Seventy elders' Greek translation against Jewish teachers who attempt their own, and says he will argue from texts his hearers still accept.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -204,7 +216,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "Justin says Jewish leaders removed words from scripture, such as \"from the wood\" in a psalm. One editor says a Christian added them; another note calls that unproved.",
+   "statement": "Justin says Jewish teachers removed words from scripture, such as \"from the wood\" in a psalm. One editor says a Christian added them; another note calls that unproved.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -227,7 +239,7 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "In chapter 74 the Greek breaks off with marks of omission. A note in the English edition says something is wanting, and that critics disagree about further losses before chapter 75.",
+   "statement": "In chapter 74 the Greek breaks off. The English edition notes something wanting, says critics disagree about further losses, and finds no earlier trace of an admission Justin recalls in chapter 80.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -244,6 +256,11 @@
      "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
      "line": 21778,
      "words": "As to omissions between this"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 22109,
+     "words": "Justin made no"
     }
    ]
   },
@@ -267,7 +284,7 @@
   {
    "id": "c15",
    "field": "edition",
-   "statement": "The held file gives the Greek of chapters 1 to 142 from Archambault's 1909 Paris edition, without its French translation or apparatus. Its header notes some stray Latin letters.",
+   "statement": "The held file gives the Greek of chapters 1 to 142 from Archambault's 1909 Paris edition, without its French translation or apparatus. Its header notes stray Latin letters; \"(??)\" interrupts some words.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -278,6 +295,10 @@
     {
      "line": 9,
      "words": "about 1 percent of Greek tokens carry a stray Latin letter"
+    },
+    {
+     "line": 143,
+     "words": "δριμ(??)ν, ὡς ᾤετο"
     }
    ]
   },
@@ -304,7 +325,7 @@
  "gaps": [
   {
    "field": "transmission",
-   "looked_in": "library header, lines 1-11, and TEI header, lines 15-64, for the manuscripts behind the text"
+   "looked_in": "which manuscripts stand behind the text: library header, lines 1-11; TEI header, lines 15-64; notes to the Dialogue in the Ante-Nicene translation, which speak of \"both\" manuscripts (line 22430)"
   },
   {
    "field": "audience",
@@ -407,7 +428,7 @@
     "C2.S3"
    ],
    "establishes": "God begot from himself a rational power, called Son, Wisdom, Angel, God, Lord and Word, as a word is uttered or fire lit without lessening the source.",
-   "limit": "One second-century writer's way of speaking of the Son and the Father, argued from scripture, before the later creeds."
+   "limit": "One second-century writer's way of speaking of the Son and the Father, argued from scripture in a debate with Jews."
   },
   {
    "id": "p6",
@@ -428,14 +449,14 @@
     "C3.S6"
    ],
    "establishes": "Justin expects a rebuilt Jerusalem for a thousand years and a resurrection of the flesh, says many sound Christians do not hold this, and rejects those who deny resurrection.",
-   "limit": "He separates disagreement over the thousand years from denial of resurrection. He argues from Isaiah and John's Revelation."
+   "limit": "He keeps disagreement over the thousand years apart from denial of resurrection. The English edition notes that his sentence on the thousand years is rough and is completed in more than one way."
   },
   {
    "id": "p7",
    "label": "Weapons into ploughshares, and faith under persecution",
-   "ref": "Chapter 110",
+   "ref": "Chapters 109 and 110",
    "lines": [
-    5170,
+    5143,
     5223
    ],
    "anchor": {
@@ -445,15 +466,14 @@
    "speaker": "Justin",
    "questions": [
     "C9.S4",
-    "C9.S1",
-    "C9.S2"
+    "C9.S1"
    ],
-   "establishes": "Justin says believers once full of war turned their weapons into farm tools, and that beheading, crosses, beasts and fire only bring more people to believe.",
-   "limit": "An apologetic claim about Christians as a whole, not a record of what every believer did."
+   "establishes": "Quoting Micah, Justin says believers once full of war turned weapons into farm tools and now farm piety and justice. Beheading, crosses, beasts and fire, he says, only bring more people to believe.",
+   "limit": "An apologetic claim about Christians as a whole, not a record of every believer. The farming is partly a figure, so these lines alone do not settle whether a Christian might be a soldier."
   },
   {
    "id": "p8",
-   "label": "The flour offering and the eucharist bread",
+   "label": "The flour offering and the bread of the eucharist",
    "ref": "Chapter 41",
    "lines": [
     1893,
@@ -468,7 +488,7 @@
     "C7.S2",
     "C5.S2c"
    ],
-   "establishes": "Justin reads the flour offering as a figure of the eucharist bread, kept in memory of Christ's suffering with thanks to God, and eighth-day circumcision as a figure of true circumcision.",
+   "establishes": "Justin reads the flour offering as a figure of the eucharist bread, kept in memory of Christ's suffering with thanks to God. He calls the bread and cup the sacrifices Malachi foretold among the nations.",
    "limit": "An argument from scripture figures, not a description of how a service was held."
   }
  ]

@@ -1,0 +1,506 @@
+{
+ "schema_version": 1,
+ "work_key": "barhebraeus-chronicon-ecclesiasticum-vol1-lat-abbe/chronicon-ecclesiasticum-volume-i-the-patriarchs-of-antioch",
+ "file": "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872.txt",
+ "title": "Barhebraeus, Church Chronicle, volume I: the patriarchs of Antioch (Latin translation)",
+ "row_ids": [
+  "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872--chronicon-ecclesiasticum-volume-i-the-patriarchs-of-antioch-3",
+  "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872--chronicon-ecclesiasticum-volume-i-the-patriarchs-of-antioch-2",
+  "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872--chronicon-ecclesiasticum-volume-i-the-patriarchs-of-antioch"
+ ],
+ "work_lines": [
+  1682,
+  26248
+ ],
+ "in_brief": "A church chronicle by the thirteenth-century Jacobite maphrian Barhebraeus, held in a Latin translation of 1872. It runs from Old Testament high priests through the patriarchs of Antioch, ending in this volume with a patriarch who died in the 1080s. It tells early events many centuries later, from the Syrian Jacobite side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The section's opening, which the editors assign to a copyist, names the work's composer as Mar Gregory, maphrian of the East, also called Abulpharagius, son of Aaron, with the words 'physician of Melitene'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1706,
+     "words": "patre nostro beato ac illustri Mar"
+    },
+    {
+     "line": 1709,
+     "words": "medico Melitinensi"
+    },
+    {
+     "line": 1732,
+     "words": "Hactenas prmfatio est amaBucosis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editors give Barhebraeus's birth as 1226 at Melitene and say he died at Maragha aged sixty. The scan prints the death year as 1280, which does not fit that age.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 238,
+     "words": "Hanc lucem primum aspexit anno"
+    },
+    {
+     "line": 390,
+     "words": "annos natus sexaginta, obiit dic 30 Julii 1280"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The author says that, having told secular history up to his own day from written sources and old traditions, he now turns to church affairs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1800,
+     "words": "Prommium . — Cum jam res"
+    },
+    {
+     "line": 1804,
+     "words": "porro partem , negotia ecclesiastica"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a church chronicle built as numbered entries: Old Testament high priests from Aaron, then, in the editors' outline, patriarchs of Antioch from Peter and the Jacobite line from Severus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 971,
+     "words": "nomina pontificum Veteris Testamenti inde ab Aarone"
+    },
+    {
+     "line": 973,
+     "words": "nomina et historiam patriarcharum Antiochiae catholicorum"
+    },
+    {
+     "line": 976,
+     "words": "nomina et historiam patriarcharum Antiochiae Jacobitarum"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "This volume's text ends with the patriarch John, who died in 1399 of the Greeks. The scan prints that as 1083, but the editors' own rule for converting years gives 1088 or 1087.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 26209,
+     "words": "Graecorum 1399 (Chr. 1083)"
+    },
+    {
+     "line": 1226,
+     "words": "ab hoc subtrahit annos 311"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The chronicle speaks as a Syrian Jacobite voice: it writes of our churches and counts rescue by the Arabs from Greek cruelty and hatred as no small benefit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16456,
+     "words": "quamvis ecclesim nostrae ad"
+    },
+    {
+     "line": 16462,
+     "words": "fuerimus a crudelitate Gnecorum et ab"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The Catholic editors say Barhebraeus defended the Jacobite teaching, which they call heresy, all his life. They say they endorse neither the errors of Jacobite writers nor the praise given to Jacobite saints.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 397,
+     "words": "Barhebraeus haeresim Jacobiticam, in qua a parentibus"
+    },
+    {
+     "line": 1233,
+     "words": "interim laudantes nequaquam eorum errores"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "On the Hebrew high priests, the author names Andronicus and Jacob of Edessa, who disagree greatly, and says he joins Jacob's text to his own. Later entries cite Socrates and John of Asia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1896,
+     "words": "dronicum' ct abbatem Mar Jacobum"
+    },
+    {
+     "line": 1902,
+     "words": "equi- \ndem textum meuui conjungo"
+    },
+    {
+     "line": 7950,
+     "words": "moui di.\\it Socrates chronographus"
+    },
+    {
+     "line": 12147,
+     "words": "Joannes Araidensis*, Asiae"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The chronicle is Syriac, printed with the editors' Latin facing it, a translation they say aims at faithfulness over elegance. In the held file the Syriac column is unreadable scanning noise.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 925,
+     "words": "Jam ad Chronicon syriacum speciatim describendum"
+    },
+    {
+     "line": 1174,
+     "words": "Ad translationem latinam Chronici quod attinet"
+    },
+    {
+     "line": 6,
+     "words": "the Syriac column was not recovered"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Abbeloos and Lamy's 1872 first volume prints a copy from a single British Museum manuscript, which they date perhaps to the sixteenth century, and they do not offer it as a critical edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1076,
+     "words": "sa?culo forte xvi"
+    },
+    {
+     "line": 1126,
+     "words": "editionem critice exactam haudquaquam"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1872"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The editors' notes test the chronicle. It puts Gregory, apostle of the Armenians, at Nicaea. They say he was not there if early Armenian historians are trusted, though a seventh-century writer places him there.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5392,
+     "words": "Gregorius Partha"
+    },
+    {
+     "line": 5413,
+     "words": "Gregorius, Armenorum apostolus"
+    },
+    {
+     "line": 5515,
+     "words": "Gregorium, Armenorum apostolum, inter pa"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "For the early centuries this is a thirteenth-century retelling, drawn from older writings and traditions. It shows how a Syrian Jacobite leader remembered those times, and is not a witness from them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 238,
+     "words": "Hanc lucem primum aspexit anno"
+    },
+    {
+     "line": 1801,
+     "words": "ex variis scriptis traditionibusque"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The editors say an unnamed writer added the patriarch entries from Nemrod, made patriarch in 1283, down to 1492. Barhebraeus's own work on this section would then stop at about 1283.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 977,
+     "words": "usque ad annum 1492"
+    },
+    {
+     "line": 978,
+     "words": "qui constitutus fuit patriarcha a. 1283"
+    },
+    {
+     "line": 979,
+     "words": "a scriptore anonymo adjecta fuere"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "This is the first section of the church history, on the western line. A second section covers the church leaders of the East and is held here as volume III.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 968,
+     "words": "Sectio prior nomina pontificum Occidentis"
+    },
+    {
+     "line": 981,
+     "words": "Sectio posterior seriem exhibet pontificum Orientis"
+    },
+    {
+     "file": "barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt",
+     "line": 3,
+     "words": "the Eastern Church section (Nestorian Catholicoi"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The editors added some words to the Latin for clarity and marked them only by italics. The held plain-text scan does not show italics, so an added word can look like the chronicler's own.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1181,
+     "words": "Nonnulla aliquando vocabula, perspicuitatis gratia, addita"
+    },
+    {
+     "line": 1182,
+     "words": "characteribus italicis"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "On the council of Chalcedon the editors say the chronicle puts events in the wrong order, gives a false reason for the change of place, and shortens the council's definition on purpose.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10751,
+     "words": "eversioni majoris ecclcsiic urbis"
+    },
+    {
+     "line": 10884,
+     "words": "ordinem rerum gesta"
+    },
+    {
+     "line": 11102,
+     "words": "autem abbreviat, quia si integram definitionem"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "The preface on the author and manuscript (lines 200-1200) and the opening of Section I (lines 1682-1910) for when he wrote this part."
+  },
+  {
+   "field": "audience",
+   "looked_in": "The opening of Section I, lines 1682-1910, and the editors' preface, lines 200-1200."
+  },
+  {
+   "field": "place",
+   "looked_in": "The opening of Section I, lines 1682-1910, and the editors' account of the author, lines 225-400, for where he wrote."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The author's opening: sources and starting point",
+   "ref": "Section I, preface",
+   "lines": [
+    1800,
+    1910
+   ],
+   "anchor": {
+    "line": 1806,
+    "words": "sectione priori, in quo de summo"
+   },
+   "speaker": "Barhebraeus",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Says that, having told secular history, he turns to church affairs; why he starts from Aaron and not Adam; and which two catalogue writers he had for the Hebrew high priests, and how they differ.",
+   "limit": "His own statement of method, in the editors' Latin, mixed with their footnotes."
+  },
+  {
+   "id": "p2",
+   "label": "Arius and the council of Nicaea",
+   "ref": "Entries 22 and 23, Philogonius and Eustathius",
+   "lines": [
+    5286,
+    5718
+   ],
+   "anchor": {
+    "line": 5379,
+    "words": "deret imperator victor"
+   },
+   "speaker": "Barhebraeus, narrating",
+   "questions": [
+    "C2.S5",
+    "C6.S6",
+    "C7.S6"
+   ],
+   "establishes": "Gives Arius's teaching, the council Constantine called, its ruling on Easter, and Paphnutius's plea against a rule that no cleric should marry.",
+   "limit": "A memory set down about nine centuries later. Its lists of bishops and of changed customs should not be taken as record. The editors note that its date for the council departs from Syrian tradition."
+  },
+  {
+   "id": "p3",
+   "label": "Nectarius ends the office of penitentiary priest",
+   "ref": "Within entry 31, Flavian",
+   "lines": [
+    7881,
+    8086
+   ],
+   "anchor": {
+    "line": 7946,
+    "words": "Nectarius sacerdotes pccniten"
+   },
+   "speaker": "Barhebraeus, narrating, quoting Socrates",
+   "questions": [
+    "C7.S5",
+    "C7.S6",
+    "C7.S8",
+    "C6.S6"
+   ],
+   "establishes": "Nectarius removed the priests over penance after a deacon's sin came out. Then, from Socrates: doubts about that, and differing customs on fasting and married clergy, which he infers the apostles left to choice.",
+   "limit": "Drawn from the Greek historian Socrates as this chronicle reports him; the editors note places where it departs from him. The scan garbles some words."
+  },
+  {
+   "id": "p4",
+   "label": "John Chrysostom, Epiphanius and the empress",
+   "ref": "Within entry 31, Flavian",
+   "lines": [
+    8185,
+    8704
+   ],
+   "anchor": {
+    "line": 8283,
+    "words": "annorum, creatus e.st episcopus"
+   },
+   "speaker": "Barhebraeus, narrating",
+   "questions": [],
+   "establishes": "Tells John's training, sharp tongue, quarrels with Epiphanius and the empress, condemnation and exile, and calls both John and Epiphanius holy men.",
+   "limit": "A much later Syrian Jacobite retelling that leans on Socrates. The editors question who ordained John a priest, and trace most matter on Epiphanius to a Life that scholars rejected as full of fables."
+  },
+  {
+   "id": "p5",
+   "label": "Jacob Baradaeus and the making of a Jacobite clergy",
+   "ref": "Entry 45, Sergius",
+   "lines": [
+    13150,
+    13505
+   ],
+   "anchor": {
+    "line": 13271,
+    "words": "zelo accensi manum imposuerunt"
+   },
+   "speaker": "Barhebraeus, narrating",
+   "questions": [
+    "C6.S1",
+    "C6.S9"
+   ],
+   "establishes": "Says that with bishops scarce, a few remaining bishops, some held in custody, ordained Jacob, who travelled in beggar's dress ordaining clergy, and that Jacobites are named after him.",
+   "limit": "The community's own account of its origin, from its own leader centuries later. The editors' note, from an older Life, instead has Theodosius of Alexandria raise Jacob to bishop with the empress Theodora's favour."
+  },
+  {
+   "id": "p6",
+   "label": "Heraclius presses the Jacobites to accept Chalcedon",
+   "ref": "Entry 50, Athanasius",
+   "lines": [
+    16240,
+    16498
+   ],
+   "anchor": {
+    "line": 16343,
+    "words": "cundum morem imperatorum"
+   },
+   "speaker": "Barhebraeus, narrating",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "The metropolitan of Edessa refuses Heraclius the sacrament unless he condemns Chalcedon. Heraclius gives that church to the Chalcedonians and later orders mutilation and plunder for refusers. The chronicle reads Arab conquest as God's deliverance.",
+   "limit": "One side's account of a religious quarrel; the editors' notes say Greek historians tell the dealings with Athanasius differently."
+  },
+  {
+   "id": "p7",
+   "label": "Choosing a patriarch by lot, and a forced ordination",
+   "ref": "Entries 82 to 85",
+   "lines": [
+    25823,
+    26212
+   ],
+   "anchor": {
+    "line": 26005,
+    "words": "muneribus induxit"
+   },
+   "speaker": "Barhebraeus, narrating",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "Bishops draw lots; the chosen Basil shaves his beard to refuse, but they ordain him. Later Abdun pays a commander to force his ordination. The bishops choose others instead and in the end depose him.",
+   "limit": "Eleventh-century events told by a later leader of the same church, hostile to Abdun. Two bishops claimed the lot had really fallen to Abdun; the chronicle says the others did not believe them."
+  },
+  {
+   "id": "p8",
+   "label": "The council of Chalcedon as its opponents remembered it",
+   "ref": "Within entry 38, Maximus",
+   "lines": [
+    10664,
+    11292
+   ],
+   "anchor": {
+    "line": 11206,
+    "words": "Hoc igitur modo rejecta Chalcedoni"
+   },
+   "speaker": "Barhebraeus, narrating, with speeches given to those at the council",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "Marcian summons the council; Dioscorus refuses to sign its definition and is deposed and exiled. The chronicle says the true faith was rejected, churches split, and bishops who gave way ruled by imperial force.",
+   "limit": "One side's memory, written some eight centuries later. The Catholic editors, who favour the council, dispute its order of events, its date and its account of Dioscorus leaving."
+  }
+ ]
+}

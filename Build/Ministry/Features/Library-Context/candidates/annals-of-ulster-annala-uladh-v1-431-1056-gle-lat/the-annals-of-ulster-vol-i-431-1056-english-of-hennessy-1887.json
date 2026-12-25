@@ -10,7 +10,7 @@
   23,
   45587
  ],
- "in_brief": "An Irish year-by-year chronicle of kings, clergy, battles, plagues and raids, from 431 to 1056, in Hennessy's 1887 English. It cites other books and carries later additions, so an entry's year is not when it was written. Only the English is readable here.",
+ "in_brief": "An Irish year-by-year chronicle of kings, clergy, battles, plagues and raids, from 431 to 1056, in Hennessy's 1887 English. An 1856 editor names its compiler as Cathal Mac Manus, who died in 1498. It draws on older books and carries later additions, so an entry's year does not show when it was written.",
  "claims": [
   {
    "id": "c1",
@@ -78,20 +78,24 @@
   {
    "id": "c4",
    "field": "language",
-   "statement": "The annals stand in Irish and Latin with a facing English translation. In this scan the Irish and Latin are unreadable, so only the English and notes can be used.",
-   "basis": "text",
+   "statement": "The annals stand in Irish and Latin with a facing English translation. The held file's header says the Irish and Latin are unreadable in this scan, leaving only the English and notes.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 8,
      "words": "the Irish and Latin of the annals (in Gaelic type) are unreadable"
+    },
+    {
+     "line": 9,
+     "words": "Irish and Latin with a facing English translation"
     }
    ]
   },
   {
    "id": "c5",
    "field": "transmission",
-   "statement": "Hennessy's notes compare manuscript copies he calls A and B, and call A the older and better. Some entries or clauses stand in only one of them.",
+   "statement": "Hennessy's notes compare manuscript copies he calls A and B, and call A the older and better. Some entries stand in only one of them; he reports one found in B alone.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -125,7 +129,7 @@
   {
    "id": "c7",
    "field": "dependency",
-   "statement": "The entries sometimes name other writers or books as their authority, among them Bede, Marcellinus, Isidore, a Book of Cuana and a Book of Dubhdaleithe.",
+   "statement": "Entries, or notes added to them, name other writers or books as authority, among them Bede, Marcellinus, Isidore, a Book of Cuana and a Book of Dubhdaleithe.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -146,21 +150,19 @@
   {
    "id": "c8",
    "field": "authorship",
-   "statement": "The annals are best read as a compilation built up by more than one hand, not the work of a single author writing at one time.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "O'Donovan, editing the Four Masters in 1856, names Cathal Oge Mac Manus, also called Cathal Maguire, as original compiler of the Annals of Ulster, and says others continued them after his death in 1498.",
+   "basis": "other_source",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 84,
-     "words": "the  questions  so  often  discussed  regarding  the  compilers"
+     "file": "four-masters_annals-of-the-kingdom-of-ireland-v3-1172-1378-gle-eng_odonovan1856.txt",
+     "line": 102473,
+     "words": "The Cathal Oge Mac Manus"
     },
     {
-     "line": 304,
-     "words": "prima  manu,  but  added  subsequently"
-    },
-    {
-     "line": 1961,
-     "words": "So  I  find  in  the  Book  of  Cuana."
+     "file": "four-masters_annals-of-the-kingdom-of-ireland-v3-1172-1378-gle-eng_odonovan1856.txt",
+     "line": 102484,
+     "words": "down to 1498, the year of his death"
     }
    ]
   },
@@ -188,7 +190,7 @@
   {
    "id": "c10",
    "field": "uncertainty",
-   "statement": "Patrick's death appears more than once: some record it under 461, an entry under 491 reports what the Scoti say, and an entry under 492 also records it.",
+   "statement": "Patrick's death stands under 461, 491 and 492, each worded differently. Under 457 is the repose of \"Old Patrick\", whom Hennessy's note treats as another man, reading the 461 entry as his too.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -203,15 +205,27 @@
     {
      "line": 2639,
      "words": "rested  on  the  16th  of  the"
+    },
+    {
+     "line": 1495,
+     "words": "the  epithet  Sen  or"
+    },
+    {
+     "line": 1474,
+     "words": "Repose   of   Old   Patrick"
+    },
+    {
+     "line": 1597,
+     "words": "infra,  liis  death  is  again"
     }
    ]
   },
   {
    "id": "c11",
    "field": "perspective",
-   "statement": "The entries write from within Irish church life. They speak of Patrick's work \"in our Province\" and give the deaths of abbots and bishops beside those of kings.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "The entries speak of Patrick's work \"in our Province\" and set the deaths of abbots and bishops beside those of kings. The view seems to be from within Irish church life.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 911,
@@ -226,7 +240,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The year an event stands under is not proof that the entry was written then. The book cites earlier works and carries later additions.",
+   "statement": "The year an event stands under does not show when the entry was written. The book cites earlier works and carries later additions, and its named compiler died in 1498.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -237,23 +251,75 @@
     {
      "line": 366,
      "words": "So  Beda,  and  Marcellinus,  and  Isidorus"
+    },
+    {
+     "file": "four-masters_annals-of-the-kingdom-of-ireland-v3-1172-1378-gle-eng_odonovan1856.txt",
+     "line": 102484,
+     "words": "down to 1498, the year of his death"
     }
    ]
   },
   {
    "id": "c13",
    "field": "caution",
-   "statement": "Page by page, the English entries are mixed with the Irish text, Hennessy's footnotes and his bracketed alternatives. Check which voice a line belongs to before quoting it.",
-   "basis": "text",
+   "statement": "In this scan the English entries are mixed with the Irish text and Hennessy's footnotes. Some bracketed words are additions by another hand. Check which voice a line belongs to before quoting it.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 377,
-     "words": "[or,  in  Ireland]"
+     "line": 415,
+     "words": "is  added  by  another  hand"
     },
     {
      "line": 380,
      "words": "enly  entry ;  the  chronological  order"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "O'Donovan says the annals were compiled on Seanadh, an island in Upper Lough Erne, County Fermanagh, and are often called Annales Senatenses from it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "four-masters_annals-of-the-kingdom-of-ireland-v3-1172-1378-gle-eng_odonovan1856.txt",
+     "line": 102476,
+     "words": "this island in. Lough Erne"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "Mac Manus's obituary, which O'Donovan prints from the Dublin and Bodleian copies, says he \"gathered, and collected this book from many other books\".",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "four-masters_annals-of-the-kingdom-of-ireland-v3-1172-1378-gle-eng_odonovan1856.txt",
+     "line": 102562,
+     "words": "made, gathered, and collected this book"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "The Four Masters say Mac Manus gathered many historical books and compiled from them the historical book of Baile-Mic-Manus for his own use. O'Donovan's note takes him as compiler of these annals.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "four-masters_annals-of-the-kingdom-of-ireland-v3-1172-1378-gle-eng_odonovan1856.txt",
+     "line": 102681,
+     "words": "compiled the historical book of Baile-Mic-Manus for his own use"
+    },
+    {
+     "file": "four-masters_annals-of-the-kingdom-of-ireland-v3-1172-1378-gle-eng_odonovan1856.txt",
+     "line": 102474,
+     "words": "here mentioned was the compiler"
     }
    ]
   }
@@ -261,15 +327,11 @@
  "gaps": [
   {
    "field": "audience",
-   "looked_in": "title page and prefatory note, lines 23-105; opening entries and notes, lines 195-520"
+   "looked_in": "title page and prefatory note, lines 23-105; opening entries and notes, lines 195-520; O'Donovan's note and the 1498 obituary in the Four Masters, volume 3, lines 102464-102690"
   },
   {
-   "field": "occasion",
-   "looked_in": "title page and prefatory note, lines 23-105; opening entries and notes, lines 195-520"
-  },
-  {
-   "field": "place",
-   "looked_in": "title page and prefatory note, lines 23-105; opening entries and notes, lines 195-520"
+   "field": "date",
+   "looked_in": "when the individual entries were first written: prefatory note, lines 80-105, and the notes to 431-492, lines 195-2720"
   }
  ],
  "passages": [
@@ -279,7 +341,7 @@
    "ref": "A.D. 431-432",
    "lines": [
     207,
-    377
+    372
    ],
    "anchor": {
     "line": 207,
@@ -290,7 +352,7 @@
     "C6.S9"
    ],
    "establishes": "The annals open with Palladius sent by Celestine as first bishop to the Scots in 431, and put Patrick's arrival under 432, citing Bede and others.",
-   "limit": "A later chronicle's account, not a witness of the 430s. The Irish page and long footnotes lie between the two entries; one bracketed note gives other reckonings."
+   "limit": "A later chronicle's account, not a witness of the 430s. Hennessy calls the 432 entry slovenly and says Bede is silent on the subject. The bracketed reckonings are added by another hand."
   },
   {
    "id": "p2",
@@ -309,7 +371,8 @@
     "C6.S9"
    ],
    "establishes": "The annals record that Patrick was approved in the Catholic faith (441), was flourishing in faith \"in our Province\" (443), and that Armagh was founded (444).",
-   "limit": "Brief notices in a later compilation. The 441 line does not say who gave the approval, and nothing here shows when the entry was written."
+   "limit": "Brief notices in a later compilation; the 441 line does not say who approved him. Hennessy thinks the praise under 441 and 443, and the founding of Armagh, probably belong to an earlier \"Old Patrick\".",
+   "read_with": "Hennessy's note on Old Patrick, under A.D. 457"
   },
   {
    "id": "p3",
@@ -327,8 +390,8 @@
    "questions": [
     "C12.S4"
    ],
-   "establishes": "A great mortality under 664 took named people including a king of Munster and abbots, with bishops and others past counting; a bracketed note names it the Buidhe chonaill.",
-   "limit": "A list of notable dead. It gives no figures and nothing on how ordinary people coped."
+   "establishes": "Under 664 a great mortality is recorded. Glosses put several named deaths down to the Buidhe chonaill. The entry also lists a king of Munster, abbots, bishops and \"other persons innumerable\" as dying.",
+   "limit": "A list of notable dead, with no totals. Not every death is tied to the sickness, and the glosses are additions. Under 667 some of the same deaths appear again, from another book."
   },
   {
    "id": "p4",
@@ -345,7 +408,7 @@
    "speaker": "The annalist (Hennessy's English), with Hennessy's footnotes",
    "questions": [],
    "establishes": "Under 696, Adamnan goes to Ireland and gives the \"Law of the Innocents\" to the people.",
-   "limit": "The entry names the law but not its terms. Hennessy's footnote says the \"Frag. of Annals\" has it against killing children or women. The sentence runs across a page break."
+   "limit": "The entry names the law but not its terms. Hennessy's footnote says the \"Frag. of Annals\" has it against killing children or women. The sentence runs across a page break and notes."
   },
   {
    "id": "p5",
@@ -364,7 +427,8 @@
     "C7.S6"
    ],
    "establishes": "Under 715 the annals record that Easter was changed in the monastery of Iona, and a new abbot took Columba's chair.",
-   "limit": "One line. It does not say which reckoning was adopted, who urged it or how the community received it."
+   "limit": "One line. It does not say which reckoning was adopted, who urged it or how the community received it.",
+   "read_with": "The next year's entry, A.D. 716: the community of Iona expelled across Dorsum Britanniae by King Nectan"
   },
   {
    "id": "p6",
@@ -381,7 +445,7 @@
    "speaker": "The annalist (Hennessy's English), with Hennessy's footnotes",
    "questions": [],
    "establishes": "Under 763 the 'families' of Clonmacnoise and Durrow fight; Bresal son of Murchad wins with Clonmacnoise, and two hundred of Durrow's family fall.",
-   "limit": "A bare notice with no cause given. The translator puts 'family' in quotation marks, and these lines do not explain who belonged to it."
+   "limit": "A bare notice with no cause given. These lines do not explain who belonged to a 'family'. Hennessy notes that the Four Masters deliberately left out this entry and others like it."
   },
   {
    "id": "p7",
@@ -405,7 +469,7 @@
    "label": "Armagh burned and a new successor of Patrick",
    "ref": "A.D. 1020",
    "lines": [
-    41400,
+    41392,
     41540
    ],
    "anchor": {

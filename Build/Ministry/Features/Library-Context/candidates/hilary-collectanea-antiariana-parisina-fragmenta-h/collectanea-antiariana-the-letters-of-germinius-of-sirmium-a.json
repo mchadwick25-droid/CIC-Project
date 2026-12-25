@@ -156,6 +156,23 @@
    ]
   },
   {
+   "id": "c16",
+   "field": "date",
+   "statement": "A narrative note after the letter to Julius says it was sent two years after the Romans condemned Photinus's heresy. The heading of the letter to Athanasius makes it later still.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12748,
+     "words": "Ilaor rpistula post bicnnium missa est"
+    },
+    {
+     "line": 12754,
+     "words": "(JUAM POST ALIQUANTUM TEMPORIS AB AQUILEIA"
+    }
+   ]
+  },
+  {
    "id": "c7",
    "field": "date",
    "statement": "The editor groups this exchange with pieces written in 362, 363 and at the turn of 366 to 367.",
@@ -222,7 +239,7 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "The letter to Julius is a retraction: Valens and Ursacius call their former charges against Athanasius false. Its heading says Valens wrote it at Rome and Ursacius signed.",
+   "statement": "In the letter to Julius, Valens and Ursacius admit writing grave charges against Athanasius, and say all they had heard against him was false. Its heading says Valens wrote it at Rome and Ursacius signed.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -260,7 +277,7 @@
   {
    "id": "c13",
    "field": "language",
-   "statement": "The documents are Latin. For the two Valens and Ursacius letters the editor also prints Greek from Athanasius, but says they were written in Latin.",
+   "statement": "The documents are Latin. For the two Valens and Ursacius letters the editor also prints Athanasius's Greek version, but says both were first written in Latin.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -275,6 +292,10 @@
     {
      "line": 12674,
      "words": "ab aurtdribui ipwii latine mripta"
+    },
+    {
+     "line": 2777,
+     "words": "Utraque epistula latine scripta crnt"
     }
    ]
   },
@@ -285,6 +306,10 @@
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 1,
+     "words": "Alfredus Feder"
+    },
     {
      "line": 6,
      "words": "the OCR of the title pages and preface is rough"
@@ -362,12 +387,12 @@
     "C6.S4",
     "C6.S7"
    ],
-   "establishes": "He argues from scripture, reads names like 'way' or 'lamb' as powers, and recalls a formula agreed before Constantius after argument into the night.",
+   "establishes": "He argues from scripture that the Son, born of God and not made from nothing, is like the Father in all but unbegottenness. He recalls a formula agreed after debate before Constantius.",
    "limit": "His own account of his faith and of an earlier meeting, sent so that others would hear of it. Parts of the scan are rough."
   },
   {
    "id": "p4",
-   "label": "Valens and Ursacius retract their charges",
+   "label": "Valens and Ursacius withdraw their charges",
    "ref": "Series B II, letters to Julius and Athanasius",
    "lines": [
     12642,
@@ -381,7 +406,7 @@
    "questions": [
     "C6.S2"
    ],
-   "establishes": "To Julius they declare earlier reports about Athanasius false, accept communion with Athanasius and reject Arius. To Athanasius they send greeting and peace from Aquileia.",
+   "establishes": "To Julius they call the reports against Athanasius false, accept communion with Athanasius, condemn Arius, and promise not to answer a summons without Julius's knowledge. To Athanasius they send greeting, peace and communion.",
    "limit": "Letters preserved by their opponents' side, which frames them as a plea for pardon. They show what was written, not why. A later narrative note sits between them."
   },
   {
@@ -397,11 +422,9 @@
     "words": "srirr uos uolo, quod fratrrm"
    },
    "speaker": "A letter in the name of Liberius of Rome, then in exile",
-   "questions": [
-    "C6.S7"
-   ],
-   "establishes": "The writer says he has condemned Athanasius and is at peace with these bishops, and asks them to urge Constantius to let him return to his church.",
-   "limit": "The editor lists this letter as doubtful. It is addressed to these three, not by them, and hostile comments break into some Liberius texts here."
+   "questions": [],
+   "establishes": "The writer says he has broken communion with Athanasius and is at peace with these bishops. He asks them to urge Constantius to let him return to his church.",
+   "limit": "The editor lists this letter as doubtful. It is addressed to these three, not by them. The bracketed curse at its end is hostile comment, and one phrase on Athanasius's condemnation is an editorial supplement."
   }
  ]
 }

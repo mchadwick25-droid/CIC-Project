@@ -1,0 +1,447 @@
+{
+ "schema_version": 1,
+ "work_key": "theodore-studite-epistolae-et-fragmenta-in-nova-pa/george-metochites-historia-dogmatica-books-i-and-ii-mai-nova",
+ "file": "theodore-studite_epistolae-et-fragmenta-in-nova-patrum-bibliotheca-t8-lat_cozza1871.txt",
+ "title": "George Metochites, Dogmatic History, Books I and II",
+ "row_ids": [
+  "theodore-studite_epistolae-et-fragmenta-in-nova-patrum-bibliotheca-t8-lat_cozza1871--george-metochites-historia-dogmatica-books-i-and-ii-mai"
+ ],
+ "work_lines": [
+  28423,
+  42440
+ ],
+ "in_brief": "A Byzantine deacon's defence of union with Rome. Book I, written while Gregory of Cyprus was patriarch, tells how the schism arose, how union was made and how its supporters were condemned. Book II answers Cyprus's Tome. Only Book I has Latin here; the scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The books are headed as the dogmatic history of George Metochites, deacon. In them he writes in the first person, including about embassies and sufferings for church peace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28423,
+     "words": "GEORGII METOCHITAE DIACONI"
+    },
+    {
+     "line": 39670,
+     "words": "pro qua et legationes obivimus, et gravissimas aerumnas"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Book I narrates and defends the peace between Old and New Rome and what followed. Book II is a point-by-point answer to the Tome of Patriarch Gregory of Cyprus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28457,
+     "words": "TRACTATUS CONTINENS NARRATIONEM PACIS INITAE INTER UTRAMQUE ECCLESIAM"
+    },
+    {
+     "line": 39805,
+     "words": "AKT1RRHET1CUS ADVERSUS CVPRII TOMUM"
+    },
+    {
+     "line": 458,
+     "words": "tomus schismaticus, quem heic singulis"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "He wrote in Greek. Only Book I has a Latin translation here; the edition's note leaves Books II and III in Greek alone for students of Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39788,
+     "words": "interpretationem nostram latinam produximus. Reliquos libros duos"
+    },
+    {
+     "line": 492,
+     "words": "versionem secundi et tertii libri"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "This is Mai's Nova Patrum Bibliotheca, volume 8, completed by Giuseppe Cozza and printed in 1871. Cozza says he supplied the end of Book II and could not print Book III.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 464,
+     "words": "nobis tantum extrema pars libri secundi hic"
+    },
+    {
+     "line": 513,
+     "words": "Patrum Bibliothecae non modo tertius dogmaticae historiae liber"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Cozza describes Mai's source as a Vatican Greek manuscript, 1583, nearly of the author's age, and says a copy made by Allatius was also used.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 428,
+     "words": "ultra codicem Vaticanum graec. 1583"
+    },
+    {
+     "line": 480,
+     "words": "apographon ab Allatio confectum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Book I speaks of Gregory of Cyprus as still holding the patriarchal throne, after John Bekkos was deposed. The editor places Metochites in the fourteenth century.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30559,
+     "words": "qui nunc palriarchalem dignitatem tyrannice"
+    },
+    {
+     "line": 392,
+     "words": "inter graecos saeculo XIV claruit"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "A summary by John Chametes, in a later hand in the manuscript, says Metochites wrote in chains, imprisoned after refusing, with the patriarch John and the chartophylax, to sign Cyprus's Tome.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42555,
+     "words": "Hic Georgii Metochitae liber"
+    },
+    {
+     "line": 42567,
+     "words": "subscribere noluissent, utpote malitiose ob"
+    },
+    {
+     "line": 42570,
+     "words": "Metochita in vinculis aerumnose degens"
+    },
+    {
+     "line": 42507,
+     "words": "a manu non modo diversa"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "He addresses listeners and readers as an unprejudiced court of judgement, and hopes later generations will learn why his side took up the union.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33471,
+     "words": "o non praeiudicatum iudicii tribunal"
+    },
+    {
+     "line": 31311,
+     "words": "sententiam dicant, ut posteri nostri agnoscant quibusnam"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He is a partisan of union with Rome and of Patriarch John Bekkos, and was one of the envoys condemned. He calls Cyprus's rule a tyranny.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33699,
+     "words": "ac mei ipsius: patriarchae quidem tamquam aliena dog"
+    },
+    {
+     "line": 33702,
+     "words": "quia ad romanam ecclesiam legati iveramus"
+    },
+    {
+     "line": 30559,
+     "words": "qui nunc palriarchalem dignitatem tyrannice"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "He argues from quotations of the church fathers, and mentions a record among books he had seen of the emperor Alexios's council on removing the pope's name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31315,
+     "words": "Primus itaque praestans Alhanasius"
+    },
+    {
+     "line": 29682,
+     "words": "esse contendit. Atque ut omnia summatim dicam , extat qui haec"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scan is rough: Greek is badly garbled and some pages are repeated. Chapters 92 onward, for instance, appear three times.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35795,
+     "words": "92. Post nostras illas priores clades"
+    },
+    {
+     "line": 36352,
+     "words": "92. Post nostras illas priores clades"
+    },
+    {
+     "line": 36942,
+     "words": "92. Post nostras illas priores clades"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The Latin of Book I is the edition's own translation, not Metochites's words; wording that matters should be checked against the Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39788,
+     "words": "interpretationem nostram latinam produximus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The editor quotes Allatius: how Metochites died was not known to him, though it is likely that he died in prison.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 527,
+     "words": "qui semper celebretur athleta, nondum comperi"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The title Dogmatic History is Mai's choice for these books, as Cozza explains. He describes Book I as an account of the church's troubles and Book II as wholly a defence against the Tome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 435,
+     "words": "quos Maius Historiam dogmaticam voluit appellare"
+    },
+    {
+     "line": 440,
+     "words": "secundus totus apologeticus est adversus tomum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "place",
+   "statement": "Near the end of Book I he tells how he and others were shipped by night to a guarded fortress on a high mountain, and says what little news could reach them there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39604,
+     "words": "traducunt ad castellum"
+    },
+    {
+     "line": 39658,
+     "words": "Quid enim nobis in his locis rescire licuerit"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the name of the fortress where he was held: Book I, ch. 121-123, lines 39443-39676; Chametes's summary, lines 42501-42590"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the quarrel with Rome began under Photius",
+   "ref": "Book I, ch. 2-4",
+   "lines": [
+    28528,
+    28751
+   ],
+   "anchor": {
+    "line": 28580,
+    "words": "Sed enim qui res bonas invido semper oculo"
+   },
+   "speaker": "George Metochites",
+   "questions": [
+    "C15.S4",
+    "C6.S2"
+   ],
+   "establishes": "He pictures the two churches at peace after the seventh council, then blames the devil and Photius's ambition: Ignatius, deposed, appeals to Pope Nicholas, and Photius turns to division.",
+   "limit": "A much later partisan of union telling ninth-century events; it shows how he argued, not an independent account of Photius."
+  },
+  {
+   "id": "p2",
+   "label": "The emperor Michael takes up union with Rome",
+   "ref": "Book I, ch. 21-24",
+   "lines": [
+    30155,
+    30456
+   ],
+   "anchor": {
+    "line": 30164,
+    "words": "ducia in Deum fervidus et indubius"
+   },
+   "speaker": "George Metochites",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "He praises Michael Palaiologos for seeking union through embassies, holds that worldly gain would follow spiritual peace, and names Germanus, Acropolites and Theophanes as helpers.",
+   "limit": "Warm praise from the emperor's own side; opponents' reasons appear only through him."
+  },
+  {
+   "id": "p3",
+   "label": "John Bekkos changes his mind by reading the fathers",
+   "ref": "Book I, ch. 30-32",
+   "lines": [
+    30949,
+    31135
+   ],
+   "anchor": {
+    "line": 31008,
+    "words": "31. Sed enim casu cum postea incidisset"
+   },
+   "speaker": "George Metochites",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He says Bekkos at first opposed union fiercely, then came upon an old collection of patristic texts, studied day and night, and turned to working for peace between the churches.",
+   "limit": "A defence of Bekkos against the charge of changing for advantage, by his companion."
+  },
+  {
+   "id": "p4",
+   "label": "Why Metochites himself accepted union",
+   "ref": "Book I, ch. 34-36",
+   "lines": [
+    31237,
+    31430
+   ],
+   "anchor": {
+    "line": 31242,
+    "words": "Invenit me quoque ecclesiastici huius negotii"
+   },
+   "speaker": "George Metochites",
+   "questions": [
+    "C6.S2",
+    "C2.S5"
+   ],
+   "establishes": "He says he first hesitated, then judged naming the pope nothing new, and found the fathers teaching that the Spirit proceeds through the Son.",
+   "limit": "His own reasons for one side of the dispute; the patristic readings were contested by opponents."
+  },
+  {
+   "id": "p5",
+   "label": "Deposition of Bekkos and three envoys to Rome",
+   "ref": "Book I, ch. 67-70",
+   "lines": [
+    33590,
+    33916
+   ],
+   "anchor": {
+    "line": 33696,
+    "words": "decretum scriptum extorquent depositionis"
+   },
+   "speaker": "George Metochites",
+   "questions": [
+    "C6.S5",
+    "C6.S3"
+   ],
+   "establishes": "After the emperor's death, opponents remove Bekkos and restore the bedridden Joseph. They draw from him a decree deposing Bekkos, Theophanes of Nicaea, the chartophylax and George, and ring bells to gather a crowd.",
+   "limit": "The condemned man's account; he also admits his side did not stand firm as it should have."
+  },
+  {
+   "id": "p6",
+   "label": "The synod at Blachernae and the handling of bishops",
+   "ref": "Book I, ch. 75-77",
+   "lines": [
+    34202,
+    34431
+   ],
+   "anchor": {
+    "line": 34309,
+    "words": "cernere erat Christianorum morum ac disciplinarum"
+   },
+   "speaker": "George Metochites",
+   "questions": [
+    "C6.S5",
+    "C9.S5",
+    "C14.S6"
+   ],
+   "establishes": "He tells of bishops brought to judgement for union, shouted down, stripped of headgear and vestments, and of a metropolitan struck for protesting.",
+   "limit": "A hostile account by one of the condemned party, who calls it persecution."
+  },
+  {
+   "id": "p7",
+   "label": "Summoned to testify against Bekkos",
+   "ref": "Book I, ch. 92-94",
+   "lines": [
+    35795,
+    36074
+   ],
+   "anchor": {
+    "line": 35916,
+    "words": "tenebatur Dei praesulem venisse, et me quoque"
+   },
+   "speaker": "George Metochites, reporting messengers sent for Cyprus",
+   "questions": [],
+   "establishes": "Living withdrawn and firm for union, he is visited by Callistus, asked to oppose the captive Bekkos, and agrees only to come, listen and follow his conscience.",
+   "limit": "His own report of the exchange. The scan prints these pages twice more, further on."
+  },
+  {
+   "id": "p8",
+   "label": "Why he wrote and what he hoped",
+   "ref": "Book I, ch. 123-124",
+   "lines": [
+    39661,
+    39784
+   ],
+   "anchor": {
+    "line": 39670,
+    "words": "pro qua et legationes obivimus, et gravissimas aerumnas"
+   },
+   "speaker": "George Metochites",
+   "questions": [
+    "C15.S4",
+    "C9.S5"
+   ],
+   "establishes": "He says schism caused great evils and his opponents have now made it incurable. He accepted peace and suffers for it, expects more confinement, asks no revenge, and trusts God to reveal the truth.",
+   "limit": "A closing self-defence by one of the condemned."
+  }
+ ]
+}

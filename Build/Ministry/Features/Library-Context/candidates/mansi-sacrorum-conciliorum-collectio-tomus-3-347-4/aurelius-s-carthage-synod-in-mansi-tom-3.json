@@ -1,0 +1,229 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-3-347-4/aurelius-s-carthage-synod-in-mansi-tom-3",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901.txt",
+ "title": "A late summary of a Carthage council under Aurelius (in Mansi, volume 3)",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901--aurelius-s-carthage-synod-in-mansi-tom-3"
+ ],
+ "work_lines": [
+  86419,
+  86537
+ ],
+ "in_brief": "A brief notice from the Libellus Synodicus, a much later Greek compilation, about a council at Carthage led by Aurelius. It says 127 bishops acted against the Donatists and other errors. It gives no canons.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A short summary notice of a council, not its acts or canons.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 86422,
+     "words": "Ex libello Synodico"
+    },
+    {
+     "line": 86428,
+     "words": "re Carthagine fynodus provincialis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Taken from the Libellus Synodicus. Hefele says a Greek compiled that book towards the end of the ninth century.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86422,
+     "words": "Ex libello Synodico"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt",
+     "line": 5282,
+     "words": "compiled by a Greek towards the close of the ninth"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Hefele says the Libellus was brought from the Morea in the sixteenth century, first edited by Pappus, and that Mansi split its entries among the councils concerned.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt",
+     "line": 5306,
+     "words": "It was brought from the Morea in the sixteenth century"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt",
+     "line": 5310,
+     "words": "added them to the various synods to which they belonged"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The notice sets the council after Theodosius and Nectarius had died, when Arcadius and Honorius ruled.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86509,
+     "words": "HEODOSIO igitur & Nedario ad ce-"
+    },
+    {
+     "line": 86426,
+     "words": "perium filius Arcadius fucceflit"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "It says the council acted against the Donatists, whom it calls idolaters, against any other heresy, and against other errors of those places.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86431,
+     "words": "tra idololatras Donatiftas"
+    },
+    {
+     "line": 86432,
+     "words": "cumque herefin, & alia illorum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The notice is hostile to the Donatists and praises the council's canons as sacred and divine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86431,
+     "words": "tra idololatras Donatiftas"
+    },
+    {
+     "line": 86434,
+     "words": "Canones facri &"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "It says Aurelius, bishop of Carthage, presided, and that the canons stayed in force until the time of Theodosius the Younger.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86433,
+     "words": "rata, actiones inftituit: cui prefuit Aurelius"
+    },
+    {
+     "line": 86435,
+     "words": "divini, quos illa edidit, ad Theodofii"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The count of 127 bishops rests here on this late compiler; treat it as his report, not as a record from the council itself.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 86429,
+     "words": "congrepata fuit , patrum centum viginti"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt",
+     "line": 5282,
+     "words": "compiled by a Greek towards the close of the ninth"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The scan sets the Latin and Greek apart and runs on into another editor's notes on canons of the third council of Carthage, which are not part of the notice.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 86439,
+     "words": "NOT GABR. ALBASPINEI EP. AUR."
+    },
+    {
+     "line": 86442,
+     "words": "Ap Canon. IL conc. Carrua. IIL"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The notice is printed in Latin beside Greek. Hefele says the compiler was Greek and Pappus supplied a Latin translation.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 86522,
+     "words": "KapSaptin curedos"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt",
+     "line": 5307,
+     "words": "edited by him for the first time"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Printed in Mansi's collection, volume 3, under the heading of Aurelius's Carthage synod.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86419,
+     "words": "SYNODUS CARTHAGINENSIS AURELT"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the notice itself, Mansi tom. 3, lines 86419-86537"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The late summary of a Carthage council under Aurelius",
+   "ref": "Libellus Synodicus entry",
+   "lines": [
+    86419,
+    86537
+   ],
+   "anchor": {
+    "line": 86433,
+    "words": "cui prefuit Aurelius"
+   },
+   "speaker": "A later compiler (the Libellus Synodicus), not the council",
+   "questions": [],
+   "establishes": "A council of 127 bishops under Aurelius of Carthage acted against Donatists and other errors, and its canons held until Theodosius the Younger.",
+   "limit": "A summary written centuries later, with no canons quoted. It cannot show what this council decided. Greek and Latin columns are separated in the scan."
+  }
+ ]
+}

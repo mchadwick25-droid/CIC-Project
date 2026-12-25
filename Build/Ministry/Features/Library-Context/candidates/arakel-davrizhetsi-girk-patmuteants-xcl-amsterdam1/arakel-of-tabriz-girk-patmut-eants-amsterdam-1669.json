@@ -1,0 +1,249 @@
+{
+ "schema_version": 1,
+ "work_key": "arakel-davrizhetsi-girk-patmuteants-xcl-amsterdam1/arakel-of-tabriz-girk-patmut-eants-amsterdam-1669",
+ "file": "arakel-davrizhetsi_girk-patmuteants-xcl_amsterdam1669.txt",
+ "title": "Arakel of Tabriz, Book of Histories (Amsterdam, 1669)",
+ "row_ids": [
+  "arakel-davrizhetsi_girk-patmuteants-xcl_amsterdam1669--girk-patmuteants",
+  "arakel-davrizhetsi_girk-patmuteants-xcl_amsterdam1669--girk-patmuteants-new-julfa"
+ ],
+ "work_lines": [
+  11,
+  26047
+ ],
+ "in_brief": "An Armenian history by the vartabied Arakel of Tabriz, printed at Amsterdam in 1669, which tells of Shah Abbas laying waste the Ararat country. The held scan is too damaged to mark passages; read the page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Zakaria, in Brosset's French, calls Arakel of Tauris a vartabied and author of a history of Shah Abbas's ruin of the Ararat country.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "zakaria_memoires-historiques-sur-les-sofis-fra_brosset1876.txt",
+     "line": 8806,
+     "words": "bied Arakel, de Tauris, connaissant tous les historiens"
+    },
+    {
+     "file": "zakaria_memoires-historiques-sur-les-sofis-fra_brosset1876.txt",
+     "line": 8807,
+     "words": "de la ruine du pays d’Ararat par Chah-Abas"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "A history. Zakaria calls Arakel a historian and says he wrote that Shah Abbas laid waste the Ararat country and carried its people off to Persia.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "zakaria_memoires-historiques-sur-les-sofis-fra_brosset1876.txt",
+     "line": 2604,
+     "words": "L'historien Arakel ayant écrit que Chah-Abas"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "Zakaria says he questioned learned vartabieds, Arakel among them, about who founded the monastery of Iohannou-Vank.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "zakaria_memoires-historiques-sur-les-sofis-fra_brosset1876.txt",
+     "line": 8803,
+     "words": "je le questionnais à ce sujet"
+    },
+    {
+     "file": "zakaria_memoires-historiques-sur-les-sofis-fra_brosset1876.txt",
+     "line": 8806,
+     "words": "bied Arakel, de Tauris, connaissant"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "Zakaria sends readers to Arakel's work for the deeds of Shah Abbas, then gives what he himself heard, true and fabulous alike.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "zakaria_memoires-historiques-sur-les-sofis-fra_brosset1876.txt",
+     "line": 1156,
+     "words": "Toutes ses actions sont racontées par le menu"
+    },
+    {
+     "file": "zakaria_memoires-historiques-sur-les-sofis-fra_brosset1876.txt",
+     "line": 1157,
+     "words": "l'historien Arakel: si vous voulez"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Printed at Amsterdam in 1669, by the title page as this file's header reports it and by Lynch's 1901 bibliography. The header gives no separate date of writing.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1669 (title page"
+    },
+    {
+     "file": "lynch_armenia-travels-and-studies-v2_1901.txt",
+     "line": 29136,
+     "words": "Arakel  of  Tauris.  17th  century.  History"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "Sources differ on the years covered. The title page, by this file's header, starts at 1605; Lynch gives 1602-61; the History of Aghovanie about 1600-1665, which Brosset links to Arakel's chronological register.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "the title page also gives the history's start as the Armenian year 1054"
+    },
+    {
+     "file": "lynch_armenia-travels-and-studies-v2_1901.txt",
+     "line": 29137,
+     "words": "1602-61,  Amsterdam,  1669"
+    },
+    {
+     "file": "zakaria_memoires-historiques-sur-les-sofis-fra_brosset1876.txt",
+     "line": 10811,
+     "words": "les temps modernes, le vartabied Arakel"
+    },
+    {
+     "file": "zakaria_memoires-historiques-sur-les-sofis-fra_brosset1876.txt",
+     "line": 10893,
+     "words": "ment que le nombre d'années traitées"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Lynch lists a French translation of the History in Brosset's Collection. That translation is not the text of this record.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "lynch_armenia-travels-and-studies-v2_1901.txt",
+     "line": 29136,
+     "words": "Arakel  of  Tauris.  17th  century.  History"
+    },
+    {
+     "file": "lynch_armenia-travels-and-studies-v2_1901.txt",
+     "line": 29141,
+     "words": "In  Brosset’s  Collection.  See"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "This print is in Classical Armenian.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1644,
+     "words": "Հայոց նթ բոան անգին"
+    },
+    {
+     "line": 9,
+     "words": "in Classical Armenian"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This file is machine-read text of the print, badly damaged: words are broken and letters misread. Read any passage in the page images before using it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 19,
+     "words": "ՖՊՊ.ՆՊ-Պ.ՆՊ.Պ.Պ.Պ.Պ-Պ."
+    },
+    {
+     "line": 1644,
+     "words": "Հայոց նթ բոան անգին"
+    },
+    {
+     "line": 9,
+     "words": "no wording may be quoted from it"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Zakaria draws on Arakel but sometimes sets other reports beside him. On Shah Ismail and on the khan Thahmaz he calls the accounts doubtful and gives what he had heard himself.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "zakaria_memoires-historiques-sur-les-sofis-fra_brosset1876.txt",
+     "line": 1016,
+     "words": "Les récits concernant Ismaïl sont sujets à doute"
+    },
+    {
+     "file": "zakaria_memoires-historiques-sur-les-sofis-fra_brosset1876.txt",
+     "line": 2797,
+     "words": "Je suis en doute à son sujet. Au dire de l’historien Arakel"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "A later edition also exists: a 1914 life of Mechitar cites Arakel's history from an Etchmiadzin edition of 1884, for the decline of monastic life.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "nurikhan_servo-di-dio-abate-mechitar-ita_1914.txt",
+     "line": 1784,
+     "words": "particolarmente  Arakel"
+    },
+    {
+     "file": "nurikhan_servo-di-dio-abate-mechitar-ita_1914.txt",
+     "line": 1804,
+     "words": "Arakel  Vardapiet  di"
+    },
+    {
+     "file": "nurikhan_life-and-times-of-abbot-mechitar_mcquillan1915.txt",
+     "line": 2590,
+     "words": "17th  century.  Ed.  Etchmiadzin.  1884"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "opening lines 11-520 and closing lines 25940-26047 of this damaged scan; the mentions of Arakel in Zakaria, Brosset's notes and Lynch"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "opening lines 11-520 and closing lines 25940-26047 of this damaged scan; the mentions of Arakel in Zakaria, Brosset's notes and Lynch"
+  },
+  {
+   "field": "perspective",
+   "looked_in": "opening lines 11-520 and closing lines 25940-26047 of this damaged scan; the mentions of Arakel in Zakaria, Brosset's notes and Lynch"
+  }
+ ],
+ "passages": []
+}

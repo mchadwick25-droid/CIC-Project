@@ -1,0 +1,447 @@
+{
+ "schema_version": 1,
+ "work_key": "bede-lives-of-the-first-five-abbots-of-wearmouth-a/bede-lives-of-the-abbots-tr-wilcock-1910",
+ "file": "bede_lives-of-the-first-five-abbots-of-wearmouth-and-jarrow_wilcock1910.txt",
+ "title": "Bede, Lives of the Abbots of Wearmouth and Jarrow (Wilcock's translation)",
+ "row_ids": [
+  "bede_lives-of-the-first-five-abbots-of-wearmouth-and-jarrow_wilcock1910--bede-lives-of-the-abbots-tr-wilcock-1910"
+ ],
+ "work_lines": [
+  2410,
+  4162
+ ],
+ "in_brief": "Bede's history of the abbots of his own monasteries, Wearmouth and Jarrow: their journeys, books and pictures, their way of life, sickness, elections and deaths. It was written after Ceolfrid died in 716, by a member who admires them. This English translation aims at the sense in an easy style.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Bede names a History of the Abbots of his monastery among his own works. A manuscript heading given in the Latin edition also names Bede, priest and monk there, as author.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15528,
+     "words": "The History of the Abbats of this Monastery",
+     "file": "bede_ecclesiastical-history-english-people_giles1903.txt"
+    },
+    {
+     "line": 30412,
+     "words": "eiusdem monasterii presbitero et monacho Beda",
+     "file": "bede_opera-historica-v1-historia-abbatum-lat_plummer1896.txt"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "It reports Ceolfrid's death in 716, and Bede's Ecclesiastical History later lists it. So it was written after September 716 and before that list.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4136,
+     "words": "tember, and in the year of Christ seven hundred"
+    },
+    {
+     "line": 15528,
+     "words": "The History of the Abbats of this Monastery",
+     "file": "bede_ecclesiastical-history-english-people_giles1903.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a history of the lives of five abbots: Benedict Biscop, Ceolfrid, Eosterwine, Sigfrid and Huetbert, at the twin monasteries of Wearmouth and Jarrow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2410,
+     "words": "THE LIVES OF"
+    },
+    {
+     "line": 2412,
+     "words": "BENEDICT, CEOLFRID, EOSTERWINE,"
+    },
+    {
+     "line": 3057,
+     "words": "be surprised that one monastery had two Abbots"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The writer speaks as one of the community, referring to our founder and our Library, and praises the abbots as models of holiness under God's providence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2873,
+     "words": "tion which is to this day preserved in our Library"
+    },
+    {
+     "line": 3251,
+     "words": "home whilst our founder was prosecuting his"
+    },
+    {
+     "line": 3272,
+     "words": "but permitted by Providence"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "The narrative borrows Gregory the Great's words about another Benedict, and quotes part of the letter Huetbert sent with Ceolfrid to Pope Gregory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2446,
+     "words": "the expression applied by Gregory the Great"
+    },
+    {
+     "line": 3943,
+     "words": "A few sentences of this we will here subjoin"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Bede wrote in Latin; this file is an English translation, and a Latin edition by Plummer is also held.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54,
+     "words": "TRANSLATED FROM THE LATIN OF"
+    },
+    {
+     "line": 30412,
+     "words": "eiusdem monasterii presbitero et monacho Beda",
+     "file": "bede_opera-historica-v1-historia-abbatum-lat_plummer1896.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Peter Wilcock's translation was printed by Garbutt in 1818. The 1910 reprint says it is a literal transcript with a few verbal changes, with a life of Bede and appendices.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "WITH a few verbal alterations this edition is a"
+    },
+    {
+     "line": 86,
+     "words": "and published by George Garbutt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Wilcock says he aimed only at giving the sense in an easy style and was somewhat hurried. Check wording that matters against the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 180,
+     "words": "further than expressing in as easy a style as he"
+    },
+    {
+     "line": 203,
+     "words": "that he was hurried a little in the translation"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Footnotes added to this printing note that Giles's translation gives some different dates, for example for Eosterwine's death, Benedict's death and Ceolfrid's departure.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3197,
+     "words": "Giles says gth"
+    },
+    {
+     "line": 3845,
+     "words": "Giles says Wednesday the 4th of May"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The text speaks of a blood tie between Benedict and Ceolfrid, though it counts their likeness in virtue for more, and calls Eosterwine Benedict's cousin on his father's side.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3497,
+     "words": "not so much for their alliance in blood"
+    },
+    {
+     "line": 3101,
+     "words": "side he had the honour of being cousin-german"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Plummer says Bede certainly used an earlier anonymous History of the Abbots, by a member of the same community, without citing it. Plummer's volume prints it separately in Latin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3293,
+     "words": "he cite the anonymous Hist.",
+     "file": "bede_opera-historica-v1-historia-abbatum-lat_plummer1896.txt"
+    },
+    {
+     "line": 3348,
+     "words": "that of the abbots by a",
+     "file": "bede_opera-historica-v1-historia-abbatum-lat_plummer1896.txt"
+    },
+    {
+     "line": 358,
+     "words": "HiSTORiA Abbatum auctore Anonymo",
+     "file": "bede_opera-historica-v1-historia-abbatum-lat_plummer1896.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Wilcock thinks Huetbert's life was left unfinished because it stops abruptly, probably because he outlived Bede.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4167,
+     "words": "concerning Huetbert stops short, it is obvious"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "Plummer dates it after 716. He warns that its silence about later events does not prove it was written soon after, since Bede may have held back while Huetbert lived.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10608,
+     "words": "This must be later than 716 as it narrates the death of",
+     "file": "bede_opera-historica-v1-historia-abbatum-lat_plummer1896.txt"
+    },
+    {
+     "line": 10611,
+     "words": "it would not be safe to argue that it must have been",
+     "file": "bede_opera-historica-v1-historia-abbatum-lat_plummer1896.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "A footnote places Eosterwine at King Oswy's court. The Latin in Plummer's edition makes him a servant of King Egfrid.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3130,
+     "words": "* King Oswy's."
+    },
+    {
+     "line": 30769,
+     "words": "Et quidem cum fuisset minister",
+     "file": "bede_opera-historica-v1-historia-abbatum-lat_plummer1896.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the opening, lines 2410-2500, and the ending, lines 4064-4162; the Latin opening, Plummer lines 30410-30460"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the opening and ending of the translation and Wilcock's Life of Bede where it lists the works, lines 895-930"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Stone church, books, relics, chant and pictures for Wearmouth",
+   "ref": "no chapter numbers in this translation",
+   "lines": [
+    2725,
+    2930
+   ],
+   "anchor": {
+    "line": 2733,
+    "words": "Scarce had twelve months elapsed from the"
+   },
+   "speaker": "Bede as narrator",
+   "questions": [
+    "C7.S4",
+    "C2.S8",
+    "C13.S5",
+    "C5.S6a"
+   ],
+   "establishes": "Benedict brings masons, glaziers, books, relics, a Roman chant master, a papal privilege and paintings, which Bede says teach even the unlettered who enter.",
+   "limit": "Bede's account of his own house's founder. Pictures teaching the unlettered is said of this church only. Footnotes are the translator's."
+  },
+  {
+   "id": "p2",
+   "label": "Eosterwine, a nobleman who worked and ate with the monks",
+   "ref": "no chapter numbers in this translation",
+   "lines": [
+    3080,
+    3197
+   ],
+   "anchor": {
+    "line": 3088,
+    "words": "This amiable man was born of noble parent"
+   },
+   "speaker": "Bede as narrator",
+   "questions": [
+    "C12.S1",
+    "C10.S7"
+   ],
+   "establishes": "As abbot he still ploughs, works iron and winnows with the brothers, eats their food, corrects chiefly by gentle appeal, and says farewell with the kiss of peace before dying.",
+   "limit": "An idealising portrait of one abbot; it does not show how monks or abbots behaved elsewhere."
+  },
+  {
+   "id": "p3",
+   "label": "Paired pictures from the Old and New Testaments",
+   "ref": "no chapter numbers in this translation",
+   "lines": [
+    3206,
+    3237
+   ],
+   "anchor": {
+    "line": 3215,
+    "words": "tion of holy pictures. For he brought home on"
+   },
+   "speaker": "Bede as narrator",
+   "questions": [
+    "C5.S2c",
+    "C2.S8"
+   ],
+   "establishes": "Benedict sets paintings in the churches, and at St Paul's pairs Isaac with the wood beside Christ's cross, and the bronze serpent beside the crucified Son of Man.",
+   "limit": "Shows how one monastery pictured the link between the testaments; it gives no argument for the images."
+  },
+  {
+   "id": "p4",
+   "label": "Benedict's last charge: rule, library and choosing an abbot",
+   "ref": "no chapter numbers in this translation",
+   "lines": [
+    3310,
+    3388
+   ],
+   "anchor": {
+    "line": 3345,
+    "words": "in their elections of Abbots to despise the vain"
+   },
+   "speaker": "Benedict's words as Bede reports them",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "He says his rule comes from seventeen monasteries, asks them to keep the library, and to choose an abbot for virtue, not rank or kinship, with the bishop confirming.",
+   "limit": "Speech as Bede gives it. It is a rule for this monastery's abbots, not for church office generally."
+  },
+  {
+   "id": "p5",
+   "label": "Two dying abbots, night psalms and Benedict's death",
+   "ref": "no chapter numbers in this translation",
+   "lines": [
+    3390,
+    3630
+   ],
+   "anchor": {
+    "line": 3450,
+    "words": "The two infirm Abbots were now reduced to"
+   },
+   "speaker": "Bede as narrator",
+   "questions": [
+    "C7.S3",
+    "C12.S4",
+    "C13.S1"
+   ],
+   "establishes": "The sick Benedict has Scripture read and psalms sung by day and night; he and Sigfrid share a pillow; before death he receives the Viaticum while monks keep watch.",
+   "limit": "A devotional account of holy deaths, including the writer's reading of the psalm's timing as providential."
+  },
+  {
+   "id": "p6",
+   "label": "Ceolfrid takes leave for Rome",
+   "ref": "no chapter numbers in this translation",
+   "lines": [
+    3819,
+    3863
+   ],
+   "anchor": {
+    "line": 3824,
+    "words": "Abbot girds himself for his pilgrimage. The"
+   },
+   "speaker": "Bede as narrator",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "After mass and communion Ceolfrid gives the peace with a censer, forgives, asks pardon, and crosses the river with cross and tapers, leaving about six hundred members.",
+   "limit": "One departure, told by a member of the community that grieved it."
+  },
+  {
+   "id": "p7",
+   "label": "The brothers choose Huetbert and write to Pope Gregory",
+   "ref": "no chapter numbers in this translation",
+   "lines": [
+    3865,
+    4040
+   ],
+   "anchor": {
+    "line": 3892,
+    "words": "On Whitsunday,* the third day devoted to"
+   },
+   "speaker": "Bede as narrator; the letter is Huetbert's, written in the name of himself and the brethren",
+   "questions": [
+    "C6.S1",
+    "C6.S2",
+    "C13.S5"
+   ],
+   "establishes": "After fasting and prayer the brethren choose Huetbert. His letter says the pope presides over the whole church, commends Ceolfrid to him and trusts Ceolfrid's intercession. Bishop Acca confirms the abbot.",
+   "limit": "One monastery's election and one abbot's respectful letter; what it says of the pope and of intercession is the view of Huetbert, writing for himself and his brethren."
+  },
+  {
+   "id": "p8",
+   "label": "Ceolfrid dies at Langres",
+   "ref": "no chapter numbers in this translation",
+   "lines": [
+    4064,
+    4162
+   ],
+   "anchor": {
+    "line": 4102,
+    "words": "Ceolfrid died at the age of seventy-four. To"
+   },
+   "speaker": "Bede as narrator",
+   "questions": [
+    "C7.S3",
+    "C12.S5",
+    "C13.S5"
+   ],
+   "establishes": "Ceolfrid, daily reciting the psalter twice and offering mass on the road, dies at Langres and is buried in the martyrs' church; his company scatters.",
+   "limit": "An admiring account of one abbot's devotion; it does not show ordinary practice."
+  }
+ ]
+}

@@ -1,0 +1,493 @@
+{
+ "schema_version": 1,
+ "work_key": "minucius-felix-octavius-lat-boenig1903/the-octavius-of-minucius-felix",
+ "file": "minucius-felix_octavius-lat_boenig1903.txt",
+ "title": "The Octavius of Minucius Felix (Latin, Boenig's edition)",
+ "row_ids": [
+  "minucius-felix_octavius-lat_boenig1903--the-octavius-of-minucius-felix"
+ ],
+ "work_lines": [
+  1762,
+  4890
+ ],
+ "in_brief": "A Latin dialogue in which the Christian Octavius answers the pagan Caecilius near Ostia. Lactantius and Jerome name Minucius Felix as author. Its date is disputed. Caecilius's charges are an opponent's, and this file's scan lacks chapters 3 to 10.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A dialogue: the narrator recalls a discussion at the seaside near Ostia in which Octavius argued Caecilius over to the true religion, with the narrator sitting between them as judge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1811,
+     "words": "quo Oaecilium saperstitionis"
+    },
+    {
+     "line": 1829,
+     "words": "placuit Ostiam petere"
+    },
+    {
+     "file": "minucius-felix_octavius-lat_halm1867-csel2-tei.txt",
+     "line": 387,
+     "words": "et disceptantes duos medius segregarem"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Lactantius and Jerome, quoted in Boenig's volume, name Minucius Felix as the author and call him a pleader of note; Jerome places him at Rome.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4924,
+     "words": "ignobilis inter causidicoa loci fuit"
+    },
+    {
+     "line": 4931,
+     "words": "Felix, Eomae insignis causidicus, scripsit dialogum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "A Christian narrator writes. He says that he came out of darkness into the light of wisdom and truth, and that Octavius went ahead of him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1781,
+     "words": "et cum discussa caligine de"
+    },
+    {
+     "line": 1808,
+     "words": "praecaciirrit"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The narrator presents it as a memory of his departed companion Octavius, fixing above all on the discourse that turned Caecilius from superstition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1774,
+     "words": "nec inmerito discedens uir eximiua et sanctus"
+    },
+    {
+     "line": 1810,
+     "words": "in illo praecipue sermone eius mentis meae"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1766,
+     "words": "Cogitanti milii et cum aniino meo"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "An ANF notice calls the date keenly disputed, turning on whether Tertullian borrowed from Minucius (about 166) or Minucius from Tertullian (early third century).",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 17131,
+     "words": "The date of its composition is still a matter of keen"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 17140,
+     "words": "and Minucius flourished in the reign of Marcus Aurelius"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 17137,
+     "words": "he must have flourished in the commencement of the third century"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Caecilius appeals to a speech by \"our man of Cirta\", whom Octavius calls \"your Fronto\". The dialogue's setting and writing therefore presuppose that speech.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "minucius-felix_octavius-lat_halm1867-csel2-tei.txt",
+     "line": 927,
+     "words": "id etiam Cirtensis nostri testatur"
+    },
+    {
+     "line": 3999,
+     "words": "sie de isto et tuus Fronto"
+    },
+    {
+     "line": 5401,
+     "words": "Cirtensis (^ Fronto)"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Boenig's Teubner edition (Leipzig, 1903) rests on one Paris manuscript, which he reports was written in the early ninth century; he finds no other independent source.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 148,
+     "words": "'Scriptus est', ut ibidem discimus, 'nono saeculo ineunte"
+    },
+    {
+     "line": 187,
+     "words": "Praeter hunc librum alius fons neque Arnobiani neque"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The dialogue survived attached to the seven books of Arnobius, as if it were their eighth book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 129,
+     "words": "juedii aevi temporibus Arnotii libris septem tamquam liber"
+    },
+    {
+     "line": 130,
+     "words": "octavus adhaesit"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The text is badly damaged in transmission. Boenig calls it very corrupt; the ANF notice says many passages seem confused and some hopelessly obscure.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 240,
+     "words": "Quae cum ita siat, nil mirum est Octavium"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 17156,
+     "words": "very uncertain, and often certainly corrupt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "This file's scan jumps from the edition's page 2 to page 15. Everything from chapter 2's end to chapter 11's start is missing, including many of Caecilius's charges. Use another edition there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1840,
+     "words": "solet, manum ori admouene osculum labiia inpressit"
+    },
+    {
+     "line": 1860,
+     "words": "liac farioaa opinione contenti"
+    },
+    {
+     "file": "minucius-felix_octavius-lat_halm1867-csel2-tei.txt",
+     "line": 927,
+     "words": "id etiam Cirtensis nostri testatur"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan's letters are often wrong, and Boenig's notes and page heads run between the lines of text. Check any quotation against a page image or another edition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2408,
+     "words": "MmUCn FELICIS"
+    },
+    {
+     "line": 1785,
+     "words": "3Cic.de or, II; III 1."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Caecilius speaks against the Christians and Octavius answers him. The charges of child-killing and incestuous feasts are an opponent's accusations, which Octavius calls fables.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3714,
+     "words": "CkriHtiam raonstra colerent, infantes uorarent"
+    },
+    {
+     "file": "minucius-felix_octavius-lat_halm1867-csel2-tei.txt",
+     "line": 930,
+     "words": "ubi conuiuium caluit et incestae libidinis"
+    },
+    {
+     "line": 3994,
+     "words": "Et de incesto conuiuio fabalam grandem"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "Boenig's notes mark many parallels with earlier writers, Cicero and Seneca among them, and with Christian apologists.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1785,
+     "words": "3Cic.de or, II; III 1."
+    },
+    {
+     "line": 3727,
+     "words": "S Cic. de ofF. II 23"
+    },
+    {
+     "line": 3730,
+     "words": "2 Cyprian. idol. c. 7; TertuH. apol. 32 fin"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Jerome, as quoted by Boenig, mentions another work on fate circulating under Minucius's name, but judges that its style does not match the Octavius.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4933,
+     "words": "Sed et alius sub nomine eius fertur"
+    },
+    {
+     "line": 4935,
+     "words": "raihi videtur cum auperioris libri stilo conveDire"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The American editor of the ANF volume inclines to think Minucius copied Tertullian, while allowing that the question is perhaps not yet settled.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 17062,
+     "words": "statement of Jerome is confirmed, which makes our author, and not"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 17064,
+     "words": "an interesting literary controversy; not yet settled"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "opening, lines 1762-1832; ending, lines 4831-4890; Boenig's preface from line 120; ANF introductory note"
+  },
+  {
+   "field": "place",
+   "looked_in": "opening and ending of the text; Boenig's preface; ANF introductory note; Jerome, De viris illustribus 58"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Poets and philosophers on one God",
+   "ref": "chs. 19-20",
+   "lines": [
+    2558,
+    2812
+   ],
+   "anchor": {
+    "line": 2806,
+    "words": "Eipoaui opiuioneB omnium ferme philoBophorum"
+   },
+   "speaker": "Octavius",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Octavius claims poets and many philosophers, Plato above all, come close to Christian teaching on one God, so that one might think Christians philosophers or philosophers already Christians.",
+   "limit": "An advocate's selective reading of pagan authors, made to win a pagan. Boenig's notes trace much of it to Cicero."
+  },
+  {
+   "id": "p2",
+   "label": "Former opponents on rumour and torture",
+   "ref": "ch. 28",
+   "lines": [
+    3710,
+    3774
+   ],
+   "anchor": {
+    "line": 3713,
+    "words": "et nos enim idem fuimus et eadem"
+   },
+   "speaker": "Octavius",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Octavius says he and his circle once believed the rumours, and tortured accused Christians to make them deny. He blames demons for spreading the stories.",
+   "limit": "A speaker inside a dialogue, not a court record. It shows one Christian writer's picture of accusation and judicial torture, and gives no numbers or places."
+  },
+  {
+   "id": "p3",
+   "label": "Answer on infants, incest and marriage",
+   "ref": "chs. 30-31",
+   "lines": [
+    3890,
+    4093
+   ],
+   "anchor": {
+    "line": 4063,
+    "words": "at nos pudorem non facie"
+   },
+   "speaker": "Octavius",
+   "questions": [
+    "C9.S1",
+    "C8.S5"
+   ],
+   "establishes": "Octavius denies infant killing and incest, charges pagans with exposing children and with abortion, and describes single marriage, sober meals, chosen virginity and why Christians call one another brothers.",
+   "limit": "A defence made with counter-accusations. The description of Christians is an ideal put forward by their advocate; the claims about pagan customs are polemic."
+  },
+  {
+   "id": "p4",
+   "label": "No temples or images",
+   "ref": "ch. 32",
+   "lines": [
+    4123,
+    4210
+   ],
+   "anchor": {
+    "line": 4136,
+    "words": "igitur qui umocentiam"
+   },
+   "speaker": "Octavius",
+   "questions": [
+    "C7.S4",
+    "C2.S8",
+    "C2.S6"
+   ],
+   "establishes": "Octavius explains having no temples or altars: man is God's image, the world cannot hold God, and innocence and justice are the offerings. God is unseen but present everywhere.",
+   "limit": "An apologist's answer to an outsider's objection. It does not describe what Christians did when they met."
+  },
+  {
+   "id": "p5",
+   "label": "The Jews and their losses",
+   "ref": "ch. 33",
+   "lines": [
+    4212,
+    4275
+   ],
+   "anchor": {
+    "line": 4254,
+    "words": "aed ludaeis nihil profiiit"
+   },
+   "speaker": "Octavius",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Answering the taunt that the Jews' one God did not save them, Octavius says it is the same God, that they prospered while obedient, and that they forsook him before being forsaken.",
+   "limit": "A Christian polemical verdict on Jewish suffering, in answer to a pagan. It is not a Jewish voice and not evidence about Jewish practice."
+  },
+  {
+   "id": "p6",
+   "label": "End of the world, resurrection, punishment",
+   "ref": "chs. 34-35",
+   "lines": [
+    4282,
+    4516
+   ],
+   "anchor": {
+    "line": 4403,
+    "words": "et meliorem confluetudiaem bumandi"
+   },
+   "speaker": "Octavius",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S6",
+    "C12.S5"
+   ],
+   "establishes": "Octavius defends a world ending in fire, the raising of the body, burial rather than cremation as the older custom, and endless fiery punishment that burns without consuming.",
+   "limit": "One apologist's account, argued from philosophers, poets and nature. The claim that Christians' conduct is better is his own."
+  },
+  {
+   "id": "p7",
+   "label": "Fate, poverty and suffering",
+   "ref": "ch. 36",
+   "lines": [
+    4517,
+    4585
+   ],
+   "anchor": {
+    "line": 4528,
+    "words": "ceterum quod plerique pauperes"
+   },
+   "speaker": "Octavius",
+   "questions": [
+    "C4.S3",
+    "C10.S1",
+    "C14.S1"
+   ],
+   "establishes": "Octavius holds that the mind is free and that God fixes fates from foreseen merit; he counts poverty as glory, and hardship as a soldier's training that tests each person.",
+   "limit": "A short treatment; the speaker himself defers fuller discussion of fate. It answers a pagan's taunt about Christian poverty."
+  },
+  {
+   "id": "p8",
+   "label": "Martyrs, public shows and garlands",
+   "ref": "chs. 37-38",
+   "lines": [
+    4586,
+    4829
+   ],
+   "anchor": {
+    "line": 4586,
+    "words": "Quam pulchrum spectaculum deo"
+   },
+   "speaker": "Octavius",
+   "questions": [
+    "C9.S2",
+    "C9.S1",
+    "C12.S1",
+    "C12.S5"
+   ],
+   "establishes": "Octavius praises Christians, boys and women among them, who bear torture; he rejects the games and theatre, and says Christians give the dead no garlands.",
+   "limit": "Praise written to persuade. It speaks of martyrs in general terms and presents Christian conduct as an advocate would."
+  }
+ ]
+}

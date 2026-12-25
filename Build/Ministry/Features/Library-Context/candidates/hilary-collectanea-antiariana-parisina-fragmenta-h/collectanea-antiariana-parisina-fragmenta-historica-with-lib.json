@@ -95,7 +95,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "Hilary says he could have kept comfort, royal favour and power by corrupting the truth, and would not.",
+   "statement": "Hilary says he is bringing a grave and tangled affair to public notice. Corrupting gospel truth would have kept him comfort, royal favour and power, and he would not.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -106,31 +106,35 @@
     {
      "line": 10234,
      "words": "si modo ucritatcm cnangclicam"
+    },
+    {
+     "line": 10276,
+     "words": "Pro(crrc Igitur in rnnsrirnliam publicam"
     }
    ]
   },
   {
    "id": "c6",
    "field": "authorship",
-   "statement": "The petition printed as 'Liber I to Constantius' is, on the editor's identification, the western Sardica synod's address to the emperor, joined to Hilary's narrative.",
+   "statement": "'Liber I to Constantius' was long taken for Hilary's letter for a Gallic synod about 355. The editor follows Wilmart: it joins the western Sardica synod's address to Hilary's own narrative.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
+     "line": 3377,
+     "words": "I ad Constantium', epistula esse putabatur"
+    },
+    {
+     "line": 3393,
+     "words": "dilueidc solutac sunt thcsi Andrenc Wilinart"
+    },
+    {
+     "line": 3395,
+     "words": "synodo Occidentnliuni Snrdicensi nd Constnntium"
+    },
+    {
      "line": 14774,
      "words": "ORATIO SYXODI SARDICKXSIS AD"
-    },
-    {
-     "line": 14729,
-     "words": "ORATIO SYNODI SARDICKNSIS AD CONSTANTIUM"
-    },
-    {
-     "line": 14733,
-     "words": "TKXTUS NARRATIUUS S. HILARII PICTAUIEXSIS"
-    },
-    {
-     "line": 15155,
-     "words": "Oratio synodi Sardicensis Occidcntalium ad Comtantium"
     }
    ]
   },
@@ -213,7 +217,7 @@
   {
    "id": "c11",
    "field": "authorship",
-   "statement": "The editor holds that the hymn book is certainly Hilary's, citing Jerome, the manuscript and style.",
+   "statement": "The editor holds that the hymn book is certainly Hilary's, citing Jerome, the manuscript and style, against one scholar who doubted it.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -264,10 +268,14 @@
   {
    "id": "c14",
    "field": "edition",
-   "statement": "This is Feder's critical edition, CSEL 65 (1916), in an uncorrected scan that is rough in the preface and needs checking against page images.",
+   "statement": "This is Feder's critical edition, CSEL 65 (1916), in an uncorrected scan. It is roughest in the title pages and preface, and errors remain in the text.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 1,
+     "words": "Alfredus Feder"
+    },
     {
      "line": 6,
      "words": "the OCR of the title pages and preface is rough"
@@ -275,6 +283,48 @@
     {
      "line": 8,
      "words": "scan notices and OCR errors remain as scanned"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The editor counts four letters under Liberius's name as doubtful, those beginning 'Studens paci', 'Pro deifico', 'Quia scio' and 'Non doceo'. Other Liberius letters in the dossier he treats as genuine.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2796,
+     "words": "Continentur hne litterae ex parte Renuinac, ex parte dubiae"
+    },
+    {
+     "line": 15173,
+     "words": "Epistula dubia I.ilierii ad Orientalcs episcopos"
+    },
+    {
+     "line": 15187,
+     "words": "ct cpistulao dubiac Pro deifico, Quia scio, Non doceo"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Rufinus says enemies secretly altered a book of Hilary's and used it against him at a council; Jerome attacked that story. The editor thinks Rufinus means the work behind this dossier.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2969,
+     "words": "eiusdem, ut uidetur, libri Rufinus"
+    },
+    {
+     "line": 2973,
+     "words": "in manus inimicorum ipso ignoranle uenisset"
+    },
+    {
+     "line": 2980,
+     "words": "Hieronymus* qiiidcm in Rufinum"
     }
    ]
   }
@@ -296,7 +346,7 @@
    "ref": "Series B I",
    "lines": [
     10225,
-    10345
+    10352
    ],
    "anchor": {
     "line": 10230,
@@ -305,9 +355,10 @@
    "speaker": "Hilary, in his own voice",
    "questions": [
     "C12.S6",
-    "C6.S8"
+    "C6.S8",
+    "C6.S7"
    ],
-   "establishes": "He refuses communion with those he calls wicked, gives up comfort and favour, and sets out to lay the whole affair before the public conscience.",
+   "establishes": "He refuses communion with those he calls wicked, gives up comfort and favour, objects to the emperor's judgment entering bishops' decisions, and sets out to lay the affair before the public.",
    "limit": "His own account of his motives, at the start of a polemical work. The scan is rough."
   },
   {
@@ -327,7 +378,7 @@
     "C6.S2",
     "C6.S3"
    ],
-   "establishes": "They object that eastern decisions should not be reopened by western bishops, and condemn Julius of Rome, Ossius and others.",
+   "establishes": "They object that eastern decisions should not be reopened by western bishops, or western by eastern, and condemn Julius of Rome, Ossius and others.",
    "limit": "One council's case against its opponents, whose accusations about their lives and beliefs are partisan. The scan is rough."
   },
   {
@@ -362,10 +413,9 @@
     "line": 15095,
     "words": "Dionisius Modiolanrnsis rpiscopus cartam primus acccpit"
    },
-   "speaker": "Hilary's narrator",
+   "speaker": "Hilary, as narrator (the editor's attribution)",
    "questions": [
-    "C6.S5",
-    "C9.S5"
+    "C6.S3"
    ],
    "establishes": "Eusebius asks that the Nicene faith be signed first. Valens snatches pen and paper from Dionysius of Milan, the people are stirred, and the matter moves to the palace.",
    "limit": "A partisan narrative of one council by an opponent of Valens. The scan is badly damaged in places."
@@ -382,21 +432,21 @@
     "line": 14691,
     "words": "uos audistis Christum urnim"
    },
-   "speaker": "Hilary's narrator, addressing the envoys of Ariminum",
+   "speaker": "Hilary, as narrator (the editor's attribution), addressing the envoys of Ariminum",
    "questions": [
     "C6.S8",
     "C2.S5"
    ],
-   "establishes": "He charges them with joining condemned teachers though eastern envoys warned them, and with keeping silent while Christ's true sonship was denied.",
-   "limit": "An angry opponent's charge. The other side's reasons are not given here."
+   "establishes": "He charges them with joining condemned teachers though eastern envoys warned them, and with first keeping quiet, then opposing those who protested, when Christ's true sonship was denied.",
+   "limit": "An angry opponent's charge. The envoys' answers are given only as he reports and attacks them."
   },
   {
    "id": "p6",
    "label": "Creeds written year by year",
-   "ref": "Liber II to Constantius, chapters 4-6",
+   "ref": "Liber II to Constantius, chapters 4-7",
    "lines": [
     15420,
-    15586
+    15604
    ],
    "anchor": {
     "line": 15482,
@@ -425,10 +475,30 @@
    "speaker": "The hymn's singer, speaking as one reborn, in feminine forms",
    "questions": [
     "C3.S6",
-    "C4.S5"
+    "C4.S5",
+    "C1.S3"
    ],
    "establishes": "Christ's victory over death leads into a singer's claim of new birth and hope to rise in the body and sing with the angels.",
    "limit": "A damaged hymn whose opening is lost. It shows poetic expression, not how or where it was sung."
+  },
+  {
+   "id": "p8",
+   "label": "A letter in Liberius's name giving up Athanasius",
+   "ref": "Series B VII, 'Pro deifico'",
+   "lines": [
+    14060,
+    14188
+   ],
+   "anchor": {
+    "line": 14074,
+    "words": "ogo Athanasium non defemli"
+   },
+   "speaker": "A letter in the name of Liberius of Rome, with a hostile annotator breaking in",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "The writer tells eastern bishops he agrees with their condemnation of Athanasius, accepts a creed drawn up at Sirmium, and asks their help to return from exile. The annotator curses him for it.",
+   "limit": "The editor lists the letter as doubtful, so it cannot settle what Liberius did. The curses and the list of the creed's authors are the annotator's, not the letter's."
   }
  ]
 }

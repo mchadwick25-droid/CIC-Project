@@ -1,0 +1,450 @@
+{
+ "schema_version": 1,
+ "work_key": "armenian-church-divine-liturgy-1908/the-divine-liturgy-of-the-holy-apostolic-church-of-armenia-e",
+ "file": "armenian-church_divine-liturgy_1908.txt",
+ "title": "The Divine Liturgy of the Holy Apostolic Church of Armenia (English, 1908)",
+ "row_ids": [
+  "armenian-church_divine-liturgy_1908--the-divine-liturgy-of-the-holy-apostolic-church-of-armenia"
+ ],
+ "work_lines": [
+  133,
+  4531
+ ],
+ "in_brief": "The Armenian Church's service of Holy Communion in English, credited to two Armenian priests and printed in London in 1908. Parts of it match a Venice translation of 1873 almost word for word. Unsigned introductory notes give the church's history, teaching and ceremonies.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page says the liturgy was translated into English by two Armenian priests. It does not print their names there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "TRANSLATED INTO ENGLISH BY T'Wo ARMENIAN PRIESTs"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "The book was published in London by Cope and Fenwick and first printed in 1908.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "LONDON COPE AND FENWICK"
+    },
+    {
+     "line": 102,
+     "words": "First Published in 1908"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is the order of the Armenian mass, with spoken prayers, sung responses and directions for priest, deacons and clerks, preceded by introductory notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 563,
+     "words": "THE ORDER AND CEREMONY"
+    },
+    {
+     "line": 133,
+     "words": "INTRODUCTORY NOTES"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "An English translation in a series of Christian liturgies, it is evidently meant for readers of English.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "THE DIVINE LITURGY OF THE HOLY APOSTOLIC CHURCH"
+    },
+    {
+     "line": 38,
+     "words": "UNIFORM WITH THIS VOLUME"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The notes call it certain that the rite existed by the early fourth century, and say it was revised in the early fifth. The 1873 Venice edition also reports Lebrun's later date, around 400.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 296,
+     "words": "Traditionally the liturgy of the Armenian Church"
+    },
+    {
+     "line": 302,
+     "words": "Gregory the Illuminator remodelled"
+    },
+    {
+     "file": "issaverdens_armenian-ritual-parts1-4_1876.txt",
+     "line": 142,
+     "words": "was written towards the e nd of the fo urth"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The notes say the rite follows the model of the liturgies of Basil and Athanasius and took in prayers of Chrysostom and Basil.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 300,
+     "words": "model of the liturgies of St. Basil"
+    },
+    {
+     "line": 314,
+     "words": "of St. Chrysostom and prayers of Basil"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Printed notes say two long prayers to the Holy Spirit were composed by Gregory of Narek, of the tenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1245,
+     "words": "were composed by St. Gregory"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The notes speak for the Armenian Church: they deny that it holds the Eutychian heresy and say it rejected Chalcedon through garbled reports.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 195,
+     "words": "Owing to garbled accounts"
+    },
+    {
+     "line": 204,
+     "words": "Church of Armenia supported"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The notes' long account of vestments, curtains and instruments is quoted from Fr. James Issaverdenz's edition printed at San Lazzaro, Venice.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 335,
+     "words": "Fr. James Issaverdenz, in an edition"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "A footnote says the old custom of making catechumens leave before the consecration is no longer observed. The deacon's call to guard the doors is still printed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2874,
+     "words": "There is here an allusion to an ancient custom"
+    },
+    {
+     "line": 2869,
+     "words": "Guard the doors with all wisdom"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The introduction says this church is not in communion with Rome. Yet the intercessions name 'our holy Pope' before 'our venerable Patriarch', and a direction speaks of 'Catholic Prelates'. Do not assume who is meant.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3457,
+     "words": "holy Pope (here follows name), to our venerable"
+    },
+    {
+     "line": 3442,
+     "words": "commemoration of Catholic Prelates only"
+    },
+    {
+     "line": 148,
+     "words": "not in communion"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "This is an English rendering of an Armenian rite. The notes call its language worthy of the Golden Age in which it was written.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 315,
+     "words": "From a purely literary point of view"
+    },
+    {
+     "line": 89,
+     "words": "TRANSLATED INTO ENGLISH BY T'Wo ARMENIAN PRIESTs"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The digital text is uncorrected machine reading; stray marks and misread letters occur, so check quotations against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "stray marks on blank leaves are OCR noise"
+    },
+    {
+     "line": 7,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "Parts of the English match Issaverdenz's 1873 translation, printed by the Armenian monks of San Lazzaro, almost word for word. The matches include the 'holy Pope' petition, the 'Catholic Prelates' direction and the catechumen footnote.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "issaverdens_armenian-ritual-parts1-4_1876.txt",
+     "line": 2634,
+     "words": "They thus make commemoration of Catholic Prelates only"
+    },
+    {
+     "file": "issaverdens_armenian-ritual-parts1-4_1876.txt",
+     "line": 2649,
+     "words": "our holy Pope N. N., to our venerable Patriarch"
+    },
+    {
+     "file": "issaverdens_armenian-ritual-parts1-4_1876.txt",
+     "line": 2149,
+     "words": "There is here an allusion to an ancient custom"
+    },
+    {
+     "line": 3442,
+     "words": "commemoration of Catholic Prelates only"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The book lists earlier versions as works of reference, among them those of Blackmore, Malan (1870) and Issaverdenz (1873), and a Latin and Armenian missal printed at Rome in 1677.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 532,
+     "words": "WORKS OF REFERENCE"
+    },
+    {
+     "line": 546,
+     "words": "Issaverdenz, Venice, 1873"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "title pages and introductory notes, lines 12-560"
+  },
+  {
+   "field": "edition",
+   "looked_in": "introductory notes and works of reference, lines 133-560; which Armenian text the two priests translated was not found there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The church's own account of its beginnings and Chalcedon",
+   "ref": "Introduction, section I",
+   "lines": [
+    133,
+    234
+   ],
+   "anchor": {
+    "line": 184,
+    "words": "Owing to persecution no Armenian bishops"
+   },
+   "speaker": "unsigned introductory notes",
+   "questions": [
+    "C6.S3",
+    "C2.S5",
+    "C6.S9"
+   ],
+   "establishes": "The notes give the Armenian account of Thaddeus and Gregory, of Bible translation, and of why Chalcedon was rejected.",
+   "limit": "Unsigned notes of 1908 written in the church's defence. They report the tradition of a letter from Christ to a local prince without vouching for it."
+  },
+  {
+   "id": "p2",
+   "label": "The filioque, sacraments and clergy",
+   "ref": "Introduction, section II",
+   "lines": [
+    237,
+    292
+   ],
+   "anchor": {
+    "line": 261,
+    "words": "The Church of Armenia has the seven"
+   },
+   "speaker": "unsigned introductory notes",
+   "questions": [
+    "C2.S5",
+    "C7.S1",
+    "C7.S2",
+    "C6.S6"
+   ],
+   "establishes": "The notes reject the Western filioque and describe seven sacraments, triple immersion, communion in both kinds with unleavened bread and unmixed wine, confession before receiving, and marriage rules for clergy.",
+   "limit": "A summary of practice as the 1908 writers describe it, not a canon or a record of every parish."
+  },
+  {
+   "id": "p3",
+   "label": "The priest's confession and the absolution",
+   "ref": "Preparation for the Sacrifice",
+   "lines": [
+    965,
+    1012
+   ],
+   "anchor": {
+    "line": 976,
+    "words": "I confess in the presence of God"
+   },
+   "speaker": "the officiating priest and the eldest priest",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Before going on, the officiating priest confesses sins before God, Mary, the saints and those present, and the eldest priest gives absolution.",
+   "limit": "This is the clergy's confession at the altar, not the confession asked of lay communicants."
+  },
+  {
+   "id": "p4",
+   "label": "The creed and Gregory's addition",
+   "ref": "Liturgy, after the Gospel",
+   "lines": [
+    2149,
+    2215
+   ],
+   "anchor": {
+    "line": 2149,
+    "words": "Then shall the Nicene Creed"
+   },
+   "speaker": "the whole congregation and the priest",
+   "questions": [
+    "C2.S3",
+    "C2.S5"
+   ],
+   "establishes": "All say the creed, with the Spirit proceeding from the Father and anathemas, then the priest adds Gregory the Illuminator's praise of the Trinity.",
+   "limit": "The creed as this English edition prints it. It shows what was said, not how worshippers understood it."
+  },
+  {
+   "id": "p5",
+   "label": "Words of institution and the change of bread and wine",
+   "ref": "Eucharistic prayer",
+   "lines": [
+    3000,
+    3200
+   ],
+   "anchor": {
+    "line": 3007,
+    "words": "Take eat, this is my Body"
+   },
+   "speaker": "priest, deacon and clerks",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The priest repeats Christ's words, offers the gifts, calls down the Spirit, and says the bread and wine become truly Christ's Body and Blood.",
+   "limit": "The words of the rite, much of them said by the priest in a low voice. They state its faith; they are not evidence of what each worshipper understood."
+  },
+  {
+   "id": "p6",
+   "label": "Prayer for the departed, the saints and the living",
+   "ref": "Intercessions",
+   "lines": [
+    3224,
+    3425
+   ],
+   "anchor": {
+    "line": 3224,
+    "words": "Grant by the virtue of this Sacrifice"
+   },
+   "speaker": "priest and deacons",
+   "questions": [
+    "C3.S5",
+    "C7.S7"
+   ],
+   "establishes": "The sacrifice is offered for peace, the sick, travellers and prisoners, and rest for the dead, naming Mary, Armenian pastors, desert monks and Christian kings.",
+   "limit": "A liturgical list; it shows prayer for the dead and remembrance of saints, not a teaching on where the dead are."
+  },
+  {
+   "id": "p7",
+   "label": "Who may stay: the kiss of peace",
+   "ref": "Before the consecration",
+   "lines": [
+    2775,
+    2890
+   ],
+   "anchor": {
+    "line": 2775,
+    "words": "Salute one another with the kiss"
+   },
+   "speaker": "deacon and clerks",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "The deacon calls for the kiss of peace and tells those unable to partake to retire to the door and pray. A footnote says the old dismissal of catechumens has lapsed.",
+   "limit": "The footnote concerns dismissing catechumens and others before the consecration; the deacon's words remain printed."
+  },
+  {
+   "id": "p8",
+   "label": "Receiving communion",
+   "ref": "Communion",
+   "lines": [
+    4100,
+    4170
+   ],
+   "anchor": {
+    "line": 4143,
+    "words": "Approach ye with fear and faith"
+   },
+   "speaker": "priest, deacon and clerks",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The priest says he receives in faith for forgiveness, then the deacon calls the people to come with fear and faith, and those prepared receive.",
+   "limit": "Directions for the rite. They do not say how often people received in practice."
+  }
+ ]
+}

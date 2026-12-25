@@ -1,0 +1,513 @@
+{
+ "schema_version": 1,
+ "work_key": "akathist-hymn-little-compline-grc-eng-london1919/the-akathist-hymn-akathistos-greek-with-english",
+ "file": "akathist-hymn_little-compline-grc-eng_london1919.txt",
+ "title": "The Akathist Hymn with Little Compline (Greek and English, London 1919)",
+ "row_ids": [
+  "akathist-hymn_little-compline-grc-eng_london1919--akathist-hymn"
+ ],
+ "work_lines": [
+  1194,
+  3795
+ ],
+ "in_brief": "A Greek hymn to Mary as Mother of God, in twenty-four alphabetical stanzas, printed with English inside a London Greek Orthodox service for Lent. It greets her repeatedly with “Hail”. Held witnesses disagree about who wrote it and which rescue of Constantinople it celebrates.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is a church service book. It arranges the Akathist Hymn with Little Compline, so the hymn's stanzas stand among prayers, psalms and the odes of a canon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "THE AKATHIST HYMN"
+    },
+    {
+     "line": 152,
+     "words": "On Friday of the 5th"
+    },
+    {
+     "line": 1526,
+     "words": "IST ODE, 4TH TONE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The Hymn has twenty-four stanzas in alphabetical order, read in four sections of six, each called a stasis. The English keeps an alphabetical order too, from “An Angel” to “Zealously”.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 129,
+     "words": "οἱ 24 οἶκοι τῆς"
+    },
+    {
+     "line": 156,
+     "words": "It is to be noted that each stasis"
+    },
+    {
+     "line": 1194,
+     "words": "Priest. An Angel, and the chiefest"
+    },
+    {
+     "line": 3737,
+     "words": "Priest. Zealously we praise thee"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The book was published in London in 1919 by Williams and Norgate. Its title page offers the Greek text “with a rendering in English”.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98,
+     "words": "THE GREEK TEXT WITH A RENDERING"
+    },
+    {
+     "line": 103,
+     "words": "WILLIAMS & NORGATE 14 HENRIETTA STREET, COVENT GARDEN, W.C, 2 1919"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The book prints the Greek text with an English rendering. A 1927 reviewer describes the two as standing on opposite pages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98,
+     "words": "THE GREEK TEXT WITH A RENDERING"
+    },
+    {
+     "file": "christian-east_v8-no3-autumn-1927.txt",
+     "line": 5188,
+     "words": "the Greek and the English on opposite pages"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "In this use one stasis is read on each of the first four Fridays of Lent. On the fifth Friday the whole Hymn is read with Little Compline.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 139,
+     "words": "On the Fridays of the tst, 2nd, 3rd, and 4th"
+    },
+    {
+     "line": 152,
+     "words": "On Friday of the 5th"
+    },
+    {
+     "line": 153,
+     "words": "the Akathist Hymn and the Little Compline are"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "F. H. Marshall wrote in 1927 that the hymn celebrates deliverance from the Avars under Heraclius, or, as some think, from the Arabs under Constantine IV.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "christian-east_v8-no1-march-1927.txt",
+     "line": 446,
+     "words": "By Pror. F. H. MARSHALL"
+    },
+    {
+     "file": "christian-east_v8-no1-march-1927.txt",
+     "line": 538,
+     "words": "hymn celebrates"
+    },
+    {
+     "file": "christian-east_v8-no1-march-1927.txt",
+     "line": 539,
+     "words": "the deliverance from the Avars in the reign of Heraclius"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The Greek Horologion's note says the people, saved from Persians and Avars while Heraclius was away, sang this thanksgiving all night without sitting. It says the hymn took its name from that.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "horologion-to-mega_venice-edition-grc_koutloumousianos1851.txt",
+     "line": 24144,
+     "words": "λέως Ἡρακλείου καὶ τὴν μὲν"
+    },
+    {
+     "file": "horologion-to-mega_venice-edition-grc_koutloumousianos1851.txt",
+     "line": 24155,
+     "words": "Θεοτόκου ναὸν, ἀπέδωκαν ἀυτῇ"
+    },
+    {
+     "file": "horologion-to-mega_venice-edition-grc_koutloumousianos1851.txt",
+     "line": 24156,
+     "words": "καβίσαντες δὲ ὅλης τῆς νυκτὸς"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Possinus's notes to Pachymeres summarise a Greek service book that ties the yearly feast to three rescues of Constantinople: under Heraclius, Constantine Pogonatus and Leo the Isaurian.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "pachymeres_de-michaele-et-andronico-palaeologis-v1-grc-lat_bekker1835.txt",
+     "line": 31442,
+     "words": "in Persidem ad versus Chosro"
+    },
+    {
+     "file": "pachymeres_de-michaele-et-andronico-palaeologis-v1-grc-lat_bekker1835.txt",
+     "line": 31469,
+     "words": "nam cum post annum trigesimum sextum"
+    },
+    {
+     "file": "pachymeres_de-michaele-et-andronico-palaeologis-v1-grc-lat_bekker1835.txt",
+     "line": 31475,
+     "words": "postremo sub Leone Isauro"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "authorship",
+   "statement": "The Greek Horologion's note reports two views of who wrote the stanzas: some name Sergius, patriarch at the time of the siege, and others George of Pisidia.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "horologion-to-mega_venice-edition-grc_koutloumousianos1851.txt",
+     "line": 24162,
+     "words": "οἱ μὲν ἀποδίδουσι» εἰς Σέργιον"
+    },
+    {
+     "file": "horologion-to-mega_venice-edition-grc_koutloumousianos1851.txt",
+     "line": 24163,
+     "words": "εἰς Γεώργιο» τὸν Πισίδη»"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "authorship",
+   "statement": "Paisius Ligarides, writing on events of 1667, says he argued from Acacius of St Sabba that the stanzas were not by Patriarch Sergius, as commonly said, but by Andrew of Jerusalem.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "ligarides_history-of-the-condemnation-of-patriarch-nikon_palmer1873.txt",
+     "line": 17830,
+     "words": "And he showed from Acacius of St."
+    },
+    {
+     "file": "ligarides_history-of-the-condemnation-of-patriarch-nikon_palmer1873.txt",
+     "line": 17833,
+     "words": "by the Monothelite patriarch of C.P."
+    },
+    {
+     "file": "ligarides_history-of-the-condemnation-of-patriarch-nikon_palmer1873.txt",
+     "line": 17834,
+     "words": "but rather by St. Andrew of Jerusalem"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "authorship",
+   "statement": "The Acta Sanctorum says Marracci printed an akathist hymn as Joseph the Hymnographer's. Its quoted opening matches this book's first canon verse, so that ascription may concern the canon, not the stanzas.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "acta-sanctorum_martii-tomus-3-lat-grc_palme1865.txt",
+     "line": 138570,
+     "words": "a S. Josepho hymnographo compositum"
+    },
+    {
+     "file": "acta-sanctorum_martii-tomus-3-lat-grc_palme1865.txt",
+     "line": 138572,
+     "words": "cum te, o Casta, librum"
+    },
+    {
+     "line": 1582,
+     "words": "When the great Archangel saw"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "date",
+   "statement": "The authors named for the stanzas in these witnesses are all placed in Heraclius's time, but some link the hymn to a later rescue under Constantine IV. This record fixes no date.",
+   "basis": "inference",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "horologion-to-mega_venice-edition-grc_koutloumousianos1851.txt",
+     "line": 24163,
+     "words": "εἰς Γεώργιο» τὸν Πισίδη»"
+    },
+    {
+     "file": "ligarides_history-of-the-condemnation-of-patriarch-nikon_palmer1873.txt",
+     "line": 17848,
+     "words": "Akathist. In the time of Heraclius Andrew"
+    },
+    {
+     "file": "christian-east_v8-no1-march-1927.txt",
+     "line": 540,
+     "words": "think, from the Arabs in the reign of Constantine IV"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "genre",
+   "statement": "The hymn is linked with standing: the Acta Sanctorum cites Gretser that it is so named because sung without sitting, and the Orthodox Confession asks honourers of the Virgin to stand.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "acta-sanctorum_martii-tomus-3-lat-grc_palme1865.txt",
+     "line": 138583,
+     "words": "ostendit memoratum hymnum acathistum"
+    },
+    {
+     "file": "acta-sanctorum_martii-tomus-3-lat-grc_palme1865.txt",
+     "line": 138584,
+     "words": "dici, quod stando absque ulla sessione"
+    },
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 1777,
+     "words": "would  be  a  devout  Honourer  of  the  Virgin"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "audience",
+   "statement": "The series follows the use of the Orthodox Greek Church in London. A 1927 reviewer thought it practical for use in church, but noted slight differences from Greek Orthodox use elsewhere.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63,
+     "words": "arranged according to the use in the"
+    },
+    {
+     "file": "christian-east_v8-no3-autumn-1927.txt",
+     "line": 5191,
+     "words": "adds considerably to the practical usefulness"
+    },
+    {
+     "file": "christian-east_v8-no3-autumn-1927.txt",
+     "line": 5203,
+     "words": "slight modification of Greek Orthodox use"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The scan is damaged: much Greek is garbled and some English lines are broken. The Greek Horologion also prints the stanzas, in an imperfect scan. Check wording against a page before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1956,
+     "words": "sedeuiiinat eck the"
+    },
+    {
+     "line": 1184,
+     "words": "Sa SPR τ ἘΞ ΞΘ a"
+    },
+    {
+     "file": "horologion-to-mega_venice-edition-grc_koutloumousianos1851.txt",
+     "line": 27941,
+     "words": "πρωτοστατης, οὐρανό"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "The Hymn speaks in worship: it greets Mary repeatedly with “Hail”, as the one through whom joy will shine and the curse be blotted out, and as the restoration of fallen Adam.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1203,
+     "words": "Hail, thou, through whom joy"
+    },
+    {
+     "line": 1207,
+     "words": "Hail, thou, the Restoration of the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "for a sixth-century date or Romanos as author: the edition's title pages and note (lines 59-159), the Horologion's note (lines 24137-24168), and passages naming the hymn in other held texts"
+  },
+  {
+   "field": "edition",
+   "looked_in": "for the translator's name: title pages and note (lines 59-159) and the 1927 review, christian-east v8 no3, lines 5175-5210"
+  },
+  {
+   "field": "place",
+   "looked_in": "for where the hymn was composed: the edition's note (lines 111-159) and the held witnesses cited in the claims"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The angel's first greeting to Mary",
+   "ref": "First stasis, first stanza",
+   "lines": [
+    1194,
+    1267
+   ],
+   "anchor": {
+    "line": 1194,
+    "words": "Priest. An Angel, and the chiefest"
+   },
+   "speaker": "The hymn's poet, giving a chief angel's greetings to Mary; read by the priest",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "The Hymn hails Mary as Mother of God through whom the curse is blotted out, fallen Adam restored and the Creator becomes a babe.",
+   "limit": "A hymn's praise in poetic images, not an argued teaching. It shows worship in this service, not what every believer thought."
+  },
+  {
+   "id": "p2",
+   "label": "Mary asks how a virgin can conceive",
+   "ref": "First stasis, stanzas 2 to 4",
+   "lines": [
+    1271,
+    1410
+   ],
+   "anchor": {
+    "line": 1271,
+    "words": "Priest. Boldly and without fear"
+   },
+   "speaker": "The hymn's narrator, with words given to Mary and the angel Gabriel",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The Hymn pictures Mary questioning a virgin conception, the angel answering with praise, and divine power overshadowing her.",
+   "limit": "A poetic retelling that expands the Gospel scene. The dialogue is the hymn writer's, not a report of words spoken."
+  },
+  {
+   "id": "p3",
+   "label": "The chant of the delivered City",
+   "ref": "After the third ode",
+   "lines": [
+    1773,
+    1781
+   ],
+   "anchor": {
+    "line": 1773,
+    "words": "Choir. To thee, the Champion"
+   },
+   "speaker": "The City, voiced by the choir, to the Mother of God",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "The City gives Mary thank-offerings for victory, says she delivered it from terrors, and asks her to free it from every danger.",
+   "limit": "A separate chant that recurs between the odes and the stanzas. These lines name no siege or enemy."
+  },
+  {
+   "id": "p4",
+   "label": "Wholly below, never absent above",
+   "ref": "Third stasis, stanzas 3 and 4",
+   "lines": [
+    2655,
+    2767
+   ],
+   "anchor": {
+    "line": 2655,
+    "words": "Priest. Present in all completeness"
+   },
+   "speaker": "The hymn's poet, read by the priest",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The uncircumscribed Word was complete on earth yet not absent above: a divine descent, not a change of place. Angels saw the inaccessible God as man.",
+   "limit": "A liturgical confession in brief poetic form. It states the belief and does not argue it."
+  },
+  {
+   "id": "p5",
+   "label": "Rhetoricians and philosophers silenced",
+   "ref": "Third stasis, stanza 5",
+   "lines": [
+    2770,
+    2836
+   ],
+   "anchor": {
+    "line": 2770,
+    "words": "Priest. Rhetoric’s many followers"
+   },
+   "speaker": "The hymn's poet, addressing Mary",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "The Hymn says orators fall mute before the virgin birth and subtle disputants are confounded, and praises Mary as breaking the Athenians' webs and filling the fishermen's nets.",
+   "limit": "Poetic praise in one stanza. It is not a measured view of Greek learning, and it quotes no philosopher."
+  },
+  {
+   "id": "p6",
+   "label": "A living temple asked to deliver from future woe",
+   "ref": "Fourth stasis, stanzas 5 and 6",
+   "lines": [
+    3661,
+    3788
+   ],
+   "anchor": {
+    "line": 3661,
+    "words": "Priest. Yet while we sing to Him"
+   },
+   "speaker": "The hymn's poet for the worshippers, read by the priest",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "Worshippers praise Mary as a living temple, then ask her, when she receives their offering, to deliver them from every ill and redeem them from future woe.",
+   "limit": "The closing petition of one hymn as used in this service. It does not set out a doctrine of intercession."
+  },
+  {
+   "id": "p7",
+   "label": "When the Hymn is read in Lent",
+   "ref": "Note before the service",
+   "lines": [
+    137,
+    159
+   ],
+   "anchor": {
+    "line": 139,
+    "words": "On the Fridays of the tst, 2nd, 3rd, and 4th"
+   },
+   "speaker": "The volume's explanatory note",
+   "questions": [],
+   "establishes": "Gives the Lenten Friday order: one section weekly for four weeks, then the whole Hymn on the fifth Friday.",
+   "limit": "Describes the use followed in this 1919 London arrangement, not the practice of the hymn's own age."
+  }
+ ]
+}

@@ -1,0 +1,414 @@
+{
+ "schema_version": 1,
+ "work_key": "lactantius-de-opificio-de-ira-carmina-lat-brandt-c/a-treatise-on-the-anger-of-god",
+ "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+ "title": "On the Anger of God (Latin text, Brandt 1893)",
+ "row_ids": [
+  "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1--a-treatise-on-the-anger-of-god"
+ ],
+ "work_lines": [
+  6768,
+  10111
+ ],
+ "in_brief": "Lactantius argues to Donatus that God can rightly be angry, against people, some philosophers among them, who deny it. Without God's favour and anger, he holds, religion fails. He calls this anger a restraint of sins, not revenge. The date is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jerome, quoted in this volume, names Lactantius as the author of a book on God's anger and another on God's workmanship.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11260,
+     "words": "eius Lactantius, qui De ira quoque et opificio dei duo"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The work is addressed to one Donatus, named at the opening and again near the end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6772,
+     "words": "Animaduerti saepe, Donate,"
+    },
+    {
+     "line": 9607,
+     "words": "Haec habui quae de ira"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The American editor identifies this Donatus with the man named in On the Persecutors, a confessor who suffered under Diocletian.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+     "line": 8487,
+     "words": "He was a confessor and sore sufferer"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "It answers people, some philosophers among them, who hold that God is never angry, so that Donatus will not be misled and can refute them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6773,
+     "words": "nonnulli philosophorum putauerunt, non irasci deum"
+    },
+    {
+     "line": 9607,
+     "words": "ut scires quemadmodum refeileres eos qui deum"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A prose treatise of argument that closes, after Cicero's manner, with a peroration citing testimonies, chiefly verses ascribed to Sibyls.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9608,
+     "words": "restat ut more Ciceronis utamur epilogo"
+    },
+    {
+     "line": 9629,
+     "words": "Sibyllas fuisse multas plurimi"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writer speaks as a Christian who says he follows God's teaching, which the philosophers lack, and claims no truth grasped by his own talent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6810,
+     "words": "doctrinam dei sequimur, qui scire solus potest"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "It was written after the Divine Institutes, whose second, fourth and sixth books it cites as already treating related points.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6912,
+     "words": "in secundo Diuinanim Institutionum libro"
+    },
+    {
+     "line": 6922,
+     "words": "refutauimus in quarto supra dicti operis libro"
+    },
+    {
+     "line": 9066,
+     "words": "sexto libro Institutionum satis respondimus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "He says he will later refute errors about God's envoy more carefully, when he begins to answer all the sects.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6924,
+     "words": "cum respondere ad omnes sectas coeperimus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "Dates differ. Schanz (1922) puts it in 313 or 314. Harnack (1904) puts it at the end of 305 at the latest, partly because he takes On the Deaths of the Persecutors as Lactantius's.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 39880,
+     "words": "Da die Institutionen nicht vor 313"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 23927,
+     "words": "Also  ist  De  ira  spätestens"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 23915,
+     "words": "Ist  aber  De  mort.  von  Lact,  verfaßt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "It draws on named earlier writers, quoting Lucretius on the gods and listing definitions of anger that Seneca gathered.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7424,
+     "words": "omnis enim per se diuum natura necesse est"
+    },
+    {
+     "line": 9068,
+     "words": "quas Seneca enumerauit in libris quos De ira"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Jerome, quoted in this volume, praises it as learned and eloquent and thinks it enough for understanding God's anger.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11297,
+     "words": "Firmianus noster librum De ira dei docto"
+    },
+    {
+     "line": 11301,
+     "words": "ad irae intellectum satis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Brandt's page for this work names two old manuscripts: one in Bologna of the sixth or seventh century and one in Paris of the ninth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6761,
+     "words": "codex Bononiensis 701 saec. VI"
+    },
+    {
+     "line": 6762,
+     "words": "codex Parisinus Pnteani 1662 saec. IX"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 6772,
+     "words": "Animaduerti saepe, Donate,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held text is Brandt's 1893 critical edition (CSEL 27) as uncorrected scan text, with line numbers and apparatus mixed into the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "title page MDCCCLXXXXIII"
+    },
+    {
+     "line": 8,
+     "words": "nothing was corrected, re-spaced or retyped"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The English translator's introduction warns that Lactantius's standing as a theologian is open to question and that he holds peculiar opinions on many points.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+     "line": 512,
+     "words": "his claims as a theologian are open to question"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "He argues that religion cannot stand if God shows neither favour nor anger, and defines anger as a movement of the mind rising to restrain sins, not a desire for revenge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7512,
+     "words": "siue igitur gratiam deo siue iram"
+    },
+    {
+     "line": 9162,
+     "words": "ira est motus aninii ad coercenda peccata insurgentis"
+    },
+    {
+     "line": 9111,
+     "words": "quae utique non est cupi"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the treatise's opening and ending, lines 6772-6965 and 9607-10111, and Harnack's and Schanz's pages on its date"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why God's anger must be argued, and three steps to truth",
+   "ref": "De ira Dei 1-2",
+   "lines": [
+    6772,
+    6965
+   ],
+   "anchor": {
+    "line": 6874,
+    "words": "autem gradua eat intellegere falaas religionea"
+   },
+   "speaker": "Lactantius to Donatus",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Truth comes from God, not philosophy's guesswork. Three steps lead to it: rejecting images, knowing the one God, then knowing his messenger. Error on anger concerns the second.",
+   "limit": "Lactantius's own argument for one reader. His verdict on the philosophers is polemic, not a report of their views in their words."
+  },
+  {
+   "id": "p2",
+   "label": "Without anger there is no religion",
+   "ref": "De ira Dei 8",
+   "lines": [
+    7421,
+    7528
+   ],
+   "anchor": {
+    "line": 7515,
+    "words": "refirenat homines conscientia"
+   },
+   "speaker": "Lactantius, quoting Lucretius and Cicero to answer Epicurus",
+   "questions": [
+    "C2.S2"
+   ],
+   "establishes": "A God who neither helps nor is angry cannot be worshipped. Fear before a God who sees thoughts restrains people. He then raises the claim that religion was invented for usefulness.",
+   "limit": "An apologist's argument. The sentences saying all religion is false voice an objection; his answer follows in the next chapters, outside these lines."
+  },
+  {
+   "id": "p3",
+   "label": "Why a good God's world holds harmful things",
+   "ref": "De ira Dei 13",
+   "lines": [
+    8384,
+    8666
+   ],
+   "anchor": {
+    "line": 8608,
+    "words": "aut uult tollere mala et"
+   },
+   "speaker": "Lactantius, quoting Stoics, Academics and Epicurus",
+   "questions": [
+    "C2.S7",
+    "C14.S1"
+   ],
+   "establishes": "The world is made for humanity; harms are allowed so that wisdom can choose between good and evil. He quotes Epicurus's dilemma about God and evil and answers it.",
+   "limit": "One writer's answer from providence and human reason. It argues about harms in general, not about a particular person's suffering."
+  },
+  {
+   "id": "p4",
+   "label": "Just anger in God and in a master of a household",
+   "ref": "De ira Dei 17-18",
+   "lines": [
+    9061,
+    9323
+   ],
+   "anchor": {
+    "line": 9150,
+    "words": "displicet, mouetur, cum id fieri uidet"
+   },
+   "speaker": "Lactantius, against Stoics and Peripatetics",
+   "questions": [
+    "C2.S2",
+    "C8.S3",
+    "C8.S7"
+   ],
+   "establishes": "Just anger corrects rather than avenges. Offending slaves, children, wives and pupils should be restrained; punishment should wait until anger cools enough to stay moderate.",
+   "limit": "One Christian rhetorician's counsel, taking slavery and household punishment for granted. It shows what he argued, not how households behaved."
+  },
+  {
+   "id": "p5",
+   "label": "Why the wicked prosper, and how God's anger ends",
+   "ref": "De ira Dei 20-21",
+   "lines": [
+    9416,
+    9606
+   ],
+   "anchor": {
+    "line": 9577,
+    "words": "deus non ture, non hostia, non"
+   },
+   "speaker": "Lactantius, answering an imagined objector",
+   "questions": [
+    "C2.S2",
+    "C14.S1",
+    "C3.S1",
+    "C4.S1"
+   ],
+   "establishes": "God delays punishment so people can change, yet punishes the incorrigible, even after death. Human anger must not last. God is appeased by amended conduct, not offerings.",
+   "limit": "His own teaching in reply to objections. It states judgement briefly and does not describe it at length."
+  },
+  {
+   "id": "p6",
+   "label": "Closing appeal: fear, love, generosity and the heart",
+   "ref": "De ira Dei 24",
+   "lines": [
+    9981,
+    10111
+   ],
+   "anchor": {
+    "line": 10089,
+    "words": "in templis, sed in corde nostro consecratus"
+   },
+   "speaker": "Lactantius",
+   "questions": [
+    "C10.S2",
+    "C2.S2"
+   ],
+   "establishes": "God is to be loved as father, revered as lord and feared as stern. Wealth should serve many, not one person's pleasure, and God is to be consecrated in the heart, not in temples.",
+   "limit": "A rhetorical ending. The line about temples comes from an argument about inner purity; it is not a rule on Christian meeting places."
+  }
+ ]
+}

@@ -57,30 +57,39 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Headings date councils by Spanish era and royal year; the first Braga heading gives era 599, the third year of King Ariamir.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "The first Braga heading gives Spanish era 599, the third year of King Ariamir. This volume's index makes that 563; a 1911 handbook gives 561.",
+   "basis": "editor",
+   "confidence": "Contested",
    "anchors": [
+    {
+     "line": 2371,
+     "words": "OCTO EPISCOPORUM HABITUM"
+    },
     {
      "line": 2372,
      "words": "TERTIO ARIAMIRIO REGIS"
+    },
+    {
+     "line": 22997,
+     "words": "«BracarenseL(n.)a.563"
+    },
+    {
+     "line": 8886,
+     "words": "Conc.  Bracarense  *  II  (I)  561",
+     "file": "denzinger_enchiridion-symbolorum-lat_bannwart1911.txt"
     }
    ]
   },
   {
    "id": "c4",
    "field": "date",
-   "statement": "The volume's index gives Saragossa I 381, Tarragona 516, Lerida 523, Braga 563, 572 and 675, Seville 590 and 618, and Merida 666.",
+   "statement": "The volume's index gives Saragossa I 381, Tarragona 516, Lerida 523, Braga II 572, Seville 590 and 618, Merida 666 and Braga III 675.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 23005,
      "words": "^Caesaraugustanum L a. 381"
-    },
-    {
-     "line": 22997,
-     "words": "«BracarenseL(n.)a.563"
     },
     {
      "line": 23061,
@@ -105,6 +114,10 @@
     {
      "line": 23043,
      "words": "^Eineritense a. 666"
+    },
+    {
+     "line": 22999,
+     "words": "(in.) a. 572"
     }
    ]
   },
@@ -141,13 +154,17 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "The first Braga council condemns teachings it ascribes to Priscillian and others. These are opponents' accounts, not the Priscillianists' own words.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "The first Braga council condemns teachings it ascribes to Priscillian, Mani and others. The bishops speak here as the sect's opponents.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 2471,
      "words": "Proposita contra Priscillianam haeresim capitula"
+    },
+    {
+     "line": 2454,
+     "words": "damnatae Priscillianae"
     }
    ]
   },
@@ -227,7 +244,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The group spans centuries: the volume's index dates Saragossa I to 381 and Saragossa III to 691, so one council's rule is not Spain's rule throughout.",
+   "statement": "The pages run, by the index, from Saragossa I (381) to Saragossa III (691), and include Narbonne, whose bishops are called Gaul's. One council's rule is not Spain's rule throughout.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -238,6 +255,10 @@
     {
      "line": 23009,
      "words": "m. a. 691"
+    },
+    {
+     "line": 4569,
+     "words": "Galliae provinciae"
     }
    ]
   },
@@ -251,6 +272,37 @@
     {
      "line": 12,
      "words": "Raw, uncorrected djvu OCR"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Some of these councils survive thinly. Footnotes say Saragossa II and Huesca are missing from all the Spanish manuscripts but one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4941,
+     "words": "Deest hoe concilium in omnibus"
+    },
+    {
+     "line": 5010,
+     "words": "Deest hoc eondliQm in reliqais"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "A 1911 handbook says a letter to Turibius condemning almost the same errors as the first Braga council, in nearly the same words, was wrongly handed down as Pope Leo's.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8925,
+     "words": "quae  hucusquc  non  recte",
+     "file": "denzinger_enchiridion-symbolorum-lat_bannwart1911.txt"
     }
    ]
   }
@@ -292,7 +344,6 @@
    },
    "speaker": "The bishops at Braga",
    "questions": [
-    "C3.S7",
     "C12.S5"
    ],
    "establishes": "Suicides, those executed for crimes and unbaptised catechumens get no commemoration at the offering or psalms; bodies are not buried inside saints' basilicas, though outside the walls is allowed if need be.",
@@ -314,8 +365,8 @@
    "questions": [
     "C7.S1"
    ],
-   "establishes": "Bishops are to tour their churches, check how clergy baptise and hold services, have catechumens learn the creed before baptism, and teach the people against idols and grave sins.",
-   "limit": "A rule for bishops in one province; it does not show how often the visits were made."
+   "establishes": "Bishops are to tour their churches, check how clergy baptise and hold services, have catechumens taught the creed in the twenty days before baptism, and teach the people against idols and grave sins.",
+   "limit": "A rule for the bishops of Gallaecia; it does not show how often the visits were made."
   },
   {
    "id": "p4",
@@ -353,7 +404,7 @@
     "C6.S5",
     "C4.S4"
    ],
-   "establishes": "Those rebaptised without compulsion spend seven years among catechumens and two among Catholics; offerings of parents who have children baptised in heresy are refused; the faithful are not to eat with the rebaptised.",
+   "establishes": "Those rebaptised without compulsion spend seven years among catechumens and two among Catholics, then rejoin communion. Catholics who have children baptised in heresy have their offerings refused. The faithful do not eat with the rebaptised.",
    "limit": "Canons 10 to 12 in this range concern other matters. One council's discipline, from its own side only."
   },
   {
@@ -361,7 +412,7 @@
    "label": "Arian clergy, relics and churches after conversion",
    "ref": "Saragossa II, canons 1-3",
    "lines": [
-    4950,
+    4926,
     4977
    ],
    "anchor": {
@@ -374,7 +425,7 @@
     "C13.S5"
    ],
    "establishes": "Converted Arian priests and deacons of holy faith and chaste life may minister after a new blessing; Arian relics are tested by fire; churches converted bishops consecrated before receiving a Catholic blessing are consecrated again.",
-   "limit": "A short ruling on how to receive converts and their holy things; it gives no Arian voice."
+   "limit": "A short ruling on how to receive converts and their holy things; it gives no Arian voice. A footnote says only one of the Spanish manuscripts has this council."
   },
   {
    "id": "p7",
@@ -390,11 +441,10 @@
    },
    "speaker": "The bishops at Seville",
    "questions": [
-    "C6.S6",
     "C8.S3"
    ],
-   "establishes": "If clergy keep outside women or slave women after warning, judges may seize the women for their own profit with the bishop's consent; where a bishop sells them, the price goes to the poor.",
-   "limit": "A letter from one council to Bishop Pegasius. It is a rule about the women's fate; the women themselves are not heard."
+   "establishes": "If clergy keep company with outside women or slave women after warning, judges may seize the women for their own profit with the bishop's consent; if a bishop sells them, the poor get the price.",
+   "limit": "A letter from one council to Bishop Pegasius; the women themselves are not heard. Footnotes show copies differ on what becomes of them; some send them to a monastery."
   },
   {
    "id": "p8",
@@ -412,7 +462,7 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "A presbyter or deacon is not to be removed without a council's hearing, since some bishops condemn untried men out of favour or hatred.",
+   "establishes": "After one bishop unjustly deposed and exiled a priest, the council bars any bishop from removing a presbyter or deacon without a council's hearing. Many, it says, condemn men unheard, some from hatred.",
    "limit": "Bishops regulating bishops after one case; it does not show that the rule was followed."
   }
  ]

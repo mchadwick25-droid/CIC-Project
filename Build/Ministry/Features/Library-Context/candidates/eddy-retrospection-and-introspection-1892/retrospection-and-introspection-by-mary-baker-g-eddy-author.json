@@ -1,0 +1,400 @@
+{
+ "schema_version": 1,
+ "work_key": "eddy-retrospection-and-introspection-1892/retrospection-and-introspection-by-mary-baker-g-eddy-author",
+ "file": "eddy_retrospection-and-introspection_1892.txt",
+ "title": "Retrospection and Introspection, by Mary Baker Eddy",
+ "row_ids": [
+  "eddy_retrospection-and-introspection_1892--retrospection-and-introspection-by-mary-baker-g-eddy-author"
+ ],
+ "work_lines": [
+  151,
+  3359
+ ],
+ "in_brief": "Mary Baker Eddy recalls episodes of her life and sets out Christian Science: the 1866 discovery, the textbook Science and Health, her church and college, and advice to students. She says personal events matter only as they illustrate her teaching, so it is her own selective account.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Mary Baker G. Eddy, author of Science and Health, and the text speaks in her first person as the discoverer and teacher of Christian Science.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40,
+     "words": "MARY BAKER G. EDDY"
+    },
+    {
+     "line": 1000,
+     "words": "No one else can drain the cup"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The book carries copyright lines for 1891 and 1892, and the title page reads Sixth Thousand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69,
+     "words": "Copyright, 1891."
+    },
+    {
+     "line": 76,
+     "words": "Copyright, 1892."
+    },
+    {
+     "line": 48,
+     "words": "SIXTH THOUSAND."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a book of short chapters mixing life recollections, poems and doctrine, ending with counsel to students on how to practise and teach.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "Voices Not Oue Own 7"
+    },
+    {
+     "line": 2589,
+     "words": "neophyte in Christian Science acts like"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "She says historic incidents and personal events are of no moment unless they illustrate the ethics of Truth, and that the human history needs to be revised.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 661,
+     "words": "Mere historic incidents and personal events"
+    },
+    {
+     "line": 669,
+     "words": "The human history needs to be revised"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "She presents herself as discoverer and founder of Christian Science, and says no other person can take that place.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2365,
+     "words": "No person can take the place of the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "She addresses a \"dear reader\" and, in the later chapters, gives rules to her own students and to Christian Scientists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 641,
+     "words": "It is well to know, dear reader"
+    },
+    {
+     "line": 2775,
+     "words": "A general rule is, that my students"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "She says the Bible was her textbook, and that Science and Health, first published in 1875, holds the complete statement of Christian Science.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 776,
+     "words": "The Bible was my text-book."
+    },
+    {
+     "line": 1206,
+     "words": "plete statement of Christian Science"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "She says manuscripts she wrote out for students are still extant, published and unpublished, and that the evil-minded would insinuate they did not originate with her.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1192,
+     "words": "Five years after taking out my first copyright"
+    },
+    {
+     "line": 1197,
+     "words": "published and unpublished manuscripts extant"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "She reports that some now name Berkeley, Hume, Emerson or German philosophers as originators of her Science; this book presents the discovery as her own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1220,
+     "words": "now declare Bishop Berkeley"
+    },
+    {
+     "line": 743,
+     "words": "that I discovered the Science of Divine Met"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The healings in the book are told by Eddy herself, some resting on what others testified or said to her, so they are her report of events.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 423,
+     "words": "Our last vestry meeting was made memorable"
+    },
+    {
+     "line": 1296,
+     "words": "At one time I was called to speak before the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "date",
+   "statement": "Her account places the discovery in Massachusetts in 1866, the textbook in 1875, the church organisation in 1879 and her ordination in 1881.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 743,
+     "words": "that I discovered the Science of Divine Met"
+    },
+    {
+     "line": 1412,
+     "words": "The charter for this church was obtained in"
+    },
+    {
+     "line": 1416,
+     "words": "call, and was ordained in 1881"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The book is written in English.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 153,
+     "words": "childhood's home I remember as one with"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held copy is a Boston printing by W. G. Nixon, marked as authorized literature of the First Church of Christ, Scientist, in Boston.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52,
+     "words": "W. G. NIXON, Publisher"
+    },
+    {
+     "line": 62,
+     "words": "THE FIRST CHURCH OF CHRIST, SCIENTIST"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held text is an uncorrected scan: chapter headings and some words are garbled, so wording should be checked against page images before quotation.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 701,
+     "words": "Krr)cr$cr)cc it)to"
+    },
+    {
+     "line": 964,
+     "words": "Foutjdatioi? Work."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "title pages and contents, lines 40-151; opening chapters and 'Emergence into Light', lines 151-740; closing chapters 'Way Marks', lines 3250-3359"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Predestination, church membership and healing",
+   "ref": "Theological Reminiscence",
+   "lines": [
+    307,
+    461
+   ],
+   "anchor": {
+    "line": 315,
+    "words": "Unconditional Election, or Predestination"
+   },
+   "speaker": "Mary Baker G. Eddy",
+   "questions": [
+    "C4.S3",
+    "C2.S6"
+   ],
+   "establishes": "Eddy tells how at twelve the doctrine of predestination troubled her into a fever, how prayer relieved it, how she joined a church while refusing that doctrine, and reports healings through her later preaching.",
+   "limit": "Her own later memory of childhood, told against her father's and pastor's theology; the Calvinist side is seen only through her."
+  },
+  {
+   "id": "p2",
+   "label": "The discovery and its terms",
+   "ref": "The Great Discovery",
+   "lines": [
+    740,
+    962
+   ],
+   "anchor": {
+    "line": 743,
+    "words": "that I discovered the Science of Divine Met"
+   },
+   "speaker": "Mary Baker G. Eddy",
+   "questions": [
+    "C2.S2",
+    "C13.S3",
+    "C5.S2a"
+   ],
+   "establishes": "She dates the discovery to 1866 after an injury, defines God as Immortal Mind without corporeality, calls Bible miracles divinely natural, and separates her teaching from Spiritualism.",
+   "limit": "A founder's retrospective account of her own discovery, written many years after it."
+  },
+  {
+   "id": "p3",
+   "label": "Evil, sickness and fear",
+   "ref": "The Great Revelation",
+   "lines": [
+    1931,
+    2073
+   ],
+   "anchor": {
+    "line": 1984,
+    "words": "declares that evil is the"
+   },
+   "speaker": "Mary Baker G. Eddy",
+   "questions": [
+    "C2.S7",
+    "C14.S1"
+   ],
+   "establishes": "Here she teaches that only God and his idea are real, that evil is the absence of Good, and that sickness is a belief rooted in fear.",
+   "limit": "Doctrinal assertion in Eddy's own terms, not an argument with named opponents."
+  },
+  {
+   "id": "p4",
+   "label": "Sin, sickness and the Evangelical churches",
+   "ref": "Sin, Sinner, and Ecclesiasticism",
+   "lines": [
+    2075,
+    2212
+   ],
+   "anchor": {
+    "line": 2080,
+    "words": "Christian Science heals sin as it heals"
+   },
+   "speaker": "Mary Baker G. Eddy",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "She answers why heal sin and sickness if only God is real, classes sin, sickness and death as illusions, and faults creeds and ritual.",
+   "limit": "Includes her sharp verdict that the Jewish religion was not spiritual; her judgement, not to be passed on as fact."
+  },
+  {
+   "id": "p5",
+   "label": "The virgin birth and the second appearing",
+   "ref": "The Human Concept",
+   "lines": [
+    2214,
+    2447
+   ],
+   "anchor": {
+    "line": 2350,
+    "words": "We do not question the authenticity of the"
+   },
+   "speaker": "Mary Baker G. Eddy",
+   "questions": [
+    "C1.S2",
+    "C3.S8"
+   ],
+   "establishes": "She affirms the narrative of the virgin birth, rejects speculation that such events will recur, and reads Jesus' second appearing as the advance of the idea of God in Christian Science.",
+   "limit": "Stated briefly within a chapter on her teaching about matter and sin."
+  },
+  {
+   "id": "p6",
+   "label": "Organising a church and then dissolving it",
+   "ref": "College and Church",
+   "lines": [
+    1366,
+    1537
+   ],
+   "anchor": {
+    "line": 1407,
+    "words": "it was voted to organize a church to"
+   },
+   "speaker": "Mary Baker G. Eddy",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "A church without a creed was voted in 1879, its members called Eddy as pastor, she later advised dissolving it, and she holds that continued organization retards growth.",
+   "limit": "Her own account of her own decisions; dissenting voices are not heard beyond her report."
+  },
+  {
+   "id": "p7",
+   "label": "Rules for healing and preaching",
+   "ref": "Exemplification",
+   "lines": [
+    3010,
+    3250
+   ],
+   "anchor": {
+    "line": 3028,
+    "words": "Christian Scientists are to \"heal the sick"
+   },
+   "speaker": "Mary Baker G. Eddy",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "She gives rules: heal the sick, take no patient still under a physician's care, read 'raise the dead' spiritually, and do not preach uninvited in another's place.",
+   "limit": "Instructions to her own followers at the time of writing; they show what she prescribed, not what was done."
+  }
+ ]
+}

@@ -10,7 +10,7 @@
   13,
   19622
  ],
- "in_brief": "Veniaminov's Russian description of the Unalaska district, printed in 1840 after his ten years there. This first part covers geography, climate, the islands one by one and their discovery, with notes on baptism, churches and early violence. The scan is rough.",
+ "in_brief": "Veniaminov's Russian description of the Unalaska district, printed in 1840 and drawn from ten years there. This first part covers climate, the discovery of the islands and each island in turn, with notes on baptism and church visits. He warns that the discovery record is confused. The scan is rough.",
  "claims": [
   {
    "id": "c1",
@@ -171,7 +171,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "On Unalaskans' abilities and character he says he followed only his own observation, partly prompted by Unalaskans. These are one outsider's judgements about a people.",
+   "statement": "On Unalaskans' character he says he used only his own observation, some traits being suggested by Unalaskans. He also watched them when tipsy, as more open then. These are one outsider's judgements.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -182,13 +182,17 @@
     {
      "line": 206,
      "words": "подсказапьт самыми Уналашкинцами"
+    },
+    {
+     "line": 212,
+     "words": "когда они быватотъ‘ навесель"
     }
    ]
   },
   {
    "id": "c10",
-   "field": "transmission",
-   "statement": "The book reports that Hieromonk Macarius baptised all the Aleuts of those parts, though he did not reach one village, and that some at Unga were baptised before him.",
+   "field": "relationship",
+   "statement": "The book says Hieromonk Macarius baptised all the local Aleuts, though he did not visit Pavlovskoye, whose people were then at Sannakh, and that a few at Unga were baptised before him.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -260,13 +264,13 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "Weighing Aleut tradition against likelihoods and objections, Veniaminov judges their coming from the west, from Asia, the surest account of their origin.",
+   "statement": "He says the Aleuts' origin can only be guessed at from their dim traditions and local signs, yet judges their coming from the west, from Asia, the surest account.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 5901,
-     "words": "востоку, хотя по предантямъ и знали, что"
+     "line": 5734,
+     "words": "какъ только по однимъ"
     },
     {
      "line": 5910,
@@ -275,6 +279,48 @@
     {
      "line": 5913,
      "words": "можеть быть принять за самое вфрное"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "The contents list general remarks on the district, among them climate and the history of its discovery; then remarks on the islands one by one; then the Pribylov islands, with extracts and tables.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19529,
+     "words": "Общий замвимия 065 Уналашкинскома"
+    },
+    {
+     "line": 19576,
+     "words": "Исторля открытя острововь"
+    },
+    {
+     "line": 19580,
+     "words": "065 островахё в5 частности"
+    },
+    {
+     "line": 19610,
+     "words": "Острова Прибылова"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "He warns that all he has on the islands' discovery is very unsatisfactory and often confused, even on main points, so its beginnings cannot be told with historical accuracy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6122,
+     "words": "какга мы имфемъ объ этомъ, весьма"
+    },
+    {
+     "line": 6125,
+     "words": "а потому не возможно съ исто"
     }
    ]
   }
@@ -302,12 +348,12 @@
    "questions": [
     "C16.S1"
    ],
-   "establishes": "He states what he saw himself over ten years, what he took from voyagers and naturalists, and how he judged Unalaskan character, and admits the notes are raw material.",
+   "establishes": "He states what he saw himself over ten years, what he took from voyagers and naturalists, and how he judged Unalaskan character, partly by watching people when tipsy. He admits the notes are raw material.",
    "limit": "His own claim about his method. It does not test the claim, and the scan is damaged in places."
   },
   {
    "id": "p2",
-   "label": "A trader remembered as the first to baptise",
+   "label": "A ship's commander remembered as the first to baptise",
    "ref": "Part I, history of the discovery of the islands",
    "lines": [
     6166,
@@ -322,15 +368,16 @@
     "C6.S9"
    ],
    "establishes": "Aleuts remembered Stepan Glotov, at Umnak from 1759, as the first visitor and the first to baptise. He baptised the son of an Umnak chief, naming him Ivan Glotov.",
-   "limit": "One remembered first baptism, by the townsman commanding a merchant's ship, weighed here to settle who discovered the islands. It does not show what the convert understood."
+   "limit": "One remembered first baptism, by the townsman commanding a merchant's ship, weighed here to settle who discovered the islands. It does not show what the convert understood.",
+   "read_with": "Line 6766, where Glotov's second visit is called terrible and destructive for the Aleuts, and line 7950, on how he reduced Umnak's people"
   },
   {
    "id": "p3",
    "label": "Violence between Russian crews and Aleuts",
    "ref": "Part I, history of the discovery of the islands",
    "lines": [
-    6752,
-    6965
+    6765,
+    6975
    ],
    "anchor": {
     "line": 6940,
@@ -338,8 +385,8 @@
    },
    "speaker": "Veniaminov, drawing on Aleut accounts and on the historian Berkh",
    "questions": [],
-   "establishes": "A crew seized women and killed Aleuts, and islanders killed them all. Another crew, on a report Veniaminov says is suspected to be invented, destroyed four Unimak villages almost entirely.",
-   "limit": "Events of the early 1760s told long afterwards. They concern ships' crews of traders and hunters, not a church mission."
+   "establishes": "A crew seized women and killed Aleuts; islanders killed them all. Another crew, told that Unimak Aleuts meant to kill them, destroyed four villages almost entirely.",
+   "limit": "Events of the early 1760s told long afterwards, about crews, not a church mission. Veniaminov says the report of a plot may have been true, though the interpreter was suspected of inventing it."
   },
   {
    "id": "p4",
@@ -358,7 +405,7 @@
     "C7.S4"
    ],
    "establishes": "At Nikolskoye a wooden chapel with altar space and dome, built in 1826 to replace a rotted one, was raised from driftwood by Aleuts themselves under a Creole's oversight.",
-   "limit": "One village building as Veniaminov records it. It shows nothing about how often or how people worshipped there."
+   "limit": "One village building as Veniaminov records it. These lines do not show how often or how people worshipped there."
   },
   {
    "id": "p5",
@@ -378,6 +425,25 @@
    ],
    "establishes": "The wooden Ascension church with bell tower, founded 1825 and consecrated 1826, had an iconostasis with gilded carved frames made by Aleuts. The settlement also had a school, hospital and orphan house.",
    "limit": "A description of one settlement in the 1830s. Some scanned figures are damaged; pupil and population counts read as 1854, impossible in an 1840 book."
+  },
+  {
+   "id": "p6",
+   "label": "A chapel on St Paul island adorned by its Aleuts",
+   "ref": "Part I, the Pribylov islands: St Paul",
+   "lines": [
+    14123,
+    14143
+   ],
+   "anchor": {
+    "line": 14130,
+    "words": "деревянная часовня’ во имя Апостоловъ"
+   },
+   "speaker": "Veniaminov",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "The main settlement on St Paul had a wooden chapel of the Apostles Peter and Paul, adorned inside with a very good iconostasis and images at the expense of the Aleuts living there.",
+   "limit": "A description of one building; the scanned year of its building is damaged. The islanders, he says, had been brought there: Aleuts, Creoles and Russians."
   }
  ]
 }

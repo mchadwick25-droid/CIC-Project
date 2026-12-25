@@ -1,0 +1,451 @@
+{
+ "schema_version": 1,
+ "work_key": "badger-nestorians-and-their-rituals-v2-1852/the-nestorians-and-their-rituals-volume-ii-badger-1852-the-r",
+ "file": "badger_nestorians-and-their-rituals-v2_1852.txt",
+ "title": "The Nestorians and their Rituals, volume II: doctrine and rites of the Church of the East (Badger, 1852)",
+ "row_ids": [
+  "badger_nestorians-and-their-rituals-v2_1852--the-rituals-and-doctrine-of-the-church-of-the-east-in-english-2"
+ ],
+ "work_lines": [
+  63,
+  20296
+ ],
+ "in_brief": "An English chaplain's 1852 account of the Church of the East's doctrine and worship, built from translated Syriac books. He writes for the Church of England, hoping to correct and reunite the Nestorians, and sets their teaching beside its Articles.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Badger sets out the doctrine, discipline and rites of the church he calls Nestorian, mostly through translated extracts, then gives whole services and texts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "from  their  standard  writings"
+    },
+    {
+     "line": 152,
+     "words": "apology  may  be  judged  necessary  for  the  publication"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The author is the Reverend George Percy Badger, an East India Company chaplain. He says the Reverend Michael Giamala helped him with the translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88,
+     "words": "REV.  GEORGE  PERCY  BADGER"
+    },
+    {
+     "line": 90,
+     "words": "Kocese  of  Bontfias"
+    },
+    {
+     "line": 143,
+     "words": "translation  the  author  has  had  the  valuable"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "Badger says he translated from the original Syriac and quoted manuscript rituals then in use among Nestorians and Chaldeans, consulting both patriarchs on difficulties.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 126,
+     "words": "of  constantly  referring  not"
+    },
+    {
+     "line": 137,
+     "words": "satisfactory  to  draw"
+    },
+    {
+     "line": 138,
+     "words": "from  the  original  Syriac"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The volume was printed in London in 1852. It reports practice of Badger's own day beside much older canons and writers, including a work by Mar Abd Yeshua dated 1298.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1852"
+    },
+    {
+     "line": 18317,
+     "words": "Written  by  Mar  Ahd  Yeshua"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Badger writes for the Church of England, hoping it will undertake to restore the Nestorians to what he holds to be the full Catholic faith and communion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 177,
+     "words": "ing  in  what  respects  their  spiritual  poverty"
+    },
+    {
+     "line": 178,
+     "words": "aid  of  our  holy  Church"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Badger is an outsider with sympathy and a verdict. He judges most of their theology good, some things erroneous, chiefly the doctrine of two persons in Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16796,
+     "words": "Most  things  in  her  theology"
+    },
+    {
+     "line": 16799,
+     "words": "except  the  doctrine"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Chapters are set under the Church of England's Articles, so the questions and order are Badger's comparison, not the church's own arrangement of its teaching.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 168,
+     "words": "here,  that  in  collating  the  doctrines"
+    },
+    {
+     "line": 4100,
+     "words": "Holy  Scripture  containeth  all  things  necessary"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Badger says few Nestorians of his day knew where they differed from other Christians, so his account of their tenets rests on their books more than on their testimony.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1655,
+     "words": "Nestorians  now  existing  few  know"
+    },
+    {
+     "line": 115,
+     "words": "from  their  standard  writings"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The book is in English, with the church's texts translated from Syriac.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 143,
+     "words": "In  the  work  of  translation"
+    },
+    {
+     "line": 138,
+     "words": "from  the  original  Syriac"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held text is scan text of the 1852 London printing. Syriac and Arabic letters come through as garbled characters, and there are frequent small errors.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Clean OCR with occasional errors"
+    },
+    {
+     "line": 6111,
+     "words": "with  the  Church  of  Rome  call  it"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "authorship",
+   "statement": "Notes at the end are headed as by an editor, who speaks of Mr. Badger in the third person and judges some Nestorian texts more harshly. These notes are not Badger's voice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20103,
+     "words": "NOTES   BY   THE    EDTTOE"
+    },
+    {
+     "line": 20219,
+     "words": "Had  Mr.  Badger  been  more  practically  acquainted"
+    },
+    {
+     "line": 20167,
+     "words": "flat  downright  heresy"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "This is the second of two volumes; the text refers back to volume one. Appendices give an index of writings and The Jewel by Abd Yeshua, metropolitan of Nisibis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8301,
+     "words": "as  has  been  mentioned  in  Vol.  I"
+    },
+    {
+     "line": 17213,
+     "words": "Drawn  up  by  Mar  Abd  Yeshua"
+    },
+    {
+     "line": 18317,
+     "words": "Written  by  Mar  Ahd  Yeshua"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Badger reports that some learned Nestorians held certain hymn extracts about relics, from one ritual, to be later additions without authority.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6484,
+     "words": "some  of  the  more  learned"
+    },
+    {
+     "line": 6486,
+     "words": "interpolations  of  a  modern  date"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Badger judges that keeping the patriarchate in one family is a comparatively recent change, since old lists show patriarchs from various countries and a 1317 synod record shows one elected.",
+   "basis": "text",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8756,
+     "words": "innovations  of  comparatively  modern  date"
+    },
+    {
+     "line": 8762,
+     "words": "former  times  the  patriarch"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "A burial rubric Badger quotes treats unbaptised infants by age: the youngest are buried by women; a six-month-old whose mother had taken communion receives one office and a priest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15285,
+     "words": "Unbaptized  children  from  one  to  seven"
+    },
+    {
+     "line": 15290,
+     "words": "one  Moutwa  shall  be  said  over  him"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "what prompted or commissioned Badger's missions and this volume: title page and preface, lines 63-182, and chapter I, lines 560-900"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Prayers and alms for the dead, but no purgatory",
+   "ref": "Chapter XXVI, on purgatory",
+   "lines": [
+    6106,
+    6166
+   ],
+   "anchor": {
+    "line": 6115,
+    "words": "whilst  they  are  repugnant  to"
+   },
+   "speaker": "Badger, quoting canons and a provincial synod from the Sinhados",
+   "questions": [
+    "C3.S5",
+    "C12.S5"
+   ],
+   "establishes": "Badger says the rituals name no purgatory, yet canons order prayers and alms for dead believers on set days, and say alms cannot help unbelievers.",
+   "limit": "Canon-law prescriptions chosen by Badger under an Anglican heading. They do not show how often families kept these days."
+  },
+  {
+   "id": "p2",
+   "label": "Martyrs' bones, grave dust and prayers to the saints",
+   "ref": "Chapter XXVI, relics and invocation of saints",
+   "lines": [
+    6413,
+    6531
+   ],
+   "anchor": {
+    "line": 6418,
+    "words": "from  the  following  extracts  it  will  be  seen"
+   },
+   "speaker": "Badger, quoting hymns and collects from the church's service books",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Service books praise power in martyrs' bones and ask Mary and the saints to pray; Badger reports that dust from holy graves was used against evil and sickness.",
+   "limit": "Liturgical poetry and one observer's report, chiefly of less learned people. Some learned Nestorians rejected one set of these hymns as additions."
+  },
+  {
+   "id": "p3",
+   "label": "Who could read the Bible in the 1840s",
+   "ref": "Chapter X, remarks",
+   "lines": [
+    4415,
+    4439
+   ],
+   "anchor": {
+    "line": 4419,
+    "words": "It  is  much  to  be  regretted"
+   },
+   "speaker": "Badger",
+   "questions": [
+    "C5.S6a",
+    "C5.S6b"
+   ],
+   "establishes": "Clergy did not object to lay reading, but few could read, manuscript Bibles were very rare, and printed Gospels brought by Badger were eagerly taken up.",
+   "limit": "One missionary's observation of his own time in Mesopotamia and Kurdistan; it says nothing certain about earlier centuries."
+  },
+  {
+   "id": "p4",
+   "label": "What the church held about the Lord's Supper",
+   "ref": "Chapter XXXII, remarks",
+   "lines": [
+    7861,
+    7909
+   ],
+   "anchor": {
+    "line": 7863,
+    "words": "The  above  extracts  most  unequivocally  prove"
+   },
+   "speaker": "Badger, quoting the liturgy's invocation and Mar Abd Yeshua",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The liturgy asks the Holy Spirit to make bread and cup Christ's body and blood, and Abd Yeshua says they are changed; Badger notes the word transubstantiation is unknown.",
+   "limit": "The quoted words are the church's; the reading of them is Badger's, who argues for agreement with Anglican teaching.",
+   "read_with": "The extracts before these remarks, from line 7781, and the discussion after them."
+  },
+  {
+   "id": "p5",
+   "label": "Confession and absolution before communion",
+   "ref": "Chapter XXIX, penance",
+   "lines": [
+    7185,
+    7214
+   ],
+   "anchor": {
+    "line": 7187,
+    "words": "Auricular  confession  is  unknown"
+   },
+   "speaker": "Badger",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Badger says would-be communicants gathered, sometimes after consulting a priest privately, and the priest read prayers of pardon over them before morning prayer.",
+   "limit": "His account of general practice in his day. A note at the end of the volume quotes a charge that confession had fallen out of use among them."
+  },
+  {
+   "id": "p6",
+   "label": "How patriarchs and bishops were chosen",
+   "ref": "Chapter XL",
+   "lines": [
+    8743,
+    8832
+   ],
+   "anchor": {
+    "line": 8743,
+    "words": "The  patriarchate  of  the  Nestorians"
+   },
+   "speaker": "Badger, quoting the preface to the acts of a synod that elected Mar Timataos in 1317",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "In Badger's day the patriarchate passed within one family, and bishops often did too; a 1317 synod record shows metropolitans and bishops electing a patriarch.",
+   "limit": "One synod's own record of one election, and Badger's report of nineteenth-century custom among one community."
+  },
+  {
+   "id": "p7",
+   "label": "Canons on whom to marry and when spouses may part",
+   "ref": "Chapter XLIII, degrees and canons",
+   "lines": [
+    13091,
+    13198
+   ],
+   "anchor": {
+    "line": 13119,
+    "words": "Separation  and  divorce  are  allowed"
+   },
+   "speaker": "Badger, summarising and quoting canons in the Sinhados",
+   "questions": [
+    "C8.S4",
+    "C8.S3"
+   ],
+   "establishes": "The canons let a man, not a woman, marry a non-Christian, list grounds for separation, give rules for absence or captivity, and require masters' permission for slaves to marry.",
+   "limit": "Church law as written, partly summarised by Badger; it does not show how it was applied, or when each rule began."
+  },
+  {
+   "id": "p8",
+   "label": "How those who could not read should pray",
+   "ref": "Chapter XXVI, a canon on private prayer",
+   "lines": [
+    6304,
+    6354
+   ],
+   "anchor": {
+    "line": 6308,
+    "words": "Hoiu the  aged,  husbandmen"
+   },
+   "speaker": "A provincial synod canon in the Sinhados, quoted by Badger",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "The aged, farmers, shepherds, sailors and the unlettered are told to pray facing east with the sign of the cross, psalm verses and the Lord's Prayer.",
+   "limit": "A rule of what should be done, from an undated synod as quoted here."
+  }
+ ]
+}

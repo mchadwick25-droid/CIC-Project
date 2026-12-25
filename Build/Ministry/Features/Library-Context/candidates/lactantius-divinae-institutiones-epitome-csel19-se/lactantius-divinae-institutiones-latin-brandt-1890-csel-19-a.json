@@ -1,0 +1,552 @@
+{
+ "schema_version": 1,
+ "work_key": "lactantius-divinae-institutiones-epitome-csel19-se/lactantius-divinae-institutiones-latin-brandt-1890-csel-19-a",
+ "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+ "title": "Lactantius, Divine Institutes and Epitome (Brandt's Latin, second scan with page 411)",
+ "row_ids": [
+  "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890--divine-institutes-csel-19-second-scan-with-page-411"
+ ],
+ "work_lines": [
+  5802,
+  54347
+ ],
+ "in_brief": "Lactantius's Latin defence and teaching of Christianity, with his shorter Epitome. He says attacks made during persecution moved him to write. This second scan is held because it has page 411. Its date is only roughly known, and whether some passages are genuine has been disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition prints these works as Lactantius's. Jerome lists the Divine Institutes, in seven books, and an Epitome among the writings of Firmianus, surnamed Lactantius.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Creator: Lactantius; edited by Samuel Brandt"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41033,
+     "words": "known also as Lactantius"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41039,
+     "words": "institutes against the nations"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is a second scan of Brandt's 1890 Latin edition (CSEL 19), held because it has page 411. The other held scan of the edition passes from page 410 to 412.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Here page 411 (Div. inst. V.3-4)"
+    },
+    {
+     "line": 32126,
+     "words": "diuin. inst. lib. V 3—4. 411"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-lat_brandt-csel19.txt",
+     "line": 16228,
+     "words": "412 Firmiani Lactanti"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The work is in Latin. Brandt's prolegomena and notes are also in Latin, and the text quotes some Greek.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 151,
+     "words": "PROLEGOMENA PARTIS PRIORIS"
+    },
+    {
+     "line": 47681,
+     "words": "qui in libris quos de prouidentia seripsit"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The held English translator says the Epitome's authorship has been questioned in modern times. He answers that Jerome expressly assigns it to Lactantius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+     "line": 482,
+     "words": "The authorship of this abridgment has been questioned"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41039,
+     "words": "institutes against the nations"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "While teaching rhetoric in Bithynia, he says, he met two attacks on Christianity: three books by a self-styled master of philosophy, two by a judge who helped start the persecution. They moved him to write.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31632,
+     "words": "ego cum in Bithynia oratorias litteras accitus"
+    },
+    {
+     "line": 31634,
+     "words": "duo extiterunt ibidem qui iacenti atque abiectae ueritati"
+    },
+    {
+     "line": 31750,
+     "words": "alius eandem materiam"
+    },
+    {
+     "line": 32139,
+     "words": "deo, suseepi hoc munus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The 1922 handbook notes that he names neither attacker, and allows only conjecture about them. Brandt's note, and others the handbook reports, take the judge to be Hierocles.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 39231,
+     "words": "Er nennt sie nicht"
+    },
+    {
+     "line": 31753,
+     "words": "alius] sc. Hierocles"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 39275,
+     "words": "Ueber die zwei Bestreiter des Christentums sind nur Vermutungen möglich"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 39280,
+     "words": "sieht man Hierokles an"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The 1922 handbook allows only a general date: begun probably about 304, Book VI before 311, the closing address to Constantine after 313. It reports other scholars' differing years.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 39267,
+     "words": "Die Abfassungszeit ist nur im"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 39271,
+     "words": "Das sechste Buch fällt noch vor das Toleranzedikt"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 39272,
+     "words": "Widmung an Constantin hat das Mailänder"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 39295,
+     "words": "gehen die Ansichlen"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "The Institutes is a seven-book defence and teaching of Christianity. The author sets its title beside manuals of civil law, and says he not only answers accusers but builds up the whole teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5961,
+     "words": "et si quidam prudentes et arbitri"
+    },
+    {
+     "line": 6033,
+     "words": "septem uolumina destinavimus"
+    },
+    {
+     "line": 32181,
+     "words": "aliut est aceusantibus respondere"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "He writes to guide the educated to wisdom and the uneducated to religion. He also means to meet outsiders with philosophers and historians they accept.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5902,
+     "words": "et docti ad ueram sapientiam dirigantur"
+    },
+    {
+     "line": 32197,
+     "words": "prius humana testimonia offerri"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "A Christian and former teacher of oratory speaks, during persecution, for the persecuted. His account of opponents and of pagan religion is that of an advocate.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5904,
+     "words": "quam illa oratoria, in qua diu uersati"
+    },
+    {
+     "line": 31633,
+     "words": "rem contigissetque ut eodem tempore dei templum"
+    },
+    {
+     "line": 35822,
+     "words": "cum nefanda perpetimur, ne uerbo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "He names Tertullian, Minucius Felix and Cyprian as earlier Latin defenders, faults Cyprian's method against Demetrianus, and cites pagan and Sibylline authorities.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31561,
+     "words": "Septimius quoque Tertullianus fuit omni"
+    },
+    {
+     "line": 32184,
+     "words": "quam Cyprianus"
+    },
+    {
+     "line": 34306,
+     "words": "sieut Trismegistus uerissime definiuit"
+    },
+    {
+     "line": 47783,
+     "words": "mortuos iudicet, Sibylla testante"
+    },
+    {
+     "line": 31558,
+     "words": "Minucius Felix non ignobilis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "genre",
+   "statement": "The Epitome, printed after the Institutes, is a one-volume shortening that the author addresses to Pentadius, whom he calls brother, at his request.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48757,
+     "words": "Quamquam Diuinarum Institutionum libri, quos iam pridem"
+    },
+    {
+     "line": 48761,
+     "words": "Pentadi frater, desideras"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Brandt says no other complete manuscript survives as old as the Bologna one, of the sixth or seventh century. The 1922 handbook ranks it with those from which passages had been cut.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 215,
+     "words": "Codices autem eiusdem"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 39712,
+     "words": "solche, in denen sie gestrichen sind"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Some manuscripts add praises of Constantine and passages on evil's origin. Brandt printed them in his notes as forgeries. The 1922 handbook says he later gave up that view, and itself defends them.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3213,
+     "words": "non Lactantii, sed falsarii esse"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 39679,
+     "words": "wollte Brandt spätere Interpolationen sehen"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 39681,
+     "words": "Ansicht aufgegeben"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 39681,
+     "words": "Das Richtige hatte schon Müller gesehen"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Footnotes of manuscript readings are mixed into the scanned text, and some running heads are misread. The held machine-corrected transcription helps check the Institutes, but leaves out the Epitome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32158,
+     "words": "BRHSPYV] 1 patrem S"
+    },
+    {
+     "line": 39412,
+     "words": "diuin. inst. lib. VI 19. 521"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt",
+     "line": 8,
+     "words": "footnote apparatus is kept inside <note> elements"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt",
+     "line": 9,
+     "words": "The Epitome is not in this file"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The 1922 handbook places the Epitome after 314. In its preface the author says he wrote the Institutes long since.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 39733,
+     "words": "Als Abfassungszeit wird die Zeit"
+    },
+    {
+     "line": 48757,
+     "words": "quos iam pridem"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a year stated by the author: the opening of Book I, lines 5800-6050; Book V, chs. 1-4, lines 31300-32250; the Epitome's preface, lines 48750-48800"
+  },
+  {
+   "field": "place",
+   "looked_in": "where he was while writing: Book V, chs. 2-4, lines 31627-32250, on his teaching in Bithynia; and the 1922 handbook, section 755, lines 39225-39305, which says he was no longer in Nicomedia when he worked on Book V"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Two attackers in Bithynia and his reply to them",
+   "ref": "Book V, chs. 2-3",
+   "lines": [
+    31627,
+    32134
+   ],
+   "anchor": {
+    "line": 31632,
+    "words": "ego cum in Bithynia oratorias litteras accitus"
+   },
+   "speaker": "Lactantius, reporting and answering the two attackers",
+   "questions": [
+    "C5.S3a",
+    "C1.S2",
+    "C13.S3"
+   ],
+   "establishes": "He reports a judge's charges that scripture contradicts itself and that Apollonius equalled or outdid Christ's wonders. He answers that Christ is believed God because the prophets foretold what was seen in him.",
+   "limit": "We hear the judge's arguments here only through the man answering him, who also mocks both attackers."
+  },
+  {
+   "id": "p2",
+   "label": "Why he wrote and how to argue with outsiders (page 411)",
+   "ref": "Book V, ch. 4",
+   "lines": [
+    32136,
+    32250
+   ],
+   "anchor": {
+    "line": 32139,
+    "words": "deo, suseepi hoc munus"
+   },
+   "speaker": "Lactantius",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "He says he set out to refute all accusers at once. Cyprian, he argues, should have met an unbeliever with philosophers and historians before scripture.",
+   "limit": "One author's view of method and of Cyprian. The passage includes page 411, missing from the other held scan."
+  },
+  {
+   "id": "p3",
+   "label": "Equality before God, and slaves and masters",
+   "ref": "Book V, chs. 14-15",
+   "lines": [
+    34120,
+    34493
+   ],
+   "anchor": {
+    "line": 34369,
+    "words": "omnibus aequitatem uirtutemque largitur"
+   },
+   "speaker": "Lactantius",
+   "questions": [
+    "C8.S3",
+    "C10.S1"
+   ],
+   "establishes": "God made all equal, he says. Asked about slaves and masters among Christians, he grants that bodily condition differs, but says they hold and call their slaves brothers in spirit and fellow servants in religion.",
+   "limit": "One author's statement of what Christians professed. It is not evidence of how households actually treated their slaves."
+  },
+  {
+   "id": "p4",
+   "label": "Religion cannot be forced",
+   "ref": "Book V, chs. 19-20",
+   "lines": [
+    35280,
+    35893
+   ],
+   "anchor": {
+    "line": 35408,
+    "words": "non est opus ui et iniuria"
+   },
+   "speaker": "Lactantius, addressing persecutors",
+   "questions": [
+    "C11.S6",
+    "C9.S2"
+   ],
+   "establishes": "He says religion cannot be compelled, invites pagan priests to argue instead, and says religion is defended by dying, not killing, leaving vengeance to God.",
+   "limit": "Written by one of the persecuted about force used on them. It does not show what Christians later did with power."
+  },
+  {
+   "id": "p5",
+   "label": "Who should receive help, and works of mercy",
+   "ref": "Book VI, chs. 11-12",
+   "lines": [
+    38914,
+    39783
+   ],
+   "anchor": {
+    "line": 39233,
+    "words": "liberalitatis officium est egentes atque inutiles alere"
+   },
+   "speaker": "Lactantius, answering Cicero",
+   "questions": [
+    "C10.S2",
+    "C10.S4"
+   ],
+   "establishes": "Give to those who cannot repay: feed the poor, ransom captives, protect widows and orphans, tend the sick, and bury strangers and the poor. God, he says, promises to forgive sins in return for mercy.",
+   "limit": "Moral teaching and argument with Cicero. It does not show how much was given or how it was organised."
+  },
+  {
+   "id": "p6",
+   "label": "Killing, the games, exposed infants and the theatre",
+   "ref": "Book VI, ch. 20",
+   "lines": [
+    41313,
+    41751
+   ],
+   "anchor": {
+    "line": 41512,
+    "words": "ita neque militare iusto licebit"
+   },
+   "speaker": "Lactantius",
+   "questions": [
+    "C9.S4",
+    "C8.S5",
+    "C12.S1"
+   ],
+   "establishes": "He forbids a just man to kill, to serve as a soldier or to bring a capital charge, condemns exposing infants, and tells Christians to avoid all public shows.",
+   "limit": "One teacher's strict rule. It does not show that Christians of his time all kept it."
+  },
+  {
+   "id": "p7",
+   "label": "Punishment by fire and the waiting of souls",
+   "ref": "Book VII, ch. 21",
+   "lines": [
+    47333,
+    47446
+   ],
+   "anchor": {
+    "line": 47440,
+    "words": "putet animas post mortem protinus iudicari"
+   },
+   "speaker": "Lactantius",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S5"
+   ],
+   "establishes": "Souls are not judged straight after death but held in one common custody. At the judgment divine fire tries even the just, and burns the wicked for ever without using up their bodies.",
+   "limit": "His own teaching, for which he points to holy writings and the poets. It is not a church ruling. The testing fire here belongs to the last judgment, not the time of waiting."
+  },
+  {
+   "id": "p8",
+   "label": "The thousand-year reign after the judgment",
+   "ref": "Book VII, ch. 24",
+   "lines": [
+    47783,
+    48141
+   ],
+   "anchor": {
+    "line": 47795,
+    "words": "mille annos inter homines uersabitur"
+   },
+   "speaker": "Lactantius, quoting the Sibyl and a poet",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "He expects God's Son to judge, raise the just, and rule among people for a thousand years, with the prince of demons chained, some nations left in lasting subjection, and the earth made fruitful.",
+   "limit": "One author's expectation, leaning on verses of the Sibyls and of a poet, whose lines are Virgil's. The Greek lines are badly garbled in this scan."
+  }
+ ]
+}

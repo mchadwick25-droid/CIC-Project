@@ -1,0 +1,496 @@
+{
+ "schema_version": 1,
+ "work_key": "maruta-of-maipherqat-de-sancta-nicaena-synodo-syri/de-sancta-nicaena-synodo-the-syriac-texts-on-the-council-of",
+ "file": "maruta-of-maipherqat_de-sancta-nicaena-synodo-syrische-texte-deu_braun1898.txt",
+ "title": "Syriac texts on the Council of Nicaea attributed to Marutha of Maipherqat (Braun's German translation)",
+ "row_ids": [
+  "maruta-of-maipherqat_de-sancta-nicaena-synodo-syrische-texte-deu_braun1898--syriac-nicene-dossier-german-2",
+  "maruta-of-maipherqat_de-sancta-nicaena-synodo-syrische-texte-deu_braun1898--syriac-nicene-dossier-german"
+ ],
+ "work_lines": [
+  153,
+  6978
+ ],
+ "in_brief": "Braun's 1898 German translation of Syriac material about Nicaea, with a letter and canons in Marutha's name. The letter answers Catholicos Isaac of Seleucia-Ctesiphon. Braun doubts the letter and calls the 73 canons not genuine Nicene ones, though he links their transmission to Marutha. The held file stops within canon 54.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Braun's book gathers Syriac material on Nicaea: a council account, bishop list, a letter of Constantine, a letter in Marutha's name and canons, preceded by Braun's long introduction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1069,
+     "words": "I. Bruchstücke der griechisch-nicänischen Kanonen"
+    },
+    {
+     "line": 1083,
+     "words": "VI. Kanonen des Maruta"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Braun translated an undated Rome copy of a Mosul manuscript with disordered, partly lost loose leaves. The copy has many gaps, and the order of the pieces is Braun's reconstruction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1013,
+     "words": "geworfenen Trümmer einer Kanonensammlung"
+    },
+    {
+     "line": 1060,
+     "words": "uns nun ein wüstes Durcheinander"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "This held file stops in mid-sentence within canon 54. The text announces 73 canons, and Braun's contents add a creed explanation; canons after 54 and that explanation are not in it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6942,
+     "words": "seinen Namen und (hinter)lege sie in der Gemeinschaft"
+    },
+    {
+     "line": 4414,
+     "words": "Im Folgenden schreiben wir die 73 Kanonen"
+    },
+    {
+     "line": 1086,
+     "words": "VII. Das Nicäno-Konstantinopolitanische Symbolum mit seiner"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "German translation by Oscar Braun, Münster 1898. Square brackets mark his restorations of gaps, round brackets words he supplied for omissions or sense. Notes under each canon report variants from other versions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 203,
+     "words": "HANDSCHRIFT DER PROPAGANDA ZU ROM"
+    },
+    {
+     "line": 1875,
+     "words": "hätte ersetzen lassen. Die zahlreichen Lücken"
+    },
+    {
+     "line": 1907,
+     "words": "der einzelnen Kanonen angegebenen Varianten"
+    },
+    {
+     "line": 215,
+     "words": "MÜNSTER i. W."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The heading above the letter says Marutha translated the canons from Greek into Syriac at Isaac's request. What is held here is Braun's German.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2636,
+     "words": "Es folgen die Kanonen der Synode der 318"
+    },
+    {
+     "line": 1870,
+     "words": "war ich bemüht, denselben möglichst wörtlich"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "A later Syriac book catalogue, which Braun quotes, says Marutha, bishop of Maipherqat, translated the canons of the 318 fathers and wrote the council's history.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 261,
+     "words": "Idem transtulit et Canones"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "authorship",
+   "statement": "Braun doubts the letter's authenticity, rejects the Constantine and Helena history, and denies that the creed explanation can be Marutha's.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1388,
+     "words": "Doch ist auch die Echtheit dieses Stückes"
+    },
+    {
+     "line": 1316,
+     "words": "Die Echtheit dieses Stückes ist deshalb wohl"
+    },
+    {
+     "line": 1858,
+     "words": "VII. Die Erklärung des nicäno-constantinopolitanischen"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Braun calls the 73 canons not genuine Nicene ones, yet links their transmission to Marutha. He thinks Marutha may have drawn them from Antiochene practice and presented them as Nicene to win acceptance.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1399,
+     "words": "unechten Kanonen, die wir im Folgenden"
+    },
+    {
+     "line": 1847,
+     "words": "und durch eine pia fraus, um die Annahme"
+    },
+    {
+     "line": 1855,
+     "words": "Ich möchte deshalb immerhin die Überlieferung"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "Braun puts 489 as the latest possible date for the Syriac canons. Hefele, whom he answers, had placed some, known from Arabic versions, in the sixth or tenth century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1730,
+     "words": "für die nicänische Echtheit seiner Kanonen eintrat"
+    },
+    {
+     "line": 1731,
+     "words": "wenigstens in das sechste, Kanon"
+    },
+    {
+     "line": 1743,
+     "words": "scheint mir der äusserst mögliche Termin"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "The letter presents itself as Marutha's answer to Catholicos Isaac of Seleucia-Ctesiphon, who had asked for certain canons and was troubled by disordered church ranks and neglected canons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2636,
+     "words": "Es folgen die Kanonen der Synode der 318"
+    },
+    {
+     "line": 2668,
+     "words": "und du bekümmert"
+    },
+    {
+     "line": 4090,
+     "words": "derjenigen Kanonen aber, die du bezeichnet"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The letter addresses Isaac, and says not all the canons are needed in the Persian empire, since the king and many people there are not Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2641,
+     "words": "Brief des Maruta an Mar Isaak"
+    },
+    {
+     "line": 4086,
+     "words": "Unterthanen Christen. Im Perserreiche dagegen"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Braun reports from the acts of Isaac's synod, 410, that Marutha read out canons and the bishops agreed to accept them. He allows these may have been the twenty genuine Greek canons.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 858,
+     "words": "Reihe persischer Bischöfe am ersten Schebat"
+    },
+    {
+     "line": 864,
+     "words": "verliest nun aber Maruta sogleich"
+    },
+    {
+     "line": 1397,
+     "words": "oder auch, Porphyrios habe die 20 echten"
+    },
+    {
+     "line": 4988,
+     "words": "Synode des Isaak (i. J. 410)"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The canons speak as the general synod, looking from Roman territory towards \"our Christian brothers there\" in Persia. Seleucia may create metropolitans, so that pagans get no pretext to persecute those Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4689,
+     "words": "Patriarch Metropoliten zu creiren"
+    },
+    {
+     "line": 4692,
+     "words": "wand gegen unsere dortigen christlichen Brüder"
+    },
+    {
+     "line": 4696,
+     "words": "Wir thun es ja um der Ruhe"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "Braun notes that Constantine's letter already stands in Socrates and Gelasius, and that the Egyptian Arabic canon collection, in his view, reworks this Syriac one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1196,
+     "words": "III. Diese Sacra Constantins hat bereits Sokrates"
+    },
+    {
+     "line": 1602,
+     "words": "Das gegenseitige Verhältnis dieser beiden"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The manuscript also holds the last six of the twenty genuine Nicene canons, very badly preserved. Braun describes that Syriac version in a paragraph; the canons he prints are the other set.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2005,
+     "words": "Von den echten nicänischen Kanonen sind nur die letzten"
+    },
+    {
+     "line": 4414,
+     "words": "Im Folgenden schreiben wir die 73 Kanonen"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Before Braun's find, Hefele explained the 73 canons differently: Marutha probably translated a manuscript in which later canons already passed as Nicene by a copying mistake.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 23325,
+     "words": "lated seventy-three canons, supposed to be Nicene",
+     "file": "hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt"
+    },
+    {
+     "line": 23327,
+     "words": "above, which contained various collections of canons falsely",
+     "file": "hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Braun's introduction, lines 244-1925, and the letter's heading and opening, lines 2634-2700, for where the Syriac text was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The scarred fathers of Nicaea and Constantine",
+   "ref": "Braun's part D, the story of the council",
+   "lines": [
+    3824,
+    3907
+   ],
+   "anchor": {
+    "line": 3824,
+    "words": "Es war kein Bischof unter jenen 318"
+   },
+   "speaker": "The narrator of the Syriac account",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "This account says all but eleven of the 318 fathers bore scars from the heretics, and that Constantine bowed to Thomas of Marash, kissed his maimed places, and did likewise with each of the others.",
+   "limit": "Braun judges the history this belongs to not genuine and calls it legend. Brackets mark gaps he filled, partly from another version."
+  },
+  {
+   "id": "p2",
+   "label": "Canons the apostles were said to have set",
+   "ref": "Letter to Isaac, on the canons of the apostles",
+   "lines": [
+    4276,
+    4377
+   ],
+   "anchor": {
+    "line": 4276,
+    "words": "Weil wir [nun aber] beginnen, die Kanonen"
+   },
+   "speaker": "The letter in Marutha's name",
+   "questions": [
+    "C7.S6",
+    "C7.S4",
+    "C7.S8"
+   ],
+   "establishes": "Among what the letter lists as apostolic are readings, offering on Sunday, Wednesday and Friday, prayer to the east, Nativity, Epiphany, the forty-day fast, Pascha, Ascension and three grades of ministry.",
+   "limit": "It shows what this Syriac dossier attributed to the apostles, not what the apostles did. Parts are badly preserved, and Braun doubts the letter."
+  },
+  {
+   "id": "p3",
+   "label": "How to receive those from other groups",
+   "ref": "Canon 1",
+   "lines": [
+    4414,
+    4576
+   ],
+   "anchor": {
+    "line": 4416,
+    "words": "1. Über die Häresioten und die Ordnung"
+   },
+   "speaker": "The canons, speaking as the general synod",
+   "questions": [
+    "C6.S5",
+    "C11.S7"
+   ],
+   "establishes": "Marcionites, Manichaeans and others are counted with pagans and need baptism. Arians, still counted Christian, are anointed and their clergy drop one grade; Audians, Cathars and Timotheans need only prayer and absolution.",
+   "limit": "Presented as Nicaea's will, but Braun calls these canons not genuine. The footnotes report other versions that differ."
+  },
+  {
+   "id": "p4",
+   "label": "Four patriarchs, Rome first, and Seleucia's rank",
+   "ref": "Canons 2 to 8",
+   "lines": [
+    4578,
+    4958
+   ],
+   "anchor": {
+    "line": 4582,
+    "words": "Es ist der Wille auf der allgemeinen Synode"
+   },
+   "speaker": "The canons, speaking as the general synod",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Four patriarchs, with Rome holding power over the rest. Seleucia may create metropolitans so Christians in Persia are not accused, but no great synod may meet there, nor canons be made without the patriarch.",
+   "limit": "A claim about church order set in the mouth of Nicaea, in canons Braun calls not genuine. He finds the closing words on Peter's place unclear and compares other versions."
+  },
+  {
+   "id": "p5",
+   "label": "Choosing a bishop, buying orders, one bishop per city",
+   "ref": "Canons 16 to 18",
+   "lines": [
+    5228,
+    5335
+   ],
+   "anchor": {
+    "line": 5228,
+    "words": "16. Wie ein Bischof aufgestellt werden soll"
+   },
+   "speaker": "The canons, speaking as the general synod",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "No bishop names his successor; one is sought among clergy, monks or laity for learning and conduct, even a stranger. Ordaining for gifts deposes both sides. Each city has one bishop, each village one priest.",
+   "limit": "Rules as this dossier states them, not proof of practice. Square brackets in canon 16 mark words Braun prints as restored."
+  },
+  {
+   "id": "p6",
+   "label": "Interest, Jews, and marriage with outsiders",
+   "ref": "Canons 19 and 20",
+   "lines": [
+    5337,
+    5396
+   ],
+   "anchor": {
+    "line": 5337,
+    "words": "19. Über Zins und [Wuchervertrag]"
+   },
+   "speaker": "The canons, speaking as the general synod",
+   "questions": [
+    "C10.S5",
+    "C11.S1",
+    "C8.S4"
+   ],
+   "establishes": "Clergy may not lend at interest or keep fellowship or friendship with Jews. Christian men may marry women of any people, but daughters may not be given to them, lest they leave Christianity.",
+   "limit": "Braun marks the word on fellowship with Jews as doubtful and brackets restored words. A rule against ties with Jews, not a report of daily relations."
+  },
+  {
+   "id": "p7",
+   "label": "Divorce, second wives and mixed marriage",
+   "ref": "Canons 32 to 35",
+   "lines": [
+    5898,
+    6054
+   ],
+   "anchor": {
+    "line": 5898,
+    "words": "32. Über diejenigen, welche ihre Weiber"
+   },
+   "speaker": "The canons, speaking as the general synod",
+   "questions": [
+    "C8.S4",
+    "C7.S5",
+    "C4.S4"
+   ],
+   "establishes": "Penalties for putting away wives, taking two, or giving daughters to unbelievers. A wife falsely accused may leave and marry another believer. Those who fell away through pagan marriage do seven years' penance before absolution.",
+   "limit": "Rules, not proof of practice. Canon 32 as Braun prints it speaks of a wife dismissed for adultery; his footnote reports other versions reading 'except for adultery'. Some words are restored from another version."
+  },
+  {
+   "id": "p8",
+   "label": "Hospices and deaconesses",
+   "ref": "Canons 36 to 41",
+   "lines": [
+    6055,
+    6269
+   ],
+   "anchor": {
+    "line": 6055,
+    "words": "36. Über die Xenodochien"
+   },
+   "speaker": "The canons, speaking as the general synod",
+   "questions": [
+    "C10.S4",
+    "C6.S6",
+    "C8.S2"
+   ],
+   "establishes": "All cities are to have a hospice for the poor and sick, run by a monk. City churches are to have sisters; chosen women, especially past sixty, become deaconesses for baptism only.",
+   "limit": "Prescriptions, not a record of what existed. The canons between these two concern bishops, clergy and monastery heads."
+  }
+ ]
+}

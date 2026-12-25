@@ -1,0 +1,518 @@
+{
+ "schema_version": 1,
+ "work_key": "collectio-avellana-epistulae-imperatorum-pontificu/collectio-avellana-ii-justinian-s-letters-and-edicts-to-rome",
+ "file": "collectio-avellana_epistulae-imperatorum-pontificum-v2-lat_guenther1898.txt",
+ "title": "Avellana Collection, letters 105-244: Hormisda's correspondence, with Justinian's letters",
+ "row_ids": [
+  "collectio-avellana_epistulae-imperatorum-pontificum-v2-lat_guenther1898--avellana-ii-justinian-letters"
+ ],
+ "work_lines": [
+  723,
+  17028
+ ],
+ "in_brief": "Part II of a collection of church and imperial papers, in Latin with some Greek. Its letters 105-243 mostly concern the break between Rome and Constantinople and its mending, 514-521, including Justinian's letters to Pope Hormisda under the emperor Justin. Letter 244, on the high priest's gems, is a later addition. Vigilius's ruling on the Three Chapters is in part I.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "caution",
+   "statement": "Guenther makes epistles 105-243 Pope Hormisda's correspondence of 514-521. Vigilius's ruling on the Three Chapters, epistle 83, stands in part I, not here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "collectio-avellana_epistulae-imperatorum-pontificum-pars1-lat_guenther1895-csel35.txt",
+     "line": 618,
+     "words": "quintam denique epp. 105—243"
+    },
+    {
+     "file": "collectio-avellana_epistulae-imperatorum-pontificum-pars1-lat_guenther1895-csel35.txt",
+     "line": 591,
+     "words": "recentissima cum sit ep. 83, Uigilii papae constitutum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Many hands wrote these letters, among them Pope Hormisda, the emperor Justin, Justinian, eastern bishops, Roman envoys and an African bishop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6014,
+     "words": "IUSTINUS AUGUSTUS HORMISDAE PAPAE."
+    },
+    {
+     "line": 6487,
+     "words": "HORMISDA IUSTINIANO."
+    },
+    {
+     "line": 7855,
+     "words": "SUGGESTIO DIOSCORI DIACONI."
+    },
+    {
+     "line": 12476,
+     "words": "EXEMPLUM RELATIONIS POSSESSORIS EPISCOPI AFRI."
+    },
+    {
+     "line": 9910,
+     "words": "EXEMPLUM RELATIONIS EPIPHANII EPISCOPI CONSTANTINOPOLITANI."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Justinian writes here to Hormisda while another man, Justin, is emperor. One heading calls him count (comes), another an illustrious man (vir illustris).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6014,
+     "words": "IUSTINUS AUGUSTUS HORMISDAE PAPAE."
+    },
+    {
+     "line": 6425,
+     "words": "domnus etenim noster inuictissimus imperator"
+    },
+    {
+     "line": 7620,
+     "words": "PAPAE URBIS ROMAE IUSTINIANUS COMES."
+    },
+    {
+     "line": 15114,
+     "words": "EXEMPLUM EPISTOLAE IUSTINIANI UIRI ILLUSTRIS."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Guenther dates epistles 105-243 to 514-521. His notes on individual letters place Justinian's, for example numbers 147 and 243, between 518 and 520.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "collectio-avellana_epistulae-imperatorum-pontificum-pars1-lat_guenther1895-csel35.txt",
+     "line": 618,
+     "words": "quintam denique epp. 105—243"
+    },
+    {
+     "line": 6434,
+     "words": "143 et 146)'a. 518 die 7 Sept."
+    },
+    {
+     "line": 15139,
+     "words": "Dat. a. 520 post diem 9 Sept."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The letters mostly deal with healing the break between Rome and Constantinople. In 518 Justinian tells the pope that much is settled and that only the name of Acacius still needs agreement.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6466,
+     "words": "de nomine tantummodo Acacii"
+    },
+    {
+     "line": 10235,
+     "words": "dissensio, quae erat inter uenerabiles ecclesias Romanam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The volume holds letters and other papers: envoys' reports, instructions given to envoys, signed statements of faith and petitions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7147,
+     "words": "INDICULUS QUEM ACCEPERUNT LEGATI NOSTRI"
+    },
+    {
+     "line": 7244,
+     "words": "EXEMPLUM LIBELLI IOHANNIS EPISCOPI CONSTANTINOPOLITANI."
+    },
+    {
+     "line": 7855,
+     "words": "SUGGESTIO DIOSCORI DIACONI."
+    },
+    {
+     "line": 12981,
+     "words": "EXEMPLAR PRECUM."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Each item has its own addressee. Many go to or from the pope, who also writes to the empress Euphemia. A petition from eastern clergy is addressed to the emperor Justin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7033,
+     "words": "HORMISDA EUFIMIAE AUGUSTAE."
+    },
+    {
+     "line": 12984,
+     "words": "DEO AMABILI AC PIISSIMO IMPERATORI"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "With so much written by or to the pope, Rome's side is heard very fully. Opponents such as the Scythian monks are also described through hostile words.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "collectio-avellana_epistulae-imperatorum-pontificum-pars1-lat_guenther1895-csel35.txt",
+     "line": 618,
+     "words": "quintam denique epp. 105—243"
+    },
+    {
+     "line": 12630,
+     "words": "quorundam Scytharum, qui monachos praeferebant specie non"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The edition's text is mainly Latin, with some Greek. A Roman envoy reports sending copies of the Constantinople bishop's statement in both Greek and Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5963,
+     "words": "προείπομεν, καὶ ἄρτι πάλιν λέγω"
+    },
+    {
+     "line": 8002,
+     "words": "cuius exemplaria et graece et latine"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Otto Guenther's critical edition, CSEL 35, part II, printed in 1898, with letters 105-244, appendices and indexes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 605,
+     "words": "EPISTVLAE CV—CCXXXXIIIJ. APPENDICES. INDICES."
+    },
+    {
+     "line": 631,
+     "words": "OTTO GVENTHER"
+    },
+    {
+     "line": 642,
+     "words": "MDCCCLXXXXVIII."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Guenther says more than two hundred letters of the whole collection survive only in it. For most he must restore the text from one manuscript, Vatican Latin 3787, of the early eleventh century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "collectio-avellana_epistulae-imperatorum-pontificum-pars1-lat_guenther1895-csel35.txt",
+     "line": 589,
+     "words": "earum epistularum plus"
+    },
+    {
+     "file": "collectio-avellana_epistulae-imperatorum-pontificum-pars1-lat_guenther1895-csel35.txt",
+     "line": 639,
+     "words": "Uatie. lat. 3787 saec. XI ineuntis."
+    },
+    {
+     "file": "collectio-avellana_epistulae-imperatorum-pontificum-pars1-lat_guenther1895-csel35.txt",
+     "line": 3292,
+     "words": "Auellanae editori ex unius codicis V scriptura"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Guenther concludes the collection was probably made at Rome in the sixth century, not long after Vigilius, as historical raw material for private use. He sends readers to his separate 1896 study.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "collectio-avellana_epistulae-imperatorum-pontificum-pars1-lat_guenther1895-csel35.txt",
+     "line": 593,
+     "words": "concludendum uidetur collectionem saeculo etiam"
+    },
+    {
+     "file": "collectio-avellana_epistulae-imperatorum-pontificum-pars1-lat_guenther1895-csel35.txt",
+     "line": 599,
+     "words": "uidetur eam nihil esse nisi siluam quandam"
+    },
+    {
+     "line": 660,
+     "words": "quem inscripsi Avellana-Studiem"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Number 244, Epiphanius of Constantia on the twelve gems of the high priest, is a Latin version of a Greek work, broken off at the end. Guenther judges it a later addition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "collectio-avellana_epistulae-imperatorum-pontificum-pars1-lat_guenther1895-csel35.txt",
+     "line": 620,
+     "words": "quae enim restat ep. 244 de duodecim gemmis"
+    },
+    {
+     "line": 15146,
+     "words": "ab Epiphanio Constantiae episcopo Graece conscriptus"
+    },
+    {
+     "line": 15150,
+     "words": "in codice V eiusque propagine tradita atque in fine mutilata"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The file is raw scan text: page heads, line numbers and the editor's notes on manuscript readings run into the letters. Check wording against the printed page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6429,
+     "words": "1 tua V: una g? scenciens V"
+    },
+    {
+     "line": 6459,
+     "words": "Epist. CXXXXVI 4 — CXXXXVIII 1."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Letter 231, against the Scythian monks, also survives in another version among the writings of John Maxentius. Guenther says his tract answering it repeats most of the letter almost word for word.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "collectio-avellana_epistulae-imperatorum-pontificum-pars1-lat_guenther1895-csel35.txt",
+     "line": 4880,
+     "words": "autem omnino $3 aliam prae se ferre recensionem"
+    },
+    {
+     "file": "collectio-avellana_epistulae-imperatorum-pontificum-pars1-lat_guenther1895-csel35.txt",
+     "line": 4894,
+     "words": "quem tractatum ut redar"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Some letters also stand in the Spanish canon collection, with differences. In letter 236 its copies add that the Spirit proceeds from Father and Son; Guenther prints the text without this.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13888,
+     "words": "proprium spiritus sancti ut de patre et filio procederet"
+    },
+    {
+     "line": 7257,
+     "words": "extat 4n collectione Hispana"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "part I prolegomena, opening pages (lines 526-663); part II letter headings and the passages cited"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Justinian asks the pope to come and finish the reunion",
+   "ref": "Ep. 147",
+   "lines": [
+    6420,
+    6485
+   ],
+   "anchor": {
+    "line": 6466,
+    "words": "de nomine tantummodo Acacii"
+   },
+   "speaker": "Justinian, writing to Pope Hormisda",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Justinian presents the new emperor as eager for church unity, says the name of Acacius remains to be settled, and asks Hormisda to come to Constantinople or, if delayed, to send suitable clergy.",
+   "limit": "An official of Justin writing as a partisan of reunion in 518. It shows what he asks and claims, not how the East at large thought.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p2",
+   "label": "A papal envoy reports the reunion at Constantinople",
+   "ref": "Ep. 167",
+   "lines": [
+    7855,
+    8098
+   ],
+   "anchor": {
+    "line": 7990,
+    "words": "sumus. dicitis haec uera esse: facite, et nos sequimur."
+   },
+   "speaker": "Dioscorus, Roman deacon and envoy, reporting to Hormisda",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "The envoys refuse to debate; the statement is read before emperor and senate; some senators, calling themselves laymen, urge the bishops to act; names are struck from the church lists; large crowds take communion.",
+   "limit": "One envoy's report to his own pope, from the winning side. Speeches are as he recalls them, and it covers Constantinople and his journey, not the whole East.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p3",
+   "label": "The bishop of Constantinople signs Rome's statement",
+   "ref": "Ep. 159",
+   "lines": [
+    7244,
+    7418
+   ],
+   "anchor": {
+    "line": 7303,
+    "words": "haec quae dicta sunt, rerum probantur effectibus, quia in"
+   },
+   "speaker": "John, bishop of Constantinople",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "John quotes Christ's words to Peter, says the true faith is always kept unspoiled at the apostolic see, anathematizes Acacius among others, and counts the churches of old and new Rome as one.",
+   "limit": "A formal statement made as the price of reunion, in 519. Ep. 167 says he first tried to recast it as a letter; it does not show free opinion across the East.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p4",
+   "label": "Justinian urges unity without persecution or bloodshed",
+   "ref": "Ep. 196",
+   "lines": [
+    10087,
+    10175
+   ],
+   "anchor": {
+    "line": 10113,
+    "words": "de sanguine, quam deus noster regendam commisit, ac non"
+   },
+   "speaker": "Justinian, writing to Hormisda",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "He says many easterners cannot be forced, even by steel and fire, to condemn bishops who died after Acacius; he asks the pope to condemn only the authors and win people by priestly patience.",
+   "limit": "A plea in one political difficulty in 520, not a general teaching on toleration. The same letter also presses the pope to accept the wording that Christ is 'one in the Trinity'."
+  },
+  {
+   "id": "p5",
+   "label": "Justinian presses for a final answer and an end to dispute",
+   "ref": "Ep. 235",
+   "lines": [
+    13648,
+    13715
+   ],
+   "anchor": {
+    "line": 13711,
+    "words": "esse salui firmata concordia. nos etenim finitis capitulis, de"
+   },
+   "speaker": "Justinian, writing to Hormisda",
+   "questions": [
+    "C6.S7",
+    "C6.S2"
+   ],
+   "establishes": "He calls on the pope to prove himself Peter's successor by securing concord, and says that once these points are settled no further religious controversy will be tolerated in the state.",
+   "limit": "Justinian's own pressure and promise, as Justin's subordinate. It is not a law and does not show what was afterwards enforced. The clause on Peter has a gap that the editor fills.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p6",
+   "label": "Hormisda is asked about Faustus on grace and answers",
+   "ref": "Ep. 230-231",
+   "lines": [
+    12476,
+    12832
+   ],
+   "anchor": {
+    "line": 12805,
+    "words": "limitetur? de arbitrio tamen libero et gratia dei quid Romana"
+   },
+   "speaker": "Possessor, an African bishop; then Hormisda",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Hormisda says Faustus is not among the fathers who can settle doctrine. Scripture, councils and the fathers' rules bound the faith; on free will and grace he points to Augustine and church archives.",
+   "limit": "One pope's reply in 520, made while attacking the Scythian monks. It refers the reader elsewhere and does not itself set out a teaching on grace. Another version of the letter exists."
+  },
+  {
+   "id": "p7",
+   "label": "Hormisda states the Trinity briefly to Justinian",
+   "ref": "Ep. 206",
+   "lines": [
+    10700,
+    10746
+   ],
+   "anchor": {
+    "line": 10721,
+    "words": "trinitas pater et filius et spiritus sanctus deus unus est."
+   },
+   "speaker": "Hormisda, writing to Justinian",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "He says Father, Son and Holy Spirit are one God with an undivided substance, each person keeping what is its own, and warns against new wording.",
+   "limit": "A short, deliberately reserved statement in a letter of 520; fuller treatment is put off until the promised embassy. Guenther says the Justinian letter it answers is lost."
+  },
+  {
+   "id": "p8",
+   "label": "Hormisda explains the Trinity and Christ to the emperor",
+   "ref": "Ep. 236",
+   "lines": [
+    13717,
+    14056
+   ],
+   "anchor": {
+    "line": 13858,
+    "words": "patrem et filium et spiritum sanctum, indistinetam distincte"
+   },
+   "speaker": "Hormisda, writing to the emperor Justin",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "He holds that the councils and Leo have already settled the matter: one God, with what is proper to each person kept; one Christ, both God and man, his two natures united without confusion.",
+   "limit": "A pope's answer in 521 to petitions the emperor had sent him; it argues from settled authority and scripture. The Spanish copies differ on the Spirit.",
+   "read_with": "p7"
+  }
+ ]
+}

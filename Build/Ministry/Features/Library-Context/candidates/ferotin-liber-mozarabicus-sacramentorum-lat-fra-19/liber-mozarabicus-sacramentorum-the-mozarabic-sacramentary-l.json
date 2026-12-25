@@ -1,0 +1,501 @@
+{
+ "schema_version": 1,
+ "work_key": "ferotin-liber-mozarabicus-sacramentorum-lat-fra-19/liber-mozarabicus-sacramentorum-the-mozarabic-sacramentary-l",
+ "file": "ferotin_liber-mozarabicus-sacramentorum-lat-fra_1912.txt",
+ "title": "The Mozarabic Sacramentary: the old Spanish mass prayers, in Ferotin's 1912 Latin edition",
+ "row_ids": [
+  "ferotin_liber-mozarabicus-sacramentorum-lat-fra_1912--liber-mozarabicus-sacramentorum"
+ ],
+ "work_lines": [
+  9020,
+  54565
+ ],
+ "in_brief": "Latin mass prayers of the old Spanish rite, mostly anonymous, printed by Ferotin from one ninth-century Toledo manuscript and other sources. He thinks them, as a body, much older than the manuscript. The Sacramentary leaves out the fixed words of institution. One Easter prayer reproaches Jews in direct address.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The Sacramentary holds the eucharistic prayers reserved to the priest or bishop; Ferotin says it leaves out the readings, chants and parts given to deacons and lesser ministers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 960,
+     "words": "Le Sacramentaire ou Liber Mysteriorum est le livre par excellence"
+    },
+    {
+     "line": 961,
+     "words": "Il contient les formules qui accompagnent"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Ferotin says each mass usually has nine prayers, from the opening Missa through the Inlatio (preface) and Post Pridie to the blessing; the prayers change with each feast.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 974,
+     "words": "Ces formules sont ordinairement au nombre de neuf"
+    },
+    {
+     "line": 1144,
+     "words": "Tous les manuscrits renferment le texte de cette prière"
+    },
+    {
+     "line": 1193,
+     "words": "change avec chaque nouveau mystère"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Ferotin says only the baptised faithful were admitted to this part of the mass; the catechumens were sent out after the sermon that followed the Gospel.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 967,
+     "words": "les fidèles seuls étaient admis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The masses follow the church year from the first Sunday of Advent, with feasts of martyrs and saints and a set of daily or Sunday masses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9092,
+     "words": "MISSAE DE ADYEfSTV DOMINI"
+    },
+    {
+     "line": 10180,
+     "words": "MISSA IN DIE SANCTE CECILIE"
+    },
+    {
+     "line": 43769,
+     "words": "MISSA QVOTIDIANA I"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "Ferotin says most authors' names are unknown. He cites old witnesses that bishops such as Leander of Seville and Julian of Toledo composed or corrected pieces, but argues they did not create the liturgy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1450,
+     "words": "nous devons nous résigner à ignorer leurs noms"
+    },
+    {
+     "line": 657,
+     "words": "Léandre de Séville"
+    },
+    {
+     "line": 719,
+     "words": "Julien de Tolède"
+    },
+    {
+     "line": 767,
+     "words": "ils ne l'ont pas créée"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "Ferotin says the Sacramentary nowhere gives the text of the secret mass, where the priest recalled the Last Supper and repeated the words of institution. He prints two versions from other manuscripts in his introduction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1221,
+     "words": "Il ne nous en donne nulle part"
+    },
+    {
+     "line": 1207,
+     "words": "Le seul passage fixe du Canon mozarabe est la Missa"
+    },
+    {
+     "line": 1236,
+     "words": "D'après le manuscrit de Tolède"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Ferotin is convinced that the formulas, taken as a whole, are much older than the Visigothic kingdom's fall in the early eighth century. He dates one added mass, for Pelagius, soon after 925.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 620,
+     "words": "sont de beaucoup antérieures à la chute du royaume wisigoth"
+    },
+    {
+     "line": 686,
+     "words": "celui du célèbre enfant-martyr de Cordoue saint Pelage"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "One manuscript of the Sacramentary proper survives, Toledo 35.3. Ferotin dates its writing to the ninth century; its first gathering is lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1268,
+     "words": "est le seul exemplaire"
+    },
+    {
+     "line": 1270,
+     "words": "neuvième siècle"
+    },
+    {
+     "line": 9061,
+     "words": "un cahier tout entier"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Ferotin's introduction says the manuscript was very probably written at Toledo for Saint Eulalia's church; his later description says nothing shows which church it was written for.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1270,
+     "words": "neuvième siècle, très"
+    },
+    {
+     "line": 1300,
+     "words": "en Thonneur de sainte Eulalie"
+    },
+    {
+     "line": 55288,
+     "words": "rien n'indique pour quelle église"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Ferotin says the copyists often did not understand the Latin and some made it worse by correcting it, so the text needs comparison with other manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 774,
+     "words": "incompris des copistes"
+    },
+    {
+     "line": 782,
+     "words": "Ils ont voulu corriger un texte qu'ils ne comprenaient plus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The 1912 print is a composite: Toledo 35.3 is its main source, corrected and filled from other manuscripts and the 1500 missal, with further masses added after it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1491,
+     "words": "Ce manuscrit est donc la source principale"
+    },
+    {
+     "line": 1493,
+     "words": "pour compléter des"
+    },
+    {
+     "line": 1520,
+     "words": "Un seul livre imprimé"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The prayers are in Latin. Ferotin calls it true Latin that had changed from the classical standard, and finds some pieces marred by excessive wordplay.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 774,
+     "words": "Le latin des formules rituelles"
+    },
+    {
+     "line": 777,
+     "words": "pas moins du vrai latin"
+    },
+    {
+     "line": 1394,
+     "words": "la manie excessive des jeux de mots"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Around 793 Elipandus of Toledo quoted these liturgical books to support his teaching that Christ as man is Son by adoption; Ferotin notes a wording difference in one quotation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1584,
+     "words": "la peine que prit Élipand d'appuyer ses erreurs"
+    },
+    {
+     "line": 1601,
+     "words": "il diffère cependant de celui du Sacramentaire"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Ferotin defends the old Toledo liturgy as free of heresy when its texts are read in context, against doubts raised since Alcuin.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1535,
+     "words": "est-elle pure de toute hérésie"
+    },
+    {
+     "line": 1543,
+     "words": "la réponse est facile"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The Easter Vigil prayer addresses 'Iudee' and reproaches him as cruel and blind over Christ's death and burial. Ferotin reports Lesley's view that the devil is addressed; he answers that it is the Jewish people.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 25996,
+     "words": "Quis tuam exhausit, Iudee, sepulturam"
+    },
+    {
+     "line": 25999,
+     "words": "non fuisti negligens, sed crudelis"
+    },
+    {
+     "line": 26059,
+     "words": "diabolum enim alloquitur"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "Ferotin holds that the rite's framework came from Italy, probably Rome, while its prayers were the Peninsula's own work, with some apparent borrowing from Africa and Gaul.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1454,
+     "words": "liturgie d'Occident"
+    },
+    {
+     "line": 1455,
+     "words": "rites ont été importés d'Italie, vraisemblablement de Rome"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "dates for the other individual masses: introduction, lines 410-1520"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "authors of most single masses: introduction, lines 610-770 and 1440-1520"
+  },
+  {
+   "field": "audience",
+   "looked_in": "size and social make-up of any one congregation: introduction, lines 960-1270"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Palm Sunday: one God in three",
+   "ref": "Palm Sunday mass (formulas 537-545)",
+   "lines": [
+    24237,
+    24469
+   ],
+   "anchor": {
+    "line": 24247,
+    "words": "Neque tamen Deos plures adfirmare gentiliter"
+   },
+   "speaker": "The celebrant, speaking for and to the congregation",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "A Palm Sunday mass confesses Father, Son and Holy Spirit as one God, not several, and urges the congregation to defend this faith even to blood. Its preface says the Spirit proceeds from both.",
+   "limit": "Liturgical wording from a manuscript Ferotin dates to the ninth century; it shows how this rite prayed the Trinity, not what hearers understood. The Latin is raw scan with apparatus mixed in."
+  },
+  {
+   "id": "p2",
+   "label": "Holy Thursday: receiving unworthily",
+   "ref": "Mass of the Lord's Supper 'per titulos' (formulas 573-581)",
+   "lines": [
+    25036,
+    25431
+   ],
+   "anchor": {
+    "line": 25100,
+    "words": "testis est ille discipulus non"
+   },
+   "speaker": "The celebrant, exhorting the faithful and praying",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The opening exhortation warns that the Lord's body brings harm to a sinner who receives it wrongly, with Judas as the witness; later prayers ask that it be healing, not guilt.",
+   "limit": "One mass of this rite, which Ferotin says was for outlying churches. It warns communicants; it is not a rule for refusing anyone. He finds sentences in the opening exhortation faulty and obscure.",
+   "read_with": "Line 25056 begins Ferotin's note on the two Holy Thursday masses; line 25067 gives his warning about the text."
+  },
+  {
+   "id": "p3",
+   "label": "Easter Vigil: the address to 'the Jew'",
+   "ref": "Easter Vigil mass, opening prayer (formula 601)",
+   "lines": [
+    25983,
+    26065
+   ],
+   "anchor": {
+    "line": 25996,
+    "words": "Quis tuam exhausit, Iudee, sepulturam"
+   },
+   "speaker": "The celebrant; the prayer apostrophises the Jewish people, and at points speaks as the sinner whose sins Christ bore",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The Vigil prayer asks the Jew who emptied the tomb, calls him cruel and blind, and says his hands nailed the speaker's sins, and his own salvation, to the cross.",
+   "limit": "Liturgical rhetoric, not a record of any meeting with Jews. It shows what a congregation could hear at Easter in this rite; it is offensive and needs that framing.",
+   "read_with": "Ferotin's note at line 26057, which answers Lesley's view that the devil is addressed."
+  },
+  {
+   "id": "p4",
+   "label": "Easter Tuesday: the newly baptised infants",
+   "ref": "Mass of Easter Tuesday, when the baptised infants put off their white robes (formulas 630-638)",
+   "lines": [
+    27033,
+    27305
+   ],
+   "anchor": {
+    "line": 27035,
+    "words": "QVANDO ET BAPTIZATIS INFANTIBVS"
+   },
+   "speaker": "The celebrant, praying for the baptised infants and the congregation",
+   "questions": [
+    "C4.S2",
+    "C4.S4",
+    "C4.S5",
+    "C7.S1",
+    "C3.S5"
+   ],
+   "establishes": "The mass prays for the newly baptised, for fallen adults to regain grace by pardon, and for the faithful dead to leave places of punishment. Water from Christ's side washes away the first parents' guilt.",
+   "limit": "Prayers of one feast. The newly baptised are called 'infants', 'little ones' and 'neophytes', so the words alone do not fix their age. The manuscripts are later than the Visigothic kingdom."
+  },
+  {
+   "id": "p5",
+   "label": "Sunday and the bread and wine",
+   "ref": "First daily mass (formulas 1105-1113)",
+   "lines": [
+    43769,
+    44038
+   ],
+   "anchor": {
+    "line": 43781,
+    "words": "Desiderabile enim débet esse omnibus"
+   },
+   "speaker": "The celebrant, exhorting and praying for the church",
+   "questions": [
+    "C7.S2",
+    "C7.S6"
+   ],
+   "establishes": "A Sunday mass tells the faithful to keep Sunday carefully, says the offered bread and wine by the sanctifying grace present Christ's body and blood, and prays for living and dead.",
+   "limit": "A formula for ordinary Sundays. Its eucharistic language is that of prayer and exhortation, not a doctrinal treatise; later debates should not be read into it."
+  },
+  {
+   "id": "p6",
+   "label": "A fast with confession and prayer for the dead",
+   "ref": "Canonical Litany mass (formulas 1212-1221), from manuscript 30.845 and the printed missal",
+   "lines": [
+    46506,
+    46803
+   ],
+   "anchor": {
+    "line": 46510,
+    "words": "ieiunium diuina nobis"
+   },
+   "speaker": "The celebrant, calling the assembled clergy and people to repent",
+   "questions": [
+    "C3.S5",
+    "C7.S5"
+   ],
+   "establishes": "A fast-day mass calls the gathered people to make their hidden wrongs known and to let the body lean from fasting; a prayer asks relief for the buried dead.",
+   "limit": "Not from the Toledo Sacramentary. Ferotin says the British Museum manuscript stops early in the preface (1216); he takes the rest from the printed missal. The prayer for the dead is in the manuscript part.",
+   "read_with": "Ferotin's note at line 46606 on where the manuscript ends."
+  },
+  {
+   "id": "p7",
+   "label": "Calling on the martyr Vincent",
+   "ref": "Mass of Saint Vincent (formulas 246-254)",
+   "lines": [
+    16219,
+    16838
+   ],
+   "anchor": {
+    "line": 16343,
+    "words": "Tuo freti intercessu recurrant ad penitentiam"
+   },
+   "speaker": "The celebrant, praying to God and addressing the martyr Vincent",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "The congregation claims Vincent as its own, says it holds some of his relics, and asks his help for the fallen, the sick, exiles, captives, rulers, clergy, monks and laity.",
+   "limit": "One feast's praise and prayer, telling the martyr's death with many wonders. It shows how this rite sought a martyr's intercession. It also asks that Jews receive the catholic faith."
+  },
+  {
+   "id": "p8",
+   "label": "Seven bishops sent to Spain",
+   "ref": "Mass of Torquatus and his companions (formulas 730-738)",
+   "lines": [
+    30570,
+    30836
+   ],
+   "anchor": {
+    "line": 30707,
+    "words": "Hispaniis destinât"
+   },
+   "speaker": "The celebrant, narrating in prayer to God",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "The mass tells that the apostles sent Torquatus and six others to Spain, that idol worshippers chased their disciples, and that a bridge broke, saving them and drowning the pursuers.",
+   "limit": "A liturgical legend about origins, told as praise. It shows what the rite celebrated, not that the events happened."
+  }
+ ]
+}

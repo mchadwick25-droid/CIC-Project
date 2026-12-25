@@ -1,0 +1,513 @@
+{
+ "schema_version": 1,
+ "work_key": "lactantius-divinae-institutiones-lat-brandt1890-cs/the-divine-institutes",
+ "file": "lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt",
+ "title": "The Divine Institutes (Lactantius), Latin text of Brandt's edition",
+ "row_ids": [
+  "lactantius_divinae-institutiones-lat_brandt1890-csel-tei--the-divine-institutes"
+ ],
+ "work_lines": [
+  109,
+  37831
+ ],
+ "in_brief": "Lactantius's seven Latin books answer attacks on Christians and set out Christian teaching for learned and unlearned readers. He taught rhetoric in Bithynia when the attacks came, and speaks of persecution as present. His editor Brandt rejected the Constantine addresses as later additions.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jerome's catalogue, another held text, lists among Lactantius's writings Divine institutes against the nations in seven books, and an Epitome of it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41033,
+     "words": "known also as Lactantius"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41042,
+     "words": "institutes against the nations"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "Jerome calls him a disciple of Arnobius, summoned to Nicomedia under Diocletian, where he taught rhetoric and, lacking pupils, turned to writing. In extreme old age he tutored Constantine's son Crispus in Gaul.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41033,
+     "words": "known also as Lactantius"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41036,
+     "words": "on account of his lack of pupils"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41051,
+     "words": "extreme old age he was tutor to Crispus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "While he taught rhetoric in Bithynia, at the time God's temple was overthrown, two men there attacked the Christian truth in writing: a philosopher and a judge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22773,
+     "words": "ego cum in Bithynia oratorias litteras accitus docerem"
+    },
+    {
+     "line": 22912,
+     "words": "qui erat tum e numero iudicum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Provoked by these writings, he took up the task of refuting all who attack in this way, everywhere, not only those two.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23209,
+     "words": "suscepi hoc munus"
+    },
+    {
+     "line": 23211,
+     "words": "sed ut omnes qui ubique idem"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He writes to lead the learned to true wisdom and the unlearned to true religion. If hostile pagans will not be won, he means to steady wavering believers, especially those with some learning.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 204,
+     "words": "et docti ad ueram sapientiam dirigantur"
+    },
+    {
+     "line": 22486,
+     "words": "inepte religiosis"
+    },
+    {
+     "line": 22582,
+     "words": "confirmabimus, quorum non est stabilis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The English translation's American editor cites Gibbon for two probable original editions and a dedication to Constantine between 306 and 311. Brandt rejects the addresses and the second-edition theory.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+     "line": 9926,
+     "words": "original editions,—the one under"
+    },
+    {
+     "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+     "line": 9930,
+     "words": "to the sovereign of Gaul at a time when"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 3247,
+     "words": "Ad laudes illas Constantini"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a treatise in seven books. He sets it apart from a bare defence: he means to teach, so the substance of the whole doctrine must be in it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 319,
+     "words": "septem uolumina destinavimus"
+    },
+    {
+     "line": 23247,
+     "words": "aliut instituere, quod nos facimus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "A former teacher of rhetoric writing as a Christian, he says practice in oratory now helps him plead the cause of truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 207,
+     "words": "quae professio multo melior"
+    },
+    {
+     "line": 224,
+     "words": "exercitatio illa fictarum litium contulit"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He faults Cyprian for answering an unbeliever from Scripture, and says philosophers and historians should come first, so that such a man is refuted by his own authorities.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23255,
+     "words": "qua materia non est usus ut debuit"
+    },
+    {
+     "line": 23269,
+     "words": "prius humana testimonia offerri"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "He names Minucius Felix, Tertullian and Cyprian as earlier Latin defenders known to him, and judges that none of them fully met the need.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22702,
+     "words": "Minucius Felix non ignobilis"
+    },
+    {
+     "line": 22707,
+     "words": "Septimius quoque Tertullianus"
+    },
+    {
+     "line": 22712,
+     "words": "unus igitur praecipuus et clarus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "date",
+   "statement": "Book V speaks of the persecution as present: his people suffer these things, and the number of Christians is not reduced even in the persecution itself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24725,
+     "words": "haec enim populus"
+    },
+    {
+     "line": 24791,
+     "words": "ne in ipsa quidem persecutione"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is in Latin. It also quotes Greek, including verses he gives as the Sibyl's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36382,
+     "words": "aput Erythraeam Sibyllam sic inuenitur"
+    },
+    {
+     "line": 36442,
+     "words": "ταρτάρεον δὲ χάος"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This file is a machine-corrected digital transcription of Brandt's 1890 Vienna edition (CSEL 19), with footnote apparatus kept in note elements. It lacks the Epitome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "machine-corrected transcription of the CSEL scan"
+    },
+    {
+     "line": 9,
+     "words": "The Epitome is not in this file"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Brandt counted about twenty-five manuscripts of these works from between the seventh and thirteenth centuries, about twenty surviving; from the sixth or seventh, only the Bologna codex survives intact.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 265,
+     "words": "numerantur enim uiginti quinque fere"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 215,
+     "words": "Codices autem eiusdem"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Some manuscripts add addresses to Constantine and passages teaching a kind of dualism. Brandt assigns both to an interpolator, probably a later fourth-century Gallic rhetor; earlier scholars had defended the addresses.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 3214,
+     "words": "atque utrosque unius, qui rhetor Gallicus"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 3247,
+     "words": "Ad laudes illas Constantini"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 1363,
+     "words": "ut eos Lactantii esse"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Brandt prints the long Constantine addresses of Books I and VII in footnotes, outside his main text. The held English translation prints them in its text, noting that some manuscripts lack the second.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 287,
+     "words": "Constantine imperator maxime, qui primus Romanorum"
+    },
+    {
+     "line": 37614,
+     "words": "imperator, figmenta sopita sunt"
+    },
+    {
+     "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+     "line": 571,
+     "words": "And we now commence this work under the auspices of your name"
+    },
+    {
+     "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+     "line": 7069,
+     "words": "and editions, but is inserted in the text by Migne"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where he wrote this work: Book I ch. 1, Book V ch. 1-4 and 11, Jerome's catalogue ch. 80, and the English translator's introductory notice"
+  },
+  {
+   "field": "date",
+   "looked_in": "firm years of writing: the passages read in Books I, V and VII, Brandt's prolegomena on the added passages, and the notes to the English translation"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The cruelty of the judges",
+   "ref": "Book V, ch. 11",
+   "lines": [
+    24441,
+    24627
+   ],
+   "anchor": {
+    "line": 24576,
+    "words": "uidi ego in"
+   },
+   "speaker": "Lactantius",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He describes torture, denial of burial, a man in Phrygia who burned a whole gathering with its meeting place, and judges who took care not to kill.",
+   "limit": "A persecuted side's heated account. He says he himself saw one governor's joy and heard some boast; much else is general."
+  },
+  {
+   "id": "p2",
+   "label": "Slaves, masters, rich and poor",
+   "ref": "Book V, end of ch. 14 and ch. 15",
+   "lines": [
+    25187,
+    25347
+   ],
+   "anchor": {
+    "line": 25273,
+    "words": "nobis tamen serui non sunt"
+   },
+   "speaker": "Lactantius, answering an imagined objector",
+   "questions": [
+    "C8.S3",
+    "C10.S1"
+   ],
+   "establishes": "Though bodily conditions differ, he says Christians hold and call their slaves brothers in spirit and fellow servants, and count the rich rich through works of justice.",
+   "limit": "It states equality in spirit and before God while slaves and masters remain. It is one writer's ideal, not a record of households."
+  },
+  {
+   "id": "p3",
+   "label": "Religion cannot be forced",
+   "ref": "Book V, ch. 19",
+   "lines": [
+    26071,
+    26301
+   ],
+   "anchor": {
+    "line": 26134,
+    "words": "religio cogi non potest"
+   },
+   "speaker": "Lactantius, challenging pagan priests and persecutors",
+   "questions": [
+    "C9.S5",
+    "C11.S6",
+    "C9.S2"
+   ],
+   "establishes": "He says religion must be urged by words, not blows; nobody is kept among Christians unwillingly; religion is defended by dying and endurance, not by killing.",
+   "limit": "Argued while his own people were being coerced, against pagan persecutors. It states a principle; it is not evidence of how Christians acted once they held power.",
+   "read_with": "Book V, ch. 20"
+  },
+  {
+   "id": "p4",
+   "label": "Mercy to those who cannot repay",
+   "ref": "Book VI, ch. 12 and the opening of 13",
+   "lines": [
+    29476,
+    29926
+   ],
+   "anchor": {
+    "line": 29636,
+    "words": "captiuorum redemptio"
+   },
+   "speaker": "Lactantius, arguing against Cicero",
+   "questions": [
+    "C10.S4",
+    "C10.S2",
+    "C12.S5",
+    "C4.S7"
+   ],
+   "establishes": "He urges hospitality to the lowly, ransoming captives, care of orphans, widows and the sick, and burial of strangers and the poor. God will remit sins for mercy, but giving is no licence to sin.",
+   "limit": "Moral instruction on what the just should do. It does not report how any particular congregation did it.",
+   "read_with": "Book VI, ch. 13"
+  },
+  {
+   "id": "p5",
+   "label": "Shows, killing, war and exposed infants",
+   "ref": "Book VI, ch. 20",
+   "lines": [
+    31306,
+    31592
+   ],
+   "anchor": {
+    "line": 31378,
+    "words": "ita neque militare iusto licebit"
+   },
+   "speaker": "Lactantius",
+   "questions": [
+    "C9.S4",
+    "C8.S5",
+    "C12.S1"
+   ],
+   "establishes": "He rejects arena killing, theatre and circus; says the just may neither serve as soldiers nor bring capital charges; and forbids killing or exposing newborns.",
+   "limit": "One writer's strict teaching. That he has to argue it shows nothing certain about what believers actually did."
+  },
+  {
+   "id": "p6",
+   "label": "Sex, faithfulness and divorce",
+   "ref": "Book VI, ch. 23",
+   "lines": [
+    31742,
+    32113
+   ],
+   "anchor": {
+    "line": 31952,
+    "words": "diuina lex ita duos in matrimonium"
+   },
+   "speaker": "Lactantius",
+   "questions": [
+    "C8.S4",
+    "C8.S5",
+    "C8.S6"
+   ],
+   "establishes": "He says sex is for procreation; condemns male intercourse, abuse of the young and prostitution; binds husbands to fidelity like wives; limits remarriage after divorce; praises continence without commanding it.",
+   "limit": "Harsh, emphatic moral teaching by one writer. He contrasts it with public law, which he says treats husbands differently from wives."
+  },
+  {
+   "id": "p7",
+   "label": "One God, Father and Son; the true Church",
+   "ref": "Book IV, ch. 29-30",
+   "lines": [
+    22139,
+    22423
+   ],
+   "anchor": {
+    "line": 22400,
+    "words": "sola igitur catholica ecclesia"
+   },
+   "speaker": "Lactantius, answering an expected objection",
+   "questions": [
+    "C2.S3",
+    "C1.S2",
+    "C6.S4",
+    "C6.S5"
+   ],
+   "establishes": "He calls Father and Son one God, like spring and stream; blames divisions on demons, ambition and weak learning; and marks the true Church by confession and repentance.",
+   "limit": "An early writer's own wording, argued about two, Father and Son. His account of rivals is one side's; he says they also claim the name."
+  },
+  {
+   "id": "p8",
+   "label": "Judgment, fire and waiting after death",
+   "ref": "Book VII, ch. 20-21",
+   "lines": [
+    36377,
+    36690
+   ],
+   "anchor": {
+    "line": 36679,
+    "words": "omnes in una"
+   },
+   "speaker": "Lactantius, quoting Sibyls and poets and answering objections",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S5",
+    "C3.S7"
+   ],
+   "establishes": "Those who never acknowledged God are already condemned; others are weighed by their deeds; even the just are tried by fire; souls wait in one custody; punishment is everlasting.",
+   "limit": "One writer's picture, drawn from holy writings, Sibylline verses and poets. It is not a settled teaching of the whole church."
+  }
+ ]
+}

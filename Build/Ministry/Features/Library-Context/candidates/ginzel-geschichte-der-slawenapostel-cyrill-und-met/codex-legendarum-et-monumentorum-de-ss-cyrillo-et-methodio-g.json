@@ -1,0 +1,376 @@
+{
+ "schema_version": 1,
+ "work_key": "ginzel-geschichte-der-slawenapostel-cyrill-und-met/codex-legendarum-et-monumentorum-de-ss-cyrillo-et-methodio-g",
+ "file": "ginzel_geschichte-der-slawenapostel-cyrill-und-method-deu-lat_1861.txt",
+ "title": "Sources on Saints Cyril and Methodius and the Slavonic liturgy (Ginzel's Latin appendix, 1861)",
+ "row_ids": [
+  "ginzel_geschichte-der-slawenapostel-cyrill-und-method-deu-lat_1861--codex-legendarum-et-monumentorum-de-ss-cyrillo-et-methodio"
+ ],
+ "work_lines": [
+  11161,
+  16053
+ ],
+ "in_brief": "Ginzel's 1861 appendix gathers Latin lives of Cyril and Methodius, papal letters and later documents on the Slavonic liturgy. The lives honour their heroes, the letters do not all agree, and the editor marks some as spurious. Use each piece for what it is.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Ginzel's appendix of sources on Cyril, Methodius and the Slavonic liturgy: saints' lives, letters and church documents on that liturgy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 835,
+     "words": "Codex Legendarum et Monumentorum de SS. Cyrillo"
+    },
+    {
+     "line": 839,
+     "words": "A. Legendae de SS. Cyrillo et Methodio"
+    },
+    {
+     "line": 851,
+     "words": "B. Monumenta"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The pieces are by many hands: five lives or legends, papal letters, writings of Anastasius the Roman librarian and of a Salzburg writer. Ginzel compiled them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 855,
+     "words": "1. Ex praefatione ejusdem in Conciiium"
+    },
+    {
+     "line": 864,
+     "words": "III. Anonymi Salisbiirgensis"
+    },
+    {
+     "line": 11193,
+     "words": "Giniel, Codex z. Gesch."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The collection was printed in 1861. Its documents run from the ninth century to 1754.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 277,
+     "words": "Witw. 1861^ Il9ill)clm"
+    },
+    {
+     "line": 13004,
+     "words": "tanum IV. a. 869 habitum"
+    },
+    {
+     "line": 15929,
+     "words": "gationis Propagandae Fidei editis , data 15. Aug."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "Ginzel prints from earlier editions, among them the Bollandists' Acta Sanctorum, Dobrowsky for the Moravian legend, and Boczek and Erben for papal letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11262,
+     "words": "Acta Sanctorum Bolland. Martii Tom. II."
+    },
+    {
+     "line": 11611,
+     "words": "herausgegeben von Joseph Dobrowsky"
+    },
+    {
+     "line": 13745,
+     "words": "A. Boczek Codex diplom. et epistol. Moraviae"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The pieces are read here in Latin. The Hadrian letter is said to survive only in Old Slavonic, and the Bulgarian life was edited in Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13064,
+     "words": "Hae literae extant yersione tantam in"
+    },
+    {
+     "line": 12607,
+     "words": "Vita S. Clementis Episcopi Bnlgarornm. Graece edidit"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "Ginzel marks as spurious the letter of Pope Hadrian II on the Slavonic mission and a letter in the name of Stephen V against it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 861,
+     "words": "II. Epistola Hadriani P. II. ad Rastisiavum"
+    },
+    {
+     "line": 908,
+     "words": "V. Epistola Stephani P. V."
+    },
+    {
+     "line": 12346,
+     "words": "Vide accuratiorem hujus epistolae spuriae"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The lives honour Cyril and Methodius as holy teachers. The Salzburg piece is listed as a complaint about Methodius, so opposing voices are here too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11986,
+     "words": "Commemoraiio et Vita heaii patris"
+    },
+    {
+     "line": 866,
+     "words": "nis Carantanorum et de S. Methodio testimonium querulum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The sources differ on Slavonic worship: John VIII forbids Mass in Slavonic in 879 and allows it in 880.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13801,
+     "words": "ne in ea lingua"
+    },
+    {
+     "line": 13960,
+     "words": "debite resoueut, jure landamus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Anastasius the librarian, writing to Charles the Bald, praises Constantine the Philosopher, who brought Saint Clement's body to Rome in Hadrian's time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13041,
+     "words": "Denique vir magnas"
+    },
+    {
+     "line": 13043,
+     "words": "juniori papa veniens"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The scan's Latin is mostly readable, but handwriting and damaged print garble places, such as the year given for Methodius's death.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12540,
+     "words": "sbyterorum requievit sexta die mensis Aprilis"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "contents of the appendix, lines 833-986, and the openings of the legends and letters"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "contents and codex title, lines 833-986 and 11161-11195; Ginzel's German preface is badly garbled"
+  },
+  {
+   "field": "date",
+   "looked_in": "when the five legends were written: their footnotes, lines 11262, 11611, 11899-11945, 11997, 12605"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Moravia asks for a teacher, and Slavonic letters are given",
+   "ref": "Pannonian Life of Methodius, ch. 5",
+   "lines": [
+    12199,
+    12223
+   ],
+   "anchor": {
+    "line": 12201,
+    "words": "Fuit vero in illis diebus Rostislav"
+   },
+   "speaker": "the author of the Life of Methodius",
+   "questions": [
+    "C5.S6"
+   ],
+   "establishes": "The Life says Moravian rulers asked Emperor Michael for a teacher, and God showed Constantine Slavonic letters before he set out with Methodius.",
+   "limit": "A saint's life honouring its heroes; the revelation is the author's account."
+  },
+  {
+   "id": "p2",
+   "label": "A letter of Pope Hadrian approving Slavonic services",
+   "ref": "Pannonian Life, ch. 8",
+   "lines": [
+    12259,
+    12322
+   ],
+   "anchor": {
+    "line": 12264,
+    "words": "j&idrianus^) episcopus et servus^) Dei"
+   },
+   "speaker": "a letter in Hadrian's name, inside the Life",
+   "questions": [
+    "C5.S6",
+    "C7.S4"
+   ],
+   "establishes": "The letter approves Methodius and Slavonic books, and asks that at Mass the epistle and gospel be read first in Latin, then in Slavonic.",
+   "limit": "Ginzel judges this letter spurious. Do not cite it as Hadrian's own words."
+  },
+  {
+   "id": "p3",
+   "label": "Cyril defends worship in Slavonic",
+   "ref": "Moravian legend, ch. 7",
+   "lines": [
+    11732,
+    11761
+   ],
+   "anchor": {
+    "line": 11732,
+    "words": "Apostolicus vero et rcliqui rectores"
+   },
+   "speaker": "the legend's author, giving Cyril's speech",
+   "questions": [
+    "C5.S6",
+    "C7.S4"
+   ],
+   "establishes": "Cyril is rebuked for singing the hours in Slavonic, answers that he could not otherwise reach this untaught people in Greek or Latin, and the church leaders then approve.",
+   "limit": "Legend with speeches; it is not a record of the meeting."
+  },
+  {
+   "id": "p4",
+   "label": "Methodius translates the books and dies",
+   "ref": "Pannonian Life, chs 15 to 17",
+   "lines": [
+    12470,
+    12555
+   ],
+   "anchor": {
+    "line": 12472,
+    "words": "Post ista autem relicto tumultu"
+   },
+   "speaker": "the author of the Life",
+   "questions": [
+    "C5.S6",
+    "C12.S5"
+   ],
+   "establishes": "The Life says Methodius translated all Scripture except Maccabees from Greek in six months, named Gorazd successor, and was buried amid a great crowd.",
+   "limit": "An admiring life; the six months and the crowd are its claims. The printed date is damaged."
+  },
+  {
+   "id": "p5",
+   "label": "Slavonic letters for the Bulgarians",
+   "ref": "Bulgarian legend (Life of Clement), ch. 2",
+   "lines": [
+    12624,
+    12662
+   ],
+   "anchor": {
+    "line": 12626,
+    "words": "Qui igitur hi sint patres"
+   },
+   "speaker": "the author of the Life of Clement",
+   "questions": [
+    "C5.S6"
+   ],
+   "establishes": "The writer says Cyril and Methodius, grieved that the people could not read Greek books, fasted and prayed, devised letters and translated Scripture.",
+   "limit": "An admiring account of the teachers; printed here in Latin, with a Greek edition named in the note."
+  },
+  {
+   "id": "p6",
+   "label": "John VIII calls Methodius to Rome",
+   "ref": "Letter of 879",
+   "lines": [
+    13781,
+    13808
+   ],
+   "anchor": {
+    "line": 13788,
+    "words": "Joannes cpiscopus, servus servorum Dei"
+   },
+   "speaker": "Pope John VIII",
+   "questions": [
+    "C5.S6",
+    "C7.S4"
+   ],
+   "establishes": "The pope summons Methodius over his teaching and forbids him to sing Mass in Slavonic, while allowing preaching in it.",
+   "limit": "A pope's order at one moment, before he had heard Methodius; a later letter allows the Slavonic services."
+  },
+  {
+   "id": "p7",
+   "label": "John VIII restores Methodius and allows Slavonic",
+   "ref": "Letter of 880 to Svatopluk",
+   "lines": [
+    13861,
+    13986
+   ],
+   "anchor": {
+    "line": 13878,
+    "words": "Dilecto filio Sfentopulcho"
+   },
+   "speaker": "Pope John VIII",
+   "questions": [
+    "C5.S6",
+    "C7.S4",
+    "C6.S2"
+   ],
+   "establishes": "The pope finds Methodius orthodox, confirms him as archbishop, praises Slavonic letters, and allows the liturgy in Slavonic with the gospel read first in Latin.",
+   "limit": "One pope's ruling for Moravia in 880; later popes in this same collection take other views."
+  },
+  {
+   "id": "p8",
+   "label": "Finding the relics of Clement",
+   "ref": "Italian legend, chs 2 to 5",
+   "lines": [
+    11254,
+    11372
+   ],
+   "anchor": {
+    "line": 11298,
+    "words": "Quadam autem die"
+   },
+   "speaker": "the author of the legend",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Constantine searches at Cherson, finds the bones of Clement with an anchor, and they are carried in procession with great joy.",
+   "limit": "A relic-finding story told as wonder; it shows how the finding was remembered."
+  }
+ ]
+}

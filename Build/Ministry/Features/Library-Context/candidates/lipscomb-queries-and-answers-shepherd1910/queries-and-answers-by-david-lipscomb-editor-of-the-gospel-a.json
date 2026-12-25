@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "work_key": "lipscomb-queries-and-answers-shepherd1910/queries-and-answers-by-david-lipscomb-editor-of-the-gospel-a",
+ "file": "lipscomb_queries-and-answers_shepherd1910.txt",
+ "title": "Queries and Answers by David Lipscomb (edited by J. W. Shepherd, 1910)",
+ "row_ids": [
+  "lipscomb_queries-and-answers_shepherd1910--queries-and-answers-by-david-lipscomb-editor-of-the-gospel"
+ ],
+ "work_lines": [
+  61,
+  22912
+ ],
+ "in_brief": "Readers of the Gospel Advocate put questions to its editor, David Lipscomb, and J. W. Shepherd gathered the answers by topic in 1910. They give Lipscomb's own views on baptism, worship, elders, government, women and much else. Shepherd sometimes joined several answers into one.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The answers are David Lipscomb's. J. W. Shepherd, office editor of the Gospel Advocate, collected and edited them and wrote the preface.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40,
+     "words": "DAVID   LIPSCOMB"
+    },
+    {
+     "line": 49,
+     "words": "J.  W.  SHEPHERD,"
+    },
+    {
+     "line": 93,
+     "words": "I gathered a complete file of the Advocates"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The book is dated 1910, and Shepherd signs the preface in April 1910. He says Lipscomb began editing the Gospel Advocate on 1 January 1866.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 153,
+     "words": "Nashville,  Term.,  April  6,  1910."
+    },
+    {
+     "line": 76,
+     "words": "David  Lipscomb  began  his  editorial  work"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The book is a collection of readers' questions with answers, arranged like an encyclopedia under topic headings, with cross references and a scripture index.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "put it in the form of an encyclopedia"
+    },
+    {
+     "line": 128,
+     "words": "a  scriptural  index  is  added"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The answers first ran in the Gospel Advocate, replying to readers. Shepherd withholds all the questioners' names.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "went over them issue by issue, clipped the ques"
+    },
+    {
+     "line": 103,
+     "words": "The  names  of  none  of  the  querists  are  given"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Shepherd says the questions largely grew out of Lipscomb's upholding of following God's will as given by precept or approved example.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91,
+     "words": "grown out of the maintenance of these convictions"
+    },
+    {
+     "line": 81,
+     "words": "expressed in pre"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "These are one editor's judgments, argued from Scripture. Shepherd presents him as an admired and faithful servant, so the preface is friendly.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 140,
+     "words": "noblest servants"
+    },
+    {
+     "line": 85,
+     "words": "urged it with a zeal worthy"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Shepherd chose among repeated answers and sometimes joined points from several into one, so an entry may combine writings of different dates.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99,
+     "words": "Sometimes it became necessary to select one answer and add to it several"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Each entry prints a questioner's words before Lipscomb's answer. The question is not his view, and some questions assume what he goes on to reject.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10802,
+     "words": "Please  tell  us  what  these  scriptures  teach."
+    },
+    {
+     "line": 21853,
+     "words": "Women Preachers"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The book is in English. Shepherd says its Bible quotations come from both the Common Version and the American Revised Version, usually unmarked.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 133,
+     "words": "The  scripture  quotations  are  from  both"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Shepherd says he clipped the questions and answers from a complete file of the Advocates, so the text reaches this book through his selection.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "I gathered a complete file of the Advocates"
+    },
+    {
+     "line": 98,
+     "words": "in order to make the proper selection"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Besides Scripture, answers sometimes quote reference works and earlier Protestant leaders, as in the answer on instruments, which quotes McClintock and Strong's Encyclopedia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10862,
+     "words": "McClintock and Strong's Ency"
+    },
+    {
+     "line": 10924,
+     "words": "Luther called the organ an"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Shepherd announces a plan to publish further volumes of Lipscomb's editorials and commentary if this book is well received.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 148,
+     "words": "it is my in"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The pages read do not give the date of each answer, so an answer cannot be placed within Lipscomb's editorship from this book alone.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "in numerous instances the same question had been an"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and preface, lines 35-141"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why baptism is required",
+   "ref": "Baptism Essential to Salvation",
+   "lines": [
+    1547,
+    1637
+   ],
+   "anchor": {
+    "line": 1547,
+    "words": "BAPTISM  ESSENTIAL  TO  SALVATION."
+   },
+   "speaker": "David Lipscomb, answering a reader",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "Lipscomb answers that God commands baptism, that it is required for acceptance with God, and that one must take Christ on his own terms.",
+   "limit": "One editor's answer to one inquirer, argued from his reading of Acts and Mark."
+  },
+  {
+   "id": "p2",
+   "label": "Instrumental music in worship",
+   "ref": "Instrumental Music in Worship, answer (1)",
+   "lines": [
+    10796,
+    10966
+   ],
+   "anchor": {
+    "line": 10796,
+    "words": "INSTRUMENTAL  MUSIC  IN  WORSHIP."
+   },
+   "speaker": "David Lipscomb, answering a reader",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Lipscomb argues that instruments are unauthorised in worship, from Ephesians 5, Colossians 3 and his account of church history.",
+   "limit": "His historical claims rest largely on an encyclopedia he quotes and are not checked here. The question reports a preacher who holds the opposite view."
+  },
+  {
+   "id": "p3",
+   "label": "When elders disagree",
+   "ref": "Elders, When, Disagree",
+   "lines": [
+    7288,
+    7361
+   ],
+   "anchor": {
+    "line": 7288,
+    "words": "ELDERS,  WHEN,  DISAGREE"
+   },
+   "speaker": "David Lipscomb, answering a reader",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Elders get their authority from God, not from the congregation; disputes are settled by Scripture rather than vote, and separation is a last resort on vital matters.",
+   "limit": "Lipscomb's counsel on one case. It is not a rule binding any congregation."
+  },
+  {
+   "id": "p4",
+   "label": "Missionary societies and forwarding money",
+   "ref": "Societies and the Gospel Advocate",
+   "lines": [
+    18975,
+    19018
+   ],
+   "anchor": {
+    "line": 18975,
+    "words": "SOCIETIES  AND  THE  GOSPEL  ADVOCATE."
+   },
+   "speaker": "David Lipscomb, answering a reader",
+   "questions": [],
+   "establishes": "Lipscomb distinguishes the Advocate, which only forwards gifts, from societies whose boards collect money and direct preachers, which he says concentrates control in few hands.",
+   "limit": "An editor defending his own paper's practice against a reader's comparison."
+  },
+  {
+   "id": "p5",
+   "label": "Christians and civil government",
+   "ref": "Powers That Be",
+   "lines": [
+    16004,
+    16345
+   ],
+   "anchor": {
+    "line": 16004,
+    "words": "POWERS  THAT  BE."
+   },
+   "speaker": "David Lipscomb, answering a reader",
+   "questions": [
+    "C9.S3",
+    "C9.S4"
+   ],
+   "establishes": "Lipscomb holds that civil governments are God's ministers of wrath run by the wicked; Christians submit quietly without violence and do not take part.",
+   "limit": "His reading of Romans 13, which he says many sound brethren take differently, as referring to church authorities."
+  },
+  {
+   "id": "p6",
+   "label": "Preaching to Black hearers",
+   "ref": "Race Prejudice in Religion",
+   "lines": [
+    17251,
+    17339
+   ],
+   "anchor": {
+    "line": 17251,
+    "words": "RACE  PREJUDICE  IN  RELIGION."
+   },
+   "speaker": "David Lipscomb, answering a preacher",
+   "questions": [],
+   "establishes": "Lipscomb says a church or preacher refusing the gospel to Black people is not God's, and that he has preached to them himself.",
+   "limit": "One answer to one congregation's quarrel. It speaks to preaching and fellowship, not to every question of race. Its wording is of its time."
+  },
+  {
+   "id": "p7",
+   "label": "What women may do in the church",
+   "ref": "Woman's Work",
+   "lines": [
+    21653,
+    21852
+   ],
+   "anchor": {
+    "line": 21653,
+    "words": "WOMAN'S  WORK."
+   },
+   "speaker": "David Lipscomb, answering a woman reader",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Lipscomb lists wide private work for women: rearing children, caring for the needy, teaching in private and in Bible school classes, but not leading publicly.",
+   "limit": "His own reading of the Pastoral letters and other texts, answering one reader.",
+   "read_with": "p8"
+  },
+  {
+   "id": "p8",
+   "label": "Women preaching",
+   "ref": "Women Preachers",
+   "lines": [
+    21853,
+    22020
+   ],
+   "anchor": {
+    "line": 21853,
+    "words": "WOMEN  PREACHERS."
+   },
+   "speaker": "David Lipscomb, answering a reader",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Lipscomb argues that Scripture forbids women to speak publicly in the churches, and treats the rule as universal.",
+   "limit": "One editor's position. He names and attacks contrary views, which appear here only as he reports them.",
+   "read_with": "p7"
+  }
+ ]
+}

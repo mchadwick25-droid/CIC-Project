@@ -1,0 +1,474 @@
+{
+ "schema_version": 1,
+ "work_key": "minucius-felix-octavius-lat-halm1867-csel2-tei/the-octavius-of-minucius-felix",
+ "file": "minucius-felix_octavius-lat_halm1867-csel2-tei.txt",
+ "title": "The Octavius of Minucius Felix",
+ "row_ids": [
+  "minucius-felix_octavius-lat_halm1867-csel2-tei--the-octavius-of-minucius-felix"
+ ],
+ "work_lines": [
+  105,
+  4466
+ ],
+ "in_brief": "A Latin dialogue set at Ostia. Caecilius, a pagan, attacks Christians; Octavius answers; Minucius Felix, narrating, sits between them. Held witnesses name Minucius as author, a court pleader. Its date, early or late relative to Tertullian, is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Lactantius and Jerome, in held texts, both name Minucius Felix as writer of the Octavius and describe him as a lawyer pleading in court.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+     "line": 4470,
+     "words": "was of no ignoble rank among pleaders"
+    },
+    {
+     "file": "jerome_epistulae-1-70-lat_hilberg-csel54-1910.txt",
+     "line": 35460,
+     "words": "Minucius Felix, causidicus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The text rests on one Paris manuscript, with a Brussels copy of it. It carries the Octavius as Arnobius's eighth book; translator Wallis credits Balduinus (1560) with finding the author.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 17165,
+     "words": "as the eighth book of Arnobius"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 17166,
+     "words": "published as such. To Franciscus Balduinus"
+    },
+    {
+     "file": "minucius-felix_octavius-lat_waltzing1912.txt",
+     "line": 194,
+     "words": "Codicem Parisinum, unicum textus Minuciani constituendi"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Translator Wallis calls the date keenly disputed: about 166 if Tertullian borrowed from Minucius, early third century if Minucius borrowed from Tertullian's Apology of about 198.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 17131,
+     "words": "The date of its composition is still a matter of keen"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 17136,
+     "words": "If Minucius borrowed from Tertullian"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The series editor in the same volume holds that Minucius drew on Tertullian, so wrote after about 205, and dates him 210; he says the question is perhaps not settled.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 17040,
+     "words": "210.] Though Tertullian"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 17059,
+     "words": "Minucius, therefore, he could not have written before"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Both speakers cite a speech against Christians: Caecilius calls its author our man of Cirta, and Octavius names Fronto. The dialogue therefore presents that speech as already made.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 927,
+     "words": "id etiam Cirtensis nostri testatur"
+    },
+    {
+     "line": 3477,
+     "words": "Fronto non ut adfirmator testimonium fecit"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The narrator writes while remembering his dead friend Octavius, and above all the discussion by which Octavius turned Caecilius from superstition to what he calls true religion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "Cogitanti mihi et cum animo meo Octaui"
+    },
+    {
+     "line": 174,
+     "words": "praecipue sermone eius mentis meae resedit intentio"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a dialogue in a story frame: on the shore at Ostia Caecilius attacks Christianity, Octavius answers in a long speech, and the narrator sits between them as judge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 209,
+     "words": "placuit Ostiam petere"
+    },
+    {
+     "line": 387,
+     "words": "sed ut arbiter et utrisque proximus aures darem"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer is a Christian who shared Octavius's passage from darkness to truth. The pagan case is put in Caecilius's mouth inside that account, and Caecilius ends by conceding.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 141,
+     "words": "cum discussa caligine de tenebrarum profundo in lucem"
+    },
+    {
+     "line": 4414,
+     "words": "uictor est, ita ego triumphator erroris"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Octavius argues that leading philosophers largely agree there is one God, so that either Christians are now philosophers or philosophers were already Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2105,
+     "words": "ut quiuis arbitretur, aut nunc Christianos philosophos esse"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Answering the charge about a criminal and his cross, Octavius rejects the idea that a guilty or earthly being could be believed God, and says Christians neither worship nor desire crosses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3302,
+     "words": "nostrae hominem noxium et crucem eius adscribitis"
+    },
+    {
+     "line": 3347,
+     "words": "cruces etiam nec colimus nec optamus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The stories of a worshipped ass's head, a murdered infant and incestuous banquets come from the pagan speaker and are later denied. They are accusations, never evidence of Christian practice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 893,
+     "words": "eos turpissimae pecudis caput"
+    },
+    {
+     "line": 914,
+     "words": "infans farre contectus"
+    },
+    {
+     "line": 3454,
+     "words": "nobis homicidium nec uidere fas nec"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Octavius speaks harshly of Jews: he says their own wickedness earned their fate and that God gave them up. This is Christian polemic, not a report of Jewish belief or history.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3758,
+     "words": "iam scies, nequitia sua hanc eos meruisse fortunam"
+    },
+    {
+     "line": 3768,
+     "words": "sed a Deo ut disciplinae transfugas deditos"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The work is written in Latin. Translator Wallis quotes Dean Milman, who said that perhaps no late work so recalls the golden days of Latin prose.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105,
+     "words": "M. MINVCII FELICIS"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 17151,
+     "words": "the golden days of Latin prose so much as the"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This file is a Leipzig machine-corrected transcription of Halm's 1867 Vienna edition. Recognition errors remain, such as Eomanis for Romanis, so check wording before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "machine-corrected transcription of the CSEL scan"
+    },
+    {
+     "line": 2703,
+     "words": "superstitio Eomanis dedit"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Wallis warns that the text is very uncertain and often certainly corrupt, so that many passages seemed to him confused and some hopelessly obscure.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 17155,
+     "words": "it must be borne in mind that the text as we have it is"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "A note in the translation volume suggests, from the words our Cirtensian for Fronto, that the work was probably written at Cirta. This is that editor's inference; the story itself is set at Ostia.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 19000,
+     "words": "and this suggests that the"
+    },
+    {
+     "line": 209,
+     "words": "placuit Ostiam petere"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Octavius chs. 1-4 and 39-40; anf04 introductory notices to Minucius Felix"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What outsiders said Christians did",
+   "ref": "chs. 8-9",
+   "lines": [
+    766,
+    960
+   ],
+   "anchor": {
+    "line": 824,
+    "words": "plebem profanae coniurationis instituunt"
+   },
+   "speaker": "Caecilius, the pagan disputant",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Charges as this pagan speaker words them: a low-class secret society meeting by night, worship of an ass's head, the killing of an infant and incestuous banquets.",
+   "limit": "A hostile speech composed within a Christian work and written to be answered. It shows what accusations the author took up, not what Christians did.",
+   "read_with": "Chs. 28 and 30-31, the reply."
+  },
+  {
+   "id": "p2",
+   "label": "One God shown by the order of the world",
+   "ref": "chs. 17-18",
+   "lines": [
+    1566,
+    1866
+   ],
+   "anchor": {
+    "line": 1602,
+    "words": "quid enim potest esse tam apertum"
+   },
+   "speaker": "Octavius",
+   "questions": [
+    "C2.S1",
+    "C2.S6"
+   ],
+   "establishes": "Argues from sky, seasons, sea and the human body to a single ruling mind, who cannot be seen or measured and needs no name but God.",
+   "limit": "One Christian advocate's argument in a literary debate, addressed to a pagan on grounds the pagan could weigh."
+  },
+  {
+   "id": "p3",
+   "label": "Once believing the slanders",
+   "ref": "ch. 28",
+   "lines": [
+    3138,
+    3285
+   ],
+   "anchor": {
+    "line": 3146,
+    "words": "et nos enim idem"
+   },
+   "speaker": "Octavius",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Octavius says that he and others once believed the tales; pleading in court, they thought Christians undeserving of a hearing and sometimes tortured them to make them deny.",
+   "limit": "Speaks in the first person plural within a dialogue. It is a literary character's recollection, not a court record."
+  },
+  {
+   "id": "p4",
+   "label": "Answer on infants, banquets and brotherhood",
+   "ref": "chs. 30-31",
+   "lines": [
+    3387,
+    3565
+   ],
+   "anchor": {
+    "line": 3397,
+    "words": "uos enim uideo"
+   },
+   "speaker": "Octavius",
+   "questions": [
+    "C9.S1",
+    "C8.S5"
+   ],
+   "establishes": "Turns the charges on pagans, naming child exposure, abortion and incest, and describes Christians as avoiding bloodshed, keeping to one marriage, eating soberly and calling each other brothers.",
+   "limit": "An apologist's idealised self-description set against polemic about pagans. Neither side is a neutral report of conduct."
+  },
+  {
+   "id": "p5",
+   "label": "No temples or altars",
+   "ref": "ch. 32",
+   "lines": [
+    3576,
+    3693
+   ],
+   "anchor": {
+    "line": 3576,
+    "words": "Putatis autem nos occultare quod colimus"
+   },
+   "speaker": "Octavius",
+   "questions": [
+    "C7.S4",
+    "C2.S8",
+    "C2.S6"
+   ],
+   "establishes": "Explains having no shrines, altars or image: a human being is God's image, mind and heart are his temple, and innocence and justice are the sacrifices. God is unseen yet everywhere present.",
+   "limit": "One speaker's account in an apology. It answers a pagan question and does not describe where or how Christians met."
+  },
+  {
+   "id": "p6",
+   "label": "End of the world, resurrection and punishment",
+   "ref": "chs. 34-35",
+   "lines": [
+    3780,
+    3999
+   ],
+   "anchor": {
+    "line": 3880,
+    "words": "ceterum quis tam stultus aut brutus"
+   },
+   "speaker": "Octavius",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S5",
+    "C3.S6",
+    "C12.S5"
+   ],
+   "establishes": "Defends a final fire and the raising of the body, rejects souls passing into animals, prefers burial as the older and better custom, and describes punishing fire without limit or end.",
+   "limit": "One apologist's view, argued from philosophers, poets and nature to a pagan. The scan has errors here, such as mento for merito."
+  },
+  {
+   "id": "p7",
+   "label": "Fate, poverty and suffering",
+   "ref": "chs. 36-37",
+   "lines": [
+    4011,
+    4250
+   ],
+   "anchor": {
+    "line": 4047,
+    "words": "ceterum quod plerique pauperes dicimur"
+   },
+   "speaker": "Octavius",
+   "questions": [
+    "C4.S3",
+    "C14.S1",
+    "C10.S1"
+   ],
+   "establishes": "Holds that the mind is free despite fate, calls poverty no disgrace, and treats hardship and torture as God's testing, pointing to boys and women who endured torments.",
+   "limit": "An advocate's defence meant to turn reproaches into honour. It gives no number, place or date for any sufferer."
+  },
+  {
+   "id": "p8",
+   "label": "Shows, sacrificial food and flowers",
+   "ref": "chs. 37-38",
+   "lines": [
+    4252,
+    4381
+   ],
+   "anchor": {
+    "line": 4279,
+    "words": "Quod uero sacrificiorum reliquias et pocula delibata"
+   },
+   "speaker": "Octavius",
+   "questions": [
+    "C11.S2",
+    "C12.S1",
+    "C12.S5",
+    "C11.S3"
+   ],
+   "establishes": "Says Christians avoid processions, shows and sacrificial leftovers; use flowers, even as garlands round the neck, but do not crown their heads or their dead; and scorn the philosophers' pretensions.",
+   "limit": "One speaker's statement of what Christians do, framed as a reply to Caecilius. It is not evidence that all Christians complied."
+  }
+ ]
+}

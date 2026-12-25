@@ -1,0 +1,434 @@
+{
+ "schema_version": 1,
+ "work_key": "teresa-of-avila-way-of-perfection-stanbrook1919/the-way-of-perfection-camino-de-perfeccion-stanbrook-transla",
+ "file": "teresa-of-avila_way-of-perfection_stanbrook1919.txt",
+ "title": "The Way of Perfection, by Teresa of Avila (Stanbrook English, 1919)",
+ "row_ids": [
+  "teresa-of-avila_way-of-perfection_stanbrook1919--way-of-perfection"
+ ],
+ "work_lines": [
+  98,
+  11825
+ ],
+ "in_brief": "Teresa of Avila's practical counsel to her Carmelite nuns, written from her own experience. This English translation blends her two autograph versions into one text. The footnotes are the translator's and editor's, not hers.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book is presented as advice and counsel that Teresa of Jesus, a Carmelite nun, gives to her sisters and daughters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1225,
+     "words": "This book contains advice and counsel given by Teresa"
+    },
+    {
+     "line": 1236,
+     "words": "This title was written by the Saint herself"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "She says the sisters of St Joseph's pressed her to write on prayer once her confessor, the Dominican Domingo Banez, had given leave.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1245,
+     "words": "learnt that my confessor, Father Master Dominic"
+    },
+    {
+     "line": 1251,
+     "words": "with their wishes. Faulty and imperfect as my"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It addresses the nuns of the convents Teresa founded, and above all those of St Joseph's, Avila, where she was prioress when she wrote.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1225,
+     "words": "This book contains advice and counsel given by Teresa"
+    },
+    {
+     "line": 1227,
+     "words": "of the convents which, with the help of our Lord"
+    },
+    {
+     "line": 1230,
+     "words": "It is specially dedicated to the sisters"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "She means to explain why she founded the house: to restore the full observance of the Carmelite Rule, which had been relaxed elsewhere.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1282,
+     "words": "object in founding this house, namely, to restore"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is practical instruction from experience: what she has learned herself, seen in others, or says God showed her in prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1315,
+     "words": "of what I have learnt by my own experience"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The editor says she began once her Life was finished, in 1565. The completion date is unknown, but he holds that it came before the General's visit in April 1567.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 736,
+     "words": "in the course of the summer of 1565"
+    },
+    {
+     "line": 795,
+     "words": "no sooner was the Life"
+    },
+    {
+     "line": 932,
+     "words": "certain that the book was finished before the visit"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The editor says Teresa rewrote the whole book for later convents, with changes, so there are two autograph forms, at the Escorial and at Valladolid.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 975,
+     "words": "St. Teresa undertook to write the whole book over"
+    },
+    {
+     "line": 945,
+     "words": "by Banez. The original manuscript appears to"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This translation combines the two autograph versions into one text, so a sentence may be a mosaic of both. The editor admits scholars will not approve.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1158,
+     "words": "and to combine once more the various versions, so"
+    },
+    {
+     "line": 1163,
+     "words": "resembles a mosaic composed of a large number"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editor says Teresa's revision for the printer recast many passages and left out a whole chapter. The first printed edition appeared in 1583, after her death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1056,
+     "words": "passages were recast, and a whole chapter was"
+    },
+    {
+     "line": 1073,
+     "words": "the death of St. Teresa. This first edition has"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "This is an English translation of Teresa's work by the Benedictines of Stanbrook, revised by Benedict Zimmerman, a Carmelite.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54,
+     "words": "TRANSLATED FROM THE AUTOGRAPH"
+    },
+    {
+     "line": 58,
+     "words": "BY THE BENEDICTINES OF STANBROOK"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Teresa submits the book to the teaching of the Roman Church. A note says this protestation was written for the Evora edition and is not in her autographs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100,
+     "words": "IN whatever I may say in this book, I submit"
+    },
+    {
+     "line": 111,
+     "words": "This Protestation, although not to be found in her autographs"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "She writes amid alarm at what Lutherans were doing in France, and sets her nuns to pray for the Church's defenders.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1354,
+     "words": "Just at this time I heard of the miseries France"
+    },
+    {
+     "line": 1400,
+     "words": "the preachers and theologians who defend her we"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "A passage defending women in chapter III is missing from the Valladolid manuscript and scratched out in the Escorial one. The edition prints it, though two lines remain illegible.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1975,
+     "words": "not in the MSS. of Valladolid, and even in that of the Escorial it has"
+    },
+    {
+     "line": 1976,
+     "words": "been scratched out, but has been restored"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "She refers back to her own Life, and says she will repeat some of it because her confessor may not let the sisters read it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1322,
+     "words": "as perhaps my confessor may not permit you to read"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The archbishop's preface, the footnotes, variant readings and running heads are not Teresa's words and should not be quoted as hers.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1975,
+     "words": "not in the MSS. of Valladolid, and even in that of the Escorial it has"
+    },
+    {
+     "line": 111,
+     "words": "This Protestation, although not to be found in her autographs"
+    },
+    {
+     "line": 116,
+     "words": "PREFACE OF THE FIRST EDITION"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "She speaks of herself and of women as weak, and yet argues for women's worth; either line quoted alone would mislead.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1304,
+     "words": "as we women are. The devil employs his most"
+    },
+    {
+     "line": 1961,
+     "words": "and valiant though they are but women"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction and Teresa's own prologue (lines 650-1330); the second version's place is said by the editor to be unascertainable (line 975 onward)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why St Joseph's was founded in strictness",
+   "ref": "ch. I",
+   "lines": [
+    1330,
+    1488
+   ],
+   "anchor": {
+    "line": 1354,
+    "words": "Just at this time I heard of the miseries France"
+   },
+   "speaker": "Teresa, speaking to her nuns",
+   "questions": [
+    "C7.S3",
+    "C6.S9"
+   ],
+   "establishes": "News of France led her to have a few nuns live the counsels strictly and pray for the Church's defenders, not for business or lawsuits.",
+   "limit": "Her own purpose for one house. Her words about Lutherans and Jews are those of a polemical Catholic of her time."
+  },
+  {
+   "id": "p2",
+   "label": "Women, prayer and the Church's defence",
+   "ref": "ch. III",
+   "lines": [
+    1751,
+    2045
+   ],
+   "anchor": {
+    "line": 1932,
+    "words": "my soul, didst Thou repulse women whilst Thou"
+   },
+   "speaker": "Teresa, partly in prayer to God",
+   "questions": [
+    "C8.S2",
+    "C8.S1",
+    "C7.S3"
+   ],
+   "establishes": "Nuns help the Church by prayer and holy living; she pleads that God, who favoured women, will not reject women's prayers, though earthly judges distrust them.",
+   "limit": "A prayer in Teresa's voice. The defence of women is absent from one manuscript and scratched out in the other. Footnotes are not hers."
+  },
+  {
+   "id": "p3",
+   "label": "Choosing learned confessors",
+   "ref": "ch. V",
+   "lines": [
+    2429,
+    2637
+   ],
+   "anchor": {
+    "line": 2515,
+    "words": "he did me much harm by telling me certain matters"
+   },
+   "speaker": "Teresa, speaking to her nuns, the prioress and the bishop",
+   "questions": [
+    "C7.S5",
+    "C8.S1"
+   ],
+   "establishes": "She wants nuns free to consult learned priests besides their confessor. One who had studied theology, yet called certain matters unimportant, did her much harm.",
+   "limit": "Advice for enclosed convents, within obedience. It is one founder's counsel, not the Church's rule."
+  },
+  {
+   "id": "p4",
+   "label": "Persevering in prayer against objections",
+   "ref": "ch. XXI",
+   "lines": [
+    6175,
+    6430
+   ],
+   "anchor": {
+    "line": 6221,
+    "words": "it injures virtue, and is unfit for women whom it"
+   },
+   "speaker": "Teresa, quoting objectors to answer them",
+   "questions": [
+    "C7.S3",
+    "C8.S2"
+   ],
+   "establishes": "Critics called mental prayer risky and unfit for women. She agrees the Our Father is enough, urges a resolute start, and grounds her teaching in that prayer.",
+   "limit": "The objection is quoted in order to be answered; it is not her view."
+  },
+  {
+   "id": "p5",
+   "label": "What mental prayer is",
+   "ref": "ch. XXII",
+   "lines": [
+    6431,
+    6500
+   ],
+   "anchor": {
+    "line": 6441,
+    "words": "need to keep our lips closed in order to pray"
+   },
+   "speaker": "Teresa, speaking to her nuns and to Christians who objected",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Saying a vocal prayer while attending to its meaning and to whom one speaks is mental prayer as well as vocal.",
+   "limit": "Her account of prayer in one chapter. The next chapters develop it, and contemplation is treated separately."
+  },
+  {
+   "id": "p6",
+   "label": "Christ in the Communion bread",
+   "ref": "ch. XXXIV",
+   "lines": [
+    9396,
+    9712
+   ],
+   "anchor": {
+    "line": 9578,
+    "words": "Him after my many offences ? Beneath the accidents"
+   },
+   "speaker": "Teresa, speaking to her nuns",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "She holds Christ truly present under the appearance of bread, urges the nuns to stay with him after receiving, and praises images when he seems absent.",
+   "limit": "A Catholic nun's devotional teaching, with a sharp word on those she calls heretics. Footnotes are not hers."
+  },
+  {
+   "id": "p7",
+   "label": "The Our Father for those who cannot read",
+   "ref": "ch. XLII, end",
+   "lines": [
+    11730,
+    11825
+   ],
+   "anchor": {
+    "line": 11765,
+    "words": "useful for those who cannot read: if they under"
+   },
+   "speaker": "Teresa, closing the book",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "She commends the Our Father as holding the whole spiritual life, useful to those who cannot read and not to be taken from anyone.",
+   "limit": "Her closing reflection. It shows how she valued one prayer, not how unlettered Christians generally received scripture."
+  }
+ ]
+}

@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Dulaurier says Matthew's birth and death dates are unknown, but that he lived past 1136, where his book ends.",
+   "statement": "Dulaurier says Matthew's birth and death dates are unknown, but he lived past 1136, where his book ends. He rejects as groundless a modern Armenian historian's guess that Matthew died at Edessa in 1144.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -47,6 +47,10 @@
     {
      "line": 477,
      "words": "que son existence dut se prolonger"
+    },
+    {
+     "line": 479,
+     "words": "sans aucun fondement qu'un historien arménien"
     }
    ]
   },
@@ -96,7 +100,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "The work is a chronicle dated by the Armenian era, in three parts, followed by Gregory's continuation.",
+   "statement": "The work is a chronicle, set down year by year and dated by the Armenian era, in three parts followed by Gregory's continuation.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -151,13 +155,17 @@
   {
    "id": "c9",
    "field": "dependency",
-   "statement": "Matthew says he drew on eyewitnesses, on people who had heard accounts, on readers of histories and, later, on old men.",
+   "statement": "Matthew says he drew on eyewitnesses, on people who had heard accounts and on readers of histories; in the third part he adds histories he read himself and old men he questioned.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 4851,
      "words": "les témoins oculaires des"
+    },
+    {
+     "line": 10608,
+     "words": "discutant ce que nos lectures"
     },
     {
      "line": 10612,
@@ -257,13 +265,30 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "The held file is the archive's own scan text, not corrected. Numbers and names are often garbled, so check figures against the page images.",
+   "statement": "The held file is the archive's own scan text, not corrected. Some numbers, names and running heads are garbled, so check figures against the page images.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 8,
      "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Dulaurier says Matthew names no author or book among his sources. He supposes that Matthew used Armenian books or memoirs of the time that are now lost.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 657,
+     "words": "car il ne cite ni un seul nom propre"
+    },
+    {
+     "line": 819,
+     "words": "nécessairement faire usage de livres ou de mé"
     }
    ]
   }
@@ -301,7 +326,7 @@
    "ref": "Opening of the Third Part (ch. CLXXI)",
    "lines": [
     10479,
-    10662
+    10709
    ],
    "anchor": {
     "line": 10607,
@@ -312,7 +337,7 @@
     "C16.S1"
    ],
    "establishes": "He says he had stopped, then took up the work again; he gathered materials at Edessa, spent fifteen years, read histories and consulted old men.",
-   "limit": "His own description of his labour, with conventional humility; it names no particular source."
+   "limit": "His own description of his labour, with conventional humility. Dulaurier remarks that he never names the histories he used."
   },
   {
    "id": "p3",
@@ -332,15 +357,15 @@
     "C9.S2"
    ],
    "establishes": "Matthew tells how the priest Christopher gathered his villagers in church, gave them communion, and how they went out one by one to die.",
-   "limit": "A chronicler's account written later, not an eyewitness claim; the year in the scan is damaged."
+   "limit": "Matthew's telling of a martyrdom, set in 1062-1063, within the story of a wider raid. He does not say here who told him. The Armenian year is misread in the scan."
   },
   {
    "id": "p4",
    "label": "Emperor Ducas presses union and King Kakig tears it up",
    "ref": "ch. XCIII, first part",
    "lines": [
-    6413,
-    6525
+    6415,
+    6510
    ],
    "anchor": {
     "line": 6460,
@@ -359,8 +384,8 @@
    "label": "King Kakig's confession of faith",
    "ref": "ch. XCIII, the discourse",
    "lines": [
-    6525,
-    7148
+    6506,
+    7139
    ],
    "anchor": {
     "line": 6784,
@@ -370,11 +395,12 @@
    "questions": [
     "C2.S3",
     "C1.S2",
-    "C6.S4",
-    "C7.S5"
+    "C7.S2",
+    "C7.S5",
+    "C7.S6"
    ],
-   "establishes": "A long statement of Armenian belief on the Trinity and the incarnation, with anathemas and a defence of the fast after Septuagesima; Matthew says the Greeks approved it.",
-   "limit": "Presented as Kakig's own text preserved by Matthew; the approval is Matthew's report.",
+   "establishes": "A long statement of Armenian belief on the Trinity and Christ's two natures, with anathemas. It defends unmixed wine and unleavened bread, keeping the Nativity on 6 January, and a five-day fast after Septuagesima.",
+   "limit": "Presented as Kakig's own text, and Dulaurier accepts it as such. That the emperor and the Greek scholars approved it is Matthew's report.",
    "read_with": "p4"
   },
   {
@@ -399,10 +425,10 @@
   {
    "id": "p7",
    "label": "The crusaders arrive",
-   "ref": "The year of the First Crusade, before ch. CLI",
+   "ref": "ch. CL (number lost in the scan)",
    "lines": [
-    9573,
-    9700
+    9574,
+    9729
    ],
    "anchor": {
     "line": 9591,
@@ -410,16 +436,16 @@
    },
    "speaker": "Matthew of Edessa",
    "questions": [],
-   "establishes": "Matthew greets the Frankish expedition as a fulfilment of a prophecy and as God's arm against the Persians, then describes its march and oath with Alexis.",
-   "limit": "His first welcome; elsewhere he writes bitterly of the Franks. The leaders' claims are as he reports them."
+   "establishes": "Matthew greets the Frankish expedition as a prophecy fulfilled and as God's arm against the Persians, then describes its march, the leaders' oath with Alexis and the taking of Nicaea.",
+   "limit": "His first welcome; elsewhere he condemns Frankish conduct. The huge numbers and the leaders' piety are as he gives them."
   },
   {
    "id": "p8",
    "label": "Gregory on the fall of Edessa, 1144",
-   "ref": "Continuation, ch. CCLVII",
+   "ref": "Continuation, end of ch. CCLVI and ch. CCLVII",
    "lines": [
-    14131,
-    14255
+    14133,
+    14245
    ],
    "anchor": {
     "line": 14152,
@@ -430,7 +456,7 @@
     "C9.S1",
     "C14.S1"
    ],
-   "establishes": "Gregory describes Zangi's capture of Edessa, the deaths at the citadel gate, the killing of Franks, and explains the fall by the Edessans' sins.",
+   "establishes": "Gregory describes Zangi's capture of Edessa, the crush at the citadel gate, the killing of captive Franks and an order to spare the other Christians. He explains the fall by the Edessans' sins.",
    "limit": "The continuator's account and moral judgment, not Matthew's."
   }
  ]

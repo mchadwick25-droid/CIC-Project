@@ -32,10 +32,14 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Rees says Valentine Smalcius and Jerome Moscorovius, apparently with Volkelius, took over and completed the work after its first planners died.",
+   "statement": "Rees says Valentine Smalcius and Jerome Moscorovius, apparently with Volkelius, completed the work after Faustus Socinus and Peter Statorius the younger, first given the task, died.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 3679,
+     "words": "prevented  by  the  hand  of  death"
+    },
     {
      "line": 3681,
      "words": "quence  transferred  to  Valentine  Smalcius"
@@ -113,7 +117,7 @@
   {
    "id": "c7",
    "field": "audience",
-   "statement": "The preface addresses a \"courteous reader\"; it recalls that the 1609 edition was dedicated in the churches' name to James, King of Great Britain.",
+   "statement": "The preface addresses a \"courteous reader\"; it recalls that the 1609 edition was dedicated to James, King of Great Britain.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -164,7 +168,7 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "The title page says this is translated from the Latin. Rees warns that a few obscurities of the original may have passed into his English.",
+   "statement": "This is Thomas Rees's English of 1818, translated from the Latin. Rees warns that a few obscurities of the original may have passed into his version.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -175,6 +179,10 @@
     {
      "line": 103,
      "words": "degree  of  obscurity  in  the  language"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1818"
     }
    ]
   },
@@ -224,6 +232,69 @@
      "words": "of  the  publication,  here  expressed  by"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "It teaches that God is one person, the Father; that Christ is by nature a man; that scripture suffices for salvation; and that Adam's fall did not take away free will.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6326,
+     "words": "in  the  one  essence  of  God,  there"
+    },
+    {
+     "line": 7098,
+     "words": "by  nature  he  was"
+    },
+    {
+     "line": 5495,
+     "words": "They  are  in  this  respect  amply  sufficient"
+    },
+    {
+     "line": 18584,
+     "words": "endowed  with  free  will"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The preface limits the freedom it asks for. On the very few things necessary to salvation, it says, nobody can dissent without losing salvation, and disagreement there ends brotherly affection.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4690,
+     "words": "Those  things  that  are  neces"
+    },
+    {
+     "line": 4692,
+     "words": "nor  can  any  person  dissent  from"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Rees says the British Parliament ordered in April 1652 that copies of a London Latin printing be seized and burned. An English version, freely paraphrased, appeared at Amsterdam that year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3766,
+     "words": "passed  a  resolution,  requiring"
+    },
+    {
+     "line": 3773,
+     "words": "An  English  edition  of  this  work"
+    },
+    {
+     "line": 3789,
+     "words": "rather  a  paraphrase  than  a"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -246,7 +317,8 @@
     "C6.S5"
    ],
    "establishes": "Confessions that bind consciences and anathematise dissent are rejected; the churches set out their views without prescribing them.",
-   "limit": "A preface written by a dissenting body in its own defence; it shows its stated ideal, not how it treated members."
+   "limit": "A dissenting body's preface in its own defence: a stated ideal, not proof of practice. Further on it allows no dissent on the few things it holds necessary to salvation.",
+   "read_with": "Lines 4682-4727, where the preface sets limits to this freedom."
   },
   {
    "id": "p2",
@@ -262,9 +334,10 @@
    },
    "speaker": "The catechism's answers",
    "questions": [
-    "C5.S1d"
+    "C5.S1d",
+    "C6.S4"
    ],
-   "establishes": "Scripture is held sufficient for all that is needed for salvation; traditions repugnant to scripture or sound reason are refused.",
+   "establishes": "Scripture is held sufficient for all that is needed for salvation, with right reason needed to understand it; traditions repugnant to scripture or sound reason are refused.",
    "limit": "The Polish Brethren's position, argued against Roman traditions; a confessional statement, not a history of the canon."
   },
   {
@@ -273,7 +346,7 @@
    "ref": "Section III, ch. 1",
    "lines": [
     6313,
-    6470
+    6498
    ],
    "anchor": {
     "line": 6324,
@@ -292,7 +365,7 @@
    "ref": "Section IV, ch. 1",
    "lines": [
     7075,
-    7322
+    7320
    ],
    "anchor": {
     "line": 7098,
@@ -303,7 +376,7 @@
     "C1.S2"
    ],
    "establishes": "Christ is by nature a man, virgin-born and God's only Son, without God's essence, though called a God for his power.",
-   "limit": "Rees's footnote reports that later Unitarians reject the virgin birth; that is not the Catechism's teaching."
+   "limit": "These churches' own teaching. Rees's footnote says the English Unitarians of his day seem to reject the virgin birth; that is not the Catechism's view."
   },
   {
    "id": "p5",
@@ -321,7 +394,7 @@
    "questions": [
     "C7.S1"
    ],
-   "establishes": "Baptism is a rite of initiation by immersion for believers; infant baptism is judged an error to be tolerated for now.",
+   "establishes": "Baptism is a rite of initiation by immersion for believers. Infant baptism is judged an error, tolerated for now in people who live piously and do not persecute.",
    "limit": "The long footnotes quote Socinus, who differed from these churches. The scan is damaged in the footnotes."
   },
   {
@@ -330,7 +403,7 @@
    "ref": "Section V, ch. 4",
    "lines": [
     16045,
-    16180
+    16197
    ],
    "anchor": {
     "line": 16049,
@@ -340,7 +413,7 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "The meal commemorates and shows forth Christ's death; it is denied to be a sacrifice or a means of receiving forgiveness.",
+   "establishes": "The meal commemorates and shows forth Christ's death. It is denied to be a sacrifice or a means of forgiveness, and three views of Christ's body in it are called false.",
    "limit": "The churches' own teaching, set against other views that are reported briefly to be rejected."
   },
   {
@@ -349,7 +422,7 @@
    "ref": "Section V, ch. 8",
    "lines": [
     17727,
-    17840
+    17843
    ],
    "anchor": {
     "line": 17728,
@@ -368,7 +441,7 @@
    "ref": "Section V, ch. 10",
    "lines": [
     18576,
-    19095
+    19128
    ],
    "anchor": {
     "line": 18989,
