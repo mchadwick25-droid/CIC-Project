@@ -24,7 +24,7 @@ Context and navigation for the texts the Library already holds, so that story wr
 | Generated context | `candidates/`, `navigation/`. `Manifest.json` stamps each record and each text with its sha256. | Rewrite one record; nothing else depends on its file. |
 | Machine translation | None here. Any the search tries is a labelled, rebuildable index layer outside the repository, never shown or quoted. | Drop the layer and rebuild. |
 
-**Identity.** A work is its `work_key`, with the corpus map's own `row_ids`. A passage is `<work_key>#<passage id>`. Line numbers are locations: `manifest.py stale` lists records whose text has changed, and `manifest.py refind` moves their anchors to where the same words now stand, reporting any it cannot find.
+**Identity.** `Identity.json` gives each edition (`ED-0001`), each work in it (`LW-00001`) and each passage (`LW-00001/p3`) a permanent identity that says nothing about where a file sits. A renamed or relocated text keeps it (`identity.py moved`). A fingerprint (sha256, in `Manifest.json`) is a different thing: it says whether the content has changed. Whether two editions give the same ancient work is a historical judgement, held in `cic/corpus-map/WORKS.yaml`, and is not guessed here. Line numbers are locations: `manifest.py stale` lists records whose text has changed, and `manifest.py refind` moves their anchors to where the same words now stand, reporting any it cannot find.
 
 **Review states** in `Manifest.json`: *draft* (the script's check only), *checked* (an Opus reader opened every item against the text and corrected it), *checked and audited* (a second Opus reader then tried to refute it). A draft is never counted as finished.
 
