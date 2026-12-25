@@ -45,13 +45,23 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The American edition's note says the Oxford translation numbers it twelfth and that it is assigned to A.D. 256.",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "statement": "Held texts disagree. The American edition's note assigns it to A.D. 256. Harnack (1904) says 256, leaving the first half of 257 open. Koch (1926) argues for late 251 or 252.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 48786,
      "words": "[This is numbered xii. in Oxford trans., and is assigned to"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20675,
+     "words": "verwandte.  Es  ist  ebenfalls  auf  das  J.  256  zu  setzen"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7336,
+     "words": "Die Schrift wird also in der zweiten Hälfte des"
     }
    ]
   },
@@ -222,10 +232,6 @@
   {
    "field": "dependency",
    "looked_in": "the treatise's footnotes, lines 48783-49304"
-  },
-  {
-   "field": "uncertainty",
-   "looked_in": "the treatise's heading notes and footnotes, lines 48783-49304"
   }
  ],
  "passages": [

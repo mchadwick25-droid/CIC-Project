@@ -10,7 +10,7 @@
   14403,
   15815
  ],
- "in_brief": "Eight sermons Luther preached at Wittenberg in Lent 1522, after returning from the Wartburg to disorder over reforms. He largely accepts several changes but rejects forcing them, and urges patience with the weak. They survive from a hearer's notes.",
+ "in_brief": "Eight sermons Luther preached at Wittenberg in Lent 1522, after returning from the Wartburg to disorder over reforms. He largely accepts several changes but rejects forcing them, and urges patience with the weak. Their editor says the printed text rests on a hearer's notes.",
  "claims": [
   {
    "id": "c1",
@@ -237,7 +237,7 @@
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "Steimle, writing in 1916, says a fragment covering the thoughts of sermons 1 to 4, formerly called a pastoral letter to the Wittenberg congregation, was by then held to be Luther's own written preparation.",
+   "statement": "Steimle, in this 1916 volume, says a fragment covering the thoughts of sermons 1 to 4, formerly called a pastoral letter to the Wittenberg congregation, was by then held to be Luther's own written preparation.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -327,7 +327,7 @@
     "C2.S8",
     "C7.S4"
    ],
-   "establishes": "Says images are unnecessary and often abused, but may be useful to some, so should be taught against, not torn down.",
+   "establishes": "Says images are unnecessary and often abused, and should go if worshiped; but since they may be useful to some, people should be taught, not images torn down by force.",
    "limit": "Luther's view against image-breaking in Wittenberg; his summary of the old image controversy is brief and his own."
   },
   {
@@ -365,7 +365,7 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "Allows that touching the sacrament is no sin and holds both kinds necessary by Christ's institution, yet forbids compelling either.",
+   "establishes": "Says touching the sacrament is no sin, but asks hearers to give it up because it offends the weak. Holds both kinds necessary by Christ's institution, yet forbids making it a law.",
    "limit": "Luther's counsel to Wittenberg at that moment, aimed at avoiding offence to those not yet persuaded; his picture of local conduct is a rebuke."
   },
   {
@@ -405,7 +405,7 @@
     "C7.S5"
    ],
    "establishes": "Describes public accusation before the congregation, confession to God, and private confession, which he values highly but would force on no one.",
-   "limit": "Preserved from a hearer's notes. The heading calls it a short summary, though Steimle says it is longer than the seventh sermon. Luther says public discipline was then not practised there."
+   "limit": "Steimle says the printed text rests on a hearer's notes. The heading calls it a short summary, though Steimle says it is longer than the seventh. Luther says public discipline was then not practised there."
   }
  ]
 }

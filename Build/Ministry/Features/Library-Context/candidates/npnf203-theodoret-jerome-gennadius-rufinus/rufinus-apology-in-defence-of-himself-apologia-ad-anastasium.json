@@ -62,9 +62,9 @@
   {
    "id": "c4",
    "field": "caution",
-   "statement": "The introduction here gives Anastasius's time at Rome as 498 to 503, which does not fit its own dates of 399 and 400; treat those figures as faulty.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "The introduction here puts Anastasius at Rome from 498 to 503. That does not fit its own dates of 399 and 400, or the volume's 402 for his death; treat it as faulty.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 45900,
@@ -77,6 +77,10 @@
     {
      "line": 45937,
      "words": "year in which the Apology was written was 400"
+    },
+    {
+     "line": 44433,
+     "words": "Anastasius of Rome had"
     }
    ]
   },
@@ -185,13 +189,17 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "Anastasius, writing to John of Jerusalem, leaves Rufinus to God's judgment, objects to the translation, and says he does not wish to know where Rufinus lives.",
+   "statement": "Anastasius, writing to John of Jerusalem, leaves Rufinus to God's judgment, presses John to ask whether Rufinus approved the Origen he translated, and says he does not wish to know where Rufinus lives.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 46150,
      "words": "Rufinus, about whom you have done me the honour"
+    },
+    {
+     "line": 46219,
+     "words": "ask yourself whether he has not translated Origen"
     },
     {
      "line": 46223,
@@ -219,7 +227,7 @@
   {
    "id": "c13",
    "field": "edition",
-   "statement": "The volume's Rufinus part was translated with notes by William Henry Fremantle.",
+   "statement": "The title page of the volume's Rufinus section names William Henry Fremantle as its translator and annotator.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -236,7 +244,7 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "Rufinus says heretics had him imprisoned and exiled at Alexandria for his faith. Jerome calls this an open falsehood and asks for the records.",
+   "statement": "Rufinus says he suffered imprisonment and exile at Alexandria when heretics persecuted him. Jerome calls this an open falsehood and asks for the records. The volume's editor relates it as fact, citing Rufinus's own history.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -247,6 +255,10 @@
     {
      "line": 52843,
      "words": "I blush for this open"
+    },
+    {
+     "line": 44079,
+     "words": "himself for a while suffered imprisonment and was then banished from"
     }
    ]
   }
@@ -294,7 +306,7 @@
    "speaker": "Rufinus, writing to Anastasius",
    "questions": [],
    "establishes": "He reports three opinions on the origin of the soul, holds none as certain, and affirms only that God creates souls as well as bodies.",
-   "limit": "One writer's stated position when questioned. It reports other views briefly and argues for none."
+   "limit": "One writer's stated position, offered after he heard that the question had caused a stir. It reports other views briefly and argues for none. Jerome says this answer cannot be excused."
   },
   {
    "id": "p3",
@@ -311,7 +323,7 @@
    "speaker": "Rufinus, writing to Anastasius",
    "questions": [],
    "establishes": "He says translating is not endorsing, admits cutting passages he thought others had inserted, and says he is no champion of Origen.",
-   "limit": "His own account of his method, given in self-defence. It does not show what the Greek text contained."
+   "limit": "His own account of his method, given in self-defence. It does not show what the Greek text contained. Jerome disputes the claim to be no champion of Origen, pointing to Rufinus's own book."
   }
  ]
 }

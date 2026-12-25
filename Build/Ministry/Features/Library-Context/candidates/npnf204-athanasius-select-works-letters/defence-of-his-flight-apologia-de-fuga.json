@@ -46,13 +46,17 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The editor places it after events of late May 357 and not much after the death of Leontius, which he puts in the summer, or October at the latest, of that year.",
+   "statement": "The editor places it after late May 357 and Hosius's lapse, which he ties to a council perhaps as late as August, and not much after Leontius's death, in summer or by October 357.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 36363,
      "words": "late enough to satisfy the references"
+    },
+    {
+     "line": 36364,
+     "words": "and to the lapse of Hosius"
     },
     {
      "line": 36383,

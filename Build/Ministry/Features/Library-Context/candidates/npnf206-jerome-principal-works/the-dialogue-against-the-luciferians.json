@@ -38,13 +38,28 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The editor dates it to about 379, seven years after Lucifer's death and soon after Jerome left the desert of Chalcis.",
+   "statement": "The 1892 editor dates it to about 379, soon after Jerome left the desert of Chalcis. The Latin edition's editor agrees, but reports that some scholars put it after Jerome's Chronicle of 380.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 31412,
      "words": "This Dialogue was written about 379, seven years after"
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 11966,
+     "words": "De anno quo opus istud elucubrarit non satis convenit inter eruditos"
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 11970,
+     "words": "Dialogum hunc post eam temporis notationem differri volunt"
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 11977,
+     "words": "Facile igitur ipso anno 379"
     }
    ]
   },
@@ -268,6 +283,38 @@
      "words": "reproduces almost exactly the remark of Pseudo-Tertullian"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Orthodoxus says Nicaea took back Arius, Eusebius of Nicomedia and Theognis. Socrates says it condemned Arius and that all three were exiled. Hefele (1873) says Jerome is wrong that Arius recanted.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 32487,
+     "words": "also, the presbyter, the original source of all the trouble"
+    },
+    {
+     "line": 32504,
+     "words": "we find that those who we saw just now were welcomed"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 2962,
+     "words": "Upon this the Synod anathematized Arius, and all"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 2965,
+     "words": "Arius himself into exile, together with Eusebius and Theognis"
+    },
+    {
+     "file": "hefele_conciliengeschichte-bd1-deu_2e-aufl1873.txt",
+     "line": 18565,
+     "words": "Irrig behauptet Hieronymus"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -378,8 +425,8 @@
     "C6.S3"
    ],
    "establishes": "Says Nicaea received eight Arian bishops, and a later synod at Alexandria admitted penitents, except the heresy's authors, holding that those received had not been heretics.",
-   "limit": "One side's precedent, not the councils' own record. The editor's introduction says Alexandria pardoned actual Arians who recanted but gave them no church office.",
-   "read_with": "The editor's introduction, lines 31444-31451"
+   "limit": "One side's precedent, and disputed (see c16). The editor's introduction says Alexandria pardoned actual Arians who recanted but gave them no church office.",
+   "read_with": "c16; the editor's introduction, lines 31444-31451; Socrates, Church History I.8 (npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 2947-2968); Hefele's note (hefele_conciliengeschichte-bd1-deu_2e-aufl1873.txt, lines 18565-18568)"
   },
   {
    "id": "p6",
@@ -420,7 +467,8 @@
     "C6.S5"
    ],
    "establishes": "Says Cyprian's synod against Stephen failed and its bishops returned to the old custom, then quotes Cyprian leaving each bishop free to decide for himself.",
-   "limit": "Told by a speaker who rejects rebaptism, with quotations chosen to show Cyprian kept communion. The editor's note says the Council of Arles later decided against Cyprian."
+   "limit": "Told by a speaker who rejects rebaptism, to show Cyprian kept communion. Von Soden (1909) calls the report that these bishops reversed their decision wholly unbelievable. The editor says Arles later decided against Cyprian.",
+   "read_with": "Von Soden (vonsoden_ketzertaufstreit-rom-karthago-deu_1909.txt, lines 1628-1633)"
   },
   {
    "id": "p8",
@@ -439,7 +487,7 @@
     "C6.S4",
     "C5.S2"
    ],
-   "establishes": "Says to stay in the apostolic Church, that groups named for a founder are not Christ's, and that Scripture's sense is its meaning, not the letter.",
+   "establishes": "Says to stay in the apostolic Church, that groups who take their name from any other than Christ are not his Church, and that Scripture's sense is its meaning, not the letter.",
    "limit": "The closing judgment of one side in a debate over who is the Church."
   }
  ]

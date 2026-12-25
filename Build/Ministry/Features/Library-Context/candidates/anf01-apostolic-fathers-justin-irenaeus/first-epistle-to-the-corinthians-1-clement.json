@@ -32,9 +32,9 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Eusebius says Clement wrote it in the Roman church's name. McGiffert reports unanimous ancient tradition and almost unanimous scholarly acceptance of his time.",
+   "statement": "Eusebius says Clement wrote it in the Roman church's name. McGiffert reports unanimous tradition and nearly all scholars agreeing. Baur (1845) argued that the name on the letter does not prove it.",
    "basis": "other_source",
-   "confidence": "Widely Accepted",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
@@ -45,13 +45,18 @@
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
      "line": 16656,
      "words": "but bears the name of no author. Unanimous tradition"
+    },
+    {
+     "file": "baur_paulus-der-apostel-jesu-christi-deu_becher-mueller1845.txt",
+     "line": 21971,
+     "words": "Clemens verſchiedenen apoſtoliſchen Clemens gab. Der Brief mag ſo alt"
     }
    ]
   },
   {
    "id": "c3",
    "field": "date",
-   "statement": "Dates differ: about 68 or about 97, according to which persecution is meant. Roberts and Donaldson favour about 97; McGiffert, after Domitian's persecution.",
+   "statement": "Roberts and Donaldson weigh about 68 against about 97, by which persecution is meant, and favour 97. McGiffert puts it just after Domitian's persecution. Baur says only that it cannot be very early.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -67,6 +72,11 @@
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
      "line": 16659,
      "words": "It was, in all probability, written immediately"
+    },
+    {
+     "file": "baur_church-history-of-the-first-three-centuries-v1_menzies1878.txt",
+     "line": 6252,
+     "words": "Epistle  of  Clemens  Romanus  cannot  be  placed  at  a  very  early  period"
     }
    ]
   },
@@ -414,7 +424,7 @@
   },
   {
    "id": "p6",
-   "label": "Let whoever caused strife offer to leave",
+   "label": "Let the generous offer to leave for the sake of peace",
    "ref": "ch. 54",
    "lines": [
     2224,
@@ -429,7 +439,7 @@
     "C6.S8"
    ],
    "establishes": "A generous person in the quarrel is urged to leave and do as the majority commands, so that the flock may live at peace with its presbyters.",
-   "limit": "Counsel for this dispute, not a general rule of church discipline."
+   "limit": "Counsel for this dispute, not a general rule. Who is meant is a matter of reading: a bracketed note in this edition takes the words as meant for the Corinthian presbyters."
   },
   {
    "id": "p7",

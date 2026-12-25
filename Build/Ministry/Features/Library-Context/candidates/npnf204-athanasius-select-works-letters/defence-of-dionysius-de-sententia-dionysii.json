@@ -140,7 +140,7 @@
   {
    "id": "c9",
    "field": "uncertainty",
-   "statement": "The editor holds that Athanasius could rightly claim Dionysius, yet that the Arians had good ground at first sight, since Dionysius had used some of their formulas.",
+   "statement": "The editor holds that Athanasius could rightly claim Dionysius, though the Arians had good ground at first sight. Basil judged him more harshly, as sowing the first seeds of the Anomoean heresy.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -151,16 +151,29 @@
     {
      "line": 29291,
      "words": "see that the Arians had good"
+    },
+    {
+     "line": 29345,
+     "words": "taxes him with sowing"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 23715,
+     "words": "who first gave men the seeds"
     }
    ]
   },
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "Dionysius, bishop of Alexandria from 233 to 265 on the editor's dates, was a pupil of Origen. The dispute came a century before this tract.",
+   "statement": "Dionysius was Origen's pupil. This editor dates his episcopate 233 to 265; Eusebius gives him seventeen years, and other editors start it in 247 or 248. The dispute came a century before this tract.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
+    {
+     "line": 29188,
+     "words": "Dionysius ‘the Great,’ Bishop of"
+    },
     {
      "line": 29189,
      "words": "was a pupil of Origen"
@@ -168,19 +181,34 @@
     {
      "line": 29196,
      "words": "a century later, gave rise to the tract"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 1109,
+     "words": "was bishop from 247 or 248 to 265"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 41906,
+     "words": "having held the episcopate of"
     }
    ]
   },
   {
    "id": "c11",
    "field": "transmission",
-   "statement": "The editor says this tract, with extracts in De Decretis and De Synodis, tells us all that is known of the controversy between the two Dionysii.",
+   "statement": "The editor says this tract, with extracts in De Decretis and De Synodis, tells all we know of this controversy's history. Basil, On the Spirit, also quotes Dionysius's second letter to his namesake.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 29389,
      "words": "tell us all that we know"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 14404,
+     "words": "Dionysius of Alexandria, in his second Letter to his"
     }
    ]
   },

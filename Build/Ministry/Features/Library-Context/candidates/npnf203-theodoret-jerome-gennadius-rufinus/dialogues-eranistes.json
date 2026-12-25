@@ -11,7 +11,7 @@
   18509,
   28734
  ],
- "in_brief": "Theodoret, bishop of Cyrus, stages three debates between Orthodoxos and Eranistes about Christ. They argue that God the Word did not change, that godhead and manhood are not confused, and that the godhead cannot suffer. Scripture, reasoning and long quotations from earlier teachers carry the case.",
+ "in_brief": "Theodoret, bishop of Cyrus, stages three debates between Orthodoxos and Eranistes about Christ. Orthodoxos argues that God the Word did not change, that godhead and manhood are not confused, and that the godhead cannot suffer. Scripture, reasoning and long quotations from earlier teachers carry the case.",
  "claims": [
   {
    "id": "c1",
@@ -33,13 +33,23 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The edition reports that the Dialogues are supposed to have been written shortly after Cyril's death in 444.",
-   "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "statement": "The date is given variously. This edition reports a supposed date shortly after Cyril's death in 444. Lietzmann (1904), following Garnier, says about 446; Duchesne (1910) says 447.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 4196,
      "words": "preserved. They are supposed to have been written shortly after the"
+    },
+    {
+     "file": "apollinaris-laodicea_fragmente-apollinaris-von-laodicea-und-seine-schule-grc-deu_lietzmann1904.txt",
+     "line": 4618,
+     "words": "nung etwa 446 verfassten Eranistes"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 14786,
+     "words": "En 447, Théodoret publia son"
     }
    ]
   },
@@ -114,9 +124,9 @@
   {
    "id": "c7",
    "field": "relationship",
-   "statement": "The editor says the work answers the Eutychian position, to vindicate Theodoret's orthodoxy and expose the errors of the party protected by Dioscorus.",
-   "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "statement": "Who is attacked is disputed. This edition says the Eutychian position and the party Dioscorus protected; Duchesne says Eutyches, unnamed. The editor of Marius Mercator argues that the opponent is really Cyril.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 4194,
@@ -125,6 +135,21 @@
     {
      "line": 4198,
      "words": "Theodoret’s own orthodoxy, and to expose the errors of the party"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 14787,
+     "words": "diant), dialogue célèbre où il entreprend, sans nommer"
+    },
+    {
+     "file": "marius-mercator_opera-omnia-lat_migne-pl48.txt",
+     "line": 82161,
+     "words": "non obscure pateat"
+    },
+    {
+     "file": "marius-mercator_opera-omnia-lat_migne-pl48.txt",
+     "line": 76298,
+     "words": "pauci advertunt esse"
     }
    ]
   },
@@ -331,7 +356,7 @@
     "C7.S2",
     "C3.S6"
    ],
-   "establishes": "The Lord's body stays a body in glory, and saints' bodies will be like it. After consecration the symbols keep their former substance, yet are worshipped.",
+   "establishes": "The risen Lord's body stays a body, as saints' bodies will. Orthodoxos calls the consecrated symbols Christ's body and blood, of which he believes he partakes; yet the symbols keep their substance and are worshipped.",
    "limit": "Theodoret's position in dispute. Eranistes states a rival view that the symbols are changed, as a comparison for Christ's body.",
    "read_with": "Lines 19350-19460 on the names of the symbols."
   },

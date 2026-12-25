@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "relationship",
-   "statement": "Irenaeus mentions a very powerful letter of Polycarp to the Philippians, from which readers can learn his faith and preaching.",
+   "statement": "Irenaeus mentions a very powerful letter of Polycarp to the Philippians, from which readers can learn the character of his faith and the preaching of the truth.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -225,13 +225,17 @@
   {
    "id": "c13",
    "field": "edition",
-   "statement": "This is the English of the Ante-Nicene Fathers, volume 1, with the American editor's introduction and the original translators' notice. Bracketed words are supplied.",
+   "statement": "This is the English of the Ante-Nicene Fathers, volume 1, with the American editor's introduction and the original translators' notice. In the notes, brackets mark the American editor's additions.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 3160,
      "words": "The following is the original Introductory Notice"
+    },
+    {
+     "line": 178,
+     "words": "add, that he has bracketed all his own notes"
     }
    ]
   },
@@ -314,7 +318,7 @@
     "C4.S1"
    ],
    "establishes": "Praises the Philippians' faith and care for prisoners, says salvation is by grace not works, urges obedience, and points them back to Paul's letter.",
-   "limit": "One leader's letter to one church. Grace and keeping the commandments stand side by side here; read both."
+   "limit": "One letter to one church, sent by Polycarp and the presbyters with him, though he speaks as \"I\" here. Grace and keeping the commandments stand side by side here; read both."
   },
   {
    "id": "p2",
@@ -433,7 +437,7 @@
     "C12.S3"
    ],
    "establishes": "The Philippians and Ignatius asked for a letter to be carried to Syria; Polycarp sends them Ignatius's letters, asks for news, and commends Crescens, by whom he writes.",
-   "limit": "The translators find force in the case that chapter 13 was inserted; a later editor rejects it. The request for news survives only in Latin, with one word changed by the translators."
+   "limit": "The translators find force in the case that chapter 13 was inserted; a later editor rejects it. The request for news, where the translators changed one word, and chapter 14 survive only in Latin."
   }
  ]
 }

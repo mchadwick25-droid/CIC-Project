@@ -11,7 +11,7 @@
   2798,
   3179
  ],
- "in_brief": "Augustine argues against the Manichaean teaching that there are two kinds of souls, one from God and one not. He looks back on his own time among them, defines will and sin, and argues that souls are not evil by nature. The edition dates it 391.",
+ "in_brief": "Augustine argues against the Manichaean teaching that there are two kinds of souls, one from God and one not. He looks back on his own time among them, defines will and sin, and argues that souls are not evil by nature. This edition dates it to 391; another held volume says 392.",
  "claims": [
   {
    "id": "c1",
@@ -33,9 +33,9 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The edition dates it to 391, after the small work On the Profit of Believing.",
+   "statement": "This edition dates it to 391, just after On the Profit of Believing. Philip Schaff's introduction to the first volume of the same series dates it to 392.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 2826,
@@ -44,6 +44,11 @@
     {
      "line": 1310,
      "words": "391, under the title De Utilitate Credendi"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 2385,
+     "words": "against the psychological dualism of the Manichæans (392)"
     }
    ]
   },
@@ -80,7 +85,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "An argument that mixes personal regret with what he says he should have asked the Manichaeans, ending in prayer.",
+   "statement": "An argument that mixes personal regret with what he says he should have asked the Manichaeans, with a prayer in its last chapter.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -170,13 +175,17 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "The American editor judges that Augustine changed his ground: here he went too far on free will, and later came near the fatalism he had fought.",
+   "statement": "Augustine later tried to show his earlier and later views agreed. The American editor finds this only partly successful: here he went too far on free will, later too near the fatalism he fought.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 3045,
      "words": "a marked change of base on Augustin"
+    },
+    {
+     "line": 3045,
+     "words": "His efforts to show the consistency of his earlier"
     },
     {
      "line": 3046,
@@ -333,7 +342,7 @@
     "C11.S7"
    ],
    "establishes": "From the definitions of will and sin he argues that no soul is evil by nature, so the Manichaean class of evil souls does not exist.",
-   "limit": "A logical argument that states Manichaean teaching in his words. A note says he later explained 'by nature' as meaning humanity as created, without vice."
+   "limit": "States Manichaean teaching in his words. A note reports that he later explained 'by nature' as humanity as created, without vice; the American editor says that was not his meaning when he wrote this."
   },
   {
    "id": "p5",

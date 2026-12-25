@@ -159,7 +159,7 @@
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "The writer is a party to the quarrels at Rome. He says Zephyrinus and Callistus helped Noetus's followers to prevail, while he and others opposed and refuted those followers.",
+   "statement": "The writer is a party to the quarrels at Rome. He says Zephyrinus and Callistus helped Noetus's followers to prevail, while he (writing as \"we\") opposed and refuted those followers.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -176,7 +176,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "A note to Eusebius calls the account of Callistus that of a very bitter opponent, greatly overdrawn, though its groundwork is probably true.",
+   "statement": "A note to Eusebius calls the account of Callistus that of a very bitter opponent, greatly overdrawn, though it says the groundwork can hardly be doubted.",
    "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -264,9 +264,9 @@
   {
    "id": "c15",
    "field": "dependency",
-   "statement": "It quotes or cites writings of the groups it attacks, such as Justinus's Book of Baruch and Simon's Great Announcement.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "It cites books as Justinus's (Baruch) and Simon's (Great Announcement). A note reports Bunsen's doubt about Simon's authorship. Harnack (1904) reports a dispute whether such sources were partly fabricated, and calls pure forgery unprovable.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 7795,
@@ -275,6 +275,25 @@
     {
      "line": 8142,
      "words": "a perfect intelligible (entity), after"
+    },
+    {
+     "line": 8596,
+     "words": "Bunsen thinks that there is an allusion here"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 12953,
+     "words": "Verwandtschaftsverhältnis stehen, Schwindelfabrikate aus einer"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 12966,
+     "words": "Sethianer, über Justin, Simon und Monoimus"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 12999,
+     "words": "um pure Fälschungen handelt, läßt sich nicht gewinnen"
     }
    ]
   },
@@ -337,7 +356,7 @@
     "C6.S5",
     "C6.S8"
    ],
-   "establishes": "Traces Noetus's teaching to Rome and charges the bishops Zephyrinus and Callistus with helping it prevail, though the writer's side opposed and refuted them.",
+   "establishes": "Traces Noetus's teaching to Rome and charges the bishops Zephyrinus and Callistus with helping it prevail; the writer says that he, writing as \"we\", opposed and refuted Noetus's followers.",
    "limit": "A hostile account by a participant; the charges of bribery and corruption are an opponent's."
   },
   {

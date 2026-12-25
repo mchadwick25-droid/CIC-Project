@@ -11,7 +11,7 @@
   37431,
   40855
  ],
- "in_brief": "A fierce account of the persecution of Athanasius and his allies from 335 into the later 350s, aimed at the emperor Constantius. It reproduces letters and protests, and paints him as a precursor of Antichrist. The 1891 editor takes it as Athanasius's, written in hiding in 358, though that has been questioned.",
+ "in_brief": "A fierce account of the persecution of Athanasius and his allies from 335 into the later 350s, aimed at the emperor Constantius. It reproduces letters and a protest, and paints him as a precursor of Antichrist. The 1891 editor takes it as Athanasius's, written in hiding, and dates it 358; Hefele puts all but a small addition earlier. Gwatkin suspected later re-editing.",
  "claims": [
   {
    "id": "c1",
@@ -37,9 +37,9 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The editor dates it 358: begun about when the Defence of his Flight was finished and completed after Liberius's lapse was known in Egypt. Closer dating, he says, is impossible.",
+   "statement": "The editor dates it 358: begun earlier, and completed after Liberius's lapse was known in Egypt. Hefele holds it was written before that lapse, and that Athanasius added the Liberius passage later.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 37440,
@@ -50,8 +50,14 @@
      "words": "We must therefore suppose that the History was begun"
     },
     {
-     "line": 37517,
-     "words": "accurate determination of date is not permitted"
+     "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+     "line": 14588,
+     "words": "The Historia was written by Athanasius before the fall of"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+     "line": 14600,
+     "words": "led Athanasius to make a little addition"
     }
    ]
   },
@@ -88,7 +94,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "A polemical history of events from 335 into the later 350s. The editor calls it in effect a fierce anonymous pamphlet against Constantius, who is painted as a precursor of Antichrist.",
+   "statement": "A polemical history of events from 335 into the later 350s. The editor calls it in effect a fierce anonymous pamphlet against Constantius, and quotes Bright on its picture of him as Antichrist's precursor.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -111,7 +117,7 @@
    "field": "relationship",
    "statement": "The editor reads it as a complete work written to continue the narrative of the second part of the Defence against the Arians, starting in 335.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 37474,
@@ -126,13 +132,17 @@
   {
    "id": "c7",
    "field": "occasion",
-   "statement": "Letters to Serapion and to monks speak of accounts Athanasius wrote for them. The editor says one cannot be sure this History is the historical part, though this was generally thought highly probable.",
+   "statement": "Letters speak of accounts Athanasius wrote for the monks and later sent to Serapion. The editor cannot be sure this History is the historical part, though he says it is generally thought highly probable.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 37589,
      "words": "to Athanasius asking for three things"
+    },
+    {
+     "line": 37593,
+     "words": "a document he had written for the monks"
     },
     {
      "line": 37613,
@@ -198,10 +208,14 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The editor lists slips and disagreements with other writings, which he puts down to the pressure under which it was composed.",
+   "statement": "The editor lists slips and disagreements with other writings, which he says may well be due to the pressure under which it was composed.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 37496,
+     "words": "inconsistencies may well be due to circumstances of composition"
+    },
     {
      "line": 37499,
      "words": "spirit than any other work of Athanasius"
@@ -270,7 +284,7 @@
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "Newman's notes, kept in this edition, say copyists moved Hosius's letter here from the end of the work. They find its style unlike Athanasius's, except one phrase, and ask whether he translated it from Latin.",
+   "statement": "Notes in this edition say copyists moved Hosius's letter here from the end, and left out the first of two Protests. One finds the letter's style unlike Athanasius's, except one phrase.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -285,6 +299,10 @@
     {
      "line": 39343,
      "words": "It is remarkable, this letter having so much"
+    },
+    {
+     "line": 40718,
+     "words": "the two Protests referred to supr."
     }
    ]
   },
@@ -309,7 +327,7 @@
  "gaps": [
   {
    "field": "transmission",
-   "looked_in": "the introduction, lines 37433-37634: it mentions codices joining the History to the Letter to Monks but gives no fuller manuscript history"
+   "looked_in": "the introduction, lines 37433-37634"
   }
  ],
  "passages": [
@@ -350,7 +368,7 @@
     "C6.S7"
    ],
    "establishes": "He calls forcing belief the Devil's way, unlike the Saviour's gentleness, and reports western bishops warning the emperor not to mix Roman sovereignty with the church.",
-   "limit": "Written by the party then under pressure. The editor counts the emperor's quoted reply among words that show what was assumed to be in his mind, not a report."
+   "limit": "Written by the party then under pressure. The editor counts the emperor's reply as what was assumed to be in his mind, and quotes Bright that the bishops' stand is somewhat coloured by imagination."
   },
   {
    "id": "p3",
@@ -468,7 +486,7 @@
     "C9.S5"
    ],
    "establishes": "They say soldiers broke into their vigil by night, killing virgins and others, and that their bishop urged prayer, was seized, and disappeared. They declare readiness for martyrdom if ordered, and want no other bishop.",
-   "limit": "A protest by supporters, aimed at the emperor and officials; it is appended to the History and speaks for them, not its author."
+   "limit": "A protest by supporters against the Duke Syrianus. It appeals to the emperor, arguing that the attack was not his wish. It is appended to the History and speaks for them, not its author."
   }
  ]
 }

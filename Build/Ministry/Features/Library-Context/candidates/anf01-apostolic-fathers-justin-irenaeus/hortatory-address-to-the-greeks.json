@@ -186,13 +186,26 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "An editor's footnote says the writer mistook Menes for Moses in quoting Diodorus, though adding he may have read the name so in his copy.",
+   "statement": "The translator's footnote says the writer mistook Menes for Moses in quoting Diodorus. The American editor adds in brackets that the writer's copy may have read so. Otto's 1879 note gives Diodorus's name as Mneues.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 26099,
      "words": "Unfortunately, Justin here mistook Menes for Moses"
+    },
+    {
+     "line": 26100,
+     "words": "But he may have so read the name in"
+    },
+    {
+     "line": 178,
+     "words": "he has bracketed all his own notes"
+    },
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 6342,
+     "words": "Mveunv Diod."
     }
    ]
   },
@@ -465,8 +478,9 @@
    "questions": [
     "C1.S2"
    ],
-   "establishes": "He calls Christ the Word of God, inseparable from God in power, who took on man to restore the knowledge of the ancestors' true religion.",
-   "limit": "One brief statement at the end of an appeal to pagans, leaning on Sibylline verses. It is not a full account of Christ."
+   "establishes": "He calls Christ the Word of God, who took on man to restore the knowledge of the ancestors' true religion. This translation reads \"inseparable from Him in power\".",
+   "limit": "One brief statement in an appeal to pagans, leaning on Sibylline verses, not a full account of Christ. \"Inseparable\" is disputed: Otto's 1879 edition follows other manuscripts and reads \"incomprehensible in power\".",
+   "read_with": "Otto's 1879 edition, ch. 38, note 3 (lines 12301-12316)."
   }
  ]
 }

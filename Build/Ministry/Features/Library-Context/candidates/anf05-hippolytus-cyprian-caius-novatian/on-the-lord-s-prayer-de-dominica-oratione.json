@@ -178,7 +178,7 @@
   {
    "id": "c11",
    "field": "transmission",
-   "statement": "Augustine drew on it against the Pelagians, for example on the petitions \"Hallowed be Thy name\" and \"Thy will be done\".",
+   "statement": "Augustine called it an antidote prepared long before against Pelagian teaching. He drew on it in his late works on grace, for example on \"Hallowed be Thy name\" and \"Thy will be done\".",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -191,20 +191,35 @@
      "file": "npnf105_augustine-anti-pelagian-writings.xml",
      "line": 21127,
      "words": "would have it to be understood that we say"
+    },
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 21727,
+     "words": "what sort of an antidote was prepared against those poisons which the Pelagians"
     }
    ]
   },
   {
    "id": "c12",
    "field": "occasion",
-   "statement": "Bardenhewer (1914) says no particular circumstances of the time prompted the work.",
+   "statement": "Bardenhewer (1914) says no particular circumstances prompted it. Monceaux (1902) thought it perhaps composed for the ceremonies of baptism. Koch (1926) connects its thoughts with the Decian persecution and the disputes over church unity.",
    "basis": "other_source",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
      "line": 1189,
      "words": "sondere Zeitumstände  veranlaßt"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 17563,
+     "words": "être, comme l'ouvrage analogue de Tertullien, pour les cérémo"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7441,
+     "words": "Sie stammt aus derselben Luft wie de lapsis, de"
     }
    ]
   },
@@ -240,6 +255,30 @@
     {
      "line": 45119,
      "words": "[Not tied to actual daily reception, however."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "Benson (1897) reports an argument by E. J. Shepherd that the treatise is later than Cyprian. He rejects it and holds the work older than Chromatius of Aquileia.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 16976,
+     "words": "It  has  been  contended  that  the  treatise"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 17010,
+     "words": "E.  J.  Shepherd's"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 17174,
+     "words": "our  De  Dominica  Oratione  is  older"
     }
    ]
   }
@@ -306,7 +345,7 @@
    "questions": [
     "C11.S1"
    ],
-   "establishes": "He says the reborn may call God Father, claims that the Jews have lost that right, and tells Christians to live as God's children.",
+   "establishes": "He says the reborn may call God Father. He blames the Jews for Christ's death, claims they have lost the right to call God Father, and tells Christians to live as God's children.",
    "limit": "Hostile Christian polemic about Jews. It shows what this writer taught, not what Jews held or did."
   },
   {

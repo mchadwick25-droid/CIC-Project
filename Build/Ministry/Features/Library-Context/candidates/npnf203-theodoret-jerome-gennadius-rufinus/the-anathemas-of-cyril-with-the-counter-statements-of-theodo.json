@@ -32,13 +32,21 @@
   {
    "id": "c2",
    "field": "uncertainty",
-   "statement": "In his covering letter Theodoret leaves open whether Cyril really wrote the anathemas or an enemy composed them in his name.",
+   "statement": "In his covering letter Theodoret leaves open whether Cyril really wrote the anathemas or an enemy composed them in his name. A later letter treats Cyril as their writer.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 36111,
      "words": "if he is really the author of these productions"
+    },
+    {
+     "line": 32954,
+     "words": "Dioscorus succeeded Cyril at Midsummer, 444"
+    },
+    {
+     "line": 32962,
+     "words": "the writer of them till he had agreed"
     }
    ]
   },
@@ -253,6 +261,23 @@
      "words": "authority for the works of Theodoret is strong"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "The editor's note says Cyril wrote his third letter to Nestorius probably on 3 November 430, with the twelve anathemas appended at its end.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 32939,
+     "words": "IIIrd letter to Nestorius probably on Nov. 3, 430"
+    },
+    {
+     "line": 35946,
+     "words": "appended to Cyril’s third letter to Nestorius"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -312,7 +337,7 @@
     "C1.S2"
    ],
    "establishes": "He assigns Christ's fear, ignorance and prayer for the cup to pass to the form of the servant, not to God the Word, to avoid Arius's conclusion.",
-   "limit": "One Antiochene theologian's solution in controversy. It answers the fourth anathema and is not a settlement."
+   "limit": "One Antiochene theologian's solution in controversy. It answers the fourth anathema and is not a settlement. The note at lines 4918-4930 is the editor's, and it disputes Theodoret's view that the cup was death."
   },
   {
    "id": "p4",

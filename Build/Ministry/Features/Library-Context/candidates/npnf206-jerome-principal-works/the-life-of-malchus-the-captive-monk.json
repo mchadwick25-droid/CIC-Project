@@ -84,13 +84,18 @@
   {
    "id": "c5",
    "field": "audience",
-   "statement": "Jerome closes by addressing virgins, urging them to guard their chastity and pass the story on; he calls it a history of chastity for the chaste.",
+   "statement": "Jerome calls it a history of chastity for the chaste and, in this translation, closes by urging virgins to guard their chastity. The held Latin edition notes that manuscripts word this ending differently.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 31396,
      "words": "history of chastity for the chaste"
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 4232,
+     "words": "in uno tantum mss. invenimus"
     }
    ]
   },
@@ -161,7 +166,7 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "Jerome says his planned church history would run from the apostles to his own age. The volume's note that he never carried it out.",
+   "statement": "Jerome says his planned church history would run from the apostles to his own age. The volume's note says he never carried it out.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -192,8 +197,8 @@
     },
     {
      "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
-     "line": 451,
-     "words": "Vita Malchi monachi"
+     "line": 3692,
+     "words": "MALCHI MONACHI CAPTIVI"
     }
    ]
   },
@@ -214,8 +219,8 @@
     },
     {
      "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
-     "line": 451,
-     "words": "Vita Malchi monachi"
+     "line": 3692,
+     "words": "MALCHI MONACHI CAPTIVI"
     }
    ]
   }

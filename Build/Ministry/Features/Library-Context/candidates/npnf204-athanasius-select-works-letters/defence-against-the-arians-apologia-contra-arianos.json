@@ -54,13 +54,17 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The editor places the collection after Athanasius's return in 346 and before Valens and Ursacius relapsed; the last two sections he dates about 358.",
+   "statement": "The editor places the collection after Athanasius's return in 346 and before Valens and Ursacius relapsed, probably about 351; the last two sections he dates about 358.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 21614,
      "words": "After this latter date, and before the relapse"
+    },
+    {
+     "line": 5818,
+     "words": "was probably written about 351"
     },
     {
      "line": 21862,
@@ -399,7 +403,8 @@
    "speaker": "Ursacius and Valens, in letters Athanasius quotes",
    "questions": [],
    "establishes": "They call the reports against Athanasius falsehoods, seek communion with him and anathematise Arius and his supporters. Athanasius insists they were not compelled.",
-   "limit": "The editor's note records an old doubt about this retraction, and his introduction says Valens and Ursacius later relapsed."
+   "limit": "The editor's note records an old doubt about this retraction. Athanasius elsewhere says both men later changed sides and claimed they had recanted through fear of Constans, an excuse he rejects.",
+   "read_with": "History of the Arians §29, lines 38713-38735"
   },
   {
    "id": "p6",

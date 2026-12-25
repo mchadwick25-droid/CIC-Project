@@ -73,9 +73,9 @@
   {
    "id": "c4",
    "field": "dependency",
-   "statement": "Harnack reports that chapters 1-9 are copied, largely word for word, from the Octavius of Minucius Felix, and chapters 10-15 from Tertullian's Apology.",
+   "statement": "Harnack reports chapters 1-9 copied, largely word for word, from Minucius Felix's Octavius, and 10-15 from Tertullian's Apology. Koch calls that split not quite right: chapters 5, 9 and 10 use both.",
    "basis": "other_source",
-   "confidence": "Widely Accepted",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
@@ -86,6 +86,11 @@
      "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
      "line": 1737,
      "words": "des  Minucius  Felix"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 1801,
+     "words": "Es ist also nicht ganz richtig"
     }
    ]
   },
@@ -169,14 +174,24 @@
   {
    "id": "c9",
    "field": "transmission",
-   "statement": "Harnack, drawing on von Soden, says it was inserted into the Cyprianic collection probably early in the fourth century and is absent from the Cheltenham list.",
+   "statement": "Harnack, drawing on von Soden, says it entered the Cyprianic collection probably early in the fourth century. Koch reports Mercati finding it in an African manuscript of about 300, and Mengis earlier still.",
    "basis": "other_source",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
      "line": 18866,
      "words": "ungünstig:  Die  Schrift"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 3922,
+     "words": "um 300 in Afrika gefertigten Handschrift"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 3953,
+     "words": "bald nach Cyprians Tode"
     }
    ]
   },
@@ -229,10 +244,15 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "Haussleiter (1894) ascribed it to Novatian. Bardenhewer calls that attempt decidedly mistaken.",
+   "statement": "Haussleiter (1894) ascribed it to Novatian. Harnack calls that a bare possibility that cannot be asserted; Bardenhewer calls the attempt decidedly mistaken.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 22995,
+     "words": "eine  bloße  Möglichkeit"
+    },
     {
      "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
      "line": 1763,

@@ -158,9 +158,9 @@
   {
    "id": "c8",
    "field": "authorship",
-   "statement": "Kidd says the Augsburg Confession began as Melanchthon's 'Apology', and was presented on 25 June over the signatures of seven princes and two cities.",
+   "statement": "Kidd says the Augsburg Confession began as Melanchthon's 'Apology' and was presented over the signatures of seven princes and two cities. Reu (1930) counts five princes as certain and two more only as 'perhaps'.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 14966,
@@ -169,6 +169,11 @@
     {
      "line": 14969,
      "words": "and two cities, and read to the assembled Estates."
+    },
+    {
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt",
+     "line": 5188,
+     "words": "perhaps Prince John Fredrick of Saxony and Duke Francis"
     }
    ]
   },
@@ -192,7 +197,7 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "Most pieces are in Latin. Some, among them the Emperor's declaration at Worms and the Legate's advice, are in English, and Luther's answer ends with a few words of German.",
+   "statement": "Most pieces are in Latin. Some, among them the Emperor's declaration at Worms and the Legate's advice, are in English, and Luther's answer, as Kidd prints it, ends with a few words of German.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -230,9 +235,9 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "English phrases stand inside the Latin Marburg report, such as 'roast pork' and 'bosh'. They can hardly be the words spoken in 1529, so do not quote them as such.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "English phrases stand inside Kidd's Latin Marburg report, such as 'roast pork' and 'bosh'. The Weimar edition (1910) prints German there, so do not quote the English as words spoken in 1529.",
+   "basis": "other_source",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 14538,
@@ -241,6 +246,16 @@
     {
      "line": 14623,
      "words": "allegoriae sunt"
+    },
+    {
+     "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+     "line": 7958,
+     "words": "comedendum esse, sicut panis et caro editur ex patina, und wie"
+    },
+    {
+     "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+     "line": 8412,
+     "words": "allegoriae sunt, Deutelei"
     }
    ]
   },
@@ -334,7 +349,7 @@
     "C6.S4"
    ],
    "establishes": "Luther sorts his books into three kinds and refuses to recant unless convinced by Scripture or clear reason, since popes and councils have erred.",
-   "limit": "A printed account favourable to Luther's bearing, not a text from his own hand here. It shows his stand before the Diet on this day.",
+   "limit": "A favourable report. The 1896 editor of the Diet's acts traces the speech probably to Luther, but judges 'Hie stehe ich. Ich kan nicht anders' a later Wittenberg addition; others he names defend it.",
    "read_with": "p2"
   },
   {
@@ -360,7 +375,7 @@
   {
    "id": "p3",
    "label": "The Edict of Worms",
-   "ref": "No. 45, 26 May 1521",
+   "ref": "No. 45, headed 26 May 1521",
    "lines": [
     6020,
     6127
@@ -375,7 +390,7 @@
     "C6.S5"
    ],
    "establishes": "Luther is declared a heretic; no one may shelter him; he is to be seized; his books are to be burned; new books on faith need church approval.",
-   "limit": "A legal command in extracts. It shows what was ordered, not how far it was obeyed. Kidd's footnote calls its claim of the Estates' unanimous consent misleading."
+   "limit": "A legal command in extracts: what was ordered, not how far obeyed. Kidd's footnote calls its claim of unanimous consent misleading. The 1896 editor of the Diet's acts dates it 8 May, signed 26 May."
   },
   {
    "id": "p4",
@@ -394,7 +409,7 @@
     "C7.S2"
    ],
    "establishes": "The argument over 'This is my body' and John 6, and the fifteenth article: agreement against the Mass as a work for others, disagreement on bodily presence, a promise of charity.",
-   "limit": "The debate is one participant-side report from the Zurich party, shortened. The article is the signed common statement."
+   "limit": "The debate is one participant-side report from the Zurich party, shortened. The Weimar editors (1910) think it largely an extract from Hedio's fuller record. The article is the signed common statement."
   },
   {
    "id": "p5",

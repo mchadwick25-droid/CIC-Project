@@ -33,8 +33,8 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Eusebius did not name an author for the work against Artemon. The edition's notes say only some ascribe it to Caius.",
-   "basis": "editor",
+   "statement": "Eusebius did not name an author for the work against Artemon. The edition's note says some ascribe it to Caius; its volume elsewhere names Hippolytus; Eusebius's later editor thinks an unknown man more likely.",
+   "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
     {
@@ -42,8 +42,17 @@
      "words": "states distinctly"
     },
     {
-     "line": 59900,
-     "words": "II.—Against the Heresy of Artemon."
+     "line": 59901,
+     "words": "fragments of an anonymous work ascribed by some to Caius"
+    },
+    {
+     "line": 699,
+     "words": "Hippolytus is the author of a work called"
+    },
+    {
+     "line": 31999,
+     "words": "wrote it; that it is more likely that a work which even to Eusebius was",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
    ]
   },
@@ -436,7 +445,7 @@
     "C1.S7",
     "C5.S3c"
    ],
-   "establishes": "It names Luke and John as third and fourth Gospels, lists Acts and Paul's letters, rejects forged and sectarian writings, receives John's and Peter's apocalypses, and keeps Hermas from public reading.",
+   "establishes": "It names Luke and John as third and fourth Gospels, lists Acts and Paul's letters, rejects forged and sectarian writings, receives John's and Peter's apocalypses, and wants Hermas read, but not publicly in church.",
    "limit": "One unknown writer's list, damaged and much emended; its opening is lost. It adds that some among them will not have Peter's apocalypse read in church."
   }
  ]

@@ -10,7 +10,7 @@
   13417,
   13744
  ],
- "in_brief": "Ten short pieces about or from Papias, bishop of Hierapolis, gathered from later writers. Papias says he valued a living voice, learning from followers of the elders. Much is the later writers' own wording, and one piece is by a medieval namesake.",
+ "in_brief": "Ten short pieces about or from Papias, bishop of Hierapolis, gathered from later writers. Papias says he valued a living voice, learning from followers of the elders. Much is the later writers' own wording, and it is disputed whether one piece is his at all.",
  "claims": [
   {
    "id": "c1",
@@ -55,9 +55,9 @@
   {
    "id": "c3",
    "field": "genre",
-   "statement": "Eusebius names five books, Expositions of Oracles of the Lord. McGiffert says the work is lost, with fragments preserved by Irenaeus, Eusebius and others.",
+   "statement": "Eusebius names five books, Expositions of Oracles of the Lord. McGiffert calls them lost and their character disputed: oral traditions with commentary, a complete Gospel, or, as he prefers, commentary on existing Gospel writing.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
@@ -68,6 +68,11 @@
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
      "line": 20294,
      "words": "This work is no longer extant, but a number of fragments"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 20300,
+     "words": "The exact character of the work has been long"
     }
    ]
   },
@@ -107,9 +112,9 @@
   {
    "id": "c5",
    "field": "caution",
-   "statement": "Not every line is Papias. Brackets often hold the quoting writer's framing, a note calls V's link to Papias a mere guess, and VIII and IX only refer to him.",
+   "statement": "Not every line is Papias. Brackets often hold the quoting writer's framing, and VIII and IX only refer to him. The ANF note calls V's link to Papias a mere guess; Routh argued for it.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 13559,
@@ -130,15 +135,20 @@
     {
      "line": 13695,
      "words": "regard to the inspiration of the book (Revelation)"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+     "line": 2041,
+     "words": "Ex Opere Papiano, ut mihi quidem videtur"
     }
    ]
   },
   {
    "id": "c6",
    "field": "caution",
-   "statement": "The note on fragment X reports Westcott: it belongs to a dictionary by a medieval Papias. It should not be read as the bishop's.",
+   "statement": "Fragment X is disputed. The ANF note reports Westcott, who places it in a dictionary by a medieval Papias. Grabe credited its main part to the bishop, and Routh thought that probable.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 13723,
@@ -147,6 +157,16 @@
     {
      "line": 13724,
      "words": "a mediæval Papias."
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+     "line": 3893,
+     "words": "Priora vero ex Papise nostri libris"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+     "line": 3907,
+     "words": "modo ut a Papia profecta fuerint"
     }
    ]
   },
@@ -212,7 +232,7 @@
   {
    "id": "c10",
    "field": "perspective",
-   "statement": "Papias says he sought those who taught truth, questioned followers of the elders, and valued a living voice above what came from books.",
+   "statement": "Papias says he took pleasure in those who taught the truth, questioned followers of the elders, and valued a living voice above what came from books.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -229,7 +249,7 @@
   {
    "id": "c11",
    "field": "audience",
-   "statement": "In McGiffert's rendering Papias says he will set things down 'for you'; the ANF rendering has no such phrase.",
+   "statement": "Papias addresses a \"you\". McGiffert has him put things down \"for you\", matching Routh's Greek; the ANF has him \"assuring you\" of their truth.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -239,8 +259,13 @@
      "words": "not hesitate also to put down for you along with my"
     },
     {
-     "line": 13446,
-     "words": "But I shall not be unwilling to put down, along with my"
+     "line": 13452,
+     "words": "assuring you at the same time of"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+     "line": 2617,
+     "words": "ὀκνήσω δέ σοι"
     }
    ]
   },
@@ -270,6 +295,11 @@
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 20659,
+     "words": "of very limited understanding"
+    },
     {
      "line": 13366,
      "words": "Eusebius, that he was a learned man,"
@@ -364,8 +394,8 @@
     "C1.S5",
     "C5.S1e"
    ],
-   "establishes": "Papias describes asking followers of the elders what named disciples had said, and what Aristion and the presbyter John were saying.",
-   "limit": "The bracketed opening is Eusebius, not Papias. It is one man's account of his method, known through a later quotation. McGiffert takes 'books' to mean written interpretations, not the Gospels."
+   "establishes": "Papias describes asking followers of the elders what named disciples had said. He also names Aristion and the presbyter John, disciples of the Lord, in the present tense, as people who \"say\" such things.",
+   "limit": "One man's account. The ANF note thinks Aristion and John told Papias themselves, but allows the usual reading: he asked visitors what they say. McGiffert takes 'books' to mean written interpretations, not the Gospels."
   },
   {
    "id": "p2",
@@ -379,11 +409,11 @@
     "line": 13527,
     "words": "grow, having each ten thousand branches"
    },
-   "speaker": "Elders, reporting John's account of the Lord, as quoted by Irenaeus",
+   "speaker": "Elders reporting John's account of the Lord, quoted by Irenaeus; then, from 'And he added', Papias quoted by Irenaeus",
    "questions": [
     "C3.S8"
    ],
-   "establishes": "A saying of immense fruitfulness and peace among animals, credited to the Lord through elders who saw John, linked in the same passage to Isaiah's wolf and lamb.",
+   "establishes": "A saying of immense fruitfulness and peace among animals, credited to the Lord through elders who saw John. Irenaeus says Papias attested it in his fourth book. Isaiah's wolf and lamb are linked to it.",
    "limit": "A report at several removes. The American editor dismisses such hearsay as evidence, and McGiffert calls the parable evidently apocryphal."
   },
   {
@@ -403,7 +433,7 @@
     "C3.S6"
    ],
    "establishes": "Presbyters are quoted as ranking the saved among heaven, Paradise and the city, ascending through the Spirit to the Son and the Father.",
-   "limit": "The note says assigning this to Papias's work is a mere guess. Read it as what Irenaeus reports from presbyters."
+   "limit": "The ANF note calls the link to Papias's work a mere guess, though Routh argued for it. Read it as what Irenaeus reports from presbyters."
   },
   {
    "id": "p4",
@@ -411,7 +441,7 @@
    "ref": "Fragment VI, first part",
    "lines": [
     13606,
-    13637
+    13636
    ],
    "anchor": {
     "line": 13620,
@@ -430,21 +460,20 @@
    "label": "How Mark and Matthew wrote",
    "ref": "Fragment VI, second part",
    "lines": [
-    13638,
+    13636,
     13665
    ],
    "anchor": {
     "line": 13645,
     "words": "interpreter of"
    },
-   "speaker": "Papias passing on the presbyter, quoted by Eusebius",
+   "speaker": "Papias, quoted by Eusebius; he credits the Mark saying to the presbyter",
    "questions": [
     "C1.S7",
-    "C1.S5",
-    "C5.S3c"
+    "C1.S5"
    ],
    "establishes": "Mark, Peter's interpreter, wrote down accurately what he remembered, but not in exact order. Matthew put the Lord's oracles together in Hebrew, and each interpreted them as best he could.",
-   "limit": "One early report. The presbyter is named for the Mark saying; McGiffert says the Matthew sentence cannot be assigned to him."
+   "limit": "One early report. The Mark saying is credited to an unnamed \"presbyter\"; McGiffert thinks he is probably, not certainly, the presbyter John. He says the Matthew sentence cannot be assigned to the presbyter."
   },
   {
    "id": "p6",
@@ -463,7 +492,7 @@
     "C13.S4"
    ],
    "establishes": "Two sentences: some angels were given rule over the world's arrangement, and their arrangement came to nothing.",
-   "limit": "A brief extract from a writer about 500, by the note's date, without its surrounding argument."
+   "limit": "A brief extract from a writer about 500, by the note's date. The note reads a failure of government, but reports an ancient writer who understood evil angels arrayed in battle against God."
   }
  ]
 }

@@ -37,7 +37,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The edition dates it to 251. Later scholars agree on 251 but differ on whether Cyprian wrote it after returning to Carthage (Bardenhewer, 1914) or still in hiding (Harnack, 1904; Koch, 1926).",
+   "statement": "The edition dates it to 251. Bardenhewer (1914) puts it after Cyprian's return to Carthage; Harnack (1904) and Koch (1926), while still in hiding. Benson (1897) thinks it partly a speech, published some months later.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -59,6 +59,16 @@
      "line": 4707,
      "words": "noch vor seiner Rückkehr verfaßt haben",
      "file": "koch_cyprianische-untersuchungen-deu_1926.txt"
+    },
+    {
+     "line": 11636,
+     "words": "marks  of  an  oration",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
+    },
+    {
+     "line": 11638,
+     "words": "we  have  in  our  hands  the  edition  published  some",
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt"
     }
    ]
   },
@@ -446,7 +456,7 @@
   },
   {
    "id": "p6",
-   "label": "Punishments at the cup: stories of the unfit receiving",
+   "label": "Punishment stories: after denial, and on receiving or handling communion",
    "ref": "ch. 24-26",
    "lines": [
     44254,

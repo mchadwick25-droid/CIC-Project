@@ -88,13 +88,23 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "The editor says the Eusebians, Athanasius's opponents, held a council at Antioch in the winter opening 339 and there appointed Gregory to the see of Alexandria in his place.",
+   "statement": "The 1892 editor says the Eusebians, Athanasius's opponents, appointed Gregory at a council at Antioch in the winter opening 339. Socrates places the appointment at the Antioch synod that his editor dates to 341.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 21071,
      "words": "the Eusebians held a Council at Antioch"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 5928,
+     "words": "This Synod assembled at Antioch"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 6010,
+     "words": "Antioch designated Gregory as bishop of that church"
     }
    ]
   },
@@ -246,9 +256,9 @@
   {
    "id": "c15",
    "field": "place",
-   "statement": "The editor places the writing in Alexandria, on or just after Easter Day 339, while Athanasius was in retirement there and just before he left for Rome.",
+   "statement": "The editor places the writing in Alexandria, on or just after Easter Day 339, just before Athanasius left for Rome. He calls Athanasius's later remark, that he sailed before these events, a misstatement.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 21104,
@@ -257,6 +267,10 @@
     {
      "line": 5136,
      "words": "just after Easter Day (April 15)"
+    },
+    {
+     "line": 38128,
+     "words": "Athanasius, however, before these things"
     }
    ]
   },

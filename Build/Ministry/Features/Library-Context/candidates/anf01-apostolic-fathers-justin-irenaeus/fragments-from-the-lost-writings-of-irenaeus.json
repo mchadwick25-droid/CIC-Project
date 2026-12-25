@@ -10,7 +10,7 @@
   54529,
   55915
  ],
- "in_brief": "Fifty-five short pieces under Irenaeus's name, saved by later writers and in manuscripts. They include memories of Polycarp and part of a letter to Victor of Rome about Easter fasting. Some are summaries, and some are doubted.",
+ "in_brief": "Fifty-five short pieces under Irenaeus's name, saved by later writers and in manuscripts. They include memories of Polycarp and part of a letter to Victor of Rome about Easter fasting. Some are summaries, some are doubted, and four may be forgeries.",
  "claims": [
   {
    "id": "c1",
@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The notes report doubts about some: V, XIV, XX–XXI and LV. Editors disagree on V; Massuet would give XX and XXI to Apollinaris.",
+   "statement": "The ANF notes report doubts about V, XIV, XX, XXI and LV. Editors disagree on V; Massuet would give XX and XXI to Apollinaris. For XXXVI to XXXIX, see the forgery claim in c5.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -114,10 +114,10 @@
   },
   {
    "id": "c5",
-   "field": "transmission",
-   "statement": "Fragments XXXVI to XXXIX come from manuscripts Pfaff found at Turin in 1715. A note says these have since disappeared, and that nobody can tell with any probability which treatises the pieces came from.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "field": "uncertainty",
+   "statement": "The ANF note says Pfaff discovered XXXVI to XXXIX at Turin in 1715 and the manuscripts have since disappeared. Edmund Bishop (1909), citing Harnack, calls the case that Pfaff forged them very strong.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 55350,
@@ -126,6 +126,11 @@
     {
      "line": 55353,
      "words": "they were taken were neither catalogued nor classified, and have now"
+    },
+    {
+     "file": "narsai_liturgical-homilies_connolly1909.txt",
+     "line": 12241,
+     "words": "The case for forgery by"
     }
    ]
   },
@@ -179,8 +184,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 54561,
-     "words": "evil, which sentiment Irenæus opposed"
+     "line": 54563,
+     "words": "opinions, Florinus, that I may speak"
     },
     {
      "line": 54614,
@@ -264,7 +269,7 @@
   {
    "id": "c13",
    "field": "edition",
-   "statement": "The ANF text rests partly on editors' conjectures where manuscripts are corrupt or incomplete; square brackets mark words added for sense.",
+   "statement": "The ANF text rests partly on editors' conjectures where manuscripts are corrupt or incomplete.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -385,7 +390,7 @@
     "line": 54632,
     "words": "And yet nevertheless all these lived in peace one with another"
    },
-   "speaker": "Irenaeus, to Victor of Rome",
+   "speaker": "Irenaeus, to Victor of Rome, in the name of the brethren in Gaul",
    "questions": [
     "C7.S5",
     "C7.S6",
@@ -471,25 +476,6 @@
    ],
    "establishes": "Naaman's washing points to lepers in sin being cleansed by water and the Lord's name, spiritually reborn like new-born babes.",
    "limit": "A short comment on one passage. 'As new-born babes' is a comparison, not a statement about baptising infants."
-  },
-  {
-   "id": "p7",
-   "label": "The new offering of bread and cup",
-   "ref": "Fragment XXXVII",
-   "lines": [
-    55397,
-    55447
-   ],
-   "anchor": {
-    "line": 55424,
-    "words": "And therefore the oblation of the Eucharist is not a carnal one"
-   },
-   "speaker": "Attributed to Irenaeus (Pfaff's Turin manuscripts)",
-   "questions": [
-    "C7.S2"
-   ],
-   "establishes": "The eucharist is called a spiritual offering of bread and cup, with thanks. The Holy Spirit is invoked to show the bread as Christ's body and the cup as his blood.",
-   "limit": "Its manuscripts have disappeared, so it cannot be checked. Do not rest a teaching of Irenaeus on it alone."
   },
   {
    "id": "p8",

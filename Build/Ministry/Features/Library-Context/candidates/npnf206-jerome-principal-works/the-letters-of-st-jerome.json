@@ -65,7 +65,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The editor dates the first letter to about 370 and Augustine's Letter CXLIV to 420. He says he has altered Vallarsi's dates only once or twice.",
+   "statement": "The editor dates the first letter to about 370 and Augustine's Letter CXLIV to 420. His list prints the first as 311, an evident error, since he has Jerome born in 345.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -78,15 +78,19 @@
      "words": "The date of the letter is a.d. 420"
     },
     {
-     "line": 1929,
-     "words": "I have only in one or"
+     "line": 1881,
+     "words": "The series of letters"
+    },
+    {
+     "line": 2549,
+     "words": "345. Jerome born at Stridon"
     }
    ]
   },
   {
    "id": "c4",
    "field": "uncertainty",
-   "statement": "The note on Letter XXXIX says Rome, 389, yet the editor's list puts Letters XIX to XLV at Rome in 382 to 385.",
+   "statement": "The note on Letter XXXIX says Rome, 389, but the editor's list puts Letters XIX to XLV at Rome in 382 to 385, and another note in the volume dates Blesilla's death to 384.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -97,6 +101,10 @@
     {
      "line": 1882,
      "words": "18, Constantinople, 381; 19–45, Rome, 382–85"
+    },
+    {
+     "line": 40484,
+     "words": "death was in 384"
     }
    ]
   },
@@ -234,10 +242,14 @@
   {
    "id": "c12",
    "field": "edition",
-   "statement": "This is Fremantle's English selection, with a preface dated 1892. He says he did not translate the exegetical letters or those to Augustine. Short summaries stand in for letters to Augustine, such as Letter CXII.",
+   "statement": "This is an English selection by Fremantle, revised from first drafts by G. Lewis and W. G. Martley, with a preface dated 1892. He says he left out the exegetical letters and those to Augustine.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 492,
+     "words": "The first draught of the translation was prepared by my"
+    },
     {
      "line": 527,
      "words": "W. H. Fremantle."
@@ -249,17 +261,13 @@
     {
      "line": 2035,
      "words": "omissions are (1) the exegetical letters"
-    },
-    {
-     "line": 22433,
-     "words": "On receiving Letter CIV."
     }
    ]
   },
   {
    "id": "c13",
    "field": "caution",
-   "statement": "A number of letters appear only as the editor's summary. Check whether words are Jerome's or the translator's before quoting.",
+   "statement": "A number of letters appear only as the editor's summary, including some to Augustine, such as Letter CXII. Check whether words are Jerome's or the translator's before quoting.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -270,6 +278,10 @@
     {
      "line": 17043,
      "words": "Evangelus had sent Jerome an anonymous treatise"
+    },
+    {
+     "line": 22433,
+     "words": "On receiving Letter CIV."
     }
    ]
   },
@@ -309,6 +321,23 @@
     {
      "line": 1899,
      "words": "of the Letters and a few of the Treatises appeared in Rome in 1470"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The editor follows the dates in Vallarsi's eighteenth-century edition, and says he found reason to alter them only once or twice.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1925,
+     "words": "Vallarsi the learned priest of Verona"
+    },
+    {
+     "line": 1929,
+     "words": "I have only in one or"
     }
    ]
   }

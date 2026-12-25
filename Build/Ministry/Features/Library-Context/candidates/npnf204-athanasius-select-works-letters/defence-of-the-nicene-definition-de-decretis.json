@@ -33,7 +33,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The editor reasons from the text that it was probably written under Constantius's sole rule, between 351 and the end of 355. The volume's list gives 352, with a question mark.",
+   "statement": "The editor thinks it was probably written under Constantius's sole rule, between 351 and the end of 355. Elsewhere the same volume gives 352, with a question mark, and about 350.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -44,6 +44,10 @@
     {
      "line": 7297,
      "words": "De Decretis Concilii"
+    },
+    {
+     "line": 19497,
+     "words": "written about"
     }
    ]
   },
@@ -215,7 +219,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "An editor's note says the present opponents are the party of Acacius, of which Athanasius does not seem to have had much distinct knowledge.",
+   "statement": "A note by Newman says the present opponents are the party of Acacius, of which Athanasius does not seem to have had much distinct knowledge.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -302,7 +306,8 @@
     "C6.S3"
    ],
    "establishes": "He says the bishops asked Eusebius's party to explain themselves, that they could not agree among themselves, and that all then subscribed the faith.",
-   "limit": "A participating side's account, written decades later in a quarrel. The opponents' own account is not given here."
+   "limit": "A participating side's account, written decades later in a quarrel. The volume's introduction says two bishops, Secundus and Theonas, did not sign.",
+   "read_with": "Letter of Eusebius of Caesarea, printed earlier in this volume (from line 19482); Prolegomena, lines 2172-2190."
   },
   {
    "id": "p2",
@@ -361,7 +366,8 @@
     "C1.S2"
    ],
    "establishes": "He says the council first wished to use scriptural words, but the objectors gave each their own sense, so it wrote 'from the essence' and 'one in essence'.",
-   "limit": "One participant side's explanation of the wording and of the other side's conduct."
+   "limit": "One participant side's explanation of the wording and of the other side's conduct. Eusebius of Caesarea's letter says the Emperor proposed the word 'one in essence', and the editor finds the accounts hard to reconcile.",
+   "read_with": "Letter of Eusebius of Caesarea and its introduction, printed earlier in this volume (from line 19482)."
   },
   {
    "id": "p5",

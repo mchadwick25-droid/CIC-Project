@@ -10,7 +10,7 @@
   25083,
   54204
  ],
- "in_brief": "Letters between Augustine and Jerome, dated by the edition from 394 or 395 to 419, in Cunningham's English. They argue over Paul's rebuke of Peter, Bible translation from Hebrew or Greek, and later the origin of the soul. Each side is its writer's own, and they quote each other.",
+ "in_brief": "Letters between Augustine and Jerome, dated by the edition from 394 or 395 to 419, in Cunningham's English. They argue over Paul's rebuke of Peter and over Bible translation from Hebrew or Greek. Later Augustine asks Jerome about the origin of the soul, and Jerome replies without answering the question. Each side is its writer's own, and they quote each other.",
  "claims": [
   {
    "id": "c1",
@@ -53,13 +53,27 @@
   {
    "id": "c3",
    "field": "uncertainty",
-   "statement": "The edition follows the Benedictine editors' chronological order, but its preface leaves open whether their date for each letter can be accepted as accurate.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "The preface leaves open whether the Benedictine dates are accurate. Letter CXXIII is dated 410 here; the held Jerome volume's editor sees good ground for joining it to Letter CXCV, which he dates probably 418.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 21814,
      "words": "the date assigned by the Benedictine editors can be accepted as"
+    },
+    {
+     "line": 44140,
+     "words": "410.) [ From Jerome to"
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 28642,
+     "words": "There is good ground for supposing this to form part of"
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 28633,
+     "words": "probably 418"
     }
    ]
   },
@@ -103,8 +117,21 @@
   },
   {
    "id": "c6",
-   "field": "transmission",
-   "statement": "Jerome complains that Augustine's letter was reportedly held by most Christians in Rome and Italy, while he had only an unsigned copy.",
+   "field": "place",
+   "statement": "Jerome sends his last letter here from Bethlehem.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54195,
+     "words": "holy place Bethlehem"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Each writes to the other, but others could see a letter first. Jerome complains that most Christians in Rome reportedly had one while he held an unsigned copy; Augustine says it spread against his will.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -115,16 +142,7 @@
     {
      "line": 32624,
      "words": "in the possession of most of the Christians in Rome, and throughout"
-    }
-   ]
-  },
-  {
-   "id": "c7",
-   "field": "audience",
-   "statement": "Each writes to the other, but the letters travelled by messengers and could be read by others. Augustine says one spread against his will.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
-   "anchors": [
+    },
     {
      "line": 35640,
      "words": "wholly against my will that my letter came into the hands of many"
@@ -215,7 +233,7 @@
   {
    "id": "c13",
    "field": "edition",
-   "statement": "This is J.G. Cunningham's English. The editor's preface of 1872 says some letters addressed to Augustine, and some repetitive ones of his own, were left out.",
+   "statement": "This is J.G. Cunningham's English, a selection. The second volume's prefatory note says 160 of the 272 letters in the Benedictine edition are translated, with a much larger share left out of that volume.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -224,15 +242,15 @@
      "words": "Translated by the Rev. J. G. Cunningham"
     },
     {
-     "line": 21817,
-     "words": "have omitted a few which were neither important in themselves nor"
+     "line": 21844,
+     "words": "one hundred and sixty are translated in this"
     }
    ]
   },
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "Augustine's Retractations, quoted in the note here, say Jerome had no leisure to answer the two books on the soul and on James. Augustine published them only after Jerome's death.",
+   "statement": "Augustine's Retractations say Jerome had no leisure to answer the two books on the soul and on James, published after Jerome's death. Jerome's own reply (Letter CLXXII) says a trying time made silence better.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -243,6 +261,10 @@
     {
      "line": 50902,
      "words": "After his decease, however, I published them"
+    },
+    {
+     "line": 52794,
+     "words": "for me to hold my peace than to speak"
     }
    ]
   },
@@ -266,7 +288,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The edition prints these letters among many others, so letters to and from other people stand between them. This exchange is only the letters headed as to or from Jerome.",
+   "statement": "The edition prints other people's letters between these. This exchange is only the letters that pass between Augustine and Jerome; Letter CLXV, from Jerome to Marcellinus and Anapsychia, is not one of them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -277,16 +299,15 @@
     {
      "line": 34030,
      "words": "Hear, O Donatists, what the Catholic Church"
+    },
+    {
+     "line": 50782,
+     "words": "and Anapsychia,"
     }
    ]
   }
  ],
- "gaps": [
-  {
-   "field": "place",
-   "looked_in": "headings and openings of the letters named in the corpus map (lines 25083-54204)"
-  }
- ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",

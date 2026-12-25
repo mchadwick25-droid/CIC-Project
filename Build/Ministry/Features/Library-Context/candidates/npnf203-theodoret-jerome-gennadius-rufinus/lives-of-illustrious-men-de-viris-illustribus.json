@@ -71,13 +71,23 @@
   {
    "id": "c4",
    "field": "place",
-   "statement": "The translator says the work was written at Bethlehem.",
+   "statement": "The translator says the work was written at Bethlehem. The editor of Jerome's Principal Works also gives Bethlehem, and dates it 392.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 38431,
      "words": "written at Bethlehem in"
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 1854,
+     "words": "Ecclesiastical Writers, Bethlehem, 392."
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 3023,
+     "words": "392. Book of Illustrious Men."
     }
    ]
   },
@@ -278,6 +288,14 @@
     {
      "line": 38473,
      "words": "2. The work of Gennadius"
+    },
+    {
+     "line": 3612,
+     "words": "Marseilles, who died in 496"
+    },
+    {
+     "line": 43969,
+     "words": "Marseilles, have written eight books"
     }
    ]
   }

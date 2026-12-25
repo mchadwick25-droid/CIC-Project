@@ -87,7 +87,7 @@
   {
    "id": "c5",
    "field": "relationship",
-   "statement": "The editor says Jerome also wrote Rufinus a friendly letter, but Jerome's friends held it back and it never reached him.",
+   "statement": "The editor says Jerome also wrote Rufinus a friendly letter, but Jerome's friends held it back. A copy reached Rufinus only later, with Jerome's first two books of reply.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -98,6 +98,10 @@
     {
      "line": 46339,
      "words": "him. It was sent through Pammachius, and he and Jerome’s other friends kept it back"
+    },
+    {
+     "line": 54326,
+     "words": "together with a copy of Jerome’s friendly"
     }
    ]
   },
@@ -214,7 +218,7 @@
   {
    "id": "c12",
    "field": "dependency",
-   "statement": "Rufinus quotes his own prefaces and Jerome's writings, above all the Ephesians commentary, to argue that Jerome himself wrote what he now blames in Origen.",
+   "statement": "Rufinus quotes his own prefaces to defend his faith and method, and Jerome's writings, above all the Ephesians commentary, to argue that Jerome wrote what he now blames in Origen.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -363,7 +367,7 @@
   },
   {
    "id": "p4",
-   "label": "Jerome's own words on the restoration of all",
+   "label": "Rufinus charges Jerome with teaching the restoration of all",
    "ref": "Book I, ch. 41-44",
    "lines": [
     48498,
@@ -378,8 +382,8 @@
     "C3.S3"
    ],
    "establishes": "Rufinus argues from quoted passages that Jerome had taught that all, even the fallen angel, would be restored.",
-   "limit": "An opponent's selection. The quoted commentary also calls it heresy that all will be restored to one condition, that of angels. The long speech near the end is Rufinus's invention, not Jerome's words.",
-   "read_with": "Jerome's Apology, Book I, in the same volume"
+   "limit": "An opponent's selection. Jerome answers that the Ephesians iv. 16 comment summed up Origen and compared two heresies, neither his own opinion. The long speech near the end is Rufinus's invention, not Jerome's.",
+   "read_with": "Jerome's Apology, Book I, ch. 26-27, in the same volume"
   },
   {
    "id": "p5",
@@ -437,8 +441,9 @@
     "C5.S1a",
     "C5.S3b"
    ],
-   "establishes": "Rufinus defends the Greek version of the Seventy as apostolic and objects that Jerome removed Susanna and the hymn of the three children.",
-   "limit": "One side of the dispute. His account of the apostles handing down the books is argument. He mocks Jerome's Jewish teacher as 'Barabbas'; the speech near the end is his wording, not Jerome's."
+   "establishes": "Rufinus defends the Greek version of the Seventy as apostolic and accuses Jerome of cutting out Susanna and the hymn of the three children.",
+   "limit": "One side of the dispute. Jerome's preface to Daniel says he kept both in an appendix marked with an obelus. Rufinus's account of the apostles is argument; the speech near the end is his wording.",
+   "read_with": "Jerome's Preface to Daniel (npnf206_jerome-principal-works.xml) and his Apology, Book II, ch. 33, in the same volume"
   }
  ]
 }

@@ -177,10 +177,15 @@
   {
    "id": "c11",
    "field": "language",
-   "statement": "The text's phrase 'in our language' about the ban suggests Luther wrote in German; this English is Schindel's.",
+   "statement": "Volume I of the same edition cites this 1519 work by a German title, 'Sermon von dem hochwürdigen Sacrament', so Luther appears to have written it in German; this English is Schindel's.",
    "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "confidence": "Widely Accepted",
    "anchors": [
+    {
+     "file": "luther_works-v1-selected_jacobs-spaeth1915.txt",
+     "line": 10698,
+     "words": "_Sermon von dem hochwürdigen Sacrament_ (1519)"
+    },
     {
      "line": 275,
      "words": "and that is called in our language"

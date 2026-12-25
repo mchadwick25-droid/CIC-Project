@@ -29,13 +29,17 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The edition's heading dates it from Bethlehem in 402.",
+   "statement": "The edition's heading dates the work from Bethlehem in 402; its Prolegomena give that date to the original two books.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 50877,
      "words": "Addressed to Pammachius and"
+    },
+    {
+     "line": 44319,
+     "words": "in two books and was addressed to Pammachius and Marcella"
     }
    ]
   },
@@ -59,8 +63,8 @@
   {
    "id": "c4",
    "field": "audience",
-   "statement": "The work is addressed to Pammachius and Marcella. In it Jerome speaks directly to Pammachius about the letters that urged him to translate Origen.",
-   "basis": "text",
+   "statement": "The edition says the Apology, originally in two books, was addressed to Pammachius and Marcella.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -68,8 +72,29 @@
      "words": "Addressed to Pammachius and"
     },
     {
+     "line": 44319,
+     "words": "in two books and was addressed to Pammachius and Marcella"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "audience",
+   "statement": "In Book I Jerome speaks directly to Pammachius about the letters that urged him to translate Origen. Book III speaks to Rufinus himself, answering his letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
      "line": 51282,
      "words": "Your letters, my brother Pammachius,"
+    },
+    {
+     "line": 54473,
+     "words": "I have read the letter"
+    },
+    {
+     "line": 54475,
+     "words": "me. You inveigh against me"
     }
    ]
   },

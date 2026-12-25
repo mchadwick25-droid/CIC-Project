@@ -32,9 +32,9 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The 1892 introduction dates the tract about 383, when Jerome and Helvidius were at Rome and Damasus was pope. The editor of the Latin text argues for the same year.",
+   "statement": "The volume's introduction dates the tract about 383, when Jerome and Helvidius were at Rome and Damasus was pope. The Latin text's editor argues for 383; a note elsewhere in this volume says 384.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 32903,
@@ -48,19 +48,29 @@
      "line": 14190,
      "words": "contra Helvidium librum, jamque ad vulgi manus fuisse indicat, superiori 383",
      "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt"
+    },
+    {
+     "line": 34844,
+     "words": "treatise on the Perp. Virginity of the Blessed Virgin Mary. Rome,"
     }
    ]
   },
   {
    "id": "c3",
-   "field": "date",
-   "statement": "Jerome later says in Letter XLVIII that he wrote this book while Damasus was still alive.",
-   "basis": "other_source",
+   "field": "transmission",
+   "statement": "Notes in the Latin edition say four or five manuscripts title the book a letter of Jerome, because it was copied among his letters, and that the editor chiefly follows a Verona manuscript.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 10112,
-     "words": "holy memory was still living, I wrote a book against Helvidius"
+     "line": 14237,
+     "words": "quatuor, aut quinque exemplaribus mss. inscribi",
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt"
+    },
+    {
+     "line": 14257,
+     "words": "Nos Veronensis precipue fidem sequimur",
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt"
     }
    ]
   },
@@ -185,7 +195,7 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "In Letter XXII, to Eustochium, Jerome refers readers to this book for the troubles of marriage.",
+   "statement": "Jerome mentions this book in two letters. Letter XXII, to Eustochium, refers readers to it for the troubles of marriage. Letter XLVIII says he wrote it while Damasus was still alive.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -196,6 +206,10 @@
     {
      "line": 6119,
      "words": "my treatise—published against Helvidius"
+    },
+    {
+     "line": 10112,
+     "words": "holy memory was still living, I wrote a book against Helvidius"
     }
    ]
   },
@@ -322,12 +336,7 @@
    ]
   }
  ],
- "gaps": [
-  {
-   "field": "transmission",
-   "looked_in": "the volume's short introduction to the tract (lines 32903-32950) and the translator's preface (lines 479-531)"
-  }
- ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",

@@ -167,9 +167,9 @@
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "These are Theodoret's own accounts of his conduct and his accusers; where he reports what others said or did, it is his side of a quarrel.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "In his letters of self-defence Theodoret gives his own account of his conduct and his accusers; where he reports what others said or did, it is his side of a quarrel.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 31676,
@@ -235,7 +235,7 @@
   {
    "id": "c13",
    "field": "language",
-   "statement": "The letters were mostly composed in Greek, as the notes' comments on his Greek words suggest; at least one is also known in Latin versions.",
+   "statement": "The letters were mostly composed in Greek, as the notes' comments on his Greek words suggest. The notes say some pieces now survive only in Latin, including the letter to Nestorius.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -244,8 +244,12 @@
      "words": "The more classical Greek"
     },
     {
-     "line": 38133,
-     "words": "The complete letter is given in another Latin version"
+     "line": 37973,
+     "words": "this letter the Greek copies have perished"
+    },
+    {
+     "line": 37193,
+     "words": "It only exists in the"
     }
    ]
   },
@@ -269,7 +273,7 @@
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "The editor reports that Nicephorus Callistus knew five hundred of Theodoret's letters, far more than the collection now holds.",
+   "statement": "The editor reports that Nicephorus Callistus knew five hundred of Theodoret's letters, a figure he queries in one place; the collection now holds 181.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -280,6 +284,10 @@
     {
      "line": 4467,
      "words": "comprises only one"
+    },
+    {
+     "line": 3649,
+     "words": "five hundred (?) letters"
     }
    ]
   },
@@ -377,7 +385,7 @@
     "C6.S5"
    ],
    "establishes": "He calls Mary Theotokos, confesses one Son both God and man, rejects dividing Christ into two, and asks Dioscorus not to believe his accusers.",
-   "limit": "A self-defence under charge of heresy, worded to satisfy an Alexandrian reader."
+   "limit": "A self-defence under charge of heresy, sent to the bishop of Alexandria and appealing to Alexandrian teachers. He says it gives his true sentiments; it is his own statement of his case."
   },
   {
    "id": "p5",

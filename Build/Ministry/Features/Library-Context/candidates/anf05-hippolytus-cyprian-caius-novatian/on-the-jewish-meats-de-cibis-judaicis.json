@@ -209,7 +209,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The chapter summaries headed \"Argument\" speak of Novatian in the third person, so they read as an editor's, not the letter's. The setting in the Decian persecution comes from one of them.",
+   "statement": "The chapter summaries headed \"Argument\" speak of Novatian in the third person, so they read as an editor's, not the letter's. The first places the letter in the Decian persecution, as does the translator's notice.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -220,6 +220,10 @@
     {
      "line": 63728,
      "words": "Retirement at the Time of the Decian Persecution"
+    },
+    {
+     "line": 60409,
+     "words": "It was written during the time of the Decian persecution"
     }
    ]
   },
@@ -260,7 +264,7 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "Harnack (1904) says it came down to us under Tertullian's name. Fausset (1909) knows one manuscript, at St Petersburg, also under that name.",
+   "statement": "Harnack (1904) says it came down under Tertullian's name. Fausset (1909) knows one manuscript, at St Petersburg, under that name. A 1922 handbook, in a damaged scan, also describes a fifteenth-century one in Paris.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -273,6 +277,16 @@
      "line": 801,
      "words": "exists  in  one   MS  in  the  Imperial  Library",
      "file": "novatian_de-trinitate-lat_fausset1909.txt"
+    },
+    {
+     "line": 37517,
+     "words": "Sainte-Genevieve in Paris",
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt"
+    },
+    {
+     "line": 37526,
+     "words": "du De Cibis et des",
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt"
     }
    ]
   }

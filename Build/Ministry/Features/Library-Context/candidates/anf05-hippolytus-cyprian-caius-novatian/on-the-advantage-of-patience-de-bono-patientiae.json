@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The edition's notes date it to 256. Harnack (1904) says the first months of 256; Bardenhewer (1914) says about summer 256.",
+   "statement": "The edition's notes date it to 256. Monceaux (1902), Harnack (1904) and Bardenhewer (1914) also place it in that year.",
    "basis": "other_source",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -49,6 +49,11 @@
      "line": 1415,
      "words": "Sommer 256, kurz vor dem am 1. September",
      "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt"
+    },
+    {
+     "line": 14262,
+     "words": "L'opuscule est donc du printemps de 256",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
     }
    ]
   },
@@ -243,6 +248,30 @@
     {
      "line": 48113,
      "words": "As I am about to speak, beloved brethren,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The season is disputed. Monceaux (1902) says spring 256, Harnack (1904) the first months of the year, and Bardenhewer (1914) about summer, shortly before the council of 1 September.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 14262,
+     "words": "L'opuscule est donc du printemps de 256",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
+    },
+    {
+     "line": 20670,
+     "words": "ersten  Monate  des  J.  256",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 1415,
+     "words": "Sommer 256, kurz vor dem am 1. September",
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt"
     }
    ]
   }

@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The letters speak in the name of Ignatius, also called Theophorus, who calls himself a condemned man, led bound toward Rome.",
+   "statement": "The letters speak in the name of Ignatius, also called Theophorus, led bound toward Rome; in the shorter form he calls himself a condemned man.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -167,7 +167,7 @@
   {
    "id": "c9",
    "field": "date",
-   "statement": "If the letters and martyrdom account are authentic, the editors date his death to 107 under Trajan, while noting others put it in 116.",
+   "statement": "If the letters and martyrdom account are authentic, these editors date his death to 107, others 116. The Eusebius editor reports Zahn and Lightfoot leaving the year open under Trajan, Harnack preferring Hadrian's reign.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -178,6 +178,16 @@
     {
      "line": 4652,
      "words": "he perished on the 20th of December 107"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 19813,
+     "words": "especially by Zahn and"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 19815,
+     "words": "and by Harnack, who puts his"
     }
    ]
   },

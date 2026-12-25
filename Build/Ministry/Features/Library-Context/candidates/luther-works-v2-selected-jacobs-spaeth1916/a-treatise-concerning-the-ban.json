@@ -8,7 +8,7 @@
  ],
  "work_lines": [
   1140,
-  1757
+  1783
  ],
  "in_brief": "Luther's short treatise on excommunication, in English. He argues that the ban cuts a person off from outward fellowship, not from Christ, and should only correct. He attacks its use for money and debts, yet tells people to bear it.",
  "claims": [
@@ -32,13 +32,17 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The work is dated 1520. The editor says the Grunberg text he mostly follows bears that date and must have appeared at the end of 1519 or beginning of 1520.",
+   "statement": "The work is dated 1520. The editor says the Grunberg text he mostly follows bears that date, and that its original edition must have appeared at the end of 1519 or the beginning of 1520.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 1109,
      "words": "The Grunberg text given in Clemen"
+    },
+    {
+     "line": 1110,
+     "words": "must have appeared in its original"
     }
    ]
   },
@@ -62,13 +66,14 @@
   {
    "id": "c4",
    "field": "language",
-   "statement": "The editor calls it a popular-form expansion of that Latin treatise, so it was probably written in German; the English is J. J. Schindel's.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "A later volume of the same series calls it the German Treatise Concerning the Ban of 1520; this English is J. J. Schindel's.",
+   "basis": "other_source",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 1107,
-     "words": "an elaboration in popular form of this Latin treatise"
+     "file": "luther_works-v3-selected_various1930.txt",
+     "line": 4333,
+     "words": "From the German Treatise Concerning the Ban of 1520"
     },
     {
      "line": 1118,
@@ -261,8 +266,8 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "The introduction gives two dates for the earlier Latin work: it tells of a sermon of spring 1518 published that August, then calls it a treatise of 1515.",
-   "basis": "editor",
+   "statement": "The introduction tells of a 1518 sermon published that August, then calls the Latin work a treatise of 1515. Volume 3 of the series also dates the sermon 1518, so 1515 looks like a slip.",
+   "basis": "inference",
    "confidence": "Contested",
    "anchors": [
     {
@@ -276,6 +281,11 @@
     {
      "line": 1107,
      "words": "an elaboration in popular form of this Latin treatise of 1515"
+    },
+    {
+     "file": "luther_works-v3-selected_various1930.txt",
+     "line": 4272,
+     "words": "From the Sermon on Excommunication of 1518"
     }
    ]
   },
@@ -296,7 +306,7 @@
  "gaps": [
   {
    "field": "place",
-   "looked_in": "the introduction and the end of the treatise, lines 1046-1137 and 1690-1757"
+   "looked_in": "the introduction and the end of the treatise, lines 1046-1137 and 1690-1783"
   }
  ],
  "passages": [
@@ -398,7 +408,7 @@
     "C14.S7",
     "C7.S2"
    ],
-   "establishes": "Truth must not be given up to regain the sacrament or burial; even under a just ban the repentant are not damned.",
+   "establishes": "Truth must not be given up to regain the sacrament or burial; even one who dies under a just ban is not damned, unless he did not repent or despised the ban.",
    "limit": "Consolation for those banned; it still tells them not to despise authority."
   },
   {
@@ -419,8 +429,8 @@
     "C7.S2",
     "C10.S6"
    ],
-   "establishes": "He objects to banning people for small debts, and says no one under a ban may be kept from hearing the Gospel and sermon.",
-   "limit": "A complaint and a rule he argues for; the passage shows what he says was done, not how often."
+   "establishes": "He objects that the ban is used only to collect debts, often tiny ones, while open sinners go free, and says no one under a ban may be kept from hearing the Gospel or sermon.",
+   "limit": "A complaint and a rule he argues for; the passage shows what he says was done, not how often. The editor notes that the \"great ban\" excluded from all services (line 1778)."
   }
  ]
 }

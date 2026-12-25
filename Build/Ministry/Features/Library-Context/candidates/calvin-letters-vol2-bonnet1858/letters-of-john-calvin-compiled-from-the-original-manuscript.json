@@ -180,7 +180,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "Bonnet's preface is admiring. He aimed to show Calvin as he was: inflexible but, he says, not intolerant, with the failings of his age and his own.",
+   "statement": "Bonnet's preface is admiring. He aimed to show Calvin as he was: his convictions inflexible but 'far from intolerant, in the intercourse of friendship' and at home, with his age's failings and his own.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -445,7 +445,7 @@
   {
    "id": "p5",
    "label": "Calling Mary Mother of God, and praying for the pope",
-   "ref": "Letter CCC, to the French church in London, 1552",
+   "ref": "Letter CCC, headed by the editor 'To the French Church in London', 27 September 1552",
    "lines": [
     16804,
     16943
@@ -454,12 +454,12 @@
     "line": 16879,
     "words": "proving the way of speaking of the Virgin Mary as the"
    },
-   "speaker": "Calvin, writing to a French congregation in London",
+   "speaker": "Calvin, writing to a congregation the editor identifies as the French church in London",
    "questions": [
     "C6.S2"
    ],
    "establishes": "He urges conformity to local usages not contrary to God's word, judges the title Mother of God unfitting in sermons and apt to feed superstition, and thinks special prayer for the pope wasted time.",
-   "limit": "Calvin's counsel in one congregation's quarrel; he says he lays down laws for no one about the prayer. His language about Rome is polemical."
+   "limit": "Counsel in one congregation's quarrel. The address leaves the place blank; the editor infers London from A Lasco's name. On the prayer Calvin lays down laws for no one. His language about Rome is polemical."
   },
   {
    "id": "p6",

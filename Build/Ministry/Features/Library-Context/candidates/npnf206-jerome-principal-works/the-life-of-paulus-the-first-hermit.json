@@ -232,6 +232,20 @@
      "words": "Vita S. Pauli primi eremitze"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The held Athanasius volume's editor says the Life of Antony is silent about Paul's tunic when Antony leaves his garments, and that this throws discredit on Jerome's whole account of Paul.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 33530,
+     "words": "The silence of the Life of Antony throws discredit on"
+    }
+   ]
   }
  ],
  "gaps": [],

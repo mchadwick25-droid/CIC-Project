@@ -197,7 +197,7 @@
   {
    "id": "c10",
    "field": "dependency",
-   "statement": "Jerome says his commentaries draw on earlier writers, often Greek, and that readers may choose among the opinions he reports.",
+   "statement": "Jerome says some of his commentaries draw on earlier writers, often Greek, and that readers may choose among the opinions he reports; for Matthew he says he had no opportunity to follow them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -206,8 +206,12 @@
      "words": "different writers, the authors’ names being either expressed or"
     },
     {
-     "line": 47523,
-     "words": "Alexandria, and of the Latins, Hilary, Victorinus, and Fortunatianus;"
+     "line": 47789,
+     "words": "that Origen composed three volumes on this Epistle, and I have partly"
+    },
+    {
+     "line": 47536,
+     "words": "have no opportunity of reading or following them, I have confined"
     }
    ]
   },

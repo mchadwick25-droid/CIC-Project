@@ -38,10 +38,14 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The editor says the last event the History refers to seems to be the accession of the Persian king Isdigirdes II in 440.",
+   "statement": "The editor concludes the History was written in 438-439, but says its mention of the Persian king Isdigirdes II, whose accession he puts in 440, carries the date somewhat further.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 17862,
+     "words": "written in 438–439. But the mention of Isdigirdes II. in Chap."
+    },
     {
      "line": 18281,
      "words": "The last event referred to by Theodoretus seems to be the accession of Isdigirdes II. in 440."
@@ -89,7 +93,7 @@
   {
    "id": "c5",
    "field": "uncertainty",
-   "statement": "Valesius was inclined to think Theodoret's words about supplying things omitted refer to Socrates and Sozomen. The editor calls this open to question, since Theodoret names no earlier writer but Eusebius.",
+   "statement": "Valesius thought Theodoret's opening words refer to Socrates and Sozomen. This editor doubts it, since Theodoret names only Eusebius. Sozomen's editor says Theodoret took material from Sozomen without naming him.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -100,6 +104,11 @@
     {
      "line": 4052,
      "words": "question. Theodoret names no previous writers but Eusebius."
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 24631,
+     "words": "Theodoret has taken his stuff from Sozomen, and says nothing about the"
     }
    ]
   },
@@ -357,8 +366,9 @@
     "C7.S2",
     "C7.S5"
    ],
-   "establishes": "Ambrose keeps the emperor from the church and communion after a massacre until he repents and issues a delaying edict.",
-   "limit": "An admiring account written decades later. The dialogue is Theodoret's telling, not a record of words spoken."
+   "establishes": "In Theodoret's telling, Ambrose keeps the emperor from the church and communion after a massacre until he repents and issues a delaying edict.",
+   "limit": "An admiring account written decades later; the dialogue is Theodoret's telling. Ambrose's own Letter 51 describes avoiding the emperor on his arrival and writing to him privately, not a meeting at the church door.",
+   "read_with": "Ambrose, Letter 51 (NPNF II.10); Sozomen, Church History VII.25 (NPNF II.2), which also tells of a meeting at the church gates."
   },
   {
    "id": "p4",
@@ -396,8 +406,9 @@
     "C9.S2",
     "C9.S5"
    ],
-   "establishes": "A bishop's destroying a fire temple sets off persecution; Theodoret faults the act, honours the refusal to rebuild, and tells of martyrs.",
-   "limit": "A report from across the frontier in a Roman bishop's telling, with an open religious purpose."
+   "establishes": "Theodoret says a bishop's destroying a fire temple set off persecution under King Isdigirdes. He faults the act, honours the refusal to rebuild, and tells of martyrs.",
+   "limit": "A Roman bishop's report from across the frontier, with an open religious purpose. Socrates disagrees: he says Isdigerdes never molested the Christians, and that persecution came under his son Vararanes.",
+   "read_with": "Socrates, Church History VII.8 and VII.18 (NPNF II.2)."
   },
   {
    "id": "p6",
@@ -416,7 +427,8 @@
     "C13.S3"
    ],
    "establishes": "Theodoret credits Jacobus's prayer with the rebuilding of the walls and a plague of gnats, adds a vision of a royal figure on the battlements, and says the Persians fled.",
-   "limit": "A miracle story written long afterwards. The editor records a charge that it confuses two sieges. The long notes printed within these lines are the editor's."
+   "limit": "A miracle story written long afterwards. The held Ephraim volume says Jacob died in 338 and puts the river attack in 350, under Bishop Valgesh. The long notes within these lines are the editor's.",
+   "read_with": "Introduction to Ephraim, npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 11980-12200, on the first and third sieges of Nisibis."
   },
   {
    "id": "p7",

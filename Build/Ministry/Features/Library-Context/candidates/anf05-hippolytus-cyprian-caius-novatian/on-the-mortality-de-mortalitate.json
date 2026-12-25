@@ -71,9 +71,9 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "Harnack (1904) placed it between 252 and early 256, noting the plague raged several years. Bardenhewer (1914) thought 252 or 253 rightly usual.",
+   "statement": "Harnack (1904) placed it between 252 and early 256 and thought nothing closer possible. Bardenhewer (1914) accepted 252 or 253. Koch (1926) thought it probably from 252, before the persecution under Gallus.",
    "basis": "other_source",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
@@ -84,6 +84,11 @@
      "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
      "line": 1294,
      "words": "wohl  mit  Recht  ins  Jahr  252  oder  253"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7531,
+     "words": "wohl noch im Laufe des Jahres 252"
     }
    ]
   },
@@ -107,9 +112,9 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "The writer calls it a discourse drawn from the Lord's lessons, meant to restrain slackness. Bardenhewer (1914) counts it among Cyprian's pastoral letters.",
+   "statement": "The writer calls it a discourse drawn from the Lord's lessons. Bardenhewer (1914) counts it among Cyprian's pastoral letters; Monceaux (1902) thinks it a sermon prepared for publication.",
    "basis": "other_source",
-   "confidence": "Widely Accepted",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 46708,
@@ -119,6 +124,11 @@
      "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
      "line": 1288,
      "words": "Hirtenbriefe  fort"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 17144,
+     "words": "paraît être également un sermon, mis au point pour la"
     }
    ]
   },
@@ -231,14 +241,28 @@
      "words": "mortality, as it is a plague to Jews and Gentiles"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c14",
    "field": "place",
-   "looked_in": "the treatise and headnotes, lines 46655-47306"
+   "statement": "Bardenhewer (1914) and Monceaux (1902) connect it with the plague then ravaging Carthage.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1289,
+     "words": "wurde  Karthago  und  seine  Umgebung"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 14241,
+     "words": "fléau qui désolait"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -318,7 +342,7 @@
     "C10.S4"
    ],
    "establishes": "He calls the plague a deliverance for believers and a punishment for unbelievers. It tests, he says, whether the healthy tend the sick, relatives love kin, masters pity servants and doctors stay with patients.",
-   "limit": "It says what the plague examines, not what Christians actually did. Its words on Jews and Gentiles are one-sided."
+   "limit": "On tending the sick, it says what the plague tests, not what Christians did. That it rouses the lukewarm and brings back deserters is the writer's claim. His words on Jews and Gentiles are one-sided."
   },
   {
    "id": "p5",

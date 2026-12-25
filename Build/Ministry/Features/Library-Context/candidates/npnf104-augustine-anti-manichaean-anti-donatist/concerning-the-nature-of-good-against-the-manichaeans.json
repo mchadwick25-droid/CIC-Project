@@ -16,10 +16,15 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Augustine writes as one of the Catholic Christians and speaks of hearing a report while he was in Rome.",
-   "basis": "text",
+   "statement": "Augustine lists the book among his own works in the Retractations. In it he writes as a Catholic Christian and recalls a report he heard in Rome.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 9708,
+     "words": "Liber de natura boni aduersus Manicheos est"
+    },
     {
      "line": 9365,
      "words": "For we Catholic Christians worship God"
@@ -33,10 +38,14 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The editor dates it after 404, about 405, because the Retractations places it after the book against Felix; one title page reads circa 495, at odds with the rest.",
+   "statement": "The editor's preface dates it after 404, about 405, since the Retractations places it after the book against Felix. The volume's contents list says 404; one title page reads circa 495.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
+    {
+     "line": 638,
+     "words": "A.D. 404. Translated by Dr. Newman."
+    },
     {
      "line": 9315,
      "words": "circa A.D. 495."
@@ -354,7 +363,7 @@
    "questions": [
     "C11.S7"
    ],
-   "establishes": "He prays that Manichaeans may repent and receive forgiveness through baptism or penitence, and says no one living should be despaired of.",
+   "establishes": "He prays that Manichaeans may repent and receive forgiveness through baptism or penitence. Even those who knowingly stay for worldly gain are not despaired of while they live, if they turn to God when rebuked.",
    "limit": "A prayer at the end of a polemic. It states Augustine's hope, not how converts were received."
   }
  ]

@@ -32,13 +32,23 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The edition's note calls the Arabic and Latin fragments on the Pentateuch doubtful, saying their spuriousness is now generally agreed.",
+   "statement": "The edition's note says the Arabic and Latin Pentateuch fragments are now generally agreed to be spurious. Harnack (1904) also rejects the main part, but thinks a few pieces rest on real Hippolytus fragments.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 20161,
      "words": "That these are spurious is now generally"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 13654,
+     "words": "sicher nicht von Hippolyt, sondern aus einer viel späteren Zeit"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 13692,
+     "words": "wirkliche Hippolytfragmente liegen ihr zugrunde"
     }
    ]
   },
@@ -66,9 +76,9 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The introductory notice puts A.D. 170 to 236 beside Hippolytus's name. A note says he wrote on Isaiah to make the most of Emperor Alexander Severus's goodwill towards Christians.",
+   "statement": "The introductory notice puts A.D. 170 to 236 beside Hippolytus's name. A note ties his Isaiah work to Emperor Alexander Severus's goodwill towards Christians; Harnack (1904) says that work cannot be dated.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 579,
@@ -77,19 +87,34 @@
     {
      "line": 18429,
      "words": "Hippolytus wrote on Isaiah with the view of making the most of the"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 13941,
+     "words": "Über die Zeit läßt sich nichts ausmachen"
     }
    ]
   },
   {
    "id": "c5",
    "field": "date",
-   "statement": "The Daniel commentary speaks of the Romans as holding the empire now, so it was written under Roman rule.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "The Daniel commentary speaks of the Romans as holding the empire now. Harnack (1904) dates it 202 to 204 and says every scholar who has studied it, except Salmon, agrees.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 18642,
      "words": "by which the Romans who hold"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 14030,
+     "words": "d. J. 202, spätestens im J. 203 oder 204 geschrieben"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 14034,
+     "words": "Alle Forscher mit Ausnahme Salmons"
     }
    ]
   },
@@ -173,7 +198,7 @@
   {
    "id": "c11",
    "field": "dependency",
-   "statement": "On psalms without titles, the writer reports the opinion of \"a certain Hebrew\" that they belong to the author named before them.",
+   "statement": "On psalms without titles, the writer reports \"a certain Hebrew\" who held that those following a psalm headed \"Of David\" are David's too, and infers the same rule for other named authors.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -203,7 +228,7 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "A note says no ancient writer records that Hippolytus wrote on Jeremiah, though Rufinus mentions work on part of Ezekiel.",
+   "statement": "De Magistris, quoted by the edition, says that so far as he knows no ancient writer records a work by Hippolytus on Jeremiah, though Rufinus mentions one on part of Ezekiel.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -318,7 +343,7 @@
     "C1.S2"
    ],
    "establishes": "It reads Wisdom's house as Christ's human nature from the Virgin, and her table as knowledge of the Trinity and as his body and blood, offered daily as a memorial.",
-   "limit": "It reports Hippolytus's meaning in another's words, from a late printed collection (Gallandi). It does not show how widely daily offering was practised."
+   "limit": "It reports Hippolytus's meaning in another's words, from a late collection. Harnack (1904) finds additions around a genuine core, so its wording is not safely his. It cannot show how widespread daily offering was."
   },
   {
    "id": "p3",
@@ -392,12 +417,12 @@
     "line": 20970,
     "words": "For this reason, even up to our day"
    },
-   "speaker": "Hippolytus",
+   "speaker": "A comment under Hippolytus's name",
    "questions": [
     "C11.S1"
    ],
-   "establishes": "He says Jews survive without king, priest or prophet, rejected from former honour and scattered in servitude, so that seeing the church they may emulate it.",
-   "limit": "A Christian polemical reading. No Jewish voice is heard, and its social claims are the writer's assertion."
+   "establishes": "The writer says Jews survive without king, priest or prophet, rejected from former honour and scattered in servitude, so that seeing the church they may emulate it.",
+   "limit": "A Christian polemical reading. No Jewish voice is heard, and its social claims are the writer's assertion. Authorship is disputed: Harnack (1904) does not count it among the reliably genuine Psalm fragments."
   },
   {
    "id": "p7",
@@ -411,12 +436,12 @@
     "line": 20656,
     "words": "words written there are not the words of one man"
    },
-   "speaker": "Hippolytus, with a tradition about Esdras and a Hebrew's opinion",
+   "speaker": "A writer under Hippolytus's name, with a tradition about Esdras and a Hebrew's opinion",
    "questions": [
     "C5.S3c"
    ],
-   "establishes": "He argues that the Psalms come from several writers, reports a tradition that Esdras collected them, and weighs who wrote the untitled ones.",
-   "limit": "One early Christian discussion of titles; it reports traditions rather than proving them."
+   "establishes": "The writer argues that the Psalms come from several writers, reports a tradition that Esdras collected them, and weighs who wrote the untitled ones.",
+   "limit": "One early discussion of titles, reporting traditions rather than proving them. Authorship is disputed: Harnack (1904) accepts only four short Psalm fragments as reliably Hippolytus's, and this is not one of them."
   },
   {
    "id": "p8",

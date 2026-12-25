@@ -67,13 +67,18 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The year is given differently: the edition's heading says A.D. 258, while a note in the Augustine volume and Benson say 256.",
+   "statement": "The year is given differently: this edition's heading says A.D. 258, the Seven Ecumenical Councils volume says 257, and a note in the Augustine volume and Benson say 256.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 56838,
      "words": "September, a.d. 258, This Third"
+    },
+    {
+     "file": "npnf214_seven-ecumenical-councils.xml",
+     "line": 26784,
+     "words": "the latter is usually considered to be the III. Synod of Carthage, a.d. 257"
     },
     {
      "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
@@ -137,13 +142,23 @@
   {
    "id": "c8",
    "field": "occasion",
-   "statement": "The edition's heading says the council was called after Stephen, bishop of Rome, had condemned the African decrees on baptism.",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "statement": "The edition's heading says the council met after Stephen, bishop of Rome, had condemned the African decrees on baptism. Hefele calls this the common view, but says it may have met before Stephen's letter arrived.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 56833,
      "words": "When Stephen, Bishop of Rome, Had by His Letters Condemned"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt",
+     "line": 6831,
+     "words": "It is commonly admitted that S. Cyprian answered this"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt",
+     "line": 6835,
+     "words": "but it is also possible that this assembly took place"
     }
    ]
   },

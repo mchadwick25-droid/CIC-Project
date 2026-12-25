@@ -162,9 +162,9 @@
   {
    "id": "c9",
    "field": "language",
-   "statement": "Benson judges the Latin plainly a translation from Greek, made under Cyprian's hand or eye.",
+   "statement": "Benson judges the Latin plainly a translation from Greek. Harnack in 1904 agrees that the Greek original is lost and only a Latin translation remains.",
    "basis": "other_source",
-   "confidence": "Inferential-Thin",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
@@ -172,9 +172,14 @@
      "words": "The diction is manifestly that of a translation from Greek"
     },
     {
-     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
-     "line": 22968,
-     "words": "a letter translated under Cyprian's hand or eye"
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20318,
+     "words": "nicht mehr sein griechisches Originalschreiben"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20334,
+     "words": "angefertigte lateinische"
     }
    ]
   },
@@ -299,6 +304,30 @@
      "words": "Stephen abolishes the Rock"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Who translated it is disputed. Benson says it was done under Cyprian's hand or eye; Harnack says perhaps by Cyprian or a like-minded person; von Soden in 1909 says hardly by Cyprian himself.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 22968,
+     "words": "a letter translated under Cyprian's hand or eye"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20333,
+     "words": "vorliegt, sondern nur eine vielleicht von Cyprian selbst"
+    },
+    {
+     "file": "vonsoden_ketzertaufstreit-rom-karthago-deu_1909.txt",
+     "line": 1015,
+     "words": "Schwerlich aber ist Cyprian selbst der"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -388,12 +417,12 @@
     "C9.S1",
     "C13.S2"
    ],
-   "establishes": "After earthquakes and a local persecution, a woman claiming to prophesy baptised and celebrated the Eucharist with the usual words; an exorcist opposed her as demon-driven.",
-   "limit": "Told to prove that correct words do not make baptism. It is her opponents' account; what she claimed is known here only through them."
+   "establishes": "After earthquakes and during a local persecution, a woman claiming to prophesy baptised many with the usual questions and celebrated the Eucharist with an invocation; an exorcist opposed her as demon-driven.",
+   "limit": "Her opponents' account, told to prove that correct words do not make baptism. Hartel's Latin says her Eucharist was \"without\" the accustomed words, and lists this translation's \"not without\" as a conjecture."
   },
   {
    "id": "p5",
-   "label": "One spouse, one ark, sins forgiven",
+   "label": "The enclosed garden, the one ark, sins forgiven",
    "ref": "secs. 15-16",
    "lines": [
     39810,

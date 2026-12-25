@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The headnote dates the work about 400, noting that some say 398, with the second book about 401 and the third about 402. King's preface puts the second book in 402.",
+   "statement": "The headnote dates the books about 400, 401 and 402, noting that some say 398 for the work. King's preface puts the second in 402. Bardenhewer (1924) places all three between 401 and 403.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -47,6 +47,11 @@
     {
      "line": 10733,
      "words": "the first in the year 400, before he was in possession of the whole letter, the remainder in 402"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 1953,
+     "words": "zwischen  401  und  403"
     }
    ]
   },
@@ -70,7 +75,7 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "Augustine later recalls that the first book answered only a small part of the letter; finding the whole, he answered again, and Petilian replied angrily.",
+   "statement": "Augustine later recalls answering part of the letter, then the whole. What he wrote before finding the whole reached Petilian, who replied angrily, so he added the third book.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -78,6 +83,11 @@
      "file": "augustine_retractationes-lat_knoll-csel36.txt",
      "line": 10929,
      "words": "in nostras manus uenerat, sed prior parua pars eius"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10936,
+     "words": "reperiremus, peruenit ad"
     },
     {
      "file": "augustine_retractationes-lat_knoll-csel36.txt",
@@ -153,7 +163,7 @@
   {
    "id": "c8",
    "field": "transmission",
-   "statement": "Petilian's arguments appear here only as far as Augustine quotes them; he says he has set down the words of the epistle.",
+   "statement": "Petilian speaks here only through Augustine. The second book sets out his letter, Augustine says, with nothing passed over; the third gives only what Augustine chooses to quote or report of his later reply.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -162,28 +172,23 @@
      "words": "I will set down the words of his epistle under his name, and I"
     },
     {
+     "line": 15765,
+     "words": "complain either that I have passed anything over"
+    },
+    {
      "line": 15788,
      "words": "Petilianus said:  \"For what we look to is the conscience of the giver"
-    }
-   ]
-  },
-  {
-   "id": "c9",
-   "field": "caution",
-   "statement": "The 1870 translator says the writing pursues points long after they might have closed and claims a vantage-ground that was not yet proved.",
-   "basis": "editor",
-   "confidence": "Documented",
-   "anchors": [
+    },
     {
-     "line": 10748,
-     "words": "its weakness, in the persistency with which he pursues a point"
+     "line": 18651,
+     "words": "Omitting, therefore, his revilings"
     }
    ]
   },
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The translator says Augustine assumes that he, not the Donatists, is in the Catholic communion, so that he begs the point at issue.",
+   "statement": "The translator says Augustine practically begs the point at issue by assuming that he, not the Donatists, is in the Catholic communion, but adds that the argument is conducted independently of this premise.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -294,14 +299,26 @@
      "words": "your predecessors ordained Silvanus bishop"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c17",
    "field": "place",
-   "looked_in": "the headnote and work, lines 15292-19265"
+   "statement": "Augustine says he was in the church of Constantina when the letter was shown to him; in the second book he speaks of Hippo, \"where I am\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15361,
+     "words": "as I was in the church of Constantina"
+    },
+    {
+     "line": 17440,
+     "words": "at Hippo, where I am"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -345,7 +362,7 @@
   },
   {
    "id": "p3",
-   "label": "Compulsion, schism and violence on both sides",
+   "label": "Compulsion, the laws, and the violence Augustine charges to the Donatists",
    "ref": "Book II, chapter 84",
    "lines": [
     17417,
@@ -411,7 +428,7 @@
    "ref": "Book III, chapters 2-4",
    "lines": [
     18225,
-    18300
+    18308
    ],
    "anchor": {
     "line": 18236,
@@ -423,7 +440,7 @@
     "C6.S8",
     "C6.S4"
    ],
-   "establishes": "Augustine tells readers not to leave the church over bad members or over his own faults, to trust no man, and to keep discipline as healing chastisement.",
+   "establishes": "Augustine tells readers not to leave the church over bad members or over his own faults, to trust no man, and to keep discipline as healing chastisement, without uprooting the wheat with the tares.",
    "limit": "Said against Donatist separation and against attacks on Augustine himself. It is not advice about leaving after abuse by a leader."
   },
   {

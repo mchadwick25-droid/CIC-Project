@@ -96,7 +96,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "The writer answers Diognetus's questions: what God Christians trust, why they reject Greek gods and Jewish observance, how they love one another, and why this way appeared only now.",
+   "statement": "The writer replies to Diognetus, who has asked what God Christians trust, why they reject Greek gods and Jewish observance, how they love one another, and why this way appeared only now.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -107,15 +107,19 @@
     {
      "line": 2563,
      "words": "Greeks, nor hold to the superstition of the Jews"
+    },
+    {
+     "line": 2564,
+     "words": "affection which they cherish among themselves"
     }
    ]
   },
   {
    "id": "c6",
    "field": "genre",
-   "statement": "It is a reply to an inquirer that argues for Christianity. The American editor calls its author perhaps the first of the apologists, the early defenders of the faith.",
+   "statement": "This reply to an inquirer argues for Christianity. Its American editor calls the author perhaps the first apologist. Volume 9 names Aristides leader of these defenders of the faith, in place of Justin.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 2460,
@@ -123,7 +127,17 @@
     },
     {
      "line": 2476,
-     "words": "it is practically clear as to argument and intent"
+     "words": "Mathetes is, perhaps,"
+    },
+    {
+     "line": 18317,
+     "words": "the honour of heading the series of apologists",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+    },
+    {
+     "line": 18335,
+     "words": "the faith has now regained Aristides as their leader",
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
     }
    ]
   },
@@ -205,7 +219,7 @@
   {
    "id": "c11",
    "field": "transmission",
-   "statement": "Otto reports that a Strasbourg manuscript, of about the thirteenth or fourteenth century, held the letter among works under Justin's name, and burned in 1870. The translators count three manuscripts.",
+   "statement": "Otto reports that a Strasbourg manuscript, of about the thirteenth or fourteenth century, held the letter among works under Justin's name, and burned in 1870. Stephanus and Beurer had copied it in the sixteenth century.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -225,8 +239,14 @@
      "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt"
     },
     {
-     "line": 2526,
-     "words": "very doubtful. Only three"
+     "line": 668,
+     "words": "animadvertit, Argentoratensem codicem esse eundem quem",
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt"
+    },
+    {
+     "line": 682,
+     "words": "ante Beurerum“) descripserunt",
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt"
     }
    ]
   },

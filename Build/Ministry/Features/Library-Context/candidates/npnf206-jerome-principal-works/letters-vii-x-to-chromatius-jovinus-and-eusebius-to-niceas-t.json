@@ -10,7 +10,7 @@
   4143,
   4494
  ],
- "in_brief": "Four short letters Jerome sent in 374, by the 1892 editor's dating, to friends around Aquileia. He writes from the desert, misses them, asks help for his sister, criticises Lupicinus, and asks an old man in Concordia to lend him books.",
+ "in_brief": "Four short letters Jerome sent in 374, by the 1892 editor's dating, to friends around Aquileia. In Letter VII he writes from the desert, asks help for his sister and criticises Lupicinus. In the next two he presses friends to write. In the last he asks an old man in Concordia for books.",
  "claims": [
   {
    "id": "c1",
@@ -57,7 +57,7 @@
   {
    "id": "c3",
    "field": "audience",
-   "statement": "They go to Aquileian friends Chromatius, Jovinus and Eusebius, to the sub-deacon Niceas, to the monk Chrysogonus, and to Paul, an aged man of Concordia.",
+   "statement": "They go to Aquileian friends Chromatius, Jovinus and Eusebius, to the sub-deacon Niceas, to a monk of Aquileia, and to Paul, an aged man of Concordia.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -132,13 +132,17 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "In Letter VII Jerome presents himself as a sinner still far behind Bonosus, who the friends' letter said had been baptised.",
+   "statement": "In Letter VII Jerome presents himself as a sinner still far behind Bonosus, who, his friends wrote, had \"taken to the water\". The editor takes this to mean baptism.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 4201,
      "words": "You tell me that Bonosus, like a true son of the"
+    },
+    {
+     "line": 4202,
+     "words": "Fish, has taken to the water."
     },
     {
      "line": 4211,
@@ -259,6 +263,29 @@
      "words": "Jerome spent the next"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The name of the monk in Letter IX is disputed. This edition calls him Chrysogonus. The 1910 Latin edition calls him Chrysocomas, and reports a form of Chrysogonus from one manuscript.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4352,
+     "words": "Letter IX. To Chrysogonus, a Monk of Aquileia."
+    },
+    {
+     "file": "jerome_epistulae-1-70-lat_hilberg-csel54-1910.txt",
+     "line": 1820,
+     "words": "ad  chrisocomam  (crisocomam  B,L"
+    },
+    {
+     "file": "jerome_epistulae-1-70-lat_hilberg-csel54-1910.txt",
+     "line": 1821,
+     "words": "crisogonum  F)  monachum  aquileiae"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -316,7 +343,7 @@
    "speaker": "Jerome",
    "questions": [],
    "establishes": "Greets the addressees' mother and sisters, likens their home to one of a widow, virgin prophetesses and young Samuels, and says Arianism was once banished from the city through them.",
-   "limit": "Affectionate praise from a friend; it gives no detail of what the family did or how they lived day to day."
+   "limit": "Affectionate praise from a friend, built on biblical comparisons. That Arianism was driven out through them is his own claim, made in passing."
   },
   {
    "id": "p4",

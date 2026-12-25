@@ -32,13 +32,17 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Schaff's introduction says the Benedictine editors give 270 letters, including letters to Augustine, in order from 386 to 429.",
+   "statement": "Schaff says the Benedictine order runs chronologically from 386 to 429. A note before Letter CCXXXII says 39 letters could not be dated definitely and stand apart in a fourth division.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 2058,
      "words": "second volume, give two hundred and seventy"
+    },
+    {
+     "line": 56776,
+     "words": "the letters has been the chronological. It being impossible to"
     }
    ]
   },
@@ -256,7 +260,7 @@
   },
   {
    "id": "p2",
-   "label": "Infant baptism, sponsors and inherited guilt",
+   "label": "Infant baptism, those who bring the child, and inherited guilt",
    "ref": "Letter XCVIII, sections 1-6",
    "lines": [
     39939,

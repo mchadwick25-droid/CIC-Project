@@ -54,9 +54,9 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The introduction finds some letters hard to date: several rest on probability, and the date of Epistle 80 is doubted.",
+   "statement": "The introduction dates several letters only by probability. It prefers 250 to 257 for Epistle 80, but the note on that letter gives 257, possibly 250.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 27589,
@@ -65,6 +65,14 @@
     {
      "line": 27606,
      "words": "Doubts are entertained as to the date of Epistle 80"
+    },
+    {
+     "line": 27613,
+     "words": "weight of authority is in favour of"
+    },
+    {
+     "line": 40995,
+     "words": "Oxford ed.: Ep. vi."
     }
    ]
   },
@@ -164,7 +172,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "A note says the letters of Celerinus and Lucian are very imperfect, probably by writers little practised, and unclear in many places.",
+   "statement": "A note calls the letters of Celerinus and Lucian very imperfect and unclear in many places. It quotes the Oxford translator, who thought them probably written by people little practised in writing.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -177,20 +185,24 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The edition's summary says Firmilian's letter against Stephen is written with more vehemence and sharpness than befits a bishop. Weigh its attacks as partisan.",
+   "statement": "The edition's summary calls Firmilian's letter against Stephen a little more vehement and sharp than becomes a bishop. The American editor's note answers by pointing to Stephen's own language and conduct.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 39433,
      "words": "the Previous One, But Written with a Little More Vehemence and Acerbity"
+    },
+    {
+     "line": 39435,
+     "words": "[But observe, in contrast, the language of Stephen"
     }
    ]
   },
   {
    "id": "c11",
    "field": "language",
-   "statement": "The collection survives in Latin, printed by Hartel; what is read here is an English translation.",
+   "statement": "The letters are held in Latin, printed by Hartel, and read here in English. Harnack (1904) says Firmilian's letter had been translated into Latin.",
    "basis": "other_source",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -202,6 +214,11 @@
     {
      "line": 27634,
      "words": "to give exact expression in another language"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20407,
+     "words": "Der Brief Firmilians ist ins Lateinische übersetzt worden"
     }
    ]
   },

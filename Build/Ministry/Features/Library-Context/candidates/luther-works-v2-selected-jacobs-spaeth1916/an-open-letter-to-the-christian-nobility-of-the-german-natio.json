@@ -40,23 +40,14 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The covering letter is dated at Wittenberg on 23 June 1520.",
-   "basis": "text",
+   "statement": "The covering letter is dated at Wittenberg on 23 June 1520. The editor says the first edition, 4000 copies printed by Melchior Lotther at Wittenberg, was out before 18 August.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 2051,
      "words": "(June 23d), in the year fifteen hundred and twenty"
-    }
-   ]
-  },
-  {
-   "id": "c3",
-   "field": "date",
-   "statement": "The editor says the first edition of 4000 copies was printed by Melchior Lotther at Wittenberg before 18 August.",
-   "basis": "editor",
-   "confidence": "Documented",
-   "anchors": [
+    },
     {
      "line": 1869,
      "words": "The first edition of 4000 copies came off the press"
@@ -94,19 +85,33 @@
    ]
   },
   {
+   "id": "c17",
+   "field": "occasion",
+   "statement": "Jacobs says Leo X signed the bull of excommunication on 15 June 1520, while Luther was writing. A later volume of the same edition says that bull was properly an admonition, not an excommunication.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1859,
+     "words": "Leo X signed the bull of"
+    },
+    {
+     "file": "luther_works-v3-selected_various1930.txt",
+     "line": 260,
+     "words": "was not, properly speaking, a bull of"
+    }
+   ]
+  },
+  {
    "id": "c6",
    "field": "relationship",
-   "statement": "The editor finds its germ in Luther's tract on the papacy at Rome, and says Leo X signed the bull of excommunication while the letter was being written.",
+   "statement": "The editor finds the germ of this work in the closing words of Luther's tract on the papacy at Rome.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 1834,
      "words": "This passage may fairly be regarded as the germ"
-    },
-    {
-     "line": 1859,
-     "words": "Leo X signed the bull of"
     }
    ]
   },
@@ -190,10 +195,15 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "The original was German. The volume's notes quote Luther's German wording behind the English.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "The original was German, as the 1885 English translators say. The notes in this volume quote Luther's German wording.",
+   "basis": "other_source",
+   "confidence": "Documented",
    "anchors": [
+    {
+     "file": "luther_first-principles-reformation_wace-buchheim1885.txt",
+     "line": 130,
+     "words": "which  was  written  in  German,  has  been  translated  by"
+    },
     {
      "line": 6303,
      "words": "_Sie wollen ausbuben, so sich's vielmehr hineinbubt_"
@@ -273,7 +283,7 @@
    "ref": "First wall",
    "lines": [
     2157,
-    2255
+    2257
    ],
    "anchor": {
     "line": 2163,
@@ -401,7 +411,7 @@
     "C7.S2"
    ],
    "establishes": "Says Hus was burned unjustly, heretics need books not fire, Bohemians may keep both kinds, and differing views on whether bread remains should be tolerated.",
-   "limit": "Luther's view in 1520. He says he has not yet found errors in Hus, and declines to call him a saint or martyr."
+   "limit": "Luther's 1520 view. He has found no errors in Hus yet, but declines to call him saint or martyr. On bread, he tolerates only those who hold Christ's body and blood truly present."
   },
   {
    "id": "p8",

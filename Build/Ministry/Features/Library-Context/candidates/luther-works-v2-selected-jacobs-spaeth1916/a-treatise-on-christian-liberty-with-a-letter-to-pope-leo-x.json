@@ -40,9 +40,9 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The letter is signed at Wittenberg, September 6, 1520. The editor says it was agreed to backdate it, so it would not look forced by the papal bull.",
+   "statement": "The letter is signed at Wittenberg, September 6, 1520. The editor says backdating was agreed after the papal bull; his note cites October datings. Waterworth's 1848 history dates it April 6.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 11587,
@@ -51,6 +51,15 @@
     {
      "line": 11081,
      "words": "and to date it back to September 6th"
+    },
+    {
+     "line": 11220,
+     "words": "Enders, II, p. 496, gives as the date"
+    },
+    {
+     "file": "council-of-trent_canons-and-decrees_waterworth1848.txt",
+     "line": 1492,
+     "words": "Dated  April  6th,   1520."
     }
    ]
   },

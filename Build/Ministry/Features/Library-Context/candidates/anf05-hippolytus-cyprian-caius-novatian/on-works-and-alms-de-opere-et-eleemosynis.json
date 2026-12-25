@@ -222,6 +222,23 @@
      "words": "mit  der  ep.  62  zu  kombinieren,  ist  willkürlich"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The writer answers reasons people give for not giving: fear of falling into poverty, and having many children at home.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47561,
+     "words": "9. If you dread and fear, lest, if you begin"
+    },
+    {
+     "line": 47818,
+     "words": "18. Moreover, also, (you say) there are many"
+    }
+   ]
   }
  ],
  "gaps": [

@@ -205,13 +205,17 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "This is the English of the section headed Dogmatical and Historical in volume 5 of the Ante-Nicene Fathers. The homily against Noetus stands among these pieces.",
+   "statement": "This is the English of the Dogmatical and Historical section in volume 5 of the Ante-Nicene Fathers, after its opening treatise on Christ and Antichrist. The homily against Noetus stands among these pieces.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 21089,
      "words": "Dogmatical and Historical."
+    },
+    {
+     "line": 21090,
+     "words": "Treatise on Christ and"
     },
     {
      "line": 50,
@@ -242,14 +246,28 @@
   },
   {
    "id": "c12",
-   "field": "caution",
-   "statement": "Bracketed notes on the piece against Plato say its account of the dead leaves no room for purgatory; that is modern comment, not the ancient writer's argument.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "field": "date",
+   "statement": "Harnack in 1904 thinks the resurrection discourse and the letter to a queen are very probably one work, and dates it to the reign of Alexander, between 222 and 235.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 23005,
-     "words": "It would be hard to frame a system of belief"
+     "line": 24923,
+     "words": "From the Discourse of Hippolytus, Bishop of Rome"
+    },
+    {
+     "line": 25189,
+     "words": "From a Letter of Hippolytus to a certain queen"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 12112,
+     "words": "Daß  diese  Titel  sämtlich  auf  eine  Schrift  gehen"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 12138,
+     "words": "Schrift  ist  in  der  Regierungszeit  des  Alexander"
     }
    ]
   },
@@ -347,7 +365,7 @@
  "gaps": [
   {
    "field": "date",
-   "looked_in": "a year for any piece: headings and notes of lines 22695-22700, 22896-22905, 24041-24065, 24546-24590, 24914-24925 and 25152-25200, and Harnack 1904, lines 12155-12395 and 14298-14336"
+   "looked_in": "a year for the other pieces: headings and notes of lines 22695-22700, 22896-22905, 24041-24065, 24546-24590, 24914-24925 and 25152-25200, and Harnack 1904, lines 12106-12395 and 14298-14336"
   }
  ],
  "passages": [

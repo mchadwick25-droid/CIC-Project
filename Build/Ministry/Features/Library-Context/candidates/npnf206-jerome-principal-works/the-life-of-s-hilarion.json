@@ -10,7 +10,7 @@
   30080,
   31097
  ],
- "in_brief": "Jerome tells the life of Hilarion of Gaza, a disciple of Antony whom he presents as founder of monastic life in Palestine. It follows his fasting, miracles, flights from fame, death in Cyprus and reburial. Its editor finds much legend and some history.",
+ "in_brief": "Jerome tells the life of Hilarion of Gaza, a disciple of Antony whom he presents as founder of monastic life in Palestine. It follows his life from birth near Gaza to death and reburial, with many healings. Its editor finds much legend and some history.",
  "claims": [
   {
    "id": "c1",
@@ -89,9 +89,9 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "A saint's life in broadly time order, from birth near Gaza to death and reburial, filled with stories of healings and struggles with demons.",
+   "statement": "A saint's life from birth near Gaza to death and reburial, full of healings and demon struggles. Jerome speaks of historical sequence; a 1924 article thinks the middle miracles rise in wonder, not by date.",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 30129,
@@ -100,6 +100,15 @@
     {
      "line": 30587,
      "words": "Time would fail me if I wished to relate all the"
+    },
+    {
+     "line": 30256,
+     "words": "return to proper historical sequence"
+    },
+    {
+     "file": "revue-des-sciences-religieuses_t4-1924-fra_strasbourg1924.txt",
+     "line": 21676,
+     "words": "que l'auteur les a délibérément placés dans une"
     }
    ]
   },
@@ -153,7 +162,7 @@
   {
    "id": "c10",
    "field": "uncertainty",
-   "statement": "The volume's editor reports a German theory that the work is a religious romance, and judges it without foundation.",
+   "statement": "The volume's editor reports a theory, started in Germany, that the work is a sort of religious romance, and says it seems to have no foundation.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -245,14 +254,23 @@
      "words": "foundation. It may possibly have been"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c16",
    "field": "audience",
-   "looked_in": "a named reader or dedication: the headnote and preface, lines 30086-30127, and the closing chapters, lines 31055-31097"
+   "statement": "Some have thought Jerome addressed the Life to the virgin Asella, from words in one printed collection. The Latin text's editor found those words in no other edition or manuscript and leaves it unsettled.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 1786,
+     "words": "mei, decus et dignitas virginum, Nonna Asella"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -268,7 +286,7 @@
    },
    "speaker": "Jerome",
    "questions": [],
-   "establishes": "Jerome invokes the Spirit, names Epiphanius's earlier letter, and answers critics who had disparaged his Life of Paul.",
+   "establishes": "Jerome invokes the Spirit, names Epiphanius's earlier letter, and answers critics who had disparaged his earlier hero, the hermit Paul.",
    "limit": "The author's own framing of his aim and his quarrel. Critics appear only as he describes them."
   },
   {

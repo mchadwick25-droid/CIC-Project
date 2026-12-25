@@ -279,9 +279,9 @@
   {
    "id": "c16",
    "field": "relationship",
-   "statement": "The Life says a presbyter named Caecilius converted Cyprian, and on dying commended his wife and children to him.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "The Life says a presbyter converted Cyprian and, dying, commended his wife and children to him. This English names the presbyter Caecilius; Hartel's and Harnack's Latin read Caecilianus.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 27803,
@@ -290,6 +290,16 @@
     {
      "line": 27810,
      "words": "when he was departing from this world, and his"
+    },
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 763,
+     "words": "laudabilis memoriae Caeciliani et aetate tunc et honore presbyteri"
+    },
+    {
+     "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+     "line": 40509,
+     "words": "Caeciliani et aetate tunc et honore presbyteri"
     }
    ]
   }
@@ -399,7 +409,7 @@
   {
    "id": "p6",
    "label": "The arrest, and the people keeping watch",
-   "ref": "chs. 15-16",
+   "ref": "ch. 15",
    "lines": [
     28161,
     28199

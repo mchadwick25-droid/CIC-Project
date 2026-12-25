@@ -36,13 +36,67 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The American edition's note says the Oxford edition numbers it thirteenth and that it is assigned to A.D. 252 or 257.",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "statement": "The date is disputed. The American edition's note gives A.D. 252 or 257; Bardenhewer and Benson argue for 257 under Valerian; Koch argues for spring 253, before Gallus's persecution.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 49310,
      "words": "[Oxford number, xiii. Assigned to a.d. 252 or 257.]"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1491,
+     "words": "so kann nur die um die Mitte des Jahres 257"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1523,
+     "words": "Dementsprechend setzen Benson"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 27812,
+     "words": "seem to fit only the time after the first edict of Valerian"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 9047,
+     "words": "am Vorabend einer Verfolgung verfaßt worden"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 9051,
+     "words": "die (im Frühjahr 253) vor der heraufziehenden Verfolgung unter Gallus"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "field": "place",
+   "statement": "Benson (1897) thinks Cyprian compiled it during his exile at Curubis. This rests on dating it to Valerian's persecution, which Koch disputes.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 27774,
+     "words": "One occupation of the forced leisure of Curubis"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 27821,
+     "words": "respite of Curubis with its daily increasing danger"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 9047,
+     "words": "am Vorabend einer Verfolgung verfaßt worden"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 9051,
+     "words": "die (im Frühjahr 253) vor der heraufziehenden Verfolgung unter Gallus"
     }
    ]
   },
@@ -145,19 +199,6 @@
    ]
   },
   {
-   "id": "c9",
-   "field": "caution",
-   "statement": "Bracketed notes and footnotes in this English edition are later editorial remarks, such as a comment on Latin theology; they are not Cyprian's words.",
-   "basis": "editor",
-   "confidence": "Documented",
-   "anchors": [
-    {
-     "line": 49332,
-     "words": "[Compare, On the Glory of Martyrdom"
-    }
-   ]
-  },
-  {
    "id": "c10",
    "field": "transmission",
    "statement": "The notes report differing wording among editions. One variant concerns whether the martyrs' mother was founded on \"a rock\" or on Peter; the note prefers \"a rock\" over Migne's reading.",
@@ -177,13 +218,17 @@
   {
    "id": "c11",
    "field": "language",
-   "statement": "The text read here is English. A note quotes the Latin words behind \"a baptism after which no one sins any more\".",
+   "statement": "The text read here is English. Its bracketed notes are later editors' remarks, not Cyprian's words; one quotes the Latin behind \"a baptism after which no one sins any more\".",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 49402,
      "words": "[“Baptisma post quod nemo jam peccat.”"
+    },
+    {
+     "line": 49332,
+     "words": "[Compare, On the Glory of Martyrdom"
     }
    ]
   },
@@ -249,13 +294,23 @@
   {
    "id": "c15",
    "field": "relationship",
-   "statement": "The American edition's note says a bishop of Tucca at the Council of Carthage in 256 was named Fortunatus. It stops short of saying he is the man addressed.",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "statement": "Who Fortunatus was is disputed. The American note only points to a bishop of Tucca of that name at Carthage in 256; Bardenhewer reports that identification as common; Benson calls him a layman.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 49316,
      "words": "[In the Council of Carthage,"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1494,
+     "words": "wird gern identifiziert mit dem"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 16205,
+     "words": "at the request of a layman, Fortunatus by name"
     }
    ]
   },
@@ -278,12 +333,7 @@
    ]
   }
  ],
- "gaps": [
-  {
-   "field": "place",
-   "looked_in": "the preface, headings and close, lines 49305-49475 and 50357-50415"
-  }
- ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -323,7 +373,7 @@
    "questions": [
     "C5.S7"
    ],
-   "establishes": "Cyprian quotes Deuteronomy's death command, recalls Mattathias killing a man who came to sacrifice, says such precepts matter even more since Christ, then urges Christians to suffer and die.",
+   "establishes": "Cyprian quotes Deuteronomy's commands to kill enticers to idolatry and destroy idolatrous cities, recalls Mattathias killing a man come to sacrifice, says these precepts matter more since Christ, then urges Christians to suffer and die.",
    "limit": "His aim is to steel Christians against sacrificing. His sentence on keeping these precepts runs straight on to Christ's suffering as the example, so it should not be read alone."
   },
   {
