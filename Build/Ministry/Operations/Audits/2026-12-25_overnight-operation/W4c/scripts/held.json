@@ -1,0 +1,276 @@
+{
+ "recusant-english-catholicism#0": [
+  "held",
+  [
+   "morris-john_troubles-of-our-catholic-forefathers-ser3_1877.txt"
+  ],
+  ""
+ ],
+ "recusant-english-catholicism#1": [
+  "held",
+  [
+   "gerard-john_condition-of-catholics-under-james-i_morris1871.txt"
+  ],
+  "English from Gerard's Latin"
+ ],
+ "the-scottish-reformation-and-kirk#0": [
+  "held",
+  [
+   "knox_works-v2_laing1895.txt"
+  ],
+  ""
+ ],
+ "the-scottish-reformation-and-kirk#1": [
+  "held",
+  [
+   "st-andrews-kirk-session_register-pt1-1559-1582_hay-fleming1889.txt"
+  ],
+  ""
+ ],
+ "the-anabaptist-movements#0": [
+  "held",
+  [
+   "van-braght_martyrs-mirror_sohm-elkhart1886.txt"
+  ],
+  ""
+ ],
+ "the-anabaptist-movements#1": [
+  "held",
+  [
+   "cornelius_berichte-der-augenzeugen-ueber-das-muensterische-wiedertaeuferreich-with-gresbeck-deu_1853.txt",
+   "kerssenbroch_anabaptistici-furoris-historica-narratio-v2-lat_detmer1899.txt"
+  ],
+  ""
+ ],
+ "the-society-of-jesus#0": [
+  "held",
+  [
+   "francis-xavier_life-and-letters-v2_coleridge1872.txt"
+  ],
+  ""
+ ],
+ "the-society-of-jesus#1": [
+  "held",
+  [
+   "jesuit-relations_thwaites-v12-fra-eng_1896-1901.txt",
+   "jesuit-relations_thwaites-v34-fra-eng_1896-1901.txt"
+  ],
+  ""
+ ],
+ "the-english-reformation-and-elizabethan-settleme#0": [
+  "held",
+  [],
+  "Verified by W4"
+ ],
+ "the-english-reformation-and-elizabethan-settleme#1": [
+  "held",
+  [
+   "morebath-parish_churchwardens-accounts-1520-1573_binney1904.txt"
+  ],
+  ""
+ ],
+ "tridentine-parish-renewal-borromean-milan#0": [
+  "held",
+  [
+   "giussano_life-of-st-charles-borromeo-v1_1884.txt"
+  ],
+  ""
+ ],
+ "tridentine-parish-renewal-borromean-milan#1": [
+  "held",
+  [
+   "giussano_life-of-st-charles-borromeo-v1_1884.txt"
+  ],
+  ""
+ ],
+ "anti-trinitarian-currents-servetus-polish-brethr#0": [
+  "uncertain",
+  [
+   "rilliet_calvin-and-servetus_tweedie1846.txt"
+  ],
+  "Rilliet's study prints the trial records in part. Castellio's book and Farel's letter are not held."
+ ],
+ "the-waldensian-reformed-union#0": [
+  "held",
+  [
+   "morland_history-evangelical-churches-piemont_1658.txt",
+   "leger_histoire-generale-eglises-vaudoises-livre2-fra_1669.txt"
+  ],
+  ""
+ ],
+ "mission-born-christianities-kirishitan-japan-kon#0": [
+  "held",
+  [
+   "paiva-manso_historia-do-congo-documentos-por_1877.txt"
+  ],
+  ""
+ ],
+ "orthodoxy-under-the-ottomans-parish-millet-and-n#0": [
+  "held",
+  [
+   "acta-et-scripta-wirtembergensium_jeremias-ii-correspondence-lat_1584.txt"
+  ],
+  ""
+ ],
+ "orthodoxy-under-the-ottomans-parish-millet-and-n#1": [
+  "held",
+  [
+   "smith-thomas_collectanea-de-cyrillo-lucario-lat_1707.txt"
+  ],
+  "Smith's Latin Life; Haga's own letters are not held"
+ ],
+ "st-thomas-christians-under-portuguese-pressure-d#0": [
+  "held",
+  [
+   "sebastiani_prima-speditione-indie-orientali-ita_1666.txt"
+  ],
+  ""
+ ],
+ "st-thomas-christians-under-portuguese-pressure-d#1": [
+  "held",
+  [
+   "geddes_history-of-the-church-of-malabar-synod-of-diamper_1694.txt",
+   "gouvea_jornada-do-arcebispo-de-goa-por_1606.txt"
+  ],
+  ""
+ ],
+ "puritanism#1": [
+  "held",
+  [
+   "hoby_diary-1599-1605_meads1930.txt"
+  ],
+  ""
+ ],
+ "puritanism#0": [
+  "not_held",
+  [],
+  "The held Wallington volume is the Historical Notices, which do not contain the notebook of 1618-1620."
+ ],
+ "carmelite-reform-and-spanish-mystics#0": [
+  "held",
+  [
+   "teresa-of-avila_life_lewis1904.txt"
+  ],
+  "Báñez's report is printed in the preface"
+ ],
+ "carmelite-reform-and-spanish-mystics#1": [
+  "uncertain",
+  [
+   "john-of-the-cross_life_lewis1873.txt"
+  ],
+  "Lewis's Life is a later retelling. The depositions and Teresa's letter are not held."
+ ],
+ "the-remonstrants-and-dort#0": [
+  "held",
+  [
+   "hales_letters-from-the-synod-of-dort_1765.txt"
+  ],
+  ""
+ ],
+ "the-remonstrants-and-dort#1": [
+  "uncertain",
+  [
+   "remonstrants_confession-or-declaration_anon1676.txt",
+   "brandt_history-of-the-reformation-in-the-low-countries-v3_1722.txt"
+  ],
+  "The Confession is held. Brandt's volume 4, which tells the story, is not."
+ ],
+ "ethiopian-christianity-gragn-to-fasilides#0": [
+  "held",
+  [
+   "telles_travels-of-the-jesuits-in-ethiopia_1710.txt"
+  ],
+  "A shortened English version of the Jesuit histories, not the royal chronicle or Almeida's last books"
+ ],
+ "ethiopian-christianity-gragn-to-fasilides#1": [
+  "held",
+  [
+   "ludolf_commentarius-ad-historiam-aethiopicam-lat_1691.txt"
+  ],
+  "Full text in Ge'ez and Latin"
+ ],
+ "czech-churches-last-century#0": [
+  "held",
+  [
+   "unity-of-the-brethren_historie-tezkych-protivenstvi-cirkve-ceske-ces_1890.txt"
+  ],
+  ""
+ ],
+ "russian-church-stoglav-to-nikon#0": [
+  "held",
+  [
+   "polnoe-sobranie-russkikh-letopisei_t14-1-povest-o-tsare-feodore-i-novyi-letopisets-rus_1910.txt"
+  ],
+  ""
+ ],
+ "russian-church-stoglav-to-nikon#2": [
+  "held",
+  [
+   "stoglav_stoglav-fra_duchesne1920.txt"
+  ],
+  ""
+ ],
+ "the-union-of-brest-and-ruthenian-greek-catholic-#0": [
+  "held",
+  [
+   "susza_cursus-vitae-josaphat-kuncevicii-lat_martynov1865.txt"
+  ],
+  "Susza's Life uses the beatification process; the process and Sapieha's letter are not held"
+ ],
+ "the-union-of-brest-and-ruthenian-greek-catholic-#1": [
+  "held",
+  [
+   "smotrycki_threnos-pol_1610.txt",
+   "susza_saulus-et-paulus-ruthenae-unionis-lat_martynov1864.txt"
+  ],
+  ""
+ ],
+ "philippine-catholicism#0": [
+  "not_held",
+  [],
+  "Volume 9 and volumes 30 to 32 of Blair and Robertson are not held; the 1593 Doctrina is, but tells nothing of its printing."
+ ],
+ "philippine-catholicism#1": [
+  "held",
+  [
+   "morga_sucesos-islas-filipinas_blair-robertson1907.txt",
+   "blair-robertson_philippine-islands-v12_1904.txt",
+   "blair-robertson_philippine-islands-v13_1904.txt"
+  ],
+  ""
+ ],
+ "the-kyiv-mohyla-orthodox-revival#0": [
+  "uncertain",
+  [
+   "golubev_petr-mogila-i-ego-spodvizhniki-t1-rus_1883.txt"
+  ],
+  "The Exegesis is not held; Golubev quotes the passage in Russian."
+ ],
+ "the-tridentine-church#1": [
+  "held",
+  [
+   "council-of-trent_canons-and-decrees_waterworth1848.txt",
+   "sarpi_history-of-the-council-of-trent_brent1676.txt"
+  ],
+  "Massarelli's diaries are not held"
+ ],
+ "the-huguenots#0": [
+  "held",
+  [
+   "mornay-charlotte_huguenot-family-in-the-xvi-century_crump1926.txt"
+  ],
+  "W4 found faults and wrote a draft"
+ ],
+ "the-huguenots#1": [
+  "held",
+  [
+   "migault_journal-fra_weiss-clouzot1910.txt"
+  ],
+  "W4 found faults and wrote a draft"
+ ],
+ "schwenckfelders#0": [
+  "not_held",
+  [],
+  "Corpus Schwenckfeldianorum volume 2 is not held; volume 1 stops before the visit to Luther."
+ ]
+}

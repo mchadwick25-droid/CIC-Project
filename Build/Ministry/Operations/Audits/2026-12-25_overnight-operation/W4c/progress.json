@@ -1,0 +1,64 @@
+{
+ "workstream": "W4c",
+ "updated_utc": "2026-12-25T06:21Z",
+ "done": [
+  "30 stories checked against a primary text",
+  "primary-text match for all 340 stories, eras 6 to 10"
+ ],
+ "in_progress": [
+  "the-huguenots#0",
+  "the-huguenots#1",
+  "the-union-of-brest-and-ruthenian-greek-catholic-#1"
+ ],
+ "remaining": [
+  "the-huguenots#0",
+  "the-huguenots#1",
+  "the-union-of-brest-and-ruthenian-greek-catholic-#1"
+ ],
+ "blockers": [],
+ "counts": {
+  "not_examined": 308,
+  "source_verified": 30,
+  "verified by W4": 2
+ },
+ "findings": {
+  "blocking": 8,
+  "major": 19,
+  "minor": 16
+ },
+ "by_era": {
+  "6": {
+   "stories": 29,
+   "not_held": 29
+  },
+  "7": {
+   "stories": 55,
+   "held": 32,
+   "checked": 30,
+   "faulty": 19,
+   "serious": 17,
+   "correct": 11,
+   "not_held": 19,
+   "uncertain": 4
+  },
+  "8": {
+   "stories": 68,
+   "not_held": 68
+  },
+  "9": {
+   "stories": 103,
+   "not_held": 103
+  },
+  "10": {
+   "stories": 85,
+   "not_held": 85
+  }
+ },
+ "paths": {
+  "match": "primary-text-match.csv",
+  "findings": "findings.jsonl",
+  "correct": "examined-correct.jsonl",
+  "corrections": "corrections/Corrections.md",
+  "scripts": "scripts/"
+ }
+}
