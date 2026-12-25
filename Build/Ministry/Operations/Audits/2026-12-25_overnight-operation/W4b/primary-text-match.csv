@@ -23,9 +23,9 @@ novatianism#0,1,The Confessors Come Back,from reference summaries; primary text 
 novatianism#1,1,The Peasants of Mantinium Take Up Sickles,checked directly against the primary text,examined,held,cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml,,faulty,serious,
 anatolian-church-third-century#0,1,After the Raid: Gregory of Neocaesarea’s Case Book,checked directly against the primary text,examined,held,cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml,,faulty,serious,
 antiochene-church-third-century#0,1,"Lucian of Antioch, Put to Death at Nicomedia",checked directly against the primary text,examined,held,cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml,,correct,,
-palestinian-church-pre-constantinian#0,1,Apphianus Seizes the Governor’s Hand,from reference summaries; primary text not yet read,candidate_prepared,,,,,,
+palestinian-church-pre-constantinian#0,1,Apphianus Seizes the Governor’s Hand,from reference summaries; primary text not yet read,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
 palestinian-church-pre-constantinian#1,1,Africanus Tells Origen the Susanna Story Is Not Genuine,from reference summaries; primary text not yet read,examined,held,cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml,,faulty,serious,
-palestinian-church-pre-constantinian#2,1,Pamphilus and the Boy Who Asked for the Bodies,from reference summaries; primary text not yet read,candidate_prepared,,,,,,
+palestinian-church-pre-constantinian#2,1,Pamphilus and the Boy Who Asked for the Bodies,from reference summaries; primary text not yet read,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
 roman-church-third-century#0,1,"Callistus, as His Enemy Told It",checked directly against the primary text,examined,held,cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,,correct,,
 roman-church-third-century#1,1,Xistus Killed in the Cemetery,checked directly against the primary text,examined,held,cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,,correct,,
 palestinian-ascetic-monasticism-early#0,2,The Christian Charioteer of Gaza Asks the Monk for Help,checked directly against the primary text,examined,held,cic/texts/npnf206_jerome-principal-works.xml,,faulty,minor,
@@ -40,15 +40,15 @@ jerusalem-liturgical-pilgrimage-christianity#0,2,Why the Deacons Stand Guard Ove
 jerusalem-liturgical-pilgrimage-christianity#1,2,Melania Tells the Consular Whose Daughter She Is,checked directly against the primary text,source_verified,,,,,,
 ambrosian-milan-standalone#0,2,The Bodies Under the Floor,checked directly against the primary text,examined,held,cic/texts/npnf210_ambrose-select-works-letters.xml,,faulty,serious,
 aquileian-christianity#0,2,Rufinus Translates Origen While Reggio Burns Across the Strait,from reference summaries; primary text not yet read,source_verified,,,,,,
-gallic-nicene-episcopate#0,2,The Bishops Who Would Not Eat the Emperor’s Bread,checked directly against the primary text,candidate_prepared,,,,,,
+gallic-nicene-episcopate#0,2,The Bishops Who Would Not Eat the Emperor’s Bread,checked directly against the primary text,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
 priscillianist-asceticism#0,2,The Bodies Go Home to Spain,checked directly against the primary text,examined,held,cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml,,faulty,serious,
-pelagianism#0,2,Three Letters to a Girl Taking the Veil,from reference summaries; primary text not yet read,candidate_prepared,,,,,,
-homoian-arian-christianity#0,2,The Moses of the Goths,checked directly against the primary text,candidate_prepared,,,,,,
+pelagianism#0,2,Three Letters to a Girl Taking the Veil,from reference summaries; primary text not yet read,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
+homoian-arian-christianity#0,2,The Moses of the Goths,checked directly against the primary text,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
 homoian-arian-christianity#1,2,"‘I, Ulfila, Bishop and Confessor, Have Always So Believed’",from reference summaries; primary text not yet read,examined,held,cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt,,faulty,minor,
-anomoean-eunomian-christianity#0,2,"Aetius the Goldsmith, in Two Biographies",checked directly against the primary text,candidate_prepared,,,,,,
+anomoean-eunomian-christianity#0,2,"Aetius the Goldsmith, in Two Biographies",checked directly against the primary text,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
 pneumatomachian-current#0,2,Eleusius Asks His People to Depose Him,checked directly against the primary text,source_verified,,,,,,
-apollinarian-christianity#0,2,The Bible Rewritten as Homer,checked directly against the primary text,candidate_prepared,,,,,,
-apollinarian-christianity#1,2,Excommunicated for a Friendship with a Sophist,checked directly against the primary text,candidate_prepared,,,,,,
+apollinarian-christianity#0,2,The Bible Rewritten as Homer,checked directly against the primary text,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
+apollinarian-christianity#1,2,Excommunicated for a Friendship with a Sophist,checked directly against the primary text,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
 bardaisanite-current#0,1,"Avida Will Not Ask, So Bardaisan Answers Anyway",from reference summaries; primary text not yet read,examined,held,cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml,,correct,,
 cyrilline-miaphysite-egyptian-christianity#0,3,The Death of Hypatia and the Reputation of Cyril of Alexandria,checked directly against the primary text,examined,held,cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml,,correct,,
 cyrilline-miaphysite-egyptian-christianity#1,3,Cyril Opens the Council Before John Arrives,checked directly against the primary text,examined,held,cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml,,correct,,
@@ -61,31 +61,31 @@ the-church-of-the-east-under-persia#0,3,The Ferry Across the Tigris,from referen
 the-church-of-the-east-under-persia#1,3,Three Hundred Students Walk Out of Nisibis,from reference summaries; primary text not yet read,examined,held,cic/texts/chronicle-of-seert_histoire-nestorienne-seconde-partie-po13-ara-fra_scher1919.txt,,correct,,
 armenian-christianity-after-avarayr#0,3,The Priests Who Were Marched East,from reference summaries; primary text not yet read,examined,held,cic/texts/langlois_collection-historiens-armenie-tome2-fra_1869.txt,,faulty,serious,
 armenian-christianity-after-avarayr#1,3,"Vasak Siwni, the Man the Tradition Needed to Blame",from reference summaries; primary text not yet read,examined,held,cic/texts/langlois_collection-historiens-armenie-tome2-fra_1869.txt,,faulty,serious,
-chalcedonian-monasticism-judean-desert-and-gaza#0,3,"Sabas at Court, Aged Ninety-Two",from reference summaries; primary text not yet read,candidate_prepared,,,,,,
+chalcedonian-monasticism-judean-desert-and-gaza#0,3,"Sabas at Court, Aged Ninety-Two",from reference summaries; primary text not yet read,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
 chalcedonian-monasticism-judean-desert-and-gaza#1,3,The New Laura Is Emptied,from reference summaries; primary text not yet read,examined,not_held,,,,,The Life of Sabas is held only in a shortened Latin version that stops before the Origenist chapters (83-90).
 chalcedonian-monasticism-judean-desert-and-gaza#2,3,‘I Carry Half Your Burden’,from reference summaries; primary text not yet read,examined,not_held,,,,,The letters of Barsanuphius and John were not found; the volume named for Dorotheus does not print them.
 early-benedictine-italian-monasticism#0,3,The Monks of Vicovaro Poison the Cup,from reference summaries; primary text not yet read,examined,held,cic/texts/gregory-great_dialogues_gardner1911.txt,,correct,,
-early-benedictine-italian-monasticism#1,3,Scholastica’s Storm,from reference summaries; primary text not yet read,candidate_prepared,,,,,,
+early-benedictine-italian-monasticism#1,3,Scholastica’s Storm,from reference summaries; primary text not yet read,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
 roman-church-gregorian#0,3,The Procession of 590,from reference summaries; primary text not yet read,examined,held,cic/texts/gregory-tours_history-of-the-franks-v2_dalton1927.txt,,correct,,
 roman-church-gregorian#1,3,Give the Synagogue Back,checked directly against the primary text,examined,held,cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml,,correct,,
 roman-church-gregorian#2,3,Do Not Destroy the Temples,checked directly against the primary text,examined,held,cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml,,correct,,
 merovingian-gallic-christianity#0,3,Caesarius Has the Doors Locked,from reference summaries; primary text not yet read,examined,held,cic/texts/passiones-vitaeque-sanctorum-merovingici-mgh-srm-3-lat_krusch1896.txt,,correct,,
 merovingian-gallic-christianity#1,3,Radegund Walks Out of the Palace,from reference summaries; primary text not yet read,examined,held,cic/texts/fredegar-liber-historiae-francorum-vitae-mgh-srm-2-lat_krusch1888.txt,,correct,,
-merovingian-gallic-christianity#2,3,Sichar and Chramnesind,from reference summaries; primary text not yet read,candidate_prepared,,,,,,
+merovingian-gallic-christianity#2,3,Sichar and Chramnesind,from reference summaries; primary text not yet read,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
 insular-irish-monastic-christianity#0,3,Patrick Excommunicates a Warlord,from reference summaries; primary text not yet read,source_verified,,,,,,
 insular-irish-monastic-christianity#1,3,Columbanus Refuses to Bless the Bastards,from reference summaries; primary text not yet read,source_verified,,,,,,
-insular-irish-monastic-christianity#2,3,Colmán Takes the Bones Home,from reference summaries; primary text not yet read,candidate_prepared,,,,,,
-aksumite-christianity#0,3,The Merchant Who Copied the Stone at Adulis,from reference summaries; primary text not yet read,candidate_prepared,,,,,,
+insular-irish-monastic-christianity#2,3,Colmán Takes the Bones Home,from reference summaries; primary text not yet read,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
+aksumite-christianity#0,3,The Merchant Who Copied the Stone at Adulis,from reference summaries; primary text not yet read,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
 aksumite-christianity#1,3,Kaleb Crosses the Sea,from reference summaries; primary text not yet read,examined,held,cic/texts/book-of-the-himyarites-syr-eng_moberg1924.txt,,faulty,serious,
 georgian-christianity#0,3,The Chaplain Watches the Queen Beaten,from reference summaries; primary text not yet read,examined,not_held,,,,,Iakob’s Martyrdom of Shushanik was not found in any language; the Georgian chronicle in Brosset only mentions her.
 georgian-christianity#1,3,Kyrion Answers the Armenians,from reference summaries; primary text not yet read,examined,held,cic/texts/brosset_deux-historiens-armeniens-kiracos-oukhtanes-fra_1870.txt,,faulty,serious,
 nubian-christianity#0,3,Julian Preaches from a Cave Full of Water,from reference summaries; primary text not yet read,source_verified,,,,,,
 gothic-and-vandal-homoian-christianity#0,3,The Confessors of Tipasa Speak Without Tongues,from reference summaries; primary text not yet read,source_verified,,,,,,
-gothic-and-vandal-homoian-christianity#1,3,‘We Cannot Command Religion’,from reference summaries; primary text not yet read,candidate_prepared,,,,,,
-byzantine-imperial-church-justinianic#0,3,The Pope Clings to the Altar Columns,from reference summaries; primary text not yet read,candidate_prepared,,,,,,
+gothic-and-vandal-homoian-christianity#1,3,‘We Cannot Command Religion’,from reference summaries; primary text not yet read,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
+byzantine-imperial-church-justinianic#0,3,The Pope Clings to the Altar Columns,from reference summaries; primary text not yet read,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
 byzantine-imperial-church-justinianic#1,3,The Deacon Who Could Not Sing,from reference summaries; primary text not yet read,examined,held,cic/texts/nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt,,faulty,minor,
 church-of-caucasian-albania#0,3,Viroy Goes Out to the Khazar Camp,from reference summaries; primary text not yet read,examined,uncertain,cic/texts/movses-daskhurantsi_beitraege-zur-albanischen-geschichte-deu_manandian1897.txt,"Manandian’s study of the History, in German",,,"The Library has a study with extracts, not the History. It bears out the 628 invasion, the embassy to Shat with gifts, the submission and the famine (lines 561-600). The speech, the vestments, the twenty-five years as a hostage and the plague could not be checked."
-latin-africa-under-byzantium#0,3,Victor of Tunnuna Records His Own Imprisonment,from reference summaries; primary text not yet read,candidate_prepared,,,,,,
+latin-africa-under-byzantium#0,3,Victor of Tunnuna Records His Own Imprisonment,from reference summaries; primary text not yet read,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
 nicene-visigothic-iberia#0,3,"Hermenegild: Rebel to One Gregory, Martyr to the Other",from reference summaries; primary text not yet read,examined,held,cic/texts/gregory-great_dialogues_gardner1911.txt,,faulty,serious,
 nicene-visigothic-iberia#1,3,"Toledo IV, Canon 57",from reference summaries; primary text not yet read,examined,held,cic/texts/mansi_sacrorum-conciliorum-collectio-tomus-10-lat_welter-facsimile1901.txt,,correct,,
 british-welsh-christianity#0,3,The Hermit’s Test at Augustine’s Oak,from reference summaries; primary text not yet read,source_verified,,,,,,
@@ -119,54 +119,54 @@ byzantine-imperial-church-heraclian-iconoclast#0,4,‘No Teaching of My Own’,f
 byzantine-imperial-church-heraclian-iconoclast#1,4,Pope Martin Writes from the Crimea,from reference summaries; primary text not yet read,examined,held,cic/texts/mansi_sacrorum-conciliorum-collectio-tomus-10-lat_welter-facsimile1901.txt,,correct,,
 byzantine-imperial-church-macedonian#0,4,A Hundred and Six Questions from Bulgaria,from reference summaries; primary text not yet read,examined,held,cic/texts/mansi_sacrorum-conciliorum-collectio-tomus-15-lat_welter-facsimile1902.txt,,faulty,minor,
 byzantine-imperial-church-macedonian#1,4,The Emperor Turned Away at the Door on Christmas Day,from reference summaries; primary text not yet read,examined,held,cic/texts/nicholas-mystikos_epistolae-with-eutychius-alexandrinus-pg111-grc-lat_migne1863.txt,,faulty,minor,
-bagratid-armenian-christianity#0,4,The King Who Would Not Eat Without the Poor,from reference summaries; primary text not yet read,candidate_prepared,,,,,,
+bagratid-armenian-christianity#0,4,The King Who Would Not Eat Without the Poor,from reference summaries; primary text not yet read,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
 bagratid-armenian-christianity#1,4,The Book Called Narek,from reference summaries; primary text not yet read,examined,held,cic/texts/chamich_history-of-armenia-v2_avdall1827.txt,,correct,,
 syriac-orthodox-under-islam#0,4,Jacob of Edessa Burns the Canons at the Patriarch’s Door,from reference summaries; primary text not yet read,examined,held,cic/texts/michael-the-syrian_chronique-tome2-livres-viii-xi-fra_chabot1901.txt,,correct,,
 syriac-orthodox-under-islam#1,4,Dionysius Tells the Caliph the Rebels Are Being Crushed,from reference summaries; primary text not yet read,examined,held,cic/texts/barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872.txt,,correct,,
 makurian-nubian-christianity#0,4,King Kyriakos Marches North for the Patriarch,from reference summaries; primary text not yet read,examined,held,cic/texts/renaudot_historia-patriarcharum-alexandrinorum-jacobitarum-lat_1713.txt,,faulty,serious,
 makurian-nubian-christianity#1,4,Prince Georgios Goes to Baghdad,from reference summaries; primary text not yet read,examined,held,cic/texts/renaudot_historia-patriarcharum-alexandrinorum-jacobitarum-lat_1713.txt,,correct,,
-late-anglo-saxon-christianity#0,4,Ælfheah Will Not Be Ransomed,from reference summaries; primary text not yet read,candidate_prepared,,,,,,
-late-anglo-saxon-christianity#1,4,Dunstan Drags the King Back to His Coronation Feast,from reference summaries; primary text not yet read,candidate_prepared,,,,,,
+late-anglo-saxon-christianity#0,4,Ælfheah Will Not Be Ransomed,from reference summaries; primary text not yet read,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
+late-anglo-saxon-christianity#1,4,Dunstan Drags the King Back to His Coronation Feast,from reference summaries; primary text not yet read,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
 georgian-revival-tao-klarjeti#0,4,Grigol and the Prince’s Mistress,from reference summaries; primary text not yet read,examined,not_held,,,,,The Life of Grigol of Khandzta was not found; Peeters’s volume only cites it.
 georgian-revival-tao-klarjeti#1,4,The Monk Who Went Back to War to Build a Monastery,from reference summaries; primary text not yet read,examined,held,cic/texts/peeters_histoires-monastiques-georgiennes-in-analecta-bollandiana-36-37-lat-fra_1917-1919.txt,,faulty,serious,
-cistercian-monasticism#0,5,Bernard Rides to the Rhineland to Stop Radulf,from reference summaries; primary text not yet read,examined,,,,,,
-cistercian-monasticism#1,5,The Lay Brothers of Schönau Refuse to Work,from reference summaries; primary text not yet read,examined,,,,,,
-carthusian-life#0,5,Hugh of Lincoln Faces the Mob at Stamford,from reference summaries; primary text not yet read,examined,,,,,,
-carthusian-life#1,5,The Bishop Who Would Not Pay for the King’s War,from reference summaries; primary text not yet read,examined,,,,,,
-canons-regular-victorine-school#0,5,"How Saint-Victor Began, According to the Man Who Humiliated Its Founder",from reference summaries; primary text not yet read,examined,,,,,,
-the-franciscan-movement#0,5,‘The Lord Led Me Among Lepers’,from reference summaries; primary text not yet read,examined,,,,,,
-the-franciscan-movement#1,5,Francis Walks Into the Sultan’s Camp,from reference summaries; primary text not yet read,examined,,,,,,
-the-franciscan-movement#2,5,The Order Orders the Old Lives Destroyed,from reference summaries; primary text not yet read,examined,,,,,,
-the-dominican-order#0,5,Dominic Sells His Books,checked directly against the primary text,examined,,,,,,
-the-dominican-order#1,5,The Inquisitor on the Road to Milan,from reference summaries; primary text not yet read,candidate_prepared,,,,,,
-athonite-and-comnenian-byzantine-monasticism#0,5,The Founder Killed by His Own Church,from reference summaries; primary text not yet read,examined,,,,,,
-athonite-and-comnenian-byzantine-monasticism#1,5,Symeon Is Sent Across the Bosporus for Loving His Teacher Too Much,from reference summaries; primary text not yet read,examined,,,,,,
-the-beguines#0,5,Marguerite Porete Will Not Speak to the Inquisitor,from reference summaries; primary text not yet read,examined,,,,,,
+cistercian-monasticism#0,5,Bernard Rides to the Rhineland to Stop Radulf,from reference summaries; primary text not yet read,examined,held,cic/texts/bernard-clairvaux_opera-t1-pl182-lat_migne1879.txt,,faulty,serious,
+cistercian-monasticism#1,5,The Lay Brothers of Schönau Refuse to Work,from reference summaries; primary text not yet read,examined,not_held,,,,,Canivez’s edition of the general chapter statutes was not found in the Library. The one sentence on what the lay brothers wanted rests on it.
+carthusian-life#0,5,Hugh of Lincoln Faces the Mob at Stamford,from reference summaries; primary text not yet read,examined,held,cic/texts/adam-eynsham_magna-vita-sancti-hugonis-lat_dimock1864.txt,,faulty,serious,
+carthusian-life#1,5,The Bishop Who Would Not Pay for the King’s War,from reference summaries; primary text not yet read,examined,held,cic/texts/adam-eynsham_magna-vita-sancti-hugonis-lat_dimock1864.txt,,faulty,serious,
+canons-regular-victorine-school#0,5,"How Saint-Victor Began, According to the Man Who Humiliated Its Founder",from reference summaries; primary text not yet read,examined,held,cic/texts/abelard_opera-pl178-lat_migne1885.txt,,faulty,serious,
+the-franciscan-movement#0,5,‘The Lord Led Me Among Lepers’,from reference summaries; primary text not yet read,examined,held,cic/texts/francis-assisi_writings-of-saint-francis_robinson1906.txt,,correct,,
+the-franciscan-movement#1,5,Francis Walks Into the Sultan’s Camp,from reference summaries; primary text not yet read,examined,held,cic/texts/jacques-de-vitry_historia-orientalis-et-occidentalis-lat_1597.txt,,faulty,serious,
+the-franciscan-movement#2,5,The Order Orders the Old Lives Destroyed,from reference summaries; primary text not yet read,examined,held,cic/texts/ehrle-denifle_archiv-literatur-kirchengeschichte-mittelalters-bd2-deu-lat_1886.txt,,faulty,minor,
+the-dominican-order#0,5,Dominic Sells His Books,checked directly against the primary text,examined,held,cic/texts/acta-sanctorum_augusti-tomus-1-lat_1750.txt,,correct,,
+the-dominican-order#1,5,The Inquisitor on the Road to Milan,from reference summaries; primary text not yet read,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
+athonite-and-comnenian-byzantine-monasticism#0,5,The Founder Killed by His Own Church,from reference summaries; primary text not yet read,examined,held,cic/texts/athos-monasteries_haupturkunden-fur-die-geschichte-der-athoskloster-ger-grc_meyer1894.txt,,correct,,
+athonite-and-comnenian-byzantine-monasticism#1,5,Symeon Is Sent Across the Bosporus for Loving His Teacher Too Much,from reference summaries; primary text not yet read,examined,uncertain,,,,,The Combefis summary the story says it uses was not found by searching the Greek volumes. It may be there under another spelling.
+the-beguines#0,5,Marguerite Porete Will Not Speak to the Inquisitor,from reference summaries; primary text not yet read,examined,uncertain,cic/texts/porete_marguerite-in-revue-historique-54-fra_langlois1894.txt,"Langlois, with extracts from the trial papers",,,"Held in part: the theologians’ opinion (twenty-one names) and a summary of the sentence match the story. The tears of the crowd, the oath and the three churchmen are not in it. Langlois puts the burning of the book at Valenciennes before 1305."
 the-beguines#1,5,‘I Was Warned About This Book’,from reference summaries; primary text not yet read,source_verified,,,,,,
-the-waldensians#0,5,Walter Map Makes Fun of the Poor Men of Lyon,from reference summaries; primary text not yet read,examined,,,,,,
-maronite-christianity#0,5,What Rome Asked of the Maronites,from reference summaries; primary text not yet read,examined,,,,,,
-military-religious-orders-templars-hospitallers#0,5,White Bread for Our Lords the Sick,from reference summaries; primary text not yet read,candidate_prepared,,,,,,
-military-religious-orders-templars-hospitallers#1,5,Jacques de Molay Takes Back His Confession,from reference summaries; primary text not yet read,examined,,,,,,
-cathars-albigensians#0,5,Béziers: ‘Kill Them All’,from reference summaries; primary text not yet read,examined,,,,,,
-cathars-albigensians#1,5,Pierre Maury Explains Himself to the Bishop,from reference summaries; primary text not yet read,examined,,,,,,
+the-waldensians#0,5,Walter Map Makes Fun of the Poor Men of Lyon,from reference summaries; primary text not yet read,examined,not_held,,,,,"Walter Map, De nugis curialium, was not found."
+maronite-christianity#0,5,What Rome Asked of the Maronites,from reference summaries; primary text not yet read,examined,uncertain,cic/texts/william-tyre_historia-rerum-in-partibus-transmarinis-gestarum-v2-lat-fra_rhc1844.txt,William of Tyre XXII.8,,,"William’s part was checked at lines 26910-26932 and 26964-26975 and is correct. The bull of 1215, which is most of the story, was not found."
+military-religious-orders-templars-hospitallers#0,5,White Bread for Our Lords the Sick,from reference summaries; primary text not yet read,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
+military-religious-orders-templars-hospitallers#1,5,Jacques de Molay Takes Back His Confession,from reference summaries; primary text not yet read,examined,not_held,,,,,The continuator of Nangis was not found.
+cathars-albigensians#0,5,Béziers: ‘Kill Them All’,from reference summaries; primary text not yet read,examined,held,cic/texts/innocent-iii_opera-t3-regesta-xiii-xvi-pl216-lat_migne1891.txt,,faulty,serious,
+cathars-albigensians#1,5,Pierre Maury Explains Himself to the Bishop,from reference summaries; primary text not yet read,examined,uncertain,cic/texts/doellinger_beitraege-zur-sektengeschichte-des-mittelalters-v2-lat-deu_1890.txt,Döllinger’s extracts from the Fournier register,,,"Extracts of Pierre Maury’s confession are held (from line 9144), but only on doctrine. The preaching, the fasts and the two makers of the world match. His life, his arrest and his words on Bélibaste are unchecked."
 joachimite-current#0,5,Salimbene Gives Up the Prophecy,from reference summaries; primary text not yet read,source_verified,,,,,,
-the-georgian-golden-age#0,5,David the Builder and the Muslims of Tbilisi,from reference summaries; primary text not yet read,candidate_prepared,,,,,,
-serbian-and-bulgarian-medieval-monasticism#0,5,Sava Lays His Father on a Mat,from reference summaries; primary text not yet read,examined,,,,,,
-serbian-and-bulgarian-medieval-monasticism#1,5,Tsar Boril Convenes a Synod Against the Bogomils,from reference summaries; primary text not yet read,examined,,,,,,
-byzantine-church-after-1054#0,5,Niketas Choniates Watches the Latins in Hagia Sophia,from reference summaries; primary text not yet read,examined,,,,,,
-byzantine-church-after-1054#1,5,Michael VIII Punishes the Anti-Unionists,from reference summaries; primary text not yet read,examined,,,,,,
-latin-papal-church-gregorian#0,5,Gregory VII Explains Canossa to the German Princes,from reference summaries; primary text not yet read,examined,,,,,,
-latin-papal-church-gregorian#1,5,"Lateran IV, Canon 68",from reference summaries; primary text not yet read,examined,,,,,,
-kievan-rus-christianity-1054-1240#0,5,The Boy Who Wanted to Bake the Bread,from reference summaries; primary text not yet read,examined,,,,,,
-kievan-rus-christianity-1054-1240#1,5,Isaac and the Demons Who Made Him Dance,from reference summaries; primary text not yet read,examined,,,,,,
-armenian-cilicia#0,5,Nerses Tells the Emperor What Armenians Will Not Do,from reference summaries; primary text not yet read,examined,,,,,,
-syriac-renaissance#0,5,Michael the Syrian Records His Own Schism,from reference summaries; primary text not yet read,examined,,,,,,
-syriac-renaissance#1,5,Bar Hebraeus Is Mourned by Four Churches,from reference summaries; primary text not yet read,candidate_prepared,,,,,,
-church-of-the-east-under-the-mongols#0,5,The Cardinals Ask Rabban Sauma About the Holy Spirit,from reference summaries; primary text not yet read,candidate_prepared,,,,,,
-church-of-the-east-under-the-mongols#1,5,The Citadel of Erbil,from reference summaries; primary text not yet read,examined,,,,,,
-balkan-bogomil-continuation#0,5,Basil the Physician and the Two Pyres,from reference summaries; primary text not yet read,examined,,,,,,
-latin-church-of-outremer#0,5,The Year the Holy Fire Did Not Come,from reference summaries; primary text not yet read,examined,,,,,,
-latin-church-of-outremer#1,5,Jacques de Vitry Counts the Christians of Acre,from reference summaries; primary text not yet read,examined,,,,,,
-coptic-christianity-fatimid-to-mamluk#0,5,The Synod That Wrote Rules for Its Own Patriarch,from reference summaries; primary text not yet read,examined,,,,,,
+the-georgian-golden-age#0,5,David the Builder and the Muslims of Tbilisi,from reference summaries; primary text not yet read,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
+serbian-and-bulgarian-medieval-monasticism#0,5,Sava Lays His Father on a Mat,from reference summaries; primary text not yet read,examined,not_held,,,,,"Sava’s own Life of his father was not found. Domentijan’s later Life is held in Slavonic, in a poor scan, and does not settle Sava’s words."
+serbian-and-bulgarian-medieval-monasticism#1,5,Tsar Boril Convenes a Synod Against the Bogomils,from reference summaries; primary text not yet read,examined,uncertain,cic/texts/racki_bogomili-i-patareni-rad-viii-hrv_jazu1869.txt,"Rački’s study, quoting the Synodicon",,,"Only a modern study is held (lines 3341-3385). It dates the synod to 1210, names exile and prison as the penalties, and says that many Bogomils returned to the church, which the story leaves out. ‘Some to worse’ is not supported there."
+byzantine-church-after-1054#0,5,Niketas Choniates Watches the Latins in Hagia Sophia,from reference summaries; primary text not yet read,examined,not_held,,,,,Neither Choniates nor Villehardouin was found. A story of rape and sacrilege; worth acquiring.
+byzantine-church-after-1054#1,5,Michael VIII Punishes the Anti-Unionists,from reference summaries; primary text not yet read,examined,held,cic/texts/pachymeres_de-michaele-et-andronico-palaeologis-v1-grc-lat_bekker1835.txt,,faulty,serious,
+latin-papal-church-gregorian#0,5,Gregory VII Explains Canossa to the German Princes,from reference summaries; primary text not yet read,examined,held,cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt,,correct,,
+latin-papal-church-gregorian#1,5,"Lateran IV, Canon 68",from reference summaries; primary text not yet read,examined,held,cic/texts/mansi_sacrorum-conciliorum-collectio-tomus-22-lat_welter-facsimile1903.txt,,faulty,minor,
+kievan-rus-christianity-1054-1240#0,5,The Boy Who Wanted to Bake the Bread,from reference summaries; primary text not yet read,examined,held,cic/texts/kievan-caves-paterik_paterik-kievskago-pecherskago-monastyria-chu_abramovich1911.txt,,faulty,serious,
+kievan-rus-christianity-1054-1240#1,5,Isaac and the Demons Who Made Him Dance,from reference summaries; primary text not yet read,examined,held,cic/texts/russian-primary-chronicle_cross1930.txt,,faulty,serious,
+armenian-cilicia#0,5,Nerses Tells the Emperor What Armenians Will Not Do,from reference summaries; primary text not yet read,examined,not_held,,,,,"Neither the letters of Nerses nor Theorianos was found. Chamich’s modern summary (v2, lines 9684-9720) agrees on the outline."
+syriac-renaissance#0,5,Michael the Syrian Records His Own Schism,from reference summaries; primary text not yet read,examined,held,cic/texts/michael-the-syrian_chronique-tome3-livres-xii-xxi-fra_chabot1905.txt,,faulty,serious,
+syriac-renaissance#1,5,Bar Hebraeus Is Mourned by Four Churches,from reference summaries; primary text not yet read,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
+church-of-the-east-under-the-mongols#0,5,The Cardinals Ask Rabban Sauma About the Holy Spirit,from reference summaries; primary text not yet read,candidate_prepared,w4,,,,,W4 drafted a correction; not repeated here.
+church-of-the-east-under-the-mongols#1,5,The Citadel of Erbil,from reference summaries; primary text not yet read,examined,held,cic/texts/yahballaha-sauma_monks-of-kublai-khan_budge1928.txt,,faulty,serious,
+balkan-bogomil-continuation#0,5,Basil the Physician and the Two Pyres,from reference summaries; primary text not yet read,examined,held,cic/texts/anna-komnene_alexias-grc_reifferscheid1884.txt,,faulty,minor,
+latin-church-of-outremer#0,5,The Year the Holy Fire Did Not Come,from reference summaries; primary text not yet read,examined,held,cic/texts/rhc-historiens-occidentaux_t3-fulcher-robert-raymond-gesta-francorum-lat_academie1866.txt,,faulty,serious,
+latin-church-of-outremer#1,5,Jacques de Vitry Counts the Christians of Acre,from reference summaries; primary text not yet read,examined,held,cic/texts/jacques-de-vitry_briefe-in-zeitschrift-fuer-kirchengeschichte-14-lat-deu_rohricht1894.txt,,faulty,serious,
+coptic-christianity-fatimid-to-mamluk#0,5,The Synod That Wrote Rules for Its Own Patriarch,from reference summaries; primary text not yet read,examined,held,cic/texts/renaudot_historia-patriarcharum-alexandrinorum-jacobitarum-lat_1713.txt,,faulty,serious,
 melitian-schism#0,2,A Night of Soldiers at the Camp,checked directly against the primary text,examined,held,cic/texts/bell_jews-christians-egypt-meletian-papyri_1924.txt,,correct,,
 council-of-nicaea-325#0,2,How Nicaea decided,checked directly against the primary text,examined,held,cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml,,correct,,

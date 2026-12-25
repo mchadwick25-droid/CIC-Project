@@ -507,3 +507,286 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Now:** Athanasius and John the Iberian told Tornike he must go, for the sake of the empire and of the church.
 - **Proposed:** Athanasius and John the Iberian fell at Tornike’s feet and begged him to go. If they did not obey the emperors now, they said, great anger would fall on them and on the monastery. They argued for a week.
 - **Source:** `cic/texts/peeters_histoires-monastiques-georgiennes-in-analecta-bollandiana-36-37-lat-fra_1917-1919.txt`, lines 1121-1132. “gravem indignationem in nos et in monasterium contrahemus”
+
+## Era 5
+
+### W4b-062, major: Bernard Rides to the Rhineland to Stop Radulf
+
+`cistercian-monasticism#0`. The letter to the peoples (363) and the letter to the archbishop (365) do not contain this image. It comes from the Hebrew chronicle, which reports Bernard as saying it aloud.
+
+- **Now:** whoever touches them, he says, is as one who touches the apple of the Lord’s eye
+- **Proposed:** they are not even to be driven away
+- **Source:** `cic/texts/joseph-ha-kohen_la-vallee-des-pleurs-emek-ha-bakha-fra_see1881.txt`, lines 3746-3752. “car les toucher, c'est toucher à la prunelle de l'œil de Jésus”
+- **Limit:** The Hebrew source was read in Joseph ha-Kohen’s later retelling, in French. The Latin scans of both letters are poor, but were read through on this point.
+
+### W4b-063, minor: Bernard Rides to the Rhineland to Stop Radulf
+
+`cistercian-monasticism#0`. The archbishop wrote first, to complain of Radulf. Bernard answered him.
+
+- **Now:** Bernard wrote at once to the archbishop of Mainz and to the people of the Rhineland.
+- **Proposed:** The archbishop of Mainz wrote to Bernard to complain. Bernard answered him, and wrote also to the people of the Rhineland.
+- **Source:** `cic/texts/bernard-clairvaux_opera-t1-pl182-lat_migne1879.txt`, lines 59900-59912. “suscepi; sed pro multitudine negotiorum brevis est”
+
+### W4b-064, blocking: Hugh of Lincoln Faces the Mob at Stamford
+
+`carthusian-life#0`. In this passage (Book IV, ch. 4) Adam does not say that the crowds were attacking Jews. He names no Jews and no year, and says he will leave out the causes of the riots because they would take too long. The places he names are the church of Lincoln, Holland and Northampton, not Stamford. Those who faced Hugh were clerks and laymen, knights and squires, and townsmen. The link with 1190 is made by modern historians.
+
+- **Now:** At Stamford and at Northampton, and at Lincoln itself, crowds assembled to do what York had done. Hugh went to them.
+- **Proposed:** Adam tells how Hugh faced armed crowds in the church of Lincoln, in Holland and at Northampton. He says he will not stop to give the causes of these riots, and he does not mention the Jews. Some historians think that at least some of them were the attacks of 1190.
+- **Source:** `cic/texts/adam-eynsham_magna-vita-sancti-hugonis-lat_dimock1864.txt`, lines 15058-15140. “in Lincolniensi primum … deinde in Holandia, ac demum in Norhamtona … Horum si vellemus exprimere diffusius”
+- **Limit:** The title and the closing lines on his protection of the Jews depend on the same link and need the same care. The rest of the Life was searched for the Jews; only the funeral mentions them, in a poor scan.
+
+### W4b-065, major: Hugh of Lincoln Faces the Mob at Stamford
+
+`carthusian-life#0`. The quoted phrase was not found in the Life. Adam credits Hugh’s courage, the guard of angels and the armor of God’s power. The Jews in the castle do not appear in Adam.
+
+- **Now:** rebuked them, and by ‘the authority of his words’ dispersed them; the Jews of Lincoln, sheltered in the castle, survived
+- **Proposed:** His companions ran and hid, some under the altar tables. Hugh stood alone among the drawn swords and rebuked the men who held them, and they gave way
+- **Source:** `cic/texts/adam-eynsham_magna-vita-sancti-hugonis-lat_dimock1864.txt`, lines 15078-15092. “cujus magnanimi audacia … necnon et protegentium se angelorum custodia”
+
+### W4b-066, major: The Bishop Who Would Not Pay for the King’s War
+
+`carthusian-life#1`. They were the king’s officers, and Adam says they were afraid. They dreaded Hugh’s excommunication like a sentence of death.
+
+- **Now:** Lincoln’s officers, Adam says, refused to touch the property of a man they revered
+- **Proposed:** Lincoln’s was not. The king’s own officers dared not touch it, Adam says, for they feared Hugh’s excommunication like a sentence of death
+- **Source:** `cic/texts/adam-eynsham_magna-vita-sancti-hugonis-lat_dimock1864.txt`, lines 20748-20756. “anathema vero illius”
+
+### W4b-067, minor: The Bishop Who Would Not Pay for the King’s War
+
+`carthusian-life#1`. Only the archbishop and Richard, bishop of London, had spoken for the grant.
+
+- **Now:** The bishops, one by one, consented.
+- **Proposed:** The archbishop and the bishop of London spoke first, and promised everything they had.
+- **Source:** `cic/texts/adam-eynsham_magna-vita-sancti-hugonis-lat_dimock1864.txt`, lines 20590-20610. “necessitati exposituros pronuntiassent”
+
+### W4b-068, minor: The Bishop Who Would Not Pay for the King’s War
+
+`carthusian-life#1`. There was no silence. The archbishop, his lips trembling with anger, turned and asked Herbert, who then agreed with Hugh.
+
+- **Now:** There was silence; then Herbert of Salisbury, emboldened, said the same.
+- **Proposed:** The archbishop, his lips trembling with anger, turned to Herbert of Salisbury, who said the same as Hugh.
+- **Source:** `cic/texts/adam-eynsham_magna-vita-sancti-hugonis-lat_dimock1864.txt`, lines 20684-20696. “trementibus pro indignatione labiis”
+
+### W4b-069, blocking: How Saint-Victor Began, According to the Man Who Humiliated Its Founder
+
+`canons-regular-victorine-school#0`. In Abelard’s account the move came before the defeat. William became a canon and at once taught in public at the new house, as before. Abelard then came back to hear his lectures on rhetoric, and it was there that he forced William to give up his view of universals. The story makes the defeat the cause of the founding. Abelard gives another motive: people said William wished to look more religious and win promotion.
+
+- **Now:** In 1108 William resigned his archdeaconry and his chair and withdrew, with a few disciples, to a ruined chapel dedicated to St Victor on the left bank, to live as canons regular under the Rule of Augustine and, he intended, to teach no more. He taught anyway; Abelard followed him there to resume the attack
+- **Proposed:** By then William had already left his archdeaconry to live as a canon at a chapel of St Victor. People said, Abelard adds, that he hoped to look more religious and win promotion. He went on teaching there in public, and it was there that Abelard, who had come back to study rhetoric with him, forced him to change his view
+- **Source:** `cic/texts/abelard_opera-pl178-lat_migne1885.txt`, lines 7552-7615. “solito publicas exercuit scholas … ad eum … reversus ut ab ipso rheloricam audirem”
+
+### W4b-070, blocking: How Saint-Victor Began, According to the Man Who Humiliated Its Founder
+
+`canons-regular-victorine-school#0`. William did not found the house in flight from Abelard; see the finding above.
+
+- **Now:** The house William founded in flight became within a generation the most influential school of theology in Paris under Hugh and Richard, with a tradition of learning ordered to contemplation that was, in part, the alternative to the disputatious culture that had broken its founder.
+- **Proposed:** Within a generation, under Hugh and Richard, the house became one of the leading schools of theology in Paris.
+- **Source:** `cic/texts/abelard_opera-pl178-lat_migne1885.txt`, lines 7552-7572. “jirmlum iiromoveretur”
+
+### W4b-071, major: Francis Walks Into the Sultan’s Camp
+
+`the-franciscan-movement#1`. Jacques gives the reason: the sultan feared that some of his army would be converted and go over to the Christians. He adds that friars who spoke against Muhammad were beaten and driven out of the towns.
+
+- **Now:** the sultan, Jacques says, listened, treated him with honor, and had him escorted back
+- **Proposed:** the sultan, Jacques says, listened closely. Then, afraid that some of his own men would be converted, he had Francis taken back with every mark of respect
+- **Source:** `cic/texts/jacques-de-vitry_historia-orientalis-et-occidentalis-lat_1597.txt`, lines 19436-19446. “metuens ne aliqui de exercitu”
+
+### W4b-072, minor: The Order Orders the Old Lives Destroyed
+
+`the-franciscan-movement#2`. The decree says outside the order.
+
+- **Now:** that wherever they could be found, in or outside the order, the brothers should try to remove them
+- **Proposed:** that where they could be found outside the order, the brothers should try to remove them
+- **Source:** `cic/texts/ehrle-denifle_archiv-literatur-kirchengeschichte-mittelalters-bd2-deu-lat_1886.txt`, lines 14820-14824. “ubi inveniri poterunt extra ordinem”
+
+### W4b-073, major: Béziers: ‘Kill Them All’
+
+`cathars-albigensians#0`. The same letter says that the leaders were still talking about how to free the Catholics in the city when the ribauds attacked without waiting for orders. The reader should have the claim, and know it is the legates’ own.
+
+- **Now:** the legate’s letter calls it ‘divine vengeance’
+- **Proposed:** the legates’ letter calls it ‘divine vengeance’. It also claims that the leaders were still discussing how to save the Catholics when the camp followers attacked without waiting for orders
+- **Source:** `cic/texts/innocent-iii_opera-t3-regesta-xiii-xvi-pl216-lat_migne1891.txt`, lines 10680-10700. “dura tractaretur … ribaldi et aliivileset inermes personae, non exspectato mandato”
+- **Limit:** Written by both legates, Milo and Arnaud Amaury. Caesarius and the Song were not found, so those lines are unchecked.
+
+### W4b-074, major: Michael VIII Punishes the Anti-Unionists
+
+`byzantine-church-after-1054#1`. Pachymeres calls him the church’s orator, not a historian. Ten people were roped together by the neck. The first two were loaded with sheep’s entrails, and Holobolos was struck on the mouth again and again with sheep’s livers. The emperor had already had his nose cut, for his loyalty to the boy emperor John.
+
+- **Now:** the historian Manuel Holobolos, an orator who had been the emperor’s protégé, was led through the streets with a rope round his neck and sheep’s entrails in his mouth, and flogged
+- **Proposed:** Manuel Holobolos, the church’s orator, had spoken against the union to the emperor’s face. He was beaten, then led through the city with nine others, roped together by the neck. He was loaded with sheep’s entrails and struck on the mouth with sheep’s livers
+- **Source:** `cic/texts/pachymeres_de-michaele-et-andronico-palaeologis-v1-grc-lat_bekker1835.txt`, lines 23134-23145. “καὶ ἥπασε προβάτων κατὰ στόμα”
+
+### W4b-075, minor: Michael VIII Punishes the Anti-Unionists
+
+`byzantine-church-after-1054#1`. Pachymeres calls them two brothers, Manuel and Isaac, sons of Raoul.
+
+- **Now:** two of the emperor’s nephews had their eyes put out
+- **Proposed:** two brothers of the noble Raoul family had their eyes put out
+- **Source:** `cic/texts/pachymeres_de-michaele-et-andronico-palaeologis-v1-grc-lat_bekker1835.txt`, lines 28425-28470. “coram ipso imperatore”
+
+### W4b-076, minor: Lateran IV, Canon 68
+
+`latin-papal-church-gregorian#1`. The canon on moneylending is 67, which comes before.
+
+- **Now:** The canons that follow bar Jews from public office, order converted Jews prevented from returning to Jewish practice, and regulate Jewish moneylending.
+- **Proposed:** The canon before it regulates Jewish moneylending. The canons that follow bar Jews from public office and order that converted Jews be kept from returning to Jewish practice.
+- **Source:** `cic/texts/mansi_sacrorum-conciliorum-collectio-tomus-22-lat_welter-facsimile1903.txt`, lines 102985-102994. “antequam ad Judzos quocumque titulo”
+
+### W4b-077, major: The Boy Who Wanted to Bake the Bread
+
+`kievan-rus-christianity-1054-1240#0`. The binding, the locked room and the leg irons came after an earlier escape, when he left with pilgrims for the holy places. After the second escape, to the priest’s house in another town, she dragged him home with blows and threatened to bring him back bound.
+
+- **Now:** he went to another town and did it there; she brought him back in chains and locked him up
+- **Proposed:** he had already run away once, with pilgrims bound for the holy places, and she had locked him up and put irons on his legs. Now he went to another town and baked there, in a priest’s house, until she found him and dragged him home with blows
+- **Source:** `cic/texts/kievan-caves-paterik_paterik-kievskago-pecherskago-monastyria-chu_abramovich1911.txt`, lines 1430-1620. “желЪза тяжка”
+- **Limit:** Slavonic, in a fair scan.
+
+### W4b-078, minor: The Boy Who Wanted to Bake the Bread
+
+`kievan-rus-christianity-1054-1240#0`. Nestor gives no age here in the text held. He gives thirteen as the boy’s age when his father died.
+
+- **Now:** At twenty-three he heard the words
+- **Proposed:** Some time later he heard the words
+- **Source:** `cic/texts/kievan-caves-paterik_paterik-kievskago-pecherskago-monastyria-chu_abramovich1911.txt`, lines 1660-1700. “слыша”
+- **Limit:** Read in one edition only.
+
+### W4b-079, major: Isaac and the Demons Who Made Him Dance
+
+`kievan-rus-christianity-1054-1240#1`. Both texts say that for two years Isaac took no bread, water or other food. Theodosius washed and dressed him and prayed over him. Later, when Isaac would take bread only from another’s hand, Theodosius told the brothers to stop, so that he would learn to eat by himself.
+
+- **Now:** for two years fed him with his own hands, turned him, washed him
+- **Proposed:** for two years washed him and dressed him with his own hands, while Isaac lay deaf and dumb and, the story says, ate nothing
+- **Source:** `cic/texts/russian-primary-chronicle_cross1930.txt`, lines 12866-12886. “tasting neither bread nor water nor any other food”
+
+### W4b-080, minor: Isaac and the Demons Who Made Him Dance
+
+`kievan-rus-christianity-1054-1240#1`. He was beaten by the prior, Nikon, and by the parents of the young people.
+
+- **Now:** was beaten by the cellarer for it
+- **Proposed:** was beaten for it by the prior and by the children’s parents
+- **Source:** `cic/texts/russian-primary-chronicle_cross1930.txt`, lines 12915-12922. “he suffered blows from the Prior Nikon as well as from the parents of”
+
+### W4b-081, blocking: Michael the Syrian Records His Own Schism
+
+`syriac-renaissance#0`. Michael records no such case. He says the four bishops had private grievances, two of them over sees they wanted and two over excommunication, and that Theodore wrote slanders against him, which he does not describe. What he does record against himself is that his own sins had let this happen, and that he twice tried to resign.
+
+- **Now:** He had written into his history the reasons Theodore’s supporters gave — that Michael was autocratic, that he favored his own monastery, that he had refused to consecrate bishops the eastern dioceses wanted — alongside his own answer that the whole thing was ambition bought with bribes. A patriarch who records the case against himself in his own chronicle is unusual in any tradition; the Syriac church preserved his account and made him a saint.
+- **Proposed:** Michael gives his opponents no hearing. The bishops, he says, wanted richer sees or had been excommunicated, and Theodore bought his friends with promises of gold. But he also writes that his own sins had brought this on the church, and that he twice asked to lay down his office. The bishops would not let him.
+- **Source:** `cic/texts/michael-the-syrian_chronique-tome3-livres-xii-xxi-fra_chabot1905.txt`, lines 18454-18520; 18533-18545. “les ruses et les machinations … qu'à cause de mes péchés”
+- **Limit:** Read in Chabot’s French.
+
+### W4b-082, major: Michael the Syrian Records His Own Schism
+
+`syriac-renaissance#0`. There is no fortress and no helpful monk. The people of Dara seized Theodore and the synod deposed him. Michael took him back, gave him a monk’s habit and a cell in the monastery of Mar Barsauma, and Theodore let himself down the wall by a rope. Saladin sent him away.
+
+- **Now:** He had Theodore seized and imprisoned in a fortress; Theodore escaped, or was released by a sympathetic monk, and fled to Damascus, where he presented himself to Saladin
+- **Proposed:** Theodore was seized at Dara and deposed by a synod. Michael took him back as a monk and gave him a cell at Mor Barsauma. One night Theodore made ropes, climbed down the wall and fled to Damascus, where he offered Saladin gold and was sent away
+- **Source:** `cic/texts/michael-the-syrian_chronique-tome3-livres-xii-xxi-fra_chabot1905.txt`, lines 18555-18608. “il fabriqua des cordes”
+- **Limit:** The volume of Bar Hebraeus that covers Michael was not found. The fortress could come from there; Michael’s own account has none.
+
+### W4b-083, blocking: The Citadel of Erbil
+
+`church-of-the-east-under-the-mongols#1`. Some did surrender, and on the catholicos’s own word. In late June he carried up the king’s order that no one would be harmed. About a hundred and fifty men came down at dawn, unarmed, with their wives and children. The men were killed, and the women and children were taken captive.
+
+- **Now:** the Christians in the citadel would not surrender to the besiegers on the governor’s word, having seen what happened to those who did; the governor’s troops joined the siege
+- **Proposed:** many in the citadel would not come down. In late June the catholicos himself carried up the king’s promise that no one would be harmed. About a hundred and fifty men came down at dawn, unarmed, with their wives and children. The men were killed, and the women and children were taken captive
+- **Source:** `cic/texts/yahballaha-sauma_monks-of-kublai-khan_budge1928.txt`, lines 11275-11330. “fifty men more or less, besides women and children”
+
+### W4b-084, major: The Citadel of Erbil
+
+`church-of-the-east-under-the-mongols#1`. For weeks before the massacre he was shut in the starving citadel with the people. He left it in June, walking past the bodies. The quoted words were not found; the nearest are his words from Lamentations, ‘there is none to console me’. He then went to the king, who gave him the cup and asked him nothing. He vowed never to go back, but later accepted a yearly pension from the king.
+
+- **Now:** Yahballaha, who had been held in the town during the assault, ‘wept and could not be comforted’; he went back to Maragha, gave up all further dealings with the court, and died in 1317.
+- **Proposed:** Yahballaha had been shut in the starving citadel himself. He came down in June past the bodies of his people. ‘There is none to console me,’ he said, in the words of Lamentations. He went to the king, who gave him the cup and asked him nothing. He went back to Maragha, said he was weary of serving the Mongols, and died in 1317.
+- **Source:** `cic/texts/yahballaha-sauma_monks-of-kublai-khan_budge1928.txt`, lines 11376-11384. “is none to console me”
+
+### W4b-085, major: The Citadel of Erbil
+
+`church-of-the-east-under-the-mongols#1`. Yahballaha was a prisoner. It was the metropolitan of Erbil who went to the court, twice.
+
+- **Now:** Yahballaha went to the Mongol governor and to the Ilkhan Öljeitü’s court to plead
+- **Proposed:** Yahballaha, held by the Mongol governor, sent the metropolitan of Erbil to the Ilkhan Öljeitü’s court to plead
+- **Source:** `cic/texts/yahballaha-sauma_monks-of-kublai-khan_budge1928.txt`, lines 10975-10995; 11050-11075. “Now the aforementioned Metropolitan was not”
+
+### W4b-086, minor: The Citadel of Erbil
+
+`church-of-the-east-under-the-mongols#1`. It ends with his burial and a prayer. The lament is for Erbil, earlier, and blames the Christians’ own sins as well.
+
+- **Now:** The History ends with his burial and a lament for a church that had been, within living memory, the confidant of khans.
+- **Proposed:** The History ends with his burial and a prayer.
+- **Source:** `cic/texts/yahballaha-sauma_monks-of-kublai-khan_budge1928.txt`, lines 11880-11895. “And to God be glory, and honour, and praise”
+
+### W4b-087, minor: Basil the Physician and the Two Pyres
+
+`balkan-bogomil-continuation#0`. Anna puts the two pyres at the polo ground, the Tzykanisterin. Only Basil’s own fire was in the Hippodrome.
+
+- **Now:** two pyres were built in the Hippodrome, one with a cross set up beside it
+- **Proposed:** two pyres were built at the polo ground, one with a cross set up beside it
+- **Source:** `cic/texts/anna-komnene_alexias-grc_reifferscheid1884.txt`, lines 25336-25340. “Τζυκανιβτηρίν”
+
+### W4b-088, blocking: The Year the Holy Fire Did Not Come
+
+`latin-church-of-outremer#0`. Fulcher says nothing of the kind. In his account the Greeks and Syrians are in the church, weeping and praying for the fire. The explanation he records is the reverse: the fire had been needed to save the few Greek and Syrian Christians from the pagans, and now that the Franks protected them it might never come again. The nearest text to the story’s claim is by an Armenian, Matthew of Edessa.
+
+- **Now:** He also records the explanations that were offered: that the Latins had sinned in seizing the city’s churches and their revenues from the eastern Christians, and that the Greek and Syrian clergy, expelled from the Sepulchre, had been the ones whose prayers God had always answered.
+- **Proposed:** He also records the explanation the wiser clergy offered. The fire had once been needed to protect the few Greek and Syrian Christians from the pagans. Now that the Franks guarded the city, perhaps it would never come again. All that time the Greeks and Syrians were in the church, weeping and praying for it.
+- **Source:** `cic/texts/rhc-historiens-occidentaux_t3-fulcher-robert-raymond-gesta-francorum-lat_academie1866.txt`, lines 29945-29962. “nunquam amplius ignis, ut solitus erat”
+- **Limit:** The editors found this passage in only one manuscript of Fulcher (L) and one early print.
+
+### W4b-089, major: The Year the Holy Fire Did Not Come
+
+`latin-church-of-outremer#0`. The procession was on Easter morning. The patriarch sent everyone home on Saturday night and kept the church empty. On Sunday there was still no fire. The king and people then walked barefoot to the Temple, and as they came back they were told that one lamp was alight.
+
+- **Now:** the decision, late in the day, to process barefoot to the Temple, weeping and confessing, and back. The patriarch dismissed the people. The next morning, Easter Sunday, while the clergy were preparing to celebrate without it, the fire appeared in one lamp and then in others
+- **Proposed:** the patriarch’s order, at nightfall, that everyone should leave and the church stand empty. On Easter morning there was still no fire. The king, the clergy and the people walked barefoot to the Temple to pray. As they came back to the church they were told that one lamp was alight, and later that day two more were
+- **Source:** `cic/texts/rhc-historiens-occidentaux_t3-fulcher-robert-raymond-gesta-francorum-lat_academie1866.txt`, lines 29985-30018. “pedibus nudis ad Templum dominicum … ignem desideratissimum jam in lampade una”
+
+### W4b-090, major: Jacques de Vitry Counts the Christians of Acre
+
+`latin-church-of-outremer#1`. The letter does not give this list. After the nine heads it describes Jacobites, Syrians, Nestorians, Georgians, Armenians, the communes of Genoa, Pisa and Venice, the Pullani, foreign criminals and the clergy. It does not name Greeks, Maronites or Muslims among them.
+
+- **Now:** Acre, he says, was ‘a monster with nine heads’: Latins, Greeks, Syrians, Jacobites, Armenians, Nestorians, Maronites, Georgians and Muslims, each with their own churches, rites and quarrels.
+- **Proposed:** Acre, he says, was ‘a monster with nine heads’, all at war with each other. He goes on to describe Jacobites, Syrians, Nestorians, Georgians and Armenians, the merchants of Genoa, Pisa and Venice, the Latins born in the East, foreign criminals, and the clergy.
+- **Source:** `cic/texts/jacques-de-vitry_briefe-in-zeitschrift-fuer-kirchengeschichte-14-lat-deu_rohricht1894.txt`, lines 6283-6420. “monstrum … Nestorianos, Georgianos … Hü soll, compunctis aliis”
+
+### W4b-091, major: Jacques de Vitry Counts the Christians of Acre
+
+`latin-church-of-outremer#1`. The letter says that the last and worst of all were the clergy, ‘scribes and Pharisees’ who took the milk and wool of the sheep and did not care for souls. They went on resisting him when the others repented.
+
+- **Now:** The Latin settlers — the Pullani, born in the East — he found the worst
+- **Proposed:** The city’s clergy, he says, were the worst of all: they took the milk and wool of the sheep and cared nothing for their souls. The Latin settlers — the Pullani, born in the East — were little better
+- **Source:** `cic/texts/jacques-de-vitry_briefe-in-zeitschrift-fuer-kirchengeschichte-14-lat-deu_rohricht1894.txt`, lines 6386-6400. “aliis deterius genus hominum”
+
+### W4b-092, major: Jacques de Vitry Counts the Christians of Acre
+
+`latin-church-of-outremer#1`. The letter goes on to say that the city turned: people came to him day and night, weeping, to confess, and many took the cross.
+
+- **Now:** He also describes his own despair: the fortified city of merchants, its brothels, its indifference.
+- **Proposed:** He also describes his own fear at the city’s murders, poisoners and brothels. Then, he says, it changed: people came to him day and night, weeping, to confess.
+- **Source:** `cic/texts/jacques-de-vitry_briefe-in-zeitschrift-fuer-kirchengeschichte-14-lat-deu_rohricht1894.txt`, lines 6440-6462. “pec- cata sua cum cordibus”
+
+### W4b-093, major: The Synod That Wrote Rules for Its Own Patriarch
+
+`coptic-christianity-fatimid-to-mamluk#0`. The fourteen bishops met in a church in Cairo, in Haret Zuwaila. The hearing before a Muslim emir and judges was a later one. Earlier the patriarch had been held in the prison of the citadel.
+
+- **Now:** forced him to a synod at the citadel in the presence of the sultan’s officers
+- **Proposed:** forced him to a synod of fourteen bishops in a church in Cairo
+- **Source:** `cic/texts/renaudot_historia-patriarcharum-alexandrinorum-jacobitarum-lat_1713.txt`, lines 34903-34912. “regione mariti- … quatuordecim”
+
+### W4b-094, major: The Synod That Wrote Rules for Its Own Patriarch
+
+`coptic-christianity-fatimid-to-mamluk#0`. Renaudot’s long summary has no such council. The bishops were to meet once a year with the patriarch, and learned bishops were to help him draw up a digest of the law.
+
+- **Now:** and setting up a council of bishops and notables to oversee the church’s finances
+- **Proposed:** and calling the bishops to meet with him every year
+- **Source:** `cic/texts/renaudot_historia-patriarcharum-alexandrinorum-jacobitarum-lat_1713.txt`, lines 34968-34974. “quotannis femel convenirent apud Patriarcham”
+- **Limit:** Renaudot says he gives only part of a long document.
+
+### W4b-095, major: The Synod That Wrote Rules for Its Own Patriarch
+
+`coptic-christianity-fatimid-to-mamluk#0`. The bishops of 1240 signed that the charge of simony was true, but he was not suspended. He signed new terms and stayed in office. In a later hearing the emir let him go for a payment of fifteen hundred gold pieces. He died in a monastery, shunned by the best of his church.
+
+- **Now:** was suspended by a second synod in 1240, and died in 1243 still in office
+- **Proposed:** was found guilty of simony by eleven bishops in 1240, signed new promises, kept his office by paying, and died in 1243, shunned by the best of his own church
+- **Source:** `cic/texts/renaudot_historia-patriarcharum-alexandrinorum-jacobitarum-lat_1713.txt`, lines 35300-35470. “pecuniam pro ordi”

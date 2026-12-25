@@ -1,54 +1,62 @@
 {
  "workstream": "W4b",
- "updated_utc": "2026-12-25T06:33Z",
+ "updated_utc": "2026-12-25T06:43Z",
  "done": {
   "1": {
    "held/correct": 18,
    "uncertain": 1,
    "held/faulty": 9,
-   "open": 2
+   "w4": 2
   },
   "2": {
    "held/faulty": 7,
    "uncertain": 1,
-   "open": 11,
+   "open": 5,
    "not_held": 1,
-   "held/correct": 3
+   "held/correct": 3,
+   "w4": 6
   },
   "3": {
    "held/correct": 14,
    "held/faulty": 9,
-   "open": 13,
+   "w4": 8,
    "not_held": 3,
+   "open": 5,
    "uncertain": 1
   },
   "4": {
    "held/faulty": 15,
    "held/correct": 16,
    "not_held": 4,
-   "open": 4
+   "open": 1,
+   "w4": 3
   },
   "5": {
-   "open": 39
+   "held/faulty": 17,
+   "not_held": 6,
+   "held/correct": 4,
+   "w4": 5,
+   "uncertain": 5,
+   "open": 2
   }
  },
  "in_progress": [
-  "era 5"
+  "era 5 done; now the sentences W4 left unchecked"
  ],
  "remaining": [
-  "era 5",
-  "sentences W4 did not check in its partly verified stories"
+  "recheck of the 13 partly verified stories",
+  "final summary"
  ],
  "blockers": [],
  "counts": {
-  "source_verified": 51,
-  "not_examined": 80,
-  "candidate_prepared": 40
+  "source_verified": 55,
+  "not_examined": 59,
+  "candidate_prepared": 57
  },
  "findings": {
-  "minor": 29,
-  "major": 26,
-  "blocking": 6
+  "minor": 39,
+  "major": 44,
+  "blocking": 12
  },
  "paths": {
   "match": "primary-text-match.csv",
