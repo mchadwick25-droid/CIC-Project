@@ -1,0 +1,46 @@
+{
+ "workstream": "W1c",
+ "updated_utc": "2026-12-25T06:00Z",
+ "done": [
+  "screening of all five worlds",
+  "ijc batch",
+  "hal batch"
+ ],
+ "in_progress": [
+  "pahc"
+ ],
+ "remaining": [
+  "rzg",
+  "witt"
+ ],
+ "blockers": [],
+ "counts": {
+  "screened": 530,
+  "findings": 29,
+  "findings_by_status": {
+   "candidate_prepared": 28,
+   "examined": 1
+  },
+  "findings_by_severity": {
+   "blocking": 9,
+   "major": 18,
+   "minor": 2
+  },
+  "candidate_files": 33,
+  "examined_correct": 12
+ },
+ "paths": [
+  "build_outputs.py",
+  "candidates",
+  "data_1_ijc.py",
+  "data_2_hal.py",
+  "examined-correct.jsonl",
+  "findings.jsonl",
+  "finish.py",
+  "screen.py",
+  "screening.csv",
+  "validate.py",
+  "validation_hal.json",
+  "validation_ijc.json"
+ ]
+}

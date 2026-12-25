@@ -1,0 +1,18 @@
+{
+ "world": "hal",
+ "candidates": 18,
+ "baseline_findings": 45,
+ "overlay_findings": 58,
+ "new": {
+  "readability": [
+   "hal.dw.marriage-ending: positions[0] scores FRE 59.1, below the floor of 60"
+  ]
+ },
+ "cleared": {
+  "readability": [
+   "hal.dw.marriage-ending: positions[0] scores FK grade 11.7, above the ceiling of 10",
+   "hal.dw.marriage-ending: positions[0] scores FRE 46.9, below the floor of 60"
+  ]
+ },
+ "expected_draft_status": 14
+}

@@ -1,0 +1,531 @@
+world,record_id,record_type,formation_confidence,verification_state,n_sources,loci_without_number,dates_outside_window,collective,causal,absence,superlative,sensitive,accusation,risk
+hal,hal.dw.empire,doctrinal_witness,Widely Accepted,verified-direct,4,0,,2,0,0,0,4,2,13
+hal,hal.dw.marriage-ending,doctrinal_witness,Widely Accepted,verified-direct,1,0,,1,0,0,1,4,1,13
+hal,hal.story.attack-416,story,Documented,verified-direct,1,0,,1,0,1,1,6,3,13
+hal,hal.dw.church-failure,doctrinal_witness,Documented,verified-direct,5,2,,1,0,0,1,2,1,12
+hal,hal.core.hieronymian,world_core,Widely Accepted,verified-via-authority,5,3,,2,0,2,1,5,0,12
+hal,hal.demo.marriage-ending,demonstration,Widely Accepted,verified-direct,1,1,,1,1,0,1,3,1,12
+hal,hal.contested.chronology,contested_claim,Contested,verified-via-authority,1,1,,0,0,1,2,2,0,11
+hal,hal.story.marcella-standing,story,Contested,verified-direct,2,1,,3,0,2,1,3,0,11
+hal,hal.contested.ep46-authorship,contested_claim,Widely Accepted,verified-direct,1,1,,0,0,0,0,4,0,10
+hal,hal.story.rome-crisis,story,Documented,verified-direct,2,1,,0,0,4,1,4,1,10
+hal,hal.term.nosocomium,term,Widely Accepted,verified-via-authority,1,0,,0,0,0,2,2,0,10
+hal,hal.limit.f5-enslaved,honest_limit,Documented,verified-direct,1,1,,2,0,0,1,3,0,10
+hal,hal.demo.hell,demonstration,Widely Accepted,verified-direct,1,1,,3,0,0,0,2,0,10
+hal,hal.demo.suffering,demonstration,Widely Accepted,verified-direct,5,5,,1,1,0,1,4,1,10
+hal,hal.dw.apostolic,doctrinal_witness,Widely Accepted,verified-direct,3,1,,1,0,0,0,3,0,9
+hal,hal.dw.believe,doctrinal_witness,Widely Accepted,verified-direct,2,0,,0,0,0,2,1,1,9
+hal,hal.dw.inner-life,doctrinal_witness,Widely Accepted,verified-direct,2,1,,1,0,0,0,2,0,9
+hal,hal.dw.practices,doctrinal_witness,Widely Accepted,verified-direct,6,1,,1,0,0,0,2,0,9
+hal,hal.contested.hebrew-fluency,contested_claim,Contested,verified-via-authority,2,1,2006,0,0,0,0,2,0,9
+hal,hal.contested.paula-jerome-relationship,contested_claim,Contested,verified-direct,2,1,,0,0,0,1,1,1,9
+hal,hal.story.ciceronian-dream,story,Widely Accepted,verified-direct,1,0,,3,0,0,0,2,0,9
+hal,hal.story.day-at-monastery,story,Inferential-Thin,verified-via-authority,2,0,,2,0,2,1,3,0,9
+hal,hal.demo.someone-like-me,demonstration,Widely Accepted,verified-via-authority,6,6,,1,0,0,1,2,0,9
+hal,hal.demo.woman-authority,demonstration,Contested,verified-direct,3,3,,0,0,2,2,4,0,9
+hal,hal.dw.suffering,doctrinal_witness,Widely Accepted,verified-direct,3,1,,0,0,0,0,3,0,8
+hal,hal.dw.was-jesus-god,doctrinal_witness,Widely Accepted,verified-direct,3,0,,1,0,0,0,2,0,8
+hal,hal.story.journey-to-bethlehem,story,Widely Accepted,verified-direct,1,0,,0,0,0,3,2,0,8
+hal,hal.story.marcella-death,story,Widely Accepted,verified-direct,1,0,,0,2,0,0,11,0,8
+hal,hal.story.oea-gourd,story,Documented,verified-direct,2,0,,0,2,0,2,5,0,8
+hal,hal.story.rufinus-rupture,story,Documented,verified-direct,2,2,,6,0,0,3,0,1,8
+hal,hal.term.monachus,term,Documented,verified-direct,1,1,,1,0,0,0,3,0,8
+hal,hal.limit.f5-women-own-words,honest_limit,Documented,verified-direct,3,1,,1,0,2,0,4,0,8
+hal,hal.limit.martyrdom,honest_limit,Documented,verified-direct,1,0,,1,0,0,1,6,0,8
+hal,hal.dw.jesus,doctrinal_witness,Widely Accepted,verified-direct,2,0,,0,0,0,0,3,0,7
+hal,hal.dw.sin-grace,doctrinal_witness,Documented,verified-direct,3,2,,6,0,0,0,0,0,7
+hal,hal.story.desert-romances,story,Inferential-Thin,verified-direct,2,2,,1,0,0,1,2,0,7
+hal,hal.story.paula-epitaph,story,Contested,verified-direct,1,1,,0,0,0,4,7,0,7
+hal,hal.force.roman-ascetic-movement,force,Widely Accepted,verified-via-authority,1,0,,0,0,0,1,1,0,7
+hal,hal.term.exegesis-as-practiced-authority,term,Contested,named-not-rechecked,1,1,,0,3,0,4,1,0,7
+hal,hal.term.pelagianism,term,Documented,verified-direct,1,0,,0,0,0,1,2,0,7
+hal,hal.dw.doubt,doctrinal_witness,Widely Accepted,verified-direct,2,1,,0,0,0,0,1,0,6
+hal,hal.dw.record,doctrinal_witness,Widely Accepted,verified-direct,2,1,,0,1,0,1,0,0,6
+hal,hal.contested.marcella-agency,contested_claim,Contested,verified-direct,1,0,,0,0,0,1,1,0,6
+hal,hal.story.translating-a-book,story,Inferential-Thin,verified-via-authority,2,2,,0,0,1,0,2,0,6
+hal,hal.figure.fabiola,figure,Widely Accepted,verified-direct,1,1,,1,0,0,0,1,0,6
+hal,hal.force.clerical-precarity,force,Documented,verified-direct,2,1,,0,0,0,1,0,2,6
+hal,hal.force.pelagian-attack,force,Documented,verified-direct,1,0,,0,0,0,0,1,1,6
+hal,hal.term.renuntiatio,term,Widely Accepted,verified-direct,3,1,,1,0,0,0,2,0,6
+hal,hal.term.virginitas,term,Widely Accepted,verified-direct,2,2,,1,0,0,0,7,0,6
+hal,hal.demo.women-own-words,demonstration,Documented,verified-direct,6,6,,0,0,1,0,2,0,6
+hal,hal.contested.paula-renunciation-totality,contested_claim,Contested,verified-direct,1,0,,0,0,0,0,1,0,5
+hal,hal.figure.eustochium,figure,Widely Accepted,verified-direct,4,1,,0,0,0,0,3,0,5
+hal,hal.figure.paula,figure,Widely Accepted,verified-direct,2,1,,0,0,0,0,2,0,5
+hal,hal.force.marcella-household,force,Dominant Modern Reconstruction,verified-direct,1,0,,0,0,1,0,3,0,5
+hal,hal.force.pagan-backlash,force,Widely Accepted,verified-via-authority,2,0,,0,0,0,1,1,0,5
+hal,hal.gravity.ascetic-renunciation,gravity,Widely Accepted,verified-direct,3,1,,0,0,0,0,2,0,5
+hal,hal.gravity.marcella-authority,gravity,Contested,verified-direct,2,1,,0,0,0,2,1,0,5
+hal,hal.term.monasterium,term,Widely Accepted,verified-direct,2,0,,1,0,0,0,6,0,5
+hal,hal.term.propositum,term,Dominant Modern Reconstruction,named-not-rechecked,1,1,,0,0,0,0,3,0,5
+hal,hal.limit.f5-material-remains,honest_limit,Documented,verified-direct,1,0,,0,0,0,1,1,0,5
+hal,hal.demo.believe,demonstration,Widely Accepted,verified-direct,2,2,,0,0,0,2,0,1,5
+hal,hal.demo.born-again,demonstration,Documented,verified-direct,3,3,,1,0,0,1,1,0,5
+hal,hal.demo.jesus,demonstration,Widely Accepted,verified-direct,3,3,,0,0,0,0,3,0,5
+hal,hal.dw.authority,doctrinal_witness,Documented,verified-direct,2,2,,0,0,0,0,0,0,4
+hal,hal.dw.hell,doctrinal_witness,Widely Accepted,verified-direct,2,1,,0,0,0,0,0,0,4
+hal,hal.dw.one-church,doctrinal_witness,Widely Accepted,verified-direct,2,1,,0,0,0,0,0,0,4
+hal,hal.contested.origenist-substance,contested_claim,Contested,verified-direct,2,2,,0,0,0,0,0,0,4
+hal,hal.figure.paula-younger,figure,Widely Accepted,verified-direct,2,1,,0,0,0,1,1,0,4
+hal,hal.force.transmission-ending,force,Documented,verified-direct,1,1,,1,0,0,0,0,0,4
+hal,hal.gravity.hebraica-veritas,gravity,Widely Accepted,verified-direct,3,1,,1,0,0,0,1,0,4
+hal,hal.gravity.patronage-authority,gravity,Widely Accepted,verified-direct,3,0,,1,0,0,1,1,0,4
+hal,hal.term.matrona,term,Widely Accepted,verified-direct,2,0,,0,0,0,0,2,0,4
+hal,hal.term.origenism,term,Documented,verified-direct,2,2,,0,0,0,1,0,1,4
+hal,hal.term.peregrinatio,term,Widely Accepted,verified-direct,1,0,,0,0,0,0,1,0,4
+hal,hal.term.scriptorium,term,Dominant Modern Reconstruction,named-not-rechecked,1,1,,1,1,1,0,0,0,4
+hal,hal.term.vidua,term,Widely Accepted,verified-direct,3,0,,0,0,0,0,5,0,4
+hal,hal.term.vulgata,term,Documented,verified-direct,1,1,,0,0,0,1,0,0,4
+hal,hal.figure.blaesilla,figure,Widely Accepted,verified-direct,1,1,,0,0,0,0,0,0,3
+hal,hal.figure.marcella,figure,Widely Accepted,verified-direct,2,2,,0,0,0,0,1,0,3
+hal,hal.force.jerome-arrival,force,Widely Accepted,verified-via-authority,2,1,,0,0,0,0,0,0,3
+hal,hal.term.grammaticus,term,Documented,verified-via-authority,2,0,,0,0,0,1,0,0,3
+hal,hal.term.hebraica-veritas,term,Widely Accepted,verified-direct,2,1,,0,0,0,2,0,0,3
+hal,hal.term.patrocinium,term,Widely Accepted,verified-direct,2,0,,1,0,0,0,1,0,3
+hal,hal.term.praefatio,term,Documented,verified-direct,1,1,,0,0,0,0,0,0,3
+hal,hal.figure.augustine,figure,Documented,verified-direct,2,1,,0,0,0,1,0,0,2
+hal,hal.figure.jerome,figure,Documented,verified-direct,4,2,,1,0,0,0,0,0,2
+hal,hal.force.monastic-template,force,Widely Accepted,verified-direct,1,0,,0,0,0,0,0,0,2
+hal,hal.force.origenist-controversy,force,Documented,verified-direct,2,2,,0,0,0,1,0,0,2
+hal,hal.force.sack-of-rome,force,Widely Accepted,verified-direct,1,0,,0,0,0,0,0,0,2
+hal,hal.gravity.epistolary-formation,gravity,Widely Accepted,verified-direct,2,2,,0,0,0,1,0,0,2
+hal,hal.term.bibliotheca,term,Dominant Modern Reconstruction,named-not-rechecked,1,1,,0,0,1,0,0,0,2
+hal,hal.term.epistula,term,Widely Accepted,verified-direct,2,2,,0,1,0,0,0,0,2
+hal,hal.term.xenodochium,term,Widely Accepted,verified-via-authority,2,0,,0,0,0,0,0,0,2
+hal,hal.figure.damasus,figure,Documented,verified-direct,2,1,,0,0,0,0,0,0,1
+hal,hal.figure.pammachius,figure,Widely Accepted,verified-direct,3,2,,0,0,0,0,0,0,1
+hal,hal.figure.rufinus,figure,Documented,verified-direct,2,2,,0,0,0,0,0,0,1
+hal,hal.force.transmission-ongoing,force,Documented,verified-direct,2,2,,0,0,0,0,0,0,1
+hal,hal.gravity.controversy-pressure,gravity,Documented,verified-direct,3,2,,0,0,0,0,0,0,1
+hal,hal.term.epitaphium,term,Documented,verified-direct,2,2,,0,0,0,0,0,0,1
+hal,hal.force.augustine-dispute,force,Documented,verified-direct,2,0,,0,0,0,0,0,0,0
+hal,hal.term.praeceptor,term,Dominant Modern Reconstruction,named-not-rechecked,2,0,,0,0,0,0,0,0,0
+ijc,ijc.dw.women-authority-cost,doctrinal_witness,Documented,verified-direct,3,1,,2,0,2,0,6,0,12
+ijc,ijc.dw.collections-discipline,doctrinal_witness,Documented,verified-direct,1,1,,0,0,0,4,1,0,10
+ijc,ijc.story.eutropius-at-the-altar,story,Documented,verified-direct,1,0,,0,2,0,2,2,0,10
+ijc,ijc.demo.woman-authority,demonstration,Documented,verified-direct,1,1,,1,0,1,1,6,0,10
+ijc,ijc.dw.marriage-ranked,doctrinal_witness,Documented,verified-direct,2,0,,0,0,0,5,8,0,9
+ijc,ijc.dw.original-sin-transmitted,doctrinal_witness,Documented,verified-direct,1,0,,3,0,0,1,0,0,9
+ijc,ijc.story.callinicum-synagogue,story,Documented,verified-direct,1,0,,2,1,0,0,18,0,9
+ijc,ijc.core.imperial-juridical,world_core,Widely Accepted,verified-via-authority,4,2,,0,1,1,3,1,0,9
+ijc,ijc.demo.ordinary-day,demonstration,Documented,verified-direct,1,1,,1,0,0,1,2,0,9
+ijc,ijc.dw.bread-made-body,doctrinal_witness,Documented,verified-direct,1,0,,0,1,0,0,1,0,8
+ijc,ijc.dw.received-not-seen,doctrinal_witness,Documented,verified-direct,2,2,,2,1,0,1,0,0,8
+ijc,ijc.dw.room-for-hesitation,doctrinal_witness,Documented,verified-direct,2,1,,3,1,0,0,0,0,8
+ijc,ijc.force.chalcedon-failed-consensus,force,Documented,verified-via-authority,1,1,,1,0,1,1,0,0,8
+ijc,ijc.limit.marriage-money,honest_limit,Documented,verified-direct,1,0,,0,0,2,0,4,0,8
+ijc,ijc.dw.jesus,doctrinal_witness,Documented,verified-direct,3,3,,0,1,0,2,0,0,7
+ijc,ijc.gravity.episcopal-independence,gravity,Documented,verified-direct,3,1,,1,0,0,1,2,0,7
+ijc,ijc.demo.argued-about,demonstration,Widely Accepted,verified-via-authority,1,1,,0,0,1,1,0,0,7
+ijc,ijc.dw.baptism-threshold,doctrinal_witness,Documented,verified-direct,2,0,,1,0,0,2,0,0,6
+ijc,ijc.contested.canon-28-meaning,contested_claim,Contested,verified-direct,3,2,,0,0,0,3,0,0,6
+ijc,ijc.story.emperor-builds-another-basilica,story,Documented,verified-direct,1,0,,0,0,0,0,0,2,6
+ijc,ijc.story.letter-that-outranked-a-council,story,Documented,verified-direct,1,0,,0,1,1,6,0,0,6
+ijc,ijc.story.tome-that-would-not-bend,story,Documented,verified-direct,3,2,,3,1,0,1,0,0,6
+ijc,ijc.force.western-collapse,force,Documented,verified-via-authority,1,1,,0,1,0,0,0,0,6
+ijc,ijc.limit.earlier-windows,honest_limit,Documented,verified-direct,1,0,,0,0,0,0,5,0,6
+ijc,ijc.limit.f5-ordinary-day,honest_limit,Documented,verified-direct,2,0,,1,0,0,1,3,0,6
+ijc,ijc.limit.jesus-to-you,honest_limit,Documented,verified-direct,1,1,,0,1,1,1,0,0,6
+ijc,ijc.demo.hypocrisy,demonstration,Documented,verified-direct,2,2,,1,0,0,0,8,0,6
+ijc,ijc.demo.never-settled,demonstration,Documented,verified-direct,2,2,,3,0,0,2,0,0,6
+ijc,ijc.demo.reading-confusion,demonstration,Documented,verified-direct,2,2,,3,2,0,0,0,0,6
+ijc,ijc.dw.ancient-custom,doctrinal_witness,Documented,verified-direct,5,0,,0,0,0,2,0,0,5
+ijc,ijc.dw.how-we-read,doctrinal_witness,Widely Accepted,verified-direct,5,3,,0,0,0,1,0,0,5
+ijc,ijc.dw.record-under-question,doctrinal_witness,Documented,verified-direct,2,1,,0,0,0,1,0,0,5
+ijc,ijc.contested.homoian-content,contested_claim,Contested,verified-via-authority,3,3,1988,0,0,0,0,0,0,5
+ijc,ijc.contested.primacy-reception,contested_claim,Contested,verified-direct,3,2,,0,0,0,1,0,0,5
+ijc,ijc.story.emperor-penance,story,Documented,verified-direct,3,0,,0,0,0,1,2,0,5
+ijc,ijc.figure.valens,figure,Documented,verified-via-authority,1,1,,0,0,0,0,0,0,5
+ijc,ijc.force.authority-contest,force,Documented,verified-direct,3,1,,2,2,0,0,0,0,5
+ijc,ijc.term.primatus,term,Documented,verified-direct,4,2,,0,2,0,4,0,0,5
+ijc,ijc.limit.inner-life,honest_limit,Documented,verified-direct,1,1,,0,1,0,1,0,0,5
+ijc,ijc.contested.bishop-of-those-outside,contested_claim,Contested,verified-direct,1,0,,0,0,0,1,0,0,4
+ijc,ijc.contested.constantine-conversion,contested_claim,Contested,verified-direct,2,0,,0,0,0,1,0,0,4
+ijc,ijc.contested.damasine-decretals,contested_claim,Contested,verified-via-authority,2,1,,0,0,0,0,0,0,4
+ijc,ijc.contested.office-holder-scope,contested_claim,Contested,verified-via-authority,2,0,,1,0,0,0,0,0,4
+ijc,ijc.force.inherited-episcopal-church,force,Widely Accepted,verified-via-authority,2,1,,0,0,0,1,0,0,4
+ijc,ijc.force.transmission-schism-selection,force,Widely Accepted,verified-via-authority,2,1,,0,0,0,1,0,0,4
+ijc,ijc.force.western-fragmentation,force,Documented,verified-via-authority,1,0,,0,0,0,0,0,0,4
+ijc,ijc.gravity.sacramental-institutional-tension,gravity,Documented,verified-direct,3,2,,2,0,0,1,0,0,4
+ijc,ijc.term.homoios,term,Widely Accepted,verified-via-authority,3,1,,0,1,0,0,0,0,4
+ijc,ijc.demo.want-to-believe,demonstration,Documented,verified-direct,2,2,,0,0,1,2,0,0,4
+ijc,ijc.demo.who-was-jesus,demonstration,Widely Accepted,verified-direct,4,4,,0,1,0,3,0,0,4
+ijc,ijc.story.altar-of-victory,story,Documented,verified-direct,2,1,,0,0,0,2,0,0,3
+ijc,ijc.story.vision-and-alliance,story,Documented,verified-direct,1,0,,1,0,0,0,0,0,3
+ijc,ijc.figure.julius,figure,Documented,verified-direct,1,0,,0,0,0,1,0,0,3
+ijc,ijc.figure.pulcheria,figure,Documented,verified-direct,2,1,,0,0,0,0,1,0,3
+ijc,ijc.figure.theodosius,figure,Documented,verified-direct,3,1,,0,0,0,0,1,0,3
+ijc,ijc.force.imperial-policy-oscillation,force,Documented,verified-direct,3,2,,1,0,0,1,0,0,3
+ijc,ijc.force.transmission-archival,force,Widely Accepted,verified-via-authority,2,1,,0,0,0,0,0,0,3
+ijc,ijc.gravity.orthodoxy-enforcement,gravity,Documented,verified-direct,3,2,,0,0,0,2,0,0,3
+ijc,ijc.term.concilium,term,Documented,verified-direct,3,3,,2,0,0,0,0,0,3
+ijc,ijc.term.haeresis,term,Widely Accepted,verified-direct,2,1,,0,0,0,2,0,0,3
+ijc,ijc.term.presbeia,term,Documented,verified-direct,3,1,,0,1,0,1,0,0,3
+ijc,ijc.term.tomus,term,Documented,verified-direct,2,1,,0,0,0,2,0,0,3
+ijc,ijc.limit.later-questions,honest_limit,Documented,verified-direct,2,1,,1,0,0,1,0,0,3
+ijc,ijc.limit.reading-alone,honest_limit,Documented,verified-direct,1,0,,0,1,0,0,0,0,3
+ijc,ijc.demo.someone-like-me,demonstration,Documented,verified-direct,2,2,,0,0,1,1,0,0,3
+ijc,ijc.story.bees-of-milan,story,Inferential-Thin,verified-direct,1,1,,0,0,1,0,0,0,2
+ijc,ijc.story.dream-before-battle,story,Documented,verified-direct,1,0,,0,0,0,0,0,0,2
+ijc,ijc.story.vigil-in-basilica,story,Documented,verified-direct,3,0,,0,1,1,0,0,0,2
+ijc,ijc.figure.justina,figure,Widely Accepted,verified-direct,2,1,,0,0,0,1,0,0,2
+ijc,ijc.force.leo-rejects-canon-28,force,Documented,verified-direct,2,2,,1,0,0,0,0,0,2
+ijc,ijc.gravity.precision-seeking,gravity,Documented,verified-direct,3,3,,0,1,0,0,0,0,2
+ijc,ijc.term.basilica,term,Documented,verified-direct,2,2,,0,0,0,1,0,0,2
+ijc,ijc.term.homoousios,term,Documented,verified-direct,3,1,,0,0,0,1,0,0,2
+ijc,ijc.term.imperator-intra-ecclesiam,term,Documented,verified-direct,2,0,,0,2,0,0,0,0,2
+ijc,ijc.term.martyrium,term,Widely Accepted,verified-direct,1,0,,0,0,0,0,0,0,2
+ijc,ijc.demo.bread-and-cup,demonstration,Documented,verified-direct,2,2,,0,1,0,0,0,0,2
+ijc,ijc.figure.ambrose,figure,Documented,verified-direct,4,2,,0,0,0,0,0,0,1
+ijc,ijc.figure.constantine,figure,Documented,verified-direct,3,1,,0,0,0,0,0,0,1
+ijc,ijc.figure.constantius,figure,Documented,verified-direct,2,1,,0,0,0,0,0,0,1
+ijc,ijc.figure.damasus,figure,Documented,verified-direct,3,1,,0,0,0,0,0,0,1
+ijc,ijc.figure.eusebius-caesarea,figure,Documented,verified-direct,3,2,,0,0,0,0,0,0,1
+ijc,ijc.figure.leo,figure,Documented,verified-direct,3,3,,0,0,0,0,0,0,1
+ijc,ijc.figure.marcian,figure,Documented,verified-direct,2,2,,0,0,0,0,0,0,1
+ijc,ijc.gravity.church-state-alliance,gravity,Documented,verified-direct,3,0,,1,0,0,0,0,0,1
+ijc,ijc.gravity.primacy-claiming,gravity,Documented,verified-direct,4,1,,0,0,0,0,0,0,1
+ijc,ijc.term.communio,term,Documented,verified-direct,2,2,,0,0,0,0,0,0,1
+ijc,ijc.term.nea-rhome,term,Documented,verified-direct,2,0,,0,1,0,0,0,0,1
+ijc,ijc.force.constantine-alliance,force,Documented,verified-direct,2,0,,0,0,0,0,0,0,0
+pahc,pahc.witness.outsider-view,doctrinal_witness,Documented,verified-direct,1,0,,0,0,1,0,6,4,14
+pahc,pahc.story.pliny-interrogation,story,Documented,verified-direct,1,0,,1,0,1,2,13,12,14
+pahc,pahc.witness.what-we-never-settled,doctrinal_witness,Contested,verified-direct,2,1,,6,1,1,0,8,0,13
+pahc,pahc.story.mutual-aid-prisoner,story,Inferential-Thin,verified-via-authority,2,0,,2,1,0,1,2,2,12
+pahc,pahc.story.nero-scapegoating,story,Widely Accepted,verified-via-authority,2,0,,0,0,0,5,2,2,12
+pahc,pahc.limit.enslaved-voices,honest_limit,Documented,verified-direct,2,1,,2,1,2,3,12,0,12
+pahc,pahc.core.house-church,world_core,Widely Accepted,verified-via-authority,6,4,,1,0,2,4,7,0,12
+pahc,pahc.witness.jesus-as-god,doctrinal_witness,Contested,verified-direct,2,1,,2,2,1,3,0,0,11
+pahc,pahc.force.state-pressure,force,Contested,verified-via-authority,5,2,,2,0,0,1,3,1,10
+pahc,pahc.witness.god-and-argument,doctrinal_witness,Documented,verified-direct,5,1,,2,2,0,1,0,0,9
+pahc,pahc.witness.outside-our-community,doctrinal_witness,Contested,verified-direct,3,0,,2,2,1,1,0,0,9
+pahc,pahc.story.hermas-visions,story,Widely Accepted,verified-direct,1,0,,0,1,0,4,3,0,9
+pahc,pahc.story.martyrdom-of-polycarp,story,Contested,verified-direct,1,0,,2,1,0,2,8,0,9
+pahc,pahc.gravity.state-pressure,gravity,Contested,verified-via-authority,5,2,,2,1,1,0,3,0,9
+pahc,pahc.term.ministrae,term,Documented,verified-direct,1,0,,3,0,0,0,20,0,9
+pahc,pahc.limit.material-remains,honest_limit,Documented,verified-direct,2,1,,1,1,1,1,2,0,9
+pahc,pahc.limit.ordinary-majority,honest_limit,Documented,verified-direct,1,1,,2,1,4,1,0,0,9
+pahc,pahc.limit.womens-own-words,honest_limit,Documented,verified-direct,1,0,,0,0,2,1,8,0,9
+pahc,pahc.demo.honest-limit-material-remains,demonstration,Documented,verified-direct,1,0,,2,0,1,0,3,0,9
+pahc,pahc.witness.doubt-and-asking,doctrinal_witness,Documented,verified-direct,1,0,,1,0,0,4,0,0,8
+pahc,pahc.witness.hard-texts,doctrinal_witness,Inferential-Thin,verified-direct,3,0,,4,0,2,0,0,0,8
+pahc,pahc.witness.marriage-and-wealth,doctrinal_witness,Documented,verified-direct,2,0,,0,0,0,1,7,0,8
+pahc,pahc.witness.our-own-failures,doctrinal_witness,Contested,verified-direct,1,0,,0,3,1,3,0,0,8
+pahc,pahc.witness.prayer-and-struggle,doctrinal_witness,Documented,verified-direct,3,0,,1,0,3,4,0,0,8
+pahc,pahc.witness.reading-scripture,doctrinal_witness,Documented,verified-direct,1,0,,2,0,0,1,0,0,8
+pahc,pahc.contested.didache-dating,contested_claim,Contested,named-not-rechecked,1,1,1056 1873,1,0,1,1,0,0,8
+pahc,pahc.contested.rivals-undefeated,contested_claim,Documented,verified-direct,3,2,208,1,0,0,3,0,0,8
+pahc,pahc.story.quintus-recantation,story,Contested,verified-direct,1,0,,1,1,0,5,2,0,8
+pahc,pahc.figure.ministrae,figure,Documented,verified-via-authority,1,0,,0,0,0,0,3,0,8
+pahc,pahc.gravity.boundary-drawing,gravity,Inferential-Thin,verified-direct,3,0,,2,2,2,4,0,0,8
+pahc,pahc.witness.apostolic-practice,doctrinal_witness,Contested,verified-direct,2,1,,0,1,2,0,0,0,7
+pahc,pahc.witness.scholarly-standing,doctrinal_witness,Documented,verified-direct,2,2,,0,0,1,2,0,0,7
+pahc,pahc.contested.egypt-exclusion,contested_claim,Inferential-Thin,verified-via-authority,1,0,231 2009,0,0,1,2,0,0,7
+pahc,pahc.contested.ignatius-dating,contested_claim,Contested,named-not-rechecked,1,1,1644 1646 1666 1672 1843 1873 1885,0,0,0,0,1,0,7
+pahc,pahc.story.justin-sunday-gathering,story,Widely Accepted,verified-direct,1,0,,1,0,0,0,2,0,7
+pahc,pahc.force.alexandria-emergence,force,Documented,verified-via-authority,0,0,254,0,0,0,2,0,0,7
+pahc,pahc.demo.lament-suffering,demonstration,Contested,verified-direct,2,0,,1,1,0,1,3,0,7
+pahc,pahc.witness.how-we-know,doctrinal_witness,Contested,verified-direct,3,0,,3,0,0,0,0,0,6
+pahc,pahc.witness.scripture-and-testimony,doctrinal_witness,Documented,verified-direct,2,0,,0,0,1,4,0,0,6
+pahc,pahc.contested.rome-monepiscopacy-dating,contested_claim,Contested,verified-via-authority,2,0,,0,0,1,3,0,0,6
+pahc,pahc.contested.two-strand-packaging,contested_claim,Inferential-Thin,named-not-rechecked,3,1,,0,0,0,2,0,0,6
+pahc,pahc.story.first-clement-corinthian-dispute,story,Widely Accepted,verified-direct,2,0,,0,0,0,5,0,2,6
+pahc,pahc.story.ignatius-guarded-journey,story,Widely Accepted,verified-direct,2,0,,0,2,1,1,1,0,6
+pahc,pahc.figure.pliny,figure,Documented,verified-direct,1,0,,0,0,0,0,3,0,6
+pahc,pahc.figure.tacitus,figure,Documented,verified-via-authority,1,0,,0,0,0,0,0,1,6
+pahc,pahc.force.selective-canonization,force,Documented,verified-direct,4,3,1873,0,1,1,2,0,0,6
+pahc,pahc.gravity.martyrdom-meaning,gravity,Contested,verified-direct,2,0,,0,2,0,2,1,0,6
+pahc,pahc.demo.becoming-one-of-us,demonstration,Documented,verified-direct,2,2,,1,0,2,3,0,0,6
+pahc,pahc.demo.identity-collision-womens-authority,demonstration,Contested,verified-direct,1,0,,0,0,1,1,8,0,6
+pahc,pahc.witness.who-was-jesus,doctrinal_witness,Widely Accepted,verified-direct,3,0,,0,1,0,1,0,0,5
+pahc,pahc.contested.hermas-dating,contested_claim,Contested,named-not-rechecked,1,1,,0,0,0,1,0,0,5
+pahc,pahc.story.grandsons-before-domitian,story,Widely Accepted,verified-direct,1,0,,0,1,0,2,0,0,5
+pahc,pahc.story.two-ways-catechumen,story,Inferential-Thin,verified-direct,1,0,,1,0,0,0,0,3,5
+pahc,pahc.force.martyrdom-meaning,force,Contested,verified-direct,2,0,,0,0,0,1,2,0,5
+pahc,pahc.term.baptisma,term,Widely Accepted,verified-direct,3,0,,3,0,0,3,0,0,5
+pahc,pahc.term.diakonos,term,Widely Accepted,verified-direct,3,1,,0,0,0,0,4,0,5
+pahc,pahc.contested.first-clement-dating,contested_claim,Contested,named-not-rechecked,1,1,,0,0,0,0,0,0,4
+pahc,pahc.contested.martyrdom-polycarp-dating,contested_claim,Contested,named-not-rechecked,2,0,,0,0,0,1,0,0,4
+pahc,pahc.story.polycarp-forwards-letters,story,Documented,verified-direct,1,0,,1,0,0,1,0,0,4
+pahc,pahc.force.transmission-network,force,Documented,verified-direct,6,1,,1,3,0,0,0,0,4
+pahc,pahc.term.ekklesia,term,Documented,verified-direct,4,2,,1,0,0,3,0,0,4
+pahc,pahc.term.pertinacia,term,Inferential-Thin,verified-direct,1,0,,1,0,0,1,0,1,4
+pahc,pahc.demo.center-jesus-as-god,demonstration,Contested,verified-direct,1,1,,1,0,1,1,0,0,4
+pahc,pahc.witness.coming-to-belief,doctrinal_witness,Inferential-Thin,verified-direct,1,0,,0,0,0,0,0,0,3
+pahc,pahc.story.day-under-bishop-and-presbyters,story,Inferential-Thin,verified-direct,3,0,,0,0,1,2,0,0,3
+pahc,pahc.story.didache-eucharist,story,Inferential-Thin,verified-direct,1,0,,1,0,0,5,0,0,3
+pahc,pahc.figure.church-of-rome,figure,Widely Accepted,verified-direct,1,1,,0,0,0,0,0,0,3
+pahc,pahc.figure.hermas,figure,Contested,verified-direct,1,1,,0,0,0,0,1,0,3
+pahc,pahc.force.boundary-drawing,force,Inferential-Thin,verified-direct,1,0,,0,2,1,0,0,0,3
+pahc,pahc.force.contemporary-rival-movements,force,Documented,verified-direct,3,2,,0,1,1,0,0,0,3
+pahc,pahc.force.monepiscopacy-consolidation,force,Contested,verified-via-authority,3,1,,0,0,1,1,0,0,3
+pahc,pahc.force.neronian-persecution,force,Contested,verified-via-authority,2,0,,1,0,0,0,0,1,3
+pahc,pahc.gravity.liturgical-practice,gravity,Widely Accepted,verified-direct,3,0,,0,1,0,2,0,0,3
+pahc,pahc.term.eucharistia,term,Documented,verified-direct,3,0,,1,0,0,2,0,0,3
+pahc,pahc.term.presbyterion,term,Documented,verified-direct,1,0,,1,0,0,0,0,0,3
+pahc,pahc.term.prophetes,term,Documented,verified-direct,1,0,,0,0,1,0,0,0,3
+pahc,pahc.story.one-eucharist-under-bishop,story,Inferential-Thin,verified-direct,1,0,,1,0,1,0,0,0,2
+pahc,pahc.figure.network,figure,Widely Accepted,verified-direct,3,3,,1,0,0,0,0,0,2
+pahc,pahc.figure.papias,figure,Contested,verified-direct,1,0,,0,1,0,1,0,0,2
+pahc,pahc.force.two-ways-catechetical-inheritance,force,Dominant Modern Reconstruction,verified-direct,2,0,,0,0,0,3,0,0,2
+pahc,pahc.gravity.authority-consolidation,gravity,Contested,verified-direct,4,0,,1,1,0,0,0,0,2
+pahc,pahc.gravity.translocal-network,gravity,Widely Accepted,verified-direct,3,2,,0,1,0,0,0,0,2
+pahc,pahc.term.episkopos,term,Contested,verified-direct,4,0,,2,0,0,0,0,0,2
+pahc,pahc.term.presbyteros,term,Contested,verified-direct,4,2,,0,0,0,1,0,0,2
+pahc,pahc.limit.assurance-and-the-dead,honest_limit,Widely Accepted,verified-direct,4,0,,0,1,1,0,0,0,2
+pahc,pahc.limit.faith-alone-later-frame,honest_limit,Widely Accepted,verified-direct,3,0,,0,0,0,3,0,0,2
+pahc,pahc.demo.identity-collision-divorce,demonstration,Contested,verified-direct,1,0,,0,0,0,2,0,0,2
+pahc,pahc.demo.identity-collision-someone-like-me,demonstration,Inferential-Thin,verified-direct,1,0,,0,0,1,1,0,0,2
+pahc,pahc.figure.church-of-smyrna,figure,Contested,verified-direct,1,1,,0,0,0,0,0,0,1
+pahc,pahc.figure.ignatius,figure,Contested,verified-direct,1,1,,0,0,0,0,0,0,1
+pahc,pahc.figure.justin,figure,Widely Accepted,verified-direct,2,2,,0,0,0,0,0,0,1
+pahc,pahc.figure.polycarp,figure,Contested,verified-direct,2,2,,0,0,0,0,0,0,1
+pahc,pahc.force.roman-mediterranean-world,force,Widely Accepted,verified-direct,2,0,,0,0,0,1,0,0,1
+pahc,pahc.force.systematic-theological-mode-elsewhere,force,Dominant Modern Reconstruction,verified-direct,4,1,,0,0,0,0,0,0,1
+pahc,pahc.term.hetaeria,term,Inferential-Thin,verified-direct,1,0,,1,0,0,0,0,0,1
+pahc,pahc.term.two-ways,term,Documented,verified-direct,2,0,,0,0,1,0,0,0,1
+pahc,pahc.demo.center-coming-to-belief,demonstration,Inferential-Thin,verified-direct,1,0,,0,0,0,1,0,0,1
+pahc,pahc.demo.center-how-we-know,demonstration,Contested,verified-direct,3,0,,1,0,0,0,0,0,1
+pahc,pahc.demo.center-who-was-jesus,demonstration,Widely Accepted,verified-direct,2,0,,0,0,0,1,0,0,1
+pahc,pahc.force.apostolic-testimony-inheritance,force,Widely Accepted,verified-direct,2,0,,0,0,0,0,0,0,0
+pahc,pahc.force.authority-consolidation,force,Contested,verified-direct,5,0,,0,0,0,0,0,0,0
+pahc,pahc.term.agape-label,term,Contested,verified-direct,2,0,,0,0,0,0,0,0,0
+rzg,rzg.witness.one-conviction-two-enactments,doctrinal_witness,Documented,verified-via-authority,2,2,,4,2,0,2,0,0,13
+rzg,rzg.witness.not-a-death-he-sought,doctrinal_witness,Documented,verified-via-authority,1,0,,0,1,0,0,4,0,12
+rzg,rzg.witness.what-we-have-of-christ,doctrinal_witness,Documented,verified-via-authority,1,0,,4,0,0,2,0,0,12
+rzg,rzg.witness.marriage-a-holy-ordinance,doctrinal_witness,Documented,verified-direct,3,0,,0,2,0,5,0,2,11
+rzg,rzg.witness.what-we-have-not-agreed,doctrinal_witness,Contested,verified-direct,1,0,,4,2,0,7,0,0,10
+rzg,rzg.witness.a-narrow-true-church,doctrinal_witness,Contested,verified-via-authority,2,2,,2,1,0,2,0,0,9
+rzg,rzg.witness.one-thing-not-in-dispute,doctrinal_witness,Documented,verified-direct,1,0,,4,0,0,1,0,0,9
+rzg,rzg.witness.what-a-stranger-would-notice,doctrinal_witness,Inferential-Thin,verified-via-authority,2,2,,1,0,1,1,0,1,9
+rzg,rzg.witness.why-the-children-too,doctrinal_witness,Documented,verified-via-authority,1,0,,0,0,0,4,0,0,9
+rzg,rzg.limit.dentiere-and-womens-voice,honest_limit,Documented,verified-direct,1,0,,0,0,2,1,3,0,9
+rzg,rzg.limit.no-teaching-on-wealth-or-marriage,honest_limit,Documented,verified-direct,3,1,2785 4592 4597 4629 4632 7822,1,0,3,0,2,0,9
+rzg,rzg.witness.one-supper-two-poles,doctrinal_witness,Documented,verified-direct,2,0,,1,3,0,5,0,0,8
+rzg,rzg.witness.triple-refusal,doctrinal_witness,Documented,verified-direct,3,2,,0,3,0,7,0,0,8
+rzg,rzg.witness.using-this-worlds-goods,doctrinal_witness,Documented,verified-direct,2,0,,0,1,0,2,0,1,8
+rzg,rzg.force.wars-of-kappel-zwinglis-death,force,Documented,verified-direct,0,0,,1,0,0,1,2,0,8
+rzg,rzg.witness.a-quieted-mind,doctrinal_witness,Documented,verified-direct,1,0,,0,0,0,2,0,0,7
+rzg,rzg.gravity.council-led-authority-vs-consistorial-independence,gravity,Documented,verified-direct,0,0,,3,0,0,2,0,0,7
+rzg,rzg.term.memorial-commemoration,term,Documented,verified-via-authority,1,1,,0,0,0,2,0,0,7
+rzg,rzg.term.sixty-seven-articles,term,Documented,verified-via-authority,1,1,,0,0,0,3,0,0,7
+rzg,rzg.limit.ordinary-daily-practice,honest_limit,Documented,verified-direct,1,1,,1,0,1,2,0,0,7
+rzg,rzg.limit.what-scripture-asked-of-a-modern-reader,honest_limit,Documented,verified-direct,2,1,,0,0,4,2,0,1,7
+rzg,rzg.core.the-reformed-cities-zurich-and-geneva,world_core,Dominant Modern Reconstruction,verified-via-authority,9,8,,4,0,1,5,0,0,7
+rzg,rzg.contested.zwinglis-remembrance-vs-negotiated-consensus,contested_claim,Contested,verified-via-authority,2,0,,1,1,0,1,0,0,6
+rzg,rzg.story.myconius-account-of-zwinglis-death,story,Documented,verified-direct,1,0,,0,0,0,0,6,0,6
+rzg,rzg.term.consistory,term,Documented,verified-direct,1,0,,1,1,0,2,0,0,6
+rzg,rzg.term.elder,term,Documented,verified-via-authority,1,0,,0,2,0,0,0,0,6
+rzg,rzg.term.reformation,term,Documented,verified-via-authority,1,0,,0,0,0,2,0,0,6
+rzg,rzg.witness.defending-the-anabaptist-suppression,doctrinal_witness,Contested,verified-via-authority,1,0,,0,0,0,5,0,0,5
+rzg,rzg.contested.anabaptist-schism-legitimacy,contested_claim,Contested,verified-via-authority,1,0,,0,0,0,2,0,0,5
+rzg,rzg.figure.faber,figure,Documented,verified-via-authority,0,0,,0,0,0,1,0,0,5
+rzg,rzg.figure.hegenwald,figure,Documented,verified-via-authority,0,0,,0,0,0,1,0,0,5
+rzg,rzg.force.no-internal-fracture,force,Documented,verified-direct,0,0,,5,0,0,0,0,0,5
+rzg,rzg.force.zwinglis-1519-preaching-sausage-affair,force,Documented,verified-direct,0,0,,0,1,0,2,0,0,5
+rzg,rzg.term.antistes,term,Documented,verified-via-authority,1,0,,0,0,0,1,0,0,5
+rzg,rzg.term.confession-of-faith,term,Documented,verified-via-authority,1,1,,0,0,0,0,0,0,5
+rzg,rzg.term.excommunication,term,Documented,verified-via-authority,1,1,,0,0,0,0,0,0,5
+rzg,rzg.term.heads-of-agreement,term,Documented,verified-via-authority,1,1,,0,0,0,0,0,0,5
+rzg,rzg.term.mutual-consent,term,Documented,verified-via-authority,1,1,,0,0,0,0,0,0,5
+rzg,rzg.term.predestination-election,term,Documented,verified-direct,3,2,,4,0,0,1,0,0,5
+rzg,rzg.term.providence,term,Documented,verified-via-authority,2,1,,0,0,0,2,0,0,5
+rzg,rzg.figure.beza,figure,Documented,verified-via-authority,0,0,,0,0,0,0,0,0,4
+rzg,rzg.figure.bullinger,figure,Documented,verified-via-authority,0,0,,0,0,0,0,0,0,4
+rzg,rzg.figure.calvin,figure,Documented,verified-via-authority,0,0,,0,0,0,0,0,0,4
+rzg,rzg.figure.farel,figure,Documented,verified-via-authority,0,0,,0,0,0,0,0,0,4
+rzg,rzg.figure.myconius,figure,Documented,verified-via-authority,0,0,,0,0,0,0,0,0,4
+rzg,rzg.figure.zwingli,figure,Documented,verified-via-authority,0,0,,0,0,0,0,0,0,4
+rzg,rzg.force.anabaptist-schism,force,Documented,verified-direct,0,0,,0,0,0,3,0,0,4
+rzg,rzg.gravity.consistorial-church-discipline,gravity,Documented,verified-direct,1,0,,0,0,1,1,0,0,4
+rzg,rzg.term.catechism,term,Documented,verified-via-authority,2,2,,0,0,0,1,0,0,4
+rzg,rzg.term.disputation,term,Documented,verified-direct,1,0,,0,0,0,4,0,0,4
+rzg,rzg.term.sign-and-the-thing-signified,term,Documented,verified-direct,1,0,,2,0,0,0,0,0,4
+rzg,rzg.limit.doubt-and-assurance,honest_limit,Documented,verified-direct,1,1,,0,0,0,1,0,0,4
+rzg,rzg.limit.marburg-bolsec-perrinist-narrative,honest_limit,Documented,verified-direct,2,0,7649 9888,1,0,0,4,0,0,4
+rzg,rzg.limit.saints-cult-refused,honest_limit,Documented,verified-direct,1,0,,1,0,1,0,0,0,4
+rzg,rzg.demo.predestination-and-dread,demonstration,Documented,verified-direct,0,0,,0,1,0,1,0,0,4
+rzg,rzg.contested.sign-and-the-thing-signified,contested_claim,Contested,verified-via-authority,1,0,,0,0,0,0,0,0,3
+rzg,rzg.force.1541-ecclesiastical-ordinances-consistory-founding,force,Documented,verified-direct,0,0,,0,0,0,1,0,0,3
+rzg,rzg.force.augustinian-inheritance-predestination-grace,force,Documented,verified-direct,0,0,,0,0,0,1,0,0,3
+rzg,rzg.force.counter-reformation-sustained-pressure,force,Documented,verified-direct,0,0,,1,0,0,0,0,0,3
+rzg,rzg.force.late-medieval-sacramental-clerical-order,force,Documented,verified-direct,0,0,,0,0,0,1,0,0,3
+rzg,rzg.force.no-external-ending-force,force,Documented,verified-direct,0,0,,1,0,0,0,0,0,3
+rzg,rzg.force.perrinist-crisis,force,Documented,verified-direct,0,0,,0,0,0,1,0,0,3
+rzg,rzg.force.second-helvetic-confession-heidelberg-catechism,force,Documented,verified-direct,0,0,,0,1,0,0,0,0,3
+rzg,rzg.gravity.scripture-sole-authority-disputation-catechesis,gravity,Documented,verified-direct,3,2,,1,0,0,1,0,0,3
+rzg,rzg.gravity.zwinglis-remembrance-reading-vs-negotiated-consensus,gravity,Documented,verified-direct,2,0,,1,1,1,0,0,0,3
+rzg,rzg.term.sola-scriptura,term,Documented,verified-direct,2,0,,1,0,0,2,0,0,3
+rzg,rzg.limit.consistory-case-narrative,honest_limit,Documented,verified-direct,2,1,6583 6700,0,0,1,0,0,0,3
+rzg,rzg.limit.material-culture-and-worship-space,honest_limit,Inferential-Thin,named-not-rechecked,2,2,,0,0,2,0,0,0,3
+rzg,rzg.demo.why-we,demonstration,Documented,verified-direct,0,0,,1,0,0,0,0,0,3
+rzg,rzg.story.berthelier-and-the-supper,story,Documented,verified-direct,1,0,,0,0,0,0,0,0,2
+rzg,rzg.story.calvins-journey-to-zurich,story,Documented,verified-direct,1,0,,0,0,0,0,0,0,2
+rzg,rzg.story.first-zurich-disputation,story,Documented,verified-direct,1,0,,0,0,0,0,0,0,2
+rzg,rzg.force.bolsec-controversy,force,Documented,verified-direct,0,0,,0,0,0,0,0,0,2
+rzg,rzg.force.consensus-tigurinus-force,force,Documented,verified-direct,0,0,,0,0,0,0,0,0,2
+rzg,rzg.force.genevas-1526-bern-alliance-1536-break-calvins-arrival,force,Documented,verified-direct,0,0,,0,0,0,0,0,0,2
+rzg,rzg.force.genevas-refugee-inflow-bernese-dependence,force,Documented,verified-direct,0,0,,0,0,0,0,0,0,2
+rzg,rzg.force.marburg-colloquy,force,Documented,verified-direct,0,0,,0,0,0,0,0,0,2
+rzg,rzg.force.selective-reception-four-descendant-traditions,force,Documented,verified-direct,0,0,,0,0,0,0,0,0,2
+rzg,rzg.force.synod-of-dort-international-dimension,force,Documented,verified-direct,0,0,,0,0,0,0,0,0,2
+rzg,rzg.force.transmission-author-gravity-genre-asymmetries,force,Documented,verified-direct,0,0,,0,0,0,0,0,0,2
+rzg,rzg.gravity.sovereignty-of-god-predestination-election,gravity,Documented,verified-direct,3,1,,0,0,0,1,0,0,2
+rzg,rzg.term.the-lords-supper-spiritual-presence,term,Documented,verified-direct,3,0,,1,1,0,0,0,0,2
+rzg,rzg.demo.consensus-contest,demonstration,Documented,verified-direct,0,0,,0,0,0,0,0,0,2
+rzg,rzg.gravity.spiritual-presence-rejection-of-corporeal-sacrificial-mediation,gravity,Documented,verified-direct,3,1,,0,0,0,0,0,0,1
+witt,witt.dw.what-we-have-never-settled,doctrinal_witness,Contested,verified-via-authority,5,4,,3,0,2,6,2,0,15
+witt,witt.term.conscience,term,Documented,verified-via-authority,8,8,,1,2,0,2,1,3,14
+witt,witt.dw.cold-and-careless-among-us,doctrinal_witness,Contested,verified-via-authority,2,1,,0,1,2,2,1,1,13
+witt,witt.contested.justification-accounted-and-made,contested_claim,Contested,verified-via-authority,2,0,1080 1085 1087 1101 1103 1120 1122 1186 1188 1202 1206 1209 1384 1391 1438 1441 1999,3,3,1,4,0,0,12
+witt,witt.force.absent-inputs-1525-and-1555,force,Documented,verified-direct,7,0,3190 3196 9707 9957 9961,1,2,0,3,1,3,12
+witt,witt.force.friars-conviction,force,Documented,verified-via-authority,3,0,1264 1265 1312 1313 3805 3807,2,0,1,4,2,0,12
+witt,witt.force.laitys-need-for-assurance,force,Widely Accepted,verified-via-authority,4,0,3063 3064 4327 4336 6845 6856,2,2,0,1,2,0,12
+witt,witt.term.images,term,Documented,verified-via-authority,4,4,,3,0,0,2,2,0,12
+witt,witt.dw.the-poor-man-at-the-door,doctrinal_witness,Documented,verified-direct,2,2,,0,0,3,1,5,0,11
+witt,witt.force.papal-force-ongoing,force,Documented,verified-via-authority,3,0,3083 3084 4238 4241 4327 8447 8449,0,2,0,2,0,2,11
+witt,witt.term.good-works,term,Documented,verified-via-authority,5,5,,3,4,0,1,0,1,11
+witt,witt.term.obedience,term,Documented,verified-via-authority,5,5,,2,0,0,2,2,0,11
+witt,witt.term.the-mass,term,Documented,verified-via-authority,6,6,,2,2,0,2,1,0,11
+witt,witt.core.witt,world_core,Widely Accepted,verified-direct,6,4,,7,0,1,3,3,0,11
+witt,witt.dw.true-priests-of-gods-own-making,doctrinal_witness,Documented,verified-direct,3,0,,0,0,1,3,2,0,10
+witt,witt.dw.truly-god-and-truly-man,doctrinal_witness,Documented,verified-direct,3,3,,0,0,0,2,2,0,10
+witt,witt.force.popular-insurrectionary-force,force,Widely Accepted,verified-via-authority,4,0,3190 3196 9891,1,0,0,3,0,2,10
+witt,witt.gravity.terrified-and-comforted-conscience,gravity,Documented,verified-via-authority,6,0,3083 3084 6845 6856,1,2,0,2,1,0,10
+witt,witt.term.assurance,term,Documented,verified-via-authority,9,9,,4,2,0,0,1,0,10
+witt,witt.term.marriage,term,Documented,verified-via-authority,7,7,,0,0,0,1,4,1,10
+witt,witt.term.worthy-unworthy,term,Documented,verified-via-authority,4,4,,3,0,0,2,1,0,10
+witt,witt.story.worms-1521,story,Widely Accepted,verified-direct,2,1,,2,1,0,1,3,0,9
+witt,witt.gravity.household-catechism,gravity,Documented,verified-via-authority,5,0,6893 6901,1,2,1,2,0,0,9
+witt,witt.gravity.the-word,gravity,Documented,verified-via-authority,5,0,2384 2390,1,0,0,1,2,0,9
+witt,witt.gravity.vows-chastity-and-marriage,gravity,Documented,verified-via-authority,5,0,1687 1727 3013 3014,0,0,0,5,0,3,9
+witt,witt.term.confession-and-absolution,term,Documented,verified-via-authority,5,5,,2,3,0,2,0,0,9
+witt,witt.term.law-and-gospel,term,Documented,verified-via-authority,5,5,,2,0,0,3,0,1,9
+witt,witt.term.martyr,term,Documented,verified-via-authority,1,1,,0,0,0,0,3,0,9
+witt,witt.term.sacrament-of-the-altar,term,Documented,verified-via-authority,6,5,,4,0,0,1,0,1,9
+witt,witt.term.the-two-governments,term,Documented,verified-via-authority,5,5,,1,1,0,2,1,0,9
+witt,witt.limit.1543-treatise-not-held,honest_limit,Documented,verified-via-authority,1,0,,0,1,0,0,2,0,9
+witt,witt.dw.born-in-sin-fed-at-the-table,doctrinal_witness,Documented,verified-direct,4,4,,5,0,0,1,0,0,8
+witt,witt.dw.how-the-promise-reached-us,doctrinal_witness,Documented,verified-direct,3,3,,3,1,0,0,0,0,8
+witt,witt.dw.nothing-against-scripture-or-the-church-catholic,doctrinal_witness,Documented,verified-direct,3,3,,0,0,0,3,0,1,8
+witt,witt.dw.scripture-judges-every-other-voice,doctrinal_witness,Documented,verified-via-authority,2,2,,2,0,0,0,0,0,8
+witt,witt.contested.household-catechism-reception,contested_claim,Contested,verified-via-authority,7,0,4262 4265 6889 6901,1,0,1,4,0,0,8
+witt,witt.contested.two-governments-historical-scope,contested_claim,Contested,verified-via-authority,6,0,1281 1285 1930 1969 2010 6931 6932,1,0,1,4,0,0,8
+witt,witt.story.brussels-martyrs,story,Documented,verified-direct,1,0,,0,0,0,4,4,0,8
+witt,witt.story.prayer-for-rain-1532,story,Widely Accepted,verified-direct,1,0,,0,2,0,2,1,0,8
+witt,witt.force.internal-fracture-fenced,force,Documented,verified-via-authority,4,0,3272 3273 4701,3,0,1,1,0,0,8
+witt,witt.force.print-turned-inward,force,Documented,verified-via-authority,2,0,1065 1067 1069 1086 1087 1249 1250,0,1,0,2,0,1,8
+witt,witt.force.transmission-at-the-windows-edge,force,Documented,verified-via-authority,4,0,1823 1917 1921,0,3,0,1,1,0,8
+witt,witt.gravity.german-for-the-people,gravity,Documented,verified-via-authority,5,1,1065 1087 8512 8515,0,0,0,5,0,1,8
+witt,witt.gravity.justified-by-faith-alone,gravity,Documented,verified-via-authority,6,0,1387 1388 2967 2975 3916 3921,0,0,1,3,1,0,8
+witt,witt.gravity.promise-and-sign,gravity,Documented,verified-via-authority,5,0,3861 3864 4135 4152 6695 6701 7305 7344,1,2,1,1,0,0,8
+witt,witt.term.catechism,term,Documented,verified-via-authority,6,6,,5,2,0,0,0,0,8
+witt,witt.term.contrition,term,Documented,verified-via-authority,4,4,,3,0,0,3,0,0,8
+witt,witt.term.indulgence,term,Documented,verified-via-authority,5,3,,1,0,0,3,1,0,8
+witt,witt.term.promise-and-testament,term,Documented,verified-via-authority,6,6,,3,0,0,6,0,0,8
+witt,witt.term.purgatory,term,Documented,verified-via-authority,3,1,,2,0,0,1,1,0,8
+witt,witt.term.the-ban,term,Documented,verified-via-authority,3,3,,5,0,0,4,0,0,8
+witt,witt.term.the-word,term,Documented,verified-via-authority,10,9,,0,0,0,1,2,0,8
+witt,witt.term.to-have-a-god-is-to-trust,term,Documented,verified-via-authority,3,3,,1,2,0,3,0,0,8
+witt,witt.term.transubstantiation,term,Documented,verified-via-authority,1,1,,3,0,0,0,0,0,8
+witt,witt.term.we-are-all-priests,term,Documented,verified-via-authority,5,5,,4,0,0,2,0,0,8
+witt,witt.limit.no-outsider-witness,honest_limit,Documented,verified-via-authority,2,0,3651,0,0,0,1,0,6,8
+witt,witt.limit.record-thinnest,honest_limit,Contested,verified-via-authority,4,2,7649,0,0,0,2,2,0,8
+witt,witt.demo.faith-alone,demonstration,Widely Accepted,verified-direct,4,4,,3,1,0,1,0,1,8
+witt,witt.demo.what-he-wrote-in-1525,demonstration,Documented,verified-direct,6,6,,2,0,0,1,3,0,8
+witt,witt.dw.a-confession-answered-not-a-vote,doctrinal_witness,Documented,verified-direct,2,1,,2,0,0,1,0,0,7
+witt,witt.dw.a-death-begun-that-a-child-receives,doctrinal_witness,Documented,verified-direct,4,4,,0,0,1,4,0,0,7
+witt,witt.dw.a-narrow-word-plainly-spoken,doctrinal_witness,Documented,verified-direct,1,1,,0,1,0,0,0,0,7
+witt,witt.dw.the-household-we-can-describe,doctrinal_witness,Inferential-Thin,verified-direct,2,2,,1,0,1,1,0,0,7
+witt,witt.contested.theses-door-posting,contested_claim,Contested,verified-via-authority,2,0,1915,0,1,0,2,0,0,7
+witt,witt.figure.brussels-martyrs-john-and-henry,figure,Documented,verified-direct,1,0,,0,0,0,1,2,0,7
+witt,witt.force.imperial-frame,force,Documented,verified-via-authority,4,1,3471 3484,1,1,0,1,0,0,7
+witt,witt.force.inheritance-refused,force,Documented,verified-via-authority,4,0,1789 1800 6695 6701,0,1,0,1,1,0,7
+witt,witt.force.print-as-medium,force,Widely Accepted,verified-via-authority,4,0,,0,2,1,2,0,0,7
+witt,witt.gravity.estate-office-and-calling,gravity,Documented,verified-via-authority,5,0,1789 1800 2159 2164 2176 2177 6863 6865,2,0,0,4,0,0,7
+witt,witt.gravity.two-governments,gravity,Documented,verified-via-authority,5,0,1281 1285,0,2,0,6,0,0,7
+witt,witt.term.both-kinds,term,Documented,verified-via-authority,4,4,,3,0,0,1,0,0,7
+witt,witt.term.chastity,term,Documented,verified-via-authority,4,4,,3,0,0,1,0,0,7
+witt,witt.term.comfort,term,Documented,verified-via-authority,7,7,,1,1,0,2,0,0,7
+witt,witt.term.faith,term,Documented,verified-via-authority,7,7,,4,0,0,1,0,0,7
+witt,witt.term.household,term,Documented,verified-via-authority,3,3,,1,2,0,1,0,0,7
+witt,witt.term.sacrament,term,Documented,verified-via-authority,6,4,,3,0,0,1,0,0,7
+witt,witt.term.the-devil,term,Documented,verified-via-authority,7,6,,1,1,0,0,0,1,7
+witt,witt.story.first-german-mass-sung,story,Widely Accepted,verified-direct,1,1,,0,1,0,7,0,0,6
+witt,witt.force.internal-radical-force,force,Documented,verified-via-authority,3,1,4701,1,0,0,1,0,0,6
+witt,witt.force.papal-force-initiating,force,Documented,verified-via-authority,4,2,1387 1388 2384 2390,0,0,0,2,0,0,6
+witt,witt.force.reformed-rival-by-absence,force,Inferential-Thin,verified-via-authority,2,0,,1,3,2,1,0,0,6
+witt,witt.force.territorial-princely-force,force,Documented,verified-via-authority,4,2,3471 3484 3535 3541,0,0,0,4,0,0,6
+witt,witt.force.the-turk,force,Documented,verified-direct,4,0,2959 2961 3133 3134 3504,0,1,0,0,4,0,6
+witt,witt.force.transmission-within-the-worlds-life,force,Documented,verified-via-authority,3,0,1093 1094,1,0,0,2,0,0,6
+witt,witt.gravity.must-and-free,gravity,Documented,verified-via-authority,4,0,4250 4296,3,0,0,0,0,0,6
+witt,witt.term.calling,term,Documented,verified-via-authority,4,4,,4,0,0,0,0,0,6
+witt,witt.term.christendom,term,Documented,verified-via-authority,6,6,,2,0,0,1,0,0,6
+witt,witt.term.fear-and-love-god,term,Documented,verified-via-authority,3,3,,0,1,0,3,0,0,6
+witt,witt.term.grace,term,Documented,verified-via-authority,6,6,,0,2,0,1,0,0,6
+witt,witt.term.insurrection,term,Documented,verified-via-authority,3,3,,0,1,0,4,0,0,6
+witt,witt.term.merit,term,Documented,verified-via-authority,5,5,,1,0,0,5,0,0,6
+witt,witt.term.must-and-free,term,Documented,verified-via-authority,6,6,,6,0,0,0,0,0,6
+witt,witt.term.pastor,term,Documented,verified-via-authority,6,6,,1,0,0,0,1,0,6
+witt,witt.term.repentance,term,Documented,verified-via-authority,6,5,,1,0,0,3,0,0,6
+witt,witt.term.the-keys,term,Documented,verified-via-authority,5,5,,0,1,0,2,0,0,6
+witt,witt.term.the-turk,term,Documented,verified-via-authority,5,4,,0,0,0,1,1,0,6
+witt,witt.demo.record-thinnest,demonstration,Contested,verified-via-authority,5,2,,0,0,0,1,2,0,6
+witt,witt.demo.the-way-in,demonstration,Widely Accepted,verified-direct,6,6,,3,0,1,1,0,0,6
+witt,witt.demo.true-priests-by-no-ordination,demonstration,Documented,verified-direct,3,2,,0,0,0,1,2,0,6
+witt,witt.dw.one-holy-church-forever,doctrinal_witness,Documented,verified-direct,2,1,,0,0,1,0,0,0,5
+witt,witt.story.household-catechism-lesson-typical-practice,story,Inferential-Thin,verified-direct,3,3,,0,0,3,0,1,0,5
+witt,witt.story.speratus-hymn-under-the-window,story,Inferential-Thin,verified-direct,1,1,,1,0,1,8,0,0,5
+witt,witt.force.parishes-state-as-reported,force,Contested,verified-via-authority,3,0,1978 3147 3150,1,1,0,3,0,0,5
+witt,witt.term.baptism,term,Documented,verified-via-authority,6,5,,2,0,0,0,0,0,5
+witt,witt.term.death,term,Documented,verified-via-authority,5,4,,2,0,0,0,0,0,5
+witt,witt.term.doctrines-of-men,term,Documented,verified-via-authority,6,6,,0,0,0,4,0,0,5
+witt,witt.term.fasting,term,Documented,verified-via-authority,5,5,,1,1,0,0,0,0,5
+witt,witt.term.justification,term,Documented,verified-via-authority,4,4,,0,2,0,0,0,0,5
+witt,witt.term.neighbor,term,Documented,verified-via-authority,5,5,,2,0,0,0,0,0,5
+witt,witt.term.office,term,Documented,verified-via-authority,4,4,,2,0,0,0,0,0,5
+witt,witt.term.prayer,term,Documented,verified-via-authority,7,7,,1,1,0,0,0,0,5
+witt,witt.term.satisfaction,term,Documented,verified-via-authority,3,3,,0,0,0,3,0,0,5
+witt,witt.term.scripture-against-tradition,term,Documented,verified-via-authority,6,5,,1,0,0,1,0,0,5
+witt,witt.term.sin,term,Documented,verified-via-authority,2,2,,0,0,0,3,0,0,5
+witt,witt.term.spiritual-and-temporal-estate,term,Documented,verified-via-authority,7,7,,1,0,0,1,0,0,5
+witt,witt.term.the-sword,term,Documented,verified-via-authority,4,4,,2,0,0,0,0,0,5
+witt,witt.demo.bread-and-cup,demonstration,Documented,verified-direct,4,3,,5,0,0,1,0,0,5
+witt,witt.demo.scripture-alone,demonstration,Documented,verified-direct,2,2,,2,0,0,3,0,0,5
+witt,witt.demo.women-own-words,demonstration,Contested,verified-direct,2,2,,0,0,0,0,4,0,5
+witt,witt.story.augsburg-before-cajetan,story,Widely Accepted,verified-direct,1,0,,0,0,0,3,0,0,4
+witt,witt.story.diet-of-augsburg-1530,story,Documented,verified-direct,1,1,,0,1,0,0,0,0,4
+witt,witt.story.return-and-the-eight-sermons,story,Documented,verified-direct,1,0,,0,0,0,3,0,0,4
+witt,witt.figure.johann-walter,figure,Widely Accepted,verified-direct,1,1,,0,0,0,1,0,0,4
+witt,witt.figure.katharina-von-bora,figure,Contested,verified-direct,1,1,,0,0,0,1,1,0,4
+witt,witt.gravity.bodily-presence,gravity,Documented,verified-via-authority,4,0,4075 4077 7143 7148 7185 7188,0,0,0,1,0,0,4
+witt,witt.gravity.embattled-christendom,gravity,Documented,verified-via-authority,5,1,3671 3705,0,0,0,0,0,0,4
+witt,witt.term.christ-alone,term,Documented,verified-via-authority,3,3,,0,0,0,1,0,0,4
+witt,witt.term.daily,term,Documented,verified-via-authority,2,2,,0,0,0,1,0,0,4
+witt,witt.term.free-will,term,Documented,verified-via-authority,4,4,,0,0,0,1,0,0,4
+witt,witt.term.hymn,term,Documented,verified-via-authority,8,8,,0,1,0,0,0,0,4
+witt,witt.term.perfection,term,Documented,verified-via-authority,3,3,,0,0,0,1,0,0,4
+witt,witt.term.saints,term,Documented,verified-via-authority,6,6,,1,0,0,0,0,0,4
+witt,witt.term.spiritual-geysterey,term,Documented,verified-via-authority,6,6,,0,1,0,0,0,0,4
+witt,witt.term.what-does-this-mean,term,Documented,verified-via-authority,2,2,,0,0,0,1,0,0,4
+witt,witt.demo.someone-like-me,demonstration,Widely Accepted,verified-direct,4,4,,2,0,0,1,0,0,4
+witt,witt.story.letter-to-albrecht-and-theses-circulation,story,Documented,verified-direct,1,0,,1,0,0,0,0,0,3
+witt,witt.figure.speratus,figure,Documented,verified-direct,1,0,,0,0,0,1,0,0,3
+witt,witt.force.confessional-territorial-transformation,force,Documented,verified-via-authority,4,0,,1,0,0,0,0,0,3
+witt,witt.term.congregation,term,Documented,verified-via-authority,7,7,,0,0,0,0,0,0,3
+witt,witt.term.given-for-you,term,Documented,verified-via-authority,4,4,,0,0,0,0,0,0,3
+witt,witt.term.gospel,term,Documented,verified-via-authority,6,5,,0,0,0,0,0,0,3
+witt,witt.term.letter-and-spirit,term,Documented,verified-via-authority,2,2,,0,0,0,0,0,0,3
+witt,witt.term.patience,term,Documented,verified-via-authority,4,4,,0,0,0,0,0,0,3
+witt,witt.term.pope-and-antichrist,term,Documented,verified-via-authority,8,6,,0,0,0,0,0,0,3
+witt,witt.term.sects-and-new-spirits,term,Documented,verified-via-authority,6,6,,0,0,0,0,0,0,3
+witt,witt.term.temptation,term,Documented,verified-via-authority,6,6,,0,0,0,0,0,0,3
+witt,witt.term.the-cross,term,Documented,verified-via-authority,3,2,,0,0,0,0,0,0,3
+witt,witt.term.vows,term,Documented,verified-via-authority,7,7,,0,0,0,0,0,0,3
+witt,witt.demo.who-held-authority,demonstration,Documented,verified-direct,5,5,,1,1,0,0,0,0,3
+witt,witt.story.composing-the-magnificat,story,Widely Accepted,verified-direct,1,0,,0,0,0,0,0,0,2
+witt,witt.story.household-and-kate-on-prayer,story,Contested,verified-direct,1,1,,1,0,0,0,0,0,2
+witt,witt.figure.luther,figure,Documented,verified-direct,8,0,,0,0,0,0,1,0,2
+witt,witt.figure.melanchthon,figure,Documented,verified-direct,1,0,,0,0,0,0,0,0,2
+witt,witt.force.imperial-force-ongoing,force,Documented,verified-via-authority,2,0,,0,0,0,0,0,0,2
+witt,witt.gravity.hearers-and-repeaters-of-words,gravity,Contested,verified-via-authority,4,0,1065 1087 3147 3150,0,0,0,1,0,0,2

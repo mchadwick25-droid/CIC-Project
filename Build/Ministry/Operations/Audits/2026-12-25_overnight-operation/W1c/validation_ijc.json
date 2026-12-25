@@ -1,0 +1,20 @@
+{
+ "world": "ijc",
+ "candidates": 15,
+ "baseline_findings": 51,
+ "overlay_findings": 61,
+ "new": {
+  "readability": [
+   "ijc.dw.original-sin-transmitted: positions[0] scores FRE 43.9, below the floor of 60"
+  ]
+ },
+ "cleared": {
+  "readability": [
+   "ijc.dw.original-sin-transmitted: positions[0] scores FK grade 14.6, above the ceiling of 10",
+   "ijc.dw.original-sin-transmitted: positions[0] scores FRE 20.4, below the floor of 60",
+   "ijc.dw.original-sin-transmitted: positions[1] scores FK grade 15.0, above the ceiling of 10",
+   "ijc.dw.original-sin-transmitted: positions[1] scores FRE 34.0, below the floor of 60"
+  ]
+ },
+ "expected_draft_status": 13
+}
