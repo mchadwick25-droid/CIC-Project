@@ -18,15 +18,20 @@ Proposed work for review. Nothing here is approved. Details: `findings.jsonl`, `
 |---|---|---|---|---|---|---|---|
 | ijc | admitted | 158 | 88 | 88 | 19 | 15 | 15 |
 | hal | admitted | 163 | 101 | 101 | 20 | 15 | 20 |
-| pahc | admitted | 151 | 102 | 69 | 10 | 12 | 15 |
-| rzg | admitted | 122 | 84 | 67 | 20 | 14 | 15 |
-| witt | admitted | 263 | 155 | 37 | 13 | 10 | 10 |
+| pahc | admitted | 151 | 102 | 88 | 10 | 13 | 16 |
+| rzg | admitted | 122 | 84 | 80 | 21 | 16 | 17 |
+| witt | admitted | 263 | 155 | about 60 | 13 | 10 | 10 |
 
-66 findings: 23 blocking, 37 major, 6 minor. 56 are new and 10 were already logged as open or partly known. "Records" includes quotes and sources, which were not screened. Candidate counts include new source records.
+69 findings: 23 blocking, 39 major, 7 minor. Ten were already logged as open, fully or in part; I found no earlier entry for the other 59. "Records" includes quotes and sources, which were not screened. Candidate counts include new source records.
 
 **Needs a decision before use**
 - The 1543 limit (`witt`) sits under an existing ruling. The candidate adds letters and does not describe the treatise.
 - `ijc.dw.baptism-threshold` needs the Confessions licence widened by one chapter (IX.6).
 - The two new records on the Jews, and the Servetus story, are new content, not corrections.
 
-**Limits.** No independent reviewer has read this. Candidates pass the free gates with no new defects except the expected draft status. Only passages named in the findings were opened. Records in the last column but one were not all checked line by line, so "read with judgment" does not mean verified. For `witt`, the terms, forces, gravities and stories were only skimmed for risky sentences.
+**Limits**
+- No independent reviewer has read these findings or candidates. The severity is my own judgment.
+- "Read with judgment" does not mean verified. Only the passages named in `findings.jsonl` and `examined-correct.jsonl` were opened.
+- In `witt`, most terms, forces and gravities were only scanned for risky sentences, so its low count does not show that it is cleaner.
+- Candidates add no new gate defects beyond the expected draft status. The gates do not test whether a claim is true.
+- Some linked records still carry a corrected claim: the world cores, facilitator briefs and compiled site text. The findings name the ones I saw under `dependencies`.

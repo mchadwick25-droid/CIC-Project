@@ -32,6 +32,19 @@ FINDINGS = [
       "Same file 8011-8019 (Letter XXXIX): the Jews 'are being made ready for the advent of antichrist'.",
       "He wrote this to answer critics who blamed him for learning from a Jew, so some of it is self-defence. He praised his teachers' learning elsewhere.",
       dep="Needs the new source record hal.source.jerome-ep84 (candidate supplied). hal.story.translating-a-book should point to it."),
+    f("rzg.term.sola-scriptura", "Neither city borrowed the other's own method. Both arrived, independently, at the same governing principle.",
+      "The same invented contrast as in rzg.gravity.scripture-sole-authority-disputation-catechesis. Geneva held public disputations on Scripture in 1534 and 1535.", "invented synthesis", "major",
+      "cic/texts/kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt", "28370-28395", "le regime de l'Église dépendre de la seulle parole de Dieu",
+      dep="rzg.source.kidd-documents-geneva-1534-1535"),
+    f("rzg.term.consistory", "Our sources do not show real cases, or what a summons before it involved.",
+      "Contradicted by this world's own story of Philibert Berthelier. The term also sets the elders against 'the magistrate' without saying that the elders were council members.",
+      "contradiction between records; missing evidence", "major", "cic/texts/calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871.txt", "1957-1976",
+      "jl seroit bon den eslire deux du conseil estroict", "records/rzg/story/rzg.story.berthelier-and-the-supper.md; records/rzg/honest_limit/rzg.limit.consistory-case-narrative.md.",
+      "It is one case, told by one party."),
+    f("pahc.force.state-pressure", "But it came near enough that a member built some real part of their emotional life around it.",
+      "No source says what ordinary members felt. The sentence states an inner life as fact, in a field headed 'the community's own experience', with no hedge.",
+      "invented inner life", "major", "", "", "", "pahc.limit.ordinary-majority says that ordinary members left no words.", "Pliny's letter shows the danger itself.",
+      wording="Remove the sentence and say what is not told.", status="candidate_prepared"),
     f("witt.force.reformed-rival-by-absence", "neither Zwingli nor Marburg appears in any of them ... this library does not hold a copy",
       "Out of date. The Marburg Articles and the reports of the meeting are in the Library (Weimar edition 30/3), as witt.source.marburg-articles, witt.limit.record-thinnest and OG-103 say. 'Sacramentarians ... exactly once' also contradicts record-thinnest, which says the word is in more than one of Luther's letters. The record is analytic, so the voice does not speak it.",
       "false statement about the Library; contradiction between records", "major", "cic/texts/luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt", "7649; 11161", "",
@@ -85,6 +98,20 @@ _E84 = {"id": "hal.source.jerome-ep84", "world_id": "hieronymian-ascetic-literar
         "kind": "vendored", "rights_status": PD, "attribution_status": "attributed", "discovery_channel": "overnight claim check, 2026-12-25", "external_ids": {"ccel_volume": "npnf206"}}
 
 CANDIDATES = {
+    "rzg.term.sola-scriptura": {
+        "edits": [("senses", "At Zurich, it took the shape of public disputation. At Geneva, it took the shape of sustained, systematic instruction - doctrine built book upon book, catechism taught to the whole population. Neither city borrowed the other's own method. Both arrived, independently, at the same governing principle.",
+                   "At Zurich, it took the shape of public disputation. Geneva held public disputations too, in 1534 and 1535, before Calvin came. After him it took the shape of sustained, systematic instruction - doctrine built book upon book, catechism taught to the whole population.")],
+        "sources": [src("rzg.source.kidd-documents-geneva-1534-1535", "Nos. 254 and 260 (file lines 28143-28146, 28370-28395)")]},
+    "rzg.term.consistory": {
+        "edits": [
+            ("senses", "seniors selected from our own people to unite with the pastors in pronouncing censures and exercising discipline.",
+             "seniors who joined the pastors in pronouncing censures and exercising discipline. The elders were drawn from the city's three councils, so the Consistory was never wholly apart from the city's government."),
+            ("senses", "Our sources do not show real cases, or what a summons before it involved. They cannot support a vivid, specific picture of that daily work.",
+             "We can tell you one case, Philibert Berthelier's, as Calvin told it. It reached the Council, and it does not show what an ordinary summons was like."),
+        ],
+        "sources": [src("rzg.source.ecclesiastical-ordinances-1541", "the third order, of elders (cic/texts/calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871.txt, lines 1945-1976)")]},
+    "pahc.force.state-pressure": {
+        "edits": [("description", "But it came near enough that a member built some real part of their emotional life around it.", "What living under that danger did to an ordinary member, no text of ours says.")]},
     "hal.source.jerome-ep84": {"new": _E84, "body": "Contents opened at section 3 (file lines 18990-19070).\n"},
     "pahc.witness.what-we-said-of-the-jews": {"new": _P},
     "hal.dw.what-jerome-said-of-the-jews": {"new": _H},

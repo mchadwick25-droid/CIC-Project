@@ -1,9 +1,9 @@
 {
  "world": "pahc",
- "candidates": 15,
+ "candidates": 16,
  "baseline_findings": 44,
- "overlay_findings": 54,
+ "overlay_findings": 55,
  "new": {},
  "cleared": {},
- "expected_draft_status": 10
+ "expected_draft_status": 11
 }

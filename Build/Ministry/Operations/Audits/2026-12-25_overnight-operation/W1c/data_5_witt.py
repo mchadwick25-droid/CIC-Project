@@ -31,7 +31,7 @@ FINDINGS = [
       "Leaves out the strongest passage: Luther's own report as a visitor. The record cites only the Large Catechism's preface and a sermon.",
       "missing evidence that changes the meaning", "major", BC, "18435-18450", _VIS, dep=_VDEP, known_or_new="known"),
     f("witt.force.parishes-state-as-reported", "the Small Catechism's own 1529 preface, none of which is held in this library",
-      "False: it is in the Book of Concord volume (Jacobs, 1911). The divergence note says the same.", "false statement about the Library", "major", BC, "18425-18475", _VIS,
+      "False: it is in the Book of Concord volume (Jacobs, 1911). The divergence note says the same. The record is analytic, so the voice does not speak it.", "false statement about the Library", "minor", BC, "18425-18475", _VIS,
       dep=_VDEP, known_or_new="known"),
     f("witt.limit.1543-treatise-not-held", "Our founder wrote a treatise against the Jews in 1543. ... We name that treatise. We do not quote it, and we do not describe its argument.",
       "True as far as it goes, but the answer gives a visitor nothing of what Luther said about Jews, and that can be shown from a source this world already uses. In February 1546, days before his death, he wrote to his wife that he 'must endeavour to banish the Jews' and would speak about them from the pulpit. In 1545 he warned an elector against their 'tricks'.",

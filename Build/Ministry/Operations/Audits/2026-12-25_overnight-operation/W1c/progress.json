@@ -1,35 +1,36 @@
 {
  "workstream": "W1c",
- "updated_utc": "2026-12-25T06:10Z",
+ "updated_utc": "2026-12-25T06:11Z",
  "done": [
-  "screening",
+  "screening of all five worlds",
   "ijc and hal read in full",
-  "pahc, rzg and witt: doctrinal, contested, demonstration, story and limit records",
-  "candidate records and gate checks",
+  "pahc and rzg read except some terms",
+  "witt doctrinal, contested, demonstration, limit and figure records, and selected terms and stories",
+  "candidate records with gate checks",
   "source passages re-matched to their cited lines"
  ],
- "in_progress": [
-  "third pass: pahc forces and gravities, rzg terms, witt terms and stories"
- ],
+ "in_progress": [],
  "remaining": [
-  "witt gravities and forces beyond a skim"
+  "witt: most terms, forces and gravities, scanned only",
+  "pahc terms, scanned only",
+  "linked world cores, facilitator briefs and site text"
  ],
  "blockers": [],
  "counts": {
   "screened": 530,
-  "findings": 66,
+  "findings": 69,
   "findings_by_status": {
-   "candidate_prepared": 63,
+   "candidate_prepared": 66,
    "examined": 1,
    "source_verified": 1,
    "unresolved": 1
   },
   "findings_by_severity": {
    "blocking": 23,
-   "major": 37,
-   "minor": 6
+   "major": 39,
+   "minor": 7
   },
-  "candidate_files": 75,
+  "candidate_files": 78,
   "examined_correct": 29
  },
  "paths": [
