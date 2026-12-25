@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The letter is signed by Jonas Michaëlius, writing in Christ to the man he addresses.",
+   "statement": "The letter is signed by Jonas Michaëlius, as Smoutius's servant in Christ.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -189,7 +189,7 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "He had promised to write to Rudolphus Petri, Johannes Sylvius and Cloppenburg , who share a charge with Smoutius, and asks him to greet them. The scan damages the words naming the charge.",
+   "statement": "He had promised to write to Rudolphus Petri, Johannes Sylvius and Cloppenburg, who share oversight of the region with Smoutius, and asks him to greet them. The scan damages the words naming the charge.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -257,6 +257,39 @@
      "words": "te  zijn  (trruggekeeid"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "A cleaner printing of the same letter, in Dutch and English side by side, is held in the Ecclesiastical Records of New York, volume 1 (1901). It helps where this scan fails.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "new-york-state-historian_ecclesiastical-records-state-of-new-york-v1_1901.txt",
+     "line": 4932,
+     "words": "Jonas Michaelius, Eirst Minister of Manhattan"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Versteeg's 1904 book prints another letter by Michaëlius from Manhattan, dated 8 August 1628, to Joannes Foreest. Versteeg calls this one to Smoutius his only other existing letter.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "versteeg_manhattan-in-1628-michaelius-letter-nld-eng_1904.txt",
+     "line": 285,
+     "words": "this 8th of August, anno 1628"
+    },
+    {
+     "file": "versteeg_manhattan-in-1628-michaelius-letter-nld-eng_1904.txt",
+     "line": 382,
+     "words": "his only other existing letter, written on"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -298,7 +331,7 @@
     "C7.S2"
    ],
    "establishes": "A congregation with two elders, one to be replaced next year from a double nomination; the first Lord's Supper, admission by profession, certificate or others' testimony; Supper every four months for now.",
-   "limit": "One new congregation's arrangements, as its minister reports them in its first months. The communicant figure is damaged in the scan."
+   "limit": "One new congregation's arrangements, as its minister reports them in its first months. The communicant figure is damaged in this scan; the 1901 English printing reads \"fully fifty\"."
   },
   {
    "id": "p3",
@@ -316,7 +349,7 @@
    "questions": [
     "C12.S2"
    ],
-   "establishes": "The Supper is also given in French with a sermon he reads from writing. He wants church matters and civil matters kept distinct, though the few council members have held civil office.",
+   "establishes": "The Supper is also given in French, with a sermon he reads from writing. He wants church matters and civil matters kept distinct, though everyone else on the small church council also holds civil office.",
    "limit": "His own arrangements and hopes in one small settlement; not a statement of general Reformed practice."
   },
   {
@@ -335,7 +368,7 @@
    "questions": [
     "C11.S8"
    ],
-   "establishes": "He calls them wild and devilish, says they serve the devil and a spirit they call Menetto, disputes reports that they are teachable, and says their language is very hard to learn.",
+   "establishes": "He calls them wild and devilish, says they serve only the devil, the spirit they call Menetto, disputes reports that they are teachable, and says their language is very hard to learn.",
    "limit": "A newcomer's hostile judgement after a few months. It is evidence of his attitude, and no reliable account of the people or their religion."
   },
   {
@@ -376,7 +409,7 @@
     "C12.S1"
    ],
    "establishes": "With two small daughters he finds no maidservants; he speaks of the enslaved Angolan women with contempt; promised land has not come and rations are hard and monotonous.",
-   "limit": "One household's complaint. The words about the enslaved women are his prejudice; the lines say nothing of their side."
+   "limit": "One household's complaint. The words about the enslaved women are his prejudice, and this is his side only."
   },
   {
    "id": "p7",

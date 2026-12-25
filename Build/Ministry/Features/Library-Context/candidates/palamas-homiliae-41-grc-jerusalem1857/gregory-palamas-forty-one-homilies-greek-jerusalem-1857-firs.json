@@ -1,0 +1,322 @@
+{
+ "schema_version": 1,
+ "work_key": "palamas-homiliae-41-grc-jerusalem1857/gregory-palamas-forty-one-homilies-greek-jerusalem-1857-firs",
+ "file": "palamas_homiliae-41-grc_jerusalem1857.txt",
+ "title": "Forty-one homilies of Gregory Palamas (Greek, Jerusalem 1857)",
+ "row_ids": [
+  "palamas_homiliae-41-grc_jerusalem1857--gregory-palamas-forty-one-homilies-greek-jerusalem-1857"
+ ],
+ "work_lines": [
+  11642,
+  32960
+ ],
+ "in_brief": "Forty-one Greek homilies of Gregory Palamas, archbishop of Thessalonica, printed at Jerusalem in 1857 from a manuscript. They cover feasts, fasting, giving, peace, sudden death and the Transfiguration light. The editor is a strong admirer.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names these as homilies of Gregory Palamas, archbishop of Thessalonica.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88,
+     "words": "ἈΡΧΙΕΠΙΣΚΟΠΟΥ ΘΕΣΣΑΛΟΝΙΚΗΣ TOY WAAAMA"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Forty-one homilies, many headed for a Sunday or feast, with others on fasting, faith, peace and times of public trouble.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11642,
+     "words": "OMIATAL ΤΕΣΣΑΡΆΚΟΝΤΑ MIA."
+    },
+    {
+     "line": 11648,
+     "words": "Περὶ τῆς πρὸς ἀλλήλους εἰρήνης."
+    },
+    {
+     "line": 18131,
+     "words": "Εἰς τὸν Εὐαγγελισμὸν τῆς πανυπεράγνου δεσποίνης ἡμῶν"
+    },
+    {
+     "line": 31122,
+     "words": "Pybeion ἐν λιτῇ, γενομένη διὰ τὴν ἀήθη χαὶ ἀθρόαν"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The editor says Palamas once taught only the Thessalonians entrusted to him; one homily calls Paul's Thessalonian readers the hearers' ancestors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1205,
+     "words": "περ πάλαι Θεσσαλογιχεῖς μόνους, οὺς ποιμαίνειν"
+    },
+    {
+     "line": 18016,
+     "words": "νιχεῦσι γράφων τοῖς ὑμῶν πάντως προγόνοις"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The first homily is headed as given on the third day after his arrival in Thessalonica, and addresses bitter strife among the city's people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11651,
+     "words": "ηθεῖσα μετὰ τρέτηγν ἡμέραν τῆς πρὸς"
+    },
+    {
+     "line": 11743,
+     "words": "τὴν πόλιν οἰχοῦντες ταύτην; Τίνες χαθ᾽ ὧν"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "On the Transfiguration Palamas takes a side in a live dispute, against those he calls enemies of the light.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28739,
+     "words": "πολύς ἐςτ νῦν ἀγὼν τοῖς τοῦ φωτὸς"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The 1857 editor writes as a warm defender of Palamas, calling Barlaam a falsely named monk whose heresy Palamas fought.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 239,
+     "words": "Βαρλαὰμ, τοῦ ψευδωνύμου μοναχοῦ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The homilies are printed here in Greek.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11648,
+     "words": "Περὶ τῆς πρὸς ἀλλήλους εἰρήνης"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Printed at Jerusalem by the Press of the Holy Sepulchre in 1857, at the order of Patriarch Cyril, with prolegomena and two earlier panegyrics of Palamas.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Press of the Holy Sepulchre"
+    },
+    {
+     "line": 1146,
+     "words": "Κυρίλλος οὗτος ὁ τὸν Δοσιθέου"
+    },
+    {
+     "line": 99,
+     "words": "ΦΙΛΟΘΕΟΥ͂ Ml NEIAOY"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editor says these homilies now first appear from a manuscript in the Holy Sepulchre's library at Constantinople, copied by a hieromonk Nikodemos.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1170,
+     "words": "πρῶτον νῦν εἰς φῶς"
+    },
+    {
+     "line": 1176,
+     "words": "Κωνσταντινουπόλει ᾿Αγιοταφιτιχὴν σωζομέγου"
+    },
+    {
+     "line": 1198,
+     "words": "Τὸ χειρόγραφον τοῦτο ἐπὶ χάρτου"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The copyist's note, quoted by the editor, dates the manuscript to year 7071 from creation, in the sixth indiction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1267,
+     "words": "πταχισχιλιοστῷ ἑδδομηχοστῷ πρώτῳ ἔτει ἐγράφη"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The prolegomena list ten homilies of Palamas printed in Moscow in 1776 by Matthaei, so check before calling any single homily first printed here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1132,
+     "words": "δέκα δμιλίαι ἐν Μόσχα 1776"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "homily headings and the prolegomena, lines 137-1375 and the sampled homilies"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A new shepherd calls a divided city to peace",
+   "ref": "Homily 1",
+   "lines": [
+    11642,
+    11995
+   ],
+   "anchor": {
+    "line": 11648,
+    "words": "Περὶ τῆς πρὸς ἀλλήλους εἰρήνης"
+   },
+   "speaker": "Palamas preaching to Thessalonians",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He describes neighbours attacking and plundering one another, blames shared sin for driving out love, and urges forgiveness and refusal to return evil for evil.",
+   "limit": "A preacher's picture of one city's strife, without naming the factions. It does not tell who was at fault or how it ended."
+  },
+  {
+   "id": "p2",
+   "label": "Believing God and believing in God",
+   "ref": "Homily 8",
+   "lines": [
+    15088,
+    15520
+   ],
+   "anchor": {
+    "line": 15388,
+    "words": "πίστις χωρὶς τῶν ἔργων νεχρὰ xat ἀσύστατος"
+   },
+   "speaker": "Palamas preaching in the fast",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "He distinguishes trusting God's promises from thinking rightly about him, and says faith without works is dead and works without faith are useless.",
+   "limit": "One homily's teaching. Its closing attack on unnamed opponents of his time gives their view only to reject it."
+  },
+  {
+   "id": "p3",
+   "label": "Not sharing is condemned, not only robbery",
+   "ref": "Homily 13, fifth Sunday of the Fast",
+   "lines": [
+    17712,
+    18108
+   ],
+   "anchor": {
+    "line": 17977,
+    "words": "χοινὰ γὰρ ἐχ χοινῶν ταμείων"
+   },
+   "speaker": "Palamas preaching to Thessalonians",
+   "questions": [
+    "C10.S2",
+    "C10.S1",
+    "C10.S4"
+   ],
+   "establishes": "He says the condemned are punished for failing to share, that created goods come from a common store, and urges mercy joined to fasting.",
+   "limit": "Moral preaching in a fast season. It shows what was urged, not how hearers gave."
+  },
+  {
+   "id": "p4",
+   "label": "The light of the Transfiguration is uncreated",
+   "ref": "Homily 34",
+   "lines": [
+    28676,
+    29222
+   ],
+   "anchor": {
+    "line": 28739,
+    "words": "πολύς ἐςτ νῦν ἀγὼν τοῖς"
+   },
+   "speaker": "Palamas preaching on the feast of the Transfiguration",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "He says the light was divine and uncreated, seen by the disciples' eyes as the Spirit changed them, and that prayer and purity bring people toward it.",
+   "limit": "Palamas's side of a sharp dispute. His opponents' position appears only as he describes and rejects it.",
+   "read_with": "Read with Homily 35, which says the uncreated light is not God's essence."
+  },
+  {
+   "id": "p5",
+   "label": "Baptism alone does not save",
+   "ref": "Homily 38, first resurrection gospel",
+   "lines": [
+    30715,
+    31116
+   ],
+   "anchor": {
+    "line": 30919,
+    "words": "ὥστε οὐχ ἀρχεῖ τὸ βάπτισμα μόνον"
+   },
+   "speaker": "Palamas preaching",
+   "questions": [
+    "C4.S5",
+    "C4.S1"
+   ],
+   "establishes": "He teaches that the baptised must keep all Christ's commandments, recover lapses by repentance, and may not rest on baptism without works.",
+   "limit": "One preacher's account of the Christian duty after baptism. It does not survey other views."
+  },
+  {
+   "id": "p6",
+   "label": "Preaching during a sudden wave of deaths",
+   "ref": "Homily 39, at a litany",
+   "lines": [
+    31119,
+    31530
+   ],
+   "anchor": {
+    "line": 31358,
+    "words": "πλεονεχτῆσαν γὰρ ἕν"
+   },
+   "speaker": "Palamas preaching at a litany",
+   "questions": [
+    "C14.S1",
+    "C12.S4"
+   ],
+   "establishes": "He calls the deaths God's just discipline for unrepented sin, compares excess of blood in the body with greed in the soul, and calls for repentance like Nineveh's.",
+   "limit": "One preacher's religious reading of sudden mass death. His remark about excess blood does not by itself identify the disease."
+  }
+ ]
+}

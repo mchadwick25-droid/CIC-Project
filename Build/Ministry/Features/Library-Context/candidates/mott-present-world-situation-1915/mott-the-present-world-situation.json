@@ -1,0 +1,390 @@
+{
+ "schema_version": 1,
+ "work_key": "mott-present-world-situation-1915/mott-the-present-world-situation",
+ "file": "mott_present-world-situation_1915.txt",
+ "title": "Mott, The Present World Situation (1915)",
+ "row_ids": [
+  "mott_present-world-situation_1915--mott-the-present-world-situation"
+ ],
+ "work_lines": [
+  104,
+  7014
+ ],
+ "in_brief": "John R. Mott argues that unmatched openings and dangers call the Church to wiser, more united and more spiritual missions, and condemns harm done by Western nations. It is a missionary leader's case, written before the War, with a preface dated December 1914.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "John R. Mott wrote the book; the preface is signed with his name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 181,
+     "words": "JOHN R. MOTT. December, 1914."
+    },
+    {
+     "line": 83,
+     "words": "JOHN R MOTT"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The preface is dated December 1914. Mott says the book was written, as it now stands, before the War broke out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 121,
+     "words": "Before the War broke out the book was written just as it now appears"
+    },
+    {
+     "line": 181,
+     "words": "JOHN R. MOTT. December, 1914."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Five chapters were lectures given in April 1914 under Andover Theological Seminary; another was a January 1914 convention address in Kansas City; another came from the International Review of Missions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 170,
+     "words": "five of the chapters of this book were given as lectures in April, 1914"
+    },
+    {
+     "line": 174,
+     "words": "Chapter II is an address deliv ered in January, 1914"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It speaks to Christians in Western lands, urging that Western Christians see the moment as their best and only opportunity.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 619,
+     "words": "The Christians now living in Western lands should have a"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is an argument for a missionary programme: statesmanship, Christianising the West's influence, unity, and spiritual emphasis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 106,
+     "words": "The object of this book is to show that"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The book is written in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 106,
+     "words": "The object of this book is to show that"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "The held title page shows publication in New York by the Student Volunteer Movement for Foreign Missions, 1915. The copyright line says 1914.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 87,
+     "words": "STUDENT VOLUNTEER MOVEMENT"
+    },
+    {
+     "line": 96,
+     "words": "COPYRIGHT, 1914"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Mott writes as a committed advocate of spreading Christianity, holding that only Christianity in its purest form can meet the world's dangers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 455,
+     "words": "program which can meet all the alarming"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "He speaks as a participant: he presided over twenty-one conferences of leaders in Asia in the name of the Edinburgh Continuation Committee.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4940,
+     "words": "name of the Continuation Committee I pre sided"
+    },
+    {
+     "line": 4389,
+     "words": "creation at the Edinburgh Conference of the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "For the openness of educated people to Christianity, Chapter II relies on his own experiences and impressions from recent journeys in the Near and Far East.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 653,
+     "words": "I con fine myself to relating certain experiences"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "He says the central aim is to present the living Christ and make Christianity indigenous, not to spread Western commerce, political power or culture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5785,
+     "words": "The aim of Christian missions is not the ex pansion of commerce"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "He condemns Western wrongs against other peoples, including exploitation, opium and liquor, and says so-called Christian nations bear responsibility.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3244,
+     "words": "for drugging China with opium"
+    },
+    {
+     "line": 3179,
+     "words": "What a record against the fair name"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "His wording ranks peoples, speaking of backward and uncivilised races and more advanced nations. Quote it as the language of its time and author.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2814,
+     "words": "the backward and uncivil ized races"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held text is raw scan output with words split across lines and running page headings inside sentences. Check the page image before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 106,
+     "words": "The object of this book is to show that"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "The preface, added after the War began, says the War shows how unchristian much so-called Christian civilisation is, and makes cooperation and unity among Christians essential.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 139,
+     "words": "What a colossal exhibition"
+    },
+    {
+     "line": 151,
+     "words": "If such a policy were admittedly"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Mott claims that recent missions in Asia and Africa have had more striking results than even early Christianity. This is an advocate's own judgement, given to urge haste.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 591,
+     "words": "have been those of the recent past"
+    },
+    {
+     "line": 608,
+     "words": "five years. The Christians of the West must"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A new world situation: opportunity and danger",
+   "ref": "Chapter I",
+   "lines": [
+    229,
+    511
+   ],
+   "anchor": {
+    "line": 455,
+    "words": "program which can meet all the alarming"
+   },
+   "speaker": "John R. Mott",
+   "questions": [],
+   "establishes": "Mott describes unprecedented openings and dangers from closer contact of races and nations. He finds segregation, amalgamation, military domination and education alone no remedy, and offers Christianity as the answer.",
+   "limit": "A missionary leader's reading of 1914; its hopes and forecasts are his own."
+  },
+  {
+   "id": "p2",
+   "label": "The danger of syncretism",
+   "ref": "Chapter I, on urgency",
+   "lines": [
+    564,
+    580
+   ],
+   "anchor": {
+    "line": 567,
+    "words": "This would seek to combine certain truths"
+   },
+   "speaker": "John R. Mott",
+   "questions": [
+    "C11.S8"
+   ],
+   "establishes": "Mott rejects blending Christian truths with ideas from other religions while dropping what is superhuman in Christianity. He says this leaves out Christianity itself, and is harder to overcome than those religions.",
+   "limit": "His judgement, argued in a few sentences; the people who held such views do not speak here."
+  },
+  {
+   "id": "p3",
+   "label": "Evangelistic lectures to Muslim students in Cairo",
+   "ref": "Chapter II",
+   "lines": [
+    1076,
+    1153
+   ],
+   "anchor": {
+    "line": 1116,
+    "words": "Day after day I sought to set forth"
+   },
+   "speaker": "John R. Mott",
+   "questions": [
+    "C11.S6",
+    "C11.S4"
+   ],
+   "establishes": "Mott says he set out Christ without attacking Islam, then invited students who would like to believe in Christ's deity, if they honestly could, to meet him. He found the hall filled.",
+   "limit": "His own report of his own meetings; no student's account is given."
+  },
+  {
+   "id": "p4",
+   "label": "The harm done by Western nations",
+   "ref": "Chapter IV",
+   "lines": [
+    3034,
+    3293
+   ],
+   "anchor": {
+    "line": 3244,
+    "words": "for drugging China with opium"
+   },
+   "speaker": "John R. Mott",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He lists exploitation, the Congo and Putumayo abuses, immoral traders and soldiers, opium, cigarettes and liquor as harms that hinder Christianity.",
+   "limit": "An insider's criticism made for a missionary purpose; figures and reports are as he gives them."
+  },
+  {
+   "id": "p5",
+   "label": "Why Christians must unite",
+   "ref": "Chapter VI",
+   "lines": [
+    4286,
+    4512
+   ],
+   "anchor": {
+    "line": 4429,
+    "words": "The unity for which Christ prayed is essen"
+   },
+   "speaker": "John R. Mott",
+   "questions": [],
+   "establishes": "Mott reports growing cooperation in mission fields, and argues that division breeds unbelief and that many Western denominational differences should not be transplanted.",
+   "limit": "A Protestant missionary argument about cooperation; it does not settle which church is true."
+  },
+  {
+   "id": "p6",
+   "label": "The aim of missions",
+   "ref": "Chapter VIII",
+   "lines": [
+    5739,
+    5904
+   ],
+   "anchor": {
+    "line": 5785,
+    "words": "The aim of Christian missions is not the ex pansion of commerce"
+   },
+   "speaker": "John R. Mott",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "The central aim is to bring the living Christ to people so that Christianity becomes indigenous; schools, hospitals and social service are means, not the end.",
+   "limit": "A statement of what missions should aim at; it does not show how they were carried out."
+  },
+  {
+   "id": "p7",
+   "label": "Intercessory prayer and doubt",
+   "ref": "Chapter VIII",
+   "lines": [
+    6457,
+    6632
+   ],
+   "anchor": {
+    "line": 6504,
+    "words": "At times in my own life I have had grave doubts"
+   },
+   "speaker": "John R. Mott",
+   "questions": [
+    "C7.S3",
+    "C14.S4"
+   ],
+   "establishes": "Mott calls intercession the means of releasing God's power, admits past doubts about it, and says practising it and Christ's own praying helped him.",
+   "limit": "One man's counsel and experience."
+  }
+ ]
+}

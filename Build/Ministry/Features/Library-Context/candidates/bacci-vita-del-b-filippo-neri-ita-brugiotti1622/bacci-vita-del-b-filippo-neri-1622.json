@@ -1,0 +1,400 @@
+{
+ "schema_version": 1,
+ "work_key": "bacci-vita-del-b-filippo-neri-ita-brugiotti1622/bacci-vita-del-b-filippo-neri-1622",
+ "file": "bacci_vita-del-b-filippo-neri-ita_brugiotti1622.txt",
+ "title": "Bacci, Life of the Blessed Philip Neri (Italian, Rome, 1622)",
+ "row_ids": [
+  "bacci_vita-del-b-filippo-neri-ita_brugiotti1622--bacci-vita-del-b-filippo-neri-1622"
+ ],
+ "work_lines": [
+  76,
+  21570
+ ],
+ "in_brief": "An Italian Life of Philip Neri, founder of the Roman Oratory, by Pietro Iacomo Bacci, a priest of his Congregation, printed in Rome in 1622. It says it is gathered from the canonization inquiries. It tells his life, virtues, gifts, death and miracles, and praises him throughout.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Pietro Iacomo Bacci of Arezzo, a priest of the same Congregation of the Oratory that Philip founded.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91,
+     "words": "DA PIETRO IACOMO BACCI ARETINO"
+    },
+    {
+     "line": 92,
+     "words": "Prete della medefima Congrcgatione"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page gives the year 1622.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98,
+     "words": "M. DC. XXII."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "This printing was issued in Rome by Andrea Brugiotti, from the press of Pietro Discepolo, with the superiors' licence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98,
+     "words": "ApprefTo Andrea Brugiotti"
+    },
+    {
+     "line": 100,
+     "words": "Nella Stamperia di Pietro Difcepolo"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The Life is written in Italian. The scan's text is rough: it prints the old long s as f and has many misread letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 554,
+     "words": "A C Q_V E Filippo nella Città"
+    },
+    {
+     "line": 9,
+     "words": "OCR fair, long-s."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a saint's Life in books: his life, his virtues, his gifts from God, his death, and miracles worked in life and after death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 348,
+     "words": "De’ doni conceduti"
+    },
+    {
+     "line": 405,
+     "words": "Della morte di Filippo"
+    },
+    {
+     "line": 440,
+     "words": "Miracoli in vita"
+    },
+    {
+     "line": 475,
+     "words": "Miracoli dopo morte"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The title says the Life is gathered from the proceedings made for Philip's canonization.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88,
+     "words": "Raccolta da' Proceffi fatti per la lua"
+    },
+    {
+     "line": 89,
+     "words": "Canonizationo"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Bacci's text reports an earlier Life by Antonio Gallonio, in Latin and Italian, printed with Pope Clement's privilege, which that pope had read to him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14243,
+     "words": "Cinque anni dopo fi flampò con priuilegio"
+    },
+    {
+     "line": 14245,
+     "words": "lingua latina , e volgare cópofta dai"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The dedication is from the Congregation of the Oratory to Pope Gregory XV. It says the Life is published for the consolation and spiritual profit of many.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "-LA CONGR.EGATIONE'"
+    },
+    {
+     "line": 167,
+     "words": "COn ^ atIor e » e Spiritual"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The dedication recalls that Gregory, as an auditor of the Rota, helped form Philip's process. As pope he sent the cause on; Bacci says Philip's sanctity was declared sufficiently proved that November, 1621.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 183,
+     "words": "oltre alle fatiche fatte mentr era Auditor di"
+    },
+    {
+     "line": 184,
+     "words": "Ruota, in formar il procefTo per quell"
+    },
+    {
+     "line": 14329,
+     "words": "la quale alli tredici di"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It is an insider's account that honours its subject: a member of Philip's own Congregation writes of a man already declared blessed, whose sainthood the Congregation was still seeking.",
+   "basis": "inference",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "Prete della medefima Congrcgatione"
+    },
+    {
+     "line": 14309,
+     "words": "con autorità Apoftolica Filippo nel numero de’Bcati"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "By the Life's own account, more than three hundred and fifty witnesses testified in the later processes to Philip's holiness, among them many cardinals and prelates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14300,
+     "words": "Fatti li proceffi"
+    },
+    {
+     "line": 14301,
+     "words": "più di trecento cinquanta"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Much of the book reports wonders: healings, visions, appearances and deliverances. These reach us as testimony and as the author's telling, gathered in a case for sainthood.",
+   "basis": "inference",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 11342,
+     "words": "Libera molti ofiefsi dal Demonio"
+    },
+    {
+     "line": 14369,
+     "words": "PARTE PRIMA."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Bacci says the first process, begun soon after Philip's death with Pope Clement's leave, was placed in original in the Vatican Library by Cardinal Baronius as proof of Philip's sanctity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14218,
+     "words": "Quindi parimente poco dopo la morte"
+    },
+    {
+     "line": 14236,
+     "words": "fero riceuere , & efaminare"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The daily talks and evening prayer of the Oratory",
+   "ref": "Book I, ch. 14, nn. 4-6",
+   "lines": [
+    3790,
+    3915
+   ],
+   "anchor": {
+    "line": 3805,
+    "words": "fi facelfero quattro"
+   },
+   "speaker": "Bacci, the author",
+   "questions": [
+    "C7.S4",
+    "C7.S3"
+   ],
+   "establishes": "How the Oratory's exercises ran: a reading in the vernacular, four half-hour talks in plain style, sung praise, lives of saints, and nightly prayer open to all.",
+   "limit": "Describes one community in Rome as its own member presents it; not parish worship in general."
+  },
+  {
+   "id": "p2",
+   "label": "Philip's teaching on how to pray",
+   "ref": "Book II, ch. 2, n. 6",
+   "lines": [
+    5437,
+    5492
+   ],
+   "anchor": {
+    "line": 5446,
+    "words": "per imparare à far’ oratione"
+   },
+   "speaker": "Bacci, reporting Philip's sayings",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Sayings on learning to pray: knowing oneself unworthy, self-denial first, persisting when God delays, and what to do in spiritual dryness.",
+   "limit": "Bacci says most of these sayings are common ones, from Bernard, Cassian and others, that Philip used often."
+  },
+  {
+   "id": "p3",
+   "label": "Relief from anguish and scruples",
+   "ref": "Book II, ch. 3, nn. 19-22",
+   "lines": [
+    6228,
+    6355
+   ],
+   "anchor": {
+    "line": 6345,
+    "words": "e fcrupoli ; come in effetto"
+   },
+   "speaker": "Bacci, with cardinals' testimony quoted",
+   "questions": [
+    "C14.S8"
+   ],
+   "establishes": "Stories of people in distress, despair or scruples who found relief through Philip's confessing, praying, laying on of hands and gentle manner.",
+   "limit": "Devotional testimony gathered for a canonization case; it shows how such relief was understood, not a method proven to work."
+  },
+  {
+   "id": "p4",
+   "label": "Staying in one's calling; counsel to married people and women",
+   "ref": "Book III, ch. 6, closing sections",
+   "lines": [
+    11289,
+    11339
+   ],
+   "anchor": {
+    "line": 11298,
+    "words": "ancora nel mezo della turba fi può attendere alla"
+   },
+   "speaker": "Bacci, reporting Philip's counsel",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "Philip is said to hold that court, trade and labour do not hinder serving God, to be slow to permit vows, and to advise women to stay home with their households.",
+   "limit": "One priest's counsel as a member of his Congregation reports it, given to his own penitents."
+  },
+  {
+   "id": "p5",
+   "label": "Philip's caution about exorcism",
+   "ref": "Book III, ch. 7",
+   "lines": [
+    11342,
+    11427
+   ],
+   "anchor": {
+    "line": 11415,
+    "words": "giurare : dicendo , che l’huomo non dee facilmente"
+   },
+   "speaker": "Bacci, the author",
+   "questions": [
+    "C13.S2"
+   ],
+   "establishes": "Philip is reported to free the possessed, yet to exorcise rarely, warning that many signs come from natural temperament, melancholy or illness.",
+   "limit": "The deliverance stories are claims; the caution and the list of natural causes are Philip's as Bacci reports them."
+  },
+  {
+   "id": "p6",
+   "label": "Lodging poor pilgrims in the Jubilee of 1550",
+   "ref": "Book I, ch. 7",
+   "lines": [
+    1436,
+    1495
+   ],
+   "anchor": {
+    "line": 1479,
+    "words": "di dar ricetto per alcuni giorni a’ poueri"
+   },
+   "speaker": "Bacci, the author",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "The confraternity of the Most Holy Trinity, begun in 1548 by Philip and his confessor, took in poor pilgrims to Rome, first in a small rented house.",
+   "limit": "A short account by an admirer; it does not show the wider care of the poor in Rome."
+  },
+  {
+   "id": "p7",
+   "label": "The Pope's vicar stops Philip's gatherings",
+   "ref": "Book I, ch. 11",
+   "lines": [
+    2750,
+    2868
+   ],
+   "anchor": {
+    "line": 2752,
+    "words": "mente all’orecchie del Vicario del Papa"
+   },
+   "speaker": "Bacci; the vicar's rebuke quoted by him",
+   "questions": [],
+   "establishes": "The vicar accuses Philip of courting popularity and starting a sect and suspends his work; Pope Paul IV later restores full leave.",
+   "limit": "Told from Philip's side; the vicar's sudden death is told as fulfilling a warning, though Philip is said to have silenced talk of God's judgement on it."
+  },
+  {
+   "id": "p8",
+   "label": "How the testimony about Philip was gathered",
+   "ref": "Book IV, ch. 8, nn. 14-16",
+   "lines": [
+    14218,
+    14315
+   ],
+   "anchor": {
+    "line": 14301,
+    "words": "più di trecento cinquanta"
+   },
+   "speaker": "Bacci, the author",
+   "questions": [
+    "C16.S4",
+    "C16.S1"
+   ],
+   "establishes": "The papal commissions, the witnesses, Gallonio's earlier Life, and the steps to Philip's beatification in 1615.",
+   "limit": "Shows where the Life says its material comes from; the underlying process records are not in this text."
+  }
+ ]
+}

@@ -1,0 +1,466 @@
+{
+ "schema_version": 1,
+ "work_key": "olavus-petri-samlade-skrifter-v2-swe-hesselman1915/then-swenska-messan-the-swedish-mass-1535-and-1537-printings",
+ "file": "olavus-petri_samlade-skrifter-v2-swe_hesselman1915.txt",
+ "title": "Olavus Petri: the case for a Swedish mass, the Swedish Mass, and the 1536 hymns",
+ "row_ids": [
+  "olavus-petri_samlade-skrifter-v2-swe_hesselman1915--then-swenska-messan-and-swenske-songer"
+ ],
+ "work_lines": [
+  19022,
+  27153
+ ],
+ "in_brief": "Sixteenth-century Swedish texts on worship: a 1531 defence of holding mass in the people's own language, an order for that mass with later changes, and a hymnbook. They show what was said and sung, and why. Another of Olavus's books stands between the mass and the hymns.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The defence of the Swedish mass opens as a letter from Olavus Petri to the Christian reader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19053,
+     "words": "Olauus Petri til then"
+    },
+    {
+     "line": 19056,
+     "words": "Christeliga läsaren."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1915 introduction says the defence appeared in Stockholm under Olavus's name on 10 May 1531, and that he first printed his mass that year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 332,
+     "words": "menige man förståndeligt är» utkom i Stockholm"
+    },
+    {
+     "line": 333,
+     "words": "under Olavus’ namn den 10 maj 1531"
+    },
+    {
+     "line": 398,
+     "words": "Först 1531 utgaf Olavus sin mässa i tryck"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The 1915 introduction dates the enlarged hymnbook to 1536 and calls it the first Swedish hymnbook to survive complete.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 521,
+     "words": "(Kungl. boktryckeriet) 1536."
+    },
+    {
+     "line": 523,
+     "words": "Detta är den första fullständigt bevarade psalmbok på svenska."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The defence says a Swedish, evangelical mass had been taken up in Stockholm and several other places in the realm.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19060,
+     "words": "then Swenska och Euangeliska messo som j Stocholm"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "It answers talk across the country that this mass was not Christian and should not be in Swedish, since mass had long been held in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19061,
+     "words": "stedz her j riket vptaghen är, at hon icke skal wara Christelighen"
+    },
+    {
+     "line": 19064,
+     "words": "åår wordet hallen på latine"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It is written for the Christian reader, and especially to equip those who wanted the mass in their mother tongue but could not defend it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19068,
+     "words": "theres skul som gerna wilia haffua messona på theres eghit modher"
+    },
+    {
+     "line": 19071,
+     "words": "skola weta hwad them swaras skal"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The held texts are of three kinds: a tract of reasons, a service order with psalms and collects, and hymns.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19951,
+     "words": "Vidh thetta settet holles een Euangelisk messa på"
+    },
+    {
+     "line": 20515,
+     "words": "Her epter fölier noghra collecter eller böner"
+    },
+    {
+     "line": 25109,
+     "words": "songer om gudz dråpelig ting"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "A reforming case: it says God's word, not custom, settles the matter, and that they need not wait for a general council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19403,
+     "words": "Wij skole tilsee hwadh rätt är"
+    },
+    {
+     "line": 19444,
+     "words": "först beslutat j itt almennelighit Concilio"
+    },
+    {
+     "line": 19451,
+     "words": "sich aff theras Concilier"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The texts are in sixteenth-century Swedish, and both the tract and the hymn preface argue for worship in words people understand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19206,
+     "words": "Ty må wij Swenske och wel haffua messo på wordt eeghit"
+    },
+    {
+     "line": 25132,
+     "words": "är clart nogh påtaga at thet scal skee på förstonde"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This 1915 edition prints the 1531 mass, then gives the 1535 and 1537 versions as extracts showing what differs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20629,
+     "words": "(Utdrag ur upplagorna af 1535 och 1537.)"
+    },
+    {
+     "line": 20659,
+     "words": "Texten i upplagan af 1535 öfverensstämmer med den af 1531"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The 1915 introducer says Olavus seems to have had German models, such as Luther's two orders of mass, but used them freely.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 422,
+     "words": "Han synes ha haft tyska förebilder"
+    },
+    {
+     "line": 424,
+     "words": "men har genomgående användt dem fritt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The introducer says the 1537 version moved in a conservative direction, for instance allowing the introit and gradual to be sung in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 461,
+     "words": "fierats i konservativ riktning (de kunna äfven få sjungas på latin)"
+    },
+    {
+     "line": 21325,
+     "words": "Om messan siunges wil man tå stundom siunga Jntroitum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The introducer says Olavus's 1526 hymnbook is lost. Of the 1530 one a fragment survives, holding the book's first part; it is printed here as an appendix.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 528,
+     "words": "Upplagan af 1526 är nu förlorad"
+    },
+    {
+     "line": 540,
+     "words": "lagan af 1530. Af densamma finnes ett fragment i behåll"
+    },
+    {
+     "line": 26832,
+     "words": "Fragment af psalmboken af år 1530"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Not every hymn is Olavus's own. The introducer thinks four of those new in 1536 may be taken as his, and calls the other new ones translations, some freely reworked.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 602,
+     "words": "kunna antaga Olavus såsom författare till 4"
+    },
+    {
+     "line": 606,
+     "words": "de öfriga äro öfversatta"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The 1536 hymnbook had an appendix of four polemical songs about Antichrist. This edition leaves them out; the introducer says they seem to be by an otherwise unknown Olaf Svensson.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 568,
+     "words": "hvartill kommer ett bihang (här ej aftryckt)"
+    },
+    {
+     "line": 560,
+     "words": "de synas vara författade af en"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The pages between the mass and the hymns hold a different work, the book on how a person gains eternal salvation, which the introducer dates to 1535.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21601,
+     "words": "Een lijten boock ther vthi for"
+    },
+    {
+     "line": 483,
+     "words": "boktryckeriet) under Olavus' namn den 22 juli 1535"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "who was meant to use the 1536 hymnbook beyond its preface's address to the Christian reader: preface, lines 25106-25170, and introduction, lines 516-615"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What the mass is, and why it must be understood",
+   "ref": "Reasons why the mass should be in the vernacular",
+   "lines": [
+    19053,
+    19207
+   ],
+   "anchor": {
+    "line": 19079,
+    "words": "är messan (epter som man talar ther om) icke annat än en natward"
+   },
+   "speaker": "Olavus Petri",
+   "questions": [
+    "C7.S2",
+    "C5.S6"
+   ],
+   "establishes": "The mass is the Lord's supper, eating Christ's body in bread and drinking his blood in wine in his memory; it needs God's word, heard in one's own tongue.",
+   "limit": "One reformer's case. The apostles' use of many languages is his argument from history, not independent evidence."
+  },
+  {
+   "id": "p2",
+   "label": "Answering forefathers, custom and councils",
+   "ref": "The same tract",
+   "lines": [
+    19294,
+    19465
+   ],
+   "anchor": {
+    "line": 19368,
+    "words": "Motte åter någhor seya, Skulle the som nw äre wara wisare än"
+   },
+   "speaker": "Olavus Petri, stating objections and answering them",
+   "questions": [
+    "C6.S4",
+    "C6.S3"
+   ],
+   "establishes": "He answers that Christ and the apostles outrank forefathers and custom, that each must answer for himself, and that God's word need not wait for a council.",
+   "limit": "The objections are put in his words so that he can answer them."
+  },
+  {
+   "id": "p3",
+   "label": "Can one be saved without the mass?",
+   "ref": "The same tract",
+   "lines": [
+    19578,
+    19635
+   ],
+   "anchor": {
+    "line": 19580,
+    "words": "Christi natuard eller messa och gudz ordh moste fölias åt"
+   },
+   "speaker": "Olavus Petri",
+   "questions": [
+    "C7.S2",
+    "C4.S5"
+   ],
+   "establishes": "Word and supper belong together; one unable to get mass or bodily baptism could still be saved, but one free to do so may not set Christ's command aside.",
+   "limit": "A reply to one objection, addressed to the question of dropping the mass."
+  },
+  {
+   "id": "p4",
+   "label": "The early mass was simple; added ceremonies may change",
+   "ref": "Preface to the Swedish Mass",
+   "lines": [
+    19687,
+    19826
+   ],
+   "anchor": {
+    "line": 19713,
+    "words": "noghor hundradhe åår ther epter ganska eenfolleliga wordet hollen"
+   },
+   "speaker": "Olavus Petri",
+   "questions": [
+    "C7.S8",
+    "C7.S4"
+   ],
+   "establishes": "He argues the supper was held simply for some centuries, that Roman bishops and others added much, and that what Christ instituted cannot change while human additions can.",
+   "limit": "His reading of church history, offered to defend changes to the Latin service."
+  },
+  {
+   "id": "p5",
+   "label": "Opening exhortation and confession of sins",
+   "ref": "The order of the Swedish Mass, 1531",
+   "lines": [
+    19951,
+    20032
+   ],
+   "anchor": {
+    "line": 19972,
+    "words": "Jach fatigh syndogh menniskia som j synd"
+   },
+   "speaker": "The liturgy, spoken by priest and people",
+   "questions": [
+    "C7.S5",
+    "C7.S4"
+   ],
+   "establishes": "The priest calls the gathered to kneel and confess; a general confession and a prayer for pardon follow, then the entrance psalm, Kyrie and Gloria.",
+   "limit": "An order of service as printed. It does not show how widely or how exactly it was followed.",
+   "read_with": "Yelverton's English beside the Swedish of the 1531 mass, in yelverton_mass-in-sweden-lat-swe-eng_yelverton1920.txt"
+  },
+  {
+   "id": "p6",
+   "label": "The words of institution and self-examination",
+   "ref": "The order of the Swedish Mass, 1531",
+   "lines": [
+    20096,
+    20235
+   ],
+   "anchor": {
+    "line": 20182,
+    "words": "(som S. Pauel oss lärer) ath wij (hwar j sin stadh) bepröffue oss"
+   },
+   "speaker": "The liturgy, spoken by the priest",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The priest says the thanksgiving and Christ's words, then may exhort people to examine themselves and trust the promise before receiving bread and cup.",
+   "limit": "Prescribed words; the exhortation is used when it seems needed and time allows."
+  },
+  {
+   "id": "p7",
+   "label": "Why sing hymns in one's own language",
+   "ref": "Preface to the hymns, 1536",
+   "lines": [
+    25106,
+    25170
+   ],
+   "anchor": {
+    "line": 25129,
+    "words": "Ther nw menniskan scal igenom sådana songer vpwäct warda"
+   },
+   "speaker": "The hymnbook's preface writer",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "God's people have always made songs; spiritual songs praise God, rouse the forgetful and comfort, and bear no fruit unless sung in an understood language.",
+   "limit": "A preface's statement of aims. It is not evidence of how congregations sang."
+  },
+  {
+   "id": "p8",
+   "label": "A hymn on the rich man and Lazarus",
+   "ref": "A parable hymn (Luke 16), hymns of 1536",
+   "lines": [
+    25444,
+    25514
+   ],
+   "anchor": {
+    "line": 25509,
+    "words": "Doch scal man ey så teckia her/ at then rijke förkastas"
+   },
+   "speaker": "The hymn's narrator, Abraham and the rich man",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "The hymn retells the parable, then adds that wealth is God's gift and not to be blamed; the sin is failing to use it for a neighbour in need.",
+   "limit": "The closing moral is the hymn's own gloss. The 1915 introducer does not count this hymn among the four new ones he gives to Olavus; he calls the rest translations."
+  }
+ ]
+}

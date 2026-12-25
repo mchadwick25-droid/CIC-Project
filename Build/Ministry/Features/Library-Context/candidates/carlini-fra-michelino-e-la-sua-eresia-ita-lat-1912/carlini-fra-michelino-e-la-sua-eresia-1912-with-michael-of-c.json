@@ -28,8 +28,12 @@
      "words": "RENATO SERRA"
     },
     {
-     "line": 13239,
-     "words": "APPENDICE. 0.00.00 00.000"
+     "line": 12235,
+     "words": "LA PROTESTA DEL 1338"
+    },
+    {
+     "line": 12241,
+     "words": "frater Michael de Cesena, ordinis eorumdem"
     }
    ]
   },
@@ -157,6 +161,10 @@
     {
      "line": 197,
      "words": "DITTA NICOLA ZANICHELLI"
+    },
+    {
+     "line": 13260,
+     "words": "STANFORD UNIVERSITY LIBRARY"
     }
    ]
   },
@@ -230,6 +238,10 @@
     {
      "line": 9323,
      "words": "Chi volesse dunque parlar rigorosamente"
+    },
+    {
+     "line": 9220,
+     "words": "confusione e mistura che neppure i contemporanei"
     }
    ]
   },
@@ -280,7 +292,7 @@
    "ref": "Appendix, on John XXII's preaching and the sight of God",
    "lines": [
     12648,
-    12800
+    12782
    ],
    "anchor": {
     "line": 12648,
@@ -290,7 +302,7 @@
    "questions": [
     "C3.S5"
    ],
-   "establishes": "Michael charges that John preached that souls neither see God nor suffer before the last judgement, and counters with authorities, including a letter Carlini marks apocryphal.",
+   "establishes": "Michael charges that John preached that the saints' souls do not see God, nor the wicked suffer, before the last judgement. He counters mainly with a letter under Cyril's name that Carlini marks apocryphal.",
    "limit": "An opponent's report of John's preaching; the miracle story quoted as proof is not evidence of anything in Jerome's time.",
    "read_with": "Carlini's note at line 12773"
   },
@@ -349,7 +361,7 @@
    },
    "speaker": "Carlini",
    "questions": [],
-   "establishes": "The Bologna chapter re-elected Michael against the pope's wishes; by then, fearing trial, he had fled Avignon by night with Ockham, Bonagratia and others, sailing from Aigues-Mortes.",
+   "establishes": "The Bologna chapter re-elected Michael against the pope's wishes. When its envoys reached Avignon he had already fled by night, fearing condemnation, with Ockham, Bonagratia and others, sailing from Aigues-Mortes.",
    "limit": "A modern historian's reconstruction of motives; who sent the galley is uncertain, as his note says."
   },
   {
@@ -367,7 +379,7 @@
    "speaker": "Carlini",
    "questions": [],
    "establishes": "Carlini places the 1338 protest within the Munich friars' work for Louis of Bavaria, and dates Michael's death 29 November 1342, after he passed the order's seal to Ockham.",
-   "limit": "Carlini's judgement about the German constitutions and their meaning is his own and dated."
+   "limit": "Carlini's judgement about the German constitutions and their meaning is his own and dated. His note rejects other writers' dates for the death: 1343, 1344 and 1350."
   },
   {
    "id": "p7",

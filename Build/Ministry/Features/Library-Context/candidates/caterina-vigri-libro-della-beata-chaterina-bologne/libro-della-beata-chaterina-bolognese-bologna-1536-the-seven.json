@@ -73,6 +73,10 @@
     {
      "line": 81,
      "words": "Serue,e Spofe dello"
+    },
+    {
+     "line": 1377,
+     "words": "in claufura fotto la Regolade Santa Chiara"
     }
    ]
   },
@@ -96,7 +100,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "The book teaches seven weapons for spiritual battle: diligence, self-distrust, trust in God, and memory of the Passion, of death and of heaven, then Scripture.",
+   "statement": "The book teaches seven weapons for spiritual battle: diligence, self-distrust, trust in God, memory of the Passion, memory of one's own death, memory of God's glory, and Scripture.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -283,9 +287,9 @@
    },
    "speaker": "Caterina, teaching the sisters",
    "questions": [
-    "C8.S5"
+    "C13.S1"
    ],
-   "establishes": "Zeal needs discretion, since the enemy also harms by pushing to excess. Nobody can do good alone, so a sister should act on her superior's counsel.",
+   "establishes": "Zeal needs discretion, since the enemy also deceives by pushing to excess under the look of good. No one can do good by herself, so a sister should act on her superior's counsel.",
    "limit": "Counsel for enclosed religious under obedience, not for Christians in general."
   },
   {
@@ -329,7 +333,7 @@
   },
   {
    "id": "p5",
-   "label": "Two false apparitions and a struggle over obedience",
+   "label": "Three false apparitions and a struggle over obedience",
    "ref": "After the seventh weapon",
    "lines": [
     955,
@@ -344,7 +348,7 @@
     "C13.S1",
     "C8.S1"
    ],
-   "establishes": "The devil appears to her as Mary and as the crucified Christ, pressing obedience until she despairs. She later learns the apparitions were diabolical; the trial lasted about five years.",
+   "establishes": "The devil appears as Mary, as the crucified Christ, and again as Mary with her child. Troubled over obedience, she nears despair. Later she learns they were diabolical; the trial lasted some five years.",
    "limit": "Her own later reading of the events. Long, and the scan is rough."
   },
   {
@@ -364,7 +368,7 @@
     "C7.S2",
     "C14.S4"
    ],
-   "establishes": "Long doubt about the consecrated host ends when God shows her that whole God and man is there, and that communion without felt devotion still gives grace.",
+   "establishes": "Long doubt about the consecrated host ends when God shows her that whole God and man is there. Communion without felt devotion still gives grace, if conscience is right and doubt is not consented to.",
    "limit": "One visionary's experience, on her own account. It is not a doctrinal definition."
   },
   {

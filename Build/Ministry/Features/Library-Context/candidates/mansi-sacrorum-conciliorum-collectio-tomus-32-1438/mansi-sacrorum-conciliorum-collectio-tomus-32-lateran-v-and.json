@@ -87,13 +87,13 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "An editorial note lists the Lateran aims: ending the Pisan schism, peace among Christian rulers, reform of the curia and church, ending the French Pragmatic Sanction, and war on the Turks.",
+   "statement": "A note by Severin Binius lists the Lateran aims: ending the Pisan schism, peace among Christian rulers, reform of the curia and church, ending the French Pragmatic Sanction, and war on the Turks.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 97959,
-     "words": "Contra Pifanum . ) Quibus de caulis hac"
+     "line": 97864,
+     "words": "SEVERINIBINII"
     },
     {
      "line": 97879,
@@ -115,6 +115,10 @@
     {
      "line": 97971,
      "words": "Prima feffione , qux. habita eft decima Maii , anno"
+    },
+    {
+     "line": 95895,
+     "words": "die vero decimafexta menfis"
     }
    ]
   },
@@ -143,8 +147,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 54436,
-     "words": "egatos honorare , & covfirmare , fimiliter &"
+     "line": 54440,
+     "words": "ia, univerfitatefque ftudiorum generalium , ac"
     },
     {
      "line": 62019,
@@ -166,6 +170,10 @@
     {
      "line": 55397,
      "words": "Bulla ultima convocationis @ invitationis"
+    },
+    {
+     "line": 55439,
+     "words": "tiusconciliabula congregare , & convocare"
     }
    ]
   },
@@ -196,6 +204,10 @@
     {
      "line": 155,
      "words": "TOMUS TRIGESIMUS SECUNDUS."
+    },
+    {
+     "line": 3,
+     "words": "Facsimile reproduction for H. Welter, Paris and Leipzig"
     },
     {
      "line": 9,
@@ -236,7 +248,7 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "An editorial note counts the Lateran council as ecumenical and the seventeenth, approved, with 114 bishops. This is an older editor's judgement, not the acts' own words.",
+   "statement": "A note by Severin Binius heads Lateran V as the seventeenth ecumenical council, approved, with 114 bishops. He counts only councils he takes to be confirmed by the pope and the whole church.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -247,6 +259,10 @@
     {
      "line": 97857,
      "words": "centum & quatuordecim"
+    },
+    {
+     "line": 97937,
+     "words": "Eorum dumtaxat quz au"
     }
    ]
   },
@@ -266,13 +282,30 @@
      "words": "ConciLruM LATERANENSE V. MAXIMILIANUS I."
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "An introductory note reports Julius's charge that the cardinals used the names of Maximilian and Louis XII without their knowledge. The summons itself claims both rulers' authority and mandate.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 54172,
+     "words": "omnia mandata fua fub nomine"
+    },
+    {
+     "line": 54178,
+     "words": "i nihil hac de re conftitiffe"
+    },
+    {
+     "line": 54676,
+     "words": "obligantur , corum auctoritate & mandato"
+    }
+   ]
   }
  ],
  "gaps": [
-  {
-   "field": "place",
-   "looked_in": "a statement of where each part of the Pisan bulls was issued: lines 54850-56025 (read in part)"
-  },
   {
    "field": "dependency",
    "looked_in": "Antonio de Monte's letter and the Pisan summonses, lines 54329-54850 and 62132-62345, for sources used beyond the originals and Constance decrees"
@@ -296,16 +329,16 @@
     "C6.S3",
     "C6.S2"
    ],
-   "establishes": "Citing Constance's ten-year rule and the pope's neglect, they claim the right to call a council at Pisa, to make peace, reform morals in head and members, and fight heresy.",
+   "establishes": "Citing Constance's ten-year rule and the pope's neglect, they claim the right to call a council at Pisa, to make peace, reform morals in head and members, and wage war on unbelievers.",
    "limit": "One side's legal case in a live quarrel; Julius's replies follow. It shows the claim made, not who was right."
   },
   {
    "id": "p2",
    "label": "Giles of Viterbo opens the Lateran council",
-   "ref": "First session, opening speech",
+   "ref": "Opening speech, 3 May 1512, before the first session",
    "lines": [
-    64116,
-    64815
+    64119,
+    64806
    ],
    "anchor": {
     "line": 64172,
@@ -315,7 +348,7 @@
    "questions": [
     "C6.S3"
    ],
-   "establishes": "He argues that the church decays without councils, lists present disorders and war, and says people must be changed by sacred things, not sacred things by people.",
+   "establishes": "He argues that the church decays without councils, lists present disorders and war, and quotes scripture unaltered, saying sacred things should change people, not the reverse.",
    "limit": "One preacher's address at the pope's council, in a high style; its picture of disaster serves his plea for reform."
   },
   {
@@ -323,8 +356,8 @@
    "label": "The soul is immortal, against some philosophers",
    "ref": "Session 8, bull Apostolici regiminis",
    "lines": [
-    82236,
-    82420
+    82233,
+    82405
    ],
    "anchor": {
     "line": 82257,
@@ -342,8 +375,8 @@
    "label": "Charity loan banks are declared not usury",
    "ref": "Session 10, on montes pietatis",
    "lines": [
-    88565,
-    88735
+    88560,
+    88734
    ],
    "anchor": {
     "line": 88584,
@@ -354,15 +387,15 @@
     "C10.S5"
    ],
    "establishes": "It sets out both sides of the quarrel, then allows lending banks for the poor to take a moderate charge for running costs, preferring loans with none; one archbishop dissented.",
-   "limit": "A ruling about one kind of institution, mostly in Italy; its reasoning on costs is not a general permission to charge interest."
+   "limit": "A ruling about one kind of institution, found in many Italian cities; its reasoning on costs is not a general permission to charge interest."
   },
   {
    "id": "p5",
    "label": "Books must be approved before printing",
    "ref": "Session 10, on printing",
    "lines": [
-    89218,
-    89362
+    89227,
+    89354
    ],
    "anchor": {
     "line": 89301,
@@ -380,7 +413,7 @@
    "label": "Rules for preachers, against false prophecies",
    "ref": "Session 11, on preaching",
    "lines": [
-    92431,
+    92428,
     92716
    ],
    "anchor": {
@@ -393,16 +426,16 @@
     "C7.S4",
     "C13.S3"
    ],
-   "establishes": "Preachers must be examined, expound scripture as approved teachers do, avoid invented miracles and sharp attacks on prelates, and not predict the time of Antichrist or judgement.",
-   "limit": "Complaints and remedies in the council's own words; the abuses described are reported, not independently shown."
+   "establishes": "Preachers must be examined, expound scripture as approved teachers do, avoid invented miracles and attacks on prelates, and not fix the time of Antichrist or judgement. Claimed revelations must first be examined.",
+   "limit": "Complaints and remedies in the council's own words; the abuses are reported, not independently shown. The scan runs two columns together in the middle."
   },
   {
    "id": "p7",
    "label": "The pope's authority over councils; French law annulled",
    "ref": "Session 11, bull Pastor aeternus",
    "lines": [
-    94439,
-    94908
+    94434,
+    94912
    ],
    "anchor": {
     "line": 94622,
@@ -421,8 +454,8 @@
    "label": "Closing decree: crusade tax and dissenting votes",
    "ref": "Session 12",
    "lines": [
-    96900,
-    97245
+    96747,
+    97251
    ],
    "anchor": {
     "line": 97078,
@@ -433,7 +466,7 @@
     "C6.S3",
     "C9.S4"
    ],
-   "establishes": "It approves the earlier sessions, imposes a three-year church tithe for war on the Turks and closes the council; several voters object to closing or to the tithe's timing.",
+   "establishes": "It approves the earlier sessions, decrees war on the Turks over three years, with power to levy a church tithe, and closes the council. Several voters object to closing or to the tithe's timing.",
    "limit": "A record of decree and votes at the close; it shows open dissent within the assembly but not what came of the tax."
   }
  ]

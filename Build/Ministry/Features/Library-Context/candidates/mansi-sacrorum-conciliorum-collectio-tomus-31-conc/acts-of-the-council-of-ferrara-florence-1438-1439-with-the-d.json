@@ -1,0 +1,491 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-31-conc/acts-of-the-council-of-ferrara-florence-1438-1439-with-the-d",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-31-concilium-florentinum-lat_welter-facsimile1906.txt",
+ "title": "Council of Ferrara-Florence with Eugenius IV's decrees (Mansi volume 31)",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-31-concilium-florentinum-lat_welter-facsimile1906--acts-of-the-council-of-ferrara-florence-1438-1439-with-the"
+ ],
+ "work_lines": [
+  45694,
+  99215
+ ],
+ "in_brief": "Pope Eugenius IV's union council of 1438-1439 as Mansi prints it: the decree setting it at Ferrara, debates, the decree of union with its teaching on the Spirit, cleansing after death and the pope, and a decree on seven sacraments for the Armenians. The scan needs checking.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume's index lists a history, acts in Greek and Latin, a debate on purgatory, twenty-five sessions, largely on the creed and the Spirit's procession, the decree of union and a decree for the Armenians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1155,
+     "words": "Ada Concil, Greca & Latina."
+    },
+    {
+     "line": 1171,
+     "words": "Quzstio de igne purgatorio."
+    },
+    {
+     "line": 1204,
+     "words": "Septem praecedentibus sessionibus"
+    },
+    {
+     "line": 1252,
+     "words": "XXV Sessio . 882"
+    },
+    {
+     "line": 1286,
+     "words": "O&o precedentibus sessionibus"
+    },
+    {
+     "line": 1308,
+     "words": "Decretum Eugenii de unione Ar"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The decree of union defines that the Spirit proceeds from Father and Son as from one principle, that some souls are cleansed after death, and that the pope holds primacy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96621,
+     "words": "principio & unica fpiratione proce"
+    },
+    {
+     "line": 96722,
+     "words": "contractam peccati maculam"
+    },
+    {
+     "line": 96737,
+     "words": "orbem tenere primatum, & ipfum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "Eugenius's decree for the Armenians sets out seven sacraments, which it says contain grace and give it to those who receive them worthily. Its close says the Armenian envoys accepted the decree.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98642,
+     "words": "feptem funt facramenta, videlicet"
+    },
+    {
+     "line": 98650,
+     "words": "tinent gratiam, & ipfam digne"
+    },
+    {
+     "line": 99052,
+     "words": "hoc faluberrimum fynodale decretum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The running account in the acts speaks of the Greeks as 'we' and 'ours', so its narrator counts himself among them. It is a participant's account, given here in Latin.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 47422,
+     "words": "noftri de fuis Dorotheum"
+    },
+    {
+     "line": 93838,
+     "words": "Sabbato ergo decem delecti ex"
+    },
+    {
+     "line": 94274,
+     "words": "Nobis vero requirentibus ut ea"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Eugenius's decree for Ferrara is dated 9 April 1438 and the decree of union July 1439. The prefixed history puts the start in 1437; its side note calls this the French way of counting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47686,
+     "words": "tum Ferrarie, die nono"
+    },
+    {
+     "line": 47687,
+     "words": "domini millefimo"
+    },
+    {
+     "line": 96874,
+     "words": "Bgentefimo tricefimo nono , pridie"
+    },
+    {
+     "line": 45896,
+     "words": "More Galli. domini r437. Ferrarie concilio inchoato"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "The prefixed history says the debates ran for a year at Ferrara, then moved to Florence because of plague, where about four more months of debate led to agreement.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45920,
+     "words": "Ferrarie hujufmodi difputationes perdura"
+    },
+    {
+     "line": 45921,
+     "words": "runt; verum cum pefílilentia civitatem"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The prefixed history says Pope Eugenius wanted peace, learned that the emperor John and Patriarch Joseph strongly wished for union with Rome, and urged a general council.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45866,
+     "words": "n concordiam cupiebat , cum accepiffet"
+    },
+    {
+     "line": 45868,
+     "words": "nec non Jofephum patriarcham."
+    },
+    {
+     "line": 45872,
+     "words": "hanc ob caufam generale convocaretar"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The decree of union is issued in Pope Eugenius's name, with the emperor and those representing the patriarchs and eastern church consenting, and is meant for all Christians to believe and receive.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96319,
+     "words": "Dei ad perpetuam vei memoriam"
+    },
+    {
+     "line": 96323,
+     "words": "viffino in Chrifto filio noftro"
+    },
+    {
+     "line": 96332,
+     "words": "locatenentibus"
+    },
+    {
+     "line": 96602,
+     "words": "Chriftianis credatur"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Eugenius's decree for Ferrara says the emperor could not go to Basel, and builds on a Basel decree about the meeting place. The history says Eugenius had already annulled Basel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47515,
+     "words": "Imperator, ut fepe etiam antea fecit,"
+    },
+    {
+     "line": 47531,
+     "words": "pientes , decretum  Bafileenfis concilii"
+    },
+    {
+     "line": 45888,
+     "words": "relidio Bafileenfi concilio, quod pauio ante"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The prefixed Latin history calls the Greeks schismatics, says those absent from the council never accepted it, and blames Mark of Ephesus for turning them against union.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45712,
+     "words": "re fchifmatici Graeci: Imperante enim in"
+    },
+    {
+     "line": 46011,
+     "words": "Cum eft, ut preter eos patres orientalis"
+    },
+    {
+     "line": 45996,
+     "words": "Huc acceffere Marci"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The acts are printed with Greek beside Latin. In this scan the Greek is badly garbled, so the Latin column is the readable witness.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1155,
+     "words": "Ada Concil, Greca & Latina."
+    },
+    {
+     "line": 47981,
+     "words": "Zwnrnua mepi Te RaDaprnpis TUp0c."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Welter's facsimile, whose title leaves read 1906, of Mansi's collection as printed at Venice by Zatta in 1798.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136,
+     "words": "SALOMONSTRASSE, 16 — 1906"
+    },
+    {
+     "line": 189,
+     "words": "VENETIIS MDCCXCVIII"
+    },
+    {
+     "line": 192,
+     "words": "Editio iterata ad Editionis principis exemplum ab Huberto Welter"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The title says Mansi's collection takes in what Labbe, Cossart and Coleti had published. The Florentine acts also carry an observation by the editor of a Roman edition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 155,
+     "words": "PHIL. LABBEUS. ET GABR. COSSARTIUS."
+    },
+    {
+     "line": 97260,
+     "words": "OBSERVATIO EDITORIS ROMANI"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The decree is dated the day before the Nones of July 1439, and the narrative puts its reading on Monday, 6 July. The prefixed history says 'Nones of July'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96874,
+     "words": "Bgentefimo tricefimo nono , pridie"
+    },
+    {
+     "line": 96261,
+     "words": "Feria vero fecunda, fexta die Julii,"
+    },
+    {
+     "line": 45952,
+     "words": "confenfu, Nonis Jalii 1439"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The scan reads long s as f, mixes the two printed columns and breaks into running heads and side notes. Check the page image before quoting any sentence.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 96861,
+     "words": "cundus fit poft fanctiffimum Roma- FLORENT"
+    },
+    {
+     "line": 47879,
+     "words": "Quaestio de igne Purgatorio."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "the name of the narrator and of the Latin translator: index lines 1148-1330, prefixed history 45726-46019, opening of the acts 46029-46400 and the passages cited"
+  },
+  {
+   "field": "audience",
+   "looked_in": "an intended readership for the narrative acts as a whole: the same lines"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Eugenius declares Ferrara the council's place",
+   "ref": "Decretum Papae, read at Ferrara",
+   "lines": [
+    47432,
+    47688
+   ],
+   "anchor": {
+    "line": 47552,
+    "words": "claramus, confenüentibus diclis "
+   },
+   "speaker": "Pope Eugenius IV, in a decree read in Latin and Greek",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "With the emperor's and patriarch's consent, the pope declares a general council to be held at Ferrara as a free and safe place, without quarrelling. Latin and Greek clergy are then asked, and approve.",
+   "limit": "The pope's own decree. It gives his side of the dispute over where the council should meet."
+  },
+  {
+   "id": "p2",
+   "label": "The Latins set out purgatory",
+   "ref": "Acts, question of purgatorial fire, June",
+   "lines": [
+    47879,
+    47942
+   ],
+   "anchor": {
+    "line": 47886,
+    "words": "runt, dicentes, purgatorium ignem "
+   },
+   "speaker": "Latin delegates, as reported by the narrator",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Latins say souls with venial sins are cleansed by fire, helped by prayers, sacrifices and alms; saints go straight to heaven, and the unrepentant to hell. They cite Paul and the fathers.",
+   "limit": "A Latin opening position in a debate, reported from the other side. The agreed wording is in the decree."
+  },
+  {
+   "id": "p3",
+   "label": "The decree of union",
+   "ref": "Definitio, Laetentur caeli",
+   "lines": [
+    96319,
+    96895
+   ],
+   "anchor": {
+    "line": 96701,
+    "words": "tudinem. Item, fi vere poenitentes"
+   },
+   "speaker": "Pope Eugenius IV with the council",
+   "questions": [
+    "C2.S5",
+    "C7.S2",
+    "C3.S5",
+    "C3.S7",
+    "C6.S2"
+   ],
+   "establishes": "It defines the Spirit's procession from Father and Son as one principle, allows either bread, teaches cleansing after death, sends those dying in mortal or original sin to hell, and asserts papal primacy.",
+   "limit": "The official definition as agreed in 1439. It states what was defined, not how the churches afterwards received it."
+  },
+  {
+   "id": "p4",
+   "label": "Drafting and proclaiming the union",
+   "ref": "Acts, early July 1439",
+   "lines": [
+    96209,
+    96276
+   ],
+   "anchor": {
+    "line": 96263,
+    "words": "definitio poft celebrationem mifle. "
+   },
+   "speaker": "The narrator, among the Greeks",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Latins object to reserving 'all' the patriarchs' privileges, which delays the text; the draft made on Saturday keeps 'all'. After the pope's mass it is read in Latin by Julian and in Greek by Bessarion.",
+   "limit": "One participant's report of the drafting. The two-column print breaks some sentences."
+  },
+  {
+   "id": "p5",
+   "label": "Seven sacraments for the Armenians",
+   "ref": "Decretum Eugenii pro Armenis",
+   "lines": [
+    98628,
+    99118
+   ],
+   "anchor": {
+    "line": 98641,
+    "words": "viffima redigimus formula. Novz legis"
+   },
+   "speaker": "Pope Eugenius IV, addressing the Armenians",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C7.S5",
+    "C7.S7",
+    "C4.S5",
+    "C8.S4"
+   ],
+   "establishes": "The decree names seven sacraments that give grace and sets out, for most of them, the matter, words, minister and effect. It covers baptism, the eucharist, penance, anointing of the sick and marriage.",
+   "limit": "Rome's teaching set before one eastern delegation, whose envoys are said to accept it. It does not show what Armenians already held or later practised."
+  },
+  {
+   "id": "p6",
+   "label": "The history's account of agreement and its sequel",
+   "ref": "Historia concilii Florentini",
+   "lines": [
+    45862,
+    46020
+   ],
+   "anchor": {
+    "line": 45959,
+    "words": "ritum fanctum ex Patre ac Filio æternaliter"
+   },
+   "speaker": "The unnamed writer of the prefixed Latin history",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "It summarises the decree on procession, the creed, bread, purgatory and the pope, then says the union failed in Greece, blaming the emperor's concern with worldly affairs and Mark of Ephesus.",
+   "limit": "A later Latin verdict that takes Rome's side. It is not a witness from the council floor."
+  },
+  {
+   "id": "p7",
+   "label": "The pope presses the Greeks after the union",
+   "ref": "After the decree",
+   "lines": [
+    97731,
+    97882
+   ],
+   "anchor": {
+    "line": 97760,
+    "words": "ESecundo, de Ephefio; nam neceffe eft"
+   },
+   "speaker": "Pope Eugenius and the Greek bishops, as reported",
+   "questions": [
+    "C6.S1",
+    "C6.S2",
+    "C8.S4"
+   ],
+   "establishes": "The pope, calling himself head among them, asks for reform on divorce, an account from Mark of Ephesus and a new patriarch; the bishops say their custom is to elect him at Constantinople.",
+   "limit": "Reported by one of the Greek side. It shows what was asked and answered then, not later outcomes."
+  }
+ ]
+}

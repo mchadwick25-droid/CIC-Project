@@ -10,7 +10,7 @@
   234,
   500
  ],
- "in_brief": "A letter of October 1801 in which James McGready tells a friend how revival grew in his Kentucky congregations from 1797, mostly through sacrament meetings. It is a preacher's eyewitness and favourable account, printed after his death with part left out.",
+ "in_brief": "A letter of October 1801 in which James McGready tells a friend how revival grew in his Kentucky congregations from 1797 and spread to others, mostly through sacrament meetings. It is a preacher's eyewitness and favourable account, printed after his death with part left out.",
  "claims": [
   {
    "id": "c1",
@@ -71,7 +71,7 @@
   {
    "id": "c4",
    "field": "genre",
-   "statement": "It is a letter narrating revival in the writer's Kentucky congregations from 1797 to 1801, largely as a run of sacramental meetings with estimated numbers of converts.",
+   "statement": "It is a letter narrating revival from 1797 to 1801 in the writer's Kentucky congregations and in Cumberland, largely as a run of sacramental meetings with estimated numbers of converts.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -82,6 +82,10 @@
     {
      "line": 362,
      "words": "In June, the sacrament was administered at Red River"
+    },
+    {
+     "line": 446,
+     "words": "At  Ridge  Sacrament,  in  Cumberland"
     },
     {
      "line": 463,
@@ -109,7 +113,7 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "His account of opposition is one-sided: a Rev. J. B. is said to have brought confusion and dispute, ridiculed the revival and formed a party.",
+   "statement": "He tells the opposition from his own side: a Rev. J. B. brought confusion and dispute, opposed the doctrines preached there, ridiculed the revival and formed a party.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -126,24 +130,28 @@
   {
    "id": "c7",
    "field": "edition",
-   "statement": "It is printed in McGready's Posthumous Works (1837), issued from J. Smith's press, after the editor's preface and a character sketch by John Andrews.",
+   "statement": "It is printed in McGready's Posthumous Works, edited by James Smith and dated 1837 on the title page. The title had been registered in 1833.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 57,
-     "words": "AT J. SMITH's STEAM PBESS"
+     "words": "AT   J.    SMITH's   STEAM  PBESS"
     },
     {
-     "line": 161,
-     "words": "BY THE REV. JOHN AWDRETTS"
+     "line": 65,
+     "words": "liurdrrd  and  thirty-three,  JAMES  SMITH"
+    },
+    {
+     "line": 70,
+     "words": "Edited  by  tiie  Reverend  James  Smith"
     }
    ]
   },
   {
    "id": "c8",
    "field": "transmission",
-   "statement": "The printed text is not complete. A bracketed note by someone calling the writer 'my correspondent' summarises the omitted 1801 list, giving 144 persons in all.",
+   "statement": "The printed text is not complete. A bracketed note by someone calling the writer 'my correspondent' replaces the 1801 list of sacraments with a summary: 144 persons he hopes were converted.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -160,7 +168,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "The conversion figures are the writer's own estimates, hedged with 'we believe' or 'about', and are not church-roll counts.",
+   "statement": "The conversion figures are the writer's own estimates, hedged with 'we believe' or 'about'.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -220,6 +228,77 @@
      "words": "eminent revivalist, and particularly identified"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "McDonnold's 1888 Cumberland Presbyterian history, which favours the revival, names the opponent as James Balch. It says half the Presbyterian preachers in that field opposed the revival.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3006,
+     "words": "the  Rev.  Mr.  Balch,  of  McGready' s  own  presbytery",
+     "file": "mcdonnold_history-of-the-cumberland-presbyterian-church_1888.txt"
+    },
+    {
+     "line": 3015,
+     "words": "made  the  fifth;  just  half  the  Presbyterian  preachers",
+     "file": "mcdonnold_history-of-the-cumberland-presbyterian-church_1888.txt"
+    },
+    {
+     "file": "mcdonnold_history-of-the-cumberland-presbyterian-church_1888.txt",
+     "line": 1652,
+     "words": "this  preacher  (the  Rev.  James  Balch)"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Barton Stone, another preacher, says he went to a Logan County camp meeting in spring 1801. He too saw many fall and lie motionless, and judged it God's work, though mixed with some fanaticism.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1990,
+     "words": "1801,  went  there  to  attend  a  camp-meeting",
+     "file": "stone_biography-of-elder-barton-warren-stone_rogers1847.txt"
+    },
+    {
+     "line": 1996,
+     "words": "very  many  fell",
+     "file": "stone_biography-of-elder-barton-warren-stone_rogers1847.txt"
+    },
+    {
+     "line": 2033,
+     "words": "it  was  a  good  work",
+     "file": "stone_biography-of-elder-barton-warren-stone_rogers1847.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Francis Asbury's journal has him reading McGready's narrative of the work in Logan County about 20 October 1801, before this letter's date. He may have had a different account.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2074,
+     "words": "Monday,  October  5",
+     "file": "asbury_journal-v3_1821.txt"
+    },
+    {
+     "line": 2140,
+     "words": "I  read  James  M'Gready's  narrative  of  the  work  of  God  in",
+     "file": "asbury_journal-v3_1821.txt"
+    },
+    {
+     "line": 246,
+     "words": "Oct.  23, 1 801"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -239,7 +318,7 @@
    "ref": "Narrative, opening",
    "lines": [
     253,
-    357
+    360
    ],
    "anchor": {
     "line": 259,
@@ -249,8 +328,8 @@
    "questions": [
     "C2.S6"
    ],
-   "establishes": "Hearers asked whether conversion could be felt and known; awakenings came and faded; a sacrament meeting of 1798 stirred many, and by August 1799 people cried out and fell.",
-   "limit": "One minister's account of his own congregations, written after the revival and shaped to show its growth."
+   "establishes": "Hearers asked whether conversion could be felt and known. Awakenings came and faded, one after a visiting minister's opposition. A sacrament meeting of 1798 stirred many, and by August 1799 people cried out and fell.",
+   "limit": "One minister's account of congregations he had served, written in 1801 and arranged to lead up to the greater events of 1800."
   },
   {
    "id": "p2",
@@ -266,11 +345,10 @@
    },
    "speaker": "James McGready, writing to a friend",
    "questions": [
-    "C2.S6",
-    "C8.S7"
+    "C2.S6"
    ],
-   "establishes": "Crowds came long distances in wagons to camp; many, including children, cried for mercy or lay powerless, and the writer reports conversions meeting by meeting.",
-   "limit": "An eyewitness promoter's report; the descriptions and totals are his, not those of critics or of the converts later."
+   "establishes": "At Gasper River families came long distances in wagons to camp. There and at Red River many, including children, cried for mercy or lay powerless. The writer estimates conversions meeting by meeting.",
+   "limit": "An eyewitness report by a preacher who promoted the revival. The descriptions and totals are his."
   },
   {
    "id": "p3",
@@ -287,7 +365,7 @@
    "speaker": "James McGready, writing to a friend",
    "questions": [],
    "establishes": "In 1801 he reports fewer conversions than in 1800, says he scarcely knows any admitted convert who has disgraced their profession, and describes revival at the Red Banks.",
-   "limit": "Written about a year after the peak, too soon to show how lasting the changes were. Part of the 1801 list is omitted."
+   "limit": "Written about a year after the peak, too soon to show how lasting the changes were. An editorial summary replaces the 1801 list."
   }
  ]
 }

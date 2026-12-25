@@ -130,7 +130,7 @@
   {
    "id": "c8",
    "field": "authorship",
-   "statement": "Gardner gives the Benjamin, the two Epistles and the Discerning of Spirits to one unknown writer, the Cloud of Unknowing's author. Others had credited the Cloud to named people.",
+   "statement": "Gardner gives the Benjamin, both Epistles and the Discerning of Spirits to the Cloud of Unknowing's unknown author. Others had credited the Cloud to named people, or the treatises to a school.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -145,6 +145,10 @@
     {
      "line": 748,
      "words": "appears  to  me  undoubtedly  from  the  same"
+    },
+    {
+     "line": 745,
+     "words": "regards  these  treatises  as  the  work  of"
     }
    ]
   },
@@ -158,6 +162,10 @@
     {
      "line": 2616,
      "words": "DEAR  brother  in  Christ,  I  have  understanding"
+    },
+    {
+     "line": 2973,
+     "words": "GHOSTLY  friend  in  God,  as  touching  thine  asking"
     },
     {
      "line": 3524,
@@ -194,7 +202,7 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "The treatises are in English, two of them going back to Latin works. Gardner modernised the spelling completely while keeping much of the old wording.",
+   "statement": "The treatises are in English, two of them going back to Latin works. Gardner modernised the spelling completely while trying to keep enough old wording to preserve its flavour.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -215,7 +223,7 @@
   {
    "id": "c13",
    "field": "edition",
-   "statement": "Gardner based the text on Pepwell, checked it against manuscripts and earlier prints, and often preferred the manuscripts' readings, for the Benjamin, the Epistles and the Discerning of Spirits.",
+   "statement": "Gardner's 1910 text is based on Pepwell and checked against manuscripts or earlier prints. For the Benjamin, the Epistles and the Discerning of Spirits he mostly prefers the manuscripts' readings.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -226,6 +234,10 @@
     {
      "line": 794,
      "words": "readings  of  the  manuscripts"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1910"
     }
    ]
   }
@@ -248,7 +260,7 @@
    "questions": [
     "C7.S3"
    ],
-   "establishes": "Rachel and Leah stand for reason and affection; their maids, imagination and sense appetite, crowd prayer with idle thoughts and take away sweetness in it.",
+   "establishes": "Rachel and Leah stand for reason and affection; their maids, imagination and sense appetite, are needed servants, yet crowd prayer with idle thoughts and take away sweetness in it.",
    "limit": "An allegory of the soul for those seeking contemplation, adapted from a twelfth-century Latin work. It is teaching, not a report of anyone's experience."
   },
   {
@@ -286,10 +298,11 @@
    "speaker": "Margery Kempe extract, chiefly Christ speaking to her mind",
    "questions": [
     "C7.S3",
-    "C4.S7"
+    "C4.S7",
+    "C8.S1"
    ],
-   "establishes": "Christ tells her that silent contemplation pleases him more than harsh penance or many spoken prayers; she is promised pardon for herself and others.",
-   "limit": "One woman's revelations in a short printed selection. It is not the full Book, and \"pardon\" here comes within her own visions."
+   "establishes": "Christ tells her that silent contemplation pleases him more than harsh penance or many spoken prayers; she is promised pardon for herself and for others who repent and do penance.",
+   "limit": "One woman's revelations in a short printed selection, not the full Book, told partly in the third person. Gardner explains the \"pardon\" as the indulgences attached to Jerusalem's holy places."
   },
   {
    "id": "p4",
@@ -305,7 +318,8 @@
    },
    "speaker": "The writer, headed Walter Hilton",
    "questions": [
-    "C2.S6"
+    "C2.S6",
+    "C13.S4"
    ],
    "establishes": "Only a soul in perfect charity may truly hear it; an overstrained mind can mistake fancies for heavenly sounds; meekness guards sweet inner experiences.",
    "limit": "One spiritual director's advice, which he offers without insisting on it. It concerns contemplatives, not all believers."
@@ -385,7 +399,7 @@
    "questions": [
     "C13.S1"
    ],
-   "establishes": "Thoughts may come from flesh, world, fiend or God; bitterness, anger and unrest mark the fiend's spirit; consent to a thought is always the soul's own.",
+   "establishes": "Thoughts may come from flesh, world, fiend or God, or from a spirit enslaved by habitual sin; bitterness, anger and unrest mark the fiend's spirit; consent is always the soul's own.",
    "limit": "A guide to inner discernment for devout readers, drawing on Scripture. It does not describe possession or exorcism."
   }
  ]

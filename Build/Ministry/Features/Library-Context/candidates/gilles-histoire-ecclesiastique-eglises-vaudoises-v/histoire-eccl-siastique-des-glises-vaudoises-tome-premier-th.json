@@ -1,0 +1,343 @@
+{
+ "schema_version": 1,
+ "work_key": "gilles-histoire-ecclesiastique-eglises-vaudoises-v/histoire-eccl-siastique-des-glises-vaudoises-tome-premier-th",
+ "file": "gilles_histoire-ecclesiastique-eglises-vaudoises-v1-fra_1881.txt",
+ "title": "Gilles, Church history of the Vaudois valleys, volume 1: the chapters before 1532",
+ "row_ids": [
+  "gilles_histoire-ecclesiastique-eglises-vaudoises-v1-fra_1881--histoire-ecclesiastique-des-eglises-vaudoises-tome-i-2"
+ ],
+ "work_lines": [
+  383,
+  2197
+ ],
+ "in_brief": "Pierre Gilles, a Reformed pastor in the Piedmont valleys, tells in French how the Vaudois churches began, lived, suffered and joined the Reformation. He finished it in 1643, long after most of these events, and argues that their doctrine was always apostolic.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Pierre Gilles, pastor of the Reformed church of La Tour, wrote this history; his dedication says he was charged with gathering the history of the valley churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 180,
+     "words": "PASTEUR de l'église réformée de la tour"
+    },
+    {
+     "line": 208,
+     "words": "Vous sçavez en partie, pourquoy, par"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Gilles signed the dedication at La Tour on 27 June 1643, aged 72; the reprinted title page is dated 1644. The medieval events he tells are centuries older.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 351,
+     "words": "A la Tour, ce 27 de juin 1643 et de mon âge le 72"
+    },
+    {
+     "line": 180,
+     "words": "de la tour M.DC.XLIV"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The 1881 preface says the Vaudois Synod of 1620 chose Gilles to write the history of the churches of the valleys and nearby places, especially since 1600.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "choisi par le Synode Vaudois de 1620"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Gilles dedicates the book to the pastors, elders, deacons and other leaders, and all the faithful, of the Reformed churches in the Piedmont valleys.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "LES PASTEURS, ANCIENS, DIACRES"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "Gilles says he was first told to write in Italian, the common language, but presents the book in French. The 1881 preface says he had nearly finished it in Italian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 213,
+     "words": "je vous présente maintenant (non en nostre"
+    },
+    {
+     "line": 100,
+     "words": "achevé en italien"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Gilles calls it an assured summary: the churches' doctrine, spread and persecutions up to about 1530, then an almost year-by-year account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 212,
+     "words": "en faire voir un abbrégé asseuré"
+    },
+    {
+     "line": 255,
+     "words": "suite quasi annuelle de leur estât"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Gilles writes as a Reformed pastor: he argues the valleys always held true apostolic doctrine, and that around 1530 their churches joined other Reformed churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 721,
+     "words": "vraye doctrine Apostolique, laquelle Dieu par sa"
+    },
+    {
+     "line": 240,
+     "words": "elles s'adjoignirent aux"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "He cites Vaudois manuscript books and opponents' writings; for the 1535 persecution he had the original commission papers from the persecutor's grandson.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 307,
+     "words": "de leurs livres escrits à la main"
+    },
+    {
+     "line": 2511,
+     "words": "Paul Bersour, gentil homme pieux"
+    },
+    {
+     "line": 1004,
+     "words": "Le sus-nommé Samuel de Cassini escrit"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Gilles says the forebears cared more for doing well than for keeping records, and enemies and false brethren destroyed what old writings they could.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 288,
+     "words": "pères ont tousjours eu plus de soin de"
+    },
+    {
+     "line": 293,
+     "words": "leurs ennemis et- quelques faux frères ont"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the 1881 Pignerol reprint, called the third edition in its preface, which names 1643 and 1655 for the first two; the reprinted title page says 1644.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "1643 et 1655"
+    },
+    {
+     "line": 130,
+     "words": "cette 3me édition"
+    },
+    {
+     "line": 180,
+     "words": "de la tour M.DC.XLIV"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "That Valdo himself went with the Lyon refugees into the valleys, Gilles gives as what is held (\"on tient\"), not as something he shows from a document.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 666,
+     "words": "tient que le susdit Pierre Valdo"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Peter Valdo left trade, gathered hearers, and preached without ordination",
+   "ref": "ch. I",
+   "lines": [
+    484,
+    654
+   ],
+   "anchor": {
+    "line": 502,
+    "words": "Ce Pierre Valdo, selon que"
+   },
+   "speaker": "Gilles, reporting historians and the defence made by Valdo's followers",
+   "questions": [
+    "C6.S9",
+    "C6.S1"
+   ],
+   "establishes": "Gilles's story of Valdo's conversion after a sudden death, his Bible reading and care for poor hearers, expulsion from Lyon, and the followers' scriptural defence of preaching.",
+   "limit": "A Reformed pastor's account, written nearly 500 years after the date he gives; it serves his argument for Reformed ministry and answers opponents' charges. Not Valdo's own words."
+  },
+  {
+   "id": "p2",
+   "label": "Barbes: training, trades, worship, yearly synod and celibacy",
+   "ref": "ch. II",
+   "lines": [
+    1076,
+    1196
+   ],
+   "anchor": {
+    "line": 1149,
+    "words": "Ces Barbes en leur ordinaire s'assembloyent"
+   },
+   "speaker": "Gilles, describing the old Vaudois pastors",
+   "questions": [
+    "C6.S1",
+    "C6.S6",
+    "C7.S4",
+    "C12.S3"
+   ],
+   "establishes": "Gilles says the barbes copied Scripture, chose and trained pupils, practised medicine and other trades, met yearly in synod, sent members on long journeys, and often stayed unmarried.",
+   "limit": "A later community's memory and reading of its predecessors. He likens their worship to Reformed practice of his own day, which shapes what he reports."
+  },
+  {
+   "id": "p3",
+   "label": "What the old Vaudois books taught, as Gilles reads them",
+   "ref": "ch. II",
+   "lines": [
+    1033,
+    1075
+   ],
+   "anchor": {
+    "line": 1033,
+    "words": "Quant à la doctrine, ils ont assez déclaré"
+   },
+   "speaker": "Gilles, summarising Vaudois manuscripts",
+   "questions": [
+    "C5.S1d",
+    "C3.S5"
+   ],
+   "establishes": "Gilles says the books hold that Scripture contains all needed for salvation, and reject purgatory, prayers to free the dead, image worship and papal headship.",
+   "limit": "A Reformed summary of manuscripts, not quotations from them. It treats the books together, so it does not show when each teaching was held."
+  },
+  {
+   "id": "p4",
+   "label": "Crusade of 1488 and fighting in the Piedmont valleys",
+   "ref": "ch. IV",
+   "lines": [
+    1552,
+    1712
+   ],
+   "anchor": {
+    "line": 1552,
+    "words": "Quelque temps après , le Pape voyant"
+   },
+   "speaker": "Gilles, relying partly on printed histories",
+   "questions": [
+    "C9.S1",
+    "C9.S4"
+   ],
+   "establishes": "Gilles tells of a papal legate's armed campaign, killings in caves, and valley people fighting back, praying, and sparing one fleeing standard-bearer.",
+   "limit": "Told from the victims' side, with providential detail such as a blinding cloud; army size (18,000) is reported as what 'on escrit', unverified."
+  },
+  {
+   "id": "p5",
+   "label": "The duke's hearing, then outward conformity and going to Mass",
+   "ref": "ch. IV",
+   "lines": [
+    1706,
+    1773
+   ],
+   "anchor": {
+    "line": 1755,
+    "words": "à une nécessité"
+   },
+   "speaker": "Gilles",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "After the war the duke confirmed their privileges; clergy pressure later led many to seek priests' certificates and sometimes attend Mass while privately rejecting it.",
+   "limit": "Gilles calls this unfitting dissimulation; it is his judgement from the Reformed side of what an earlier generation did."
+  },
+  {
+   "id": "p6",
+   "label": "The 1532 Angrogna assembly: break with Rome's ceremonies and articles adopted",
+   "ref": "ch. V",
+   "lines": [
+    1857,
+    2029
+   ],
+   "anchor": {
+    "line": 1903,
+    "words": "Ceci fut proposé , et disputé és Yalées"
+   },
+   "speaker": "Gilles, giving the assembly's conclusions",
+   "questions": [
+    "C4.S3",
+    "C6.S3",
+    "C7.S5"
+   ],
+   "establishes": "After contact with Zwingli, Oecolampadius and Bucer, the assembly rejected Roman ceremonies and adopted articles on election, oaths, confession, Sunday, marriage and two sacraments.",
+   "limit": "Gilles's substance of the articles, citing a manuscript record; he says only points in dispute were decided, so it is not a full confession."
+  },
+  {
+   "id": "p7",
+   "label": "Two dissenting barbes, the Bohemian letter and the 1533 confirmation",
+   "ref": "ch. V",
+   "lines": [
+    2030,
+    2197
+   ],
+   "anchor": {
+    "line": 2041,
+    "words": "Ces raisons furent examinées, mais non pas jugées"
+   },
+   "speaker": "Gilles, quoting in substance the Bohemian and Moravian pastors' letter",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Some barbes objected to the new rules; two took complaints to Bohemia, whose pastors urged reconsidering; a 1533 assembly confirmed the decisions.",
+   "limit": "Gilles sides with the majority and blames the two for lost manuscripts; the dissenters are heard only through his report."
+  }
+ ]
+}

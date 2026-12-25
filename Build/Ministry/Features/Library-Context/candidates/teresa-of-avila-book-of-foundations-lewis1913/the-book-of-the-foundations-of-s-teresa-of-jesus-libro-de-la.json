@@ -1,0 +1,377 @@
+{
+ "schema_version": 1,
+ "work_key": "teresa-of-avila-book-of-foundations-lewis1913/the-book-of-the-foundations-of-s-teresa-of-jesus-libro-de-la",
+ "file": "teresa-of-avila_book-of-foundations_lewis1913.txt",
+ "title": "Teresa of Avila, The Book of the Foundations (Lewis translation, 1913)",
+ "row_ids": [
+  "teresa-of-avila_book-of-foundations_lewis1913--foundations"
+ ],
+ "work_lines": [
+  3733,
+  20165
+ ],
+ "in_brief": "Teresa of Avila's own account, written under her confessors' orders, of the Carmelite houses she founded, with counsel to her nuns on prayer, obedience, melancholy and government. It is read here in David Lewis's English, with an editor's introduction and notes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The foundations narrative is Teresa's own first-person account. The volume also holds an editor's introduction, footnotes, and Anne of Jesus's account of the Granada foundation, which are not Teresa's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90,
+     "words": "WRITTEN BY HERSELF"
+    },
+    {
+     "line": 20172,
+     "words": "By the Ven. Morner Anne oF Jesus"
+    },
+    {
+     "line": 2804,
+     "words": "This introduction is for the most part Mr Lewis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Teresa says that in Salamanca in 1573 her confessor Ripalda ordered her to write of the other seven monasteries founded since Saint Joseph's in Avila, and of how the barefooted friars began.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3792,
+     "words": "now in Salamanca, in the year 1573"
+    },
+    {
+     "line": 3797,
+     "words": "if I committed to writing the story of the other"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Teresa marks a point of completion on 14 November 1576, at Saint Joseph's in Toledo. Later chapters, including the Burgos foundation of 1582, follow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15482,
+     "words": "23. I finish to-day, the vigil of S. Eugenius, 14th"
+    },
+    {
+     "line": 18504,
+     "words": "MASS IS SAID 19 APRIL 1582"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor's introduction says the book was written at different times: begun 24 August 1573, taken up again by order to reach chapter 27, the rest probably written as each foundation was made.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2551,
+     "words": "The Book of the Foundations was written at different"
+    },
+    {
+     "line": 2562,
+     "words": "The rest of .the book was probably written as each"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "Teresa names Salamanca as where she was writing in 1573, and Saint Joseph's in Toledo as where she was at the point marked 14 November 1576.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3792,
+     "words": "now in Salamanca, in the year 1573"
+    },
+    {
+     "line": 15483,
+     "words": "in the monastery of S. Joseph, Toledo"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The prologue addresses Teresa's nuns as daughters, who are to receive the book after her death. It also says learned and spiritual men are to see it first.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3848,
+     "words": "to whom it.is to be given when my days are ended"
+    },
+    {
+     "line": 3891,
+     "words": "and spiritual men shall see it before it shall reach your"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a history of each foundation in turn, broken by counsel on prayer, obedience, melancholy and the government of nuns.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3845,
+     "words": "Each foundation shall have its own story"
+    },
+    {
+     "line": 3887,
+     "words": "speak of prayer, and of the delusions incident thereto"
+    },
+    {
+     "line": 10685,
+     "words": "Though I may be wandering from the story of the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Teresa writes as the founder, under obedience to confessors and superiors, and submits everything to the Roman Church. She says she will tell events truly, without exaggeration, as far as she knows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3889,
+     "words": "submit myself in everything to the teaching of the Holy"
+    },
+    {
+     "line": 3833,
+     "words": "truly told, without any exaggeration whatever"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Teresa wrote in Spanish. This is David Lewis's English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "TRANSLATED FROM THE SPANISH BY"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The 1913 edition revises Lewis's 1871 text, which followed La Fuente's Spanish edition of 1860. It was checked against the original manuscript, known from an 1880 photographic edition, and amended where needed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2599,
+     "words": "followed that of Vicente de la Fuente (1860)"
+    },
+    {
+     "line": 2606,
+     "words": "1871 has been confronted with the original"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editor says the book was left out of the 1588 edition and first printed at Brussels in 1610, with undue liberties by Gratian and with the chapters on Casilda de Padilla left out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2568,
+     "words": "but without the Book of the Foundations"
+    },
+    {
+     "line": 2578,
+     "words": "undue liberties"
+    },
+    {
+     "line": 2593,
+     "words": "it was thought wise to omit all"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The story of the first foundation is not told here in full. Teresa refers to an earlier book, which the editor identifies as chapters 32 to 36 of her Life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3795,
+     "words": "He, having seen the book containing the story of the"
+    },
+    {
+     "line": 3809,
+     "words": "monastery of S. Joseph in Avila begins with ch. xxxii"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Another hand altered the manuscript. The editor's notes mark words added by Father Gratian, including a bracketed clause in chapter 5, and a heavily overwritten passage in chapter 4.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5509,
+     "words": "The words in brackets are an interpolation of Father Gratian"
+    },
+    {
+     "line": 5409,
+     "words": "corrector, probably Father Jerome Gratian, who so effectively obliter"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Teresa tells of nuns who took a prioress's chance words as commands, one nearly throwing herself into a well, and says learned men had to set limits on such obedience.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9603,
+     "words": "Let her put her head in the well"
+    },
+    {
+     "line": 9612,
+     "words": "for learned men to explain to them wherein obedience"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why and how she writes",
+   "ref": "Prologue, 2-6",
+   "lines": [
+    3786,
+    3915
+   ],
+   "anchor": {
+    "line": 3786,
+    "words": "In the year 1562—the very year in which this"
+   },
+   "speaker": "Teresa",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "Teresa gives the orders under which she wrote, her promise to tell events truly, the weakness of her memory, and her intended readers.",
+   "limit": "Her own statement about her work. A promise of truthfulness and an admitted weak memory, not outside confirmation."
+  },
+  {
+   "id": "p2",
+   "label": "Longing to save souls, after a friar's report from the Indies",
+   "ref": "Chapter 1, 6-7",
+   "lines": [
+    4089,
+    4160
+   ],
+   "anchor": {
+    "line": 4089,
+    "words": "After four years—I think a little more—there"
+   },
+   "speaker": "Teresa",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "A visiting Franciscan's report of souls perishing in the Indies drove her to weeping and prayer, and she records words she took to be from the Lord.",
+   "limit": "Her recollection, written years later, of her own prayer. The account of the Indies is second-hand, from the friar."
+  },
+  {
+   "id": "p3",
+   "label": "Prayer, love and obedience",
+   "ref": "Chapter 5, 2-8",
+   "lines": [
+    5466,
+    5690
+   ],
+   "anchor": {
+    "line": 5498,
+    "words": "but in its loving much"
+   },
+   "speaker": "Teresa",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "The soul's good lies in loving much rather than thinking much; obedience and charity may rightly take time from solitary prayer, and the Lord is found in the kitchen too.",
+   "limit": "Counsel to her own nuns, who live under vows of obedience. One clause in brackets is marked as Gratian's addition."
+  },
+  {
+   "id": "p4",
+   "label": "How a prioress should treat melancholy",
+   "ref": "Chapter 7",
+   "lines": [
+    6485,
+    6785
+   ],
+   "anchor": {
+    "line": 6488,
+    "words": "HOW TO TREAT THOSE WHO SUFFER FROM MELANCHOLY"
+   },
+   "speaker": "Teresa",
+   "questions": [
+    "C14.S8"
+   ],
+   "establishes": "Teresa calls melancholy a disease that darkens reason, urges penances and even confinement for unruly sufferers, and also tells the prioress to treat them tenderly and seek a cure.",
+   "limit": "A sixteenth-century superior's advice for enclosed houses, not medical guidance. It includes severe discipline of sick women and ties the illness partly to Satan."
+  },
+  {
+   "id": "p5",
+   "label": "Discretion in mortifying nuns",
+   "ref": "Chapter 18, 6-14",
+   "lines": [
+    10685,
+    10910
+   ],
+   "anchor": {
+    "line": 10692,
+    "words": "She who is most mortified will look upon everything"
+   },
+   "speaker": "Teresa",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "Prioresses must not command what is very hard, must keep to rule and constitutions rather than their own taste, and must lead each nun by degrees.",
+   "limit": "Advice from the founder to her prioresses. It shows what she wanted and the excesses she had seen, not how every house was run."
+  },
+  {
+   "id": "p6",
+   "label": "Despair at Medina del Campo",
+   "ref": "Chapter 3, 9-11",
+   "lines": [
+    4882,
+    4975
+   ],
+   "anchor": {
+    "line": 4925,
+    "words": "what anguish of heart was mine"
+   },
+   "speaker": "Teresa",
+   "questions": [],
+   "establishes": "On finding the new house's walls in ruins and the Sacrament exposed to the street, she feared Lutherans, and feared Satan had deceived her in prayer.",
+   "limit": "Her own memory of one crisis. The fear of Lutherans is hers; the editor's note suggests which strangers she meant."
+  }
+ ]
+}

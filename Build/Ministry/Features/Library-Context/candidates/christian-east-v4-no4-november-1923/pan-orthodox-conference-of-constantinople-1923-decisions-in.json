@@ -100,7 +100,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "The text is a set of numbered resolutions, several stating reasons from Scripture and canons, with some carried unanimously and one group partly by majority.",
+   "statement": "The text is a set of seven numbered resolutions, some giving reasons from Scripture and canons. Six are recorded as unanimous; the third, on marriage after ordination, passed partly by majority.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -111,6 +111,10 @@
     {
      "line": 749,
      "words": "resolves, in part unanimously"
+    },
+    {
+     "line": 750,
+     "words": "and in part by a majonty"
     }
    ]
   },
@@ -250,6 +254,27 @@
      "words": "has not, as the Times and other journals have stated"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "genre",
+   "statement": "The resolutions cover the calendar and Easter, clergy marriage, church discipline, the coming anniversary of Nicaea, and sympathy for Patriarch Tikhon, held in prison.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 620,
+     "words": "decides unanimously upon the following"
+    },
+    {
+     "line": 888,
+     "words": "solemn celebration in 1925 of the 1600th"
+    },
+    {
+     "line": 923,
+     "words": "held in prison"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -317,7 +342,7 @@
    "questions": [
     "C6.S6"
    ],
-   "establishes": "The conference judged marriage after ordination permissible in principle, monks excepted, and allowed synods to permit widowed priests and deacons to remarry.",
+   "establishes": "The conference judged marriage after ordination permissible in principle, monks excepted, and let synods permit it, and also permit widowed priests and deacons to remarry.",
    "limit": "Provisional until a Pan-Orthodox Synod, and permission depends on local synods and bishops. It shows what was resolved, not what was practised."
   },
   {
@@ -338,7 +363,7 @@
     "C7.S5"
    ],
    "establishes": "Minimum ages for orders, rules on clergy hair and dress and monastic vows, limits on remarriage after divorce, and how the Forty Days fast canon should be applied.",
-   "limit": "Rules proposed by a 1923 conference. The closing quotation from Balsamon breaks off in the print."
+   "limit": "Rules adopted by a 1923 conference whose decisions still needed the churches' acceptance. The closing quotation from Balsamon trails off in dots."
   },
   {
    "id": "p5",

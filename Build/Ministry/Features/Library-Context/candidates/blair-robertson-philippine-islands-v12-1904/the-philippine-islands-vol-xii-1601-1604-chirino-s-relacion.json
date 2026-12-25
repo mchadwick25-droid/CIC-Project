@@ -11,7 +11,7 @@
   555,
   7925
  ],
- "in_brief": "English versions of documents from the Spanish Philippines, 1601-1603, and the first part of the Jesuit Chirino's account of the mission. They give Spanish voices; the people described rarely speak for themselves.",
+ "in_brief": "English versions of documents from the Spanish Philippines, 1601-1603, and the first part of the Jesuit Chirino's account of the mission. The writers are Spanish officials and churchmen, often harsh about Chinese, Muslims and native religion. The papers include the killing of Manila's Chinese in 1603.",
  "claims": [
   {
    "id": "c1",
@@ -149,13 +149,17 @@
   {
    "id": "c9",
    "field": "transmission",
-   "statement": "The editors say the documents of 1603 come from manuscripts in the Archivo general de Indias at Seville.",
+   "statement": "The editors took everything except the Relacion from the Archivo general de Indias at Seville. All of it comes from manuscripts but one trade paper, a rare printed pamphlet.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1959,
-     "words": "All these documents are obtained from MSS. in the Archivo"
+     "line": 7932,
+     "words": "All the rest of the matter contained in this volume"
+    },
+    {
+     "line": 7934,
+     "words": "is a rare printed pamphlet therein"
     }
    ]
   },
@@ -192,7 +196,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The documents and the Relacion speak harshly of Chinese, Muslims, Negritos and native religion; Benavides asks for the Chinese to be driven out.",
+   "statement": "The writers are harsh about others. Benavides accuses the Chinese of sodomy and asks that they be driven out; Chirino calls Muslim teaching cursed and native worship a custom brought in by the Devil.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -203,6 +207,44 @@
     {
      "line": 7250,
      "words": "propagating their cursed"
+    },
+    {
+     "line": 6422,
+     "words": "on custom introduced by the Devil himself"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "In 1603 Manila's Chinese revolted. The editors say it ended in the slaughter or expulsion of almost all the Chinese in the islands. The accounts printed here come from Spanish officials and clergy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "the Chinese revolt in Manila"
+    },
+    {
+     "line": 3614,
+     "words": "Sire: The infidel Chinese, whom your Majesty's ministers"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The editors' note signed by Pastells says Chirino left the islands in July 1602 and wrote the Relacion in 1603.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8201,
+     "words": "1602, he left Cavite for Acapulco"
+    },
+    {
+     "line": 8207,
+     "words": "His relation was written in 1603"
     }
    ]
   }
@@ -231,23 +273,22 @@
   },
   {
    "id": "p2",
-   "label": "School and catechism at Tigbauan",
-   "ref": "Chirino, ch. XI",
+   "label": "The killing of Manila's Chinese, 1603",
+   "ref": "Benavides to Philip III, 16 December 1603",
    "lines": [
-    5248,
-    5307
+    3614,
+    3688
    ],
    "anchor": {
-    "line": 5261,
-    "words": "For that reason we did not dare to baptize adults"
+    "line": 3655,
+    "words": "All the said Chinese, about fifteen hundred, have been killed"
    },
-   "speaker": "Pedro Chirino",
+   "speaker": "Miguel de Benavides, archbishop-elect of Manila",
    "questions": [
-    "C7.S1",
-    "C8.S7"
+    "C9.S6"
    ],
-   "establishes": "The Jesuits preached and catechised in the local Haraya language, ran a school for children, and held back from baptizing outside main villages for lack of priests.",
-   "limit": "The missionaries' account of their own work in one district; it does not show how much local people understood or accepted."
+   "establishes": "Benavides says the Chinese rose over a false rumour that Spaniards meant to kill them, killing many Spaniards. He reports them killed, except a few kept as slaves, and credits God with the deliverance.",
+   "limit": "The victors' side only; no Chinese voice is heard. The figures clash: he counts about fifteen thousand Chinese near Manila, then about fifteen hundred killed."
   },
   {
    "id": "p3",
@@ -342,10 +383,9 @@
    },
    "speaker": "Miguel de Benavides, archbishop-elect of Manila",
    "questions": [
-    "C6.S8",
-    "C10.S4"
+    "C6.S8"
    ],
-   "establishes": "Benavides complains that religious orders baptize in villages and then abandon them, so people return to old ways; he praises other conduct and asks for a visitor for the Augustinians.",
+   "establishes": "Benavides complains that religious orders baptize people in some villages, then leave, and the people return to old ways. He praises Dominican and Franciscan discipline but faults them most for this.",
    "limit": "One prelate pressing the king in a dispute over authority; the orders' answers are not given."
   },
   {
@@ -365,8 +405,8 @@
     "C10.S6",
     "C9.S6"
    ],
-   "establishes": "Benavides reports that the Indians of Quiapo complain the Jesuits took their lands and houses, and asks the king to restore them; he says they are descendants of Raja Soliman.",
-   "limit": "His side of a contested claim; the Jesuits' account is not given, and Chirino, the Society's procurator, is named as interested."
+   "establishes": "Benavides reports that Quiapo's Indians say the Jesuits took their lands and houses, and want them back. He calls them descendants and relatives of the former king, Raja Soliman, and urges Philip to act.",
+   "limit": "His side of a contested claim; the Jesuits' answer is not given. He is repeating complaints, and what he says of the procurator, Father Chirinos, is hearsay."
   }
  ]
 }

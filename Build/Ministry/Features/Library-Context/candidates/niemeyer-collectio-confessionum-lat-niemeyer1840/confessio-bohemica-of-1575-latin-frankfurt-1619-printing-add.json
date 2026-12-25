@@ -1,0 +1,428 @@
+{
+ "schema_version": 1,
+ "work_key": "niemeyer-collectio-confessionum-lat-niemeyer1840/confessio-bohemica-of-1575-latin-frankfurt-1619-printing-add",
+ "file": "niemeyer_collectio-confessionum-lat_niemeyer1840.txt",
+ "title": "The Bohemian Confession of 1575, in the Latin printed at Frankfurt in 1619",
+ "row_ids": [
+  "niemeyer_collectio-confessionum-lat_niemeyer1840--confessio-bohemica-of-1575-latin-frankfurt-1619-printing-add"
+ ],
+ "work_lines": [
+  49854,
+  50700
+ ],
+ "in_brief": "A confession of faith of the three Bohemian estates that received communion in both kinds, put into Latin from Bohemian. Its title says it was offered to Maximilian II in 1575 and Rudolf II in 1608. The scan is rough, and seems to lack every other page, including what held the first four articles.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title calls it the confession of all three estates of the kingdom of Bohemia who receive Christ's body and blood in the Supper under both kinds.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49859,
+     "words": "FIDEI, OMNIUM TRIUM ORDINUM"
+    },
+    {
+     "line": 49863,
+     "words": "sti in Coena snb ntraqoe specie aeeipientiom"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "The contents list says the dedication of the printed confession to the three estates was made by Michael Spanovsky, chief notary of the kingdom of Bohemia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49887,
+     "words": "sub ulraqoe commuuicantibos facta a Dn. Michaele"
+    },
+    {
+     "line": 49888,
+     "words": "soprcmo Notario Regoi Bohemiae"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The dedicatory letter says chosen persons, from among the estates and from churchmen trained in the Scriptures, worked out the confession, article by article.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49912,
+     "words": "certis quibusdam"
+    },
+    {
+     "line": 49915,
+     "words": "pijs et 10 Scriptaris saoris exercitatis"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The title says it was offered to Emperor Maximilian II in 1575 and to Rudolf II in 1608, and was granted and confirmed by them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49866,
+     "words": "D. MAXlMlLUm 11. Anno 1575"
+    },
+    {
+     "line": 49867,
+     "words": "humiHme oblata, et ab ffsdem pubHeis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The estates' preface addresses the emperor, asks him to protect them, and asks for the free practice of their religion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50048,
+     "words": "a Caes. vcstra Maiestate submisse petimusy"
+    },
+    {
+     "line": 50051,
+     "words": "exercitium clemcntcr nobis permittere"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The preface was presented at the Prague diet of 1575. It says the estates sought good order back in their churches, after departures from the old faith caused scandal.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49969,
+     "words": "Imque simpUcioribus ad peccandum"
+    },
+    {
+     "line": 49970,
+     "words": "antiquus et bonus Ordo"
+    },
+    {
+     "line": 50060,
+     "words": "in publibis illis Comitiis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The dedicatory letter's writer says he had it printed because few priests, and fewer public bodies in the kingdom, had a proper copy of the confession.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49950,
+     "words": "Com vero maxiroum hucosque defectom"
+    },
+    {
+     "line": 49958,
+     "words": "noslram Confessionem poblicis typis exeoodeodam"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The estates say they hold the faith set out in the articles presented to Charles V at Augsburg in 1530.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49994,
+     "words": "in pubticis Sacri Imperij comiiiis"
+    },
+    {
+     "line": 49997,
+     "words": "certis Ariicuiis delineaia"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The estates say the Brethren of the Unity had earlier given their own confession, agreed in all the chief articles, and that they did not wish to trouble them in their religion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50040,
+     "words": "Domini et amici nostri di"
+    },
+    {
+     "line": 50045,
+     "words": "in omnibus principatibus articuiis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "It is a confession of faith in numbered articles, with a contents list, a dedicatory letter, the estates' preface to the emperor and added statements on union with the Brethren.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49886,
+     "words": "I. Dedicatio Coofessioois"
+    },
+    {
+     "line": 49894,
+     "words": "Articuli Coofessioois"
+    },
+    {
+     "line": 50568,
+     "words": "PARAGRAFHUS Dfi UNIONE"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The title says it was turned from the Bohemian language into Latin and published then for the first time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49872,
+     "words": "E Bohemico Idiomate Latinitate donata"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The title page gives Frankfurt, Christophorus Vetter, 1619. Niemeyer says he had a Latin copy at hand and used it for his edition of 1840.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49879,
+     "words": "rancofurli apod Christophorom Vetterom"
+    },
+    {
+     "line": 4173,
+     "words": "est etiam exemplar latinvm"
+    },
+    {
+     "line": 4174,
+     "words": "Et illo quidem ego in edenda"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Niemeyer treats this as a confession apart from the Brethren's one of 1535. He says it is called, above others, the Bohemian Confession.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4161,
+     "words": "Praeter hane, quam bis retractatam"
+    },
+    {
+     "line": 4162,
+     "words": "circumfertur Confessio bohemica"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "An added paragraph says it is drawn from the settlement written in 1609 and entered in the album of the new Prague consistory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50572,
+     "words": "ex articnlis trattHictionis iHoromy"
+    },
+    {
+     "line": 50574,
+     "words": "1609. die Wenceslai eonscriptis"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan misreads letters. Page heads keep only odd numbers and sentences break between them, so every other page seems missing. The first four articles are absent. Check against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 49905,
+     "words": "Dedicatoria. . 821"
+    },
+    {
+     "line": 49963,
+     "words": "Praefiiitio. 823"
+    },
+    {
+     "line": 50074,
+     "words": "Articalus V."
+    },
+    {
+     "line": 50437,
+     "words": "De ritibiis eedeBiastieis."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "when the Latin translation was made and by whom: title page, lines 49854-49880, dedicatory letter, lines 49905-49962, and Niemeyer's note, lines 4161-4174"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The estates ask the emperor's protection",
+   "ref": "Preface to Maximilian II",
+   "lines": [
+    49963,
+    50069
+   ],
+   "anchor": {
+    "line": 49989,
+    "words": "nos omnes sub utraqoe eommunieanies"
+   },
+   "speaker": "The Bohemian estates under both kinds, to the emperor",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "The estates ask Maximilian to protect their confession, clergy and worship, submit a form of consistory, and want no defender of it under God but him and those chosen with his consent.",
+   "limit": "A petition in deferential language; it does not show what the emperor granted. Its opening and at least one inner page are missing."
+  },
+  {
+   "id": "p2",
+   "label": "The will, and where sin comes from",
+   "ref": "Articles V and VI",
+   "lines": [
+    50074,
+    50108
+   ],
+   "anchor": {
+    "line": 50093,
+    "words": "peccati cansa non sit"
+   },
+   "speaker": "The confession",
+   "questions": [
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "People are free in outward civil conduct but cannot reach spiritual righteousness without the Spirit; God is not the cause of sin, which comes from the will of the devil and the ungodly.",
+   "limit": "A doctrinal statement, in a damaged scan. It does not treat predestination in these lines."
+  },
+  {
+   "id": "p3",
+   "label": "Why the justified do good works",
+   "ref": "On good works",
+   "lines": [
+    50137,
+    50196
+   ],
+   "anchor": {
+    "line": 50164,
+    "words": "bona opera a Deo praecepta facere"
+   },
+   "speaker": "The confession",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Forgiveness and justification are by grace alone through faith; the reborn cannot fully keep the law; good works are still owed, because of the new birth, God's command and a good conscience.",
+   "limit": "The article's heading and opening are not in these lines; the page head reads as on good works."
+  },
+  {
+   "id": "p4",
+   "label": "The church, and unworthy ministers",
+   "ref": "Article XI",
+   "lines": [
+    50230,
+    50289
+   ],
+   "anchor": {
+    "line": 50266,
+    "words": "verbum Cbristi Domini fidelibaa ita praedi"
+   },
+   "speaker": "The confession",
+   "questions": [
+    "C6.S4",
+    "C14.S5"
+   ],
+   "establishes": "The visible church includes hypocrites; where word and sacraments are given as Christ set them up, part of the church is there, even under hypocrite ministers; open offenders may be removed.",
+   "limit": "What the estates profess, not how discipline was practised. A page is missing in the middle of these lines, and another may follow them."
+  },
+  {
+   "id": "p5",
+   "label": "What is received in the Supper",
+   "ref": "On the Lord's Supper",
+   "lines": [
+    50379,
+    50433
+   ],
+   "anchor": {
+    "line": 50396,
+    "words": "fide atqne etiam ore"
+   },
+   "speaker": "The confession",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The bread is Christ's true body and the wine his true blood, received spiritually and substantially, by faith and also by mouth; the meal strengthens faith, gives thanks and binds members in love.",
+   "limit": "One confession's statement, issued by estates of more than one church body. The article's heading is not in these lines, and the pages on either side are missing."
+  },
+  {
+   "id": "p6",
+   "label": "Public and private fasting",
+   "ref": "On fasting",
+   "lines": [
+    50493,
+    50540
+   ],
+   "anchor": {
+    "line": 50503,
+    "words": "terum est publicum"
+   },
+   "speaker": "The confession",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Fasting is private or public; a public fast is called in common danger; true fasting is more than choosing foods, and worship does not lie in fasting alone without true piety.",
+   "limit": "The article's opening and number fall on a page missing from the scan."
+  },
+  {
+   "id": "p7",
+   "label": "Union between the estates and the Brethren",
+   "ref": "Added paragraph on union and the Brethren's statement",
+   "lines": [
+    50556,
+    50703
+   ],
+   "anchor": {
+    "line": 50563,
+    "words": "sed et pubiica Praefatione illam"
+   },
+   "speaker": "First the estates under both kinds, later the Brethren's ministers, who sign at the end",
+   "questions": [],
+   "establishes": "The estates and the Brethren describe the union begun at the 1575 diet; the Brethren say they approve this confession as agreeing with their own in all chief articles.",
+   "limit": "An account written some thirty years after 1575 by the parties to the union. Pages are missing, including where one voice gives way to the other."
+  }
+ ]
+}

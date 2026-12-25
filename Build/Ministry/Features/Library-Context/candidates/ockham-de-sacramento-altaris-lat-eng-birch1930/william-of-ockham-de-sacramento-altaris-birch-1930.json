@@ -1,0 +1,430 @@
+{
+ "schema_version": 1,
+ "work_key": "ockham-de-sacramento-altaris-lat-eng-birch1930/william-of-ockham-de-sacramento-altaris-birch-1930",
+ "file": "ockham_de-sacramento-altaris-lat-eng_birch1930.txt",
+ "title": "William of Ockham, On the Sacrament of the Altar (Birch's Latin and English, 1930)",
+ "row_ids": [
+  "ockham_de-sacramento-altaris-lat-eng_birch1930--william-of-ockham-de-sacramento-altaris-birch-1930"
+ ],
+ "work_lines": [
+  2407,
+  25749
+ ],
+ "in_brief": "Ockham's scholastic treatise on the Eucharist and quantity, in Latin with Birch's English. He affirms that Christ's body is really present and the bread's substance ceases, then argues at length about quantity. He says he submits to the Roman Church and often reports opinions without asserting them.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The treatise's heading and colophon name William of Ockham, an Englishman, teacher of theology and member of the Friars Minor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2443,
+     "words": "Venerable Inceptor, William of Ockham, of England"
+    },
+    {
+     "line": 25739,
+     "words": "Explicit  tractatus  gloriosus  de  corpore  Christi"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Birch says nothing fixes the year of writing. He reads the colophon's 'finished after the Epiphany' as Ockham's, but those words follow the notice of printing at Strassburg, 1491, and may be the printer's.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 604,
+     "words": "No date fixes the"
+    },
+    {
+     "line": 25746,
+     "words": "catholice editus; impressus"
+    },
+    {
+     "line": 25747,
+     "words": "MCCCCXCL.; finitus post"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Birch says the original text was based on lectures Ockham gave at the University of Oxford.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 601,
+     "words": "The original text was based upon the lectures of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Ockham says he took up this task because some had misrepresented him, and that what he had said about the Eucharist he said by reporting, not asserting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12515,
+     "words": "quod sine assertione"
+    },
+    {
+     "line": 12517,
+     "words": "Propter calumniam aliquorum"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He writes to exercise the minds of students, and tells all readers he means to show how blamelessly he spoke when lecturing on the Sentences.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12516,
+     "words": "ad exercitandum studiosorum"
+    },
+    {
+     "line": 10408,
+     "words": "Noverint autem universi quod hoc praesens"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A scholastic treatise: three disputed questions on point, line, body and quantity, then a tract on the body of Christ with a prologue and numbered chapters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2644,
+     "words": "Therefore, I ask, first, whether a point"
+    },
+    {
+     "line": 7062,
+     "words": "QUESTION III"
+    },
+    {
+     "line": 10311,
+     "words": "Incipit accessus ad tractatum de corpore Christi"
+    },
+    {
+     "line": 24861,
+     "words": "CHAPTER XLI Concerning the explanation"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He protests that he asserts nothing against Scripture, the saints or the Roman Church, and submits the work to correction by orthodox Catholics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10379,
+     "words": "some views of this most worthy sacrament, I protest"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Where the treatise says 'I say' or 'it must be said', Ockham asks readers to take it, in such cases, as spoken by holders of the opinion, not by himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2675,
+     "words": "say,’ “It must be said,” and the like"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The treatise is in Latin, with Birch's English on facing pages. The scan alternates the pages, so neither language runs unbroken.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the facing pages alternate in the OCR"
+    },
+    {
+     "line": 9,
+     "words": "in Latin with Birch's English facing it"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Birch's 1930 text uses three manuscripts and three early printings, chiefly the Balliol manuscript and the Strassburg print of 1491. His translation is deliberately rather literal.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 142,
+     "words": "based on the examination of three manuscripts"
+    },
+    {
+     "line": 561,
+     "words": "The new text is based chiefly upon the Balliol"
+    },
+    {
+     "line": 155,
+     "words": "Literary style and finish have been made secondary"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Birch quotes a Bodleian scholar who dates the Balliol manuscript to about 1340-60 and thinks it was probably written at Oxford.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 632,
+     "words": "is written in two hands which I should date"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Some have read Ockham's professions of church belief as ironic. Birch, citing others who take him as sincere, judges that this treatise dispels the charge.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1262,
+     "words": "opinion that Ockham meant to be ironical"
+    },
+    {
+     "line": 1294,
+     "words": "writes this treatise a ring of sincerity"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Birch, citing Seeberg, holds that this tract greatly influenced Luther and underlies his teaching of the Real Presence.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 924,
+     "words": "states that this tract influenced Luther very greatly"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "The argument draws constantly on canon law texts and their glosses, on the Sentences' Master, on Augustine and other Fathers, and engages Thomas Aquinas and Scotus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2454,
+     "words": "body of Christ, as says a certain gloss"
+    },
+    {
+     "line": 11435,
+     "words": "mode of positing. For some posit, as Saint Thomas"
+    },
+    {
+     "line": 11482,
+     "words": "of bread. And certain posit, as the subtle Doctor"
+    },
+    {
+     "line": 10773,
+     "words": "the blessed Augustine says as quoted in"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Birch says earlier writers looked for this treatise under other titles, On the Lord's Supper and On the Body of Christ. The Merton manuscript is incomplete, ending in chapter 36.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 595,
+     "words": "two different titles: De Coena Domini and De Corpore"
+    },
+    {
+     "line": 565,
+     "words": "The Merton College MS. 137 is incomplete"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Check Birch's English against the Latin. In chapter I he has the believer 'substitute' his opinion for the Church's faith; the Latin 'supponit' there means that he submits it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 10554,
+     "words": "credere et suam opinionem fidei ecclesiae supponit"
+    },
+    {
+     "line": 10589,
+     "words": "believes that the church so believes, and substitutes his"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Ockham's opening protest: reporting is not asserting",
+   "ref": "Question I, preliminary statement",
+   "lines": [
+    2643,
+    2690
+   ],
+   "anchor": {
+    "line": 2663,
+    "words": "Before answering this question"
+   },
+   "speaker": "Ockham, about his own way of speaking",
+   "questions": [],
+   "establishes": "Anything he writes that seems contrary to Scripture, the saints, the Roman Church or approved doctors he says he reports in others' persons, whether the opinion is true or false.",
+   "limit": "His stated method. It does not show which opinions in any later passage are his own."
+  },
+  {
+   "id": "p2",
+   "label": "Why the Eucharist calls for fear and modesty",
+   "ref": "Tract on the body of Christ, prologue",
+   "lines": [
+    10314,
+    10440
+   ],
+   "anchor": {
+    "line": 10352,
+    "words": "Wondrous gifts from the abundance on high"
+   },
+   "speaker": "Ockham",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He calls the Eucharist a memorial and daily mystical offering of Christ, beyond human investigation, says error here is especially dangerous, and submits to the Roman Church.",
+   "limit": "A scholar's opening to an academic tract; it states his intention, not how others received it."
+  },
+  {
+   "id": "p3",
+   "label": "The whole Christ present, and implicit faith",
+   "ref": "Chapter I",
+   "lines": [
+    10478,
+    10648
+   ],
+   "anchor": {
+    "line": 10575,
+    "words": "This is also my faith"
+   },
+   "speaker": "Ockham, quoting a gloss by Innocent on implicit faith",
+   "questions": [
+    "C7.S2",
+    "C6.S5"
+   ],
+   "establishes": "He affirms the body born of Mary under the appearance of bread, the whole Christ present, and quotes that implicit faith in the Church excuses honest error from heresy.",
+   "limit": "The gloss's view, taken up by Ockham. It covers error not defended against the Church, not open rejection. Birch's 'substitutes his opinion' should read 'submits'."
+  },
+  {
+   "id": "p4",
+   "label": "Real presence from Scripture; the change of substance",
+   "ref": "Chapters II-III",
+   "lines": [
+    10649,
+    11079
+   ],
+   "anchor": {
+    "line": 10905,
+    "words": "stantiated into the body of Christ is not found"
+   },
+   "speaker": "Ockham, citing Scripture and Fathers",
+   "questions": [
+    "C7.S2",
+    "C5.S1"
+   ],
+   "establishes": "Reason cannot show the real presence; faith receives it from the Gospels and Paul. Transubstantiation is not expressed in the Bible but is believed revealed to the Fathers or proved from it.",
+   "limit": "A fourteenth-century scholastic's account; his quotations of Fathers come largely through canon law."
+  },
+  {
+   "id": "p5",
+   "label": "The bread's substance ceases: three opinions",
+   "ref": "Chapters IV-V",
+   "lines": [
+    11080,
+    11510
+   ],
+   "anchor": {
+    "line": 11502,
+    "words": "ever, I say that the substance of the bread does not"
+   },
+   "speaker": "Ockham, reporting three opinions and others' views",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The bread becomes Christ's body, not his divinity. Of three opinions he holds that the bread's substance ceases, which seems to be Rome's ruling, yet finds it more probable God could keep it.",
+   "limit": "The alternatives he reports are others' views. His 'more probable' concerns what divine power could do, not what happens."
+  },
+  {
+   "id": "p6",
+   "label": "Whole Christ in every part of the host",
+   "ref": "Chapter VI",
+   "lines": [
+    11554,
+    11700
+   ],
+   "anchor": {
+    "line": 11577,
+    "words": "gathered that the whole Christ is in the whole host"
+   },
+   "speaker": "Ockham",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Christ's body is truly under the host and each part but not circumscribed in place; Christians should not deny God's power without proven contradiction or warrant from Scripture or doctors.",
+   "limit": "The opening of a long technical argument; the lines given do not contain its full defence."
+  },
+  {
+   "id": "p7",
+   "label": "Who may call an opinion heretical",
+   "ref": "Chapter XXXVI",
+   "lines": [
+    22786,
+    23120
+   ],
+   "anchor": {
+    "line": 23092,
+    "words": "tian faith, it must be referred to the Supreme Pontiff"
+   },
+   "speaker": "Ockham, defending an opinion about quantity",
+   "questions": [
+    "C6.S5",
+    "C6.S3",
+    "C6.S2"
+   ],
+   "establishes": "He argues the preceding view of quantity need not be condemned. Bishops may condemn manifest heresy, but what Scripture and Rome have not settled goes to the Pope, not inquisitors.",
+   "limit": "Argued in self-defence on a philosophical point; in this chapter he defers to the Pope on deciding faith."
+  }
+ ]
+}

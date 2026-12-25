@@ -1,0 +1,422 @@
+{
+ "schema_version": 1,
+ "work_key": "rhodes-tunchinensis-historiae-libri-duo-lat-1652/rhodes-tunchinensis-historiae-libri-duo-lyon-1652",
+ "file": "rhodes_tunchinensis-historiae-libri-duo-lat_1652.txt",
+ "title": "Rhodes, Two Books of the History of Tonkin (Lyon, 1652)",
+ "row_ids": [
+  "rhodes_tunchinensis-historiae-libri-duo-lat_1652--rhodes-tunchinensis-historiae-libri-duo"
+ ],
+ "work_lines": [
+  69,
+  12708
+ ],
+ "in_brief": "Alexandre de Rhodes, a Jesuit, describes the kingdom of Tonkin and then the mission there from 1627 to 1646, in Latin. He writes as a missionary and partly as an eyewitness. Later events rest on others' reports.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Alexandre de Rhodes, a priest of the Society of Jesus, as author and as an eyewitness of what he tells.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44,
+     "words": "sAuthore P. Alexandro de Rhodes"
+    },
+    {
+     "line": 46,
+     "words": "quA hic narrantur tefie oculato"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a history in two books: the first on the kingdom of Tonkin and its customs, the second on the preaching of the Gospel there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 240,
+     "words": "primus eft de"
+    },
+    {
+     "line": 242,
+     "words": "felici principio"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The permission to print, from the Jesuit provincial of Lyon, is dated Avignon, 1 May 1651. The history of the mission is said to run from 1627 to 1646.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 648,
+     "words": "Datum Aucnionc"
+    },
+    {
+     "line": 12422,
+     "words": "anno Chriftin.27.ad annum 1646"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "The held text is an uncorrected scan of the Lyon edition printed by Devenet, dated 1652 in the file's header. Long s reads as f, and many letters are wrong.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1652"
+    },
+    {
+     "line": 54,
+     "words": "Sumptib. IOAN. BAPT."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The work is written in Latin.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 240,
+     "words": "haec narratio in duos diuifa eft libros"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It is dedicated to Pope Innocent X and addresses a kindly reader, whom Rhodes asks to help draw these peoples to the Catholic faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81,
+     "words": "INNOCENTIO X."
+    },
+    {
+     "line": 238,
+     "words": "vel per te, vel per alios"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Rhodes says he hesitated, fearing readers would disbelieve unfamiliar things, but published for God's glory and because his superiors' authority moved him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 179,
+     "words": "fidem minus mihi adhiberes"
+    },
+    {
+     "line": 190,
+     "words": "riorum qugque autoritas"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "A missionary's account of his own mission: he calls local rites superstitions and idolatry, and reports healings and wonders as God's confirmation of the faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 352,
+     "words": "Tunchinenfes fuperftitiones"
+    },
+    {
+     "line": 7048,
+     "words": "miraculis velut"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Rhodes says he partly saw the events of 1627 to 1646 and partly learned them from reliable informants. Later news he takes from letters of Cabral and Barbosa.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12423,
+     "words": "partiui ipfi perfpcxi"
+    },
+    {
+     "line": 12433,
+     "words": "acccpimus primum cx littcris"
+    },
+    {
+     "line": 12437,
+     "words": "Epiftola P.Barbofxftrcnui"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Rhodes describes Baldinotti's earlier voyage to Tonkin. He himself was learning the language in Cochinchina when Baldinotti's call for companions led the fathers there to send him, by way of Macao.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4540,
+     "words": "lianum Baldinotti Piftocnfcm"
+    },
+    {
+     "line": 4645,
+     "words": "ftatuiccuocarc"
+    },
+    {
+     "line": 4684,
+     "words": "Accumegoduos circitcr"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Rhodes says he was made to leave Tonkin after three years. What he tells of later events therefore rests on others' reports.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 563,
+     "words": "E toto tandem T unchinenfi Regno"
+    },
+    {
+     "line": 10063,
+     "words": "tricnnium torum abierac"
+    },
+    {
+     "line": 12433,
+     "words": "acccpimus primum cx littcris"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Numbers of baptisms, healings and miracles are the mission's own reports, written to commend it. Treat them as claims, and check figures against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10556,
+     "words": "numerum corum iniri"
+    },
+    {
+     "line": 12441,
+     "words": "Chriftohominummillia"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The dedication claims more than 200,000 converts by 1647, won by a few Jesuits over twenty years. That is the mission's own figure, given to the pope.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 141,
+     "words": "ducenta millia Chriftianorum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The provincial's permission to print says three Jesuit fathers had reviewed the book, so it appeared with the Society's approval.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 641,
+     "words": "acrecognituraatribusciuf"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "front matter, lines 60-660, and the close of Book II, lines 12400-12712; where Rhodes wrote the book was not stated in the passages read"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "title page, dedication, address to the reader and permission, lines 20-660"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How Rhodes says he taught newcomers",
+   "ref": "Book II, ch. 16",
+   "lines": [
+    6679,
+    6827
+   ],
+   "anchor": {
+    "line": 6697,
+    "words": "inhifce rcgionibus propofui ineundam"
+   },
+   "speaker": "Rhodes",
+   "questions": [
+    "C11.S6",
+    "C7.S1",
+    "C1.S3"
+   ],
+   "establishes": "He starts from the world's origin and the final purpose of human beings, then attacks idolatry. He teaches the Trinity before the moment of baptism, and joins Christ's death at once to his resurrection.",
+   "limit": "One missionary's own method and his reasons, against others who ordered it differently. It does not show how listeners heard it."
+  },
+  {
+   "id": "p2",
+   "label": "Holy water, crosses and healing",
+   "ref": "Book II, ch. 18",
+   "lines": [
+    7031,
+    7206
+   ],
+   "anchor": {
+    "line": 7090,
+    "words": "medicasaquas,implorantium"
+   },
+   "speaker": "Rhodes",
+   "questions": [
+    "C13.S5",
+    "C13.S2",
+    "C13.S3"
+   ],
+   "establishes": "He reports converts using blessed water and crosses against sickness and demons, including a party sent to a plague-struck village.",
+   "limit": "The mission's report of wonders and numbers, told to show God confirming the faith. It is not independent evidence of cures."
+  },
+  {
+   "id": "p3",
+   "label": "The king forbids the preaching",
+   "ref": "Book II, ch. 24",
+   "lines": [
+    8141,
+    8332
+   ],
+   "anchor": {
+    "line": 8247,
+    "words": "feuere prohi"
+   },
+   "speaker": "Rhodes, quoting an accuser and the king's edict",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He tells how an accusation of plotting led to an edict, under pain of death, against going to the missionaries, and to an attack on their altar.",
+   "limit": "Rhodes's account of his own danger. The accuser's speech and the edict come in his Latin wording."
+  },
+  {
+   "id": "p4",
+   "label": "Three catechists take a vow",
+   "ref": "Book II, ch. 35",
+   "lines": [
+    10056,
+    10248
+   ],
+   "anchor": {
+    "line": 10123,
+    "words": "cuius triplex erat caput"
+   },
+   "speaker": "Rhodes",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "As Rhodes left, three catechists swore to stay unmarried until priests returned, to hold offerings in common and to obey an appointed leader.",
+   "limit": "One leadership arrangement at one moment, as the missionary who proposed it tells it."
+  },
+  {
+   "id": "p5",
+   "label": "The Tonkin Christians' letter to Urban VIII",
+   "ref": "Book II, ch. 36",
+   "lines": [
+    10259,
+    10346
+   ],
+   "anchor": {
+    "line": 10323,
+    "words": "Nos Chrifti milites Tunchinenfcs"
+   },
+   "speaker": "The Christians of Tonkin collectively, as Rhodes prints it; then Rhodes",
+   "questions": [],
+   "establishes": "A letter dated 1630 asks the pope for many teachers and professes steadfastness despite opposition. Rhodes adds that the reply never reached them.",
+   "limit": "Printed in Latin by the missionary, who says the Christians wrote it by common consent."
+  },
+  {
+   "id": "p6",
+   "label": "Francis, who buried the dead, is executed",
+   "ref": "Book II, ch. 38",
+   "lines": [
+    10469,
+    10537
+   ],
+   "anchor": {
+    "line": 10475,
+    "words": "Agnanimo huic AthletasFrancifco"
+   },
+   "speaker": "Rhodes",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "A convert who buried the dead refuses a prince's order to give up his faith and is beheaded. Rhodes calls him the Tonkin church's first victim.",
+   "limit": "An account written to praise a martyr; it reports events after Rhodes's departure, and miracle reports follow it."
+  },
+  {
+   "id": "p7",
+   "label": "Daria, Pia and Ignatius hold out",
+   "ref": "Book II, ch. 41",
+   "lines": [
+    10895,
+    11022
+   ],
+   "anchor": {
+    "line": 10906,
+    "words": "Chriftiana quardam puella nomine Daria"
+   },
+   "speaker": "Rhodes",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "Stories of two young women resisting powerful men, of Christians beaten for refusing to give one of them up, and of a youth disowned by his parents for keeping the faith.",
+   "limit": "Edifying accounts chosen by the missionary; the young people's words come through him."
+  },
+  {
+   "id": "p8",
+   "label": "Later reports of the converts' life",
+   "ref": "Book II, final chapter",
+   "lines": [
+    12412,
+    12691
+   ],
+   "anchor": {
+    "line": 12606,
+    "words": "Oratoria domi habcnc"
+   },
+   "speaker": "Rhodes, reporting the letters of Cabral and Barbosa",
+   "questions": [
+    "C7.S3",
+    "C10.S4"
+   ],
+   "establishes": "Missionaries describe home prayer corners, fixed prayer times, open hospitality to other Christians and help for those robbed for their faith.",
+   "limit": "Warm reports by missionaries to their superior. They are not the converts' own words."
+  }
+ ]
+}

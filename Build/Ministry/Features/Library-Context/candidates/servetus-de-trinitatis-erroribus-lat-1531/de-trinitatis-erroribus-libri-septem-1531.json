@@ -1,0 +1,436 @@
+{
+ "schema_version": 1,
+ "work_key": "servetus-de-trinitatis-erroribus-lat-1531/de-trinitatis-erroribus-libri-septem-1531",
+ "file": "servetus_de-trinitatis-erroribus-lat_1531.txt",
+ "title": "Seven Books on the Errors of the Trinity (Servetus, 1531, Latin)",
+ "row_ids": [
+  "servetus_de-trinitatis-erroribus-lat_1531--de-trinitatis-erroribus"
+ ],
+ "work_lines": [
+  404,
+  23200
+ ],
+ "in_brief": "Michael Servetus's Latin attack of 1531 on the doctrine of the Trinity as he found it taught. He starts from the man Jesus, affirms him as Christ, Son of God and God, and rejects a Trinity of three things. The scan is badly garbled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the author as Michael Serveto, also called Reves, of Aragon, a Spaniard.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 411,
+     "words": "Per Michaelem Serueto, aliás"
+    },
+    {
+     "line": 414,
+     "words": "Reues ab Aragonia"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page gives the year 1531.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 422,
+     "words": "Anno. M. D, X XXL"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "A theological treatise in seven books on errors concerning the Trinity, arguing from Scripture and disputing with other writers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 407,
+     "words": "TATIS.ERRORIBVS"
+    },
+    {
+     "line": 410,
+     "words": "LIBRI SEPTEM."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "He says he begins with the man because many who rise to the Word without Christ as foundation give the man little or nothing and forget the true Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 559,
+     "words": "mento CHRISTI, afcendentes,quám plurimos"
+    },
+    {
+     "line": 560,
+     "words": "qui parum aut nibil bomini tribuunt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "He sets out three things to concede about the man whom others call Christ's humanity: that he is Jesus Christ, that he is Son of God, and that he is God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 573,
+     "words": "manitatem appellant concedam bectria. Primo nofcenda"
+    },
+    {
+     "line": 574,
+     "words": "bicest IESV S CHRIST VS. Secundo"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Pointing to Christ, he grants 'this is our God'. Pointing to the invisible God, he shrinks from saying this one died, is a man, thirsts or hungers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2262,
+     "words": "fler,deus benedictus;deus fortis"
+    },
+    {
+     "line": 2263,
+     "words": "perborre[co concede"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He says philosophers invented a third thing, really distinct from the other two, which they call the third person or Holy Spirit, and so contrived an imaginary Trinity of three things in one nature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3528,
+     "words": "cds errealterdiffinctam adinuenerunt"
+    },
+    {
+     "line": 3530,
+     "words": "ez fic trinitatem imaginariam , tres res v"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "He is not saying Jesus was Joseph's natural son: he calls it an impious falsehood of Carpocrates, Cerinthus and Photinus, and speaks of God's power overshadowing Mary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1274,
+     "words": "tus esto enim ex [emme Iofepb genitus est ut Car."
+    },
+    {
+     "line": 1275,
+     "words": "pocrates, Cerittus «7 Fotinus ünpic mentiti funt."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "place",
+   "statement": "The sentence read at Geneva in 1553, as printed by Rilliet, says Servetus had a book against the Trinity printed at Haguenau. Rilliet identifies the place with this 1531 work.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "rilliet_calvin-and-servetus_tweedie1846.txt",
+     "line": 8468,
+     "words": "caused  to  be  printed  at  Haguenau"
+    },
+    {
+     "file": "rilliet_calvin-and-servetus_tweedie1846.txt",
+     "line": 2785,
+     "words": "In  1531,  he  published  at  Haguenau"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "He disputes with scholastic writers and cites them by name, among them Peter Lombard, John Major and Peter of Ailly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4864,
+     "words": "Dicit preterca Lombardus , quod fingule pene"
+    },
+    {
+     "line": 3534,
+     "words": "(ententiam,quam ponit Yoanmes Maloris"
+    },
+    {
+     "line": 5652,
+     "words": "Videetiam preludia Petri de"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "He calls on early writers in support, citing Tertullian on the names Jesus and Christ, and Irenaeus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 648,
+     "words": "DES VS, ut Tertulianus tiquit"
+    },
+    {
+     "line": 4751,
+     "words": "de quo C7 Irenews teflatur"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "He says the righteousness he means does not come from the Lutheran faith but to those who believe that Jesus Christ is the Son of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18738,
+     "words": "Hanc iufliciam fupra monuisno e[fe ex Luthera"
+    },
+    {
+     "line": 18739,
+     "words": "fed credentibus Yefum Chriftum effe filium"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The work is in Latin and argues from Hebrew words, for example reading Elohim as God and his Word.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18150,
+     "words": "Xnterpretatwus [um Elo"
+    },
+    {
+     "line": 18152,
+     "words": "Ey Verbum eius"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "audience",
+   "statement": "He speaks to a reader as 'you' and leaves to the Church the judgment of how much should be attributed to Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 563,
+     "words": "Ceterum, quid, quantumq; fi"
+    },
+    {
+     "line": 564,
+     "words": "'CHRIS T Otribuendum, iudicabit ecclefia."
+    },
+    {
+     "line": 3513,
+     "words": "deum oro, ut tibi det"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is an uncorrected scan. Text and side notes run together and much is unreadable. Damaged page headings give only a rough guide to the seven books. Check wording against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 525,
+     "words": "LIBER PRIMVS."
+    },
+    {
+     "line": 3026,
+     "words": "LIBER bo o0 a"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Rilliet, in an 1846 translation, says Servetus turned to print after the reformers Oecolampadius, Bucer and Capito had cooled towards him over the Trinity, and that opposition hardened afterwards.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "rilliet_calvin-and-servetus_tweedie1846.txt",
+     "line": 2780,
+     "words": "discovery  immediately  detached"
+    },
+    {
+     "file": "rilliet_calvin-and-servetus_tweedie1846.txt",
+     "line": 2783,
+     "words": "The  isolation  in  which  he  was  thus  left"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "a named dedicatee or stated readership: title page and opening, lines 400-580, and the closing pages, lines 23030-23357"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Begin from the man: Christ, Son of God, God",
+   "ref": "Book I, opening",
+   "lines": [
+    525,
+    730
+   ],
+   "anchor": {
+    "line": 559,
+    "words": "mento CHRISTI, afcendentes,quám plurimos"
+   },
+   "speaker": "Michael Servetus, in his own voice",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He starts from the man Jesus and sets out three points to prove: this man is Jesus Christ, the Son of God, and God. These lines begin on the first.",
+   "limit": "His own programme, argued against the schools. The scan is badly damaged here and marginal notes intrude."
+  },
+  {
+   "id": "p2",
+   "label": "Against the schools' sharing of attributes",
+   "ref": "Early in the work, on the communication of properties",
+   "lines": [
+    2040,
+    2282
+   ],
+   "anchor": {
+    "line": 2263,
+    "words": "perborre[co concede"
+   },
+   "speaker": "Michael Servetus, in his own voice, against scholastic theologians",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He attacks the schools' way of saying 'God is man' and asks whether Christ would speak so. Instead, he says, God gave the man Christ fullness of deity, so he is our God.",
+   "limit": "A polemic. Its account of scholastic teaching is an opponent's; the abusive language is his."
+  },
+  {
+   "id": "p3",
+   "label": "The Holy Spirit and 'three things' in God",
+   "ref": "Section headed De Spiritu Sancto",
+   "lines": [
+    3524,
+    3754
+   ],
+   "anchor": {
+    "line": 3530,
+    "words": "ez fic trinitatem imaginariam , tres res v"
+   },
+   "speaker": "Michael Servetus, in his own voice, quoting John Major's account",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "He argues that counting three distinct things in God makes believers tritheists, and leaves them unable to think of God without three images.",
+   "limit": "His case against the teaching as he understands it, not that teaching's defence."
+  },
+  {
+   "id": "p7",
+   "label": "The Spirit as God's power and gifts, not a third thing",
+   "ref": "Book I, later in the discussion of the Holy Spirit",
+   "lines": [
+    5124,
+    5323
+   ],
+   "anchor": {
+    "line": 5194,
+    "words": "fpiritum fanum nibil aluid c8, nfi quod fuperues"
+   },
+   "speaker": "Michael Servetus, in his own voice",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "Receiving the Holy Spirit, he argues, is receiving power from on high. Scripture speaks of the Spirit being increased, shared out and given in measure, so the name does not mark a separate third thing.",
+   "limit": "His argument against the teaching of three things in God, from scripture as he reads it. He defers part of his explanation to later books, and the scan is damaged."
+  },
+  {
+   "id": "p4",
+   "label": "Muslim and Jewish mockery, and the Quran cited",
+   "ref": "About a third of the way through, after the critique of scholastic questions",
+   "lines": [
+    7385,
+    7432
+   ],
+   "anchor": {
+    "line": 7394,
+    "words": "füerit Mabometatis, probdos"
+   },
+   "speaker": "Michael Servetus, reporting what he says is in the Quran",
+   "questions": [
+    "C2.S3",
+    "C11.S4"
+   ],
+   "establishes": "He says the Trinity gives Muslims cause to deride and Jews cause to refuse Christ, and cites the Quran as saying the apostles never held it.",
+   "limit": "His report of the Quran and of others' reactions, used as an argument. It is not evidence for what Muslims or Jews actually said."
+  },
+  {
+   "id": "p5",
+   "label": "Where Servetus says the error began",
+   "ref": "Late in the work",
+   "lines": [
+    21824,
+    21848
+   ],
+   "anchor": {
+    "line": 21833,
+    "words": "Paulus de Samozzata ante Avrianos pbilofophos:"
+   },
+   "speaker": "Michael Servetus, in his own voice",
+   "questions": [],
+   "establishes": "He says Paul of Samosata, calling Christ a mere man, scandalised Greek philosophers into speculating about divine natures. He thinks it divine punishment that the Pope became king when the Trinity arose.",
+   "limit": "His own reconstruction of history, offered as opinion, not a documented account."
+  },
+  {
+   "id": "p6",
+   "label": "How to come to Christ and see the Father",
+   "ref": "Closing pages of the last book",
+   "lines": [
+    23058,
+    23132
+   ],
+   "anchor": {
+    "line": 23062,
+    "words": "Premittendum primo Deum eJJe"
+   },
+   "speaker": "Michael Servetus, in his own voice",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "God is wholly beyond grasp unless he adapts himself to us; he showed himself through his spoken oracle, the prophets, and then in flesh.",
+   "limit": "His closing summary, built on John's Gospel as he reads it; the scan is damaged."
+  }
+ ]
+}

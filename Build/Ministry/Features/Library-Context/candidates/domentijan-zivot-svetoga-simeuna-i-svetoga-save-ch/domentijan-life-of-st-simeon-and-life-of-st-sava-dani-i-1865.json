@@ -112,9 +112,9 @@
   {
    "id": "c6",
    "field": "audience",
-   "statement": "Simeon's closing note says the book was sent from the Holy Mountain to the Serbian land as a blessing. Sava's note ties its book to King Stefan Uroš.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "Simeon's closing note says the book was sent to him, apparently King Stefan Uroš, from the Holy Mountain to the Serbian land as a blessing. Sava's note names Uroš outright.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 6318,
@@ -196,10 +196,14 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "Daničić quotes Šafárik, who called it an original Serbian work and one of the chief ornaments of the older Slavonic literature.",
+   "statement": "The Lives are in Church Slavonic; the preface is in Serbian. Daničić quotes Šafárik, who praised Domentijan's work as an original Serbian production within the older Slavonic literature.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 6,
+     "words": "Language: chu"
+    },
     {
      "line": 246,
      "words": "ausgebreiteten gelehrsamkeit , und als ein serbisches,"
@@ -234,7 +238,7 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "The manuscript is a late copy with faulty spellings. Daničić says he changed them toward Domentijan's period, added a few missing words, and listed his corrections.",
+   "statement": "Daničić found some of the manuscript's spellings very bad. He says he changed them toward Domentijan's period, added a few missing words, and lists his corrections.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -245,6 +249,10 @@
     {
      "line": 421,
      "words": "ирема времену Доментијанову ;"
+    },
+    {
+     "line": 582,
+     "words": "потребну  ријеч  коју  је  писац"
     }
    ]
   },
@@ -343,7 +351,7 @@
     "C13.S5",
     "C13.S3"
    ],
-   "establishes": "Sweet-smelling myrrh flows from Simeon's grave; the sick are healed; the Athos monks enter him among the saints and ask Sava to write hymns for him.",
+   "establishes": "Sweet-smelling myrrh flows from Simeon's grave; the sick are healed; the Athos monks enter him among the saints and bless Sava to write hymns and his miracles.",
    "limit": "A hagiographer's account of miracle and veneration on Athos. It shows belief and practice, and is not independent proof of the events."
   },
   {
@@ -363,7 +371,7 @@
     "C6.S1"
    ],
    "establishes": "The patriarch Germanos consecrates Sava archbishop at the emperor's command, and Sava asks that later Serbian archbishops be consecrated by their own bishops at home.",
-   "limit": "A Serbian disciple's account of how the church's independence was granted. The Greek side of the story is not heard here."
+   "limit": "A Serbian disciple's account of how the church's independence was granted. The Greek emperor and patriarch speak only as he reports them."
   },
   {
    "id": "p4",
@@ -381,9 +389,10 @@
    "questions": [
     "C6.S1",
     "C6.S3",
-    "C6.S5"
+    "C6.S5",
+    "C2.S3"
    ],
-   "establishes": "Sava chooses disciples as bishops, gives them books and dioceses, then gathers clergy and people, confesses the faith, affirms the seven councils and curses heresies.",
+   "establishes": "Sava chooses disciples as bishops, gives them books and dioceses, then gathers clergy and people, confesses the Trinity, affirms the seven councils and curses heresies.",
    "limit": "The speeches are the writer's presentation of Sava. The passage shows teaching and anathema, not what was later done to any particular heretic."
   },
   {

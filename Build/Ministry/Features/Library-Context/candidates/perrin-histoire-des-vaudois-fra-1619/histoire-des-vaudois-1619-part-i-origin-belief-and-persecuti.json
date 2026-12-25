@@ -1,0 +1,407 @@
+{
+ "schema_version": 1,
+ "work_key": "perrin-histoire-des-vaudois-fra-1619/histoire-des-vaudois-1619-part-i-origin-belief-and-persecuti",
+ "file": "perrin_histoire-des-vaudois-fra_1619.txt",
+ "title": "Jean Paul Perrin, History of the Vaudois (1619), Part I",
+ "row_ids": [
+  "perrin_histoire-des-vaudois-fra_1619--histoire-des-vaudois-premiere-partie"
+ ],
+ "work_lines": [
+  1,
+  15926
+ ],
+ "in_brief": "Jean Paul Perrin, writing from Nyons, defends the Vaudois as an old witness whose doctrine matches the Reformed. Part I tells their origin, beliefs and persecutions, quoting their own papers and their opponents. The origin story is disputed, and the scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The dedication is signed by Jean Paul Perrin of Lyon, writing from Nyons in Dauphiné.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 186,
+     "words": "PERRIN, Lionnois."
+    },
+    {
+     "line": 187,
+     "words": "De Nyonsen Dauphiné"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page names Geneva and Pierre and Jacques Chouët. The repository's file header dates this printing 1619; the dedication's own date is damaged in the scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "A GENEVE, Pour Pierre"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1619"
+    },
+    {
+     "line": 190,
+     "words": "cer.lanuier 16158"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The book is dedicated to François de Bonne, Duke of Lesdiguières, whose government, Perrin says, holds the most populous Vaudois churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "SEIGNEVR FRANÇOIS DE"
+    },
+    {
+     "line": 63,
+     "words": "BONNE, Duc, Pair"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Perrin's preface answers opponents who ask where the true church was during the past five centuries. He offers the history of the Vaudois and Albigeois as the answer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "l'Eglife Catholique"
+    },
+    {
+     "line": 238,
+     "words": "Cesle hifloire des Chrestiens appelés"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A history planned in three parts: Vaudois origin, belief and persecutions; the Albigeois; and the doctrine and discipline common to both.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22,
+     "words": "La premiere eft de leur origine"
+    },
+    {
+     "line": 30,
+     "words": "La troifiefme eft touchant la Doétrine"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Perrin writes as a defender of the Vaudois and the Reformed. He argues their old books teach what the Reformed churches teach, so the doctrine is not new.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6180,
+     "words": "Tous fuffifans pour biest"
+    },
+    {
+     "line": 6186,
+     "words": "De là nous concluons que la doctrine"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Perrin writes in French. He prints some Vaudois-language documents with French beside them, such as an apology sent to King Ladislaus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1811,
+     "words": "pologie defdits Vaudois en la"
+    },
+    {
+     "line": 1857,
+     "words": "Entre autres chofes"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Perrin says Councillor Vulçon gave him the sack of trial records against Vaudois churches, rescued when the Archbishop of Embrun's palace burned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105,
+     "words": "qui retira le fac defdits procez"
+    },
+    {
+     "line": 114,
+     "words": "C’eft le Sicur de Vulçon Conféillier"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Perrin also relies on the memoirs of Vignaux, a pastor in the Piedmont Vaudois churches, who gathered the old Vaudois books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5959,
+     "words": "Vignaux Pafteur es Eglifes Vaudoifes"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Perrin reports that the Barbes George Morel and Pierre Masson were sent in 1530 to Germany to confer on religion with Oecolampadius, Bucer and others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6555,
+     "words": "George Maurel&Pierre Mafçô;qui en l’annee"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Perrin derives the Vaudois name from Valdo of Lyon. The 1847 English volume carries a note calling this a mistake and holding that the Vaudois are older.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6398,
+     "words": "mille cent foixante"
+    },
+    {
+     "line": 1246,
+     "words": "Pierre Valdo citoyen de Lion"
+    },
+    {
+     "line": 1649,
+     "words": "From  the  inadvertoncy  of  divers  Protestant  writers,  and  even  of  Perrin",
+     "file": "perrin_history-ancient-christians-valleys-alps_1847.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "This print dates the Angrogne assembly that swore to the seventeen articles to 12 September 1535, although the repository's catalogue calls them the 1532 articles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11972,
+     "words": "rent de toutes leurs vallees a Angrongneen"
+    },
+    {
+     "line": 11973,
+     "words": "cinq cens trente cinq , & le dou-"
+    },
+    {
+     "line": 9,
+     "words": "articles agreed by the Waldensian ministers in 1532"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This scan holds Part I only. It reads long s as f and mixes marginal notes into the lines, so check exact wording against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "body of this scan holds Part I only"
+    },
+    {
+     "line": 8,
+     "words": "the OCR renders the 1619 long s"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Book II does not stop at the 1545 Provence massacre: further chapters and a closing summary follow it in this file.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13988,
+     "words": "CHAPITRE VIII."
+    },
+    {
+     "line": 15862,
+     "words": "à deuant , ilconfte qte les Chre-"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "whether a synod commissioned the book: dedication and preface, lines 60-420, and a search for 'synode' across the file"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Valdo of Lyon: how the movement began",
+   "ref": "Book I, ch. 1",
+   "lines": [
+    1177,
+    1385
+   ],
+   "anchor": {
+    "line": 1246,
+    "words": "Pierre Valdo citoyen de Lion"
+   },
+   "speaker": "Perrin, drawing on earlier historians cited in his margins",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Perrin's account: Valdo, shaken when a companion fell dead, turned to scripture, taught the poor and refused the archbishop's ban; he and his followers later scattered.",
+   "limit": "A 1619 Reformed narrative about events of about 1160, partly from hostile writers. The origin it gives is disputed."
+  },
+  {
+   "id": "p2",
+   "label": "A Vaudois reply to the charge of secret lechery",
+   "ref": "Book I, ch. 4",
+   "lines": [
+    1792,
+    2030
+   ],
+   "anchor": {
+    "line": 1857,
+    "words": "Entre autres chofes"
+   },
+   "speaker": "Vaudois apology to King Ladislaus, quoted by Perrin",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "The quoted apology says accusers claim the Vaudois meet in caves for incest, denies it, and states that lechery among them has been punished.",
+   "limit": "The Vaudois defending themselves, as Perrin transcribes them. The charge is known here through their answer."
+  },
+  {
+   "id": "p3",
+   "label": "What opponents and royal inquirers said of them",
+   "ref": "Book I, ch. 5",
+   "lines": [
+    5089,
+    5345
+   ],
+   "anchor": {
+    "line": 5289,
+    "words": "Confeffeur du Roy eftant au logis"
+   },
+   "speaker": "Perrin, quoting or reporting opponents and royal commissioners",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Perrin gathers favourable testimony from critics and royal envoys on Vaudois learning, morals and Sunday keeping, including inquiries ordered by Louis XII and Francis I.",
+   "limit": "Selected to vindicate the Vaudois. Perrin's report of hostile writers needs checking against those writers."
+  },
+  {
+   "id": "p4",
+   "label": "How Vaudois pastors were trained, ruled and supported",
+   "ref": "Book I, ch. 10",
+   "lines": [
+    6626,
+    6915
+   ],
+   "anchor": {
+    "line": 6778,
+    "words": "Nous Pafteurs,nous"
+   },
+   "speaker": "Vaudois pastors' own writing, quoted by Perrin with his French",
+   "questions": [
+    "C6.S1",
+    "C10.S6",
+    "C6.S8"
+   ],
+   "establishes": "Candidates memorised Gospels and Epistles, were received by laying on of hands, met yearly, lived on gifts, and lost the preaching office for sexual sin.",
+   "limit": "The pastors' own description as Perrin prints it, from around Morel's time. It does not by itself show medieval practice."
+  },
+  {
+   "id": "p5",
+   "label": "The seventeen articles sworn at Angrogne",
+   "ref": "Book II, on Piedmont",
+   "lines": [
+    11955,
+    12160
+   ],
+   "anchor": {
+    "line": 12024,
+    "words": "Tous ceux gui ont efté"
+   },
+   "speaker": "Assembly of Vaudois heads of family and pastors, as Perrin prints it",
+   "questions": [
+    "C4.S3",
+    "C7.S5",
+    "C7.S2",
+    "C9.S4"
+   ],
+   "establishes": "The articles affirm election, reject free will and compulsory auricular confession, allow oaths and magistracy, permit clergy marriage and keep two sacraments.",
+   "limit": "Perrin's printing of one assembly's decision after contact with the Reformers. It is not evidence for earlier Vaudois belief."
+  },
+  {
+   "id": "p6",
+   "label": "Why and how Popes pursued the Vaudois",
+   "ref": "Book II, ch. 1",
+   "lines": [
+    9456,
+    9648
+   ],
+   "anchor": {
+    "line": 9477,
+    "words": "AE S Es Vaudois n’ont eu pires"
+   },
+   "speaker": "Perrin, quoting the inquisitor Rainerius",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Perrin sets out papal anathemas, confiscations and orders to rulers, and quotes an inquisitor's view that the Vaudois seemed pious and so persuaded people.",
+   "limit": "A Reformed account of Catholic measures, with the inquisitor quoted as Perrin gives him."
+  },
+  {
+   "id": "p7",
+   "label": "The 1545 massacre in Provence",
+   "ref": "Book II, ch. 8",
+   "lines": [
+    14420,
+    14630
+   ],
+   "anchor": {
+    "line": 14464,
+    "words": "Ce fut donc en l’anriee mille cinq cens"
+   },
+   "speaker": "Perrin, narrating",
+   "questions": [
+    "C9.S1",
+    "C9.S5"
+   ],
+   "establishes": "Perrin's account of Opède's army burning villages in Provence, razing Mérindol, massacring people at Cabrières, and the king's later regret.",
+   "limit": "Narrated some seventy years later from a sympathetic side. Figures and speeches need other witnesses."
+  }
+ ]
+}

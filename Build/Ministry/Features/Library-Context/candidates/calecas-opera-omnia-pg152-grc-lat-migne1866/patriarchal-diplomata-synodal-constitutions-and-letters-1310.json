@@ -10,7 +10,7 @@
   81563,
   108711
  ],
- "in_brief": "Greek acts and letters of the Patriarchate of Constantinople, printed by Migne. Among them are the condemnation of Barlaam, a patriarch's account of the Palamas affair, a synod's tome against that patriarch, and Isidore's testament. The sides change within the register.",
+ "in_brief": "Greek acts and letters of the Patriarchate of Constantinople, printed by Migne. Among them are the condemnation of Barlaam, a patriarch's account of the Palamas affair, a synod's tome against Akindynos and that patriarch, and Isidore's testament. The sides change within the register.",
  "claims": [
   {
    "id": "c1",
@@ -128,7 +128,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "These are official and partisan texts. The later ones condemn Barlaam and Akindynos and defend Palamas; they report opponents' views in order to refute them.",
+   "statement": "These are official and partisan texts. The 1347 tome and Isidore's testament condemn Barlaam and Akindynos and side with Palamas; opponents' views are reported in order to refute them.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -243,10 +243,14 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "The 1347 tome is incomplete: Migne's footnote says the rest is lacking, two leaves having been cut from the manuscript.",
+   "statement": "The 1347 tome is damaged: Migne's footnotes say eleven lines were erased and one cut out, and that the end is lost, two leaves having been cut from the manuscript.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 96262,
+     "words": "ndeciin linea in codice erase, una cxscissa."
+    },
     {
      "line": 96651,
      "words": "(a) Reliqua desuut, folia duo c codice exscissa."
@@ -298,7 +302,7 @@
     "C7.S3",
     "C2.S6"
    ],
-   "establishes": "Barlaam is condemned for what he said about the light of the Transfiguration and about the Jesus prayer; it also bars further doctrinal argument on these matters.",
+   "establishes": "Barlaam is condemned for what he said about the light of the Transfiguration and about the Jesus prayer, and is to be cut off unless he repents. Further doctrinal argument on these matters is barred.",
    "limit": "The winning side's account of the hearing. Barlaam's sentences appear as extracts chosen by his judges. The scan is two-column and damaged."
   },
   {
@@ -339,7 +343,7 @@
     "C6.S7"
    ],
    "establishes": "The bishops say the empress Anne summoned them to the palace over the patriarch's conduct; they uphold Palamas, condemn Akindynos, and declare the patriarch condemned unless he repents.",
-   "limit": "A hostile account of the patriarch by his opponents. It sits under his section heading but is not his. Its end is lost."
+   "limit": "A hostile account of the patriarch by his opponents. It sits under his section heading but is not his. Lines were erased in the manuscript and its end is lost."
   },
   {
    "id": "p5",
@@ -357,7 +361,7 @@
    "questions": [
     "C6.S5"
    ],
-   "establishes": "Isidore recalls his life in Thessalonica and on Athos, his support for the bishop of Thessalonica against Barlaam, and confirms the synodal tomes.",
+   "establishes": "Isidore recalls his life in Thessalonica and on Athos, his support against Barlaam for the churchman he calls 'the most holy of Thessalonica', and confirms the synodal tomes.",
    "limit": "His own account of himself, written in illness, by a party to the quarrel. Lines are missing or damaged."
   }
  ]

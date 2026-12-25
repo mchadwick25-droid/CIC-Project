@@ -1,0 +1,412 @@
+{
+ "schema_version": 1,
+ "work_key": "patrologia-orientalis-tomus15-petit-documents-conc/louis-petit-documents-relatifs-au-concile-de-florence-i-la-q",
+ "file": "patrologia-orientalis-tomus15_petit-documents-concile-de-florence-purgatoire-grc-fra_graffin-nau1927.txt",
+ "title": "Documents of the Ferrara debate on purgatory (1438), edited by Louis Petit",
+ "row_ids": [
+  "patrologia-orientalis-tomus15_petit-documents-concile-de-florence-purgatoire-grc-fra_graffin-nau1927--louis-petit-documents-relatifs-au-concile-de-florence-i-la"
+ ],
+ "work_lines": [
+  117,
+  25721
+ ],
+ "in_brief": "Greek and Latin papers from the 1438 debate on purgatory at Ferrara, edited by Louis Petit. Each side states and defends its teaching on the state of the dead. The facing translation is Latin, not French, and some of it is the editor's own.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A set of records from the Ferrara council's debate on purgatory: a Latin statement, a Greek joint reply, a Latin answer, and speeches and answers by Mark of Ephesus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1303,
+     "words": "DEPUTATORUM LATINORUM CEDULA DE PURGATORIO"
+    },
+    {
+     "line": 6791,
+     "words": "RESPONSIO GRAECORUM AD POSITIONEM LATINORUM DE IGNE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "Louis Petit edited and translated the texts, with a French introduction. This first part of his Florence documents stands in a Patrologia Orientalis volume whose title page reads 1927.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 132,
+     "words": "TEXTES EDITES ET TRADUITS"
+    },
+    {
+     "line": 112,
+     "words": "RUE JACOB 1927"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The introduction is French. The Greek documents face a Latin version. The first Latin statement is Latin, printed with a Greek translation made at the time of the debates.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1189,
+     "words": "accompagne de la traduetion greeque faite au moment"
+    },
+    {
+     "line": 689,
+     "words": "accompagnde d’une traduetion latine"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The debate on purgatory was held at Ferrara in 1438. Petit dates the Latin cardinal's exposition to 5 June and the Greeks' combined reply to 14 June.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 347,
+     "words": "A la-einquieme röunion, qui eut lieu le 5 juin"
+    },
+    {
+     "line": 363,
+     "words": "Latins des le 14 du"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Petit reports that the Greeks asked to put off the procession of the Spirit. Both sides then agreed to take up purgatory first.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 336,
+     "words": "demande des Grecs, la premiere de ces questions fut remise"
+    },
+    {
+     "line": 343,
+     "words": "du consentement des deux parties"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "Petit argues the Greek joint reply is by Mark and Bessarion together. Earlier writers had given it to others, including Barlaam, or to a sixteenth-century Protestant.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 513,
+     "words": "attribue l’ouvrage"
+    },
+    {
+     "line": 553,
+     "words": "rencherissant encore sur Arcudius"
+    },
+    {
+     "line": 677,
+     "words": "pretendu liber unus de Purgatorio igne n'est pas autre"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "authorship",
+   "statement": "Petit holds that the Latin answer's original has not been found, and reports, on Syropoulos's word, that it was the work of John of Torquemada.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 686,
+     "words": "L’original latin, euvre de Jean de Torquemada, s’il faut en"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The Latin statement was handed in writing to the Greek deputies. The Greek reply addresses the Latin side as most reverend lords and fathers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1309,
+     "words": "DATA HORUM DEPUTATIS"
+    },
+    {
+     "line": 6796,
+     "words": "reverendissimi domini et patres"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Both sides speak here, each arguing its case. Petit, a Latin archbishop, hopes theologians can use the pages to understand and answer the dissidents' view of purgatory.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136,
+     "words": "ARCHEVEQUE LATIN D’ATHENES"
+    },
+    {
+     "line": 1162,
+     "words": "de mieux comprendre la pensee des"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The Latin beside the Latin side's answer to the Greeks is Petit's own translation back from Greek. It is not the wording the Latin deputies wrote.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10039,
+     "words": "cedentem Graccorum libellum textus lalinus"
+    },
+    {
+     "line": 10115,
+     "words": "e quo iterum latinitate a me donata"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "For the Greek joint reply, Petit says he reworked an earlier Latin translation by Vulcanius where he thought it useful.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1153,
+     "words": "pour le second morceau, de retoucher"
+    },
+    {
+     "line": 1154,
+     "words": "traduetion de Vulcanius dans le recueil"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Petit prefers a Milan manuscript. He says it alone keeps the Greek of the first two documents the Latins presented.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 876,
+     "words": "il est le seul ἃ nous avoir conserv"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Mark's first speech survives in two forms. Petit cautiously suggests both come from Mark, who may have added material after reading Bessarion's work.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 959,
+     "words": "je ne serais pas loin de penser que les deux recensions proviennent de Mare"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Petit says the council's official minutes are lost, or at least not yet found, and that its records leave many gaps.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 255,
+     "words": "proces-verbaux, c'est par"
+    },
+    {
+     "line": 256,
+     "words": "precieux documents n’existent plus"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the purgatory debate began at Ferrara",
+   "ref": "Petit's introduction",
+   "lines": [
+    275,
+    370
+   ],
+   "anchor": {
+    "line": 347,
+    "words": "A la-einquieme röunion, qui eut lieu le 5 juin"
+   },
+   "speaker": "Louis Petit, the modern editor",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The arrival of the Greeks, the committees of ten a side, the choice of purgatory, and the first exchange of written arguments.",
+   "limit": "A 1920s editor's narrative drawing on Dorothy of Mitylene and Syropoulos, not a document from the debate."
+  },
+  {
+   "id": "p2",
+   "label": "The Latin statement of purgatory and its proofs",
+   "ref": "Document I",
+   "lines": [
+    1303,
+    1575
+   ],
+   "anchor": {
+    "line": 1317,
+    "words": "eirca capitis huius veritatem Romanae Ecclesiae fidem exprimi postulastis"
+   },
+   "speaker": "The Latin deputies",
+   "questions": [
+    "C3.S5",
+    "C3.S7"
+   ],
+   "establishes": "The Latin position: purifying pains after death, helped by the living, and proofs from Maccabees, Matthew, Paul, church custom and Rome's authority.",
+   "limit": "One side's written case at the council. The Greek column is a translation; the passage runs on into quotations from the Fathers."
+  },
+  {
+   "id": "p3",
+   "label": "Mark of Ephesus: prayers help the dead without purgatorial fire",
+   "ref": "Document II, first speech, section 1 and start of 2",
+   "lines": [
+    2814,
+    3345
+   ],
+   "anchor": {
+    "line": 2946,
+    "words": "plane purgari credimus, non per ignem"
+   },
+   "speaker": "Mark of Ephesus",
+   "questions": [
+    "C3.S5",
+    "C3.S1"
+   ],
+   "establishes": "Mark holds that prayers and masses help the departed, even giving those in hell slight relief, but finds no temporary purifying fire taught.",
+   "limit": "Mark's opening reply in a controversy, one Greek metropolitan's argument. Read the Latin beside damaged Greek."
+  },
+  {
+   "id": "p4",
+   "label": "The joint Greek reply: what is agreed and what is not",
+   "ref": "Document III, sections 1-5",
+   "lines": [
+    6791,
+    7140
+   ],
+   "anchor": {
+    "line": 6841,
+    "words": "Ignem purgatorium et punitionem per"
+   },
+   "speaker": "The Greek deputies; Petit ascribes the text to Bessarion and Mark",
+   "questions": [
+    "C3.S5",
+    "C3.S2",
+    "C3.S3"
+   ],
+   "establishes": "The Greeks accept prayer for the dead but reject a temporary purging fire, partly fearing it would feed Origen's teaching that punishment ends.",
+   "limit": "An official reply written for negotiation; its stance is that of the Greek party in June 1438.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p5",
+   "label": "The Latin answer: clarify your view; the Origen fear",
+   "ref": "Document IV, sections 1-3",
+   "lines": [
+    10004,
+    10345
+   ],
+   "anchor": {
+    "line": 10318,
+    "words": "apud christianos, si purgatorius"
+   },
+   "speaker": "The Latin deputies",
+   "questions": [
+    "C3.S5",
+    "C3.S3"
+   ],
+   "establishes": "The Latins note agreement on prayer for a middle group, ask what the Greeks hold about saints and sinners after death, and reject the Origen fear.",
+   "limit": "The facing Latin is Petit's translation from a Greek version, not the Latin original.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p6",
+   "label": "Mark: neither reward nor punishment is complete before judgment",
+   "ref": "Document V, second speech, sections 3-5",
+   "lines": [
+    15305,
+    15810
+   ],
+   "anchor": {
+    "line": 15305,
+    "words": "Profitemur ergo, nec iustos perfecte"
+   },
+   "speaker": "Mark of Ephesus",
+   "questions": [
+    "C3.S5",
+    "C3.S6",
+    "C3.S1",
+    "C7.S7"
+   ],
+   "establishes": "Mark holds that the righteous and the wicked await the last judgment for their full lot; saints already behold God and intercede.",
+   "limit": "Mark speaks for his church in his own words; it is his argument in debate, not a council decree."
+  },
+  {
+   "id": "p7",
+   "label": "Mark's answers: relief for the damned through the Church's prayers",
+   "ref": "Document VI, questions 11-12",
+   "lines": [
+    24990,
+    25285
+   ],
+   "anchor": {
+    "line": 25239,
+    "words": "tium damnatis impertiri, manentibus ipsis in"
+   },
+   "speaker": "Mark of Ephesus, answering Latin questions",
+   "questions": [
+    "C3.S5",
+    "C3.S2"
+   ],
+   "establishes": "Unrepented faults trouble the conscience; some are forgiven at death or after through God's kindness, alms and prayers. The damned gain small, temporary ease.",
+   "limit": "Mark's own answer to questions put to him; the Latin column is the editor's side of the page."
+  },
+  {
+   "id": "p8",
+   "label": "Mark's answers: why penances are imposed",
+   "ref": "Document VI, question 14",
+   "lines": [
+    25571,
+    25697
+   ],
+   "anchor": {
+    "line": 25572,
+    "words": "tum fuit, num satisfactiones"
+   },
+   "speaker": "Mark of Ephesus, answering Latin questions",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Why the Greeks give penances with absolution, and why the dying are absolved on repentance and good purpose alone.",
+   "limit": "One Greek hierarch's account of practice, given to Latin questioners in 1438."
+  }
+ ]
+}

@@ -66,7 +66,7 @@
   {
    "id": "c4",
    "field": "edition",
-   "statement": "This is the first of two volumes by Aymon, a Reformed theologian and lawyer by the title page, printed at The Hague by Charles Delo.",
+   "statement": "This is the first of two volumes by Aymon, a Reformed theologian and lawyer by the title page, printed at The Hague by Charles Delo in 1710.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -77,6 +77,10 @@
     {
      "line": 100,
      "words": "Chez CHARLES DELO"
+    },
+    {
+     "line": 101,
+     "words": "M. D C C. X."
     }
    ]
   },
@@ -172,7 +176,7 @@
   },
   {
    "id": "c11",
-   "field": "occasion",
+   "field": "caution",
    "statement": "The 1559 articles were not fixed for ever: they could be changed for the church's good, but only with the advice and consent of the General Council.",
    "basis": "text",
    "confidence": "Documented",
@@ -229,6 +233,36 @@
      "words": "Admonitions qui ont été faites audit Terrier"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The 1559 articles were only a beginning. An editor's note says the Discipline later grew to fourteen chapters with 222 fuller articles, as later synods show.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28844,
+     "words": "contenant deux cent vingt deux Articles"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Aymon says some ministers would have suppressed these acts, fearing disputes. He published them anyway, granting that every council has had something bad mixed with the good.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 260,
+     "words": "quelques Miniftres trop fcrupuleux"
+    },
+    {
+     "line": 266,
+     "words": "il n'y a jamais eu de Concile"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -249,7 +283,7 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "No church, minister, elder or deacon may claim rule over another; a president is chosen at each synod; ministers are elected by several ministers or a synod or colloquy, and sign the confession.",
+   "establishes": "No church, minister, elder or deacon may claim rule over another. Each synod chooses a president. Ministers are elected by several ministers with their consistories, or a synod or colloquy, then presented to the people.",
    "limit": "Rules the Reformed churches set for themselves in 1559; they show what was ordered, not how churches behaved. Later synods changed and enlarged the Discipline."
   },
   {
@@ -329,7 +363,8 @@
     "C7.S2"
    ],
    "establishes": "The synod keeps the word 'substance': no carnal mixing or change of matter, but a true and very close spiritual union with Christ, received by faith through the Holy Spirit.",
-   "limit": "A confessional definition by one synod, answering those who rejected the word. It is theologians' language, not a report of what worshippers felt."
+   "limit": "A confessional definition by one synod, answering those who rejected the word. The next synod softened the rejection, so this is not the churches' last word.",
+   "read_with": "Nimes 1572, art. 2 (lines 34526-34541): drops the words of rejection out of regard for foreign churches that avoid 'substance', but keeps the word."
   },
   {
    "id": "p6",
@@ -347,7 +382,7 @@
    "questions": [
     "C14.S7"
    ],
-   "establishes": "Apostates turned persecutors, already outside, were not formally excommunicated but warned against, without public naming if that was dangerous; churches were to pray and act moderately.",
+   "establishes": "Apostates turned persecutors were not formally excommunicated, having already left, but were to be shunned, unnamed if naming was dangerous. Members who kept company with them would be censured. Prayer and moderation were urged.",
    "limit": "Advice to consistories on people the church saw as enemies; their own account is not in these lines."
   },
   {
@@ -365,10 +400,12 @@
    "speaker": "The synod of Gap",
    "questions": [
     "C6.S2",
-    "C6.S4"
+    "C6.S4",
+    "C3.S8"
    ],
-   "establishes": "The synod adopts an article calling the Pope the Antichrist, and says the first Reformed pastors' authority rests on an extraordinary calling from God, not on their Roman ordination.",
-   "limit": "A polemical statement from one side of a bitter quarrel; these lines do not show what became of the article afterwards."
+   "establishes": "The synod adopts an article calling the Pope the Antichrist. It says the first Reformed pastors' authority to reform rests on an extraordinary inward calling from God, not on what remained of their Roman calling.",
+   "limit": "A polemical statement from one side of a bitter quarrel. The article offended the king, and a later synod agreed to hold back its printing.",
+   "read_with": "Synod of La Rochelle's letter to the king (lines 49344-49362), agreeing to suspend printing the article on conditions."
   },
   {
    "id": "p8",
@@ -385,7 +422,7 @@
    "speaker": "Bas Languedoc pastors and elders, authorised by the national synod of Privas",
    "questions": [
     "C14.S7",
-    "C6.S1"
+    "C6.S8"
    ],
    "establishes": "A minister and theology professor is cut off after leaving the ministry for a royal judicial office and defying church discipline, with warnings read publicly and a solemn sentence.",
    "limit": "The church's own case against him, in severe language; Ferrier's side is not given here. The name is sometimes misread 'Terrier' in the scan."

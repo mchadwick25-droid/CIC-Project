@@ -27,15 +27,19 @@
     {
      "line": 3671,
      "words": "Edmund Campion, to the Learned Members of the"
+    },
+    {
+     "line": 137,
+     "words": "seeing that Father Joseph Rickaby"
     }
    ]
   },
   {
    "id": "c2",
    "field": "language",
-   "statement": "The Ten Reasons was written in Latin. The Latin form of the Challenge printed before it was made by someone else from Campion's English.",
+   "statement": "The Ten Reasons was written in Latin. A note says the Latin letter to the Council, printed ahead of it, was put into Latin by someone else from Campion's English.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 611,
@@ -50,16 +54,16 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Pollen dates the Challenge to 1580, soon after Campion reached England, and the printing of the Latin book to 1581, finished nearly at the end of June.",
+   "statement": "Pollen dates the Challenge to 1580, soon after Campion reached England, and the printing of the Latin book to 1581, not finished until nearly the end of June.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 232,
      "words": "Campion landed at Dover late in June"
     },
     {
-     "line": 761,
+     "line": 765,
      "words": "printing at Stonor, and the book was not finished"
     }
    ]
@@ -93,8 +97,8 @@
      "words": "Edmund Campion, to the Learned Members of the"
     },
     {
-     "line": 5750,
-     "words": "this little present, put together by"
+     "line": 5754,
+     "words": "my confidence, and meanwhile, until such time as"
     }
    ]
   },
@@ -118,9 +122,9 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "Rickaby, the translator, calls it a set of theses for disputation in the Oxford Divinity School, with as much rhetoric as logic and vehement language.",
+   "statement": "Rickaby, the translator, says the Ten Reasons stand for theses Campion wished to defend in Oxford's Divinity School. He warns of as much rhetoric as logic, and of vehement language.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 3636,
@@ -161,17 +165,17 @@
      "words": "What induced that crime-laden apostate Luther to"
     },
     {
-     "line": 4867,
-     "words": "For myself, most excellent Sirs"
+     "line": 4888,
+     "words": "writings. I will take care that they know these"
     }
    ]
   },
   {
    "id": "c10",
    "field": "dependency",
-   "statement": "Pollen reports that Persons insisted Campion's many references be verified again, and that this was done with help from others, especially Thomas Fitzherbert.",
+   "statement": "Pollen reports that Father Persons insisted Campion's many references be verified again, and that this was done with help from others, especially Thomas Fitzherbert.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 620,
@@ -188,8 +192,12 @@
    "field": "edition",
    "statement": "The held volume is the 1914 Manresa Press and Herder edition. Rickaby's translator's preface is dated May 1910. Pollen counts earlier English versions from 1606 to 1827.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1914"
+    },
     {
      "line": 3661,
      "words": "Popfs Hall, Oxford, May 1910"
@@ -203,12 +211,12 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "Pollen says no copy of the first printing was long known, and then names copies found: two bought by the Marquess of Bute, one given to Stonyhurst, and one owned by Canon Gunning.",
+   "statement": "Pollen says no copy of the first printing was known for many years. He names three: two bought by the Marquess of Bute, who gave Stonyhurst one, and a third owned by Canon Gunning.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 788,
+     "line": 792,
      "words": "For many years no example of the original"
     },
     {
@@ -233,7 +241,7 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "Pollen's introduction is admiring Catholic writing that calls Campion Blessed and a martyr. It also grants that he showed no remarkable learning in the Tower disputations.",
+   "statement": "Pollen's introduction is admiring Catholic writing that calls Campion Blessed and a martyr. He grants that Campion showed no remarkable learning in the Tower disputations, but says he was denied the chance.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -244,6 +252,10 @@
     {
      "line": 1175,
      "words": "The martyr did not show any remarkable eru"
+    },
+    {
+     "line": 1176,
+     "words": "dition, indeed all opportunity to do so was carefully"
     }
    ]
   },
@@ -252,11 +264,28 @@
    "field": "place",
    "statement": "Pollen, following Persons's account, says the Latin book was printed secretly at a house of Lady Stonor in a wood about twenty miles from London.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 664,
      "words": "to a widow, by name Lady Stonor"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Pollen says the government ordered replies to the book, Catholics answered them, and at least twenty works appeared in the controversy between 1581 and 1585. He is citing Simpson's life of Campion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1014,
+     "words": "by the Protestant Government, which gave orders"
+    },
+    {
+     "line": 1228,
+     "words": "dix to his Edmund Campion enumerates not less"
     }
    ]
   }
@@ -281,7 +310,7 @@
     "C9.S2"
    ],
    "establishes": "Campion states his order, his charge to preach and minister, a ban on state matters, his offer to dispute, and the Jesuits' resolve to suffer for England's return to the faith.",
-   "limit": "His own public statement in 1580, written to win a hearing. It shows what he claimed about his purpose, not how the government saw it."
+   "limit": "His own statement of 1580, written in case he was arrested. It shows what he claimed about his purpose, not how the government saw it."
   },
   {
    "id": "p2",
@@ -383,7 +412,7 @@
   },
   {
    "id": "p7",
-   "label": "History has no record of Rome changing its faith",
+   "label": "Campion's claim that no historian records Rome changing its faith",
    "ref": "Seventh Reason (History)",
    "lines": [
     4756,
@@ -406,7 +435,7 @@
    "ref": "Tenth Reason (All Manner of Witness)",
    "lines": [
     5274,
-    5616
+    5600
    ],
    "anchor": {
     "line": 5395,
@@ -415,10 +444,11 @@
    "speaker": "Edmund Campion",
    "questions": [
     "C3.S7",
-    "C6.S4"
+    "C6.S4",
+    "C11.S1"
    ],
    "establishes": "Campion claims the saints and martyrs as Catholic and says heaven belongs to his people. He places Jews, heathen, Turks and heretics in hell as enemies of his Church.",
-   "limit": "A sweeping claim in a disputation piece of 1581. It is harsh toward others and should be given as his view."
+   "limit": "A sweeping claim in a disputation piece of 1581, harsh toward others; give it as his view. The verses on Saint Lawrence are quoted from Prudentius, and one long set is the persecutor's speech."
   }
  ]
 }

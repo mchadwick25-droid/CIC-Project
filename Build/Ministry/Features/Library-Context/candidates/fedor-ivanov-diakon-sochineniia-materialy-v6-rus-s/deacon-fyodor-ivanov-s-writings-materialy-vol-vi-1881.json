@@ -10,12 +10,12 @@
   981,
   14040
  ],
- "in_brief": "Writings of the former deacon Fyodor Ivanov, an early teacher of the schism: a petition, a debate, narratives and letters. They include his account of a doctrinal quarrel with his fellow prisoners Avvakum and Lazar.",
+ "in_brief": "Writings of the former deacon Fyodor Ivanov, an early teacher of the schism: a petition, a debate, narratives and letters. They include his account of a doctrinal quarrel with his fellow prisoners Avvakum and Lazar, which later Old Believers denied.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Subbotin's introduction presents these as the writings of Fyodor Ivanov, former deacon of Moscow's Annunciation Cathedral and one of the first teachers of the schism.",
+   "statement": "Subbotin presents these as writings of Fyodor Ivanov, former deacon of Moscow's Annunciation Cathedral and an early teacher of the schism. For the treatise on dogmas and the appendix on Nikon he argues Fyodor's authorship.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -30,6 +30,14 @@
     {
      "line": 122,
      "words": "но и по своимъ внутреннимъ достоинствамъ. Дьяконъ Оедоръ"
+    },
+    {
+     "line": 877,
+     "words": "сказано, что сочинене принадлежитъ именно дьякону"
+    },
+    {
+     "line": 925,
+     "words": "чать, что оно принадлежитъ именно дьякону Федору"
     }
    ]
   },
@@ -107,7 +115,7 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "Subbotin dates the letter to Moscow to Pustozersk, not before 1668 or 1669.",
+   "statement": "Subbotin dates the letter from Pustozersk to Moscow not before 1668 or 1669, and the long letter to Fyodor's son Maksim not before 1678 or 1679.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -118,16 +126,7 @@
     {
      "line": 562,
      "words": "16683 или 1669 г. Любопытна и другая приписка на"
-    }
-   ]
-  },
-  {
-   "id": "c6",
-   "field": "date",
-   "statement": "Subbotin places the long letter to Fyodor's son Maksim in his last years, not before 1678 or 1679, since it mentions Solovki's capture and Tsar Alexei's death.",
-   "basis": "editor",
-   "confidence": "Documented",
-   "anchors": [
+    },
     {
      "line": 628,
      "words": "ставляетъ матемялъ великой важности. Оедоръ писалъ его"
@@ -139,6 +138,27 @@
     {
      "line": 633,
      "words": "(стр. 255). Значитъ, послан!е написано не ранфе 1678 пли"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "Subbotin says Old Believers since Denisov's time have denied that these disputes with Avvakum and Lazar happened. He holds that the letter to Maksim proves beyond refutation that they did.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "раскольники со временъ Денисовыхъ"
+    },
+    {
+     "line": 719,
+     "words": "и особенно важенъ потому, что представляетъ"
+    },
+    {
+     "line": 723,
+     "words": "отвергаемой Денисовымъ"
     }
    ]
   },
@@ -187,7 +207,7 @@
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "Fyodor reports that his fellow prisoners Avvakum and Lazar confessed the Trinity on three thrones and Christ as a fourth, teaching he rejects.",
+   "statement": "Fyodor reports that his fellow prisoners Avvakum and Lazar confessed the Trinity on three thrones and Christ as a fourth God on a fourth throne, teaching he rejects.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -207,26 +227,18 @@
   },
   {
    "id": "c10",
-   "field": "relationship",
-   "statement": "Fyodor says he offered Avvakum a booklet on these disputes, which Avvakum would not take. Later guards seized it, with the protopope's blessing, and sold it to him.",
-   "basis": "text",
+   "field": "transmission",
+   "statement": "Subbotin knew no complete copy of the letter to Maksim. He joined three separately copied parts, and allows that the result may not be the whole letter.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 5833,
-     "words": "черная и бЪлая уже. И батку Аввакуму давалъ за"
+     "line": 636,
+     "words": "Полнаго списка этого сочиненя дьякона"
     },
     {
-     "line": 5835,
-     "words": "споры. И онь въ то время не восхотфль взати."
-    },
-    {
-     "line": 5849,
-     "words": "щеся! А стр5лцы, влфзше въ мою темницу, по"
-    },
-    {
-     "line": 5850,
-     "words": "благословению протопопову, и тЪ книжицы и"
+     "line": 640,
+     "words": "возетановляютъь послане, хотя можеть быть и не"
     }
    ]
   },
@@ -325,7 +337,7 @@
   {
    "id": "c15",
    "field": "language",
-   "statement": "The works are in Russian. Subbotin calls Fyodor's prose sensible and plain, except when he turns to mysterious subjects.",
+   "statement": "The works are in the Russian of their day, with many Church Slavonic forms. Subbotin calls Fyodor's prose sensible and plain, except when he turns to mysterious subjects.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -340,6 +352,10 @@
     {
      "line": 153,
      "words": "измфнялъ только вдаваясь въ разсуждешя о таинственныхъ."
+    },
+    {
+     "line": 6,
+     "words": "Language: rus"
     }
    ]
   },
@@ -363,8 +379,8 @@
  ],
  "gaps": [
   {
-   "field": "place",
-   "looked_in": "not settled for each work; introduction lines 326-900 and headings"
+   "field": "date",
+   "looked_in": "for the work on knowing the deceit of Antichrist (no. 6): Subbotin's introduction, lines 605-625"
   }
  ],
  "passages": [
@@ -401,10 +417,11 @@
    },
    "speaker": "Deacon Fyodor Ivanov",
    "questions": [
-    "C9.S2"
+    "C9.S2",
+    "C13.S3"
    ],
-   "establishes": "Three men refuse the new rite before Greek and Russian bishops; the tsar orders Lazar's and Epifany's tongues cut out. The account reports that both spoke again, Lazar after the prophet Elijah appeared to him.",
-   "limit": "A partisan martyr account that reports wonders as fact. Old Believers ascribed it to Fyodor, the editor says. Other copies word it differently."
+   "establishes": "Three men refuse the new rite before Greek and Russian bishops; the tsar orders Lazar's and Epifany's tongues cut out. The account reports that both spoke again, and that the prophet Elijah appeared to Lazar.",
+   "limit": "A partisan martyr account that reports wonders as fact. Old Believers have always ascribed it to Fyodor, the editor says, and he agrees. Other copies word it differently."
   },
   {
    "id": "p3",
@@ -418,7 +435,7 @@
     "line": 2771,
     "words": "4. Прене съ Аеанасчемъ митрополитомъ"
    },
-   "speaker": "Deacon Fyodor Ivanov",
+   "speaker": "Fyodor and Metropolitan Afanasy, as this narrative reports them",
    "questions": [
     "C6.S4"
    ],
@@ -458,8 +475,7 @@
    },
    "speaker": "Deacon Fyodor Ivanov",
    "questions": [
-    "C2.S3",
-    "C6.S5"
+    "C2.S3"
    ],
    "establishes": "Fyodor sets Avvakum's and Lazar's teaching against his own: one throne, one essence, the Son himself come down from heaven. He also disputes them on the descent into hell and the church's foundation.",
    "limit": "Fyodor's account of opponents, written to his son and relatives. Their teaching is as he reports it."
@@ -481,7 +497,7 @@
     "C6.S8",
     "C14.S6"
    ],
-   "establishes": "He says guards beat him after Avvakum reported his night visits, and seized his booklet at the protopope's blessing. His friends, he writes, hate him.",
+   "establishes": "He says guards beat him after Avvakum reported his night visits to a captain who bore him a grudge, and seized his booklet with the protopope's blessing. His friends, he writes, hate him.",
    "limit": "One party to a bitter quarrel describing the other. It shows how deep the split ran, not what Avvakum would say."
   },
   {
@@ -493,15 +509,15 @@
     4528
    ],
    "anchor": {
-    "line": 4485,
-    "words": "гр»шному показано о томъ въ видфаи тогда."
+    "line": 4493,
+    "words": "презрЪлъ мя еси, Господи"
    },
    "speaker": "Deacon Fyodor Ivanov",
    "questions": [
     "C14.S3",
     "C9.S2"
    ],
-   "establishes": "Hearing that the Solovki monastery had been taken, Fyodor reproached Christ and vowed to ask nothing more; then he repented. He later learned of strife inside the monastery.",
+   "establishes": "Hearing that the Solovki monastery had been taken, Fyodor reproached Christ and said he would ask nothing more but mercy; then he repented. He later learned of strife inside the monastery.",
    "limit": "His own memory of visions and grief. The deaths at Solovki are as report reached him in prison."
   },
   {
@@ -521,7 +537,7 @@
     "C3.S8"
    ],
    "establishes": "Antichrist is not yet here, though forerunners are; he will come when Roman rule falls, will be a king, not a patriarch, and Nikon is only a forerunner. Do not pry into hidden numbers.",
-   "limit": "Fyodor's answer against other readings then going round among his own side. It repeats a slur about Nikon's mother."
+   "limit": "Fyodor's answer to other readings then going round among his own side. He repeats their slur about Nikon's mother, saying he does not know it for certain."
   }
  ]
 }

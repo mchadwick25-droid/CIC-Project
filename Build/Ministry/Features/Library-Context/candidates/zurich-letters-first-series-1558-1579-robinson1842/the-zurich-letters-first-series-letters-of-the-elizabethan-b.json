@@ -146,7 +146,7 @@
   {
    "id": "c8",
    "field": "language",
-   "statement": "The English is a translation from Latin; the editor says those who read Latin may compare the originals.",
+   "statement": "The English is Robinson's translation; the originals are in Latin, and he invites those who read it to compare. The same file prints the Latin after the index.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -161,6 +161,10 @@
     {
      "line": 300,
      "words": "will  be  found  to  vary  from  the  original  Latin"
+    },
+    {
+     "line": 20814,
+     "words": "THOMAS  SAMPSON  AD   PETRUM   MARTYREM"
     }
    ]
   },
@@ -218,7 +222,7 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "The Zurich keeper says almost all the letters are originals in their writers' own hands. Cox, Bedford and a duke only signed theirs, and Queen Elizabeth's is a copy.",
+   "statement": "The Zurich keeper, speaking of the whole collection, says almost all are originals in their writers' hands. Cox, Bedford and a duke only signed theirs, and Queen Elizabeth's is a copy.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -233,6 +237,44 @@
     {
      "line": 223,
      "words": "That of queen Elizabeth is only a copy"
+    },
+    {
+     "line": 215,
+     "words": "here  refers  to  the  whole  of  the  Letters"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Most letters here come from convinced Protestants, many of them bishops, writing to friends and allies. Jewel, for one, calls the bishops still in office under the old religion a great hindrance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1378,
+     "words": "are  a  great  hindrance  to  us"
+    },
+    {
+     "line": 1380,
+     "words": "having  none  there  on  our  side"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Letters were used in the quarrel. Grindal and Horn say they printed Bullinger's letter to Humphrey and Sampson, names omitted. The two had complained that private letters were published without their consent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9350,
+     "words": "the  omission  of  the  names  of  our  brethren"
+    },
+    {
+     "line": 8747,
+     "words": "forth  to  the  public  your  private  letters  to  us"
     }
    ]
   }
@@ -256,7 +298,7 @@
     "C6.S1"
    ],
    "establishes": "Before returning to England, Sampson questions the headship title and says bishops are elected without the consent of clergy or people and carry heavy costs.",
-   "limit": "One man's questions before the settlement was made; they are not answers or church policy."
+   "limit": "One man's questions, sent before he reached England; they are not answers or church policy."
   },
   {
    "id": "p2",
@@ -333,9 +375,10 @@
    "questions": [
     "C7.S4",
     "C7.S2",
-    "C7.S1"
+    "C7.S1",
+    "C6.S3"
    ],
-   "establishes": "The bishops hold the habits may be worn without impiety, deny several charges, and say they tolerate some practices until better times.",
+   "establishes": "The bishops hold the habits may be worn without impiety, deny several charges, say clergy share decisions in convocation, and tolerate some practices until better times.",
    "limit": "Two bishops' account of their own conduct and of their critics, sent to Zurich asking its continued help."
   },
   {
@@ -355,7 +398,7 @@
     "C7.S4",
     "C6.S7"
    ],
-   "establishes": "Bullinger rejects the mass vestments at an altar, but judges cap and surplice no reason to leave the ministry. He allows a ruler to order rites without waiting for the clergy's consent.",
+   "establishes": "Bullinger rejects the mass vestments at an altar, but judges cap and surplice no reason to leave the ministry. Rulers need not always await clergy consent, yet bishops should not silently sanction unjust ordinances.",
    "limit": "Advice from Zurich on an English dispute, given at a distance; he says he wishes to force no conscience."
   },
   {

@@ -1,0 +1,382 @@
+{
+ "schema_version": 1,
+ "work_key": "gilles-histoire-ecclesiastique-eglises-reformees-v/histoire-ecclesiastique-des-eglises-reformees-des-valees-de",
+ "file": "gilles_histoire-ecclesiastique-eglises-reformees-vallees-de-piemont-fra_1644.txt",
+ "title": "Gilles, History of the Reformed churches of the Piedmont valleys (first printing, 1644)",
+ "row_ids": [
+  "gilles_histoire-ecclesiastique-eglises-reformees-vallees-de-piemont-fra_1644--histoire-ecclesiastique-des-eglises-reformees-des-valees-de",
+  "gilles_histoire-ecclesiastique-eglises-reformees-vallees-de-piemont-fra_1644--histoire-ecclesiastique-des-eglises-reformees-des-valees-de-2"
+ ],
+ "work_lines": [
+  69,
+  34258
+ ],
+ "in_brief": "Pierre Gilles, pastor of La Tour, tells in French the story of the valley churches once called Waldensian, from 1160 to 1643. He writes as one of them, to answer slander and urge constancy. This first printing is a rough scan, useful for checking wording against the 1881 reprint.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A church history of the Reformed churches of the Piedmont valleys, once called Waldensian, from 1160 to 1643, told largely year by year in its later part.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69,
+     "words": "commençant  des  ï an  1 1 6o.de  nofîre  Seigneur"
+    },
+    {
+     "line": 190,
+     "words": "fuite  quafi  annuelle  de  leur  eflat"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The title page names Pierre Gilles, pastor of the Reformed church of La Tour.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73,
+     "words": "Par  Pierre  Gilles,  Paftcur"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The dedication is dated at La Tour in June 1643; the printing is Geneva, Jean de Tournes, 1644. The 1881 reprint gives his age then as in his seventy-second year.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 282,
+     "words": "deluin  1643.&  de"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1644"
+    },
+    {
+     "file": "gilles_histoire-ecclesiastique-eglises-vaudoises-v1-fra_1881.txt",
+     "line": 351,
+     "words": "juin  1643  et  de  mon  âge  le  72"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is dedicated to the pastors, elders, deacons and other directors of the valleys' churches, and to all the faithful there and nearby.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "LES  TASTEVRS , ANCIENS,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Gilles says he was charged with writing the churches' history; he was first told to write it in Italian, but wrote in French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 143,
+     "words": "non  en  noftre  langue  commune"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The 1881 preface says the Waldensian Synod of 1620 chose Gilles to write the history, especially of the years since 1600.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gilles_histoire-ecclesiastique-eglises-vaudoises-v1-fra_1881.txt",
+     "line": 89,
+     "words": "choisi  par  le  Synode  Vaudois  de  1620"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Written and printed in French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 143,
+     "words": "non  en  noftre  langue  commune"
+    },
+    {
+     "line": 6,
+     "words": "Language: fra"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He writes from inside the churches, to silence slanderers and urge readers to copy their fathers' constancy; he calls Roman rules superstitious.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 188,
+     "words": "pour  clorre  la  bouche  aux"
+    },
+    {
+     "line": 1244,
+     "words": "ble  amas  de  fupcrftitieufes  Conftitutions"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He says the fathers cared more to act than to write, and enemies and false brothers destroyed old records; he leans on their surviving handwritten books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "que  nos  Pcrcs  ont  toujours  eu"
+    },
+    {
+     "line": 229,
+     "words": "parmi  leurs  grandes  calamitez,  leurs  ennemis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the first printing, scanned with long s read as f; it serves to check wording against the clean 1881 reprint.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "This file exists so that a quote taken from the 1881 text"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "In this scan the chapter summaries with their years stand before the narrative and the subject index follows it, though the file header puts both indices at the end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 321,
+     "words": "INDICE  DES  SOMMAIRES"
+    },
+    {
+     "line": 28792,
+     "words": "DES  MATIERES  CONTENUES"
+    },
+    {
+     "line": 9,
+     "words": "The two indices the title promises are at the end"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The 1881 preface speaks of earlier editions of 1643 and 1655, while the title page of this printing reads 1644.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "gilles_histoire-ecclesiastique-eglises-vaudoises-v1-fra_1881.txt",
+     "line": 61,
+     "words": "1643  et  1655,  sont"
+    },
+    {
+     "file": "gilles_histoire-ecclesiastique-eglises-vaudoises-v1-fra_1881.txt",
+     "line": 182,
+     "words": "M.DC.XLIV  Gilles"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1644"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The 1881 preface adopts Muston's verdict that Gilles is exact, impartial and moderate as a historian, though old-fashioned and somewhat wordy.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "gilles_histoire-ecclesiastique-eglises-vaudoises-v1-fra_1881.txt",
+     "line": 113,
+     "words": "il  est  au  premier  rang  par  son"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the dedication, lines 98-295, which is dated at La Tour; it was not found where the narrative as a whole was composed"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Dedication: what the churches kept, and what was lost",
+   "ref": "Dedicatory letter",
+   "lines": [
+    98,
+    295
+   ],
+   "anchor": {
+    "line": 225,
+    "words": "que  nos  Pcrcs  ont  toujours  eu"
+   },
+   "speaker": "Gilles to the valleys' pastors, elders, deacons and faithful",
+   "questions": [
+    "C16.S3",
+    "C16.S4"
+   ],
+   "establishes": "He explains what the history covers, why records are scarce, and that handwritten books show a doctrine he judges the same as their churches now hold.",
+   "limit": "His own claim of continuity, made to his community. It is not an independent test of the old books' dates or content."
+  },
+  {
+   "id": "p2",
+   "label": "The Barbes, and answers to charges against the Waldensians",
+   "ref": "Chapter II",
+   "lines": [
+    1654,
+    1780
+   ],
+   "anchor": {
+    "line": 1654,
+    "words": "L’vfage  fit  aufli  que  les  Pafteurs"
+   },
+   "speaker": "Gilles, quoting critics such as the monk Samuel de Cassini",
+   "questions": [
+    "C6.S1",
+    "C9.S1"
+   ],
+   "establishes": "Pastors were called Barbes, uncle, partly for safety. He rejects charges of secret night-time immorality and argues that even hostile writers could not prove vice.",
+   "limit": "A defence written by a descendant church. The critics' words appear as he selects them."
+  },
+  {
+   "id": "p3",
+   "label": "Valley pastors meet the Reformers and settle points at Angrogna",
+   "ref": "Chapter V",
+   "lines": [
+    2542,
+    2700
+   ],
+   "anchor": {
+    "line": 2618,
+    "words": "Allemblec  gencraJecn  Angrongne"
+   },
+   "speaker": "Gilles, summarising the articles of the 1532 assembly",
+   "questions": [
+    "C4.S3",
+    "C7.S6",
+    "C9.S4",
+    "C7.S5"
+   ],
+   "establishes": "The assembly rejects free will as denying grace, secret sharing in Roman rites, revenge and set fasts; it calls for Sunday rest, allows oaths, magistracy and marriage, and keeps two sacraments.",
+   "limit": "Gilles's summary of articles from a manuscript, a century later. He himself says other basic points were left out as not in dispute."
+  },
+  {
+   "id": "p4",
+   "label": "A Bohemian letter, a confirmed decision and missing papers",
+   "ref": "Chapter V, end",
+   "lines": [
+    2700,
+    2853
+   ],
+   "anchor": {
+    "line": 2840,
+    "words": "bien  pete  le  tout  ,laconclufion"
+   },
+   "speaker": "Gilles, reporting the letter of Bohemian and Moravian pastors",
+   "questions": [
+    "C6.S3",
+    "C16.S3"
+   ],
+   "establishes": "A 1533 assembly confirmed the Angrogna decision despite warnings from Bohemia; two dissenting Barbes withdrew, scattering what they could of old manuscripts and records.",
+   "limit": "Told by a supporter of the decision, about opponents of it. Their own account is not given here."
+  },
+  {
+   "id": "p5",
+   "label": "The persecution of the Reformed in Calabria",
+   "ref": "Chapter XXIX",
+   "lines": [
+    9701,
+    10060
+   ],
+   "anchor": {
+    "line": 9703,
+    "words": "G rande  & horrible  perfecution"
+   },
+   "speaker": "Gilles, using a martyrs' history and a quoted Catholic letter",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C9.S5"
+   ],
+   "establishes": "He tells of the pastors Pascal and Negrin, and of villagers of Guardia and San Sisto tortured, killed, imprisoned and sold.",
+   "limit": "Part is a translated printed Italian letter from the persecutors' side, dated June 1561. The scan is rough on names and numbers."
+  },
+  {
+   "id": "p6",
+   "label": "Plague strikes the valleys and kills most pastors",
+   "ref": "Chapter LIX",
+   "lines": [
+    25192,
+    26095
+   ],
+   "anchor": {
+    "line": 25735,
+    "words": "Alors  les  Pafteurs  des  Valces"
+   },
+   "speaker": "Gilles, who refers to himself in the third person",
+   "questions": [
+    "C12.S4",
+    "C12.S5"
+   ],
+   "establishes": "Pastors meet, preaching moves outdoors, doctors and apothecaries die, burial and care grow costly, and by October three pastors remain, Gilles among them.",
+   "limit": "A survivor's account; death totals are estimates. The dead include Samuel and David Gilles, each called the pastor's son."
+  },
+  {
+   "id": "p7",
+   "label": "Valdo of Lyon and why these churches were called Waldensian",
+   "ref": "Chapter I",
+   "lines": [
+    1225,
+    1482
+   ],
+   "anchor": {
+    "line": 1326,
+    "words": "cfté  rfchc,  & honorable  marchand"
+   },
+   "speaker": "Gilles, drawing on historians and older accounts",
+   "questions": [
+    "C6.S9",
+    "C6.S4"
+   ],
+   "establishes": "He tells how a rich Lyon merchant, shaken by a sudden death, studied Scripture and gathered followers, who were driven out on the Pope's order and spread their teaching.",
+   "limit": "A seventeenth-century telling of events long before, shaped to show continuity. Its dates and links are not independently checked here."
+  }
+ ]
+}

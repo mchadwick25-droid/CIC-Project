@@ -129,17 +129,17 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "Vvedensky prints the Council's records against the Patriarch's church, to show that church was simply counter-revolution and to give moral grounds to those who had broken with Tikhon.",
+   "statement": "Vvedensky, who had broken with Tikhon, prints the Council's records to open the eyes of Tikhon's supporters. He calls the Patriarch's church simply counter-revolution, blasphemously mixing Christ's cause with that of the White Guards.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 326,
-     "words": "Пусть эти страницы, написанные по документам"
-    },
-    {
      "line": 329,
      "words": "кто разорвал с Тихоном и его церковью"
+    },
+    {
+     "line": 332,
+     "words": "Эти речи, эти цитаты, эти протоколы лучших деятелей"
     },
     {
      "line": 335,
@@ -178,6 +178,10 @@
     {
      "line": 8207,
      "words": "Тяжкое время переживает ныне Святая Православная Цер"
+    },
+    {
+     "line": 8268,
+     "words": "измите злаго от вас самех"
     },
     {
      "line": 8344,
@@ -270,14 +274,14 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "Opponents treated it as an anathema on the Soviet government: the 1923 Sobor declared that anathema without force. Tikhon's own 1923 declaration to the Supreme Court lists anathematizing the authorities among his anti-Soviet acts.",
+   "statement": "Spinka reports that the priest Krasnitsky, confronting Tikhon, called it an anathema on the government. Tikhon's later declaration, asking the Supreme Court for release, lists anathematizing the authorities among his hostile acts.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 5072,
-     "words": "tization of the Soviet Government and of all who recognize it",
-     "file": "emhardt_religion-in-soviet-russia-anarchy_1929.txt"
+     "line": 8852,
+     "words": "(1) the anathema pronounced against the government",
+     "file": "spinka_church-and-the-russian-revolution_1927.txt"
     },
     {
      "line": 6821,
@@ -306,6 +310,23 @@
      "line": 1664,
      "words": "bear the name of Christians, even if merely on account of your baptism",
      "file": "emhardt_religion-in-soviet-russia-anarchy_1929.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Tsvetkov told the Council that the epistle has not a line about church property. The epistle as printed here does protest that monastery and church property is being taken.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10546,
+     "words": "что во всем послании Патриарха нет ни строчки о церковном"
+    },
+    {
+     "line": 8294,
+     "words": "Имущества монастырей и церквей православных отбираются"
     }
    ]
   }
@@ -377,7 +398,7 @@
    "questions": [
     "C9.S2"
    ],
-   "establishes": "He calls the faithful to resist by the force of faith and public outcry, to suffer with him if need be, and to form spiritual unions.",
+   "establishes": "He calls the faithful to resist by the force of faith and a nationwide outcry, and to suffer with him if need be. He tells bishops and pastors to form spiritual unions at once.",
    "limit": "An appeal from the Patriarch; these lines do not show how many answered it."
   }
  ]

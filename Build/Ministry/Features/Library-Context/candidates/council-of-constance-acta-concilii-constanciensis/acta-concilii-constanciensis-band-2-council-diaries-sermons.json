@@ -118,13 +118,17 @@
   {
    "id": "c7",
    "field": "caution",
-   "statement": "Finke allows that Fillastre is not everywhere objective, especially when he condemns Sigismund.",
+   "statement": "Finke allows that Fillastre may not be everywhere objective, especially when he condemns Sigismund, but judges that he reports the facts faithfully.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 576,
      "words": "Daß  Fillastre  nicht  überall"
+    },
+    {
+     "line": 587,
+     "words": "die  Tatsachen  richtig"
     }
    ]
   },
@@ -178,7 +182,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The sermons are a selection. Finke printed what he judged significant and new, and often passed over aggressive pieces.",
+   "statement": "The sermons are a selection. Finke printed what he judged significant and new, left out purely devotional matter without special colour, and often passed over aggressive pieces.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -234,6 +238,10 @@
      "words": "Zweiter   Band:"
     },
     {
+     "line": 51,
+     "words": "in  Verbindung  mit"
+    },
+    {
      "line": 4,
      "words": "Publication Date: 1923"
     }
@@ -258,14 +266,14 @@
   },
   {
    "id": "c16",
-   "field": "transmission",
-   "statement": "The anonymous reform tract printed first among the reform papers survives in very poor condition, Finke warns.",
+   "field": "caution",
+   "statement": "Finke warns that the reform committees' texts earlier printed by von der Hardt are not settled decisions but stages of drafting; only part of them reached the final decrees.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 28494,
-     "words": "findet  sich  im  vierten  Teile  (f.  1—7),  leider  in  sehr"
+     "line": 28470,
+     "words": "nicht  als  feststehende  Beschlüsse"
     }
    ]
   }
@@ -289,15 +297,15 @@
     "C6.S2",
     "C6.S3"
    ],
-   "establishes": "An article on the council's power over the pope was left out after the Florentine cardinal called it untrue in law. Cardinals hesitated to attend; the definitions were read again on 6 April.",
+   "establishes": "An article on the council's power over the pope was omitted after the Florentine cardinal denied it was law. Despite some cardinals' reluctance, the definitions were read again in full on 6 April.",
    "limit": "One cardinal's account. The wording of the decrees is cut here; read it elsewhere."
   },
   {
    "id": "p2",
    "label": "Voting by nations instead of by heads",
-   "ref": "Cerretanus, 7 February 1415",
+   "ref": "Cerretanus, 6 and 7 February 1415",
    "lines": [
-    10629,
+    10610,
     10636
    ],
    "anchor": {
@@ -308,7 +316,7 @@
    "questions": [
     "C6.S3"
    ],
-   "establishes": "The French nation agreed the council should proceed by nations, not by individual votes, as the English and German nations had asked.",
+   "establishes": "English and German spokesmen refused to take part if votes were counted by heads. Next day the French nation agreed that the council should proceed by nations.",
    "limit": "A curialist's brief note of one decision. It does not show how votes then worked in practice."
   },
   {
@@ -327,8 +335,8 @@
    "questions": [
     "C6.S5"
    ],
-   "establishes": "Hus was taken before the pope and cardinals and held in custody. A knight said the pope had given him safe conduct; the pope denied it.",
-   "limit": "Cerretanus reports both sides and does not settle the safe-conduct question."
+   "establishes": "Cerretanus says Hus was brought before the pope and cardinals and held because he kept teaching Wyclif's doctrine at his lodging. A knight said the pope had given him safe conduct; the pope denied it.",
+   "limit": "A papal official's account, which calls Hus a Wycliffite and his teaching false. He reports both sides on the safe conduct and does not settle it."
   },
   {
    "id": "p4",
@@ -361,12 +369,12 @@
     "line": 3228,
     "words": "Et  finaliter  revocavit  et  in  eternum"
    },
-   "speaker": "Fillastre, reporting Jerome's speeches and a cardinal's reply",
+   "speaker": "Fillastre, reporting Jerome's speeches and the reply of the cardinal of San Marco, his own title",
    "questions": [
     "C6.S5"
    ],
    "establishes": "Jerome took back his earlier abjuration, saying fear had made him give it; he was sentenced as relapsed and burned.",
-   "limit": "Reported by a participant on the condemning side; Jerome's words come through him."
+   "limit": "Reported by a participant on the condemning side, who himself answered Jerome in the session; Jerome's words come through him."
   },
   {
    "id": "p6",

@@ -1,0 +1,357 @@
+{
+ "schema_version": 1,
+ "work_key": "glassberger-chronica-analecta-franciscana-v2-lat-1/chronica-of-nicolaus-glassberger-analecta-franciscana-ii-qua",
+ "file": "glassberger_chronica-analecta-franciscana-v2-lat_1887.txt",
+ "title": "The Chronicle of Nicolaus Glassberger (Franciscan history, Analecta Franciscana II)",
+ "row_ids": [
+  "glassberger_chronica-analecta-franciscana-v2-lat_1887--chronica-of-nicolaus-glassberger-analecta-franciscana-ii-2",
+  "glassberger_chronica-analecta-franciscana-v2-lat_1887--chronica-of-nicolaus-glassberger-analecta-franciscana-ii"
+ ],
+ "work_lines": [
+  1660,
+  38842
+ ],
+ "in_brief": "A Latin year-by-year history of the Franciscans, especially in German lands, by Nicolaus Glassberger, a friar of the reforming Observant wing writing around 1508. It was compiled at a superior's request from older chronicles and notes, and favours the Observants.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The chronicle is by Nicolaus Glassberger, a Franciscan from Moravia; the 1887 editors place him in the reformed wing called the Regular Observance.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "Auctor horum Chronicorum est Fr. Nicolaus Glassberger"
+    },
+    {
+     "line": 99,
+     "words": "Filius fuit reformatae familiae"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "In the chronicle the writer says he received the Franciscan habit at Amberg, from the guardian Johannes Spiegel, and still wore it in 1508.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30618,
+     "words": "sancti Patris nostri Francisci in conventu Ambergensi per venerabilem patrem"
+    },
+    {
+     "line": 30620,
+     "words": "usque nunc, annum videlicet Domini 1508"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "He was writing in 1508, under Pope Julius II. The editors think his composition reached probably 1485, after which another hand and manner appear.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30866,
+     "words": "Et Iulianus quidem hodie, dum ista scribo"
+    },
+    {
+     "line": 355,
+     "words": "num 1472 haec Chronica composuisse"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Bartholomaeus Wyer, guardian of the Nuremberg friars, asked Glassberger to turn his scattered notes into a short history, especially of the Strasbourg province.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1704,
+     "words": "in schedulis 3 comportasse"
+    },
+    {
+     "line": 1664,
+     "words": "fratrum conventus Nurembergensis eiusdem Ordinis Guardianus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Glassberger dedicates the work to Wyer and says its chief aim is that later friars may have guides to follow in the spiritual life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1760,
+     "words": "praecipue finem, ut habeat posteritas nostra quos in spiritualis philosophiae studio"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A year-by-year account, drawn from various chronicles and writings, of the Ministers General and of the provincial ministers of upper Germany, Saxony and some of Bohemia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1774,
+     "words": "In nomine Domini Iesu incipit brevis annotatio"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "It is written in Latin; the author says he set it down briefly and in a simple style.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1812,
+     "words": "spcrsa rcperi, iuxta ingenii mei mensuram simplici stilo breviter conscripsi"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The 1887 editors say his account of the poverty quarrels sometimes lacks fairness and charity, and that he attacks opponents of the Observance too harshly, including Colette.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 459,
+     "words": "Etiam in iis, quae de notissimis controversiis"
+    },
+    {
+     "line": 464,
+     "words": "carpit S. Coletam"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The editors report that up to 1374 he faithfully copies the Order's chronicle of the twenty-four Generals, and follows Jordan of Giano for the coming to Germany.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 571,
+     "words": "ter transcribit Chronica Ordinis"
+    },
+    {
+     "line": 587,
+     "words": "rum in Germaniam refert transcribendo narrationem"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editors knew one manuscript only, kept by Franciscans in Munich: paper, early sixteenth century, and in their view not the author's own copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 334,
+     "words": "Unus tantum horum Chronicorum codex cognitus est"
+    },
+    {
+     "line": 360,
+     "words": "non esse auctoris autographum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the 1887 Quaracchi edition by the friars of St Bonaventure's College, printed as volume two of Analecta Franciscana.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32,
+     "words": "ANALECTA FRANCISCANA"
+    },
+    {
+     "line": 57,
+     "words": "PROPE FLORENTIAM"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The editors warn that his facts often need correction, and that his statements against popes of the Roman line and for the councils of Pisa and Basel carry no authority.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 424,
+     "words": "Quod in factis referendis non raro correctione"
+    },
+    {
+     "line": 450,
+     "words": "Fr. Nicolaus dicit contra Summos Pontifices"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan text often misreads digits, for example printing 4508 where 1508 is meant, so every year and number needs checking against the page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30866,
+     "words": "dum ista scribo, 4508"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The request to write, the reply and the prologue",
+   "ref": "opening letters and prologue",
+   "lines": [
+    1660,
+    1820
+   ],
+   "anchor": {
+    "line": 1664,
+    "words": "Frater Bartholomaeus Wyer1 Ordinis Minorum"
+   },
+   "speaker": "Bartholomaeus Wyer, then Nicolaus Glassberger",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Why the chronicle exists and how it was made: notes gathered from books, places and the author's own time, arranged on request, open to correction on clear proof.",
+   "limit": "The author's own account of method; he does not list each source here."
+  },
+  {
+   "id": "p2",
+   "label": "Francis's conversion, the first companions and the rule",
+   "ref": "opening, years 1206-1209",
+   "lines": [
+    1826,
+    1990
+   ],
+   "anchor": {
+    "line": 1826,
+    "words": "Beatissimus Pater noster Franciscus de civitate Assisii"
+   },
+   "speaker": "Glassberger, retelling earlier legends",
+   "questions": [
+    "C6.S9",
+    "C10.S1"
+   ],
+   "establishes": "The Order's memory of its start: Francis's change of life, the Gospel texts opened for Bernard, goods given to the poor, the first twelve and the rule.",
+   "limit": "A retelling some three centuries after the events, shaped by the Order's legends; not an eyewitness account."
+  },
+  {
+   "id": "p3",
+   "label": "A possessed man foretells the Order's later decline",
+   "ref": "year 1222, exemplum",
+   "lines": [
+    3140,
+    3193
+   ],
+   "anchor": {
+    "line": 3145,
+    "words": "daemoniacum in domo sua, qui sine intermissione"
+   },
+   "speaker": "a demon, in a story Glassberger reports",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "A tale in which a demon says the Order will be drawn into breaking its rule through familiarity with women, costly buildings and princely company.",
+   "limit": "An edifying story told long afterwards, which fits reformers' complaints; it is not evidence of a prophecy made in Francis's lifetime."
+  },
+  {
+   "id": "p4",
+   "label": "How the Observance entered the Heidelberg house",
+   "ref": "year 1426",
+   "lines": [
+    19988,
+    20131
+   ],
+   "anchor": {
+    "line": 19993,
+    "words": "reformatus est conventus Heidelbergensis Ordinis"
+   },
+   "speaker": "Glassberger, narrating",
+   "questions": [],
+   "establishes": "Countess Mechtild, seeing friars at games, pressed her husband for Observant friars; when French friars kept leaving over constant transfers, her tears won a new party from Touraine.",
+   "limit": "Told by an Observant; the Conventual friars have no voice here, and the dialogue is narrative colour."
+  },
+  {
+   "id": "p5",
+   "label": "Observants defend living under their own vicars",
+   "ref": "around Basel, from 1433",
+   "lines": [
+    20672,
+    20800
+   ],
+   "anchor": {
+    "line": 20705,
+    "words": "arguebat fratrem Iohannem de Capistrano"
+   },
+   "speaker": "Glassberger, then the Observants' written answer he quotes",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Capistrano first opposed separate vicars and later accepted them; the Observants argue that those who keep the rule cannot be governed by those who do not.",
+   "limit": "One party's case in a dispute; the accusations against the Conventuals are not answered here."
+  },
+  {
+   "id": "p6",
+   "label": "Death of Colette and a hostile verdict",
+   "ref": "year 1447",
+   "lines": [
+    22459,
+    22469
+   ],
+   "anchor": {
+    "line": 22459,
+    "words": "obiit soror Coleta"
+   },
+   "speaker": "Glassberger",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Glassberger says Colette, reformer of Clarisses, left Observant oversight for obedience to the Order's Minister, and calls this womanly fickleness.",
+   "limit": "A partisan judgement; the 1887 editors rebuke it and note she was later canonised. Colette's own words are not given."
+  },
+  {
+   "id": "p7",
+   "label": "Glassberger argues with Hussites about communion in Bohemia",
+   "ref": "year 1479",
+   "lines": [
+    31591,
+    31690
+   ],
+   "anchor": {
+    "line": 31652,
+    "words": "habuique ibidem disputationem cum quadam perversissima vetula haeretica"
+   },
+   "speaker": "Glassberger, in the first person",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "His journey to Moravia and Bohemia: a Hussite's hospitality, then a dispute where he argues Christ is whole under each kind and objects to giving infants communion.",
+   "limit": "His own report of the exchange, with his opponents' answers in his words and his low view of them."
+  }
+ ]
+}

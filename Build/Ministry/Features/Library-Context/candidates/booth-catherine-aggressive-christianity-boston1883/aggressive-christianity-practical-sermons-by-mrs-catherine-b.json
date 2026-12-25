@@ -75,7 +75,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "These are sermons printed from a shorthand writer's notes. Booth calls them largely unpremeditated and regrets that she could not revise the notes as thoroughly as she wished.",
+   "statement": "These are ten sermons printed from a shorthand writer's notes. Booth calls them largely unpremeditated and regrets that she could not revise the notes as thoroughly as she wished.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -86,6 +86,10 @@
     {
      "line": 100,
      "words": "were  themselves  largely  unpremeditated  utterances."
+    },
+    {
+     "line": 386,
+     "words": "SERMON  X. THE  HOLY  GHOST"
     }
    ]
   },
@@ -168,7 +172,7 @@
   },
   {
    "id": "c11",
-   "field": "caution",
+   "field": "perspective",
    "statement": "Booth holds that outward forms, baptism and the Lord's Supper included, are nothing in themselves unless they express real spiritual life and obedience.",
    "basis": "text",
    "confidence": "Documented",
@@ -195,6 +199,53 @@
      "words": "Lord  I  had  abundant  evidence,  and  on  that  account  I  have"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Booth teaches that every believer, not a privileged few, is called to be filled with the Holy Spirit and to live wholly for God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5084,
+     "words": "is  given  broadly  to  all  believers"
+    },
+    {
+     "line": 5111,
+     "words": "I  believe  that  religion  is  all  or  nothing"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "She calls on Christians to seek out the unconverted wherever they are, and holds that the church must let any man, woman or child convert filled with the Spirit testify.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 706,
+     "words": "Seek  them  out ;  run  after  them"
+    },
+    {
+     "line": 2216,
+     "words": "Therefore,  give  me  man,  woman,  or  child"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Steele's introduction is written to persuade Christians to read the book. Its account of her hearers and powers is a supporter's praise.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "To  induce  the  Christian  public  to  read  this  book"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -205,7 +256,7 @@
    "ref": "Sermon I, 'Aggressive Christianity'",
    "lines": [
     660,
-    760
+    838
    ],
    "anchor": {
     "line": 663,
@@ -215,7 +266,7 @@
    "questions": [
     "C11.S6"
    ],
-   "establishes": "Booth reads Christ's commission as a duty to seek people out and persuade them, not wait for them to come to chapel; she cites early lay men and women.",
+   "establishes": "Booth reads Christ's commission as a duty to seek people out and press them, not wait for them to come to chapel. She rejects waiting until people want saving, but allows quiet, private ways.",
    "limit": "A revivalist's reading of the New Testament and early church, argued to her hearers; not a historical study."
   },
   {
@@ -241,7 +292,7 @@
    "ref": "Sermon III, 'Adaptation of Measures'",
    "lines": [
     1774,
-    1830
+    1836
    ],
    "anchor": {
     "line": 1808,
@@ -271,15 +322,15 @@
     "C8.S2"
    ],
    "establishes": "The one needed qualification for witnessing is the Holy Spirit, and the church is bound to give a man, woman or child convert the opportunity.",
-   "limit": "Concerns testimony by converts; these lines do not discuss church office."
+   "limit": "Concerns testimony by converts, women and children included; it does not settle who may hold church office."
   },
   {
    "id": "p5",
    "label": "Assurance of salvation",
    "ref": "Sermon V, 'How Christ Transcends the Law'",
    "lines": [
-    3028,
-    3085
+    3027,
+    3114
    ],
    "anchor": {
     "line": 3033,
@@ -297,7 +348,7 @@
    "label": "How she began to preach",
    "ref": "Sermon VII, 'Witnessing for Christ'",
    "lines": [
-    4835,
+    4797,
     5032
    ],
    "anchor": {
@@ -317,8 +368,8 @@
    "label": "The Spirit still comes",
    "ref": "Sermon VIII, 'Filled with the Spirit'",
    "lines": [
-    5525,
-    5565
+    5524,
+    5590
    ],
    "anchor": {
     "line": 5539,
@@ -336,8 +387,8 @@
    "label": "One standard for every believer",
    "ref": "Sermon VIII, opening",
    "lines": [
-    5078,
-    5135
+    5081,
+    5141
    ],
    "anchor": {
     "line": 5098,

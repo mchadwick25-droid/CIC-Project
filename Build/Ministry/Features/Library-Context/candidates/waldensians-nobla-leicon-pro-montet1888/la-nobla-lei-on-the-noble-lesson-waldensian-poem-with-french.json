@@ -1,0 +1,444 @@
+{
+ "schema_version": 1,
+ "work_key": "waldensians-nobla-leicon-pro-montet1888/la-nobla-lei-on-the-noble-lesson-waldensian-poem-with-french",
+ "file": "waldensians_nobla-leicon-pro_montet1888.txt",
+ "title": "The Noble Lesson (La Nobla Leiçon), Waldensian poem, edited with a French translation by Édouard Montet",
+ "row_ids": [
+  "waldensians_nobla-leicon-pro_montet1888--la-nobla-leicon-the-noble-lesson-waldensian-poem-with-french",
+  "waldensians_nobla-leicon-pro_montet1888--la-nobla-leicon-the-noble-lesson-waldensian-poem-with-french-2"
+ ],
+ "work_lines": [
+  1284,
+  5370
+ ],
+ "in_brief": "An anonymous Waldensian verse lesson in old Occitan that calls on hearers to watch and pray as the world nears its end. It retells sacred history, says God alone can pardon mortal sin, and ends with the judgement. Its date is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The poem is anonymous. De Stefano, editing it in 1909, says nothing is known of the origin or authors of the Waldensian poems.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 555,
+     "words": "savons rien de leur origine et de leurs auteurs",
+     "file": "waldensians_nobla-leicon-pro_destefano1909.txt"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Line 6 says 1,400 years have passed since the word about the last times; Montet takes this text as original and dates the poem to the first half of the fifteenth century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1367,
+     "words": "II  y  a  bien  mille  et  quatre  cents  ans"
+    },
+    {
+     "line": 1278,
+     "words": "formulée,  appartient  aux  écrits  antérieurs"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "De Stefano argues the original read 1,100, yet holds the poem was composed no earlier than the second half of the fourteenth century, near its end.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4857,
+     "words": "de 1100, je suis persuadé que le poème",
+     "file": "waldensians_nobla-leicon-pro_destefano1909.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "Montet reports that the manuscripts disagree on the figure: the two Cambridge copies give 1400, those of Geneva and Dublin 1100.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 382,
+     "words": "manusciils  de  Candtrid^e  cette  date"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "Montet says a 4 was scratched out of one Cambridge manuscript to make the poem older. De Stefano doubts that the erased sign can be read as a 4.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 604,
+     "words": "Le  chiffre  4  yu  v.  6"
+    },
+    {
+     "line": 4826,
+     "words": "il me semble très discutable que le signe gratté",
+     "file": "waldensians_nobla-leicon-pro_destefano1909.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Montet knows four manuscripts: two at Cambridge, one in Dublin and one in Geneva. One Cambridge copy has only the first thirteen lines.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 337,
+     "words": "Les  manuscrits  de  la  Noble  Leçon  sont"
+    },
+    {
+     "line": 345,
+     "words": "que  les  treize  premiers  vers"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A verse lesson that retells sacred history through three laws God gave the world, natural, Mosaic and Christian, and ends with the last judgement.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 811,
+     "words": "Le  plan  même"
+    },
+    {
+     "line": 813,
+     "words": "l'exposé  des  trois  lois"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "It opens by calling on brothers to hear a noble lesson, to watch and pray because the world is near its end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1357,
+     "words": "1  U  frères,  entendez  une  noble  leçon"
+    },
+    {
+     "line": 1359,
+     "words": "Souvent  nous  devons  veiller"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Montet reads it as a defence of the Waldensians in time of persecution: a profession of faith showing their innocence and a sign to rally their courage.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1137,
+     "words": "(.araclère  de  la  Noble  Leçon?"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Montet finds no heresy and only one dispute with the Catholic Church, over absolution. He calls the author an emancipated Catholic who tempers traditional teaching by the gospel.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1102,
+     "words": "Ce  fragment  contient  toute  la  polémique"
+    },
+    {
+     "line": 1106,
+     "words": "veut,  un  calholiciue  (!man('ip"
+    },
+    {
+     "line": 1134,
+     "words": "n'est  poiiil  un  liéréliiiue"
+    },
+    {
+     "line": 557,
+     "words": "exact de désigner comme catholique",
+     "file": "waldensians_nobla-leicon-pro_destefano1909.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The poem is in the old Waldensian form of Occitan; Montet says that dialect never settled into a fixed written language.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Old Occitan verse with French introduction"
+    },
+    {
+     "line": 401,
+     "words": "surtout  lin  diab^cte"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Montet's 1888 Paris edition prints the Cambridge text with variants, a French translation of his own and renderings in modern Vaudois.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54,
+     "words": "SUIVI    DUNE"
+    },
+    {
+     "line": 57,
+     "words": "TRADUCTION  FRANÇAISE  ET  DE  TRADUCTIONS"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Montet says the teaching draws on both the Bible and church doctrine, and thinks the author knew the Bible chiefly by word of mouth.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 801,
+     "words": "L'enseignement  religieux  et  moral"
+    },
+    {
+     "line": 832,
+     "words": "A-l-il  lu  les  Livres  saints?"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Montet places it among Waldensian writings older than Hussite influence, where opposition to Rome is barely stated.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1277,
+     "words": "rature vaudoise  :  ce  poème  apologétique"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "In this scan the Occitan verse is badly garbled. Take wording from De Stefano's edition, whose verse numbers run a few lines ahead, after checking page images. The French is Montet's own.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1315,
+     "words": "l'iupereo  deven  uiays  tenier"
+    },
+    {
+     "line": 3344,
+     "words": "Et  que  personne  ne  sépare"
+    },
+    {
+     "line": 6644,
+     "words": "E nengun non departa",
+     "file": "waldensians_nobla-leicon-pro_destefano1909.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "The poem sides with good people persecuted as Vaudois. It says no pope since Sylvester, bishop or abbot can pardon mortal sin, for God alone pardons, yet it still urges confession and penance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4835,
+     "words": "Que  tous  les  papes,  depuis  Silvestre"
+    },
+    {
+     "line": 4843,
+     "words": "Dieu  seul  pardonne"
+    },
+    {
+     "line": 4855,
+     "words": "Et  tout  d'abord  se  confessent"
+    },
+    {
+     "line": 4495,
+     "words": "Ils  disent  qu'il  est  vaudois"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Montet's preface and introduction, lines 225-1280, and the De Stefano introduction's passages on origin and date, lines 550-560 and 4940-4990"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Watch and pray: the end is near and two ways",
+   "ref": "vv. 1-27",
+   "lines": [
+    1357,
+    1601
+   ],
+   "anchor": {
+    "line": 1587,
+    "words": "20  Que  tous  les  hommes  par  deux  chemins"
+   },
+   "speaker": "The poem's voice, in Montet's French translation",
+   "questions": [
+    "C3.S8",
+    "C3.S1"
+   ],
+   "establishes": "The brothers are told to watch and do good as the world nears its end; at judgement all leave it by two roads, to glory or to torment, and few are saved.",
+   "limit": "A poet's exhortation, known here through a nineteenth-century French translation; the original lines on these pages are garbled."
+  },
+  {
+   "id": "p2",
+   "label": "Adam's fall, the natural law and freedom to choose",
+   "ref": "vv. 58-78",
+   "lines": [
+    1957,
+    1997
+   ],
+   "anchor": {
+    "line": 1979,
+    "words": "69  On  l'appelle  loi  naturelle"
+   },
+   "speaker": "The poem's voice, in Montet's French translation",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "Adam's act brought death on himself and those after him; Christ redeemed the good. God put a natural law, common to all, in the first man's heart, with freedom to do good or evil.",
+   "limit": "A brief scheme within a moral poem, not a developed doctrine of original sin or free will."
+  },
+  {
+   "id": "p3",
+   "label": "The new law: no oaths, no revenge, love enemies",
+   "ref": "vv. 229-264",
+   "lines": [
+    3320,
+    3513
+   ],
+   "anchor": {
+    "line": 3476,
+    "words": "245  Mais  la  nouvelle  dit  de  ne  pas  jurer"
+   },
+   "speaker": "The poem's voice, in Montet's French translation",
+   "questions": [
+    "C9.S4",
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "The new law of Christ forbids oaths, revenge and killing, calls for love of enemies and forgiveness, tells hearers not to part what God joined, and counsels keeping virginity.",
+   "limit": "The poem states an ideal; it does not show how Waldensians behaved."
+  },
+  {
+   "id": "p4",
+   "label": "The persecuted who keep Christ's way are called Waldensian",
+   "ref": "vv. 347-383",
+   "lines": [
+    4317,
+    4517
+   ],
+   "anchor": {
+    "line": 4495,
+    "words": "373  Ils  disent  qu'il  est  vaudois"
+   },
+   "speaker": "The poem's voice, in Montet's French translation",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Whoever will not curse, swear, lie, kill or take revenge is called a Vaudois, accused falsely and robbed, while usurers and killers are called loyal.",
+   "limit": "A Waldensian's complaint about persecutors, undated beyond the dispute over the poem's age."
+  },
+  {
+   "id": "p5",
+   "label": "The dying man, the priest and bought absolution",
+   "ref": "vv. 385-409",
+   "lines": [
+    4521,
+    4831
+   ],
+   "anchor": {
+    "line": 4676,
+    "words": "397  Et  il  conclut  un  pacte  avec  le  prêtre"
+   },
+   "speaker": "The poem's voice, in Montet's French translation",
+   "questions": [
+    "C4.S7",
+    "C7.S5"
+   ],
+   "establishes": "A dying man strikes a bargain with a priest, who for a small payment lets him off what he holds from others, promises pardon through masses and deceives him with absolution.",
+   "limit": "A satirical type-scene, not a report of one event; it attacks sold absolution while still urging confession."
+  },
+  {
+   "id": "p6",
+   "label": "Only God pardons; what pastors should do",
+   "ref": "vv. 410-429",
+   "lines": [
+    4833,
+    4870
+   ],
+   "anchor": {
+    "line": 4839,
+    "words": "413  N'ont  pas  assez  de  pouvoir"
+   },
+   "speaker": "The poem's voice, in Montet's French translation",
+   "questions": [
+    "C7.S5",
+    "C6.S2",
+    "C4.S1"
+   ],
+   "establishes": "No pope from Sylvester on, nor any cardinal, bishop or abbot, can pardon a mortal sin; only God does. Pastors must lead sinners to confession and penance; fasting, alms and prayer bring salvation.",
+   "limit": "The poem's claim, from one Waldensian text. It rejects the power to absolve, not confession or penance."
+  },
+  {
+   "id": "p7",
+   "label": "The Antichrist and the last judgement",
+   "ref": "vv. 456-481",
+   "lines": [
+    5180,
+    5343
+   ],
+   "anchor": {
+    "line": 5198,
+    "words": "465  Le  ciel  et  la  terre  brûleront"
+   },
+   "speaker": "The poem's voice, in Montet's French translation",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S8",
+    "C3.S6"
+   ],
+   "establishes": "Hearers are to watch for the Antichrist; heaven and earth will burn, all will rise, the wicked go to endless hellfire and the blessed receive the kingdom.",
+   "limit": "A poetic picture of the end; it says there are many antichrists already."
+  }
+ ]
+}

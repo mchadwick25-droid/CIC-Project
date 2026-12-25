@@ -1,0 +1,401 @@
+{
+ "schema_version": 1,
+ "work_key": "rolle-fire-of-love-and-mending-of-life-comper1914/the-fire-of-love-and-the-mending-of-life-modern-english-by-f",
+ "file": "rolle_fire-of-love-and-mending-of-life_comper1914.txt",
+ "title": "The Fire of Love and The Mending of Life by Richard Rolle (Comper's modern English of Misyn's translation)",
+ "row_ids": [
+  "rolle_fire-of-love-and-mending-of-life_comper1914--the-fire-of-love-and-the-mending-of-life-modern-english-by-frances-m-m-comper-after-misyn-s-translation"
+ ],
+ "work_lines": [
+  3060,
+  12316
+ ],
+ "in_brief": "Two works by the hermit Richard Rolle on loving God: the personal Fire of Love and the Mending of Life, a rule of living. Comper modernised Misyn's fifteenth-century English of Rolle's Latin, so the wording is at two removes. Underhill's introduction and the saint's-office lessons are not Rolle's text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Both works are Richard Rolle's, in Richard Misyn's translation; the explicit of The Fire of Love names Rolle of Hampole, hermit, as author and Misyn as translator.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 10384,
+     "words": "Explicit liber de Incendio Amoris, Ricardi Hampole"
+    },
+    {
+     "line": 12312,
+     "words": "Thus endys pe xij chapetyrs of Richarde Hampole"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1914 editor says Rolle died in 1349.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1016,
+     "words": "Rolle died in 1349, but the Office for his canonization"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor reports that the manuscript explicits date Misyn's translation of The Mending of Life to 1434 and of The Fire of Love to 1435.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1111,
+     "words": "precedes Zhe Mending of Life, although the explicits give"
+    },
+    {
+     "line": 1112,
+     "words": "1434 as the date of the translation of The Mending of Life"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Rolle offers The Fire of Love to simple and untaught people who are busy learning to love God, not to philosophers, worldly wise men or great theologians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3220,
+     "words": "Wherefore I offer this book to be seen : not to philosophers"
+    },
+    {
+     "line": 3222,
+     "words": "unto the boisterous* and untaught"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Misyn translated for Sister Margaret, at her asking, and for others without Latin. The closing note of The Fire of Love names Margaret Heslyngton, a recluse, as urging it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3063,
+     "words": "of thy desire, Sister Margaret, coveting"
+    },
+    {
+     "line": 3067,
+     "words": "lettered men simplest and in living unthriftiest, have taken this"
+    },
+    {
+     "line": 10385,
+     "words": "translatus in Anglcum instancijs domine"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Rolle says he names the book for its purpose: he is stirring all kinds of people to love and trying to show the burning desire of love.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3246,
+     "words": "And since I here stir all manner of folk to love, and am busy"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Underhill calls The Fire of Love possibly, with the Melum, Rolle's most autobiographical work, and The Mending of Life an attempt at an orderly account of his ascetic teaching.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 357,
+     "words": "the possible exception of the AZe/um, the most autobiographical"
+    },
+    {
+     "line": 731,
+     "words": "represents his subjective manner"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Rolle writes as a solitary and argues from his own experience: to tell how he came to burning love, he says, he must preach solitary life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5444,
+     "words": "If I will truly show this process it behoves me preach"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Rolle wrote these works in Latin; Misyn put them into Middle English, and Comper's text modernises Misyn rather than translating the Latin afresh.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 999,
+     "words": "a better result would have been obtained by translating straight"
+    },
+    {
+     "line": 975,
+     "words": "I have modernized the spelling, have simplified"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Comper says she modernised spelling, simplified constructions, kept many old words, supplied omissions from other manuscripts and left out one short passage as unsuited to modern readers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 975,
+     "words": "I have modernized the spelling, have simplified"
+    },
+    {
+     "line": 988,
+     "words": "passage? has been omitted, as unsuited for modern readers"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Comper says the Middle English was first printed from an Oxford manuscript, Corpus Christi 236, which she compared with British Museum Additional 37790. She judges neither is likely Misyn's own copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1097,
+     "words": "the Corpus Christi College MS. 236, at Oxford"
+    },
+    {
+     "line": 1101,
+     "words": "Add. MS. 37790, containing several very important mystical"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Underhill holds that Rolle follows St Bernard, Richard of St Victor and St Bonaventura, sometimes repeating their words, while drawing on his own experience.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 752,
+     "words": "himself: here conforming to the doctrine of the three great"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "A note says Rolle's prologue, from 'Waking truly' to its end, also prefaces a treatise in early Bonaventura printings; the later college edition of Bonaventura judges that prologue spurious.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12335,
+     "words": "Nore i., p. 12"
+    },
+    {
+     "line": 12337,
+     "words": "printed editions of Bonaventura’s works as the prologue to a"
+    },
+    {
+     "line": 3191,
+     "words": "Waking truly I am busy to warm my soul"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The front matter includes Underhill's introduction and lessons from an office prepared for Rolle's canonisation. These are later accounts about Rolle, to be kept apart from his own text.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "INTRODUCTION BY EVELYN UNDERHILL"
+    },
+    {
+     "line": 1510,
+     "words": "They form the nine lections, to be read at Matins on"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "In 1913 Comper called the question of which works are Rolle's very confused and uncertain, and the Latin manuscripts of these two works had not yet been collated.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1151,
+     "words": "At present the question of the Rolle canon"
+    },
+    {
+     "line": 1011,
+     "words": "the fact that the Latin MSS. of these works of Rolle have not"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Misyn's and Rolle's prologues, Book I chapter 15, the two explicits and the editor's preface, for the place where Rolle wrote these works"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Rolle's turning to solitary life and the first heat of love",
+   "ref": "Book I, ch. 15",
+   "lines": [
+    5423,
+    5630
+   ],
+   "anchor": {
+    "line": 5515,
+    "words": "suddenly I felt within me a merry and unknown heat"
+   },
+   "speaker": "Rolle, in the first person",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Rolle tells of leaving worldly life, bearing backbiting, then over some years an opened heavenly door, a felt heat in a chapel and a song heard within.",
+   "limit": "One hermit's account of his own experience; he says such gifts are not earned and, he believes, come to those who specially love the name of Jesus."
+  },
+  {
+   "id": "p2",
+   "label": "Love of God before knowledge and disputation",
+   "ref": "Book I, ch. 5",
+   "lines": [
+    3786,
+    3943
+   ],
+   "anchor": {
+    "line": 3931,
+    "words": "God. Alas, for shame! An old wife is more expert in"
+   },
+   "speaker": "Rolle",
+   "questions": [],
+   "establishes": "Rolle ranks love above knowledge; an old woman knows more of God's love than a great theologian who studies for reputation, rents and offices.",
+   "limit": "He attacks study done for vanity and without love; the same chapter also warns that those who will not love God face endless fire."
+  },
+  {
+   "id": "p3",
+   "label": "Heretics, the eternal Son and the God who cannot be fully known",
+   "ref": "Book I, ch. 6",
+   "lines": [
+    3944,
+    4064
+   ],
+   "anchor": {
+    "line": 4015,
+    "words": "Thou askest what God is? I answer shortly to thee"
+   },
+   "speaker": "Rolle",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Rolle blames heresy on pride, affirms the Son begotten without beginning, and says no creature can know what God is, though one can know God by loving him.",
+   "limit": "A short devotional statement by a hermit, not a full treatment of the doctrine of God or of the errors he attacks."
+  },
+  {
+   "id": "p4",
+   "label": "Is contemplative or active life better?",
+   "ref": "Book I, ch. 21",
+   "lines": [
+    6381,
+    6544
+   ],
+   "anchor": {
+    "line": 6397,
+    "words": "Therefore we say the contemplative life is altogether the"
+   },
+   "speaker": "Rolle, answering those who put active life first",
+   "questions": [],
+   "establishes": "Rolle ranks contemplative life higher because it loves more; God rewards the will above the deed; holding both lives together seems to him impossible.",
+   "limit": "A solitary's ranking in a disputed question; he grants that many active people are better than some contemplatives."
+  },
+  {
+   "id": "p5",
+   "label": "Why he would not sing aloud in church",
+   "ref": "Book II, ch. 3",
+   "lines": [
+    8160,
+    8300
+   ],
+   "anchor": {
+    "line": 8200,
+    "words": "why I fled strangers in the kirks, and for what cause I loved"
+   },
+   "speaker": "Rolle, defending himself",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Rolle says outward singing and organ music broke his inward song, so he kept apart from singers in church and sought quiet.",
+   "limit": "His defence of a personal gift that others reproved; he does not here tell all Christians to give up sung worship.",
+   "read_with": "Book II, ch. 1"
+  },
+  {
+   "id": "p6",
+   "label": "How to pray when the mind wanders",
+   "ref": "The Mending of Life, ch. 7",
+   "lines": [
+    11344,
+    11430
+   ],
+   "anchor": {
+    "line": 11396,
+    "words": "Truly then we pray well when we think of no other thing"
+   },
+   "speaker": "Rolle, advising the reader",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Against distraction Rolle urges frequent prayer and psalms, turning to scripture when fervour stops, and growing little by little; meditation helps within measure.",
+   "limit": "A hermit's advice; part of it speaks of people who have left worldly occupations for prayer and meditation."
+  },
+  {
+   "id": "p7",
+   "label": "Voluntary poverty and what it is for",
+   "ref": "The Mending of Life, ch. 3",
+   "lines": [
+    10744,
+    10870
+   ],
+   "anchor": {
+    "line": 10838,
+    "words": "They soothly that have wilful poverty and want in the"
+   },
+   "speaker": "Rolle",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Poverty by itself is no virtue but a help to virtue; the meek rich may stand at Christ's right hand, and poor people without humility are condemned.",
+   "limit": "He still calls giving up all things perfection and counts those who keep necessaries as less worthy."
+  }
+ ]
+}

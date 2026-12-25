@@ -82,7 +82,7 @@
   {
    "id": "c5",
    "field": "transmission",
-   "statement": "For times after the martyr Archil, Brosset says the chronicle is a series of anonymous pieces by different authors, probably clergy, more or less contemporary.",
+   "statement": "For times after the martyr Archil, Brosset says the chronicle is a series of anonymous pieces by different authors, probably clergy, who lived at or near the time.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -96,7 +96,7 @@
   {
    "id": "c6",
    "field": "uncertainty",
-   "statement": "Brosset judges that even large early reigns seem to have been written from memory, except that of King Mirian.",
+   "statement": "Brosset judges that all the reigns up to Archil, even the longest accounts, seem to have been written from memory, except that of King Mirian.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -110,10 +110,15 @@
   {
    "id": "c7",
    "field": "date",
-   "statement": "Brosset says an Armenian abridgement of the chronicle perhaps goes back to the start of the fourteenth century.",
+   "statement": "Brosset says Armenian historians of the twelfth and thirteenth centuries already consulted Georgian annals, and that an Armenian abridgement perhaps goes back to the start of the fourteenth.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "file": "brosset_histoire-de-la-georgie-pt1-fra_1849.txt",
+     "line": 785,
+     "words": "affirment qu'ils ont consulté des annales géorgiennes"
+    },
     {
      "file": "brosset_histoire-de-la-georgie-pt1-fra_1849.txt",
      "line": 965,
@@ -124,13 +129,17 @@
   {
    "id": "c8",
    "field": "date",
-   "statement": "Brosset says the life of King David II was written by someone of the king's own time.",
+   "statement": "Brosset says the lives of King David II and Queen Tamar were each written by someone of the ruler's own time.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 17846,
      "words": "Ainsi  la  Biographie  du  roi  David"
+    },
+    {
+     "line": 22919,
+     "words": "Ce  passage  prouve  encore  que  la  Vie  de  Thamar"
     }
    ]
   },
@@ -319,7 +328,7 @@
     "C7.S1",
     "C8.S2"
    ],
-   "establishes": "Constantine sends a bishop and priests; Nino baptises the king, and clergy baptise the great men and people. Caucasus mountaineers, most Jews of Mtskheta and the king's son-in-law Pheroz are not baptised.",
+   "establishes": "Constantine sends a bishop and priests; Nino baptises the king, and clergy the great men and people. Caucasus mountaineers, Mtskheta's Jews except the Barabbas family, and the king's son-in-law Pheroz are not baptised.",
    "limit": "The chronicle's telling, with Brosset's notes on dates and on which church sent the priests."
   },
   {
@@ -339,7 +348,7 @@
     "C9.S2",
     "C11.S4"
    ],
-   "establishes": "Archil goes to a Muslim commander to plead for land and churches, refuses to give up Christ and is beheaded. Nobles secretly take his body and bury him in a church he had built.",
+   "establishes": "Archil, ready to die, goes to a Muslim commander to plead for land and churches. He refuses to give up Christ and is beheaded. Nobles secretly bury him in a church he had built.",
    "limit": "A saint's account that says it was found written briefly because troubled times left no fuller telling. Brosset's notes weigh rival dates for the death, 718 and about 784."
   },
   {
@@ -360,7 +369,7 @@
     "C6.S7",
     "C6.S8"
    ],
-   "establishes": "David calls a council that removes and excommunicates irregularly chosen leaders, installs others and writes a profession of faith; the writer compares him to Constantine.",
+   "establishes": "David calls a council that removes and excommunicates irregularly chosen bishops, installs others and writes a profession of faith; the writer compares him to Constantine.",
    "limit": "Praise of a king by his biographer; the abuses are described from the reformers' side."
   },
   {
@@ -379,6 +388,26 @@
    "questions": [],
    "establishes": "Nobles, the patriarch and bishops enthrone Tamar; an archbishop presents the crown, and the writer praises her wisdom, generosity and humility.",
    "limit": "Highly ornamented royal praise, not a neutral report."
+  },
+  {
+   "id": "p6",
+   "label": "Tamar opens a church council",
+   "ref": "Life of Tamar, opening",
+   "lines": [
+    20687,
+    20728
+   ],
+   "anchor": {
+    "line": 20711,
+    "words": "A  vous  la  parole"
+   },
+   "speaker": "the chronicle's historian of Tamar, reporting her speech to the bishops",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "Tamar gathers bishops, monks and learned men, sits among them as a private person, and asks them to root out wrong, beginning with herself: theirs to teach, hers to act. Some bishops are replaced.",
+   "limit": "Praise of a queen by her historian. The speech is as he gives it, and the catholicos who stayed away is judged only from his side."
   }
  ]
 }

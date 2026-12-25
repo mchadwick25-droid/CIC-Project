@@ -26,6 +26,10 @@
     {
      "line": 698,
      "words": "A polios too might water in vain. EDITOR."
+    },
+    {
+     "line": 18097,
+     "words": "We intend continuing our exertions"
     }
    ]
   },
@@ -43,6 +47,10 @@
     {
      "line": 6115,
      "words": "ing sketches were drawn up by the churches"
+    },
+    {
+     "line": 8092,
+     "words": "spoken to thenh"
     }
    ]
   },
@@ -88,8 +96,12 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 571,
-     "words": "the Christian Baptist continues to extend its circulation"
+     "line": 130,
+     "words": "PUBLISHED MONTHLY."
+    },
+    {
+     "line": 704,
+     "words": "REVIEW OF DOCTOR NOEL'S CIRCULAR."
     },
     {
      "line": 6112,
@@ -109,8 +121,8 @@
      "words": "the Christian Baptist continues to extend its circulation"
     },
     {
-     "line": 18145,
-     "words": "MANT valuable criticisms on the Nerso Trantlation"
+     "line": 8427,
+     "words": "They read thus in the new translation"
     }
    ]
   },
@@ -147,13 +159,17 @@
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "The editor argues that all Christian sects have more or less departed from the Saviour's institutions and are bound to return to the ancient order of things.",
+   "statement": "The editor argues that all Christian sects have more or less departed from the Saviour's institutions, and that those who fear and love the Lord must return to the ancient order of things.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 8458,
      "words": "all christian sects are more or less apostatized"
+    },
+    {
+     "line": 8462,
+     "words": "the christian religion, they that fear"
     }
    ]
   },
@@ -190,7 +206,7 @@
   {
    "id": "c12",
    "field": "relationship",
-   "statement": "Campbell was in open dispute with Baptists who defended creeds. He answers Spencer Clack, whose letter mentions the Recorder's editorials, and reviews Silas Noel's circular on creeds.",
+   "statement": "Campbell was in open dispute with Baptists who defended creeds. He answers Spencer Clack, whose paper, the Baptist Recorder, had attacked him, and reviews Silas Noel's circular on creeds.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -201,6 +217,10 @@
     {
      "line": 1281,
      "words": "if you have examined the editorial articles of the Record"
+    },
+    {
+     "line": 1352,
+     "words": "Having been for more"
     }
    ]
   },
@@ -208,8 +228,8 @@
    "id": "c13",
    "field": "relationship",
    "statement": "Margaret Campbell is named as the editor's wife in her death notice, which says her dying address to her daughters may be printed later.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 6690,
@@ -218,6 +238,10 @@
     {
      "line": 6707,
      "words": "live burriving little daughters"
+    },
+    {
+     "line": 6706,
+     "words": "Her dying address to her"
     }
    ]
   },
@@ -235,6 +259,23 @@
     {
      "line": 8272,
      "words": "ANCIENT GOSPEL."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Church letters printed here can be years older than the volume. Tubermore's is dated May 1819 and Glasgow's May 1818. Do not take them as reports from 1827.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6510,
+     "words": "May 10, 1818."
+    },
+    {
+     "line": 9362,
+     "words": "Tuber more, Ma^ 6, 1819."
     }
    ]
   }
@@ -275,7 +316,7 @@
     "C6.S3",
     "C6.S4"
    ],
-   "establishes": "Campbell says he deplores division and wants all Christians united, but blames creeds and the councils that made them for much strife, naming Nicaea.",
+   "establishes": "Campbell says he deplores division and wants all Christians united, but blames creeds, and the councils that made them, for the divisions and strife of his day. He names Nicaea.",
    "limit": "One side of a live quarrel. His history of creeds is assertion, not evidence.",
    "read_with": "Read Clack's letter before it, from line 1231."
   },
@@ -317,8 +358,8 @@
     "C7.S2",
     "C6.S1"
    ],
-   "establishes": "This congregation met each first day, broke bread, collected for poor saints, read scripture and allowed members to remark; its elders earned their own living.",
-   "limit": "One church's self-description, earlier than this volume, not a rule for all. The OCR of its date is unclear."
+   "establishes": "This congregation met each first day, broke bread, collected for poor saints, read scripture and let the brethren remark on it. Its elders usually earned their own living, with church support in need.",
+   "limit": "One church's self-description, not a rule for all. The scan garbles its date; the Glasgow church answered it in May 1818, years before this volume."
   },
   {
    "id": "p5",
@@ -334,10 +375,12 @@
    },
    "speaker": "The church at Tubermore",
    "questions": [
-    "C7.S2"
+    "C7.S1",
+    "C7.S2",
+    "C7.S4"
    ],
-   "establishes": "Writing in 1819, this church objects to making baptism a term of fellowship and argues for receiving all whom Christ has received, while still seeking agreement.",
-   "limit": "One congregation's view, which mentions churches in Ireland; it differs from the New York church on this point."
+   "establishes": "Writing in 1819, this church objects to making baptism a term of fellowship and argues for receiving all whom Christ has received, while still seeking agreement. It also describes its own Sunday order.",
+   "limit": "One congregation's view, printed by Campbell years later. It disagrees with the New York church on this point and is not Campbell's own statement."
   },
   {
    "id": "p6",
@@ -354,7 +397,7 @@
    "speaker": "Alexander Campbell (editor)",
    "questions": [
     "C7.S4",
-    "C2.S4"
+    "C7.S3"
    ],
    "establishes": "He criticises hymn books that carry party opinions into worship and argues that scripture gives no example of praise or prayer addressed directly to the Holy Spirit.",
    "limit": "The editor's argument; the hymns quoted are ones he attacks."
@@ -373,7 +416,8 @@
    },
    "speaker": "Alexander Campbell",
    "questions": [
-    "C6.S1"
+    "C6.S1",
+    "C6.S3"
    ],
    "establishes": "He holds that Christ governs through the apostles' teaching, rejects creeds, synods and by-laws for churches, and leaves matters such as buildings and meeting times open.",
    "limit": "An argument against a Virginia Baptist leader; Semple's position appears only as quoted."

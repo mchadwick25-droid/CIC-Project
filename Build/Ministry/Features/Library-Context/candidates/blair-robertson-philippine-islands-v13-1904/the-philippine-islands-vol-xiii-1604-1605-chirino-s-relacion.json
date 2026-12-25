@@ -1,0 +1,388 @@
+{
+ "schema_version": 1,
+ "work_key": "blair-robertson-philippine-islands-v13-1904/the-philippine-islands-vol-xiii-1604-1605-chirino-s-relacion",
+ "file": "blair-robertson_philippine-islands-v13_1904.txt",
+ "title": "The Philippine Islands, Vol. XIII: the end of Chirino's account of the Jesuit mission, and documents of 1604-1605",
+ "row_ids": [
+  "blair-robertson_philippine-islands-v13_1904--chirino-relacion-part-2",
+  "blair-robertson_philippine-islands-v13_1904--chirino-relacion-part-2-2"
+ ],
+ "work_lines": [
+  547,
+  7878
+ ],
+ "in_brief": "The Jesuit Chirino finishes his account of the mission in the Spanish Philippines, followed by English versions of documents from 1604-1605. The voices are mostly Spanish churchmen and officials, with one letter from Chinese officials. Claims about Filipinos, Chinese and rival religious reflect their writers' interests.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume concludes Pedro Chirino's Relacion, an account of the Jesuit mission, and adds documents of 1604 and 1605: letters, decrees, a grant, complaints and reports.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 547,
+     "words": "RELACION DE LAS ISLAS FILIPINAS (_concluded_)"
+    },
+    {
+     "line": 5571,
+     "words": "DOCUMENTS OF 1604"
+    },
+    {
+     "line": 6718,
+     "words": "DOCUMENTS OF 1605"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Chirino, a Jesuit, wrote the Relacion. The later documents are by others, including Governor Acuna, the king, Archbishop Benavides and Augustinian friars.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 549,
+     "words": "By Father Pedro Chirino, S.J. Roma: printed by Estevan Paulino,"
+    },
+    {
+     "line": 5592,
+     "words": "LETTERS TO FELIPE III FROM PEDRO DE ACUNA"
+    },
+    {
+     "line": 7284,
+     "words": "LETTERS FROM AUGUSTINIAN FRIARS TO FELIPE III"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The Relacion was printed at Rome in 1604 and signed there on 5 March 1604. Chirino says it runs to his leaving the islands in July 1602.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5546,
+     "words": "those islands--which, as I said in the beginning, was in the month of"
+    },
+    {
+     "line": 5561,
+     "words": "Roma, March 5, 1604."
+    },
+    {
+     "line": 550,
+     "words": "in the year MDCIV."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Chirino closes by asking his superior and others to send ministers, saying many islanders are ready to receive the faith and die without them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5559,
+     "words": "May your Paternity and all"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The Relacion speaks to a superior addressed as your Paternity. Governor Acuna, the Augustinian friars and others write to King Philip III; the Chinese officials write to Acuna.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5560,
+     "words": "May your Paternity and all"
+    },
+    {
+     "line": 7284,
+     "words": "LETTERS FROM AUGUSTINIAN FRIARS TO FELIPE III"
+    },
+    {
+     "line": 5592,
+     "words": "LETTERS TO FELIPE III FROM PEDRO DE ACUNA"
+    },
+    {
+     "line": 7164,
+     "words": "LETTER FROM A CHINESE OFFICIAL TO ACUNA"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Chirino writes as a Jesuit praising his Society's work: he reports idolatry uprooted, miraculous cures and the great esteem in which Spaniards held the Jesuits.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1738,
+     "words": "Superstition and idolatry have been so thoroughly uprooted that there"
+    },
+    {
+     "line": 990,
+     "words": "held our Society in so great esteem"
+    },
+    {
+     "line": 5541,
+     "words": "holy baptism had immediately cured it."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Blair and Robertson edited the series; Frederic Morrison and Emma Helen Blair translated the Relacion from the original printed work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 556,
+     "words": "_Translation_: This is made by Frederic W. Morrison, of Harvard"
+    },
+    {
+     "line": 29,
+     "words": "Edited and annotated by Emma Helen Blair and James Alexander Robertson"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The editors say all the other matter in the volume comes from original manuscripts in the Archivo general de Indias at Seville.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7885,
+     "words": "All the rest of the matter contained in this volume is obtained"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "This volume gives the texts in English translation. The Spanish of the Relacion is held separately, in a Manila reprint of 1890.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 556,
+     "words": "_Translation_: This is made by Frederic W. Morrison, of Harvard"
+    },
+    {
+     "line": 779,
+     "words": "Relación de las Islas Filipinas",
+     "file": "chirino_relacion-islas-filipinas-spa_manila1890.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The Relacion begins in Volume XII and is concluded here; this volume opens at chapter XXXVII.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "of the Jesuit Chirino, begun in _Vol_. XII, and here concluded."
+    },
+    {
+     "line": 570,
+     "words": "fathers. Chapter XXXVII."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Benavides's 1605 complaint attacks Chinese and Japanese residents with charges of sexual vice and treachery, to have them kept apart from native Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6739,
+     "words": "COMPLAINTS AGAINST THE CHINESE"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "A letter from Chinese officials in 1605 puts the Chinese killed in Luzon at more than thirty thousand. The figure is theirs, given in a protest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7198,
+     "words": "put to death more than thirty thousand Chinese in Luzon!"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The Augustinian letter is one party's charge against its provincial, Lorenso de Leon. The editors' note, drawn from an Augustinian catalogue by Perez, praises him and says he was later deposed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7403,
+     "words": "most prominent and sound"
+    },
+    {
+     "line": 8160,
+     "words": "[39] Lorenzo de Leon was a native of Granada"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Usury and debt slavery",
+   "ref": "Chirino, ch. XXXXVI",
+   "lines": [
+    1313,
+    1362
+   ],
+   "anchor": {
+    "line": 1313,
+    "words": "Of usury and slavery among the Filipinos. Chapter XXXXVI."
+   },
+   "speaker": "Pedro Chirino",
+   "questions": [
+    "C10.S5",
+    "C8.S3"
+   ],
+   "establishes": "He describes loans at growing interest that made debtors and their descendants slaves, other routes into slavery, ransoms paid, royal magistrates giving redress, and says the custom was abolished among Christians.",
+   "limit": "A missionary's account of custom he ties to idolatry. He says it was abolished among Christians, yet also says the people still have a very large number of slaves."
+  },
+  {
+   "id": "p2",
+   "label": "Teaching by questions, and a village fiscal",
+   "ref": "Chirino, ch. L, Otaco's account",
+   "lines": [
+    1474,
+    1548
+   ],
+   "anchor": {
+    "line": 1478,
+    "words": "What was accomplished at that time in Tinagon is well related by"
+   },
+   "speaker": "Francisco de Otaco, quoted by Chirino",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Otaco says the fathers taught by short points and questions, and that a local chief kept nearly a hundred boys in his house for prayer and doctrine, morning and night.",
+   "limit": "One missionary's enthusiastic report of one district, including his view of the people's earlier character."
+  },
+  {
+   "id": "p3",
+   "label": "Care in the epidemic and the end of sacrifices",
+   "ref": "Chirino, ch. LIII",
+   "lines": [
+    1717,
+    1747
+   ],
+   "anchor": {
+    "line": 1721,
+    "words": "The pest, with its mortality, spread among all the Indians of that"
+   },
+   "speaker": "Pedro Chirino",
+   "questions": [
+    "C10.S4",
+    "C12.S4",
+    "C12.S5"
+   ],
+   "establishes": "He reports the fathers and confraternities nursing the sick with medicines and comforts, members attending funerals with candles, and people bringing sacrificial objects to be broken and burned.",
+   "limit": "A Jesuit's report of his Society's villages; the claim that hardly a trace of idolatry remained is his."
+  },
+  {
+   "id": "p4",
+   "label": "Tears, confession and self-scourging",
+   "ref": "Chirino, on ministries at this time",
+   "lines": [
+    947,
+    985
+   ],
+   "anchor": {
+    "line": 953,
+    "words": "One of those Indian women made her confession with so abundant"
+   },
+   "speaker": "Pedro Chirino",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "He tells of converts confessing with tears and doing penance, including a young man who scourged himself until he collapsed; the confessor told him to stop for the present.",
+   "limit": "Edifying examples chosen by the writer; they do not show what was usual."
+  },
+  {
+   "id": "p5",
+   "label": "An archbishop's complaint against the Chinese",
+   "ref": "Benavides, 3 February 1605",
+   "lines": [
+    6739,
+    6890
+   ],
+   "anchor": {
+    "line": 6747,
+    "words": "the said Parian and town has been"
+   },
+   "speaker": "Miguel de Benavides, archbishop of Manila",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He says the rebuilt Chinese quarter endangers new Christians, recalls the 1603 rising and the thousands slain, and asks that the Chinese be sent out of the city except in trading months.",
+   "limit": "Hostile accusations, with sexual slurs, made to open an official inquiry. No Chinese resident speaks in these lines."
+  },
+  {
+   "id": "p6",
+   "label": "Chinese officials on the killings",
+   "ref": "Letter from the inspector-general of Chincheo, 1605",
+   "lines": [
+    7164,
+    7277
+   ],
+   "anchor": {
+    "line": 7243,
+    "words": "have 60 cruelly slain all those people."
+   },
+   "speaker": "The inspector-general of Chincheo, in translation",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "It calls the dead innocent, weighs vengeance, reports their king's refusal to make war, and asks that survivors be sent back and goods paid for, under threat of a fleet.",
+   "limit": "A diplomatic letter known here in English translation. It blames a deceiver, Tiognen, for the Spaniards' suspicion, but calls the killing cruel; it also reports the king's contempt for the dead."
+  },
+  {
+   "id": "p7",
+   "label": "Friars accuse their provincial",
+   "ref": "Augustinians to Philip III, 4 May 1605",
+   "lines": [
+    7284,
+    7440
+   ],
+   "anchor": {
+    "line": 7296,
+    "words": "Lorenso de Leon, [39] a man who after having been"
+   },
+   "speaker": "Augustinian friars of Manila",
+   "questions": [
+    "C6.S8",
+    "C6.S1"
+   ],
+   "establishes": "They charge Lorenso de Leon with forcing his own election as provincial, filling offices with his party and seeking money and a bishopric, and ask the king for a visitor and new election.",
+   "limit": "One faction's charges in an internal dispute; the accused does not answer in this letter. The editors' note 39 gives a favourable account of him.",
+   "read_with": "The editors' note 39 on Lorenzo de Leon, lines 8160 to 8174."
+  }
+ ]
+}

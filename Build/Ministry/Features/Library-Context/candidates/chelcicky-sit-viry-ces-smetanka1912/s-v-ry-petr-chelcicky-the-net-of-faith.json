@@ -83,7 +83,7 @@
   {
    "id": "c5",
    "field": "transmission",
-   "statement": "The closing note says the book was finished at the Vilémov monastery in 1521, on the Thursday before All Saints, through Chval Dubánek's care.",
+   "statement": "The 1521 printing closes by saying the book was finished at the Vilémov monastery that year, on the Thursday before All Saints, through Chval Dubánek's care.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -100,8 +100,8 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "It is a long prose treatise in two parts, built on Peter's net of Luke 5: first how ruin entered the church, then the bands of people within it.",
-   "basis": "text",
+   "statement": "The 1521 preface describes a book in two parts: how ruin entered the church, and how the many bands within it arose and spread.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -160,26 +160,34 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "It answers opponents by name or office, among them the Basel auditor who had rejected the Czechs' appeal to the first church for the chalice.",
+   "statement": "It answers opponents from the council of Basel: an auditor who rejected the Czechs' appeal to the first church for the chalice, and Master Jiljí, who defended putting offenders to death.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 2691,
      "words": "duovodové v Bazílei potupeni"
+    },
+    {
+     "line": 9662,
+     "words": "mistr  Jiljí,  že  zákon"
     }
    ]
   },
   {
    "id": "c11",
    "field": "dependency",
-   "statement": "Smetánka says the book is not wholly original: he sees Waldensian influence as likely, and names Wyclif, quoted as 'Protiva', and Hus's booklet on simony.",
+   "statement": "Smetánka says the book is not wholly original: Waldensians influenced it, probably giving its view that worldly power is unchristian; so did Wyclif, quoted as 'Protiva', and Hus's booklet on simony.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 781,
      "words": "není dílo zcela původní"
+    },
+    {
+     "line": 786,
+     "words": "asi názor o nekřestanskosti světské"
     },
     {
      "line": 790,
@@ -254,6 +262,23 @@
      "words": "kapitulní rukopis D 82"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Smetánka sums up its teaching on the state: secular power is necessary for wicked people, but a Christian must not take part in it, even to improve them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 626,
+     "words": "křesťan  se  ji  nesmi"
+    },
+    {
+     "line": 673,
+     "words": "křesťan  se  jí  činně  neúčastni"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -281,7 +306,7 @@
    },
    "speaker": "Chelčický",
    "questions": [
-    "C5.S1"
+    "C5.S2"
    ],
    "establishes": "The apostles' net is Christ's word, his law, and all Scripture from God; its truths hang together like knots and draw believers out of the sea of this world.",
    "limit": "Chelčický's own spiritual reading of Luke 5. It is preaching by image, not an argument about which books belong in Scripture."
@@ -292,7 +317,7 @@
    "ref": "Part I, chs. 8-9",
    "lines": [
     2202,
-    2367
+    2421
    ],
    "anchor": {
     "line": 2250,
@@ -331,7 +356,7 @@
    "ref": "Part I, ch. 14",
    "lines": [
     2869,
-    2995
+    3037
    ],
    "anchor": {
     "line": 2952,
@@ -342,8 +367,8 @@
     "C9.S3",
     "C6.S8"
    ],
-   "establishes": "When clergy accepted wealth and lordship from the emperor, two great whales entered the net; he pictures the emperor leading the pope on a white horse.",
-   "limit": "His account follows the medieval story of Constantine's gift to Sylvester, told as known fact. It is no evidence for the fourth century."
+   "establishes": "When the highest priest accepted wealth and lordship from the emperor, two great whales entered the net; he repeats a story of the emperor leading the priest through Rome on a horse.",
+   "limit": "He credits the scene of the horse ride through Rome to writers who, he says, recorded it for later times. The passage shows his view of history, not what happened in the fourth century."
   },
   {
    "id": "p5",
@@ -401,7 +426,7 @@
     "C9.S3"
    ],
    "establishes": "Secular power is a fence the world needs; Christians who have left God need it as pagans do, while true Christians would not need compelling.",
-   "limit": "The chapter does not by itself say whether a Christian may hold office; read it with his arguments on war and courts."
+   "limit": "His general view of why such power exists, and a reply to the charge that he scorns it. Read it with his arguments on war and courts, and with the editor's summary."
   },
   {
    "id": "p8",
@@ -420,8 +445,8 @@
     "C13.S5",
     "C7.S7"
    ],
-   "establishes": "He calls newly devised intercessions empty beside Christ's, and says Scripture states nothing certain about what saints ask, so no binding belief should be made of it.",
-   "limit": "One writer's view in a dispute with Roman clergy. He allows that the saints wish good; he refuses to make claims about it law."
+   "establishes": "He calls newly devised intercessions empty beside Christ's. Saints helped others while they lived; now they rest in joy. Scripture states nothing certain about their wishes, so no binding belief should be made of them.",
+   "limit": "One writer's view in a dispute with Roman clergy. He leaves open how far the saints wish us good, and refuses to make claims about it into law."
   }
  ]
 }

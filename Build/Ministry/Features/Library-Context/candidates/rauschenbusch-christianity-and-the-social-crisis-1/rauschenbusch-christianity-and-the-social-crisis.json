@@ -66,10 +66,14 @@
   {
    "id": "c4",
    "field": "audience",
-   "statement": "He makes his appeal to the educated reason and moral insight of modern Christians.",
+   "statement": "He calls the question pressing for all intelligent people who see religion's power, above all religious leaders, and appeals to the educated reason and moral insight of modern Christians.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 261,
+     "words": "most  of  all  for  the  religious  leaders"
+    },
     {
      "line": 8551,
      "words": "educated reason and the"
@@ -147,7 +151,7 @@
   {
    "id": "c9",
    "field": "language",
-   "statement": "The book is in English; a footnote points those who read only English to two books on Jesus and the social question.",
+   "statement": "The book is in English.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -171,6 +175,10 @@
     {
      "line": 55,
      "words": "Set up and electrotyped"
+    },
+    {
+     "line": 17,
+     "words": "The  University  of  Connecticut"
     }
    ]
   },
@@ -202,7 +210,7 @@
   },
   {
    "id": "c13",
-   "field": "uncertainty",
+   "field": "caution",
    "statement": "His 'present crisis' is the industrial America of his own day; statements about 'now' and 'our country' describe the years around 1907.",
    "basis": "inference",
    "confidence": "Widely Accepted",
@@ -214,6 +222,57 @@
     {
      "line": 55,
      "words": "Published March, 1907"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "He says the Old Testament was never his professional specialty, and that his chapter on the Hebrew prophets lays no claim to authority.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1941,
+     "words": "the  Old  Testament  has  never"
+    },
+    {
+     "line": 1942,
+     "words": "the  foregoing  discussion  lays  no"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "He denies that Jesus was a social reformer of the modern type. He says Jesus dealt with social questions only so far as they were moral questions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2073,
+     "words": "Jesus  was  not  a  social  reformer  of  the  modern"
+    },
+    {
+     "line": 2080,
+     "words": "only  in  so  far  as  the  social  questions  are  moral  questions"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "He hopes society will grow from its present individualism to 'a higher form of communism', and says Christianity should aid this. By communistic institutions he means things like family, school and church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15749,
+     "words": "present  temporary  stage  of  individualism  to  a  higher  form  of"
+    },
+    {
+     "line": 15734,
+     "words": "stitutions  in  modem  life"
     }
    ]
   }
@@ -242,8 +301,8 @@
    "label": "Jesus: religion that cannot be uncoupled from social life",
    "ref": "Ch. II, pp. 47-49",
    "lines": [
-    2095,
-    2140
+    2073,
+    2138
    ],
    "anchor": {
     "line": 2130,
@@ -253,7 +312,7 @@
    "questions": [
     "C1.S1"
    ],
-   "establishes": "He puts knowing God as Father at the heart of Jesus' life, and argues that this must flow into all social relations and institutions.",
+   "establishes": "He says Jesus was no social reformer of the modern type; the heart of his life was knowing God as Father. That life with God must flow into all social relations and institutions.",
    "limit": "An interpretation of Jesus by a 1907 advocate of social Christianity, not a neutral account."
   },
   {
@@ -262,7 +321,7 @@
    "ref": "Ch. II, pp. 74-82",
    "lines": [
     3083,
-    3420
+    3402
    ],
    "anchor": {
     "line": 3083,
@@ -272,16 +331,16 @@
    "questions": [
     "C10.S1"
    ],
-   "establishes": "He argues that pursuing wealth endangers the soul, and defends Luke's sharper sayings on wealth as true to Jesus against critics who doubt them.",
-   "limit": "His side of a critical dispute that he reports; other critics, as he says, judged Luke's source differently."
+   "establishes": "He argues that pursuing wealth endangers the soul and divides people, reads the rich young man's story that way, and defends Luke's sharper sayings on wealth as true to Jesus.",
+   "limit": "His own side of a critical dispute. He reports that many critics doubt Luke here and trace the sayings to a biased source."
   },
   {
    "id": "p4",
    "label": "The sharing at Jerusalem: generosity, not strict communism",
    "ref": "Ch. III, pp. 120-123",
    "lines": [
-    4830,
-    4958
+    4829,
+    4957
    ],
    "anchor": {
     "line": 4912,
@@ -296,30 +355,30 @@
   },
   {
    "id": "p5",
-   "label": "Why the Church did not rebuild society: the question",
-   "ref": "Ch. IV, pp. 143-145",
+   "label": "Why the Church did not rebuild society: the question and two answers",
+   "ref": "Ch. IV, pp. 143-148",
    "lines": [
     5684,
-    5790
+    5874
    ],
    "anchor": {
-    "line": 5789,
-    "words": "Two answers may be given"
+    "line": 5783,
+    "words": "Why,  then,  has  it  not  reconstituted"
    },
    "speaker": "Walter Rauschenbusch",
    "questions": [
-    "C9.S3"
+    "C9.S6"
    ],
-   "establishes": "He recounts how the Church rose to power in the Roman Empire and the Middle Ages, then asks why it did not reconstruct social life.",
-   "limit": "A sweeping summary to set up his argument; his answers follow in the rest of the chapter."
+   "establishes": "He traces the Church's rise to power, then asks why it did not remake society. Some say it was impossible, others that it was done. He grants Christianity's great good but still sees failure.",
+   "limit": "A sweeping summary that sets up his argument; his own explanation follows in the rest of the chapter."
   },
   {
    "id": "p6",
    "label": "Ascetic giving and private property",
-   "ref": "Ch. IV, pp. 167-168",
+   "ref": "Ch. IV, pp. 167-169",
    "lines": [
-    6600,
-    6640
+    6597,
+    6690
    ],
    "anchor": {
     "line": 6610,
@@ -330,8 +389,8 @@
     "C10.S2",
     "C4.S7"
    ],
-   "establishes": "He argues that early Christian almsgiving was generous but aimed more at the giver's soul and merit than at lifting the poor out of poverty.",
-   "limit": "A broad, critical judgment on early Christian and monastic giving, made by a writer with a reforming aim."
+   "establishes": "He argues that giving under the ascetic ideal was amazingly generous, but aimed at disciplining the giver's soul and winning merit; almsgiving served as penance more than as a cure for poverty.",
+   "limit": "A broad, critical judgment on ascetic and monastic Christianity, naming the Church Fathers of the fourth and fifth centuries, by a writer with a reforming aim."
   },
   {
    "id": "p7",
@@ -339,7 +398,7 @@
    "ref": "Ch. VII, pp. 357-363",
    "lines": [
     13641,
-    13890
+    13880
    ],
    "anchor": {
     "line": 13845,
@@ -350,7 +409,7 @@
     "C9.S6",
     "C15.S5"
    ],
-   "establishes": "He says ministers should teach on public morality with care and knowledge, should not serve a party, and may rarely have to back one.",
+   "establishes": "He says ministers should teach on public morality with care and knowledge, will likely side with the poor in most issues, should not be a party's mouthpiece, and may rarely have to back one.",
    "limit": "Counsel to Protestant ministers in the America of 1907; one writer's view."
   },
   {

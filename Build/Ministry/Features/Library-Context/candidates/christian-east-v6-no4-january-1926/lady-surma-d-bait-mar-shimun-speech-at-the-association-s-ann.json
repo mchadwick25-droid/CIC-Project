@@ -10,7 +10,7 @@
   245,
   351
  ],
- "in_brief": "Lady Surma d'Bait Mar Shimun, Regent of the Assyrians, speaking in London in 1925, thanks the English Church and asks England to do justice to her people, who she says have been refugees since the war. The journal prints it in English from an interpretation of her Syriac.",
+ "in_brief": "Lady Surma d'Bait Mar Shimun, Regent of the Assyrians, speaking in London in 1925, thanks the English Church and asks England to do justice to her people, who she says are still refugees. The journal prints it in English from an interpretation of her Syriac.",
  "claims": [
   {
    "id": "c1",
@@ -54,7 +54,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The meeting was part of the Association's 1925 anniversary, in the evening of the Wednesday after Tuesday 17 November.",
+   "statement": "The meeting was on the evening of Wednesday 18 November 1925, during the Association's anniversary.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -73,6 +73,10 @@
     {
      "line": 140,
      "words": "fashion which was exquisitely beautiful. In the evening of the same"
+    },
+    {
+     "line": 637,
+     "words": "STREET, W., ON WEDNESDAY, Nov"
     }
    ]
   },
@@ -96,6 +100,10 @@
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 297,
+     "words": "in the country south of the disputed frontier line"
+    },
     {
      "line": 309,
      "words": "Only two months ago the Turkish troops invaded Christian"
@@ -160,13 +168,73 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "Her figure that two-thirds of the nation were lost since 1915 to war, disease and famine is her own claim to a meeting; the speech gives no count behind it.",
+   "statement": "Her figure, that two-thirds of the nation were lost since 1915 to war, disease and famine, is her own claim, made in an appeal for help.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 267,
      "words": "But since 1915 two-thirds of our nation have been lost through"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "She says her people have been kept in suspense since the Armistice, and are still refugees and wanderers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 270,
+     "words": "our people have been kept in"
+    },
+    {
+     "line": 273,
+     "words": "suspense since the Armistice, and are still refugees and wanderers"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The journal's next number prints Canon Douglas's introduction of her: aunt of the Assyrians' young hereditary chieftain, who is also their Archbishop.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3451,
+     "words": "A report of the farewell given Lady Surma",
+     "file": "christian-east_v7-no1-april-1926.txt"
+    },
+    {
+     "line": 3600,
+     "words": "She is the aunt of the present",
+     "file": "christian-east_v7-no1-april-1926.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The next number also prints what it calls the verbatim text of her own broadcast of 17 February 1926. There she puts the scattered nation at perhaps under 100,000.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "christian-east_v7-no1-april-1926.txt",
+     "line": 3453,
+     "words": "her own speech and the words with which"
+    },
+    {
+     "file": "christian-east_v7-no1-april-1926.txt",
+     "line": 3460,
+     "words": "on February 17th"
+    },
+    {
+     "file": "christian-east_v7-no1-april-1926.txt",
+     "line": 3627,
+     "words": "less, perhaps, than 100,000"
     }
    ]
   }
@@ -206,7 +274,7 @@
    },
    "speaker": "Lady Surma d'Bait Mar Shimun, through Fr. Heazell's interpretation",
    "questions": [],
-   "establishes": "She reports a Turkish invasion in Goyan, praises British order in Iraq and Assyrian service beside British troops, and asks England to keep its word.",
+   "establishes": "She reports a Turkish invasion in Goyan and praises British order in Iraq. She says Assyrians fought beside Indian troops in the war and now serve under British officers. She asks England for justice.",
    "limit": "Political advocacy before a British audience; it gives her side of a frontier question."
   },
   {
@@ -223,7 +291,7 @@
    },
    "speaker": "Lady Surma d'Bait Mar Shimun, through Fr. Heazell's interpretation",
    "questions": [],
-   "establishes": "She credits priests sent by the English Church over thirty years with raising educated clergy and village schooling among her people.",
+   "establishes": "She credits priests and laymen of the English Church's mission, over thirty years, with raising educated clergy and with village schooling among her people.",
    "limit": "Courtesy and gratitude to hosts; it is not an assessment of the mission."
   }
  ]

@@ -10,7 +10,7 @@
   1531,
   10003
  ],
- "in_brief": "Francis's short writings in Paschal Robinson's English of 1906: counsels, two Rules, a Testament, letters, prayers and the Canticle of the Sun. Robinson follows the 1904 critical Latin text and says many pieces cannot be dated.",
+ "in_brief": "Francis's short writings in Paschal Robinson's English of 1906: counsels, two Rules, a Testament, letters, prayers and the Canticle of the Sun. For the Latin pieces Robinson follows the 1904 critical text. He says when many were written is pure conjecture.",
  "claims": [
   {
    "id": "c1",
@@ -84,20 +84,24 @@
   {
    "id": "c6",
    "field": "transmission",
-   "statement": "The First Rule shows changes and additions made over fourteen years in force; Robinson says Francis often reworked his older writings into new ones.",
+   "statement": "The letter to the rulers has no known copy beyond Wadding's text of 1623. Robinson says the 1904 editors accepted it as genuine because its style and ideas fit Francis's writings.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 691,
-     "words": "of legislation suffered during the fourteen years"
+     "line": 7452,
+     "words": "bodies corresponded so admirably with the writings"
+    },
+    {
+     "line": 7456,
+     "words": "No copy of the letter other than that transcribed by"
     }
    ]
   },
   {
    "id": "c7",
    "field": "transmission",
-   "statement": "The pieces come down in medieval manuscript collections. Critics disagree on the age of Assisi manuscript 338; Robinson says it dates at least from the early fourteenth century and holds eleven of the works translated.",
+   "statement": "Many medieval manuscript collections carry the writings. Critics disagree on the age of Assisi manuscript 338; Robinson says it dates at least from the early fourteenth century and holds eleven of the works translated.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -233,7 +237,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "Robinson says the First Rule's original form is lost; this text is that rule as later changes enlarged it. He rejects Müller and Sabatier's view that it is a separate rule of 1221.",
+   "statement": "Robinson says the First Rule's original form is lost; this text is that rule enlarged by changes over fourteen years. He rejects Müller and Sabatier's view that it is a separate rule of 1221.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -244,13 +248,17 @@
     {
      "line": 2730,
      "words": "To these two Rules Prof. Karl"
+    },
+    {
+     "line": 691,
+     "words": "of legislation suffered during the fourteen years"
     }
    ]
   },
   {
    "id": "c16",
    "field": "date",
-   "statement": "Robinson says the Canticle appears to date from late 1225, and reports a tradition that Francis later added two strophes, on a feud in Assisi and on death.",
+   "statement": "Robinson says the Canticle appears to date from late 1225. He reports a tradition that Francis later added two strophes, one during a feud in Assisi and one as death approached.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -324,7 +332,7 @@
    "questions": [
     "C1.S3"
    ],
-   "establishes": "Francis tells his reader that it was not demons alone but the reader who crucified Christ, and still does by delighting in sins.",
+   "establishes": "Francis tells his hearer that he crucified Christ together with the demons, and still does by delighting in sins. So no one may glory in knowledge or beauty, only in weakness and the cross.",
    "limit": "A moral exhortation about the hearer's own sin, not a historical account of the crucifixion."
   },
   {
@@ -344,7 +352,8 @@
     "C10.S7"
    ],
    "establishes": "The brothers work at honest trades, take necessities but never money save for the sick brothers' clear need, and beg without shame, also for lepers.",
-   "limit": "A rule for one brotherhood, in a form changed over years; it states what was required, not how it was kept."
+   "limit": "A rule for one brotherhood, in a form changed over years; it states what was required, not how it was kept.",
+   "read_with": "Robinson's introduction to the Rules, lines 2893-2960, where he answers Sabatier's claim that the second Rule was the opposite of this one."
   },
   {
    "id": "p5",
@@ -386,7 +395,7 @@
     "C6.S5"
    ],
    "establishes": "Francis recalls serving lepers, trusting priests even if persecuted by them, and early poverty. He requires work, forbids seeking papal letters or glossing the Rule, and has non-Catholic or office-changing brothers held.",
-   "limit": "His own late recollection and command; his memory of the first brothers is not an outside account."
+   "limit": "His own late recollection and command. It calls itself a reminder and exhortation, not another Rule; his memory of the first brothers is not an outside account."
   },
   {
    "id": "p7",
@@ -405,9 +414,10 @@
     "C4.S1",
     "C7.S2",
     "C3.S2",
-    "C4.S7"
+    "C4.S7",
+    "C1.S3"
    ],
-   "establishes": "Francis urges confession, Communion, love of neighbour, mercy, alms that wash sins and humility, and pictures a rich man's bitter death and endless torment.",
+   "establishes": "Christ offered himself on the cross for our sins. Francis urges confession, Communion, love, mercy, humility, and alms, which wash souls from sins, and pictures a rich man's bitter death and endless torment.",
    "limit": "A preacher's exhortation in writing; the death scene is an illustration, not a report."
   },
   {
@@ -426,7 +436,7 @@
    "questions": [
     "C2.S6"
    ],
-   "establishes": "God is praised with and for sun, moon, wind, water, fire and earth, for those who forgive and endure, and for bodily death.",
+   "establishes": "God is praised with and for sun, moon, wind, water, fire and earth, for those who forgive and endure, and for bodily death, with a warning to those who die in mortal sin.",
    "limit": "A praise poem, rendered from Italian without rhyme; Robinson reports a tradition that Brother Pacifico helped embellish it."
   }
  ]

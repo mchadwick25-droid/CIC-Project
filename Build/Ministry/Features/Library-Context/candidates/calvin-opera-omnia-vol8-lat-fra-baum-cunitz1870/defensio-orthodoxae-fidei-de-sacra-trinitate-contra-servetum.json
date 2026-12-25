@@ -1,0 +1,468 @@
+{
+ "schema_version": 1,
+ "work_key": "calvin-opera-omnia-vol8-lat-fra-baum-cunitz1870/defensio-orthodoxae-fidei-de-sacra-trinitate-contra-servetum",
+ "file": "calvin_opera-omnia-vol8-lat-fra_baum-cunitz1870.txt",
+ "title": "Calvin's Defence of the Orthodox Faith on the Trinity against Servetus (1554), with the Geneva trial records",
+ "row_ids": [
+  "calvin_opera-omnia-vol8-lat-fra_baum-cunitz1870--defensio-orthodoxae-fidei-and-the-geneva-trial-2"
+ ],
+ "work_lines": [
+  29303,
+  56440
+ ],
+ "in_brief": "Calvin's Latin defence, published in 1554, of Trinitarian doctrine and of Geneva's execution of Servetus, with documents. It argues rulers may punish heretics. The volume also prints French trial records. It is the case of the side that accused and condemned him.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title gives John Calvin as author. The list of those who subscribed the book names Calvin first and fourteen other ministers after him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29315,
+     "words": "PER lOHANNEM CALVINUM"
+    },
+    {
+     "line": 42411,
+     "words": "Huic libro snbscripserunt"
+    },
+    {
+     "line": 42428,
+     "words": "Nicolaus OoUadonins"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page is dated 1554. The 1870 editors conclude from letters of the time that the book came out at the end of February.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29319,
+     "words": "OLIVA BOBEBTI STBPHANL"
+    },
+    {
+     "line": 1262,
+     "words": "Librum tandem vergente mense Februario"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Calvin says the recent execution of Servetus stirred new talk, and that the Geneva council's action was widely laid at his door.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29486,
+     "words": "necessitas: praesertim quum noyos sermones excitarit"
+    },
+    {
+     "line": 29615,
+     "words": "qoidquid a Senatu nostro actum est, mihi passim"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A defence of Trinitarian doctrine that argues heretics may rightly be punished by the sword, with documents from the trial and replies to Servetus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29303,
+     "words": "DEFENSIO ORTHODOXAE FIDEI"
+    },
+    {
+     "line": 29310,
+     "words": "HAEBETIOOS lUBE GLADH OOEBOENDOS ESSE"
+    },
+    {
+     "line": 29333,
+     "words": "FEDBLIS BXPOSinO BRRORUM MICHABLIS SBRVBTI"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Calvin told Bullinger he had worked to make Servetus's subtle arguments clear even to an unlearned reader.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1300,
+     "words": "quoad licebat, ut spinosas Serveti argutias"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "Calvin openly says he was behind Servetus's arrest at Geneva, and that the accuser came forward at his prompting, because city law required one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30899,
+     "words": "me autore factum esse ut"
+    },
+    {
+     "line": 30902,
+     "words": "yel maledici homines, ego libenter fateor"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Calvin writes to defend what was done. He denies betraying Servetus to Catholic judges at Vienne, and says he did not speak about the penalty after conviction.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30874,
+     "words": "Yerum quidquid de iure magistratuum probatum"
+    },
+    {
+     "line": 30879,
+     "words": "affirmant, ut Viennae in provincia"
+    },
+    {
+     "line": 29621,
+     "words": "de poena yerbum fecisse"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Calvin argues that not every error deserves death: only open impiety that overturns religion's foundations should meet capital punishment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30728,
+     "words": "guinem prosiliant. Scimus enim tres esse errorum"
+    },
+    {
+     "line": 30731,
+     "words": "manifesta impietas oapitali supplicio"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The Defence is in Latin. The editors say the French version of 1554, printed at almost the same time, often departs from it by cuts, additions and changes. The Geneva trial records are French.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1499,
+     "words": "utrumque exemplar fere eodem tempore prelo"
+    },
+    {
+     "line": 1519,
+     "words": "Minus presse latinum archetypum sequitur"
+    },
+    {
+     "line": 47412,
+     "words": "Le 13. daoust an que dessus, Michel Servetus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Corpus Reformatorum volume 36 (Brunswick, 1870), edited by Baum, Cunitz and Reuss, who add Servetus's letters and the trial records as two appendices.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Creator: John Calvin (Jean Calvin); editors Guilielmus Baum"
+    },
+    {
+     "line": 1525,
+     "words": "duplicem etiam appendicem subiunxi"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editors print trial records from the Geneva archives and council registers, including the sentence of October 1553.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48176,
+     "words": "(Ades du Proces, N. 5, Arch, de Gen."
+    },
+    {
+     "line": 54487,
+     "words": "Sentence prononc^e contre Servet."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The editors say Calvin printed Servetus's handwritten notes on the ministers' refutation somewhat carelessly; their text restores readings from the manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1431,
+     "words": "Exemplari authentico, scribae Calyini manu exarato"
+    },
+    {
+     "line": 1434,
+     "words": "addidit, sed paulo negligentius descriptaS"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Servetus's thirty letters to Calvin follow the Defence as an appendix. The editors think Calvin most likely received them together with Servetus's whole volume, not one by one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1531,
+     "words": "ad Oalyinum missas, quarum frequentem hic iniicit mentionem"
+    },
+    {
+     "line": 1536,
+     "words": "sed una oum integro elucubrationum"
+    },
+    {
+     "line": 42462,
+     "words": "EPISTOLAE TiaaiNTA"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan reads v as y and C as O in places and mixes the French variant notes into the Latin. Check any quotation against the page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "v read as y"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Calvin denies betraying Servetus at Vienne. The volume also prints a letter from Guillaume de Trie, in Geneva, saying Calvin reluctantly let him have Servetus's writings to send as evidence.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 30884,
+     "words": "Quare pluribus verbis"
+    },
+    {
+     "line": 55486,
+     "words": "que Taye eu grand peine k retirer ce que ie yous"
+    },
+    {
+     "line": 55493,
+     "words": "importun^ luy rem^nstrant le reproche de legieret^"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The editors say opinion on the book was divided from the start, and mention Castellio's 1554 book against Calvin over Servetus, on whether heretics should be persecuted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1282,
+     "words": "varia fuisse scriptorum coaevorum de hoc libro"
+    },
+    {
+     "line": 1557,
+     "words": "inter alia eius libellum a. 1554 contra"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title and editors' prolegomena, lines 1191-1520 and 29303-29340; the French version's imprint is Geneva, but no place for the Latin printing read there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "May Christian rulers punish heretics?",
+   "ref": "An Christianis iudicibus haereticos punire liceat",
+   "lines": [
+    29631,
+    30510
+   ],
+   "anchor": {
+    "line": 29631,
+    "words": "AN CHRISTIANIS IUDICIBU8 HAERETICOS PUNIRE"
+   },
+   "speaker": "John Calvin",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Calvin answers Servetus and others who deny rulers any sword in religion. He uses prophets, apostles and Augustine, answers the parable of the weeds, and condemns Catholic burnings of people not heard.",
+   "limit": "A case for coercion by the man who brought the charge. Opponents' views appear as he states them."
+  },
+  {
+   "id": "p2",
+   "label": "Which errors deserve death",
+   "ref": "Three grades of error",
+   "lines": [
+    30720,
+    30873
+   ],
+   "anchor": {
+    "line": 30728,
+    "words": "guinem prosiliant. Scimus enim tres esse errorum"
+   },
+   "speaker": "John Calvin",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Calvin grades errors: small ones to be borne, others mildly punished, and open impiety and blasphemy punished by death, citing Moses.",
+   "limit": "His theory of penalty, from his own defence. It is not a report of how courts in general behaved."
+  },
+  {
+   "id": "p3",
+   "label": "Calvin's part in the arrest and trial",
+   "ref": "Defence against blame for Servetus's capture",
+   "lines": [
+    30874,
+    31000
+   ],
+   "anchor": {
+    "line": 30899,
+    "words": "sam, qui non dissimulo, me autore factum esse ut"
+   },
+   "speaker": "John Calvin",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Calvin denies he betrayed Servetus at Vienne, says he brought about the accusation at Geneva, and describes his attempts to reason with the prisoner.",
+   "limit": "Self-defence by an interested party, hostile to Servetus. His denial about Vienne should be read with de Trie's letter in the same volume (lines 55463-55510)."
+  },
+  {
+   "id": "p4",
+   "label": "The last meeting",
+   "ref": "Before the execution",
+   "lines": [
+    29490,
+    29600
+   ],
+   "anchor": {
+    "line": 29506,
+    "words": "testibus oonfessus est. Quum meum coUoquiiun"
+   },
+   "speaker": "John Calvin",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Calvin reports that two hours before death Servetus asked his pardon, and that Calvin urged him rather to seek God's.",
+   "limit": "Only Calvin's telling is given here. He says it was before many witnesses."
+  },
+  {
+   "id": "p5",
+   "label": "Calvin's account of the death",
+   "ref": "Account of Servetus's end",
+   "lines": [
+    32270,
+    32345
+   ],
+   "anchor": {
+    "line": 32286,
+    "words": "ipsum egisse. £x quo mors ei denunciata est"
+   },
+   "speaker": "John Calvin",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Calvin describes Servetus after hearing the sentence, Farel urging him at the stake, and his silence about his doctrines there.",
+   "limit": "Written to deny Servetus the name of martyr. The judgements on his state of mind are Calvin's."
+  },
+  {
+   "id": "p6",
+   "label": "Is the man Jesus the Son of God?",
+   "ref": "Three questions of Servetus and Calvin's reply",
+   "lines": [
+    31077,
+    31172
+   ],
+   "anchor": {
+    "line": 31097,
+    "words": "Nos yero lesum Ohristum, hominem illum qui"
+   },
+   "speaker": "John Calvin",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Calvin answers that Christ is Son of God by his divinity and also man, one person, and says Servetus confuses the two natures.",
+   "limit": "A compact reply in a dispute; Servetus's questions are printed with it. The scan is damaged."
+  },
+  {
+   "id": "p7",
+   "label": "The sentence of the Geneva court",
+   "ref": "Trial documents, no. LVIII, 27 October 1553",
+   "lines": [
+    54487,
+    54692
+   ],
+   "anchor": {
+    "line": 54640,
+    "words": "forme par dovant nous, a linstance de nostre lieute"
+   },
+   "speaker": "the syndics of Geneva",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "The syndics list Servetus's errors against the Trinity and infant baptism and condemn him to be burned alive with his books at Champel.",
+   "limit": "The court's own statement of its grounds. Servetus's words appear only as the court reports them."
+  },
+  {
+   "id": "p8",
+   "label": "The Zurich ministers' advice",
+   "ref": "Reply of the Zurich pastors and readers, 2 October 1553",
+   "lines": [
+    36188,
+    36450
+   ],
+   "anchor": {
+    "line": 36192,
+    "words": "CLARI88IMIS SYNDICIS, ET AMPLI8S1M0 SENATUI"
+   },
+   "speaker": "the pastors and readers of the Zurich church",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "The Zurich ministers condemn Servetus's errors and urge the Geneva council to act with care and vigour so the harm does not spread, but leave the way of restraining him to its judgement.",
+   "limit": "One Reformed church's advice, printed by Calvin as a sample of four replies."
+  }
+ ]
+}

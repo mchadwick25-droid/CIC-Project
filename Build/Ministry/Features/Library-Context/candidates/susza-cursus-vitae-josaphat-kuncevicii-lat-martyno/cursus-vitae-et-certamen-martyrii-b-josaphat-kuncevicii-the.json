@@ -10,7 +10,7 @@
   282,
   6649
  ],
- "in_brief": "A Latin life of Josaphat Kuntsevych, the archbishop of Polotsk killed at Vitebsk in 1623, by Jacob Susza, a bishop in union with Rome. It draws on the 1637 church inquiry and argues for Josaphat as a martyr of the union.",
+ "in_brief": "Jacob Susza, a bishop in union with Rome, wrote this Latin life of Josaphat Kuntsevych, the archbishop of Polotsk killed at Vitebsk in 1623. It draws on the 1637 church inquiry and argues for Josaphat as a martyr of the union.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Susza dedicates the work to Pope Alexander VII and speaks of troubles lasting from 1648 to his own time.",
+   "statement": "Susza dedicates the work to Pope Alexander VII. He speaks of troubles lasting from 1648 to his own time and recounts a battle he dates to 1660.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -43,6 +43,10 @@
     {
      "line": 3391,
      "words": "ab anno 1648 in hanc usque tempesta"
+    },
+    {
+     "line": 6601,
+     "words": "triduo ante festum principum"
     }
    ]
   },
@@ -134,7 +138,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "It speaks wholly for the union with Rome: those who rejected it are called schismatics, and Josaphat's death is told as martyrdom for the union.",
+   "statement": "It speaks wholly for the union with Rome: those who rejected it are called schismatics, and Josaphat's killing at Vitebsk in 1623 is told as martyrdom for the union.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -143,8 +147,12 @@
      "words": "Recens tum Russiae efferbuit schisma"
     },
     {
-     "line": 867,
-     "words": "DomineDeus , tolle sckismaia"
+     "line": 3819,
+     "words": "mortem se pro Christo"
+    },
+    {
+     "line": 3832,
+     "words": "octobris anni 1623"
     }
    ]
   },
@@ -223,8 +231,8 @@
   {
    "id": "c13",
    "field": "relationship",
-   "statement": "Susza also wrote a life of Meletius Smotrytsky, Josaphat's rival; here he traces the hostility that led to the killing back to Smotrytsky's letters and books.",
-   "basis": "text",
+   "statement": "Martinov had lately reissued Susza's work on Meletius Smotrytsky, the rival archbishop of Polotsk. Here Susza traces the hatred that led to the killing back to Smotrytsky's letters and books.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -240,7 +248,7 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "Susza records that Josaphat was accused in his lifetime of violence and rash zeal, including by a leading Lithuanian statesman, and he answers the charge.",
+   "statement": "Susza records that Josaphat was accused in his lifetime of violence and rash zeal, including by a leading Lithuanian statesman. He reports Josaphat's written answer and takes his side.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -257,13 +265,38 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "The held file is an uncorrected machine reading: side notes break into sentences and some words are garbled. Check quotations against the printed page.",
+   "statement": "The held file is an uncorrected machine reading with garbled words. Check dates too: it puts Theophanes's arrival in Kyiv in 1624, yet the Polotsk riot that followed from it in 1622.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 994,
      "words": "Quare schismatici , rem Unionis"
+    },
+    {
+     "line": 2910,
+     "words": "1624 , quidam Theophanes graecus"
+    },
+    {
+     "line": 3049,
+     "words": "qui anno 1622 in Josaphatum"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Martinov says Ignatius Kulczynski, a Basilian, had published a shorter account of the same matter at Rome in 1723.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 146,
+     "words": "et Ignatius Kulcinius"
+    },
+    {
+     "line": 149,
+     "words": "vulgasset Romce anno 1723"
     }
    ]
   }
@@ -281,7 +314,7 @@
    "ref": "Ch. II",
    "lines": [
     757,
-    785
+    784
    ],
    "anchor": {
     "line": 769,
@@ -299,7 +332,7 @@
    "label": "How Josaphat worked to bring people into the union",
    "ref": "Ch. III",
    "lines": [
-    2810,
+    2807,
     2884
    ],
    "anchor": {
@@ -308,19 +341,18 @@
    },
    "speaker": "Susza",
    "questions": [
-    "C9.S5",
-    "C7.S4"
+    "C9.S5"
    ],
    "establishes": "Susza praises argument, preaching, catechisms, gifts and home visits, and also royal edicts and courts, closed churches, punished or excluded priests and burned books.",
-   "limit": "Praise from the union side; it admits the coercion without giving the opponents' account of it."
+   "limit": "Praise from the union side. The opponents and their losses are seen only through Josaphat's admirer."
   },
   {
    "id": "p3",
    "label": "A leading statesman warns Josaphat against rash zeal",
    "ref": "Ch. III",
    "lines": [
-    3324,
-    3425
+    3319,
+    3421
    ],
    "anchor": {
     "line": 3348,
@@ -330,7 +362,7 @@
    "questions": [
     "C9.S5"
    ],
-   "establishes": "The senator warned that people said they would prefer Turkish rule with religious freedom; Josaphat answered that the crowd must be restrained and foresaw Cossack revolt.",
+   "establishes": "The senator warned that people said they would prefer Turkish rule with religious freedom; Josaphat answered that the crowd must be restrained and warned that the Cossacks might turn on the state.",
    "limit": "Reported and interpreted by Susza, who says the senator was won over and the prediction came true."
   },
   {
@@ -357,8 +389,8 @@
    "label": "Josaphat speaks of his coming death",
    "ref": "Ch. III",
    "lines": [
-    3808,
-    3925
+    3803,
+    3913
    ],
    "anchor": {
     "line": 3819,
@@ -368,7 +400,7 @@
    "questions": [
     "C9.S2"
    ],
-   "establishes": "Warned of plots, he preached that he wished to die for Christ, the union and the pope, refused an armed escort and had a grave prepared.",
+   "establishes": "Warned of plots, he preached that he wished to die for Christ, the union and the pope, refused the guard his friends offered and had a grave prepared.",
    "limit": "Told after the death by an advocate of martyrdom; sayings and foreknowledge are shaped toward that claim."
   },
   {
@@ -393,10 +425,10 @@
   {
    "id": "p7",
    "label": "The royal commission punishes Vitebsk",
-   "ref": "After Ch. IV",
+   "ref": "Ch. IV",
    "lines": [
-    4809,
-    4975
+    4806,
+    4995
    ],
    "anchor": {
     "line": 4906,

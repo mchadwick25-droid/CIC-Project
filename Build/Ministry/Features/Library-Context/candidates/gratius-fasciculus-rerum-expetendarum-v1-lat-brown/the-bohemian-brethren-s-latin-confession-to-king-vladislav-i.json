@@ -1,0 +1,368 @@
+{
+ "schema_version": 1,
+ "work_key": "gratius-fasciculus-rerum-expetendarum-v1-lat-brown/the-bohemian-brethren-s-latin-confession-to-king-vladislav-i",
+ "file": "gratius_fasciculus-rerum-expetendarum-v1-lat_brown1690.txt",
+ "title": "The Brethren's Latin defence and profession of faith to King Vladislav",
+ "row_ids": [
+  "gratius_fasciculus-rerum-expetendarum-v1-lat_brown1690--the-bohemian-brethren-s-latin-confession-to-king-vladislav"
+ ],
+ "work_lines": [
+  17295,
+  18146
+ ],
+ "in_brief": "A Latin defence sent to King Vladislav by a group its headings call Waldensian Brethren, living in Bohemia. It sets out their faith, answers charges of heresy and asks not to be forced or expelled. The scan is poor.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The item is a defence addressed to King Vladislav: a covering address, a profession of faith in headed articles, and a further letter headed as the Brethren's confession.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17309,
+     "words": "ORATIO EXCUSATORIA, ATQIIE"
+    },
+    {
+     "line": 17371,
+     "words": "PROFESSIO FIDEI TRINITATIS BENEDICTiE."
+    },
+    {
+     "line": 17797,
+     "words": "HUmilem noftram fubjeaionem cum fupplici obfecratione"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "It speaks as a group. The closing letter opens in the name of brethren gathered in Christ's name, who call themselves the king's faithful subjects.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17798,
+     "words": "nos frarres in Chrifti nomine congregati praemittentes"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "The headings call the authors Waldensian Brethren, and a note to the reader ties that name to Peter Waldo. The letter itself places them in the kingdom of Bohemia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17311,
+     "words": "Satisfaftiva Fratrum Waldenfium, Rcgi Uladillao"
+    },
+    {
+     "line": 17298,
+     "words": "DE Waldenfibus, qui a Pecro Waldenfi"
+    },
+    {
+     "line": 17800,
+     "words": "ad Bohemiae hoc regnum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to King Vladislav and, the heading says, was sent to Hungary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17311,
+     "words": "Rcgi Uladillao ad"
+    },
+    {
+     "line": 17315,
+     "words": "Clariflime rex, domineq-, nofter gratiofe"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The letter says the king's letters ordered them to appear in Prague on the feast of Saint John the Apostle, to give up their views or be expelled as heretics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17801,
+     "words": "praxepit nosin urbe Pragenfi, die videlicet celebritatis divi Johannis Apoftoli"
+    },
+    {
+     "line": 17810,
+     "words": "latrones, ac pertinaces ha?rericos regno pellere"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writers defend themselves against accusers. They deny they are heretics, saying heresy lies in stubborn will, not in mental error, and that they are willing to be taught.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17725,
+     "words": "harreticos appcilare nos jufte audebic quiiquam"
+    },
+    {
+     "line": 17726,
+     "words": "crror in mente, fed voluntatis pcrtinacia hxreticum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The profession says they had earlier written another piece on the causes of their separation from the Roman church, and offer to send it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17708,
+     "words": "caufas iimiliter interierences dilcelfiQais noftra"
+    },
+    {
+     "line": 17709,
+     "words": "Ecclefia fcriptum aliud ante lioc confecimus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The volume prints next a second reply of the Brethren, against two letters of a doctor Augustine to the king.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18148,
+     "words": "EXCUSATIO FRATRUM WALDENSIUM,"
+    },
+    {
+     "line": 18150,
+     "words": "contra binas lireras do&oris Auguftini, datas ad Regem."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "It is held in Brown's 1690 London volume, where the index lists it as a profession of faith of the Brethren sent to King Vladislav.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3627,
+     "words": "Profeffto ftdei fratrnm Waldenfinm Regi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The held text of the address, profession and closing letter is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17373,
+     "words": "Eodem fidei fonte ftabiliter quoad fpiramus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held scan is poor: long s is read as f, and some lines, such as the baptism article, are badly garbled. Wording needs checking against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17504,
+     "words": "ebaP^ae Pnn» fiaamento cogh ientire"
+    },
+    {
+     "line": 17506,
+     "words": "ptizan tcnemr m nomine Patris"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the item, lines 17295-18146, and the index entry, lines 3627-3640"
+  },
+  {
+   "field": "place",
+   "looked_in": "the item, lines 17295-18146, for where it was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Trinity and Christ",
+   "ref": "Profession, articles on the Trinity and the incarnate Word",
+   "lines": [
+    17371,
+    17440
+   ],
+   "anchor": {
+    "line": 17377,
+    "words": "um unicum perenniter generare, quem mifericordia fua motus in redemptionem"
+   },
+   "speaker": "The Brethren, to King Vladislav",
+   "questions": [
+    "C2.S3",
+    "C1.S2",
+    "C1.S3"
+   ],
+   "establishes": "The Brethren confess one God in three persons and Christ as true God, born of the Virgin, crucified, risen, ascended and interceding.",
+   "limit": "A statement made to a ruler to show their faith is catholic. It is their own self-description, in a damaged scan."
+  },
+  {
+   "id": "p2",
+   "label": "Who is baptised",
+   "ref": "Profession, article on baptism",
+   "lines": [
+    17498,
+    17525
+   ],
+   "anchor": {
+    "line": 17508,
+    "words": "in pueros extenditur, quiDecreto Apoftolorum"
+   },
+   "speaker": "The Brethren, to King Vladislav",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Those of mature age who hear the word and receive faith are to be baptised, and the profession extends this to children, appealing to an apostolic decree and godparents.",
+   "limit": "The article's text is badly garbled in the scan; its details need the page image."
+  },
+  {
+   "id": "p3",
+   "label": "Bread and wine in the Supper",
+   "ref": "Profession, article on the Eucharist",
+   "lines": [
+    17541,
+    17606
+   ],
+   "anchor": {
+    "line": 17543,
+    "words": "noftra refonamus, Ubicunque dignus facerdoscum fido populo"
+   },
+   "speaker": "The Brethren, to King Vladislav",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "They confess that when a worthy priest speaks Christ's words the bread is his body and the wine his blood, to be received under both kinds in memory of his death.",
+   "limit": "Their own article, stated under accusation. Read it with their later refusal to adore the sacrament."
+  },
+  {
+   "id": "p4",
+   "label": "Confession and the fallen",
+   "ref": "Profession, article on penance of the lapsed",
+   "lines": [
+    17643,
+    17659
+   ],
+   "anchor": {
+    "line": 17645,
+    "words": "Peccatori lapfo, Deus fi cor contritum"
+   },
+   "speaker": "The Brethren, to King Vladislav",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "A sinner with a contrite heart should confess to a priest who knows good from evil and take his counsel; confession and satisfaction without contrition are an empty sign.",
+   "limit": "A doctrinal article, not evidence of how penance was practised among them."
+  },
+  {
+   "id": "p5",
+   "label": "No one should be forced to believe",
+   "ref": "End of the profession",
+   "lines": [
+    17725,
+    17795
+   ],
+   "anchor": {
+    "line": 17759,
+    "words": "pontificium jus Iatere"
+   },
+   "speaker": "The Brethren, to King Vladislav",
+   "questions": [
+    "C9.S5",
+    "C9.S2"
+   ],
+   "establishes": "They ask not to be compelled, saying no one should be forced to faith, say they have no weapons but prayer, and plead for imprisoned members and leave to move away.",
+   "limit": "A petition from the threatened side. It does not show what the king decided."
+  },
+  {
+   "id": "p6",
+   "label": "Why they left the Roman church",
+   "ref": "Closing letter",
+   "lines": [
+    17879,
+    17960
+   ],
+   "anchor": {
+    "line": 17879,
+    "words": "dem defcivimus minus latere volumus."
+   },
+   "speaker": "The Brethren, to King Vladislav",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "They say the quarrels and mutual denunciations of church leaders, followed by war in the kingdom, drove them and their forebears from the Roman communion.",
+   "limit": "The Brethren's own account of their origins, polemical toward both sides."
+  },
+  {
+   "id": "p7",
+   "label": "They have their own priests and do not adore the sacrament",
+   "ref": "Closing letter, on the Eucharist",
+   "lines": [
+    17970,
+    18060
+   ],
+   "anchor": {
+    "line": 18006,
+    "words": "colereautem facramentalem fubfiftentiam corporisChrifti"
+   },
+   "speaker": "The Brethren, to King Vladislav",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "They affirm the bread is Christ's body, receive it from their own priests, but refuse to worship the sacrament, saying Christ is to be adored at the Father's right hand.",
+   "limit": "A defence against charges. The wording on how the bread is the body needs a sounder text before close use."
+  },
+  {
+   "id": "p8",
+   "label": "Mary and the saints",
+   "ref": "Closing letter, on the Virgin and the saints",
+   "lines": [
+    18064,
+    18117
+   ],
+   "anchor": {
+    "line": 18064,
+    "words": "gratiofilfime moderator, de pudicilfima virgine Maria credimns"
+   },
+   "speaker": "The Brethren, to King Vladislav",
+   "questions": [
+    "C7.S7",
+    "C13.S5"
+   ],
+   "establishes": "They profess Mary's perpetual virginity and honour for the saints, while refusing superstitious beliefs about them.",
+   "limit": "Says what they affirm to their accusers; it does not settle whether they asked saints to pray for them."
+  }
+ ]
+}

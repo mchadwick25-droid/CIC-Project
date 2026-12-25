@@ -62,7 +62,7 @@
   {
    "id": "c4",
    "field": "audience",
-   "statement": "It addresses the States of Holland and West Friesland. The Latin printing says it was translated so that foreign Reformed churches could learn of the Dutch quarrel.",
+   "statement": "It is written to inform the States of Holland and West Friesland and the writers' own churches. The Latin printing says it was translated so that foreign Reformed churches could learn of the Dutch quarrel.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -207,9 +207,65 @@
      "words": "hajij. Item in Sjnodo Nationali Hagienfi"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "It closes by asking the States to agree, with the other provinces, to a national synod, long promised to the churches, to settle who is bringing in novelties.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7482,
+     "words": "una cum aliis Federatis Provinciis"
+    },
+    {
+     "line": 7483,
+     "words": "tandemaliquandoSynodusNationalisante multosannos"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "It defends congregations of its own side that met apart from Remonstrant ministers. It says they were forced to do so and have not left the Reformed churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7391,
+     "words": "A parte noftra coacta"
+    },
+    {
+     "line": 7418,
+     "words": "noh feparent"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "One long section answers, in turn, eleven novelties that the Remonstrants had charged against the writers' side. Some concern predestination and related points; others concern conduct.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4497,
+     "words": "Producunt undecim"
+    },
+    {
+     "line": 4501,
+     "words": "quarum quaedam funt quae"
+    }
+   ]
   }
  ],
- "gaps": [],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "names of the individual ministers who wrote it: title and opening, lines 943-1025, and the closing petition, lines 7440-7514"
+  }
+ ],
  "passages": [
   {
    "id": "p1",
@@ -247,8 +303,8 @@
    "questions": [
     "C4.S3"
    ],
-   "establishes": "They deny that God made anyone simply to perish without regard to sin; God appoints none to destruction except justly for their own sin. The phrase is harsh and rare.",
-   "limit": "A defence by one party, naming its own teachers. It still affirms eternal predestination and reprobation."
+   "establishes": "They defend Reformed doctors who used the phrase. These denied that God made anyone simply to perish regardless of sin, and said he destines none to destruction except justly for their own sin.",
+   "limit": "A defence by one party, which first quotes Gomarus using such language. It still affirms eternal predestination and reprobation. The writers call the phrase rather harsh and say it is rarely used."
   },
   {
    "id": "p3",
@@ -256,7 +312,7 @@
    "ref": "Fourth alleged novelty",
    "lines": [
     4956,
-    5010
+    5016
    ],
    "anchor": {
     "line": 5000,
@@ -304,11 +360,10 @@
    },
    "speaker": "The Reformed ministers, quoting their earlier declaration",
    "questions": [
-    "C4.S2",
     "C3.S7"
    ],
-   "establishes": "They say covenant children are to be held among God's elect, so believing parents have no cause to doubt the salvation of infants who die in infancy.",
-   "limit": "Concerns children of believers. A side note on another minister says Scripture distinguishes them from children outside the covenant."
+   "establishes": "They say children of the covenant are to be held as God's elect unless they show the contrary, so believing parents have no cause to doubt the salvation of those who die in infancy.",
+   "limit": "Concerns children of believers. A remark on one minister, Donteclock, says he sees no small difference between them and children outside the covenant."
   },
   {
    "id": "p6",
@@ -326,7 +381,7 @@
    "questions": [
     "C6.S5"
    ],
-   "establishes": "A quiet private member may be borne with but not made a teacher; quiet Remonstrant ministers were not declared unfit for communion; for outspoken ones, a national synod should judge.",
+   "establishes": "Quiet private members whose differing view is not too weighty may sometimes be tolerated, but not made teachers. Quiet Remonstrant ministers were never declared unfit for communion; a national synod should judge outspoken ones.",
    "limit": "The writers' own account of their practice, given to the civil rulers. The opponents' experience may differ."
   },
   {
@@ -343,10 +398,10 @@
    },
    "speaker": "The Reformed ministers, on subscription",
    "questions": [
-    "C5.S1",
+    "C5.S1d",
     "C6.S4"
    ],
-   "establishes": "Only the Old and New Testaments are inspired and free from error; Confession and Catechism are human writings open to correction, yet ministers should subscribe them to keep agreement.",
+   "establishes": "Only the Old and New Testaments are inspired and free from error. Confession and Catechism are human writings to be tested by them, though no error has been found; ministers should subscribe them.",
    "limit": "One church party's rule for its ministers. It does not show how widely ministers or members accepted it."
   },
   {

@@ -121,7 +121,7 @@
   {
    "id": "c7",
    "field": "audience",
-   "statement": "Besides Anthony, Osborn's printed letters go to others, among them Mr. Hopkins, a minister, a deacon, and a lady in England.",
+   "statement": "Besides Anthony, Osborn's printed letters go to others: the Rev. Mr. Hopkins, another minister called Mr. J., a deacon, and a lady in England.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -184,7 +184,7 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "The printed book's footnotes mention a Female Society that kept days of fasting and prayer, and Osborn writes of one such solemn day.",
+   "statement": "The printed book's footnotes mention a Female Society that kept a fast and gave an afternoon to prayer. Osborn writes of its solemn day.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -269,7 +269,7 @@
   {
    "id": "c15",
    "field": "relationship",
-   "statement": "The Library also holds Osborn's Memoirs, compiled by Samuel Hopkins in 1799, where she names Susa Anthony as her dear friend.",
+   "statement": "The Library also holds Osborn's Memoirs, compiled by Samuel Hopkins and published in 1799, where she names Susa Anthony as her dear friend.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -333,7 +333,7 @@
     "C3.S6",
     "C8.S1"
    ],
-   "establishes": "Osborn faces Anthony's possible death, wrestles with submitting to it, hopes to meet at Christ's right hand, and begs to read her friend's manuscripts.",
+   "establishes": "Osborn faces Anthony's possible death, wrestles with submitting to it, hopes to meet at Christ's right hand, and begs to be allowed her friend's manuscripts afterwards.",
    "limit": "Written when she expected the loss; a footnote says her hands were then bad."
   },
   {
@@ -353,7 +353,7 @@
     "C14.S1"
    ],
    "establishes": "Osborn reads her losses of husband, father and brother, her only son, and money troubles as God's ways of drawing her back to himself.",
-   "limit": "Her own reading of her own life, not a general teaching; the line about her son is unclear in the scan."
+   "limit": "Her own reading of her own life, not a general teaching. The losses are named in a line or two each, without dates or circumstances."
   },
   {
    "id": "p4",
@@ -369,7 +369,6 @@
    },
    "speaker": "Sarah Osborn",
    "questions": [
-    "C7.S3",
     "C8.S1"
    ],
    "establishes": "Osborn says Anthony was remembered on the society's solemn day, praises a Mrs. P. for praying as never before, and looks to being together in heaven.",
@@ -411,7 +410,7 @@
     "C14.S1",
     "C3.S8"
    ],
-   "establishes": "Osborn recalls the firing on Newport, resting on God in life or death, then a hard winter and error in the church. She looks for Satan bound and Christ's reign, perhaps in her lifetime.",
+   "establishes": "Osborn recalls the firing on Newport, resting on God in life or death, then a hard winter and error in the church. She awaits Satan bound and Christ's reign, unsure of living to see it.",
    "limit": "Her own recollection and interpretation. It follows an earlier letter that, because of her condition, a friend wrote down for her."
   },
   {
@@ -437,7 +436,7 @@
   },
   {
    "id": "p8",
-   "label": "On the death of her uncle",
+   "label": "On the death of her uncle and cousin",
    "ref": "Letter LXXIII",
    "lines": [
     5897,

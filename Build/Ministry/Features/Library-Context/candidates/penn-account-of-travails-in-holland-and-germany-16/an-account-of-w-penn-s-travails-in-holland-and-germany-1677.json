@@ -96,7 +96,7 @@
   {
    "id": "c5",
    "field": "audience",
-   "statement": "Penn says he wrote it for himself, some relations and particular friends, and published it for the common good, especially to encourage ministers.",
+   "statement": "Penn says he wrote it for himself, some relations and particular friends. He let it be published for the common good, hoping to help both ministers and those under their ministry.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -107,6 +107,10 @@
     {
      "line": 93,
      "words": "received a Vifpenfaiion of the fame"
+    },
+    {
+     "line": 96,
+     "words": "rpho are under the fame"
     }
    ]
   },
@@ -258,6 +262,40 @@
      "words": "inferred in the following Letter to"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Penn copies in the rules Friends agreed at Amsterdam, first at the general meeting and then, on marriage and other matters, at a smaller meeting the next evening.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 504,
+     "words": "At the General Meeting of Friends"
+    },
+    {
+     "line": 750,
+     "words": "the Refolutions w^ere thefe following"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Penn was no neutral witness to the Labadists. He had met de Labadie six years before, was kept from his people, and judged him unstable and a sect-master.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1385,
+     "words": "I was moved toVifit this Man"
+    },
+    {
+     "line": 1390,
+     "words": "unftablenefs of the"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -278,7 +316,7 @@
   {
    "id": "p1",
    "label": "Rules agreed by Friends at Amsterdam",
-   "ref": "General meeting at Amsterdam",
+   "ref": "General meeting at Amsterdam and the smaller meeting next day",
    "lines": [
     504,
     847
@@ -287,13 +325,13 @@
     "line": 580,
     "words": "order, though the Doftrine of Chrifl:"
    },
-   "speaker": "Resolutions of the Friends' general meeting, copied by Penn",
+   "speaker": "Resolutions of two Friends' meetings, copied by Penn",
    "questions": [
     "C14.S7",
     "C7.S7"
    ],
    "establishes": "Sets up meetings, steps for admonishing a member, how those who leave are regarded, marriage before Friends, book approval and open accounts.",
-   "limit": "Rules as agreed in one meeting in 1677; they show what was resolved, not how it was practised."
+   "limit": "Rules as agreed at two meetings on successive days in 1677; they show what was resolved, not how it was practised."
   },
   {
    "id": "p2",
@@ -314,7 +352,7 @@
     "C5.S2a",
     "C7.S4"
    ],
-   "establishes": "States beliefs, including a light given to everyone and scripture understood by the Spirit, explains silent worship, and argues that force cannot convert.",
+   "establishes": "States beliefs, including a light given to everyone and scripture understood by the Spirit; explains why Friends leave public worship and meet to wait upon God; argues that force cannot convert.",
    "limit": "A petition shaped to win a ruler's protection, written by Penn for others. Scan errors are frequent."
   },
   {
@@ -334,11 +372,11 @@
     "C7.S4"
    ],
    "establishes": "Describes meetings at court and among servants: silence, speaking, strong emotion, and the Princess unable to speak for her full heart.",
-   "limit": "Penn's account of how others were moved; their own view of these meetings is not given here."
+   "limit": "Penn's account of how others were moved. The Princess's few words, and her satisfaction, reach us only through his report."
   },
   {
    "id": "p4",
-   "label": "Frankfurt hearers and a noble woman's wish",
+   "label": "Frankfurt hearers and a noblewoman's saying",
    "ref": "Frankfurt",
    "lines": [
     2065,
@@ -359,7 +397,7 @@
    "ref": "Wiewart",
    "lines": [
     5743,
-    6300
+    6324
    ],
    "anchor": {
     "line": 5881,
@@ -367,7 +405,8 @@
    },
    "speaker": "Penn, reporting Ivon, Schurman, a Somerdyke sister and others, then speaking himself",
    "questions": [
-    "C8.S1"
+    "C8.S1",
+    "C6.S9"
    ],
    "establishes": "Members tell why they left the common churches, including two women's accounts; Penn answers with his own story and urges them to wait on Christ's light.",
    "limit": "The members' words are Penn's short report. He came with a message of his own for them."

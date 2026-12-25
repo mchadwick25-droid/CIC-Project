@@ -290,6 +290,27 @@
      "words": "On March 20, 1913"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "She says the couple gave their jewellery to the work, that returns from a mining investment then ran the mission for nearly ten years, and that public aid carried it through a later crisis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 444,
+     "words": "so we placed ALL upon the altar"
+    },
+    {
+     "line": 459,
+     "words": "run the Mission for nearly ten years"
+    },
+    {
+     "line": 468,
+     "words": "public, financial aid finally came to"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -351,8 +372,8 @@
    "questions": [
     "C10.S4"
    ],
-   "establishes": "Her picture of the mission's start in a district emptied by the 1871 fire: a small room, drunken crowds, first conversions. She then claims long prison and hospital visiting and Chicago's first free kindergarten.",
-   "limit": "A founder's memory, written over thirty years later. That the mission and kindergarten were 'first' is her claim, and the visiting is stated without detail."
+   "establishes": "The mission's start in a district most churches left after the 1871 fire: a small room, drunken crowds, first conversions. She claims long prison and hospital visiting and Chicago's first free kindergarten.",
+   "limit": "A founder's memory, written over thirty years later. That the mission and kindergarten were 'first' is her claim, and the visiting is stated here without detail."
   },
   {
    "id": "p4",

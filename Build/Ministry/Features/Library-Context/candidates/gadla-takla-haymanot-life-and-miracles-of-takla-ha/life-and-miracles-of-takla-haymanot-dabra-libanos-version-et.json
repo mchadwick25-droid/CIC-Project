@@ -45,7 +45,7 @@
   {
    "id": "c3",
    "field": "transmission",
-   "statement": "Budge reports that Gabra Maskal's work was lost sight of, and that one Abba Kama later sought to revive the saint's honour without written authority.",
+   "statement": "Budge reports that Gabra Maskal's work was lost sight of, and that one Abba Kama later sought to revive the saint's honour. Budge infers that Kama had no written authority to work from.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -258,7 +258,7 @@
   {
    "id": "c15",
    "field": "date",
-   "statement": "The Life's Chapter XXXV says Yakuno Amlak regained the kingdom through the saint's prayer, after some three centuries of Zague rule. It also puts the kingdom's loss in the time of his preaching.",
+   "statement": "Chapter XXXV says Yakuno Amlak regained the kingdom through the saint's prayer, 330 years after its loss, yet sets the loss during the saint's preaching. An earlier genealogy puts the saint after the return.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -281,6 +281,10 @@
     {
      "line": 6748,
      "words": "God brought back the kingdom from the tribe of"
+    },
+    {
+     "line": 3551,
+     "words": "these  years  [lived]  our  father  Saint"
     }
    ]
   },
@@ -336,7 +340,7 @@
    "questions": [
     "C6.S9"
    ],
-   "establishes": "The Life tells that Solomon sent his son with the priest Azarias and the Ark to Ethiopia, and that Abba Salama later baptized and ordained there.",
+   "establishes": "The Life tells that Solomon sent his son with the priest Azarias and the Ark to Ethiopia, that a eunuch brought faith in Christ, and that Abba Salama, made bishop by Athanasius, later brought baptism.",
    "limit": "A community's account of its own beginnings, written into a saint's genealogy; it is tradition, not independent evidence."
   },
   {
@@ -377,7 +381,7 @@
     "C8.S5"
    ],
    "establishes": "He prefers virginity to his father's appeal to 'be fruitful'; the bride dies days later, and the Life says he rejoiced.",
-   "limit": "The bride does not speak in this chapter. It praises the saint's virginity and is not a teaching on marriage for all. He is still called Feshha Seyon here."
+   "limit": "Told wholly in praise of the saint's virginity; it is not a teaching on marriage for all. He is still called Feshha Seyon here."
   },
   {
    "id": "p4",
@@ -453,7 +457,8 @@
    },
    "speaker": "The writer of the Life, narrating",
    "questions": [
-    "C7.S3"
+    "C7.S3",
+    "C8.S5"
    ],
    "establishes": "The Life praises men and women sharing beds without sin, and says the saint beat those who did not weep at prayer.",
    "limit": "A marvel told to praise the saint; it is not evidence that such a practice was approved elsewhere."

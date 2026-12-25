@@ -1,0 +1,379 @@
+{
+ "schema_version": 1,
+ "work_key": "craft-of-dying-book-of-the-craft-of-dying-and-othe/craft-of-dying-collection-henry-suso-s-chapter-on-death-from",
+ "file": "craft-of-dying_book-of-the-craft-of-dying-and-other-early-english-tracts_comper1917.txt",
+ "title": "Henry Suso's chapter on learning to die, in old English",
+ "row_ids": [
+  "craft-of-dying_book-of-the-craft-of-dying-and-other-early-english-tracts_comper1917--craft-of-dying-collection-henry-suso-s-chapter-on-death-from"
+ ],
+ "work_lines": [
+  5758,
+  6568
+ ],
+ "in_brief": "A dialogue on learning to die. Wisdom teaches a Disciple, who meets the likeness of a young man dying unprepared, and his laments carry the warning. The 1917 editor attributes the work to Henry Suso and prints this early English translation in modern spelling.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work is headed as the fifth chapter of a treatise called Orologium Sapientiae, in the manner of a dialogue, on how we shall learn to die.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5758,
+     "words": "Her sHoweTH THE Firru CHAPTER"
+    },
+    {
+     "line": 5758,
+     "words": "CHAPTER OF A TREATISE"
+    },
+    {
+     "line": 5760,
+     "words": "DIALOGUE: AND TREATETH HOW WE_ SHALL"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The 1917 editor says the Orologium Sapientiae is by Henry Suso, and that it has often been mistakenly ascribed to Richard Rolle.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6544,
+     "words": "frequently and quite mistakenly"
+    },
+    {
+     "line": 6545,
+     "words": "It is of course by Henry"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "The editor says Suso turned his own German Little Book of Eternal Wisdom into Latin as the Horologium, adding so much that it was almost a new book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6548,
+     "words": "In reality Suso translated"
+    },
+    {
+     "line": 6550,
+     "words": "in thus doing added to it so"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "This is an early English translation of the chapter, printed here in modern spelling. The editor's note says Suso made the Latin Horologium from his own earlier German book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 259,
+     "words": "There follows an early English translation of a"
+    },
+    {
+     "line": 115,
+     "words": "NOW FIRST DONE INTO MODERN SPELLING"
+    },
+    {
+     "line": 6549,
+     "words": "his own Bichlein der ewigen Weisheit into Latin"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editor gives Suso's life as 1300 to 1366.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6554,
+     "words": "was born in 1300 at Uberlingen"
+    },
+    {
+     "line": 6564,
+     "words": "He died at UJm in 1366"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The editor says the text is transcribed from Douce manuscript 322 and is also found in Harley manuscript 1706.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6516,
+     "words": "is a transcription from the Douce MS, 322"
+    },
+    {
+     "line": 6517,
+     "words": "is also found in MS, Harl. 1706"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "The editor dates another manuscript translation of this chapter to the beginning of the fourteenth century. That sits badly with the birth date of 1300 she gives for Suso, so treat it as doubtful.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6525,
+     "words": "This manuscript dates from the beginning"
+    },
+    {
+     "line": 6554,
+     "words": "was born in 1300 at Uberlingen"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The editor says a fuller English version of the Horologium, in seven chapters, is in Douce manuscript 114 and was printed by Caxton in 1490. This is only one chapter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6536,
+     "words": "containing seven chapters"
+    },
+    {
+     "line": 6537,
+     "words": "This was printed by Caxton in"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The counsel comes through figures: Wisdom, a Disciple, and the likeness of a dying young man shown as a teaching example. The laments are that figure's voice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5818,
+     "words": "under a fellowable ensample"
+    },
+    {
+     "line": 5824,
+     "words": "See now therefore the likeness of a man dying"
+    },
+    {
+     "line": 5838,
+     "words": "there appeared before him the likeness"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The text speaks of both religious and lay people who will not face death, and the dying figure calls on those who are young.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5798,
+     "words": "among some religious, as well"
+    },
+    {
+     "line": 5799,
+     "words": "as in vain seculars"
+    },
+    {
+     "line": 5983,
+     "words": "ye that be jocund in"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The 1917 preface says the work became a favourite in cloisters at the close of the Middle Ages, in Germany, the Netherlands, France, Italy and England.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 263,
+     "words": "a favourite book in the cloisters at the close of the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The editor calls misleading an earlier scholar's statement that the English Orologium reproduces Suso's German Book of Wisdom. She stresses that the Latin was almost a new book.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6546,
+     "words": "Dr Horstmann’s statement that it is an"
+    },
+    {
+     "line": 6548,
+     "words": "is also misleading"
+    },
+    {
+     "line": 6551,
+     "words": "considerably as to make it almost a new book"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "preface, lines 245-270; chapter opening, lines 5758-5845; editor's note, lines 6513-6568"
+  },
+  {
+   "field": "date",
+   "looked_in": "when the English translation was made: preface, lines 245-270; editor's note, lines 6513-6568"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why learning to die is the most useful knowledge",
+   "ref": "Opening of the dialogue",
+   "lines": [
+    5764,
+    5826
+   ],
+   "anchor": {
+    "line": 5777,
+    "words": "Thou shalt understand that it is a science most"
+   },
+   "speaker": "Wisdom, answering the Disciple",
+   "questions": [],
+   "establishes": "Wisdom calls knowing how to die a gift of God: a heart set on things above, ready to receive death gladly.",
+   "limit": "A teaching voice in a dialogue. It states an ideal and says few people reach it."
+  },
+  {
+   "id": "p2",
+   "label": "The young man taken unready",
+   "ref": "The likeness of death speaks",
+   "lines": [
+    5836,
+    6012
+   ],
+   "anchor": {
+    "line": 5839,
+    "words": "of a fair young man"
+   },
+   "speaker": "The likeness of the dying young man, with the Disciple's reply",
+   "questions": [],
+   "establishes": "A dying figure cries out against death; told by the Disciple that death takes everyone, he answers that he weeps for wasted time and dying unprepared, and warns the young.",
+   "limit": "An imagined example made to move the reader, not an account of a real death."
+  },
+  {
+   "id": "p3",
+   "label": "Is late repentance enough?",
+   "ref": "Dialogue on penance",
+   "lines": [
+    6015,
+    6108
+   ],
+   "anchor": {
+    "line": 6054,
+    "words": "that hath late turned him and giveth him to"
+   },
+   "speaker": "The Disciple, then the likeness of the dying man",
+   "questions": [
+    "C4.S4",
+    "C7.S5"
+   ],
+   "establishes": "The Disciple says a good end suffices; the dying figure answers that late penance leaves a person uncertain whether it is true.",
+   "limit": "Both voices are part of one teaching dialogue. It warns against delay; it is not a ruling on who is saved."
+  },
+  {
+   "id": "p4",
+   "label": "Prepare now, and picture yourself in purgatory",
+   "ref": "The counsel of the likeness",
+   "lines": [
+    6116,
+    6153
+   ],
+   "anchor": {
+    "line": 6136,
+    "words": "heart as though thy soul were in purgatory and had"
+   },
+   "speaker": "The likeness of the dying man",
+   "questions": [
+    "C3.S5",
+    "C7.S5"
+   ],
+   "establishes": "The Disciple is told to prepare while well by contrition, confession and satisfaction, and to imagine his soul in purgatory crying for help.",
+   "limit": "One devotional exercise set out in this chapter. It does not show how widely it was practised."
+  },
+  {
+   "id": "p5",
+   "label": "Friends who keep the truth from the sick",
+   "ref": "The Disciple's objection and the answer",
+   "lines": [
+    6154,
+    6257
+   ],
+   "anchor": {
+    "line": 6185,
+    "words": "Thus the friends of (the) bodies be enemies to"
+   },
+   "speaker": "The Disciple, then the likeness of the dying man",
+   "questions": [],
+   "establishes": "Visitors reassure the sick that there is no danger, and so keep them from preparing; daily thought of death is urged.",
+   "limit": "A moral complaint made in the dialogue, not a record of what visitors generally did."
+  },
+  {
+   "id": "p6",
+   "label": "Farewell, and the sight of purgatory",
+   "ref": "The dying man's last words",
+   "lines": [
+    6280,
+    6356
+   ],
+   "anchor": {
+    "line": 6316,
+    "words": "purgatory, whither that I shall now be led"
+   },
+   "speaker": "The likeness of the dying man",
+   "questions": [
+    "C3.S5",
+    "C13.S1"
+   ],
+   "establishes": "The figure sees devils, fears judgment, and describes souls crying out in purgatory's fire; the absence of God's face is called the worst grief.",
+   "limit": "A vivid imagined vision inside a teaching dialogue. It is one text's picture of purgatory."
+  },
+  {
+   "id": "p7",
+   "label": "Wisdom's last word: mercy and the passion",
+   "ref": "Close of the chapter",
+   "lines": [
+    6429,
+    6512
+   ],
+   "anchor": {
+    "line": 6438,
+    "words": "God only ; and that thou take My passion betwixt"
+   },
+   "speaker": "Wisdom",
+   "questions": [
+    "C4.S4",
+    "C1.S3"
+   ],
+   "establishes": "At death the soul should trust God's mercy and set the passion between itself and judgment, so as not to lose hope.",
+   "limit": "The speaker is the figure of Wisdom speaking as the one who suffered. It joins fear of judgment with hope."
+  }
+ ]
+}

@@ -1,0 +1,356 @@
+{
+ "schema_version": 1,
+ "work_key": "ainsworth-henry-true-confession-of-the-faith-1596/a-true-confession-of-the-faith-1596",
+ "file": "ainsworth-henry_true-confession-of-the-faith-1596_with-broughton-epistle.txt",
+ "title": "A True Confession of the Faith (1596), by those \"falsely called Brownists\"",
+ "row_ids": [
+  "ainsworth-henry_true-confession-of-the-faith-1596_with-broughton-epistle--true-confession-of-the-faith"
+ ],
+ "work_lines": [
+  12,
+  2406
+ ],
+ "in_brief": "English Separatists who reject the name Brownists set out their faith in numbered articles, with a preface. They call the Church of England false and counterfeit, while denying that a true church may be left for its faults. The scan is very poor.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title speaks in the plural, for Her Majesty's subjects who are, in their words, falsely called Brownists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 717,
+     "words": "hir Maie\u017fties Subjefts, fal\u017fely called"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page's year is damaged in the scan; read as 1596, with doubt.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "M. D. XCYb"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The preface is addressed to all who desire to fear, love and obey the Lord Jesus Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "To all that defirg to feare"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The title says it was published to clear them of charges of heresy, schism, pride, obstinacy, disloyalty and sedition spread by their adversaries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 730,
+     "words": "publi\u017fhed for the cleering of our felues"
+    },
+    {
+     "line": 733,
+     "words": "ers of herehte,ichiime, price, ob\u017fttnacie, di\u017fioyaltie"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a confession of faith set out in numbered articles, with Scripture references in the margins, after a preface to the reader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "To all that defirg to feare"
+    },
+    {
+     "line": 727,
+     "words": "eafie vnder\u017ftanding of tho\u017fe that \u017fhall read"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The confession and its preface are written in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 749,
+     "words": "Wee beleene with our hearts"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The preface calls the Church of England false and counterfeit, and says its writers had shown this by word and writing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 199,
+     "words": "their renowined Church of England"
+    },
+    {
+     "line": 200,
+     "words": "ved it vnto them to bee fal\u017fe and counterfeit"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writers say separating from a true church for faults or errors is not lawful, unless obstinate sin has made it cease to be a visible church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 195,
+     "words": "nepthecr our \u017feives doo/nepther accompt it lavwfull"
+    },
+    {
+     "line": 196,
+     "words": "fro anie true church of Czi\u017ft/foz infrmities"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The preface says they hold the grounds of Christian religion with the ancient churches and with reformed churches, naming Germany, France, Scotland, the Low Countries and Bohemia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 439,
+     "words": "hold the grounds of Ciziftian Religion"
+    },
+    {
+     "line": 442,
+     "words": "day in Germanie, France, Scotland, the Lovv-Contries"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The preface admits quarrels among them, with some turning apostate or falling into heresy or schism, and says this had brought reproach from adversaries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 603,
+     "words": "\u017fetting variance emong bacthaen"
+    },
+    {
+     "line": 605,
+     "words": "d2pven into herelie v2 \u017fchi\u017fme"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The scan's title page appears twice, and a different work, Broughton's Epistle on translating the Bible, is bound after the confession.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 712,
+     "words": "ATRVE CONFESSL it"
+    },
+    {
+     "line": 934,
+     "words": "A TRVE CONFESSI"
+    },
+    {
+     "line": 2410,
+     "words": "TO THE LEARNED"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The preface, margins and several articles are badly garbled. Treat wording as needing a check against a page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 253,
+     "words": "jozric rage andetr\u017fe"
+    },
+    {
+     "line": 2016,
+     "words": "ter their are con\u017fecrate"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "the name of any individual writer: title page, lines 12-95 and 712-749, the preface's address and argument, lines 160-700, and the close, lines 2338-2406, all badly scanned"
+  },
+  {
+   "field": "place",
+   "looked_in": "place of printing: title page, lines 12-95 and 712-749"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why they separate, and why not",
+   "ref": "Preface",
+   "lines": [
+    175,
+    206
+   ],
+   "anchor": {
+    "line": 193,
+    "words": "ear heare our cau\u017fe"
+   },
+   "speaker": "The writers of the confession",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "They publish to draw their countrymen to the same faith, deny they separate from any true church for its faults, and declare the Church of England a false church.",
+   "limit": "A separatist self-defence against named charges. The judgment on the Church of England is theirs alone here."
+  },
+  {
+   "id": "p2",
+   "label": "God's decree, the fall and grace",
+   "ref": "Arts. 3-5",
+   "lines": [
+    1035,
+    1153
+   ],
+   "anchor": {
+    "line": 1035,
+    "words": "That God ghath decreed"
+   },
+   "speaker": "The writers of the confession",
+   "questions": [
+    "C4.S3",
+    "C4.S2"
+   ],
+   "establishes": "God decreed all things and ordained some to life and others to condemnation through their own corruption; all are dead in sin through Adam; the elect are saved wholly by grace through faith, not works.",
+   "limit": "A doctrinal statement, broken by scan damage and marginal references."
+  },
+  {
+   "id": "p3",
+   "label": "The congregation chooses and removes its ministers",
+   "ref": "Arts. 22-24",
+   "lines": [
+    1538,
+    1598
+   ],
+   "anchor": {
+    "line": 1546,
+    "words": "Thatasevery chri\u017ftian Congregation"
+   },
+   "speaker": "The writers of the confession",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Each congregation has power to elect its ministers and, for serious fault, to depose and even excommunicate them; receiving or cutting off members belongs to the whole body.",
+   "limit": "A rule as professed. It does not show how any congregation used it."
+  },
+  {
+   "id": "p4",
+   "label": "No transubstantiation; no separating for every fault",
+   "ref": "On the Supper and church life",
+   "lines": [
+    2013,
+    2090
+   ],
+   "anchor": {
+    "line": 2016,
+    "words": "there is neyther tran\u017fub\u017ftantiation"
+   },
+   "speaker": "The writers of the confession",
+   "questions": [
+    "C7.S2",
+    "C14.S5"
+   ],
+   "establishes": "The Supper involves neither transubstantiation nor consubstantiation, and Christ is offered to all who receive but given only to true believers; members are not to leave a rightly gathered church for faults, but seek redress.",
+   "limit": "Heavily garbled lines; article numbers and parts of sentences cannot be read."
+  },
+  {
+   "id": "p5",
+   "label": "The duty of princes",
+   "ref": "Art. on magistrates",
+   "lines": [
+    2177,
+    2262
+   ],
+   "anchor": {
+    "line": 2177,
+    "words": "Thatitis the Office and Juty of Princes"
+   },
+   "speaker": "The writers of the confession",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "Magistrates ought to suppress false ministries and worship, remove images and altars and take their revenues, and to establish and protect true religion, compelling subjects to their duties.",
+   "limit": "What one dissenting body asked of rulers; they held no such power."
+  },
+  {
+   "id": "p6",
+   "label": "Going on without the magistrate's leave",
+   "ref": "Arts. 41-42",
+   "lines": [
+    2288,
+    2338
+   ],
+   "anchor": {
+    "line": 2303,
+    "words": "Thatif God vvithold the Magi\u017ftrates allovvance"
+   },
+   "speaker": "The writers of the confession",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "A ruler's protection is a blessing, but if it is withheld they will still walk together in Christ through affliction, not counting goods, families or lives dear.",
+   "limit": "A statement of resolve, not a record of what members suffered."
+  },
+  {
+   "id": "p7",
+   "label": "The Lord's Prayer and set words",
+   "ref": "Last article",
+   "lines": [
+    2377,
+    2402
+   ],
+   "anchor": {
+    "line": 2391,
+    "words": "not that vvee \u017fhould beetyed"
+   },
+   "speaker": "The writers of the confession",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "They deny rejecting the Lord's Prayer: it is a most excellent form and pattern for requests and thanksgiving, but Christians are not tied to those very words.",
+   "limit": "Given to answer a slander; it speaks of this one prayer."
+  }
+ ]
+}

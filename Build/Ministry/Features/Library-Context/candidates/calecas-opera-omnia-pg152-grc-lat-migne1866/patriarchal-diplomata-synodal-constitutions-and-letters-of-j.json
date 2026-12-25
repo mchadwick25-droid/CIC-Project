@@ -10,7 +10,7 @@
   81563,
   108711
  ],
- "in_brief": "Greek decisions and letters of the Patriarchate of Constantinople, printed by Migne from John Glykys to Philotheos. They deal with appointments, monasteries, marriage, discipline, magic, war captives, church union and the Palamite quarrel. This is the authority's own record.",
+ "in_brief": "Greek decisions and letters of the Patriarchate of Constantinople, printed by Migne from John Glykys to Philotheos. They deal with appointments, monasteries, marriage, clergy discipline, magic, church union and disputes over doctrine. They give the authority's side.",
  "claims": [
   {
    "id": "c1",
@@ -117,7 +117,7 @@
   {
    "id": "c6",
    "field": "occasion",
-   "statement": "The occasions are the daily business of a patriarchate: a new patriarch's announcement, marriage scandals, monastery rights, bishops' appointments, discipline of clergy and disputes over doctrine.",
+   "statement": "The occasions are the daily business of a patriarchate: a new patriarch's announcement, a ruler's adultery, monastery rights, appointments, clergy discipline, magic, church union and disputes over doctrine.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -136,6 +136,18 @@
     {
      "line": 102721,
      "words": "XXXVII. Synodus mores pravos ia sut"
+    },
+    {
+     "line": 98159,
+     "words": "exhortatio ad populum, cum"
+    },
+    {
+     "line": 105520,
+     "words": "deliberaturam de unione Ecclesie Orientalis cum"
+    },
+    {
+     "line": 95894,
+     "words": "Libellus synodalis confirmans"
     }
    ]
   },
@@ -159,7 +171,7 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "A patriarch's section heading does not fix a document's standpoint: a synodal tome declaring the patriarch condemned stands among John Calecas's documents.",
+   "statement": "A patriarch's section heading does not fix a document's standpoint: a synodal tome upholding the condemnation of Barlaam and Akindynos, and declaring the patriarch himself condemned, stands among John Calecas's documents.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -248,7 +260,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "Some documents are incomplete: the editor marks a missing beginning or end, and two manuscript leaves cut out after the tome of 1347.",
+   "statement": "Some documents are incomplete: notes mark a missing beginning or end, and in the tome of 1347 eleven erased lines, one cut out, and two leaves cut away at the end.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -259,6 +271,10 @@
     {
      "line": 92091,
      "words": "Finis deest."
+    },
+    {
+     "line": 96262,
+     "words": "ndeciin linea in codice erase, una cxscissa."
     },
     {
      "line": 96651,
@@ -387,7 +403,7 @@
    "questions": [
     "C6.S8"
    ],
-   "establishes": "Christian captives fled to a church; the priest-monk serving there led in putting them out and handing them back to the Turks. He is deposed, and the lay people receive the penances for murderers.",
+   "establishes": "Christian captives fled to a church; the priest-monk serving there led in handing them back to the Turks, and some died. He is deposed; the lay people receive the penances for murderers.",
    "limit": "A single case, told in the ruling's own words after inquiry and the priest's admission. It shows this synod's judgement, not a general rule. The priest-monk is said to have pleaded necessity."
   }
  ]

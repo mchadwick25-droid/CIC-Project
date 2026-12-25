@@ -10,12 +10,12 @@
   3802,
   5005
  ],
- "in_brief": "Scotland's Protestants presented this confession of faith to Parliament, which ratified it in August 1560. Knox prints it in his History. It sets out their belief about God, salvation, the church, sacraments and rulers, openly against Rome.",
+ "in_brief": "Scotland's Protestants presented this confession of faith to Parliament, which ratified it in August 1560. Knox prints it in his History. In twenty-five chapters, from God and creation to the last judgment, it states their doctrine, openly against Rome.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Knox's History says the Protestant barons and ministers were told to draw up their doctrine under separate heads, and presented this Confession within four days.",
+   "statement": "Knox's History says the barons and ministers behind the petition were told to draw up their doctrine under separate heads, and presented this Confession within four days.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The text says its articles were read in Parliament and ratified at Edinburgh on 17 August 1560. Laing notes that Knox's manuscripts and Vautrollier's edition wrongly give 17 July.",
+   "statement": "Laing's text says the articles were read in Parliament and ratified at Edinburgh on 17 August 1560. He notes that Knox's manuscripts and Vautrollier's edition wrongly give 17 July.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -100,10 +100,14 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "It is a confession of faith in twenty-five chapters. Its preface calls it a brief and plain confession, offered to satisfy supporters and to stop the mouths of critics.",
+   "statement": "It is a confession of faith in twenty-five chapters, from God and creation to the last judgment. The preface calls it brief and plain, offered to satisfy fellow believers and silence critics.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 3934,
+     "words": "WE confesse and acknawledge ane onlie God"
+    },
     {
      "line": 3867,
      "words": "we could not bot sett furth this breve and playne"
@@ -141,7 +145,7 @@
   },
   {
    "id": "c8",
-   "field": "relationship",
+   "field": "perspective",
    "statement": "The preface asks anyone who finds an article against Scripture to say so in writing, and promises either an answer from Scripture or a correction.",
    "basis": "text",
    "confidence": "Documented",
@@ -210,13 +214,17 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "Knox names Atholl, Somerville and Borthwick as the only lay lords voting against. Laing cites Randolph, the English envoy, who names Cassillis and Caithness as saying no.",
+   "statement": "Knox names Atholl, Somerville and Borthwick as the only lay lords voting against. Laing doubts the names: Randolph, the English envoy, wrote that Cassillis and Caithness said no.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 5031,
      "words": "the contrair, the Erle of Atholl"
+    },
+    {
+     "line": 5073,
+     "words": "whether Knox is quite correct in the names"
     },
     {
      "line": 5077,
@@ -226,18 +234,75 @@
   },
   {
    "id": "c13",
-   "field": "caution",
-   "statement": "The account of the vote is Knox's, a partisan's. He says the bishops said nothing and the estates approved the doctrine by public votes.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "field": "uncertainty",
+   "statement": "Knox says the bishops said nothing against the Confession. Cunningham's 1859 history cites letters showing two bishops asked for delay and the Archbishop of St Andrews hinting he opposed it.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 5034,
      "words": "Bischoppis, (Papisticall, we meane,) spack nothing"
     },
     {
-     "line": 5035,
-     "words": "haill thre Estaittis, by thair publict votes"
+     "file": "cunningham-john_church-history-of-scotland-v1_1859.txt",
+     "line": 16802,
+     "words": "duces  a  letter  from  Lethington  to  Cecil"
+    },
+    {
+     "file": "cunningham-john_church-history-of-scotland-v1_1859.txt",
+     "line": 16805,
+     "words": "the  Archbishop  of  St  Andrews  to  the  Archbishop  of  Glas"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The text printed here follows manuscripts of Knox's History and differs in places from the 1561 prints. Laing marks these differences in notes and sets words missing from Knox's copies in brackets.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3952,
+     "words": "These words, and such others as are inclosed within brackets"
+    },
+    {
+     "line": 4942,
+     "words": "In the old printed copies, \"conservatioun.\""
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The copies differ in wording. In the chapter on rulers this text gives them the 'reformation' of religion, where Laing notes that the old printed copies read 'conservation'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4927,
+     "words": "that cheiflie and maist principallie the reformatioun"
+    },
+    {
+     "line": 4942,
+     "words": "In the old printed copies, \"conservatioun.\""
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Chapter numbers can mislead: Laing notes that the old printed copies number chapter 13 as 14 and carry the mistake on, so the last is numbered 26.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4302,
+     "words": "In the old printed copies, including the Acts of Parliament"
+    },
+    {
+     "line": 4304,
+     "words": "so that the last Chapter 25, is numbered 26"
     }
    ]
   }
@@ -247,9 +312,9 @@
   {
    "id": "p1",
    "label": "Original sin",
-   "ref": "Ch. III",
+   "ref": "Chs. II-III",
    "lines": [
-    3980,
+    3957,
     3996
    ],
    "anchor": {
@@ -260,15 +325,15 @@
    "questions": [
     "C4.S2"
    ],
-   "establishes": "The Kirk taught that the fall utterly defaced God's image, left Adam's descendants enslaved to sin, and that rebirth by the Spirit frees the elect through faith.",
-   "limit": "A short doctrinal article; it does not discuss infants."
+   "establishes": "The Confession teaches that the fall utterly defaced God's image and left Adam's descendants slaves to sin; the Spirit brings rebirth by working faith in the hearts of the elect.",
+   "limit": "A short doctrinal article, stated without argument. Chapters XVI and XXIII take up the children of believers."
   },
   {
    "id": "p2",
-   "label": "Good works, the law and human imperfection",
-   "ref": "Chs. XIII-XV",
+   "label": "Faith, good works, the law and human imperfection",
+   "ref": "Chs. XII-XV",
    "lines": [
-    4300,
+    4262,
     4479
    ],
    "anchor": {
@@ -277,9 +342,10 @@
    },
    "speaker": "The Scots Confession (a corporate statement)",
    "questions": [
-    "C4.S1"
+    "C4.S1",
+    "C4.S3"
    ],
-   "establishes": "Good works come from Christ's Spirit, not free will; they are those God commands, done in faith; no one keeps the law perfectly, and trust in one's merits is condemned.",
+   "establishes": "Faith and good works come from the Spirit, not free will. Good works are those God commands, done in faith; no one keeps the law perfectly, and trusting one's own merits is condemned.",
    "limit": "The Confession's own teaching, argued against views it opposes; it is not a record of how people lived."
   },
   {
@@ -301,7 +367,7 @@
     "C3.S5"
    ],
    "establishes": "Outside the one church of the elect there is no life; just living in any religion does not save; the departed are in peace or in torment, not asleep.",
-   "limit": "A 1560 doctrinal statement by one national church's reformers. The article includes the children of the faithful with their parents."
+   "limit": "A 1560 doctrinal statement by Scotland's reformers. The article includes the children of the faithful with their parents."
   },
   {
    "id": "p4",
@@ -318,7 +384,7 @@
    "speaker": "The Scots Confession (a corporate statement)",
    "questions": [
     "C6.S4",
-    "C5.S1",
+    "C5.S1d",
     "C6.S3"
    ],
    "establishes": "Three marks identify the true church: preaching, sacraments rightly given, discipline. Scripture's authority does not depend on the church; councils are received only so far as Scripture proves them.",
@@ -341,7 +407,7 @@
     "C7.S2"
    ],
    "establishes": "Sacraments are not bare signs: by the Spirit and faith believers truly feed on Christ's body and blood, without any transubstantiation of bread and wine.",
-   "limit": "The Confession's doctrine; it does not describe how often the meal was held."
+   "limit": "The Confession's doctrine, set against both a 'bare signs' view and Roman teaching; it is not a description of a service."
   },
   {
    "id": "p6",
@@ -358,9 +424,10 @@
    "speaker": "The Scots Confession (a corporate statement)",
    "questions": [
     "C7.S1",
-    "C7.S2"
+    "C7.S2",
+    "C8.S2"
    ],
-   "establishes": "Sacraments need lawful ministers and God's appointed forms; infants of the faithful are baptised; the Supper is for those able to examine themselves, and ministers examine them first.",
+   "establishes": "Sacraments need lawful ministers and God's appointed forms; baptism by women is rejected; infants of the faithful are baptised; the Supper is for those able to examine themselves, and ministers examine them first.",
    "limit": "A rule as the reformers set it out, against Roman and Anabaptist practice; not evidence of how evenly it was kept."
   },
   {
@@ -378,10 +445,11 @@
    "speaker": "The Scots Confession (a corporate statement)",
    "questions": [
     "C9.S4",
-    "C9.S5"
+    "C9.S5",
+    "C6.S7"
    ],
    "establishes": "Rulers are God's ordinance, owed honour and help; reforming religion and suppressing idolatry belong chiefly to them; those who resist them in their rightful charge resist God.",
-   "limit": "Written to a Parliament whose support the authors sought; read with Ch. XIV, which limits obedience to rulers who keep within their office.",
+   "limit": "Written to a Parliament whose support the authors sought. The old printed copies read 'conservation', not 'reformation', of religion. Ch. XIV limits obedience to commands not against God's.",
    "read_with": "p2"
   },
   {
@@ -403,7 +471,7 @@
     "C3.S1"
    ],
    "establishes": "Not every church member is elect; believers have forgiveness by faith; all will rise in the same flesh, the wicked to endless torment and the faithful to glory.",
-   "limit": "The closing article of a confession; it states doctrine without arguing it at length."
+   "limit": "The closing article of a confession, stating doctrine briefly. The clause promising the faithful glory is missing from Knox's copy; Laing prints it in brackets."
   }
  ]
 }

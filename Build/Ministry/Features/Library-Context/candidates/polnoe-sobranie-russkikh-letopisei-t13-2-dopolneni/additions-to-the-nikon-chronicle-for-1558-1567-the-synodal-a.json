@@ -1,0 +1,419 @@
+{
+ "schema_version": 1,
+ "work_key": "polnoe-sobranie-russkikh-letopisei-t13-2-dopolneni/additions-to-the-nikon-chronicle-for-1558-1567-the-synodal-a",
+ "file": "polnoe-sobranie-russkikh-letopisei_t13-2-dopolneniia-i-tsarstvennaia-kniga-rus_1906.txt",
+ "title": "Additions to the Nikon Chronicle for 1558-1567",
+ "row_ids": [
+  "polnoe-sobranie-russkikh-letopisei_t13-2-dopolneniia-i-tsarstvennaia-kniga-rus_1906--additions-to-the-nikon-chronicle-for-1558-1567-the-synodal"
+ ],
+ "work_lines": [
+  258,
+  6176
+ ],
+ "in_brief": "A year-by-year Russian chronicle for 1558 to 1567 that continues the Nikon compilation, pieced together in the 1906 edition from three copies. It narrates from the court's side. The scan is uncorrected Russian in old spelling, so check quotations against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A year-by-year chronicle of Ivan IV's reign from 1558. The 1906 preface says it directly continues the Nikon compilation in the Synodal, Alexander Nevsky and Lebedev copies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "за годы 1558 — 1567, которымъ"
+    },
+    {
+     "line": 86,
+     "words": "непосредственно продолжается Никоновскй сводъ въ спискахъ Синодальномъ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The annals run from 1558 to 1567. The preface says the Lebedev and Alexander Nevsky copies give a continuous account to August 1567.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90,
+     "words": "ЛЬтописный тексть за годы 1558 — 1567 не сохранился"
+    },
+    {
+     "line": 168,
+     "words": "пяхь ло августа 1567 гола"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "No single copy holds the whole 1558-1567 text. The edition pieces it together, page range by page range, from the Synodal, Lebedev and Alexander Nevsky copies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90,
+     "words": "не сохранился пфликомъ ни въ"
+    },
+    {
+     "line": 92,
+     "words": "напечатана та часть лБтописнаго текста"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The preface describes the Synodal copy as an illustrated manuscript made up of fragments, with serious gaps and leaves confused when it was bound.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 104,
+     "words": "рукопись состоитъ. изъ ряда отрывковъ съ значительными дефектами"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The preface says the Lebedev and Alexander Nevsky copies were once one seventeenth-century manuscript, whose surviving parts are bound in five books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 111,
+     "words": "Списки Лебелевск!й"
+    },
+    {
+     "line": 113,
+     "words": "одну рукопись, уц6лфвиия части которой переплетены въ пять"
+    },
+    {
+     "line": 114,
+     "words": "вь ХУП вЪкЪ, на одинаковой бумагЪ"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The text for August 1560 to February 1563 was previously unknown, the preface says. The fourth book of the Lebedev copy preserves it; it has not survived in the illustrated compilation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "Четвертая же"
+    },
+    {
+     "line": 163,
+     "words": "даетъ доселЪ неизвЪстный текстьъ, который не дошелть"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The preface follows A. E. Presniakov: the Lebedev and Alexander Nevsky text is a copy from scattered, jumbled leaves of the illustrated chronicle compilation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 149,
+     "words": "Согласно опрелЪленшо А. Е. ИрЪснякова"
+    },
+    {
+     "line": 152,
+     "words": "когю съ разрозненныхь и перепутанныхь отрывковъ"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The preface says the historian Karamzin drew, among other things, his account of the founding of the oprichnina from the Alexander Nevsky copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 127,
+     "words": "она получила широкую известность со временъ Н. М. Карамзина"
+    },
+    {
+     "line": 128,
+     "words": "разсказь объ учрежден опричнины"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "S. F. Platonov prepared and edited this half-volume for the Imperial Archaeographic Commission, St Petersburg, 1906. Where the Synodal copy has the text, it is the base.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 252,
+     "words": "Вторая половина тринадцатаго тома приготовлена"
+    },
+    {
+     "line": 253,
+     "words": "С. ©. Шлатоновымъ и напечатана"
+    },
+    {
+     "line": 102,
+     "words": "этотъ списокъ принимался за основной"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The annals are in Russian chronicle prose, printed in the old orthography; the preface is also in Russian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 267,
+     "words": "О взятти НовлгоРОДкА"
+    },
+    {
+     "line": 6,
+     "words": "Language: rus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The narrative takes the Moscow court's side. It calls Prince Kurbsky, who fled to the Lithuanian king, a traitor and an apostate from God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4737,
+     "words": "бояринъ и воевода князь Ондрей Курбьской государю царю"
+    },
+    {
+     "line": 4743,
+     "words": "Богоотступникъ же измфнникъ государьской князь ОндрЪй"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text. Its header notes that one old letter (yat) is misread and variant signs garbled, so quotations need checking against page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "readable Cyrillic with the yat letter misread"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "For the 1558 visit of elders from the patriarch of Alexandria, the preface says the chronicle text was faulty and was compared with an official diplomatic record.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 195,
+     "words": "цевъ отьъ патр!арха Тоакима"
+    },
+    {
+     "line": 197,
+     "words": "сличить неисправный тексть лфтописи съ оффитальною записью"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "the 1906 preface, lines 81-254, and the opening of the annals, lines 258-460"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the preface, lines 81-254, and the opening, lines 258-460"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "a stated reason for composing the annals: the preface, lines 81-254, and the opening, lines 258-460"
+  },
+  {
+   "field": "place",
+   "looked_in": "a stated place of composition: the preface, lines 81-254"
+  },
+  {
+   "field": "date",
+   "looked_in": "when the annals were composed (as distinct from the years covered): the preface, lines 81-254"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The patriarch of Alexandria's poison ordeal and the tsar's reply",
+   "ref": "1558 (year 7066)",
+   "lines": [
+    461,
+    728
+   ],
+   "anchor": {
+    "line": 465,
+    "words": "Богъ чюдодЪйство ° великое показалъ"
+   },
+   "speaker": "The chronicler; a letter of Patriarch Joakim with Sinai's archbishop; Tsar Ivan's reply",
+   "questions": [
+    "C13.S3",
+    "C11.S1"
+   ],
+   "establishes": "Tells how the patriarch drank poison unharmed after Jews challenged the Christian faith, and records his letter seeking help and the tsar's gifts for him and Sinai.",
+   "limit": "A miracle report told as fact, hostile to Jews. It shows what was received at Moscow, not what happened in Alexandria. The editors corrected the text here."
+  },
+  {
+   "id": "p2",
+   "label": "Thanksgiving in Polotsk cathedral after the capture",
+   "ref": "February 1563",
+   "lines": [
+    3425,
+    3481
+   ],
+   "anchor": {
+    "line": 3445,
+    "words": "что не въ конецъ безбожешт Лютот1е"
+   },
+   "speaker": "The chronicler, reporting the tsar, Bishop Varlaam and the Polotsk clergy",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "The tsar enters behind icons and crosses, gives thanks with tears that godless Lutherans had not wholly ruined the churches, and clergy thank God for deliverance.",
+   "limit": "A victor's court account of a conquest. The charges against Lutherans are its own side's; no Lutheran voice is heard here."
+  },
+  {
+   "id": "p3",
+   "label": "Triumphal return and a new archbishop for Polotsk",
+   "ref": "March-April 1563",
+   "lines": [
+    3759,
+    3822
+   ],
+   "anchor": {
+    "line": 3815,
+    "words": "по совфту отца своево и `богомолца Макар!я"
+   },
+   "speaker": "The chronicler",
+   "questions": [
+    "C6.S1",
+    "C6.S7"
+   ],
+   "establishes": "Metropolitan and clergy praise the tsar for cleansing churches. With their counsel the tsar makes Polotsk an archbishopric and urges a retired bishop, Trifon, to take it.",
+   "limit": "One appointment as the court chronicle tells it. It shows how ruler and metropolitan are described acting together, not a general rule."
+  },
+  {
+   "id": "p4",
+   "label": "Metropolitan Macarius's testament",
+   "ref": "31 December 1563 (year 7072)",
+   "lines": [
+    4261,
+    4415
+   ],
+   "anchor": {
+    "line": 4268,
+    "words": "СЕЙ ЖЕ СПИСОКЪ ПОВЕЛВ НА ПОГРЕБЕНТИ СВОЕМЪ"
+   },
+   "speaker": "Metropolitan Macarius, first person, quoted by the chronicler",
+   "questions": [
+    "C6.S4",
+    "C6.S8",
+    "C12.S5"
+   ],
+   "establishes": "He confesses the apostolic faith and succession, recalls often wishing to retire, asks and gives forgiveness to all ranks, and commends church people to the tsar.",
+   "limit": "A formal farewell ordered read at his funeral, given inside a court chronicle. It is one hierarch's self-presentation."
+  },
+  {
+   "id": "p5",
+   "label": "The white cowl decree and the making of Metropolitan Afanasii",
+   "ref": "February-March 1564",
+   "lines": [
+    4460,
+    4658
+   ],
+   "anchor": {
+    "line": 4539,
+    "words": "уложили есмя и укрфпили, что отъ сего"
+   },
+   "speaker": "The chronicler; a decree in the tsar's name; speeches by tsar and metropolitan",
+   "questions": [
+    "C6.S1",
+    "C6.S7"
+   ],
+   "establishes": "Tsar and bishops grant the metropolitan a white cowl and red seals; then they choose Afanasii, once the tsar's confessor, and the tsar hands him the staff.",
+   "limit": "Official ceremony as the court records it. It shows the forms of choosing and installing, not any debate behind them."
+  },
+  {
+   "id": "p6",
+   "label": "Clergy and people beg the tsar to return; the oprichnina",
+   "ref": "December 1564 to January 1565",
+   "lines": [
+    5239,
+    5440
+   ],
+   "anchor": {
+    "line": 5382,
+    "words": "учинити ему на своемъ государьствВ себф опришнину"
+   },
+   "speaker": "The chronicler, reporting the tsar's messages and the petitions",
+   "questions": [
+    "C9.S6",
+    "C6.S8"
+   ],
+   "establishes": "The tsar leaves, accusing boyars and clergy of shielding wrongdoers. Bishops intercede; he returns on condition of a free hand to punish and a separate domain.",
+   "limit": "The court's version of a political crisis. The accusations are the tsar's; the chronicle gives no answer from those accused."
+  },
+  {
+   "id": "p7",
+   "label": "Abbot Filipp of Solovki made metropolitan",
+   "ref": "July 1566",
+   "lines": [
+    5875,
+    5894
+   ],
+   "anchor": {
+    "line": 5883,
+    "words": "Соловецкой Филипъ Колычовъ"
+   },
+   "speaker": "The chronicler",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Tsar, his son and the bishops choose abbot Filipp; he is brought to the metropolitan's court and installed the next day, noting that an ailing, absent bishop agreed.",
+   "limit": "A bare record of election and installation. It says nothing in these lines about what followed."
+  },
+  {
+   "id": "p8",
+   "label": "Plague in the western towns",
+   "ref": "August 1566 to spring 1567",
+   "lines": [
+    5911,
+    5946
+   ],
+   "anchor": {
+    "line": 5914,
+    "words": "вымерли °и не было кому и мертвыхъ погребати"
+   },
+   "speaker": "The chronicler",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "Plague strikes Novgorod, Polotsk, Smolensk and other towns; in places priests die, none can bury the dead and churches go without services.",
+   "limit": "Brief annal notices with guards and dates, not personal testimony. The scan is rough; check names and figures."
+  }
+ ]
+}

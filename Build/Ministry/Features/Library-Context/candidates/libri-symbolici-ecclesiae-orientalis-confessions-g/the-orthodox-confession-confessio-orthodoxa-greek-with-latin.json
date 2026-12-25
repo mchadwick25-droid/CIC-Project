@@ -17,7 +17,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Patriarch Nectarius writes that Peter Mogila, Metropolitan of Kyiv, with his bishops and learned clergy, agreed to set out their faith in writing and submit it to Constantinople.",
+   "statement": "Patriarch Nectarius writes that Peter Mogila, Metropolitan of Kyiv, with three bishops and learned men of his province, agreed to set out their faith in writing and submit it to Constantinople.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -30,6 +30,10 @@
      "words": "interposita mora, opus ur"
     },
     {
+     "line": 9102,
+     "words": "illos, tribus. Episcopis suis"
+    },
+    {
      "line": 9110,
      "words": "suae expositione scripto ca"
     }
@@ -38,13 +42,21 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Kimmel reports that Isaiah Trophimovich Kozlovsky is said to have written the first draft, which Mogila read repeatedly, cutting and adding.",
+   "statement": "Kimmel says Mogila called a provincial synod in his city in 1640. There he reread a draft, said to be by Isaiah Trophimovich Kozlovsky, cutting and adding.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
+     "line": 2790,
+     "words": "Convocavit igitur anno"
+    },
+    {
      "line": 2821,
      "words": "mus auctor fuisse fertur"
+    },
+    {
+     "line": 2823,
+     "words": "lterum ac saepius legit"
     }
    ]
   },
@@ -87,6 +99,14 @@
     {
      "line": 9874,
      "words": "Macarius, Dei misericordia"
+    },
+    {
+     "line": 9792,
+     "words": "Ioannicius , Dei misericordia"
+    },
+    {
+     "line": 9886,
+     "words": "Dei misericordia Pa"
     }
    ]
   },
@@ -187,6 +207,10 @@
      "words": "Smitbius, qui in Miscellan"
     },
     {
+     "line": 3017,
+     "words": "alii asperius judica"
+    },
+    {
      "line": 3040,
      "words": "netiis typis exscriberetur. Et ipsius catechismi"
     },
@@ -220,9 +244,9 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "Nectarius says Russians had long had it in print in their own tongue, while Greeks had read only a few manuscripts until Panagiota paid to publish it in Greek and Latin.",
+   "statement": "Nectarius says Russians long had it in print while Greeks read a few manuscripts, until Panagiota paid to print it. Kimmel cites Arnauld's report that the Dutch States bore the cost.",
    "basis": "text",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 9435,
@@ -235,6 +259,10 @@
     {
      "line": 9529,
      "words": "sua impensa, quanquam"
+    },
+    {
+     "line": 3258,
+     "words": "misisse illum quidem in Belgiam pecunias"
     }
    ]
   },
@@ -287,11 +315,15 @@
   },
   {
    "id": "c16",
-   "field": "uncertainty",
-   "statement": "Kimmel says we do not know how much the envoys in Moldavia changed the draft they were given to judge.",
+   "field": "place",
+   "statement": "Kimmel says the work was begun in Kyiv and corrected in Moldavia. How much the envoys there changed the draft, he adds, we do not know.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 2889,
+     "words": "ita nt opus Kio"
+    },
     {
      "line": 2919,
      "words": "Quantum vero legati illi in breviario"
@@ -299,19 +331,14 @@
    ]
   }
  ],
- "gaps": [
-  {
-   "field": "place",
-   "looked_in": "a place of composition beyond Mogila's metropolitan see and Moldavia: Nectarius's letter, lines 8871-9646, and Kimmel's prolegomena, lines 2760-3300"
-  }
- ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
    "label": "Faith and works, Scripture and tradition",
    "ref": "Part I, qq. 1-4",
    "lines": [
-    10046,
+    10006,
     10465
    ],
    "anchor": {
@@ -332,7 +359,7 @@
    "label": "Free will after the fall",
    "ref": "Part I, q. 27",
    "lines": [
-    13933,
+    13888,
     14068
    ],
    "anchor": {
@@ -343,12 +370,12 @@
    "questions": [
     "C4.S3"
    ],
-   "establishes": "Reason was corrupted by the fall and the will damaged, yet it remains in each person's power to be good or evil, with grace helping and restraining without compelling.",
+   "establishes": "The fall corrupted reason and hurt the will, which now leans to evil in some and good in others. Yet each person can choose good or evil; grace helps and restrains without compelling.",
    "limit": "One formal answer, citing Basil; the Latin column is read here."
   },
   {
    "id": "p3",
-   "label": "The dead, their prayers and purgatory",
+   "label": "The dead, prayers for them, and purgatory",
    "ref": "Part I, qq. 63-68",
    "lines": [
     18390,
@@ -371,8 +398,8 @@
    "label": "The Spirit proceeds from the Father alone",
    "ref": "Part I, q. 71",
    "lines": [
-    19439,
-    19662
+    19391,
+    19660
    ],
    "anchor": {
     "line": 19444,
@@ -422,7 +449,8 @@
     "C7.S2"
    ],
    "establishes": "A lawfully ordained priest invokes the Spirit; bread and wine change in substance into Christ's body and blood. All receive both kinds; it is offered for living and dead.",
-   "limit": "Rules and doctrine for the rite, not a description of any particular congregation's practice."
+   "limit": "Rules and doctrine for the rite, not a description of any particular congregation's practice.",
+   "read_with": "Kimmel's prolegomena, lines 3056-3067: he thinks the authors used the word 'transubstantiation' only because of the quarrel over Cyril Lucaris."
   },
   {
    "id": "p7",
@@ -442,7 +470,7 @@
     "C7.S7"
    ],
    "establishes": "Saints are asked to intercede as God's friends, not invoked as gods; the worship due to God alone is not given them.",
-   "limit": "The Confession's defence of the practice; it answers an implied objection."
+   "limit": "The Confession's defence of the practice, answering an objection that saints cannot hear prayers. It is teaching, not a report of how people prayed."
   },
   {
    "id": "p8",

@@ -289,6 +289,65 @@
      "words": "жественный Тоаннъ Дамаскинъ, который говоритъ: Еллины"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "Subjects treated include monks' property, lending to the poor at interest, neglect of the poor, and belief that the stars rule human choices.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2705,
+     "words": "чтобы многостяжане было полезно для посвятившихъ себя"
+    },
+    {
+     "line": 2857,
+     "words": "нами, обременяя ихъ большими процентами"
+    },
+    {
+     "line": 1663,
+     "words": "раждаются въ насъ страсти"
+    },
+    {
+     "line": 1887,
+     "words": "лемъ вмяюя звЪздъ."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "In letters to Macarius and Daniil, Maxim protests against his condemnation. He says he was judged a blasphemer over slips in a translation, and denies any heresy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10333,
+     "words": "и вредителя священныхъ писавйй осудили меня за однЪ"
+    },
+    {
+     "line": 10176,
+     "words": "что я не знаю за собою никакой"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "When Maxim was allowed communion again is disputed. The translator's note says the 1909 Life wrongly credits Metropolitan Joasaph, before Macarius; Maxim tells Macarius he is still refused it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10185,
+     "words": "Въ жити Преп. Максима, изд. 1909 г., ошибочно"
+    },
+    {
+     "line": 10172,
+     "words": "причин, вотъ уже въ течен!е семнадцати лЪть"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -304,7 +363,7 @@
    "ref": "Dispute of the lover of possessions and the non-possessor",
    "lines": [
     2688,
-    2853
+    2863
    ],
    "anchor": {
     "line": 2705,
@@ -335,7 +394,7 @@
     "C10.S4",
     "C10.S6"
    ],
-   "establishes": "The monk says \"we\" lend to poor villagers at heavy interest, seize their goods and drive families off; he says loans should be free and Christ will judge by mercy.",
+   "establishes": "The monk says \"we\" lend to poor villagers at heavy interest, seize their goods and drive out or enslave those who cannot pay; loans should be free of interest, and Christ will judge by mercy.",
    "limit": "One side of a polemical dialogue: a charge from within monastic life, not a survey of monasteries."
   },
   {
@@ -344,7 +403,7 @@
    "ref": "Discourse on the Tver fire of 1537",
    "lines": [
     7328,
-    7560
+    7609
    ],
    "anchor": {
     "line": 7371,
@@ -357,7 +416,7 @@
     "C10.S6"
    ],
    "establishes": "Bells, singing and rich icons please God if honestly earned, but anger him when bought by extortion while the poor starve; the poor's share goes on feasts and vestments.",
-   "limit": "A preacher's composed speech, reading a fire as God's anger. It is not a revelation report or proof of what particular people did."
+   "limit": "A preacher's composed speech, reading a fire as God's anger. It is not a report of a revelation or proof of what particular people did."
   },
   {
    "id": "p4",
@@ -365,13 +424,13 @@
    "ref": "Dialogue of soul and mind",
    "lines": [
     1855,
-    2040
+    2042
    ],
    "anchor": {
     "line": 1887,
     "words": "лемъ вмяюя звЪздъ. Отъ. многихъ случалось слышать,"
    },
-   "speaker": "The speaker answering the soul in Maxim's dialogue",
+   "speaker": "The mind, answering the soul in Maxim's dialogue",
    "questions": [
     "C4.S3"
    ],

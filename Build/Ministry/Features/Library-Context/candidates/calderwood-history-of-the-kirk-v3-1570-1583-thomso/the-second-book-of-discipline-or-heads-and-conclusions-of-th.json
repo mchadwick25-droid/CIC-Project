@@ -207,6 +207,72 @@
      "words": "for they denyed that there was anie"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "It names four lasting offices (pastor, doctor, elder, deacon) and holds that church power is distinct from civil power and has no earthly head, only Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24850,
+     "words": "There  are  foure  ordinarie  functiones"
+    },
+    {
+     "line": 24725,
+     "words": "bot  onlie  Christ,  the  onlie  spirituall  King"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Agreement was not complete at first. A 1578 minute says most brethren approved the heads but some found difficulty over deacons; when objections were next invited, none was offered.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18787,
+     "words": "by  the  most  part  of  the  brethrein"
+    },
+    {
+     "line": 18795,
+     "words": "none  offered  to  propone  anie  argument"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Calderwood, whose history preserves this copy, is no neutral witness: he writes that 'we' detest and abhor government by bishops.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23505,
+     "words": "we  professe  we  detest  and  abhorre"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Another copy is held in Peterkin's 1839 edition of the Assembly's acts, under the title Heads and Conclusions of the Policy of the Kirk. Its opening pages are badly garbled in the scan.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28237,
+     "words": "HEADIS AND CONCLUSIONIS",
+     "file": "kirk-of-scotland_booke-of-the-universall-kirk-1560-1602_peterkin1839.txt"
+    },
+    {
+     "line": 28201,
+     "words": "The kirk of God",
+     "file": "kirk-of-scotland_booke-of-the-universall-kirk-1560-1602_peterkin1839.txt"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -247,7 +313,7 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "Pastors, doctors, elders and deacons rule with equal power; a lawful calling joins election by the eldership with the congregation's consent, then ordination by fasting, prayer and laying on of hands.",
+   "establishes": "Church rulers share equal power, each according to his function. The lasting offices are pastor, doctor, elder and deacon. Admission needs election by the eldership, the congregation's consent, and ordination with laying on of hands.",
    "limit": "The ideal order as the authors held it; practice under patronage and bishops differed, which the book itself protests."
   },
   {
@@ -287,7 +353,7 @@
     "C10.S2",
     "C10.S6"
    ],
-   "establishes": "Deacons are to collect and distribute church goods under the elderships; taking them for private use is called sacrilege; the old fourfold division gives shares to ministers, officers, the poor and upkeep.",
+   "establishes": "Deacons collect and distribute church goods as the elderships direct. Taking them unlawfully for private use is sacrilege. The old fourfold division supports the pastor, other clergy, the poor and strangers, and upkeep.",
    "limit": "Appeals to canons and apostolic practice as the authors understood them; not a record of how money was actually spent."
   },
   {
@@ -347,7 +413,7 @@
     "C6.S1",
     "C10.S6"
    ],
-   "establishes": "Parishes should have their own pastors; none should be forced on a congregation without lawful election and the people's assent, so patronage should go; rents are to be divided in four and accounted yearly.",
+   "establishes": "No pastor should hold more than one charge, though parishes may be joined. None should be forced on a congregation, so patronage over parish posts should go. Rents are divided in four, with yearly accounts.",
    "limit": "Reforms requested, not yet won; the text names what the authors wanted changed."
   },
   {

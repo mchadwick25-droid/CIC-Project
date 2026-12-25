@@ -1,0 +1,452 @@
+{
+ "schema_version": 1,
+ "work_key": "calvinistic-methodists-wales-history-constitution/constitution-and-church-government-rules-of-discipline-first",
+ "file": "calvinistic-methodists-wales_history-constitution-rules-confession_1834.txt",
+ "title": "Constitution, church government and rules of discipline of the Welsh Calvinistic Methodists",
+ "row_ids": [
+  "calvinistic-methodists-wales_history-constitution-rules-confession_1834--constitution-and-church-government-rules-of-discipline-first"
+ ],
+ "work_lines": [
+  1482,
+  2413
+ ],
+ "in_brief": "The Welsh Calvinistic Methodists set out how their societies, monthly meetings and associations are governed, and what members must believe and do. The introduction says the rules were first published in 1801, but not every word here can be that old. This is an English version from a book of 1834.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page says the book was drawn up by the Calvinistic Methodists' own associated ministers. The introduction calls it the joint labour of several ministers of South and North Wales.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40,
+     "words": "DRAWN  UP  BY  THEIR  OWN  ASSOCIATED  MINISTERS."
+    },
+    {
+     "line": 96,
+     "words": "joint  labour  of  several  of  the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The introduction, dated London, January 1827, says the Rules of Discipline were first published in 1801. The held copy is the second edition of 1834.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 77,
+     "words": "In  the  year  1801,  its  Rules  of  Discipline  were  first"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1834"
+    },
+    {
+     "line": 109,
+     "words": "January,    1827."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The introduction says the denomination had published nothing about itself before. The 1801 rules set out its church government and how members were to behave.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68,
+     "words": "without  having  published  any  Treatise"
+    },
+    {
+     "line": 79,
+     "words": "Church  Government,  and  laying  down  the  Rules  by"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The first part is a constitution for three levels of meeting: private societies, monthly meetings and quarterly associations. The second is a numbered list of rules for members.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1493,
+     "words": "I. — Private  Societies."
+    },
+    {
+     "line": 1831,
+     "words": "For  the  purpose  of  securing  order"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The rules say they are given to the members. No one could be received into a private society who would not consent to them and try to live by them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1833,
+     "words": "Rules  (brief  and  clear,)  should  be  given  to  our"
+    },
+    {
+     "line": 1837,
+     "words": "we  cannot  receive  any"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "This is an English version. The introduction calls its pages a free translation of work done in Welsh by ministers of South and North Wales.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98,
+     "words": "Welsh  language,  by  the  joint  labour"
+    },
+    {
+     "line": 100,
+     "words": "ing pages  are  a  free  translation"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "The person who saw the English book through the press added explanatory notes, gathered in an appendix and marked by capital letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102,
+     "words": "rection of  the  press,  has  taken  the  liberty  of  appending"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is the connexion describing its own order. It takes Scripture as its unerring guide and says what members ought to do.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1837,
+     "words": "we  take  as  our  unerring  guide"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "These are norms. They show what was required of members and officers, not how far people kept them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1834,
+     "words": "by  which  we  wish  and  expect  them  to  regulate"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The constitution provides for approving men chosen to give baptism and the Lord's Supper. The book tells of preachers first ordained for this in 1811, so this wording may be later than the 1801 rules.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1782,
+     "words": "chosen  to  administer  the  ordinances  of  Baptism"
+    },
+    {
+     "line": 1095,
+     "words": "certain  numberof  the  preachers  should  be  chosen"
+    },
+    {
+     "line": 1097,
+     "words": "1811,  eight  were  therefore  ordained"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The fourth rule forbids opinions contrary to the fundamental principles of Christianity and refers members to the Confession of Faith, which this book prints after the rules.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1863,
+     "words": "IV.  That  they  hold  no  opinions  or  tenets  contrary"
+    },
+    {
+     "line": 1868,
+     "words": "the  Confession  of  Faith"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held file is an uncorrected machine scan. Some words are garbled and footnotes break into the rules, so check exact wording and Bible references against the page.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "no OCR error corrected"
+    },
+    {
+     "line": 1936,
+     "words": "IX.  That  they  worship  the  Lord  in  their  families"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The introduction says no confession of faith was yet drawn up in 1801, yet the fourth rule points to one. So the rules printed here are not in every word those of 1801.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 81,
+     "words": "neither  a  Code  of  Doctrinal  Articles"
+    },
+    {
+     "line": 1868,
+     "words": "the  Confession  of  Faith"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "The introduction says associations at Aberystwyth and Bala agreed in 1823 to supply by print what was still lacking, above all a statement of doctrine, with a short history before it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 87,
+     "words": "Associations  of  Aberystwith"
+    },
+    {
+     "line": 93,
+     "words": "preceded  by  a  brief  sketch  of  its  early  History"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "place",
+   "statement": "The constitution covers one body in Wales and England. A footnote names societies in London, Liverpool, Manchester, Bristol, Chester and Shrewsbury that worship in Welsh.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1489,
+     "words": "The  Welsh  Calvinistic  Methodists  are,  through  Wales"
+    },
+    {
+     "line": 1512,
+     "words": "There  are  several  Societies  in  England  belonging"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "An English printing of the same book, dated 1827, is also held. It carries the same constitution and rules, and can help where this scan is garbled.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2057,
+     "words": "the purpose of securing order (G) and method",
+     "file": "calvinistic-methodists-wales_history-constitution-rules-and-confession-of-faith_hughes1827.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a date for the constitution's own wording: introduction, lines 62-106; constitution, lines 1482-1826; contents, lines 4930-4945"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The private society and how it takes in leaders and preachers",
+   "ref": "Constitution, I",
+   "lines": [
+    1482,
+    1594
+   ],
+   "anchor": {
+    "line": 1510,
+    "words": "2.  Every  such  Society  is  to  be  under  the"
+   },
+   "speaker": "The connexion's constitution",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Members and their children meet privately each week under two or more leaders, chosen by the whole society and approved by the county's Monthly Meeting; would-be preachers are examined, then admitted on trial.",
+   "limit": "The connexion's own rule for its societies, as printed in this edition; not a report of any one society.",
+   "read_with": "Appendix note H, lines 4906-4918, on children in the private society"
+  },
+  {
+   "id": "p2",
+   "label": "Monthly meetings and quarterly associations",
+   "ref": "Constitution, II and III",
+   "lines": [
+    1596,
+    1824
+   ],
+   "anchor": {
+    "line": 1714,
+    "words": "be  supposed  present  through  its  Representatives"
+   },
+   "speaker": "The connexion's constitution",
+   "questions": [
+    "C6.S3",
+    "C6.S1"
+   ],
+   "establishes": "Preachers and leaders make up the higher meetings; the association decides for the whole body; sharply disputed points wait for wide agreement or are dropped; societies may not leave to become independent churches.",
+   "limit": "A statement of how government should work. Only office holders are members of these meetings."
+  },
+  {
+   "id": "p3",
+   "label": "What is asked of someone joining",
+   "ref": "Rules of Discipline, I to VI",
+   "lines": [
+    1827,
+    1887
+   ],
+   "anchor": {
+    "line": 1842,
+    "words": "I.  That  they  be  in  some  degree  convinced  of  sin,"
+   },
+   "speaker": "The connexion, speaking as 'we'",
+   "questions": [
+    "C7.S1",
+    "C12.S1"
+   ],
+   "establishes": "Members are to show some conviction of sin and need of Christ, attend the means of grace, avoid disputing, and give up card playing, plays, dances and drunkenness.",
+   "limit": "A standard for members of one Welsh connexion; it does not show how strictly it was applied."
+  },
+  {
+   "id": "p4",
+   "label": "Marriage, promises, family worship and the Sabbath",
+   "ref": "Rules of Discipline, VII to X",
+   "lines": [
+    1889,
+    1974
+   ],
+   "anchor": {
+    "line": 1942,
+    "words": "X.  That  they  and  their  families  keep  holy  the"
+   },
+   "speaker": "The connexion's rules, with footnotes",
+   "questions": [
+    "C8.S4",
+    "C8.S7",
+    "C7.S6"
+   ],
+   "establishes": "No marriage with unbelievers, a word the footnote stretches to many called Christians; promises kept; family worship at least twice daily; children brought up in the Lord; the Sabbath kept from trade and recreation.",
+   "limit": "Rules for members' households. The scan garbles some words, including 'twice a day'."
+  },
+  {
+   "id": "p5",
+   "label": "Trade, government, money and debt",
+   "ref": "Rules of Discipline, XIV to XXI",
+   "lines": [
+    2019,
+    2154
+   ],
+   "anchor": {
+    "line": 2032,
+    "words": "XV.  That  they  do  not  trade  or  deal  in  smuggled"
+   },
+   "speaker": "The connexion's rules, with footnotes",
+   "questions": [
+    "C10.S7",
+    "C10.S5",
+    "C9.S3"
+   ],
+   "establishes": "Fair dealing, no smuggled goods, honour to king and magistrates, no oppression (the footnote includes some interest), disputes taken to the church, and limits on debt and business failure.",
+   "limit": "Rules and their footnotes, not evidence of members' practice. The loyalty rule speaks of the government under which the writers lived."
+  },
+  {
+   "id": "p6",
+   "label": "Witchcraft, wrecks, work, household duties and giving",
+   "ref": "Rules of Discipline, XXII to XXVII",
+   "lines": [
+    2155,
+    2267
+   ],
+   "anchor": {
+    "line": 2161,
+    "words": "XXIII.  That  those  whose  habitations  may  be"
+   },
+   "speaker": "The connexion's rules",
+   "questions": [
+    "C13.S6",
+    "C8.S2",
+    "C10.S2"
+   ],
+   "establishes": "No witchcraft or fortune-tellers; coastal members must save lives and goods from wrecks; idleness and unforgiveness bar membership; husbands are to love, wives to obey; all give as prospered.",
+   "limit": "Duties as prescribed. The household list is largely a chain of Bible references."
+  },
+  {
+   "id": "p7",
+   "label": "Admission, accusation, reproof and return",
+   "ref": "Rules of Discipline, XXVIII to XXXI",
+   "lines": [
+    2269,
+    2330
+   ],
+   "anchor": {
+    "line": 2307,
+    "words": "XXX.  That, if  any  Member  see  a  brother  guilty  of"
+   },
+   "speaker": "The connexion's rules",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Applicants are examined; accusations are judged on evidence with a view to restoring; reproof goes from one, to a few, to the church; the expelled return on proof of repentance.",
+   "limit": "The prescribed procedure; no actual case is told here."
+  },
+  {
+   "id": "p8",
+   "label": "How a society meeting runs, who may lead, and disputes",
+   "ref": "Rules of Discipline, XXXII to XXXIV",
+   "lines": [
+    2332,
+    2413
+   ],
+   "anchor": {
+    "line": 2336,
+    "words": "ber capable  of  it,  in  the  first  place,  read  a  chapter"
+   },
+   "speaker": "The connexion's rules",
+   "questions": [
+    "C7.S4",
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "A meeting has Bible reading, a hymn, prayer and free talk about members' souls, for about two hours; leaders need grace as well as gifts; disputes a society cannot settle rise to higher meetings.",
+   "limit": "The intended order of a meeting, not a description of a particular one."
+  }
+ ]
+}

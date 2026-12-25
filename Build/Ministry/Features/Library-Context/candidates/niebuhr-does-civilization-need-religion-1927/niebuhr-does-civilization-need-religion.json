@@ -7,7 +7,7 @@
   "niebuhr_does-civilization-need-religion_1927--niebuhr-does-civilization-need-religion"
  ],
  "work_lines": [
-  61,
+  57,
   8068
  ],
  "in_brief": "Niebuhr's 1927 study asks whether religion can still serve a modern industrial civilization. He argues it can defend human personality, but must face its compromises with class, race and nation and recover ethical seriousness through detachment.",
@@ -84,7 +84,7 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "He writes as a critic within Christian concern: religion can champion personality, yet Protestant Christianity has become morally weak and tied to particular class interests.",
+   "statement": "He writes as a critic with twelve years in a Christian pastorate: religion champions personality, yet Protestant Christianity is now morally weak and sanctifies one class's interests.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -95,6 +95,14 @@
     {
      "line": 7390,
      "words": "moral impotence of Protestant Christianity"
+    },
+    {
+     "line": 118,
+     "words": "WHO FOR TWELVE YEARS HAS SHARED"
+    },
+    {
+     "line": 7397,
+     "words": "sanctification of the peculiar interests"
     }
    ]
   },
@@ -182,12 +190,12 @@
   {
    "id": "c12",
    "field": "perspective",
-   "statement": "He holds that religion must make some compromise with its civilization, but then tends to defend the result as holy, including class interest, racial pride and nationalism.",
+   "statement": "He holds that the needed tension between religion and its civilization always ends in some compromise, which religion then defends as holy, lending its sanction to racial pride and nationalism.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 2453,
+     "line": 2454,
      "words": "Religion can be healthy and vital only if a"
     },
     {
@@ -218,6 +226,27 @@
     {
      "line": 7643,
      "words": "The new asceticism must, in short,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He argues that ethical religion needs a dualism keeping God distinct from the world. He grants this leaves metaphysical loose ends and answers the objection that it robs God of omnipotence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6554,
+     "words": "The only fruitful alternative to a monism"
+    },
+    {
+     "line": 7196,
+     "words": "it is better to leave the metaphysical"
+    },
+    {
+     "line": 7220,
+     "words": "It robs God of omnipotence"
     }
    ]
   }
@@ -274,8 +303,8 @@
    "label": "Religion sanctifying race and nation",
    "ref": "Chapter IV",
    "lines": [
-    2453,
-    2548
+    2454,
+    2550
    ],
    "anchor": {
     "line": 2491,
@@ -285,7 +314,7 @@
    "questions": [
     "C9.S6"
    ],
-   "establishes": "He says religion entering compromises then defends them as holy, instancing Russian orthodoxy, the medieval church, northern racial pride, the Ku Klux Klan and Ulster.",
+   "establishes": "He says religion entering compromises then defends them as holy, instancing Russia under the czars, the medieval church, northern racial pride, the Ku Klux Klan, Ulster and monarchist Germany.",
    "limit": "Examples briefly asserted to support an argument; each needs its own evidence."
   },
   {
@@ -293,7 +322,7 @@
    "label": "What medieval Catholicism and Protestantism each compromised",
    "ref": "Chapter V",
    "lines": [
-    2846,
+    2827,
     3110
    ],
    "anchor": {
@@ -303,15 +332,15 @@
    "speaker": "Niebuhr",
    "questions": [],
    "establishes": "He judges the medieval church lax with individual appetites but demanding on family, trade and nations, and shrewder than Protestantism about compromise. He defends monasticism from the charge of selfish flight, while faulting its withdrawal.",
-   "limit": "A Protestant writer's interpretation of the Middle Ages, not a source on medieval practice."
+   "limit": "A modern critic's interpretation of the Middle Ages, not a source on medieval practice."
   },
   {
    "id": "p5",
    "label": "Calvinism, Lutheranism and the kingdom of God",
    "ref": "Chapter V",
    "lines": [
-    3820,
-    3940
+    3823,
+    3950
    ],
    "anchor": {
     "line": 3882,
@@ -327,8 +356,8 @@
    "label": "Love of enemies against group pride",
    "ref": "Chapter III",
    "lines": [
-    1928,
-    2018
+    1938,
+    2014
    ],
    "anchor": {
     "line": 1968,

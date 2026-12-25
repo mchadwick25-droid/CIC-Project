@@ -1,0 +1,389 @@
+{
+ "schema_version": 1,
+ "work_key": "ethiopian-synaxarium-book-of-saints-ethiopian-chur/the-ethiopic-synaxarium-volume-ii-takhshash-ter-yakatit-engl",
+ "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v2-takhshash-yakatit_budge1928.txt",
+ "title": "The Ethiopian Church's Book of the Saints, volume two (Takhshash to Yakatit), translated by Budge",
+ "row_ids": [
+  "ethiopian-synaxarium_book-of-saints-ethiopian-church-v2-takhshash-yakatit_budge1928--ethiopic-synaxarium-takhshash-ter-yakatit-english-2",
+  "ethiopian-synaxarium_book-of-saints-ethiopian-church-v2-takhshash-yakatit_budge1928--ethiopic-synaxarium-takhshash-ter-yakatit-english"
+ ],
+ "work_lines": [
+  54,
+  16880
+ ],
+ "in_brief": "Daily readings on saints, martyrs and feasts for December to early March, in Budge's 1928 English translation from Ethiopic. One entry sets out fasting and night prayer over water before Epiphany. Budge's introduction, in volume one, says the book grew from an Egyptian original and warns that it contains historical mistakes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Volume two of a book of saints: entries for each day of Takhshash, Ter and Yakatit (December 7 to March 6) commemorating saints, martyrs and sacred events.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 116,
+     "words": "(December 7—March 6)"
+    },
+    {
+     "line": 7649,
+     "words": "On this day our Lord Christ came into the place"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "Budge's English translation, printed at Cambridge in 1928, was made from the British Museum manuscripts Oriental 660 and 661.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "made from the manuscripts Oriental"
+    },
+    {
+     "line": 122,
+     "words": "AT THE UNIVERSITY PRESS"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The first volume's opening credits the compiling of the work to Michael, bishop of Athribis and Malig, John, bishop of Burles, and other fathers.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6477,
+     "words": "honourable father Abba MICHAEL, Bishop of the city of",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The compiling date is disputed. Manuscripts give 1187, 1247 or 1267 (perhaps a slip for 1247); other writers place Michael, a named compiler, about 1425. Budge thinks the earlier, twelfth-century date probably more correct.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6489,
+     "words": "The compilation of this Book took place in the nine",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    },
+    {
+     "line": 513,
+     "words": "The Paris Codex says that it was made in the 903rd",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    },
+    {
+     "line": 525,
+     "words": "In the Oxford Codex the date given is the 983rd year",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    },
+    {
+     "line": 531,
+     "words": "lived about the 1141st year of the Era of the Martyrs",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    },
+    {
+     "line": 535,
+     "words": "date is probably the more correct",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Budge says the accounts were translated into Ethiopic from Arabic, the Arabic from Coptic lives of saints, and those from Greek and sometimes Syriac originals.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 401,
+     "words": "These histories and narratives were",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Budge says the oldest form simply translated the Egyptian Jacobite Synaxarium from Arabic; scribes then added saints venerated in Ethiopia, and later verse Salutations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 693,
+     "words": "In its oldest form the MASHAFA SENKESAR was simply a",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Budge says some great monasteries' churches held copies, and a section was ordered read daily to the monastic clergy or to lay congregations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 550,
+     "words": "in some of the great monasteries possessed copies",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The entries are arranged by date, and the readings suit the day, such as the fast ordered for the day before the feast of Christ's baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8594,
+     "words": "Our learned fathers of the Church who were before us"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The entry before Epiphany speaks for a church following the Egyptian churches' rule, and says the Melchites' practice goes against the Apostles' canon and the fathers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8616,
+     "words": "in the churches of the Egyptians"
+    },
+    {
+     "line": 8653,
+     "words": "transgress the command of the holy fathers"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Budge warns that some historical statements are wrong, facts distorted, religious opponents misrepresented, martyrs' sufferings and numbers exaggerated, and miracles made to outdo those in the Bible.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 336,
+     "words": "Some of the historical statements made in it are incorrect",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The held text is English. Budge says he translated as literally as possible from the Ethiopic, needing paraphrase in only a few passages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 320,
+     "words": "has been made as literal as possible",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Gregory the theologian receives only a single sentence in his Ter entry, so it shows that he was remembered, and little about him.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12779,
+     "words": "And on this day also died GREGORY the theologian"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The entry for Abba Salama, called the light of Ethiopia, sends readers to the twenty-seventh of Hamle for the story of his strife.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4683,
+     "words": "On this day is commemorated Abba saLamA"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Budge says the compilers aimed chiefly to teach Orthodox faith as the Jacobite Church held it: Christ of one Nature, with the teachings of Nestorius and Arius condemned.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 628,
+     "words": "The principal object of the compilers",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    },
+    {
+     "line": 633,
+     "words": "the doctrine of the Two Natures",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "When the book was put into Ethiopic is a separate question. Budge reports Littmann: first mentioned in 1495, translated in the fifteenth century. Budge thinks earlier Ethiopic copies possible, though none survive.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1091,
+     "words": "first mentioned in the year 1495",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    },
+    {
+     "line": 1087,
+     "words": "that copies in Ethiopic may have been in use in Ethiopia in",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "Budge left most of the verse Salutations untranslated, because he found little in them that the lives do not already give. His manuscript belongs to the Second Recension of the book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 738,
+     "words": "I decided that it was unnecessary to add translations of them",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    },
+    {
+     "line": 318,
+     "words": "examples of the Second Recension",
+     "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "volume two's title pages and contents, lines 54-1134, and volume one's introduction, lines 385-800"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Circumcision, the Sabbath and the first day",
+   "ref": "Ter 6, Circumcision of Christ",
+   "lines": [
+    7649,
+    7745
+   ],
+   "anchor": {
+    "line": 7663,
+    "words": "the eating of unleavened bread"
+   },
+   "speaker": "The Synaxarium's narrator, with the Child and the circumciser speaking",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "States that Christ fulfilled the Law of Moses and ordained in its place baptism, unleavened bread, his Body and Blood, and the first day of the week, the Jewish Sabbath being abrogated.",
+   "limit": "A feast reading that goes on into miracle narrative about the infant. Volume one's entry on Eustathius praises the honouring of Sabbaths, so this is not the book's only word on the subject."
+  },
+  {
+   "id": "p2",
+   "label": "Fasting and night baptism before Epiphany",
+   "ref": "Ter 10",
+   "lines": [
+    8590,
+    8660
+   ],
+   "anchor": {
+    "line": 8594,
+    "words": "Our learned fathers of the Church who were before us"
+   },
+   "speaker": "The compilers, citing canons of the Apostles and the fathers",
+   "questions": [
+    "C7.S5",
+    "C7.S6"
+   ],
+   "establishes": "Sets out when to fast before the feasts of the Birth and Baptism, and directs people to rise before midnight, pray over the water and dip themselves in it.",
+   "limit": "A rule as this book states it, polemical against Melchite practice. It does not show how widely it was kept."
+  },
+  {
+   "id": "p3",
+   "label": "The feast of Epiphany",
+   "ref": "Ter 11",
+   "lines": [
+    8703,
+    8745
+   ],
+   "anchor": {
+    "line": 8708,
+    "words": "On this day our Lord Jesus Christ was baptized"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C7.S6",
+    "C13.S5"
+   ],
+   "establishes": "Explains the feast as the appearing of the Trinity at the Jordan; people wash with holy water and receive forgiveness if they keep their purity.",
+   "limit": "One feast reading. It states the practice and its meaning briefly and gives no full teaching on the Trinity."
+  },
+  {
+   "id": "p4",
+   "label": "Mary's Covenant of Mercy",
+   "ref": "Yakatit 16",
+   "lines": [
+    15729,
+    15849
+   ],
+   "anchor": {
+    "line": 15731,
+    "words": "Covenant of Mercy and she received it"
+   },
+   "speaker": "The narrator; Mary and Christ speak within the story",
+   "questions": [
+    "C7.S7",
+    "C13.S5"
+   ],
+   "establishes": "Mary asks her Son to reward those who honour her, help the needy or write her story, and to free from Sheol those who believe in her. He swears it.",
+   "limit": "A devotional narrative. The words of Mary and Christ are story speech, not a doctrinal statement by a council or teacher."
+  },
+  {
+   "id": "p5",
+   "label": "Mary's death and the taking up of her body",
+   "ref": "Ter 21",
+   "lines": [
+    10717,
+    10882
+   ],
+   "anchor": {
+    "line": 10717,
+    "words": "On this day took place the assumption of the body"
+   },
+   "speaker": "The narrator; Mary, the apostles and Christ speak within the story",
+   "questions": [
+    "C7.S7",
+    "C13.S5"
+   ],
+   "establishes": "Tells of the apostles gathering, Mary's death, Christ's promise to hear prayer made in her name, and angels carrying her body from the grave.",
+   "limit": "A legendary feast narrative that includes a hostile story about a Jew. It shows devotion to Mary, not historical events."
+  }
+ ]
+}

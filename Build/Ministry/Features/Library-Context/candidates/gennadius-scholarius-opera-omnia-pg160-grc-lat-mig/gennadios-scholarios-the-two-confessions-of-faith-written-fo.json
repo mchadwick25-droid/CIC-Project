@@ -1,0 +1,361 @@
+{
+ "schema_version": 1,
+ "work_key": "gennadius-scholarius-opera-omnia-pg160-grc-lat-mig/gennadios-scholarios-the-two-confessions-of-faith-written-fo",
+ "file": "gennadius-scholarius_opera-omnia-pg160-grc-lat_migne1866.txt",
+ "title": "Gennadios Scholarios: two statements of the Christian faith for Sultan Mehmed II",
+ "row_ids": [
+  "gennadius-scholarius_opera-omnia-pg160-grc-lat_migne1866--gennadios-scholarios-the-two-confessions-of-faith-written"
+ ],
+ "work_lines": [
+  26244,
+  28595
+ ],
+ "in_brief": "Two Christian statements of faith under the name of Patriarch Gennadios, addressed to the Muslim sultan: a question-and-answer dialogue and a speech in twenty chapters. Migne prints Greek with Latin. The dialogue's Greek and Latin differ on the Holy Spirit, so check both.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The headings name Gennadios Scholarios, patriarch of Constantinople, as author of both the dialogue and the twenty-chapter speech.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26267,
+     "words": "SERMOCINATIO BREVIS ET SAPIENS DE NONNULLIS CAPITIBUS FIDEI NOSTRA"
+    },
+    {
+     "line": 27272,
+     "words": "SANCTISSIMI PATRJARCH/E ET PHILOSOPHI"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The first text is a short dialogue: the heading says a Turk asks and the Patriarch answers, on points of faith disputed with the emir Mehmed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26268,
+     "words": "DE QUIBUS DISPUTAVIT CUM AMERA MACHUMETIS"
+    },
+    {
+     "line": 26273,
+     "words": "interrogat Tureus, respondet Patrisreha"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The second text's heading calls it a homily on the Christian faith, spoken to Muslim wise men at the great Sultan's urging and in his presence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27278,
+     "words": "DE CHRISTIANORUM RECTA ET VERA FIDE"
+    },
+    {
+     "line": 27284,
+     "words": "PERSAS AGARENORUM HORTATU MAGNI SULTANI"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "A history of the patriarchs, put into common Greek in 1577, says the sultan visited Gennadios, who then wrote twenty chapters answering his questions and gave them to him.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25735,
+     "words": "Martino Crusio describens anno Domini 1577"
+    },
+    {
+     "line": 26105,
+     "words": "cum petriarcha Gennadio clementer sermones"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Renaudot, writing in 1709, says Gennadios was chosen patriarch about 1453, when Constantinople fell, at the order of the Turkish emperor Mehmed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19281,
+     "words": "rita manu. Gennadius i8 est, qui cirea annum 1453"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "The editors disagree on order. Kimmel holds that the continuous speech reworks the dialogue. Renaudot says Gennadios gave the speech before writing the short exposition.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 22424,
+     "words": "unam, dialogica forma Cconscriptau, alteram"
+    },
+    {
+     "line": 20381,
+     "words": "Apologia scripta est, se] continua oratione, qualem"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Migne prints the texts in Greek with Latin facing. A heading says Ahmed, judge of Berrhoea, put the speech into Turkish, and that version is printed alongside.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27345,
+     "words": "Translata est hac confessio in. Turcarabicam"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Migne's footnotes say the dialogue was edited by W. Gass in 1844 after earlier printings, and the speech's text, from Crusius's Turco-Graecia, was compared with Gass.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26340,
+     "words": "Graece post J. Drassicanum"
+    },
+    {
+     "line": 27359,
+     "words": "(1) Turco-Gracia, p. 100. Textum contulimus cum edit"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The speech speaks as \"we\" Christians answering the question of what Christians believe, and argues that their faith is true.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27269,
+     "words": "Τί πιστεύετε ὑμεῖς οἱ Χριστιανοί"
+    },
+    {
+     "line": 28297,
+     "words": "eertibuinemt veriiatem Dei nostrae"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The dialogue's sun comparison, in Greek and Latin, says the Holy Spirit proceeds from the Father and the Son. Editors discuss how this fits Gennadios's other writing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26436,
+     "words": "Πατρὸς xat Υἱοῦ ἐχπορεύεται τὸ Πνεῦμα τὸ ἅγιον"
+    },
+    {
+     "line": 26465,
+     "words": "et a sole et radiis procedit lumen"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Later in the dialogue the Greek says the Father alone is the cause within God, but the facing Latin names Father and also Son as productive principle.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26973,
+     "words": "Γίνωσχε ὅτι ὁ Πατὴρ μόνος ἐστὶν αἵτιος"
+    },
+    {
+     "line": 27034,
+     "words": "sed productus. ltaque príncipium"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The scan is rough, especially in the Greek, and repeats some pages, including a second copy of the speech further on. Check any quotation against the page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 27359,
+     "words": "(1) Turco-Gracia, p. 100. Textum contulimus cum edit"
+    },
+    {
+     "line": 30879,
+     "words": "(1) Turco-Grecia, p. 100. Textum contulimus cum edit"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "headings of both texts and the patriarchal history extract, lines 25625-27300"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What God is, and pictures of the Trinity",
+   "ref": "Dialogue, opening",
+   "lines": [
+    26244,
+    26600
+   ],
+   "anchor": {
+    "line": 26276,
+    "words": "T. Quid est Deus?"
+   },
+   "speaker": "A questioner (the Turk) and the Patriarch",
+   "questions": [
+    "C2.S3",
+    "C2.S2"
+   ],
+   "establishes": "Short answers on what God is, why there is one God in three persons, with the sun and the human soul as comparisons.",
+   "limit": "A Christian explanation shaped for a Muslim questioner. The sun comparison has the Spirit from Father and Son; see the caution claims."
+  },
+  {
+   "id": "p2",
+   "label": "The persons' properties and the Spirit's procession",
+   "ref": "Dialogue",
+   "lines": [
+    26853,
+    27100
+   ],
+   "anchor": {
+    "line": 26853,
+    "words": "T. Quid est commune sanctae Trinitatis?"
+   },
+   "speaker": "A questioner (the Turk) and the Patriarch",
+   "questions": [
+    "C2.S3",
+    "C2.S5"
+   ],
+   "establishes": "States what the three persons share and what is proper to each, and that the Father is the cause of Son and Spirit.",
+   "limit": "The facing Latin differs from the Greek on the Son's part. The answerer says the procession itself cannot be explained.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "Why the Son of God became flesh",
+   "ref": "Dialogue",
+   "lines": [
+    27135,
+    27256
+   ],
+   "anchor": {
+    "line": 27136,
+    "words": "T. Qua necessitate du-tus Filius"
+   },
+   "speaker": "A questioner (the Turk) and the Patriarch",
+   "questions": [
+    "C1.S2",
+    "C4.S2"
+   ],
+   "establishes": "Human nature needed healing: the devil's counsel brought death and sin, passed to all born of the first man; prophets could not correct them.",
+   "limit": "A brief account given to an outsider, not a full teaching on inherited sin."
+  },
+  {
+   "id": "p4",
+   "label": "The speech opens: one God, three proprieties",
+   "ref": "Speech, chapters 1-4",
+   "lines": [
+    27257,
+    27660
+   ],
+   "anchor": {
+    "line": 27330,
+    "words": "SCHOLARIUS. Credimus esse Deum"
+   },
+   "speaker": "Gennadios, speaking for Christians",
+   "questions": [
+    "C2.S3",
+    "C2.S2",
+    "C11.S4"
+   ],
+   "establishes": "Shows how a patriarch set out God as creator and Trinity before a Muslim ruler, using mind, word and spirit, and fire with its light and heat.",
+   "limit": "The setting comes from the heading. The Turkish version interleaved here is another hand's work."
+  },
+  {
+   "id": "p5",
+   "label": "Incarnation and the two natures",
+   "ref": "Speech, chapters 6-10",
+   "lines": [
+    27707,
+    28120
+   ],
+   "anchor": {
+    "line": 27955,
+    "words": "SCIIOL. Credimus, quemadmodum anima et"
+   },
+   "speaker": "Gennadios, speaking for Christians",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Why God took human nature, and Christ as one person in two distinct natures, compared with soul and body in one human.",
+   "limit": "Read the Greek for exact terms; the Latin is a translation and the scan is rough."
+  },
+  {
+   "id": "p6",
+   "label": "Cross, resurrection, judgment and the soul",
+   "ref": "Speech, chapters 11-12",
+   "lines": [
+    28202,
+    28262
+   ],
+   "anchor": {
+    "line": 28204,
+    "words": "SCIIOL. Credimus Christum esse crucifivum"
+   },
+   "speaker": "Gennadios, speaking for Christians",
+   "questions": [
+    "C1.S3",
+    "C3.S6",
+    "C3.S1"
+   ],
+   "establishes": "Christ died willingly and rose; souls are immortal; bodies will rise; the good go to paradise and the impenitent to punishment.",
+   "limit": "A compact summary; chapter 11 says explaining the benefits of the death would need a long speech, and gives none."
+  },
+  {
+   "id": "p7",
+   "label": "Reasons for believing the faith is true",
+   "ref": "Speech, chapters 13-20",
+   "lines": [
+    28290,
+    28595
+   ],
+   "anchor": {
+    "line": 28331,
+    "words": "SCHOL.Deinde quod omnes religionis nostr libri"
+   },
+   "speaker": "Gennadios, speaking for Christians",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Arguments offered: prophecies, agreement of the scriptures, spread despite danger, spiritual character, holy lives and miracles, answerable objections, survival under persecution.",
+   "limit": "Apologetic claims, not evidence for the events. A year figure in chapter 20 is damaged in the scan."
+  }
+ ]
+}

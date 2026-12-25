@@ -146,7 +146,7 @@
   {
    "id": "c8",
    "field": "dependency",
-   "statement": "The preacher quotes a summary of the faith from Saint Tikhon in the sermon on the rule of faith, and early teachers in the sermon on the fast.",
+   "statement": "The preacher quotes a summary of the faith from Saint Tikhon in the sermon on the rule of faith, and Symeon of Thessalonica and Leo the Great in the sermon on the fast.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -281,12 +281,31 @@
      "words": "__ БИБЛИОТЕКА"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Another held book, printed in 1861, gathers Feofan's words to the Tambov flock and names him bishop of Tambov and Shatsk.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "feofan_slova-k-tambovskoi-pastve-rus_1861.txt",
+     "line": 1,
+     "words": "Слова къ Тамбовской паствѣ Феофана, Епископа Тамбовскаго и Шацкаго"
+    },
+    {
+     "file": "feofan_slova-k-tambovskoi-pastve-rus_1861.txt",
+     "line": 37,
+     "words": "ВПИСКОПА ии | ШАЦКАТО"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "relationship",
-   "looked_in": "title page and censor lines 17-80 and contents lines 4327-4382; the volume has no preface there"
+   "looked_in": "title page and censor lines 17-80 and contents lines 4327-4382"
   }
  ],
  "passages": [
@@ -406,7 +425,7 @@
     "C14.S5"
    ],
    "establishes": "Forgiving others is the nearest way to salvation; the wrongs done to us are tiny beside our own sins. Begin by keeping silent when insulted.",
-   "limit": "A call to forgive everyone, always. It concerns everyday offences and should not be read as counsel to someone being harmed."
+   "limit": "A sermon to his own hearers, mostly on the offences of daily life. It names turning the other cheek as the height that practice leads to."
   },
   {
    "id": "p7",
@@ -422,10 +441,11 @@
    },
    "speaker": "Bishop Feofan, preaching",
    "questions": [
-    "C7.S5"
+    "C7.S5",
+    "C7.S6"
    ],
    "establishes": "The fast is appointed by the church to prepare for Christ's birth and is to be kept with confession and communion. He gives its food rules and rejects health and modern excuses.",
-   "limit": "One bishop's exhortation in the Russian church of the 1860s. The food rules are as he states them."
+   "limit": "One bishop's exhortation to his own Russian flock. The food rules are as he states them."
   }
  ]
 }

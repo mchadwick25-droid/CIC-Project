@@ -1,0 +1,346 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-26-1344/councils-of-the-latin-west-1344-1409-noyon-to-pisa-in-mansi",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-26-1344-1409-lat_welter-facsimile1901.txt",
+ "title": "Councils of the Latin West, 1344 to 1409, from Noyon to Pisa (Mansi, volume 26)",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-26-1344-1409-lat_welter-facsimile1901--councils-of-the-latin-west-1344-1409-noyon-to-pisa-in-mansi"
+ ],
+ "work_lines": [
+  163,
+  121952
+ ],
+ "in_brief": "Latin church councils from Noyon in 1344 to Pisa in 1409, with statutes, condemnations, letters and editors' notes, as gathered in Mansi's great collection. The Nicosia section mixes councils of many years. The held text is uncorrected scan text in mixed columns.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume's index lists councils year by year, mixed with statutes, condemnations of errors, papal lives and letters, and editors' additions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 169,
+     "words": "1344 Noviomenfe Conc. Pag. 1"
+    },
+    {
+     "line": 177,
+     "words": "Condemnatio quorumdam errorum per"
+    },
+    {
+     "line": 480,
+     "words": "Pifanum Conc. ibid."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The acts come from many bodies. The collection is Mansi's, enlarging the work of Labbe, Cossart and Coleti, as the title page sets out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72,
+     "words": "PHIL, LABBEUS, HT GABR., COSSARTIUS,"
+    },
+    {
+     "line": 79,
+     "words": "JOANNES DOMINICUS MANSI"
+    },
+    {
+     "line": 95,
+     "words": "Novorum Conciliorum, novorumque Documentorum Additionibus locupletata"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "Held here is Welter's facsimile reprint, Paris, of Zatta's Venice edition of 1784. The text is uncorrected scan text, so columns often run into each other.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Facsimile reproduction for H. Welter, Paris, 1903"
+    },
+    {
+     "line": 9,
+     "words": "Nothing was stripped, normalised, corrected"
+    },
+    {
+     "line": 133,
+     "words": "VENETIIS MDCCLXXXIV."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The index says that items marked with its special sign are newly added in this edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 163,
+     "words": "huic noftre Editioni noviter acceffere"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The series opens with the council of Noyon, 26 July 1344, and reaches the council of Pisa in 1409.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 515,
+     "words": "A Joanne Remenfi archiepifcopo & fuffraganeis"
+    },
+    {
+     "line": 110243,
+     "words": "ma menfis Junii di&i anni 1409"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The editor says the Nicosia collection holds councils of many years, some earlier and some later than the items around it, though printed together here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29474,
+     "words": "quia concilia nonnulla"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Audiences differ. Noyon writes to all who see its letter. Archbishop Ernest of Prague addresses prelates, chapters, parish rectors, clergy and all the faithful of city, diocese and province.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7407,
+     "words": "Dei & apoitolice Sedis gratia S. Pragenfis"
+    },
+    {
+     "line": 535,
+     "words": "Niverfis preefentes litteras"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Occasions differ by council. Noyon says it met to reform the clergy's conduct and to remedy wrongs done to the clergy in many ways.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 553,
+     "words": "in concilio Provinciali apud"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The editor's labels take sides. The index calls the Constantinople synods of 1347 and 1350 pseudo-synods. It labels Benedict a pseudo-pope in one entry, though another calls him pope.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 187,
+     "words": "Conftantinopolitana Pfeudo-§ ynodus"
+    },
+    {
+     "line": 197,
+     "words": "350 Conftantinopolitana Pfeudo-Synodus"
+    },
+    {
+     "line": 426,
+     "words": "Pfeudopape ad Gregorium"
+    },
+    {
+     "line": 475,
+     "words": "Pape XII. ad Car"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Sources vary. Noyon is taken from a Reims book of synod records, and the London council of 1382 from an English collection.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 519,
+     "words": "Ex codice fynodalium Remenfis ecclefie"
+    },
+    {
+     "line": 65820,
+     "words": "Ex Tomo II, collectionis Anglicana"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Ernest of Prague says his statutes draw together Mainz provincial canons and constitutions once observed in his province, with earlier synod statutes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7432,
+     "words": "cialium ecclefie Moguntine, que olim in no"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The councils are printed mainly in Latin. Some papers are in French, such as the king's instructions to his envoys to the pope, printed under the Paris council of 1395.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Language: lat (Latin)"
+    },
+    {
+     "line": 74882,
+     "words": "Remierement fera recité que le {chifme"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Candles carried as holy things, and new miracles",
+   "ref": "Council of Noyon 1344, canons VII and XII",
+   "lines": [
+    1083,
+    1135
+   ],
+   "anchor": {
+    "line": 1124,
+    "words": "XII. Ne miracula preédicentur ordinario"
+   },
+   "speaker": "The bishops of the province of Reims in council",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Entertainers carrying candles as holy objects, for people to adore, are forbidden. Clergy may not publicly celebrate newly reported miracles without consulting their bishop.",
+   "limit": "One province's law in 1344. It shows what the bishops forbade, not how common it was. Other canons share these lines, and the columns are mixed."
+  },
+  {
+   "id": "p2",
+   "label": "Rules for how Jews are to live among Christians",
+   "ref": "Provincial statutes of Prague, about 1346, on Jews",
+   "lines": [
+    9394,
+    9486
+   ],
+   "anchor": {
+    "line": 9409,
+    "words": "quos perpetua culpa"
+   },
+   "speaker": "The Prague statutes under Archbishop Ernest",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Jews are tolerated under restrictions: no Christian servants or nurses, distinguishing headwear, no public office, no new synagogues. Forced baptism and punishment without trial are also forbidden.",
+   "limit": "A church statute in a code that says it gathers older law. Its hostile charges against Jews are accusations, not evidence. The scan sets the statute's end beside its beginning.",
+   "read_with": "The statutes' opening, lines 7400-7445, on their sources."
+  },
+  {
+   "id": "p3",
+   "label": "Greeks and Syrians to be taught purgatory",
+   "ref": "Nicosia constitutions, on purgatory",
+   "lines": [
+    31956,
+    32009
+   ],
+   "anchor": {
+    "line": 31959,
+    "words": "Item precipimus, clerum & populum"
+   },
+   "speaker": "A Cyprus constitution quoting a pope it does not name here",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Greeks and Syrians are to be taught that some penitent or lightly sinful dead are purged, helped by the church's prayers. Greeks are said to believe this already, lacking only the name 'purgatory'.",
+   "limit": "A Latin instruction to other Christians on Cyprus. Its report of Greek belief is second-hand. These constitutions are of mixed, partly earlier date.",
+   "read_with": "The editor's note on the Nicosia collection, line 29474."
+  },
+  {
+   "id": "p4",
+   "label": "Wyclif's teachings condemned in London",
+   "ref": "Council of London 1382",
+   "lines": [
+    65816,
+    66086
+   ],
+   "anchor": {
+    "line": 65962,
+    "words": "Uod fubftantia panis materialis & vini"
+   },
+   "speaker": "Archbishop William Courtenay, with the bishops, theologians and lawyers he summoned",
+   "questions": [
+    "C7.S2",
+    "C6.S5"
+   ],
+   "establishes": "The council lists teachings as heretical or erroneous, among them that bread and wine remain after consecration and that Christ is not bodily present there.",
+   "limit": "Opinions as worded by the condemning side. The heading calls them Wyclif's errors; the archbishop's account says certain persons held and taught some of them."
+  },
+  {
+   "id": "p5",
+   "label": "Oxford rules on preaching, books and English Scripture",
+   "ref": "Arundel's Oxford constitutions, 1408, chapters I to VII",
+   "lines": [
+    99113,
+    99469
+   ],
+   "anchor": {
+    "line": 99442,
+    "words": "Periculofa quoque res eft"
+   },
+   "speaker": "Archbishop Thomas Arundel with his suffragan bishops",
+   "questions": [
+    "C5.S6b",
+    "C6.S5"
+   ],
+   "establishes": "Preachers must show authority; Wyclif's books need approval. Nobody may translate Scripture on their own authority; translations from Wyclif's time onward may not be read until a bishop or provincial council approves.",
+   "limit": "Law for one English province. It forbids unauthorised translation, not every translation. It shows what was ordered, not how it was enforced."
+  },
+  {
+   "id": "p6",
+   "label": "Pisa declares both rival popes deposed",
+   "ref": "Council of Pisa, session XV, 5 June 1409",
+   "lines": [
+    110206,
+    110470
+   ],
+   "anchor": {
+    "line": 110248,
+    "words": "pronunciavit fententiam definitivam contra"
+   },
+   "speaker": "The Patriarch of Alexandria reading the council's sentence",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "The council declares Benedict XIII and Gregory XII notorious schismatics and heretics, deprives them of the papacy, declares the Roman see vacant and frees Christians from their obedience.",
+   "limit": "The council's own sentence about its opponents. It does not show how widely it was obeyed or whether either man accepted it."
+  }
+ ]
+}

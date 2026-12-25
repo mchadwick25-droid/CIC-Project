@@ -249,6 +249,31 @@
      "words": "paragraphs has been suited to convenience"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The printer's verse is signed only J. T. J. S. The 1907 editors could not fully identify the printers; they suggest John Stroud may explain two of the four initials.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8292,
+     "words": "J. T. J. S."
+    },
+    {
+     "line": 1491,
+     "words": "printers employed have not been fully identified"
+    },
+    {
+     "line": 1498,
+     "words": "was John Stroud"
+    },
+    {
+     "line": 1500,
+     "words": "This may account"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -308,7 +333,7 @@
     "C7.S2",
     "C7.S4"
    ],
-   "establishes": "He defends sitting to receive, objects to added words and hymns, denies rejecting the creed as such, and warns that people should examine themselves rather than be pushed to receive.",
+   "establishes": "He defends sitting to receive, objects to added words and to the Gloria, denies rejecting the creed as such, and warns that people should examine themselves rather than be pushed to receive.",
    "limit": "Brief, sharp notes from one party. The numbered charges are the opponents' summaries."
   },
   {
@@ -329,7 +354,7 @@
     "C7.S7",
     "C3.S5"
    ],
-   "establishes": "He rejects a set burial service as unscriptural and tied to prayer for the dead, and calls burial an act of charity for anyone, not a minister's office.",
+   "establishes": "He rejects a set burial service as unscriptural and tied to prayer for the dead, and calls burial an act of charity for everyone, belonging to ministers only as to any private person.",
    "limit": "A polemic against the 1572 English rite. It does not describe how these reformers actually buried or mourned."
   },
   {

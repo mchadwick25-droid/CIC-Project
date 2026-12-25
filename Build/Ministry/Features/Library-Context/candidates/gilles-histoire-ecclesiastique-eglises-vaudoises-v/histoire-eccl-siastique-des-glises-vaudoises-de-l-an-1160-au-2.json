@@ -1,0 +1,451 @@
+{
+ "schema_version": 1,
+ "work_key": "gilles-histoire-ecclesiastique-eglises-vaudoises-v/histoire-eccl-siastique-des-glises-vaudoises-de-l-an-1160-au-2",
+ "file": "gilles_histoire-ecclesiastique-eglises-vaudoises-v2-fra_1881.txt",
+ "title": "Pierre Gilles, Church History of the Waldensian Churches, volume 2 (1581 to 1643)",
+ "row_ids": [
+  "gilles_histoire-ecclesiastique-eglises-vaudoises-v2-fra_1881--histoire-ecclesiastique-des-eglises-vaudoises-tome-ii"
+ ],
+ "work_lines": [
+  59,
+  16369
+ ],
+ "in_brief": "The second volume of a French history of the Waldensian churches of Piedmont, by Pierre Gilles, pastor of La Tour. It runs from 1581 to 1643: disputes with Catholic clergy, persecutions, armed defence, the plague of 1630 and the author's own replies to opponents.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author is Pierre Gilles, pastor of the Reformed church of La Tour in the Piedmont valleys. In this volume he speaks of himself as the minister Gilles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13305,
+     "words": "le  ministre  Gilles  pasteur  de  l'église  de  la  Tour"
+    },
+    {
+     "line": 180,
+     "words": "PASTEUR  de  l'église  réformée  de  la  tour",
+     "file": "gilles_histoire-ecclesiastique-eglises-vaudoises-v1-fra_1881.txt"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The narrative ends with the close of 1643. A held Geneva printing is dated 1644, while the 1881 editor gives 1643 and 1655 for the first two editions.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16365,
+     "words": "quelle aussi  nous  finissons  ceste  histoire"
+    },
+    {
+     "line": 83,
+     "words": "Pour  Iean  de",
+     "file": "gilles_histoire-ecclesiastique-eglises-reformees-vallees-de-piemont-fra_1644.txt"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1644",
+     "file": "gilles_histoire-ecclesiastique-eglises-reformees-vallees-de-piemont-fra_1644.txt"
+    },
+    {
+     "line": 60,
+     "words": "les  deux  premières",
+     "file": "gilles_histoire-ecclesiastique-eglises-vaudoises-v1-fra_1881.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Gilles signed the work's dedication, printed in volume one, at La Tour on 27 June 1643.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 351,
+     "words": "A  la  Tour,  ce  27  de  juin  1643",
+     "file": "gilles_histoire-ecclesiastique-eglises-vaudoises-v1-fra_1881.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The 1881 editor says the Waldensian synod of 1620 chose Gilles to write the churches' history, especially from 1600 on.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "choisi  par  le  Synode  Vaudois  de  1620",
+     "file": "gilles_histoire-ecclesiastique-eglises-vaudoises-v1-fra_1881.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The dedication in volume one addresses the pastors, officers and all members of the Reformed churches of the Piedmont valleys and nearby.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "LES  PASTEURS,  ANCIENS,  DIACRES",
+     "file": "gilles_histoire-ecclesiastique-eglises-vaudoises-v1-fra_1881.txt"
+    },
+    {
+     "line": 200,
+     "words": "À    TOUS    LES    AUTRES  FIDÈLES",
+     "file": "gilles_histoire-ecclesiastique-eglises-vaudoises-v1-fra_1881.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A church history told year by year. This second volume, chapters 39 to 62, runs from 1581 to the end of 1643 and includes persecutions, armed defence and the plague of 1630.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69,
+     "words": "Au  commencement  de  l'an  1581"
+    },
+    {
+     "line": 16365,
+     "words": "quelle aussi  nous  finissons  ceste  histoire"
+    },
+    {
+     "line": 474,
+     "words": "Persécutions  par  armes"
+    },
+    {
+     "line": 13025,
+     "words": "Dieu  y  envoya  en  ce  temps"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Gilles writes from inside the persecuted Reformed side: he sums up his book as troubles suffered for religion and God's wonderful help in preserving the churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16368,
+     "words": "les  merveilleuses  assistances  de  Dieu"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The history is in French. Gilles says he was first told to write in Italian, and the 1881 editor says he had nearly finished in Italian before turning it into French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69,
+     "words": "Au  commencement  de  l'an  1581"
+    },
+    {
+     "line": 213,
+     "words": "je  vous  présente  maintenant",
+     "file": "gilles_histoire-ecclesiastique-eglises-vaudoises-v1-fra_1881.txt"
+    },
+    {
+     "line": 100,
+     "words": "achevé  en  italien",
+     "file": "gilles_histoire-ecclesiastique-eglises-vaudoises-v1-fra_1881.txt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He builds on documents and eyewitness knowledge, such as a prisoner's letter he translates from the Italian original and his own service during the plague.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3606,
+     "words": "entre  lesquelles  il  en  envoya  une"
+    },
+    {
+     "line": 3609,
+     "words": "original  italien"
+    },
+    {
+     "line": 13480,
+     "words": "tesmoigne  ici  avec  vérité"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Gilles was chosen to answer books by Marc Aurelio Rorenc, prior of Luserne, and the monk Theodore Belvedere, and describes his own reply.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14758,
+     "words": "Aurele  Rorenc  prieur  de  Luserne"
+    },
+    {
+     "line": 14754,
+     "words": "on  jugea  nécessaire  de"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This volume is the second of the 1881 Pignerol edition published by Chiantore and Mascarelli. Pastor Lantaret, who saw it through the press, calls it the third edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48,
+     "words": "TOME  DEUXIEME"
+    },
+    {
+     "line": 54,
+     "words": "CHIANTORE  &  MASCARELLI  ÉDITEURS"
+    },
+    {
+     "line": 130,
+     "words": "cette  3me  édition",
+     "file": "gilles_histoire-ecclesiastique-eglises-vaudoises-v1-fra_1881.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "On the death of the prisoner Coupin, Gilles says it could not be learned whether it was hastened in prison or came from weakness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3851,
+     "words": "si  on  lui  a  avancé  sa  mort"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "His plague death tolls are offered as estimates, valley by valley, mostly in round numbers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13392,
+     "words": "tellement  qu'on"
+    },
+    {
+     "line": 13393,
+     "words": "estime  qu'en  la  valée"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held file is a machine reading with some misread names and page headings inside sentences; for example Vanin also appears as Tanin. Check quotations against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 133,
+     "words": "Tanin  pensoit  trouver  le  peuple"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Two ministers named Gilles appear. Gille des Gilles, whose son the Jesuits took, died in 1588; the author is Pierre Gilles, the later pastor of La Tour.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 237,
+     "words": "ministre  Gille  des"
+    },
+    {
+     "line": 1108,
+     "words": "l'an  1588  elles  furent  affligées"
+    },
+    {
+     "line": 13305,
+     "words": "le  ministre  Gilles  pasteur  de  l'église  de  la  Tour"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The 1881 editor repeats Muston's praise of Gilles as exact, impartial and moderate. The text itself calls his opponents' books slanderous, so weigh that praise.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "premier  rang",
+     "file": "gilles_histoire-ecclesiastique-eglises-vaudoises-v1-fra_1881.txt"
+    },
+    {
+     "line": 14674,
+     "words": "publient  des  livres"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A Jesuit's challenge and a disputation on images",
+   "ref": "Ch. XXXIX",
+   "lines": [
+    69,
+    231
+   ],
+   "anchor": {
+    "line": 218,
+    "words": "de  la  matière,  proposa  ceste  conclusion"
+   },
+   "speaker": "Gilles",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "The Jesuit Vanin boasted he would confound the ministers, then missed the meeting he had set. Later a formal disputation took up a minister's thesis against honouring images, until the governor stopped it.",
+   "limit": "Gilles's partisan account: he reports the Jesuit as evasive and shamed; no Catholic record is given here."
+  },
+  {
+   "id": "p2",
+   "label": "The valleys take up arms for their Dauphiné neighbours",
+   "ref": "Ch. XL",
+   "lines": [
+    472,
+    600
+   ],
+   "anchor": {
+    "line": 508,
+    "words": "Lesquels  aussi  ne"
+   },
+   "speaker": "Gilles",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Gilles says Waldensians could not in conscience watch Reformed neighbours torn apart, so they went repeatedly to their armed defence, with losses on both sides.",
+   "limit": "A justification of armed help from its own side, about mountain warfare in the 1580s."
+  },
+  {
+   "id": "p3",
+   "label": "Barthélemy Coupin's examination and death",
+   "ref": "Ch. XLVI",
+   "lines": [
+    3548,
+    3870
+   ],
+   "anchor": {
+    "line": 3618,
+    "words": "Voici  donc,  que  le  lendemain"
+   },
+   "speaker": "Gilles, quoting a letter from Coupin, an elder and cloth merchant",
+   "questions": [
+    "C9.S2",
+    "C6.S5"
+   ],
+   "establishes": "Jailed at Asti in 1601 after saying he did not believe Christ comes in the host, Coupin describes repeated examinations and refuses to recant. He leaves prison dead and is publicly burned.",
+   "limit": "Gilles's own narrative around a prisoner's letter that he translates. The cause of death is left open."
+  },
+  {
+   "id": "p4",
+   "label": "Refusing to abandon neighbours attacked at Saint-Germain",
+   "ref": "Ch. LV",
+   "lines": [
+    9221,
+    9443
+   ],
+   "anchor": {
+    "line": 9416,
+    "words": "frères  et  voisins  estans  assaillis"
+   },
+   "speaker": "Gilles, quoting the Luserne leaders' answer to Count Philippe",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Ordered not to help, the Luserne churches promised loyalty to the duke but said the neighbours were persecuted only for religion and they could not in conscience desert them.",
+   "limit": "The community's case as Gilles records it, from one crisis in early 1624. He says the threatened valley then agreed to pull down its churches."
+  },
+  {
+   "id": "p5",
+   "label": "The plague of 1630 strikes the valleys and their pastors",
+   "ref": "Ch. LIX",
+   "lines": [
+    13022,
+    13330
+   ],
+   "anchor": {
+    "line": 13233,
+    "words": "Or  ce  mois  d'aoust"
+   },
+   "speaker": "Gilles",
+   "questions": [
+    "C12.S4",
+    "C14.S1"
+   ],
+   "establishes": "Gilles calls plague God's scourge and describes its spread, open-air worship, abandoned crops, costly care and burial, seven pastors dead in August, one surviving per valley.",
+   "limit": "A survivor's account of one outbreak; the colloquy's advice mixes repentance, alms and medicines."
+  },
+  {
+   "id": "p6",
+   "label": "After the plague: losses, remarriages and a surviving pastor",
+   "ref": "Ch. LIX",
+   "lines": [
+    13332,
+    13520
+   ],
+   "anchor": {
+    "line": 13478,
+    "words": "celui  que  Dieu  avoit  conservé"
+   },
+   "speaker": "Gilles, speaking of himself in the third person",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "He estimates vast losses, says many remarried, and says he kept preaching and visiting the sick although his four eldest sons died of the plague.",
+   "limit": "A pastor's account of his own conduct and grief, and his estimate of the dead."
+  },
+  {
+   "id": "p7",
+   "label": "Answering the prior's and monk's books",
+   "ref": "Ch. LXI",
+   "lines": [
+    14673,
+    14869
+   ],
+   "anchor": {
+    "line": 14773,
+    "words": "prouvant  tout  son  dire"
+   },
+   "speaker": "Gilles",
+   "questions": [
+    "C6.S4",
+    "C5.S1d"
+   ],
+   "establishes": "Gilles says he refuted the accusations one by one from scripture, ancient teachers and Catholic writers. When the monk replied that the church has more authority than scripture, he says he refuted that too.",
+   "limit": "An author reporting his own side of a printed quarrel; he dismisses the opponents' books as weak."
+  }
+ ]
+}

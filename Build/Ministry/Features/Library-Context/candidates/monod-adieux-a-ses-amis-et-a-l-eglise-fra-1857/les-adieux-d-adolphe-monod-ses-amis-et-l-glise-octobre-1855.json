@@ -10,7 +10,7 @@
   78,
   6258
  ],
- "in_brief": "A dying French Protestant pastor speaks to family and friends on Sundays after communion, partly in two series: a dying man's regrets and the results of his faith. Others wrote the addresses down from memory and notes; he revised only one. The text is in French.",
+ "in_brief": "A dying French Protestant pastor speaks to family and friends at Sunday communion services, partly in two series: a dying man's regrets and the results of his faith. Others wrote the addresses down from memory and notes; he revised only one. The text is in French.",
  "claims": [
   {
    "id": "c1",
@@ -62,7 +62,7 @@
   {
    "id": "c4",
    "field": "genre",
-   "statement": "These are short sickbed addresses given after the Lord's Supper, within a service of invocation, hymn, prayer, Bible reading and distribution.",
+   "statement": "These are short sickbed addresses given at a communion service with hymn, prayer and Bible reading. He usually spoke after the bread and cup; at the last four gatherings he spoke first.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -73,6 +73,10 @@
     {
      "line": 161,
      "words": "M. Monod prenait"
+    },
+    {
+     "line": 175,
+     "words": "et dans les quatre dernières réunions"
     }
    ]
   },
@@ -322,7 +326,7 @@
   {
    "id": "p3",
    "label": "Lay up faith before you need it",
-   "ref": "Address VIII, 3 December 1855",
+   "ref": "Address VIII, dated 3 December 1855 in this printing",
    "lines": [
     1607,
     1795
@@ -339,7 +343,7 @@
   {
    "id": "p4",
    "label": "Sin and resting on Christ alone",
-   "ref": "Address X, December 1855",
+   "ref": "Address X, 16 December 1855",
    "lines": [
     2021,
     2241
@@ -354,7 +358,7 @@
     "C14.S1"
    ],
    "establishes": "He says no one grasps the depth of sin, and that God never sends a person more suffering than their own sins deserve. He renounces his own works and relies solely on Christ's sacrifice.",
-   "limit": "A dying Reformed preacher's conviction, reached through one friend's losses. His hard saying on suffering is his own reading of Scripture, set beside his view that such pain also teaches the Church.",
+   "limit": "A dying Reformed preacher's conviction, reached through one man's losses. His hard saying on suffering is his own reading of Scripture, set beside his view that such pain also teaches the Church.",
    "read_with": "Address VI (p2), where he calls suffering a privilege"
   },
   {
@@ -379,7 +383,7 @@
   {
    "id": "p6",
    "label": "Regrets about prayer",
-   "ref": "Address XVII",
+   "ref": "Address XVII, 3 February 1856",
    "lines": [
     3913,
     4211
@@ -393,7 +397,7 @@
     "C7.S3"
    ],
    "establishes": "He regrets how little he prayed, sets Christians' brief habits against Scripture's promises, points to earlier saints, and asks hearers to say, Lord, teach me to pray.",
-   "limit": "His self-examination and advice; the examples from church history, and the footnote on Luther, are used to exhort."
+   "limit": "His self-examination and advice; the examples from Scripture and church history, and the footnote on Luther, are used to exhort."
   },
   {
    "id": "p7",

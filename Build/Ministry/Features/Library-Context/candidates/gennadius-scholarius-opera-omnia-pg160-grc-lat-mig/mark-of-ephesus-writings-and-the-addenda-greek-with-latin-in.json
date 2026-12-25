@@ -1,0 +1,425 @@
+{
+ "schema_version": 1,
+ "work_key": "gennadius-scholarius-opera-omnia-pg160-grc-lat-mig/mark-of-ephesus-writings-and-the-addenda-greek-with-latin-in",
+ "file": "gennadius-scholarius_opera-omnia-pg160-grc-lat_migne1866.txt",
+ "title": "Mark of Ephesus: writings against the Florentine union and other pieces",
+ "row_ids": [
+  "gennadius-scholarius_opera-omnia-pg160-grc-lat_migne1866--mark-of-ephesus-writings-and-the-addenda-greek-with-latin-in"
+ ],
+ "work_lines": [
+  98293,
+  111292
+ ],
+ "in_brief": "Pieces by Mark, metropolitan of Ephesus, who did not sign the union at Florence: on the Eucharist, letters, a dialogue with a Latin, on the daily offices and on life's length. The scan is rough, out of order in places, and Gennadios's treatise is printed between.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor's notice presents Mark Eugenicus, metropolitan of Ephesus, who attended the Council of Florence, did not sign, and remained a fierce opponent of the union until death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98305,
+     "words": "Latinorum in concilio, cui non subscripsit, Florentino"
+    },
+    {
+     "line": 98306,
+     "words": "atque deinceps ad obitum usque adversarius acerrimus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The pieces differ in kind: a treatise on how the Eucharist is consecrated, letters, a dialogue between a Greek and a Latin, an explanation of the daily offices, and a letter on life's appointed term.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98604,
+     "words": "NON SOLUM A VOCE DOMINICORUM VERBORUM"
+    },
+    {
+     "line": 99904,
+     "words": "DE ADDITAMENTO IN SYMBOLO."
+    },
+    {
+     "line": 103905,
+     "words": "EXPOSITIO OFFICH EGCCLESIASTICI"
+    },
+    {
+     "line": 110725,
+     "words": "EPISTOLA AD ISIDORUM HIEROMONACHUM DE VITAE"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "Mark writes as an opponent of the union. To the monk Theophanes he calls it a false union and the council behind it a false synod.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99869,
+     "words": "ementitam illam unionem"
+    },
+    {
+     "line": 99872,
+     "words": "falsam synodum confirmatum fuerit"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Mark tells Theophanes that after one of the signers became patriarch he left for Ephesus, then set out for the holy mountain and was detained on Lemnos by the emperor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99832,
+     "words": "ram, ascendente in patriarchalem sedem uno"
+    },
+    {
+     "line": 99839,
+     "words": "abeundi in montem sanctum"
+    },
+    {
+     "line": 99840,
+     "words": "per Lemnum detentus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "A notice quoted before the writings reports a manuscript note that the dialogue on the addition to the creed was written in April 1442.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 97833,
+     "words": "Dialogus Grzci et Latini"
+    },
+    {
+     "line": 97834,
+     "words": "in (ine notatur, scriptum esse m. April. an. 6951"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Named recipients include George Scholarius, the monk Theophanes and the priest-monk Isidore, who had asked Mark a question about the length of human life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99412,
+     "words": "EPISTOLA AD GEORGIUM SCHOLABIUM"
+    },
+    {
+     "line": 99738,
+     "words": "EPISTOLA AD THEOPHANEM MONACHUM"
+    },
+    {
+     "line": 110725,
+     "words": "EPISTOLA AD ISIDORUM HIEROMONACHUM"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The pieces read here are printed in Greek with a Latin version alongside.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99716,
+     "words": "Τιμιώτατε ἐν ἱερομονάχοις"
+    },
+    {
+     "line": 99689,
+     "words": "Honoratissime in hieromonachis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Migne's volume takes the pieces from different places: liturgy books of 1560 and 1562, an edition of Symeon of Thessalonica, Boissonade's collection, and manuscript copies supplied by Hergenroether.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98609,
+     "words": "Liturgie SS. Patrum Paris. 1560"
+    },
+    {
+     "line": 103908,
+     "words": "Edita ad calcem Operam Symeonis Thessalonicensis"
+    },
+    {
+     "line": 110754,
+     "words": "Ez Joan. Fr. Boissonadii Anecdet"
+    },
+    {
+     "line": 112471,
+     "words": "Sequentia, ex. mss. descripia, nobis suppeditavit"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The volume's index places a confession of faith and a letter to all Orthodox at column 1091. That column is out of sequence or lacking where expected, and the dialogue begins mid-sentence.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 112467,
+     "words": "Coufe-sio fidei. 1091"
+    },
+    {
+     "line": 112469,
+     "words": "Epistola ad ompes orthodoxos. 1091"
+    },
+    {
+     "line": 99910,
+     "words": "δου σύμδολον πίστεως προηνέχθη"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Gregory Mammas's Apology, printed earlier in this volume, quotes Mark's confession of faith section by section in order to refute it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 737,
+     "words": "Marci Epliesii Confessio supra commemorata, quami refutationi sua"
+    },
+    {
+     "line": 738,
+     "words": "disseclam praemissam voluit Gregorius"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The editor's notice says that in 1447, near death, Mark charged George Scholarius to defend the Greek church's teachings and shun the union, and Scholarius swore to do so.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98308,
+     "words": "idem anno 1447, morti vicinus, Georgio Scholario"
+    },
+    {
+     "line": 98310,
+     "words": "hoc se observaturum sancte juravit"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The editor's footnote to the dialogue says the Latin speaker yields as Mark pleased, and that the Latins had easily met such Greek arguments. Read both sides as Mark's composition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100049,
+     "words": "Nimirum Latinus victas dat manus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The arguments lean heavily on earlier authorities: liturgies under the names of Clement and James, Basil, Chrysostom, and in the dialogue Cyril's letter to John of Antioch.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98650,
+     "words": "spostolorum a Clemente conscripta"
+    },
+    {
+     "line": 98788,
+     "words": "Divus vero Jaco"
+    },
+    {
+     "line": 99950,
+     "words": "Quare et beatus Cyrillus in epistola ad"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Gennadios's writings on providence and predestination are printed in the middle of this stretch, and running headings from them interrupt Mark's pages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100121,
+     "words": "OPERA GENNADII PATRIARCHA"
+    },
+    {
+     "line": 100133,
+     "words": "Gennadius quinque libellos de divina providentia"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the editor's notice, lines 98299-98575, and the closings of the letters read, lines 99610-99895 and 111253-111292"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What consecrates the Eucharist",
+   "ref": "On consecration",
+   "lines": [
+    98575,
+    98982
+   ],
+   "anchor": {
+    "line": 98616,
+    "words": "apud eorum nullum reperimus ab ipsis"
+   },
+   "speaker": "Mark, arguing against the Latin view",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Mark argues from liturgies and Fathers that the Lord's words are recalled, but the priest's following prayer and blessing, with the Spirit's power, change the gifts into Christ's body and blood.",
+   "limit": "One side of a Greek and Latin dispute. His ascription of liturgies to Clement and James is evidence of what he held, not proof of their age."
+  },
+  {
+   "id": "p2",
+   "label": "Greek and Latin rites of communion compared",
+   "ref": "On consecration, closing section",
+   "lines": [
+    99127,
+    99240
+   ],
+   "anchor": {
+    "line": 99199,
+    "words": "Latinorum vero"
+   },
+   "speaker": "Mark, describing both rites",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Mark says Greeks uncover, break and share the bread and cup, while the Latin priest relies on reciting the words, uses unleavened bread, consumes it and the cup, and gives nothing to others.",
+   "limit": "A polemical picture of the Latin rite by its opponent. It shows what Mark objected to, not a fair survey of Latin practice."
+  },
+  {
+   "id": "p3",
+   "label": "A rebuke to George Scholarius for seeking a middle way",
+   "ref": "Letter to George Scholarius",
+   "lines": [
+    99409,
+    99682
+   ],
+   "anchor": {
+    "line": 99466,
+    "words": "Nihil intec veritatem et"
+   },
+   "speaker": "Mark, writing to George Scholarius",
+   "questions": [],
+   "establishes": "Mark says Scholarius gave up the truth through threats or promises of honours, denies any middle between truth and falsehood in church matters, and urges him to flee and turn back.",
+   "limit": "A private appeal from one side. The motives it gives Scholarius are Mark's suspicion, put as \"it seems\". The letter's opening may be affected by the page disorder."
+  },
+  {
+   "id": "p4",
+   "label": "Mark's exile and his call to break communion",
+   "ref": "Letter to Theophanes",
+   "lines": [
+    99735,
+    99895
+   ],
+   "anchor": {
+    "line": 99840,
+    "words": "per Lemnum detentus"
+   },
+   "speaker": "Mark, writing to the monk Theophanes",
+   "questions": [
+    "C6.S7",
+    "C6.S2"
+   ],
+   "establishes": "Mark tells of leaving Constantinople, illness, and detention by the emperor. He urges priests to shun a unionist metropolitan and warns against commemorating the pope as an orthodox bishop.",
+   "limit": "His own account and instructions. The reports about the emperor's regret and the new metropolitan are what he had learned or claimed. The scan breaks off after this stretch."
+  },
+  {
+   "id": "p5",
+   "label": "May a council's creed be added to?",
+   "ref": "Dialogue with a Latin",
+   "lines": [
+    99904,
+    100040
+   ],
+   "anchor": {
+    "line": 99953,
+    "words": "Nullo modo, inquit, siuimus concuti fidem"
+   },
+   "speaker": "A Greek and a Latin speaker in Mark's dialogue",
+   "questions": [
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "The Greek cites Cyril: not even a syllable may change. The Latin says an explanation is no contrary faith; the Greek replies that \"other\" is wider than \"contrary\", and the Latin gives way.",
+   "limit": "A dialogue Mark composed, so the Latin speaks only as Mark lets him. It begins mid-argument here."
+  },
+  {
+   "id": "p6",
+   "label": "Why fixed times, places and postures for prayer",
+   "ref": "Explanation of the church offices, opening",
+   "lines": [
+    103878,
+    104160
+   ],
+   "anchor": {
+    "line": 104091,
+    "words": "Tempus autem diei septifariam"
+   },
+   "speaker": "Mark",
+   "questions": [
+    "C7.S3",
+    "C7.S4"
+   ],
+   "establishes": "Mark says unceasing prayer is commanded but most are hindered, so the Fathers set times and places. He commends facing east, a set-apart room or better a church, kneeling, raised eyes, and seven daily times.",
+   "limit": "A fifteenth-century Byzantine bishop's explanation of his church's practice. Its claims for ancient tradition are his."
+  },
+  {
+   "id": "p7",
+   "label": "Has God fixed the hour of each death?",
+   "ref": "Letter to Isidore",
+   "lines": [
+    110711,
+    111264
+   ],
+   "anchor": {
+    "line": 111249,
+    "words": "Οὐχ ἄρα πᾶσαν ζωὴν ὡρίσθαι"
+   },
+   "speaker": "Mark, answering the priest-monk Isidore",
+   "questions": [
+    "C4.S3",
+    "C12.S4"
+   ],
+   "establishes": "Mark weighs both sides. He concludes that not every life has a fixed term or every death is predestined, though the death of the righteous, God's friends, is.",
+   "limit": "One bishop's theological answer to one inquirer, arguing from Basil and others. It is not a rule of his church."
+  }
+ ]
+}

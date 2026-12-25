@@ -1,0 +1,353 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-26-1344/the-constantinopolitan-synod-of-1347-and-the-tomos-in-mansi",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-26-1344-1409-lat_welter-facsimile1901.txt",
+ "title": "Church and emperor at Constantinople: the synod of 1347 and the later synodal tome (Mansi, volume 26)",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-26-1344-1409-lat_welter-facsimile1901--the-constantinopolitan-synod-of-1347-and-the-tomos-in-mansi"
+ ],
+ "work_lines": [
+  10181,
+  20070
+ ],
+ "in_brief": "Two Constantinople church synods as printed in a Latin collection: a 1347 removal of a patriarch, told by editors and an emperor, and a later tome backing Gregory Palamas. They show how emperors, bishops and monks acted. The editors are hostile.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The pages hold an editor's notice with a quoted history for 1347, then a synodal tome of narrative, sessions, sentence, signatures, imperial edict and confession.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10207,
+     "words": "tur. Hujus Pfeudo-fynodi hiftoria legitur apud"
+    },
+    {
+     "line": 12067,
+     "words": "a divina & facra fynodo, adverfus"
+    },
+    {
+     "line": 18705,
+     "words": "Majeftas mea cum debeat fubcribere pre"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The 1347 account comes from editors' notices and John Cantacuzenus's history. The later tome speaks as the synod, with emperors, patriarch and metropolitans signing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10326,
+     "words": "fingendum eft. Tertia hec eft fynodus CPtana"
+    },
+    {
+     "line": 10207,
+     "words": "tur. Hujus Pfeudo-fynodi hiftoria legitur apud"
+    },
+    {
+     "line": 18483,
+     "words": "lem, Calliftus mifericordia Dei archiepifco"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The first notice dates the earlier synod to 7 February 1347. For the later one the volume gives 1350, and Mansi says 1351 is more correct.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10192,
+     "words": "latio regio 7. die Februarii anno 1347"
+    },
+    {
+     "line": 10521,
+     "words": "A lamitice anni 1250. reGius an. 1351"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The later synod met in the Alexiac hall of the Blachernae palace, with Emperor John Cantacuzenus presiding and Patriarch Callistus seated beside him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12603,
+     "words": "cuzeno , in triclinio Alexiaco nuncupato"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "In 1347, Mansi says, Patriarch John Calecas was thought to lean to Barlaam and Akindynos. The later synod answered new objectors after those two were condemned.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10326,
+     "words": "fingendum eft. Tertia hec eft fynodus CPtana"
+    },
+    {
+     "line": 12565,
+     "words": "tunc nuncupabant Ephefium, & Gannum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "Cantacuzenus, whose history is the source for 1347, is also an actor in it, and later presides at the synod that vindicates Palamas.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10441,
+     "words": "Quod autem ad prava dogmata attinet"
+    },
+    {
+     "line": 12603,
+     "words": "cuzeno , in triclinio Alexiaco nuncupato"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The tome says the Blachernae assembly included senators, bishops, abbots, monks and a crowd wishing to hear.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12619,
+     "words": "abfente nemine ex magiftratibus Ecclefiz"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The tome is the winning party's account. The Latin editors stand against it: the index calls both gatherings pseudo-synods.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 187,
+     "words": "Conftantinopolitana Pfeudo-§ ynodus"
+    },
+    {
+     "line": 197,
+     "words": "350 Conftantinopolitana Pfeudo-Synodus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Combefis, the hostile annotator, says the tome is full of falsehoods and must be read with great care. That is one side's judgement.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19591,
+     "words": "ferant , neceffe habeo vel pauca perftringere. Magua cautela"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The later tome is printed in Greek and Latin. The held scan garbles the Greek, so the Latin is what can be read here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10,
+     "words": "The Greek columns are rendered by the OCR in Latin letters"
+    },
+    {
+     "line": 12066,
+     "words": "ToMOS EKTEOEIS TOM OS"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Mansi's printing as reproduced for Welter. Mansi says Combefis published the later synod's acts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Facsimile reproduction for H. Welter, Paris, 1903"
+    },
+    {
+     "line": 10364,
+     "words": "fynodi CPtane a Combefifio vulgatis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Mansi argues that the ten signatures printed by an earlier edition with the 1347 synod belong to the synod of 1341 instead.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10371,
+     "words": "non ad hance quidem fynodum, fed"
+    },
+    {
+     "line": 10373,
+     "words": "convincerem . Exhibet enim nomina Patrum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The editors differ on the tome's Patriarch John. Combefis takes him to be John Beccus; Mansi's 1347 notice names the patriarch leaning to Barlaam and Akindynos as John Calecas.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19602,
+     "words": "Porro Joannes hic , Beccus eft"
+    },
+    {
+     "line": 10327,
+     "words": "cui indicendz caufam prebuit Johannes Caleca"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A patriarch is removed, 1347",
+   "ref": "Mansi's notice, quoting Cantacuzenus's history, Book IV",
+   "lines": [
+    10315,
+    10484
+   ],
+   "anchor": {
+    "line": 10441,
+    "words": "Quod autem ad prava dogmata attinet"
+   },
+   "speaker": "Mansi, quoting John Cantacuzenus's history",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "The emperor tells Patriarch John he cannot restore one bishops have deposed, yet offers to hear him. John refuses; bishops record his removal. After further unrest, the emperor exiles him at their request.",
+   "limit": "Told by an interested emperor about his own part. The columns are mixed with the editor's argument about signatures."
+  },
+  {
+   "id": "p2",
+   "label": "Who sat in the synod",
+   "ref": "Opening of the Blachernae synod",
+   "lines": [
+    12558,
+    12624
+   ],
+   "anchor": {
+    "line": 12603,
+    "words": "cuzeno , in triclinio Alexiaco nuncupato"
+   },
+   "speaker": "The synod's narrative",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Metropolitans and bishops sat with the emperor, patriarch, imperial kinsmen, senate, abbots and monks, before a crowd; the objectors were summoned and asked to explain.",
+   "limit": "A description of one assembly. A crowd being present does not show that ordinary people had a vote."
+  },
+  {
+   "id": "p3",
+   "label": "Objections, and the objectors leave",
+   "ref": "First and second sessions",
+   "lines": [
+    12621,
+    12945
+   ],
+   "anchor": {
+    "line": 12895,
+    "words": "Coatta igitur fecunda feffione"
+   },
+   "speaker": "The synod, reporting the objectors and Palamas",
+   "questions": [
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "Objectors complain of an addition made in the ordination of bishops and of Palamas's writings. In the second session, the synod says, they fled when he answered, promising to return.",
+   "limit": "The victors' description of their opponents' conduct. The same tome reports them present again at the third session.",
+   "read_with": "The opening of the third session, line 12948."
+  },
+  {
+   "id": "p4",
+   "label": "The assembly and the emperor give judgement",
+   "ref": "Polling of the assembly",
+   "lines": [
+    17872,
+    18191
+   ],
+   "anchor": {
+    "line": 17922,
+    "words": "finiens: Magnum improbitas malum eft"
+   },
+   "speaker": "Synod's report, with Emperor John Cantacuzenus speaking",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "Each bishop, senator and church prelate is asked; all approve Palamas; the emperor then rules in his favour. Mount Athos sends written agreement by two monks.",
+   "limit": "Unanimity as the winning side records it. The emperor's speech is part of the synod's own document."
+  },
+  {
+   "id": "p5",
+   "label": "The penalties and the way back",
+   "ref": "Final sentence",
+   "lines": [
+    18194,
+    18343
+   ],
+   "anchor": {
+    "line": 18203,
+    "words": "rentes, Barlaamum quidem et Acindynum"
+   },
+   "speaker": "The synod",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "It anathematises Barlaam and Akindynos, expels unrepentant followers and strips clergy who share their teaching of office. The penitent may return; leaders of the heresy may not hold priestly office even if they repent.",
+   "limit": "A sentence on paper. It does not show how it was enforced or how many it touched."
+  },
+  {
+   "id": "p6",
+   "label": "An emperor's edict defends the decree",
+   "ref": "Edict of Matthew Cantacuzenus",
+   "lines": [
+    18700,
+    18907
+   ],
+   "anchor": {
+    "line": 18705,
+    "words": "Majeftas mea cum debeat fubcribere pre"
+   },
+   "speaker": "Matthew Cantacuzenus, who the heading says later became emperor",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "He accepts the tome without examining it further, anathematises what it anathematises, pledges to act by word and deed against opponents and to favour adherents, calling himself the Church's defender.",
+   "limit": "One ruler's declared intention, added after the synod. It does not show what he later did."
+  }
+ ]
+}

@@ -1,0 +1,475 @@
+{
+ "schema_version": 1,
+ "work_key": "palamas-opera-omnia-pg150-grc-lat-migne1865/nicholas-cabasilas-commentary-on-the-divine-liturgy-greek-wi",
+ "file": "palamas_opera-omnia-pg150-grc-lat_migne1865.txt",
+ "title": "Nicholas Cabasilas: Commentary on the Divine Liturgy, and The Life in Christ",
+ "row_ids": [
+  "palamas_opera-omnia-pg150-grc-lat_migne1865--nicholas-cabasilas-commentary-on-the-divine-liturgy-greek"
+ ],
+ "work_lines": [
+  26320,
+  48491
+ ],
+ "in_brief": "Two works by the fourteenth-century writer Nicholas Cabasilas, each printed here in Greek with Latin: a commentary on the Divine Liturgy, and The Life in Christ. They explain the liturgy, and the Christian life formed through baptism, anointing and communion.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints both works as Nicholas Cabasilas's: a commentary on the sacrifice of the altar and seven books on the life in Christ.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 344,
+     "words": "NICOLAUS CABASILA"
+    },
+    {
+     "line": 26320,
+     "words": "NICOLAI CABASILJE"
+    },
+    {
+     "line": 353,
+     "words": "De vita in Cbristo libri septem"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "The notice on him, drawn from Fabricius, says he was the nephew of Nilus Cabasilas of Thessalonica, followed him in office, and is often confused with him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26071,
+     "words": "Nili Cabasil:e Thessalonicensis ex fratre nepos"
+    },
+    {
+     "line": 26072,
+     "words": "Cum patruo szpe confundi solet"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The same notice places him in the middle of the fourteenth century, sent on political missions around 1346 and in 1347; the scan misprints some figures.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26072,
+     "words": "Claruit circa a. 4550"
+    },
+    {
+     "line": 26074,
+     "words": "anno autem 1347"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "The volume's contents list calls him metropolitan of Thessalonica; treat that title with care, as it rests here on the editors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 344,
+     "words": "NICOLAUS CABASILA, TIIESSALONICENSIS"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The commentary explains the Divine Liturgy step by step. It says the work of the rite is the change of the gifts, and its end is the sanctifying of the faithful.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26524,
+     "words": "Quid sibi vult in summa universum sacrificium"
+    },
+    {
+     "line": 26541,
+     "words": "τὸ τοὺς πιστοὺς ἁγιασθῆναι"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The commentary is printed in Greek with a Latin translation by Gentian Hervet, whose preface to the reader stands before it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 350,
+     "words": "Gentiani Merveti interpretis"
+    },
+    {
+     "line": 26324,
+     "words": "Gentiano Herreto Aurelio interprete"
+    },
+    {
+     "line": 26503,
+     "words": "NIKOAAOY TOY KABAXIAA"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The Life in Christ is printed here in Greek beside the Latin, although the volume's contents list says Latin only, from Pontanus's edition, and points to Gass for the Greek.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 353,
+     "words": "Latine ex ed."
+    },
+    {
+     "line": 354,
+     "words": "Jacobi Pontani; Graece in D. W. Gass"
+    },
+    {
+     "line": 35858,
+     "words": "ἐν Χριστῷ ζωὴ φύεται ἐν τῷδε"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "The Life in Christ teaches that this life is formed through the mysteries of baptism, anointing and communion, begun in this world and completed in the next.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35854,
+     "words": "Vitam in Christo per divina Baptismi"
+    },
+    {
+     "line": 35883,
+     "words": "enascitur illa quidem, et hic inchéatur"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "In the sixth book he holds that the duties of Christ's commands fall on all who bear his name, whatever their trade, age, fortune or dwelling.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43032,
+     "words": "Quod autem omnium"
+    },
+    {
+     "line": 43078,
+     "words": "artem, sive fortunam et couditionem"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The commentary defends Greek practice against certain Latins who held that the Lord's words alone consecrate the gifts, without the following prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30963,
+     "words": "De iis in quibus Latini nos reprehendunt"
+    },
+    {
+     "line": 30968,
+     "words": "sequuntur, ad hoc ut"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Hervet's preface warns Latin readers to take chapters 29 and 30 cautiously and argues that the Greek and Latin views can be reconciled.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26420,
+     "words": "99 et 50 caput libri Cabasilze caute legas"
+    },
+    {
+     "line": 26461,
+     "words": "et. Grecorum esse mentem"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "A footnote under chapter 29 calls the author a raving Greek schismatic and says chapters 29 and 30 should be struck out entirely.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31007,
+     "words": "Duo hzc integra capita"
+    },
+    {
+     "line": 31007,
+     "words": "expungenda; nam delirat"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The notice says six books of the Life had appeared in Pontanus's Latin at Ingolstadt; this volume prints a seventh book as well.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26128,
+     "words": "Sex libri Laiine prodierunt"
+    },
+    {
+     "line": 46361,
+     "words": "LIBER SEPTIMUS"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "A note after Book VI says two manuscripts end the work there, that the Greifswald editor thought the author added Book VII later, and that its Latin was made for this volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46327,
+     "words": "Uterque igitur codex totius operis finem"
+    },
+    {
+     "line": 46328,
+     "words": "operique ab auctore additum putat"
+    },
+    {
+     "line": 46329,
+     "words": "Interpretationem nostram addidimus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The notice says the commentary was first printed in Hervet's Latin at Venice in 1548, and its Greek first appeared in 1624, edited by Fronton du Duc from Paris manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26095,
+     "words": "interprete Gentiauo llervetiano, edita Venet. 1548"
+    },
+    {
+     "line": 26098,
+     "words": "Graecus textus primum ex codd. Paris"
+    },
+    {
+     "line": 26099,
+     "words": "veterum, 1624, toin. II"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The notice calls him a fierce opponent of the Latins, but adds that scholars do not all agree on this, or on whether he wrote against Thomas Aquinas.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 26085,
+     "words": "contra eorum acerrimus osor"
+    },
+    {
+     "line": 26086,
+     "words": "non omnes consentiunt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the notice (lines 26062-26300), Hervet's preface (lines 26327-26497) and the openings of both works, for when the two works were written"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the openings of the commentary (lines 26523-26720) and of the Life (lines 35851-35950), for a named or described first readership"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the openings of both works and Book VI (lines 43000-43030), for what led to the writing"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What the whole liturgy is for",
+   "ref": "Commentary, chapter 1",
+   "lines": [
+    26523,
+    26720
+   ],
+   "anchor": {
+    "line": 26604,
+    "words": "fideles per ipsa sanctificentur"
+   },
+   "speaker": "Nicholas Cabasilas",
+   "questions": [
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "The liturgy changes the gifts and sanctifies the faithful; prayers, psalms and readings prepare them, and also set Christ's saving work before their eyes.",
+   "limit": "One author's explanation of the Byzantine rite, read here through a Latin translation."
+  },
+  {
+   "id": "p2",
+   "label": "Thanksgiving and pleading in the offering",
+   "ref": "Commentary, chapter 10",
+   "lines": [
+    27908,
+    28170
+   ],
+   "anchor": {
+    "line": 27940,
+    "words": "ruin. Et quid hiec sibi volunt"
+   },
+   "speaker": "Nicholas Cabasilas",
+   "questions": [
+    "C7.S7",
+    "C7.S2"
+   ],
+   "establishes": "The offering both thanks and pleads: it remembers the Lord's death, honours Mary and the saints, and asks forgiveness and rest for the living and the dead.",
+   "limit": "His reading of the words of the Byzantine liturgy."
+  },
+  {
+   "id": "p3",
+   "label": "The dispute about the words of consecration",
+   "ref": "Commentary, chapters 29 and 30",
+   "lines": [
+    30962,
+    31689
+   ],
+   "anchor": {
+    "line": 31096,
+    "words": "Non enim mnecesee est"
+   },
+   "speaker": "Nicholas Cabasilas",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He answers Latins who say the Lord's words need no further prayer: the word works through the priest's prayer, as marriage serves the command to multiply. The Latin rite, he adds, prays likewise.",
+   "limit": "Controversy from one side; the opponents' view is given as he states it, and the volume's editors dispute his answer."
+  },
+  {
+   "id": "p4",
+   "label": "The departed share in the offering",
+   "ref": "Commentary, chapters 44 and 45",
+   "lines": [
+    33570,
+    33826
+   ],
+   "anchor": {
+    "line": 33660,
+    "words": "commodi ad sanctificationem"
+   },
+   "speaker": "Nicholas Cabasilas",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The dead receive forgiveness through the priest's prayers and the offering no less than the living, and in some ways are better able to receive.",
+   "limit": "A theologian's argument about the liturgy's effect; not a survey of what believers thought."
+  },
+  {
+   "id": "p5",
+   "label": "When the one who offers is wicked",
+   "ref": "Commentary, chapter 46",
+   "lines": [
+    33826,
+    34056
+   ],
+   "anchor": {
+    "line": 33845,
+    "words": "Quod enim Deus"
+   },
+   "speaker": "Nicholas Cabasilas",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "A known grave sinner's gift is turned away. Where the Church does not know, the gifts are still sanctified through its own offering; a wicked priest does not spoil them, since grace works.",
+   "limit": "A doctrinal answer to a doubt; it does not show how often people were refused."
+  },
+  {
+   "id": "p6",
+   "label": "Life in Christ begins here",
+   "ref": "Life in Christ, Book I",
+   "lines": [
+    35851,
+    35964
+   ],
+   "anchor": {
+    "line": 35883,
+    "words": "enascitur illa quidem"
+   },
+   "speaker": "Nicholas Cabasilas",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "The life in Christ is born in this world and perfected in the next; the faculties needed to enjoy it must be formed here, through the mysteries.",
+   "limit": "Opening argument of a devotional-theological work, in Latin translation."
+  },
+  {
+   "id": "p7",
+   "label": "Meditation without leaving one's work",
+   "ref": "Life in Christ, Book VI",
+   "lines": [
+    44346,
+    44420
+   ],
+   "anchor": {
+    "line": 44368,
+    "words": "exercitum «ducet"
+   },
+   "speaker": "Nicholas Cabasilas",
+   "questions": [
+    "C7.S3",
+    "C10.S7"
+   ],
+   "establishes": "Keeping Christ in mind costs no toil or expense: general, farmer and craftsman carry on their work, with no need to go to remote places or change dress.",
+   "limit": "His counsel to Christians at large; it shows an ideal, not how widely people practised it."
+  },
+  {
+   "id": "p8",
+   "label": "One call for every state of life",
+   "ref": "Life in Christ, Book VI",
+   "lines": [
+    43015,
+    43110
+   ],
+   "anchor": {
+    "line": 43084,
+    "words": "servantes, ad arbitrium illius vitam"
+   },
+   "speaker": "Nicholas Cabasilas",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Rulers, private people and monks have differing virtues, but all baptised owe obedience to Christ's commands, and no excuse of age, trade or illness serves.",
+   "limit": "One author's teaching, in Latin translation."
+  }
+ ]
+}

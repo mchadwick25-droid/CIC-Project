@@ -1,0 +1,396 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-26-1344/the-constantinopolitan-synod-of-1347-and-the-tomos-against-b",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-26-1344-1409-lat_welter-facsimile1901.txt",
+ "title": "The Constantinople synod of 1347 and the synodal tome against Barlaam and Akindynos (Mansi, volume 26)",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-26-1344-1409-lat_welter-facsimile1901--the-constantinopolitan-synod-of-1347-and-the-tomos-against"
+ ],
+ "work_lines": [
+  10181,
+  20070
+ ],
+ "in_brief": "A notice of the 1347 Constantinople synod, then a later synod's long decree supporting Gregory Palamas against Barlaam, Akindynos and their followers. The Latin editors are openly hostile. Read the Latin column; the scan garbles the Greek.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The later document is a synodal tome: a history of the quarrel, accounts of sessions, the sentence, signatures, and a confession of faith by Palamas.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12067,
+     "words": "a divina & facra fynodo, adverfus"
+    },
+    {
+     "line": 12895,
+     "words": "Coatta igitur fecunda feffione"
+    },
+    {
+     "line": 18975,
+     "words": "edita a facratifimo metropolita Theffalonicen"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "It speaks as the synod's own voice. The copy reports signatures of the emperors, Patriarch Callistus and many metropolitans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18194,
+     "words": "Nos autem omnis congregata in Triclinio"
+    },
+    {
+     "line": 18483,
+     "words": "lem, Calliftus mifericordia Dei archiepifco"
+    },
+    {
+     "line": 18488,
+     "words": "Humilis metropolita Heraclez"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Mansi's volume files the later synod under 1350. In the 1347 notice the editor says 1350, or more rightly 1351.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "350 Conftantinopolitana Pfeudo-Synodus"
+    },
+    {
+     "line": 10521,
+     "words": "A lamitice anni 1250. reGius an. 1351"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "For 1347 the pages give editors' notices and a long quotation from Cantacuzenus. Mansi says part of that synod's tome is quoted in the later Palamite acts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10207,
+     "words": "tur. Hujus Pfeudo-fynodi hiftoria legitur apud"
+    },
+    {
+     "line": 10511,
+     "words": "Portio etiam quedam tomi fynodici"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The tome says that after Barlaam and Akindynos were condemned, others, whom it names as the Ephesian, Gannus, Gregoras and Dexius, stirred up trouble again.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12565,
+     "words": "tunc nuncupabant Ephefium, & Gannum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The tome says the Blachernae assembly included senators, bishops, abbots, monks and a crowd of people who wished to hear.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12619,
+     "words": "abfente nemine ex magiftratibus Ecclefiz"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The tome takes Palamas's side throughout. It calls him a most sure defender of the faith and speaks of leaders of heresy among his opponents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18261,
+     "words": "etiam certiffimum fidei defenforem"
+    },
+    {
+     "line": 18221,
+     "words": "funt ex principibus herefeos"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The editors are hostile. The Latin heading calls Palamas's teaching an error, and Combefis warns that the whole tome was written in a heretical spirit.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12064,
+     "words": "Pro adflruendo errore Gregorii Palamz"
+    },
+    {
+     "line": 19591,
+     "words": "ferant , neceffe habeo vel pauca perftringere. Magua cautela"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Combefis, citing Gregoras, whom this synod condemned, objects that the synod which condemned Barlaam debated no doctrine, although this tome says he was condemned on doctrinal points.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19595,
+     "words": "cum nihil de dogmate difcepratum fir in ea Synodo"
+    },
+    {
+     "line": 12230,
+     "words": "tus; cOngregata fuper his capitibus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The tome is printed in Greek with a Latin version beside it. The held scan garbles the Greek, so only the Latin can be read here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10,
+     "words": "The Greek columns are rendered by the OCR in Latin letters"
+    },
+    {
+     "line": 12066,
+     "words": "ToMOS EKTEOEIS TOM OS"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Mansi says Combefis published this synod's acts, and Combefis's notes follow the tome. The volume held is Welter's facsimile of the 1784 printing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10364,
+     "words": "fynodi CPtane a Combefifio vulgatis"
+    },
+    {
+     "line": 19582,
+     "words": "Francisci Comseristt Orp. Pra&Ap."
+    },
+    {
+     "line": 3,
+     "words": "Facsimile reproduction for H. Welter, Paris, 1903"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The tome builds on earlier synodal tomes. The earlier tome against Barlaam was read out, and so were acts of the sixth ecumenical council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13256,
+     "words": "cis ea que objicerentur, exhibitus eft Tomus"
+    },
+    {
+     "line": 13401,
+     "words": "exhiberi prelegique"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The tome says two priest-monks brought the Holy Mountain's written judgement, with treatises Philotheus had composed while living there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18019,
+     "words": "Poftquam autem profectum eft hujus facrum"
+    },
+    {
+     "line": 18030,
+     "words": "fynodum mififfe. Surrexerunt igitur qui miffi"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The editors differ on the tome's Patriarch John. Combefis takes him to be John Beccus; Mansi's 1347 notice names the patriarch leaning to Barlaam and Akindynos as John Calecas.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19602,
+     "words": "Porro Joannes hic , Beccus eft"
+    },
+    {
+     "line": 10327,
+     "words": "cui indicendz caufam prebuit Johannes Caleca"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Combefis also disputes the doctrine. God's working power, he argues, is God's own essence seen in another respect, not something really distinct from it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19837,
+     "words": "que fane ab effentia infeparabilis"
+    },
+    {
+     "line": 19841,
+     "words": "quam aliud ab effentia"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The quarrel told from the synod's side",
+   "ref": "Opening history: Barlaam, Akindynos, the Patriarch",
+   "lines": [
+    12175,
+    12524
+   ],
+   "anchor": {
+    "line": 12231,
+    "words": "nodo , convi&us damnatufque eft"
+   },
+   "speaker": "The synod, narrating",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Barlaam accused monks of worshipping two deities and was condemned; Akindynos took up his case and was condemned too; Patriarch John, who sided with him, was removed.",
+   "limit": "One side's history of its opponents, written after its victory. The editors dispute it. The scan mixes Greek and Latin columns."
+  },
+  {
+   "id": "p2",
+   "label": "Palamas on one deity, essence and operation",
+   "ref": "Third session",
+   "lines": [
+    12948,
+    13189
+   ],
+   "anchor": {
+    "line": 12992,
+    "words": "Ad hze Theffalonicenfis, De vocibus"
+   },
+   "speaker": "Palamas answering objectors before the emperor and synod",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Palamas denies teaching two or more deities. God's operations, he says, are eternal and natural to God, not creatures. The synod rules out counting deities but keeps essence and operation distinct.",
+   "limit": "A reported defence, in a Latin version, within the document that vindicates him. Objectors' own words come only as the tome gives them."
+  },
+  {
+   "id": "p3",
+   "label": "Is the light of the Transfiguration created?",
+   "ref": "Fourth session, and the fathers cited on the light",
+   "lines": [
+    17368,
+    17523
+   ],
+   "anchor": {
+    "line": 17368,
+    "words": "Poftea queftum eft, ut oftenderetur"
+   },
+   "speaker": "The synod, summarising the fourth session and quoting church fathers",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Asked to show from the fathers that the Transfiguration light is uncreated yet not God's essence, nearly all say session four showed it. Gregory the Theologian, Maximus and Chrysostom are cited.",
+   "limit": "The synod's selection and reading of its authorities, in Latin translation. A margin note lists the Chrysostom homily among doubtful works; all need checking in their own editions."
+  },
+  {
+   "id": "p4",
+   "label": "Bishops, senators, emperor and Mount Athos give judgement",
+   "ref": "Polling of the assembly",
+   "lines": [
+    17872,
+    18191
+   ],
+   "anchor": {
+    "line": 17873,
+    "words": "Imperatoris. ac Regis, rogatus a magno Char"
+   },
+   "speaker": "The synod's report, with a speech by Emperor John Cantacuzenus",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "Bishops, senators and church prelates are asked one by one; the emperor speaks last, endorsing Palamas. Monks of Mount Athos send agreement in writing.",
+   "limit": "The winning side's report of unanimity, in its own decree. It is not an independent record of what each person thought."
+  },
+  {
+   "id": "p5",
+   "label": "Sentence on the opponents and terms of return",
+   "ref": "Final decision",
+   "lines": [
+    18194,
+    18343
+   ],
+   "anchor": {
+    "line": 18203,
+    "words": "rentes, Barlaamum quidem et Acindynum"
+   },
+   "speaker": "The synod",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Barlaam and Akindynos are anathematised; unrepentant followers are cast out; clergy who share their teaching lose office. Those led astray who truly repent keep their rank; ringleaders are refused the priesthood even if they repent.",
+   "limit": "The sentence as passed. It does not show how far it was carried out. Terms of readmission are borrowed from the seventh council."
+  },
+  {
+   "id": "p6",
+   "label": "Palamas's confession of faith",
+   "ref": "Confession appended to the tome",
+   "lines": [
+    18975,
+    19488
+   ],
+   "anchor": {
+    "line": 18979,
+    "words": "Unus Deus ante omnia, & fuper omnia"
+   },
+   "speaker": "Gregory Palamas",
+   "questions": [
+    "C2.S3",
+    "C2.S8",
+    "C7.S2",
+    "C13.S5"
+   ],
+   "establishes": "Palamas confesses the Trinity, Christ's two natures, grace and operation distinct from essence, veneration of images, cross and relics, the eucharist as Christ's body and blood, and seven councils.",
+   "limit": "One theologian's confession, put forward in a disputed cause. It is a Latin version; Combefis notes a shorter form of it elsewhere."
+  }
+ ]
+}

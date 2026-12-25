@@ -96,7 +96,7 @@
   {
    "id": "c6",
    "field": "audience",
-   "statement": "Howard offers the book to English readers interested in Eastern churches, in missionary work, or in the reunion of Christendom.",
+   "statement": "Howard offers the book to readers interested in Eastern churches, in missionary work, or in the reunion of Christendom.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -210,7 +210,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "On the author's claim that Ephesus taught one Nature in Christ, Howard notes that no quotation supports it, and that it stands as the author's statement only.",
+   "statement": "Howard notes that the author quotes nothing to show that Ephesus taught one Nature in Christ. He then prints Cyril's strongest phrases, which he thought might seem to lend the claim some colour.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -221,6 +221,10 @@
     {
      "line": 845,
      "words": "As it is, it is Cathanar Philipos's statement, and"
+    },
+    {
+     "line": 850,
+     "words": "I thought it not improbable that"
     }
    ]
   },
@@ -240,7 +244,7 @@
   {
    "id": "c14",
    "field": "relationship",
-   "statement": "After the Patriarch's 1847 letter, an appendix prints two more letters, from the Metropolitan of Edessa and a Patriarch of Antioch, sent to Howard to confirm the author's account of Athanasius Matthew.",
+   "statement": "An appendix prints two letters to Malabar, from the Metropolitan of Edessa (1845) and Patriarch Elias of Antioch (1847). Howard was later sent the originals, to confirm the author's account of Athanasius Matthew.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -251,6 +255,22 @@
     {
      "line": 2670,
      "words": "confirmation of the Author's statements"
+    },
+    {
+     "line": 2727,
+     "words": "on all the Churches of Malabar"
+    },
+    {
+     "line": 2968,
+     "words": "the Greeks.\" (i.e. A.D. 1845.)"
+    },
+    {
+     "line": 2978,
+     "words": "Antioch, who is Elias II. the humble"
+    },
+    {
+     "line": 3073,
+     "words": "Adar, the year 1847 of Christ"
     }
    ]
   },
@@ -318,7 +338,8 @@
     "C2.S3"
    ],
    "establishes": "How this priest states his church's belief in the Trinity, the joining of godhead and manhood in Christ like wine and water, and its one creed.",
-   "limit": "One Jacobite priest's statement, published in 1869 in his own English. It is not an official decree, and Howard treats the teaching on Christ's nature as heresy."
+   "limit": "One Jacobite priest's statement, published in 1869 in his own English. It is not an official decree, and Howard treats the teaching on Christ's nature as heresy.",
+   "read_with": "Philipos's 1868 letter in Howard's preface, lines 206-336. There the literal version of his Syriac says the natures were \"mingled\"; his own English says \"without mixture\"."
   },
   {
    "id": "p2",
@@ -362,7 +383,7 @@
     "C3.S5"
    ],
    "establishes": "His answers that the offering is a sacrifice and real body and blood, that saints are honoured and asked to pray, and that the dead are prayed for.",
-   "limit": "Short catechism answers from one priest. They give the teaching, not how lay people practised it."
+   "limit": "Short catechism answers from one priest, with proof texts listed and little argument. His word \"worship\" for the saints is set apart from what is due to God alone."
   },
   {
    "id": "p4",
@@ -381,7 +402,7 @@
     "C6.S6",
     "C7.S5"
    ],
-   "establishes": "Confession is commanded from age seven. A married man may be ordained priest, but an unmarried man, once priest, may not marry. Bishops keep celibacy, some only after a wife's death.",
+   "establishes": "Confession is commanded for everyone above seven years of age. A married man may be ordained priest, but an unmarried man, once priest, may not marry. Bishops keep celibacy, some only after a wife's death.",
    "limit": "The rules as one priest states them in the 1860s. It does not show how well they were kept, or how old they are."
   },
   {
@@ -401,7 +422,7 @@
     "C5.S1a"
    ],
    "establishes": "A list of Old and New Testament books, ending with the Canons and Liturgy, and a note of other old and later writings.",
-   "limit": "Howard questions the list's source and thinks it may be compiled from an English church article. Do not take it as the settled Syriac canon.",
+   "limit": "Howard questions the list's source and thinks it may be compiled from the Church of England's Sixth Article. Do not take it as the settled Syriac canon.",
    "read_with": "Howard's note, lines 1991-2048."
   },
   {
@@ -421,7 +442,7 @@
     "C3.S5"
    ],
    "establishes": "He answers that saints' souls are supposed to stay in Paradise, while the wicked live in fire and darkness until judgment, with heaven and hell given after it.",
-   "limit": "Brief answers, two of them hedged with 'It is supposed'. A nearby footnote says a question on whether heaven and hell are everlasting was crossed out.",
+   "limit": "Brief answers, two of them hedged with \"It is supposed\". Howard's note reports a crossed-out question on whether heaven and hell are everlasting; its reply only mentions a Malayalam treatise by the author's father.",
    "read_with": "Purgatory is denied at Question 48, line 1663."
   },
   {
@@ -447,7 +468,7 @@
   {
    "id": "p8",
    "label": "The quarrel with Athanasius Matthew",
-   "ref": "Questions 73-81",
+   "ref": "Questions 73-82",
    "lines": [
     2202,
     2515

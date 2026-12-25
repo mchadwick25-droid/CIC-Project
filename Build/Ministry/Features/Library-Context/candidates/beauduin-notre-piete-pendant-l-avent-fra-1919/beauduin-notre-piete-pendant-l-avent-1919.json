@@ -73,13 +73,25 @@
     {
      "line": 36,
      "words": "ascétique du Cycle Liturgique"
+    },
+    {
+     "line": 70,
+     "words": "Messe du Ier dimanche : Ad te levavi"
+    },
+    {
+     "line": 78,
+     "words": "Les Antiennes O"
+    },
+    {
+     "line": 80,
+     "words": "Les Hymnes de l'Avent"
     }
    ]
   },
   {
    "id": "c5",
    "field": "audience",
-   "statement": "Beauduin writes for souls who wish to live united to the Church through the season's liturgy. He assumes readers with a breviary to hand and recommends some books as suited to clergy.",
+   "statement": "Beauduin writes for souls who wish to live united to the Church through the season's liturgy. He assumes readers with a breviary, and lists hymn books for clergy, busy people and lay readers.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -94,6 +106,10 @@
     {
      "line": 5645,
      "words": "C'est l'ouvrage idéal pour le clergé"
+    },
+    {
+     "line": 5654,
+     "words": "Ouvrage destiné aux gens du monde"
     }
    ]
   },
@@ -180,13 +196,17 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "The held file is an uncorrected scan of the 1919 printing; accents, numbers and the two-column Latin and French pages can come out garbled.",
+   "statement": "The held file is an unedited scan of the 1919 printing. Accents, numbers and the two-column Latin and French pages can come out garbled.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 3743,
-     "words": "Nihil solliciti sitis : sed in"
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    },
+    {
+     "line": 3745,
+     "words": "cnm gratiarum ac"
     },
     {
      "line": 2491,
@@ -203,7 +223,7 @@
    "anchors": [
     {
      "line": 195,
-     "words": "saint Grégoire de Tours"
+     "words": "Au Ve siècle, saint Grégoire de Tours (j 490)"
     },
     {
      "file": "gregory-tours_history-of-the-franks-v2_dalton1927.txt",
@@ -232,6 +252,23 @@
     {
      "line": 478,
      "words": "apostolique, sous Pierre, ou le corps épiscopal de 1919"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "His evidence for a three-week Advent in fourth-century Gaul rests on a text of Hilary of Poitiers. Hilary's authorship had been disputed, he says, until recent criticism restored it to him.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 183,
+     "words": "trois semaines est attesté par un texte de saint Hilaire"
+    },
+    {
+     "line": 184,
+     "words": "texte que jusqu'ici on lui avait contesté"
     }
    ]
   }
@@ -301,7 +338,7 @@
    "ref": "Chapter II, art. 2",
    "lines": [
     1283,
-    1390
+    1394
    ],
    "anchor": {
     "line": 1298,
@@ -320,7 +357,7 @@
    "ref": "Chapter II, art. 3",
    "lines": [
     1886,
-    2027
+    2028
    ],
    "anchor": {
     "line": 1975,
@@ -328,7 +365,7 @@
    },
    "speaker": "Beauduin",
    "questions": [],
-   "establishes": "Using Paul, Augustine and other Fathers, he explains the 'mystical Christ': Christ's life growing in Christians joined to him, real though not perceived by the senses.",
+   "establishes": "Using John, Paul, Augustine and other Fathers, he explains the 'mystical Christ': Christ's life growing in Christians joined to him, real though not perceived by the senses.",
    "limit": "A theological meditation; it assumes Catholic teaching on grace."
   },
   {
@@ -348,7 +385,7 @@
     "C3.S1",
     "C3.S8"
    ],
-   "establishes": "The liturgy keeps Christ's last coming in view; he says the faithful should await it gladly, and that the fear of the Dies irae should not dominate.",
+   "establishes": "The liturgy keeps Christ's last coming in view. He says faithful souls should await it with joy; the fear of the Dies irae is wholesome but should not dominate.",
    "limit": "His pastoral judgement, including a contrast with earlier ages of faith that he does not prove here."
   },
   {
@@ -357,7 +394,7 @@
    "ref": "Chapter III, the O antiphons",
    "lines": [
     4525,
-    4612
+    4615
    ],
    "anchor": {
     "line": 4540,

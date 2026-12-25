@@ -1,0 +1,373 @@
+{
+ "schema_version": 1,
+ "work_key": "russkaya-istoricheskaya-biblioteka-pamyatniki-pole/unia-grekov-s-kostelom-rymskim-a-uniate-pamphlet-1595",
+ "file": "russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t7-rus_giltebrandt1882.txt",
+ "title": "The Union of the Greeks with the Roman Church (a Uniate pamphlet, 1595)",
+ "row_ids": [
+  "russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t7-rus_giltebrandt1882--unia-grekov-s-kostelom-rymskim-1595"
+ ],
+ "work_lines": [
+  7453,
+  10507
+ ],
+ "in_brief": "A pamphlet dated Vilnius, 1595, urging Orthodox Ruthenians toward union with Rome. It argues five disputed points, mostly from Greek fathers, and promises the Eastern rites will stay. The 1882 editors guess Ipatii Potii wrote it. It is polemic for one side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1882 editors attribute the pamphlet to Ipatii Potii, and say this is a conjecture.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 127,
+     "words": "принадлежащая по догадкамъ перу Ипамя Потфя"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The writer counts himself among bishops who hold their authority from God by the laying on of hands. The 1882 editor draws the same conclusion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7621,
+     "words": "А намъ, горкимъ часто 1"
+    },
+    {
+     "line": 7704,
+     "words": "что авторъ «Унши>›—пице духовное"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The title page dates it 1595 and says it was printed at Vilnius with the permission of superiors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7467,
+     "words": "У Вилъни. Року Божого НАро-"
+    },
+    {
+     "line": 7468,
+     "words": "жения 1500 деветдесять пятого"
+    },
+    {
+     "line": 7469,
+     "words": "ЗА ДОЗВОЛЕНИЕМЬ СТАРШЫХЪ"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The preface addresses the Orthodox Ruthenian Christian and says the writer means to open the eyes of simple and unlearned people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7464,
+     "words": "хрестиянсвй брате православя"
+    },
+    {
+     "line": 7763,
+     "words": "А такъ, абымъ людямъ простымъ и"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writer says opponents accuse those seeking union of wanting to destroy their Orthodox faith and put themselves in Antichrist's hands, and that he must answer so plain a slander.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7645,
+     "words": "о насъ разсЪвають: яко -быхмо хотфли"
+    },
+    {
+     "line": 7677,
+     "words": "Але гдЪ идетъ о фалу Божию"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It takes five disputed points in turn: the procession of the Holy Spirit, purgatory, the chief pastor's authority, the calendar and Antichrist.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7791,
+     "words": "есть пять: першый—0о похоженю Духа"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It argues for union with Rome, and promises that the Eastern liturgy, sacraments and ceremonies will stay whole and unbroken.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7855,
+     "words": "ВЪ томъ тя беспечне упевняю"
+    },
+    {
+     "line": 7864,
+     "words": "та святые и вси иные церымонеи"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer says he relies mostly on Greek fathers, so that Orthodox readers may believe their own church's teachers rather than Rome's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7845,
+     "words": "вожу, прото мало не все писаньемъ"
+    },
+    {
+     "line": 7850,
+     "words": "намъ, але вжды своимъ учителемъ"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "It is written in Ruthenian, in Cyrillic type. The writer says the fathers' books needed on these questions are lacking in that language.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7776,
+     "words": "коли писма и книгъ светыхъ отецъ"
+    },
+    {
+     "line": 7778,
+     "words": "языку Рускомь не маемъ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "For the section on Antichrist the writer says he translated into Ruthenian part of a sermon on Antichrist published by the Romans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9497,
+     "words": "«Казанье о антихриств», которое"
+    },
+    {
+     "line": 9504,
+     "words": "дали, — для своихъ преложилемъ часть"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The 1882 text reprints one known copy of the old print, which lacks part of the dedication and four further pages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7488,
+     "words": "Въ единственномъ старопечатномъ"
+    },
+    {
+     "line": 7490,
+     "words": "начала посвященя, четырехъ страницъ"
+    },
+    {
+     "line": 10509,
+     "words": "Издано по старопечатному экземпляру"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "That copy carries an Orthodox reader's handwritten replies in the margins, which the 1882 editors print as footnotes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8036,
+     "words": "Рукою тогдалиняго православнато читателя"
+    },
+    {
+     "line": 8983,
+     "words": "помфщена рукописная православно-полемическая замфтка"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The text is item II in volume 7 of the Russian Historical Library (St Petersburg, 1882), issued by the Archaeographic Commission.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Creator: Published by the Archaeographic Commission"
+    },
+    {
+     "line": 126,
+     "words": "Старопечатная брошюра 1595 тода"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This held text is uncorrected OCR with many errors, and its columns are sometimes mixed with footnotes. Check any quotation against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "SECOND SOURCE WITNESS FOR QUOTING: the Cyrillic text reads with many OCR errors"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "title page and preface, lines 7453-7800, and the editors' preface, lines 126-137: no name for the writer read there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why a churchman turns to union",
+   "ref": "Preface to the reader",
+   "lines": [
+    7460,
+    7867
+   ],
+   "anchor": {
+    "line": 7567,
+    "words": "и горкимъ подпасычомъ, чинити?! Одно"
+   },
+   "speaker": "the anonymous writer of the Unia (the 1882 editors guess Ipatii Potii)",
+   "questions": [
+    "C15.S4",
+    "C6.S8"
+   ],
+   "establishes": "The writer, speaking as a bishop, argues for return to the old unity. He blames neglectful pastors for flocks lost to Protestants and others, and names five disputed points to settle.",
+   "limit": "One side's defence in a live quarrel. Its picture of Protestants and of opponents in his own church is hostile."
+  },
+  {
+   "id": "p2",
+   "label": "The Spirit proceeding through the Son",
+   "ref": "Article 1",
+   "lines": [
+    7951,
+    8462
+   ],
+   "anchor": {
+    "line": 8445,
+    "words": "Отожъ, и мы теперъ, прыступуючы"
+   },
+   "speaker": "the anonymous writer of the Unia (the 1882 editors guess Ipatii Potii)",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "Sets out the Roman and Greek positions, cites Greek fathers and Florence, accepts 'from the Father through the Son', and keeps the creed without 'and from the Son'.",
+   "limit": "The patristic and conciliar quotations are the pamphlet's own selection; check them separately."
+  },
+  {
+   "id": "p3",
+   "label": "Purgatory and prayer for the dead",
+   "ref": "Article 2",
+   "lines": [
+    8464,
+    8628
+   ],
+   "anchor": {
+    "line": 8497,
+    "words": "се молимо за усопшыхъ, и жертвы за"
+   },
+   "speaker": "the anonymous writer of the Unia (the 1882 editors guess Ipatii Potii)",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Argues that prayer and offerings for the dead imply a third place between heaven and hell, where souls are held until they have paid. Cites mostly Greek fathers on a cleansing fire.",
+   "limit": "A polemical argument; an opponent's denial is only reported. The fathers are quoted as the writer reads them."
+  },
+  {
+   "id": "p4",
+   "label": "The authority of the pope",
+   "ref": "Article 3",
+   "lines": [
+    8632,
+    9000
+   ],
+   "anchor": {
+    "line": 8637,
+    "words": "Смотрижь тутъ пилне а розсуди самъ"
+   },
+   "speaker": "the anonymous writer of the Unia (the 1882 editors guess Ipatii Potii)",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Argues the bishop of Rome is first and chief, from the order of names at seven councils, Greek fathers, appeals to Rome and church canons.",
+   "limit": "His reading of councils, fathers and canons is partisan. The footnotes hold an Orthodox reader's replies, which are a different voice."
+  },
+  {
+   "id": "p5",
+   "label": "The calendar and the date of Easter",
+   "ref": "Article 4",
+   "lines": [
+    9002,
+    9331
+   ],
+   "anchor": {
+    "line": 9012,
+    "words": "артыкуль вфры: будь по старому, албо"
+   },
+   "speaker": "the anonymous writer of the Unia (the 1882 editors guess Ipatii Potii)",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Says old or new calendar is not an article of faith, provided Easter is not kept with the Jews, and argues the old reckoning had drifted.",
+   "limit": "One side's case that the old reckoning needs correcting. The writer says he is not a mathematician."
+  },
+  {
+   "id": "p6",
+   "label": "The pope is not the Antichrist",
+   "ref": "Article 5",
+   "lines": [
+    9332,
+    10507
+   ],
+   "anchor": {
+    "line": 9351,
+    "words": "Нетымъ умыслом ||(06.28)"
+   },
+   "speaker": "the anonymous writer of the Unia (the 1882 editors guess Ipatii Potii)",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Argues that Antichrist is one particular man still to come, not the pope, and accuses Protestant and anti-Trinitarian groups of being his forerunners.",
+   "limit": "Holds that Antichrist will be born a Jew and attacks Protestants harshly. Part is translated from a Roman sermon; four pages are lost."
+  }
+ ]
+}

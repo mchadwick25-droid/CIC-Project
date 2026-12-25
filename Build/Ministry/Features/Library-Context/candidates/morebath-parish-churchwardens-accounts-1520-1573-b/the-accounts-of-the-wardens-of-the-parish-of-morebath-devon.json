@@ -1,0 +1,377 @@
+{
+ "schema_version": 1,
+ "work_key": "morebath-parish-churchwardens-accounts-1520-1573-b/the-accounts-of-the-wardens-of-the-parish-of-morebath-devon",
+ "file": "morebath-parish_churchwardens-accounts-1520-1573_binney1904.txt",
+ "title": "The wardens' accounts of Morebath parish, Devon: the years before 1536",
+ "row_ids": [
+  "morebath-parish_churchwardens-accounts-1520-1573_binney1904--the-accounts-of-the-wardens-of-the-parish-of-morebath-1520-1573-2"
+ ],
+ "work_lines": [
+  273,
+  5819
+ ],
+ "in_brief": "Accounts of the parish funds of Morebath, Devon, mostly in the vicar Christopher Trychay's hand. They begin in 1526, with a gift roll back to 1520, and record wardens' receipts, costs and handovers. The scan garbles abbreviations and figures, so check them on page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor says one person, the vicar Sir Christopher Trychay, wrote the manuscript from 1520 to 1573, except a few lines in one year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 147,
+     "words": "(b) That for ail this time it was written by one person"
+    },
+    {
+     "line": 149,
+     "words": "the Vicar, Sir Christopher Trychay"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The accounts are given in the names of the wardens of each parish fund, often speaking as \"we\". So the vicar's hand records the business of lay officers.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 286,
+     "words": "beyng Wardyng of y* almys"
+    },
+    {
+     "line": 314,
+     "words": "we resseved at y* begynnyg of our cownte"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The accounts as they survive begin abruptly in 1526. A roll of gifts goes back to 1520, the year Trychay became vicar.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 281,
+     "words": "The manuscript begins abruptly in the beginning of a year"
+    },
+    {
+     "line": 1706,
+     "words": "1520 ye 30 die mensis Augusti"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "These are a parish's working accounts: money, wax, wool and sheep received, costs allowed, debts noted, and each fund handed to the next wardens.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 296,
+     "words": "It for wex & for makyn for y*"
+    },
+    {
+     "line": 303,
+     "words": "there ys chosyn Wardyn for y* ere follyng"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The editor counts eight parish funds, called stores, among them St George the patron, Jesus, Our Lady, St Sidwell, the alms light, and the young men and young women.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 153,
+     "words": "There were eight of these, viz."
+    },
+    {
+     "line": 155,
+     "words": "5, S. Antony ; 6, The Almslight"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The wardens' reports were yearly settlements: each set out what was received and spent, had the costs allowed, and passed what remained to the newly chosen wardens.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 302,
+     "words": "Thys coste allowyd here ys elyd yn all coste quytt"
+    },
+    {
+     "line": 304,
+     "words": "was delyvyd y* ere"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The gift roll asks prayer for souls and shows how the church gained by the deaths of those it names; it also counts gifts from the living.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1694,
+     "words": "Orate p animabus sequentibus."
+    },
+    {
+     "line": 1698,
+     "words": "p'vaylyd by y* dethe of all these pssons"
+    },
+    {
+     "line": 1893,
+     "words": "by ye quycke"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The roll addresses its readers or hearers directly: those in doubt about a gift are told to look at the year's account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1791,
+     "words": "ys gefth loke what ere"
+    },
+    {
+     "line": 1714,
+     "words": "now schall ye see"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The accounts are in sixteenth-century English with the vicar's own spellings and pieces of Latin, which the editor calls very bad.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "Trychay's peculiarities of spelling"
+    },
+    {
+     "line": 199,
+     "words": "of little bits of very bad Latin"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "J. Erskine Binney, a later vicar, transcribed the accounts to 1573 and revised his copy against the original. It was printed at Exeter in 1904, with an index by F. W. Weaver.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136,
+     "words": "A successor, Rev. J. Erskine Binney, transcribed the"
+    },
+    {
+     "line": 139,
+     "words": "has revised his transcript by the original"
+    },
+    {
+     "line": 118,
+     "words": "James G. Commin, 230, High Street"
+    },
+    {
+     "line": 113,
+     "words": "REV. F. W. WEAVER"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The editor says the parish at first belonged to Barlynch Priory, and passed to the Powletts when the smaller houses were dissolved.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 185,
+     "words": "to the Priory of Bar lynch"
+    },
+    {
+     "line": 186,
+     "words": "it fell into the hands of the Powletts"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editor says Sackville Berkeley, then vicar of Morebath, first brought the manuscript to light and wrote a short paper on it in 1883.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 129,
+     "words": "first brought to light by Rev. Sackville Berkeley"
+    },
+    {
+     "line": 134,
+     "words": "in the year 1883"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan badly garbles abbreviations, sums and some marginal years, and the printed list of corrections is not applied to the text. Check any figure or quotation on page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "misreads the superscript abbreviations systematically"
+    },
+    {
+     "line": 214,
+     "words": "CORRIGENDA. Page i line"
+    },
+    {
+     "line": 1828,
+     "words": "An°dm 1526 was hye Wardyns"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the accounts were audited or read out: introduction, lines 126-190; accounts of 1526-1529, lines 286-1000; gift roll, lines 1684-1835"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Sheep, wool and lights: how a store worked",
+   "ref": "Accounts of 1526, almslight, Our Lady and others",
+   "lines": [
+    286,
+    500
+   ],
+   "anchor": {
+    "line": 286,
+    "words": "beyng Wardyng of y* almys"
+   },
+   "speaker": "Wardens of the parish stores, in the vicar's hand",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Funds for lights before images were kept by wardens who sold wool and sheep lodged with named householders, paid for wax, and passed the balance on.",
+   "limit": "One small Devon parish in one year. Sums are garbled in the scan; it records payments, not motives."
+  },
+  {
+   "id": "p2",
+   "label": "A new image of Our Lady and a funeral paid for",
+   "ref": "Our Lady's store, account of 1529",
+   "lines": [
+    891,
+    972
+   ],
+   "anchor": {
+    "line": 891,
+    "words": "to a new image of our lady ut seqt"
+   },
+   "speaker": "Wardens of Our Lady's store",
+   "questions": [
+    "C3.S5",
+    "C12.S5"
+   ],
+   "establishes": "Joan Rumbelow's goods, sold after her death, go toward a new image of Our Lady; others bequeath too. Her shroud, a mass, and a dirige, mass and drinking a month later are costed.",
+   "limit": "One widow's bequest and burial. It does not say what she believed the gift or masses would do."
+  },
+  {
+   "id": "p3",
+   "label": "The roll of gifts and deaths from 1520",
+   "ref": "Roll drawn up by Trychay",
+   "lines": [
+    1684,
+    1888
+   ],
+   "anchor": {
+    "line": 1694,
+    "words": "Orate p animabus sequentibus."
+   },
+   "speaker": "The vicar, listing benefactors for prayer",
+   "questions": [
+    "C3.S5",
+    "C10.S6"
+   ],
+   "establishes": "Parishioners gave or left sheep, cloths, money and knell payments to the church and particular saints' stores. The vicar lists his own gifts too. It opens by asking prayer for their souls.",
+   "limit": "Opens with the editor's own note on the 1531 date. It lists gifts, not how widely people gave, and marginal years are garbled."
+  },
+  {
+   "id": "p4",
+   "label": "An agreement on the parish clerk's pay",
+   "ref": "Note of the clerkship, Michaelmas 1531",
+   "lines": [
+    2727,
+    2791
+   ],
+   "anchor": {
+    "line": 2729,
+    "words": "beyng Vicar here & ys prysse they coude not a gre"
+   },
+   "speaker": "Vicar and five men chosen by the parish, recorded",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Vicar and parish fell out over the clerk's dues; vicar and five chosen men settled duties and payment in money and corn from households.",
+   "limit": "One local settlement. It shows friction over paying for a church servant, not a general attitude to clergy."
+  },
+  {
+   "id": "p5",
+   "label": "The church new seated",
+   "ref": "Churchwardens' costs, Michaelmas 1534",
+   "lines": [
+    4679,
+    4700
+   ],
+   "anchor": {
+    "line": 4679,
+    "words": "churche was new setyd"
+   },
+   "speaker": "The high wardens' account",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Most of the church was newly seated by Michaelmas 1534, with oaks given by the lord of Barlynch, the vicar and several parishioners.",
+   "limit": "A short note in one account. The scan is damaged where it says how much was seated. It records the work and who gave timber, not how the seats were used."
+  },
+  {
+   "id": "p6",
+   "label": "A chalice stolen, and young people replace it",
+   "ref": "Theft of November 1534 and the account of gifts",
+   "lines": [
+    4939,
+    5325
+   ],
+   "anchor": {
+    "line": 4939,
+    "words": "stelyng of y« chalys of y* churche"
+   },
+   "speaker": "The vicar's account, then the list of givers",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "A thief broke in by the tower and took the chalice and St Sidwell's silver shoe; the young men and maidens gave for a new chalice at no charge to the parish.",
+   "limit": "The editor's introduction also tells this. The list of gifts is badly scanned; do not total it."
+  }
+ ]
+}

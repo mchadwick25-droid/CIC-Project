@@ -136,7 +136,7 @@
   {
    "id": "c8",
    "field": "edition",
-   "statement": "Fiorilli edits Siena manuscript T. II. 9, also used by Gigli. She fills some gaps from other manuscripts, and takes one leaf's worth of text from a Laurentian codex.",
+   "statement": "Fiorilli edits the fourteenth-century Siena manuscript T. II. 9, also used by Gigli. She fills some gaps from other manuscripts, and takes one leaf's worth of text from a Laurentian codex.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -151,6 +151,10 @@
     {
      "line": 14665,
      "words": "avendo io trascritto quel brano dal"
+    },
+    {
+     "line": 14729,
+     "words": "Membr., sec. XIV, mm. 260"
     }
    ]
   },
@@ -174,7 +178,7 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "Fiorilli reports that Raymond of Capua, Catherine's confessor, and her disciple Stefano Maconi each put the book into Latin.",
+   "statement": "Fiorilli reports that Raymond of Capua, Catherine's confessor, and her disciples Stefano Maconi and Cristofano Guidini each put the book into Latin.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -185,6 +189,10 @@
     {
      "line": 14479,
      "words": "Lo voltò in latino anche il beato Raimondo"
+    },
+    {
+     "line": 14410,
+     "words": "e fecilo per léttara puramente secondo el testo"
     }
    ]
   },
@@ -204,14 +212,35 @@
      "words": "dei pensieri non compiutamente resi"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c12",
    "field": "audience",
-   "looked_in": "Italian text, chapters I-III and CLXVI-CLXVII (lines 129-270 and 14103-14331), and Fiorilli's Nota, lines 14334-14800"
+   "statement": "The closing prayer thanks God for stooping to her need and that of other creatures, who will see themselves mirrored in this teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14313,
+     "words": "alla mia necessitá e de l'altre creature, che dentro ci si"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Fiorilli warns that manuscript copies, and early prints even more, altered the book's words and turns of phrase.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14517,
+     "words": "riprodussero fedelmente il _Libro_; ma nelle une e nelle altre si"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",

@@ -91,7 +91,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "The entries are working legislation: ordinances, officers and provincials appointed, taxes on the provinces, students assigned to study houses, and discipline.",
+   "statement": "The entries are working legislation: ordinances on worship and conduct, officers and provincials appointed, taxes on the provinces, students assigned to study houses, and discipline.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -106,6 +106,10 @@
     {
      "line": 2663,
      "words": "Item Rubrica 5. de Silentio"
+    },
+    {
+     "line": 6176,
+     "words": "omni anno 18 Kalend."
     }
    ]
   },
@@ -125,7 +129,7 @@
   {
    "id": "c7",
    "field": "occasion",
-   "statement": "The acts come out of recurring general chapters, each naming when or where the next should meet.",
+   "statement": "The acts come out of recurring general chapters. Several fix when or where the next should meet, as in 1399 and at the chapter recorded just before 1492, both six years ahead.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -244,6 +248,40 @@
      "words": "De Capituhs Gen. partis Clementistae nihil adhuc inveni"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The editor reports that only five leaves now stand before the 1362 acts and that six others were cut out. Another hand then copied the earlier chapters into the five.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 664,
+     "words": "6 alia fuerunt excisa"
+    },
+    {
+     "line": 666,
+     "words": "sed postea ahus sequentia Capituhi"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Names in the official book can be wrong. The editor calls one evidently corrupt, and says of another that the scribe misread it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11908,
+     "words": "Pro isto nomine evidenter corrupto"
+    },
+    {
+     "line": 12347,
+     "words": "Male legit scriba nomen istius religiosi"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -264,7 +302,7 @@
    "questions": [
     "C12.S2"
    ],
-   "establishes": "The striped cloaks drew mockery, got friars taken for laymen and deterred recruits and students. The chapter replaces them with white cappas and denies changing the habit of the order.",
+   "establishes": "The leaders say the many-coloured cloaks drew mockery, got friars taken for laymen, put off recruits and exposed able students to insult. The chapter replaces them with white cappas and denies changing the regular habit.",
    "limit": "The leaders' own reasons for their decree, from a late copy the editor calls carelessly written."
   },
   {
@@ -324,7 +362,7 @@
     "C6.S2"
    ],
    "establishes": "After Urban VI deposed Bernard Olerius as general, the chapter unanimously elected Michael of Bologna. The editor notes that those holding to Clement VII stood apart.",
-   "limit": "The record of one side in the schism."
+   "limit": "The record of one side in the schism. The editor notes that friars from other provinces were named to fill the places of provinces loyal to Clement."
   },
   {
    "id": "p5",

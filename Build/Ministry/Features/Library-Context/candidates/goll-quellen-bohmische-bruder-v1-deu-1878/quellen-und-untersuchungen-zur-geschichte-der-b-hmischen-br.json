@@ -1,0 +1,330 @@
+{
+ "schema_version": 1,
+ "work_key": "goll-quellen-bohmische-bruder-v1-deu-1878/quellen-und-untersuchungen-zur-geschichte-der-b-hmischen-br",
+ "file": "goll_quellen-bohmische-bruder-v1-deu_1878.txt",
+ "title": "Goll, Sources and studies on the Bohemian Brethren, part 1: the Waldensians and the first priests",
+ "row_ids": [
+  "goll_quellen-bohmische-bruder-v1-deu_1878--quellen-und-untersuchungen-zur-geschichte-der-bohmischen",
+  "goll_quellen-bohmische-bruder-v1-deu_1878--quellen-und-untersuchungen-zur-geschichte-der-bohmischen-2"
+ ],
+ "work_lines": [
+  345,
+  8025
+ ],
+ "in_brief": "Jaroslav Goll's 1878 German study, with documents, asks how the Bohemian Brethren dealt with the Waldensians and how their first priests were chosen and consecrated around 1467. The Brethren's accounts differ, and Goll calls this the hardest problem in their history.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jaroslav Goll edited this collection and wrote its study; the documents he prints are by Bohemian Brethren and others of the fifteenth and sixteenth centuries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21,
+     "words": "Göll, Jaroslav, 1846-1929"
+    },
+    {
+     "line": 485,
+     "words": "gesammelt, noch kritisch gesichtet. Diese Vorarbeit zu liefern ist"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Printed in Prague in 1878. Its oldest document on the first priests is a letter of the Brethren to Rokycana dated 1468 by Goll.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57,
+     "words": "PRAG. Druck und Verlag"
+    },
+    {
+     "line": 4764,
+     "words": "IV. Schreiben der Brüder an Rokycana (1468)"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Goll says his task is to gather and sift the reports of the Brethren's dealings with the Waldensians, and those on the choice and consecration of their first priests.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 494,
+     "words": "Daneben verfolgt meine Arbeit noch einen besonderen Zweck"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A historian's study that takes the sources one by one, followed by appendices printing the documents themselves.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1112,
+     "words": "befriedigend ausfallen, die Quellen, eine nach der anderen"
+    },
+    {
+     "line": 4759,
+     "words": "BEILAGEN. A. ')"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Goll rejects the old view that the Brethren were a branch of the Waldensians, while holding that Waldensians took part in completing their priesthood.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 345,
+     "words": "Die Zeiten sind vorüber"
+    },
+    {
+     "line": 1100,
+     "words": "nicht minder wahr, dass sich Waldenser unter den-"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Goll writes in German. The appendices give early Czech documents with German translations, which he calls mostly literal, and Latin histories.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4803,
+     "words": "Die Übersetzung ist zumeist wörtlich"
+    },
+    {
+     "line": 5330,
+     "words": "Psaní bratří starých za krále Jiřího"
+    },
+    {
+     "line": 6426,
+     "words": "Summa quaedam brevissima collecta"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "This is part one, printed by J. Otto in Prague in 1878; the text held is an uncorrected scan with scattered letter errors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60,
+     "words": "Druck und Verlag von J. Otto."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Much material comes from the Brethren's archive, whose old Lissa folio volumes were bought in 1840 and are kept at Herrnhut.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 643,
+     "words": "früher so genannten Lissaer Folianten"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Goll calls the consecration of the first priests the hardest problem in the Brethren's history, with sources and historians contradicting one another.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 609,
+     "words": "ersten Priester, ist das schwierigste Problem"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Goll concludes that the first confirmation by an old Waldensian priest was not enough, so Michael was sent to the Waldensian bishop Stephen.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2052,
+     "words": "wird der Schluss gestattet sein"
+    },
+    {
+     "line": 2052,
+     "words": "die erste Bestätigung durch den alten Waldenser genügte nicht"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The Brethren's fifth letter to Rokycana adopts the tale that the Waldensians' founder Peter lived in Constantine's day; Goll calls it a known historical fiction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1287,
+     "words": "die bekannte historische Fiktion"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "In the Brethren's public apology, Goll notes, the words saying the old Waldensian priest himself gave confirmation are dropped, unlike their letter to Rokycana.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1343,
+     "words": "denser Priester, die Bestätigung zu Theil geworden, so entfällt hier"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Introduction, lines 345-640, and the start of the source survey, lines 640-800"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Choosing the first three priests by lot, then confirmation",
+   "ref": "Appendix A, fourth letter, 1468",
+   "lines": [
+    4764,
+    4938
+   ],
+   "anchor": {
+    "line": 4795,
+    "words": "es wolle, dass wir uns gänzlich trennen von der Amtsgewalt"
+   },
+   "speaker": "The Brethren, writing to Rokycana",
+   "questions": [
+    "C6.S1",
+    "C6.S4",
+    "C6.S9"
+   ],
+   "establishes": "The Brethren's account: prayer and fasting, nine chosen, three marked by lot, then hands laid on them by an old Waldensian with their Roman-ordained priest involved.",
+   "limit": "Their own defence to Rokycana, in Goll's German; the confirmation passage is compressed, and later accounts differ."
+  },
+  {
+   "id": "p2",
+   "label": "Brethren deny they joined the Waldensians",
+   "ref": "Appendix E, letter to Lord Albrecht",
+   "lines": [
+    5433,
+    5459
+   ],
+   "anchor": {
+    "line": 5437,
+    "words": "Und da man uns von den Waldensern sagt"
+   },
+   "speaker": "The Brethren",
+   "questions": [
+    "C6.S9",
+    "C6.S4"
+   ],
+   "establishes": "They reject the Waldensian label: two Waldensians joined them, an old priest and Stephen, who was burned at Vienna before the matter was completed.",
+   "limit": "Written to ward off condemnation as heretics, so the denial serves a defence; Goll dates it to Rokycana's lifetime."
+  },
+  {
+   "id": "p3",
+   "label": "Searching the world for a true priesthood",
+   "ref": "Appendix F, tract on the Roman church",
+   "lines": [
+    5483,
+    5610
+   ],
+   "anchor": {
+    "line": 5483,
+    "words": "Wir wollen an uns ein Beispiel geben"
+   },
+   "speaker": "A Brethren author, unnamed",
+   "questions": [
+    "C6.S4",
+    "C6.S9",
+    "C9.S1"
+   ],
+   "establishes": "Why they left Roman and Utraquist priests, looked to India, Greeks and others, met Waldensians, and did not join them, faulting their priests' hoarded wealth and accommodation.",
+   "limit": "Goll doubts Gregor wrote it and dates it about 1471 to 1473; it is the Brethren's view of the Waldensians."
+  },
+  {
+   "id": "p4",
+   "label": "Lukas of Prague on the lot and Michael",
+   "ref": "Appendix K, 1527",
+   "lines": [
+    6227,
+    6338
+   ],
+   "anchor": {
+    "line": 6229,
+    "words": "Und um es kurz zu berichten: versammelt im Namen Gottes"
+   },
+   "speaker": "Lukas of Prague",
+   "questions": [
+    "C6.S1",
+    "C6.S9"
+   ],
+   "establishes": "Fifty or so met at Lhotka, drew slips, and by acclamation gave the priest Michael power to ordain; rank among bishops was then set by lot.",
+   "limit": "Written some sixty years later by a Brethren leader; this account names Michael, not a Waldensian, as ordainer."
+  },
+  {
+   "id": "p5",
+   "label": "Delegates meet Waldensian elders and then break off",
+   "ref": "Appendix L, Summa of 1556",
+   "lines": [
+    6665,
+    6785
+   ],
+   "anchor": {
+    "line": 6665,
+    "words": "Relatum est tandem nostratibus"
+   },
+   "speaker": "A Brethren historical summary",
+   "questions": [
+    "C6.S4",
+    "C10.S6"
+   ],
+   "establishes": "Brethren envoys were welcomed by Waldensian bishops, then faulted them for attending Roman churches and hoarding money; union failed after Waldensians told priests, and persecution followed.",
+   "limit": "Composed about ninety years on, from the Brethren side; the Waldensians' replies are as this Latin summary reports them."
+  },
+  {
+   "id": "p6",
+   "label": "Michael's second ordination, as told at the 1478 hearing",
+   "ref": "section III, Koranda's letter",
+   "lines": [
+    1535,
+    1595
+   ],
+   "anchor": {
+    "line": 1553,
+    "words": "Item bekannte Michael das Priesterthum zum zweitenmale"
+   },
+   "speaker": "Koranda, Utraquist opponent, reporting Brethren's answers",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Brethren said they chose by lot, sent to the Waldensian bishop, who made Michael a bishop, and that Michael then laid down his Roman priesthood.",
+   "limit": "Recorded by a hostile questioner, though Goll judges it objective and credible; the wording reaches us through German translation."
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "schema_version": 1,
+ "work_key": "goll-quellen-bohmische-bruder-v2-deu-1882/quellen-und-untersuchungen-zur-geschichte-der-b-hmischen-br",
+ "file": "goll_quellen-bohmische-bruder-v2-deu_1882.txt",
+ "title": "Peter Chelčický and his teaching (Goll, Sources and Studies on the Bohemian Brethren, part II)",
+ "row_ids": [
+  "goll_quellen-bohmische-bruder-v2-deu_1882--quellen-und-untersuchungen-zur-geschichte-der-bohmischen"
+ ],
+ "work_lines": [
+  176,
+  4848
+ ],
+ "in_brief": "Jaroslav Goll's 1882 German study of Peter Chelčický, a Bohemian critic of war, state power and church privilege, with source appendices and extracts from Chelčický in German. The file header and front contents list do not match this book.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The held text is a German study of Peter Chelčický's life and teaching, followed by appendices: sources on war, chiliasm and the Taborite eucharist, a survey of Chelčický's writings, and extracts from them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 199,
+     "words": "Peter Chelčický und seine Lehre."
+    },
+    {
+     "line": 2186,
+     "words": "BEILAGEN. I. Zur Frage von der Berechtigung des Krieges."
+    },
+    {
+     "line": 3364,
+     "words": "V. Auszüge aus einigen Schriften des Peter Chelčický."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "The file header describes this part as the Brethren's archive and oldest apologetic writings. The title page and body show a different book: part II, on Chelčický and his teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10,
+     "words": "the Brethren's archive and their oldest apologetic writings"
+    },
+    {
+     "line": 178,
+     "words": "II. Peter Chelčicky und seine Lelire."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "The contents list at the front of the file, with its Brethren's archive chapters, does not belong to the Chelčický study. Its headings match chapters found in the held part I volume.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 37,
+     "words": "Das Brüderarcliiv 7—8"
+    },
+    {
+     "line": 104,
+     "words": "XII. Joachim Camerarius"
+    },
+    {
+     "line": 637,
+     "words": "Das Brüderarchiv,",
+     "file": "goll_quellen-bohmische-bruder-v1-deu_1878.txt"
+    },
+    {
+     "line": 3572,
+     "words": "XII. Joachim Camerarius",
+     "file": "goll_quellen-bohmische-bruder-v1-deu_1878.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Jaroslav Goll is the editor and writer of the study. Its title page is dated 1882, and it was published in Prague by J. Otto.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17,
+     "words": "Quellen und Untersuchungen"
+    },
+    {
+     "line": 186,
+     "words": "PRAG. Verlag von 1882. J. Otto."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Goll says he had dealt with earlier historians' work on Chelčický in an 1881 journal article. Here he is briefer on some things and fuller on Chelčický's teaching.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 223,
+     "words": "Mit meinen Vorgängern habe ich mich im C. C."
+    },
+    {
+     "line": 225,
+     "words": "ausführlicher namentlich da, wo von Chelčickýs Lehre gehandelt wird"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Goll faults F. Schulz for sometimes giving Chelčický's ideas a modern cast. He judges Chelčický's distinctive point to be that church and state should have no relation at all.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 221,
+     "words": "Der Hauptfehler dieses geistvollen"
+    },
+    {
+     "line": 1780,
+     "words": "nach Chelčický soll es zwischen"
+    },
+    {
+     "line": 1781,
+     "words": "Eigenartige des Mannes"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The study is in German. Its appendices include Latin documents. Chelčický's writings appear in Goll's German, with gaps marked, and in the sacraments text Goll says unbracketed sentences are literal translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3724,
+     "words": "Die nicht eingeklammerten Sätze sind wörtlich übersetzt."
+    },
+    {
+     "line": 3595,
+     "words": "In den Worten und Thateu Christi und des Schachers"
+    },
+    {
+     "line": 2362,
+     "words": "A. (Ms. Capituli Prag. O. 13) Salus Christi fideiibus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Goll says no connected life of Chelčický can be written. His own writings are almost the only source, and his birth and death years are unknown.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 258,
+     "words": "Es ist nicht möglich, eine zusammenhängende Lebensgeschichte"
+    },
+    {
+     "line": 260,
+     "words": "Unbekannt ist uns sein Geburts- und Todesjahr"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Goll reports that two main works, the Postil and the Net of Faith, were printed in the sixteenth century, and that the other writings survive in manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3139,
+     "words": "Zwei von Chelčickýs Hauptwerken sind im 16. Jahrhunderte"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "Goll places the Net of Faith in the early 1440s. He says Šafařík, J. Jireček and F. Schulz instead assume 1455 to 1456.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3212,
+     "words": "das Netz des Glaubens bald nach der Postille"
+    },
+    {
+     "line": 3214,
+     "words": "vierziger Jahre M verfasst hat"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Goll finds much in Chelčický that recalls Waldensian teaching, but says he cannot prove a link between Chelčický's writings and Waldensian literature, or direct contact.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2135,
+     "words": "Einen Zusammenhang zwischen Chelčickýs Schriften und der Literatur der"
+    },
+    {
+     "line": 2137,
+     "words": "beweisen keinen direkten"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Goll says Chelčický took his teaching on the Lord's Supper from Wyclif and leans on him for the sacraments, but parts from him on church and state.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1750,
+     "words": "An ihn lehnt sich Chelčický an in seiner"
+    },
+    {
+     "line": 1777,
+     "words": "ist der Punkt, an dem die"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held file is uncorrected scan text with a header added by the Library. Words are sometimes misread, so wording should be checked against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "the OCR text follows unchanged apart from this header"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "title pages and opening of the study, lines 14-290"
+  },
+  {
+   "field": "place",
+   "looked_in": "title page, lines 163-195, gives only the place of printing"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Chelčický rejects all fighting for the truth",
+   "ref": "Study, printed pages 13-14",
+   "lines": [
+    608,
+    646
+   ],
+   "anchor": {
+    "line": 611,
+    "words": "Für ihn gab es weder Recht noch Pflicht für die Wahrheit das"
+   },
+   "speaker": "Jaroslav Goll, reporting Chelčický",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Goll reports that Chelčický called all fighting unchristian, read the command against killing to forbid execution and war, and told the Prague master Jakoubek the masters were wrong.",
+   "limit": "Goll's summary of Chelčický, not Chelčický's full text. Parts are marked by Goll as only seeming to be so."
+  },
+  {
+   "id": "p2",
+   "label": "Constantine, the Christian state and coercion",
+   "ref": "Study, printed pages 22-25",
+   "lines": [
+    1092,
+    1200
+   ],
+   "anchor": {
+    "line": 1134,
+    "words": "hilfreich zur Seite stände. Dieser Bund wurde nun in den Tagen"
+   },
+   "speaker": "Jaroslav Goll, summarising Chelčický",
+   "questions": [
+    "C9.S3",
+    "C9.S4",
+    "C6.S7"
+   ],
+   "establishes": "Goll's account of Chelčický: the church's decline began with its union with state power under Constantine and Sylvester; taxes may be paid, but war may not be joined.",
+   "limit": "One man's teaching as a nineteenth-century historian arranges it. It is not a statement of the later Brethren, and not evidence of what happened under Constantine."
+  },
+  {
+   "id": "p3",
+   "label": "What work and office a true Christian may not take",
+   "ref": "Study, printed pages 25-28",
+   "lines": [
+    1202,
+    1302
+   ],
+   "anchor": {
+    "line": 1209,
+    "words": "sind, und verachten die Kreatur, die ihnen ähnlich ist. Niemand kann"
+   },
+   "speaker": "Jaroslav Goll, summarising Chelčický and quoting the Net of Faith",
+   "questions": [
+    "C10.S7",
+    "C9.S4"
+   ],
+   "establishes": "Goll reports that Chelčický ruled out kingship, office, judging and trade for Christians, and seemed to hold only farming and handicraft fully compatible; the footnote quotes him on buying serfs.",
+   "limit": "Mostly Goll's summary; the footnote gives quotations in his German. The point about farming and craft is Goll's cautious judgment."
+  },
+  {
+   "id": "p4",
+   "label": "Faith, grace, free will and works",
+   "ref": "Study, printed pages 29-31",
+   "lines": [
+    1366,
+    1527
+   ],
+   "anchor": {
+    "line": 1400,
+    "words": "Der Menschen Wille ist auch nach dem Sündeufalle frei"
+   },
+   "speaker": "Jaroslav Goll, summarising and quoting Chelčický",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Goll reports that Chelčický held the will free but unable to turn without grace, stressed grace and faith over merit, and still gave works a value before God.",
+   "limit": "Goll says Chelčický's answers are not always the same and may seem to contradict each other."
+  },
+  {
+   "id": "p5",
+   "label": "The repentant thief and good works",
+   "ref": "Appendix V.B, Exposition of the Passion",
+   "lines": [
+    3591,
+    3688
+   ],
+   "anchor": {
+    "line": 3595,
+    "words": "In den Worten und Thateu Christi und des Schachers liegt ein"
+   },
+   "speaker": "Peter Chelčický, in Goll's German",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Chelčický says the thief was saved by God's mercy without good works, yet warns that works must not be neglected by one who has time and strength.",
+   "limit": "Extracts with omissions, in an 1882 German translation of a Czech work. One sermon-like exposition."
+  },
+  {
+   "id": "p6",
+   "label": "Who should be baptised",
+   "ref": "Appendix V.C, On the Sacraments",
+   "lines": [
+    3691,
+    3785
+   ],
+   "anchor": {
+    "line": 3710,
+    "words": "Wir sollen aber daran festhalten, dass die Taufe"
+   },
+   "speaker": "Peter Chelčický, in Goll's German, with Goll's bracketed summaries",
+   "questions": [
+    "C7.S1",
+    "C4.S2"
+   ],
+   "establishes": "Chelčický says baptism belongs to those who know God and believe, allows it for their children, faults priests who baptise everyone, and teaches that it washes the guilt of original sin.",
+   "limit": "Bracketed stretches are Goll's summary, not Chelčický's words. One writer's view within Hussite Bohemia."
+  },
+  {
+   "id": "p7",
+   "label": "Should the sacrament be given to everyone",
+   "ref": "Appendix V.D, Reply to Rokycana, end",
+   "lines": [
+    4762,
+    4848
+   ],
+   "anchor": {
+    "line": 4781,
+    "words": "Sakrament reichen. Sie reichen es jedermann ohne Unterschied, sie tragen"
+   },
+   "speaker": "Peter Chelčický to Rokycana, in Goll's German",
+   "questions": [
+    "C7.S2",
+    "C9.S4"
+   ],
+   "establishes": "Chelčický attacks Prague and Taborite priests for giving communion to everyone, including soldiers who kill and rob, and appeals to the early church's exclusion of the unworthy.",
+   "limit": "A polemic against opponents, so their practice is shown as their critic saw it. Extracts with omissions."
+  }
+ ]
+}

@@ -194,7 +194,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The closing chapter reads misfortunes and deaths of opponents as God's judgment. It gives the Believers' view; the people named do not answer.",
+   "statement": "The closing chapter reads misfortunes and deaths of opponents as God's judgment. That is the Believers' interpretation, not proof of why these things happened.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -205,6 +205,32 @@
     {
      "line": 14062,
      "words": "we are informed, none in Petersham street, except a few,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "An unsigned footnote says it was the Christ, not Jesus, who should make a second appearance. Read the book's words about Christ appearing in Ann Lee with that distinction in mind.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 466,
+     "words": "It was the Christ, not Jesus, who should make a Second Appearance."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The library's note on this copy says the testimonies were first printed at Hancock in 1816.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "The second edition of the testimonies first printed at Hancock in 1816"
     }
    ]
   }
@@ -261,7 +287,7 @@
    "ref": "Chapter XIV",
    "lines": [
     4335,
-    4700
+    4840
    ],
    "anchor": {
     "line": 4485,
@@ -312,7 +338,8 @@
     "C3.S5"
    ],
    "establishes": "The leaders are said to have taught that the gospel is freely offered to all, including the dead and those who never heard it.",
-   "limit": "Teaching and visions as remembered. It states what these Believers held, not what other Christians of the time taught."
+   "limit": "Teaching and visions as remembered. It states what these Believers held, not what other Christians of the time taught.",
+   "read_with": "Chapter XXXI, paragraphs 7-8, where Mother Ann says those who finally reject the offer in this world get no other day"
   },
   {
    "id": "p6",

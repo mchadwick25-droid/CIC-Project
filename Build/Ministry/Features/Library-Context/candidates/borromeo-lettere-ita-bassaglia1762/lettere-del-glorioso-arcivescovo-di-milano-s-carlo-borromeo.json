@@ -10,12 +10,12 @@
   54,
   3616
  ],
- "in_brief": "Italian letters, chiefly from Archbishop Carlo Borromeo to his agent in Rome, many of them on his quarrel with the Jesuit preacher Giulio Mazzarino. Letters by others follow. It is a selection printed in 1762, not Borromeo's whole correspondence, and the scan is rough.",
+ "in_brief": "Italian letters, chiefly from Archbishop Carlo Borromeo to his agent in Rome, many of them on his quarrel with the Jesuit preacher Giulio Mazzarino. Some letters by others are printed with them. It is a selection printed in 1762, not everything available, and the scan is rough.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The printer's notice says Borromeo's secretary drew up the letters, and Borromeo annotated, signed and sealed them. It thinks every letter may well be his own dictation.",
+   "statement": "The unsigned opening notice says Borromeo's secretary drew up the letters, and Borromeo annotated, signed and sealed them. It thinks every letter may well be his own dictation.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -213,7 +213,7 @@
   {
    "id": "c11",
    "field": "transmission",
-   "statement": "The printer's notice says Speciano took the letters back to Milan, where they are kept beside the Ambrosian Library. Borromeo's handwritten additions are marked (a).",
+   "statement": "The opening notice says Speciano took the letters back to Milan, where they are kept beside the Ambrosian Library. Borromeo's handwritten additions are marked (a).",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -234,7 +234,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The selection is not complete: the printer's notice says some other letters were left out, naming the Jesuits' unwillingness to wear the surplice in the confessional.",
+   "statement": "The selection is not complete: the opening notice says some other letters were left out, naming the Jesuits' unwillingness to wear the surplice in the confessional.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -251,7 +251,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "A companion volume of 1763 calls this and the other two collections proof of the deplorable state of the Jesuits, so the choice of letters was made with a case in view.",
+   "statement": "A third collection, printed in 1763, offers itself and the two already published as proof of the Jesuits' deplorable state in Borromeo's day. This suggests the letters were chosen with a case in view.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -265,10 +265,14 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "The text is an uncorrected scan: dates, numbers and many words are garbled, so wording should be checked against page images before quoting.",
-   "basis": "inference",
-   "confidence": "Dominant Modern Reconstruction",
+   "statement": "The held text is an uncorrected scan. Dates, numbers and many words are garbled, so wording should be checked against page images before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
+    {
+     "line": 8,
+     "words": "the OCR text follows unchanged"
+    },
     {
      "line": 619,
      "words": "Di Milano a!li xi r. di Marzo"
@@ -276,6 +280,23 @@
     {
      "line": 2145,
      "words": "Di Milano .li xxm."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "A late paragraph, unsigned and unsealed, says the Pope did not want the sentence on Mazzarino published. The compiler guesses that the secretary was to recopy it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2756,
+     "words": "quanto fcrive a me, & al mio"
+    },
+    {
+     "line": 2831,
+     "words": "Quella lettera , o Paragrafo di"
     }
    ]
   }
@@ -294,7 +315,7 @@
   {
    "id": "p1",
    "label": "Carnival on the first Sunday of Lent",
-   "ref": "Letter of 11 March",
+   "ref": "Letter of March (day and year damaged)",
    "lines": [
     270,
     671
@@ -305,11 +326,10 @@
    },
    "speaker": "Borromeo to Speciano",
    "questions": [
-    "C7.S6",
-    "C7.S4"
+    "C7.S6"
    ],
    "establishes": "Borromeo says his edict stopped masks and jousts on the Sunday Milan keeps as first day of Lent, against the governor's plans; he also insists church singers wear the surplice.",
-   "limit": "Borromeo's own account of a clash with the governor, sent for use in Rome. The claims about public obedience are his. The year is damaged in the scan."
+   "limit": "Borromeo's own account of a clash with the governor, sent for use in Rome. The claims about public obedience are his. The day and year are damaged in the scan."
   },
   {
    "id": "p2",
@@ -327,7 +347,7 @@
    "questions": [
     "C6.S5"
    ],
-   "establishes": "Borromeo tells how he warned Mazzarino through superiors, then opened a case over suspect statements, especially on papal power, and confined him to his house.",
+   "establishes": "Borromeo tells how he complained of Mazzarino to his superiors, then opened a case over suspect statements, especially on papal power, and confined him to the Jesuit house at Brera.",
    "limit": "One side of a live case before any judgement. Mazzarino's sermons and defence are reported by his accuser."
   },
   {
@@ -335,7 +355,7 @@
    "label": "Taking the seminary from the Jesuits",
    "ref": "Letter of April 1579 (day damaged)",
    "lines": [
-    1368,
+    1348,
     1476
    ],
    "anchor": {
@@ -404,6 +424,25 @@
    ],
    "establishes": "He alleges that Mazzarino gained influence at the ducal court, heard confessions and visited nunneries without leave, insulted him, and worked to replace his seminary with a Jesuit college.",
    "limit": "Another bishop's grievance, not Borromeo's words; no reply or defence appears with it."
+  },
+  {
+   "id": "p7",
+   "label": "A sentence the Pope would not have published",
+   "ref": "Unsigned paragraph after the letter of 30 July 1579",
+   "lines": [
+    2753,
+    2836
+   ],
+   "anchor": {
+    "line": 2770,
+    "words": "direte , che mi pare inconveniente"
+   },
+   "speaker": "Borromeo to Speciano, by the printed heading; the paragraph is unsigned",
+   "questions": [
+    "C14.S6"
+   ],
+   "establishes": "Told not to publish the sentence, the writer says he does not much mind, but calls it unfitting that more respect be shown to Mazzarino or others than to the harm done in his diocese.",
+   "limit": "The accuser's reaction. These lines do not give the sentence itself, and the compiler notes the missing signature and seal."
   }
  ]
 }

@@ -330,6 +330,27 @@
      "words": "We are indebted to Miss Gordon"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "The introduction is mission advocacy. It offers Joel as proof that missions succeed when converts become preachers themselves, and calls the people such men came from a \"cannibal nation\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 173,
+     "words": "when the converts themselves"
+    },
+    {
+     "line": 324,
+     "words": "God, Who has raised up for His service, out of a"
+    },
+    {
+     "line": 325,
+     "words": "cannibal nation, many good and faithful men,"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -478,7 +499,7 @@
     "C7.S3",
     "C13.S3"
    ],
-   "establishes": "Stephen and Joel prayed as the crew lost hope; Joel says the storm stopped at once, and they reached Nairai safely before a hurricane struck.",
+   "establishes": "Stephen and Joel prayed as the crew lost hope. Joel says the storm stopped at once. Next day they reached Nairai in a rising gale and got the canoe ashore as a hurricane blew.",
    "limit": "Joel's prayer was written out by Stephen from memory at the Translator's request. The sudden calm is Joel's account."
   },
   {

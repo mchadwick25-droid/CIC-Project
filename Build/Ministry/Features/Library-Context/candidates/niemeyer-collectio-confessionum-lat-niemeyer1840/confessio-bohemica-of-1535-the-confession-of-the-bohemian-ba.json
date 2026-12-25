@@ -11,12 +11,12 @@
   47954,
   49848
  ],
- "in_brief": "A Latin confession of faith in twenty articles, offered in 1535 to King Ferdinand in the name of Bohemian barons and nobles. A preface by ministers of the church then called Picard defends it against slanders. The scan is very rough, so check wording against page images.",
+ "in_brief": "A Latin confession of faith in twenty articles, titled as the confession of Bohemian barons and nobles and offered to King Ferdinand in 1535. A preface by ministers of the church called Picard defends it against slanders. The scan is very rough and pages seem to be missing.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The title offers it in the name of the barons and nobles of the kingdom of Bohemia; the articles report what the church's elders in Bohemia and Moravia unanimously teach.",
+   "statement": "The title calls it the confession of the barons and nobles of the kingdom of Bohemia; the closing words say it sets out what \"all our elders\" there unanimously teach.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -144,7 +144,7 @@
   {
    "id": "c9",
    "field": "dependency",
-   "statement": "Niemeyer, citing Salig, reports that it was drawn largely from much older confessions, including one of 1532 that Luther, in its preface, showed he had welcomed.",
+   "statement": "Niemeyer, citing Salig, reports that it was drawn largely from much older confessions, including one of 1532 whose preface shows that Luther had welcomed it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -212,17 +212,42 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The scan misreads letters throughout, and the opening of the article on secular power appears to be missing. Quote nothing without checking a page image.",
+   "statement": "The scan misreads letters throughout and seems to lack several pages: the page heads jump from 791 to 793, 795, 797 and 799. Articles on Christ, good works, ministers and secular power lack their openings.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 49614,
-     "words": "De potestate secularL"
+     "line": 48976,
+     "words": "De poenitenttiu 791"
     },
     {
-     "line": 49616,
-     "words": "18 sunt, docent"
+     "line": 49096,
+     "words": "De bonis operibus. 795"
+    },
+    {
+     "line": 49212,
+     "words": "De ordine ecclesiastico."
+    },
+    {
+     "line": 49614,
+     "words": "De potestate secularL"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Niemeyer also describes a Latin edition printed at Wittenberg in 1573, revised and in a new translation. The wording printed here is therefore not the only Latin form.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4114,
+     "words": "nora iaterpretalione aoDO Clirisli"
+    },
+    {
+     "line": 4116,
+     "words": "1573. plagg XIV"
     }
    ]
   }
@@ -248,8 +273,7 @@
    },
    "speaker": "Ministers of the Brethren, in their preface",
    "questions": [
-    "C6.S9",
-    "C6.S4"
+    "C6.S9"
    ],
    "establishes": "The writers tell how they looked into the Brethren's teaching and life, found no departure from the ancient church's rule, joined them, and were later ordained among them.",
    "limit": "Their own apology for their choice, within one community's defence. The claim of agreement with the early church is theirs."
@@ -290,7 +314,7 @@
     "C5.S1d",
     "C5.S6a"
    ],
-   "establishes": "Scripture stands above all other writings; Gospels and Epistles are read aloud in the native language; church teachers are useful where they agree with Scripture.",
+   "establishes": "Scripture stands above all other writings; it is read aloud in the native language, above all the Gospels and Epistles; church teachers are useful where they agree with Scripture.",
    "limit": "States what the church professes to teach; it does not show how reading was practised."
   },
   {
@@ -310,7 +334,7 @@
     "C4.S1"
    ],
    "establishes": "People are justified freely by faith in Christ without human merit; good works should follow as signs and fruit of living faith, and have promised reward.",
-   "limit": "A doctrinal summary offered to a ruler; the scan is very rough."
+   "limit": "A doctrinal summary offered to a ruler. A printed page seems to be missing between the two articles, so the opening of the one on good works is lost."
   },
   {
    "id": "p5",
@@ -330,7 +354,7 @@
     "C6.S6"
    ],
    "establishes": "No one serves as priest without being properly called; church leaders must force no one to faith by violence or threats; priests should avoid secular business and preferably be unmarried.",
-   "limit": "A rule as professed. Article XIX treats celibacy further, including those who cannot keep it."
+   "limit": "A rule as professed. The scan seems to lack the page with the article's opening. Article XIX treats celibacy further, including those who cannot keep it."
   },
   {
    "id": "p6",
@@ -349,7 +373,7 @@
     "C7.S1"
    ],
    "establishes": "Baptism is a saving institution; children are to be baptised, in the name of the Trinity; the article explains the older practice of rebaptising converts.",
-   "limit": "One church's statement. The scan is badly broken in the later part of the article."
+   "limit": "One church's statement. In the later part of the article the scan loses the ends of lines."
   },
   {
    "id": "p7",
@@ -368,7 +392,7 @@
     "C7.S2"
    ],
    "establishes": "The bread is Christ's body and the wine his blood, to be believed simply on his words; the church says it is attacked both by priests and by those denying this.",
-   "limit": "Deliberately holds to Christ's words without further explanation; do not read a particular theory of presence into it."
+   "limit": "Holds to Christ's words without further explanation; do not read a particular theory of presence into it. The scan loses line ends early on and seems to lack the page after these lines."
   },
   {
    "id": "p8",

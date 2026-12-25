@@ -195,7 +195,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "After the chapters Scott prints short summaries made by Daniel Tilenus and reported by Heylin. Scott calls them a gross misrepresentation; they are not the synod's words.",
+   "statement": "After each doctrinal section Scott prints a short summary made by Daniel Tilenus and reported by Heylin. He calls the first a gross misrepresentation. These summaries are not the synod's words.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -204,8 +204,8 @@
      "words": "These eighteen articles concerning predestination"
     },
     {
-     "line": 590,
-     "words": "a gross misrepresentation of the Synod"
+     "line": 5377,
+     "words": "I never before met with so gross, so barefaced"
     },
     {
      "line": 5750,
@@ -250,16 +250,71 @@
      "words": "Scott's footnotes and the table of contents"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "The synod says it took its declaration from the word of God and judges it to agree with the confessions of the Reformed churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6943,
+     "words": "having taken from the word of God"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Scott first asks whether one or more of the four English divines dissented and whether party spirit swayed the synod. After Chapter I he says all the deputies subscribed, so none was much dissatisfied.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4991,
+     "words": "Did not one, or more, of all these four, dissent"
+    },
+    {
+     "line": 4996,
+     "words": "the spirit of party, still more embitter"
+    },
+    {
+     "line": 5627,
+     "words": "all subscribed these articles of the Synod"
+    },
+    {
+     "line": 5629,
+     "words": "they who opposed, or were much dissatisfied with any"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Scott says he cannot add the Antidotum, the Remonstrants' own longer summary of the synod's conclusions. He also thinks an impartial judge would lay about half the blame for the contest, perhaps more, on them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6743,
+     "words": "that which was drawn up by"
+    },
+    {
+     "line": 6748,
+     "words": "not able to annex the Antidotum"
+    },
+    {
+     "line": 7254,
+     "words": "allot nearly one half of it to the one"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "transmission",
    "looked_in": "how the synod's Latin reached the printed collection Scott used: his introduction to the articles, lines 4966-5025"
-  },
-  {
-   "field": "dependency",
-   "looked_in": "sources the synod itself says it drew on for the articles: conclusion and decision, lines 6936-7218"
   }
  ],
  "passages": [
@@ -279,9 +334,10 @@
    "questions": [
     "C4.S3",
     "C4.S4",
-    "C3.S7"
+    "C3.S7",
+    "C2.S7"
    ],
-   "establishes": "Election rests on God's good pleasure, not foreseen faith; others are passed by and judged for their sins; the elect may be assured; believing parents need not doubt for children who die in infancy.",
+   "establishes": "Election rests on God's good pleasure, not foreseen faith; others are left and judged for sins caused by man, not God; the elect may be assured; believing parents need not doubt for dead infants.",
    "limit": "The synod's doctrine in Scott's English. The footnotes are Scott's. The article on infants speaks only of the children of believers."
   },
   {
@@ -296,12 +352,12 @@
     "line": 5678,
     "words": "promiscuously and indiscriminately"
    },
-   "speaker": "The Synod of Dort",
+   "speaker": "The Synod of Dort, with Scott's footnotes",
    "questions": [
     "C1.S3",
     "C4.S3"
    ],
-   "establishes": "Christ's death is a satisfaction of infinite worth, to be preached to all, while God willed that it effectually redeem the elect, and them alone.",
+   "establishes": "Christ's death is a satisfaction of infinite worth, to be preached without distinction wherever God sends the gospel, while God willed that it effectually redeem the elect, and them alone.",
    "limit": "The ruling side's statement. The short summary that follows the chapter is a hostile one and not part of it."
   },
   {
@@ -338,7 +394,7 @@
     "line": 6612,
     "words": "nor finally continue in their falls"
    },
-   "speaker": "The Synod of Dort",
+   "speaker": "The Synod of Dort, with Scott's footnotes",
    "questions": [
     "C4.S4"
    ],
@@ -357,13 +413,12 @@
     "line": 7001,
     "words": "Wherefore, this Synod of Dordrecht"
    },
-   "speaker": "The Synod of Dort, reciting accusations before rejecting them",
+   "speaker": "The Synod of Dort, reciting accusations before rejecting them, with Scott's footnotes",
    "questions": [
-    "C4.S3",
-    "C2.S7"
+    "C4.S3"
    ],
    "establishes": "Lists charges such as that the doctrine makes God the author of sin, rejects them, and tells ministers to teach it with restraint.",
-   "limit": "The harsh opening lines are accusations the synod reports and denies, not its teaching."
+   "limit": "The harsh list that follows the opening paragraph is made of accusations the synod reports and denies, not its teaching."
   },
   {
    "id": "p6",
@@ -383,7 +438,7 @@
     "C6.S3"
    ],
    "establishes": "The synod removes the cited pastors from church office until they repent, directs local bodies on the rest, and asks the States General to back its doctrine.",
-   "limit": "The judgement of the winning side on its opponents. It does not give their answer."
+   "limit": "The judgement of the winning side on its opponents. Look elsewhere for the Remonstrants' own answer."
   },
   {
    "id": "p7",

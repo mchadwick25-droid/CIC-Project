@@ -1,0 +1,397 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-27-1409/mansi-sacrorum-conciliorum-collectio-tomus-27-pisa-1409-and",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-27-1409-1418-lat_welter-facsimile1902.txt",
+ "title": "The Councils of Pisa (1409) and Constance (1414-1418), in Mansi, volume 27",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-27-1409-1418-lat_welter-facsimile1902--mansi-sacrorum-conciliorum-collectio-tomus-27-pisa-1409-and",
+  "mansi_sacrorum-conciliorum-collectio-tomus-27-1409-1418-lat_welter-facsimile1902--mansi-sacrorum-conciliorum-collectio-tomus-27-pisa-1409-and-2"
+ ],
+ "work_lines": [
+  125,
+  133515
+ ],
+ "in_brief": "Latin acts and papers of the Councils of Pisa and Constance: ending the schism, the council's power over a pope, the condemnation of Wyclif and Hus, and communion. Mostly the councils' own side, with editors' notes, in an uncorrected scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume gathers the acts and related papers of the Councils of Pisa (1409) and Constance, with histories, letters, sermons and editors' notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 179,
+     "words": "QUA TOMO XXVIL CONTINENTUR"
+    },
+    {
+     "line": 53618,
+     "words": "extinguendi {chifmatis caufa"
+    },
+    {
+     "line": 169,
+     "words": "Notitia Concilts ex biftoria MS. monachi Sandio"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page gives its span as 1409 to 1418.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 133,
+     "words": "Ab-anno MCCCCIX. ufque ad annum MCCCCXVILL"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "This is Welter's facsimile of the Venice edition of 1784. The held file is uncorrected scan text with two columns often mixed and the long s read as f.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Facsimile reproduction for H. Welter"
+    },
+    {
+     "line": 9,
+     "words": "Nothing stripped, normalised, corrected"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Many hands are present: cardinals writing letters, a council promoter pressing cases, historians and later editors. No single author speaks for the whole.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 216,
+     "words": "Littere cardinalium ad Gregorium"
+    },
+    {
+     "line": 53618,
+     "words": "extinguendi {chifmatis caufa"
+    },
+    {
+     "line": 60399,
+     "words": "Henricus de Piro, promotor Concilii"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The edition prints decrees from earlier editions and several manuscripts and records their differences in the margins and notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60508,
+     "words": "Inclufa parenthefi non funt bic"
+    },
+    {
+     "line": 60890,
+     "words": "Ex mff. cod. Surit"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The fourth-session decree prints bracketed words on reforming the Church. A note says the first edition and listed manuscripts lack them. One margin calls the article unfinished and completed in the next session.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60508,
+     "words": "Inclufa parenthefi non funt bic"
+    },
+    {
+     "line": 60415,
+     "words": "matis * ( & reformationem gencralem"
+    },
+    {
+     "line": 60522,
+     "words": "lite atticulus imperfedte"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The introductory history says Constance was gathered chiefly to end a schism that had divided the church among three claimants.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53618,
+     "words": "extinguendi {chifmatis caufa"
+    },
+    {
+     "line": 53620,
+     "words": "& in tres divifa par"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The decrees and session records are the councils' own side. People they condemn, such as Hus, are heard mainly through the record the councils kept.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 79849,
+     "words": "Item , idem dominus Bertholdus"
+    },
+    {
+     "line": 79867,
+     "words": "Ego Joannes Hus in {pe facerdos"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The decree on communion looks beyond the hall: patriarchs, archbishops, bishops and their vicars are to be ordered to punish priests who give people both bread and wine and teach that it must be done.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75598,
+     "words": "dominis patriarchis , primatibus"
+    },
+    {
+     "line": 75602,
+     "words": "pana excommunicationis , ut effeualiter puniant eos"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The record is Latin. One witness-backed charge against Hus reports his hearers shouting in Bohemian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79777,
+     "words": "clamavit in vulgari Bohemico"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Constance condemned John Wyclif's articles and then Hus, whose articles the record says were drawn partly from his book on the church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65057,
+     "words": "Sententia damnationis do&rine Joannis VViclef"
+    },
+    {
+     "line": 79921,
+     "words": "Joannis Hus , videlicet librum intitulatum de ecclehia"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "At the closing session Pope Martin V said he would keep everything the council had decreed on the faith in a conciliar way. He approved what was done so, and not otherwise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 129309,
+     "words": "quod omnia & fingula determinata"
+    },
+    {
+     "line": 129313,
+     "words": "Ipjaque fic conciliariter fatta approbat"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title leaves and contents list, lines 55-1200; meeting places are read in the sessions, not stated for the volume"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Pisa's charges against both rival popes",
+   "ref": "Pisa, fifteenth session, opening and charges of the sentence",
+   "lines": [
+    3961,
+    4272
+   ],
+   "anchor": {
+    "line": 4099,
+    "words": "Primo detre&averunt multoties"
+   },
+   "speaker": "The council of Pisa, in its sentence",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "The council holds itself lawfully called and able to judge, and charges Benedict XIII and Gregory XII with breaking oaths to resign, stubbornness and errors of faith.",
+   "limit": "The council's own indictment of two claimants who did not appear. This printing gives the charges; the ruling itself is in the fuller text at p8. A cardinals' letter runs into the columns.",
+   "read_with": "p8"
+  },
+  {
+   "id": "p2",
+   "label": "Constance declares its authority (fourth session), with a textual note",
+   "ref": "Constance, decree of 30 March 1415",
+   "lines": [
+    60390,
+    60532
+   ],
+   "anchor": {
+    "line": 60403,
+    "words": "Et primo, quod ipfa Synodus"
+   },
+   "speaker": "The council of Constance",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "The council says it holds power from Christ directly, which even a pope must obey in faith and ending the schism; a note doubts the words on reform.",
+   "limit": "Read the note before quoting the reform clause. Scanned columns are interleaved with other records.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p3",
+   "label": "The fuller decree of the fifth session",
+   "ref": "Constance, decree of 6 April 1415",
+   "lines": [
+    60730,
+    60790
+   ],
+   "anchor": {
+    "line": 60774,
+    "words": "Et primo declarat"
+   },
+   "speaker": "The council of Constance",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Power from Christ, obedience owed even by a pope in faith, schism and reform, and punishment for anyone of any rank who stubbornly disobeys this or another lawful general council.",
+   "limit": "A decree made during the schism by the council about its own power. Its later standing is a separate question; see Martin V's guarded approval in the closing session.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p4",
+   "label": "Why lay people were to receive bread only",
+   "ref": "Constance, thirteenth session",
+   "lines": [
+    75515,
+    75706
+   ],
+   "anchor": {
+    "line": 75685,
+    "words": "Et ficut bec confuetudo"
+   },
+   "speaker": "The council of Constance",
+   "questions": [
+    "C7.S2",
+    "C7.S8"
+   ],
+   "establishes": "The council grants that Christ gave both bread and wine and early believers received both, but holds the custom of bread only for the laity to be law, as whole Christ is in either.",
+   "limit": "The council's ruling against those who gave the cup to the laity. Columns are mixed; check wording on the page."
+  },
+  {
+   "id": "p5",
+   "label": "Hus refuses to abjure and is handed over",
+   "ref": "Constance, fifteenth session and Hus's written answer",
+   "lines": [
+    79838,
+    80000
+   ],
+   "anchor": {
+    "line": 79867,
+    "words": "Ego Joannes Hus in {pe facerdos"
+   },
+   "speaker": "The council's record, quoting Hus",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Hus writes that he will not abjure what false witnesses say he taught, for fear of offending God; the bishops degrade him and the secular court takes him.",
+   "limit": "The record of the body that condemned him. Hus's statement is as that record gives it."
+  },
+  {
+   "id": "p6",
+   "label": "Wyclif's articles condemned",
+   "ref": "Constance, sentence against Wyclif's teaching",
+   "lines": [
+    65057,
+    65475
+   ],
+   "anchor": {
+    "line": 65069,
+    "words": "Idem catholicam, Sine qua"
+   },
+   "speaker": "The council of Constance",
+   "questions": [
+    "C6.S5",
+    "C7.S2"
+   ],
+   "establishes": "The sentence names Wyclif a leader of new errors and lists forty-five articles, among them denial that Christ's body is really present in the sacrament.",
+   "limit": "Articles as worded by his condemners, not quotations checked against Wyclif's own writings."
+  },
+  {
+   "id": "p7",
+   "label": "Frequens: councils at fixed intervals",
+   "ref": "Constance, decree of October 1417",
+   "lines": [
+    124864,
+    125070
+   ],
+   "anchor": {
+    "line": 124888,
+    "words": "Freguens generalium Conciliorum celebratio"
+   },
+   "speaker": "The council of Constance",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "General councils are to meet five years after this one, seven years after that, then every ten; rules follow for any future double election.",
+   "limit": "What the council ordered. The passage does not show whether later popes kept it."
+  },
+  {
+   "id": "p8",
+   "label": "Pisa declares both rival popes deprived",
+   "ref": "Pisa, definitive sentence, the ruling",
+   "lines": [
+    41945,
+    42110
+   ],
+   "anchor": {
+    "line": 42039,
+    "words": "atque notoria, ipfofque Angelum Corrario"
+   },
+   "speaker": "The council of Pisa",
+   "questions": [
+    "C6.S2",
+    "C6.S3",
+    "C6.S8"
+   ],
+   "establishes": "The council declares both men notorious schismatics and heretics, deprives them, holds the Roman see vacant as a precaution, and frees Christians from obeying either.",
+   "limit": "The council's own ruling against two absent claimants. It does not show who accepted it. Columns are mixed in the scan.",
+   "read_with": "p1"
+  }
+ ]
+}

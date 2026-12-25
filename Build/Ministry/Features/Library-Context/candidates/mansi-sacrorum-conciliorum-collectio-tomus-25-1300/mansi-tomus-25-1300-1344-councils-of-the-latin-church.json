@@ -222,7 +222,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The pope's summons recounts Templar confessions before an inquisitor. A Mainz commander answered that brothers burned elsewhere had steadily denied the charges. Read both as contested testimony.",
+   "statement": "The pope's summons recounts Templar confessions. A Templar commander told the synod of Mainz that brothers burned elsewhere had steadily denied the charges. Read both as contested testimony.",
    "basis": "text",
    "confidence": "Contested",
    "anchors": [
@@ -252,6 +252,44 @@
      "words": "anno Domini M. CCCXXXVIII"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Antoninus, quoted in the notes, says the council held that the Templar order could not lawfully be condemned, since it was never summoned. Pope Clement then suppressed it by his fullness of power.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39876,
+     "words": "conftarer quod dif&us orde non fuerat"
+    },
+    {
+     "line": 39877,
+     "words": "definiium fuit per"
+    },
+    {
+     "line": 39880,
+     "words": "Quamquam de jure non poffumus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The volume also prints Latin acts of two Armenian councils, Sis and Adana, among the western ones.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12653,
+     "words": "ACTA CONCILII SISENSIS ARMENI"
+    },
+    {
+     "line": 61813,
+     "words": "ACTA CONCILII ADANEN"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -267,7 +305,7 @@
    "ref": "Clement V, Regnans in coelis, to the king of France",
    "lines": [
     35675,
-    35900
+    36120
    ],
    "anchor": {
     "line": 35729,
@@ -275,8 +313,8 @@
    },
    "speaker": "Pope Clement V, writing in his own name",
    "questions": [],
-   "establishes": "How the pope says he first heard the accusations, doubted them, then examined members of the order and received confessions.",
-   "limit": "The pope's case for calling a council. The confessions were gathered by inquisitors; the letter does not test how they were obtained. Damaged scan."
+   "establishes": "How the pope says he first heard the accusations, doubted them, then questioned seventy-two members himself, had three cardinals question the leaders, received confessions and called a council.",
+   "limit": "The pope's own case. He says the confessions were free and unforced, though some repeated what had first been said before an inquisitor. Damaged scan with mixed columns."
   },
   {
    "id": "p2",
@@ -317,7 +355,7 @@
     "C6.S5"
    ],
    "establishes": "The listed errors: a person can become sinless in this life, then need not fast or pray, need not rise or show reverence at the raising of the host, and more.",
-   "limit": "A hostile list of condemned propositions. It is not the voice of the accused and does not show how many held them."
+   "limit": "A hostile list of condemned propositions. It is not the voice of the accused and does not show how many held them. The scan runs in lines about the Templars."
   },
   {
    "id": "p4",
@@ -335,7 +373,7 @@
    "questions": [
     "C6.S5"
    ],
-   "establishes": "Hugo and twenty armed brothers enter unsummoned, deny the charges, appeal to a future pope and claim a miracle of unburnt cloaks; the archbishop admits the protest and they are later judged absolved.",
+   "establishes": "Hugo and twenty armed brothers enter unsummoned, deny the charges, appeal to a future pope and claim a miracle of unburnt cloaks. The archbishop admits the protest and later judges they should be absolved.",
    "limit": "A later historian's account (Serarius, drawing on a manuscript book), not synod acts. The miracle is the commander's own claim."
   },
   {
@@ -352,8 +390,7 @@
    },
    "speaker": "Archbishop Peter of Mainz and his synod",
    "questions": [
-    "C6.S8",
-    "C7.S2"
+    "C6.S8"
    ],
    "establishes": "The synod condemns teaching that a sinful priest cannot consecrate, bind or loose: God gives grace through good or bad ministers, and a tolerated priest's mass may be heard.",
    "limit": "One province's ruling against an opinion it names heretical. The scan interleaves the opening of another text."
@@ -363,7 +400,7 @@
    "label": "Mainz rules on Jews and Christians",
    "ref": "Mainz statutes, De Judaeis",
    "lines": [
-    32085,
+    32037,
     32169
    ],
    "anchor": {
@@ -375,7 +412,7 @@
     "C11.S1"
    ],
    "establishes": "Jews must wear a distinguishing sign and stay indoors during the Passion days; Christians living in Jewish homes must leave within two months, under excommunication.",
-   "limit": "Hostile church law that uses contemptuous language. It shows what was ordered, not how far it was obeyed."
+   "limit": "Hostile church law that uses contemptuous language. It shows what was ordered, not how far it was obeyed. The scan prints the end of the first statute above its beginning."
   },
   {
    "id": "p7",
@@ -402,8 +439,8 @@
    "label": "Valladolid on Jews, Muslims and converts",
    "ref": "Council of Valladolid 1322, chapter 21",
    "lines": [
-    67359,
-    67512
+    67339,
+    67539
    ],
    "anchor": {
     "line": 67423,
@@ -414,7 +451,7 @@
     "C11.S1",
     "C11.S4"
    ],
-   "establishes": "Christians are kept from Jewish and Muslim weddings and burials and from their doctors; poor converts should be fed by hospices, taught a trade and, if fit, admitted as clergy.",
+   "establishes": "Christians are kept from Jewish and Muslim weddings, burials and doctors. Poor converts should be fed by hospices or taught a trade; those fit and willing to be clergy should get church livings.",
    "limit": "A legate's law for his territory, hostile in tone. It does not show whether hospices complied."
   }
  ]

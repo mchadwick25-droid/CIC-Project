@@ -1,0 +1,412 @@
+{
+ "schema_version": 1,
+ "work_key": "gadla-pantalewon-yared-vitae-sanctorum-antiquiorum/acta-yared-et-pantalewon-the-ge-ez-lives-of-yared-and-of-pan",
+ "file": "gadla-pantalewon-yared_vitae-sanctorum-antiquiorum-lat_conti-rossini1904.txt",
+ "title": "The Ethiopian Lives of Yared and Pantalewon (Conti Rossini's Latin translation)",
+ "row_ids": [
+  "gadla-pantalewon-yared_vitae-sanctorum-antiquiorum-lat_conti-rossini1904--acta-yared-pantalewon",
+  "gadla-pantalewon-yared_vitae-sanctorum-antiquiorum-lat_conti-rossini1904--acta-yared-pantalewon--voice"
+ ],
+ "work_lines": [
+  141,
+  2662
+ ],
+ "in_brief": "Two Ethiopian saints' lives in Latin: Yared, honoured as the source of church chant, and Pantalewon, a recluse said to have urged King Kaleb to war. Both are later praise. The editor finds Yared's author and date unknown and links Pantalewon's author, tentatively, to 1480.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Two saints' lives in Latin: Yared, hailed as author of Ethiopian chant, and Pantalewon, a recluse. Yared's book has a homily, an account of his spiritual struggle, miracles and a praise poem.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 188,
+     "words": "HOMILIA DE SANCTO YARED"
+    },
+    {
+     "line": 248,
+     "words": "tale certamen et encomium Yared"
+    },
+    {
+     "line": 1074,
+     "words": "Miraculum sancli Yared"
+    },
+    {
+     "line": 1427,
+     "words": "EFFIGIES SANGTI YARED"
+    },
+    {
+     "line": 1842,
+     "words": "per modum homiliae scripsit"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor says nothing is clear about who wrote Yared's Life or when. He thinks the author seems to have been a priest of Aksum or Dabra Damo, perhaps Agaw by birth.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 174,
+     "words": "De auctore coinpositionisque tempore nihil liquet"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Pantalewon's Life names its writer as an orthodox bishop chosen metropolitan of Aksum, called Yeshaq. It was written in homily form.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1840,
+     "words": "ritale certamen quod orthodoxus episcopus"
+    },
+    {
+     "line": 2654,
+     "words": "Quam historiam ego Yeshaq literis consignavi"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor identifies Yeshaq with a metropolitan who came to Ethiopia in 1480, which would put Pantalewon's Life far later than the saint. He offers this as his own opinion.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1826,
+     "words": "et nomen suum refert : Yeshaq nempe"
+    },
+    {
+     "line": 1827,
+     "words": "qui, cum anno Domini 1480 in Aethiopiam"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Yared's book praises King 'Amda Syon as a later deliverer in one miracle story, so that part at least was written after his reign began.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1198,
+     "words": "'Amda Syon, nepos regis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "The editor finds many idle things in Yared's Life and very little about his actual life and deeds, matching the Ethiopian Synaxarium, sometimes word for word.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 164,
+     "words": "Acta autem nuilta futilia referunt"
+    },
+    {
+     "line": 165,
+     "words": "quae et in aethiopico Synaxario"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The editor knew Yared's Life from one manuscript, d'Abbadie 227, copied at d'Abbadie's order. Pantalewon's is in d'Abbadie 110, an eighteenth-century book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 160,
+     "words": "Yared acta in uno nobis cognito manuscripto servantur"
+    },
+    {
+     "line": 1818,
+     "words": "Huius sancti Acta in ms. aeth. D'Abbadie"
+    },
+    {
+     "line": 1819,
+     "words": "codex saeculo xviii exaratus est"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Yared's book calls on the children of Aksum's church and on Christians everywhere to hear Ethiopia's chant. It was to be read on the day of his death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 249,
+     "words": "bot legendum; haec enim eius mortis est dies"
+    },
+    {
+     "line": 251,
+     "words": "christianorum populus, filii Sionis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The Yared author defends Ethiopian chant as heaven-given and attacks monks who had called it a dance and Yared a devil.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 920,
+     "words": "nachis dixerat audivimus"
+    },
+    {
+     "line": 922,
+     "words": "saltatio non sunt nec ludus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "Pantalewon's author says he writes so that the history of the holy men who came from the Greek lands will not stay hidden.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1849,
+     "words": "de iustorum historiis aliquid"
+    },
+    {
+     "line": 1854,
+     "words": "dicturus sum, enarrdbo ne Sanctorum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The editor reports that Manoel de Almeida, who died in 1646, seems to have used the Pantalewon book and taken much on the Najran war into his history of Ethiopia.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1820,
+     "words": "libellum prae manibus habuisse"
+    },
+    {
+     "line": 1821,
+     "words": "de Nagranensi bello complura"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Pantalewon's closing dates name a Roman emperor, an Ethiopian king and a year by the era of Diocletian. The editor notes that Ethiopian accounts of foreign peoples are commonly confused.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2650,
+     "words": "Romae imperatoris, accidit"
+    },
+    {
+     "line": 2660,
+     "words": "Sic auctor apud Aethiopes vero pauca et confusissima"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The Lives are Ge'ez works; what can be read here is Carlo Conti Rossini's Latin translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 146,
+     "words": "INTERPRETATUS EST"
+    },
+    {
+     "line": 1801,
+     "words": "INTERPRETATUS EST"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is the 1904 CSCO translation volume. The scan is uncorrected, with page furniture and notes mixed into the text; the Ethiopic text that follows is garbled in the scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Title: Vitae sanctorum antiquiorum, I"
+    },
+    {
+     "line": 13,
+     "words": "Raw, uncorrected djvu OCR"
+    },
+    {
+     "line": 2683,
+     "words": "TEXTUS SERIES ALTERA"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "both editor's introductions, lines 150-182 and 1808-1830, and the openings of the two Lives, lines 188-260 and 1833-1862, for where each Life was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The boy Yared learns perseverance from a worm",
+   "ref": "Yared, p. 7-9",
+   "lines": [
+    410,
+    450
+   ],
+   "anchor": {
+    "line": 431,
+    "words": "super arborem illam ascendit"
+   },
+   "speaker": "The Life's narrator, with Yared's own reflection",
+   "questions": [],
+   "establishes": "Beaten for failing to learn the psalms, Yared flees, watches a creature climb a tree after many falls, returns, and is taught the psalms and books in one day.",
+   "limit": "A legend of a saint's schooling, told long after him. The learning in one day is part of the praise, not a picture of ordinary study."
+  },
+  {
+   "id": "p2",
+   "label": "Birds lead Yared to heaven's chant",
+   "ref": "Yared, p. 9-10",
+   "lines": [
+    451,
+    540
+   ],
+   "anchor": {
+    "line": 506,
+    "words": "magicorum nominum virtute"
+   },
+   "speaker": "The narrator, quoting the three birds, the Life's book and others he answers",
+   "questions": [
+    "C7.S4",
+    "C13.S6"
+   ],
+   "establishes": "Heavenly birds turn Yared from killing his wife's seducer and teach him chant in heaven. The author rejects a story that magic names won him God's voice.",
+   "limit": "A visionary account of where the chant came from. The text is partly corrupt here, according to the editor's note."
+  },
+  {
+   "id": "p3",
+   "label": "A spear in the foot, and Yared leaves to be a monk",
+   "ref": "Yared, p. 11-13",
+   "lines": [
+    564,
+    635
+   ],
+   "anchor": {
+    "line": 568,
+    "words": "rex baculum suura ferreum in Yared"
+   },
+   "speaker": "The narrator, with King Gabra Masqal's lament",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "The king's iron staff pierces Yared's foot while he sings; he does not stop. Offered any payment, he asks to become a monk, and the grieving king consents.",
+   "limit": "Hagiography that calls his endurance martyrdom. It shows how the church honoured its chant, not an event that can be checked."
+  },
+  {
+   "id": "p4",
+   "label": "Singers defeat sorcerers before a pagan governor of Damot",
+   "ref": "Yared, miracle, p. 23-25",
+   "lines": [
+    1078,
+    1224
+   ],
+   "anchor": {
+    "line": 1183,
+    "words": "omnes capitis damnaret suaserunt"
+   },
+   "speaker": "The narrator of a miracle of Yared",
+   "questions": [
+    "C9.S5",
+    "C13.S3"
+   ],
+   "establishes": "Priests singing Yared's chant survive a fire ordeal that destroys sorcerers, persuade the governor to condemn all sorcerers to death, and are later freed by King 'Amda Syon.",
+   "limit": "A triumph story approving the killing of opponents, told as proof of the chant's power. Its figures, such as three hundred sorcerers, belong to the story."
+  },
+  {
+   "id": "p5",
+   "label": "Forty-five years standing in a stone cell",
+   "ref": "Pantalewon, ch. III-IV",
+   "lines": [
+    1963,
+    2125
+   ],
+   "anchor": {
+    "line": 1983,
+    "words": "Ibi annos xlv in pedes"
+   },
+   "speaker": "Yeshaq, praising the saint and answering imagined objectors",
+   "questions": [
+    "C8.S5",
+    "C7.S3"
+   ],
+   "establishes": "Pantalewon shuts himself in a tiny cell, stands without sleep or food, and prays for king, clergy, monks, married people, the sick, captives and unbelievers, including exile for Jews.",
+   "limit": "Praise of an extreme ascetic by a later bishop. It shows an ideal, not a report of what a body can bear."
+  },
+  {
+   "id": "p6",
+   "label": "King Kaleb asks the recluse about war over Najran",
+   "ref": "Pantalewon, ch. VII-VIII",
+   "lines": [
+    2286,
+    2390
+   ],
+   "anchor": {
+    "line": 2337,
+    "words": "vade in pace: Christi adversarios devinces"
+   },
+   "speaker": "Yeshaq, giving speeches of King Kaleb and Pantalewon",
+   "questions": [
+    "C9.S4",
+    "C9.S3",
+    "C10.S2"
+   ],
+   "establishes": "Asked by the patriarch of Alexandria to help Najran, Kaleb seeks the saint's counsel; Pantalewon promises victory, refuses gold hidden in incense, and tells him to give to the poor.",
+   "limit": "The speeches are the author's. The war is shown as holy, and its enemy is described in hostile religious terms."
+  },
+  {
+   "id": "p7",
+   "label": "Victory over the Jewish king, credited to the saint",
+   "ref": "Pantalewon, ch. IX",
+   "lines": [
+    2392,
+    2465
+   ],
+   "anchor": {
+    "line": 2415,
+    "words": "rex contudit et ad finem perduxit"
+   },
+   "speaker": "Yeshaq, with King Kaleb's report of a vision",
+   "questions": [
+    "C11.S1",
+    "C9.S4"
+   ],
+   "establishes": "A monk-like figure breaks the sea chain and leads Kaleb to the Jewish king, whose city is destroyed and burned; a rescuing monk is also seen among the troops.",
+   "limit": "A miracle narrative that praises destruction and calls Jews haters of Christ. It is not an independent account of the campaign."
+  }
+ ]
+}

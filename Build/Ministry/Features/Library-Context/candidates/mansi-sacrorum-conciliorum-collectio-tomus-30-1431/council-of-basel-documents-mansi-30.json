@@ -10,12 +10,12 @@
   5974,
   128825
  ],
- "in_brief": "A large Latin collection of records from the Council of Basel, arranged by year and drawn together by Mansi. It holds council letters and rules, papal and appeal documents, Bohemian arguments and planning for reunion with the Greeks. The scan mixes columns and needs care.",
+ "in_brief": "A large collection of records from the Council of Basel, mainly in Latin, arranged by year and drawn together by Mansi. It holds letters, rules, an appeal against the pope's dissolution, Bohemian arguments and planning for reunion with the Greeks. Some headings only point to Labbe's edition. The scan mixes columns and needs care.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "After Mansi's own history of the council comes a long series of documents on Basel, arranged by year: instruments, letters, bulls, speeches and written positions.",
+   "statement": "After Mansi's own history of the council comes a long series of documents on Basel, arranged by year: instruments, letters, bulls, speeches, rules and planning papers, some of them on reunion with the Greeks.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -26,6 +26,14 @@
     {
      "line": 1331,
      "words": "Amplifima additio colle&ía Auctore"
+    },
+    {
+     "line": 27831,
+     "words": "Dmonet hec fancta fynodus omnes"
+    },
+    {
+     "line": 108326,
+     "words": "Rimo, ea quz funt promiffa Grecis per"
     }
    ]
   },
@@ -102,6 +110,10 @@
     {
      "line": 157,
      "words": "Editio iterata ad Editionis principis exemplum ab Huberto Welter"
+    },
+    {
+     "line": 86,
+     "words": "SaroMoNsTRassE, 16 1904."
     }
    ]
   },
@@ -150,7 +162,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "The documents do not speak with one voice. Alongside council texts stand a papal dissolution of the council, an appeal against it and Bohemian arguments.",
+   "statement": "The documents do not speak with one voice. Alongside council texts stand a record of the pope's bull dissolving the council, an appeal against it and Bohemian arguments.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -184,15 +196,15 @@
      "words": "&os tranftuliffe fe Laufannam"
     },
     {
-     "line": 5922,
-     "words": "Haec fatis de concilio Baüleeníi"
+     "line": 5934,
+     "words": "ceffavit; Felice V. antipapa fponte"
     }
    ]
   },
   {
    "id": "c10",
    "field": "language",
-   "statement": "The documents read here are in Latin.",
+   "statement": "The documents are mainly in Latin. At least one, a letter of King Charles VII of France to the council, is printed in French.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -201,8 +213,8 @@
      "words": "N nomine Domini Amen. Tenore prafentis"
     },
     {
-     "line": 27831,
-     "words": "Dmonet hec fancta fynodus omnes"
+     "line": 19336,
+     "words": "Nos tres chiers"
     }
    ]
   },
@@ -222,6 +234,27 @@
      "words": "Item, ut Dominus nofter in fuis Bullis de"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Mansi does not reprint everything. Under some headings, such as the emperor's copy of the bull of dissolution, he only points to Labbe's edition, so a heading here does not mean the text follows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9945,
+     "words": "COPIA BULLAE DISSOLUTIONIS"
+    },
+    {
+     "line": 9951,
+     "words": "Extat apud Labbeum , tom. II. conc."
+    },
+    {
+     "line": 9980,
+     "words": "Extant apud Labbeum tom. XIF. conc"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -239,9 +272,7 @@
     "words": "cialiter de modo reducendi Huffitas ad"
    },
    "speaker": "A notary, recording Alexander, abbot of Vézelay",
-   "questions": [
-    "C6.S3"
-   ],
+   "questions": [],
    "establishes": "On 4 March 1431 the abbot declared himself ready for the council under the Constance decree, naming the friendly recovery of the Hussites, church reform and peace among kingdoms.",
    "limit": "A notarial record of one man's declaration before the Basel chapter. It does not show how many had come or what the council later did."
   },
@@ -251,19 +282,19 @@
    "ref": "Copia appellationis (margin 1431), among the documents of 1432",
    "lines": [
     9984,
-    10290
+    10372
    ],
    "anchor": {
-    "line": 10016,
-    "words": "Adhortamur ergo veftras paternitrates"
+    "line": 10028,
+    "words": "propono & dico, quod quamquam"
    },
-   "speaker": "Some members of the council, in a form of appeal",
+   "speaker": "An unnamed appellant ('I, N.'), in a form used by some members of the council",
    "questions": [
     "C6.S2",
     "C6.S3"
    ],
-   "establishes": "Its authors argue from the Constance and Siena decrees that the council was lawfully gathered and that moving it to Bologna was not justified.",
-   "limit": "One side's legal argument, printed with the gaps and confusions of the scan. The pope's case is in other documents."
+   "establishes": "It argues from the Constance and Siena decrees that the council is lawful, that even a pope must obey a council on faith and reform, and that moving it to Bologna is unjustified.",
+   "limit": "One side's legal argument, which presumes the pope was misled by false reasons. It appeals to the pope better informed, or to the council. The columns are mixed with other letters."
   },
   {
    "id": "p3",
@@ -271,7 +302,7 @@
    "ref": "Modus vivendi in concilio",
    "lines": [
     27828,
-    27960
+    28136
    ],
    "anchor": {
     "line": 27935,
@@ -280,7 +311,7 @@
    "speaker": "The council, addressing its members",
    "questions": [],
    "establishes": "The council asks members to live as examples: confess or celebrate often, fast or give alms weekly, keep sober tables, avoid suspect dealings with women and stay from shows and dances.",
-   "limit": "It states what was demanded, not how members behaved. The passage breaks off within the rules."
+   "limit": "It states what was demanded, not how members behaved. The later rules cover dress, servants, speech in meetings and enforcement; the columns are mixed in places."
   },
   {
    "id": "p4",
@@ -288,7 +319,7 @@
    "ref": "Mandate presented 16 January 1433",
    "lines": [
     28174,
-    28373
+    28460
    ],
    "anchor": {
     "line": 28283,
@@ -332,13 +363,13 @@
     "line": 66338,
     "words": "Item, quod concilium recipiat prefidentem"
    },
-   "speaker": "Unnamed drafters, partly in the voice of the pope's side",
+   "speaker": "Drafters not named in the heading, partly in the pope's voice",
    "questions": [
     "C6.S2",
     "C6.S3"
    ],
    "establishes": "The chapters ask the council to stop certain proceedings and receive the pope's president, and have the pope treat his dissolution as not made and ratify the council.",
-   "limit": "A draft of terms, not an agreement. These lines do not name who drew it up or whether it was accepted."
+   "limit": "A draft of terms, not an agreement. The columns are mixed with a letter from the king of England."
   },
   {
    "id": "p7",
@@ -346,7 +377,7 @@
    "ref": "Avisamenta pro facto Graecorum, under 1436",
    "lines": [
     108322,
-    108690
+    108855
    ],
    "anchor": {
     "line": 108326,
@@ -354,7 +385,7 @@
    },
    "speaker": "Advice drawn up for the council of Basel",
    "questions": [],
-   "establishes": "The paper lists what had been promised to the Greeks, the ships, archers and money needed, safe conducts, and the choice of a meeting place.",
+   "establishes": "The paper lists what had been promised to the Greeks, the ships, crossbowmen and money needed, safe conducts, and the choice of a meeting place, and worries how to raise the money.",
    "limit": "A planning paper with estimates. It does not show what was paid or carried out."
   }
  ]

@@ -197,7 +197,7 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "Clemens says this revision takes account of every weighty point raised in the mass of controversial writings, and that its difference from earlier editions is plain on comparison.",
+   "statement": "Clemens says this revision weighs every point of note in a mass of controversial writings, to guard the author's meaning from misreading, and plainly differs from earlier editions. It is not simply the 1738 wording.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -208,13 +208,17 @@
     {
      "line": 9760,
      "words": "Ich kan verſichern, daß nichts unangemerkt"
+    },
+    {
+     "line": 9776,
+     "words": "auſſer allem misverſtand, wort⸗ſtreit"
     }
    ]
   },
   {
    "id": "c12",
    "field": "relationship",
-   "statement": "The English of 1740 predates this revision, so its wording may differ from the German printed here. Quotations should not be carried from one to the other unchecked.",
+   "statement": "The held English versions of 1740 and 1750 predate this printing; the 1750 preface says it was compared with the German and mended. Do not carry quotations from English to this German unchecked.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -223,14 +227,14 @@
      "words": "den in den vorigen Editionen befindlichen Reden"
     },
     {
-     "file": "zinzendorf_sixteen-discourses-redemption-berlin_1740.txt",
-     "line": 106,
-     "words": "LONDON: _— 1 for Jauzs Hurron,"
-    },
-    {
      "file": "spangenberg_life-of-zinzendorf_jackson1838.txt",
      "line": 14224,
      "words": "Berlin Discourses also appeared in English in 1740, will]"
+    },
+    {
+     "file": "zinzendorf_sixteen-discourses-on-jesus-christ_1750.txt",
+     "line": 94,
+     "words": "ter comparing it throughout with the Original"
     }
    ]
   },
@@ -284,12 +288,41 @@
      "words": "fer den Franzoͤſiſchen und Engliſchen uͤberſetzun"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Spangenberg says a student, Langguth, took down Zinzendorf's Berlin discourses in short sentences, not everything. Zinzendorf sent these notes to press without supplying the missing links.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "spangenberg_life-of-zinzendorf_jackson1838.txt",
+     "line": 12641,
+     "words": "felt  induced  to  write  down  his  discourses"
+    },
+    {
+     "file": "spangenberg_life-of-zinzendorf_jackson1838.txt",
+     "line": 12644,
+     "words": "not  that  he  wrote  down  every  thing,  but  only  short"
+    },
+    {
+     "file": "spangenberg_life-of-zinzendorf_jackson1838.txt",
+     "line": 12648,
+     "words": "John  Michael  Langguth"
+    },
+    {
+     "file": "spangenberg_life-of-zinzendorf_jackson1838.txt",
+     "line": 12669,
+     "words": "the  student  had  written  down,"
+    }
+   ]
   }
  ],
  "gaps": [
   {
-   "field": "transmission",
-   "looked_in": "who first took down the text revised here: preface lines 131-309 (partly garbled) and closing note lines 9726-9827"
+   "field": "place",
+   "looked_in": "where the revision itself was made: title page lines 40-69, preface lines 131-309 and closing note lines 9726-9827"
   }
  ],
  "passages": [
@@ -377,7 +410,7 @@
    "ref": "The Eighth Discourse",
    "lines": [
     4976,
-    5300
+    5336
    ],
    "anchor": {
     "line": 5094,
@@ -388,7 +421,7 @@
     "C1.S3"
    ],
    "establishes": "Christ is Lord because he redeemed, earned and won us. The whole world is redeemed, and only unbelief stands in the way. Redemption is a true ransom paid with his blood.",
-   "limit": "One preacher's doctrine of the atonement, argued against readings that soften the word ransom. The passage runs on past these lines."
+   "limit": "One preacher's doctrine of the atonement, argued against readings that soften the word ransom. The discourse goes on to treat how Christ earned and won us."
   },
   {
    "id": "p6",
@@ -427,7 +460,7 @@
     "C4.S4"
    ],
    "establishes": "Faith can be sure of its inheritance, yet one who wills it can fall back. Nothing outside can snatch a soul from Christ, so each should ask daily whether it remains in faith.",
-   "limit": "His closing counsel to hearers. It holds assurance and the chance of falling together without a full doctrine of election."
+   "limit": "His closing counsel to hearers. It holds assurance and the chance of falling together, and he says he does not know every reason why that freedom was left us."
   }
  ]
 }

@@ -57,7 +57,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "This volume was published in 1839, at Derby and London.",
+   "statement": "This volume was published in 1839, printed at Derby and sold in London.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -104,7 +104,7 @@
   {
    "id": "c6",
    "field": "dependency",
-   "statement": "Its letters are translated chiefly from the printed edition of the Vatican collection. The preface says that edition appeared at Brussels in 1682.",
+   "statement": "The title page says the book consists chiefly of translated letters, taken from the printed edition of the Vatican collection and other sources. The preface says that edition appeared at Brussels in 1682.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -290,6 +290,27 @@
      "words": "Publication Date: 1839"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The preface warns that the Brussels edition omits some letters found in a Cotton manuscript. One is a severe letter by Gilbert Foliot, Bishop of London, which Lyttleton thought the editor left out on purpose.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 361,
+     "words": "manuscript copy of them exists in the Cotton collection"
+    },
+    {
+     "line": 364,
+     "words": "Lord Lyttleton supposes to have been purposely left out"
+    },
+    {
+     "line": 366,
+     "words": "by Gilbert Foliot, Bishop of London"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -333,7 +354,7 @@
    "ref": "Chapter I",
    "lines": [
     410,
-    720
+    793
    ],
    "anchor": {
     "line": 433,
@@ -349,8 +370,8 @@
    "label": "Church courts and obedience to rulers",
    "ref": "Chapter I",
    "lines": [
-    803,
-    1000
+    798,
+    965
    ],
    "anchor": {
     "line": 823,
@@ -369,8 +390,8 @@
    "label": "The King's reforms and Becket's refusal",
    "ref": "Chapter I",
    "lines": [
-    1130,
-    1260
+    1123,
+    1258
    ],
    "anchor": {
     "line": 1142,
@@ -389,7 +410,7 @@
    "ref": "Appendix I",
    "lines": [
     22575,
-    22720
+    22705
    ],
    "anchor": {
     "line": 22582,
@@ -407,8 +428,8 @@
    "label": "The trial at Northampton and the flight",
    "ref": "Chapter IV",
    "lines": [
-    3470,
-    3847
+    3464,
+    3828
    ],
    "anchor": {
     "line": 3482,
@@ -432,9 +453,11 @@
     "words": "asserting that you had done all from pride"
    },
    "speaker": "Nicolas of Rouen, writing to Becket",
-   "questions": [],
-   "establishes": "Reports John of Oxford's charges to the Empress (pride, bishops fining for gain, poor appointments) and her reaction to the Constitutions of Clarendon.",
-   "limit": "A supporter reporting an opponent's charges; Nicolas calls them fabrications. The large-type setting around it is not Froude's."
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Reports John of Oxford's charges to the Empress (pride, bishops' fines, poor appointments) and her reaction to the Constitutions of Clarendon. Nicolas himself then grants that some bishops' abuses are real.",
+   "limit": "A supporter reporting an opponent's charges, which he calls base fabrications against Becket, while conceding faults in other bishops. The large-type setting around the letter is not Froude's."
   },
   {
    "id": "p8",
@@ -449,7 +472,9 @@
     "words": "Barons and soldiers had now made their"
    },
    "speaker": "Fitz-Stephen's narrative as quoted and translated, with its speakers",
-   "questions": [],
+   "questions": [
+    "C9.S2"
+   ],
    "establishes": "Gives the confrontation with the four barons, Becket's refusal to flee, his words and the blows that killed him.",
    "limit": "An admiring account by one of Becket's circle, quoted at length; speeches are as the narrator reports them. Several quoted extracts follow one lead-in naming Fitz-Stephen."
   }

@@ -1,0 +1,437 @@
+{
+ "schema_version": 1,
+ "work_key": "las-casas-brevissima-relacion-de-la-destruycion-de/las-casas-brevissima-relacion-de-la-destruycion-de-las-india",
+ "file": "las-casas_brevissima-relacion-de-la-destruycion-de-las-indias-spa_cadiz1821.txt",
+ "title": "Las Casas, A Very Brief Account of the Destruction of the Indies (Spanish, 1821 reprint)",
+ "row_ids": [
+  "las-casas_brevissima-relacion-de-la-destruycion-de-las-indias-spa_cadiz1821--las-casas-brevissima-relacion-de-la-destruycion-de-las-indias-1552-cadiz-1821"
+ ],
+ "work_lines": [
+  59,
+  6990
+ ],
+ "in_brief": "Bartolomé de las Casas reports Spanish killing and enslaving of the peoples of the Indies, region by region, and asks that further conquests be refused. It is addressed to Prince Philip. The held copy is a rough scan of an 1821 Spanish reprint.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The opening summary and the prologue name the author as Bartolomé de las Casas, bishop; near the end he writes in his own name as a Dominican friar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "bian, el obispo don fray Bartolomé de las"
+    },
+    {
+     "line": 138,
+     "words": "Prólogo del obispo. don fray Bartolomé de"
+    },
+    {
+     "line": 6762,
+     "words": "Fue induzido yo Bartolomé de las"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "He says he finished it at Valencia on 8 December 1542.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6794,
+     "words": "Acabéla en Valencia 4 ocho"
+    },
+    {
+     "line": 6795,
+     "words": "de diciembre de mil é quinientos y qua"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "A later addition speaks of Peru in 1546 as the present year, and the closing note says the work was printed at Seville in 1552.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6938,
+     "words": "el año de mil é quinientos y quarenta y"
+    },
+    {
+     "line": 6984,
+     "words": "Fue: impresa la presente obra en la"
+    },
+    {
+     "line": 6990,
+     "words": "Año de M. D. Lij."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The prologue is addressed to Prince Philip, heir of Spain, and asks him to persuade the emperor to refuse the requested conquests.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 139,
+     "words": "“las \"Casas, 6 Cdióutó para el muy' alto"
+    },
+    {
+     "line": 288,
+     "words": "alteza tenga por” bien «de con “eficacia su="
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The opening summary says he told the emperor's court of these things, was urged to write some, and gave this account to the prince when others sought licence to repeat them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 104,
+     "words": "nas: con brenedad. por. escrito. El lo hizo"
+    },
+    {
+     "line": 114,
+     "words": "dad aquel orbe ; importunanan al rey por"
+    },
+    {
+     "line": 119,
+     "words": "ser) acordó presentar esta suma de lo que"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "He calls it a very brief summary of a far longer history that could and should be written of the ravages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 274,
+     "words": "simo de? muy difusa historia, que de los"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He writes as a witness with over fifty years' experience in those lands, and as an advocate who wants the conquests stopped for good.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 205,
+     "words": "«cuenta años, y mas de experiencia, siena"
+    },
+    {
+     "line": 292,
+     "words": "esta demanda infernal perpetuo silencio con"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work is in Spanish, in the old spelling of the reprint.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: spa"
+    },
+    {
+     "line": 9,
+     "words": "in its old spelling"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "It quotes others as witnesses, among them a 1541 letter from the bishop of Santa Marta and a signed statement by the Franciscan Marcos de Niza.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4091,
+     "words": "la pronincia , y “es la hecha dela 'carta"
+    },
+    {
+     "line": 5760,
+     "words": "fray Márcos de Nica de la órdea de san"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Its death figures are the author's own reckoning: more than twelve million in forty years, and he believes more than fifteen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 522,
+     "words": "y, ¡tiránicamente; mas de doce cuenios de"
+    },
+    {
+     "line": 534,
+     "words": "que son mas de quinze cuentos."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The picture is drawn in sharp opposites, peoples without guile set upon by men like wolves and tigers, to move a ruler to act.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 364,
+     "words": "“Todas estas vniuersas , é infinitas gen"
+    },
+    {
+     "line": 448,
+     "words": "bos, € tígres, y léones crudelíssimos de"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The held copy is a reprint made at Cadiz in 1821, in scanned text with stray marks and some garbled places, so check the page images before quoting.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1821"
+    },
+    {
+     "line": 8,
+     "words": "the Spanish is fair, with stray marks"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "An addition after the account says new laws were later made against these wrongs, and that those holding power in the Indies resisted them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6861,
+     "words": "Despnes de escrito lo susodicho fue"
+    },
+    {
+     "line": 6897,
+     "words": "no. dello. Publicadas estas leyes, hizieron"
+    },
+    {
+     "line": 6913,
+     "words": "nera, “que quando, fueron los buenos jue"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "After a general opening it goes place by place, beginning with Hispaniola. It sorts the harm into two kinds: unjust wars, then harsh servitude for those left alive.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 543,
+     "words": "das naciones. La una por injustas, crue"
+    },
+    {
+     "line": 551,
+     "words": "los con la mas dura, horrible, y áspera"
+    },
+    {
+     "line": 597,
+     "words": "DE LA ISLA: ESPAÑOLA."
+    },
+    {
+     "line": 1245,
+     "words": "DE LA ISLA DE-“CUBA."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "opening summary and prologue, lines 59-300, and closing pages, lines 6650-6990"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The plea to Prince Philip",
+   "ref": "Prologue",
+   "lines": [
+    149,
+    299
+   ],
+   "anchor": {
+    "line": 232,
+    "words": "ditas: «deliberé, porno -ser reo callando de"
+   },
+   "speaker": "Las Casas, addressing the prince",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He says silence would make him guilty, calls the conquests unlawful by natural and divine law and mortal sins, and asks that no licence for them be given.",
+   "limit": "An advocate's appeal to royal power. It states his judgement and request, not the court's response."
+  },
+  {
+   "id": "p2",
+   "label": "Killings on Hispaniola that he says he saw",
+   "ref": "Of the island Española",
+   "lines": [
+    597,
+    742
+   ],
+   "anchor": {
+    "line": 722,
+    "words": "eloqueria. Yo vide: todas Jas cosas arriba"
+   },
+   "speaker": "Las Casas",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He describes Spaniards taking wives, children and food, then massacring, mutilating and burning, and says he saw the things described above.",
+   "limit": "One witness's account, written to persuade. Not every detail in the section is marked as something he saw himself."
+  },
+  {
+   "id": "p3",
+   "label": "Allotment of survivors under colour of teaching the faith",
+   "ref": "Of the island Española",
+   "lines": [
+    1103,
+    1182
+   ],
+   "anchor": {
+    "line": 1116,
+    "words": "dela fee: católica, “siendo comunmente to"
+   },
+   "speaker": "Las Casas",
+   "questions": [
+    "C8.S3",
+    "C9.S6"
+   ],
+   "establishes": "Survivors were shared out among Spaniards, nominally to be taught the faith; men were sent to mines and women to farm labour, and many died.",
+   "limit": "His account of one island. He also says Queen Isabella cared for these peoples and that most wrongs were hidden from her."
+  },
+  {
+   "id": "p4",
+   "label": "The cacique Hatuey and the friar at the stake",
+   "ref": "Of the island of Cuba",
+   "lines": [
+    1255,
+    1356
+   ],
+   "anchor": {
+    "line": 1323,
+    "words": "quemar. Atado al palo deziale un religio"
+   },
+   "speaker": "Las Casas, reporting Hatuey and a Franciscan friar",
+   "questions": [
+    "C9.S5",
+    "C3.S7",
+    "C4.S6"
+   ],
+   "establishes": "Hatuey calls gold the Christians' god; before he is burned a friar offers heaven for belief and hell otherwise, and he asks whether Christians go to heaven.",
+   "limit": "The scan breaks off after the friar's reply, so Hatuey's answer is not readable here. The speeches are as Las Casas reports them."
+  },
+  {
+   "id": "p5",
+   "label": "The summons read before an attack",
+   "ref": "Of the mainland",
+   "lines": [
+    1524,
+    1612
+   ],
+   "anchor": {
+    "line": 1539,
+    "words": "do., que:se les: hagan::á los indios reque"
+   },
+   "speaker": "Las Casas, quoting the words of the summons",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Peoples were summoned to accept the faith and the Castilian king or face war; he calls this absurd and says it was proclaimed at night outside sleeping towns.",
+   "limit": "His account of one governor's practice and his argument against the summons."
+  },
+  {
+   "id": "p6",
+   "label": "A bishop writes to the king from Santa Marta",
+   "ref": "Of the province of Santa Marta",
+   "lines": [
+    4083,
+    4228
+   ],
+   "anchor": {
+    "line": 4134,
+    "words": "Porque en verdad que el mayor inconue"
+   },
+   "speaker": "The bishop of Santa Marta, quoted by Las Casas; Las Casas after line 4184",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "The bishop says the cruelty of Christians is the greatest obstacle to peace and to bringing the peoples to the faith, and that they call Christians demons.",
+   "limit": "A letter of 20 May 1541 as quoted here, about one province."
+  },
+  {
+   "id": "p7",
+   "label": "Fray Marcos de Niza's statement on Peru",
+   "ref": "Of the provinces of Peru",
+   "lines": [
+    5744,
+    5945
+   ],
+   "anchor": {
+    "line": 5769,
+    "words": "os naturales. Primeraménte yo soy testi"
+   },
+   "speaker": "Fray Marcos de Niza, a Franciscan, quoted by Las Casas",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He testifies that the people of Peru received the Spaniards well, then describes the burning of Atahualpa and others, mutilations, dogs and broken promises.",
+   "limit": "A second witness, known here through Las Casas, who says he holds a signed copy and that the bishop of Mexico also signed. It concerns Peru only."
+  },
+  {
+   "id": "p8",
+   "label": "Preaching neglected, and why he wrote",
+   "ref": "Conclusion of the account",
+   "lines": [
+    6708,
+    6812
+   ],
+   "anchor": {
+    "line": 6744,
+    "words": "¿mas cuidado por los españoles de procu"
+   },
+   "speaker": "Las Casas",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He charges that Spaniards neglected and hindered preaching for the sake of gold, so that people died without faith or sacraments, and states why he wrote.",
+   "limit": "His judgement on the whole Indies. He excepts New Spain, where religious had gone."
+  }
+ ]
+}

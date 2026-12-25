@@ -1,0 +1,425 @@
+{
+ "schema_version": 1,
+ "work_key": "arkhiv-iugo-zapadnoi-rossii-ch1-t7-pamiatniki-pole/peter-mohyla-s-autograph-notes-tales-of-miracles-and-notable",
+ "file": "arkhiv-iugo-zapadnoi-rossii_ch1-t7-pamiatniki-polemiki-vyshensky-mogila-rus_1887.txt",
+ "title": "Peter Mohyla's autograph notes: miracle tales, canons, reflections and accounts",
+ "row_ids": [
+  "arkhiv-iugo-zapadnoi-rossii_ch1-t7-pamiatniki-polemiki-vyshensky-mogila-rus_1887--peter-mohyla-s-autograph-notes-tales-of-miracles-and-notable"
+ ],
+ "work_lines": [
+  2462,
+  8541
+ ],
+ "in_brief": "Notes by Peter Mohyla, printed in 1887 from a Kyiv manuscript: miracle tales that defend Orthodoxy against Latins and Uniates, canons, reflections on monastic poverty and penance, donor lists and book purchases. The scan garbles dates and Latin titles.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The section is headed as Peter Mohyla's autograph notes. Tales in it speak as \"I, Peter Mohyla, archimandrite\" of the Kyiv Caves monastery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2462,
+     "words": "Собственноручныя  записки  Петра  Могилы."
+    },
+    {
+     "line": 2672,
+     "words": "азъ,  Петръ  Могила,  архимандритъ  святой"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The 1887 editors say the manuscript is in the Kyiv St Sophia Cathedral library. They printed it fully, except a few pieces not in his hand and of little interest, or already long published.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 525,
+     "words": "4)  Собственноручныя  записки  Петра  Могилы."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "This 1887 Kyiv Commission printing marks rotted places with dots and says which bracketed words were struck out or written by another hand.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2490,
+     "words": "Точками  вездѣ  обозначаются  нами  мѣста  истлѣвшія."
+    },
+    {
+     "line": 7794,
+     "words": "Поставленныя  въ  скобахъ  строки  писаны  не  рукою"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The notes are mixed: miracle tales, canons and hymns, reflections on monastic life, records of gifts for two churches, household memoranda and lists of books bought.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2464,
+     "words": "Сказанія  Петра  Могилы  о  чудесныхъ"
+    },
+    {
+     "line": 5906,
+     "words": "Каноны  и  другія  церковныя  пѣснопѣнія"
+    },
+    {
+     "line": 7637,
+     "words": "Разсужденія  Петра  Могилы  о  высокомъ  значеніи"
+    },
+    {
+     "line": 8038,
+     "words": "Замѣтки  П.  Могилы  о  пожертвованіяхъ"
+    },
+    {
+     "line": 8289,
+     "words": "Каталоги  книгъ,  купленныхъ  Петромъ  Могилою"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The book lists cover purchases in Warsaw in 1632 and in Cracow in 1633. A household memorandum is dated April 1633.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8289,
+     "words": "Каталоги  книгъ,  купленныхъ  Петромъ  Могилою"
+    },
+    {
+     "line": 8243,
+     "words": "Коки  1633,  тіезі^са  аргііа"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Tales in which the writer calls himself archimandrite of the Caves monastery were evidently written while he held that office.",
+   "basis": "inference",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 2672,
+     "words": "азъ,  Петръ  Могила,  архимандритъ  святой"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "After one healing tale the writer says he wrote it to warn visitors to the holy caves against unbelief and contempt for the Orthodox faith and relics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2578,
+     "words": "написалъ  сіа  въ  увѣреніе  всѣмъ  къ  святымъ  пещерамъ"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The tales address Orthodox hearers directly, as \"brothers\", and one is written for the benefit of the right-believing and the shame of the wrong-believing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2626,
+     "words": "Зрите  убо,  братіе"
+    },
+    {
+     "line": 3096,
+     "words": "унита  бо  не  хощемъ"
+    },
+    {
+     "line": 4726,
+     "words": "лендару  латинскому  вкупѣ"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The tales argue for Orthodoxy against Latins and Uniates. Signs and punishments in them vindicate Orthodox relics, clergy, calendar and teaching.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2556,
+     "words": "истинный  твои  угодници  и  святый  суть"
+    },
+    {
+     "line": 4857,
+     "words": "якъ  не  насъ  ради,  но  васъ  дѣля  схизматиковъ"
+    },
+    {
+     "line": 2982,
+     "words": "въ  плъзу  правовѣрныхъ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Many tales rest on named informants: a Latin-rite nobleman, a Cossack, monks, a Greek physician and Metropolitan Iov Boretsky as an eyewitness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2483,
+     "words": "Повѣда  намъ  нѣкто  отъ  благородныхъ"
+    },
+    {
+     "line": 2682,
+     "words": "Повѣда  намъ  единъ  отъ  воиновъ  запорожскихъ"
+    },
+    {
+     "line": 2675,
+     "words": "Іова  Борецкого,  сущаго  самовидца  сему  чудеси"
+    },
+    {
+     "line": 5340,
+     "words": "Нѣкто  Александеръ  Музеля,  родомъ  Грекъ"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The repository's header gives Mohyla's notes as Ruthenian and Church Slavonic. The book lists name titles in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Ruthenian and Church Slavonic for Vyshensky and Mohyla"
+    },
+    {
+     "line": 8447,
+     "words": "Мопоіеззагоп  Еѵап^еіісит"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan garbles many Cyrillic year numerals and many Latin titles, so dates and book names need checking against the page images.",
+   "basis": "inference",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 2484,
+     "words": "латинскіа  вѣры  сый,  якъ  въ  лѣто"
+    },
+    {
+     "line": 8447,
+     "words": "Мопоіеззагоп  Еѵап^еіісит"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The editors note that several headings, including those over the first canon and the reflections on monastic life, are not in the manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5935,
+     "words": "Этого  заглавія  въ  ру  кои"
+    },
+    {
+     "line": 6526,
+     "words": "Этого  заглавія  въ  рукописи  нѣтъ."
+    },
+    {
+     "line": 7667,
+     "words": "Этого  заглавія  въ  рукописи  нѣтъ."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the section opening and several tales, lines 2462-2700 and 5340-5426, and the preface, lines 525-532"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A mocker of the cave relics falls ill and repents",
+   "ref": "Tales, the Piglavsky story",
+   "lines": [
+    2483,
+    2581
+   ],
+   "anchor": {
+    "line": 2483,
+    "words": "Повѣда  намъ  нѣкто  отъ  благородныхъ"
+   },
+   "speaker": "Jan Piglavsky, a Latin-rite nobleman, as written down by Mohyla",
+   "questions": [
+    "C13.S5",
+    "C13.S3"
+   ],
+   "establishes": "A young servant who mocked and meant to harm a saint's body in the caves falls ill, confesses the Rus' faith true, prays to the saint and is healed.",
+   "limit": "A healing told to support relics and Orthodoxy. It shows what Mohyla recorded and why, not independent proof of the event."
+  },
+  {
+   "id": "p2",
+   "label": "A doubting physician and the myrrh-giving skull",
+   "ref": "Tales, the Alexander Muzelia story",
+   "lines": [
+    5340,
+    5426
+   ],
+   "anchor": {
+    "line": 5340,
+    "words": "Нѣкто  Александеръ  Музеля,  родомъ  Грекъ"
+   },
+   "speaker": "Alexander Muzelia, a Greek physician, speaking to Mohyla",
+   "questions": [
+    "C13.S5",
+    "C13.S3",
+    "C14.S4"
+   ],
+   "establishes": "Muzelia suspected trickery, examined a skull from the Caves in his own hands, saw myrrh flow from it, and was later healed when anointed with it.",
+   "limit": "A first-person testimony as Mohyla wrote it. It answers the charge of fraud from the believing side only."
+  },
+  {
+   "id": "p3",
+   "label": "A Latin princess returns a church at Yaroslav",
+   "ref": "Tales, the Kostchanka vision",
+   "lines": [
+    2984,
+    3109
+   ],
+   "anchor": {
+    "line": 3004,
+    "words": "латинскихъ  инокинь  старѣйшая  дѣвица"
+   },
+   "speaker": "Mohyla, from citizens and noblemen who had it at second hand",
+   "questions": [
+    "C9.S5",
+    "C13.S3"
+   ],
+   "establishes": "After years of pressure on the Orthodox, a Latin nun's threefold vision leads the princess to give back their church with a non-Uniate priest.",
+   "limit": "Heard at several removes. The Jesuits' secret scheme in the story is the Orthodox narrator's account of opponents."
+  },
+  {
+   "id": "p4",
+   "label": "The false soul from purgatory at Munin",
+   "ref": "Tales, the Munin story",
+   "lines": [
+    4766,
+    4924
+   ],
+   "anchor": {
+    "line": 4766,
+    "words": "въ  селѣ  Мунинѣ,  въ  предѣлѣ"
+   },
+   "speaker": "Mohyla, narrating",
+   "questions": [
+    "C3.S5",
+    "C13.S1",
+    "C13.S3"
+   ],
+   "establishes": "A voice claiming to be a dead woman in purgatory draws Latin clergy and crowds, until an Orthodox nobleman's adjuration makes it admit it is no soul.",
+   "limit": "Polemic against purgatory and Latin clergy. Speeches and motives are told from one side."
+  },
+  {
+   "id": "p5",
+   "label": "Owning nothing as the foundation of monastic life",
+   "ref": "Reflections on monastic life, opening",
+   "lines": [
+    7637,
+    7798
+   ],
+   "anchor": {
+    "line": 7662,
+    "words": "Іноческое  житіе  христіанскаго  житіа  есть"
+   },
+   "speaker": "The reflections in Mohyla's notes",
+   "questions": [
+    "C10.S1",
+    "C10.S3"
+   ],
+   "establishes": "Monastic life is called the perfection of Christian life; voluntary poverty is its foundation, and a monk who keeps possessions is God's enemy.",
+   "limit": "A rule for monks, not lay Christians. Some bracketed lines are not in Mohyla's hand."
+  },
+  {
+   "id": "p6",
+   "label": "The penitent sinner and confession",
+   "ref": "Reflections on monastic life",
+   "lines": [
+    7800,
+    7912
+   ],
+   "anchor": {
+    "line": 7800,
+    "words": "Грѣшникъ,  поелику  есть  грѣшникъ,  не  можетъ"
+   },
+   "speaker": "The reflections in Mohyla's notes",
+   "questions": [
+    "C7.S5",
+    "C4.S4"
+   ],
+   "establishes": "A sinner is forgiven only as a penitent; unconfessed mortal sin is already hell, while confession, penance and worthy communion raise a person to heaven.",
+   "limit": "A brief monastic reflection. The wording about hell and toll-houses is figurative here."
+  },
+  {
+   "id": "p7",
+   "label": "A priest's canon on the bread and wine",
+   "ref": "Canons, canon for a priest before communion",
+   "lines": [
+    5909,
+    6036
+   ],
+   "anchor": {
+    "line": 5997,
+    "words": "Не  образъ  тѣла,  ниже  образъ  крове,"
+   },
+   "speaker": "A priest praying before communion, in a canon the editors ascribe to Mohyla",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The canon rejects a presence in, with or under the bread and wine, affirms their change into Christ's body and blood, and calls the offering a bloodless sacrifice.",
+   "limit": "One devotional canon; its heading is not in the manuscript. It is prayer, not a church's formal definition."
+  },
+  {
+   "id": "p8",
+   "label": "Who gave for St Sophia and the Tithe church",
+   "ref": "Notes on donations",
+   "lines": [
+    8038,
+    8192
+   ],
+   "anchor": {
+    "line": 8045,
+    "words": "Каталогъ  ванна  до  святой  Софіи"
+   },
+   "speaker": "Mohyla's lists of donors",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Townsmen, nobles, burgomasters and clergy pledged barrels of lime or money to restore St Sophia and the Tithe church.",
+   "limit": "Working lists with pledges and payments mixed; they do not show totals or what was finally received."
+  }
+ ]
+}

@@ -24,6 +24,10 @@
      "words": "z  NEJSTARŠÍCH  ZNÁMÝCH  PRAMENŮ"
     },
     {
+     "line": 85,
+     "words": "KAREL  JAROMÍR  ERBEN"
+    },
+    {
      "line": 99,
      "words": "NÁKLADKM  BEDŘICHA"
     }
@@ -130,7 +134,7 @@
   {
    "id": "c8",
    "field": "language",
-   "statement": "The works are in Czech with old spelling; the contents list marks the sermons on Antichrist and the admonition to clergy as translated from Latin.",
+   "statement": "The works are printed in older Czech; the contents list marks the sermons on Antichrist and the admonition to clergy as translated from Latin.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -189,7 +193,7 @@
   {
    "id": "c11",
    "field": "occasion",
-   "statement": "In On Six Errors, Hus says he set holy scripture on a wall at Bethlehem because six errors could mislead many, so that people would guard against them.",
+   "statement": "In On Six Errors, Hus says he set writings of the saints on a wall at Bethlehem because six errors could mislead many, so that people would guard against them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -202,10 +206,14 @@
   {
    "id": "c12",
    "field": "perspective",
-   "statement": "Erben speaks up for Hus, saying he wanted only to correct the moral corruption of his age; weigh his judgements as an 1868 editor's.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "Erben speaks up for Hus. He says any unprejudiced reader must admit Hus wished only to correct the moral corruption of his age. That is an 1868 editor's judgement.",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
+    {
+     "line": 14871,
+     "words": "vyznati  musí  každý"
+    },
     {
      "line": 14872,
      "words": "Hus  nechtěl  býti  než  opravcem"
@@ -228,10 +236,14 @@
   {
    "id": "c14",
    "field": "dependency",
-   "statement": "An early sixteenth-century list that Erben cites says Hus translated the larger Mirror of a Sinful Man from Saint Augustine and enlarged it.",
+   "statement": "A list from the first half of the sixteenth century, which Erben cites, says Hus translated the larger Mirror of a Sinful Man from Saint Augustine and enlarged it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 13690,
+     "words": "polovici  věku  XVI  zaznamenal"
+    },
     {
      "line": 13719,
      "words": "Augustina  přeložil  a"
@@ -256,6 +268,19 @@
     {
      "line": 14675,
      "words": "jich  ani  slovíčkem  o  věci  té"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "Erben says Hus's clash with Prague canons and priests, which drove him from the city, passed into his later writings; these show growing agitation and bitterness, and usually give their completion date.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13669,
+     "words": "sepřel  se  Hus  s  kanovníky"
     }
    ]
   }
@@ -285,7 +310,7 @@
     "C5.S2c"
    ],
    "establishes": "Hus reads sacred history as Christ's wooing of a bride and gives the first verse several senses, Solomon as Christ and Pharaoh's daughter as the church.",
-   "limit": "One devotional exposition, which Erben thinks was worked up more or less independently from some Latin writing; the later chapters were not read for this record."
+   "limit": "One devotional exposition, covering only its preface and first verse. Erben thinks it was worked up more or less independently from some Latin writing."
   },
   {
    "id": "p2",
@@ -325,7 +350,7 @@
     "C3.S5"
    ],
    "establishes": "The church is all those chosen to salvation, with Christ its head, and includes the blessed waiting in purgatory; repentance is sorrow, confession to God and a priest when available, and satisfaction.",
-   "limit": "A short question-and-answer summary of 1414 by the manuscript date; calling it Hus's school catechism is Šembera's surmise, which Erben accepts."
+   "limit": "A short summary in brief statements. Erben cites manuscripts dated 26 June 1414; calling it Hus's catechism for schoolboys is Šembera's surmise, which Erben accepts."
   },
   {
    "id": "p4",
@@ -400,7 +425,7 @@
    "speaker": "Jan Hus",
    "questions": [],
    "establishes": "Hus says he sets out without safe-conduct among enemies, asks for prayer to stand firm, and says they may not see him in Prague again before he dies.",
-   "limit": "Hus's own expectation at departure; the year's reading in the dating line is bracketed in the print."
+   "limit": "Hus's own expectation at departure. One numeral of the year in the dating line is bracketed in the print."
   },
   {
    "id": "p8",
@@ -408,7 +433,7 @@
    "ref": "Against the Priest Kitchen-Master, opening",
    "lines": [
     10472,
-    10647
+    10658
    ],
    "anchor": {
     "line": 10558,
@@ -419,7 +444,7 @@
     "C6.S5"
    ],
    "establishes": "Answering a man who cites the pope's curse against him, Hus defends preaching wherever he is driven and defines a heretic as one who holds stubbornly to error against Scripture.",
-   "limit": "One side of a quarrel, answering a former priest; the opponent's words come only through Hus."
+   "limit": "One side of a quarrel; the opponent, a priest turned kitchen-master, is heard only through Hus. The printed closing note says 1406, which Erben corrects to 1414."
   }
  ]
 }

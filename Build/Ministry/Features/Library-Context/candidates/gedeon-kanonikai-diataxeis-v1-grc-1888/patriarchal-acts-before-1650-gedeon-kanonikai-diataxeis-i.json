@@ -1,0 +1,459 @@
+{
+ "schema_version": 1,
+ "work_key": "gedeon-kanonikai-diataxeis-v1-grc-1888/patriarchal-acts-before-1650-gedeon-kanonikai-diataxeis-i",
+ "file": "gedeon_kanonikai-diataxeis-v1-grc_1888.txt",
+ "title": "Acts of the patriarchs of Constantinople before 1650, in Gedeon's Kanonikai diataxeis, volume 1",
+ "row_ids": [
+  "gedeon_kanonikai-diataxeis-v1-grc_1888--patriarchal-acts-before-1650-gedeon-kanonikai-diataxeis-i"
+ ],
+ "work_lines": [
+  121,
+  1959
+ ],
+ "in_brief": "The early part of Gedeon's 1888 collection holds Gregory the Theologian's will, answers to questions on worship and discipline, marriage rulings, calendar letters and synodal tomes, up to 1647. The held Greek scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Most acts before 1650 here bear patriarchs' names, many with a synod. Gregory the Theologian's will is also here, and rulings under Patriarch Antonios written up by Isidore Glabas, metropolitan of Thessalonica.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 126,
+     "words": "ΓΡΗΓΟΡΙΟΥ ΤΟΥ Χ ΑΖΙΑλΖΙΙλΟΥ."
+    },
+    {
+     "line": 934,
+     "words": "μϊ^τ^ίοπολιτου Οεσσαλον&κν^ς τοΟ Γλαβα.)"
+    },
+    {
+     "line": 622,
+     "words": "του παναγιωτάτου ημών δεσπότου πατριάρχου Κωνσταντινουπό•"
+    },
+    {
+     "line": 828,
+     "words": "οτι η συνταςις της παρούσης Λύσεως του πατριαρ/ου Αντωνίου"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "Manouil Gedeon gathered the volume, printed at the Patriarchal Press in 1888. He sets the documents in time order and says at the end of each where he got it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "τριαρχών, μάλιστα δε τάς ανεκδότου;, προβαίνοντες κατά χρο•"
+    },
+    {
+     "line": 90,
+     "words": "νολογικήν σειράν, έπισημειουμεν δ'έν τψ τέλει εκάστης διατάξεως"
+    },
+    {
+     "line": 117,
+     "words": "^. ^. Γεδεων."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The pieces differ in kind: a will, sets of questions with answers, rulings on marriage, letters on the calendar, grants of privilege and synodal tomes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 123,
+     "words": "το ΙΣΟΝ ΤΗΣ ΔΙΑΘΗΚΗΣ"
+    },
+    {
+     "line": 295,
+     "words": "ΕΡηΤΗΣΕΙ2 ΜΟΝΑΧΠΝ ΑΓΙΟΡΕΙΤΠΝ"
+    },
+    {
+     "line": 1022,
+     "words": "ΖΗΤΗΜΑΤΑ ΚΑΙ ΕΡΠΤΗΣΕΙΣ"
+    },
+    {
+     "line": 1820,
+     "words": "ΤΟΜΟΣ ΣΥΝΟΛΙΚΟΣ"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The pre-1650 run goes from Gregory's will to a tome of Patriarch Ioannikios dated December 1647. A later act of Ioannikios in the volume is dated 1651.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1947,
+     "words": "Έν ετει σωτηρίφ ^αχμζ', δεκεμβρίω λ'. Ίνδικτιώνο; ιε'."
+    },
+    {
+     "line": 2123,
+     "words": "εν ετει άπο θεογονίας"
+    },
+    {
+     "line": 2124,
+     "words": "χιλιοστψ έξακοσιοστω πεντηκοστω πρώτω. Ίνδικτιώνο; δ'."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The sources differ by document, among them a manuscript of the Iviron house on Athos, a Patmos codex and a codex of the Patriarchate.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 607,
+     "words": "Σημ. Μετεγράφη εκ του υπ' άριΟμ. 290 /εφογράφου της εν Άγίω \"Ορει"
+    },
+    {
+     "line": 1181,
+     "words": "γραφεϊσαί άπο του ΦΜ ' κώδηκος της [Βιβλιοθήκης της εν Πάτ|/ω ίερας [Βασιλικής"
+    },
+    {
+     "line": 1709,
+     "words": "Σημ. Μετεγράφη άπο του ύπ ' άρ•.θ;Λ. 333 κώδηκος του Οικουμενικού"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Several acts answer questions: from Athonite monks, from the bishop of Sarai, and from George, despot of Serbia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 301,
+     "words": "'Λπο τή; καΟ' ημάς λαύρα; άοελροι απεστάλησαν ει; τήν"
+    },
+    {
+     "line": 634,
+     "words": "Ό θεοφιλέστατο; επίσκοπο; του Σαράη, προ/αΟηαένη; συνοοικώ;"
+    },
+    {
+     "line": 1024,
+     "words": "ΤΟΤ ΕΥΣΕΒΕΣΤΑΤΟΥ ΔΕΣΠΟΤΟΥ ΣΕΡΒΙΑΣ ΚΥΡ ΓΕΩΡΓΙΟΥ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Those addressed or concerned vary from monks and bishops to a Serbian ruler and the Greek community of Venice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 297,
+     "words": "ΠΡΟΣ ΤΟΝ ΑΓΙΩΤΑΤΟΝ ΠΑΤΡΙΑΡΧΗΝ"
+    },
+    {
+     "line": 1024,
+     "words": "ΤΟΤ ΕΥΣΕΒΕΣΤΑΤΟΥ ΔΕΣΠΟΤΟΥ ΣΕΡΒΙΑΣ ΚΥΡ ΓΕΩΡΓΙΟΥ"
+    },
+    {
+     "line": 1498,
+     "words": "του μεγάλου Γεωργίου των Γραικών, και τοΓς λοιποί; αυτόθι"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Most of these are rulings from church authority. They show what was asked and decided, and not by themselves how people then behaved.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 634,
+     "words": "Ό θεοφιλέστατο; επίσκοπο; του Σαράη, προ/αΟηαένη; συνοοικώ;"
+    },
+    {
+     "line": 1925,
+     "words": "του παρόντος συνοδικοΟ τόμου άποφαινόμεθα, στέργοντες έκ"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The documents are in Greek, some in learned church style and others, such as answers on godparents and marriage, in everyday forms.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1224,
+     "words": "Έάν εχω παιοί μου σαρκικον και βαπτίσω και ένα παιδί*"
+    },
+    {
+     "line": 1254,
+     "words": "Έάν έπάρη τινάς δύο νοαίαου; γυναίκας και να έπάρη και"
+    },
+    {
+     "line": 1822,
+     "words": "Τή; περί το σώμα ολοκληρία; αρτίου και ύγιοΟ; σ(οζοα£νη;,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Gedeon leaves out parish-rights papers, monastery boundaries and rules, condemnations of false teaching, and acts printed in volume five of Rhalles and Potles's Syntagma.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "Ός μέλλει 'να ϊδη 6 αναγνώστης, ουδέν εγγραφον και"
+    },
+    {
+     "line": 95,
+     "words": "τά αναγόμενα εις καθορισμόν μοναστηριακών οροΟεσίων, εις ύπο•"
+    },
+    {
+     "line": 103,
+     "words": "έξηρέθησαν δ'άπό τοΟ Α ' τόμου πάσαι αι"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Gedeon says the answers of Patriarch Nicholas to the Athonite monks printed here are fuller than the set published by Rhalles and Potles, Beveridge and others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 609,
+     "words": "Καΐ περ\\ (Λεν τοΐ5 πατρ'.άρ/ου Νικολάου του Γρααυ.ατΐΛθυ ^\\. Μ. Ί."
+    },
+    {
+     "line": 611,
+     "words": "πληρέστεραι των εκδεδοιχένων του αύτου πατριάρ/ου τταρά Ράλλη κα\\ 11οτλ•7,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Gedeon first published Gennadius's answers without the last one, on an independent archbishopric at Belgrade, which he calls unclear and probably also inserted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1184,
+     "words": "πλην της τελευταίας άποκρι'σεως, ασαφούς ούσης, περί συστάσεως έν Βελιγραδι'ω"
+    },
+    {
+     "line": 1185,
+     "words": "αρχιεπισκοπής αυτοκέφαλου, πιθανώς δε καΐ παρεγγράπτου."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held text is uncorrected machine reading with damaged letters, years and footnotes. Check names, dates and wording against page images before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1278,
+     "words": "I χ^ου κυρου 'Ιωχ'ταφ, /ζοίο'^ άπο Χριττου γεννήτεω; αφς ', καΟεζοαένου αύτοΰ"
+    },
+    {
+     "line": 2147,
+     "words": "ΑΙΟΜΣΙΟΥ ΤΟΥ ΒΑΡΑΑΑΕΙΙΣ ι«^--»-, <^•>3"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The December 1647 tome on bishops in the capital names Ioannikios as patriarch. Gedeon notes that Sathas assigned it instead to Patriarch Parthenios, called the New.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1929,
+     "words": "οίκουμενικοΟ πατριάρχ^ου κυρίου κυρίου Ίωαννικίου*"
+    },
+    {
+     "line": 1951,
+     "words": "άποδί'δοται δ' ύπο Κ. Ν. Σάθχ"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Gregory the Theologian's will",
+   "ref": "Document 1",
+   "lines": [
+    123,
+    282
+   ],
+   "anchor": {
+    "line": 137,
+    "words": "φανεράν, και πασάν μου την ουσίαν καθιέρωσα τη καθολική"
+   },
+   "speaker": "Gregory, bishop of the catholic church in Constantinople",
+   "questions": [
+    "C8.S3",
+    "C10.S4"
+   ],
+   "establishes": "He leaves his property to Nazianzus's church for the poor and confirms freedom for those he freed. A kinswoman gets two girls as servants, whom she may free or leave to the church.",
+   "limit": "One bishop's private will, with its own heirs and household. It is not a general church rule on slavery or giving."
+  },
+  {
+   "id": "p2",
+   "label": "Athonite monks ask about fasting, kneeling and communion",
+   "ref": "Questions to Patriarch Nicholas",
+   "lines": [
+    295,
+    441
+   ],
+   "anchor": {
+    "line": 419,
+    "words": "Ει άπο μέλανος ένο/λείται χυμού τις ώς δοκεΐν δαιμοναν,"
+   },
+   "speaker": "The Athonite monks asking; Patriarch Nicholas answering",
+   "questions": [
+    "C7.S5",
+    "C13.S2",
+    "C7.S2"
+   ],
+   "establishes": "Answers on fasting and kneeling, and on communion for the possessed: one only seeming possessed, from black bile, is not barred; one truly possessed is not admitted.",
+   "limit": "Answers to particular monks' questions; Gedeon prints from a later manuscript copy. Read the damaged Greek from page images."
+  },
+  {
+   "id": "p3",
+   "label": "Questions from the bishop of Sarai",
+   "ref": "Synodal answers under Patriarch John (heading: John Bekkos)",
+   "lines": [
+    634,
+    766
+   ],
+   "anchor": {
+    "line": 741,
+    "words": "καΐ ή άπόκρ&σ&ς οτι οιζου μεν ουδέν ευρίσκεται κρασί και έ'νι"
+   },
+   "speaker": "The bishop of Sarai asking; Patriarch John's synod answering",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C9.S4"
+   ],
+   "establishes": "Rulings on baptising many children at once, on pressed grapes when no wine exists, and that a priest who has killed in war may no longer serve.",
+   "limit": "Practical answers for one distant diocese. The grape allowance is only for need, where no wine is found."
+  },
+  {
+   "id": "p4",
+   "label": "May a man once betrothed be ordained?",
+   "ref": "Ruling under Patriarch Antonios, written up by Isidore Glabas; 1389 by Gedeon's note",
+   "lines": [
+    936,
+    1018
+   ],
+   "anchor": {
+    "line": 944,
+    "words": "δλως έκείνην έώρακεν, έτερα νομίμως συνεζύγη• και έζήτει"
+   },
+   "speaker": "Metropolitans in synod; reasons given in the Thessalonica ruling",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "A reader betrothed by tokens only, whose fiancée died unseen, and who then married, was judged able to be ordained deacon; the objections are answered.",
+   "limit": "One case and its reasoning. Gedeon's note gives the year and his source; the OCR of the date is damaged."
+  },
+  {
+   "id": "p5",
+   "label": "Where Paul was caught up, and the saints' souls",
+   "ref": "Gennadius's answers to the despot George",
+   "lines": [
+    1127,
+    1177
+   ],
+   "anchor": {
+    "line": 1147,
+    "words": "χονται αί ψυχαι των αγίων και άφ' ου κατε7^ευσονται έν τη β '"
+   },
+   "speaker": "Patriarch Gennadius Scholarius",
+   "questions": [
+    "C3.S5",
+    "C3.S6"
+   ],
+   "establishes": "The third heaven is where saints' souls go. They already enjoy blessedness but are incomplete until they take their bodies again at the second coming.",
+   "limit": "One patriarch's answer to a ruler's question. A footnote says the manuscript's handwriting changes partway through; check before attributing."
+  },
+  {
+   "id": "p6",
+   "label": "Rejecting Rome's new calendar",
+   "ref": "Jeremias II, November 1583",
+   "lines": [
+    1338,
+    1479
+   ],
+   "anchor": {
+    "line": 1469,
+    "words": "λον ίνα φανώσι μόνον ώς δοκεϊ τοΐ\"; άνθρωποι; ποιείν τι, οόξη;"
+   },
+   "speaker": "Patriarch Jeremias II, with Sylvester of Alexandria",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Answering Armenians about the new calendar, the patriarchs hold that the church's Easter reckoning stands. They say Rome's astronomers dropped ten days for empty glory, stirring up conflict in the churches.",
+   "limit": "A polemical statement from one side. Its astronomy and its history of the Armenians are the writer's own claims."
+  },
+  {
+   "id": "p7",
+   "label": "A reply to the Greeks of Venice on Easter",
+   "ref": "Jeremias II to Philadelphia and the Venice community",
+   "lines": [
+    1488,
+    1557
+   ],
+   "anchor": {
+    "line": 1533,
+    "words": "ψαι και άποφήνασΟαί' οϊδατε γαρ καλώς, οτι το σχίσμα και ή"
+   },
+   "speaker": "Patriarch Jeremias II",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "He refuses to let the Venice Greeks keep Easter with the Latins or cut passages from the Triodion, says the split is old, and tells the metropolitan to hold the traditions.",
+   "limit": "One letter to one community under Venetian rule. The date in this scan is damaged; Gedeon says its indiction was miswritten."
+  },
+  {
+   "id": "p8",
+   "label": "Bishops crowding into the capital",
+   "ref": "Ioannikios's synodal tome, December 1647",
+   "lines": [
+    1818,
+    1947
+   ],
+   "anchor": {
+    "line": 1926,
+    "words": "χής, μη δ ένα έξ ημών τών αρχιερέων, οικειοθελώς τ ε και"
+   },
+   "speaker": "Patriarch Ioannikios and the bishops present",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Complaining that some bishops come to the city chasing glory and higher sees, the synod agrees that none shall stay there without the patriarch's consent.",
+   "limit": "The capital's synod on its own problem. It states a rule; these lines do not show it was obeyed. Gedeon notes that another editor assigned the tome to Patriarch Parthenios."
+  }
+ ]
+}

@@ -1,0 +1,470 @@
+{
+ "schema_version": 1,
+ "work_key": "palamas-opera-omnia-pg150-grc-lat-migne1865/gregory-palamas-the-hesychast-writings-de-hesychastis-de-ora",
+ "file": "palamas_opera-omnia-pg150-grc-lat_migne1865.txt",
+ "title": "Gregory Palamas: writings in defence of the hesychasts, 150 chapters and the Athonite Tome",
+ "row_ids": [
+  "palamas_opera-omnia-pg150-grc-lat_migne1865--gregory-palamas-the-hesychast-writings-de-hesychastis-de"
+ ],
+ "work_lines": [
+  64189,
+  69104
+ ],
+ "in_brief": "Palamas's defence of monks who pray in quiet, with chapters on prayer, a hundred and fifty theological chapters and the Tome from Mount Athos, in Greek with Latin. It explains prayer in the body, grace, and God's essence and operations.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume's contents list gives these writings on quiet and prayer, the hundred and fifty chapters and the Tome to the Gregory Palamas section.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 441,
+     "words": "De llesychasti"
+    },
+    {
+     "line": 443,
+     "words": "Capita CL physica, theologica"
+    },
+    {
+     "line": 446,
+     "words": "llagioriticus tomus pro Hesycbastis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The piece on the hesychasts is headed as taken from the same author's discourses on behalf of those who devote themselves to sacred quiet.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64198,
+     "words": "EX EJUSDEM SERMONIBUS"
+    },
+    {
+     "line": 64201,
+     "words": "QUI SACRJE INDULGENT QUIETUDINI"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The group holds a question and answer on the hesychasts, three chapters on prayer and purity of heart, one hundred and fifty chapters, and a Tome in defence of the hesychasts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64247,
+     "words": "Questio ad illum"
+    },
+    {
+     "line": 64762,
+     "words": "DE ORATIONE ET PURITATE CORDIS"
+    },
+    {
+     "line": 64898,
+     "words": "PHYSICA, THEOLOGICA, MORALIA ET PRACTICA"
+    },
+    {
+     "line": 68790,
+     "words": "HAGIORITICUS TOMUS"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The questioner reports that people following Greek learning say it is wrong to try to shut the mind inside the body, and attack in writing those who advise this.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64268,
+     "words": "Nam dicunt nos male facere"
+    },
+    {
+     "line": 64271,
+     "words": "taque quosdam nostrorum acriter"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "In the question and answer the questioner calls the teacher Father, and the answer addresses him as brother.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64249,
+     "words": "Benc fecisti, Pater"
+    },
+    {
+     "line": 64543,
+     "words": "Vides, frater, non spiritualiter"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The answer sides with the hesychasts, and calls it slander when their critics name them men whose soul is in the navel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64679,
+     "words": "qui vero cos vocant. omphalopsychos"
+    },
+    {
+     "line": 64680,
+     "words": "non solum evidenter calumniantur"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The hundred and fifty chapters open with the world's beginning and end, and later treat the difference between God's essence and operation and the light of Tabor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64931,
+     "words": "Incepisse mundum, et natura docet"
+    },
+    {
+     "line": 68508,
+     "words": "Quod adversarii dicere non possunt"
+    },
+    {
+     "line": 68654,
+     "words": "in montem Thabor, resplenduit"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The closing chapters argue against opponents who, as the writer puts it, call God's operation created.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68518,
+     "words": "creatam illi dicentes distinctam"
+    },
+    {
+     "line": 68619,
+     "words": "adoptionem ? Qui ergo"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The Tome is headed as written for those living in quiet, against people who from inexperience and disobedience to the saints scorn the mystical workings of the Spirit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68796,
+     "words": "Contra eos qui ex propria inexperientia"
+    },
+    {
+     "line": 68799,
+     "words": "et erga sanctos inobedientia contemnunt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The volume's contents list says one signer of the Tome was Joasaph, the least of monks, who had been the emperor John Cantacuzenus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 448,
+     "words": "alios subscribit"
+    },
+    {
+     "line": 450,
+     "words": "Joasaph, » quondam Joannes Cautacuzenus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "date",
+   "statement": "A bibliographical notice printed in the volume puts a council against Barlaam in 1341 and says the Hagioritic Tome was issued on Mount Athos.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50112,
+     "words": "aun, Ch. 1341, babite coutra Barlaam"
+    },
+    {
+     "line": 50068,
+     "words": "riticus, in monte Atho promulgatus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The writings are printed in Greek with a Latin translation, and in this scan the two columns run into one another.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 64198,
+     "words": "EX EJUSDEM SERMONIBUS"
+    },
+    {
+     "line": 68807,
+     "words": "Derscita familiariter universisque"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "A note at the head of the ascetic works of both Gregorys says they come from the Philokalia printed at Venice in 1782, with a Latin translation newly made by Lecomte, a parish priest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60961,
+     "words": "Venetiis 1782. Cum post absolutam impressionem"
+    },
+    {
+     "line": 60971,
+     "words": "suscepit vir doctus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is rough and sometimes reads a 3 as a 5, printing 1541 where 1341 is meant; check figures and wording on the page image.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 50063,
+     "words": "prima ann. 1541, adversus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "The notice printed before the ascetic works says Palamas lived under the emperor Andronicus, second of the Palaeologi, about the year 1340.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61019,
+     "words": "inter vivos degebat imperante Andronico"
+    },
+    {
+     "line": 61020,
+     "words": "circa millesimum trecen"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "About every other page is missing from this scan: printed column numbers jump by four and sentences break off. An argument may lack its middle, and absence here proves nothing.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 64280,
+     "words": "idem enim est ea"
+    },
+    {
+     "line": 64292,
+     "words": "bimus quid et quantum"
+    },
+    {
+     "line": 64431,
+     "words": "principe organo"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the question and answer, chapters and Tome (lines 64189-69104), for when the question and answer and the chapters were written"
+  },
+  {
+   "field": "place",
+   "looked_in": "the question and answer and chapters (lines 64189-68670), for where they were written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The charge against praying within the body",
+   "ref": "Question on those who live in quiet",
+   "lines": [
+    64189,
+    64283
+   ],
+   "anchor": {
+    "line": 64268,
+    "words": "Nam dicunt nos male facere"
+   },
+   "speaker": "A questioner reporting opponents",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "It sets out the attack: critics say the mind should be driven outside the body, and mock the advice that beginners look within and draw the mind in by breathing.",
+   "limit": "A questioner relays the opponents' words and calls one of their charges slander; this is not the opponents' own text. The next page is missing."
+  },
+  {
+   "id": "p2",
+   "label": "Why the mind may be kept within the body",
+   "ref": "Answer, on the heart as the seat of reason",
+   "lines": [
+    64286,
+    64542
+   ],
+   "anchor": {
+    "line": 64419,
+    "words": "Cor igitur nestrum est rationis sedes"
+   },
+   "speaker": "Gregory Palamas",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "The answer argues that the body can be purified and share in grace, and that the heart is the seat of reason, so gathering the mind into it is fitting.",
+   "limit": "Argument for monastic prayer against reported objections. The answer's opening and a page in the middle are missing from the scan."
+  },
+  {
+   "id": "p3",
+   "label": "Breathing, posture and the name-calling",
+   "ref": "Answer, on advice to beginners",
+   "lines": [
+    64543,
+    64716
+   ],
+   "anchor": {
+    "line": 64547,
+    "words": "Hortari autem, pr:ecipue"
+   },
+   "speaker": "Gregory Palamas",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He defends advising beginners to look within and hold the breath a little to gather the mind, cites Elijah's posture, and rejects the critics' nickname.",
+   "limit": "A defence of advice to beginners who cannot yet hold their attention, though he adds that some of the more perfect used this posture too. A page is missing within the passage."
+  },
+  {
+   "id": "p4",
+   "label": "Prayer and union with God",
+   "ref": "Three chapters on prayer and purity of heart",
+   "lines": [
+    64763,
+    64880
+   ],
+   "anchor": {
+    "line": 64816,
+    "words": "eflicaeia sacram et perfectam"
+   },
+   "speaker": "Gregory Palamas",
+   "questions": [
+    "C7.S3",
+    "C2.S6"
+   ],
+   "establishes": "Virtue can fit a person for union with God, but prayer is what brings the union, once passions and evil thoughts are overcome with heartfelt sorrow.",
+   "limit": "Short monastic teaching; the chapters speak of the ascetic. A page is missing before the third chapter ends."
+  },
+  {
+   "id": "p5",
+   "label": "The mind as an image of the Trinity",
+   "ref": "Chapters 36-38",
+   "lines": [
+    65704,
+    65856
+   ],
+   "anchor": {
+    "line": 65801,
+    "words": "lMlius supremi amoris imaginem"
+   },
+   "speaker": "Gregory Palamas",
+   "questions": [
+    "C2.S3",
+    "C2.S5"
+   ],
+   "establishes": "He likens the Spirit to an unspeakable love of the Father toward the Word, existing from the Father alone, and finds an image of this in the human mind's love of knowledge.",
+   "limit": "One theologian's analogy, in a translation read from a damaged scan; the page before it is missing."
+  },
+  {
+   "id": "p6",
+   "label": "Adam's fall and the command to repent",
+   "ref": "Chapters on Eden and repentance",
+   "lines": [
+    66232,
+    66411
+   ],
+   "anchor": {
+    "line": 66386,
+    "words": "Quodiam igitur"
+   },
+   "speaker": "Gregory Palamas",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "He explains why the first parents were not yet fit to taste the tree and how God delayed bodily death. Each of us is more to blame than Adam; the command now is repentance.",
+   "limit": "Palamas's own reading of Genesis. A page is missing in the middle of the passage."
+  },
+  {
+   "id": "p7",
+   "label": "Essence, operation and the light of Tabor",
+   "ref": "Chapters 144-150 (147 to 149 incomplete)",
+   "lines": [
+    68610,
+    68756
+   ],
+   "anchor": {
+    "line": 68650,
+    "words": "Postquam dixerat Dominus suis discipulis"
+   },
+   "speaker": "Gregory Palamas",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "God's essence cannot be named or shared, and his names come from his operations; the light seen on Tabor was uncreated, though the essence stays unseen.",
+   "limit": "Polemic against opponents, whose views appear only as Palamas states them. A page is missing from the scan within chapters 146 to 149."
+  },
+  {
+   "id": "p8",
+   "label": "The Tome on grace and deification",
+   "ref": "Hagioritic Tome, opening and following clauses",
+   "lines": [
+    68790,
+    68960
+   ],
+   "anchor": {
+    "line": 68853,
+    "words": "Ὅστις μόνῃ τῇ μιμήσει"
+   },
+   "speaker": "The Athonite Tome",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "It rejects the view that union with God comes by imitation alone, and holds that deification is a gift of grace beyond the powers of nature.",
+   "limit": "A partisan statement in a live quarrel; its opponents appear only as it describes them. A page is missing after the opening lines."
+  }
+ ]
+}

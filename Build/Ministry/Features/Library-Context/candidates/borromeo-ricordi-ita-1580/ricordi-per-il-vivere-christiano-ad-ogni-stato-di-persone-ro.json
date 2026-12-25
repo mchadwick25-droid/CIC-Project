@@ -1,0 +1,455 @@
+{
+ "schema_version": 1,
+ "work_key": "borromeo-ricordi-ita-1580/ricordi-per-il-vivere-christiano-ad-ogni-stato-di-persone-ro",
+ "file": "borromeo_ricordi-ita_1580.txt",
+ "title": "Borromeo's reminders for Christian living, for every state of life (Rome, 1580)",
+ "row_ids": [
+  "borromeo_ricordi-ita_1580--ricordi-per-il-vivere-christiano"
+ ],
+ "work_lines": [
+  12,
+  1525
+ ],
+ "in_brief": "A short Italian rule of life under Cardinal Borromeo's name, printed at Rome in 1580, on confession, prayer, church conduct, feasts, good works, food and dress. It shows how people were asked to live, apparently in Milan, not what they did.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title presents these as reminders of Monsignor Borromeo, cardinal of Santa Prassede and archbishop of Milan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "RICORDI DI MONS1GN. ILLVSTRISS. BORROMEO,"
+    },
+    {
+     "line": 22,
+     "words": "Cardinale di Santa PrafTcdc"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page shows it was printed at Rome by Domenico Piolato in 1580. The held file's header gives the same year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33,
+     "words": "Fn Roma, Apprcflo Domenico"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1580"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The opening says human nature, spoiled by sin, easily forgets to do good, so these gathered reminders are to be read often, as in a mirror.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52,
+     "words": "^qttefio feruir anno alcuni ricordi , qui"
+    },
+    {
+     "line": 54,
+     "words": "no % còme in vn Jpecchio"
+    },
+    {
+     "line": 42,
+     "words": "guafta per il peccatola"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a short rule of life in brief imperatives: general counsels, then guarding the heart, confession and communion, prayer, church conduct, feasts, good works, food and dress.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 393,
+     "words": "CVSTODIA DEL C.VORE,"
+    },
+    {
+     "line": 1362,
+     "words": "t A t i dell'opere di"
+    },
+    {
+     "line": 1444,
+     "words": "VITTO ET VESTITO."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The title addresses every state of life. The counsels speak to people married or not, and some fit particular people: those who can read, riders and coach users, nobles and the rich.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28,
+     "words": "Ver il uiuere Cbriliiano ad ogni"
+    },
+    {
+     "line": 595,
+     "words": "Sapendo leggere, dirai Tofficio del"
+    },
+    {
+     "line": 1399,
+     "words": "I nobili, e ricchi , e perfone di"
+    },
+    {
+     "line": 173,
+     "words": "ò maritato che tu fij"
+    },
+    {
+     "line": 777,
+     "words": "lo , e dal cocchio , e dalla carocchia"
+    },
+    {
+     "line": 776,
+     "words": "fmontando per quello anco da caual"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "The counsels appear to assume Milan and its diocese: the metropolitan church and its holy nail, the archbishop's ordinations, 'your father Saint Ambrose' and local saints.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 663,
+     "words": "ero chiodo di N.Sig. nella Chiefa Me"
+    },
+    {
+     "line": 870,
+     "words": "ma come ti ricorda il tuo Padre San- J to Ambrcdo"
+    },
+    {
+     "line": 1344,
+     "words": "ticolari in quella Città , e"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "A Catholic archbishop's view: hear one's pastor and confessor, keep the Church's orders, frequent the sacraments, and honour Mary, the saints and their relics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "Habbi molta riuerenza à tutte le"
+    },
+    {
+     "line": 588,
+     "words": "ti per tuoi aduocati, come il Santo, il"
+    },
+    {
+     "line": 471,
+     "words": "piu fpeflo c meglio , ò ogni otto"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The pamphlet is in Italian, with short Latin verses from the Psalms given as brief prayers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 838,
+     "words": "ai ogni coTa : Deus in àdiutorium"
+    },
+    {
+     "line": 6,
+     "words": "Language: ita"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The held file is an uncorrected scan of the 1580 Rome print from a Rome library copy. Many words are broken or misread, so check wording against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the OCR text follows unchanged"
+    },
+    {
+     "line": 9,
+     "words": "quotations must be verified against the page images"
+    },
+    {
+     "line": 7,
+     "words": "contributor National Central Library of Rome"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "In the held scan the last section, on food and dress, stops in mid-sentence, and the table of contents follows.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1486,
+     "words": "di veftimentijC da ogni forte"
+    },
+    {
+     "line": 1491,
+     "words": "TAVOLA DELLE CÒSE"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "These are a bishop's counsels on how people should live. They do not show how many in Milan did so.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "raccolti , accio leggendoli fpejfo"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "authorship",
+   "statement": "Giussano's Life, first published in 1610, says Borromeo himself composed and printed a book of reminders for Christian living, under nearly this title, for the people of Milan's city and diocese.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18341,
+     "words": "egli  diede  alle  stampe  un  libro  intitolato",
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt"
+    },
+    {
+     "line": 18344,
+     "words": "lo  diede  in  luce  apposta",
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt"
+    },
+    {
+     "line": 1270,
+     "words": "This  life  was  first  published  in  the  year  1610",
+     "file": "giussano_life-of-st-charles-borromeo-v1_1884.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "Giussano places that book after the plague left Milan, in a chapter his 1884 English edition heads 1578. If it is this work, the Rome print of 1580 is a later printing.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 19961,
+     "words": "It  was  now  manifest  throughout  the  city",
+     "file": "giussano_life-of-st-charles-borromeo-v1_1884.txt"
+    },
+    {
+     "line": 19981,
+     "words": "Instructions  to  the  people  of",
+     "file": "giussano_life-of-st-charles-borromeo-v1_1884.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "Giussano says the book was meant as a rule for the whole people to live holily from then on, as though the time of sin were past and a wholly new, spiritual life should begin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18346,
+     "words": "come  che  fosse  passato  il",
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "The reminders cite older teachers: Ambrose on the Creed and on renewing one's life before feasts, Augustine on plain meals when fasting, and an unnamed holy pope on Advent communion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 954,
+     "words": "monifee il tuo padre fant’Ambrofio"
+    },
+    {
+     "line": 1296,
+     "words": "padre Sant* Am brodo, che tu ti"
+    },
+    {
+     "line": 1311,
+     "words": "quel che ti ricorda vn fanto"
+    },
+    {
+     "line": 1322,
+     "words": "volta , non dcui però , come ti ricor-"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a date of composition inside the work itself: title page and opening, lines 12-60; end, lines 1440-1525"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "how the Rome print of 1580 relates to the book Giussano describes: the work's title page and opening, lines 12-60; Giussano's Life in Italian (1855), Book IV, chapter XIV, and in English (1884), volume I, pages 461-463"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "General counsels for home, speech, company and trade",
+   "ref": "Avvertimenti generali",
+   "lines": [
+    62,
+    376
+   ],
+   "anchor": {
+    "line": 170,
+    "words": "Dal canto tuo procura di mantene"
+   },
+   "speaker": "Borromeo's reminders, in the second person",
+   "questions": [
+    "C12.S1",
+    "C13.S6"
+   ],
+   "establishes": "Keep peace at home, forgive injuries, take trials as from God; avoid superstition and evil arts, taverns, gaming, dances, masks and shows, idleness, fraud in trade, and improper pictures at home.",
+   "limit": "What a reforming bishop asked of people, not what they did. The warning on superstition and evil arts is a single line. The scan breaks many words."
+  },
+  {
+   "id": "p2",
+   "label": "Confession, communion and weekly penance",
+   "ref": "Confessione et Communione",
+   "lines": [
+    444,
+    524
+   ],
+   "anchor": {
+    "line": 471,
+    "words": "piu fpeflo c meglio , ò ogni otto"
+   },
+   "speaker": "Borromeo's reminders",
+   "questions": [
+    "C7.S5",
+    "C7.S2"
+   ],
+   "establishes": "Make a general confession of one's life if never made, take a learned and good confessor as guide, confess weekly or at least monthly, receive communion often, and do weekly penance with the confessor's advice.",
+   "limit": "A bishop's counsel to people of every state of life; it shows what he asked, not ordinary practice."
+  },
+  {
+   "id": "p3",
+   "label": "Prayer at home, with neighbours and in the city",
+   "ref": "Oratione et essercitii spirituali",
+   "lines": [
+    526,
+    941
+   ],
+   "anchor": {
+    "line": 600,
+    "words": "Nonlafciar mai loratione, alme,"
+   },
+   "speaker": "Borromeo's reminders",
+   "questions": [
+    "C7.S3",
+    "C7.S7",
+    "C13.S5",
+    "C13.S4"
+   ],
+   "establishes": "Keep an image and holy water at home; honour angel, saints and Mary; pray morning and evening, with others or alone; pray for pope, rulers and the dead; join public devotions.",
+   "limit": "The devotions are Milanese in places. Scan errors are frequent; some words cannot be read with certainty."
+  },
+  {
+   "id": "p4",
+   "label": "A rule for the morning and the evening",
+   "ref": "Essercitio della mattina e della sera",
+   "lines": [
+    944,
+    1103
+   ],
+   "anchor": {
+    "line": 949,
+    "words": "8 A mattina quando ti lieui ,"
+   },
+   "speaker": "Borromeo's reminders",
+   "questions": [
+    "C7.S3",
+    "C12.S1"
+   ],
+   "establishes": "On waking turn to God and say the Creed, offer the day, pray half an hour or an hour as able; at night read a spiritual book if able, examine conscience and ask pardon.",
+   "limit": "A prescribed pattern that allows for differing leisure and ability."
+  },
+  {
+   "id": "p5",
+   "label": "How to behave in church and keep feasts and fasts",
+   "ref": "Modo di orare; feste",
+   "lines": [
+    1105,
+    1357
+   ],
+   "anchor": {
+    "line": 1261,
+    "words": "Procura almeno nelle felle , vdircl"
+   },
+   "speaker": "Borromeo's reminders",
+   "questions": [
+    "C7.S4",
+    "C7.S5",
+    "C7.S6",
+    "C10.S2"
+   ],
+   "establishes": "Kneel at Mass, stand for the Gospel, keep silent; hear feast-day Mass in one's own parish; in Advent fast at least three days a week; on fast days give the supper's cost to the poor.",
+   "limit": "Church discipline as this archbishop urged it, with Milan's own feasts in view; not evidence of how many kept it."
+  },
+  {
+   "id": "p6",
+   "label": "Works of mercy, and temperance in food and dress",
+   "ref": "Opere pie; Vitto et vestito",
+   "lines": [
+    1358,
+    1487
+   ],
+   "anchor": {
+    "line": 1363,
+    "words": "fericordia di fare elemofìna"
+   },
+   "speaker": "Borromeo's reminders",
+   "questions": [
+    "C10.S4",
+    "C10.S2",
+    "C12.S1",
+    "C12.S2"
+   ],
+   "establishes": "Give alms, visit hospitals, prisoners and the sick, join a devout company, help the parish church even by one's labour, correct a neighbour with charity, and eat and dress temperately.",
+   "limit": "The text breaks off within the last section in the held scan."
+  }
+ ]
+}

@@ -1,0 +1,416 @@
+{
+ "schema_version": 1,
+ "work_key": "lucaris-confessio-and-synodal-censures-lat-1645/confessio-christianae-fidei-latin-cyril-lucaris",
+ "file": "lucaris_confessio-and-synodal-censures-lat_1645.txt",
+ "title": "Cyril Lucaris's Confession of the Christian Faith (Latin), as reprinted with its censures in 1645",
+ "row_ids": [
+  "lucaris_confessio-and-synodal-censures-lat_1645--confessio-christianae-fidei-latin-cyril-lucaris-3",
+  "lucaris_confessio-and-synodal-censures-lat_1645--confessio-christianae-fidei-latin-cyril-lucaris",
+  "lucaris_confessio-and-synodal-censures-lat_1645--confessio-christianae-fidei-latin-cyril-lucaris-2"
+ ],
+ "work_lines": [
+  274,
+  2365
+ ],
+ "in_brief": "A short confession in the name of Cyril, patriarch of Constantinople, followed by four questions and answers. It presents itself as the faith of the Eastern Church; two later synodal censures printed with it reject that. This printing is Latin in practice, from a rough scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The confession opens in the name of Cyril, patriarch of Constantinople, and is signed with his title at the end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 282,
+     "words": "Yrillus patriarcha"
+    },
+    {
+     "line": 2332,
+     "words": "CYRILLVS PATRIARCHA"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "The 1645 editor says some first suspected a fraud, since only a Latin text with Cyril's name had appeared, but that doubt ended when it was reprinted in Greek and Latin.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "E aliquem aut piam fraudem ea in re fubefle"
+    },
+    {
+     "line": 75,
+     "words": "fubjecta , nulli amplius reperti fant"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The 1645 editor says two synodal censures, of 1639 and 1642, long since showed that it was not the confession of the Greek or Eastern churches.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 77,
+     "words": "Ecclefiarum tamen Grecarum"
+    },
+    {
+     "line": 85,
+     "words": "prima quidem anno m nc xxxrx"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The 1645 editor says it first appeared some sixteen years earlier.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44,
+     "words": "em, Vm primum ante fexdecim aut"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The added answers are dated at Constantinople in January, with a year the scan prints badly, apparently 1631.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2328,
+     "words": "Datum Conflantinopols menf\u00e8 Ianuario"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It answers people asking about the religion of the Eastern, or Greek, Church, and speaks in the name of all Christians in common.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 283,
+     "words": "tinopolitanus, fcifcitantibus"
+    },
+    {
+     "line": 288,
+     "words": "doxz fidei, nomine omnium"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The four added questions are said to come from certain Orthodox who asked what the writer held on particular articles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1827,
+     "words": "docuit Ecclefia. Quapropter quum"
+    },
+    {
+     "line": 1832,
+     "words": "petierint , ea qua fequuntur"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The writer says he first wrote the confession in Latin and has now put it word for word into his own language.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1785,
+     "words": "Superiorem confeflionem \u00e0 nobis"
+    },
+    {
+     "line": 1787,
+     "words": "noftra lingua de verbo ad verbum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a confession of faith in numbered chapters, each backed by Scripture references, followed by questions with answers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 367,
+     "words": "CONFESSIO FIDEI."
+    },
+    {
+     "line": 1875,
+     "words": "Interrogatio prima."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The 1645 editor says it agrees so closely with Calvin's chief teachings that it seems drawn from Calvin's Institutes, and Western Christians were surprised.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46,
+     "words": "Cyrilli Patriarcha"
+    },
+    {
+     "line": 48,
+     "words": "h amuffim cum praecipuis Calvini"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The censure under Cyril of Berrhoea, Lucaris's successor, anathematises Lucaris for claiming that the whole Eastern Church agreed with Calvin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2594,
+     "words": "Cyrillo, cognomento Lucari , qui"
+    },
+    {
+     "line": 2597,
+     "words": "cum Calvino fentire"
+    },
+    {
+     "line": 86,
+     "words": "Cyrilli Lucaris qui"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "A preface by those who first printed it says Cornelius Haga, the Dutch ambassador at the Porte, gave them the Latin text and asked them to publish it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 150,
+     "words": "zine ab eodem con[criptam"
+    },
+    {
+     "line": 152,
+     "words": "mini Cornelii Haga , federatorum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The 1645 editor says he follows the Geneva printing of 1633, giving only the Scripture references instead of the passages in full, and adds the two censures.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99,
+     "words": "exemplarGenevz apud Ioannem Tornefium"
+    },
+    {
+     "line": 100,
+     "words": "fed omifsa, ne te mole"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan reads long s as f and damages page heads; the Greek columns come through as unreadable strings. Check any wording against a page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 468,
+     "words": "'\"CONFESSIO FIDEL 35"
+    },
+    {
+     "line": 995,
+     "words": "EV TRIG |LEQALOUG"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the Latin confession was composed: its opening, lines 274-292, and the two prefaces, lines 41-216"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Scripture above the Church",
+   "ref": "ch. II",
+   "lines": [
+    387,
+    476
+   ],
+   "anchor": {
+    "line": 401,
+    "words": "ejus auzboritatem effe fu periorem"
+   },
+   "speaker": "The confession",
+   "questions": [
+    "C5.S1d"
+   ],
+   "establishes": "Scripture is God-given and infallible, and its authority is higher than the Church's, since a human being can err and Scripture cannot.",
+   "limit": "The confession's own position, which a censure in the same volume attacks. Greek columns between the lines are unreadable."
+  },
+  {
+   "id": "p2",
+   "label": "Predestination",
+   "ref": "ch. III",
+   "lines": [
+    495,
+    564
+   ],
+   "anchor": {
+    "line": 499,
+    "words": "ante mundi originem"
+   },
+   "speaker": "The confession",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "God chose the elect to glory before the world, without regard to their works, and passed over others; the cause is his will and mercy, and his justice.",
+   "limit": "One patriarch's statement under his name; the Eastern censures in this volume reject the confession."
+  },
+  {
+   "id": "p3",
+   "label": "The Church, its head and its errors",
+   "ref": "chs. X-XII",
+   "lines": [
+    919,
+    1121
+   ],
+   "anchor": {
+    "line": 926,
+    "words": "cujus Ecclefie caput , quia"
+   },
+   "speaker": "The confession",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "Christ alone is head of the whole Church; a particular church's first person is its head only improperly; the Church on its way can err and needs the Spirit's light.",
+   "limit": "Doctrine as stated here, not how the patriarchate was governed."
+  },
+  {
+   "id": "p4",
+   "label": "Justified by faith; the will",
+   "ref": "chs. XIII-XIV",
+   "lines": [
+    1140,
+    1327
+   ],
+   "anchor": {
+    "line": 1143,
+    "words": "Redimus kominem juftificari per"
+   },
+   "speaker": "The confession",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "A person is justified by faith, not works, though works are necessary as witness; in the unregenerate the free will is dead, and in the reborn grace goes before it.",
+   "limit": "Same voice and standing as the rest of the confession. A few lines of chapter XIII are lost at a damaged page foot."
+  },
+  {
+   "id": "p5",
+   "label": "The Eucharist",
+   "ref": "ch. XVII",
+   "lines": [
+    1538,
+    1645
+   ],
+   "anchor": {
+    "line": 1563,
+    "words": "ftratione prefentiam veram realem Chrifti"
+   },
+   "speaker": "The confession",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Christ is truly and really present as faith offers him, not by transubstantiation; believers eat spiritually, not with the teeth; the command about the cup is not to be cut down.",
+   "limit": "The confession's view, set against a named rival teaching. It is not evidence of what ordinary Greek worshippers believed."
+  },
+  {
+   "id": "p6",
+   "label": "The dead, and no purgatory",
+   "ref": "ch. XVIII",
+   "lines": [
+    1688,
+    1711
+   ],
+   "anchor": {
+    "line": 1705,
+    "words": "tum de Purgatorio non effe"
+   },
+   "speaker": "The confession",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Souls go at once to bliss or condemnation; there is no repentance after this life; purgatory is to be rejected.",
+   "limit": "The confession's own statement; it does not discuss prayer for the dead in these lines."
+  },
+  {
+   "id": "p7",
+   "label": "Should all read Scripture, and is it clear?",
+   "ref": "Questions 1 and 2",
+   "lines": [
+    1875,
+    2064
+   ],
+   "anchor": {
+    "line": 1896,
+    "words": "enim facra Scripture auditorem effe"
+   },
+   "speaker": "The writer, answering questions",
+   "questions": [
+    "C5.S6b",
+    "C5.S2a"
+   ],
+   "establishes": "Every faithful Christian should know what is needful, by reading or hearing; no one is to be kept from it; Scripture has hard places, but its doctrines are plain to the reborn.",
+   "limit": "An answer about what should be, not about who in fact owned or could read a Bible."
+  },
+  {
+   "id": "p8",
+   "label": "Which books, and images",
+   "ref": "Questions 3 and 4",
+   "lines": [
+    2075,
+    2331
+   ],
+   "anchor": {
+    "line": 2138,
+    "words": "Canonicorum librorum numerum effe"
+   },
+   "speaker": "The writer, answering questions",
+   "questions": [
+    "C5.S1a",
+    "C2.S8"
+   ],
+   "establishes": "The canon is that of the Synod of Laodicea, with Revelation; Apocrypha lack the same authority; pictures of Christ and saints may be had, but not worshipped or served.",
+   "limit": "One confession's position. The scan is damaged just before the images answer ends."
+  }
+ ]
+}

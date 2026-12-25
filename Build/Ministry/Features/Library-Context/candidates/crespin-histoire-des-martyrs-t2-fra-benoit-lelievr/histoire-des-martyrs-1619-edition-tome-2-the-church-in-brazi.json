@@ -1,0 +1,436 @@
+{
+ "schema_version": 1,
+ "work_key": "crespin-histoire-des-martyrs-t2-fra-benoit-lelievr/histoire-des-martyrs-1619-edition-tome-2-the-church-in-brazi",
+ "file": "crespin_histoire-des-martyrs-t2-fra_benoit-lelievre1887.txt",
+ "title": "Crespin's Martyrs, volume 2: the Reformed church in Brazil and the execution of three of its members (1556-58)",
+ "row_ids": [
+  "crespin_histoire-des-martyrs-t2-fra_benoit-lelievre1887--histoire-des-martyrs-1619-edition-tome-2-the-brazil-mission-and-the-three-martyrs"
+ ],
+ "work_lines": [
+  67237,
+  78057
+ ],
+ "in_brief": "Crespin's martyrology reproduces a narrative of a Geneva mission to Brazil, its quarrel with the governor Villegagnon over the sacraments, and the execution of three men. It prints their confession of faith. It speaks from the victims' side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The narrator says a trustworthy person wrote down what he had seen, and that he will borrow that person's words and account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67356,
+     "words": "confiderations ont efmeu vn"
+    },
+    {
+     "line": 67386,
+     "words": "toire , duquel i'emprunteray les mots"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "The 1887 editor says the chapter and the martyrdom account reproduce an anonymous 1561 book, Histoire des choses memorables advenues en la terre du Bresil.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67270,
+     "words": "martyrologe est la reproduction pure et"
+    },
+    {
+     "line": 67275,
+     "words": "Histoire des chofes mémorables aduenues en"
+    },
+    {
+     "line": 76289,
+     "words": "comme le précédent , la reproduction"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Who wrote that book is open. The editor doubts Pierre Richer, and says Jean de Léry surely supplied at least the information, going less far than Gaffarel, who names Léry as author.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 67298,
+     "words": "nous porte à croire que Richer n'est pas"
+    },
+    {
+     "line": 76812,
+     "words": "Celle affirmation nous"
+    },
+    {
+     "line": 76815,
+     "words": "Toutefois il n'est pas douteux que Léry a"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Léry, as the editor quotes him, says that in 1558 he gave Jean Crespin the three men's confession of faith, and Crespin put it into the book of martyrs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 76802,
+     "words": "le lefmoignat,'c de l'Iîvangile. dès celle mefmc"
+    },
+    {
+     "line": 76803,
+     "words": "ie la baillay à Ican Crefpin,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editor says the account already stood in Crespin's 1564 edition, so Léry's book of 1578 cannot have been its source.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67267,
+     "words": "première fois en 1578 , n'a pas pu servir de"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The closing paragraph on Villegagnon's later life and death is a later addition: the editor finds it in the 1597, 1608 and 1619 editions, not in 1570 or 1582.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78054,
+     "words": "phe qui suit ne se trouve pas dans la dernière"
+    },
+    {
+     "line": 78056,
+     "words": "la suivante (i;82), mais il figure dans celles"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The narrator says those present at the events, and those who received the collection, share it to arm the reader against slanders about the enterprise and the revolt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67508,
+     "words": "d'en faire participant le"
+    },
+    {
+     "line": 67509,
+     "words": "Leâeur, pour l'inftruire contre les"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The account says three men died in Brazil as first fruits for the Gospel, and that leaving their memory buried would be wrong.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67495,
+     "words": "fe font comme prémices"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "It is a narrative of a colony's quarrel and three deaths, with a signed confession of faith copied inside it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 76789,
+     "words": "quer en ce Recueil , félon qu'elle a"
+    },
+    {
+     "line": 69993,
+     "words": "noyent en la terre du Brefil (2) ; dont"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The account is written from the side of the Geneva party. It calls Villegagnon's side hypocrites and apostates and presents the three dead as martyrs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 76240,
+     "words": "gonner au vif l'inhumanité & cruauté"
+    },
+    {
+     "line": 67319,
+     "words": "hypocrites & apcjlals donnent"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The text is in sixteenth-century French. This scan reads the old long s as f, so words need checking against the page images before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 67237,
+     "words": "Dv Brésil, partie de l'Ameriqve"
+    },
+    {
+     "line": 76851,
+     "words": "I Novs croyons en vn feul Dieu,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is volume two of the 1887 Toulouse edition of the 1619 text, preceded by an introduction by Daniel Benoît, with notes by Matthieu Lelièvre.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48,
+     "words": "ÉDITION NOUVELLE PRÉCÉDÉE D'UNE INTRODUCTION"
+    },
+    {
+     "line": 54,
+     "words": "ET ACCOMPAGNÉE DE NOTES"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The editor's footnotes are printed among the old text, in two columns. Check whether a line is the sixteenth-century account or a modern note.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 67414,
+     "words": "(i) Il s'agit évidemment de Jean de Léry,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The narrator says the ministers Pierre Richer and Guillaume Chartier were chosen by the Geneva pastors and presented letters of election signed by John Calvin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68119,
+     "words": "l'vn nommé M. Pierre Richer, aagé"
+    },
+    {
+     "line": 68516,
+     "words": "lettres d'eleélion fignccs de I. Caluin,"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Only du Bordel, Vermeil and Bourdon die. The fourth signer, André la Fon, was spared after saying he would not be obstinate, and the account says he did not stay constant.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 77796,
+     "words": "Ccjhi-ci n'ejî demeuré conjlant , &"
+    },
+    {
+     "line": 77880,
+     "words": "laquelle il efl demeuré captif œuurant"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the story is told",
+   "ref": "Book VII, opening of the Brazil chapter",
+   "lines": [
+    67237,
+    67533
+   ],
+   "anchor": {
+    "line": 67495,
+    "words": "fe font comme prémices"
+   },
+   "speaker": "The martyrology and the account it copies; modern notes on the same pages",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "The stated reasons for publishing and the statement that the words and account are taken from a witness. The footnotes discuss who that witness was.",
+   "limit": "It is the Geneva side's own case against Villegagnon. The footnotes are the 1887 editor's, not the old text."
+  },
+  {
+   "id": "p2",
+   "label": "Arrival and the church's order",
+   "ref": "Brazil chapter, March 1556",
+   "lines": [
+    68500,
+    68593
+   ],
+   "anchor": {
+    "line": 68543,
+    "words": "la police &"
+   },
+   "speaker": "The narrator, reporting Villegagnon and the ministers",
+   "questions": [
+    "C7.S4",
+    "C6.S1"
+   ],
+   "establishes": "Villegagnon asks for church discipline after the Geneva form and names a council of ten; the ministers preach daily and twice on Sunday while the artisans build the fort.",
+   "limit": "One small colony as the Geneva side remembered it, after the break. It is not a description of every Reformed church."
+  },
+  {
+   "id": "p3",
+   "label": "Quarrel over the Lord's Supper",
+   "ref": "Brazil chapter",
+   "lines": [
+    68595,
+    68807
+   ],
+   "anchor": {
+    "line": 68679,
+    "words": "Le temps venu que l'on deuoit"
+   },
+   "speaker": "The narrator, reporting Cointac, Villegagnon and the ministers",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Cointac asks for vestments, sacred vessels, unleavened bread and water in the wine; the ministers answer from the word of God, and the Supper is held with the quarrel unsettled.",
+   "limit": "The narrator is hostile to Cointac and Villegagnon; their arguments reach us through him."
+  },
+  {
+   "id": "p4",
+   "label": "Baptism sermon and the break",
+   "ref": "Brazil chapter",
+   "lines": [
+    68809,
+    68960
+   ],
+   "anchor": {
+    "line": 68905,
+    "words": "fepmainc, & auoit en fon texte"
+   },
+   "speaker": "The narrator; Villegagnon's and Cointac's articles; Richer preaching",
+   "questions": [
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "Cointac and Villegagnon list articles, among them oil, salt and spittle at baptism. Richer preaches against these; Villegagnon gives him the lie before the company and stops attending.",
+   "limit": "A partisan report of the dispute. The margin notes and footnotes come from the editions, not from the disputants."
+  },
+  {
+   "id": "p5",
+   "label": "The confession: God, Christ, Supper, baptism",
+   "ref": "Confession of faith, articles 1-9",
+   "lines": [
+    76836,
+    77072
+   ],
+   "anchor": {
+    "line": 76920,
+    "words": "5. Novs croyons qu'au S."
+   },
+   "speaker": "Jean du Bordel, writing for himself and his companions, who signed",
+   "questions": [
+    "C7.S2",
+    "C7.S1",
+    "C2.S3"
+   ],
+   "establishes": "The signers' belief on the Trinity, Christ, his return, the Supper without change of bread and wine, and baptism without exorcisms, chrism, spittle or salt.",
+   "limit": "An answer to Villegagnon's articles, written with twelve hours allowed, few books and under threat. The account says it was copied word for word from their own writing."
+  },
+  {
+   "id": "p6",
+   "label": "The confession: will, marriage, vows, saints, the dead",
+   "ref": "Confession of faith, articles 10-17 and signatures",
+   "lines": [
+    77074,
+    77335
+   ],
+   "anchor": {
+    "line": 77074,
+    "words": "10. QvANT au franc arbitre, nous"
+   },
+   "speaker": "Jean du Bordel, writing for the signers",
+   "questions": [
+    "C4.S3",
+    "C4.S4",
+    "C8.S4",
+    "C8.S5",
+    "C6.S6",
+    "C13.S5",
+    "C3.S5"
+   ],
+   "establishes": "The signers' positions on free will and election, forgiveness, divorce and remarriage, monastic vows, the saints and prayer for the dead.",
+   "limit": "Four men's answer in one colony in 1558, built on Scripture and Church Fathers as they quote them; the quotations are not checked here.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p7",
+   "label": "Du Bordel is examined and drowned",
+   "ref": "Martyrdom account, 1558",
+   "lines": [
+    77378,
+    77719
+   ],
+   "anchor": {
+    "line": 77646,
+    "words": "uant le poin, lui en donne vn tel coup"
+   },
+   "speaker": "The narrator; Du Bordel's exhortation and Villegagnon's words as reported",
+   "questions": [
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "Du Bordel, Vermeil and La Fon are brought to the island and put in irons; Bourdon, ill, stays ashore. Villegagnon strikes Du Bordel over Augustine's meaning, and has him thrown into the sea after prayer.",
+   "limit": "A martyr narrative from the victims' side. Speeches and inner thoughts are the narrator's telling."
+  },
+  {
+   "id": "p8",
+   "label": "Vermeil, La Fon and Bourdon",
+   "ref": "Martyrdom account, 1558",
+   "lines": [
+    77721,
+    78028
+   ],
+   "anchor": {
+    "line": 77755,
+    "words": "auez-vous pas fait"
+   },
+   "speaker": "The narrator; Vermeil, Bourdon and Villegagnon as reported",
+   "questions": [
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "Vermeil pleads that Villegagnon had lately confessed the same articles and dies; La Fon is spared after yielding; Bourdon, very ill, is strangled and thrown into the sea.",
+   "limit": "Told from the victims' side. La Fon's yielding was pressed on him by two pages at the place of death, as the account tells it.",
+   "read_with": "p7"
+  }
+ ]
+}

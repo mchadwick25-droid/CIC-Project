@@ -1,0 +1,398 @@
+{
+ "schema_version": 1,
+ "work_key": "gerson-opera-omnia-tomus-2-pars-1-tractatus-ad-sch/gerson-opera-omnia-tomus-ii-pars-i-treatises-on-the-schism-u",
+ "file": "gerson_opera-omnia-tomus-2-pars-1-tractatus-ad-schisma-lat_dupin1706.txt",
+ "title": "Gerson's writings on the Great Schism, up to Constance (Du Pin, Tomus II, Part I)",
+ "row_ids": [
+  "gerson_opera-omnia-tomus-2-pars-1-tractatus-ad-schisma-lat_dupin1706--gerson-opera-omnia-tomus-ii-pars-i-treatises-on-the-schism"
+ ],
+ "work_lines": [
+  231,
+  14143
+ ],
+ "in_brief": "Jean Gerson, chancellor of Paris, on the divided papacy: tracts, sermons and speeches in Latin, edited by Du Pin in 1706. They move from caution about deposing Benedict XIII to defending a council at Pisa. A few pieces are not his. The scan continues into later parts of the volume.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Protestations, numbered conclusions, sermons, speeches, letters and tracts on the Great Schism, gathered in the first part of the second volume of Du Pin's edition of Gerson.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 165,
+     "words": "Ad Schifma pertinentes ufaue ad Concilium Gonftantienfe"
+    },
+    {
+     "line": 415,
+     "words": "Scriftusvidctur circa inilium fchifmatis"
+    },
+    {
+     "line": 12981,
+     "words": "Uabitus pofi Concilium Pifanum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The main writer is Jean Gerson, chancellor of the church of Paris, who speaks in his own name in these pieces.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 252,
+     "words": "Joannes Cancellarius in"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Not everything here is Gerson's. The part includes material under the name of Peter, bishop of Cambrai, and ends with a history Du Pin says is not by Gerson and bears no such name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9618,
+     "words": "PETRI EPISCOPI"
+    },
+    {
+     "line": 13914,
+     "words": "Scriptiuncula ifl*c non efi Cjcrfonii"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Du Pin dates pieces one by one, from the schism's early years to after the Council of Pisa. He places one tract on withdrawing obedience in 1396, and On Unity in January 1409.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1251,
+     "words": "Scriptus videtur ijle Tratfatus"
+    },
+    {
+     "line": 1254,
+     "words": "1396. N iriquifitione veritatis"
+    },
+    {
+     "line": 10318,
+     "words": "Habetifiudopus Epocham fuam"
+    },
+    {
+     "line": 12981,
+     "words": "Uabitus pofi Concilium Pifanum"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The pieces answer the papal schism, including the French church's withdrawal of obedience from Benedict XIII and the moves toward a general council at Pisa.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1252,
+     "words": "hcctejia Galltcana de fubjlratfione"
+    },
+    {
+     "line": 10320,
+     "words": "Pijanttm Conctlium mox habendum erat"
+    },
+    {
+     "line": 245,
+     "words": "Pertinere videtur iftac Proteftatio"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Readers and hearers differ by piece: Paris theologians, Benedict XIII, the English envoys bound for Pisa, Pope Alexander V and the king of France.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3863,
+     "words": "Ifte SermoprimusefieorumcjHOshabuit coram BenediBo"
+    },
+    {
+     "line": 11209,
+     "words": "Coram Anglicis Parifios euntibus"
+    },
+    {
+     "line": 11936,
+     "words": "CORAM ALEXANDRO PAPA"
+    },
+    {
+     "line": 12974,
+     "words": "CORAM REGE FRANCI"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Gerson speaks as a man of the University of Paris, at times as its envoy or spokesman, writing from France within the divided Latin church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3874,
+     "words": "ego fervus tuus pro parte 8c nomine"
+    },
+    {
+     "line": 11210,
+     "words": "te Univerfitatis Tarifienfis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Du Pin's title page and headnotes say he collated many manuscripts, among them ones at Saint-Victor, the Colbert collection and Navarre.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 138,
+     "words": "Ad Manufcriptos Codices quamplurimos collata"
+    },
+    {
+     "line": 4856,
+     "words": "Exaftus ad MSS. Codd."
+    },
+    {
+     "line": 7485,
+     "words": "Collat. ad MSS. Codd."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Du Pin's Antwerp edition of 1706 in Latin. The scan reads long s as f and runs two columns together in places, so check exact wording against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 180,
+     "words": "M D C C VI."
+    },
+    {
+     "line": 9,
+     "words": "the long s is read as f"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text is Latin. Du Pin notes that the sermon on peace before the king is in French in a Saint-Victor manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Language: lat"
+    },
+    {
+     "line": 12979,
+     "words": "Gallice in MS. Cod. Vid."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The file does not stop at Part I. It continues into Parts II, III and IV of the volume, so cite by line and check which part you are in.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14163,
+     "words": "PARS SECUNDA:"
+    },
+    {
+     "line": 34443,
+     "words": "PARS TERTIA CONTlNENS"
+    },
+    {
+     "line": 44067,
+     "words": "PARS dUARTA."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "On the Removability of the Pope, listed in the file header with these Part I treatises, is printed here in Part II.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10,
+     "words": "'De auferibilitate papae ab ecclesia', the Pisa"
+    },
+    {
+     "line": 18686,
+     "words": "AUFERIBILITATE PAP"
+    },
+    {
+     "line": 14163,
+     "words": "PARS SECUNDA:"
+    },
+    {
+     "line": 18724,
+     "words": "Tomi II. Pars II."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Du Pin's datings are sometimes only probable: he writes that the chancellor's Protestation seems to belong to the first French withdrawal of obedience from Benedict XIII.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 245,
+     "words": "Pertinere videtur iftac Proteftatio"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the title page, lines 120-181, and the headnotes of the pieces sampled between lines 243 and 13914"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Gerson will not call for deposing Benedict",
+   "ref": "Protestatio super statum ecclesiae",
+   "lines": [
+    231,
+    399
+   ],
+   "anchor": {
+    "line": 293,
+    "words": "rentium & adhxfurorum. Ego coaftus confcientia"
+   },
+   "speaker": "Gerson, before the Paris theology faculty",
+   "questions": [
+    "C6.S2",
+    "C6.S5"
+   ],
+   "establishes": "He seeks union and will not reopen past royal decisions; charging Benedict with heresy so as to depose him he judges unnecessary and harmful, and likely to multiply the schism.",
+   "limit": "One scholar's formal protest at one moment. The columns are interleaved in the scan, and the next tract's conclusions are mixed into these lines."
+  },
+  {
+   "id": "p2",
+   "label": "How to live during the schism without condemning others",
+   "ref": "De modo se habendi tempore schismatis",
+   "lines": [
+    325,
+    806
+   ],
+   "anchor": {
+    "line": 461,
+    "words": "Quocumque de Papatu contendentium"
+   },
+   "speaker": "Gerson, in numbered conclusions with reasons",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "In a doubtful schism, he says, it is rash to condemn all on either side as outside salvation; excommunication applies only to the obstinate, and sacraments remain real.",
+   "limit": "Written, Du Pin thinks, near the start of the schism. A theologian's counsel for that doubtful case, not a general rule about popes."
+  },
+  {
+   "id": "p3",
+   "label": "A dialogue of Zeal, Goodwill and Discretion",
+   "ref": "Trilogus on the schism",
+   "lines": [
+    7475,
+    7720
+   ],
+   "anchor": {
+    "line": 7512,
+    "words": "familiariter fa"
+   },
+   "speaker": "Personified Zeal, Benevolence and Discretion, in Gerson's frame story",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Gerson pictures the church torn for over twenty years, its ship's officers trading insults, and begins a debate between eagerness for peace and leniency.",
+   "limit": "Allegory: the lines quoted by each figure are not simply Gerson's verdict. Only the opening of a longer work is shown here."
+  },
+  {
+   "id": "p4",
+   "label": "A general council may be gathered without a pope",
+   "ref": "De unitate ecclesiastica",
+   "lines": [
+    10289,
+    10560
+   ],
+   "anchor": {
+    "line": 10392,
+    "words": "Vicarium unum & ceitum femet"
+   },
+   "speaker": "Gerson, on the eve of Pisa",
+   "questions": [
+    "C6.S3",
+    "C6.S2"
+   ],
+   "establishes": "Against objections from positive law, he argues the church may assemble a general council to give itself one certain pope, with fair interpretation overriding legal forms.",
+   "limit": "A case made for Pisa before it met. It is one side of a live dispute, answering opponents' allegations."
+  },
+  {
+   "id": "p5",
+   "label": "The Church rebukes her clergy before Alexander V",
+   "ref": "Sermon at Pisa, Sermo coram Alexandro",
+   "lines": [
+    12440,
+    12970
+   ],
+   "anchor": {
+    "line": 12440,
+    "words": "Malo tamen dicat lpiamet Eccicfia"
+   },
+   "speaker": "The Church personified, within Gerson's sermon to the new pope",
+   "questions": [
+    "C6.S8",
+    "C9.S4",
+    "C10.S6"
+   ],
+   "establishes": "The Church laments prelates who go armed, clergy who pile up benefices, religious who seek wealth, and posts given by favour, fear or greed.",
+   "limit": "A preacher's indictment before a new pope, voiced through an allegory. It states his complaint and does not measure how common these abuses were."
+  },
+  {
+   "id": "p6",
+   "label": "Peace with the Greeks allows different customs",
+   "ref": "Sermon before the king on peace and union of the Greeks",
+   "lines": [
+    13385,
+    13520
+   ],
+   "anchor": {
+    "line": 13387,
+    "words": "Fideinoftr2everitatem"
+   },
+   "speaker": "Gerson, speaking for the University before the French king",
+   "questions": [
+    "C6.S3",
+    "C6.S6",
+    "C7.S2"
+   ],
+   "establishes": "He argues that local customs such as leavened bread and married priests need not block union, and that Greeks asking for a common council should not be called obstinate.",
+   "limit": "A proposal from the Latin side, holding papal and council rulings on faith as true. It does not report Greek views."
+  }
+ ]
+}
