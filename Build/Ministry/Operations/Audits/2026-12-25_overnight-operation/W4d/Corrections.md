@@ -2,7 +2,7 @@
 
 Proposed work for Mark’s review. Nothing live was changed. Every entry gives the exact words on the page now and the words to put in their place. “Examined” means the correction rests on general knowledge, or on the text itself, and needs a source before release.
 
-## Major (7)
+## Major (10)
 
 ### W4d-001 · era 2 · Priscillianist Asceticism (`priscillianist-asceticism`, longDescription)
 
@@ -59,7 +59,29 @@ Proposed work for Mark’s review. Nothing live was changed. Every entry gives t
 - **Source:** `cic/texts/renaudot_historia-patriarcharum-alexandrinorum-jacobitarum-lat_1713.txt`, 23820-23830: “Mulier enim Regnum obtinens super filios Hamavta … Aethiopiam invasit, captivos multos abduxit, urbes plurimas incendit, Ecclesias diruit” (Widely Accepted; candidate_prepared)
 - **Still open:** Whether this queen and the later Gudit are the same person is debated. The sentence follows “said to have destroyed churches around the year 960”.
 
-## Minor (7)
+### W4d-015 · era 7 · Kongo Christianity, Afonso I to 1650 (`kongo-christianity-afonso-to-1650`, longDescription)
+
+- **Now:** His letter is a plea. It does not tell us what came of it.
+- **Fault:** His next letter in the same collection does tell us. On 18 October 1526 Afonso wrote that he had made a law. White buyers could still take slaves away, but first they had to show them to three of his officials, who would see whether they were captives or stolen free people. So the plea to end the trade became a rule to police it, and the page says that nothing is known.
+- **Write:** His letter is a plea. By October he had settled for less. He made a law that three of his officials must look at every slave the white men bought, to see that no free person had been stolen. The trade went on.
+- **Source:** `cic/texts/paiva-manso_historia-do-congo-documentos-por_1877.txt`, 2430-2580 (no. XXIX, 18 October 1526): “possemos por ley que todo homem branco que em nossos reynos esteuer e conprara peças … primeiro ho fará saber a três fidalgos e oficiaes de nossa corte (OCR corrected)” (Documented; candidate_prepared)
+- **Still open:** “The trade went on” rests on the 1536 letter and on the law’s own words, which let approved captives be shipped.
+
+### W4d-016 · era 7 · Kongo Christianity, Afonso I to 1650 (`kongo-christianity-afonso-to-1650`, longDescription)
+
+- **Now:** Contact with Portugal had brought Kongo both the faith and this trade, and in his letters Afonso set the one against the other.
+- **Fault:** His own letter of 5 October 1514 shows him inside the trade. He sent slaves to the king of Portugal as gifts, gave twenty to one captain, and sent twenty more to Portugal to be sold for clothes. The page shows only the plea of 1526.
+- **Write:** Contact with Portugal had brought Kongo both the faith and this trade. In earlier years Afonso had sent slaves himself, as gifts and as payment. Now he set the faith against the trade.
+- **Source:** `cic/texts/paiva-manso_historia-do-congo-documentos-por_1877.txt`, 740-860 (letter dated 5 October 1514, line 585): “mandavamos elle setecentas manilhas e muytos esprivos … ao dito estevam jusarte vinte esprivos e trezentas manilhas (OCR corrected)” (Documented; candidate_prepared)
+
+### W4d-020 · era 9 · The Old Catholic Churches — Utrecht to the Union (`old-catholic-churches-union-of-utrecht`, longDescription)
+
+- **Now:** a body of German, Swiss and Austrian Catholics — professors, priests and laypeople, with the church historian Ignaz von Dollinger at their head — refused to accept it.
+- **Fault:** Döllinger led the protest but would not join the new church. In 1887 he wrote to the pope’s envoy that he did not wish to belong to a schismatic society. The page goes straight on to the church’s bishops and leaves him at its head.
+- **Write:** a body of German, Swiss and Austrian Catholics refused to accept it. They were professors, priests and laypeople. Their best-known voice was the church historian Ignaz von Döllinger, though he would not join the separate church they formed.
+- **Source:** `cic/texts/dollinger_declarations-and-letters-on-the-vatican-decrees-1869-1887_1891.txt`, 5700-5725: “Nor do I wish to be a member of a schismatic society : I am isolated.” (Documented; candidate_prepared)
+
+## Minor (12)
 
 ### W4d-002 · era 2 · Priscillianist Asceticism (`priscillianist-asceticism`, longDescription)
 
@@ -114,3 +136,41 @@ Proposed work for Mark’s review. Nothing live was changed. Every entry gives t
 - **Write:** When Acre fell in 1291, the church of Outremer ended on the mainland. On Cyprus the Latin church lived on.
 - **Same fault elsewhere:** why: “When Acre fell in 1291, the church of Outremer ended with it.” Write: “When Acre fell in 1291, the church of Outremer ended on the mainland. On Cyprus the Latin church lived on.”. teaser: “which lasted exactly as long as the states that carried it” Write: “which on the mainland lasted exactly as long as the states that carried it”.
 - **Source:** `cic/texts/raynaldus_annales-ecclesiastici-tomus28-1424-1453-lat_theiner1874.txt; cic/texts/mansi_sacrorum-conciliorum-collectio-tomus-26-1344-1409-lat_welter-facsimile1901.txt`, 69045; 29451-29471: “Venerabili fratri Andreae archiepiscopo Nicosiensi” (Documented; candidate_prepared)
+
+### W4d-017 · era 7 · Kongo Christianity, Afonso I to 1650 (`kongo-christianity-afonso-to-1650`, longDescription)
+
+- **Now:** Portuguese ships reached the mouth of the Zaire River in 1491.
+- **Fault:** That was the second meeting. The same report tells of an earlier one, and its editor notes that Diogo Cão had set up a pillar at the river in 1484. The ships of 1491 brought the priests.
+- **Write:** Portuguese ships had found the mouth of the Zaire River in the 1480s. In 1491 they came back with priests.
+- **Source:** `cic/texts/lopes_report-of-the-kingdom-of-congo_hutchinson1881.txt`, 3513; note at 6605: “awaiting the Portuguese vessels, with provisions for baptism … At last, the ships arrived with the expected means, which was in the year 1491” (Documented; candidate_prepared)
+
+### W4d-018 · era 7 · Mission-Born Christianity in New Spain and the Andes (`new-spain-and-andes-mission-born-christianity`, longDescription)
+
+- **Now:** Twelve friars, he says, left Spain in January 1523 for the land of Anahuac, now called New Spain.
+- **Fault:** He does write 1523, but he is a year out, and his editor says so: they sailed on 25 January 1524. The entry itself opens in 1524.
+- **Write:** Twelve friars left Spain in January 1524 for the land of Anahuac, now called New Spain.
+- **Source:** `cic/texts/motolinia_historia-de-los-indios-de-la-nueva-espana-spa_sanchez-garcia1914.txt`, 205; 2930: “se embarcaron y dieron a la vela el 25 de Enero de 1524” (Documented; candidate_prepared)
+
+### W4d-019 · era 8 · Early American Unitarians & Universalists (`early-american-unitarians-universalists`, longDescription)
+
+- **Now:** Neither had a denomination yet; those came in the 1820s, after this period closes.
+- **Fault:** True of the Unitarians, not of the Universalists. The page itself says that their general convention adopted a profession in 1803. That convention met every year from the 1790s, and in 1808 it printed its own hymnal.
+- **Write:** The Universalists had a yearly convention by the 1790s. The Unitarians had no denomination of their own until 1825, after this period closes.
+- **Same fault elsewhere:** why: “years before either movement had an actual denomination” Write: “years before the Unitarians had an actual denomination”. teaser: “both organizing churches before either had a denomination” Write: “both organizing churches in the first years of the republic”. The relations and legacy texts say the same of both.
+- **Source:** `cic/texts/universalist-church_winchester-centennial-with-the-profession-of-belief_1903.txt; cic/texts/universalist-church_hymns-composed-by-order-of-the-general-convention_1808.txt`, 512, 725; 1, 204: “the annual meetings of the Convention as it met in the town five times in the first thirty-three years of its history, namely, 1796, 1803, 1813, 1816 and 1829” (Documented; candidate_prepared)
+
+### W4d-021 · era 9 · The Old Catholic Churches — Utrecht to the Union (`old-catholic-churches-union-of-utrecht`, longDescription)
+
+- **Now:** And then went on to drop compulsory celibacy for clergy and to put the liturgy into the language of the people.
+- **Fault:** The order is reversed for the Germans and the Swiss, who had done both in the 1870s and early 1880s, before the union of 1889. The Dutch did both later.
+- **Write:** The German and Swiss churches had already dropped compulsory celibacy for clergy and begun to worship in the language of the people. The Dutch followed later.
+- **Source:** none opened (Widely Accepted; examined)
+- **Still open:** From general knowledge. The Library holds no acts of the Old Catholic synods.
+
+### W4d-022 · era 9 · The Taiping Heavenly Kingdom (`taiping-heavenly-kingdom`, longDescription)
+
+- **Now:** holding land in common,
+- **Fault:** The land law of 1853 was a plan. In most places it was never carried out, and landlords and rents went on. The common treasury was real.
+- **Write:** keeping goods in a common treasury, planning to share out the land,
+- **Source:** none opened (Widely Accepted; examined)
+- **Still open:** From general knowledge. Lindley and Meadows (held) tell of the common treasury, not of the land law.
