@@ -11,7 +11,7 @@ Proposed work for Mark. Nothing here is approved. Reviewed: W1c at `1e136645`, W
 | W2 passages | 40 of 144 | 35 | 5 | | |
 | W2 findings | 6 of 14 | 5 | 1 | | |
 
-**Is "false silence" real?** Yes. In every case but the circus the source is in the right world and time and bears on the question. But W1c mixes two things: records that say something false, and records that leave something out. The brief calls the second major, and most of my severity changes come from that.
+**Is "false silence" real?** Yes. In every "nothing held" case I checked, a source from the right world and time bears on the question, though not always squarely (004, 034). Barnabas, in the new record 063, is the one source from outside its world. But W1c mixes two things: records that say something false, and records that leave something out. The brief calls the second major, and most of my severity changes come from that.
 
 **Most reliable findings.** Correct these first:
 1. `hal.demo.suffering`: denies to a grieving visitor what Jerome wrote (016).
@@ -38,4 +38,4 @@ Proposed work for Mark. Nothing here is approved. Reviewed: W1c at `1e136645`, W
 - 040: does Servetus belong in the answer about the Anabaptists? I advise not.
 - 054 to 056: a standing rule in `witt.force.parishes-state-as-reported` must change with them.
 
-**Limits.** I checked 10 of 39 major findings, and none of the 7 minor ones. Of W2's 144 passages I read 40; a script matched the wording of the other 104. I saw each W1c claim and its line numbers before I opened the record, but read the worker's reasoning afterwards. For W2 I read the notes and the source side by side. Four controls were read as records only.
+**Limits.** I checked 10 of 39 major findings, and none of the 7 minor ones. Of W2's 144 passages I read 40; a script matched the wording of the other 104. I saw each W1c claim and its line numbers before I opened the record, but read the worker's reasoning afterwards. For W2 I read the notes and the source side by side. Three controls were read as records only, without reopening a source.
