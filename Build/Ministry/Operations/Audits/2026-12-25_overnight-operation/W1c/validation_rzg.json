@@ -1,8 +1,8 @@
 {
  "world": "rzg",
- "candidates": 17,
+ "candidates": 24,
  "baseline_findings": 31,
- "overlay_findings": 40,
+ "overlay_findings": 46,
  "new": {},
  "cleared": {
   "readability": [
@@ -15,5 +15,5 @@
    "rzg.witness.why-the-children-too: positions[1] scores FRE 38.6, below the floor of 60"
   ]
  },
- "expected_draft_status": 16
+ "expected_draft_status": 22
 }

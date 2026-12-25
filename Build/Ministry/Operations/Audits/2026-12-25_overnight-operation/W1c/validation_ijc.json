@@ -1,8 +1,8 @@
 {
  "world": "ijc",
- "candidates": 15,
+ "candidates": 21,
  "baseline_findings": 51,
- "overlay_findings": 60,
+ "overlay_findings": 66,
  "new": {},
  "cleared": {
   "readability": [
@@ -12,5 +12,5 @@
    "ijc.dw.original-sin-transmitted: positions[1] scores FRE 34.0, below the floor of 60"
   ]
  },
- "expected_draft_status": 13
+ "expected_draft_status": 19
 }

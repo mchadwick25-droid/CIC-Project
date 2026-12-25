@@ -1,0 +1,327 @@
+{
+ "worlds": {
+  "ijc": {
+   "source_opened": 42,
+   "held": 23,
+   "faulty": 19,
+   "correct_in_part_but_repeats_a_fault": 0,
+   "in_both_lists": [
+    "ijc.dw.women-authority-cost",
+    "ijc.limit.later-questions",
+    "ijc.story.emperor-builds-another-basilica"
+   ],
+   "root_faults": 19,
+   "missing_record_findings": 0,
+   "other_records_repeating_a_fault": 8,
+   "blocking": 5,
+   "major": 15,
+   "minor": 1
+  },
+  "hal": {
+   "source_opened": 34,
+   "held": 15,
+   "faulty": 19,
+   "correct_in_part_but_repeats_a_fault": 0,
+   "in_both_lists": [],
+   "root_faults": 16,
+   "missing_record_findings": 1,
+   "other_records_repeating_a_fault": 5,
+   "blocking": 7,
+   "major": 11,
+   "minor": 2
+  },
+  "pahc": {
+   "source_opened": 47,
+   "held": 20,
+   "faulty": 27,
+   "correct_in_part_but_repeats_a_fault": 0,
+   "in_both_lists": [
+    "pahc.limit.assurance-and-the-dead"
+   ],
+   "root_faults": 27,
+   "missing_record_findings": 1,
+   "other_records_repeating_a_fault": 10,
+   "blocking": 6,
+   "major": 17,
+   "minor": 6
+  },
+  "rzg": {
+   "source_opened": 36,
+   "held": 15,
+   "faulty": 20,
+   "correct_in_part_but_repeats_a_fault": 1,
+   "in_both_lists": [],
+   "root_faults": 16,
+   "missing_record_findings": 1,
+   "other_records_repeating_a_fault": 6,
+   "blocking": 5,
+   "major": 14,
+   "minor": 2
+  },
+  "witt": {
+   "source_opened": 38,
+   "held": 20,
+   "faulty": 18,
+   "correct_in_part_but_repeats_a_fault": 0,
+   "in_both_lists": [
+    "witt.dw.cold-and-careless-among-us"
+   ],
+   "root_faults": 15,
+   "missing_record_findings": 0,
+   "other_records_repeating_a_fault": 8,
+   "blocking": 4,
+   "major": 9,
+   "minor": 5
+  }
+ },
+ "opened_by_type": {
+  "contested_claim": {
+   "ijc": [
+    4,
+    7
+   ],
+   "hal": [
+    2,
+    7
+   ],
+   "pahc": [
+    3,
+    9
+   ],
+   "rzg": [
+    3,
+    3
+   ],
+   "witt": [
+    2,
+    4
+   ]
+  },
+  "demonstration": {
+   "ijc": [
+    4,
+    10
+   ],
+   "hal": [
+    7,
+    9
+   ],
+   "pahc": [
+    4,
+    10
+   ],
+   "rzg": [
+    1,
+    3
+   ],
+   "witt": [
+    7,
+    10
+   ]
+  },
+  "doctrinal_witness": {
+   "ijc": [
+    10,
+    12
+   ],
+   "hal": [
+    9,
+    16
+   ],
+   "pahc": [
+    14,
+    17
+   ],
+   "rzg": [
+    11,
+    14
+   ],
+   "witt": [
+    8,
+    14
+   ]
+  },
+  "figure": {
+   "ijc": [
+    4,
+    12
+   ],
+   "hal": [
+    1,
+    11
+   ],
+   "pahc": [
+    0,
+    11
+   ],
+   "rzg": [
+    0,
+    8
+   ],
+   "witt": [
+    0,
+    6
+   ]
+  },
+  "force": {
+   "ijc": [
+    0,
+    10
+   ],
+   "hal": [
+    1,
+    12
+   ],
+   "pahc": [
+    3,
+    14
+   ],
+   "rzg": [
+    1,
+    19
+   ],
+   "witt": [
+    4,
+    20
+   ]
+  },
+  "gravity": {
+   "ijc": [
+    3,
+    6
+   ],
+   "hal": [
+    0,
+    6
+   ],
+   "pahc": [
+    2,
+    6
+   ],
+   "rzg": [
+    6,
+    6
+   ],
+   "witt": [
+    2,
+    13
+   ]
+  },
+  "honest_limit": {
+   "ijc": [
+    6,
+    7
+   ],
+   "hal": [
+    3,
+    4
+   ],
+   "pahc": [
+    6,
+    6
+   ],
+   "rzg": [
+    5,
+    9
+   ],
+   "witt": [
+    2,
+    3
+   ]
+  },
+  "story": {
+   "ijc": [
+    11,
+    11
+   ],
+   "hal": [
+    11,
+    12
+   ],
+   "pahc": [
+    12,
+    15
+   ],
+   "rzg": [
+    4,
+    4
+   ],
+   "witt": [
+    11,
+    12
+   ]
+  },
+  "term": {
+   "ijc": [
+    0,
+    12
+   ],
+   "hal": [
+    0,
+    23
+   ],
+   "pahc": [
+    3,
+    13
+   ],
+   "rzg": [
+    4,
+    17
+   ],
+   "witt": [
+    1,
+    72
+   ]
+  },
+  "voice_craft": {
+   "ijc": [
+    0,
+    1
+   ],
+   "hal": [
+    0,
+    1
+   ],
+   "pahc": [
+    0,
+    1
+   ],
+   "rzg": [
+    0,
+    1
+   ],
+   "witt": [
+    0,
+    1
+   ]
+  },
+  "world_core": {
+   "ijc": [
+    0,
+    1
+   ],
+   "hal": [
+    0,
+    1
+   ],
+   "pahc": [
+    0,
+    1
+   ],
+   "rzg": [
+    0,
+    1
+   ],
+   "witt": [
+    0,
+    1
+   ]
+  },
+  "ambient": {
+   "rzg": [
+    1,
+    3
+   ]
+  }
+ }
+}
