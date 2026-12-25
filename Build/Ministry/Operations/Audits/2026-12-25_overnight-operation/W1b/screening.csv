@@ -1,0 +1,413 @@
+world,type,record_id,score,path,chars,collective,causal,absence,superlative,sensitive,dates_outside,n_sources,sources_no_line,formation_confidence,verification_state,strong_thin
+lpc,world_core,lpc.core.latin-pastoral-congregational-christianity,24,records/lpc/world_core/lpc.core.latin-pastoral-congregational-christianity.md,18320,17,2,3,19,3,,9,8,Dominant Modern Reconstruction,verified-via-authority,0
+don,doctrinal_witness,don.dw.becoming-one-of-us,23,records/don/doctrinal_witness/don.dw.becoming-one-of-us.md,5779,7,4,1,6,3,,8,8,Widely Accepted,verified-via-authority,1
+don,doctrinal_witness,don.dw.hypocrites-and-those-who-left,22,records/don/doctrinal_witness/don.dw.hypocrites-and-those-who-left.md,3995,5,3,0,5,6,,5,5,Widely Accepted,verified-via-authority,1
+don,doctrinal_witness,don.dw.the-creed-we-shared,22,records/don/doctrinal_witness/don.dw.the-creed-we-shared.md,2917,9,1,1,6,6,,9,9,Widely Accepted,verified-via-authority,1
+don,honest_limit,don.limit.no-ordinary-day-survives,21,records/don/honest_limit/don.limit.no-ordinary-day-survives.md,3444,5,0,1,5,14,,6,6,Widely Accepted,verified-via-authority,1
+gallic,world_core,gallic.core.gallic,21,records/gallic/world_core/gallic.core.gallic.md,4840,10,1,2,7,6,,4,4,Widely Accepted,verified-direct,1
+don,doctrinal_witness,don.dw.forgiving-a-man-and-trusting-a-hand,20,records/don/doctrinal_witness/don.dw.forgiving-a-man-and-trusting-a-hand.md,2682,4,2,1,5,1,,4,4,Widely Accepted,verified-via-authority,1
+don,doctrinal_witness,don.dw.what-belonging-cost,20,records/don/doctrinal_witness/don.dw.what-belonging-cost.md,4010,5,3,1,3,3,,6,6,Widely Accepted,verified-direct,1
+don,doctrinal_witness,don.dw.who-jesus-was-among-us,20,records/don/doctrinal_witness/don.dw.who-jesus-was-among-us.md,3205,4,3,0,2,1,279,8,8,Widely Accepted,verified-via-authority,1
+don,world_core,don.core.donatism,20,records/don/world_core/don.core.donatism.md,12801,10,6,0,19,11,,8,8,Dominant Modern Reconstruction,verified-via-authority,0
+gallic,term,gallic.term.council-synod,20,records/gallic/term/gallic.term.council-synod.md,2456,5,3,0,3,2,,3,3,Documented,verified-via-authority,1
+don,doctrinal_witness,don.dw.the-books-they-came-for,19,records/don/doctrinal_witness/don.dw.the-books-they-came-for.md,2552,4,1,2,1,1,,6,6,Widely Accepted,verified-via-authority,1
+don,doctrinal_witness,don.dw.walking-to-one-font,19,records/don/doctrinal_witness/don.dw.walking-to-one-font.md,2672,3,1,2,3,0,,5,5,Widely Accepted,verified-via-authority,1
+don,doctrinal_witness,don.dw.what-we-argued-among-ourselves,19,records/don/doctrinal_witness/don.dw.what-we-argued-among-ourselves.md,2917,4,2,1,4,0,,5,5,Widely Accepted,verified-via-authority,1
+don,doctrinal_witness,don.dw.what-we-did-with-the-power-we-had,19,records/don/doctrinal_witness/don.dw.what-we-did-with-the-power-we-had.md,4857,7,2,1,8,3,,6,6,Widely Accepted,verified-direct,1
+gallic,force,gallic.force.barbarian-fiscal-ruin,19,records/gallic/force/gallic.force.barbarian-fiscal-ruin.md,3197,2,0,1,4,7,495,7,6,Documented,verified-via-authority,0
+lpc,honest_limit,lpc.limit.womens-own-voice,18,records/lpc/honest_limit/lpc.limit.womens-own-voice.md,2492,1,1,2,4,11,,4,4,Documented,verified-direct,1
+don,contested_claim,don.contested.church-of-the-martyrs,18,records/don/contested_claim/don.contested.church-of-the-martyrs.md,3595,1,2,0,4,7,2064 2096,5,5,Contested,verified-via-authority,0
+don,force,don.force.caecilianist-victory-selects-survivors,18,records/don/force/don.force.caecilianist-victory-selects-survivors.md,2448,2,3,1,4,0,,4,4,Documented,verified-via-authority,1
+don,term,don.term.episcopus,18,records/don/term/don.term.episcopus.md,2108,1,2,1,4,0,279 286 279 286,4,4,Documented,verified-via-authority,1
+don,doctrinal_witness,don.dw.room-for-dissent,17,records/don/doctrinal_witness/don.dw.room-for-dissent.md,3140,4,2,0,2,1,,5,5,Widely Accepted,verified-via-authority,1
+don,doctrinal_witness,don.dw.the-emperor-and-the-church,17,records/don/doctrinal_witness/don.dw.the-emperor-and-the-church.md,3604,2,2,1,6,3,,5,5,Widely Accepted,verified-direct,1
+don,doctrinal_witness,don.witness.refusal-and-recourse,17,records/don/doctrinal_witness/don.witness.refusal-and-recourse.md,2308,2,1,1,2,2,,3,3,Documented,verified-via-authority,1
+don,story,don.story.gesta-apud-zenophilum,17,records/don/story/don.story.gesta-apud-zenophilum.md,4965,4,3,0,2,5,,2,2,Documented,verified-direct,1
+don,force,don.force.transmission-caecilianist-victory,17,records/don/force/don.force.transmission-caecilianist-victory.md,1986,1,3,1,3,0,,4,4,Documented,verified-via-authority,1
+don,honest_limit,don.limit.questions-we-never-argued,17,records/don/honest_limit/don.limit.questions-we-never-argued.md,2581,6,2,0,1,2,,5,5,Widely Accepted,verified-via-authority,1
+gallic,doctrinal_witness,gallic.dw.one-person-two-substances,17,records/gallic/doctrinal_witness/gallic.dw.one-person-two-substances.md,3225,4,4,1,2,3,,6,3,Documented,verified-direct,0
+gallic,doctrinal_witness,gallic.dw.the-christ-who-bears-the-wounds,17,records/gallic/doctrinal_witness/gallic.dw.the-christ-who-bears-the-wounds.md,4434,4,3,0,5,6,,8,5,Widely Accepted,verified-direct,0
+gallic,story,gallic.story.death-of-martin-at-condate,17,records/gallic/story/gallic.story.death-of-martin-at-condate.md,5992,4,3,1,6,1,,2,2,Widely Accepted,verified-direct,1
+gallic,story,gallic.story.election-at-tours,17,records/gallic/story/gallic.story.election-at-tours.md,3959,5,2,0,4,4,,2,2,Widely Accepted,verified-direct,1
+gallic,term,gallic.term.penance-satisfaction,17,records/gallic/term/gallic.term.penance-satisfaction.md,2601,1,1,0,3,4,,5,5,Documented,verified-via-authority,1
+gallic,demonstration,gallic.demo.women-own-words,17,records/gallic/demonstration/gallic.demo.women-own-words.md,1268,2,0,2,2,7,,4,4,Widely Accepted,verified-direct,1
+don,doctrinal_witness,don.dw.the-test-we-took-from-the-text,16,records/don/doctrinal_witness/don.dw.the-test-we-took-from-the-text.md,2354,2,3,0,1,2,,4,4,Widely Accepted,verified-via-authority,1
+don,contested_claim,don.contested.ministerial-purity,16,records/don/contested_claim/don.contested.ministerial-purity.md,3872,4,3,0,4,0,,5,5,Contested,verified-via-authority,0
+gallic,story,gallic.story.trier-and-the-ithacian-communion,16,records/gallic/story/gallic.story.trier-and-the-ithacian-communion.md,6066,10,0,0,4,8,,3,3,Widely Accepted,verified-direct,1
+gallic,gravity,gallic.gravity.judgment-imminent-present,16,records/gallic/gravity/gallic.gravity.judgment-imminent-present.md,3031,1,0,0,10,5,,6,6,Documented,verified-via-authority,1
+gallic,term,gallic.term.government-of-god,16,records/gallic/term/gallic.term.government-of-god.md,2293,5,0,0,5,1,,5,5,Documented,verified-via-authority,1
+gallic,term,gallic.term.heathen-rustics,16,records/gallic/term/gallic.term.heathen-rustics.md,2267,5,0,1,0,2,,4,4,Documented,verified-via-authority,1
+gallic,term,gallic.term.virgin-virginity,16,records/gallic/term/gallic.term.virgin-virginity.md,2362,2,0,0,2,5,,8,8,Documented,verified-via-authority,1
+gallic,honest_limit,gallic.limit.only-on-paper,16,records/gallic/honest_limit/gallic.limit.only-on-paper.md,2469,4,0,1,2,0,,4,4,Widely Accepted,verified-via-authority,1
+lpc,story,lpc.story.celerinus-writes-to-lucian,15,records/lpc/story/lpc.story.celerinus-writes-to-lucian.md,10901,1,8,1,7,23,,1,0,Documented,verified-direct,1
+lpc,story,lpc.story.hundred-thousand-sesterces,15,records/lpc/story/lpc.story.hundred-thousand-sesterces.md,7820,9,8,0,6,3,,1,0,Documented,verified-direct,1
+lpc,story,lpc.story.numidicus,15,records/lpc/story/lpc.story.numidicus.md,7280,3,5,1,1,12,,1,0,Documented,verified-direct,1
+lpc,story,lpc.story.the-plague-and-the-enemies,15,records/lpc/story/lpc.story.the-plague-and-the-enemies.md,8016,12,2,1,22,13,,2,0,Widely Accepted,verified-direct,0
+don,doctrinal_witness,don.dw.how-we-read-and-heard,15,records/don/doctrinal_witness/don.dw.how-we-read-and-heard.md,3224,1,4,0,4,0,,6,6,Widely Accepted,verified-via-authority,1
+don,doctrinal_witness,don.dw.washed-for-the-first-time,15,records/don/doctrinal_witness/don.dw.washed-for-the-first-time.md,3226,1,1,0,7,2,,5,5,Widely Accepted,verified-via-authority,1
+don,contested_claim,don.contested.circumcellion-agonistici,15,records/don/contested_claim/don.contested.circumcellion-agonistici.md,3123,1,2,0,8,1,1905,5,5,Contested,verified-via-authority,0
+don,demonstration,don.demo.woman-authority,15,records/don/demonstration/don.demo.woman-authority.md,1582,1,2,0,4,8,,4,4,Widely Accepted,verified-direct,1
+gallic,contested_claim,gallic.contested.egypt-two-measures,15,records/gallic/contested_claim/gallic.contested.egypt-two-measures.md,3876,3,1,1,3,0,,6,5,Contested,verified-via-authority,0
+gallic,contested_claim,gallic.contested.election-as-capture,15,records/gallic/contested_claim/gallic.contested.election-as-capture.md,4022,4,2,0,5,0,,9,8,Contested,verified-via-authority,0
+gallic,contested_claim,gallic.contested.who-holds-antiquity,15,records/gallic/contested_claim/gallic.contested.who-holds-antiquity.md,4263,3,1,0,3,0,225,8,8,Contested,verified-via-authority,0
+gallic,story,gallic.story.germanus-scruple-at-morning-service,15,records/gallic/story/gallic.story.germanus-scruple-at-morning-service.md,4682,7,1,0,6,2,,3,3,Widely Accepted,verified-direct,1
+gallic,story,gallic.story.the-cloak-at-amiens,15,records/gallic/story/gallic.story.the-cloak-at-amiens.md,4400,6,1,1,9,3,,2,2,Contested,verified-direct,0
+gallic,force,gallic.force.court-at-trier,15,records/gallic/force/gallic.force.court-at-trier.md,2130,3,0,0,0,5,,3,3,Documented,verified-via-authority,1
+gallic,force,gallic.force.transmission-in-ending,15,records/gallic/force/gallic.force.transmission-in-ending.md,2608,1,0,0,4,1,1894 221 226,6,6,Documented,verified-via-authority,1
+gallic,force,gallic.force.transmission,15,records/gallic/force/gallic.force.transmission.md,1882,1,2,0,2,0,495 221 226,9,9,Documented,verified-via-authority,1
+gallic,term,gallic.term.beginning-of-a-good-will,15,records/gallic/term/gallic.term.beginning-of-a-good-will.md,2678,4,2,0,6,0,,5,5,Contested,verified-via-authority,0
+gallic,term,gallic.term.catholic,15,records/gallic/term/gallic.term.catholic.md,2132,3,1,0,2,1,,6,6,Documented,verified-via-authority,1
+gallic,term,gallic.term.combat-athlete,15,records/gallic/term/gallic.term.combat-athlete.md,2748,4,3,0,7,0,,3,3,Documented,verified-direct,1
+gallic,term,gallic.term.possessed-exorcism,15,records/gallic/term/gallic.term.possessed-exorcism.md,2367,6,0,0,5,0,,4,4,Documented,verified-via-authority,1
+gallic,term,gallic.term.unceasing-prayer,15,records/gallic/term/gallic.term.unceasing-prayer.md,3445,8,1,0,3,2,,6,6,Documented,verified-direct,1
+lpc,story,lpc.story.the-psalms-on-the-wall,14,records/lpc/story/lpc.story.the-psalms-on-the-wall.md,8888,12,7,0,3,4,,2,0,Documented,verified-direct,0
+don,doctrinal_witness,don.dw.not-a-death-wish,14,records/don/doctrinal_witness/don.dw.not-a-death-wish.md,3140,2,0,0,4,1,,5,5,Widely Accepted,verified-via-authority,1
+don,doctrinal_witness,don.dw.silver-and-the-goods-of-the-poor,14,records/don/doctrinal_witness/don.dw.silver-and-the-goods-of-the-poor.md,2986,1,1,0,3,7,,6,6,Widely Accepted,verified-direct,1
+don,doctrinal_witness,don.dw.the-line-we-actually-drew,14,records/don/doctrinal_witness/don.dw.the-line-we-actually-drew.md,2429,2,1,1,1,2,,4,3,Widely Accepted,verified-via-authority,0
+don,doctrinal_witness,don.dw.the-word-catholic-and-no-door-today,14,records/don/doctrinal_witness/don.dw.the-word-catholic-and-no-door-today.md,2746,4,0,0,3,1,,5,4,Widely Accepted,verified-via-authority,0
+don,doctrinal_witness,don.dw.what-we-never-settled,14,records/don/doctrinal_witness/don.dw.what-we-never-settled.md,3368,5,2,0,5,0,,5,5,Widely Accepted,verified-direct,1
+don,doctrinal_witness,don.dw.who-decides-a-disputed-case,14,records/don/doctrinal_witness/don.dw.who-decides-a-disputed-case.md,3501,4,2,0,3,0,,5,5,Widely Accepted,verified-direct,1
+don,doctrinal_witness,don.witness.one-formation-aim,14,records/don/doctrinal_witness/don.witness.one-formation-aim.md,2637,1,0,2,1,0,,3,3,Documented,verified-via-authority,1
+don,contested_claim,don.contested.bishop-count-411-conference,14,records/don/contested_claim/don.contested.bishop-count-411-conference.md,2052,1,0,1,2,2,279 286 284 286 279 279 286 284 286,2,2,Contested,verified-via-authority,0
+don,contested_claim,don.contested.refusal-of-imperial-legitimacy,14,records/don/contested_claim/don.contested.refusal-of-imperial-legitimacy.md,3508,0,2,1,4,1,,5,5,Contested,verified-via-authority,0
+don,gravity,don.gravity.rebaptism-boundary-marking,14,records/don/gravity/don.gravity.rebaptism-boundary-marking.md,1574,0,1,0,4,0,592,5,5,Documented,verified-via-authority,1
+don,gravity,don.gravity.rebaptism-boundary,14,records/don/gravity/don.gravity.rebaptism-boundary.md,1946,0,1,0,6,0,592 594 592 594,5,5,Documented,verified-via-authority,1
+don,term,don.term.martyr-martyrdom,14,records/don/term/don.term.martyr-martyrdom.md,2436,1,1,0,0,9,,6,6,Documented,verified-via-authority,1
+gallic,doctrinal_witness,gallic.dw.laughed-at-and-reported,14,records/gallic/doctrinal_witness/gallic.dw.laughed-at-and-reported.md,3224,4,0,0,4,4,,12,4,Widely Accepted,verified-direct,0
+gallic,story,gallic.story.paphnutius-and-the-hidden-book,14,records/gallic/story/gallic.story.paphnutius-and-the-hidden-book.md,3926,9,0,1,10,1,,2,2,Widely Accepted,verified-direct,1
+gallic,force,gallic.force.power-displayed-disowned,14,records/gallic/force/gallic.force.power-displayed-disowned.md,3509,4,1,0,3,0,,7,6,Documented,verified-via-authority,0
+gallic,gravity,gallic.gravity.authority-ambivalence,14,records/gallic/gravity/gallic.gravity.authority-ambivalence.md,2998,3,0,0,2,1,,8,8,Documented,verified-via-authority,1
+gallic,term,gallic.term.antichrist,14,records/gallic/term/gallic.term.antichrist.md,1664,0,1,0,3,2,,5,5,Documented,verified-via-authority,1
+gallic,term,gallic.term.gaul,14,records/gallic/term/gallic.term.gaul.md,2535,2,1,0,3,0,,6,6,Documented,verified-via-authority,1
+gallic,term,gallic.term.grace-as-charism,14,records/gallic/term/gallic.term.grace-as-charism.md,2407,3,0,0,2,1,,6,6,Documented,verified-via-authority,1
+gallic,term,gallic.term.heretic-heresy,14,records/gallic/term/gallic.term.heretic-heresy.md,2537,1,0,0,1,15,,4,4,Documented,verified-via-authority,1
+gallic,term,gallic.term.the-monks-dress,14,records/gallic/term/gallic.term.the-monks-dress.md,2414,2,1,0,4,0,,3,3,Documented,verified-via-authority,1
+gallic,demonstration,gallic.demo.never-settled,14,records/gallic/demonstration/gallic.demo.never-settled.md,1961,4,2,0,3,0,,6,6,Widely Accepted,verified-direct,1
+lpc,gravity,lpc.gravity.conciliar-authority-theory,13,records/lpc/gravity/lpc.gravity.conciliar-authority-theory.md,3352,1,0,2,7,0,,2,2,Inferential-Thin,verified-via-authority,0
+lpc,gravity,lpc.gravity.penitential-discipline,13,records/lpc/gravity/lpc.gravity.penitential-discipline.md,2936,0,1,1,2,0,,3,3,Documented,verified-via-authority,1
+lpc,gravity,lpc.gravity.sacramental-ordination-validity,13,records/lpc/gravity/lpc.gravity.sacramental-ordination-validity.md,2543,0,2,0,6,0,,3,3,Documented,verified-via-authority,1
+lpc,term,lpc.term.grace,13,records/lpc/term/lpc.term.grace.md,3961,1,2,0,8,0,798 665,1,0,Documented,verified-via-authority,1
+don,contested_claim,don.contested.refusal-against-recourse,13,records/don/contested_claim/don.contested.refusal-against-recourse.md,2969,3,0,1,1,1,,4,4,Contested,verified-via-authority,0
+don,story,don.story.conference-of-carthage-411,13,records/don/story/don.story.conference-of-carthage-411.md,6586,2,4,0,13,0,,3,3,Documented,verified-direct,1
+don,story,don.story.council-of-cirta,13,records/don/story/don.story.council-of-cirta.md,3559,5,0,1,4,0,,2,2,Documented,verified-direct,1
+don,story,don.story.lucilla-affair,13,records/don/story/don.story.lucilla-affair.md,3992,1,0,1,2,10,,2,2,Documented,verified-direct,1
+don,force,don.force.cyprianic-rigorist-inheritance,13,records/don/force/don.force.cyprianic-rigorist-inheritance.md,1480,1,1,0,1,0,256,4,4,Documented,verified-via-authority,1
+don,force,don.force.macarian-repression,13,records/don/force/don.force.macarian-repression.md,1450,0,0,0,3,2,,3,3,Documented,verified-via-authority,1
+don,force,don.force.sustained-purity-and-rebaptism,13,records/don/force/don.force.sustained-purity-and-rebaptism.md,1347,2,0,0,3,0,,3,3,Documented,verified-via-authority,1
+don,force,don.force.sustained-purity-rebaptism-practice,13,records/don/force/don.force.sustained-purity-rebaptism-practice.md,1409,3,0,0,3,0,,2,2,Documented,verified-via-authority,1
+don,gravity,don.gravity.church-of-the-martyrs,13,records/don/gravity/don.gravity.church-of-the-martyrs.md,1942,1,2,0,1,1,,5,5,Documented,verified-via-authority,1
+don,gravity,don.gravity.circumcellion-agonistici,13,records/don/gravity/don.gravity.circumcellion-agonistici.md,1561,0,0,2,4,0,,5,5,Dominant Modern Reconstruction,verified-via-authority,0
+don,gravity,don.gravity.parallel-hierarchy,13,records/don/gravity/don.gravity.parallel-hierarchy.md,1719,0,1,0,2,0,279 286 279 286,4,4,Documented,verified-via-authority,1
+don,gravity,don.gravity.parallel-institutional-hierarchy,13,records/don/gravity/don.gravity.parallel-institutional-hierarchy.md,1474,0,1,0,2,0,279 286 279 286,3,3,Documented,verified-via-authority,1
+don,gravity,don.gravity.refusal-against-recourse,13,records/don/gravity/don.gravity.refusal-against-recourse.md,1495,1,0,1,0,2,,3,3,Documented,verified-via-authority,1
+don,term,don.term.persecutio,13,records/don/term/don.term.persecutio.md,1743,0,1,0,4,1,,4,4,Documented,verified-via-authority,1
+don,demonstration,don.demo.never-settled,13,records/don/demonstration/don.demo.never-settled.md,2109,5,1,0,3,0,,5,5,Widely Accepted,verified-direct,1
+gallic,contested_claim,gallic.contested.massilian-label,13,records/gallic/contested_claim/gallic.contested.massilian-label.md,4102,5,0,0,6,0,,9,8,Contested,verified-via-authority,0
+gallic,story,gallic.story.brictio-in-the-courtyard,13,records/gallic/story/gallic.story.brictio-in-the-courtyard.md,4430,4,2,0,0,5,,1,1,Widely Accepted,verified-direct,1
+gallic,story,gallic.story.the-angel-and-the-twelve-psalms,13,records/gallic/story/gallic.story.the-angel-and-the-twelve-psalms.md,4407,4,2,0,10,0,,2,2,Widely Accepted,verified-direct,1
+gallic,force,gallic.force.africa-and-rome-pressure,13,records/gallic/force/gallic.force.africa-and-rome-pressure.md,3611,4,0,0,6,0,,10,9,Documented,verified-via-authority,0
+gallic,force,gallic.force.legitimacy-by-reception,13,records/gallic/force/gallic.force.legitimacy-by-reception.md,2646,1,4,0,1,0,,4,4,Documented,verified-via-authority,1
+gallic,force,gallic.force.received-programs-logic,13,records/gallic/force/gallic.force.received-programs-logic.md,2800,3,0,0,2,0,,3,3,Documented,verified-via-authority,1
+gallic,gravity,gallic.gravity.soldier-of-christ,13,records/gallic/gravity/gallic.gravity.soldier-of-christ.md,2687,2,0,0,3,0,,6,6,Documented,verified-via-authority,1
+gallic,gravity,gallic.gravity.virtus,13,records/gallic/gravity/gallic.gravity.virtus.md,3164,2,1,0,6,1,,8,7,Documented,verified-via-authority,0
+gallic,term,gallic.term.apostolic-authority,13,records/gallic/term/gallic.term.apostolic-authority.md,2059,1,1,0,4,0,,6,6,Documented,verified-via-authority,1
+gallic,term,gallic.term.bagaudae,13,records/gallic/term/gallic.term.bagaudae.md,3755,2,0,0,6,6,,2,2,Documented,verified-direct,1
+gallic,term,gallic.term.cell,13,records/gallic/term/gallic.term.cell.md,2598,2,4,0,3,0,,5,5,Documented,verified-direct,1
+gallic,term,gallic.term.fear-hope-love,13,records/gallic/term/gallic.term.fear-hope-love.md,1327,0,0,0,2,7,,2,2,Documented,verified-via-authority,1
+gallic,term,gallic.term.goal-and-end,13,records/gallic/term/gallic.term.goal-and-end.md,2631,4,1,0,3,0,,3,3,Documented,verified-direct,1
+gallic,term,gallic.term.massilians,13,records/gallic/term/gallic.term.massilians.md,1751,5,1,0,3,0,,2,2,Contested,verified-via-authority,0
+gallic,term,gallic.term.merit,13,records/gallic/term/gallic.term.merit.md,2187,1,1,0,3,0,,4,4,Documented,verified-via-authority,1
+gallic,term,gallic.term.sackcloth-and-ashes,13,records/gallic/term/gallic.term.sackcloth-and-ashes.md,2331,2,1,0,2,0,,4,4,Documented,verified-via-authority,1
+gallic,term,gallic.term.tradition,13,records/gallic/term/gallic.term.tradition.md,2653,0,3,0,5,2,,5,5,Documented,verified-direct,1
+gallic,demonstration,gallic.demo.power-against-dissent,13,records/gallic/demonstration/gallic.demo.power-against-dissent.md,2388,3,0,0,1,4,,5,5,Widely Accepted,verified-direct,1
+gallic,demonstration,gallic.demo.want-to-leave,13,records/gallic/demonstration/gallic.demo.want-to-leave.md,2377,3,0,0,4,2,,8,8,Widely Accepted,verified-direct,1
+lpc,contested_claim,lpc.contested.compel-coercion-development,12,records/lpc/contested_claim/lpc.contested.compel-coercion-development.md,3175,0,0,0,5,3,,4,4,Contested,verified-via-authority,0
+lpc,contested_claim,lpc.contested.de-unitate-recensions,12,records/lpc/contested_claim/lpc.contested.de-unitate-recensions.md,2823,0,1,0,4,0,1902 1933 1971,4,4,Contested,verified-via-authority,0
+lpc,force,lpc.force.donatist-schism,12,records/lpc/force/lpc.force.donatist-schism.md,1550,0,0,0,5,2,,2,2,Documented,verified-via-authority,1
+lpc,force,lpc.force.manichaeism-and-pelagian-anthropology,12,records/lpc/force/lpc.force.manichaeism-and-pelagian-anthropology.md,1042,0,1,0,2,0,798,2,2,Documented,verified-via-authority,1
+lpc,force,lpc.force.recurring-contest-failed-member,12,records/lpc/force/lpc.force.recurring-contest-failed-member.md,1490,2,0,0,2,0,,4,4,Documented,verified-via-authority,1
+lpc,gravity,lpc.gravity.confessor-authority-vs-episcopal-peace,12,records/lpc/gravity/lpc.gravity.confessor-authority-vs-episcopal-peace.md,2582,1,3,0,7,0,,3,2,Documented,verified-via-authority,0
+lpc,demonstration,lpc.demo.compel-three-phase,12,records/lpc/demonstration/lpc.demo.compel-three-phase.md,1706,3,0,0,8,1,,4,4,Documented,verified-direct,1
+don,doctrinal_witness,don.dw.scripture-and-the-african-fathers,12,records/don/doctrinal_witness/don.dw.scripture-and-the-african-fathers.md,2397,3,0,0,0,1,,6,6,Widely Accepted,verified-via-authority,1
+don,doctrinal_witness,don.dw.two-churches-in-one-town,12,records/don/doctrinal_witness/don.dw.two-churches-in-one-town.md,3452,1,2,0,2,0,279 286,5,5,Widely Accepted,verified-direct,1
+don,doctrinal_witness,don.dw.written-by-our-opponents,12,records/don/doctrinal_witness/don.dw.written-by-our-opponents.md,3301,1,1,0,8,2,,6,6,Documented,verified-direct,1
+don,contested_claim,don.contested.circumcellion-character,12,records/don/contested_claim/don.contested.circumcellion-character.md,2709,0,0,1,2,2,,3,3,Contested,verified-via-authority,0
+don,contested_claim,don.contested.rebaptism-boundary,12,records/don/contested_claim/don.contested.rebaptism-boundary.md,3025,0,1,0,3,0,256 592 594 256 256,6,6,Contested,verified-via-authority,0
+don,story,don.story.lucilla-consecration-dispute,12,records/don/story/don.story.lucilla-consecration-dispute.md,2377,0,0,1,1,2,,2,2,Documented,verified-via-authority,1
+don,story,don.story.passio-donati-sermon,12,records/don/story/don.story.passio-donati-sermon.md,2582,1,1,2,1,3,,2,2,Contested,verified-direct,0
+don,story,don.story.tyconius-condemnation,12,records/don/story/don.story.tyconius-condemnation.md,3319,5,1,0,6,0,,2,2,Documented,verified-direct,1
+don,force,don.force.transmission-hostile-manuscript-tradition,12,records/don/force/don.force.transmission-hostile-manuscript-tradition.md,2282,0,3,0,6,0,,1,1,Documented,verified-via-authority,1
+don,force,don.force.transmission-through-hostile-hands,12,records/don/force/don.force.transmission-through-hostile-hands.md,1904,0,1,0,6,0,,3,3,Documented,verified-via-authority,1
+don,force,don.force.vandal-capture-of-carthage,12,records/don/force/don.force.vandal-capture-of-carthage.md,842,0,0,1,2,1,,2,2,Documented,verified-via-authority,1
+don,gravity,don.gravity.ministerial-purity,12,records/don/gravity/don.gravity.ministerial-purity.md,1889,0,1,0,5,0,,4,4,Documented,verified-via-authority,1
+don,gravity,don.gravity.principled-refusal-vs-pragmatic-recourse,12,records/don/gravity/don.gravity.principled-refusal-vs-pragmatic-recourse.md,1342,0,0,1,0,2,,3,3,Documented,verified-via-authority,1
+don,term,don.term.anniversaria-commemoratio,12,records/don/term/don.term.anniversaria-commemoratio.md,1531,0,0,0,0,2,1920,3,3,Documented,verified-via-authority,1
+don,term,don.term.ecclesia,12,records/don/term/don.term.ecclesia.md,2177,2,2,0,4,0,,4,4,Documented,verified-direct,1
+don,term,don.term.rebaptism,12,records/don/term/don.term.rebaptism.md,2459,1,2,0,7,1,,5,5,Documented,verified-direct,1
+don,demonstration,don.demo.baptism-threshold,12,records/don/demonstration/don.demo.baptism-threshold.md,1186,2,1,1,3,0,,2,2,Documented,verified-direct,1
+gallic,contested_claim,gallic.contested.beginning-of-good-will,12,records/gallic/contested_claim/gallic.contested.beginning-of-good-will.md,4073,1,0,0,7,0,225 226,9,9,Contested,verified-via-authority,0
+gallic,story,gallic.story.the-three-lentil-beans,12,records/gallic/story/gallic.story.the-three-lentil-beans.md,2786,0,3,0,4,2,,2,2,Widely Accepted,verified-direct,1
+gallic,force,gallic.force.egyptian-standard,12,records/gallic/force/gallic.force.egyptian-standard.md,3503,1,0,1,3,0,,5,4,Documented,verified-via-authority,0
+gallic,force,gallic.force.episcopal-recruitment,12,records/gallic/force/gallic.force.episcopal-recruitment.md,2622,2,0,0,3,1,,9,8,Documented,verified-via-authority,0
+gallic,force,gallic.force.synodal-commission,12,records/gallic/force/gallic.force.synodal-commission.md,3444,2,0,0,2,1,473 475,3,2,Documented,verified-via-authority,0
+gallic,force,gallic.force.unconverted-countryside,12,records/gallic/force/gallic.force.unconverted-countryside.md,1797,2,0,0,2,0,,3,3,Widely Accepted,verified-via-authority,1
+gallic,gravity,gallic.gravity.grace-and-effort,12,records/gallic/gravity/gallic.gravity.grace-and-effort.md,4029,3,0,0,5,0,,8,7,Documented,verified-via-authority,0
+gallic,gravity,gallic.gravity.received-not-invented,12,records/gallic/gravity/gallic.gravity.received-not-invented.md,2775,2,2,0,0,0,,6,6,Documented,verified-via-authority,1
+gallic,term,gallic.term.anchorite-hermit,12,records/gallic/term/gallic.term.anchorite-hermit.md,2680,2,1,0,8,1,,4,4,Documented,verified-direct,1
+gallic,term,gallic.term.angels,12,records/gallic/term/gallic.term.angels.md,1579,0,1,0,2,1,,4,4,Documented,verified-via-authority,1
+gallic,term,gallic.term.communion,12,records/gallic/term/gallic.term.communion.md,2356,1,0,0,3,0,,5,5,Documented,verified-via-authority,1
+gallic,term,gallic.term.customs-of-the-monasteries,12,records/gallic/term/gallic.term.customs-of-the-monasteries.md,3364,3,1,0,5,0,,5,5,Documented,verified-direct,1
+gallic,term,gallic.term.grace,12,records/gallic/term/gallic.term.grace.md,3673,4,2,0,6,0,,9,9,Contested,verified-direct,0
+gallic,term,gallic.term.illusion,12,records/gallic/term/gallic.term.illusion.md,2480,0,1,0,4,0,,6,6,Documented,verified-via-authority,1
+gallic,term,gallic.term.lukewarmness,12,records/gallic/term/gallic.term.lukewarmness.md,2621,0,0,0,3,5,,6,6,Documented,verified-direct,1
+gallic,term,gallic.term.novelty-antiquity,12,records/gallic/term/gallic.term.novelty-antiquity.md,2965,1,0,2,2,0,,5,5,Documented,verified-direct,1
+gallic,term,gallic.term.pelagians-as-foil,12,records/gallic/term/gallic.term.pelagians-as-foil.md,2162,1,0,0,2,1,,5,5,Documented,verified-via-authority,1
+gallic,term,gallic.term.progress-vs-alteration,12,records/gallic/term/gallic.term.progress-vs-alteration.md,2430,1,0,0,2,1,,4,4,Documented,verified-via-authority,1
+gallic,term,gallic.term.the-fathers-elders,12,records/gallic/term/gallic.term.the-fathers-elders.md,2961,2,1,1,2,0,,5,5,Documented,verified-direct,1
+gallic,term,gallic.term.the-rule,12,records/gallic/term/gallic.term.the-rule.md,3425,3,1,0,4,2,,5,5,Contested,verified-direct,0
+gallic,term,gallic.term.trial,12,records/gallic/term/gallic.term.trial.md,2259,1,1,0,2,0,,4,4,Documented,verified-via-authority,1
+gallic,demonstration,gallic.demo.record-thinnest,12,records/gallic/demonstration/gallic.demo.record-thinnest.md,1932,6,0,1,1,0,,8,8,Widely Accepted,verified-direct,1
+lpc,doctrinal_witness,lpc.witness.answerability-as-ground,11,records/lpc/doctrinal_witness/lpc.witness.answerability-as-ground.md,2546,4,1,0,3,0,,5,0,Inferential-Thin,verified-via-authority,0
+lpc,contested_claim,lpc.contested.cyprian-death-genre,11,records/lpc/contested_claim/lpc.contested.cyprian-death-genre.md,3076,1,1,0,3,0,,4,4,Contested,verified-via-authority,0
+lpc,contested_claim,lpc.contested.grace-pelagius-characterization,11,records/lpc/contested_claim/lpc.contested.grace-pelagius-characterization.md,2730,1,1,0,3,0,798,1,1,Contested,verified-via-authority,0
+lpc,gravity,lpc.gravity.collegial-communion-preserved,11,records/lpc/gravity/lpc.gravity.collegial-communion-preserved.md,2317,2,0,0,1,0,,3,3,Widely Accepted,verified-via-authority,1
+lpc,gravity,lpc.gravity.grace-and-human-incapacity,11,records/lpc/gravity/lpc.gravity.grace-and-human-incapacity.md,2058,0,0,0,5,0,798,1,1,Documented,verified-via-authority,1
+lpc,gravity,lpc.gravity.pastoral-office-flock-keeping,11,records/lpc/gravity/lpc.gravity.pastoral-office-flock-keeping.md,2356,0,1,0,2,0,,3,3,Documented,verified-via-authority,1
+lpc,term,lpc.term.heresy,11,records/lpc/term/lpc.term.heresy.md,3387,0,2,1,3,0,687,4,2,Documented,verified-direct,0
+don,doctrinal_witness,don.dw.older-than-the-schism,11,records/don/doctrinal_witness/don.dw.older-than-the-schism.md,2555,4,0,0,1,0,,5,4,Widely Accepted,verified-via-authority,0
+don,contested_claim,don.contested.maximianist-reception,11,records/don/contested_claim/don.contested.maximianist-reception.md,3382,2,0,0,6,0,,5,5,Contested,verified-via-authority,0
+don,contested_claim,don.contested.parallel-hierarchy,11,records/don/contested_claim/don.contested.parallel-hierarchy.md,3413,1,1,0,1,0,286 279,5,5,Contested,verified-via-authority,0
+don,story,don.story.acta-purgationis-felicis,11,records/don/story/don.story.acta-purgationis-felicis.md,3404,2,1,1,3,0,,1,1,Documented,verified-direct,1
+don,force,don.force.felix-accusation-majorinus-consecration,11,records/don/force/don.force.felix-accusation-majorinus-consecration.md,1501,0,0,0,3,0,,3,3,Documented,verified-via-authority,1
+don,force,don.force.maximianist-fracture,11,records/don/force/don.force.maximianist-fracture.md,1825,0,0,0,1,2,,3,3,Documented,verified-via-authority,1
+don,force,don.force.oscillating-imperial-policy,11,records/don/force/don.force.oscillating-imperial-policy.md,1491,0,0,0,1,2,,4,4,Documented,verified-via-authority,1
+don,term,don.term.concilium,11,records/don/term/don.term.concilium.md,1545,0,2,0,1,0,,4,4,Documented,verified-via-authority,1
+don,term,don.term.deo-laudes,11,records/don/term/don.term.deo-laudes.md,1607,0,1,0,2,0,,3,3,Documented,verified-via-authority,1
+don,honest_limit,don.limit.the-room-we-cannot-show-you,11,records/don/honest_limit/don.limit.the-room-we-cannot-show-you.md,2449,1,2,0,2,0,,5,5,Inferential-Thin,verified-via-authority,0
+don,demonstration,don.demo.came-to-believe,11,records/don/demonstration/don.demo.came-to-believe.md,1392,2,0,1,2,0,,4,4,Widely Accepted,verified-direct,1
+don,demonstration,don.demo.did-the-empire-change-you,11,records/don/demonstration/don.demo.did-the-empire-change-you.md,1854,2,1,0,2,1,,4,4,Widely Accepted,verified-direct,1
+don,demonstration,don.demo.undiscovered-traditor,11,records/don/demonstration/don.demo.undiscovered-traditor.md,1071,1,0,2,1,0,,4,4,Documented,verified-direct,1
+gallic,doctrinal_witness,gallic.dw.christ-in-the-beggar-and-the-guest,11,records/gallic/doctrinal_witness/gallic.dw.christ-in-the-beggar-and-the-guest.md,2593,7,1,0,5,0,,8,5,Widely Accepted,verified-direct,0
+gallic,story,gallic.story.honoratus-and-the-island,11,records/gallic/story/gallic.story.honoratus-and-the-island.md,4877,4,4,0,6,0,,2,1,Contested,verified-direct,0
+gallic,force,gallic.force.army-and-rank-before,11,records/gallic/force/gallic.force.army-and-rank-before.md,2261,0,1,0,2,0,,5,5,Documented,verified-via-authority,1
+gallic,force,gallic.force.cold-of-gaul,11,records/gallic/force/gallic.force.cold-of-gaul.md,1696,0,3,0,1,0,,2,2,Documented,verified-via-authority,1
+gallic,force,gallic.force.contest-over-antiquity,11,records/gallic/force/gallic.force.contest-over-antiquity.md,2467,1,0,0,2,0,225,4,3,Documented,verified-via-authority,0
+gallic,force,gallic.force.named-exemplar,11,records/gallic/force/gallic.force.named-exemplar.md,2154,0,2,0,3,0,,7,6,Documented,verified-via-authority,0
+gallic,force,gallic.force.roman-frame-passing,11,records/gallic/force/gallic.force.roman-frame-passing.md,541,0,0,0,2,0,480,2,2,Widely Accepted,verified-via-authority,1
+gallic,term,gallic.term.apostolic-see-pope,11,records/gallic/term/gallic.term.apostolic-see-pope.md,2463,0,0,0,7,0,,5,5,Documented,verified-via-authority,1
+gallic,term,gallic.term.co-operation,11,records/gallic/term/gallic.term.co-operation.md,2055,1,0,0,2,0,,3,3,Documented,verified-via-authority,1
+gallic,term,gallic.term.commonitory-peregrinus,11,records/gallic/term/gallic.term.commonitory-peregrinus.md,1470,1,2,0,1,0,,2,2,Documented,verified-via-authority,1
+gallic,term,gallic.term.contemplation,11,records/gallic/term/gallic.term.contemplation.md,3000,1,1,0,8,1,,4,4,Documented,verified-direct,1
+gallic,term,gallic.term.disciple-master,11,records/gallic/term/gallic.term.disciple-master.md,2547,1,2,0,6,0,,7,7,Documented,verified-direct,1
+gallic,term,gallic.term.disclosure-of-thoughts,11,records/gallic/term/gallic.term.disclosure-of-thoughts.md,2608,1,2,0,7,1,,2,2,Documented,verified-direct,1
+gallic,term,gallic.term.free-will,11,records/gallic/term/gallic.term.free-will.md,3285,7,1,0,3,0,,6,6,Contested,verified-direct,0
+gallic,term,gallic.term.monk-bishop,11,records/gallic/term/gallic.term.monk-bishop.md,3571,3,1,0,3,1,,10,9,Documented,verified-direct,0
+gallic,term,gallic.term.perfection,11,records/gallic/term/gallic.term.perfection.md,2932,3,0,0,6,0,,4,4,Documented,verified-direct,1
+gallic,term,gallic.term.perseverance,11,records/gallic/term/gallic.term.perseverance.md,2219,1,1,0,3,0,,5,4,Documented,verified-via-authority,0
+gallic,term,gallic.term.predestination,11,records/gallic/term/gallic.term.predestination.md,2195,2,0,0,6,0,,4,4,Contested,verified-via-authority,0
+gallic,term,gallic.term.renunciation,11,records/gallic/term/gallic.term.renunciation.md,2891,0,1,0,10,2,,4,4,Documented,verified-direct,1
+gallic,term,gallic.term.sarabaite,11,records/gallic/term/gallic.term.sarabaite.md,1228,3,0,0,2,0,,1,1,Documented,verified-via-authority,1
+gallic,term,gallic.term.the-religious,11,records/gallic/term/gallic.term.the-religious.md,1422,0,0,0,1,4,,1,1,Documented,verified-via-authority,1
+gallic,term,gallic.term.theotocos,11,records/gallic/term/gallic.term.theotocos.md,1425,0,1,0,2,0,,3,3,Documented,verified-via-authority,1
+gallic,term,gallic.term.thoughts,11,records/gallic/term/gallic.term.thoughts.md,2670,1,3,0,5,0,,2,2,Documented,verified-direct,1
+gallic,demonstration,gallic.demo.who-chose-bishops,11,records/gallic/demonstration/gallic.demo.who-chose-bishops.md,2118,3,0,0,2,1,,6,6,Widely Accepted,verified-direct,1
+lpc,force,lpc.force.transmission-asymmetric-span-133-year-silence,10,records/lpc/force/lpc.force.transmission-asymmetric-span-133-year-silence.md,2238,2,2,0,7,0,,0,0,Contested,verified-via-authority,0
+lpc,gravity,lpc.gravity.preaching-and-catechesis,10,records/lpc/gravity/lpc.gravity.preaching-and-catechesis.md,2203,0,0,0,2,0,,5,5,Documented,verified-via-authority,1
+lpc,term,lpc.term.confessor,10,records/lpc/term/lpc.term.confessor.md,3015,1,2,2,3,0,,2,0,Documented,verified-direct,0
+lpc,term,lpc.term.reconciliation-penitential-discipline,10,records/lpc/term/lpc.term.reconciliation-penitential-discipline.md,2968,2,3,0,4,0,,3,2,Documented,verified-direct,0
+lpc,demonstration,lpc.demo.road-back-examined,10,records/lpc/demonstration/lpc.demo.road-back-examined.md,2124,2,0,0,2,1,,3,3,Documented,verified-direct,1
+don,contested_claim,don.contested.rigor-against-reception,10,records/don/contested_claim/don.contested.rigor-against-reception.md,3106,2,0,1,10,0,,3,3,Contested,verified-direct,0
+don,story,don.story.bagai-reconciliation,10,records/don/story/don.story.bagai-reconciliation.md,3904,1,0,1,4,0,,2,2,Documented,verified-direct,1
+don,story,don.story.macrobius-letter-isaac-maximianus,10,records/don/story/don.story.macrobius-letter-isaac-maximianus.md,2413,0,0,0,3,1,,1,1,Widely Accepted,verified-via-authority,1
+don,story,don.story.macrobius-letter,10,records/don/story/don.story.macrobius-letter.md,4389,1,0,0,5,3,,1,1,Documented,verified-direct,1
+don,story,don.story.passio-marculi,10,records/don/story/don.story.passio-marculi.md,3552,0,2,0,5,2,,3,3,Contested,verified-direct,0
+don,force,don.force.conference-of-411-verdict,10,records/don/force/don.force.conference-of-411-verdict.md,1245,0,0,0,0,0,279 286 279 286,3,3,Documented,verified-via-authority,1
+don,force,don.force.conference-of-carthage-verdict,10,records/don/force/don.force.conference-of-carthage-verdict.md,1314,0,0,0,0,0,279 286 279 286,3,3,Documented,verified-via-authority,1
+don,force,don.force.diocletianic-traditio-demand,10,records/don/force/don.force.diocletianic-traditio-demand.md,1622,1,0,0,1,0,,3,3,Documented,verified-via-authority,1
+don,gravity,don.gravity.martyr-cult-identity,10,records/don/gravity/don.gravity.martyr-cult-identity.md,1592,0,1,0,1,0,,5,5,Documented,verified-via-authority,1
+don,gravity,don.gravity.refusal-of-imperial-legitimacy,10,records/don/gravity/don.gravity.refusal-of-imperial-legitimacy.md,1766,0,1,0,0,1,,4,4,Documented,verified-via-authority,1
+don,gravity,don.gravity.rigor-against-reception,10,records/don/gravity/don.gravity.rigor-against-reception.md,1384,0,1,0,1,0,,3,3,Documented,verified-via-authority,1
+don,term,don.term.agonistici,10,records/don/term/don.term.agonistici.md,2782,0,1,0,6,3,,6,6,Contested,verified-direct,0
+don,term,don.term.catholicus,10,records/don/term/don.term.catholicus.md,1651,1,0,0,0,1,,3,3,Widely Accepted,verified-via-authority,1
+don,term,don.term.church-of-the-martyrs,10,records/don/term/don.term.church-of-the-martyrs.md,1502,0,1,0,1,0,,4,4,Widely Accepted,verified-via-authority,1
+don,term,don.term.liber-regularum,10,records/don/term/don.term.liber-regularum.md,2167,2,0,0,3,0,,4,4,Widely Accepted,named-not-rechecked,1
+don,term,don.term.primas,10,records/don/term/don.term.primas.md,1529,0,0,0,2,0,,3,3,Documented,verified-via-authority,1
+don,term,don.term.reception-without-reordination,10,records/don/term/don.term.reception-without-reordination.md,1950,2,0,1,1,0,,3,3,Documented,verified-direct,1
+don,term,don.term.refusal-of-imperial-legitimacy,10,records/don/term/don.term.refusal-of-imperial-legitimacy.md,2502,0,2,0,2,1,,5,5,Documented,verified-direct,1
+don,honest_limit,don.limit.bagai-violence-no-account,10,records/don/honest_limit/don.limit.bagai-violence-no-account.md,1665,0,0,1,1,4,,1,1,Documented,verified-direct,1
+don,demonstration,don.demo.someone-like-me,10,records/don/demonstration/don.demo.someone-like-me.md,1608,1,0,1,2,0,,4,4,Widely Accepted,verified-direct,1
+gallic,story,gallic.story.discharge-before-caesar,10,records/gallic/story/gallic.story.discharge-before-caesar.md,3465,2,0,0,5,1,,2,2,Widely Accepted,verified-direct,1
+gallic,story,gallic.story.paesius-and-john,10,records/gallic/story/gallic.story.paesius-and-john.md,1727,4,0,0,2,0,,2,2,Widely Accepted,verified-direct,1
+gallic,force,gallic.force.arian-scattering,10,records/gallic/force/gallic.force.arian-scattering.md,814,0,0,0,0,4,,1,1,Widely Accepted,verified-via-authority,1
+gallic,force,gallic.force.cooling,10,records/gallic/force/gallic.force.cooling.md,1819,0,0,0,4,0,,2,2,Documented,verified-via-authority,1
+gallic,gravity,gallic.gravity.egypt-as-measure,10,records/gallic/gravity/gallic.gravity.egypt-as-measure.md,3785,1,0,0,7,0,,7,5,Documented,verified-via-authority,0
+gallic,gravity,gallic.gravity.named-example,10,records/gallic/gravity/gallic.gravity.named-example.md,2121,0,1,0,3,0,,8,7,Documented,verified-via-authority,0
+gallic,term,gallic.term.anathema,10,records/gallic/term/gallic.term.anathema.md,1284,3,0,0,0,0,,2,2,Documented,verified-via-authority,1
+gallic,term,gallic.term.blessing,10,records/gallic/term/gallic.term.blessing.md,2144,0,0,0,2,0,,4,4,Documented,verified-via-authority,1
+gallic,term,gallic.term.bloodless-martyrdom-confessor,10,records/gallic/term/gallic.term.bloodless-martyrdom-confessor.md,2677,1,2,0,2,0,,4,4,Documented,verified-direct,1
+gallic,term,gallic.term.catechumen,10,records/gallic/term/gallic.term.catechumen.md,1322,0,0,0,8,0,,2,2,Documented,verified-via-authority,1
+gallic,term,gallic.term.conversion,10,records/gallic/term/gallic.term.conversion.md,2673,1,1,0,3,0,,4,4,Documented,verified-direct,1
+gallic,term,gallic.term.discretion,10,records/gallic/term/gallic.term.discretion.md,3002,2,0,0,9,0,,3,3,Documented,verified-direct,1
+gallic,term,gallic.term.doctor-expositor,10,records/gallic/term/gallic.term.doctor-expositor.md,1469,0,0,0,3,0,,2,2,Documented,verified-via-authority,1
+gallic,term,gallic.term.junior-novice,10,records/gallic/term/gallic.term.junior-novice.md,2906,3,0,0,7,0,,2,2,Documented,verified-direct,1
+gallic,term,gallic.term.kingdom-within,10,records/gallic/term/gallic.term.kingdom-within.md,1387,2,0,0,1,0,,2,2,Documented,verified-via-authority,1
+gallic,term,gallic.term.monastery-coenobium,10,records/gallic/term/gallic.term.monastery-coenobium.md,2692,0,0,0,1,5,,6,6,Documented,verified-direct,1
+gallic,term,gallic.term.monk-solitary,10,records/gallic/term/gallic.term.monk-solitary.md,3064,2,1,0,2,0,,7,7,Documented,verified-direct,1
+gallic,term,gallic.term.purity-of-heart,10,records/gallic/term/gallic.term.purity-of-heart.md,2971,4,0,0,4,0,,7,6,Documented,verified-direct,0
+gallic,term,gallic.term.sign-of-the-cross,10,records/gallic/term/gallic.term.sign-of-the-cross.md,2431,1,1,0,0,3,,3,3,Documented,verified-direct,1
+gallic,term,gallic.term.soldier-of-christ,10,records/gallic/term/gallic.term.soldier-of-christ.md,2842,2,0,0,7,0,,6,6,Documented,verified-direct,1
+gallic,term,gallic.term.the-deposit,10,records/gallic/term/gallic.term.the-deposit.md,1932,0,1,0,2,0,,2,2,Documented,verified-via-authority,1
+gallic,term,gallic.term.virtus,10,records/gallic/term/gallic.term.virtus.md,3731,3,1,0,4,0,,8,7,Documented,verified-direct,0
+gallic,honest_limit,gallic.limit.no-one-who-saw-him,10,records/gallic/honest_limit/gallic.limit.no-one-who-saw-him.md,2526,5,2,0,0,1,,5,3,Documented,verified-direct,0
+gallic,demonstration,gallic.demo.quiet-the-mind,10,records/gallic/demonstration/gallic.demo.quiet-the-mind.md,1902,1,2,0,1,1,,7,7,Widely Accepted,verified-direct,1
+gallic,demonstration,gallic.demo.someone-like-me,10,records/gallic/demonstration/gallic.demo.someone-like-me.md,1848,3,0,1,0,0,,6,6,Widely Accepted,verified-direct,1
+lpc,doctrinal_witness,lpc.witness.communion-over-separation,9,records/lpc/doctrinal_witness/lpc.witness.communion-over-separation.md,2468,10,2,0,4,0,,7,0,Documented,verified-direct,0
+lpc,story,lpc.story.the-death-of-cyprian,9,records/lpc/story/lpc.story.the-death-of-cyprian.md,12612,0,12,0,4,3,,2,0,Widely Accepted,verified-direct,0
+lpc,force,lpc.force.standing-legal-condition-unlicensed-religion,9,records/lpc/force/lpc.force.standing-legal-condition-unlicensed-religion.md,1214,1,0,0,3,0,,0,0,Widely Accepted,verified-via-authority,1
+lpc,force,lpc.force.transmission-institutionally-dominant-side,9,records/lpc/force/lpc.force.transmission-institutionally-dominant-side.md,1391,1,1,0,0,0,,2,2,Documented,verified-via-authority,1
+lpc,force,lpc.force.valerianic-persecution,9,records/lpc/force/lpc.force.valerianic-persecution.md,869,0,0,0,3,0,,1,1,Documented,verified-via-authority,1
+lpc,term,lpc.term.compel-them-to-come-in,9,records/lpc/term/lpc.term.compel-them-to-come-in.md,3264,1,1,0,6,6,,2,0,Documented,verified-direct,0
+lpc,term,lpc.term.schism,9,records/lpc/term/lpc.term.schism.md,1771,0,0,2,1,0,,3,1,Documented,verified-via-authority,0
+lpc,term,lpc.term.the-one-episcopate,9,records/lpc/term/lpc.term.the-one-episcopate.md,2466,0,1,0,7,0,,1,0,Documented,verified-via-authority,1
+lpc,demonstration,lpc.demo.font-twice-answered,9,records/lpc/demonstration/lpc.demo.font-twice-answered.md,1475,2,0,0,2,0,,3,3,Documented,verified-direct,1
+don,doctrinal_witness,don.witness.boundary-is-doctrine,9,records/don/doctrinal_witness/don.witness.boundary-is-doctrine.md,2234,3,2,0,0,0,,2,2,Documented,verified-direct,1
+don,contested_claim,don.contested.cirta-reserved-to-the-lord,9,records/don/contested_claim/don.contested.cirta-reserved-to-the-lord.md,2487,2,0,0,2,0,,2,2,Contested,verified-via-authority,0
+don,figure,don.figure.donatus,9,records/don/figure/don.figure.donatus.md,171,0,0,1,0,0,,2,2,Documented,verified-via-authority,1
+don,force,don.force.institutional-attrition,9,records/don/force/don.force.institutional-attrition.md,630,0,0,1,2,0,,2,2,Inferential-Thin,verified-via-authority,0
+don,gravity,don.gravity.purity-rigor-vs-institutional-reception,9,records/don/gravity/don.gravity.purity-rigor-vs-institutional-reception.md,1150,0,1,0,0,0,,3,3,Documented,verified-via-authority,1
+don,term,don.term.confessor,9,records/don/term/don.term.confessor.md,1328,1,2,0,1,0,,3,3,Widely Accepted,named-not-rechecked,1
+don,honest_limit,don.limit.womens-own-voice,9,records/don/honest_limit/don.limit.womens-own-voice.md,1969,0,0,0,2,9,,1,1,Documented,verified-direct,1
+don,demonstration,don.demo.mostly-legend,9,records/don/demonstration/don.demo.mostly-legend.md,1669,1,1,0,3,1,,5,4,Documented,verified-direct,0
+don,demonstration,don.demo.power-against-dissenters,9,records/don/demonstration/don.demo.power-against-dissenters.md,1723,1,0,1,0,1,,5,5,Widely Accepted,verified-direct,1
+gallic,story,gallic.story.bishop-archebius,9,records/gallic/story/gallic.story.bishop-archebius.md,2787,3,0,0,2,0,,2,2,Widely Accepted,verified-direct,1
+gallic,story,gallic.story.raising-of-the-catechumen,9,records/gallic/story/gallic.story.raising-of-the-catechumen.md,4020,6,0,0,5,0,,2,2,Contested,verified-direct,0
+gallic,force,gallic.force.fugitives-fill-the-sees,9,records/gallic/force/gallic.force.fugitives-fill-the-sees.md,1975,1,0,0,0,0,,5,5,Documented,verified-via-authority,1
+gallic,force,gallic.force.renunciation-that-stays,9,records/gallic/force/gallic.force.renunciation-that-stays.md,2752,1,0,0,1,1,,6,5,Documented,verified-via-authority,0
+gallic,gravity,gallic.gravity.interior-road,9,records/gallic/gravity/gallic.gravity.interior-road.md,2086,1,0,0,0,0,,6,6,Documented,verified-via-authority,1
+gallic,gravity,gallic.gravity.monk-bishop,9,records/gallic/gravity/gallic.gravity.monk-bishop.md,2911,0,0,0,5,0,,8,7,Documented,verified-via-authority,0
+gallic,term,gallic.term.accidie,9,records/gallic/term/gallic.term.accidie.md,2759,1,2,0,2,1,,1,1,Documented,verified-direct,1
+gallic,term,gallic.term.brethren,9,records/gallic/term/gallic.term.brethren.md,1196,0,0,0,0,1,,5,5,Documented,verified-via-authority,1
+gallic,term,gallic.term.conference,9,records/gallic/term/gallic.term.conference.md,2477,0,2,0,2,0,,4,4,Documented,verified-direct,1
+gallic,term,gallic.term.elder-senior-abbot,9,records/gallic/term/gallic.term.elder-senior-abbot.md,2964,1,0,0,3,0,,5,5,Documented,verified-direct,1
+gallic,term,gallic.term.humility,9,records/gallic/term/gallic.term.humility.md,2723,1,1,0,2,0,,8,8,Documented,verified-direct,1
+gallic,term,gallic.term.obedience,9,records/gallic/term/gallic.term.obedience.md,2996,2,0,0,6,0,,2,2,Documented,verified-direct,1
+gallic,term,gallic.term.profession,9,records/gallic/term/gallic.term.profession.md,2396,0,1,0,5,0,,6,6,Documented,verified-direct,1
+gallic,term,gallic.term.the-devil-demons,9,records/gallic/term/gallic.term.the-devil-demons.md,2448,0,0,0,1,0,,7,7,Documented,verified-via-authority,1
+gallic,demonstration,gallic.demo.faith-alone,9,records/gallic/demonstration/gallic.demo.faith-alone.md,2016,2,0,0,1,1,,5,5,Widely Accepted,verified-direct,1
+lpc,doctrinal_witness,lpc.witness.constantine-did-not-corrupt,8,records/lpc/doctrinal_witness/lpc.witness.constantine-did-not-corrupt.md,2538,6,1,0,3,0,,2,0,Documented,verified-direct,0
+lpc,doctrinal_witness,lpc.witness.infants-and-the-sin-of-another,8,records/lpc/doctrinal_witness/lpc.witness.infants-and-the-sin-of-another.md,2167,2,2,0,2,2,,5,0,Documented,verified-direct,0
+lpc,force,lpc.force.augustine-engagement-cyprian-conciliar-acts,8,records/lpc/force/lpc.force.augustine-engagement-cyprian-conciliar-acts.md,1769,0,0,0,1,0,,2,2,Documented,verified-via-authority,1
+lpc,force,lpc.force.decian-persecution-libelli-system,8,records/lpc/force/lpc.force.decian-persecution-libelli-system.md,1865,0,0,0,3,0,,3,2,Documented,verified-via-authority,0
+lpc,force,lpc.force.illegal-to-established-shift,8,records/lpc/force/lpc.force.illegal-to-established-shift.md,828,2,0,0,1,0,,0,0,Documented,verified-via-authority,1
+lpc,force,lpc.force.organized-carthaginian-church,8,records/lpc/force/lpc.force.organized-carthaginian-church.md,1074,0,1,0,0,0,,2,2,Documented,verified-via-authority,1
+lpc,term,lpc.term.catechesis,8,records/lpc/term/lpc.term.catechesis.md,2579,0,0,0,5,0,,5,2,Documented,verified-via-authority,0
+lpc,term,lpc.term.communion,8,records/lpc/term/lpc.term.communion.md,3009,2,2,0,2,0,,4,2,Widely Accepted,verified-direct,0
+lpc,honest_limit,lpc.limit.no-chain-of-witnesses,8,records/lpc/honest_limit/lpc.limit.no-chain-of-witnesses.md,1122,3,0,0,3,0,,3,2,Documented,verified-direct,0
+lpc,honest_limit,lpc.limit.the-lapsed-own-account,8,records/lpc/honest_limit/lpc.limit.the-lapsed-own-account.md,1131,2,0,0,3,0,,1,1,Documented,verified-direct,1
+lpc,honest_limit,lpc.limit.the-outsiders-own-view,8,records/lpc/honest_limit/lpc.limit.the-outsiders-own-view.md,1800,1,0,0,1,1,205,1,1,Documented,verified-direct,1
+lpc,demonstration,lpc.demo.who-is-jesus-to-us,8,records/lpc/demonstration/lpc.demo.who-is-jesus-to-us.md,1415,0,3,0,0,0,,3,3,Documented,verified-direct,1
+don,figure,don.figure.augustine,8,records/don/figure/don.figure.augustine.md,231,0,1,1,0,0,,4,4,Documented,verified-direct,1
+don,figure,don.figure.caecilian,8,records/don/figure/don.figure.caecilian.md,167,1,1,0,0,1,,3,3,Documented,verified-direct,1
+don,figure,don.figure.optatus,8,records/don/figure/don.figure.optatus.md,105,0,0,0,1,0,,2,2,Widely Accepted,verified-via-authority,1
+don,figure,don.figure.tyconius,8,records/don/figure/don.figure.tyconius.md,256,1,0,0,2,0,,3,3,Documented,verified-direct,1
+don,force,don.force.diocletianic-persecution-traditio-demand,8,records/don/force/don.force.diocletianic-persecution-traditio-demand.md,1624,1,0,0,1,0,,1,1,Documented,verified-via-authority,1
+don,force,don.force.martyr-cult-commemoration,8,records/don/force/don.force.martyr-cult-commemoration.md,1134,0,0,0,0,0,,4,4,Documented,verified-via-authority,1
+don,term,don.term.schisma,8,records/don/term/don.term.schisma.md,1344,2,0,0,1,1,,2,2,Widely Accepted,named-not-rechecked,1
+don,term,don.term.traditor-traditio,8,records/don/term/don.term.traditor-traditio.md,2649,1,0,0,2,0,,4,4,Documented,verified-direct,1
+don,honest_limit,don.limit.doubt-and-reception,8,records/don/honest_limit/don.limit.doubt-and-reception.md,1838,2,1,1,0,0,,1,1,Documented,verified-direct,1
+don,demonstration,don.demo.bagai-unresolved,8,records/don/demonstration/don.demo.bagai-unresolved.md,1386,4,0,0,0,0,,2,2,Documented,verified-direct,1
+don,demonstration,don.demo.born-again,8,records/don/demonstration/don.demo.born-again.md,1580,0,1,0,2,0,,3,3,Widely Accepted,verified-direct,1
+gallic,force,gallic.force.office-temptation-destiny,8,records/gallic/force/gallic.force.office-temptation-destiny.md,2049,0,0,0,0,0,,4,4,Documented,verified-via-authority,1
+gallic,term,gallic.term.compunction,8,records/gallic/term/gallic.term.compunction.md,2577,0,0,0,2,1,,4,4,Documented,verified-direct,1
+gallic,term,gallic.term.the-world-secular,8,records/gallic/term/gallic.term.the-world-secular.md,2579,4,1,0,0,0,,7,6,Documented,verified-direct,0
+lpc,doctrinal_witness,lpc.witness.almsgiving-quenches-sin,7,records/lpc/doctrinal_witness/lpc.witness.almsgiving-quenches-sin.md,1508,1,0,0,2,6,,3,0,Documented,verified-direct,0
+lpc,doctrinal_witness,lpc.witness.baptism-as-new-birth,7,records/lpc/doctrinal_witness/lpc.witness.baptism-as-new-birth.md,1278,0,3,0,2,0,,1,0,Documented,verified-direct,1
+lpc,story,lpc.story.election-of-cyprian,7,records/lpc/story/lpc.story.election-of-cyprian.md,8675,3,1,0,17,0,,5,0,Documented,verified-direct,0
+lpc,force,lpc.force.confessors-claim-to-grant-peace,7,records/lpc/force/lpc.force.confessors-claim-to-grant-peace.md,1338,1,0,0,0,0,,1,1,Documented,verified-via-authority,1
+lpc,force,lpc.force.corpus-outliving-the-world,7,records/lpc/force/lpc.force.corpus-outliving-the-world.md,1020,1,0,0,0,0,,1,1,Widely Accepted,verified-via-authority,1
+lpc,term,lpc.term.bishop-of-bishops,7,records/lpc/term/lpc.term.bishop-of-bishops.md,2463,3,0,0,2,0,,1,0,Documented,verified-direct,1
+lpc,term,lpc.term.libellatici-sacrificati,7,records/lpc/term/lpc.term.libellatici-sacrificati.md,1838,4,1,0,1,0,,2,1,Documented,verified-direct,0
+lpc,term,lpc.term.preaching,7,records/lpc/term/lpc.term.preaching.md,2468,1,1,0,3,0,,3,2,Documented,verified-direct,0
+lpc,term,lpc.term.the-flock,7,records/lpc/term/lpc.term.the-flock.md,3375,0,3,0,1,0,,6,3,Documented,verified-direct,0
+don,figure,don.figure.constantine,7,records/don/figure/don.figure.constantine.md,131,0,0,0,0,0,,2,2,Documented,verified-via-authority,1
+don,figure,don.figure.primian,7,records/don/figure/don.figure.primian.md,199,0,0,0,2,0,,3,3,Documented,verified-direct,1
+don,force,don.force.martyr-cult-confessor-memory,7,records/don/force/don.force.martyr-cult-confessor-memory.md,1037,0,0,0,0,0,,2,2,Documented,verified-via-authority,1
+don,term,don.term.pars-donati,7,records/don/term/don.term.pars-donati.md,1842,0,1,0,1,0,,3,3,Documented,verified-direct,1
+don,term,don.term.purity-ministerial,7,records/don/term/don.term.purity-ministerial.md,2006,0,1,0,1,0,,4,4,Documented,verified-direct,1
+don,demonstration,don.demo.death-wish,7,records/don/demonstration/don.demo.death-wish.md,1746,1,0,0,1,0,,4,4,Widely Accepted,verified-direct,1
+gallic,story,gallic.story.circuses-amid-the-ruins,7,records/gallic/story/gallic.story.circuses-amid-the-ruins.md,2955,0,0,0,4,1,,1,1,Widely Accepted,verified-direct,1
+gallic,term,gallic.term.church-or-circus,7,records/gallic/term/gallic.term.church-or-circus.md,2899,1,0,0,5,0,,1,1,Documented,verified-direct,1
+gallic,term,gallic.term.eight-principal-faults,7,records/gallic/term/gallic.term.eight-principal-faults.md,2564,0,0,0,7,0,,2,2,Documented,verified-direct,1
+gallic,term,gallic.term.example-imitation,7,records/gallic/term/gallic.term.example-imitation.md,2784,1,0,0,5,0,,7,6,Documented,verified-direct,0
+lpc,doctrinal_witness,lpc.witness.blamed-for-the-worlds-troubles,6,records/lpc/doctrinal_witness/lpc.witness.blamed-for-the-worlds-troubles.md,1168,0,2,0,2,0,,1,0,Documented,verified-direct,1
+lpc,doctrinal_witness,lpc.witness.confessor-claim-vs-regulated-peace,6,records/lpc/doctrinal_witness/lpc.witness.confessor-claim-vs-regulated-peace.md,1717,2,0,0,1,0,,3,0,Documented,verified-via-authority,0
+lpc,doctrinal_witness,lpc.witness.violence-commanded-not-cruel,6,records/lpc/doctrinal_witness/lpc.witness.violence-commanded-not-cruel.md,2754,1,0,0,1,7,,2,0,Documented,verified-direct,0
+lpc,figure,lpc.figure.pontius,6,records/lpc/figure/lpc.figure.pontius.md,121,0,0,0,0,0,,1,1,Widely Accepted,verified-via-authority,1
+lpc,force,lpc.force.inherited-latin-theological-vocabulary,6,records/lpc/force/lpc.force.inherited-latin-theological-vocabulary.md,778,0,0,0,1,0,,1,0,Widely Accepted,verified-via-authority,1
+lpc,force,lpc.force.plague-of-cyprian,6,records/lpc/force/lpc.force.plague-of-cyprian.md,859,0,0,0,0,0,,1,1,Documented,verified-via-authority,1
+lpc,term,lpc.term.certificates-letters-of-peace,6,records/lpc/term/lpc.term.certificates-letters-of-peace.md,3619,0,1,0,3,0,,1,0,Documented,verified-direct,1
+lpc,term,lpc.term.the-lapsed,6,records/lpc/term/lpc.term.the-lapsed.md,2977,0,2,0,4,1,,2,0,Documented,verified-direct,0
+lpc,honest_limit,lpc.limit.ordinary-interior-life,6,records/lpc/honest_limit/lpc.limit.ordinary-interior-life.md,2428,2,0,0,3,0,,2,1,Documented,verified-direct,0
+don,figure,don.figure.isaac-and-maximianus,6,records/don/figure/don.figure.isaac-and-maximianus.md,179,0,0,0,0,0,,1,1,Widely Accepted,verified-via-authority,1
+don,figure,don.figure.optatus-of-milevis,6,records/don/figure/don.figure.optatus-of-milevis.md,213,0,0,1,0,0,,2,2,Documented,verified-direct,1
+don,honest_limit,don.limit.fate-of-those-who-end-their-own-lives,6,records/don/honest_limit/don.limit.fate-of-those-who-end-their-own-lives.md,2489,1,0,0,0,1,2014 1910,1,0,Documented,verified-direct,1
+gallic,figure,gallic.figure.martin,6,records/gallic/figure/gallic.figure.martin.md,302,1,0,0,0,0,,5,5,Documented,verified-direct,1
+gallic,figure,gallic.figure.sulpitius,6,records/gallic/figure/gallic.figure.sulpitius.md,231,0,1,0,0,0,,5,5,Documented,verified-direct,1
+gallic,term,gallic.term.mortification,6,records/gallic/term/gallic.term.mortification.md,2796,0,0,0,1,0,,3,3,Documented,verified-direct,1
+lpc,doctrinal_witness,lpc.witness.baptism-traced-to-the-apostles,5,records/lpc/doctrinal_witness/lpc.witness.baptism-traced-to-the-apostles.md,1340,2,0,0,1,2,,2,0,Documented,verified-direct,0
+lpc,doctrinal_witness,lpc.witness.no-salvation-outside-the-church,5,records/lpc/doctrinal_witness/lpc.witness.no-salvation-outside-the-church.md,2386,1,0,0,0,10,,4,0,Documented,verified-direct,0
+lpc,doctrinal_witness,lpc.witness.restless-heart-and-the-unrepentant-enemy,5,records/lpc/doctrinal_witness/lpc.witness.restless-heart-and-the-unrepentant-enemy.md,1966,2,0,0,6,0,,2,0,Documented,verified-direct,0
+lpc,doctrinal_witness,lpc.witness.tradition-tested-by-apostolic-warrant,5,records/lpc/doctrinal_witness/lpc.witness.tradition-tested-by-apostolic-warrant.md,1631,1,1,0,2,1,,2,0,Documented,verified-direct,0
+lpc,force,lpc.force.congregational-acclamation-overriding-preference,5,records/lpc/force/lpc.force.congregational-acclamation-overriding-preference.md,1832,0,0,0,0,0,,3,2,Documented,verified-via-authority,0
+lpc,term,lpc.term.libelli,5,records/lpc/term/lpc.term.libelli.md,1670,1,1,0,3,0,,2,0,Documented,verified-direct,0
+lpc,honest_limit,lpc.limit.apostolic-origin-undefended,5,records/lpc/honest_limit/lpc.limit.apostolic-origin-undefended.md,2420,0,0,0,2,0,,1,1,Documented,verified-direct,1
+don,contested_claim,don.contested.augustine-precipice-charge,5,records/don/contested_claim/don.contested.augustine-precipice-charge.md,1343,1,0,0,2,0,204 204,4,0,Contested,verified-direct,0
+don,figure,don.figure.emeritus,5,records/don/figure/don.figure.emeritus.md,163,0,0,0,0,0,,3,3,Documented,verified-direct,1
+don,figure,don.figure.lucilla,5,records/don/figure/don.figure.lucilla.md,176,0,0,0,0,2,,3,3,Contested,verified-direct,0
+don,figure,don.figure.majorinus,5,records/don/figure/don.figure.majorinus.md,116,0,0,0,1,0,,2,2,Documented,verified-direct,1
+don,figure,don.figure.mensurius,5,records/don/figure/don.figure.mensurius.md,187,1,0,0,0,1,,1,1,Documented,verified-direct,1
+don,figure,don.figure.parmenian,5,records/don/figure/don.figure.parmenian.md,173,1,0,0,0,0,,2,2,Documented,verified-direct,1
+don,figure,don.figure.petilian,5,records/don/figure/don.figure.petilian.md,221,0,0,0,0,0,,3,3,Documented,verified-direct,1
+don,figure,don.figure.purpurius,5,records/don/figure/don.figure.purpurius.md,224,0,0,0,0,1,,2,2,Documented,verified-direct,1
+don,figure,don.figure.secundus-of-tigisis,5,records/don/figure/don.figure.secundus-of-tigisis.md,173,1,0,0,0,0,,2,2,Documented,verified-direct,1
+gallic,figure,gallic.figure.cassian,5,records/gallic/figure/gallic.figure.cassian.md,251,0,0,0,0,0,,6,6,Documented,verified-direct,1
+gallic,figure,gallic.figure.vincent,5,records/gallic/figure/gallic.figure.vincent.md,229,1,0,0,0,0,,2,2,Documented,verified-direct,1
+lpc,doctrinal_witness,lpc.witness.days-before-the-sun,4,records/lpc/doctrinal_witness/lpc.witness.days-before-the-sun.md,1688,1,0,0,8,0,,2,0,Documented,verified-direct,0
+lpc,doctrinal_witness,lpc.witness.grant-me-chastity-but-not-yet,4,records/lpc/doctrinal_witness/lpc.witness.grant-me-chastity-but-not-yet.md,1698,2,2,0,0,0,,2,0,Documented,verified-direct,0
+lpc,doctrinal_witness,lpc.witness.heard-for-salvation-not-for-wish,4,records/lpc/doctrinal_witness/lpc.witness.heard-for-salvation-not-for-wish.md,1148,2,0,0,0,0,,1,0,Documented,verified-direct,1
+lpc,doctrinal_witness,lpc.witness.marriage-a-threefold-good,4,records/lpc/doctrinal_witness/lpc.witness.marriage-a-threefold-good.md,1206,0,0,0,2,2,,3,0,Documented,verified-direct,0
+lpc,doctrinal_witness,lpc.witness.no-one-may-take-his-own-life,4,records/lpc/doctrinal_witness/lpc.witness.no-one-may-take-his-own-life.md,1631,0,0,0,0,6,,3,0,Documented,verified-direct,0
+lpc,doctrinal_witness,lpc.witness.punishment-without-end,4,records/lpc/doctrinal_witness/lpc.witness.punishment-without-end.md,1918,0,0,0,0,9,,3,0,Documented,verified-direct,0
+lpc,doctrinal_witness,lpc.witness.scripture-above-councils,4,records/lpc/doctrinal_witness/lpc.witness.scripture-above-councils.md,1665,0,1,0,4,0,,2,0,Documented,verified-direct,0
+lpc,doctrinal_witness,lpc.witness.the-dying-and-the-pastors-post,4,records/lpc/doctrinal_witness/lpc.witness.the-dying-and-the-pastors-post.md,1935,2,0,0,0,0,,1,0,Documented,verified-direct,1
+lpc,doctrinal_witness,lpc.witness.the-only-son-and-the-trinity,4,records/lpc/doctrinal_witness/lpc.witness.the-only-son-and-the-trinity.md,1485,1,0,0,5,0,,3,0,Documented,verified-direct,0
+lpc,doctrinal_witness,lpc.witness.the-pattern-we-are-modelled-on,4,records/lpc/doctrinal_witness/lpc.witness.the-pattern-we-are-modelled-on.md,1645,0,0,0,2,0,,1,0,Documented,verified-direct,1
+lpc,figure,lpc.figure.cyprian,4,records/lpc/figure/lpc.figure.cyprian.md,164,0,0,0,0,0,,2,2,Documented,verified-direct,1
+lpc,figure,lpc.figure.lucian,4,records/lpc/figure/lpc.figure.lucian.md,214,0,0,0,0,1,,1,1,Documented,verified-direct,1
+lpc,figure,lpc.figure.numidicus,4,records/lpc/figure/lpc.figure.numidicus.md,136,0,0,0,0,1,,1,1,Documented,verified-direct,1
+lpc,force,lpc.force.vandal-invasion-siege-of-hippo,4,records/lpc/force/lpc.force.vandal-invasion-siege-of-hippo.md,727,0,0,0,0,1,,2,0,Documented,verified-via-authority,0
+lpc,term,lpc.term.suffrage,4,records/lpc/term/lpc.term.suffrage.md,2185,0,0,1,0,0,,4,2,Documented,verified-direct,0
+lpc,honest_limit,lpc.limit.411-gesta-unread,4,records/lpc/honest_limit/lpc.limit.411-gesta-unread.md,938,0,0,0,1,0,,1,1,Documented,verified-direct,1
+lpc,honest_limit,lpc.limit.rural-punic-berber-life,4,records/lpc/honest_limit/lpc.limit.rural-punic-berber-life.md,1107,0,0,0,0,1,,1,1,Documented,verified-direct,1
+lpc,honest_limit,lpc.limit.the-silent-century,4,records/lpc/honest_limit/lpc.limit.the-silent-century.md,982,0,0,0,0,0,1917,2,2,Contested,verified-direct,0
+don,figure,don.figure.axido-and-fasir,4,records/don/figure/don.figure.axido-and-fasir.md,221,0,0,1,0,0,,2,2,Contested,named-not-rechecked,0
+don,figure,don.figure.felix-of-aptungi,4,records/don/figure/don.figure.felix-of-aptungi.md,140,0,0,0,1,0,,1,1,Documented,verified-direct,1
+don,figure,don.figure.marcellinus,4,records/don/figure/don.figure.marcellinus.md,199,0,0,0,0,0,,2,2,Documented,verified-direct,1
+don,figure,don.figure.maximian-of-cebarsussi,4,records/don/figure/don.figure.maximian-of-cebarsussi.md,187,0,0,0,0,0,,2,2,Documented,verified-direct,1
+don,figure,don.figure.maximianus-martyr,4,records/don/figure/don.figure.maximianus-martyr.md,205,0,0,0,1,0,,1,1,Documented,verified-direct,1
+don,honest_limit,don.limit.theology-beyond-tyconius,4,records/don/honest_limit/don.limit.theology-beyond-tyconius.md,1980,0,1,0,0,0,,1,1,Documented,verified-direct,1
+lpc,doctrinal_witness,lpc.witness.remembered-at-the-altar,3,records/lpc/doctrinal_witness/lpc.witness.remembered-at-the-altar.md,1586,0,0,0,4,0,,2,0,Documented,verified-direct,0
+lpc,figure,lpc.figure.augustine,3,records/lpc/figure/lpc.figure.augustine.md,260,0,0,0,0,0,,1,1,Documented,verified-direct,1
+lpc,figure,lpc.figure.celerinus,3,records/lpc/figure/lpc.figure.celerinus.md,132,0,0,0,0,0,,1,1,Documented,verified-direct,1
+lpc,figure,lpc.figure.possidius,3,records/lpc/figure/lpc.figure.possidius.md,119,0,0,0,0,0,,1,1,Documented,verified-direct,1
+don,figure,don.figure.isaac,3,records/don/figure/don.figure.isaac.md,165,0,0,0,0,0,,1,1,Documented,verified-direct,1
+don,figure,don.figure.macrobius,3,records/don/figure/don.figure.macrobius.md,191,0,0,0,0,0,,1,1,Documented,verified-direct,1
+don,figure,don.figure.marculus,3,records/don/figure/don.figure.marculus.md,190,0,0,0,0,0,,3,3,Contested,verified-direct,0
+don,figure,don.figure.silvanus-of-cirta,3,records/don/figure/don.figure.silvanus-of-cirta.md,166,0,0,0,0,0,,1,1,Documented,verified-direct,1
+don,term,don.term.caecilianist,3,records/don/term/don.term.caecilianist.md,1457,0,0,0,0,0,,1,1,Widely Accepted,named-not-rechecked,1
+gallic,figure,gallic.figure.honoratus,3,records/gallic/figure/gallic.figure.honoratus.md,220,0,0,0,0,0,,4,3,Widely Accepted,verified-direct,0
+lpc,doctrinal_witness,lpc.witness.apostolic-succession-of-bishops,2,records/lpc/doctrinal_witness/lpc.witness.apostolic-succession-of-bishops.md,2449,0,0,0,2,0,,4,0,Documented,verified-direct,0
+lpc,doctrinal_witness,lpc.witness.judged-on-the-life-lived-here,2,records/lpc/doctrinal_witness/lpc.witness.judged-on-the-life-lived-here.md,1749,2,0,0,0,0,,3,0,Documented,verified-direct,0
+lpc,term,lpc.term.plenary-council,2,records/lpc/term/lpc.term.plenary-council.md,2429,0,0,0,0,0,,1,0,Documented,verified-direct,1
+lpc,term,lpc.term.the-people,2,records/lpc/term/lpc.term.the-people.md,2230,0,0,0,1,0,,3,1,Documented,verified-direct,0
+lpc,doctrinal_witness,lpc.witness.peace-for-the-dying-penitent,0,records/lpc/doctrinal_witness/lpc.witness.peace-for-the-dying-penitent.md,1481,0,0,0,0,0,,2,0,Documented,verified-direct,0
