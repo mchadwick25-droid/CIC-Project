@@ -38,7 +38,7 @@ The page gives this label to 48 stories in these eras (three say “in translati
 | **Labelled as checked, all** | **47** | **16 (34%)** | **10 (21%)** |
 | Labelled “from reference summaries”, read by W4b | 83 | 54 (65%) | 39 (47%) |
 
-So the label means fewer faults, but not none. The five serious ones read by W4b: Novatian’s confessors, Gregory’s canonical letter, Ambrose, Priscillian and Eleusius. The five from W4: the bishops at Ariminum, Ulfila, Aetius and both Apollinarian stories. The results for each story are in `primary-text-match.csv`, column `tree_label`.
+So the label means fewer faults, but not none. The five serious ones read by W4b: the peasants of Mantinium, Gregory’s canonical letter, Ambrose, Priscillian and Eleusius. The five from W4: the bishops at Ariminum, Ulfila, Aetius and both Apollinarian stories. The results for each story are in `primary-text-match.csv`, column `tree_label`.
 
 ## Texts not held (14)
 Chrysostom’s homilies against the Judaizers; the Life of Sabas, chs. 83–90; Barsanuphius’s letters; the Martyrdom of Shushanik; the Apocalypse of Samuel; the Kollam plates; Heimskringla; the Life of Grigol of Khandzta; the Cistercian statutes; Walter Map; the continuator of Nangis (Molay); Sava’s Life of his father; Choniates; the letters of Nerses. The eight uncertain stories are explained in `primary-text-match.csv`. One of them, the Easter controversy, is a blind review and was not opened.
