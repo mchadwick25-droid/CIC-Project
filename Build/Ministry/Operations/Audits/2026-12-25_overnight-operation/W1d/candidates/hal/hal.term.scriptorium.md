@@ -1,0 +1,60 @@
+---
+id: hal.term.scriptorium
+world_id: hieronymian-ascetic-literary
+record_type: term
+schema_version: 2
+status: draft
+register: emic
+canon_cells:
+- F2-I
+- F5-I
+confidence:
+  citation_specificity: C
+  verification_state: named-not-rechecked
+  evidentiary_weight: contested
+  formation_confidence: Dominant Modern Reconstruction
+  divergence_note: Inferred as part of how the Bethlehem community must have operated to produce the
+    volume of copied and translated text it did, but never directly attested as a formal institution by
+    name in the surviving sources. Thin-Evidence/Reconstruction Risk is High; this must never be
+    presented as documented institutional fact.
+sources:
+- source_id: hal.source.jerome-ep108
+  locus: "(the community's daily discipline, described generally)"
+  license: public-domain
+- source_id: hal.source.vulgate-prefaces
+  locus: 'preface to the books of Solomon (the secretaries and copyists; npnf206 lines 47122-47126)'
+  license: public-domain
+retrieval:
+  tier: 3
+  retrieve_when:
+  - whether Bethlehem had a formal, named space for copying manuscripts
+  prefer_instead:
+  - presenting this as a documented, named institution rather than a reasonable inference
+relations: []
+plain_meaning: "A guessed space for copying books at Bethlehem. No text of ours names it."
+world_word: scriptorium
+false_friend:
+- a formally documented, named institution
+- certainty about a distinct building or office for this purpose
+senses:
+  informational: The volume of copying and translation the Bethlehem community produced implies some
+    organized practice or space for it existed - but no surviving source names such a space directly,
+    so a copying room stays an inference. The copying itself does not. Jerome speaks of his secretaries and copyists, and thanks friends for supporting them.
+  evidential: Jerome's epitaph letter for Paula describes the community's daily discipline in general
+    terms; it does not name a scriptorium specifically, which is why this entry carries the old system's
+    own highest thin-evidence flag.
+  personal: "Picturing a purpose-built copying room at Bethlehem goes beyond the record. The amount of work suggests some plan for it. No surviving letter describes one."
+  translational: >-
+    Wasn't there obviously a scriptorium at a scholarly monastery like this? Probably something like one
+    existed, given the volume of text produced - but no surviving source names it, so this stays an
+    inference, not a documented fact.
+quick_meaning: A guessed space for copying books, never directly named.
+distortion_risk: high
+use_note:
+  means: "An inferred space for copying books at Bethlehem, never named in any text of ours."
+  not_for:
+    - "presenting a scriptorium as an institution any text of ours names"
+    - "describing a distinct building or office for copying"
+  years: {from: 386, to: 420}
+  status: provisional
+---

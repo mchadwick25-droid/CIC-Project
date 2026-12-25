@@ -1,0 +1,61 @@
+---
+id: ijc.gravity.sacramental-institutional-tension
+world_id: imperial-juridical
+record_type: gravity
+schema_version: 2
+status: draft
+register: emic
+canon_cells:
+- F6-I
+confidence:
+  citation_specificity: B
+  verification_state: verified-direct
+  evidentiary_weight: load-bearing
+  formation_confidence: Documented
+  divergence_note: null
+sources:
+- source_id: ijc.source.ambrose-epistles
+  locus: Ep. LI (authority exercised on moral-sacramental ground)
+  license: public-domain
+- source_id: ijc.source.jerome-de-viris
+  locus: ch. 103 (Damasus wrote many short works in verse; the notice names no martyr or shrine)
+  license: public-domain
+- source_id: ijc.source.leo-sermons
+  locus: Sermon LXXXII (Rome's standing preached through its martyr-apostles)
+  license: public-domain
+relations:
+- {type: illustrated-by, target: ijc.story.vigil-in-basilica}
+- {type: illustrated-by, target: ijc.quote.leo-rome-apostles}
+- {type: illustrated-by, target: ijc.quote.ambrose-dare-not-offer}
+- {type: illustrated-by, target: ijc.story.callinicum-synagogue}
+- {type: tension-with, target: ijc.gravity.primacy-claiming}
+- {type: associated-with, target: ijc.gravity.episcopal-independence}
+- {type: associated-with, target: ijc.force.inherited-episcopal-church}
+- {type: associated-with, target: ijc.force.imperial-policy-oscillation}
+name: Sacramental/Moral Authority vs. Institutional/Positional Authority [TENSIONAL]
+classification: tensional
+description: "Two grounds of authority never merge among us. One is authority from holiness and sacrament: a bishop's moral hold, a martyr's standing. The other is authority from office and position: a see's rank, a canon's force. Ambrose sets the first directly against the imperial form of the second. Leo MANAGES the tension rather than resolving it. He preaches Peter and Paul, martyrs, as the ground of Rome's rank. That takes martyr-holiness, a moral register, into service for a claim of office. The tension is held through all our years. It is never resolved. An account that resolves it gets us wrong."
+manifestations:
+- Ambrose's leverage over Theodosius - moral-sacramental authority outranking positional command, once
+- Leo's preaching - the apostle-martyrs as the argument for the see's rank
+use_note:
+  means: "Authority from sanctity and sacrament and authority from office never merge among us; the tension is managed, never resolved, in all our years."
+  not_for:
+    - "a claim that the tension between sacramental and positional authority was resolved"
+  years: {from: 312, to: 451}
+  status: provisional
+---
+Rebuilt from the reviewed Doc_04 Candidate 6 (Tensional; passes all six
+tests as a persistent counter-force; no Cross-Check divergence).
+TENSION-COVERAGE: the opposing pole is real and matrix-mapped - the
+Interaction Matrix's one "competing" cell is this gravity against
+Candidate 1 (a moral-sanctity-grounded claim is in principle
+independent of, and rival to, an office-grounded one), encoded as the
+tension-with relation to ijc.gravity.primacy-claiming; the Damasus
+material shows the same tension being MANAGED into Candidate 1's
+service, which is the associated evidence, not a resolution. Strand
+status: present in the Ambrosian sacramental-independence strand directly and in the Roman apostolic-primacy strand in
+managed form; its status in the Constantinopolitan imperial-proximity strand is open - no
+Native evidence either way, recorded rather than asserted. canon_cells:
+F6-I (what did your people never settle - this unresolved two-grounds
+question is among the window's most honest answers).
