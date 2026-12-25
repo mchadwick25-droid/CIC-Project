@@ -1,0 +1,504 @@
+{
+ "schema_version": 1,
+ "work_key": "didascalia-apostolorum-didascalia-apostolorum-in-e/the-didascalia-apostolorum-in-english-gibson-1903",
+ "file": "didascalia-apostolorum_didascalia-apostolorum-in-english_gibson1903.txt",
+ "title": "The Didascalia Apostolorum (Teaching of the Apostles), in Gibson's English of 1903",
+ "row_ids": [
+  "didascalia-apostolorum_didascalia-apostolorum-in-english_gibson1903--the-didascalia-apostolorum-in-english-gibson-1903"
+ ],
+ "work_lines": [
+  1397,
+  8838
+ ],
+ "in_brief": "A church order that speaks as the twelve apostles, translated from Syriac. It instructs bishops, deacons, widows and lay believers on leadership, repentance, worship and fasting. Harnack in 1904 dated it to the third century. The apostolic preface and much of chapter III need separate caution.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The book calls itself the Didascalia, a teaching on the presiding officers of the Church and on the canons and laws for believers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1398,
+     "words": "We begin to write the"
+    },
+    {
+     "line": 1399,
+     "words": "regard to the presiding officers of the Holy Church"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "It speaks as the twelve apostles gathered in Jerusalem, with Paul and James, and says they sent this book of doctrine by the hands of Clement.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1403,
+     "words": "We, then, twelve Apostles of the only Son"
+    },
+    {
+     "line": 1405,
+     "words": "our brother Paul, the Apostle of the Gentiles"
+    },
+    {
+     "line": 1419,
+     "words": "and we have sent it by the hands of Clement"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Gibson, the 1903 translator, treats the apostolic authority as supposed: church rulers used the names of predecessors instead of their own.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 175,
+     "words": "it was first promulgated, it evidently came forth clothed"
+    },
+    {
+     "line": 177,
+     "words": "that any body of ecclesiastical rulers should attempt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Harnack in 1904 dates the work to the third century, probably soon after 200, and the form in the Syriac and Latin to the century's second half.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 27367,
+     "words": "dem 3. Jahrhundert"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 27764,
+     "words": "wahrscheinlich bald nach Beginn des 3. Jahrhunderts entstanden"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 27770,
+     "words": "Latinus vorliegt, gehört der zweiten Hälfte"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Gibson argues for an early date because Epiphanius, in the fourth century, quotes it. She calls the Apostolic Constitutions an amplification of it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "it are quoted by St Epiphanius"
+    },
+    {
+     "line": 357,
+     "words": "which are an amplification of the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "Harnack places it in Syria, Palestine or Arabia, and suggests a large city, perhaps one such as Bostra in the Roman province of Arabia.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 27370,
+     "words": "im Orient, näher in Syrien oder Palästina oder Arabien"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 27720,
+     "words": "die römische Provinz Arabien und eine Stadt wie Bostra"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Gibson translated from the Syriac and says the Greek original is lost. The book's Old Testament quotations, she says, all follow the Septuagint, and its New Testament ones mostly the Peshitta.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 166,
+     "words": "the Syriac (the original Greek being lost)"
+    },
+    {
+     "line": 342,
+     "words": "those from the Old Testament are all from the"
+    },
+    {
+     "line": 343,
+     "words": "Those from the New Testament"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "By its own account, the apostles met in Jerusalem and wrote it when rival teachings threatened to spread through the whole Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8478,
+     "words": "When therefore a danger arose that heresies should be in all"
+    },
+    {
+     "line": 8480,
+     "words": "It pleased us all with one mind, to"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "It addresses several groups in turn, among them bishops, lay men and women, widows and deacons, with much of its instruction aimed at the bishop.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2779,
+     "words": "About Bishops hear thus"
+    },
+    {
+     "line": 3155,
+     "words": "Therefore judge severely, O Bishop"
+    },
+    {
+     "line": 6120,
+     "words": "It is required, therefore, of every one who is a widow"
+    },
+    {
+     "line": 5686,
+     "words": "O ye laity! be at peace with one another"
+    },
+    {
+     "line": 6630,
+     "words": "ye Deacons, do ye hesitate to do"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It argues strongly for the bishop's authority. Gibson calls that exaltation of the bishops its most salient feature.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 212,
+     "words": "The most salient feature of the Didascala is its exaltation"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Chapter III holds a long block that Gibson's footnote says one manuscript, Codex Sangerman, lacks. It includes rules on electing bishops, a canon naming Nestorians, and a copyist's note dated 1896.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2068,
+     "words": "The remainder of Chap. ITI. is absent from Codex Sangerman"
+    },
+    {
+     "line": 2060,
+     "words": "Let a Bishop be ordained having"
+    },
+    {
+     "line": 2759,
+     "words": "marriage with a Nestorian or with a people out of our fold"
+    },
+    {
+     "line": 2474,
+     "words": "above-mentioned Convent in the year 1896"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The preface naming the twelve, Paul, James and Clement may not belong to the oldest text. Gibson prints Codex Sangerman's different opening, and Harnack says the work begins with \"the planting of God\".",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1403,
+     "words": "We, then, twelve Apostles of the only Son"
+    },
+    {
+     "line": 1465,
+     "words": "The Didascalia, or the Catholic Teaching of the Twelve Apostles"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 27371,
+     "words": "Die Pflanzung Gottes"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Gibson takes in or marks variants from Codex Sangerman and other manuscripts where she judged them of value, many in brackets marked S. All the variants are in her preceding volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 332,
+     "words": "I have in this translation incorporated or indicated the variants"
+    },
+    {
+     "line": 333,
+     "words": "The Syriac student will find all the variants given in the preceding volume"
+    },
+    {
+     "line": 1463,
+     "words": "Codex Sangerman cf Lagarde"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Harnack finds that the lenient rules for grave sinners contradict a line condemning sin after baptism, one reason he doubts this is the oldest form.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 27504,
+     "words": "Die Abschnitte über die laxen Grundsätze"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 27561,
+     "words": "nicht die älteste Gestalt der Didaskalia vor uns haben"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is Gibson's English of 1903, ending at chapter 26, which Nau considered its natural end. The held copy is raw scan text: page heads, margin references and notes break into sentences.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 336,
+     "words": "I have brought my translation to a close at the end of Chapter XXVI"
+    },
+    {
+     "line": 8,
+     "words": "Raw djvu OCR, unchanged"
+    },
+    {
+     "line": 6921,
+     "words": "CHAPT HR] Lx"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Harnack asks whether the deaconesses are a later addition, doubting that widows and deaconesses really stood side by side in one congregation as the text now has it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 27571,
+     "words": "Wie steht es ferner mit den Diakonissen"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 27572,
+     "words": "Haben wirklich in einer Gemeinde Witwen"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Choosing a bishop and what he must be",
+   "ref": "Ch. IV",
+   "lines": [
+    2779,
+    2925
+   ],
+   "anchor": {
+    "line": 2782,
+    "words": "a man who is not less than fifty years"
+   },
+   "speaker": "The book's voice, written as the twelve apostles",
+   "questions": [
+    "C6.S1",
+    "C6.S6"
+   ],
+   "establishes": "A bishop should be at least fifty, or a proven youth in a small assembly; husband of one wife, fair to rich and poor, and able to explain Scripture.",
+   "limit": "A rule, not proof of practice. Here a youth must be \"proved by all the people\"; the general rule of choice by all the people stands in chapter III's block, which one manuscript lacks.",
+   "read_with": "c11"
+  },
+  {
+   "id": "p2",
+   "label": "Putting out a sinner and receiving him back",
+   "ref": "Ch. VI",
+   "lines": [
+    3470,
+    3507
+   ],
+   "anchor": {
+    "line": 3485,
+    "words": "If he be worthy to be received into the Church"
+   },
+   "speaker": "The book's voice, written as the twelve apostles",
+   "questions": [
+    "C4.S4",
+    "C7.S5"
+   ],
+   "establishes": "The bishop is to put a sinner out, then receive him if he repents, after fasting of two to seven weeks according to the fault.",
+   "limit": "Instruction to bishops, not a report of cases. Harnack sets it against a chapter V line condemning sin after baptism.",
+   "read_with": "c14"
+  },
+  {
+   "id": "p3",
+   "label": "Seating, order and visitors in the assembly",
+   "ref": "Ch. XII",
+   "lines": [
+    5703,
+    5813
+   ],
+   "anchor": {
+    "line": 5711,
+    "words": "Let a place be reserved for the Elders"
+   },
+   "speaker": "The book's voice, written as the twelve apostles",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Elders and bishop sit at the east; lay men, then women behind; all pray eastward; deacons watch the door and places; poor visitors are given room.",
+   "limit": "An ideal order set out for bishops; it does not show that any particular congregation kept it."
+  },
+  {
+   "id": "p4",
+   "label": "Widows, and why women should not teach",
+   "ref": "Ch. XV",
+   "lines": [
+    6120,
+    6180
+   ],
+   "anchor": {
+    "line": 6168,
+    "words": "required nor necessary that women should be teachers"
+   },
+   "speaker": "The book's voice, written as the twelve apostles",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Widows are to pray, stay at home and send inquirers to the authorities. The author says women were not appointed to teach, and that neither widows nor lay people should discuss certain doctrines.",
+   "limit": "A ruling given in the apostles' name that restricts widows and lay people; it is not women's own account."
+  },
+  {
+   "id": "p5",
+   "label": "Deacons and deaconesses",
+   "ref": "Ch. XVI",
+   "lines": [
+    6566,
+    6601
+   ],
+   "anchor": {
+    "line": 6572,
+    "words": "The office of a woman Deaconess is required"
+   },
+   "speaker": "The book's voice, written as the twelve apostles",
+   "questions": [
+    "C6.S6",
+    "C8.S2",
+    "C7.S1"
+   ],
+   "establishes": "A deaconess is to anoint women at baptism, receive and teach the newly baptized woman, and visit sick believing women in pagan households.",
+   "limit": "What this order asks bishops to do; the words over the water are given to a man. Harnack asks whether the deaconesses were added later.",
+   "read_with": "c16"
+  },
+  {
+   "id": "p6",
+   "label": "Caring for Christians imprisoned for the name",
+   "ref": "Ch. XIX",
+   "lines": [
+    6932,
+    6979
+   ],
+   "anchor": {
+    "line": 6932,
+    "words": "Do not take your eyes off the Christian who is put in prison"
+   },
+   "speaker": "The book's voice, written as the twelve apostles",
+   "questions": [
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "Believers must send imprisoned Christians food and guards' pay. Those with nothing must fast and give what they save; the rich must help as they are able, even giving all. The condemned count as martyrs.",
+   "limit": "Exhortation that treats imprisonment and the mines as real dangers; it is not a report of any particular persecution."
+  },
+  {
+   "id": "p7",
+   "label": "Fasting in the Passover week",
+   "ref": "Ch. XXI",
+   "lines": [
+    7952,
+    7990
+   ],
+   "anchor": {
+    "line": 7965,
+    "words": "and salt and water (S.+ only), at the ninth hour"
+   },
+   "speaker": "The book's voice, written as the twelve apostles",
+   "questions": [
+    "C7.S6",
+    "C7.S5",
+    "C11.S1"
+   ],
+   "establishes": "Bread, salt and water at the ninth hour from Monday to Thursday, a full fast Friday and Saturday with a vigil, and prayer for the Jews' repentance.",
+   "limit": "It blames the Jewish people for the crucifixion in harsh words. Parts are bracketed variants, and it rests on the book's own Passion chronology."
+  },
+  {
+   "id": "p8",
+   "label": "Reading Scripture, and avoiding pagan books",
+   "ref": "Ch. II",
+   "lines": [
+    1622,
+    1723
+   ],
+   "anchor": {
+    "line": 1629,
+    "words": "Keep far then from all the books"
+   },
+   "speaker": "The book's voice, written as the twelve apostles",
+   "questions": [
+    "C5.S2",
+    "C11.S3"
+   ],
+   "establishes": "Believers should read Scripture instead of pagan books, keep the Law given first, and treat the rules of \"Deuteronomy\" as chains Christ loosed.",
+   "limit": "One author's teaching on how to read, in a chapter addressed to men; it shows what he warns against, not what his hearers actually read."
+  }
+ ]
+}

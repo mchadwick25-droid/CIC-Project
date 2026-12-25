@@ -10,12 +10,12 @@
   105,
   952
  ],
- "in_brief": "A Latin treatise by Cyprian urging dedicated virgins to live modestly. It warns against rich dress, cosmetics, wedding parties and mixed baths, asks the wealthy to give to the poor, and praises virginity as urged but not commanded.",
+ "in_brief": "A Latin treatise by Cyprian urging dedicated virgins to live modestly. It warns against showy dress, cosmetics, wedding parties and mixed baths, tells the wealthy to let the poor feel their riches, and presents continence as urged, not commanded.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The file gives this work to Cyprian under Hartel's editing. Augustine quotes it as Cyprian's, calling it a celebrated encomium on virginity.",
+   "statement": "The file gives this work to Cyprian. Augustine quotes it as his, and says Cyprian wrote not on taking up virginity but on the dress and deportment of virgins.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -30,8 +30,8 @@
     },
     {
      "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
-     "line": 55290,
-     "words": "shouldst dye it the color of flame."
+     "line": 55254,
+     "words": "the martyr, however, did not write about the duty of taking up"
     }
    ]
   },
@@ -57,7 +57,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The 1922 Schanz-Hosius-Krueger history puts it, in all probability, at the start of Cyprian's work as bishop, giving 248/49 (the scan is damaged there). A bracketed ANF note gives 248.",
+   "statement": "The 1922 Schanz-Hosius-Krueger history thinks 249 most probable, early in his time as bishop (the scan is damaged and prints 219). Monceaux (1902) also gives 249; a bracketed ANF note gives 248.",
    "basis": "other_source",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -69,12 +69,17 @@
     {
      "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
      "line": 32383,
-     "words": "bischöflichen Wirksam"
+     "words": "also ins Jahr 219"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 14190,
+     "words": "A l'année 249 on"
     },
     {
      "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
      "line": 42986,
-     "words": "[Written, a.d. 248."
+     "words": "[Written, <span class=\"sc\" id=\"iv.v.ii-p6.1\">a.d.</span> 248."
     }
    ]
   },
@@ -111,7 +116,7 @@
   {
    "id": "c6",
    "field": "occasion",
-   "statement": "The complaints it answers include rich virgins defending the use of their wealth, and some attending weddings with their loose talk and drinking.",
+   "statement": "The conduct it reproves includes rich virgins defending the use of their wealth, and some virgins attending weddings with their loose talk and drinking.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -179,7 +184,7 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "Koch (1926) calls the kinship of this work with Tertullian's On the Apparel of Women well known.",
+   "statement": "Koch (1926) calls its kinship with Tertullian's On the Apparel of Women well known. Monceaux (1902) says Cyprian imitates that work and Tertullian's On the Veiling of Virgins.",
    "basis": "other_source",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -192,6 +197,11 @@
      "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
      "line": 3938,
      "words": "Tertullians de cultu feminarum"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 17521,
+     "words": "presque rien de nouveau. Cyprien imite en même temps deux"
     }
    ]
   },
@@ -242,6 +252,77 @@
      "words": "Wiirzeburgensis"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "It says showy ornament and clothing suit prostitutes, condemns virgins' going to mixed baths, and tells a rich virgin to let the poor feel her wealth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 505,
+     "words": "Ornamentorum ac uestium insignia et lenocinia formarum non"
+    },
+    {
+     "line": 741,
+     "words": "Quid uero quae promiscuas balneas adeunt"
+    },
+    {
+     "line": 484,
+     "words": "diuitem te sentiant pauperes"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Scholars differ on section 2, 'no pardon' for sin after knowing God. Koch reports Haussleiter's view that Cyprian then thought sins of the flesh beyond church forgiveness; Koch says 'pardon' is not technical here.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "nulla sit uenia ultra delinquere"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 12782,
+     "words": "Hier ist aber ‚venia‘ nicht im technischen Sinne"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 13089,
+     "words": "wenn Haußleiter"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Hartel lists four manuscripts for this work. The title varies: his notes show one manuscript calling it 'On the discipline and dress of women', while Augustine calls it 'On the dress of virgins'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 6966,
+     "words": "codex Seguierianus"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 6968,
+     "words": "codex Sangermanensis (841)"
+    },
+    {
+     "line": 129,
+     "words": "DE DISCIPLINA ET HABITV FAEMINARVM"
+    },
+    {
+     "line": 129,
+     "words": "liber de habitu"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -268,7 +349,8 @@
     "C4.S4"
    ],
    "establishes": "Reads Christ's 'sin no more' as binding the baptised of both sexes and every age: the fault was less before knowing God, and there is no pardon for going on sinning afterwards.",
-   "limit": "One exhortation to holy living in a treatise on virgins. These lines do not set out a procedure for penance or restoration."
+   "limit": "One exhortation to holy living in a treatise on virgins. These lines do not set out a procedure for penance. Scholars dispute whether 'no pardon' means the church could not forgive.",
+   "read_with": "Claim c15, on the dispute over 'no pardon'."
   },
   {
    "id": "p2",
@@ -306,8 +388,8 @@
     "C10.S1",
     "C10.S2"
    ],
-   "establishes": "Answers rich virgins: true wealth is in Christ; use money to feed the poor and lay up treasure in heaven; a large estate is a temptation unless put to good use.",
-   "limit": "Addressed to well-off virgins in an argument about dress. It urges a right use of wealth; it is not a rule for all members or a record of practice."
+   "establishes": "Tells rich virgins that true wealth is in Christ. They should feed the poor and store treasure in heaven; a large estate is a temptation unless used well, to redeem sins rather than increase them.",
+   "limit": "Addressed to well-off virgins in an argument about dress, though its closing words widen to each person. It urges a right use of wealth; it is not a record of practice."
   },
   {
    "id": "p4",
@@ -360,9 +442,7 @@
     "words": "secundus sexagenarius"
    },
    "speaker": "Cyprian, in his own voice",
-   "questions": [
-    "C8.S5"
-   ],
+   "questions": [],
    "establishes": "Urges virgins on by the narrow way: martyrs bear the first fruit, a hundredfold, and virgins the second, sixtyfold.",
    "limit": "A ranking used to encourage virgins, placing them second to the martyrs. It is spoken as exhortation, not set out as a full order of merit."
   },
@@ -372,7 +452,7 @@
    "ref": "sections 22-23",
    "lines": [
     837,
-    903
+    906
    ],
    "anchor": {
     "line": 859,
@@ -382,7 +462,7 @@
    "questions": [
     "C8.S5"
    ],
-   "establishes": "Tells virgins they are free of childbirth's pains and a husband's rule, already share the angels' likeness, and that continence is urged, not commanded.",
+   "establishes": "Tells virgins they are free of childbirth's pains and a husband's rule and already share the angels' likeness. Continence is urged, not commanded, but those who choose it seek the better dwellings in heaven.",
    "limit": "Exhortation to women already vowed. Its picture of marriage serves to praise their choice."
   },
   {
@@ -390,7 +470,7 @@
    "label": "New birth in baptism and the farewell",
    "ref": "sections 23-24",
    "lines": [
-    903,
+    906,
     952
    ],
    "anchor": {
@@ -401,7 +481,7 @@
    "questions": [
     "C4.S5"
    ],
-   "establishes": "Says all who come to baptism put off the old self and are cleansed by a second birth, then asks older and younger virgins to teach and spur one another.",
+   "establishes": "Says all who come to baptism put off the old self and are cleansed by a second birth, claiming greater holiness for virgins. Older virgins should teach the younger; all should spur one another.",
    "limit": "Baptism is mentioned in passing to exalt virgins' holiness; it is not a full teaching on baptism."
   }
  ]

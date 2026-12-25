@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Augustine names this work On the Lord's Prayer as the martyr Cyprian's and urges readers to study it. Bardenhewer reports that Hilary relied on it too.",
+   "statement": "Augustine names this work On the Lord's Prayer as the martyr Cyprian's and urges readers to study it. Hilary says Cyprian had spared him the need to comment on the prayer.",
    "basis": "other_source",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -36,7 +36,7 @@
    "field": "uncertainty",
    "statement": "Benson (1897) reports a claim that the treatise is later than Cyprian, resting partly on likeness to Chromatius. He argues instead that Chromatius had studied Cyprian.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
@@ -53,7 +53,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Older scholars held in the library place it around 251 to 252. Bardenhewer finds few signs of date and relies on its place in Pontius's list; Koch and Benson also argue from its themes.",
+   "statement": "Bardenhewer suggests late 251 or early 252, mainly from its place in Pontius's list, for it holds few signs of date. Koch supports this from its themes; Benson sets it near On Unity.",
    "basis": "other_source",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -64,13 +64,13 @@
     },
     {
      "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
-     "line": 7336,
-     "words": "Die Schrift wird also in der zweiten Hälfte des"
+     "line": 7343,
+     "words": "Die Schrift de dominica oratione wird von den"
     },
     {
      "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
-     "line": 7343,
-     "words": "Die Schrift de dominica oratione wird von den"
+     "line": 7439,
+     "words": "den Vorgang des Pontius, sondern auch innere"
     },
     {
      "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
@@ -107,6 +107,11 @@
      "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
      "line": 1188,
      "words": "Die  Schrift  De  dominica  oratione  ist  nicht  durch"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7409,
+     "words": "die er während der Decischen Verfolgung"
     },
     {
      "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
@@ -212,7 +217,7 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "For this work Hartel lists four manuscripts: the Seguier copy, which lacks the opening chapters, and those of Wurzburg, St Gall and Verona.",
+   "statement": "For this work Hartel lists four manuscripts: the Seguier copy, which lacks the opening chapters, and those of Wurzburg, St Gall and Verona. The Verona book was lost; he knew its readings only through others.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -230,6 +235,11 @@
      "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
      "line": 9720,
      "words": "V = codex Veronensis"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 56,
+     "words": "libri perditi scripturas"
     }
    ]
   },
@@ -292,17 +302,27 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "Its wording of the prayer differs from familiar forms: 'do not let us be led into temptation' and 'your will be done in heaven and on earth'.",
-   "basis": "text",
+   "statement": "Benson calls Cyprian's 'your will be done in heaven and on earth' the Africans' own form. He says 'do not let us be led into temptation' takes over Tertullian's explanation.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 269,
+     "words": "fiat uoluntas tua in"
+    },
     {
      "line": 289,
      "words": "et ne patiaris"
     },
     {
-     "line": 628,
-     "words": "uoluntatem Dei in caelo et in terra"
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 16630,
+     "words": "of  the  genuine  form  Cyprian  uses  the  Master's  gloss"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 17003,
+     "words": "reading  'As  in  heaven  so  in  earth'  while  the  Africans  explain  their  own"
     }
    ]
   }
@@ -406,10 +426,11 @@
    },
    "speaker": "The writer, Cyprian, teaching his community",
    "questions": [
-    "C4.S1"
+    "C14.S5",
+    "C4.S8"
    ],
    "establishes": "God's forgiveness is tied to forgiving others; even death for Christ cannot wash away unhealed discord with fellow Christians.",
-   "limit": "A forceful pastoral argument for unity; scholars link it to disputes of the time, but the passage names no party."
+   "limit": "A forceful pastoral argument for unity from one writer. Koch and Benson link it to the schisms of the time; the quarrelsome person here is described in general terms."
   },
   {
    "id": "p6",
@@ -428,7 +449,7 @@
     "C13.S1"
    ],
    "establishes": "The adversary has no power unless God permits it, whether to punish sin or to prove the faithful, as with Job.",
-   "limit": "Theology drawn from scripture texts; it urges humility and does not report particular experiences."
+   "limit": "Theology drawn from scripture texts by one writer, used to urge humility on those who might boast of confessing or suffering for the faith."
   },
   {
    "id": "p7",
@@ -467,7 +488,7 @@
    "questions": [
     "C7.S3"
    ],
-   "establishes": "Third, sixth and ninth hours are kept, with morning, evening and night prayer, explained from scripture and Christ as sun.",
+   "establishes": "Third, sixth and ninth hours, traced to Daniel and the three youths, are joined by morning, evening and night prayer, explained from scripture and from Christ as true sun and day.",
    "limit": "Recommended practice with the writer's own symbolic reasons; it does not show how many kept these hours."
   }
  ]

@@ -1,0 +1,511 @@
+{
+ "schema_version": 1,
+ "work_key": "mai-scriptorum-veterum-nova-collectio-tomus10-ebed/ebedjesu-s-collection-of-canons-with-the-acts-and-canons-of",
+ "file": "mai_scriptorum-veterum-nova-collectio-tomus10-ebedjesu-synodus-timothei-lat_mai1838.txt",
+ "title": "Ebedjesu's collection of church canons, with the acts and canons of Timothy II's synod of 1318",
+ "row_ids": [
+  "mai_scriptorum-veterum-nova-collectio-tomus10-ebedjesu-synodus-timothei-lat_mai1838--ebedjesu-s-collection-of-canons-with-the-acts-and-canons-of"
+ ],
+ "work_lines": [
+  1890,
+  19045
+ ],
+ "in_brief": "Ebedjesu's short collection of synod canons, in Aloisius Assemani's Latin, printed by Mai in 1838. It includes the acts and canons of the synod that elected Timothy II, dated 1318. The preface quotes a critic who rejects some of what it says about the see of Seleucia.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Ebedjesu's work is a short collection of synod canons in two volumes: the first on matters common to lay people, the second on those who serve in church offices.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4036,
+     "words": "collectionem brevem canonum"
+    },
+    {
+     "line": 4181,
+     "words": "primo quidem tomo omnia"
+    },
+    {
+     "line": 4192,
+     "words": "comprchendam , qui congruunt"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Ebedjesu says church leaders ordered him to make the collection. A copyist's heading before his preface calls him metropolitan of Soba and Armenia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4026,
+     "words": "bonis officiis iussus fuissem"
+    },
+    {
+     "line": 4003,
+     "words": "Ebediesu metropolita Sobae et Ármeniae"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "Ebedjesu says he set out to add nothing of his own to the fathers' words, and to draw on eastern synods where the ecumenical canons lacked a ruling or were obscure.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4058,
+     "words": "quin polluerem sanctitatem"
+    },
+    {
+     "line": 4067,
+     "words": "nec hic inveniatur in"
+    },
+    {
+     "line": 4073,
+     "words": "fuissent obscuri, orientales vero"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The synod's first canon tells religious fathers and church rulers to study the canons, above all Ebedjesu's two-volume shorter collection and his work on church court procedure.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11812,
+     "words": "ecclesiarum rectores"
+    },
+    {
+     "line": 11816,
+     "words": "praesertim tomos brevioris"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Aloisius Assemani, the translator, places the making of the collection at the start of the fourteenth century. The first canon of the 1318 synod already names its two volumes.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "illa quam saeculo XIV."
+    },
+    {
+     "line": 11816,
+     "words": "praesertim tomos brevioris"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "Assemani states that Timothy II's full synod of 1318 approved Ebedjesu's collection and prescribed it for public use in church courts.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 227,
+     "words": "in plenaria ipsorum synodo coacta a Timotheo"
+    },
+    {
+     "line": 229,
+     "words": "publicum fori ecclesiastici usum praescripta"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The acts say bishops met in February 1318 (Greek year 1629) to elect Timothy. Once ordained, he made restoring and renewing the canons his first task.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11679,
+     "words": "Graecorum 1629. ( Christi 1318. )"
+    },
+    {
+     "line": 11683,
+     "words": "ad electionem"
+    },
+    {
+     "line": 11712,
+     "words": "sui officii curas esse iudicavit canones"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The collection and synod speak from inside the Church of the East, under the catholicos-patriarch at Seleucia and Ctesiphon. The Roman Catholic editors call its people Nestorians.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11687,
+     "words": "cundi huius nominis ) catholici"
+    },
+    {
+     "line": 17574,
+     "words": "Collatum autem fuit"
+    },
+    {
+     "line": 226,
+     "words": "inter Syros Nestorianos metropolita"
+    },
+    {
+     "line": 11700,
+     "words": "ecclesia magna"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Aloisius Assemani translated Ebedjesu's work into Latin from Syriac (the editor says Syro-Chaldaic). Mai calls the Latin humble, sometimes obscure and ambiguous.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 177,
+     "words": "transtulit e syro-chaldaico idiomate in latinum"
+    },
+    {
+     "line": 179,
+     "words": "phrasi quandoque obscura, sensuque ambiguo"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Mai's 1838 volume prints Assemani's Latin, retouched in many places, without checking its Vatican manuscripts. He later added Syriac from an Urban College manuscript; that Syriac is garbled in this scan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 181,
+     "words": "cis seu vocabulis medicam"
+    },
+    {
+     "line": 208,
+     "words": "Assemani interpretationem dederim codicum vaticanorum"
+    },
+    {
+     "line": 199,
+     "words": "Etsi enim textum Ebediesu syriaticum"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1838"
+    },
+    {
+     "line": 7,
+     "words": "Syriac, Arabic and Greek script in the volume is not usable"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Assemani used two Vatican Syriac manuscripts: one dated 1557 with the first volume and part of the second, and one dated 1332, damaged at the start and in places.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 250,
+     "words": "priorem huiusce collectionis tomum"
+    },
+    {
+     "line": 253,
+     "words": "exaratum anno Christi 1332"
+    },
+    {
+     "line": 256,
+     "words": "Codex hic est mutilus in principio"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Mai says Assemani's few notes do not answer the author's historical and theological errors as they deserve, so he adds Joseph Simonius Assemani's criticisms. These are Roman Catholic judgments.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 287,
+     "words": "quas Sobensi subiecit adnotationibus"
+    },
+    {
+     "line": 289,
+     "words": "refutationem hanc diligentius accersere"
+    },
+    {
+     "line": 340,
+     "words": "Nam ex nicaenis ipsis canonibus"
+    },
+    {
+     "line": 281,
+     "words": "ad hane Petri cathedram"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The closing note's years do not agree in this scan: Greek 1645, Arab 731, 'Christi 1532'. The preface dates the older manuscript 1332 from its copyists' notes. Check the page image before citing.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 19024,
+     "words": "anno Graecorum 1645"
+    },
+    {
+     "line": 19025,
+     "words": "annus. Arabum. 731. ( Christi 1532.)"
+    },
+    {
+     "line": 253,
+     "words": "exaratum anno Christi 1332"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Joseph Assemani, quoted in the preface, says Seleucia ranked seventh, not fifth, calls two letters in tractate IX forgeries, and links its 'Nicene' canons to Arabic ones, unknown, Mai says, to early Greeks and Latins.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 343,
+     "words": "sed septimum eidem locum assignatum"
+    },
+    {
+     "line": 353,
+     "words": "utramque epistolam demonstrat spuriam"
+    },
+    {
+     "line": 335,
+     "words": "canones nicaenos duos"
+    },
+    {
+     "line": 130,
+     "words": "ignoti quidem veteribus Graecis"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The held text differs on Ebedjesu's rank when he compiled. Assemani's preface says he was already archbishop; a note there says the first volume's preface denies it, though the second calls him metropolitan.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 237,
+     "words": "idque opus peregisse in. dignitate archiopiscopali"
+    },
+    {
+     "line": 243,
+     "words": "hondum apicem sacerdotii consecutum"
+    },
+    {
+     "line": 4127,
+     "words": "qui ad gradum summi sacerdotii haud"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "A summary of canons ascribed to the apostles, which the edition also credits to Ebedjesu, stands before the collection.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1903,
+     "words": "PRAECEDIT EPITOME CANONUM APOSTOLICORUM"
+    },
+    {
+     "line": 1904,
+     "words": "AUCTORE EODEM EBEDIESU"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Ebedjesu's preface, lines 4008-4215, for where the collection was compiled"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Ebedjesu explains why and how he made the collection",
+   "ref": "Preface to the collection",
+   "lines": [
+    4008,
+    4215
+   ],
+   "anchor": {
+    "line": 4036,
+    "words": "collectionem brevem canonum"
+   },
+   "speaker": "Ebedjesu of Soba (Nisibis), as compiler",
+   "questions": [],
+   "establishes": "Ebedjesu describes his commission, his model in the Diatessaron, his method, objections he expects, and the plan of two volumes.",
+   "limit": "The compiler's own account of his aims. It does not show how the collection was later used."
+  },
+  {
+   "id": "p2",
+   "label": "Synod of 1318 confirms canons after electing Timothy II",
+   "ref": "Acts of the synod of Patriarch Timothy",
+   "lines": [
+    11591,
+    11800
+   ],
+   "anchor": {
+    "line": 11681,
+    "words": "congregati sumus nos"
+   },
+   "speaker": "Timothy II with the metropolitans and bishops who sign; a copyist introduces the text",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "Bishops elect and ordain a patriarch at the great church of Coche; he and they confirm canons and set penalties for breaking or repealing them.",
+   "limit": "An official act of one synod, in Latin translation. Its praise of Timothy is the voice of his electors."
+  },
+  {
+   "id": "p3",
+   "label": "Synod canons on study, and on teachers for every church",
+   "ref": "Canons of the synod of Timothy, 1-2",
+   "lines": [
+    11801,
+    11899
+   ],
+   "anchor": {
+    "line": 11870,
+    "words": "ut filios suos tradant"
+   },
+   "speaker": "The synod of Timothy II",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Every church should have skilled teachers, and lay people should give their children to be taught in the fear of God.",
+   "limit": "Rules of what should happen, not evidence that every church had a school. The Latin 'filios' may mean sons or children."
+  },
+  {
+   "id": "p4",
+   "label": "Daily prayers, and guarding church property",
+   "ref": "Canons of the synod of Timothy, 3-4",
+   "lines": [
+    11901,
+    12004
+   ],
+   "anchor": {
+    "line": 11907,
+    "words": "castis , atque fidelibus ; ne omittant"
+   },
+   "speaker": "The synod of Timothy II",
+   "questions": [
+    "C7.S3",
+    "C10.S6"
+   ],
+   "establishes": "Clergy and faithful must keep the daily prayers. Church funds go to buildings, needs and stipends, under the bishop and leading members, without rulers' interference.",
+   "limit": "Legislation from one synod; the scan misprints canon 3's number. It shows what was required, not what was done."
+  },
+  {
+   "id": "p5",
+   "label": "No accusing clergy before outside judges",
+   "ref": "Canons of the synod of Timothy, 11",
+   "lines": [
+    12293,
+    12346
+   ],
+   "anchor": {
+    "line": 12296,
+    "words": "Quod nemini ex clericis"
+   },
+   "speaker": "The synod of Timothy II",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Clergy and faithful must not accuse those in church orders before outside judges, or reveal church secrets to people of another confession; disputes go to the common assembly.",
+   "limit": "A prohibition with penalties. It speaks of outside rulers and other confessions only in general terms."
+  },
+  {
+   "id": "p6",
+   "label": "Keeping Sunday, feasts and fasts",
+   "ref": "Canons of the synod of Timothy, 12",
+   "lines": [
+    12348,
+    12401
+   ],
+   "anchor": {
+    "line": 12372,
+    "words": "ceat solvere ieiunium salutare"
+   },
+   "speaker": "The synod of Timothy II",
+   "questions": [
+    "C7.S6",
+    "C7.S5",
+    "C7.S4"
+   ],
+   "establishes": "Sunday means prayer and rest from worldly business; scripture is read and preached; the Lenten, Wednesday and Friday fasts hold, with no wine in Lent.",
+   "limit": "Church rules, not a report of practice. The edition notes a torn leaf in the old manuscript within this canon."
+  },
+  {
+   "id": "p7",
+   "label": "Revoking authority given to unworthy church visitors",
+   "ref": "Canons of the synod of Timothy, 13, and closing blessing",
+   "lines": [
+    12402,
+    12508
+   ],
+   "anchor": {
+    "line": 12405,
+    "words": "De libris visitationis"
+   },
+   "speaker": "The synod of Timothy II; then a blessing a copyist attributes to the catholicos",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "The synod says unworthy holders of visitation letters corrupted churches; it sends patriarchal visitors to examine them, remove the unworthy and confirm the worthy.",
+   "limit": "The reforming synod's own account of abuses under Patriarch Yaballaha and earlier. It gives only the synod's side."
+  },
+  {
+   "id": "p8",
+   "label": "Five patriarchates, Rome first, and Seleucia's claim",
+   "ref": "Tractate IX, chapter 1",
+   "lines": [
+    17509,
+    17707
+   ],
+   "anchor": {
+    "line": 17558,
+    "words": "ipsaque est sedes prima"
+   },
+   "speaker": "Ebedjesu as compiler, then canons ascribed to Nicaea",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "It lists Babylon first among five cities, yet ranks Rome, for Peter and Paul, as first see, and claims patriarchal power for Seleucia-Ctesiphon, ranked fifth.",
+   "limit": "One Church of the East compiler's account. The preface disputes Seleucia's rank and its claim to a patriarchate from apostolic times, and links the 'Nicene' canons to Arabic ones.",
+   "read_with": "Tractate IX, chapter 5 (lines 18152-18707), where a canon ascribed to the ecumenical synod gives Rome's patriarch power over all patriarchs, while letters ascribed to western fathers leave the eastern patriarch to Christ's judgment."
+  }
+ ]
+}

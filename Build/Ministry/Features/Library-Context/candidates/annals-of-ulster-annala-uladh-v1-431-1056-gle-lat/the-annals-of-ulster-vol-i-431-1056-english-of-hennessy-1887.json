@@ -1,0 +1,423 @@
+{
+ "schema_version": 1,
+ "work_key": "annals-of-ulster-annala-uladh-v1-431-1056-gle-lat/the-annals-of-ulster-vol-i-431-1056-english-of-hennessy-1887",
+ "file": "annals-of-ulster_annala-uladh-v1-431-1056-gle-lat-eng_hennessy1887.txt",
+ "title": "The Annals of Ulster, volume 1 (431 to 1056), in Hennessy's English",
+ "row_ids": [
+  "annals-of-ulster_annala-uladh-v1-431-1056-gle-lat-eng_hennessy1887--the-annals-of-ulster-vol-i-431-1056-english-of-hennessy-1887"
+ ],
+ "work_lines": [
+  23,
+  45587
+ ],
+ "in_brief": "An Irish year-by-year chronicle of kings, clergy, battles, plagues and raids, from 431 to 1056, in Hennessy's 1887 English. It cites other books and carries later additions, so an entry's year is not when it was written. Only the English is readable here.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A year-by-year chronicle of Irish affairs. Short entries under each new year record deaths of kings and clergy, battles, plagues, raids and other events.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32,
+     "words": "A   CHEONICLE   OF  lEISH  AFFAIES"
+    },
+    {
+     "line": 9537,
+     "words": "A  great  mortality."
+    },
+    {
+     "line": 914,
+     "words": "Ard-Macha  was  founded."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is volume I, covering 431 to 1056, edited with a translation and notes by William M. Hennessy and printed in Dublin in 1887.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35,
+     "words": "EDITED,  WITH  A  TRANSLATION  AND  NOTES,"
+    },
+    {
+     "line": 39,
+     "words": "WILLIAM  M.  HENNESSY"
+    },
+    {
+     "line": 44,
+     "words": "A.D.  431—1056."
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1887 (title page)"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "Hennessy put off his introduction, including the questions of compilers, sources and manuscripts, to the last volume. This volume does not carry it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 84,
+     "words": "the  questions  so  often  discussed  regarding  the  compilers"
+    },
+    {
+     "line": 99,
+     "words": "The  Introduction  must  therefore  appear  in"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The annals stand in Irish and Latin with a facing English translation. In this scan the Irish and Latin are unreadable, so only the English and notes can be used.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the Irish and Latin of the annals (in Gaelic type) are unreadable"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Hennessy's notes compare manuscript copies he calls A and B, and call A the older and better. Some entries or clauses stand in only one of them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1927,
+     "words": "not  found  in  either  the  older  and"
+    },
+    {
+     "line": 1928,
+     "words": "better  copy  (A.)"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Hennessy says the other time reckonings at the start or end of each year, apart from the year of the Lord, were added later in paler ink.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 299,
+     "words": "observed  here,  once"
+    },
+    {
+     "line": 304,
+     "words": "prima  manu,  but  added  subsequently"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The entries sometimes name other writers or books as their authority, among them Bede, Marcellinus, Isidore, a Book of Cuana and a Book of Dubhdaleithe.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 366,
+     "words": "So  Beda,  and  Marcellinus,  and  Isidorus"
+    },
+    {
+     "line": 1961,
+     "words": "So  I  find  in  the  Book  of  Cuana."
+    },
+    {
+     "line": 41551,
+     "words": "narrated  in  the  Book  of  Dubhdaleithe"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "authorship",
+   "statement": "The annals are best read as a compilation built up by more than one hand, not the work of a single author writing at one time.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 84,
+     "words": "the  questions  so  often  discussed  regarding  the  compilers"
+    },
+    {
+     "line": 304,
+     "words": "prima  manu,  but  added  subsequently"
+    },
+    {
+     "line": 1961,
+     "words": "So  I  find  in  the  Book  of  Cuana."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "Hennessy says the chronicle is ante-dated by one year in some stretches. Many year headings give a second year, marked alias, beside the first.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25932,
+     "words": "the  chronology  of  which  is  ante-dated"
+    },
+    {
+     "line": 28633,
+     "words": "this  Chronicle  is  antedated  by"
+    },
+    {
+     "line": 39013,
+     "words": "A.D.  1004  (alias  1005)."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Patrick's death appears more than once: some record it under 461, an entry under 491 reports what the Scoti say, and an entry under 492 also records it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1649,
+     "words": "Here  some  record  the  repose  of  Patrick."
+    },
+    {
+     "line": 2633,
+     "words": "Scoti  say  that  Patrick,  the  Archbishop,  died  this  year."
+    },
+    {
+     "line": 2639,
+     "words": "rested  on  the  16th  of  the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The entries write from within Irish church life. They speak of Patrick's work \"in our Province\" and give the deaths of abbots and bishops beside those of kings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 911,
+     "words": "doctrine  of  Christ,  in  our"
+    },
+    {
+     "line": 9546,
+     "words": "and  bishops"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The year an event stands under is not proof that the entry was written then. The book cites earlier works and carries later additions.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 304,
+     "words": "prima  manu,  but  added  subsequently"
+    },
+    {
+     "line": 366,
+     "words": "So  Beda,  and  Marcellinus,  and  Isidorus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Page by page, the English entries are mixed with the Irish text, Hennessy's footnotes and his bracketed alternatives. Check which voice a line belongs to before quoting it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 377,
+     "words": "[or,  in  Ireland]"
+    },
+    {
+     "line": 380,
+     "words": "enly  entry ;  the  chronological  order"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "title page and prefatory note, lines 23-105; opening entries and notes, lines 195-520"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "title page and prefatory note, lines 23-105; opening entries and notes, lines 195-520"
+  },
+  {
+   "field": "place",
+   "looked_in": "title page and prefatory note, lines 23-105; opening entries and notes, lines 195-520"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Palladius and Patrick come to Ireland",
+   "ref": "A.D. 431-432",
+   "lines": [
+    207,
+    377
+   ],
+   "anchor": {
+    "line": 207,
+    "words": "In  the  year  431  from  the"
+   },
+   "speaker": "The annalist (Hennessy's English), with Hennessy's footnotes",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "The annals open with Palladius sent by Celestine as first bishop to the Scots in 431, and put Patrick's arrival under 432, citing Bede and others.",
+   "limit": "A later chronicle's account, not a witness of the 430s. The Irish page and long footnotes lie between the two entries; one bracketed note gives other reckonings."
+  },
+  {
+   "id": "p2",
+   "label": "Patrick approved; Armagh founded",
+   "ref": "A.D. 441-444",
+   "lines": [
+    904,
+    916
+   ],
+   "anchor": {
+    "line": 914,
+    "words": "Ard-Macha  was  founded."
+   },
+   "speaker": "The annalist (Hennessy's English), with Hennessy's footnotes",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "The annals record that Patrick was approved in the Catholic faith (441), was flourishing in faith \"in our Province\" (443), and that Armagh was founded (444).",
+   "limit": "Brief notices in a later compilation. The 441 line does not say who gave the approval, and nothing here shows when the entry was written."
+  },
+  {
+   "id": "p3",
+   "label": "The great mortality",
+   "ref": "A.D. 664",
+   "lines": [
+    9537,
+    9549
+   ],
+   "anchor": {
+    "line": 9537,
+    "words": "A  great  mortality."
+   },
+   "speaker": "The annalist (Hennessy's English), with Hennessy's footnotes",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "A great mortality under 664 took named people including a king of Munster and abbots, with bishops and others past counting; a bracketed note names it the Buidhe chonaill.",
+   "limit": "A list of notable dead. It gives no figures and nothing on how ordinary people coped."
+  },
+  {
+   "id": "p4",
+   "label": "Adomnan's Law of the Innocents",
+   "ref": "A.D. 696",
+   "lines": [
+    11497,
+    11640
+   ],
+   "anchor": {
+    "line": 11634,
+    "words": "Law  of  the  Innocents"
+   },
+   "speaker": "The annalist (Hennessy's English), with Hennessy's footnotes",
+   "questions": [],
+   "establishes": "Under 696, Adamnan goes to Ireland and gives the \"Law of the Innocents\" to the people.",
+   "limit": "The entry names the law but not its terms. Hennessy's footnote says the \"Frag. of Annals\" has it against killing children or women. The sentence runs across a page break."
+  },
+  {
+   "id": "p5",
+   "label": "Easter changed at Iona",
+   "ref": "A.D. 715",
+   "lines": [
+    13273,
+    13279
+   ],
+   "anchor": {
+    "line": 13274,
+    "words": "Easter  is  changed"
+   },
+   "speaker": "The annalist (Hennessy's English), with Hennessy's footnotes",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Under 715 the annals record that Easter was changed in the monastery of Iona, and a new abbot took Columba's chair.",
+   "limit": "One line. It does not say which reckoning was adopted, who urged it or how the community received it."
+  },
+  {
+   "id": "p6",
+   "label": "Two monastic communities at battle",
+   "ref": "A.D. 763",
+   "lines": [
+    18116,
+    18125
+   ],
+   "anchor": {
+    "line": 18120,
+    "words": "The  battle  of  Argaman"
+   },
+   "speaker": "The annalist (Hennessy's English), with Hennessy's footnotes",
+   "questions": [],
+   "establishes": "Under 763 the 'families' of Clonmacnoise and Durrow fight; Bresal son of Murchad wins with Clonmacnoise, and two hundred of Durrow's family fall.",
+   "limit": "A bare notice with no cause given. The translator puts 'family' in quotation marks, and these lines do not explain who belonged to it."
+  },
+  {
+   "id": "p7",
+   "label": "First plundering of Armagh by the Gentiles",
+   "ref": "A.D. 831",
+   "lines": [
+    25895,
+    25908
+   ],
+   "anchor": {
+    "line": 25895,
+    "words": "The  first  plundering  of  Ard-"
+   },
+   "speaker": "The annalist (Hennessy's English), with Hennessy's footnotes",
+   "questions": [],
+   "establishes": "Under 831 Gentiles plunder Armagh three times in a month and raid other churches, taking captives and carrying off the shrine of Adamnan.",
+   "limit": "A raid list from the church side. Hennessy says the chronology runs a year early at about this period."
+  },
+  {
+   "id": "p8",
+   "label": "Armagh burned and a new successor of Patrick",
+   "ref": "A.D. 1020",
+   "lines": [
+    41400,
+    41540
+   ],
+   "anchor": {
+    "line": 41534,
+    "words": "son  of  Eochaidh,  comarb  of"
+   },
+   "speaker": "The annalist (Hennessy's English), with Hennessy's footnotes",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Under 1020 Armagh's church buildings burn, Maelmuire, successor of Patrick, dies, and Arahalgaidh takes the succession by the will of laity and clergy.",
+   "limit": "One succession at Armagh in 1020, in a few words. It does not describe how the laity and clergy expressed their will. A page break and notes interrupt the entry."
+  }
+ ]
+}

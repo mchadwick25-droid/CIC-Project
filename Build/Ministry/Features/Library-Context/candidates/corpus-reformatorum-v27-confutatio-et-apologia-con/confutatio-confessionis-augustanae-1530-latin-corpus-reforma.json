@@ -130,7 +130,7 @@
   {
    "id": "c8",
    "field": "genre",
-   "statement": "It is an article-by-article reply, accepting, qualifying or rejecting each point, then a second part on the reforms claimed as abuses, and an epilogue.",
+   "statement": "It is an article-by-article reply, accepting, qualifying or rejecting each point, then a second part on the church practices the Lutherans counted as abuses, and an epilogue.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -220,6 +220,57 @@
      "words": "De tertia formula Koellnerns et Franckius inteir se dissentiunt"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Bindseil says the Dessau copyist made many mistakes and omissions, yet its text stands closest to the German read aloud. Other editions carry later additions, as in the article on priests' marriage.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2057,
+     "words": "Codex Dessaviensis , quamquam scribae"
+    },
+    {
+     "line": 2059,
+     "words": "quoniam ad lectionem formulae germanicae"
+    },
+    {
+     "line": 2064,
+     "words": "Insunt adeo Editionibus Fabricii"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Bindseil reports that the Emperor would give the Lutheran princes a copy only if they wrote no more on the matter and printed none of it. They refused those terms.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2124,
+     "words": "sed his conditionibus, ne posthaec rem pluribns scriptis"
+    },
+    {
+     "line": 2167,
+     "words": "hae coodHione ezemplum recusarunt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The number of theologians who drew it up is reported differently. Bindseil collects counts from 20 to 26, and the printed lists of names vary too.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 737,
+     "words": "Namerus eorum \\arie refertar, aUi dlcunt"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -230,7 +281,7 @@
    "ref": "Prologue",
    "lines": [
     3651,
-    3887
+    3886
    ],
    "anchor": {
     "line": 3666,
@@ -241,7 +292,7 @@
     "C6.S7"
    ],
    "establishes": "The Emperor is presented as receiving the Confession, having learned men examine it, sharing their response with the estates and ordering it read to end division.",
-   "limit": "This is how the answering side framed its own procedure. The footnotes print a different, shorter prologue from another draft; do not mix them."
+   "limit": "This is how the answering side framed its own procedure. The bracketed block prints a different, shorter prologue from two other drafts; do not mix them."
   },
   {
    "id": "p2",
@@ -268,7 +319,7 @@
    "ref": "Article IV",
    "lines": [
     4573,
-    4700
+    4788
    ],
    "anchor": {
     "line": 4573,
@@ -278,8 +329,8 @@
    "questions": [
     "C4.S1"
    ],
-   "establishes": "Condemns the Pelagian claim to earn eternal life without grace, yet holds that works done with grace's help are meritorious, citing scripture.",
-   "limit": "It states the Catholic side's position in 1530. The argument goes on past these lines, and the footnotes carry other drafts' wording."
+   "establishes": "Condemns the Pelagian claim to earn eternal life without grace, yet holds that works done with grace's help are meritorious, citing scripture. Of themselves works have no merit; God's grace makes them worthy.",
+   "limit": "It states the Catholic side's position in 1530. The bracketed block that follows is an earlier draft, and the footnotes carry other drafts' wording."
   },
   {
    "id": "p4",
@@ -287,7 +338,7 @@
    "ref": "Article VII",
    "lines": [
     5436,
-    5560
+    5617
    ],
    "anchor": {
     "line": 5438,
@@ -336,7 +387,7 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "Defends giving lay people the bread alone as church custom, arguing from Acts, Emmaus, church writers and councils, and that Christ is whole under each kind.",
+   "establishes": "Defends giving lay people the bread alone, arguing from Acts, Emmaus, church writers and councils, and that Christ is whole under each kind. It grants that many churches once gave lay people both.",
    "limit": "Its historical arguments are its own claims in 1530, not tested history."
   },
   {
@@ -364,13 +415,13 @@
    "ref": "Epilogue",
    "lines": [
     12717,
-    12820
+    12816
    ],
    "anchor": {
     "line": 12808,
     "words": "non esset futurus huio chnstianae ac"
    },
-   "speaker": "The answer, in the Emperor's voice",
+   "speaker": "The Catholic answer, speaking of the Emperor and on his behalf",
    "questions": [
     "C6.S7",
     "C9.S5"

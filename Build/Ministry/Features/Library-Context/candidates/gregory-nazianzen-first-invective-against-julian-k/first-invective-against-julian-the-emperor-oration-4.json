@@ -1,0 +1,505 @@
+{
+ "schema_version": 1,
+ "work_key": "gregory-nazianzen-first-invective-against-julian-k/first-invective-against-julian-the-emperor-oration-4",
+ "file": "gregory-nazianzen_first-invective-against-julian_king1888.txt",
+ "title": "Gregory Nazianzen's First Invective against the Emperor Julian (Oration 4)",
+ "row_ids": [
+  "gregory-nazianzen_first-invective-against-julian_king1888--first-invective-against-julian-the-emperor-oration-4"
+ ],
+ "work_lines": [
+  13,
+  269
+ ],
+ "in_brief": "Gregory Nazianzen's attack on the emperor Julian, in C. W. King's 1888 English. It gives thanks after Julian's fall, answers what Gregory calls Julian's barring of Christians from words, and recounts pressure and violence against Christians. It is one Christian's partisan account, partly from reports, and King's notes argue against it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "King's volume gives this as Gregory Nazianzen's first invective against the emperor Julian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13,
+     "words": "GREGORY NAZIANZEN'S FIRST INVECTIVE AGAINST JULIAN THE EMPEROR"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The speech comes after Julian's death: it rejoices at the overthrow of impiety, speaks of getting rid of him, and attacks those making him a \"new god\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19,
+     "words": "as much at the overthrow of impiety and the restoration"
+    },
+    {
+     "line": 239,
+     "words": "got rid of him and his too soon"
+    },
+    {
+     "line": 203,
+     "words": "are making up for us this \"new god,\""
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The prolegomena to the held Nicene and Post-Nicene Fathers volume says both invectives were delivered at Nazianzus after the emperor's death.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 23312,
+     "words": "These were delivered at Nazianzus after the death of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Gregory offers thanks after the overthrow of impiety and the restoration of Christian affairs. He also answers Julian's barring of Christians from words, which, he says, have now recovered their liberty.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19,
+     "words": "the overthrow of impiety and the restoration of the affairs of the Christians"
+    },
+    {
+     "line": 23,
+     "words": "he debarred us from the use of words"
+    },
+    {
+     "line": 25,
+     "words": "which have now recovered their liberty"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Gregory says Julian deprived Christians of words. Julian's rescript, in Wright's translation, sends teachers who think the old authors wrong about gods to Matthew and Luke, but excludes no pupil. Wright calls it incomplete.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "julian_letters-1-73_wright1923.txt",
+     "line": 556,
+     "words": "either not to teach what they do not think admirable"
+    },
+    {
+     "file": "julian_letters-1-73_wright1923.txt",
+     "line": 556,
+     "words": "betake themselves to the churches of the Galilaeans to expound Matthew and Luke"
+    },
+    {
+     "line": 217,
+     "words": "to deprive the Christians of words?"
+    },
+    {
+     "file": "julian_letters-1-73_wright1923.txt",
+     "line": 562,
+     "words": "This version is, no doubt, incomplete"
+    },
+    {
+     "file": "julian_letters-1-73_wright1923.txt",
+     "line": 558,
+     "words": "Any youth who wishes to attend the schools is not excluded"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Gregory calls his speech a sermon of thanksgiving and, further on, something like a published bill of indictment against Julian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19,
+     "words": "a sermon of thanksgiving"
+    },
+    {
+     "line": 53,
+     "words": "a published bill of indictment against him"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The speech opens by calling all nations to hear, but also addresses \"my brethren\" and speaks of those who are \"here met together\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15,
+     "words": "HEAR me all ye nations"
+    },
+    {
+     "line": 85,
+     "words": "Perhaps I appear to you, my brethren"
+    },
+    {
+     "line": 25,
+     "words": "on account of which we are here met together"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Gregory writes as a committed Christian enemy of Julian: he calls him the Dragon and the Apostate, and reads his rise as answering Christians' pride in prosperity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15,
+     "words": "the Dragon, the Apostate, the Great Mind"
+    },
+    {
+     "line": 75,
+     "words": "the prosperity of the Christians had run, so to speak, into extravagance"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The second invective calls the preceding exposure of Julian the first portion of the task, then turns to how God repays iniquity. Near its end it says these words are sent by Basil and Gregory.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gregory-nazianzen_second-invective-against-julian_king1888.txt",
+     "line": 17,
+     "words": "the first portion of my task has now been completed"
+    },
+    {
+     "file": "gregory-nazianzen_second-invective-against-julian_king1888.txt",
+     "line": 95,
+     "words": "These words Basil and Gregory send thee"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Gregory says Julian planned schools, hostels, monasteries and relief for prisoners copied from the church. A held letter of Julian to a pagan high priest orders hostels and cites Christian support of the poor.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 237,
+     "words": "He was purposing also to build inns and hospices for pilgrims"
+    },
+    {
+     "file": "julian_letters-1-73_wright1923.txt",
+     "line": 340,
+     "words": "In every city establish frequent hostels"
+    },
+    {
+     "file": "julian_letters-1-73_wright1923.txt",
+     "line": 340,
+     "words": "the impious Galilaeans support not only their own poor but ours as well"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The speech was written in Greek, and the Greek is held in Migne's 1857 volume. King's note says its puns on the Greek word logos cannot be kept in English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 277,
+     "words": "impossible to preserve in English this string of miserable puns"
+    },
+    {
+     "file": "gregory-nazianzen_orationes-pg35-grc-lat_migne1857.txt",
+     "line": 35486,
+     "words": "Κατὰ Ἰουλιανοῦ"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is King's 1888 translation as transcribed by Roger Pearse in 2003. The file holds Oration 4 only, with footnotes renumbered at the end. It has visible errors, such as \"iovous\" and \"wonld\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Translation source: C. W. King"
+    },
+    {
+     "line": 5,
+     "words": "transcribed by Roger Pearse, 2003"
+    },
+    {
+     "line": 7,
+     "words": "this file carries ONLY Oration 4"
+    },
+    {
+     "line": 273,
+     "words": "Footnotes have been renumbered and placed at the end"
+    },
+    {
+     "line": 27,
+     "words": "grows iovous along with those"
+    },
+    {
+     "line": 67,
+     "words": "nor wonld they give the Sophist"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "King's notes argue openly against Gregory: they deny any real persecution by Julian and, on one point, say Gregory wished hearers to believe a lie. They are one translator's 1888 judgement.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 311,
+     "words": "there was no real persecution of the Christians by Julian"
+    },
+    {
+     "line": 331,
+     "words": "Gregory wishes his hearers to believe a lie"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Gregory praises the dead Constantius's piety and says he vexed the church only slightly, to unite it. King reads this as a very mild allusion to persecution of the Catholics urged by Arian advisers.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 87,
+     "words": "though he did slightly vex"
+    },
+    {
+     "line": 87,
+     "words": "he vexed us a little in order that we might be at one together"
+    },
+    {
+     "line": 319,
+     "words": "A mild, very mild allusion, to his persecution of the Catholic sect"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Several stories come at second hand. Gregory says he wavers over the sign seen in Julian's sacrifice, and gives the soldiers' banquet as something reported.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 119,
+     "words": "I myself am wavering in my judgment"
+    },
+    {
+     "line": 183,
+     "words": "It is reported that some of those thus unwittingly taken in"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Gregory asks what Christians ever inflicted on pagans like what pagans inflicted on them. King answers with laws of Constantius and Constans against sacrifice.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 211,
+     "words": "upon whom have we inflicted anything like"
+    },
+    {
+     "line": 443,
+     "words": "The penal laws of Constantius and Constans are sufficient answer"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a year for the speech: the speech itself, King's footnotes, and Migne's notes to the oration (Greek and Latin volume of 1857, lines 35340-35530), where the Latin scan is too damaged to read safely"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "how the Greek text reached us: the file header (lines 1-9), King's footnotes (lines 273-471) and the opening notes in Migne's volume (lines 35340-35600), whose Latin scan is badly damaged"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Who owns Greek words: the reply to Julian's ban",
+   "ref": "Sections 100-106",
+   "lines": [
+    215,
+    227
+   ],
+   "anchor": {
+    "line": 217,
+    "words": "to deprive the Christians of words?"
+   },
+   "speaker": "Gregory, stating Julian's position in order to answer it",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Gregory says he clings to words above all but religion and its hope. He argues that Greek speech belongs neither to pagan religion nor to its first inventors, but to all who share in it.",
+   "limit": "A polemical argument by one Christian writer; the words given to Julian are Gregory's report, not a quoted decree."
+  },
+  {
+   "id": "p2",
+   "label": "Persuasion mixed with force, to deny Christians martyrdom",
+   "ref": "Sections 57-63",
+   "lines": [
+    127,
+    139
+   ],
+   "anchor": {
+    "line": 129,
+    "words": "he begrudged the honour of martyrdom to our combatants"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Gregory describes a persecution that avoided open compulsion, left mob outbreaks unchecked, and used persuasion briefly and force more often.",
+   "limit": "Gregory's reading of Julian's motives, by a hostile writer; King's notes dispute that this was persecution."
+  },
+  {
+   "id": "p3",
+   "label": "Incense and gold: soldiers caught in a sacrifice",
+   "ref": "Sections 81-84",
+   "lines": [
+    177,
+    183
+   ],
+   "anchor": {
+    "line": 181,
+    "words": "There was placed before him gold, there was placed before him incense"
+   },
+   "speaker": "Gregory; in section 84, soldiers' words as he reports them",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Gregory tells of imperial portraits set among idols, and of soldiers taking gold after casting incense; some then protest publicly, ask to die, and are banished.",
+   "limit": "The banquet and protest are given as reported; speeches are in Gregory's rhetoric. King's notes read the ceremony as ordinary court custom."
+  },
+  {
+   "id": "p4",
+   "label": "Mob violence, and the old man Mark of Arethusa",
+   "ref": "Sections 86-91",
+   "lines": [
+    187,
+    197
+   ],
+   "anchor": {
+    "line": 191,
+    "words": "as to the affair of Marcus"
+   },
+   "speaker": "Gregory; a prefect's remark as reported in section 91",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C9.S5"
+   ],
+   "establishes": "Gregory reports attacks on Christians in several towns, and Mark tortured for refusing to pay for a temple he had pulled down when Christians held authority.",
+   "limit": "A partisan account, partly hearsay, with graphic horrors. King says the mob, not Julian, was responsible for Mark's treatment."
+  },
+  {
+   "id": "p5",
+   "label": "A planned exclusion from public life, and Julian's gospel argument",
+   "ref": "Sections 96-99",
+   "lines": [
+    207,
+    213
+   ],
+   "anchor": {
+    "line": 209,
+    "words": "neither to resist injury nor to go to law"
+   },
+   "speaker": "Gregory, voicing Julian's argument in order to answer it",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Gregory says Julian meant to bar unsacrificing Christians from courts and markets, citing their rule against resisting injury. He replies that Christians had not treated pagans so, and that some Christian rules are voluntary.",
+   "limit": "Gregory presents this as a plan God held Julian back from; his claim of Christian restraint is disputed by King's notes."
+  },
+  {
+   "id": "p6",
+   "label": "Martyrs, relics and ascetics held up against pagan heroes",
+   "ref": "Sections 69-73",
+   "lines": [
+    151,
+    163
+   ],
+   "anchor": {
+    "line": 151,
+    "words": "little relics of their passion"
+   },
+   "speaker": "Gregory, addressing the dead Julian",
+   "questions": [
+    "C13.S5",
+    "C8.S5"
+   ],
+   "establishes": "Gregory honours martyrs whose bodies and relics, he says, have power, and praises ascetics and men and women living in continence.",
+   "limit": "Festive, rhetorical praise from one preacher; it shows what he commends, not how common such lives were."
+  },
+  {
+   "id": "p7",
+   "label": "Julian's plan to copy church institutions",
+   "ref": "Sections 110-112",
+   "lines": [
+    235,
+    239
+   ],
+   "anchor": {
+    "line": 237,
+    "words": "to establish schools in every town"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Gregory lists what he says Julian meant to copy: teaching, set prayer, penance, hostels, monasteries, help for prisoners and letters of recommendation.",
+   "limit": "It is Gregory's account of plans he says were never carried out; it shows which practices he thought distinctively Christian."
+  },
+  {
+   "id": "p8",
+   "label": "Pagan moral teaching set against the Christian rule",
+   "ref": "Sections 119-123",
+   "lines": [
+    261,
+    269
+   ],
+   "anchor": {
+    "line": 267,
+    "words": "loving as one's own self"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Gregory argues the gods' stories cannot teach virtue, and sets out a Christian rule reaching to anger, oaths, desire and blessing persecutors.",
+   "limit": "An idealised contrast by an opponent of pagan religion; not a neutral report of pagan ethics or of how Christians behaved."
+  }
+ ]
+}

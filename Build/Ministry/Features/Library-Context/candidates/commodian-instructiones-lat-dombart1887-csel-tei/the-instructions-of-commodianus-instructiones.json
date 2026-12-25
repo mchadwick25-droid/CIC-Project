@@ -77,14 +77,14 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "Others date him later: Harnack (1904) about 250 to 350, Monceaux (1905) probably just after Diocletian's persecution, Brewer (1906) 458 to 466, Schanz's handbook (1922) the fifth century.",
+   "statement": "Harnack (1904) dates him 260 to about 350, probably soon after Diocletian's persecution, which Monceaux (1905) also thinks likeliest. Brewer (1906) says 458 to 466; Schanz's handbook (1922) favours the fifth century.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
     {
      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
-     "line": 24780,
-     "words": "bestimmung: bald  nach  250  und  bis  um  350  begnügen"
+     "line": 24900,
+     "words": "Zeit  260— c.  350  zuzuweisen"
     },
     {
      "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
@@ -106,7 +106,7 @@
   {
    "id": "c5",
    "field": "uncertainty",
-   "statement": "His homeland is disputed. The English edition makes him North African and Harnack finds Africa quite possible; Brewer argues for southern Gaul with origins in Gaza; Schanz's handbook also suggests Gaza.",
+   "statement": "His homeland is disputed. The English edition makes him North African; Harnack thinks Africa possible but not certain; Brewer argues for southern Gaul with origins in Gaza; Schanz's handbook also suggests Gaza.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -119,6 +119,11 @@
      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
      "line": 24591,
      "words": "Commodian  war  also,  da  an  Afrika  als  sein  Heimatland"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24903,
+     "words": "läßt  sich  nicht  sicher  ausmachen"
     },
     {
      "file": "brewer_kommodian-von-gaza-deu_1906.txt",
@@ -140,7 +145,7 @@
   {
    "id": "c6",
    "field": "uncertainty",
-   "statement": "Whether he was a bishop is disputed. The English edition says he seems to have been one; Harnack calls that very precarious to infer from a worn manuscript ending, since the poems hint at nothing.",
+   "statement": "The English edition says he seems to have been a bishop. Harnack calls that very precarious, since it rests on a faded note ending the other poem; Schanz's handbook calls him a layman.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -153,13 +158,18 @@
      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
      "line": 24529,
      "words": "daß  er  Bischof  war,  ist  sehr  prekär"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 37586,
+     "words": "Jedenfalls war"
     }
    ]
   },
   {
    "id": "c7",
    "field": "genre",
-   "statement": "Two books of short Latin poems, 41 and 39. In the poems, the first letters of the lines spell out a title or message.",
+   "statement": "Two books of short Latin poems, 41 and 39. As a rule the first letters of the lines spell out a title or message; one poem runs through the alphabet instead.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -174,16 +184,24 @@
     {
      "line": 5233,
      "words": "XXXVIIII.  NOMEN GASEI."
+    },
+    {
+     "line": 2236,
+     "words": "Adam protoplastus ut Dei praecepta uitaret"
     }
    ]
   },
   {
    "id": "c8",
    "field": "audience",
-   "statement": "Poem headings address many groups: pagans, Jews, judges, the rich, catechumens, the faithful, penitents, church women, clergy of several kinds, and the poor.",
+   "statement": "Poem headings address many groups: pagans, those living between two ways, Jews, judges, the rich, catechumens, the faithful, penitents, church women, clergy of several kinds, and the poor.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 1495,
+     "words": "INTER VTRVMQVE VIVENTIBVS"
+    },
     {
      "line": 2108,
      "words": "XXXIII.  GENTILIBVS."
@@ -209,7 +227,7 @@
   {
    "id": "c9",
    "field": "occasion",
-   "statement": "The preface gives the reason: grief that his fellow citizens go to their ruin seeking empty gods, and a wish to instruct the ignorant in the truth.",
+   "statement": "The preface gives the reason: grief that the crowd of citizens goes ignorantly to ruin seeking empty gods, and a wish to instruct the ignorant in the truth.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -220,6 +238,10 @@
     {
      "line": 320,
      "words": "Inscia quod pergit periens deos quaerere uanos"
+    },
+    {
+     "line": 321,
+     "words": "Ob ea perdoctus ignaros instruo uerum"
     }
    ]
   },
@@ -250,9 +272,9 @@
   {
    "id": "c11",
    "field": "dependency",
-   "statement": "Dombart argued that Commodian often took scripture from Cyprian's collections of testimonies and drew on Cyprian's other works; Harnack called that use evident.",
-   "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "statement": "Dombart found much use of Cyprian, above all his collected scripture testimonies, and Harnack agreed. On Lactantius they differ: Dombart puts Commodian earlier; Harnack thinks he probably used Lactantius.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "commodian_carmina-lat_dombart-csel15.txt",
@@ -263,6 +285,16 @@
      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
      "line": 24796,
      "words": "Testimonien  reichlich  benutzt  hat"
+    },
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 205,
+     "words": "At  Lactantium  aetate  non  prio"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24890,
+     "words": "den  Lactantius  benutzt  hat"
     }
    ]
   },
@@ -312,19 +344,23 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "Dombart's oldest manuscript for these poems, of the eleventh century, often has better readings but swarms with bad errors: words deformed or dropped, and some insertions.",
+   "statement": "The oldest surviving manuscript Dombart used, of the eleventh century, often reads better than earlier editions but swarms with errors. His notes mark many readings printed here as his own proposals ('scripsi').",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 492,
+     "words": "saec.  XI,  membranaceus"
+    },
     {
      "file": "commodian_carmina-lat_dombart-csel15.txt",
      "line": 517,
      "words": "ita  plurimis  et  foedissimis  scatet  mendis"
     },
     {
-     "file": "commodian_carmina-lat_dombart-csel15.txt",
-     "line": 504,
-     "words": "Insignitus  est  codex  ille"
+     "line": 3195,
+     "words": "genitalia aola donantur"
     }
    ]
   },
@@ -348,7 +384,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The poems speak harshly of Jews, calling them stubborn and disinherited and saying they will not be worthy of the heavenly kingdom. This is one side of a dispute.",
+   "statement": "The poems speak harshly of Jews, calling them stubborn and saying they will be disinherited and unworthy of the heavenly kingdom. This is one side of a dispute.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -413,7 +449,7 @@
     "C7.S5"
    ],
    "establishes": "Catechumens are told to shun great sins; the baptised that there is no second washing; penitents to pray night and day, stay near their mother, and roll in sackcloth. He counts himself among them.",
-   "limit": "One teacher's exhortation, not a church rule. The key line prints 'latus' where line 3228 and the sense point to 'lotus', washed. The wording on what baptism forgives (line 3182) is uncertain."
+   "limit": "One teacher's exhortation, not a church rule. Line 3231 prints 'latus', but the note to it gives 'lotus', washed. The wording on what baptism forgives (line 3182) is the editor's proposal."
   },
   {
    "id": "p3",
@@ -453,7 +489,7 @@
    ],
    "establishes": "He rebukes someone half Jew, half pagan, who goes to Jewish teachers and then to idols. He calls those teachers blind and says worshipping both God and shrines is wholly wrong.",
    "limit": "Hostile polemic by a Christian, not evidence of what Jews taught. Several lines are obscure. It shows that he saw people moving between these practices, not how many did.",
-   "read_with": "Book I, poem 24, lines 1537-1541, on running to the synagogue and back to the shrines."
+   "read_with": "Book I, poem 24, lines 1537-1541, on running to the synagogue and back to the shrines; Harnack took 'synagogue' there to mean church."
   },
   {
    "id": "p5",
@@ -472,7 +508,7 @@
     "C3.S8",
     "C3.S1"
    ],
-   "establishes": "He expects judging fire; a city from heaven for the risen, where victors over Antichrist marry and have children for a thousand years; and a second death for the deserving.",
+   "establishes": "He expects judging fire; a city from heaven where the risen who overcame under Antichrist marry and have children for a thousand years; then fire again, and a second death for those who earn it.",
    "limit": "One writer's expectation in verse, with obscure lines. It is a thousand-year hope held by him, not shown here as the teaching of any whole church.",
    "read_with": "Book I, poem 41, and Book II, poem 39."
   },
@@ -493,7 +529,7 @@
     "C10.S4"
    ],
    "establishes": "He tells believers not to visit a sick poor brother empty-handed, to send money if they will not go, and to have their married women take food to a poor sister.",
-   "limit": "An exhortation, showing what he urged, not what was done. The promise of fourfold repayment is his own pledge in the Lord's name."
+   "limit": "An exhortation, showing what he urged, not what was done. The fourfold repayment is his own pledge of what the Lord will give."
   },
   {
    "id": "p7",
@@ -512,7 +548,7 @@
     "C7.S4"
    ],
    "establishes": "He complains that people gossip during the reading and prayer, although the priest has called 'Lift up your hearts' and silence is due.",
-   "limit": "A scolding about some worshippers, in one writer's setting. It mentions a reader, a priest and prayer, but gives no order of service."
+   "limit": "A scolding about some worshippers, in one writer's setting. It touches on a reader, a priest and prayer in passing and is not an order of service."
   },
   {
    "id": "p8",
@@ -530,7 +566,7 @@
    "questions": [
     "C12.S5"
    ],
-   "establishes": "He allows grief in the heart for children but forbids black clothes, tearing the face and beating the breast as pagans do, pointing to the promised resurrection.",
+   "establishes": "He allows that a child's death leaves grief in the heart, but forbids black clothes and wailing, and rebukes tearing the face and beating the breast as pagan, pointing to the promised resurrection.",
    "limit": "One writer's demand, and it implies some Christians did mourn so. Line 4903, on praying for them, is uncertain: the editor brackets words in it and witnesses differ.",
    "read_with": "Book II, poem 33, on funeral display."
   }

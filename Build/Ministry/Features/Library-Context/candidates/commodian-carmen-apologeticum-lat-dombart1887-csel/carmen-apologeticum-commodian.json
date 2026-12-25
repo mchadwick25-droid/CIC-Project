@@ -197,6 +197,11 @@
     },
     {
      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24585,
+     "words": "aus  Gaza  stammte!"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
      "line": 24902,
      "words": "des  Abendlandes  der  Verf.  gehört"
     }
@@ -559,8 +564,8 @@
     "C3.S1",
     "C3.S6"
    ],
-   "establishes": "Fire falls on the world; only those marked for Christ are helped. The righteous rise to meet him, while unbelievers burn below.",
-   "limit": "One poet's picture of the end. The last page of the single manuscript is badly damaged, and many words here are editors' restorations."
+   "establishes": "Fire falls on the world; only those marked for Christ are helped. The righteous rise to meet him. Those who crucified him are raised to see his glory, then sent back down to burn.",
+   "limit": "One poet's picture. Its closing threat targets those he blames for the crucifixion, and is hostile to Jews. The single manuscript's last page is badly damaged; many words are editors' restorations."
   }
  ]
 }

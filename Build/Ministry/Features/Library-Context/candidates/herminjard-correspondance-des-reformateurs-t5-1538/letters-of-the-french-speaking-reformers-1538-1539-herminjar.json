@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "genre",
-   "statement": "The volume is a collection of letters and related papers, numbered in order, each headed with sender, recipient, place and date and the source of the text.",
+   "statement": "The volume is a collection of letters and related papers, numbered in order, usually headed with the writer, recipient, place, date and source of the text.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -57,13 +57,17 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The main sequence covers 1538 and 1539. An appendix to volumes one to five adds pieces from earlier years, the first dated 1524.",
+   "statement": "The main sequence runs from May 1538 to August 1539. An appendix to volumes one to five adds pieces from 1524 to December 1538.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 242,
-     "words": "TOME     CINQUIÈME"
+     "line": 298,
+     "words": "jours  de  mai  1538"
+    },
+    {
+     "line": 18885,
+     "words": "De  Berne,  29  août  1539"
     },
     {
      "line": 18965,
@@ -72,6 +76,10 @@
     {
      "line": 18972,
      "words": "De  Bâle,  26  mars  1524"
+    },
+    {
+     "line": 23842,
+     "words": "Jean  Calvin  à  Guillaume  Farel,  29  décembre"
     }
    ]
   },
@@ -117,6 +125,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 297,
+     "words": "CALVIN  et  FAREL  au  Syiiode  de  Zurich"
+    },
+    {
      "line": 1795,
      "words": "GUILLAUME  FAREL  à  l'Église  de  Genève"
     },
@@ -127,6 +139,10 @@
     {
      "line": 14930,
      "words": "à  Marguerite  de  Navarre"
+    },
+    {
+     "line": 12444,
+     "words": "JEAN  CALVIN  à  Guillaume  Farel"
     }
    ]
   },
@@ -154,7 +170,7 @@
   {
    "id": "c8",
    "field": "edition",
-   "statement": "This is the fifth volume, printed at Geneva, Basel and Lyon by H. Georg in 1878. Its closing pages correct some of its own notes.",
+   "statement": "This is the fifth volume, published in 1878 by H. Georg (Geneva, Basel, Lyon) and G. Fischbacher (Paris). Its closing pages correct some of its own notes.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -186,13 +202,21 @@
     {
      "line": 17058,
      "words": "Le  manuscrit  original  de  cette  lettre"
+    },
+    {
+     "line": 1798,
+     "words": "Copie  contemporaine*."
+    },
+    {
+     "line": 7064,
+     "words": "Autographe.  Biljl.  Pulil."
     }
    ]
   },
   {
    "id": "c10",
    "field": "caution",
-   "statement": "Not every piece is complete. Dentière's Epistle has passages left out, and only the opening of Sadoleto's long letter to Geneva is reproduced.",
+   "statement": "Not every piece is complete. Dentière's Epistle has passages left out, and only the opening of Sadoleto's Epistle to the Genevans is reproduced.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -209,7 +233,7 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "Some dates are the editor's reasoning. He places the Morges reconciliation signed by Calvin in March 1539; later editors of Calvin thought Calvin's signature no earlier than autumn 1541.",
+   "statement": "Some dates are the editor's reasoning. He puts Calvin's signature on the Morges reconciliation in 1539; the Brunswick editors of Calvin thought it no earlier than autumn 1541.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -243,6 +267,40 @@
      "words": "(Extraits  de  l'Épistre.)"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Herminjard sometimes corrects earlier editors' dates. Beza's text puts one letter of Calvin on 19 December 1539; Herminjard argues for 29 December 1538.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 22883,
+     "words": "Dans  le  texte  de  Bèze"
+    },
+    {
+     "line": 22889,
+     "words": "de  sorte  que  le  29  décembre  1538"
+    },
+    {
+     "line": 22893,
+     "words": "L'erreur  que  nous  avons  constatée"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "In the volume's list of contents an asterisk before the number marks letters the editor gives as previously unpublished.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23501,
+     "words": "Les  lettres  inédites  sont  distinguées  par  un  astérisque"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -262,7 +320,7 @@
    "ref": "No. 708, Zurich synod, 1538",
    "lines": [
     294,
-    497
+    493
    ],
    "anchor": {
     "line": 306,
@@ -311,7 +369,7 @@
    },
    "speaker": "John Calvin",
    "questions": [
-    "C14.S5",
+    "C6.S8",
     "C14.S1",
     "C7.S3"
    ],
@@ -334,7 +392,7 @@
    "questions": [
     "C6.S8"
    ],
-   "establishes": "The ministers who followed Farel and Calvin say many call them unfaithful and papists, ask for the charges in writing, and ask the Council to find others, staying until then.",
+   "establishes": "The ministers who replaced Farel and Calvin say many call them unfaithful and papists, ask for the charges in writing, and ask the Council to find others, staying until then.",
    "limit": "The successors' own defence, addressed to their employers. It does not test the charges."
   },
   {
@@ -362,7 +420,7 @@
    "ref": "No. 798, Calvin to the church of Geneva, June 1539",
    "lines": [
     17027,
-    17297
+    17291
    ],
    "anchor": {
     "line": 17197,
@@ -371,10 +429,10 @@
    "speaker": "John Calvin, in Beza's Latin translation",
    "questions": [
     "C6.S1",
-    "C14.S5"
+    "C6.S8"
    ],
    "establishes": "He asks them to honour ministers who teach the gospel despite faults, keeps the people's right to examine pastors, and denies that one who does not teach the Word counts as pastor.",
-   "limit": "Calvin's pastoral advice in one quarrel. The French original is lost; this is a translation."
+   "limit": "Calvin's pastoral advice in one quarrel, written from Strasbourg on others' reports. The editor says the French original no longer exists; this is a translation."
   }
  ]
 }

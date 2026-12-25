@@ -1,0 +1,423 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf209-hilary-poitiers-john-damascus/de-synodis-on-the-councils",
+ "file": "npnf209_hilary-poitiers-john-damascus.xml",
+ "title": "On the Councils, or The Faith of the Easterns (Hilary of Poitiers)",
+ "row_ids": [
+  "npnf209_hilary-poitiers-john-damascus--de-synodis-on-the-councils",
+  "npnf209_hilary-poitiers-john-damascus--de-synodis-on-the-councils-2",
+  "npnf209_hilary-poitiers-john-damascus--de-synodis-on-the-councils-3"
+ ],
+ "work_lines": [
+  7536,
+  9912
+ ],
+ "in_brief": "Hilary of Poitiers, exiled in the East, sends western bishops the creeds issued since Nicaea, with his explanations. He argues that 'one substance' and 'similar substance', rightly explained, agree. The volume's introducer finds some special pleading in it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter's greeting names Hilary, \"the servant of Christ\", as its writer, addressing his fellow-bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7745,
+     "words": "To the most dearly loved and blessed brethren our"
+    },
+    {
+     "line": 7750,
+     "words": "Narbonensis, and to the bishops of the provinces of Britain, Hilary the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "It is addressed to bishops of named provinces of Germany, Belgium, Gaul and Britain, and to the laity and clergy of Toulouse.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7746,
+     "words": "fellow-bishops of the province of Germania Prima and Germania Secunda"
+    },
+    {
+     "line": 7749,
+     "words": "and to the laity and clergy of Tolosa in the Provincia"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Late in the letter Hilary turns from the western bishops to address the holy bishops of the East directly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9498,
+     "words": "it only remains for me to"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "Hilary writes as an exile in the East. He says he is staying in the ten provinces of Asia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7899,
+     "words": "especially needful that I, who am confined in the East"
+    },
+    {
+     "line": 9199,
+     "words": "comrades, the greater part of the ten provinces of Asia"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Some Gallic bishops wrote asking what the Easterns had since said in their confessions of faith, and what Hilary thought of those decisions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7843,
+     "words": "fervour of spirit by the fact that some of you whose letters have"
+    },
+    {
+     "line": 7845,
+     "words": "should notify to you what the Easterns have since said in their"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Hilary wants the western bishops to know the Eastern bishops' confession before coming synods, so that no mistake about words turns them from Catholic belief.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7897,
+     "words": "that synods were to meet in Ancyra and Ariminum"
+    },
+    {
+     "line": 7904,
+     "words": "nevertheless know with what confession of faith the Eastern bishops had"
+    },
+    {
+     "line": 7906,
+     "words": "you, whom I hope to see as shining lights in future Councils"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The volume's introduction says Hilary sent the letter early in 359. The heading in Migne's Latin edition puts its writing about the end of 358 (the scan misprints the year).",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7563,
+     "words": "Early in 359 he dispatched to them the Liber de"
+    },
+    {
+     "file": "hilary_opera-tomus-posterior-de-synodis-contra-constantium-fragmenta-historica-lat_migne-pl10-1844.txt",
+     "line": 38496,
+     "words": "SCRIPTUS  CttCA  FINEIf  ANffl  558."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "Hilary presents a report: the creeds issued since Nicaea, with his explanations. He says he is their reporter, not their author.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7875,
+     "words": "urgent wish, and I have set down all the creeds which have been"
+    },
+    {
+     "line": 7880,
+     "words": "one can impute the fault to me: for I am only a reporter"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Watson, the volume's introducer, finds special pleading: Hilary shows only the aspect of the Eastern documents that he wishes Gallic readers to see.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1744,
+     "words": "a certain amount of special pleading; that his eyes are"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Hilary wrote in Latin. The introduction says he made his own translations of the Greek creeds, finding earlier versions half unintelligible.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "hilary_opera-tomus-posterior-de-synodis-contra-constantium-fragmenta-historica-lat_migne-pl10-1844.txt",
+     "line": 38499,
+     "words": "beatissimis  Fratribus"
+    },
+    {
+     "line": 7588,
+     "words": "The Greek confessions had already been translated into"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is an English translation by L. Pullan, complete before E. W. Watson joined the volume, which is dated 1898.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 477,
+     "words": "The treatise De Synodis was translated by the"
+    },
+    {
+     "line": 373,
+     "words": "hardly a page (except in the translation of the De"
+    },
+    {
+     "line": 492,
+     "words": "July 12, 1898."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The introduction says the letter drew criticism, and that Hilary had to defend it to Lucifer in notes called his Apology.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7727,
+     "words": "It satisfied neither the genuine Arian nor the"
+    },
+    {
+     "line": 7731,
+     "words": "stated the true faith at Ancyra, and tells his Lord and brother"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Hilary names Hosius as a composer of the Sirmium creed. The volume's note says Hosius was forced to accept it, and that Hilary does him an injustice.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7939,
+     "words": "Sirmium by Osius and Polamius"
+    },
+    {
+     "line": 7812,
+     "words": "bishop of Cordova in Spain, had been sent by Constantine to Alexandria"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Hilary argues that 'one substance' and 'similar substance' can both be said rightly: the substance is one because similar, and similar because one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9490,
+     "words": "to confess, that we do not deny that the substance of the Father and"
+    },
+    {
+     "line": 9489,
+     "words": "It is right to believe, religious to feel"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The volume's introduction says Hilary reads the Eastern creeds in a way that would have been impossible had he written after the Synod of Ariminum.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7734,
+     "words": "We must ourselves confess that Hilary puts an interpretation on the"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The volume's editor says an untrustworthy text of Hilary had to be used almost throughout, though Hilary's manuscripts are exceptionally early and good.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 461,
+     "words": "It has been an unfortunate necessity that use has had to"
+    },
+    {
+     "line": 468,
+     "words": "of Hilary are rather exceptionally early"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Hilary writes to the bishops of Gaul and Britain",
+   "ref": "chs. 1-8",
+   "lines": [
+    7745,
+    7909
+   ],
+   "anchor": {
+    "line": 7875,
+    "words": "urgent wish, and I have set down all the creeds"
+   },
+   "speaker": "Hilary",
+   "questions": [],
+   "establishes": "Hilary's greeting, his exile, the western bishops' refusal of the Sirmium creed, their request, and why he answers it.",
+   "limit": "Hilary's own account of his readers and motives, in a letter meant to encourage them."
+  },
+  {
+   "id": "p2",
+   "label": "The creed Hilary calls the Blasphemy of Sirmium",
+   "ref": "chs. 10-11",
+   "lines": [
+    7917,
+    7991
+   ],
+   "anchor": {
+    "line": 7949,
+    "words": "for the Lord Himself said, I will go unto My Father"
+   },
+   "speaker": "Hilary introduces; then the Sirmium creed he quotes",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "The Sirmium text that bans 'of one substance' and 'of like substance' and places the Son below the Father.",
+   "limit": "Quoted in order to be rejected. The words from ch. 11 are the creed's, not Hilary's."
+  },
+  {
+   "id": "p3",
+   "label": "Why so many creeds were being written",
+   "ref": "ch. 63",
+   "lines": [
+    9178,
+    9226
+   ],
+   "anchor": {
+    "line": 9179,
+    "words": "so many creeds have recently been written"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Hilary says heresy made new creeds necessary, and that the western bishops had until then had no need of written ones.",
+   "limit": "One bishop's explanation to friends, with praise of them that serves his purpose."
+  },
+  {
+   "id": "p4",
+   "label": "How 'one substance' may be rightly and wrongly meant",
+   "ref": "chs. 67-71",
+   "lines": [
+    9273,
+    9381
+   ],
+   "anchor": {
+    "line": 9324,
+    "words": "state that the substance of the Father and the Son is one"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C2.S5",
+    "C2.S3"
+   ],
+   "establishes": "Hilary lists wrong senses of 'one substance' and asks that it be said only after explaining the Son's birth and likeness.",
+   "limit": "His own theological advice, not a council's ruling."
+  },
+  {
+   "id": "p5",
+   "label": "The emperor, exile and the Eastern bishops' protest",
+   "ref": "ch. 78",
+   "lines": [
+    9504,
+    9532
+   ],
+   "anchor": {
+    "line": 9522,
+    "words": "They drove me also to wish for"
+   },
+   "speaker": "Hilary, to the Eastern bishops",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Hilary says opponents misled the emperor into imposing a creed, drove bishops into exile, and that the emperor later acknowledged his ignorance.",
+   "limit": "A participant's partisan account, careful to lay the blame on the emperor's advisers."
+  },
+  {
+   "id": "p6",
+   "label": "The creed of Nicaea and its defence",
+   "ref": "ch. 84",
+   "lines": [
+    9661,
+    9707
+   ],
+   "anchor": {
+    "line": 9669,
+    "words": "We believe in one God the Father Almighty, Maker"
+   },
+   "speaker": "Hilary, quoting the Council of Nicaea",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "Hilary quotes the Nicene creed and argues that 'of one substance' means the Son is born from the Father's substance.",
+   "limit": "The creed as Hilary gives it, in English translation, followed by his own reading of the word."
+  },
+  {
+   "id": "p7",
+   "label": "Hilary's appeal not to condemn either word",
+   "ref": "ch. 91",
+   "lines": [
+    9859,
+    9894
+   ],
+   "anchor": {
+    "line": 9882,
+    "words": "I never heard of the Nicene creed until I was going into"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "Hilary says that, though some time a bishop, he had not heard the Nicene creed until going into exile. He urges that bishops who used 'one substance' not be condemned.",
+   "limit": "Personal testimony offered to persuade Eastern bishops."
+  }
+ ]
+}

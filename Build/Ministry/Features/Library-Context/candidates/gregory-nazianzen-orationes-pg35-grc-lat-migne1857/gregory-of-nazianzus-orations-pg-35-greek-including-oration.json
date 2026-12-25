@@ -8,24 +8,28 @@
  ],
  "work_lines": [
   24420,
-  94723
+  94082
  ],
  "in_brief": "Greek speeches by Gregory of Nazianzus in Migne's 1857 volume 35: among them a defence of his flight from priestly office, funeral speeches, attacks on Julian, and a long appeal to care for the poor and sick. The scan is rough, so quotations need checking against the printed page.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The volume holds orations of Gregory of Nazianzus. In Oration 12's heading the speaker's own father entrusts him with the care of the church of Nazianzus.",
+   "statement": "The heading over the speeches gives them to Gregory the Theologian, archbishop of Constantinople. Oration 12's heading says his own father entrusted him with the care of the church of Nazianzus.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 21554,
-     "words": "ΕΙΣ ΓΡΗΓΟΡΙΟΝ ΤΟΝ ΝΑΖΙΑΝΖΗΝΟΝ"
+     "line": 24384,
+     "words": "ΓΡΗΓΟΡΙΟΥ ΤΟΥ ΘΕΟΛΟΓΟΥ͂"
     },
     {
-     "line": 62046,
-     "words": "Α΄. Τὸ στόμα μου ἤνοιξα"
+     "line": 62022,
+     "words": "Εἰς τὸν πατέρα (28) ἑαυτοῦ, ἡνίκ᾽ ἐπέτρεψεν"
+    },
+    {
+     "line": 62043,
+     "words": "αὐτὸν φρογτίζειν τῆς Ναζιαγζοὺῦ"
     }
    ]
   },
@@ -39,6 +43,10 @@
     {
      "line": 24422,
      "words": "Εἰς τὸ ἅγιον Πάσχα"
+    },
+    {
+     "line": 25105,
+     "words": "Τοῦ αὐτοῦ ἀπο.ϊογητιχὸς τῆς εἰς τὸν Πόντον"
     },
     {
      "line": 35486,
@@ -64,6 +72,10 @@
     {
      "line": 6,
      "words": "the parallel Latin translation column is garbled into Greek-looking glyphs"
+    },
+    {
+     "line": 24424,
+     "words": "᾿Αναστάσεως ἡμέρα, χαὶ ἡ ἀρχὴ δεξιὰ"
     }
    ]
   },
@@ -117,7 +129,7 @@
    "field": "date",
    "statement": "The Nicene and Post-Nicene Fathers editors say Gregory was ordained priest at Christmas 361, fled, returned before Easter 362, and gave Oration 1 that Easter.",
    "basis": "other_source",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
@@ -203,14 +215,19 @@
   {
    "id": "c11",
    "field": "audience",
-   "statement": "Not every piece was necessarily spoken as it stands. The editors report general agreement that Oration 2, the long defence of his flight, was not meant for oral delivery.",
+   "statement": "Not every piece was necessarily spoken as it stands. The editors say Oration 2 is generally thought not meant for delivery, and Oration 16 may be a later polishing of notes.",
    "basis": "other_source",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
      "line": 23582,
      "words": "It is generally agreed"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 27560,
+     "words": "suggests, may be due to a later polishing of notes"
     }
    ]
   },
@@ -219,7 +236,7 @@
    "field": "occasion",
    "statement": "The editors say Oration 2 answers friends at Nazianzus who had criticised Gregory for fleeing to Pontus after his father ordained him against his will.",
    "basis": "other_source",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
@@ -230,6 +247,10 @@
      "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
      "line": 23590,
      "words": "had proceeded, with the loudly expressed approval"
+    },
+    {
+     "line": 25105,
+     "words": "Τοῦ αὐτοῦ ἀπο.ϊογητιχὸς τῆς εἰς τὸν Πόντον"
     }
    ]
   },
@@ -279,7 +300,7 @@
   {
    "id": "c16",
    "field": "relationship",
-   "statement": "Held English versions include Orations 1, 2, 3, 7, 8, 12, 16, 18 and 21 in Nicene and Post-Nicene Fathers, and Oration 4 in King's translation.",
+   "statement": "Held English versions include Orations 1, 2, 3, 7, 8, 12, 16, 18 and 21 in Nicene and Post-Nicene Fathers, and the two attacks on Julian, Orations 4 and 5, in King's translation.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -297,6 +318,11 @@
      "file": "gregory-nazianzen_first-invective-against-julian_king1888.txt",
      "line": 1,
      "words": "First Invective Against Julian"
+    },
+    {
+     "file": "gregory-nazianzen_second-invective-against-julian_king1888.txt",
+     "line": 1,
+     "words": "Second Invective Against Julian"
     }
    ]
   }
@@ -328,7 +354,7 @@
    "questions": [
     "C6.S8"
    ],
-   "establishes": "He says he was ashamed of men no better than others who push toward the holy table, treating the office as a living rather than a ministry owing account.",
+   "establishes": "He says he was ashamed of men no better than others who push toward the holy table, treating the office as a living, and as unchecked rule rather than a ministry owing account.",
    "limit": "One priest's indictment, offered to explain his own flight. It shows his complaint, not how many clergy behaved so.",
    "read_with": "Nicene and Post-Nicene Fathers, Oration 2, section 8"
   },
@@ -350,17 +376,17 @@
     "C13.S3",
     "C2.S6"
    ],
-   "establishes": "Gravely ill, she prayed at the altar, anointed herself with what she had kept of the antitypes of Christ's body and blood mixed with tears, and was healed.",
-   "limit": "A brother's account in praise of his sister, which he says was not told while she lived. It shows one household's practice and belief.",
+   "establishes": "Gravely ill, she prayed at the altar and anointed herself with her tears, mixed with whatever her hand had kept of the antitypes of Christ's body or blood. She felt healed at once.",
+   "limit": "A brother's account in praise of his sister, which he says he kept silent about while she lived. It shows one woman's act and how he understood it, not a general custom.",
    "read_with": "Nicene and Post-Nicene Fathers, Oration 8, section 18"
   },
   {
    "id": "p3",
    "label": "Speaking openly that the Spirit is God",
-   "ref": "Oration 12, end of §5 and §6",
+   "ref": "Oration 12, §6",
    "lines": [
-    62479,
-    62515
+    62496,
+    62516
    ],
    "anchor": {
     "line": 62506,
@@ -368,7 +394,6 @@
    },
    "speaker": "Gregory, taking up duties beside his father",
    "questions": [
-    "C2.S3",
     "C2.S4"
    ],
    "establishes": "He names the Holy Spirit as God and asks how long the lamp will stay hidden, urging that the full divinity now be declared openly to all churches.",
@@ -412,7 +437,7 @@
     "C14.S1"
    ],
    "establishes": "He rejects using God's decree to excuse neglect. It is not clear that suffering is punishment or prosperity reward; he hesitates to judge so in this life.",
-   "limit": "The harsh words about God willing their misery are his opponents', quoted to be refuted. He allows that punishment here is sometimes useful."
+   "limit": "The harsh words about God willing their misery are those of the people he answers. He allows that hardship here sometimes serves to check wickedness."
   },
   {
    "id": "p6",
@@ -433,7 +458,7 @@
     "C10.S4"
    ],
    "establishes": "He sets God's equal gifts against human hoarding, says poverty, wealth, freedom and slavery entered later with wickedness, and asks hearers to honour the first equality.",
-   "limit": "A moral argument for generosity. These lines ask for help to those in need; they do not by themselves set out a programme to end slavery."
+   "limit": "A moral argument for generosity, resting on his reading of the beginning. What he asks of hearers in these lines is help to those in need."
   },
   {
    "id": "p7",
@@ -441,7 +466,7 @@
    "ref": "Oration 14, §39-40",
    "lines": [
     67319,
-    67569
+    67465
    ],
    "anchor": {
     "line": 67383,
@@ -458,9 +483,9 @@
   {
    "id": "p8",
    "label": "Answering Julian's claim on Greek words and learning",
-   "ref": "Oration 4, §5-6",
+   "ref": "Oration 4, §4-6",
    "lines": [
-    35768,
+    35662,
     35969
    ],
    "anchor": {
@@ -469,8 +494,7 @@
    },
    "speaker": "Gregory, attacking the dead emperor",
    "questions": [
-    "C11.S3",
-    "C9.S1"
+    "C11.S3"
    ],
    "establishes": "He says Julian wrongly tied Greek speech to pagan worship and so shut Christians out of letters, fearing their refutations; words belong to all who reason.",
    "limit": "A hostile speaker's report of the emperor's measure and motives. It does not give the wording of any law.",

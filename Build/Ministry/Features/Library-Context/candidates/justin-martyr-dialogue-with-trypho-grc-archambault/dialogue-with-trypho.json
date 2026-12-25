@@ -1,0 +1,475 @@
+{
+ "schema_version": 1,
+ "work_key": "justin-martyr-dialogue-with-trypho-grc-archambault/dialogue-with-trypho",
+ "file": "justin-martyr_dialogue-with-trypho-grc_archambault1909.txt",
+ "title": "Justin Martyr, Dialogue with Trypho (Greek)",
+ "row_ids": [
+  "justin-martyr_dialogue-with-trypho-grc_archambault1909--dialogue-with-trypho"
+ ],
+ "work_lines": [
+  69,
+  6610
+ ],
+ "in_brief": "Justin narrates a long debate with Trypho, a Jew, and his companions, over the Law of Moses, who Christ is and who God's people are. It argues sharply against Jews and gives only Justin's account. This is the Greek text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Ante-Nicene translators count the Dialogue among Justin's unquestionably genuine works. They report that some critics objected, but that the objections were then regarded as weightless.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 13894,
+     "words": "The first class embraces those which are"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 13896,
+     "words": "Some critics have urged objections against Justin"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The speaker who narrates the work calls the Samaritans his own people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5691,
+     "words": "τοῦ γένους τοῦ ἐμοῦ, λέγω δὲ τῶν Σαμαρέων"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The narrator refers to his earlier written address to Caesar. A later editor of Eusebius therefore dates the Dialogue after the Apology, under Antoninus Pius, exact year uncertain.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5692,
+     "words": "ἐγγράφως Καίσαρι προσομιλῶν"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24303,
+     "words": "is uncertain, but it was written after the"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24304,
+     "words": "refers in chap. 120), and during the reign of Antoninus Pius"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "In the story, Trypho says he fled the recent war. The Ante-Nicene translation's note takes this to be the war raised by Bar Cochba.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88,
+     "words": "φυγὼν τὸν νῦν γενόμενον πόλεμον"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 17349,
+     "words": "The war instigated by Bar"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "Eusebius says the discussion was held in Ephesus. In the work, Trypho says he now spends most of his time in Greece and Corinth.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24311,
+     "words": "in the city of Ephesus with Trypho"
+    },
+    {
+     "line": 88,
+     "words": "ἐν τῇ Ἑλλάδι καὶ τῇ Κορίνθῳ τὰ"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "At the close of his account the narrator addresses a \"dearest Marcus Pompeius\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6581,
+     "words": "Ταῦτα εἰπών, ὦ φίλτατε Μάρκε Πομπήϊε, ἐπαυσάμην."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Justin tells his hearers that he will write up, as well as he can, all the talks they have had, including what he admits to them in person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3920,
+     "words": "τῶν γεγενημένων ἡμῖν λόγων ἁπάντων"
+    },
+    {
+     "line": 3921,
+     "words": "δύναμίς μου, σύνταξιν ποιήσομαι"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a narrated debate: Justin reports his exchanges with Trypho and Trypho's companions, and the talk carries into a second day with newcomers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72,
+     "words": "Περιπατοῦντί μοι ἕωθεν"
+    },
+    {
+     "line": 5762,
+     "words": "ἀνέκραγόν τινες τῶν τῇ δευτέρᾳ ἀφιγμένων"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "One side tells the whole exchange. The Christian speaker narrates in the first person and reports Trypho's words, objections and reactions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 87,
+     "words": "Τρύφων, φησί, καλοῦμαι"
+    },
+    {
+     "line": 443,
+     "words": "οἱ μετὰ τοῦ Τρύφωνος ἀνεγέλασαν"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The work argues sharply against Jews, charging that they curse Christ's believers in their synagogues and sent chosen men abroad to denounce Christians as a godless sect.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 804,
+     "words": "καταρώμενοι ἐν ταῖς συναγωγαῖς ὑμῶν τοὺς πιστεύοντας"
+    },
+    {
+     "line": 826,
+     "words": "λέγοντας αἵρεσιν ἄθεον Χριστιανῶν πεφηνέναι"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Justin argues from scripture. He trusts the Seventy elders' Greek translation over Jewish teachers' explanations, and says he will argue from texts his hearers still accept.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3500,
+     "words": "Ἀλλ᾿ οὐχὶ τοῖς διδασκάλοις ὑμῶν πείθομαι"
+    },
+    {
+     "line": 3509,
+     "words": "ἀλλ᾿ ἐπὶ τὰς ἐκ τῶν ὁμολογουμένων ἔτι παρ᾿ ὑμῖν"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Justin says Jewish leaders removed words from scripture, such as \"from the wood\" in a psalm. One editor says a Christian added them; another note calls that unproved.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3561,
+     "words": "ἀφείλοντο ταύτας· ἀπὸ τοῦ ξύλου"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 21700,
+     "words": "by some Christian."
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 21700,
+     "words": "A statement not"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "In chapter 74 the Greek breaks off with marks of omission. A note in the English edition says something is wanting, and that critics disagree about further losses before chapter 75.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3630,
+     "words": "κατηξιωμένον ὑπ᾿αὐτοῦ, ὡς καὶ διὰ. . ."
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 21777,
+     "words": "Something is here wanting"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 21778,
+     "words": "As to omissions between this"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "This text is Greek. Within it Justin disputes Greek wording, defending \"virgin\" against his hearers' \"young woman\" in Isaiah 7:14.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3514,
+     "words": "παρθένος ἐν γαστρὶ λήψεται"
+    },
+    {
+     "line": 3514,
+     "words": "Ἰδοὺ ἡ νεᾶνις"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The held file gives the Greek of chapters 1 to 142 from Archambault's 1909 Paris edition, without its French translation or apparatus. Its header notes some stray Latin letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "apparatus, where present, is not included"
+    },
+    {
+     "line": 9,
+     "words": "about 1 percent of Greek tokens carry a stray Latin letter"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Eusebius lists among Justin's works a dialogue against the Jews, held with Trypho, and quotes its charge about men sent out from Jerusalem.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24300,
+     "words": "6. He composed also a dialogue"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24322,
+     "words": "sent them out from Jerusalem through all the land"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "library header, lines 1-11, and TEI header, lines 15-64, for the manuscripts behind the text"
+  },
+  {
+   "field": "audience",
+   "looked_in": "chapters 1-2, 80, 141 and 142, for who Marcus Pompeius was"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "From the philosophers to the prophets",
+   "ref": "Chapters 2 to 8",
+   "lines": [
+    121,
+    440
+   ],
+   "anchor": {
+    "line": 429,
+    "words": "πῦρ ἐν τῇ ψυχῇ ἀνήφθη"
+   },
+   "speaker": "Justin telling his own past, including an old man's questions and answers",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Justin tries Stoic, Peripatetic, Pythagorean and Platonist teachers; an old man then questions Plato's view of the soul and points him to the prophets and Christ.",
+   "limit": "A conversion story told by its subject inside a debate, shaped to persuade. It is one man's road, not a pattern for all believers."
+  },
+  {
+   "id": "p2",
+   "label": "Rumours about Christians, and why they do not keep the Law",
+   "ref": "Chapters 10 and 11",
+   "lines": [
+    489,
+    568
+   ],
+   "anchor": {
+    "line": 495,
+    "words": "ὅτι δὴ ἐσθίομεν ἀνθρώπους"
+   },
+   "speaker": "Justin and Trypho",
+   "questions": [
+    "C9.S1",
+    "C11.S1"
+   ],
+   "establishes": "Justin names charges of eating people and lawless sex; Trypho calls such talk unbelievable but objects that Christians ignore the Law; Justin answers that Christ is a final law and covenant.",
+   "limit": "Trypho's words come through Justin. The claim that the Law given at Horeb is now superseded is Justin's side of the argument."
+  },
+  {
+   "id": "p3",
+   "label": "Justin's charges against Jews",
+   "ref": "Chapters 16 and 17",
+   "lines": [
+    778,
+    856
+   ],
+   "anchor": {
+    "line": 824,
+    "words": "ἄνδρας ἐκλεκτοὺς"
+   },
+   "speaker": "Justin",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Justin says circumcision marked Jews out for their present sufferings, blames them for killing the Righteous One, and says they spread slanders against Christians everywhere.",
+   "limit": "Hostile polemic by one side of a debate. It shows what Justin charged, not what Jews in fact did."
+  },
+  {
+   "id": "p4",
+   "label": "May a believer in Christ keep the Law of Moses?",
+   "ref": "Chapters 46 and 47",
+   "lines": [
+    2086,
+    2200
+   ],
+   "anchor": {
+    "line": 2155,
+    "words": "Ὡς μὲν ἐμοὶ δοκεῖ"
+   },
+   "speaker": "Justin answering Trypho",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Justin thinks Law-keeping believers will be saved if they do not press it on Gentiles. He says some Christians refuse them fellowship, and he does not agree with them.",
+   "limit": "His own stated opinion. In the same answer he denies salvation to Jews who keep the Law and do not believe in Christ before death."
+  },
+  {
+   "id": "p5",
+   "label": "The Word begotten, like fire lit from fire",
+   "ref": "Chapter 61",
+   "lines": [
+    2930,
+    2971
+   ],
+   "anchor": {
+    "line": 2933,
+    "words": "ὁ θεὸς γεγέννηκε δύναμίν τινα ἐξ ἑαυτοῦ"
+   },
+   "speaker": "Justin",
+   "questions": [
+    "C1.S2",
+    "C2.S3"
+   ],
+   "establishes": "God begot from himself a rational power, called Son, Wisdom, Angel, God, Lord and Word, as a word is uttered or fire lit without lessening the source.",
+   "limit": "One second-century writer's way of speaking of the Son and the Father, argued from scripture, before the later creeds."
+  },
+  {
+   "id": "p6",
+   "label": "A thousand years in Jerusalem, and Christians who differ",
+   "ref": "Chapters 80 and 81",
+   "lines": [
+    3902,
+    3980
+   ],
+   "anchor": {
+    "line": 3913,
+    "words": "ὅτι ἐγὼ μὲν καὶ ἄλλοι πολλοὶ ταῦτα φρονοῦμεν"
+   },
+   "speaker": "Justin, after a question from Trypho",
+   "questions": [
+    "C3.S8",
+    "C5.S5",
+    "C3.S6"
+   ],
+   "establishes": "Justin expects a rebuilt Jerusalem for a thousand years and a resurrection of the flesh, says many sound Christians do not hold this, and rejects those who deny resurrection.",
+   "limit": "He separates disagreement over the thousand years from denial of resurrection. He argues from Isaiah and John's Revelation."
+  },
+  {
+   "id": "p7",
+   "label": "Weapons into ploughshares, and faith under persecution",
+   "ref": "Chapter 110",
+   "lines": [
+    5170,
+    5223
+   ],
+   "anchor": {
+    "line": 5190,
+    "words": "καὶ οἱ πολέμου καὶ ἀλληλοφονίας"
+   },
+   "speaker": "Justin",
+   "questions": [
+    "C9.S4",
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Justin says believers once full of war turned their weapons into farm tools, and that beheading, crosses, beasts and fire only bring more people to believe.",
+   "limit": "An apologetic claim about Christians as a whole, not a record of what every believer did."
+  },
+  {
+   "id": "p8",
+   "label": "The flour offering and the eucharist bread",
+   "ref": "Chapter 41",
+   "lines": [
+    1893,
+    1925
+   ],
+   "anchor": {
+    "line": 1896,
+    "words": "τύπος ἦν τοῦ ἄρτου τῆς"
+   },
+   "speaker": "Justin",
+   "questions": [
+    "C7.S2",
+    "C5.S2c"
+   ],
+   "establishes": "Justin reads the flour offering as a figure of the eucharist bread, kept in memory of Christ's suffering with thanks to God, and eighth-day circumcision as a figure of true circumcision.",
+   "limit": "An argument from scripture figures, not a description of how a service was held."
+  }
+ ]
+}

@@ -10,7 +10,7 @@
   18,
   791
  ],
- "in_brief": "A Latin letter praising the desert life, written by Eucherius to Hilary, who had gone back to Lerins. It gathers biblical desert stories, then praises solitude and the island's monks. The held scan is rough, its columns are mixed, and the ending is missing.",
+ "in_brief": "A Latin letter praising the desert life, written by Eucherius to Hilary, who had gone back to the desert. It gathers biblical desert stories, then praises solitude and the monks of Lerins. The held Migne scan is rough, its columns are mixed, and the ending is missing. Wotke's 1894 edition, held in another file, has the whole letter.",
  "claims": [
   {
    "id": "c1",
@@ -137,7 +137,7 @@
   {
    "id": "c7",
    "field": "caution",
-   "statement": "The heading's title of bishop for Eucherius is likely later than the letter: a held editor says he did not become bishop of Lyon until 434.",
+   "statement": "The heading's title of bishop is likely later than the letter: one editor makes Eucherius bishop of Lyon only from 434, and a note in Mansi's councils says neither man was yet bishop.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -149,6 +149,11 @@
      "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
      "line": 15548,
      "words": "Eucherius did not become Bishop of Lyons till"
+    },
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-6-441-451-lat_welter-facsimile1901.txt",
+     "line": 43431,
+     "words": "Neuter enim adhuc erat epifcopus"
     }
    ]
   },
@@ -241,24 +246,34 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "Migne's text prints some other readings in square brackets, marked for example 'Vulg.' and 'Port. cod.', so the wording varies between witnesses.",
+   "statement": "The wording varies between witnesses. Migne marks other readings in square brackets; and where Migne has Hilary leave a 'father' on returning to the desert, Wotke's 1894 text has a 'brother'.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 523,
-     "words": "phiz tantum vacantes, in illius eremi.deambulacris"
+     "line": 524,
+     "words": "[Vulg. vastitate]"
     },
     {
-     "line": 731,
-     "words": "suscipiens, ita emitteret [Port. cod. eniteret]"
+     "line": 63,
+     "words": "etiam patrem reliquisti"
+    },
+    {
+     "file": "eucherius-lyon_formulae-and-instructiones_wotke1894.txt",
+     "line": 10227,
+     "words": "reliquisti. at qualem illum quantum"
+    },
+    {
+     "file": "eucherius-lyon_formulae-and-instructiones_wotke1894.txt",
+     "line": 10245,
+     "words": "fratrem] patrem H"
     }
    ]
   },
   {
    "id": "c14",
    "field": "caution",
-   "statement": "The held file breaks off in the middle of a word in the last section, so the letter's ending is missing, although the file's header says it runs to the closing farewell.",
+   "statement": "The held Migne file breaks off mid-word in the last section, though its header says it runs to the farewell. Wotke's edition and the 1613 Lerins chronicle, both held, give the closing words.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -269,6 +284,74 @@
     {
      "line": 9,
      "words": "through its own closing"
+    },
+    {
+     "file": "eucherius-lyon_formulae-and-instructiones_wotke1894.txt",
+     "line": 11029,
+     "words": "missionis intrabis. aale in Christo lesa domino nostro"
+    },
+    {
+     "file": "barralis_chronologia-sanctorum-insulae-lerinensis-lat_1613.txt",
+     "line": 36221,
+     "words": "Vale  in  Chriflo  lefu"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Wotke edited the letter from four manuscripts of the twelfth and thirteenth centuries. He traces the other printed editions to one of 1578, whose manuscript was closely related to a very faulty one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "eucherius-lyon_formulae-and-instructiones_wotke1894.txt",
+     "line": 795,
+     "words": "Ad epistulam De Laude Heremi emendandam mihi"
+    },
+    {
+     "file": "eucherius-lyon_formulae-and-instructiones_wotke1894.txt",
+     "line": 10195,
+     "words": "Cod. Paris. 2182 s. XIII"
+    },
+    {
+     "file": "eucherius-lyon_formulae-and-instructiones_wotke1894.txt",
+     "line": 820,
+     "words": "hic liber uitiis omnis generis abundat"
+    },
+    {
+     "file": "eucherius-lyon_formulae-and-instructiones_wotke1894.txt",
+     "line": 837,
+     "words": "ceterae originem duxerunt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "Faucher, a monk of Lerins, notes that Gennadius's list omits this letter. From its style and Isidore's testimony he argues that the Eucherius who wrote On Contempt of the World wrote it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "barralis_chronologia-sanctorum-insulae-lerinensis-lat_1613.txt",
+     "line": 35728,
+     "words": "DIONIS ;iVS  FAVCHERIVS"
+    },
+    {
+     "file": "barralis_chronologia-sanctorum-insulae-lerinensis-lat_1613.txt",
+     "line": 35751,
+     "words": "Gennadius  non  meminit"
+    },
+    {
+     "file": "barralis_chronologia-sanctorum-insulae-lerinensis-lat_1613.txt",
+     "line": 35758,
+     "words": "Eucherius  Epifeopus  Lugdunenfis"
+    },
+    {
+     "file": "barralis_chronologia-sanctorum-insulae-lerinensis-lat_1613.txt",
+     "line": 35768,
+     "words": "facere mentionem"
     }
    ]
   }
@@ -276,7 +359,7 @@
  "gaps": [
   {
    "field": "place",
-   "looked_in": "the whole held file, lines 1-792, and the heading and greeting at lines 18-28"
+   "looked_in": "where Eucherius was writing: the whole held file, lines 1-792, and the closing lines in Wotke's edition (eucherius-lyon_formulae-and-instructiones_wotke1894.txt, lines 11009-11030)"
   }
  ],
  "passages": [
@@ -297,7 +380,8 @@
     "C12.S6"
    ],
    "establishes": "Eucherius says Hilary loved the man he left, yet loved solitude somewhat more, and calls that love of the desert nothing but love of God.",
-   "limit": "A friend's praise of another's choice, not Hilary's own account. The columns are interleaved and the greeting is badly damaged."
+   "limit": "A friend's praise of another's choice, not Hilary's own account. The columns are interleaved and the greeting is badly damaged.",
+   "read_with": "Wotke's clearer text of the same sections: eucherius-lyon_formulae-and-instructiones_wotke1894.txt, lines 10213-10279, which has Hilary leave a \"brother\""
   },
   {
    "id": "p2",
@@ -317,7 +401,8 @@
     "C5.S2b"
    ],
    "establishes": "Israel's desert events are handed down as figures of us, with hidden meanings, yet they keep the truth of what happened. The way to the true homeland lies through the desert.",
-   "limit": "One writer's reading, built on Paul's words about the cloud and sea, in praise of the desert. Read the columns with care."
+   "limit": "One writer's reading, built on Paul's words about the cloud and sea, in praise of the desert. Read the columns with care.",
+   "read_with": "Wotke's clearer text of the same sections: eucherius-lyon_formulae-and-instructiones_wotke1894.txt, lines 10499-10520"
   },
   {
    "id": "p3",
@@ -335,8 +420,9 @@
    "questions": [
     "C7.S3"
    ],
-   "establishes": "Christ, though sinless, sought solitude, so sinners need it more. By praying there he showed where he wished us to pray.",
-   "limit": "Eucherius draws this lesson from gospel scenes to commend the desert. It is not a rule of prayer for all believers."
+   "establishes": "Christ, though sinless, sought solitude, so sinners need it more. The devil, who won in paradise, was beaten in the desert. By praying there Christ showed where he wished us to pray.",
+   "limit": "Eucherius draws this lesson from gospel scenes to commend the desert. The lines are about where to pray. The scan mixes in lines on Israel, David and Elijah from sections 15-19.",
+   "read_with": "Wotke's clearer text of the same sections: eucherius-lyon_formulae-and-instructiones_wotke1894.txt, lines 10575-10658"
   },
   {
    "id": "p4",
@@ -355,8 +441,9 @@
     "C13.S3",
     "C12.S6"
    ],
-   "establishes": "God's care for the desert is not small now: unexpected food reaches its dwellers as their manna. The holy man rightly prefers the desert to kin, children and parents.",
-   "limit": "General praise in a rhetorical letter. These lines report no particular incident and offer no witness for one."
+   "establishes": "God still cares for the desert, he says: unexpected food reaches its dwellers as manna, and water flows from pierced rock. The holy man rightly prefers the desert to kin, children and parents.",
+   "limit": "General praise in a rhetorical letter. These lines report no particular incident and offer no witness for one.",
+   "read_with": "Wotke's clearer text of the same sections: eucherius-lyon_formulae-and-instructiones_wotke1894.txt, lines 10696-10743"
   },
   {
    "id": "p5",
@@ -375,14 +462,15 @@
     "C11.S3"
    ],
    "establishes": "Famous men once withdrew to philosophy; Eucherius calls it far finer to withdraw to the desert for the clearest wisdom, and calls self-restraint a desert of the heart.",
-   "limit": "One writer's comparison. It praises the desert life and does not set out what he took from any philosopher."
+   "limit": "One writer's comparison. It praises the desert life and does not set out what he took from any philosopher.",
+   "read_with": "Wotke's clearer text of the same sections: eucherius-lyon_formulae-and-instructiones_wotke1894.txt, lines 10744-10783"
   },
   {
    "id": "p6",
    "label": "Inner law, hidden light, silence, hymns and the enemy",
-   "ref": "sections 34-39, in part",
+   "ref": "sections 34-39",
    "lines": [
-    569,
+    547,
     673
    ],
    "anchor": {
@@ -397,7 +485,8 @@
     "C13.S4"
    ],
    "establishes": "Desert dwellers judge even light thoughts, and their hidden virtue still shines out. In silence the mind is stirred toward God, hymns rise, the enemy rages in vain, and angels visit.",
-   "limit": "An idealised picture in high rhetoric. It shows what Eucherius admired, not a record of a timetable or rule. The columns are interleaved."
+   "limit": "An idealised picture in high rhetoric. It shows what Eucherius admired, not a record of a timetable or rule. The columns are interleaved.",
+   "read_with": "Wotke's clearer text of the same sections: eucherius-lyon_formulae-and-instructiones_wotke1894.txt, lines 10785-10903"
   },
   {
    "id": "p7",
@@ -417,7 +506,8 @@
     "C12.S7"
    ],
    "establishes": "Lerins was founded by Honoratus and is now led by Maximus; old men in separate cells have brought the Egyptian fathers to Gaul. Seeking a blessed life, the monks already live it.",
-   "limit": "An admirer's portrait, not a neutral report. The Vincentius named here is called the brother of Lupus. The ending breaks off."
+   "limit": "An admirer's portrait, not a neutral report. The Vincentius named here is called the brother of Lupus. The scan's columns are mixed and it breaks off before the farewell.",
+   "read_with": "Wotke's clearer text of the same sections: eucherius-lyon_formulae-and-instructiones_wotke1894.txt, lines 10943-11030, including the missing farewell"
   }
  ]
 }

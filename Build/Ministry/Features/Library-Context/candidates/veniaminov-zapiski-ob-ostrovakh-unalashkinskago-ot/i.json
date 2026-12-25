@@ -1,0 +1,383 @@
+{
+ "schema_version": 1,
+ "work_key": "veniaminov-zapiski-ob-ostrovakh-unalashkinskago-ot/i",
+ "file": "veniaminov_zapiski-ob-ostrovakh-unalashkinskago-otdela-ch1-rus_1840.txt",
+ "title": "Veniaminov, Notes on the Islands of the Unalaska District, Part One",
+ "row_ids": [
+  "veniaminov_zapiski-ob-ostrovakh-unalashkinskago-otdela-ch1-rus_1840--i"
+ ],
+ "work_lines": [
+  13,
+  19622
+ ],
+ "in_brief": "Veniaminov's Russian description of the Unalaska district, printed in 1840 after his ten years there. This first part covers geography, climate, the islands one by one and their discovery, with notes on baptism, churches and early violence. The scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names I. Veniaminov as compiler of these notes on the islands of the Unalaska district. The scan of the name is damaged.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32,
+     "words": "СОСТАВЛЕННАЯ"
+    },
+    {
+     "line": 35,
+     "words": "И. Вевна.ииновымб."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The book is dated 1840, with a censor's permission of February 1840. The preface is dated 6 December, but its scanned year, 1859, cannot fit that permission and is damaged.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 69,
+     "words": "95 Февраля 1840. года"
+    },
+    {
+     "line": 236,
+     "words": "Декабря 6 дня"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "Veniaminov writes from ten years in the region, travelling there by his duty, coming to know the people, and learning their language as far as he could.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105,
+     "words": "Проживъ десять"
+    },
+    {
+     "line": 123,
+     "words": "по своей обязанности"
+    },
+    {
+     "line": 127,
+     "words": "по возможности узнать ихь языкъ"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "He says there was as yet no full description of the Aleutian islands. Russian voyagers gave only brief sketches, not always accurate, after short stays without the local language.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "По се время не имфемь мы еще"
+    },
+    {
+     "line": 97,
+     "words": "только кратве очерки тамошняго края"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He offers his ten years of observations to his dear compatriots. He remarks that some parts, such as the island-by-island topography, are of no use to an ordinary reader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 130,
+     "words": "я считаю себя"
+    },
+    {
+     "line": 131,
+     "words": "передать любезнымь, соотаичамъ"
+    },
+    {
+     "line": 231,
+     "words": "совсемъ ‘не нужны"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "This first part is geographical. He calls the notes, as full and accurate as he could make them, simply material sorted by kind with almost no working up.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 144,
+     "words": "содержить замчашя / вографимеская"
+    },
+    {
+     "line": 226,
+     "words": "взрны, но суть ничто иное или неболъе"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The preface plans a second, ethnographic part and a third, holding the priest Yakov Netsvetov's notes on the Atka Aleuts and notes on the Koloshi of Sitka.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 144,
+     "words": "вторая /7нографическая"
+    },
+    {
+     "line": 152,
+     "words": "священникомъ Шаковомъ Нецвьтовымъ"
+    },
+    {
+     "line": 161,
+     "words": "Колошажау хобитателяхь"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "He added naturalists' remarks and took positions from recent surveys such as Litke's. His climate conclusions rest on over seven years of his own weather readings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 167,
+     "words": "къ нимъ. замбчания"
+    },
+    {
+     "line": 171,
+     "words": "аоГеограхическое положеше"
+    },
+    {
+     "line": 182,
+     "words": "Климатологическия: ‚вытводьь ‘основаны"
+    },
+    {
+     "line": 184,
+     "words": "о которыя я’ болъе 7"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "On Unalaskans' abilities and character he says he followed only his own observation, partly prompted by Unalaskans. These are one outsider's judgements about a people.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 186,
+     "words": "ственныхь способностей‘ и’ характера"
+    },
+    {
+     "line": 206,
+     "words": "подсказапьт самыми Уналашкинцами"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The book reports that Hieromonk Macarius baptised all the Aleuts of those parts, though he did not reach one village, and that some at Unga were baptised before him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12241,
+     "words": "Теромонахь Макарий, крестивпий вевхъ"
+    },
+    {
+     "line": 13113,
+     "words": "монаха Макаргя здфеь было нъеколько"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The Pribylov islanders belonged to the Unalaska church. Its priest was bound to visit them; visits began in 1827 and could be made no oftener than every two years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14615,
+     "words": "надлежату къ Уналашкинской церкви"
+    },
+    {
+     "line": 14620,
+     "words": "эти’ ’острова’ чаще какъ’ только"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The book is in Russian, in the old spelling.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "По се время не имфемь мы еще"
+    },
+    {
+     "line": 142,
+     "words": "Записки мои. я раздьляю"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is the Saint Petersburg printing of 1840, issued at the Russian-American Company's expense. The held text is an uncorrected scan, with many misread letters and figures.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41,
+     "words": "Издано иждивенель Россйско - Чмериканской"
+    },
+    {
+     "line": 50,
+     "words": "САНЕТПЕТЕРБУРГЪ"
+    },
+    {
+     "line": 75,
+     "words": "Въ типограъи Имиетатовской Россёкой Академи"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Weighing Aleut tradition against likelihoods and objections, Veniaminov judges their coming from the west, from Asia, the surest account of their origin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5901,
+     "words": "востоку, хотя по предантямъ и знали, что"
+    },
+    {
+     "line": 5910,
+     "words": "И такъ приходъ Алеутовъ отъ запада"
+    },
+    {
+     "line": 5913,
+     "words": "можеть быть принять за самое вфрное"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the notes were written: title page and preface, lines 13-238"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The author's account of his knowledge and sources",
+   "ref": "Preface",
+   "lines": [
+    82,
+    238
+   ],
+   "anchor": {
+    "line": 105,
+    "words": "Проживъ десять"
+   },
+   "speaker": "Veniaminov in his preface",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "He states what he saw himself over ten years, what he took from voyagers and naturalists, and how he judged Unalaskan character, and admits the notes are raw material.",
+   "limit": "His own claim about his method. It does not test the claim, and the scan is damaged in places."
+  },
+  {
+   "id": "p2",
+   "label": "A trader remembered as the first to baptise",
+   "ref": "Part I, history of the discovery of the islands",
+   "lines": [
+    6166,
+    6205
+   ],
+   "anchor": {
+    "line": 6191,
+    "words": "прежде всфхъ  началь крестить"
+   },
+   "speaker": "Veniaminov, reporting Aleut memory",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Aleuts remembered Stepan Glotov, at Umnak from 1759, as the first visitor and the first to baptise. He baptised the son of an Umnak chief, naming him Ivan Glotov.",
+   "limit": "One remembered first baptism, by the townsman commanding a merchant's ship, weighed here to settle who discovered the islands. It does not show what the convert understood."
+  },
+  {
+   "id": "p3",
+   "label": "Violence between Russian crews and Aleuts",
+   "ref": "Part I, history of the discovery of the islands",
+   "lines": [
+    6752,
+    6965
+   ],
+   "anchor": {
+    "line": 6940,
+    "words": "ихъ намвреве, пошли войною"
+   },
+   "speaker": "Veniaminov, drawing on Aleut accounts and on the historian Berkh",
+   "questions": [],
+   "establishes": "A crew seized women and killed Aleuts, and islanders killed them all. Another crew, on a report Veniaminov says is suspected to be invented, destroyed four Unimak villages almost entirely.",
+   "limit": "Events of the early 1760s told long afterwards. They concern ships' crews of traders and hunters, not a church mission."
+  },
+  {
+   "id": "p4",
+   "label": "A chapel on Umnak built by Aleuts",
+   "ref": "Part I, remarks on the islands: Umnak",
+   "lines": [
+    7966,
+    7992
+   ],
+   "anchor": {
+    "line": 7981,
+    "words": "Все это здане"
+   },
+   "speaker": "Veniaminov",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "At Nikolskoye a wooden chapel with altar space and dome, built in 1826 to replace a rotted one, was raised from driftwood by Aleuts themselves under a Creole's oversight.",
+   "limit": "One village building as Veniaminov records it. It shows nothing about how often or how people worshipped there."
+  },
+  {
+   "id": "p5",
+   "label": "The church and settlement at Unalaska's harbour",
+   "ref": "Part I, remarks on the islands: Unalaska",
+   "lines": [
+    8990,
+    9060
+   ],
+   "anchor": {
+    "line": 9044,
+    "words": "Церковь здьшняя"
+   },
+   "speaker": "Veniaminov, who lived there ten years",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "The wooden Ascension church with bell tower, founded 1825 and consecrated 1826, had an iconostasis with gilded carved frames made by Aleuts. The settlement also had a school, hospital and orphan house.",
+   "limit": "A description of one settlement in the 1830s. Some scanned figures are damaged; pupil and population counts read as 1854, impossible in an 1840 book."
+  }
+ ]
+}

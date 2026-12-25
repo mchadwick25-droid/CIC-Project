@@ -1,0 +1,509 @@
+{
+ "schema_version": 1,
+ "work_key": "chronica-minora-pars-prior-versio-lat-guidi1903/the-east-syrian-khuzistan-chronicle-latin-version",
+ "file": "chronica-minora-pars-prior-versio-lat_guidi1903.txt",
+ "title": "The East Syrian (Khuzistan) Chronicle, in Guidi's Latin",
+ "row_ids": [
+  "chronica-minora-pars-prior-versio-lat_guidi1903--khuzistan-chronicle"
+ ],
+ "work_lines": [
+  1569,
+  2737
+ ],
+ "in_brief": "A short East Syrian chronicle by an unnamed writer, here in Guidi's 1903 Latin. It covers Persian kings, patriarchs, court quarrels, war with Rome and the Arab conquest. Guidi dates its present form to about 670-680. It is partisan and passes on some hearsay.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A short chronicle of Persian kings, patriarchs, court quarrels, war with Rome and the Arab conquest. Its heading runs from the death of King Hormizd, son of Khosrow, to the end of the Persian kingdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1638,
+     "words": "NARRATIONIBUS ECCLESIASTICIS"
+    },
+    {
+     "line": 1640,
+     "words": "INDE A MORTE HonwizpAE FiLI CHosROIS USQUE AD FINEM"
+    },
+    {
+     "line": 1718,
+     "words": "antistes Christianorum"
+    },
+    {
+     "line": 2075,
+     "words": "Chosroes copias collegit, et ditionem Romanorum"
+    },
+    {
+     "line": 2572,
+     "words": "omni regione Per"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The author's name and life are unknown. Guidi, the 1903 editor, holds it certain that a Nestorian (East Syrian) monk compiled the chronicle in its present form.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1589,
+     "words": "De auctore, quis fuerit aut quo tempore vixerit"
+    },
+    {
+     "line": 1593,
+     "words": "a monacho quodam"
+    },
+    {
+     "line": 1594,
+     "words": "pro certo haberi potest"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Guidi dates the present form to about 670-680. He adds that not everything seems written at one time, and that parts, above all on the Persian kings, look older.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1594,
+     "words": "annis cireiter 670-680 compositum fuisse"
+    },
+    {
+     "line": 1590,
+     "words": "neque omnia quae in chronico leguntur uno tempore"
+    },
+    {
+     "line": 1591,
+     "words": "quaedam enim et maxime ea quae"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The closing reflection says God has not yet let the Arabs take Constantinople. Those words were therefore written while the city had not fallen to them.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2701,
+     "words": "a Deo fuit qui tamen eos"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "Guidi reports Noeldeke's opinion that the compiling monk, and the author of a more important writing he used, lived in Iraq or Khuzistan.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1596,
+     "words": "in regione Traq vel"
+    },
+    {
+     "line": 1597,
+     "words": "Khüzistan floruisse opinatur Noeldeke"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Guidi's report of Noeldeke also implies a source: the compiler drew on a weightier writing by another monk.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1595,
+     "words": "Monachum hune, nec non monachum auctorem"
+    },
+    {
+     "line": 1596,
+     "words": "scripti maioris momenti quo ille usus est"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer speaks as an East Syrian. His own side are 'our orthodox', who win a court disputation; their opponents, called monophysites in Guidi's Latin, are a heretical sect.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1987,
+     "words": "orthodoxi vero nostri"
+    },
+    {
+     "line": 1966,
+     "words": "sectae haereticae asseclis, monophysitis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The writer is hostile to Jews: he calls them haters of his people and says they set fire to the churches of Jerusalem after the Persians took it. Treat this as partisan report.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2162,
+     "words": "Hierosolyma vero expugnata, ludaei"
+    },
+    {
+     "line": 2163,
+     "words": "nostrum osores omnibus templis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Several stories are passed on as hearsay. The lurid charges of human sacrifice and child-eating against Manichaeans are introduced with 'they say' and are not evidence of what Manichaeans did.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2473,
+     "words": "Hos autem ferunt"
+    },
+    {
+     "line": 2478,
+     "words": "F'erunt etiam adferre solitos virginem intactam"
+    },
+    {
+     "line": 2217,
+     "words": "Fama fert Chosroem"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "The order is loose. After the narrative come notices on city founders, the conquest of Khuzistan, further Arab victories, Abraham's shrine and places in Arabia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2563,
+     "words": "Regnavit autem. Seleucus"
+    },
+    {
+     "line": 2572,
+     "words": "Hoc tempore quod supra diximus"
+    },
+    {
+     "line": 2703,
+     "words": "De tholo autem Abrahami"
+    },
+    {
+     "line": 2736,
+     "words": "FiNEwM HiC CAPIUNT NONNULLAE RERUM NOTITIAE"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The original is Syriac. What can be read in this file is Guidi's Latin, which he says mostly follows Noeldeke's lead; the Syriac was not recovered by the scan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1613,
+     "words": "nuovo testo siriaco sulla storia"
+    },
+    {
+     "line": 1572,
+     "words": "EDIDIT ET INTERPRETATUS EST"
+    },
+    {
+     "line": 1586,
+     "words": "Quod vero in interpretatione mea Noeldeke vestigiis plerumque"
+    },
+    {
+     "line": 9,
+     "words": "the Syriac is not recovered by the OCR"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Guidi found it in a Nestorian Synodicon in Rome, copied from an old manuscript at Rabban Hormizd near Mosul. He says the old manuscript differs little from the copy, whose faults are partly its scribe's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1578,
+     "words": "Chronicon hoc anonymum ipse reperi in Synodico"
+    },
+    {
+     "line": 1600,
+     "words": "De hoc apographo codicis vetusti (in monast. Rabban Hormizd prope Mossul"
+    },
+    {
+     "line": 1607,
+     "words": "non multum differt ab apographo romano"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Guidi's second edition after 1891: he compared the manuscript again and used a collation of the old original. Noeldeke had published a German translation in 1893.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1583,
+     "words": "Textum cum libro ms. iterum contuli"
+    },
+    {
+     "line": 1604,
+     "words": "Accepi nuperrime collationem"
+    },
+    {
+     "line": 1619,
+     "words": "Versio germanica"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Budge's 1893 notes to Thomas of Marga's Book of Governors, a held text, often cite Guidi's earlier edition of this chronicle, for instance on Yazdin and on Ishoyahb.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
+     "line": 3681,
+     "words": "See Guidi, Un nuovo testo Siriaco"
+    },
+    {
+     "file": "thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
+     "line": 5515,
+     "words": "to Guidi, {Nuovo iesto, p. 24) he was a married man"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Accounts differ on who returned the Cross. Here the general Feruhan has it sent to Heraclius. Budge says Ardashir III restored it, and quotes from Noeldeke's history that Boran returned it through Ishoyahb.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2319,
+     "words": "Crucis dominicae quod"
+    },
+    {
+     "file": "thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
+     "line": 5591,
+     "words": "for that had been restored by Ardashir III"
+    },
+    {
+     "file": "thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
+     "line": 5572,
+     "words": "Sie gab dem romischen Kaiser durch Vermittlung"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "This is raw scanned text. Names are spelled unevenly, some words are garbled and page numbers break into sentences, so check exact wording and names against the printed page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13,
+     "words": "Raw, uncorrected djvu OCR"
+    },
+    {
+     "line": 2319,
+     "words": "misit ad Elónicliuin Tum) Crucis dominicae"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Guidi's preface, lines 1578-1622; the chronicle's opening, lines 1638-1740, and closing, lines 2681-2737"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "Guidi's preface, lines 1578-1622; the chronicle's opening, lines 1638-1740, and closing, lines 2681-2737"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A king's flight and the choosing of a new catholicos",
+   "ref": "Opening: Hormizd to Sabrisho",
+   "lines": [
+    1644,
+    1735
+   ],
+   "anchor": {
+    "line": 1727,
+    "words": "caput, patriarcham, eligerent"
+   },
+   "speaker": "The unnamed East Syrian chronicler",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "After Ishoyahb, whom the king hated, died, the church was some time without a head. A synod met at the king's command; he told them to bring Bishop Sabrisho, and they made him patriarch.",
+   "limit": "One chronicler's account of one election under a Persian king. It shows royal direction here, not the normal rule for choosing."
+  },
+  {
+   "id": "p2",
+   "label": "The trouble over Gregory, metropolitan of Nisibis",
+   "ref": "Under Sabrisho",
+   "lines": [
+    1737,
+    1821
+   ],
+   "anchor": {
+    "line": 1798,
+    "words": "Ex eo tempore multae factae sunt 1n eum accusationes"
+   },
+   "speaker": "The unnamed East Syrian chronicler",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "Gregory disciplined clergy, laypeople and monks. Accusations followed; the king moved him to a monastery. Sabrisho wanted to depose him but lacked the bishops' agreement. The king sent Gregory home, and he founded a monastery.",
+   "limit": "The chronicler takes Gregory's side and reads the later sack of Nisibis as his curse fulfilled. The accusers are heard only through him."
+  },
+  {
+   "id": "p3",
+   "label": "Court rivalry, a disputation, and George's death",
+   "ref": "Gabriel of Sinjar to George",
+   "lines": [
+    1837,
+    2021
+   ],
+   "anchor": {
+    "line": 2019,
+    "words": "cruci adfixit in Behardasir"
+   },
+   "speaker": "The unnamed East Syrian chronicler",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "A court physician turned against the East Syrians. Bishop Nathanael was jailed six years, then crucified. George of Izala, accused of leaving the Magian religion for Christianity, was jailed a year, then crucified.",
+   "limit": "Told by the side that suffered. It gives particular cases under one king, whom the writer says showed Christians favour in appearance but hated his people."
+  },
+  {
+   "id": "p4",
+   "label": "The Persians take Jerusalem, the Cross and Alexandria",
+   "ref": "Khosrow's western war",
+   "lines": [
+    2075,
+    2209
+   ],
+   "anchor": {
+    "line": 2091,
+    "words": "Lignum Crucis in"
+   },
+   "speaker": "The unnamed East Syrian chronicler",
+   "questions": [
+    "C11.S1",
+    "C13.S5"
+   ],
+   "establishes": "Jerusalem fell and the Cross went to the king. The writer reads this as judgment on the Romans. He blames Jews for burning churches and says the king ordered them crucified. Alexandria was betrayed.",
+   "limit": "A later, partisan account with wonder stories, such as the horse stuck at St George's door. The hostile claims about Jews need independent support.",
+   "read_with": "c8"
+  },
+  {
+   "id": "p5",
+   "label": "The Arabs overrun Persia; Ishoyahb and Emmeh",
+   "ref": "Yazdegerd to Mar Emmeh",
+   "lines": [
+    2350,
+    2416
+   ],
+   "anchor": {
+    "line": 2353,
+    "words": "incursum filiorum Ismaelis effecit Deus"
+   },
+   "speaker": "The unnamed East Syrian chronicler",
+   "questions": [
+    "C11.S4",
+    "C6.S8"
+   ],
+   "establishes": "God brought the sons of Ishmael, led by Muhammad; Persia fell. Ishoyahb left the ruined capital. Rich goods were found in the dead Cyriacus's cell. The next patriarch was honoured by all the Arab rulers.",
+   "limit": "An East Syrian view within decades of the events, by Guidi's dating. It reports rulers' honour for one patriarch, not the condition of all Christians."
+  },
+  {
+   "id": "p6",
+   "label": "The conquest of Susa and Shushtar",
+   "ref": "Khuzistan campaign",
+   "lines": [
+    2572,
+    2679
+   ],
+   "anchor": {
+    "line": 2640,
+    "words": "sanguinem veluti aquam in ea"
+   },
+   "speaker": "The unnamed East Syrian chronicler",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "Arabs took Khuzistan's towns. A Persian commander killed envoys, including a bishop. At Susa the Arabs killed leading people; at betrayed Shushtar they killed a bishop and clergy in the sanctuary.",
+   "limit": "Violence in a military conquest, told by a Christian writer as part of the taking of cities."
+  },
+  {
+   "id": "p7",
+   "label": "Elias of Merv and the conversion of a petty king",
+   "ref": "Notice on Elias",
+   "lines": [
+    2500,
+    2561
+   ],
+   "anchor": {
+    "line": 2555,
+    "words": "Tunc divina vi commotus Elias caelesti cruce se signavit"
+   },
+   "speaker": "The unnamed East Syrian chronicler",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Elias of Merv is said to have stopped a storm raised by pagan priests with the sign of the cross; a petty king and his company then believed and were baptized.",
+   "limit": "Introduced with 'they tell this'. A wonder story about mission, not eyewitness testimony. A digression on Merv and Alexander interrupts the opening lines."
+  },
+  {
+   "id": "p8",
+   "label": "Why the Arabs won, and Abraham's shrine",
+   "ref": "Closing reflections",
+   "lines": [
+    2681,
+    2712
+   ],
+   "anchor": {
+    "line": 2702,
+    "words": "quamobrem victoria est e1 Deo"
+   },
+   "speaker": "The unnamed East Syrian chronicler",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "After further Roman defeats the writer says the victory came from God, not the Arabs. He treats Arab worship at Abraham's shrine as an old custom honouring the head of their people.",
+   "limit": "One writer's Christian explanation from outside, not a report of Muslim teaching. He says he found nothing about the shrine beyond what he reasons from Abraham's story.",
+   "read_with": "p5"
+  }
+ ]
+}

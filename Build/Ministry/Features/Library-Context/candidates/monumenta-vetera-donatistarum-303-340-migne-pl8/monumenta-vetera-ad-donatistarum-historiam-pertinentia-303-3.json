@@ -1,0 +1,560 @@
+{
+ "schema_version": 1,
+ "work_key": "monumenta-vetera-donatistarum-303-340-migne-pl8/monumenta-vetera-ad-donatistarum-historiam-pertinentia-303-3",
+ "file": "monumenta-vetera-donatistarum-303-340_migne-pl8.txt",
+ "title": "Old documents on the origins of the Donatist schism, from 303 (Migne's printing)",
+ "row_ids": [
+  "monumenta-vetera-donatistarum-303-340_migne-pl8--monumenta-vetera-ad-donatistarum-historiam-pertinentia-303"
+ ],
+ "work_lines": [
+  13,
+  6243
+ ],
+ "in_brief": "A Latin dossier on persecution and the African split over surrendered scriptures: martyr stories, court records, letters and council summaries, from both sides. Migne reprinted it with older editors' notes. The scan is uncorrected and jumbles columns.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A dossier, not one work: an account of the schism's origin, martyr narratives, court records, letters, summaries of church councils, and editors' notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27,
+     "words": "rigo schismatis donatiani"
+    },
+    {
+     "line": 444,
+     "words": "ACTA SANCTI FELICIS EPISCOPI."
+    },
+    {
+     "line": 3317,
+     "words": "GESTA PURGATIONIS FELICIS EPISCOPI"
+    },
+    {
+     "line": 5719,
+     "words": "ACTA CONCILII CIRTENSIS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The pieces come from different hands, many unnamed. Migne's pages reprint them with notes by earlier editors, among them Baluze and Ruinart.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 445,
+     "words": "Ex Baluzio t, Misc"
+    },
+    {
+     "line": 2355,
+     "words": "EX EDITIONE TWEODERICI RUINART"
+    },
+    {
+     "line": 1182,
+     "words": "ab aliquo Donatista"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "Do not cite the whole as a Donatist voice. It opens with an extract from Optatus, addressed to Parmenian, and takes several later items from Augustine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35,
+     "words": "ergo, frater Parmeniane, discere"
+    },
+    {
+     "line": 76,
+     "words": "Ex Optato, ]. 1, ad. veterem codicem"
+    },
+    {
+     "line": 5543,
+     "words": "Ex Augustino in Breviculo"
+    },
+    {
+     "line": 5725,
+     "words": "Ex Augustino, lib."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "Baluze judged the Saturninus narrative a learned Donatist's work, composed from the court record. He denied it was the record itself, read at the Carthage conference, which he thought lost.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1183,
+     "words": "ab aliquo Donatista, sed docto"
+    },
+    {
+     "line": 1186,
+     "words": "tum ob elegantiam sermonis"
+    },
+    {
+     "line": 1240,
+     "words": "csse ipsa proconsularia gesta"
+    },
+    {
+     "line": 1243,
+     "words": "tum historiam quam Donatista ille ex iisdem gestis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Ruinart held that Donatists added a preface and a long appendix attacking Mensurius to Saturninus's acts, leaving the court questioning sound. He printed the acts without the appendix.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2448,
+     "words": "Verum hac acta"
+    },
+    {
+     "line": 2453,
+     "words": "Mensurium Carthaginensem episcopum"
+    },
+    {
+     "line": 2454,
+     "words": "Retnansere tamen integra ac"
+    },
+    {
+     "line": 2384,
+     "words": "detractis Donatistarum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "The two printings of Felix's passion disagree. One has him beheaded at Nola in January; the other takes him to Venusium and dates his death 30 August. Ruinart preferred the August date.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 857,
+     "words": "id est, in Nola, decollatus est"
+    },
+    {
+     "line": 1126,
+     "words": "Inde profecti sunt Venusium"
+    },
+    {
+     "line": 1136,
+     "words": "conversa est) die teriio"
+    },
+    {
+     "line": 984,
+     "words": "quam postremam sententiam alteri"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Migne's headings place the documents between 303 and 321. The hearing of Felix of Aptunga stands under 314, with the consuls Volusianus and Annianus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26,
+     "words": "ANNO CHRIST! CCCIII"
+    },
+    {
+     "line": 3314,
+     "words": "ANNO pouni 314"
+    },
+    {
+     "line": 3323,
+     "words": "VOLUSIANO ET ANNIANO"
+    },
+    {
+     "line": 6114,
+     "words": "ANNO ΒΟΜΙΝῚ 321."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Baluze's note, following Valesius against Baronius, dates the hearing before Zenophilus to 320, not 306. The scan misreads the figure 3 as 5 here.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4329,
+     "words": "non esse anno Christi 506, sed 520"
+    },
+    {
+     "line": 4328,
+     "words": "probat adversus Baronium"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "The dates for the bishops' meeting at Cirta conflict: May in Optatus; March, under the consuls of 303, in the record from Augustine. A note reports another copy dated March 305.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60,
+     "words": "die 5 iduum maiarum"
+    },
+    {
+     "line": 5736,
+     "words": "quarto nonas martii"
+    },
+    {
+     "line": 5735,
+     "words": "Diocletiano octies, et Maximiano septies"
+    },
+    {
+     "line": 5752,
+     "words": "consignata erant anno post"
+    },
+    {
+     "line": 5754,
+     "words": "anno Christi 505"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "The background is the order that Christian scriptures be surrendered and burned, and the African quarrel over who had obeyed it, including charges touching Caecilian of Carthage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3790,
+     "words": "persecutio esset. indicta"
+    },
+    {
+     "line": 3792,
+     "words": "Scripturas haberent, incendio traderent"
+    },
+    {
+     "line": 5831,
+     "words": "RUNT ET MAJORINUM ORDINARUNT"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "No single audience: the opening extract addresses Parmenian, the Saturninus narrator addresses beloved brothers, and the court records are minutes of hearings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35,
+     "words": "frater Parmeniane"
+    },
+    {
+     "line": 1275,
+     "words": "Scd non invenio"
+    },
+    {
+     "line": 3322,
+     "words": "HABITA CARTHAGINI APUD"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The documents are in Latin. Eusebius's account of the persecution edict is also given in Greek, beside a Latin version.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 341,
+     "words": "x Eusebio, lib. vm Hist. eccles"
+    },
+    {
+     "line": 30,
+     "words": "Primo loco audi"
+    },
+    {
+     "line": 345,
+     "words": "Συντετέλεσται"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is an uncorrected scan of part of Migne's Patrologia Latina 8 (1844). Columns and footnotes run together, so read around any quotation and check it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Vol. 8 (Paris: J.-P. Migne, 1844)"
+    },
+    {
+     "line": 9,
+     "words": "the OCR interleaves columns and notes"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The text printed after the heading for Caecilian's purgation is the inquiry before Zenophilus about bishop Silvanus. It breaks off, and Felix's hearing lacks much at the start.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4198,
+     "words": "GESTA PURGATIONIS CAECILIANI"
+    },
+    {
+     "line": 4273,
+     "words": "Incipiunt gesta wbi constat traditorem"
+    },
+    {
+     "line": 5532,
+     "words": "Cetera desunt"
+    },
+    {
+     "line": 3472,
+     "words": "Desunt pluritna"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Ziwsa's appendix to Optatus, also held, prints the Zenophilus inquiry and Felix's purgation in a later critical edition. It also prints letters of Constantine that this file only lists.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13214,
+     "words": "1. Gesta apud Zenophilum. 11. Acta purgationis Felicis episcopi",
+     "file": "optatus_libri-vii-critical_ziwsa1893.txt"
+    },
+    {
+     "line": 13218,
+     "words": "Epistula Constantini ad Celsum",
+     "file": "optatus_libri-vii-critical_ziwsa1893.txt"
+    },
+    {
+     "line": 6149,
+     "words": "CONSTANTINI IMPERATORIS AD CELSUM"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Several later items are only headings, such as some letters of Constantine, that send the reader to other columns of Migne's volume.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5881,
+     "words": "Vide supra, col. 478"
+    },
+    {
+     "line": 5889,
+     "words": "Vide supra, col. 481"
+    },
+    {
+     "line": 6103,
+     "words": "Vide supra, col. 485"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "a name for the writer of the Saturninus narrative and appendix: Baluze's and Ruinart's prefaces, lines 1153-1192 and 2365-2475"
+  },
+  {
+   "field": "place",
+   "looked_in": "where the dossier or its narratives were put together: the opening, lines 13-30, and the prefaces at lines 448-470, 1153-1192 and 2365-2475"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the schism began, told against the Donatists",
+   "ref": "Opening extract from Optatus",
+   "lines": [
+    26,
+    314
+   ],
+   "anchor": {
+    "line": 58,
+    "words": "(ionem apud Cirtam civitatem"
+   },
+   "speaker": "Optatus, addressing Parmenian",
+   "questions": [
+    "C6.S1",
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "He traces the split to bishops who surrendered scriptures, an angry, powerful woman, disappointed rivals and elders who kept church valuables; Caecilian, he says, was chosen by all the people.",
+   "limit": "A Catholic opponent's account, written to assign blame. It is not neutral testimony about either party's motives."
+  },
+  {
+   "id": "p2",
+   "label": "Bishop Felix refuses to hand over the scriptures",
+   "ref": "Acts of Felix, Ruinart's printing",
+   "lines": [
+    1047,
+    1175
+   ],
+   "anchor": {
+    "line": 1096,
+    "words": "Habeo, sed non do"
+   },
+   "speaker": "A martyr narrative with Felix, the curator Magnilianus and officials",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Readers and a presbyter are questioned; Felix says he has the books but will not give them, is sent on through several officials and overseas, and is executed.",
+   "limit": "A martyr account that honours refusal. Place and date differ from the other printing, and columns are interleaved in the scan.",
+   "read_with": "The first printing, from about line 473, which ends at Nola; and Mensurius's letter, from about line 5546, disapproving of Christians who offered themselves to arrest."
+  },
+  {
+   "id": "p3",
+   "label": "We cannot do without the dominicum",
+   "ref": "Acts of Saturninus, Ruinart's printing",
+   "lines": [
+    2848,
+    3065
+   ],
+   "anchor": {
+    "line": 2929,
+    "words": "Securi Dominicum celebravimus"
+   },
+   "speaker": "Saturninus, Emeritus, Felix and others under the proconsul's questioning, with a narrator",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C7.S4"
+   ],
+   "establishes": "Accused of meeting against orders, they say the dominicum could not be given up; one says they met to read the scriptures, others that they hold them in their hearts.",
+   "limit": "A narrative editors link to Donatists, praising the confessors against a devil-driven proconsul. Ruinart reads dominicum as the sacred mysteries; the narrator may shape speeches."
+  },
+  {
+   "id": "p4",
+   "label": "Victoria and the child Hilarian before the proconsul",
+   "ref": "Acts of Saturninus, Ruinart's printing",
+   "lines": [
+    3104,
+    3311
+   ],
+   "anchor": {
+    "line": 3135,
+    "words": "cum puella nolens et reluctans in"
+   },
+   "speaker": "A narrator, with Victoria, the proconsul and Hilarian",
+   "questions": [
+    "C8.S1",
+    "C8.S4"
+   ],
+   "establishes": "The narrator tells how Victoria fled a marriage her parents pressed on her and kept virginity; she and the young Hilarian confess they are Christians.",
+   "limit": "An admiring narrative about two people. Victoria's words are as the narrator reports them, not her own writing. The columns are interleaved, so her story runs in two pieces."
+  },
+  {
+   "id": "p5",
+   "label": "The imprisoned martyrs reject all who handed over",
+   "ref": "Appendix to the Acts of Saturninus, Baluze's printing",
+   "lines": [
+    2099,
+    2351
+   ],
+   "anchor": {
+    "line": 2108,
+    "words": "Verum quoniam nos, ut supra diximus"
+   },
+   "speaker": "An unnamed Donatist writer",
+   "questions": [
+    "C6.S4",
+    "C6.S8",
+    "C9.S2"
+   ],
+   "establishes": "He reports a ruling from prison that whoever shares communion with those who handed over has no part in heaven, and accuses Mensurius and Caecilian of keeping food from prisoners.",
+   "limit": "One side's polemic, which Baluze and Ruinart treat as Donatist; Ruinart calls its charges slanders. It does not prove what Caecilian did."
+  },
+  {
+   "id": "p6",
+   "label": "Officials search the Christians' house at Cirta",
+   "ref": "City record read out in the inquiry before Zenophilus",
+   "lines": [
+    4477,
+    4846
+   ],
+   "anchor": {
+    "line": 4642,
+    "words": "Scripturas lectores habent"
+   },
+   "speaker": "A city record of the official Munatius Felix questioning bishop Paul, his subdeacons and the readers",
+   "questions": [
+    "C9.S1",
+    "C7.S4"
+   ],
+   "establishes": "Officials list cups, lamps and clothing in the house where Christians met. The bishop gives up what is there; two subdeacons refuse to name the readers; books are taken from several homes.",
+   "limit": "One city on one day, under the consuls of 303, produced later by an accuser as evidence against Silvanus. Baluze's notes are mixed into the scan.",
+   "read_with": "The hearing that cleared Felix of Aptunga, from about line 3781, where another town's search is described and a letter is shown to be falsified."
+  },
+  {
+   "id": "p7",
+   "label": "Money, crowds and the making of a bishop",
+   "ref": "Inquiry before Zenophilus",
+   "lines": [
+    5194,
+    5532
+   ],
+   "anchor": {
+    "line": 5207,
+    "words": "respondit populus : Alius fiat"
+   },
+   "speaker": "Zenophilus questioning witnesses, with Nundinarius accusing",
+   "questions": [
+    "C6.S1",
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "Witnesses say Silvanus was made bishop despite cries that he had handed over, that a presbyter paid for office, and that a gift of money did not reach the poor.",
+   "limit": "Testimony in one hearing about one see, pressed by a deacon who had quarrelled with Silvanus. The record breaks off."
+  },
+  {
+   "id": "p8",
+   "label": "Bishops accuse one another at Cirta",
+   "ref": "Acts of the Council of Cirta, from Augustine",
+   "lines": [
+    5719,
+    5826
+   ],
+   "anchor": {
+    "line": 5825,
+    "words": "Vos scitis et Deus. Sedete"
+   },
+   "speaker": "Secundus of Tigisi and the bishops he questions",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "Several bishops are charged with handing over writings. Purpurius, accused of killing his nephews, admits killing and turns the charge of surrender on Secundus, who leaves each to God.",
+   "limit": "Excerpts that survive here through Augustine, who wrote against the Donatists. The date disagrees with Optatus's."
+  }
+ ]
+}

@@ -1,0 +1,499 @@
+{
+ "schema_version": 1,
+ "work_key": "justin-martyr-second-apology-grc-rauschen1911/the-second-apology",
+ "file": "justin-martyr_second-apology-grc_rauschen1911.txt",
+ "title": "Justin Martyr, Second Apology (Greek text)",
+ "row_ids": [
+  "justin-martyr_second-apology-grc_rauschen1911--the-second-apology"
+ ],
+ "work_lines": [
+  95,
+  443
+ ],
+ "in_brief": "A Christian's Greek protest to Roman rulers after Christians were condemned in Rome under Urbicus. It answers objections and asks for the work to be posted publicly. This is Rauschen's 1911 text; its chapter order differs from the older English.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Eusebius quotes this work's account of Ptolemaeus as Justin's. The Ante-Nicene translators, Dods and Reith, count both Apologies as unquestionably genuine.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24088,
+     "words": "same man, before his conflict, mentions in his first Apology"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24093,
+     "words": "A certain woman lived with a"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 13895,
+     "words": "unquestionably genuine, viz. the two Apologies"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The writer says recent events in the Romans' city under Urbicus, and what governors were unreasonably doing everywhere, compelled him to write.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "Καὶ τὰ χθὲς δὲ καὶ πρώην ἐν τῇ πόλει ὑμῶν γενόμενα ἐπὶ Οὐρβίκου"
+    },
+    {
+     "line": 98,
+     "words": "ὑπὸ τῶν ἡγουμένων ἀλόγως πραττόμενα ἐξηνάγκασέ με"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Eusebius's editor puts it before 161, under Antoninus Pius, with Ptolemaeus's death probably as early as 152. The Ante-Nicene translators report a dispute tied to a second Apology under Marcus Aurelius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24143,
+     "words": "in all probability as early as 152"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24227,
+     "words": "have been written before the death of Antoninus Pius"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 13923,
+     "words": "in the reign of Marcus Aurelius. Critics have disputed much"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The writer addresses \"Romans\", and in telling the woman's case speaks to \"you, the emperor\". This edition's heading says only \"Apology II\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "Οὐρβίκου, ὦ Ῥωμαῖοι"
+    },
+    {
+     "line": 132,
+     "words": "βιβλίδιόν σοι τῷ αὐτοκράτορι ἀναδέδωκε"
+    },
+    {
+     "line": 95,
+     "words": "ΑΠΟΛΟΓΙΑ ΙΙ."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a defence and a petition. It asks the rulers to post this little book publicly, adding their own decision, so that others may learn the Christians' teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 418,
+     "words": "ὑπογράψαντας τὸ ὑμῖν δοκοῦν προθεῖναι"
+    },
+    {
+     "line": 419,
+     "words": "ὅπως καὶ τοῖς ἄλλοις τὰ ἡμέτερα γνωσθῇ"
+    },
+    {
+     "line": 432,
+     "words": "Ἐὰν δὲ ὑμεῖς τοῦτο προγράψητε"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The author writes as a Christian who once delighted in Plato's teachings. Christians' fearlessness in the face of death persuaded him they could not be living in vice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 368,
+     "words": "Καὶ γὰρ αὐτὸς ἐγώ, τοῖς Πλάτωνος"
+    },
+    {
+     "line": 370,
+     "words": "ἐνενόουν ἀδύνατον εἶναι ἐν κακίᾳ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The attack on the Cynic Crescens is an opponent's account. The author expects a plot, perhaps from Crescens, and says his questioning showed that Crescens knows nothing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 274,
+     "words": "ἢ κἂν ὑπὸ Κρίσκεντος τοῦ"
+    },
+    {
+     "line": 284,
+     "words": "ὅτι ἀληθῶς μηδὲν ἐπίσταται"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Chapter order differs. This edition prints the Crescens passage as chapter 8; the Ante-Nicene English has it as chapter 3, and Eusebius's editor says it directly follows the Ptolemaeus account.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 273,
+     "words": "Κἀγὼ οὖν προσδοκῶ ὑπό τινος τῶν"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 16855,
+     "words": "passage is found elsewhere. See note, cap. viii."
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24199,
+     "words": "follow immediately the long account quoted just"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work is in Greek, and this file gives the Greek only, chapters 1 to 15.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: grc"
+    },
+    {
+     "line": 9,
+     "words": "(chapters 1-15, Greek only)"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Rauschen's edition (Bonn, 1911) in a Perseus digital transcription under a CC BY-SA 4.0 licence. The editor's apparatus is not included.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "printed edition: Bonn, P. Hanstein, 1911"
+    },
+    {
+     "line": 5,
+     "words": "Rights: CC BY-SA 4.0"
+    },
+    {
+     "line": 8,
+     "words": "apparatus, where present, is not included"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Two passages stand in square brackets, one in chapter 14 and one on Simonian teaching opening chapter 15. The held file, which lacks the apparatus, does not explain them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 421,
+     "words": "[εἰς τὸ γνωσθῆναι τοῖς ἀνθρώποις ταῦτα]"
+    },
+    {
+     "line": 431,
+     "words": "[Καὶ τοῦ ἐν τῷ ἐμῷ ἔθνει ἀσεβοῦς"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The transcription has irregular spellings; Socrates' name appears once with two letters swapped. Check any quotation against the printed 1911 edition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 289,
+     "words": "οὐ τολμᾷ λέγειν ὁμοίως Σωρκάτει"
+    },
+    {
+     "line": 332,
+     "words": "Σωκράτει μὲν γὰρ οὐδεὶς ἐπείσθη"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Eusebius's editor says Justin's apology survives in two late and very faulty manuscripts, which divide it into the First and Second Apologies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24219,
+     "words": "extant in two late and very faulty"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24220,
+     "words": "it is divided into two, and the parts are commonly known"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Eusebius's editor holds that the two Apologies were originally one work, this being a supplement. The Ante-Nicene translators record rival views on how the two relate.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24240,
+     "words": "that the two were originally one, our second forming simply a"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 13924,
+     "words": "Some have maintained, that"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Saying \"as we said before\" of Heraclitus, named only here in this work, the writer apparently looks back to the First Apology, which names Heraclitus with Socrates.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 259,
+     "words": "Ἡράκλειτον μέν, ὡς προέφημεν"
+    },
+    {
+     "file": "justin-martyr_first-apology-grc_rauschen1911.txt",
+     "line": 1233,
+     "words": "Σωκράτης καὶ Ἡράκλειτος"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "The writer draws on Greek literature: he retells Xenophon's story of Heracles meeting Virtue and Vice, and quotes Socrates on how hard the Maker of all is to find.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 346,
+     "words": "ξενοφώντειον ἐκεῖνο"
+    },
+    {
+     "line": 347,
+     "words": "Τὸν Ἡρακλέα ἐπὶ τρίοδόν τινα"
+    },
+    {
+     "line": 330,
+     "words": "Τὸν δὲ πατέρα καὶ δημιουργὸν πάντων"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Greek text lines 95-443 (no statement of where it was written, beyond events in the addressees' city) and Ante-Nicene introductory note, ANF file lines 13848-13930"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A divorce, then three Christians condemned",
+   "ref": "chs. 1-2",
+   "lines": [
+    96,
+    161
+   ],
+   "anchor": {
+    "line": 115,
+    "words": "Γυνή τις συνεβίου ἀνδρὶ"
+   },
+   "speaker": "The author; he reports words of the prefect Urbicus and of Lucius",
+   "questions": [
+    "C9.S1",
+    "C8.S4"
+   ],
+   "establishes": "A Christian wife divorced a dissolute husband, who accused her. Her teacher Ptolemaeus was condemned for confessing himself Christian, then Lucius, who protested, and a third man.",
+   "limit": "A Christian advocate's account of one case in Rome, written to protest it. Exchanges at the hearing are as he reports them."
+  },
+  {
+   "id": "p2",
+   "label": "Why Christians do not kill themselves",
+   "ref": "ch. 3 (ANF ch. 4)",
+   "lines": [
+    163,
+    176
+   ],
+   "anchor": {
+    "line": 166,
+    "words": "οὐ πράττομεν καὶ δι᾿ ἣν ἐξεταζόμενοι ἀφόβως ὁμολογοῦμεν"
+   },
+   "speaker": "The author, answering a taunt he puts in an objector's mouth",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "God made the world for humanity, so killing themselves would oppose his will. Yet when examined, Christians confess and do not deny.",
+   "limit": "The author's answer to an imagined taunt. It concerns self-killing and confession under examination, not volunteering for arrest."
+  },
+  {
+   "id": "p3",
+   "label": "Why God lets the unjust rule: fallen angels",
+   "ref": "ch. 4 (ANF ch. 5)",
+   "lines": [
+    178,
+    198
+   ],
+   "anchor": {
+    "line": 185,
+    "words": "Οἱ δ᾿ ἄγγελοι,"
+   },
+   "speaker": "The author, in his own voice",
+   "questions": [
+    "C2.S7",
+    "C11.S2"
+   ],
+   "establishes": "Angels entrusted with care of humanity fell through unions with women and begot demons, who enslaved people and sowed evils; poets ascribed these deeds to gods.",
+   "limit": "One apologist's explanation of evil and of pagan gods, offered to outsiders."
+  },
+  {
+   "id": "p4",
+   "label": "The names of God, Christ and exorcism",
+   "ref": "ch. 5 (ANF ch. 6)",
+   "lines": [
+    200,
+    220
+   ],
+   "anchor": {
+    "line": 205,
+    "words": "ὁ μόνος λεγόμενος κυρίως υἱός"
+   },
+   "speaker": "The author, in his own voice",
+   "questions": [
+    "C1.S2",
+    "C13.S2"
+   ],
+   "establishes": "The unbegotten Father has no given name. His Son, the Word, was with him before creation and became man. Christians in Rome drive out demons in Jesus' name.",
+   "limit": "The author's teaching and claim. The healings are asserted in general terms, without individual cases."
+  },
+  {
+   "id": "p5",
+   "label": "Why the world still stands; free choice; fire",
+   "ref": "chs. 6-7 (ANF chs. 7-8)",
+   "lines": [
+    222,
+    270
+   ],
+   "anchor": {
+    "line": 225,
+    "words": "διὰ τὸ σπέρμα τῶν Χριστιανῶν"
+   },
+   "speaker": "The author, in his own voice",
+   "questions": [
+    "C4.S3",
+    "C3.S1",
+    "C3.S2",
+    "C14.S1",
+    "C11.S3"
+   ],
+   "establishes": "God delays the world's end for the Christians' sake. Angels and humans choose freely, not by fate, and wrongdoers will be punished in eternal fire.",
+   "limit": "Argument to a pagan audience. He calls the fire eternal, and also speaks of wicked beings ceasing to exist at the world's destruction."
+  },
+  {
+   "id": "p6",
+   "label": "Christ compared with Socrates",
+   "ref": "ch. 10",
+   "lines": [
+    316,
+    340
+   ],
+   "anchor": {
+    "line": 332,
+    "words": "Σωκράτει μὲν γὰρ οὐδεὶς ἐπείσθη"
+   },
+   "speaker": "The author, in his own voice",
+   "questions": [
+    "C11.S3",
+    "C4.S6"
+   ],
+   "establishes": "Philosophers and lawgivers grasped part of the Word; Christ is the whole Word. Craftsmen and unlearned people faced death for him, as none did for Socrates' teaching.",
+   "limit": "A claim for Christianity's superiority, made to Romans. It speaks of partial knowledge of truth and does not rule on who is saved."
+  },
+  {
+   "id": "p7",
+   "label": "Fearless Christians, slander and tortured household members",
+   "ref": "ch. 12",
+   "lines": [
+    367,
+    396
+   ],
+   "anchor": {
+    "line": 376,
+    "words": "εἰς βασάνους εἵλκυσαν οἰκέτας τῶν ἡμετέρων"
+   },
+   "speaker": "The author, in his own voice",
+   "questions": [
+    "C9.S1",
+    "C8.S3"
+   ],
+   "establishes": "Christians' fearlessness convinced the author the charges were false. He says slaves, children or women of Christian households were tortured to force them to allege the crimes.",
+   "limit": "An advocate's account of accusations and torture, without names, places or numbers."
+  },
+  {
+   "id": "p8",
+   "label": "Plato, the seed of the Word, and Christians",
+   "ref": "ch. 13",
+   "lines": [
+    398,
+    415
+   ],
+   "anchor": {
+    "line": 408,
+    "words": "Ὅσα οὖν παρὰ καλῶς εἴρηται"
+   },
+   "speaker": "The author, in his own voice",
+   "questions": [
+    "C11.S3",
+    "C4.S6"
+   ],
+   "establishes": "Plato, Stoics, poets and prose writers each spoke well according to a share of the seed-like Word. Whatever was rightly said belongs to Christians, who worship the Word.",
+   "limit": "The author's view of partial knowledge. He also says their teachings are not wholly like Christ's and contradict themselves."
+  }
+ ]
+}

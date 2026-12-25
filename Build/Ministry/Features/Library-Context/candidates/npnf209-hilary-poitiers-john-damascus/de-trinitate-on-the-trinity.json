@@ -1,0 +1,410 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf209-hilary-poitiers-john-damascus/de-trinitate-on-the-trinity",
+ "file": "npnf209_hilary-poitiers-john-damascus.xml",
+ "title": "On the Trinity (Hilary of Poitiers)",
+ "row_ids": [
+  "npnf209_hilary-poitiers-john-damascus--de-trinitate-on-the-trinity",
+  "npnf209_hilary-poitiers-john-damascus--de-trinitate-on-the-trinity-2"
+ ],
+ "work_lines": [
+  9913,
+  26323
+ ],
+ "in_brief": "Twelve books by Hilary of Poitiers defending the true divine birth of the Son against those he regards as heretics. It opens with his own search for God. The volume's introducer thinks some books were written before his exile and others during it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume presents these twelve books as Hilary of Poitiers' treatise. Jerome lists among Hilary's works twelve books against the Arians, composed after his banishment.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9927,
+     "words": "begins with St. Hilary"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41336,
+     "words": "he composed twelve books"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Watson, the volume's introducer, judges that books IV to VII must have been written during Hilary's exile in Asia, though Hilary does not mention exile there.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2668,
+     "words": "composed during his exile. For though he does not mention his"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Watson thinks books II and III were probably written before the exile, and that book I was the last composed.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2717,
+     "words": "this; and we may regard it as more probable than not that they were"
+    },
+    {
+     "line": 2779,
+     "words": "There remains the first book, which was obviously, as"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Hilary says that while he was serving as bishop, teachings came to light that denied the Son's divine birth or made him a creature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10893,
+     "words": "as a duty of the episcopate which had been laid upon me"
+    },
+    {
+     "line": 10895,
+     "words": "While I was thus engaged there came to light"
+    },
+    {
+     "line": 10917,
+     "words": "contrary (heretics, because there is no salvation apart from Christ"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Hilary writes to refute both those who make Father and Son one and the same and those who call the Son a created being.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10910,
+     "words": "there was an extension of God into man, not a descent"
+    },
+    {
+     "line": 10919,
+     "words": "and declare that He was merely created. Birth, they hold, would"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Book I speaks to a reader whose warmth of faith prompts the reading, and asks for willingness to learn and to drop prejudice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10946,
+     "words": "And you, whose warmth of faith and"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Hilary describes an ordered treatise in books arranged step by step, so that no half-finished work is published.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10993,
+     "words": "And first, I have so laid out the plan of the"
+    },
+    {
+     "line": 10996,
+     "words": "publish no half-finished and ill-considered treatise"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Book IV quotes at length, in Hilary's Latin, a statement of belief by the other side. The volume's note identifies it as the Epistle of Arius to Alexander.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13326,
+     "words": "We confess One God, alone unmade"
+    },
+    {
+     "line": 13373,
+     "words": "of Arius to Alexander is translated substantially"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Watson holds that Hilary called the work De Fide, Concerning the Faith, and that the title De Trinitate is a medieval description.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2575,
+     "words": "The title which Hilary gave to his work as a whole"
+    },
+    {
+     "line": 2580,
+     "words": "was not given to it by Hilary. The word"
+    },
+    {
+     "line": 2599,
+     "words": "we cannot accept as the title of his work what is, after all, only a"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Hilary wrote in Latin. Watson, translator of the first seven books, finds his involved style here often hard to render into English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2929,
+     "words": "involved language which sometimes makes the De Trinitate hard to"
+    },
+    {
+     "line": 2945,
+     "words": "render their meaning in idiomatic terms. One can translate him"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Watson translated books I to VII, E. N. Bennett books VIII and XII, and S. C. Gayford books IX to XI.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 479,
+     "words": "Introduction and the translation of De Trinitate i.–vii."
+    },
+    {
+     "line": 480,
+     "words": "are the work of Mr. Watson. Books viii. and xii. were undertaken"
+    },
+    {
+     "line": 481,
+     "words": "Mr. E. N. Bennett, Fellow of Hertford, and Books ix.–xi. by the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Watson reports a few interpolations, chiefly at the end of book IX and in book X, chapter 8. A note says many manuscripts omit the closing paragraph of book IX.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2797,
+     "words": "which it has suffered. The most important are those at the end of"
+    },
+    {
+     "line": 21968,
+     "words": "paragraph is omitted from many"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Watson warns that in the heat of dispute Hilary sometimes presses texts into meanings they cannot bear.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2976,
+     "words": "his arguments too far"
+    },
+    {
+     "line": 2984,
+     "words": "the meaning assigned them. Yet much of this exegesis must be laid"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Watson finds books VIII to XII written by Hilary as bishop and exile, and thinks the whole was not completed before his exile was remitted.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2738,
+     "words": "Evidences of exact date are here again lacking"
+    },
+    {
+     "line": 2772,
+     "words": "therefore, put the completion of the work earlier"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The volume's editor says an untrustworthy text of Hilary had to be used almost throughout, since the Vienna critical edition then reached only the Psalms commentary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 461,
+     "words": "It has been an unfortunate necessity that use has had to"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Hilary's own search for God",
+   "ref": "Book I, chs. 1-14",
+   "lines": [
+    10532,
+    10894
+   ],
+   "anchor": {
+    "line": 10619,
+    "words": "While my mind was dwelling on these and"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C12.S7",
+    "C2.S6"
+   ],
+   "establishes": "A first-person account of seeking a worthy life, reading Moses and the prophets, then John's prologue, and finding hope beyond death.",
+   "limit": "One man's shaped telling of his own path. The volume's introduction thinks it more orderly than the events themselves were."
+  },
+  {
+   "id": "p2",
+   "label": "How to read what God says about himself",
+   "ref": "Book I, chs. 18-19",
+   "lines": [
+    10946,
+    10992
+   ],
+   "anchor": {
+    "line": 10967,
+    "words": "For he is the best student who does not"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "Hilary asks readers to draw the sense out of God's words, not put their own in, and warns that analogies are imperfect.",
+   "limit": "One writer's rule, stated as he begins a controversy."
+  },
+  {
+   "id": "p3",
+   "label": "Why the baptismal names must be explained",
+   "ref": "Book II, chs. 1-5",
+   "lines": [
+    11439,
+    11569
+   ],
+   "anchor": {
+    "line": 11464,
+    "words": "But the errors of heretics and blasphemers"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Hilary says the words of baptism were enough for believers, and that others' interpretations force him to speak beyond them.",
+   "limit": "His account of why doctrine is argued at all, naming opponents as he sees them."
+  },
+  {
+   "id": "p4",
+   "label": "What a bishop must be",
+   "ref": "Book VIII, ch. 1",
+   "lines": [
+    18329,
+    18386
+   ],
+   "anchor": {
+    "line": 18351,
+    "words": "that his life may be adorned by his teaching"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Hilary reads Paul to mean a bishop needs both a good life and the skill to teach and defend the faith.",
+   "limit": "An ideal drawn from the letter to Titus and applied to his own conflict."
+  },
+  {
+   "id": "p5",
+   "label": "'The Father is greater than I'",
+   "ref": "Book IX, chs. 51-57",
+   "lines": [
+    21250,
+    21464
+   ],
+   "anchor": {
+    "line": 21438,
+    "words": "the Father not be greater? The Father therefore is greater"
+   },
+   "speaker": "Hilary, answering an opponent",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Hilary answers the use of this saying against the Son: the Father is greater as Father and giver, and because the Son took human form; the Son is not less in nature.",
+   "limit": "A polemical argument; the opponent's case appears only as Hilary puts it."
+  },
+  {
+   "id": "p6",
+   "label": "Did the Son not know the day?",
+   "ref": "Book IX, chs. 71-75",
+   "lines": [
+    21816,
+    21986
+   ],
+   "anchor": {
+    "line": 21826,
+    "words": "The fact that the Father alone knows, is no"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Hilary argues that the Son knows the day, and says he does not know it because he is not to reveal it.",
+   "limit": "Hilary's interpretation against opponents. The last paragraph, from line 21978, gives a different explanation; the volume's note calls it an interpolation missing from many manuscripts."
+  },
+  {
+   "id": "p7",
+   "label": "A closing prayer to Father, Son and Spirit",
+   "ref": "Book XII, chs. 52-57",
+   "lines": [
+    26184,
+    26320
+   ],
+   "anchor": {
+    "line": 26310,
+    "words": "Keep, I pray Thee, this my pious faith"
+   },
+   "speaker": "Hilary, in prayer",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "Hilary confesses the eternal birth of the Son, refuses to call the Spirit a creature, and prays to keep his baptismal faith.",
+   "limit": "A personal prayer that closes the argument; it admits what he cannot comprehend."
+  }
+ ]
+}

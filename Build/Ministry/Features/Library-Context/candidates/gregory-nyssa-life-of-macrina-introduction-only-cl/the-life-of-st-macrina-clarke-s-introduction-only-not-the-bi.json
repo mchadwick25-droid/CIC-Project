@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "edition",
-   "statement": "The file holds Clarke's 1916 introduction, from the Early Church Classics series, without the translated narrative. Roger Pearse transcribed it in 2003.",
+   "statement": "This file holds only Clarke's introduction to his 1916 Early Church Classics translation, in Roger Pearse's 2003 transcription.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -72,30 +72,30 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "Clarke's introduction is dated 1916. He places Gregory's visit to Macrina after a council at Antioch in September 379.",
+   "statement": "Clarke's introduction is dated 1916.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 4,
      "words": "Publication Date: 1916"
-    },
-    {
-     "line": 53,
-     "words": "in September of the same year Gregory attended a Council at Antioch"
     }
    ]
   },
   {
    "id": "c5",
    "field": "audience",
-   "statement": "Clarke writes for readers to whom the subject may be unfamiliar, and shaped his translation to be readable in English.",
+   "statement": "Clarke has in mind English readers new to the subject. He opens by telling apart three Gregories: the Wonder-worker, Gregory of Nazianzus and Gregory of Nyssa.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 35,
      "words": "READERS to whom the subject is unfamiliar"
+    },
+    {
+     "line": 35,
+     "words": "as to the distinction between the three Gregories"
     },
     {
      "line": 63,
@@ -140,7 +140,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "Clarke is an admiring modern historian of this family, and says he had himself written a study of Basil and monasticism.",
+   "statement": "Clarke writes as an admirer of Gregory's family, doubting that church history holds another so uniformly brilliant. He had also written a study of Basil and monasticism.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -173,34 +173,6 @@
   },
   {
    "id": "c10",
-   "field": "caution",
-   "statement": "Clarke speaks of one forged letter. Basil's Letter 58 says Gregory forged one, that a second followed which the uncle had not really sent, and then a third came.",
-   "basis": "other_source",
-   "confidence": "Documented",
-   "anchors": [
-    {
-     "line": 49,
-     "words": "He actually forged a letter purporting to come from the latter"
-    },
-    {
-     "file": "npnf208_basil-letters-select-works.xml",
-     "line": 27901,
-     "words": "You forged one letter"
-    },
-    {
-     "file": "npnf208_basil-letters-select-works.xml",
-     "line": 27910,
-     "words": "Even this second had not really"
-    },
-    {
-     "file": "npnf208_basil-letters-select-works.xml",
-     "line": 27915,
-     "words": "Now Adamantius has come bringing me a third."
-    }
-   ]
-  },
-  {
-   "id": "c11",
    "field": "uncertainty",
    "statement": "Gregory's marriage to Theosebeia is disputed. Clarke accepts it conditionally; another held editor finds each supporting passage inconclusive by itself and cites the view that she was a sister.",
    "basis": "other_source",
@@ -223,7 +195,7 @@
    ]
   },
   {
-   "id": "c12",
+   "id": "c11",
    "field": "caution",
    "statement": "Clarke cites Macrina's words to suggest Gregory showed little early promise. In the narrative she says them to the grown bishop, crediting his fame to his parents' prayers.",
    "basis": "other_source",
@@ -241,12 +213,16 @@
    ]
   },
   {
-   "id": "c13",
+   "id": "c12",
    "field": "caution",
-   "statement": "Clarke argues from the change to a plain style that Gregory gives a true account of actual facts. This is his literary judgment.",
+   "statement": "Clarke argues that because the style turns plain once Gregory reaches the monastery, he must be giving a true account of actual facts. This is a literary judgment.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "line": 65,
+     "words": "describes his arrival at the monastery"
+    },
     {
      "line": 65,
      "words": "is a convincing proof that he is giving a true account of actual facts"
@@ -254,9 +230,9 @@
    ]
   },
   {
-   "id": "c14",
+   "id": "c13",
    "field": "uncertainty",
-   "statement": "On the double monastery, Clarke does not know how far it followed Basil's Rules, and only surmises that Basil's monks moved across the river under Macrina and Peter.",
+   "statement": "Clarke does not know how far the double monastery followed Basil's Rules. He only surmises that Basil's monks moved across the river and came under Macrina and Peter.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -267,6 +243,75 @@
     {
      "line": 81,
      "words": "It may be surmised that, when Basil became bishop of Caesarea"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Dates in Gregory's life vary between editors. Clarke puts his banishment in 376; the date table in the held Nicene Fathers volume, based on Heyns and Rupp, puts his exile in 374.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 51,
+     "words": "He was deposed and banished in 376"
+    },
+    {
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+     "line": 387,
+     "words": "(Based on Heyns and Rupp.)"
+    },
+    {
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+     "line": 405,
+     "words": "374. Gregory is exiled under Valens."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Clarke says the monk Olympius had been with Gregory at the Council of Antioch in 379. Gregory's own opening recalls meeting him in Antioch while on the way to Jerusalem.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "in September of the same year Gregory attended a Council at Antioch"
+    },
+    {
+     "line": 59,
+     "words": "who had been with him at the Council of Antioch"
+    },
+    {
+     "file": "gregory-nyssa_life-of-macrina_clarke1916.txt",
+     "line": 108,
+     "words": "when, on my way to Jerusalem in pursuance of a vow"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Clarke returned to double monasteries in his 1925 translation of Basil's ascetic works, saying his earlier book had not treated such problems adequately. Read that fuller discussion beside this one.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 2947,
+     "words": "Under this head I propose to discuss certain"
+    },
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 2949,
+     "words": "were not adequately treated in my former book"
+    },
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 2952,
+     "words": "(a) Double Monasteries."
     }
    ]
   }
@@ -286,11 +331,10 @@
     "words": "Gregory was born about 335, probably at Caesarea."
    },
    "speaker": "W. K. Lowther Clarke, translator, writing in 1916",
-   "questions": [
-    "C6.S1"
-   ],
-   "establishes": "A 1916 outline of Gregory's family, youth, monastic years, forced appointment as bishop of Nyssa, exile, visit to Macrina and later travels.",
-   "limit": "A modern translator's summary, not an ancient witness. The marriage is uncertain, and the forged-letter story is fuller in Basil's own letter."
+   "questions": [],
+   "establishes": "A 1916 outline of Gregory's family, youth, monastic years, forced appointment as bishop of Nyssa, exile, visit to Macrina after a council in September 379, and later travels.",
+   "limit": "A modern translator's summary, not an ancient witness. He himself marks the marriage as uncertain, and points to Basil's Letter 58 for the forged letter.",
+   "read_with": "Basil, Letter 58 (npnf208_basil-letters-select-works.xml), where Basil complains of three letters in turn, not one"
   },
   {
    "id": "p2",
@@ -308,7 +352,7 @@
    "questions": [
     "C16.S4"
    ],
-   "establishes": "The Life takes the form of a letter to the monk Olympius. Clarke used Migne's Greek text, sometimes dropped a synonym and recast some sentences.",
+   "establishes": "The Life takes the form of a letter to the monk Olympius. Clarke used Migne's Greek, sometimes recasting it, and warns that Migne's Latin version is in places only a paraphrase.",
    "limit": "The state of editions is as of 1916. His confidence that the account is true rests on his judgment of its style."
   },
   {
@@ -328,7 +372,8 @@
     "C8.S1"
    ],
    "establishes": "Clarke's account of how Basil's community and Macrina's monastery began at the Iris, leading to a double monastery with Peter over the men and Macrina over the women.",
-   "limit": "A modern historian's reconstruction, with parts he marks as unknown or surmised. It is not testimony from Macrina or the women themselves."
+   "limit": "A modern historian's reconstruction, with parts he marks as unknown or surmised. It is not testimony from Macrina or the women themselves.",
+   "read_with": "Clarke's 1925 discussion of double monasteries (basil_ascetic-works-longer-shorter-rules_clarke1925.txt)"
   }
  ]
 }

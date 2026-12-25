@@ -1,0 +1,386 @@
+{
+ "schema_version": 1,
+ "work_key": "racovian-catechism-racovian-catechism-rees1818/the-racovian-catechism-1680-latin-recension-english-by-thoma",
+ "file": "racovian-catechism_racovian-catechism_rees1818.txt",
+ "title": "The Racovian Catechism, in Thomas Rees's 1818 English",
+ "row_ids": [
+  "racovian-catechism_racovian-catechism_rees1818--the-racovian-catechism"
+ ],
+ "work_lines": [
+  13,
+  24874
+ ],
+ "in_brief": "The Polish Brethren's catechism in question and answer, in Rees's 1818 English of the enlarged Latin text of 1680. It teaches one God the Father, Christ as truly man, scripture as sufficient, and free will. Rees's introduction and bracketed notes are his own.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A catechism in question and answer, presenting the Christian religion as the way to eternal life, drawn from scripture as the Polish churches profess it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4344,
+     "words": "WE  here  publish  a  Catechism,  or  Institute"
+    },
+    {
+     "line": 4946,
+     "words": "The  Christian  Religion  is  the  way  of  attaining"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Rees says Valentine Smalcius and Jerome Moscorovius, apparently with Volkelius, took over and completed the work after its first planners died.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3681,
+     "words": "quence  transferred  to  Valentine  Smalcius"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Rees says it was first published in Polish in 1605, then in German by Smalcius in 1608, then in Moscorovius's Latin at Racow in 1609.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3685,
+     "words": "ed  in  the  Polish  language  in  duodecimo"
+    },
+    {
+     "line": 3691,
+     "words": "year,  1609,  a  Latin  version  of  it"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "Rees's footnote says this English follows the quarto edition of 1680, which he judged the latest and best Latin text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4804,
+     "words": "edition  of  1680,  from  which"
+    },
+    {
+     "line": 3972,
+     "words": "book.  The  quarto  edition  of  1680"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The text says the 1609 Catechism was later enlarged, corrected and altered by Crellius, Schlichtingius and Ruarus. So it differs in places from the first edition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4739,
+     "words": "that  which  was  published  in  the  year  1609"
+    },
+    {
+     "line": 4743,
+     "words": "chief  luminaries  of  our  Church,  John  Crellius"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "The 1680 address says Andrew Wissowatius and Joachim Stegman the younger wrote the earlier preface, and that Wissowatius revised and annotated the Catechism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4826,
+     "words": "joint  production  of  Andrew  Wissowatius"
+    },
+    {
+     "line": 4832,
+     "words": "Andrew  Wissowatius,  and  with  the  addi"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The preface addresses a \"courteous reader\"; it recalls that the 1609 edition was dedicated in the churches' name to James, King of Great Britain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4632,
+     "words": "Thus,  therefore,  courteous  reader"
+    },
+    {
+     "line": 4739,
+     "words": "that  which  was  published  in  the  year  1609"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The 1680 address gives reasons for reprinting: errors in the previous edition and requests from people abroad.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4837,
+     "words": "to  correct  the  mistakes  with  which"
+    },
+    {
+     "line": 4843,
+     "words": "it  was  the  earnest  entreaty  of  some  persons"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The churches say they depart from other Christians in many things, yet prescribe nothing to anyone and ask freedom of judgment in religion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4347,
+     "words": "thought,  because  in  many  things  it  departs"
+    },
+    {
+     "line": 4394,
+     "words": "ness.  Whilst  we  compose  a  Catechism"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The title page says this is translated from the Latin. Rees warns that a few obscurities of the original may have passed into his English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18,
+     "words": "TRANSLATED  FROM  THE  LATIN"
+    },
+    {
+     "line": 103,
+     "words": "degree  of  obscurity  in  the  language"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Notes in brackets signed Translator are Rees's own, partly contrasting the Polish with modern English Unitarians; they are not the Catechism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 150,
+     "words": "ject,  the  chief  points  of  difference"
+    },
+    {
+     "line": 152,
+     "words": "modern  English,  Unitarians.  These  notes"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The 1680 address says the notes by Schlichtingius, Ruarus, the Wissowatiuses and F. C. are not offered as the churches' common opinion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4862,
+     "words": "the  first  time.  Wedo  not  by  any  means  hold  forth"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The date of Schlichtingius's enlarged edition differs: the 1680 address says about 1660, while Rees reports Sandius's about 1665.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4823,
+     "words": "it  was  published  \"after  the  year  1659,\""
+    },
+    {
+     "line": 3835,
+     "words": "of  the  publication,  here  expressed  by"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The churches ask freedom and refuse to bind consciences",
+   "ref": "Preface",
+   "lines": [
+    4341,
+    4445
+   ],
+   "anchor": {
+    "line": 4393,
+    "words": "Far  be  from  us  this  disposition"
+   },
+   "speaker": "The preface of the churches, by Wissowatius and Stegman according to the 1680 address",
+   "questions": [
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "Confessions that bind consciences and anathematise dissent are rejected; the churches set out their views without prescribing them.",
+   "limit": "A preface written by a dissenting body in its own defence; it shows its stated ideal, not how it treated members."
+  },
+  {
+   "id": "p2",
+   "label": "Scripture alone is enough for salvation; traditions judged",
+   "ref": "Section I, ch. 2",
+   "lines": [
+    5484,
+    5644
+   ],
+   "anchor": {
+    "line": 5495,
+    "words": "They  are  in  this  respect  amply  sufficient"
+   },
+   "speaker": "The catechism's answers",
+   "questions": [
+    "C5.S1d"
+   ],
+   "establishes": "Scripture is held sufficient for all that is needed for salvation; traditions repugnant to scripture or sound reason are refused.",
+   "limit": "The Polish Brethren's position, argued against Roman traditions; a confessional statement, not a history of the canon."
+  },
+  {
+   "id": "p3",
+   "label": "God is one Person, the Father",
+   "ref": "Section III, ch. 1",
+   "lines": [
+    6313,
+    6470
+   ],
+   "anchor": {
+    "line": 6324,
+    "words": "sence,  but  that  he  has  three  persons"
+   },
+   "speaker": "The catechism's answers, with a note signed by Benedict Wissowatius",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "The catechism calls three persons in one essence a contradiction and names the Father as the one divine Person.",
+   "limit": "One side of a dispute; the opposing arguments are stated only in order to be answered."
+  },
+  {
+   "id": "p4",
+   "label": "Christ truly a man, yet not a mere man",
+   "ref": "Section IV, ch. 1",
+   "lines": [
+    7075,
+    7322
+   ],
+   "anchor": {
+    "line": 7098,
+    "words": "This  one  particular  alone"
+   },
+   "speaker": "The catechism's answers, with notes by Wissowatius and by Rees",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Christ is by nature a man, virgin-born and God's only Son, without God's essence, though called a God for his power.",
+   "limit": "Rees's footnote reports that later Unitarians reject the virgin birth; that is not the Catechism's teaching."
+  },
+  {
+   "id": "p5",
+   "label": "Baptism as initiation by immersion, not for infants",
+   "ref": "Section V, ch. 3",
+   "lines": [
+    15436,
+    15600
+   ],
+   "anchor": {
+    "line": 15561,
+    "words": "it  does  not  pertain  to  infants"
+   },
+   "speaker": "The catechism's answers, with notes by Rees and others",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Baptism is a rite of initiation by immersion for believers; infant baptism is judged an error to be tolerated for now.",
+   "limit": "The long footnotes quote Socinus, who differed from these churches. The scan is damaged in the footnotes."
+  },
+  {
+   "id": "p6",
+   "label": "The breaking of bread as showing Christ's death",
+   "ref": "Section V, ch. 4",
+   "lines": [
+    16045,
+    16180
+   ],
+   "anchor": {
+    "line": 16049,
+    "words": "It  is  an  institution  of  the  Lord  Christ"
+   },
+   "speaker": "The catechism's answers",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The meal commemorates and shows forth Christ's death; it is denied to be a sacrifice or a means of receiving forgiveness.",
+   "limit": "The churches' own teaching, set against other views that are reported briefly to be rejected."
+  },
+  {
+   "id": "p7",
+   "label": "Against the idea that Christ paid the debt",
+   "ref": "Section V, ch. 8",
+   "lines": [
+    17727,
+    17840
+   ],
+   "anchor": {
+    "line": 17728,
+    "words": "purchase  our  salvation,  and  literally  to"
+   },
+   "speaker": "The catechism's answers",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "The catechism rejects an exact payment for sins: God forgives freely, though Christ's obedience obtained forgiveness for believers.",
+   "limit": "Polemic against the common doctrine of satisfaction; the chapter's opening still calls the death an expiatory sacrifice."
+  },
+  {
+   "id": "p8",
+   "label": "Free will, original sin and predestination",
+   "ref": "Section V, ch. 10",
+   "lines": [
+    18576,
+    19095
+   ],
+   "anchor": {
+    "line": 18989,
+    "words": "the  Scriptures  than  a  decree  of  his  made"
+   },
+   "speaker": "The catechism's answers",
+   "questions": [
+    "C4.S2",
+    "C4.S3"
+   ],
+   "establishes": "Adam's fall did not remove the power to obey God, though habit breeds wickedness; predestination means God's decree to save believers and punish the disobedient.",
+   "limit": "Answers opponents' reading of Romans; shows this body's position only."
+  }
+ ]
+}

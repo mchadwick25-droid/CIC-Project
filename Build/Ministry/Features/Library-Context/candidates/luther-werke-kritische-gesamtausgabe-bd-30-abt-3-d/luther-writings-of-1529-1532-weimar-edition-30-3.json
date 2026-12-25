@@ -1,0 +1,453 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-werke-kritische-gesamtausgabe-bd-30-abt-3-d/luther-writings-of-1529-1532-weimar-edition-30-3",
+ "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+ "title": "Luther's writings of 1529 to 1532 (Weimar edition, volume 30, part 3)",
+ "row_ids": [
+  "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910--luther-writings-of-1529-1532-weimar-edition-30-3"
+ ],
+ "work_lines": [
+  56,
+  43065
+ ],
+ "in_brief": "A 1910 scholarly volume of Luther's writings from 1529 to 1532, in German and Latin. It holds prayers, a wedding order, Marburg material, replies to opponents, prefaces, notes and open letters, with editors' introductions. It is uncorrected scan text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume gathers many kinds of writing: litanies, a wedding booklet, articles of faith, the Marburg material, polemical tracts, prefaces, notes, open letters and a blessing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 744,
+     "words": "Deutſche Litanei und Latina Litania correcta 1529"
+    },
+    {
+     "line": 791,
+     "words": "Warnung an ſeine lieben Deutſchen 1531"
+    },
+    {
+     "line": 896,
+     "words": "Ein Brief D. Martin guthers v"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The writings are presented as Luther's, but the introductions and notes are by the editors. Luther denied having written the printed seventeen articles alone or having had them published.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12754,
+     "words": "war dieſe Schrift weder von ihm"
+    },
+    {
+     "line": 183,
+     "words": "Von Eheſachen (Nr. 7) hat O. Brenner Text und Lesarten"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The foreword says this part finishes the group of writings from 1529 to 1532. One letter, to Frankfurt, was printed with the year 1533; the editor thinks Luther wrote it late in 1532.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "Gruppe der Schriften aus den Jahren 1529"
+    },
+    {
+     "line": 40364,
+     "words": "in den letzten Monaten des Jahres 1532"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "This is the Weimar critical edition, published in 1910 with a foreword signed by Karl Drescher. Several editors prepared the pieces, with lists of early prints and variant readings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "dritte Abteilung des dreißigſten Bandes"
+    },
+    {
+     "line": 292,
+     "words": "Berlin, Juli 1910"
+    },
+    {
+     "line": 104,
+     "words": "Die Lesarten ſind von P. Drews"
+    },
+    {
+     "line": 232,
+     "words": "Die Bibliographien ſind mit Ausnahme"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "Most pieces here are in German, some in Latin, such as the corrected Latin litany and a commented sermon on monastic vows. The editors write in German.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2242,
+     "words": "Latina Litania correcta als eine Bearbeitung"
+    },
+    {
+     "line": 36344,
+     "words": "eine Predigt zum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The editor finds that Luther's Latin litany reworks the Catholic All Saints litany, chiefly the Augustinian Hermits' form, removing the calls on Mary and the saints and adding petitions.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 2256,
+     "words": "Luther ſtreicht aus dieſer Litanei zunächſt die Anrufungen"
+    },
+    {
+     "line": 2254,
+     "words": "Allerheiligen-Litanei der Auguſtiner-Eremiten"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The editor concludes that Luther's German litany first appeared, with music, shortly before 13 March 1529. He finds no firm support for the view of others that it was in print in 1528.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1011,
+     "words": "daß Luther die deutſche Litanei mit Noten zum erſtenmal"
+    },
+    {
+     "line": 1034,
+     "words": "die erſte Ausgabe der deutſchen Litanei die mit Melodie war"
+    },
+    {
+     "line": 1004,
+     "words": "bereits 1528 die Litaneien gedruckt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The editor holds that the Turkish threat was the main reason Luther took up the old litany again in 1529.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 975,
+     "words": "die Türkennot"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The warning to the Germans was written after the Augsburg Diet. Luther says the clergy closed it with threats and defiance, not peace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20282,
+     "words": "auff dieſem Reichstage zu Augſpurg"
+    },
+    {
+     "line": 20402,
+     "words": "mit drewen und trotzen beſchloſſen"
+    },
+    {
+     "line": 20281,
+     "words": "An ſeine lieben Deudſchen"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The pieces address different readers, among them parish pastors, the German people, Duke Albrecht of Prussia, Frankfurt's council and people, and an official at the Wartburg.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 748,
+     "words": "Ein Traubüchlein für bie einfältigen Pfarrherr"
+    },
+    {
+     "line": 39837,
+     "words": "An den Durchleuchtigen Hochgelornen"
+    },
+    {
+     "line": 37958,
+     "words": "Eberhard von der Tannen"
+    },
+    {
+     "line": 40340,
+     "words": "Sendſchreiben an die zu Frankfurt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "These are Luther's arguments in live quarrels, against papal opponents, Zwingli's followers and wandering preachers. One opposing text, by Wimpina and three colleagues, is printed alongside.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13516,
+     "words": "Auf das Schreien etlicher"
+    },
+    {
+     "line": 13528,
+     "words": "Konrad Wimpina, der Lehrer Tetzels"
+    },
+    {
+     "line": 13657,
+     "words": "Wir geben den Text der päpſtlichen Gegenſchrift"
+    },
+    {
+     "line": 37975,
+     "words": "Wenn man ſie fragt umb jre vocation"
+    },
+    {
+     "line": 40095,
+     "words": "noch Zwingeliſchen gleuben wollen"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Some pieces call for state action against dissenters: officials should treat intruding preachers as suspects, and Duke Albrecht should not tolerate the sacrament's deniers in his land.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38125,
+     "words": "ſolche Schleicher muſten verdechtig"
+    },
+    {
+     "line": 40265,
+     "words": "wolt ſolche leut meiden"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Luther says ill health delayed his letter to Duke Albrecht; he composed it and another person wrote it down, so its style may differ from his own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39849,
+     "words": "habs aber wollen durch den druck"
+    },
+    {
+     "line": 39852,
+     "words": "weil es nicht mein feder ijt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The text is uncorrected scan text, with some headings garbled; footnotes, variant readings and page heads interrupt the writings. Check any quotation against the printed page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: the German black letter is fair"
+    },
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The 1531 sermon praising nuns' vows is not Luther's; he printed it to attack it. The editor assigns it to the Dominican Hermann Rab and rejects Denifle's suspicion that Luther's side falsified parts.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36346,
+     "words": "zornigen Praefatio, ſpöttiſchen Randgloſſen"
+    },
+    {
+     "line": 36361,
+     "words": "ſo doch an einzelnen Stellen gefälſcht"
+    },
+    {
+     "line": 36386,
+     "words": "niemand anderes als Rab in Betracht"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The German litany's petitions",
+   "ref": "Deutsche Litanei, 1529",
+   "lines": [
+    2785,
+    3023
+   ],
+   "anchor": {
+    "line": 2813,
+    "words": "Für peſtilentz vnd tewer zeit"
+   },
+   "speaker": "Two choirs of a congregation, in Luther's litany",
+   "questions": [
+    "C7.S3",
+    "C7.S4"
+   ],
+   "establishes": "Two choirs ask protection from sin, the devil, plague, war and revolt, and pray for church, clergy, emperor, rulers, the needy and enemies.",
+   "limit": "A printed form of public prayer. It shows what was to be sung, not how often or how any congregation used it."
+  },
+  {
+   "id": "p2",
+   "label": "Marriage is civic business, yet blessed",
+   "ref": "Traubüchlein, preface and wedding",
+   "lines": [
+    5453,
+    5846
+   ],
+   "anchor": {
+    "line": 5526,
+    "words": "ſind wir ſchuͤldig"
+   },
+   "speaker": "Luther, writing to parish pastors",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "Luther leaves wedding customs to each town and land, says clergy must bless couples who ask, and gives banns, consent, rings and joining of hands before the church, then readings and prayer at the altar.",
+   "limit": "His offered pattern for pastors who know no better one, not a rule for all; local custom may stand. The text is interleaved with editor's notes."
+  },
+  {
+   "id": "p3",
+   "label": "Against secret engagements",
+   "ref": "Von Ehesachen, 1530",
+   "lines": [
+    15411,
+    15590
+   ],
+   "anchor": {
+    "line": 15430,
+    "words": "zwang man ſie auch bey ban"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Secret promises left people bound to one spouse in conscience and ordered under ban to live with another. Luther urges giving such promises no force.",
+   "limit": "His own case against church-court practice, told from cases he says reached him. He says he compels no one to follow his advice."
+  },
+  {
+   "id": "p4",
+   "label": "Resisting is not the same as rebelling",
+   "ref": "Warnung an seine lieben Deutschen, 1531",
+   "lines": [
+    20764,
+    20900
+   ],
+   "anchor": {
+    "line": 20785,
+    "words": "auffruͤriſch geſcholten haben noch ſchelten laſſen"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "As a preacher he will not urge war, but if papists attack he will not call those who defend themselves rebels, and refers the matter to jurists.",
+   "limit": "He says he neither incites nor justifies resistance here. A 1531 political warning about a feared war, from one side."
+  },
+  {
+   "id": "p5",
+   "label": "No preaching without a call",
+   "ref": "Von den Schleichern und Winkelpredigern, 1532",
+   "lines": [
+    37975,
+    38222
+   ],
+   "anchor": {
+    "line": 38200,
+    "words": "Entweder beweiſet"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S1",
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Preachers who enter a parish uncalled must show a commission or be silent; pastors, hearers and officials should question them and report them.",
+   "limit": "Aimed at Anabaptist preachers. It gives Luther's case, not their account of themselves, and urges officials to compel people to report them under heavy penalty."
+  },
+  {
+   "id": "p6",
+   "label": "The church's long agreement about the sacrament",
+   "ref": "Letter to Duke Albrecht, 1532",
+   "lines": [
+    40210,
+    40339
+   ],
+   "anchor": {
+    "line": 40234,
+    "words": "eintrechtiglich gegleubet"
+   },
+   "speaker": "Luther, to Duke Albrecht of Prussia",
+   "questions": [
+    "C7.S2",
+    "C6.S4",
+    "C9.S5"
+   ],
+   "establishes": "Luther rests the real presence on Christ's words and also on fifteen hundred years of united church witness, and asks the duke not to tolerate deniers.",
+   "limit": "Luther's claim about church history, argued against Zwinglians. It is not a survey of the fathers, and it follows harsh remarks on Zwingli's death."
+  },
+  {
+   "id": "p7",
+   "label": "Confession kept, not forced",
+   "ref": "Letter to Frankfurt, printed 1533",
+   "lines": [
+    41192,
+    41435
+   ],
+   "anchor": {
+    "line": 41207,
+    "words": "wir zwingen niemand zur Beichte"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S5",
+    "C7.S2"
+   ],
+   "establishes": "No one is forced to confess or to list every sin, but people, above all the young and unlearned, are heard on the catechism before receiving the sacrament.",
+   "limit": "Luther's account of Wittenberg practice, defended against Frankfurt preachers. His history of the German word for confession is his own."
+  }
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "schema_version": 1,
+ "work_key": "gregory-nyssa-opera-omnia-pg44-grc-lat-migne1858/gregory-of-nyssa-pg-44-greek-homilies-on-ecclesiastes-and-th",
+ "file": "gregory-nyssa_opera-omnia-pg44-grc-lat_migne1858.txt",
+ "title": "Gregory of Nyssa: Life of Moses and homilies on Ecclesiastes, the Song of Songs, the Beatitudes and the Lord's Prayer (Greek, Migne)",
+ "row_ids": [
+  "gregory-nyssa_opera-omnia-pg44-grc-lat_migne1858--homilies-ecclesiastes-song-of-songs-life-of-moses-pg-44-greek"
+ ],
+ "work_lines": [
+  21255,
+  96798
+ ],
+ "in_brief": "Gregory of Nyssa's Greek expositions of Moses' life, Ecclesiastes, the Song of Songs, the Lord's Prayer and the Beatitudes. They read Scripture for spiritual growth and include a sharp attack on owning slaves. Check the scan against the page image before quoting.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Greek headings name Gregory of Nyssa as author of the Life of Moses and the works on Ecclesiastes, prayer and the Beatitudes. The Song of Songs heading, as scanned, says simply Gregory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21257,
+     "words": "ΓΡΗΓΟΡΙΟΥ͂ ἘΠΙΣΚΟΠΟΥ͂ ΝΥΣΣΗ͂Σ"
+    },
+    {
+     "line": 46115,
+     "words": "ΓΡΗΓΟΡΙΟΥ͂ ΝΥΣΣΗΣ"
+    },
+    {
+     "line": 56142,
+     "words": "ΓΡΗΓΟΡΙΟΥ͂ ΕΞΉΓΗΣΙΣ ΑΚΡΙΒΗΣ"
+    },
+    {
+     "line": 83630,
+     "words": "ΓΡΗΓΟΡΙΟΥ͂ ΝΎΣΣΗΣ"
+    },
+    {
+     "line": 89036,
+     "words": "ΓΡΗΓΟΡΙΟΥ ΝΥ͂ΣΣΗΣ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The works are scriptural exposition: a treatise on Moses' life as a pattern of virtue, and homilies or discourses on Ecclesiastes, the Song of Songs, the Beatitudes and the Lord's Prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21263,
+     "words": "ΠΕΡῚ ΤΟΥ͂ ΒΙΟΥ ΜΩΣΕΩΣ"
+    },
+    {
+     "line": 46121,
+     "words": "ΕΙΣ ΤΟΝ ἘΚΚΛΗΣΙΑΣΤῊΝ ΤΟΥ ΣΑΛΟΜΏΝΤΟΣ"
+    },
+    {
+     "line": 89037,
+     "words": "ΕΙΣ ΤΟΥΣ ΜΑΚΑΡΙΣΜΟΥ͂Σ"
+    },
+    {
+     "line": 83646,
+     "words": "Προσευχῆς ἡμῖν διδασχαλίαν"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Gregory says a correspondent's recent letter asked him for counsel on the perfect life, and he wrote the Life of Moses in answer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21384,
+     "words": "Τῆς γὰρ ἐπι"
+    },
+    {
+     "line": 21386,
+     "words": "τὴν αἴτησιν, τὸ γενέσθαι σοί τινα"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The close of the Life of Moses addresses its reader as man of God and, as this scan reads, names him Caesarius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30638,
+     "words": "Ταῦτά σοι, ὦ ἄνθρωπε Θεοῦ"
+    },
+    {
+     "line": 30641,
+     "words": "Καισάριε, ὁ βραχὺς"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Gregory speaks of his own grey hairs in the Life of Moses, which suggests he wrote it when he was no longer young.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 21392,
+     "words": "πρέπειν οἰόμεθα τῇ πολιᾷ ταύτῃ"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preface to the Song homilies is addressed to Olympias, who had asked for an exposition both in person and by letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56212,
+     "words": "ΠΡΟΟΙΜΙΟΝ ΠΡῸΣ ΟΛΥΜΠΙΑΔΑ"
+    },
+    {
+     "line": 56216,
+     "words": "ἀσμάτων σπουδὴν, ἣν χαὶ χατὰ πρόσωπον χαὶ διὰ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Gregory says hearers noted much of what he said in church; he took their notes, added what was needed, and shaped them into homilies during days of fasting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56746,
+     "words": "ἀλλ᾽ ἐπειδὴ τὰ πολλὰ τῶν ἐπ᾽ Ἐχχλησίας"
+    },
+    {
+     "line": 56751,
+     "words": "ὁμιλιῶν εἴδει τὴν ὑπηγορίαν πεποίημαι"
+    },
+    {
+     "line": 56754,
+     "words": "σχολὴν ἐνεδίδου χατὰ τὰς ἡμέρας τῶν νηστειῶν"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The Song exposition reached only halfway; Gregory says he may perhaps go through the rest if God gives him time and peace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56794,
+     "words": "ζωῆς χρόνον ὁ τῆς ζωῆς ἡμῶν ταμίας Θεὸς"
+    },
+    {
+     "line": 56796,
+     "words": "Νῦν γὰρ ἡμῖν μέχρ! τοῦ ἡμίσεως"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Gregory knows that Origen had worked hard on the Song of Songs and asks that no one blame him for writing on it too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56740,
+     "words": "Εἰ δὲ τοῦ Ὡρ:γένους φιλοπόνως περὶ τὸ βιδλίον τοῦτο"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "He argues against some church people who hold to the plain wording of Scripture, and defends seeking a hidden, spiritual sense, whatever name one gives that method.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56230,
+     "words": "αὐτῷ σοφίας. Ἐπειδὴ δέ τισι τῶν ἐχχλησιαστιχῶν"
+    },
+    {
+     "line": 56269,
+     "words": "οὐδὲν περὶ τοῦ ὀνόματος διοισόμεθα"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "He says the teaching of Ecclesiastes looks only to the church's way of life and aims to raise the mind above what the senses grasp.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46369,
+     "words": "Ἡ δὲ τοῦ βιδλίου τούτου διδασχαλία πρὸς μόνην τὴν"
+    },
+    {
+     "line": 46372,
+     "words": "γὰρ σχοπὸς τῶν ἐνταῦθα λεγομένων ἑστὶ"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The works are in Greek, printed beside a parallel Latin translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: grc (Greek column; the parallel Latin translation column"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The text is from Migne's Patrologia Graeca volume 44, printed in Paris; the year 1858 comes from the archive catalogue, not from a legible title page.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Patrologiae cursus completus, Series Graeca, Tomus 44"
+    },
+    {
+     "line": 4,
+     "words": "1858 (archive.org catalogue date; the title-page year is not legible"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan garbles the Latin column and misreads some Greek letters and accents; nothing should be quoted until checked against the page image.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "SCAN QUALITY: second witness only."
+    },
+    {
+     "line": 8,
+     "words": "nothing here is quotable until the passage is checked against the scanned page"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The line range of this record also spans other works in the volume, such as the treatise on the titles of the Psalms, which this record does not describe.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30737,
+     "words": "ΕΙΣ ΤῊΝ ἘΠΙΓΡΑΦΗΝ ΤΩΝ ΨΑΛΜΩΝ"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "In the fourth Ecclesiastes homily Gregory condemns treating a human being, whose nature is free, as property to be bought.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49636,
+     "words": "Δουλείᾳ χαταδιχάζεις"
+    },
+    {
+     "line": 49639,
+     "words": "οὗ ἐλευθέρα ἣ φύσις χαὶ αὐτεξούσιος"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "For the homilies: Ecclesiastes opening (lines 46121-46400), Song preface (56212-56800), Beatitudes opening (89037-89250), Prayer opening (83631-83860)"
+  },
+  {
+   "field": "place",
+   "looked_in": "file header (lines 1-11), Life of Moses prologue and close (21263-21510, 30636-30717), Song preface (56212-56800)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Perfection in virtue has no limit",
+   "ref": "Life of Moses, prologue",
+   "lines": [
+    21376,
+    21510
+   ],
+   "anchor": {
+    "line": 21448,
+    "words": "Ἐπὶ δὲ τῆς ἀρετῆς"
+   },
+   "speaker": "Gregory, to the friend who asked for counsel",
+   "questions": [],
+   "establishes": "Virtue has no limit, and God, who is goodness, has none; yet one should still strive, and always wanting more good may be human perfection.",
+   "limit": "Gregory's own argument in a letter-like prologue. It answers what the perfect life is, not how one is first saved."
+  },
+  {
+   "id": "p2",
+   "label": "Moses in the darkness: God beyond knowing",
+   "ref": "Life of Moses, spiritual reading of Moses entering the darkness",
+   "lines": [
+    26803,
+    26898
+   ],
+   "anchor": {
+    "line": 26861,
+    "words": "τούτῳ γὰρ ἡ ἀληθής ἐστιν εἴδησις τοῦ ζητουμένου"
+   },
+   "speaker": "Gregory, interpreting Moses' ascent",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "The further the mind advances, the more it sees that God's nature cannot be seen or grasped; true knowledge is this seeing in not seeing.",
+   "limit": "A figurative reading of Exodus by one writer. It concerns knowing God's nature, not every kind of experience of God."
+  },
+  {
+   "id": "p3",
+   "label": "Against owning human beings",
+   "ref": "Homilies on Ecclesiastes, Homily 4, on Ecclesiastes 2:7",
+   "lines": [
+    49610,
+    49830
+   ],
+   "anchor": {
+    "line": 49636,
+    "words": "Δουλείᾳ χαταδιχάζεις"
+   },
+   "speaker": "Gregory, preaching, addressing whoever claims to own slaves",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "He condemns claiming to own a person: humans are made free in God's image, no price can buy them, and master and slave share one nature and judgment.",
+   "limit": "One bishop's sermon argument. The lines do not by themselves show what the wider church held or whether anyone freed slaves because of it."
+  },
+  {
+   "id": "p4",
+   "label": "Why read beyond the letter",
+   "ref": "Homilies on the Song of Songs, preface to Olympias",
+   "lines": [
+    56212,
+    56456
+   ],
+   "anchor": {
+    "line": 56267,
+    "words": "“ἣν διὰ τῆς ἀναγωγῆς θεωρίαν, εἴτε τροπολογίαν"
+   },
+   "speaker": "Gregory, answering critics of spiritual reading",
+   "questions": [
+    "C5.S2",
+    "C5.S2b"
+   ],
+   "establishes": "He keeps the plain sense where it profits, but seeks a deeper one where it does not, citing Paul's practice and hard examples such as Hosea and David.",
+   "limit": "A defence of his own method against others in the church, so it also shows the method was disputed. Their case appears here through him."
+  },
+  {
+   "id": "p5",
+   "label": "All made one, with no evil left",
+   "ref": "Homilies on the Song of Songs, final homily, on 'one is my dove'",
+   "lines": [
+    83443,
+    83621
+   ],
+   "anchor": {
+    "line": 83543,
+    "words": "ἕως ἂν πάντων ἕν γενομένων"
+   },
+   "speaker": "Gregory, expounding Song of Songs 6",
+   "questions": [
+    "C3.S3"
+   ],
+   "establishes": "He looks to a goal where fear gives way to love, the saved become one in the one good, no evil remains in anyone, and God is all in all.",
+   "limit": "A closing reading of one verse, not a full treatment of the end. Do not stretch these lines to claims about the devil."
+  },
+  {
+   "id": "p6",
+   "label": "Why prayer comes first",
+   "ref": "On the Lord's Prayer, first discourse, opening",
+   "lines": [
+    83646,
+    83935
+   ],
+   "anchor": {
+    "line": 83810,
+    "words": "Ἐὰν εὐχὴ τῆς σπουδῆς προηγήσηται, ἡ ἁμαρτία"
+   },
+   "speaker": "Gregory, to a gathered audience",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He says people neglect prayer for trade, craft and lawsuits, forgetting God. Prayer put before work keeps sin from entering the soul, joins a person to God, and is conversation with him.",
+   "limit": "A preacher's exhortation. Its picture of busy, grasping people is moral rebuke, not a measured account of how often people prayed."
+  },
+  {
+   "id": "p7",
+   "label": "Seeing God in a cleansed heart",
+   "ref": "Homilies on the Beatitudes, Homily 6",
+   "lines": [
+    94450,
+    94635
+   ],
+   "anchor": {
+    "line": 94608,
+    "words": "Οὐχοῦν ὁ ἑαυτὸν βλέπων, ἐν ἑαυτῷ τὸ ποθούμενον"
+   },
+   "speaker": "Gregory, explaining 'blessed are the pure in heart'",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "God's majesty is past grasping, but one whose heart is cleansed of vice and passion sees him reflected in the restored image within, as the sun in a mirror.",
+   "limit": "Gregory's reading of one beatitude. He ties this seeing to a purified life."
+  },
+  {
+   "id": "p8",
+   "label": "Judgment mirrors our own mercy",
+   "ref": "Homilies on the Beatitudes, Homily 5",
+   "lines": [
+    93327,
+    93493
+   ],
+   "anchor": {
+    "line": 93455,
+    "words": "χατηφείας συμπεπτωχότος\" οὕτω χαὶ ἡ διχαία τοῦ"
+   },
+   "speaker": "Gregory, explaining 'blessed are the merciful'",
+   "questions": [
+    "C3.S1",
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "He says good and evil depend on our free choice, and evil has no existence outside it. God's just judgment returns what each has chosen, as with the rich man who showed no mercy.",
+   "limit": "A sermon urging mercy. It shows one preacher using judgment to move hearers; these lines are not a treatment of how long punishment lasts."
+  }
+ ]
+}

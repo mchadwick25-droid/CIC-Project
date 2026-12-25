@@ -1,0 +1,506 @@
+{
+ "schema_version": 1,
+ "work_key": "justin-martyr-first-apology-grc-rauschen1911/the-first-apology",
+ "file": "justin-martyr_first-apology-grc_rauschen1911.txt",
+ "title": "Justin Martyr's First Apology",
+ "row_ids": [
+  "justin-martyr_first-apology-grc_rauschen1911--the-first-apology"
+ ],
+ "work_lines": [
+  67,
+  1819
+ ],
+ "in_brief": "Justin, a Christian from Flavia Neapolis, asks the emperor Antoninus Pius, his sons, the Senate and Roman people not to punish Christians for their name alone. He draws on the prophets and on sayings of Jesus, blames demons for pagan myths, and explains Christian teaching and practice.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer names himself as Justin, son of Priscus and grandson of Bacchius, from Flavia Neapolis in Syrian Palestine, and as one of the people he pleads for.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73,
+     "words": "Ἰουστῖνος Πρίσκου τοῦ Βακχείου"
+    },
+    {
+     "line": 74,
+     "words": "Παλαιστίνης, εἷς αὐτῶν ὤν"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "It is addressed to the emperor Antoninus Pius, to Verissimus his son, to Lucius, to the sacred Senate and to the whole people of the Romans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68,
+     "words": "Αὐτοκράτορι Τίτῳ Αἰλίῳ Ἀδριανῷ Ἀντωνίνῳ Εὐσεβεῖ"
+    },
+    {
+     "line": 71,
+     "words": "ἱερᾷ τε Συγκλήτῳ καὶ Δήμῳ παντὶ Ῥωμαίων"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "Justin calls the work an address and petition at its opening, and an address and explanation at its close. It argues for fair trials and explains Christian teaching and practice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75,
+     "words": "τὴν προσφώνησιν καὶ ἔντευξιν πεποίημαι"
+    },
+    {
+     "line": 1800,
+     "words": "τὴν προσφώνησιν καὶ ἐξήγησιν πεποιήμεθα"
+    },
+    {
+     "line": 101,
+     "words": "ἀποδεικνύωνται, κολάζεσθαι"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Justin protests that Christians are punished for the name: one accused who denies it is let go, while one who confesses it is punished for the confession.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 137,
+     "words": "Χριστιανοὶ γὰρ εἶναι"
+    },
+    {
+     "line": 141,
+     "words": "ἐὰν μέν τις τῶν κατηγορουμένων ἔξαρνος"
+    },
+    {
+     "line": 143,
+     "words": "διὰ τὴν ὁμολογίαν"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Inside the work, the Jewish war led by Bar Kochba is recent, Felix was governing Alexandria when a Christian petitioned him, and an imagined objection speaks of Christ's birth 150 years ago under Quirinius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 843,
+     "words": "Καὶ γὰρ ἐν τῷ νῦν γεγενημένῳ ἰουδαϊκῷ πολέμῳ"
+    },
+    {
+     "line": 798,
+     "words": "βιβλίδιον ἀνέδωκεν ἐν Ἀλεξανδρείᾳ Φήλικι ἡγεμονεύοντι"
+    },
+    {
+     "line": 1227,
+     "words": "πρὸ ἐτῶν ἑκατὸν πεκτήκοντα γεγεννῆσθαι τὸν Χριστὸν"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "McGiffert, annotating Eusebius, says Eusebius's Chronicle dates it to 141, most critics then put it ten or more years later, and it must precede Antoninus's death in 161.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24224,
+     "words": "places the date of its composition as 141"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24225,
+     "words": "critics are now agreed in putting it ten or more years later"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Justin writes as a Christian defending his own people. He traces the pagan gods, their myths and the hostility to Christians to the work of evil demons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 162,
+     "words": "μάστιγι δαιμόνων φαύλων ἐξελαυνόμενοι"
+    },
+    {
+     "line": 177,
+     "words": "ὁμοίως ἐφ᾿ ἡμῶν τὸ αὐτὸ ἐνεργοῦσιν"
+    },
+    {
+     "line": 169,
+     "words": "δαίμονας εἶναι φαύλους θεοὺς προσωνόμαζον"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "What it says about Jews is an opponent's account: they read the prophets without understanding, treat Christians as enemies, and kill and punish them when they can.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 840,
+     "words": "οἳ καὶ ἀναγινώσκοντες οὐ συνιᾶσι τὰ εἰρημένα"
+    },
+    {
+     "line": 841,
+     "words": "ἐχθροὺς ἡμᾶς καὶ πολεμίους ἡγοῦνται"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work is written in Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: grc"
+    },
+    {
+     "line": 68,
+     "words": "Αὐτοκράτορι Τίτῳ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held Greek is a hand-keyed transcription of Rauschen's 1911 Bonn edition, without its apparatus. A few places carry bracketed question marks, so check the words there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "The Greek is a hand-keyed and proofread TEI transcription"
+    },
+    {
+     "line": 661,
+     "words": "(??)να δὲ ἤδη καὶ τοῦτο"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "McGiffert reports that the work survives in two late and very faulty manuscripts, which divide it into the so-called First and Second Apologies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24219,
+     "words": "extant in two late and very faulty"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24220,
+     "words": "it is divided into two"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "How the two surviving Apologies relate is disputed. McGiffert holds they were one work; the Ante-Nicene introduction reports several rival views, including two separate works.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24221,
+     "words": "though they were originally"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 13920,
+     "words": "There is a curious question connected with the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Justin says he appends a letter of Hadrian; this file gives it in Greek. Eusebius says Justin gave the Latin, and McGiffert says Justin's manuscripts substituted Eusebius's translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1801,
+     "words": "Ὑπετάξαμεν δὲ καὶ τῆς ἐπιστολῆς Ἀδριανοῦ τὸ"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 22015,
+     "words": "preserving the original Latin in which it was written"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 22016,
+     "words": "have substituted the Greek"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Whether the appended letter of Hadrian is genuine is disputed. McGiffert classes it as a forgery; the Ante-Nicene edition notes it is generally credited as genuine.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21976,
+     "words": "I am constrained to class"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 16560,
+     "words": "[Generally credited as genuine.]"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "Justin draws on the Jewish prophets and on the apostles' memoirs, which he says are called gospels; he quotes many sayings of Jesus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1743,
+     "words": "ἀπομνημονεύμασιν, ἃ"
+    },
+    {
+     "line": 1744,
+     "words": "καλεῖται εὐαγγέλια"
+    },
+    {
+     "line": 821,
+     "words": "Ἄνθρωποι οὖν τινες ἐν Ἰουδαίοις γεγένηνται θεοῦ"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Check his scripture attributions and history. The Ante-Nicene notes record a saying from Daniel given to Jeremiah, and a blunder in dating, by Justin or his copyists, that has Ptolemy write to King Herod.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1349,
+     "words": "Ἱερεμίου τοῦ προφήτου"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 15868,
+     "words": "This prophecy occurs not in Jeremiah"
+    },
+    {
+     "line": 830,
+     "words": "Ἡρώδῃ ἀξιῶν διαπεμφθῆναι"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 15097,
+     "words": "priest to whom Ptolemy applied"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the opening, chapters 26, 29, 56 and 68 of the Greek text (lines 68-75, 708-760, 793-806, 1482-1497, 1788-1819) and the Ante-Nicene introductory note (lines 13749-13945), for a statement of where it was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Do not condemn for a name",
+   "ref": "First Apology 1-4",
+   "lines": [
+    68,
+    158
+   ],
+   "anchor": {
+    "line": 135,
+    "words": "ἐφ᾿ ἡμῶν δὲ τὸ ὄνομα"
+   },
+   "speaker": "Justin",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Justin asks that accused Christians be examined for their deeds and punished only if guilty, since they are now punished on the name itself.",
+   "limit": "A Christian's plea about how courts treated Christians. It does not show how often or how widely this happened."
+  },
+  {
+   "id": "p2",
+   "label": "Not atheists: the Father, the Son and the prophetic Spirit",
+   "ref": "First Apology 13",
+   "lines": [
+    347,
+    367
+   ],
+   "anchor": {
+    "line": 361,
+    "words": "υἱὸν αὐτὸν τοῦ ὄντως θεοῦ μαθόντες"
+   },
+   "speaker": "Justin",
+   "questions": [
+    "C1.S2",
+    "C2.S3"
+   ],
+   "establishes": "Christians worship the maker of all, honour Jesus Christ as his son in the second place and the prophetic Spirit third, and offer prayer and thanks rather than blood.",
+   "limit": "One teacher's wording to outsiders, with an order of rank. It is not a later creed of the Trinity and should not be read as one."
+  },
+  {
+   "id": "p3",
+   "label": "Changed lives, the sayings of Jesus, and taxes",
+   "ref": "First Apology 14-17",
+   "lines": [
+    370,
+    522
+   ],
+   "anchor": {
+    "line": 382,
+    "words": "χρημάτων δὲ καὶ κτημάτων οἱ πόρους"
+   },
+   "speaker": "Justin",
+   "questions": [
+    "C1.S1",
+    "C4.S1",
+    "C10.S2",
+    "C10.S3",
+    "C8.S4",
+    "C9.S3",
+    "C9.S4"
+   ],
+   "establishes": "Justin describes converts sharing goods and praying for enemies, quotes Jesus on chastity and remarriage, giving, patience and oaths, and says Christians pay taxes, worship God alone and pray for rulers.",
+   "limit": "An apologist's ideal picture, offered to win a hearing. It shows what was taught and claimed, not how every Christian lived."
+  },
+  {
+   "id": "p4",
+   "label": "No exposure of infants; marriage or continence",
+   "ref": "First Apology 27-29",
+   "lines": [
+    750,
+    806
+   ],
+   "anchor": {
+    "line": 794,
+    "words": "οὐκ ἐγαμοῦμεν"
+   },
+   "speaker": "Justin",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Justin says Christians are taught not to expose newborn children, and either marry only to raise children or refrain from marriage altogether.",
+   "limit": "Justin's account of Christian practice, set against Roman conduct. The story of the young man in Alexandria is one case, not a custom."
+  },
+  {
+   "id": "p5",
+   "label": "Not fate: people choose",
+   "ref": "First Apology 43-44",
+   "lines": [
+    1137,
+    1201
+   ],
+   "anchor": {
+    "line": 1146,
+    "words": "ἐλευθέρᾳ προαιρέσει καὶ κατορθοῖ καὶ σφάλλεται"
+   },
+   "speaker": "Justin",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Foretelling does not mean fate: people act by free choice and are repaid by their deeds, and God knows beforehand what they will do.",
+   "limit": "One second-century teacher arguing against fate. It predates later disputes about grace and predestination and does not answer them."
+  },
+  {
+   "id": "p6",
+   "label": "Those who lived before Christ",
+   "ref": "First Apology 46",
+   "lines": [
+    1226,
+    1244
+   ],
+   "anchor": {
+    "line": 1232,
+    "words": "Καὶ οἱ μετὰ λόγου βιώσαντες Χριστιανοί εἰσι"
+   },
+   "speaker": "Justin",
+   "questions": [
+    "C4.S6",
+    "C11.S3",
+    "C11.S5"
+   ],
+   "establishes": "Every race of people shares in the Word, who is Christ; those who have lived or now live with reason are Christians, such as Socrates and Abraham, even if thought godless.",
+   "limit": "Justin answers an objection about people born before Christ, and his named examples are figures of old. The passage turns on living by reason; do not stretch it into a ruling on whole religions."
+  },
+  {
+   "id": "p7",
+   "label": "Washing for new birth",
+   "ref": "First Apology 61",
+   "lines": [
+    1577,
+    1619
+   ],
+   "anchor": {
+    "line": 1589,
+    "words": "Ἂν μὴ ἀναγεννηθῆτε"
+   },
+   "speaker": "Justin",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "Those persuaded pray and fast with the community, then are washed in water in the name of the Father, the Saviour and the Holy Spirit, for new birth and forgiveness.",
+   "limit": "Justin's description for outsiders of the practice he knew. It speaks of people who choose and repent, and does not settle the question of infants."
+  },
+  {
+   "id": "p8",
+   "label": "The meal and the Sunday gathering",
+   "ref": "First Apology 65-67",
+   "lines": [
+    1707,
+    1785
+   ],
+   "anchor": {
+    "line": 1759,
+    "words": "Καὶ τῇ τοῦ ἡλίου λεγομένῃ"
+   },
+   "speaker": "Justin",
+   "questions": [
+    "C7.S2",
+    "C7.S4",
+    "C7.S6",
+    "C6.S1",
+    "C10.S4"
+   ],
+   "establishes": "The thanksgiving meal is only for baptised believers who live as taught. Sundays bring readings, a sermon, prayers, bread and wine with water, portions for the absent, and a collection.",
+   "limit": "One account of the gatherings Justin describes, written for Roman officials. It does not show that every congregation did the same."
+  }
+ ]
+}

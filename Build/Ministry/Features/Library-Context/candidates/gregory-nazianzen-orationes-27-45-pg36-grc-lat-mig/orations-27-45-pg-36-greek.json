@@ -75,7 +75,7 @@
   {
    "id": "c4",
    "field": "perspective",
-   "statement": "This is one preacher's side of church quarrels. His opponents and critics are heard here as he describes and answers them.",
+   "statement": "Where these orations touch church quarrels, they give one preacher's side. His opponents and critics are heard as he describes and answers them.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -92,7 +92,7 @@
   {
    "id": "c5",
    "field": "audience",
-   "statement": "The farewell address, Oration 42, opens by speaking to 'friends, shepherds and fellow shepherds' who have come.",
+   "statement": "Oration 42 is headed as given in the bishops' presence, and opens by addressing 'friends, shepherds and fellow shepherds'. The English translators Browne and Swallow say Gregory's own Constantinople flock was listening too.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -103,13 +103,18 @@
     {
      "line": 38919,
      "words": "Συγταχτήριος (31), εἰς τὴν τῶν"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 40118,
+     "words": "own flock, the orthodox Christians of"
     }
    ]
   },
   {
    "id": "c6",
    "field": "occasion",
-   "statement": "The 1894 translators say Oration 42 was given at the Council of Constantinople in 381, when Gregory felt bound to resign his office to restore peace.",
+   "statement": "The English translators Browne and Swallow say Oration 42 was given at the Council of Constantinople in 381, when Gregory felt bound to resign his office to restore peace.",
    "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -128,10 +133,15 @@
   {
    "id": "c7",
    "field": "date",
-   "statement": "The 1894 translators place the five Theological Orations, 27 to 31, at Constantinople between 379 and 381.",
+   "statement": "The English translators Browne and Swallow say the five Theological Orations, 27 to 31, were preached in the church called Anastasia at Constantinople, between 379 and 381.",
    "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 30522,
+     "words": "preached in the Church called Anastasia,"
+    },
     {
      "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
      "line": 30524,
@@ -142,7 +152,7 @@
   {
    "id": "c8",
    "field": "date",
-   "statement": "The same translators say Oration 45 was delivered at Arianzus near Nazianzus, after Gregory had resigned Constantinople.",
+   "statement": "The same translators say Oration 45 was delivered at Arianzus near Nazianzus, where Gregory withdrew after resigning Constantinople.",
    "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -155,15 +165,20 @@
   },
   {
    "id": "c9",
-   "field": "place",
-   "statement": "The 1894 translators say the Theological Orations were preached in the church called Anastasia at Constantinople.",
+   "field": "transmission",
+   "statement": "Two passages of Oration 45 repeat the Nativity sermon, Oration 38, word for word. The translators report that the Benedictine editors could not tell whether Gregory or a copyist caused this.",
    "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
-     "line": 30522,
-     "words": "preached in the Church called Anastasia,"
+     "line": 43359,
+     "words": "Two passages are"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 43363,
+     "words": "Benedictine Editors profess themselves unable to"
     }
    ]
   },
@@ -183,7 +198,7 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "This is Migne's Paris printing, volume 36 of the Greek Fathers, based on the Benedictine edition. The 1858 date comes from the archive catalogue, not a legible title page.",
+   "statement": "This is Migne's Paris printing, volume 36 of the Greek Fathers, which reprints the Benedictine edition. The 1858 date comes from the archive catalogue; the title-page year is not legible.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -198,19 +213,28 @@
     {
      "line": 246,
      "words": "ΜΟΝΑΟΒΟΆΌΜ ΟἈΘΙΝΙΒ 58. ΒΕΝΈΡΙΟΤΙ"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 23427,
+     "words": "It has been reprinted in"
     }
    ]
   },
   {
    "id": "c12",
    "field": "dependency",
-   "statement": "In Oration 28 Gregory takes up a saying of one of the Greek theologians about knowing God. The editors' note quotes Plato's words in the Timaeus.",
+   "statement": "In Oration 28 Gregory quotes a Greek theologian: God is hard to conceive, impossible to express. He corrects this: conceiving God is even less possible. The editors' note quotes Plato's Timaeus.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 1917,
      "words": "ὥς τις τῶν (Ὁ) παρ᾽"
+    },
+    {
+     "line": 1920,
+     "words": "φράσαι μὲν, ἀδύνατον, ὡς ὁ ἐμὸς λόγος"
     },
     {
      "line": 1976,
@@ -251,7 +275,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "In this scan the opening of Oration 39 and a long stretch after it appear twice, so a search may find the same passage in two places.",
+   "statement": "In this scan long stretches of Oration 28 and of Orations 38 and 39 appear twice, so a search may find the same passage in two places.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -262,6 +286,14 @@
     {
      "line": 29235,
      "words": "Α΄. Πάλιν Ἰησοῦς ὁ ἐμὸς"
+    },
+    {
+     "line": 3264,
+     "words": "οὐ γὰρ δὴ τῷ αὐτομάτῳ δοτέον τοσαύτην"
+    },
+    {
+     "line": 4836,
+     "words": "οὐ γὰρ δὴ τῷ αὐτομάτῳ δοτέον τοσαύτην"
     }
    ]
   },
@@ -283,7 +315,12 @@
    ]
   }
  ],
- "gaps": [],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "whether any single oration's authorship has been questioned: the editors' Latin notices before the orations, such as lines 21485-21530 before Oration 35, too garbled in this scan to rely on"
+  }
+ ],
  "passages": [
   {
    "id": "p1",
@@ -302,7 +339,7 @@
     "C2.S1",
     "C2.S6"
    ],
-   "establishes": "Gregory says God is hard to conceive and impossible to express, yet sight and natural law teach that God exists, as a fine lyre points to its maker.",
+   "establishes": "Gregory corrects a Greek theologian: God cannot be expressed, and still less conceived. Yet sight and natural law teach that God exists, as a fine lyre points to its maker.",
    "limit": "One preacher's argument in a controversy. It claims knowledge that God is, not of what God is."
   },
   {
@@ -330,7 +367,7 @@
    "label": "Why the Spirit's deity was made clear only later",
    "ref": "Oration 31.25-27",
    "lines": [
-    13886,
+    13850,
     14131
    ],
    "anchor": {
@@ -351,7 +388,7 @@
    "ref": "Oration 37.6-7",
    "lines": [
     24014,
-    24104
+    24210
    ],
    "anchor": {
     "line": 24046,
@@ -430,8 +467,8 @@
    "label": "To whom was Christ's blood paid?",
    "ref": "Oration 45.22",
    "lines": [
-    54801,
-    54860
+    54804,
+    54844
    ],
    "anchor": {
     "line": 54808,
@@ -441,7 +478,7 @@
    "questions": [
     "C1.S3"
    ],
-   "establishes": "He refuses a ransom paid to the evil one, questions how it could be paid to the Father, and says the Father receives it, unasked and unneeded, because of the saving plan.",
+   "establishes": "He refuses a ransom paid to the evil one and questions how it could be paid to the Father. The Father receives it, unasked and unneeded, for the saving plan and to make humanity holy.",
    "limit": "Gregory calls this a question most people pass over. It is his own inquiry, and he leaves the rest to silence."
   }
  ]

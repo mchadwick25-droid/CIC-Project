@@ -10,7 +10,7 @@
   104,
   1486
  ],
- "in_brief": "Cyprian's handbook of scripture passages for preparing Christians to face persecution, compiled at Fortunatus's request. Thirteen headings run from the folly of idols to the reward of those who suffer. Scholars held here disagree about which persecution it expects.",
+ "in_brief": "Cyprian's handbook of scripture passages for preparing Christians to face persecution, compiled at Fortunatus's request. Thirteen headings run from the emptiness of idols to the reward of those who suffer. Scholars held here disagree about its date, placing it under Decius, Gallus or Valerian.",
  "claims": [
   {
    "id": "c1",
@@ -50,7 +50,7 @@
   {
    "id": "c3",
    "field": "genre",
-   "statement": "He calls it a compendium: headings first, then the Lord's words under them. He offers it less as a treatise of his own than as material for others to work up.",
+   "statement": "He calls it a compendium: headings, thirteen in all, with the Lord's words under them. He offers it less as a treatise of his own than as material for others to work up.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -61,6 +61,10 @@
     {
      "line": 159,
      "words": "ut non tam tractatum"
+    },
+    {
+     "line": 304,
+     "words": "XIII. Et quod plus accepturi simus in"
     }
    ]
   },
@@ -187,7 +191,7 @@
   },
   {
    "id": "c10",
-   "field": "caution",
+   "field": "perspective",
    "statement": "He reads his time as the world's end: Antichrist's hour is beginning to approach, and nearly six thousand years have passed since the devil first attacked humankind.",
    "basis": "text",
    "confidence": "Documented",
@@ -239,7 +243,7 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "Hartel's printed page lists six manuscripts for this work; one of them lacks the preface and the opening of the text.",
+   "statement": "Hartel's printed page lists six manuscripts for this work. One of them, S, lacks the preface and the first chapters; its text begins partway through chapter 4.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -252,6 +256,10 @@
      "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
      "line": 11473,
      "words": "codex Reginensis"
+    },
+    {
+     "line": 516,
+     "words": "ab his incipit"
     }
    ]
   },
@@ -268,14 +276,47 @@
      "words": "Voreilig wollte Götz"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c15",
    "field": "place",
-   "looked_in": "the whole work (lines 104-1486) and the file header; Benson (lines 27774-27822) assigns it to Cyprian's time at Curubis as his own inference"
+   "statement": "Benson infers that Cyprian compiled it during his banishment at Curubis. Koch's dating to spring 253 would put it earlier, before Gallus's persecution.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 27774,
+     "words": "One  occupation  of  the  forced  leisure  of  Curubis"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 9511,
+     "words": "Die Spruchsammlung ad Fort. ist also im"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The title varies. Bardenhewer says some manuscripts add \"on the exhortation to martyrdom\" to \"To Fortunatus\"; Benson holds the shorter form to be the original.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1461,
+     "words": "in  manchen  Handschriften  Ad  Fortunatum"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 16228,
+     "words": "The original title was Ad"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -310,10 +351,10 @@
    },
    "speaker": "Cyprian, addressing Fortunatus, largely in quoted scripture",
    "questions": [
-    "C4.S4"
+    "C4.S8"
    ],
-   "establishes": "Under this heading he strings together Old Testament cases where prayer for those who sinned against God is refused.",
-   "limit": "A heading with quotations, about God's forgiveness. These lines do not set out whether or how the church readmitted those who fell."
+   "establishes": "He gathers Moses' plea left ungranted, Jeremiah told not to pray, Ezekiel's warning that Noah, Daniel and Job would save only themselves, and a verse asking who prays for one who sins against God.",
+   "limit": "A heading with quotations. It says \"not easily\", not \"never\", and these lines do not set out whether or how the church readmitted those who fell."
   },
   {
    "id": "p3",
@@ -331,8 +372,8 @@
    "questions": [
     "C5.S7a"
    ],
-   "establishes": "He quotes Deuteronomy's command to kill those who urge idolatry, says such precepts bind all the more after Christ, and draws the lesson that Christians must be ready to suffer and die.",
-   "limit": "One author's use of a violent text, written with persecution in view. The consequence he spells out for Christians here is confession and suffering."
+   "establishes": "He quotes Deuteronomy's command to kill those who urge idolatry, with Mattathias acting on it. Such precepts, he says, bind all the more after Christ; the lesson he draws is readiness to suffer and die.",
+   "limit": "One author's use of a violent text, written with persecution in view. What he spells out for Christians here is confession and suffering."
   },
   {
    "id": "p4",

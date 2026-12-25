@@ -1,0 +1,438 @@
+{
+ "schema_version": 1,
+ "work_key": "stepanos-taron-armenische-geschichte-deu-gelzer-bu/stepanos-of-taron-universal-history-tr-gelzer-and-burckhardt",
+ "file": "stepanos-taron_armenische-geschichte-deu_gelzer-burckhardt1907.txt",
+ "title": "Stephanos of Taron, Universal History (German translation of 1907)",
+ "row_ids": [
+  "stepanos-taron_armenische-geschichte-deu_gelzer-burckhardt1907--stepanos-of-taron-universal-history-tr-gelzer-and-burckhardt"
+ ],
+ "work_lines": [
+  100,
+  10708
+ ],
+ "in_brief": "An Armenian churchman's world history from Adam to about 1004-1005, written at Catholicos Sargis's command. The third part covers the Bagratid kings and his own age. He writes firmly against the Council of Chalcedon. This German translation has no notes, and a reviewer quoted in another held edition faulted it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work closes as the history of Stephanos of Taron. Its author says Ter Sargis, the patriarch, gave him the task of writing it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10707,
+     "words": "Das Ende der Geschichte des Stephanus von Taron"
+    },
+    {
+     "line": 10665,
+     "words": "hochbegnadeten Oberhirten, von welchem ich den Auftrag"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The closing reckoning gives Armenian year 453, Gagik's fifteenth and Sargis's thirteenth year. Macler takes the history to stop about 1004-1005.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10659,
+     "words": "nach der Ära unseres einheimischen Mafses 453 Jahre"
+    },
+    {
+     "line": 10663,
+     "words": "dieses Jahr ist (ferner) das 13te"
+    },
+    {
+     "line": 441,
+     "words": "brasse un laps de temps allant grosso modo de l'an 887",
+     "file": "stepanos-taron_histoire-universelle-deuxieme-partie-fra_macler1917.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "His birth and death dates are disputed. Macler reports that Emin had him die in 1041-1045, that Malkhasiants rejected this, and that the latter placed his birth after 927.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 766,
+     "words": "avec assez de vraisemblance, c'est qu'il est né après 927",
+     "file": "stepanos-taron_histoire-universelle-deuxieme-partie-fra_macler1917.txt"
+    },
+    {
+     "line": 753,
+     "words": "se basant sur un passage de Grégoire Majistros",
+     "file": "stepanos-taron_histoire-universelle-deuxieme-partie-fra_macler1917.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "He says he gathered his material from earlier writers, as one picks flowers, and offers it to Ter Sargis at that patriarch's urgent command.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 211,
+     "words": "Nachdem ich nun aus allen diesen"
+    },
+    {
+     "line": 240,
+     "words": "nach dem dringenden Befehle, den du. mir gegeben hast"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He addresses Ter Sargis directly, and at the end asks him and all the children of the church to accept the work, and readers to remember him in prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 245,
+     "words": "bist als alle Anderen, o Ter Sargis"
+    },
+    {
+     "line": 10675,
+     "words": "Werk annehmen mögest, das erflehe ich von dir und von"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a world history in three parts: from Adam through scripture and ancient kings, then from Gregory and Armenia's conversion, then the Bagratid kings and his own age.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 247,
+     "words": "Doch beginnen wir nun bei dem Anfänge"
+    },
+    {
+     "line": 5715,
+     "words": "Deswegen haben wir auch das Wort"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "His preface names earlier historians: among Greeks Eusebius and Socrates; among Armenians Agathangelos, Moses, Elishe, Lazar, Sebeos, Levond, Shapuh and Catholicos John, among others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 191,
+     "words": "Aber von den Armeniern ist der allererste"
+    },
+    {
+     "line": 201,
+     "words": "die durch Bischof Sebeos"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He writes as an Armenian churchman opposed to the Council of Chalcedon: he calls its adherents a sect that believes in a man, and its two-natures teaching heresy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6295,
+     "words": "chalkedonensischen, menschengläubigen"
+    },
+    {
+     "line": 3726,
+     "words": "war das Land zu säubern von der chalkedonensischen"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "He includes a long letter written at the command of Catholicos Khachik (Hacik in this translation) to the metropolitan of Sebastia. That letter's arguments are not Stephanos's own narrative.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7442,
+     "words": "Briefe an dieser Stelle einzufügen"
+    },
+    {
+     "line": 7447,
+     "words": "Sebastia, geschrieben auf Befehl Ter Haciks"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "It was written in old Armenian; this file holds a German translation of it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "AUS DEM ALTARMENISCHEN ÜBERSETZT"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Gelzer and Burckhardt's German translation (Leipzig, 1907) has a name index. Macler reports it has no introduction or notes and keeps the Armenian dates.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 410,
+     "words": "n'a aucune introduction, aucun commentaire",
+     "file": "stepanos-taron_histoire-universelle-deuxieme-partie-fra_macler1917.txt"
+    },
+    {
+     "line": 410,
+     "words": "et les dates y sont données",
+     "file": "stepanos-taron_histoire-universelle-deuxieme-partie-fra_macler1917.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Macler quotes Meillet's 1908 review: the German translation is unsatisfactory, with very many errors, and should be checked against the Armenian or Emin's Russian.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 416,
+     "words": "plète, mais elle n’est pas satisfaisante",
+     "file": "stepanos-taron_histoire-universelle-deuxieme-partie-fra_macler1917.txt"
+    },
+    {
+     "line": 425,
+     "words": "on ne devra jamais l'utiliser sans la contrôler",
+     "file": "stepanos-taron_histoire-universelle-deuxieme-partie-fra_macler1917.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Macler reports that Malkhasiants listed nine manuscripts of the history, and that the Armenian text was printed in 1859 (Paris) and 1885 (Petrograd).",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 235,
+     "words": "nuscrits sont au nombre de neuf",
+     "file": "stepanos-taron_histoire-universelle-deuxieme-partie-fra_macler1917.txt"
+    },
+    {
+     "line": 377,
+     "words": "La deuxième édition fut donnée en 1885, à Pétrograd",
+     "file": "stepanos-taron_histoire-universelle-deuxieme-partie-fra_macler1917.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Macler judges the third book very valuable, the author being contemporary with several events in it, yet disputes its date for Ashot I's crowning against Byzantine data.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 401,
+     "words": "Asolik est même contemporain et témoin",
+     "file": "stepanos-taron_histoire-universelle-deuxieme-partie-fra_macler1917.txt"
+    },
+    {
+     "line": 460,
+     "words": "Ge synchronisme semble, & priori, ne pas pouvoir être",
+     "file": "stepanos-taron_histoire-universelle-deuxieme-partie-fra_macler1917.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "preface, lines 134-245; closing words, lines 10618-10708; Macler's introduction on his life, French file lines 740-900"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Armenian synods against Chalcedon and on the eucharist",
+   "ref": "Book II, ch. 2",
+   "lines": [
+    3710,
+    3741
+   ],
+   "anchor": {
+    "line": 3718,
+    "words": "Und nach (Elia) war Katholikos Ter Yöhannes, der"
+   },
+   "speaker": "Stephanos as narrator",
+   "questions": [
+    "C6.S3",
+    "C7.S2",
+    "C2.S5",
+    "C7.S5"
+   ],
+   "establishes": "He reports Catholicos John of Odzun's synod of Manazkert: one nature of the Word, eucharist with neither leaven nor water, and stricter fasting, eased at weekends for some.",
+   "limit": "A later Armenian account that approves the synod's decisions. It shows how Stephanos understood them, not the Chalcedonian side."
+  },
+  {
+   "id": "p2",
+   "label": "The martyrs of Dvin under the emir Yusuph",
+   "ref": "Book III, ch. 5",
+   "lines": [
+    6028,
+    6113
+   ],
+   "anchor": {
+    "line": 6033,
+    "words": "Aber er liefs viele zu Martern wegschleppen"
+   },
+   "speaker": "Stephanos as narrator, with words given to the martyrs",
+   "questions": [
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "Christians of Dvin, among them Michael and the brothers Gurgen and Davith, refuse conversion and are killed; a yearly feast keeps their memory. Many others, he says, gave way.",
+   "limit": "A commemorative account: speeches and motives are told in martyr language, from one side."
+  },
+  {
+   "id": "p3",
+   "label": "Monasteries, ascetics and teachers under Catholicos Anania",
+   "ref": "Book III, ch. 7",
+   "lines": [
+    6281,
+    6489
+   ],
+   "anchor": {
+    "line": 6286,
+    "words": "der Armenier. Und an sehr vielen Orten bauten sie"
+   },
+   "speaker": "Stephanos, partly from his own visits",
+   "questions": [
+    "C10.S3",
+    "C7.S5",
+    "C13.S3"
+   ],
+   "establishes": "He lists new monasteries, their abbots, common life, fasting and psalm-singing, hermits' wonders, and teachers, some of whom he heard in childhood.",
+   "limit": "Praise of admired houses; the wonder stories are told as the author received or believed them."
+  },
+  {
+   "id": "p4",
+   "label": "Why Chalcedonians were to be baptised again",
+   "ref": "Book III, ch. 7",
+   "lines": [
+    6507,
+    6528
+   ],
+   "anchor": {
+    "line": 6509,
+    "words": "Befehl Ter Ananias hin, an, dafs die auf das Bekenntnis"
+   },
+   "speaker": "Stephanos, reporting the teachers' decision and its grounds",
+   "questions": [
+    "C6.S4",
+    "C7.S1",
+    "C6.S5"
+   ],
+   "establishes": "Teachers, on Catholicos Anania's order, decided that those baptised on the Chalcedonian confession be rebaptised, since that side denies that God suffered and died.",
+   "limit": "A hostile summary of the Chalcedonian view by opponents; it does not show how Chalcedonians stated their own belief."
+  },
+  {
+   "id": "p5",
+   "label": "King Ashot III's care for the sick and poor",
+   "ref": "Book III, ch. 8",
+   "lines": [
+    6586,
+    6632
+   ],
+   "anchor": {
+    "line": 6588,
+    "words": "alle. Denn die mit Grind behafteten und die Lahmen"
+   },
+   "speaker": "Stephanos as narrator",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "The king is said to seat the diseased, lame and blind at his table, share his cup with them and give until his treasury was empty; monasteries also rise.",
+   "limit": "Admiring portrait of one king by a churchman; it does not show general practice."
+  },
+  {
+   "id": "p6",
+   "label": "A catholicos deposed and a teacher banished",
+   "ref": "Book III, ch. 8",
+   "lines": [
+    6632,
+    6672
+   ],
+   "anchor": {
+    "line": 6636,
+    "words": "suchte vermittelst eines Briefes Liebe und Übereinstimmung"
+   },
+   "speaker": "Stephanos as narrator",
+   "questions": [
+    "C6.S1",
+    "C6.S3",
+    "C6.S7",
+    "C6.S5"
+   ],
+   "establishes": "When Catholicos Vahanik sought agreement with Chalcedonians, a synod at Ani replaced him, with the king's approval. Both sides anathematised; the teacher Stephanos, protesting to Vahanik's protectors, was banished.",
+   "limit": "A brief account from the anti-Chalcedonian side. He says he does not know whether the banished teacher's death was foul play."
+  },
+  {
+   "id": "p7",
+   "label": "Armenians in Macedonia and Sebastia pressed over faith",
+   "ref": "Book III, ch. 20",
+   "lines": [
+    7405,
+    7448
+   ],
+   "anchor": {
+    "line": 7416,
+    "words": "Volk der Armenier wegen seines Glaubens zu beunruhigen"
+   },
+   "speaker": "Stephanos as narrator",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He says the metropolitan of Sebastia troubled Armenians: priests were tormented, a protopresbyter Gabriel was killed, two Armenian bishops accepted Chalcedon and church bells were stopped.",
+   "limit": "The persecuted side's account. It blames the metropolitan's intrigues; no Byzantine voice is given."
+  },
+  {
+   "id": "p8",
+   "label": "The catholicos's confession of faith to a Byzantine metropolitan",
+   "ref": "Book III, ch. 21",
+   "lines": [
+    7547,
+    7598
+   ],
+   "anchor": {
+    "line": 7551,
+    "words": "Durch ihn sind wir gelehrt worden zu bekennen und"
+   },
+   "speaker": "Letter written at Catholicos Khachik's command, quoted by Stephanos",
+   "questions": [
+    "C2.S3",
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "It confesses the Trinity, the Son born of the Virgin and united with the Godhead, and appeals to the councils of Nicaea, Constantinople and Ephesus.",
+   "limit": "A polemical letter's statement of Armenian teaching, not Stephanos's own words; only this part of a long letter is given."
+  }
+ ]
+}

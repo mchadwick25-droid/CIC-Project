@@ -1,0 +1,431 @@
+{
+ "schema_version": 1,
+ "work_key": "norbert-xanten-vita-b-and-sermons-in-pl170-lat-mig/vita-s-norberti-by-a-premonstratensian-canon-of-his-time-pl",
+ "file": "norbert-xanten_vita-b-and-sermons-in-pl170-lat_migne1894.txt",
+ "title": "Life of Saint Norbert, by a Premonstratensian canon (Migne, Latin)",
+ "row_ids": [
+  "norbert-xanten_vita-b-and-sermons-in-pl170-lat_migne1894--vita-s-norberti-by-a-premonstratensian-canon-of-his-time-pl-170"
+ ],
+ "work_lines": [
+  93217,
+  100193
+ ],
+ "in_brief": "A Latin Life of Norbert, founder of the Premonstratensians, headed as the work of a canon of the order in his own age. It praises him: conversion, poverty, preaching, a rule, the Antwerp church and the Magdeburg archbishopric. The scan is rough and notes break into it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "It is a Life of Norbert, founder of the Premonstratensian house, set out, as the prologue says, in chapters with titles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93217,
+     "words": "VITA S. NORBERTI"
+    },
+    {
+     "line": 93298,
+     "words": "hoc ipsum, quoad diligenter potero, distinete et per capitula"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The printed heading ascribes the Life to a Premonstratensian canon of Norbert's own age, and names no author.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93220,
+     "words": "AUCTORE CANONICO PRUEMONSTRATENSI"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The commentator thinks the author was a canon, probably of Prémontré, helped by several others, working with the encouragement of Hugo, Norbert's first companion and successor.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 92386,
+     "words": "Auctor hujus Vita fuit Canonicus"
+    },
+    {
+     "line": 92433,
+     "words": "Incitante ergo, aut favente"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "A liturgical reading approved by Gregory XV treats the Life as Hugo's work. The commentator doubts this, partly because the text praises Hugo's holy conduct.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 92439,
+     "words": "Ex hae Vita sunptam lectionem"
+    },
+    {
+     "line": 92448,
+     "words": "nemo cerle postea id ut verosimile"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The prologue says many had written Norbert's deeds, but none fully and in order. Some who had been with him from the start therefore met to check the account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93304,
+     "words": "multi hujus Vitam el gesta"
+    },
+    {
+     "line": 93307,
+     "words": "diligenti examinatione procuratum est"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The author draws on things others had written, things he and others had seen, and what trustworthy people had told him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93248,
+     "words": "Horum nimirum quedam sunt qua preterita"
+    },
+    {
+     "line": 93297,
+     "words": "fideli testimonio ab aliis narrata didici"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It is written from inside the movement to commend Norbert. The close asks later members to record these deeds, though some readers will not accept everything.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100181,
+     "words": "Vivant ergo succedantes, et que ab ipso"
+    },
+    {
+     "line": 100184,
+     "words": "eisi quidam ea per omnia non recipiant"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The author says he writes partly to stop the obstinate shamelessness of unbelievers, who judge false whatever differs from their own way of life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93261,
+     "words": "quidquid legunt vel audiunt quod ab eorum"
+    },
+    {
+     "line": 93277,
+     "words": "Propter istorum itaque obstinatam avertendam"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The text says that the writer's witnesses, those who had seen the events, were still seeing when he put the work into writing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100177,
+     "words": "et edhue videbant quando premissum opus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "The commentator thinks Hugo was probably still alive when it was written. A printed note puts Hugo's death in 1164.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 92402,
+     "words": "cum hzc aeta scriberentur, adhue in vivis"
+    },
+    {
+     "line": 94971,
+     "words": "Hugo mortuus est anno 1164"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The Life is written in Latin, with learned biblical phrasing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93536,
+     "words": "Fuit in diebus (16) Henrici Junioris"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Migne prints the text with an older commentary. That commentary follows an Antwerp printing by abbot Vander Sterre, collated from fifteen manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92376,
+     "words": "Vitam, qualem excudi fecerat"
+    },
+    {
+     "line": 92379,
+     "words": "Etenim impressio illa curata fuit"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "A printed note says some manuscripts and Surius lack sections 14 to 19, a doctrinal discussion of why holy people suffer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94216,
+     "words": "Sequentia usque ad num.20 desunt nonnullis"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan runs two columns, with long notes breaking into the text. Some notes print other documents, such as a Utrecht church's letter about Tanchelm, which are not the Life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97765,
+     "words": "Domino suo et venerabili Patri"
+    },
+    {
+     "line": 97686,
+     "words": "Trajectensium epistolam mox integram"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The narrative reports demons, visions and a wolf that serves a shepherd as events. It is a commending Life and should be read as such.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 98463,
+     "words": "Satan ille in modum horribilis ursi"
+    },
+    {
+     "line": 98326,
+     "words": "Quid est hoc, fratres? Fera rabide rationis"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "audience",
+   "statement": "The author seems to write first for members of the order: he asks successors to keep recording, and breaks off to address brothers.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 100181,
+     "words": "Vivant ergo succedantes, et que ab ipso"
+    },
+    {
+     "line": 98326,
+     "words": "Quid est hoc, fratres? Fera rabide rationis"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "heading, prologue and close of the Life (lines 93217-93320, 100150-100193) and the commentary's note on authorship (lines 92380-92450)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Norbert is thrown from his horse and turns",
+   "ref": "ch. I, sections 4-7",
+   "lines": [
+    93625,
+    93846
+   ],
+   "anchor": {
+    "line": 93780,
+    "words": "Accidit cnim ut solus"
+   },
+   "speaker": "The Life's author, narrating",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Told as a sudden storm and fall on the road to Freden, a voice through his servant, and a slow turn: a hair shirt under fine clothes before he changed his habit.",
+   "limit": "The order's own telling of its founder's conversion, shaped on Paul's. Footnotes run into the lower part."
+  },
+  {
+   "id": "p2",
+   "label": "Norbert sells everything and keeps only a Mass kit",
+   "ref": "sections 22-23",
+   "lines": [
+    94685,
+    94750
+   ],
+   "anchor": {
+    "line": 94685,
+    "words": "Venditis insuper domibus"
+   },
+   "speaker": "The Life's author, narrating",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "He sold houses and goods for the poor, later gave away his last money, and set out barefoot in wool with two companions toward Saint-Gilles.",
+   "limit": "An account of one founder's choice, told as an example. It is not a rule for all Christians. Footnotes are mixed in."
+  },
+  {
+   "id": "p3",
+   "label": "Preaching peace with nothing of their own",
+   "ref": "ch. V, section 27",
+   "lines": [
+    94956,
+    95004
+   ],
+   "anchor": {
+    "line": 94990,
+    "words": "praedicans et reconcilians male"
+   },
+   "speaker": "The Life's author, narrating",
+   "questions": [],
+   "establishes": "Norbert and Hugo went through villages preaching and ending old quarrels, asking nothing, and giving Mass offerings to the poor.",
+   "limit": "Praise from within the order. It shows how the author wished the first preaching to be remembered."
+  },
+  {
+   "id": "p4",
+   "label": "Choosing the Rule of Augustine",
+   "ref": "ch. IX, sections 50-54",
+   "lines": [
+    96124,
+    96345
+   ],
+   "anchor": {
+    "line": 96196,
+    "words": "tandem ne professioni canonicos"
+   },
+   "speaker": "The Life's author, with Norbert's answers reported in direct speech",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Others urged hermit or Cistercian ways. Norbert chose Augustine's rule, to live the apostolic life, and the brothers professed at Christmas. He answered worries about white wool.",
+   "limit": "One house's account of why it took this rule and dress. The debate over dress is told from the order's side."
+  },
+  {
+   "id": "p5",
+   "label": "Antwerp, Tanchelm and the hidden sacrament",
+   "ref": "ch. XIII, sections 79-80",
+   "lines": [
+    97636,
+    97806
+   ],
+   "anchor": {
+    "line": 97640,
+    "words": "piendam Antwerpiensem ecclesiam. Erat siquidem"
+   },
+   "speaker": "The Life's author, narrating; long footnotes and a quoted letter interrupt",
+   "questions": [
+    "C6.S5",
+    "C7.S2"
+   ],
+   "establishes": "To repair the harm of Tanchelm's teaching, local clergy gave their church to Norbert and his brothers. People then brought back the Lord's body, kept in chests and holes for years.",
+   "limit": "A hostile account of a dead opponent. The footnote material, including a church's letter, is not the Life. Check page images before quoting."
+  },
+  {
+   "id": "p6",
+   "label": "Chosen archbishop and entering Magdeburg barefoot",
+   "ref": "ch. XV, sections 88-91",
+   "lines": [
+    98561,
+    98730
+   ],
+   "anchor": {
+    "line": 98634,
+    "words": "Hune in Patrem eligimus"
+   },
+   "speaker": "The Life's author, narrating",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "At Speyer, before the king, the electors seized him. The king and a papal legate approved. At Magdeburg a porter turned the barefoot bishop away, mistaking him for a beggar.",
+   "limit": "Told to show reluctance and humility. It is one order's account of one election. Columns and notes interleave."
+  },
+  {
+   "id": "p7",
+   "label": "Norbert orders more poor to be fed in famine",
+   "ref": "ch. XIV, section 87",
+   "lines": [
+    98485,
+    98556
+   ],
+   "anchor": {
+    "line": 98537,
+    "words": "ceperat. Et acceptis ocio marcis argenti"
+   },
+   "speaker": "The Life's author, narrating",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "His brothers at Prémontré fed five hundred poor in a famine. After being angry at this, Norbert sent them money and ordered 120 more, as amends.",
+   "limit": "An anecdote about one house in one famine. The passage starts with an unrelated marriage arrangement."
+  },
+  {
+   "id": "p8",
+   "label": "How the author says he gathered the account",
+   "ref": "Prologue, sections 1-2",
+   "lines": [
+    93229,
+    93316
+   ],
+   "anchor": {
+    "line": 93248,
+    "words": "Horum nimirum quedam sunt qua preterita"
+   },
+   "speaker": "The author, in the first person",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "He lists his sources as writings, things seen and trusted reports, and says people who had lived with Norbert from the start checked the account together.",
+   "limit": "The author's own claim about his method. It cannot be checked from this Life alone. The two-column scan mixes in running heads."
+  }
+ ]
+}

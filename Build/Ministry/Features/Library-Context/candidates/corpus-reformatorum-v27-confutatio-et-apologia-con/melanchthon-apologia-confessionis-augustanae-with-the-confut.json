@@ -113,6 +113,10 @@
      "words": "APOLOGIA PRIOIL"
     },
     {
+     "line": 22046,
+     "words": "APOLOGIA GERMAN7CA PRIOR."
+    },
+    {
      "line": 27307,
      "words": "APOLOGIA LATINA AMPLIOR."
     }
@@ -172,10 +176,14 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The tone is polemical: in the article on praying to saints it calls the opponents asses. Its accounts of their views are an adversary's accounts.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "The tone is polemical. Melanchthon says he wrote as moderately as he could, yet in the article on praying to saints he calls the opponents asses.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
+    {
+     "line": 29149,
+     "words": "Et nunc scripsi^ quam moderatissime potaiy"
+    },
     {
      "line": 41357,
      "words": "Nec vident isti"
@@ -228,6 +236,40 @@
      "words": "quod illa ad hanc refutandam scripta fcre nbique"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Bindseil compared copies of the first printing and found that Melanchthon went on changing the text of the enlarged Apology even while it was being set in type.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27410,
+     "words": "non quasi uuo tenore scriptam"
+    },
+    {
+     "line": 27411,
+     "words": "etiam eo tempore, quo iam typis describebatur"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Bindseil sets long variant passages in brackets among the 1531 text. Some give the wording of later printings, others a different form from the first printing itself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38425,
+     "words": "[Poat ha§c terha: m mortlfioatioiii. 4n Bditt. 9—4. addUa"
+    },
+    {
+     "line": 32169,
+     "words": "Im. 81. articnlnm de instiAaatione talem"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -246,7 +288,7 @@
    },
    "speaker": "Melanchthon",
    "questions": [
-    "C16.S4"
+    "C6.S7"
    ],
    "establishes": "Tells how the Confutation was read, why the Lutherans could not accept it, how the defence was offered and refused, and why he enlarged it.",
    "limit": "A participant's own account, written to justify his side. The scan is uncorrected and footnotes interrupt it."
@@ -257,7 +299,7 @@
    "ref": "Apology, article on original sin",
    "lines": [
     29234,
-    29735
+    29723
    ],
    "anchor": {
     "line": 29236,
@@ -267,7 +309,7 @@
    "questions": [
     "C4.S2"
    ],
-   "establishes": "Defends describing inherited sin as lacking power to fear and trust God together with a lasting inclination to wrong desire, not only wrong acts.",
+   "establishes": "Defends describing inherited sin as lacking power to fear and trust God together with a lasting inclination to wrong desire, not only wrong acts. Baptism removes the guilt, though the desire remains.",
    "limit": "The Lutheran case against this Confutation and against scholastic teachers as Melanchthon describes them."
   },
   {
@@ -276,7 +318,7 @@
    "ref": "Apology, on justification",
    "lines": [
     29736,
-    29960
+    29980
    ],
    "anchor": {
     "line": 29738,
@@ -295,7 +337,7 @@
    "ref": "Apology, on the church",
    "lines": [
     36947,
-    37140
+    37158
    ],
    "anchor": {
     "line": 36949,
@@ -314,7 +356,7 @@
    "ref": "Apology, on repentance",
    "lines": [
     37835,
-    37960
+    38006
    ],
    "anchor": {
     "line": 37837,
@@ -333,7 +375,7 @@
    "ref": "Apology, article XXI",
    "lines": [
     41341,
-    41580
+    41647
    ],
    "anchor": {
     "line": 41345,
@@ -353,7 +395,7 @@
    "ref": "Apology, on the marriage of priests",
    "lines": [
     42024,
-    42779
+    42774
    ],
    "anchor": {
     "line": 42024,
@@ -371,8 +413,8 @@
    "label": "Keeping the Mass, rejecting its mechanical effect",
    "ref": "Apology, on the Mass",
    "lines": [
-    42780,
-    42930
+    42778,
+    42913
    ],
    "anchor": {
     "line": 42780,
@@ -383,7 +425,7 @@
     "C7.S2",
     "C7.S4"
    ],
-   "establishes": "Says Lutherans keep the Mass, weekly and on feasts, but deny that performing it earns grace or forgiveness for the living or the dead.",
+   "establishes": "Says Lutherans keep the Mass, on Sundays and feasts, with Latin readings and German songs added, but deny that performing it earns grace or forgiveness for the living or the dead.",
    "limit": "This describes the Lutheran churches as their defender presents them; the argument continues for many pages."
   }
  ]

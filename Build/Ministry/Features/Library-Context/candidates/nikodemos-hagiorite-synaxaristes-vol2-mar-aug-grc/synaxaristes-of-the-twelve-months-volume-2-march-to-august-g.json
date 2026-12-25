@@ -1,0 +1,520 @@
+{
+ "schema_version": 1,
+ "work_key": "nikodemos-hagiorite-synaxaristes-vol2-mar-aug-grc/synaxaristes-of-the-twelve-months-volume-2-march-to-august-g",
+ "file": "nikodemos-hagiorite_synaxaristes-vol2-mar-aug-grc_1900.txt",
+ "title": "Synaxaristes of the Twelve Months, volume 2: saints' days from March to August (Greek)",
+ "row_ids": [
+  "nikodemos-hagiorite_synaxaristes-vol2-mar-aug-grc_1900--synaxaristes-of-the-twelve-months-volume-2-march-to-august-2",
+  "nikodemos-hagiorite_synaxaristes-vol2-mar-aug-grc_1900--synaxaristes-of-the-twelve-months-volume-2-march-to-august-3"
+ ],
+ "work_lines": [
+  41,
+  59086
+ ],
+ "in_brief": "A Greek book of saints' days from March to August, translated and annotated by Nikodemos the Hagiorite, published in 1819 and revised for an 1868 printing. It mixes ancient and recent saints with verses and notes, and adds a study disputing Nikodemos on the date of the Transfiguration. The scanned Greek is badly garbled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page layers the work: first written by the deacon Maurikios, then translated from a Greek manuscript and annotated by Nikodemos the Hagiorite, then reworked by Nikolaidis Philadelpheus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46,
+     "words": "ΪΠΟ ΜΑΥΡΙΚΙΟΥ, ΛΙΑΚΟΝΟΥ ΤΗΣ ΜΕΓΑΛΗΣ ΕΚΚΛΗΣΙΑΣ,"
+    },
+    {
+     "line": 48,
+     "words": "Ειΐα όε ιιεταψρασθι'κ: άμίσως ίχ τον Έ.ί.Ιηηχον χεΐρογρά<ρου"
+    },
+    {
+     "line": 55,
+     "words": "ΜΚΟΑΗΜΟΥ ΛΓΙΟΡΕΙΤΟΥ."
+    },
+    {
+     "line": 57,
+     "words": "Κΰν οέ τρίτον έηεςεργασθείς, έχοίοοτα•."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "The 1868 publisher says he updated Nikodemos's wording to the common usage of his day, and otherwise followed the original, leaving out only what he judged wholly superfluous or sometimes unfitting.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 137,
+     "words": "Ένόμισα λοιπόν πρέπον νά καθαρίσω τό"
+    },
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 163,
+     "words": "μή παραλείψας μηδέ κεραίαν ειμή"
+    },
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 174,
+     "words": "-ι πάνπ*} περιττόν εστί δ' ότε χαί άνάρμοστον"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The publisher's preface, in volume one, is dated Athens, 6 May 1868. The title page of volume two says it was reprinted by the publishing house of K. Ch. Spanos.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 216,
+     "words": "Έν Αθήναις τή 6 Μαίου 1868."
+    },
+    {
+     "line": 70,
+     "words": "ΑΝΕΤΥΠΩΘΗ ΥΠΟ ΤΟΥ ΕΚΔΟΤΙΚΟΥ ΟΙΚΟΥ ΚΩΝ."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Footnotes by more than one hand stand together. The 1868 publisher signs his with two Greek letters, Σ. Ε. He says many dates in the original were wrong, and some of his notes correct them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 189,
+     "words": "τοϋ πρωτότυπου έπίσημειώσας το Σ. Ε."
+    },
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 185,
+     "words": "έν'τώ πρωτοτυπώ πολλαΐ χρονολογία•, ήσαν"
+    },
+    {
+     "line": 9947,
+     "words": "' Ει; τήν τοΰ Νιχοίημου εχίοσιν"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The volume is in Greek, with short verses on the saints. Nikodemos credits the verses to Christopher of Mytilene, but adds that some are by later writers and some his own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5239,
+     "words": "7 • Δτϊμήτοιο; ίοϋ; ττν"
+    },
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 1812,
+     "words": "και προσφυέστατα ύπό τοΰ σοφοΰ ανδρός"
+    },
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 1824,
+     "words": "Μηναίοις έμφερόμενοι στίχοι, δέν είναι όλοι"
+    },
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 1834,
+     "words": "χειρογράφω Συναξαριστή• τούτου χάριν ή έμή"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "This is a book of saints' days for March to August, arranged by date, with verses, short notices and longer lives. A closing line asks Christ for mercy through the saints' prayers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63,
+     "words": "ΠΕΡΙΕΧΩΝ ΤΟΪί ΜΗΝΑ2"
+    },
+    {
+     "line": 284,
+     "words": "Εις Γϊ/κ Α , τοϋ Μαρ["
+    },
+    {
+     "line": 5242,
+     "words": "ΤαΤς των σων Ά (-ίων πρεσβε'.αις Χριστέ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Nikodemos calls all Orthodox Christians to read it: clergy, rulers, men and women, young and old. The 1868 publisher says most Christians, and many clergy, did not know the lives of the saints they honoured.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 1977,
+     "words": "Έλθετε λοιπόν πάντες οίπατριάρχαι"
+    },
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 1990,
+     "words": "καϊ άρχοντες. Έλθετε πάντες οί άπό Χρίστου"
+    },
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 93,
+     "words": "Παρά το πρέπον όμως οί πλείστοι"
+    },
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 99,
+     "words": "μνήμη. Επειδή δέ μάλιστα εις τήν"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Nikodemos says brothers on Mount Athos were moved to seek a new version because Maximos Margounios's older translation was unclear and out of print. The 1868 publisher hoped his reprint would revive religious zeal.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 1573,
+     "words": "σος άνήρ, Μάξιμος 5 Μαργούνιος"
+    },
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 1577,
+     "words": "ασαφής, χαϊ τόσον χακόαραστος"
+    },
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 1592,
+     "words": "οϊς εκδοθείσα τύπο*.;"
+    },
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 1606,
+     "words": "Έχ τούτων λοιπόν παρακινούμενοι έν τω"
+    },
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 103,
+     "words": "τών οποίων ν'άναρριπισθήό μικρού οεΐν σβεσθεί;"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The opening of March reads that month through salvation: the creation, Israel's freeing from Pharaoh, the Annunciation, the cross, the resurrection, and the hoped-for resurrection of all people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154,
+     "words": "μήνα |-λασεν ό θεός τόν άνΟρωπον"
+    },
+    {
+     "line": 216,
+     "words": "τά τον μήνα τοϋτον, ήτοι κατά"
+    },
+    {
+     "line": 223,
+     "words": "τόν μήνα τοϋτον π',στούμεΟα, ότι Οά"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The book points to earlier writers. A note says Domnina's account was gathered from Theodoret; Mary of Egypt's notice refers to her longer life by Sophronius and Damaskinos's plain-Greek translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 419,
+     "words": "' ϋΟτο; έ Θίοοώρητοζ έγραψε χαι τόν"
+    },
+    {
+     "line": 8255,
+     "words": "τος βίον αυτής συνέγραψε μεν ελληνιστί ό"
+    },
+    {
+     "line": 8259,
+     "words": "τά άπλοϋν ό πεζογράφος Δαμασκηνός.)"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "It honours recent martyrs beside ancient ones, with deaths dated 1564, 1802 and 1805, and footnotes on some such names send the reader to a New Martyrology.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5235,
+     "words": "* Ό άγιοζ ηομάρτυς ΔΗΜΗΤΡΙΟΣ ύ"
+    },
+    {
+     "line": 12569,
+     "words": "γάρεως, ά.θ.ίήσαγτο(- Ιυ ετει 1802,"
+    },
+    {
+     "line": 10294,
+     "words": "Πε.Ιο.-τοκηισίου άθ.Ιήοαντος έ>•"
+    },
+    {
+     "line": 9945,
+     "words": "' Τό μβρτΰριον αΰτοϋ ίρα ει;"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Near the end stands a separate study of the date of the Transfiguration by Dorotheos Evelpidis, an archimandrite of Vatopedi. Written in haste as a supplement, it argues against Nikodemos's long note.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44865,
+     "words": "ΔΩΡΟΘΕΟΥ ΕΥΕΛΠ1ΔΟΥ, Ά?χια«ν3ρίτου Βϊτοπιιοίου."
+    },
+    {
+     "line": 44873,
+     "words": "ϋην, ?»•α έχόοθϊ\\ ώσ έπίιιιτςιοτ"
+    },
+    {
+     "line": 45116,
+     "words": "Ή πίρΐ τούτου μα^ιρά σημείωσις"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The volume disagrees with itself on the Transfiguration. The long note argues it happened forty days before the Passion, not in August; Dorotheos's study defends 6 August.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36270,
+     "words": "οια-α;7μένων βείοιν ΙΙατερων, επειοή, ώ; είπουιν,"
+    },
+    {
+     "line": 45081,
+     "words": "Άλλοι τέλος οϊς συμφωνεί καΐ ό"
+    },
+    {
+     "line": 45105,
+     "words": "σκευάσω τά πεπλανημένα επιχειρήματα τών"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Nikodemos explains his signs. A star marks a saint or notice he added that was missing from the printed service books and older Synaxaristes; a cross marks a notice he completed from a manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 1880,
+     "words": "γνώστα, εις όποιον μέν Συναξάριον βλέπεις"
+    },
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 1884,
+     "words": "τώ τετυπωμένω Συναξαριστή. Εις όποιον δέ"
+    },
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 1888,
+     "words": "ξαριστήν, είναι όέ ατελές και ελλιπές"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The digital text is badly garbled Greek, and columns and footnotes often run into one another. Check the page images before quoting any line.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45,
+     "words": "Πάλα'. {ζέν Ελληνιστί €υγγραοε•ί"
+    },
+    {
+     "line": 10355,
+     "words": "βίος Δωρόθεος (ό Τύρου οηλαοή έτ:ίσκοπος,"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "A short Life of Nikodemos, printed in volume one, dates his translation to 1805. A Greek ministry circular of 1867, printed there too, says the book was published at Venice in 1819.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 1186,
+     "words": "λουθίαν. * Τώ δέ 1805"
+    },
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 1189,
+     "words": "χαι ασκητικών κακοπαΟειών, μετέφρασεν"
+    },
+    {
+     "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+     "line": 519,
+     "words": "Ο κατά το 1819 ε'ν Βενετία εκδοθεί;"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "who wrote the closing prayer of confession: volume two, lines 44600-44860; volume one, title page and prefaces (lines 20-220 and 1514-2110)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why March comes first",
+   "ref": "Opening of the month of March",
+   "lines": [
+    79,
+    281
+   ],
+   "anchor": {
+    "line": 208,
+    "words": "Εις τούτον τόν μήνα χατέβη άπό τους"
+   },
+   "speaker": "The book's compiler",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "The opening places the Annunciation and the resurrection on 25 March, sets the crucifixion on 23 March, and expects the general resurrection in this month.",
+   "limit": "One compiler's devotional account of the month. It runs across two columns with footnotes mixed in, and the scan is damaged."
+  },
+  {
+   "id": "p2",
+   "label": "Thomais of Alexandria and help at her tomb",
+   "ref": "14 April",
+   "lines": [
+    10348,
+    10470
+   ],
+   "anchor": {
+    "line": 10457,
+    "words": "μαρτυρικών τέλος οια τήν σωοροσύνην. Ε'.ς 2έ"
+   },
+   "speaker": "The book's narrator",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "A wife killed by her father-in-law for refusing him is honoured as a martyr, and monks of Sketis seek her help against sexual temptation.",
+   "limit": "A saint's life as this book retells it. The page is printed in two columns, so lines about other saints, among them Ardalion, are mixed in before her story."
+  },
+  {
+   "id": "p3",
+   "label": "The Maccabees and their mother",
+   "ref": "1 August",
+   "lines": [
+    34864,
+    34968
+   ],
+   "anchor": {
+    "line": 34921,
+    "words": "διατάξεις τάς παραδεδομένας υπό τοϋ νόμου"
+   },
+   "speaker": "The book's narrator",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Eleazar, seven youths and their mother are honoured for dying under Antiochus. He and the youths would not eat pork against the Law; the mother then threw herself into the fire.",
+   "limit": "A later Christian retelling of Jewish martyrs from before Christ. The publisher's footnote corrects the date given in the text. The footnotes are not part of the account."
+  },
+  {
+   "id": "p4",
+   "label": "Why Christ was transfigured",
+   "ref": "6 August",
+   "lines": [
+    36135,
+    36408
+   ],
+   "anchor": {
+    "line": 36211,
+    "words": "τάζει. Ή οέ αιτία τ?;ς εορτής"
+   },
+   "speaker": "The book's narrator",
+   "questions": [
+    "C3.S6",
+    "C7.S6"
+   ],
+   "establishes": "The feast's account says Christ showed his glory to prepare the disciples for his sufferings and to show the glory to come at the general resurrection.",
+   "limit": "A devotional explanation. Other notices share these pages. A long footnote, Nikodemos's according to the appendix, argues that the event fell in February and that the feast was moved to August.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p5",
+   "label": "A closing prayer of confession",
+   "ref": "After the August notices",
+   "lines": [
+    44653,
+    44854
+   ],
+   "anchor": {
+    "line": 44656,
+    "words": "Κύριε μου Κύριε, γλυκύτατε μου"
+   },
+   "speaker": "A monk praying in the first person; these lines do not name him",
+   "questions": [
+    "C7.S3",
+    "C7.S7",
+    "C13.S5"
+   ],
+   "establishes": "The prayer confesses many sins, asks Christ for mercy as a free gift, and asks the Mother of God, angels, apostles, martyrs and holy women and men to intercede.",
+   "limit": "One monk's prayer printed in the book. It shows how he prayed, not how all believers prayed."
+  },
+  {
+   "id": "p6",
+   "label": "Dorotheos on the date of the Transfiguration",
+   "ref": "Appendix",
+   "lines": [
+    44857,
+    46442
+   ],
+   "anchor": {
+    "line": 44862,
+    "words": "ΠΟΤΕ ΕΓΕΝΕΤΟ Η ΤΟΥ ΚΥΡΙΟΥ ΜΕΤΛΜΟΡΦΩΣΙΣ"
+   },
+   "speaker": "Dorotheos Evelpidis, answering Nikodemos",
+   "questions": [
+    "C5.S3a"
+   ],
+   "establishes": "An archimandrite argues from the order of the Gospels and church tradition that the Transfiguration fell on 6 August, and rejects the charge that Luke told events out of order.",
+   "limit": "One nineteenth-century churchman's argument, sharply worded against Nikodemos, added to this edition. It is not part of the saints' notices, and the scan is damaged in places.",
+   "read_with": "p4"
+  }
+ ]
+}

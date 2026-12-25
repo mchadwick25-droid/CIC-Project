@@ -10,13 +10,13 @@
   179,
   22717
  ],
- "in_brief": "Volume four of Pohl's Latin edition of Thomas a Kempis gathers short devotional treatises, songs and letters. The advice comes from inside religious life: prayer, silence, books, community and perseverance. The songs' authorship is uncertain, and the held scan is rough.",
+ "in_brief": "Volume four of Pohl's Latin edition of Thomas a Kempis gathers short devotional treatises, songs and letters. The advice speaks from within religious life and praises the cell and silence. How many of the songs Thomas wrote is unknown, Pohl says, and the held scan is uncorrected.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "This is volume four of Pohl's seven-volume Latin collected works: the last part of the ascetic treatises, nine short ones with songs and letters.",
-   "basis": "editor",
+   "statement": "Volume four of Pohl's Latin collected works holds nine short ascetic treatises, among them Little Garden of Roses, Valley of Lilies, Hospital of the Poor and one on solitude, with songs and letters.",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
@@ -28,19 +28,6 @@
      "words": "RELIQVI IX TRACTATVLI ASCETICI"
     },
     {
-     "line": 50,
-     "words": "VOLVMINIBVS SEPTEM EDIDIT"
-    }
-   ]
-  },
-  {
-   "id": "c2",
-   "field": "genre",
-   "statement": "It prints, in order, Little Garden of Roses, Valley of Lilies, Consolation of the Poor, six further short works through Hospital of the Poor, songs, a work on solitude, and letters.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
-    {
      "line": 86,
      "words": "HORTVLVS ROSARVM"
     },
@@ -49,16 +36,25 @@
      "words": "HOSPITALE PAVPERVM"
     },
     {
-     "line": 9951,
-     "words": "CANTICA Thomae a K. Opera"
+     "line": 95,
+     "words": "DE SOLITVDINE ET SILENTIO"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Pohl holds that one manuscript of the letter on solitude and silence was copied from an exemplar of the first decades of the fifteenth century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 28485,
+     "words": "T1 ex exemplari utique primorum"
     },
     {
-     "line": 19206,
-     "words": "INCIPIT EPISTVLA AD QVENDAM A"
-    },
-    {
-     "line": 21278,
-     "words": "INCIPIT EPISTVLA INCITATIVA AD"
+     "line": 28486,
+     "words": "saeculi XV decenniorum descriptum esse"
     }
    ]
   },
@@ -101,7 +97,7 @@
   {
    "id": "c5",
    "field": "uncertainty",
-   "statement": "Pohl calls the songs his hardest problem. He says nothing records which or how many Thomas wrote, and he disputes other editors' choices.",
+   "statement": "Pohl calls the songs his hardest problem: which and how many Thomas wrote is unknown. The one early notice he cites names only two songbooks. Some songs, he says, all experts accept; others he disputes.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -112,6 +108,10 @@
     {
      "line": 25556,
      "words": "Cantica quae, qualia quotve fuerint,"
+    },
+    {
+     "line": 25718,
+     "words": "ab iis canticis, quae ab omnibus huius"
     },
     {
      "line": 28322,
@@ -159,6 +159,10 @@
      "words": "O monache quid facis in cella"
     },
     {
+     "line": 5894,
+     "words": "O clerice quid facis in choro"
+    },
+    {
      "line": 8895,
      "words": "quicumque monasterium vel devotam"
     }
@@ -167,7 +171,7 @@
   {
    "id": "c8",
    "field": "occasion",
-   "statement": "The Valley of Lilies is headed as written for the comfort of the troubled. The long letter on silence is addressed to a man released from an office.",
+   "statement": "The Valley of Lilies is headed as written to praise God and comfort the troubled. The long letter on silence is addressed to a man released from an office.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -188,9 +192,9 @@
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "The advice is written from inside religious life and prizes the cell, silence and withdrawal from the world's noise.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "The advice repeatedly speaks from within religious life, praising the cell, silence, the well-founded cloister and separation from the tumult of the world.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 3618,
@@ -243,26 +247,38 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "For the Valley of Lilies, Pohl found no manuscript independent of the old printed editions, except that he could use one for chapter fifteen.",
+   "statement": "Pohl found no manuscript of the Valley of Lilies independent of the old printed editions, except for chapter fifteen. For five other treatises he knew little useful beyond one old edition.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 25498,
      "words": "tamen ne unum quidem eius codicem ex"
+    },
+    {
+     "line": 25518,
+     "words": "Neque melius habent tractatuli hi"
     }
    ]
   },
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "Pohl reports that five other short treatises here likewise lack useful independent witnesses beyond one old printed edition.",
+   "statement": "Some old editions printed letters from this volume under Jean Gerson's name. Pohl notes five in Dupin's 1706 edition of Gerson, and treats them as Thomas's.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 25518,
-     "words": "Neque melius habent tractatuli hi"
+     "line": 25069,
+     "words": "continet sub nomine magistri Johannis"
+    },
+    {
+     "line": 25210,
+     "words": "et studio M Lud. Ellies du Pin"
+    },
+    {
+     "line": 25257,
+     "words": "sed nulla utique quinque"
     }
    ]
   },
@@ -332,7 +348,7 @@
  "gaps": [
   {
    "field": "date",
-   "looked_in": "a composition date for any single work: title pages and contents, lines 41-180; the letters, lines 21255-22717; Pohl's notes on the witnesses and songs, lines 25378-25780 and 28300-28590"
+   "looked_in": "a composition date stated for any single work: title pages and contents, lines 41-180; the letters, lines 21255-22717; Pohl's notes on the witnesses and songs, lines 25378-25780 and 28300-28590"
   },
   {
    "field": "place",
@@ -358,7 +374,7 @@
     "C7.S3"
    ],
    "establishes": "Dry, cold, sad prayer is no reason to despair or stop calling on Jesus. Many devout people have been left dry for long periods, to learn patience and compassion.",
-   "limit": "One devotional writer's counsel to a reader. It explains dryness as God's training; it is not a report of anyone's particular experience."
+   "limit": "One devotional writer's counsel to a reader. It explains dryness as God's training and correction; it is not a report of anyone's particular experience."
   },
   {
    "id": "p2",
@@ -373,9 +389,7 @@
     "words": "Vbi? In libraria nostra: multis sacris"
    },
    "speaker": "The writer, praising the community's library and its scribes",
-   "questions": [
-    "C12.S3"
-   ],
+   "questions": [],
    "establishes": "Sacred books are treasures to be copied correctly from a good exemplar, unhurriedly, and kept locked and safe from damp, fire, theft, dirt and worms.",
    "limit": "A religious writer's ideal for a house library and its copyists. It shows what was urged, not how many books there were or who outside could use them."
   },
@@ -384,8 +398,8 @@
    "label": "Florentius and Groote on reading Scripture",
    "ref": "Hospital of the Poor, ch. 2",
    "lines": [
-    8446,
-    8520
+    8444,
+    8515
    ],
    "anchor": {
     "line": 8469,
@@ -395,8 +409,8 @@
    "questions": [
     "C5.S2b"
    ],
-   "establishes": "Florentius calls Old and New Testament alike God's work. Groote tells a disciple that varied and mystical senses occur to him in each psalm verse, through the holy teachers.",
-   "limit": "Two brief remembered sayings, retold to introduce five spiritual loaves. The writer does not say here how he learned them."
+   "establishes": "Florentius says it matters little whether he reads Old or New Testament: God made both. Groote privately tells a disciple that varied, mystical senses occur to him in the psalms, crediting the holy teachers.",
+   "limit": "Two brief remembered sayings, retold to commend reading Scripture before the writer turns to five spiritual loaves. Each is one man's remark, not a worked-out method."
   },
   {
    "id": "p4",
@@ -414,7 +428,7 @@
    "questions": [
     "C14.S5"
    ],
-   "establishes": "No one should despise the weak, since anyone may fall. Florentius is quoted as always gaining more by kindness than by rigour and fear.",
+   "establishes": "No one should despise the weak, since nobody knows what will yet become of him. Florentius is quoted as always gaining more by kindness than by rigour and fear.",
    "limit": "Counsel for life among brothers. 'Infirm' covers weakness that may be moral as well as bodily. The scan breaks the text at a page turn."
   },
   {
@@ -432,7 +446,7 @@
    "speaker": "The writer, to a man released from office",
    "questions": [],
    "establishes": "One should love silence but not refuse a brother a needed word. Rigid silence in a shared house harms concord and can end badly; those living among many must also be companionable.",
-   "limit": "One writer's advice to one addressee about religious community life. Elsewhere in the same stretch he still praises the quiet of the cell."
+   "limit": "One writer's advice to one addressee about religious community life. The same passage still calls it good to be able to stay quietly in the cell."
   },
   {
    "id": "p6",
@@ -440,18 +454,18 @@
    "ref": "Letter for the comfort of one tempted",
    "lines": [
     21967,
-    22250
+    22305
    ],
    "anchor": {
     "line": 22013,
     "words": "Omnia ista solent bonis accidere:"
    },
-   "speaker": "The writer, to a dear brother under temptation",
+   "speaker": "The writer, to a man under temptation",
    "questions": [
     "C14.S8"
    ],
    "establishes": "Feeling more tempted than others, inconstant, falling, dry and with little appetite for virtue often happens to good and very devout people. He urges patience, trust, scripture and the cross.",
-   "limit": "A private letter of encouragement in a religious setting. It treats spiritual struggle; it is not about illness of mind."
+   "limit": "A letter to one person in a religious setting, about spiritual struggle, not illness of mind. It also warns sternly that those who flee the cross run into a burning lake."
   },
   {
    "id": "p7",
@@ -465,7 +479,7 @@
     "line": 22481,
     "words": "Sed solent quidam homines sine spiritu"
    },
-   "speaker": "The writer, to a newly entered brother; objectors are quoted and answered",
+   "speaker": "The writer, to a brother who has entered God's service; objectors are quoted and answered",
    "questions": [
     "C3.S7",
     "C12.S6"

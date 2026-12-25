@@ -1,0 +1,390 @@
+{
+ "schema_version": 1,
+ "work_key": "philokalia-ton-ieron-neptikon-v2-grc-tzelatis1893/philokalia-vol-2-gregory-of-sinai-gregory-palamas-kallistos",
+ "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt",
+ "title": "Philokalia, volume two: the Gregory of Sinai, Gregory Palamas and Xanthopouloi section",
+ "row_ids": [
+  "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893--philokalia-vol-2-gregory-of-sinai-gregory-palamas-kallistos"
+ ],
+ "work_lines": [
+  33593,
+  56727
+ ],
+ "in_brief": "This stretch of the anthology prints Gregory of Sinai, Gregory Palamas with an Athonite tome backing him, and the hundred chapters of Kallistos and Ignatius Xanthopoulos. It teaches stillness and the Jesus Prayer and takes sides in a dispute.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Headings and short lives give the texts to Gregory of Sinai, Gregory Palamas of Thessalonica, and the monks Kallistos and Ignatius Xanthopoulos.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33605,
+     "words": "ἐπιχληθεὶς Σιναίτης"
+    },
+    {
+     "line": 38885,
+     "words": "ΤΟΥ͂ ΒΕΣΣΑΔΟΝΊΚΗΣ МЕТРОПОЛТОУ"
+    },
+    {
+     "line": 48198,
+     "words": "ΤΩΝ ΞΑΝΘΟΠΟΎΛΩΝ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The compilers' note says Gregory of Sinai flourished under Andronikos Palaiologos, about 1330, went to Athos, and taught watchfulness and prayer of the mind.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 33607,
+     "words": "ἐπὶ τῆς βασιλείας ᾿Ανδρονίκου τοῦ"
+    },
+    {
+     "line": 33608,
+     "words": "περίπου τὸ χιλιο"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The compilers' note places Palamas in the reign of Andronikos the Second, about the year 1340.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 38890,
+     "words": "βασιλείας ᾿Ανδρονίχου τοῦ δευτέρου"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "The compilers identify Kallistos Xanthopoulos as patriarch of Constantinople, about 1360. They quote Symeon of Thessalonica, who says Patriarch Kallistos and his companion Ignatius wrote a hundred chapters on the prayer.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 47993,
+     "words": "ὁ Αγιώτατος Π]ατριάρ"
+    },
+    {
+     "line": 47978,
+     "words": "Κωνςαντινουπόλεως, ὁ ἐπίκλη"
+    },
+    {
+     "line": 47982,
+     "words": "λιοστὸν τριαχοσιοστὸν ἐξηχοστὸν"
+    },
+    {
+     "line": 48098,
+     "words": "συνεγράψαντο"
+    },
+    {
+     "line": 48101,
+     "words": "Κάλλιστος ὁ τῆς"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The Athonite tome is headed as written for those who keep sacred stillness, because of people who set aside the Spirit's hidden workings through inexperience and disobedience to the saints.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47454,
+     "words": "ΔΤΙΟΡΕΙΤΙΚΟΣ ТОМОВ"
+    },
+    {
+     "line": 47462,
+     "words": "ΛΘΕΤΟΥ͂ΝΤΑΣ ΤΑΣ ΤΟΥ͂ ΠΝΕΥΜΑΤῸΣ"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The tome's signers endorse brother Gregory's writing. The bishop of Hierissos adds that they will not accept communion with anyone disagreeing with the saints.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47839,
+     "words": "τιμιώτατον, χαὶ ἀδελφὸν ἡμέτερον Κὺρ"
+    },
+    {
+     "line": 47954,
+     "words": "μεῖς τὴν αὐτοῦ χοινωνίαν οὐ παραδεξόμεθα"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The Xanthopouloi say a brother often asked them for a word and a written rule, and they wrote for his benefit, perhaps also others'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48249,
+     "words": "Ἐπεὶ δὲ σύ, πόθῳ κατὰ τὸ χυριαχὸν"
+    },
+    {
+     "line": 48253,
+     "words": "τῆσας λόγον, χαὶ χανόνα ἔγγραφον"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "Mixed forms: numbered chapters, a letter to the nun Xene, controversial pieces on stillness, a signed tome and a hundred-chapter method.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33685,
+     "words": "КЕФАЛАТА АГ ΑΚΡΟΣΤΙΧΙΔΟΣ"
+    },
+    {
+     "line": 38960,
+     "words": "ΠΡΟΣ ΤῊΝ ΣΕΜΝΟΤΑΤΗΝ ΕΝ ΜΟΝΑΖΟΥ͂ΣΑΙΣ"
+    },
+    {
+     "line": 48206,
+     "words": "Περί τε ἀγωγῆς καὶ πολιτείας"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The Palamas material is a selection. The compilers' note calls what they print extracts from his writings, and the contents list marks one piece as taken from his discourses on stillness.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38914,
+     "words": "των δ᾽ ἀποσπάσματα τυγχάνει"
+    },
+    {
+     "line": 73496,
+     "words": "Ех τῶν τοῦ αὐτοῦ λόγων ὑπὲρ τῶν"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "For saying the Jesus Prayer, the Xanthopouloi set out the breathing method of Nikephoros, which they say has support in the saints' written testimonies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50208,
+     "words": "ριωτάτου᾽ Νικηφόρου - τοῦ πάνυ"
+    },
+    {
+     "line": 50214,
+     "words": "θεῖος ἐχεῖγος ἀνήρ, σὺν πολλοῖς"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The texts are printed in Greek.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38115,
+     "words": "οτὲ μὲν ἐπὶ σχάμνου"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "These texts stand in volume two of the Athens 1893 printing prepared by Panagiotes Tzelatis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "ΤΙΑΝΑΓΙΏΤΟΥ ΑΘ. ТЗЕЛАТН"
+    },
+    {
+     "line": 64,
+     "words": "ΤΟΜΟΣ ΔΕΎΤΕΡΟΣ"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Uncorrected scanning with damaged words, and Cyrillic letters for Greek capitals. Verify wording on the page before quoting.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing else altered, no OCR error corrected"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The compilers place Palamas about 1340 and Kallistos about 1360, both under Andronikos the Second. Budge, in 1928, gives that emperor's reign as 1282 to 1328, so these datings cannot all stand.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 38890,
+     "words": "βασιλείας ᾿Ανδρονίχου τοῦ δευτέρου"
+    },
+    {
+     "line": 47979,
+     "words": "τοῦ δευτέρου"
+    },
+    {
+     "line": 3021,
+     "words": "Andronicus II (1282-1328)",
+     "file": "yahballaha-sauma_monks-of-kublai-khan_budge1928.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Migne's nineteenth-century volume of Palamas, in Greek and Latin, took his ascetic writings from the Venice Philokalia of 1782.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 430,
+     "words": "Antonii Bortoli Monitum in Palame scripta",
+     "file": "palamas_opera-omnia-pg150-grc-lat_migne1865.txt"
+    },
+    {
+     "line": 60961,
+     "words": "Νηπτικῶν. Venetiis 1782",
+     "file": "palamas_opera-omnia-pg150-grc-lat_migne1865.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "The compilers' short lives and the heading of the tome; where each text was written was not searched further."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Gregory of Sinai on sitting and saying the Jesus Prayer",
+   "ref": "Gregory of Sinai, on how to sit in prayer",
+   "lines": [
+    38111,
+    38292
+   ],
+   "anchor": {
+    "line": 38115,
+    "words": "οτὲ μὲν ἐπὶ σχάμνου"
+   },
+   "speaker": "Gregory of Sinai",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He advises sitting mostly on a stool, enduring discomfort, gathering the mind in the heart, saying the full or half form of the prayer quietly, and calling on Jesus against distracting thoughts.",
+   "limit": "Instruction to people practising stillness, not to all believers; he says mastering the mind is the Spirit's gift."
+  },
+  {
+   "id": "p2",
+   "label": "Palamas: may beginners use breathing to gather the mind?",
+   "ref": "Palamas, on behalf of those practising sacred stillness",
+   "lines": [
+    41618,
+    42280
+   ],
+   "anchor": {
+    "line": 41621,
+    "words": "ὡς τοῖς ἀρχαρίοις παραινοῦντας"
+   },
+   "speaker": "Gregory Palamas answering a questioner",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Asked whether beginners may send the mind inward with the breath, Palamas answers that the body is not evil and such aids are reasonable for them. He rejects the critics' mocking name for such people.",
+   "limit": "A polemical answer to opponents; the question states their objection, and the answer is Palamas' own."
+  },
+  {
+   "id": "p3",
+   "label": "The Athonite tome backing Palamas",
+   "ref": "The Hagiorite Tome, with signatures",
+   "lines": [
+    47454,
+    47955
+   ],
+   "anchor": {
+    "line": 47462,
+    "words": "ΛΘΕΤΟΥ͂ΝΤΑΣ ΤΑΣ ΤΟΥ͂ ΠΝΕΥΜΑΤῸΣ"
+   },
+   "speaker": "Athonite abbots and monks, with the bishop of Hierissos, as signers",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "The signers teach that the purified see divine grace and light beyond sense and mind, that the body can share in it, and they endorse Gregory.",
+   "limit": "One party's declaration in a live dispute. It speaks for its signers, and the opponents' views appear only as the signers put them."
+  },
+  {
+   "id": "p4",
+   "label": "The Xanthopouloi: breathing method and its limits",
+   "ref": "Kallistos and Ignatius, chapters on the breathing method",
+   "lines": [
+    50192,
+    50489
+   ],
+   "anchor": {
+    "line": 50470,
+    "words": "οὐ ψιλῇ μόνῃ τῇ 1 προεχτεθήσῃ"
+   },
+   "speaker": "Kallistos and Ignatius, quoting Nikephoros and others",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "They describe drawing the mind into the heart with the breath while saying the prayer, and add that grace and faithful calling on Jesus achieve this, not the technique alone.",
+   "limit": "Advice for monks in stillness, mainly beginners; the long quoted method is Nikephoros'."
+  },
+  {
+   "id": "p5",
+   "label": "Closing exhortation: God has done his part; we must come",
+   "ref": "Kallistos and Ignatius, end of the hundred chapters",
+   "lines": [
+    56564,
+    56727
+   ],
+   "anchor": {
+    "line": 56606,
+    "words": "Ὅτι μετὰ τῆς τοῦ Θεοῦ βοηθείας"
+   },
+   "speaker": "Kallistos and Ignatius",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Their way is preferred though other ways of salvation exist. God washed and died for all alike; it remains for people to come, believe and serve with effort.",
+   "limit": "A closing exhortation by two monks to a disciple; it is not a full treatment of grace and free will."
+  }
+ ]
+}

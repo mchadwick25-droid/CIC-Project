@@ -1,0 +1,382 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-4-410-4/augustine-sermo-post-collationem-in-mansi-tom-4",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+ "title": "Augustine's sermon after the conference with the Donatists",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901--augustine-sermo-post-collationem-in-mansi-tom-4"
+ ],
+ "work_lines": [
+  27825,
+  28557
+ ],
+ "in_brief": "A Latin sermon headed as Augustine's, preached after the conference with the Donatists to another bishop's congregation. From a reading on brotherly concord he argues against quarrelling over property, repeats the Catholic offer to Donatist bishops, defends the verdict, and urges love toward opponents.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading gives the sermon to Saint Augustine, bishop of Hippo, and titles it on strife and concord with the Donatists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27828,
+     "words": "Hipponenfis poft collationem, de lite & concordia cum Donatiftis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a sermon on a reading from Ecclesiasticus about concord between brothers, love of neighbours, and husband and wife.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27830,
+     "words": "Deo eo quod fcriptum eft in Ecclefiaftico"
+    },
+    {
+     "line": 28368,
+     "words": "Ex iis omnibus concordiam"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The heading places it after the conference. The volume's prefaces date the conference to 411, its third session on 8 June; Baluze's rejects Sirmond's placing of it in 412.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 27828,
+     "words": "Hipponenfis poft collationem"
+    },
+    {
+     "line": 1432,
+     "words": "Tertia fexto Idus Junias habita eft"
+    },
+    {
+     "line": 1661,
+     "words": "eam rejeciflet in annum alterum poft confulatum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "He addresses a congregation whose church was made for them through their bishop's work. He speaks also for that bishop, whom they honoured by calling the basilica Florentia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28419,
+     "words": "Loquor etiam"
+    },
+    {
+     "line": 28429,
+     "words": "bafilicam Florentiam vocare velletis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "Where it was preached is disputed. Sirmond guesses Florentia was named after Florentius, bishop of Hippo Diarrhytus; Faber holds that Aurelius of Carthage built it. The note printed here favours Sirmond.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 28457,
+     "words": "Sitmondus hoc loco re&e conjicit"
+    },
+    {
+     "line": 28459,
+     "words": "At Nicolaus Faber in prefatione"
+    },
+    {
+     "line": 7557,
+     "words": "non Carlilagine, neque Hippone-regio",
+     "file": "augustine_sermones-341-396-et-appendix-lat_migne-pl39.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He tells the congregation that the Donatists could answer none of the evidence for Caecilian, that judgment went against them, and that they nevertheless say they won.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28292,
+     "words": "at ubi nihil proferre contra"
+    },
+    {
+     "line": 28297,
+     "words": "Et tamen ipfi dicunt ; Vicimus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He speaks as one of the Catholic side: they seem to quarrel with the Donatists, he says, but seek to win them, not to harm them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28208,
+     "words": "quam fidelis . Nam & nos"
+    },
+    {
+     "line": 28218,
+     "words": "fed magis in lucrum . Volebamus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "For what the Catholic side offered, he appeals to the public record of the conference and to the letter they sent the Donatists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28086,
+     "words": "modo hoc volumus, etiam publica gefta"
+    },
+    {
+     "line": 28105,
+     "words": "judices funt non tantum fermones , fed litere noftre date"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Sirmond's text compared with an old manuscript of the Colbert library, printed in Latin in the fourth volume of Mansi's councils.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27834,
+     "words": "Editio Sirmondi collata cum veteri codice MS."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The sermon is given here in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28208,
+     "words": "quam fidelis . Nam & nos"
+    },
+    {
+     "line": 27830,
+     "words": "Deo eo quod fcriptum eft in Ecclefiaftico"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The same sermon is also held as Sermo 359 in Migne's Patrologia Latina 39.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7003,
+     "words": "SERMO CCCLIX * (a)",
+     "file": "augustine_sermones-341-396-et-appendix-lat_migne-pl39.txt"
+    },
+    {
+     "line": 7009,
+     "words": "Habitus post collationem",
+     "file": "augustine_sermones-341-396-et-appendix-lat_migne-pl39.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The page layout mixes other matter into the sermon's end: footnotes, and parts of Honorius's laws against the Donatists, which are not Augustine's words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 28443,
+     "words": "1 Semel abfens )"
+    },
+    {
+     "line": 28510,
+     "words": "Donatiftas atque hereticos, quos patientia"
+    },
+    {
+     "line": 28558,
+     "words": "CONSTITUTIONES HONORII IMPER"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Migne's note says the sermon once printed as number 91 in another series ended early, at the inheritance not to be divided. The part on the Donatists comes after that point.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7270,
+     "words": "Hic otim desinebat scruto de Diversis",
+     "file": "augustine_sermones-341-396-et-appendix-lat_migne-pl39.txt"
+    },
+    {
+     "line": 7243,
+     "words": "et non dividendam",
+     "file": "augustine_sermones-341-396-et-appendix-lat_migne-pl39.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The printings differ on one telling sentence. Here he says Catholics are not troublesome in rousing the sluggish and binding the frantic; Migne's text reads 'although we are troublesome' to both.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28353,
+     "words": "Non molefti fumus utrique"
+    },
+    {
+     "line": 7471,
+     "words": "quamvis molesti sumus ulrique generi",
+     "file": "augustine_sermones-341-396-et-appendix-lat_migne-pl39.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why brothers quarrel over the earth",
+   "ref": "Opening",
+   "lines": [
+    27825,
+    28026
+   ],
+   "anchor": {
+    "line": 27905,
+    "words": "Fratres ergo fi volunt"
+   },
+   "speaker": "Augustine, preaching",
+   "questions": [],
+   "establishes": "Augustine says brothers disagree because each wants his own share of earthly goods, and that to agree they should seek a possession that cannot be divided.",
+   "limit": "A sermon's moral teaching from one preacher. The scan is uncorrected and interleaves two columns."
+  },
+  {
+   "id": "p2",
+   "label": "Christ will not divide the inheritance",
+   "ref": "Middle of the sermon",
+   "lines": [
+    27905,
+    28133
+   ],
+   "anchor": {
+    "line": 27991,
+    "words": "faciemus. Di&um eft enim: Omni petenti te"
+   },
+   "speaker": "Augustine, preaching",
+   "questions": [
+    "C10.S2",
+    "C10.S1"
+   ],
+   "establishes": "Augustine reads Christ's refusal to divide an inheritance, with the parable of the rich fool, as a warning against covetousness. He says to give something to everyone who asks, though not always what is asked.",
+   "limit": "One preacher's reading of the Gospel story. The scan is uncorrected and mixes the two columns in places."
+  },
+  {
+   "id": "p3",
+   "label": "The offer to the Donatist bishops",
+   "ref": "After the reading of the parable",
+   "lines": [
+    28086,
+    28199
+   ],
+   "anchor": {
+    "line": 28107,
+    "words": "Epifcopatum amatis ? Nobifcum"
+   },
+   "speaker": "Augustine, reporting what the Catholics said",
+   "questions": [
+    "C6.S8",
+    "C6.S4"
+   ],
+   "establishes": "He says the Catholics offered Donatist bishops to keep their office with them, sharing one basilica, and hated only human error, not what was of God in them.",
+   "limit": "One side's summary of what it offered and argued, given after the judgment went its way. It is not the conference record."
+  },
+  {
+   "id": "p4",
+   "label": "A bad bishop would not destroy the church",
+   "ref": "On Caecilian",
+   "lines": [
+    28200,
+    28298
+   ],
+   "anchor": {
+    "line": 28254,
+    "words": "qualis fit . Sufcepimus eam difcutiendam"
+   },
+   "speaker": "Augustine, reporting what the Catholics said",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He argues that even a guilty Caecilian would not damage the church's cause, would not justify rebaptizing, and was in fact found innocent.",
+   "limit": "The Catholic case as Augustine states it to a congregation, not a neutral report."
+  },
+  {
+   "id": "p5",
+   "label": "Winning the hostile",
+   "ref": "After the verdict",
+   "lines": [
+    28297,
+    28420
+   ],
+   "anchor": {
+    "line": 28345,
+    "words": "tero noftro lingnam exfecuerunt"
+   },
+   "speaker": "Augustine, preaching",
+   "questions": [
+    "C9.S5",
+    "C6.S4"
+   ],
+   "establishes": "He compares Donatists to the sick, some sluggish, some frantic, and reports a presbyter's tongue cut out. Outside the true unity, he says, one must die forever. He asks love for both kinds.",
+   "limit": "One side's account. Waking the sluggish and binding the frantic are pictures from nursing, and Migne's text words that sentence differently; the lines are no record of what was done to Donatists."
+  },
+  {
+   "id": "p6",
+   "label": "Christian hope as the true flowering",
+   "ref": "Close",
+   "lines": [
+    28415,
+    28557
+   ],
+   "anchor": {
+    "line": 28429,
+    "words": "bafilicam Florentiam vocare velletis"
+   },
+   "speaker": "Augustine, preaching",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Playing on the name Florentia, he says the flesh withers like grass, but Christ's rising gives hope of rising and immortality, which is the true flowering.",
+   "limit": "One sermon's closing exhortation. Footnotes and imperial laws share these lines on the page."
+  }
+ ]
+}

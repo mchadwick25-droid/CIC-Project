@@ -1,0 +1,471 @@
+{
+ "schema_version": 1,
+ "work_key": "cyprian-de-opere-et-eleemosynis-lat-hartel1868-cse/de-opere-et-eleemosynis-csel-3-latin-text-tei",
+ "file": "cyprian_de-opere-et-eleemosynis-lat_hartel1868-csel3-tei.txt",
+ "title": "Cyprian, On Works and Alms (Latin text)",
+ "row_ids": [
+  "cyprian_de-opere-et-eleemosynis-lat_hartel1868-csel3-tei--de-opere-et-eleemosynis-csel-3-latin-text-tei"
+ ],
+ "work_lines": [
+  105,
+  1104
+ ],
+ "in_brief": "A Latin exhortation printed among Cyprian's works, urging Christians to give. It teaches that alms win pardon for sins after baptism, answers excuses such as fear of poverty and care for children, and holds up the first believers' sharing. Its date and occasion are disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition prints this among the works of Cyprian of Carthage. Its apparatus reports a closing title naming Caecilius Cyprianus in one manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Creator: Cyprian of Carthage (d. 258); Wilhelm von Hartel"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 14295,
+     "words": "CAECILI CYPRIANI DE OPERE ET ELEMOSTNIS EXPLICIT F"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "No date is settled. Bardenhewer (1914) says the text does not allow a close one; Koch (1926) puts it after the persecution under Gallus and Volusian, during the plague.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1386,
+     "words": "Der  nächste  Anlaß  des  Aufrufes  ist  aus  dem  Texte  selbst  nicht  zu"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7787,
+     "words": "nach dieser Verfolgung geschrieben worden"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7879,
+     "words": "der Pest, näherhin hinter die beiden genannten Schriften"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Other dates differ again: a note in the held English translation reports 254 for it in the Oxford edition, and Bardenhewer reports that Watson moved it back to 250.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 47310,
+     "words": "Numbered x. in Oxford ed., assigned to"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1403,
+     "words": "Watson  die  Schrift  De  opere  et  eleemos.  bis  in  das  Jahr  250"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Its immediate occasion is disputed. Bardenhewer suggests, with a perhaps, the misery after the plague at Carthage; he reports the customary view, which points to a barbarian raid in Numidia.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1388,
+     "words": "Vielleicht  ist  es  das  der  vorhin  erwähnten  Pest"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1392,
+     "words": "jene  Heimsuchung  der  Provinz  Numidien"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It addresses fellow Christians as dearest brothers, and within it turns to the wealthy, to a rich woman and to parents of many children.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 107,
+     "words": "Multa et magna sunt, fratres carissimi"
+    },
+    {
+     "line": 624,
+     "words": "et quae matrona locuples et diues es"
+    },
+    {
+     "line": 767,
+     "words": "Sed enim multi sunt in domo liberi"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is an exhortation to works and almsgiving that argues from scripture and answers objections, such as fear of poverty and the claims of one's children.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 140,
+     "words": "ut sordes postmodum quascumque contrahimus eleemosynis"
+    },
+    {
+     "line": 431,
+     "words": "Sed uereris et metuis ne si operari plurimum coeperis"
+    },
+    {
+     "line": 678,
+     "words": "excusari se posse aliquis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It speaks as a teacher within the church to believers. It teaches that alms and just works, constantly repeated, gain God's pardon again for sins committed after baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 152,
+     "words": "et quia semel in baptismo remissa"
+    },
+    {
+     "line": 153,
+     "words": "adsidua et iugis operatio baptismi instar"
+    },
+    {
+     "line": 569,
+     "words": "quod contemnant in tractatibus seruum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "It builds its case on scripture, treating Sirach and Tobit as inspired or angelic testimony alongside Proverbs, Isaiah and the Gospels.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 145,
+     "words": "Loquitur in scripturis Spiritus sanctus et dicit"
+    },
+    {
+     "line": 290,
+     "words": "potuisset, si peccata sua eleemosynis redemisset. Raphael"
+    },
+    {
+     "line": 148,
+     "words": "sicut aqua ignem extinguet"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Harnack (1913) takes a line in the Life ascribed to Pontius, asking whence we would learn mercy and patience, to mean this work and On Patience. Koch says scholars follow Pontius's order in placing it.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+     "line": 40687,
+     "words": "unde sic misericordiam, unde patien"
+    },
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 966,
+     "words": "OPERE ET ELEEMOSYNIS et DE PATIENTIA"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7734,
+     "words": "nach dem Vorgang des Biographen Pontius"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "It was quoted later. Benson (1897) reports that the Council of Ephesus in 431 quoted its opening against Nestorius and that Augustine quoted it against Pelagian teaching.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 15434,
+     "words": "of  Ephesus  was  grateful,  when  they  could  quote"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 15439,
+     "words": "And  Augustine  with  quite  a  burst  of  love"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin. Bardenhewer says Ephesus's records hold Greek quotations from it, but a Greek translation of the whole cannot be shown.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1407,
+     "words": "Ephesus  vom  Jahre  431  stehen  griechische  Zitate"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Hartel's 1868 text (CSEL 3) in the University of Leipzig's machine-corrected transcription, licensed CC BY-SA 4.0, with variant notes left unaligned to the lines.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5,
+     "words": "Rights: CC BY-SA 4.0"
+    },
+    {
+     "line": 8,
+     "words": "machine-corrected transcription"
+    },
+    {
+     "line": 1,
+     "words": "S. Thasci Caecili Cypriani Opera omnia"
+    },
+    {
+     "line": 9,
+     "words": "not tied to the lines they annotate"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The transcription has misreadings. In chapters 22 and 23 it prints 'semis' where the held scan of the same edition reads 'seruis' (servants). Check quotations against the scan.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 898,
+     "words": "diabolum cum semis suis"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 14108,
+     "words": "diabolum cum seruis suis"
+    },
+    {
+     "line": 941,
+     "words": "semis minores sumus"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 14146,
+     "words": "seruis minores sumus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Benson, an Anglican archbishop writing in 1897, judged its theory that almsgiving atones for sin erroneous or at least ambiguous. That is his assessment, not the text's.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 15428,
+     "words": "this  thread  of  erroneous,  or  at  least  ambiguous"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Watson, as Bardenhewer and Koch report, read it as Cyprian's defence, from hiding in 250, against hostile priests. Koch rejects this, holding that the closing chapter points to a time of peace.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1404,
+     "words": "indem  er  Cyprian  von  seinem  Verstecke  aus"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7750,
+     "words": "Schrift allem nach in einer Friedenszeit entstanden ist"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "It holds up the sharing described in Acts as a model, and says that an owner who shares returns and fruits with the brotherhood imitates God the Father.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1048,
+     "words": "sicut legimus in Actis apostolorum"
+    },
+    {
+     "line": 1060,
+     "words": "in terris reditus ac fructus suos cum fraternitate partitur"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the text, lines 107-1104, and Bardenhewer's section on the work, lines 1358-1410, which only suggests Carthage as a perhaps"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Sins after baptism and the remedy of alms",
+   "ref": "chs. 1-3",
+   "lines": [
+    107,
+    205
+   ],
+   "anchor": {
+    "line": 152,
+    "words": "et quia semel in baptismo remissa"
+   },
+   "speaker": "The author, Cyprian in the edition",
+   "questions": [
+    "C4.S7",
+    "C10.S2",
+    "C4.S1"
+   ],
+   "establishes": "Since baptism forgives once and no one stays sinless, God gives a further remedy: constant alms and just works win pardon again, as water quenches fire.",
+   "limit": "One bishop's teaching, argued from Sirach, Proverbs and Luke. It concerns sins after baptism; earlier sins it assigns to Christ's blood."
+  },
+  {
+   "id": "p2",
+   "label": "Answering the fear that giving leads to poverty",
+   "ref": "chs. 9-11",
+   "lines": [
+    431,
+    537
+   ],
+   "anchor": {
+    "line": 431,
+    "words": "Sed uereris et metuis ne si operari plurimum coeperis"
+   },
+   "speaker": "The author, Cyprian in the edition",
+   "questions": [
+    "C10.S2",
+    "C10.S1"
+   ],
+   "establishes": "Whoever fears ruin through generous giving is told that God will supply the giver, and that the real danger is losing one's soul for money.",
+   "limit": "Exhortation resting on scriptural promises. It shows the objection the author answers, not what became of those who gave."
+  },
+  {
+   "id": "p3",
+   "label": "The rich woman who brings no offering",
+   "ref": "chs. 14-15",
+   "lines": [
+    611,
+    675
+   ],
+   "anchor": {
+    "line": 632,
+    "words": "locuples et diues dominicum celebrare te credis"
+   },
+   "speaker": "The author, Cyprian in the edition",
+   "questions": [
+    "C7.S2",
+    "C10.S2",
+    "C10.S1"
+   ],
+   "establishes": "A wealthy woman is rebuked for coming to the Lord's celebration without an offering and taking from what a poor person offered; the widow's two coins are held up to shame the rich.",
+   "limit": "A rebuke, so it implies such behaviour as the author saw or feared. It does not say how common it was."
+  },
+  {
+   "id": "p4",
+   "label": "Children are no reason to hold back",
+   "ref": "chs. 16-20",
+   "lines": [
+    677,
+    867
+   ],
+   "anchor": {
+    "line": 767,
+    "words": "Sed enim multi sunt in domo liberi"
+   },
+   "speaker": "The author, Cyprian in the edition",
+   "questions": [
+    "C10.S2"
+   ],
+   "establishes": "Parents should not put children before God: more children call for more works, an inheritance entrusted to God is safe, and Tobit shows what to teach them.",
+   "limit": "One pastor's argument against an excuse he expected. The widow who fed Elijah, Job and Tobit serve as his examples."
+  },
+  {
+   "id": "p5",
+   "label": "The devil's shows and Christ's judgment",
+   "ref": "chs. 21-23",
+   "lines": [
+    869,
+    1006
+   ],
+   "anchor": {
+    "line": 948,
+    "words": "cum uenerit filius hominis in claritate"
+   },
+   "speaker": "The author; in ch. 22 an imagined devil speaks",
+   "questions": [
+    "C3.S1",
+    "C10.S4"
+   ],
+   "establishes": "The devil is made to boast of followers who ruin themselves on public shows; the judgment scene of Matthew 25 then identifies help to the needy with help to Christ.",
+   "limit": "A rhetorical scene; the devil's words are the author's invention, meant to shame the wealthy. The transcription misprints some words here."
+  },
+  {
+   "id": "p6",
+   "label": "Sharing as in Acts, and the reward",
+   "ref": "chs. 25-26",
+   "lines": [
+    1039,
+    1104
+   ],
+   "anchor": {
+    "line": 1039,
+    "words": "quid sub apostolis fecerit credentium"
+   },
+   "speaker": "The author, Cyprian in the edition",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "The first believers' sharing is held up as a model: sharing income with fellow believers imitates God. Givers win a white crown for works in peace, and a second, purple one for suffering in persecution.",
+   "limit": "An ideal drawn from Acts and urged on hearers, asking an owner to share returns and fruits. It is not a report of how property was then held."
+  }
+ ]
+}

@@ -50,7 +50,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Disputed. Dombart dates the author mid third century, Wallis 240, Brewer 458 to 466. Harnack sees traces after Diocletian's persecution, or at widest soon after 250 to about 350.",
+   "statement": "Disputed. Dombart dates the author to the mid third century, the English series' editor to 240, Brewer to 458–466. Harnack allows 260 to about 350, probably soon after Diocletian's persecution.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -64,26 +64,21 @@
      "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
     },
     {
-     "line": 24780,
-     "words": "bald nach 250 und bis um 350",
-     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
-    },
-    {
      "line": 1614,
      "words": "zwischen 458 und 466",
      "file": "brewer_kommodian-von-gaza-deu_1906.txt"
     },
     {
-     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
-     "line": 24776,
-     "words": "Erlöschen der großen"
+     "line": 24899,
+     "words": "die Gedichte Commodiaiis sind der",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
     }
    ]
   },
   {
    "id": "c4",
    "field": "place",
-   "statement": "His homeland is uncertain. Wallis calls him a North African bishop; Harnack finds Africa possible and the title of bishop very doubtful; Brewer makes him a layman in southern Gaul.",
+   "statement": "His homeland is uncertain. The English series' editor says he seems a North African bishop; Harnack finds Africa possible, the bishop's title very doubtful; Brewer makes him a layman in southern Gaul.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -165,13 +160,21 @@
     {
      "line": 4094,
      "words": "Gens sine pastore"
+    },
+    {
+     "line": 5738,
+     "words": "PAENITENTIBVS. Paenitens es factus"
+    },
+    {
+     "line": 3897,
+     "words": "DIVITES HVMILES ESTOTE"
     }
    ]
   },
   {
    "id": "c7",
    "field": "occasion",
-   "statement": "The opening says he grieves for the townspeople who perish seeking empty gods, and so, now well taught, he instructs the ignorant in the truth.",
+   "statement": "The opening says he grieves for the crowd of citizens who perish seeking empty gods, and so, now well taught, he instructs the ignorant in the truth.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -184,7 +187,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "He writes as a moral corrector who denies being a teacher: the law itself teaches. He also counts himself once among those who feared ruin as penitents do.",
+   "statement": "He writes as a moral corrector who denies being a teacher: the law itself teaches. Addressing penitents, he calls himself one of them and says he once felt the terror of ruin.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -228,9 +231,9 @@
   {
    "id": "c10",
    "field": "dependency",
-   "statement": "Dombart holds that the poet followed Cyprian closely, and also shows traces of Tertullian, Minucius Felix, the Shepherd of Hermas and classical poets, especially Virgil.",
+   "statement": "Dombart holds that the poet followed Cyprian closely, with traces of Tertullian, Minucius Felix, Hermas and Virgil. Gennadius says he followed Lactantius too; Dombart denies this, Harnack thinks it probable.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 210,
@@ -241,16 +244,21 @@
      "words": "Hermae pastorem"
     },
     {
-     "line": 309,
-     "words": "Horatianos locos"
-    },
-    {
      "line": 285,
      "words": "Tertullianeae et Minucianae lectionis"
     },
     {
      "line": 368,
      "words": "Vergilianae quoque et lectionis"
+    },
+    {
+     "line": 205,
+     "words": "At Lactantium aetate non prio"
+    },
+    {
+     "line": 24889,
+     "words": "es ist wahrscheinlich, daß Commodian",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
     }
    ]
   },
@@ -344,7 +352,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "Dombart reports that a decree under Pope Gelasius listed Commodian's works as apocryphal and disapproved them, and thinks some things in them clashed with the rule of faith.",
+   "statement": "Dombart reports that a decree under Pope Gelasius listed Commodian's works as apocryphal and disapproved them. He says readers found things in them that clashed with the rule of faith.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -355,6 +363,34 @@
     {
      "line": 154,
      "words": "a regula fidei"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The last piece is headed 'Nomen Gasei'. Brewer takes this as 'the man from Gaza'; Harnack rejects Gaza and thinks Gasei was the poet's real, Semitic name.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8425,
+     "words": "NOMEN GASEI. Incolae caelorum futuri"
+    },
+    {
+     "line": 8283,
+     "words": "der Mann von Gaza",
+     "file": "brewer_kommodian-von-gaza-deu_1906.txt"
+    },
+    {
+     "line": 24581,
+     "words": "Man hat das auf die Stadt Gaza",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 24588,
+     "words": "der Verfasser hieß also wirklich",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
     }
    ]
   }
@@ -380,8 +416,7 @@
    },
    "speaker": "Commodian, to catechumens",
    "questions": [
-    "C7.S1",
-    "C4.S5"
+    "C7.S1"
    ],
    "establishes": "Converts who have left idols are told to give up everything for Christ and avoid grave sins; baptism forgives, and a catechumen who sins is penalised.",
    "limit": "One writer's counsel. The line on what baptism forgives rests on the editor's correction of differing copies; do not build doctrine on its exact wording."
@@ -404,7 +439,7 @@
     "C4.S4"
    ],
    "establishes": "A penitent should pray night and day, stay near 'the mother', seek a physician for a deep wound, and humble himself in sackcloth and dust.",
-   "limit": "Exhortation, not a church rule; it does not set out who received penitents back or how."
+   "limit": "Exhortation by one who counts himself among them, not a church rule. Several lines rest on the editor's corrections of damaged copies."
   },
   {
    "id": "p3",
@@ -494,7 +529,7 @@
     "line": 4486,
     "words": "Quid? medius Iudaeus"
    },
-   "speaker": "Commodian, to someone who frequents both synagogue and temple",
+   "speaker": "Commodian, to a pagan who takes up Jewish ways",
    "questions": [
     "C11.S1",
     "C11.S2"
@@ -519,7 +554,7 @@
     "C3.S6",
     "C3.S8"
    ],
-   "establishes": "A city comes down from heaven; the faithful and the martyrs rise, live without death or pain, have children for a thousand years, and then comes judgement.",
+   "establishes": "A city comes down from heaven; the faithful rise with martyrs who overcame Antichrist, live without death or pain, and marry and have children for a thousand years.",
    "limit": "One writer's picture of an earthly thousand years, stated without argument. It does not show how widely others held it."
   }
  ]

@@ -1,0 +1,419 @@
+{
+ "schema_version": 1,
+ "work_key": "john-ephesus-lives-eastern-saints-po17-brooks1923/documents-relatifs-au-concile-de-florence-documents-vi-xxiv",
+ "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt",
+ "title": "Mark of Ephesus against the Union of Florence, and related documents (Petit's edition, Documents VII-XXIV)",
+ "row_ids": [
+  "john-ephesus_lives-eastern-saints-po17_brooks1923--documents-relatifs-au-concile-de-florence-documents-vi-xxiv"
+ ],
+ "work_lines": [
+  17446,
+  49890
+ ],
+ "in_brief": "Mark of Ephesus's writings against the union of Florence, with a reply by George Scholarios and a later book about Mark. Louis Petit prints Greek with a Latin translation and writes a French introduction that is strongly hostile to Mark.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A dossier on the Council of Florence: speeches, proof texts, argument chapters, a dialogue, statements and letters, then a later book about Mark of Ephesus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49843,
+     "words": "Marei Ephesii oratio ad Eugenium Papam Quartum"
+    },
+    {
+     "line": 49846,
+     "words": "Testimonia a Marco Ephesio collecta"
+    },
+    {
+     "line": 17446,
+     "words": "DOCUMENTS RELATIFS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Most pieces are Mark of Ephesus's. One is George Scholarios's reply to him, and the last is a book by Manuel the Great Rhetor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40676,
+     "words": "GEORGII SCHOLARII RESPONSIO AD ILLAM MARCI EPHESII"
+    },
+    {
+     "line": 44629,
+     "words": "MANUELIS MAGNI RHETORIS LIBER DE MARCO"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "These are works against the union proclaimed at Florence on 6 July 1439. The editor calls Mark the only prelate who obstinately refused to sign it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17452,
+     "words": "ANTICONCILIAIRES DE MARC"
+    },
+    {
+     "line": 17476,
+     "words": "promulguse ἃ Florence, le 6 juillet 1439"
+    },
+    {
+     "line": 17479,
+     "words": "eüt obstinement refuse de signer"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "The editor, Louis Petit, writes against Mark: he calls him fanatical, his pieces violent diatribes, and most of his arguments puerile. Read his introduction as a party's verdict.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17487,
+     "words": "du fanatique archevöque d’Ephese"
+    },
+    {
+     "line": 17488,
+     "words": "Parmi ces violentes diatribes"
+    },
+    {
+     "line": 17497,
+     "words": "la plupart sont d’une"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "Louis Petit edited the Greek and supplied a facing translation in Latin, with a French introduction. It was licensed for printing at Paris in March 1923.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17457,
+     "words": "TEXTES EDITES ET TRADUITS"
+    },
+    {
+     "line": 19075,
+     "words": "dans la traduction, recourir parlois"
+    },
+    {
+     "line": 17470,
+     "words": "Paris, le 6 mars 1923"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The fascicle's own heading numbers the documents VII to XXIV, though the catalogue title of this work says VI to XXIV.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17454,
+     "words": "DOCUMENTS VII-XXIV"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The documents are printed in Greek with Latin facing them. The Latin of some pieces rests on older translations that Petit revised or left nearly untouched.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41656,
+     "words": "Translationem latinam ab Andrea"
+    },
+    {
+     "line": 38493,
+     "words": "Garyophylli translalionem, si pauca excipias"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Petit dates the letter to Scholarios to summer 1440, after Mark's secret departure for Ephesus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18020,
+     "words": "quil faut dater cette lettre"
+    },
+    {
+     "line": 18019,
+     "words": "c'est de l’ete 1440"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "Petit judges 1444 the most likely year of Mark's death, on 23 June, and notes that other historians, following Phrantzes, have said 1445.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18303,
+     "words": "qu’Allatius, les Bollandistes"
+    },
+    {
+     "line": 18608,
+     "words": "lors de fixer la mort de Marc au 23 juin 1444"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The deathbed address was written down from memory; Petit identifies the writer as Theodore Agallianos, who then held the office of hieromnemon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43411,
+     "words": "memoriterque scriptis"
+    },
+    {
+     "line": 43530,
+     "words": "Theodori nimirum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "Petit reports that the address to Pope Eugene began as a courtesy suggested by Cardinal Cesarini, was passed to the emperor, and angered him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17537,
+     "words": "insinua ἃ l’archevöque d’Ephöse de rediger"
+    },
+    {
+     "line": 17549,
+     "words": "communication ἃ l’empereur"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "The pieces face different readers: the pope, all Orthodox Christians, a patriarch, monks, priests and individual friends or opponents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19095,
+     "words": "SANCTISSIMO PAPAE SENIORIS ROMAE"
+    },
+    {
+     "line": 38371,
+     "words": "MARCI EPHESII EPISTOLA ENCYCLICA"
+    },
+    {
+     "line": 42288,
+     "words": "MARCI EPHESII EPISTOLA AD PATRIARCHAM"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Petit finds that Manuel's book borrows its best pages from Nicholas of Methone and takes whole pages from George Scholarios, naming neither.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18831,
+     "words": "dont il s’est approprie sans serupule des pages"
+    },
+    {
+     "line": 18858,
+     "words": "Ses meilleures pages sont empruntees, mot pour mot"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction, lines 17473-19090; document headings"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Mark asks Pope Eugene to remove the addition",
+   "ref": "Document VII",
+   "lines": [
+    19092,
+    19962
+   ],
+   "anchor": {
+    "line": 19414,
+    "words": "verba faciam. Quid est, quod tantopere"
+   },
+   "speaker": "Mark of Ephesus, addressing Pope Eugene IV",
+   "questions": [
+    "C2.S5",
+    "C7.S2"
+   ],
+   "establishes": "Mark calls the added words in the creed the cause of the split, asks for their removal, and argues over leavened and unleavened bread.",
+   "limit": "One Greek bishop's appeal for union on his side's terms. Petit reports it went to the emperor instead of the pope."
+  },
+  {
+   "id": "p2",
+   "label": "Whether the Lord's words alone consecrate",
+   "ref": "Document XII, on the eucharist",
+   "lines": [
+    34590,
+    35990
+   ],
+   "anchor": {
+    "line": 35772,
+    "words": "Haec cuivis volenti contueri licet"
+   },
+   "speaker": "Mark of Ephesus",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Mark argues from old liturgies that the gifts are consecrated by the prayer and the Spirit's coming, not by the Lord's words alone, as Latins hold.",
+   "limit": "Mark's case for Greek practice. His use of liturgies under apostles' names is his own claim about their origin."
+  },
+  {
+   "id": "p3",
+   "label": "Mark's account of what happened at Florence",
+   "ref": "Document XIV",
+   "lines": [
+    37289,
+    38370
+   ],
+   "anchor": {
+    "line": 38119,
+    "words": "religionis suae proditores omnem movere"
+   },
+   "speaker": "Mark of Ephesus, in the first person",
+   "questions": [
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "Mark narrates the debates, shortages of money and food, pressure, and how the Greek side came to accept the Latin teaching, while he refused.",
+   "limit": "A participant's self-defence. His charges of bribery and bad faith are one side's account."
+  },
+  {
+   "id": "p4",
+   "label": "No middle ground with the union party",
+   "ref": "Document XV, encyclical, sections 6-7",
+   "lines": [
+    39533,
+    40035
+   ],
+   "anchor": {
+    "line": 39799,
+    "words": "ignem ipsi purgatorium confingentes"
+   },
+   "speaker": "Mark of Ephesus, writing to all Orthodox Christians",
+   "questions": [
+    "C2.S5",
+    "C3.S5",
+    "C6.S2",
+    "C7.S2"
+   ],
+   "establishes": "Mark lists points where he says the union party now sides with Latins: the Spirit, the departed, purgatory, unleavened bread, the creed and the pope.",
+   "limit": "A polemical summary that urges readers to shun opponents; it states their views in Mark's words."
+  },
+  {
+   "id": "p5",
+   "label": "Why Latins are treated as heretics",
+   "ref": "Document XV, encyclical, section 4",
+   "lines": [
+    38860,
+    39170
+   ],
+   "anchor": {
+    "line": 38860,
+    "words": "Latinos, inquit, nunquam"
+   },
+   "speaker": "Mark of Ephesus, answering an argument he quotes",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Mark answers the claim that Latins are only schismatics: converts from them are anointed with chrism, as heretics are, and he cites Theodore Balsamon.",
+   "limit": "The quoted objection is the opposing party's. The answer is Mark's reading of church law."
+  },
+  {
+   "id": "p6",
+   "label": "Ten arguments against a purgatorial fire",
+   "ref": "Document XI",
+   "lines": [
+    34020,
+    34589
+   ],
+   "anchor": {
+    "line": 34576,
+    "words": "Item, ut se habet exiguum aliquod"
+   },
+   "speaker": "Mark of Ephesus",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Numbered arguments that a purgatorial fire need not be believed in, drawing on the soul's fixed will after death and on God's goodness.",
+   "limit": "A compact set of logical arguments by one Greek theologian, answering the Latin teaching."
+  },
+  {
+   "id": "p7",
+   "label": "Letter rebuking Scholarios for compromise",
+   "ref": "Document XVI",
+   "lines": [
+    40039,
+    40672
+   ],
+   "anchor": {
+    "line": 40240,
+    "words": "eiusmodi mediis res ecclesiasticae"
+   },
+   "speaker": "Mark of Ephesus, to George Scholarios",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "Mark tells a friend that there is no middle between truth and falsehood in the union question, and presses him to return.",
+   "limit": "A private letter of rebuke; Scholarios's reply follows as Document XVII and should be read with it.",
+   "read_with": "Document XVII, lines 40676-41548"
+  },
+  {
+   "id": "p8",
+   "label": "Mark's last words and Scholarios's promise",
+   "ref": "Document XXII",
+   "lines": [
+    43401,
+    44619
+   ],
+   "anchor": {
+    "line": 43674,
+    "words": "patriarcham monitum volo"
+   },
+   "speaker": "Mark, then George Scholarios, recorded by a witness",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Mark refuses any communion with the union party, even at his funeral, and hands the defence of Orthodoxy to Scholarios, who accepts.",
+   "limit": "A memory-based record of a deathbed speech, from Mark's own circle."
+  }
+ ]
+}

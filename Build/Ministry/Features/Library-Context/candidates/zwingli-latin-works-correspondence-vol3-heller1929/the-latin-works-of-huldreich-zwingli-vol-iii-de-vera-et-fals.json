@@ -1,0 +1,485 @@
+{
+ "schema_version": 1,
+ "work_key": "zwingli-latin-works-correspondence-vol3-heller1929/the-latin-works-of-huldreich-zwingli-vol-iii-de-vera-et-fals",
+ "file": "zwingli_latin-works-correspondence-vol3_heller1929.txt",
+ "title": "Zwingli's Commentary on True and False Religion, with his reply to Emser (Latin Works, volume 3)",
+ "row_ids": [
+  "zwingli_latin-works-correspondence-vol3_heller1929--the-latin-works-of-huldreich-zwingli-vol-iii-de-vera-et"
+ ],
+ "work_lines": [
+  1,
+  19831
+ ],
+ "in_brief": "Two works by Zwingli in 1929 English: a long Commentary on True and False Religion (1525), dedicated to the French king, and an earlier reply to Jerome Emser. Both argue his reforming case, sharply, against opponents. The introductions are another writer's interpretation from 1929, and the held text is uncorrected machine reading.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The two works are Zwingli's: a Commentary on True and False Religion addressed to Francis I of France, and a reply to Jerome Emser.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2586,
+     "words": "To the most Christian King of France,"
+    },
+    {
+     "line": 17846,
+     "words": "REPLY OF HULDREICH ZWINGLI TO JEROME EMSER"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume dates the Commentary to March 1525 and the reply to Emser, called the Antibolon, to 20 August 1524.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2546,
+     "words": "(March, 1525)"
+    },
+    {
+     "line": 17849,
+     "words": "(August 20, 1524)"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The 1929 volume gives both in English, following the critical edition's third volume. Henry Preble translated the Commentary and George Gilmore the reply; the translations were revised for publication.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 121,
+     "words": "The Latin text here followed is that of the third volume of"
+    },
+    {
+     "line": 144,
+     "words": "Religion was translated by Henry Preble, Esq., of New York"
+    },
+    {
+     "line": 149,
+     "words": "Reply to Emser was translated by Professor George William"
+    },
+    {
+     "line": 150,
+     "words": "Both translations have now been"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "Zwingli says he promised learned men to set out in Latin his views on the Christian religion. Both works were first printed in Latin; this volume gives an English translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3096,
+     "words": "matters of faith, that I would write out in Latin my views on"
+    },
+    {
+     "line": 2569,
+     "words": "A German edition, translated by Leo Jud"
+    },
+    {
+     "line": 17849,
+     "words": "(August 20, 1524)"
+    },
+    {
+     "line": 121,
+     "words": "The Latin text here followed is that of the third volume of"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He says he wrote especially for the good of France, wanting to communicate with its most learned men, and dedicated the book to its king.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3082,
+     "words": "I have written especially for the good of France"
+    },
+    {
+     "line": 3108,
+     "words": "Since, therefore, I wanted to communicate with the most"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Zwingli says many devout and learned men, in Italy and more in France, urged him to publish his religious views, and their insistence overcame his reluctance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2943,
+     "words": "When, therefore, many men"
+    },
+    {
+     "line": 2951,
+     "words": "their high standing and importunity overcame my modesty"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The 1929 introduction says Emser published a defence of the canon of the Mass against Zwingli's earlier attack on it, and Zwingli's reply answers that defence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17043,
+     "words": "was sufficiently provoked by it to publish an answer"
+    },
+    {
+     "line": 17880,
+     "words": "against my confutation of the Canon of the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "Zwingli explains the title Commentary: such a work is a way of communicating with friends, like a letter but fuller and freer. He says he wrote it in great haste.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3103,
+     "words": "commentaries, if I rightly understand the word,"
+    },
+    {
+     "line": 3111,
+     "words": "I have been so hurried all along"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Zwingli writes about true and false religion as shown by Christians, setting what he draws from God's word against what he calls superstition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3264,
+     "words": "Essaying to write on true and false religion as displayed"
+    },
+    {
+     "line": 3345,
+     "words": "true fountains of the word of God"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The Commentary reuses parts of the earlier reply to Emser on the Church, saints, merit and purgatory. This volume prints those parts only once, in the reply, and leaves a bracketed cross-reference in the Commentary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9139,
+     "words": "be here incorporated verbatim"
+    },
+    {
+     "line": 9145,
+     "words": "[For this section, taken entire from the"
+    },
+    {
+     "line": 13428,
+     "words": "[For this extract from the"
+    },
+    {
+     "line": 13786,
+     "words": "[For this quotation from the"
+    },
+    {
+     "line": 14277,
+     "words": "[For this quotation from the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "On the Eucharist, Zwingli says he earlier wrote with an eye to the times, and that what he now offers should outweigh it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10058,
+     "words": "Two years ago I wrote among sixty-seven articles"
+    },
+    {
+     "line": 10088,
+     "words": "year of my age, shall outweigh what I offered in the fortieth"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The long introductions are George Richards's interpretation of 1929, not Zwingli's words; they pass their own judgments, calling him, for example, a supernaturalist and an irrationalist.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 375,
+     "words": "GEORGE WARREN RICHARDS"
+    },
+    {
+     "line": 643,
+     "words": "Zwingli is equally opposed to rationalism and semi-ration"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Zwingli writes polemically. He calls Emser impious and corrupt, and says those who reject Christian magistrates, whom the editor identifies as Anabaptists, aim only to create disorder.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9135,
+     "words": "impious and corrupt person, Jerome Emser"
+    },
+    {
+     "line": 14872,
+     "words": "fellows have no other object than to create disorder"
+    },
+    {
+     "line": 14641,
+     "words": "Reference is to the Anabaptists"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held file is raw, uncorrected machine-read text. Page heads and footnotes break into the prose, and Greek words are often garbled.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22,
+     "words": "Provenance note: Raw, uncorrected djvu OCR"
+    },
+    {
+     "line": 9261,
+     "words": "really gives the meaning of nvoT-qpipv"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The editor's note records two Latin printings of the Commentary in 1525, and a German translation by Leo Jud that Froschauer published in 1526.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2546,
+     "words": "(March, 1525)"
+    },
+    {
+     "line": 2559,
+     "words": "Another edition was printed in 1525"
+    },
+    {
+     "line": 2569,
+     "words": "A German edition, translated by Leo Jud and published by Froschauer"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "audience",
+   "statement": "The reply speaks to Emser directly. Zwingli says he would not have answered had some people not thought the booklet should not be passed over in silence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18160,
+     "words": "had not some, as has been said, thought it worth while not to"
+    },
+    {
+     "line": 19701,
+     "words": "Therefore, Emser, henceforth consider not how readily you"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The spotless church and the rock",
+   "ref": "Reply to Emser, The Church",
+   "lines": [
+    18296,
+    18443
+   ],
+   "anchor": {
+    "line": 18296,
+    "words": "There is, therefore, a second kind of church"
+   },
+   "speaker": "Zwingli",
+   "questions": [
+    "C6.S4",
+    "C6.S2"
+   ],
+   "establishes": "Zwingli holds that the spotless church is all who trust in Christ worldwide, not a few pontiffs, and that the rock is Christ, not Peter.",
+   "limit": "His argument against Emser and Roman claims. The pages before describe a mixed church of faithful and unfaithful, which he distinguishes from this one."
+  },
+  {
+   "id": "p2",
+   "label": "Local churches and who may speak",
+   "ref": "Reply to Emser, The Church",
+   "lines": [
+    18632,
+    18744
+   ],
+   "anchor": {
+    "line": 18632,
+    "words": "Lastly I spoke of individual churches"
+   },
+   "speaker": "Zwingli",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Zwingli says local churches may exclude and readmit members and judge shepherds and teaching, and that in Paul's churches ordinary people too could speak.",
+   "limit": "His reading of Paul's letters and Acts, used in controversy. It does not describe how any church of his own day in fact ran."
+  },
+  {
+   "id": "p3",
+   "label": "What a sacrament is and is not",
+   "ref": "Commentary, section 15",
+   "lines": [
+    9158,
+    9425
+   ],
+   "anchor": {
+    "line": 9265,
+    "words": "So I am brought to see that a sacrament is nothing else"
+   },
+   "speaker": "Zwingli",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "Zwingli defines a sacrament as an initiation or pledge that tells the church of a person's faith. It cannot free the conscience; only God can. He counts two, Baptism and the Lord's Supper.",
+   "limit": "His own position, argued against three other views as he reports them; the editor's notes link these to Catholics, Lutherans and Anabaptists."
+  },
+  {
+   "id": "p4",
+   "label": "'This is my body' read as 'signifies'",
+   "ref": "Commentary, section 18",
+   "lines": [
+    11368,
+    11510
+   ],
+   "anchor": {
+    "line": 11442,
+    "words": "the ignorant and impious. This verb"
+   },
+   "speaker": "Zwingli",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Zwingli argues that 'is' in 'This is my body' means 'signifies', and that the Supper is a commemoration of Christ's death, not a remitting of sins.",
+   "limit": "One side of a disputed question, stated by Zwingli. It rests partly on his earlier reading of John 6, which is not included here.",
+   "read_with": "Section 18 from its start, for his account of John 6."
+  },
+  {
+   "id": "p5",
+   "label": "Christians as magistrates",
+   "ref": "Commentary, section 27",
+   "lines": [
+    14630,
+    14788
+   ],
+   "anchor": {
+    "line": 14630,
+    "words": "Some deny magisterial office to Christians"
+   },
+   "speaker": "Zwingli",
+   "questions": [
+    "C9.S4",
+    "C10.S3"
+   ],
+   "establishes": "Zwingli argues that Christians may hold civil office, and that only a Christian can be a just magistrate. He rejects forced community of goods while urging believers to help each other freely.",
+   "limit": "His case against people the editor's note identifies as Anabaptists; their position is given in his words."
+  },
+  {
+   "id": "p6",
+   "label": "Statues and images",
+   "ref": "Commentary, section 29",
+   "lines": [
+    16416,
+    16744
+   ],
+   "anchor": {
+    "line": 16427,
+    "words": "No one is so stupid as to think that we ought to do away"
+   },
+   "speaker": "Zwingli",
+   "questions": [
+    "C7.S4",
+    "C2.S8"
+   ],
+   "establishes": "Zwingli admires art and would leave decorative windows. But he argues against images of God or Christ for worship, and wants images removed wherever they risk being worshipped, after teaching and without disorder.",
+   "limit": "His own brief treatment; he says a fuller German book was to follow. It reports events at Stammheim and Zurich from his side."
+  },
+  {
+   "id": "p7",
+   "label": "Against purgatory",
+   "ref": "Commentary, section 26",
+   "lines": [
+    14156,
+    14270
+   ],
+   "anchor": {
+    "line": 14158,
+    "words": "Holy Scripture knows nothing of the fire of purgatory"
+   },
+   "speaker": "Zwingli",
+   "questions": [
+    "C3.S5",
+    "C4.S7"
+   ],
+   "establishes": "Zwingli rejects purgatory as a human invention with no ground in Scripture, used to get money by offering to free souls.",
+   "limit": "Sharp polemic against Roman teaching and practice; it shows his charge, not how defenders of purgatory explained it.",
+   "read_with": "The short argument against purgatory near the end of the reply to Emser, which the Commentary quotes at this point."
+  },
+  {
+   "id": "p8",
+   "label": "Providence, free will and merit",
+   "ref": "Commentary, section 24",
+   "lines": [
+    13570,
+    13785
+   ],
+   "anchor": {
+    "line": 13661,
+    "words": "supreme deity. By the providence of God"
+   },
+   "speaker": "Zwingli",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Zwingli argues that because God's providence orders all things, free will and merit are taken away, yet preaching reward and punishment still has a use.",
+   "limit": "His own theological argument. He grants that Scripture often speaks of merit and gives his account of why."
+  }
+ ]
+}

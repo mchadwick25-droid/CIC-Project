@@ -10,7 +10,7 @@
   14601,
   26224
  ],
- "in_brief": "Latin acts of the Toledo councils of the Visigothic kingdom: kings' speeches and bishops' canons on faith, worship, discipline, royal power and Jews. They give the rulers' side. The third council's confession of faith is missing from this print.",
+ "in_brief": "Latin acts of councils held at Toledo under the Gothic kings, with kings' speeches, confessions of faith, bishops' canons and royal confirmations. They speak for Catholic bishops and kings, and are hostile to Arians and Jews. The third council's confession of faith is missing from this print.",
  "claims": [
   {
    "id": "c1",
@@ -65,7 +65,7 @@
   {
    "id": "c3",
    "field": "uncertainty",
-   "statement": "For the third council the print gives two era years, 626 in the heading and 627 in the opening text, in the Spanish era reckoning.",
+   "statement": "For the third council the print gives two different years by the \"era\" count: 626 in the heading and 627 in the opening text.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -91,8 +91,8 @@
      "words": "quae in dei nomine sancta synodus constituit."
     },
     {
-     "line": 14683,
-     "words": "porum et totius gentis Gothicae seniorum"
+     "line": 14684,
+     "words": "nus nóster Recaredus rex pro reparandis simul"
     },
     {
      "line": 21469,
@@ -145,7 +145,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "These are the rulings of Catholic bishops and kings. Arians and Jews appear as people ruled on, described in hostile terms.",
+   "statement": "These are the rulings of Catholic bishops and kings. Arians and Jews appear mainly as people ruled on, described in hostile terms.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -251,7 +251,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "At the third council this print omits the king's written statement of faith and the Gothic bishops' confession. The 1808 Madrid edition prints the confession with signatures.",
+   "statement": "At the third council this print omits the king's statement of faith, the Gothic confession and the anathemas, listing them only in a footnote. The 1808 Madrid edition prints the confession with signatures.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -262,6 +262,11 @@
     {
      "line": 14703,
      "words": "Recensitur tomus: fidei regius"
+    },
+    {
+     "file": "collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808.txt",
+     "line": 36828,
+     "words": "Fidei confessio episcoporum, presbyterorum"
     },
     {
      "file": "collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808.txt",
@@ -303,6 +308,27 @@
      "words": "ceps omnes?) regimjnis??)"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Bruns says the Madrid edition rests on the Codex Vigilanus, copied by the monk Vigila in 976, with readings from other Spanish manuscripts, some of them of the tenth to twelfth centuries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 318,
+     "words": "Hujus ediüonis archetypus fuit Codex"
+    },
+    {
+     "line": 320,
+     "words": "naeho quodam Vigila conseriptus a. 976"
+    },
+    {
+     "line": 330,
+     "words": "T. 2.: Toletanus secundus a. 1133."
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -324,7 +350,8 @@
     "C6.S7"
    ],
    "establishes": "The king presents his conversion, asks for discipline to be restored, and orders the creed recited before communion; the council confirms this.",
-   "limit": "An official record of a royal occasion. It shows how king and bishops presented the change, not what ordinary Arians thought."
+   "limit": "An official record of a royal occasion. It shows how king and bishops presented the change, not what ordinary Arians thought.",
+   "read_with": "Reccared's edict confirming the council, printed far on at lines 26073-26200, which sets fines and exile for those who disobey"
   },
   {
    "id": "p2",
@@ -341,9 +368,10 @@
    "speaker": "The third council of Toledo",
    "questions": [
     "C9.S5",
-    "C8.S5"
+    "C8.S5",
+    "C11.S1"
    ],
-   "establishes": "Jews are barred from Christian wives, slaves and public office; priests and judges must root out idolatry; parents who kill children are to be disciplined, not executed.",
+   "establishes": "Jews are barred from Christian wives, slaves and public office, and children of such unions must be baptised. Priests and judges must root out idolatry and punish, short of death, parents who kill their children.",
    "limit": "Church and royal rules together. They show what was ordered, not how far it was enforced."
   },
   {
@@ -363,7 +391,7 @@
     "C7.S5",
     "C4.S5"
    ],
-   "establishes": "The council condemns seeking reconciliation from a priest after every sin, and requires the older discipline of penance, with a visible sign for penitents.",
+   "establishes": "The council condemns seeking reconciliation from a priest after every sin. It requires the older discipline: suspension from communion, shorn hair or changed dress, then reconciliation, and severity for those who relapse.",
    "limit": "A rule against a practice the council says existed in some Spanish churches. It reflects the bishops' disapproval, not all practice."
   },
   {
@@ -382,8 +410,8 @@
    "questions": [
     "C7.S1"
    ],
-   "establishes": "Gregory allows either practice; the council chooses one immersion in Spain, to avoid seeming to side with heretics who immersed three times.",
-   "limit": "A choice made for Spanish circumstances. Gregory's words here say either way is blameless."
+   "establishes": "Gregory calls one or three immersions equally blameless but advises Spain against three, because heretics there used it. The council chooses one, to avoid schism and seeming to side with heretics.",
+   "limit": "A choice made for Spanish circumstances. Gregory says his own church immerses three times, and neither he nor the council calls that wrong in itself."
   },
   {
    "id": "p5",
@@ -399,18 +427,19 @@
    },
    "speaker": "The fourth council of Toledo",
    "questions": [
-    "C9.S5"
+    "C9.S5",
+    "C11.S1"
    ],
    "establishes": "No one is to be forced to believe, but those already forced must stay Christian; further canons take children from parents and bar Jews from office and Christian slaves.",
-   "limit": "Christian rulers' legislation about Jews, in their own hostile words. No Jewish voice is in these lines."
+   "limit": "Christian bishops' legislation about Jews, some of it at the king's order, in their own hostile words. It shows what was decreed, not how far it was enforced."
   },
   {
    "id": "p6",
    "label": "Oaths to the king, and a warning to kings",
-   "ref": "Toledo IV, last canon",
+   "ref": "Toledo IV, canon 75",
    "lines": [
     16687,
-    16883
+    16925
    ],
    "anchor": {
     "line": 16689,
@@ -420,8 +449,8 @@
    "questions": [
     "C9.S6"
    ],
-   "establishes": "A threefold anathema on anyone who kills or deposes the king or seizes power; successors to be chosen by leading men and bishops; cruel kings are also condemned.",
-   "limit": "A political decree made under King Sisenand. It goes on to exclude the former king Suintila and his family."
+   "establishes": "A threefold anathema on anyone who breaks the oath, kills or deposes the king or seizes power. Leading men and bishops are to choose successors. Future kings who rule cruelly are also condemned.",
+   "limit": "A political decree made under King Sisenand, whose favour the bishops hope for. It goes on to exclude the former king Suintila and his family."
   },
   {
    "id": "p7",
@@ -438,7 +467,8 @@
    "speaker": "The sixth council of Toledo",
    "questions": [
     "C9.S5",
-    "C6.S7"
+    "C6.S7",
+    "C11.S1"
    ],
    "establishes": "The bishops praise the king for letting no non-Catholic live in his realm and require later kings to swear not to let Jews break the faith.",
    "limit": "The council's approval and demand, in hostile language. It does not show how fully the policy was carried out."
@@ -457,10 +487,12 @@
    },
    "speaker": "The seventeenth council of Toledo",
    "questions": [
-    "C9.S5"
+    "C9.S5",
+    "C11.S1"
    ],
-   "establishes": "Accusing Jews of plotting against throne and church, the council orders their goods seized, families enslaved and scattered, and children from age seven taken away.",
-   "limit": "The council's own charge and sentence. The accusation of plotting is its claim and is not proved by these lines."
+   "establishes": "Accusing Jews of plotting against throne and church, the council, at the king's order, decrees their goods seized, families enslaved and scattered, and children from age seven taken to be raised by Christians.",
+   "limit": "The council's own charge and sentence. It says the accused confessed, but only the accusers' account is given here.",
+   "read_with": "King Egica's address, lines 25453-25500, which makes the charge and exempts Jews of the Gallic province for the present"
   }
  ]
 }

@@ -1,0 +1,380 @@
+{
+ "schema_version": 1,
+ "work_key": "bruno-cologne-opera-omnia-with-acta-pl152-lat-mign/bruno-commentarium-in-psalmos-pl-152",
+ "file": "bruno-cologne_opera-omnia-with-acta-pl152-lat_migne1879.txt",
+ "title": "Commentary on the Psalms, printed under the name of Bruno the Carthusian (Migne, PL 152)",
+ "row_ids": [
+  "bruno-cologne_opera-omnia-with-acta-pl152-lat_migne1879--bruno-acta-s-brunonis-and-commentarium-in-psalmos-pl-152"
+ ],
+ "work_lines": [
+  47117,
+  104560
+ ],
+ "in_brief": "A Latin verse-by-verse commentary on the Psalms, printed under the name of Bruno, founder of the Carthusians. It reads the psalms chiefly of Christ and the Church. The scholar whose study is reprinted beside it judges it Bruno's, though others had questioned that. The scan is damaged in places.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints it as Bruno's. The Bollandist study reprinted with it holds this very likely or certain, and says some had wrongly denied it to him.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 47117,
+     "words": "DIVI    BRUI^Ol^IS"
+    },
+    {
+     "line": 30844,
+     "words": "simillima  aut  etiamprorsus  indubitala"
+    },
+    {
+     "line": 30906,
+     "words": "Psalmos  Commentarii  honorem  perperam"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "That study reports that three men named Bruno commented on the Psalms: a bishop of Würzburg, the Carthusian, and a bishop of Segni.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30801,
+     "words": "ad  annum  1123  Ires  lloruisse"
+    },
+    {
+     "line": 30803,
+     "words": "Psalmis  explanandis  commenlandisve  omnes"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The same scholar grants that shared names could have caused a wrong attribution, but finds it unlikely that this happened here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30934,
+     "words": "homonymia  factum  essc  potestut"
+    },
+    {
+     "line": 30939,
+     "words": "parum  mihi  verosimile  apparet"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "He cannot settle whether Bruno wrote it while still teaching at Reims or after withdrawing into solitude.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31060,
+     "words": "dum  Remis  adliuc  sciiolarum"
+    },
+    {
+     "line": 31078,
+     "words": "secessissetpra5stiterit,ambigendumquam"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A commentary that goes through each psalm in turn, explaining its title and then its verses phrase by phrase, after a short prologue.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47123,
+     "words": "EXPOSITIO  IN  PSALMOS"
+    },
+    {
+     "line": 47269,
+     "words": "Beatusvir,  etc.  Virumautem  dicit"
+    },
+    {
+     "line": 100054,
+     "words": "Titulus  centesimi  tricesimi  sexti.  Psalmus  David"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The prologue says the psalms prophesy Christ's incarnation, birth, passion, resurrection and other acts, and the saving of the good and condemning of the wicked.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47143,
+     "words": "Tum  enim  de  Incarnatione,  Nativitale,    Passionc"
+    },
+    {
+     "line": 47144,
+     "words": "Resurrectione  et  cseteris  actibus   Christi"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The Bollandist describes the method: the literal sense is always referred on to a spiritual one, showing Christ and his Church almost everywhere.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30957,
+     "words": "Methodumhanc  ita  servat"
+    },
+    {
+     "line": 30960,
+     "words": "Ita  Bruno  Jesum  Christum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The Bollandist says the author had read earlier Fathers, naming Ambrose and Augustine at times, but recast what he took in his own words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30964,
+     "words": "Sanctus  noster  anliquos  Patres"
+    },
+    {
+     "line": 30976,
+     "words": "evolverat,  eosque  intcrdum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The commentary is in Latin. The Bollandist judges from its handling of psalm titles and the Hebrew text that the author knew Hebrew.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30985,
+     "words": "Hebraicam  calluisse  sese"
+    },
+    {
+     "line": 47123,
+     "words": "EXPOSITIO  IN  PSALMOS"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The commentary often says what a psalm is meant to teach its hearers, which suggests instruction of Christian listeners or readers was in view.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 100328,
+     "words": "Quodad  instructionem"
+    },
+    {
+     "line": 100329,
+     "words": "eos  instruathanc  eamdem  affcctioncni"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The Bollandist reports that Badius Ascensius first printed it at Paris in 1524, from a manuscript received from the prior of the Grande Chartreuse.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30436,
+     "words": "a  Guilielmo  Bibaucio"
+    },
+    {
+     "line": 30438,
+     "words": "nomine,Parisiisanno  lo2i"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Migne's Patrologia Latina volume 152 (Paris, 1879). Before the commentary it reprints a Cologne censor's approval and a 1608 Carthusian letter urging a better edition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Patrologiae cursus completus, series Latina"
+    },
+    {
+     "line": 47090,
+     "words": "In  conventu  nostro  Coloniensi."
+    },
+    {
+     "line": 47106,
+     "words": "Anno  1608,  die  decimo  Junii"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The Bollandist holds that Bruno also wrote a commentary on Paul's letters, pointing to the same style and method in both works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30433,
+     "words": "rum  in  omnes  S.  Pauli  apostoli,  Epistolas"
+    },
+    {
+     "line": 31008,
+     "words": "Idem  enim  stylus,  eademque  methodus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is rough, with columns run together and letters garbled. Check Latin wording against a page image before quoting it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 47123,
+     "words": "EXPOSITIO  IN  PSALMOS"
+    },
+    {
+     "line": 47139,
+     "words": "multiplexesse  Psulterium  lyrici  composuere pedcs"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the Bollandist section XLII (around lines 30420-31090) and the prologue (47123-47266)"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the matter before the commentary (47060-47120), the prologue (47123-47266) and section XLII (around 30420-31090)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Prologue: what the Psalter is and how to read it",
+   "ref": "Prologue",
+   "lines": [
+    47123,
+    47266
+   ],
+   "anchor": {
+    "line": 47143,
+    "words": "Tum  enim  de  Incarnatione,  Nativitale,    Passionc"
+   },
+   "speaker": "The commentator, in his own voice.",
+   "questions": [
+    "C5.S2"
+   ],
+   "establishes": "The author reads the Psalms as prophecy chiefly of Christ: lowly speech fits his humanity, exalted speech his divinity.",
+   "limit": "One medieval commentator's rule of reading. The two columns are interleaved in the scan, so sentences break across lines."
+  },
+  {
+   "id": "p2",
+   "label": "Psalm 1: Christ against Adam, and who is judged",
+   "ref": "Psalm 1",
+   "lines": [
+    47267,
+    47500
+   ],
+   "anchor": {
+    "line": 47271,
+    "words": "Ethocsic  exponitur :  Adam,  per  delectationcm  et"
+   },
+   "speaker": "The commentator.",
+   "questions": [
+    "C5.S2",
+    "C4.S1",
+    "C3.S7"
+   ],
+   "establishes": "The blessed man is Christ, who succeeds where Adam failed. At judgment false Christians, heretics and Jews are condemned, and faith without works does not save.",
+   "limit": "One author's reading of one psalm. It speaks harshly of Jews and heretics; report it as his judgment only."
+  },
+  {
+   "id": "p3",
+   "label": "Psalm 50 (Miserere): David, original sin and baptism",
+   "ref": "Psalm 50",
+   "lines": [
+    63360,
+    63720
+   ],
+   "anchor": {
+    "line": 63634,
+    "words": "nisi  baptismate  purgetur"
+   },
+   "speaker": "The commentator, explaining words he takes as David's repentance.",
+   "questions": [
+    "C4.S2",
+    "C4.S5",
+    "C5.S2"
+   ],
+   "establishes": "Original sin passes to all from Adam before birth and is cleansed by baptism; David's fall warns the strong and invites the fallen to repent.",
+   "limit": "The psalm number follows the Latin Bible. This is one commentator's doctrine as drawn from the verses."
+  },
+  {
+   "id": "p4",
+   "label": "Psalm 136: the waters of Babylon and the little ones",
+   "ref": "Psalm 136",
+   "lines": [
+    100054,
+    100318
+   ],
+   "anchor": {
+    "line": 100309,
+    "words": "parvulos  tuos  adpetram  fortitudinis,  Christum"
+   },
+   "speaker": "The commentator, speaking for the faithful as exiles from the heavenly Jerusalem.",
+   "questions": [
+    "C5.S7",
+    "C5.S2"
+   ],
+   "establishes": "The dashing of Babylon's little ones is read spiritually: the faithful check wickedness while young and join those people by faith to Christ, the rock.",
+   "limit": "One commentator's spiritual reading of a violent verse. It does not show how others in his time read it."
+  },
+  {
+   "id": "p5",
+   "label": "Psalm 149: two-edged swords against heretics",
+   "ref": "Psalm 149",
+   "lines": [
+    104298,
+    104520
+   ],
+   "anchor": {
+    "line": 104426,
+    "words": "bus  eorum  erunt  gladii"
+   },
+   "speaker": "The commentator.",
+   "questions": [
+    "C6.S5",
+    "C5.S7",
+    "C3.S6"
+   ],
+   "establishes": "The swords are preachers' words of doctrine: heretics are won back or anathematised, not punished by secular vengeance. Saints share heavenly glory unequally.",
+   "limit": "One commentator's view of how the Church deals with heretics. It is not a record of what was done to any."
+  }
+ ]
+}

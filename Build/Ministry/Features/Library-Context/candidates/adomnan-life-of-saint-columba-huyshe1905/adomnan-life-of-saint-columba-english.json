@@ -1,0 +1,446 @@
+{
+ "schema_version": 1,
+ "work_key": "adomnan-life-of-saint-columba-huyshe1905/adomnan-life-of-saint-columba-english",
+ "file": "adomnan_life-of-saint-columba_huyshe1905.txt",
+ "title": "Adomnan, Life of Saint Columba (Huyshe's English, 1905)",
+ "row_ids": [
+  "adomnan_life-of-saint-columba_huyshe1905--life-of-columba"
+ ],
+ "work_lines": [
+  2072,
+  11095
+ ],
+ "in_brief": "Adomnan, abbot of Iona, honours his patron Columba in three books of prophecies, miracles and angelic visions, at his brethren's request. He was born after Columba's death and draws on earlier writings and older witnesses. It is devoted saint's writing, read here in Huyshe's 1905 English; its date within Adomnan's lifetime is not firmly settled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer calls himself Adamnan and writes as a member of Columba's monastic line, citing \"our Abbot Failbeus\" as his predecessor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2420,
+     "words": "cessor, our Abbot Failbeus, related this narrative to"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Huyshe says Adomnan was born in 624, twenty-seven years after Columba's death, descended from an uncle of Columba, and became abbot of Iona in 679.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1981,
+     "words": "He was born in 624"
+    },
+    {
+     "line": 1982,
+     "words": "seven years after the death of Columba"
+    },
+    {
+     "line": 1986,
+     "words": "In 679, in his fifty-fifth"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Huyshe reports, as something thought, that the Life was written between Adomnan's visits to Ireland in 692 and 697.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1998,
+     "words": "is thought that he wrote the Life of St. Columba"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "A note quotes Reeves: if Cummian's Life is genuine and by Cuimine Ailbe, the drought chapter (II.44) was written between 679 and 683.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8855,
+     "words": "Now if this be a genuine work, and if the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Adomnan says he writes the life of \"our Blessed Patron\" to meet the urgent demands of the Brethren.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2080,
+     "words": "Wishing to fall in with the urgent demands of"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He addresses those who \"may read it\", and at the end charges anyone who copies the books to correct their copies carefully.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2083,
+     "words": "have a care, firstly, to warn those who may read it"
+    },
+    {
+     "line": 11083,
+     "words": "I beseech those, whoever they may be, who wish"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The author sets out three books: prophetic revelations, divine miracles performed by Columba, and apparitions of angels with signs of heavenly brightness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2195,
+     "words": "these the first will contain Prophetic Revelations"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Adomnan says he draws on earlier writing and on what he learned by inquiry from experienced and faithful older men.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2206,
+     "words": "either from what we have been able to find was"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Book III cites a book on Columba's virtues by Cuimine the Fair. Huyshe's notes call him seventh abbot of Iona and say much of Book III is derived from that work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9484,
+     "words": "Cuimine the Fair, in the book which he wrote"
+    },
+    {
+     "line": 9417,
+     "words": "from which much of this third book of Adamnan is"
+    },
+    {
+     "line": 9548,
+     "words": "the Fair, seventh Abbot of Iona"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Adomnan writes as a devoted heir: he credits Columba's prayers with shielding the Picts, the Scots of Britain and \"our islands\" from plague.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9121,
+     "words": "our islands guards us from the inroads of plagues"
+    },
+    {
+     "line": 9105,
+     "words": "with both, He has spared them. To whom else"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Huyshe's title page says the English is newly translated from the Latin; he repeats the Rev. George Cormack's view that Adomnan thought in Gaelic and wrote in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91,
+     "words": "NEWLY TRANSLATED FROM THE LATIN"
+    },
+    {
+     "line": 2018,
+     "words": "expresses it, Adamnan thought in Gaelic and wrote"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Huyshe's 1905 English rests on Reeves's 1857 Latin text, printed from Dorbbene's early eighth-century manuscript and collated with six others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 204,
+     "words": "famous edition of the text printed"
+    },
+    {
+     "line": 208,
+     "words": "collated with six other manuscripts"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "A copyist named Dorbbene asks readers to pray for him at the end of the books; a note identifies him as an abbot of Iona who died in 713, nine years after Adomnan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11091,
+     "words": "WHOSOEVER READS THESE BOOKS OF THE"
+    },
+    {
+     "line": 11261,
+     "words": "the end of their manuscripts. Dorbbene, the writer of"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Huyshe calls the work hagiology rather than biography, except the last chapter. His own introduction and chronology also draw on the Old Irish Life and later tradition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 251,
+     "words": "As Adamnan's Life of St. Colutnba is hagiology"
+    },
+    {
+     "line": 258,
+     "words": "of a chronological summary, in compiling which"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Why Columba left Ireland: Adomnan says pilgrimage for Christ, in the second year after a battle. Huyshe reports traditions of exile as penance for that battle; the Old Irish Life, he says, omits them.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2222,
+     "words": "In the second year after the battle of Culedre"
+    },
+    {
+     "line": 2224,
+     "words": "age, wishing to make a pilgrimage for Christ"
+    },
+    {
+     "line": 626,
+     "words": "Such are the legends and traditions which cluster"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Bede says Adomnan, abbot of Hii (Iona), adopted the Catholic date of Easter after a stay in England, but could not persuade his own monastery to follow.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bede_ecclesiastical-history-english-people_giles1903.txt",
+     "line": 13551,
+     "words": "Adamnan, priest and abbat of the monks that were"
+    },
+    {
+     "file": "bede_ecclesiastical-history-english-people_giles1903.txt",
+     "line": 13561,
+     "words": "in consequence of this he changed his mind,"
+    },
+    {
+     "file": "bede_ecclesiastical-history-english-people_giles1903.txt",
+     "line": 13585,
+     "words": "Easter in his monastery, yet without being able to"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction lines 1975-2002, both prefaces, lines 2072-2244, and the ending, lines 11083-11095"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Adomnan's purpose, plan and sources",
+   "ref": "Second Preface",
+   "lines": [
+    2130,
+    2244
+   ],
+   "anchor": {
+    "line": 2202,
+    "words": "it known that I shall tell those things which have"
+   },
+   "speaker": "Adomnan, as author",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "How he says he knows: earlier writings and inquiry among trusted elders, set out in three books after a short sketch of Columba's life.",
+   "limit": "The author's own assurance of truth, written to honour his patron; it is not an outside check on any story."
+  },
+  {
+   "id": "p2",
+   "label": "Columba, Broichan the Druid and the bondmaid",
+   "ref": "Book II, chs. 33-34",
+   "lines": [
+    7690,
+    7866
+   ],
+   "anchor": {
+    "line": 7699,
+    "words": "sake of humanity, of a certain Irish bondmaid"
+   },
+   "speaker": "Adomnan narrating; Columba and Broichan speak",
+   "questions": [
+    "C8.S3",
+    "C13.S6"
+   ],
+   "establishes": "Columba asks for an enslaved Irish girl's freedom; the Druid falls ill, then frees her. Adomnan attributes the Druids' storm to demons.",
+   "limit": "A miracle story by Columba's admirer, written long afterwards. It concerns one captive and should not be read as a ruling on slavery."
+  },
+  {
+   "id": "p3",
+   "label": "Libran's confession, penance and release",
+   "ref": "Book II, ch. 39",
+   "lines": [
+    8155,
+    8413
+   ],
+   "anchor": {
+    "line": 8181,
+    "words": "Seven years' penance must thou do"
+   },
+   "speaker": "Adomnan narrating; Columba, Libran and others speak",
+   "questions": [
+    "C7.S5",
+    "C8.S3"
+   ],
+   "establishes": "A man confesses killing and a broken oath, does seven years' penance on Tiree, and is freed from bondage without paying ransom.",
+   "limit": "One penitent's story, shaped to show Columba's prophecy coming true; it is one man's penance, not evidence of a rule for all."
+  },
+  {
+   "id": "p4",
+   "label": "A wife who would not live with her husband",
+   "ref": "Book II, ch. 41",
+   "lines": [
+    8497,
+    8551
+   ],
+   "anchor": {
+    "line": 8525,
+    "words": "whom God hath lawfully joined"
+   },
+   "speaker": "Adomnan narrating; Columba and the wife speak",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Columba tells the wife she may not separate, even for a women's monastery; after fasting and prayer she loves her husband.",
+   "limit": "One case in a wonder story; it shows the view the author gives Columba, not what every Irish church practised."
+  },
+  {
+   "id": "p5",
+   "label": "Columba's tunic and books carried in a drought",
+   "ref": "Book II, ch. 44",
+   "lines": [
+    8802,
+    8848
+   ],
+   "anchor": {
+    "line": 8821,
+    "words": "some of our elders should walk round"
+   },
+   "speaker": "Adomnan, speaking as part of the community",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "In a spring drought the community had elders carry Columba's tunic and books round a sown field and read the books on a hill; rain fell that same day.",
+   "limit": "The author reports his own community's practice on one occasion and reads the rain as given for Columba's honour."
+  },
+  {
+   "id": "p6",
+   "label": "Plague, and who was spared",
+   "ref": "Book II, ch. 46",
+   "lines": [
+    9083,
+    9138
+   ],
+   "anchor": {
+    "line": 9089,
+    "words": "power — the plague, which in our times has twice"
+   },
+   "speaker": "Adomnan, speaking in his own voice",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "He recalls two plague visitations, says the Picts and the Scots of Britain were spared, and credits Columba; he travelled unharmed in England.",
+   "limit": "His report and his explanation; the claim that whole peoples were untouched is his, unchecked here."
+  },
+  {
+   "id": "p7",
+   "label": "A synod excommunicates Columba, then honours him",
+   "ref": "Book III, ch. 3",
+   "lines": [
+    9311,
+    9368
+   ],
+   "anchor": {
+    "line": 9319,
+    "words": "Columba was excommunicated by a certain synod"
+   },
+   "speaker": "Adomnan narrating; Brendan of Birr and elders speak",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "A synod excommunicated Columba; Brendan's account of a vision turned its members to honour him.",
+   "limit": "Adomnan calls the causes \"venial\" and the sentence not right, while the elders say \"not without cause\". Huyshe's note says the date and the acts condemned cannot be known for certain."
+  },
+  {
+   "id": "p8",
+   "label": "Columba's last days and death",
+   "ref": "Book III, ch. 23",
+   "lines": [
+    10615,
+    11081
+   ],
+   "anchor": {
+    "line": 10618,
+    "words": "Towards the end of the above-mentioned four"
+   },
+   "speaker": "Adomnan narrating; Columba, attendants and witnesses speak",
+   "questions": [
+    "C12.S5",
+    "C13.S4"
+   ],
+   "establishes": "Columba blesses the monastery, copies from the Psalter, urges charity, dies before the altar, and is buried by his monks after three days of rites.",
+   "limit": "Adomnan draws on witnesses and books decades later; angels, lights and foreknowledge are part of his portrait of a saint."
+  }
+ ]
+}

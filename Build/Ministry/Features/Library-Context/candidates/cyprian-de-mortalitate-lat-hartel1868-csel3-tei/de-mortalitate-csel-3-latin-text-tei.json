@@ -1,0 +1,495 @@
+{
+ "schema_version": 1,
+ "work_key": "cyprian-de-mortalitate-lat-hartel1868-csel3-tei/de-mortalitate-csel-3-latin-text-tei",
+ "file": "cyprian_de-mortalitate-lat_hartel1868-csel3-tei.txt",
+ "title": "Cyprian, On the Mortality (Latin text)",
+ "row_ids": [
+  "cyprian_de-mortalitate-lat_hartel1868-csel3-tei--de-mortalitate-csel-3-latin-text-tei"
+ ],
+ "work_lines": [
+  109,
+  924
+ ],
+ "in_brief": "Cyprian's Latin address to believers during a deadly sickness. He urges them not to fear death, to endure without murmuring, and not to mourn the departed as lost, because paradise is their homeland. Scholars differ on its date.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is Cyprian of Carthage's. The Ante-Nicene translation's note quotes Eusebius's Chronicle naming Cyprian's treatise on the mortality, and Benson notes that Augustine cites it.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 46658,
+     "words": "Eusebius in his Chronicon makes mention"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 15992,
+     "words": "The 'Epistle' as Augustine calls"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Dates differ. Koch (1926) argues for 252, before spring 253. Bardenhewer gives 252 or 253. Koch reports that Harnack left 252 to early 256 open.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1294,
+     "words": "ins Jahr 252 oder 253 verwiesen"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7489,
+     "words": "für de mort. aber die Zeit von 252"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7528,
+     "words": "wird de mort. vor der im Frühjahr 253"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Cyprian writes during a deadly sickness. Very many stand firm, he says, but some do not, through weak minds, little faith, love of this life, \"softness of sex\" or, worse, straying from truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "Etsi aput plurimos uestrum"
+    },
+    {
+     "line": 114,
+     "words": "tamen quia animaduerto in plebe quosdam uel inbecillitate animi"
+    },
+    {
+     "line": 116,
+     "words": "quod magis est, ueritatis errore minus stare fortiter"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "One trouble he answers is that some are disturbed because the sickness strikes Christians just as it strikes pagans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 301,
+     "words": "At enim quosdam mouet quod aequaliter cum gentilibus nostros"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He addresses \"dearly beloved brothers\", with some wavering members of the people in view. Bardenhewer (1914) says it is meant especially for those of little faith, and places the plague in Carthage and its surroundings.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "fratres dilectissimi, mens solida"
+    },
+    {
+     "line": 114,
+     "words": "tamen quia animaduerto in plebe quosdam"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1289,
+     "words": "wurde Karthago und seine Umgebung"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1292,
+     "words": "gläubigen  insbesondere  gilt  Cyprians"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a pastoral address; Cyprian calls it a discourse drawn from the Lord's scripture reading. Augustine, as Benson (1897) notes, calls it an epistle.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 119,
+     "words": "sermone de dominica lectione"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 15992,
+     "words": "The 'Epistle' as Augustine calls"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Cyprian speaks as a Christian to fellow believers, expecting the end: the world is passing and God's kingdom is near.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 151,
+     "words": "in proximo est regnum Dei"
+    },
+    {
+     "line": 873,
+     "words": "mundus ecce nutat et"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "He argues from scripture, including Luke, John, Paul's letters, Job and Tobit, and presents Job, Tobit and Abraham as examples of endurance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 351,
+     "words": "Sic Iob post rerum damna"
+    },
+    {
+     "line": 367,
+     "words": "et Tobias post opera magnifica"
+    },
+    {
+     "line": 442,
+     "words": "Sic Abraham Deo placuit"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Pontius's Life of Cyprian, asking who else would have done Cyprian's work, mentions consoling Christians grieved at losing their own. Harnack (1913) identifies this as De mortalitate.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+     "line": 40685,
+     "words": "a quo Christiani mollioris aftectus circa"
+    },
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 961,
+     "words": "a quo Christiani mollioris affectus circa amissionem suorum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Koch (1926) sets it beside To Demetrian, which answers pagan attacks. Most scholars, he says, put To Demetrian first, as Pontius's list does; he argues that De mortalitate came first.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7510,
+     "words": "Demgegenüber glaube ich, daß de mort. zuerst"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7478,
+     "words": "Pontius, der Lebensbeschreiber Cyprians, zählt die"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7662,
+     "words": "gegen heidnische Angriffe"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 109,
+     "words": "Etsi aput plurimos uestrum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Hartel's critical text (Vienna, 1868) in a machine-corrected digital transcription from Leipzig, under a CC BY-SA 4.0 licence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "printed edition: Vienna, Gerold, 1868, CSEL vol. 3"
+    },
+    {
+     "line": 8,
+     "words": "machine-corrected transcription"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Hartel's printed text lists five manuscript witnesses for this work, among them a Fleury codex, later at Orléans, which he dates to the seventh century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 10789,
+     "words": "S = codex Seguierianus."
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 10790,
+     "words": "Floriacensis , nunc Aurelianensis 131"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The transcription has errors: in chapters 3 and 25 it reads \"semis\" where the scan of the printed page reads \"seruis\" (God's servants). Check quotations against the printed page.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "tunc esse semis Dei pacem"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 10868,
+     "words": "tunc esse seruis Dei pacem"
+    },
+    {
+     "line": 848,
+     "words": "faciendum fuerit Dei semis"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 11397,
+     "words": "cum semper faciendum fuerit Dei seruis"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "His message is that believers should not fear death or murmur in trouble, nor mourn the departed as lost, since they are sent ahead; paradise is the Christian's homeland.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 411,
+     "words": "murmurandum non est in aduersis"
+    },
+    {
+     "line": 700,
+     "words": "cum sciamus non amitti sed praemitti"
+    },
+    {
+     "line": 841,
+     "words": "pauore mortis exclusi immortalitatem"
+    },
+    {
+     "line": 889,
+     "words": "patriam nos nostram paradisum conputamus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where Cyprian wrote it: the whole work, lines 109-924, and Bardenhewer's account, lines 1287-1350"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why believers need not fear death in the sickness",
+   "ref": "ch. 1-3",
+   "lines": [
+    109,
+    204
+   ],
+   "anchor": {
+    "line": 125,
+    "words": "Agnoscere enim se debet, fratres dilectissimi"
+   },
+   "speaker": "Cyprian, addressing his brothers",
+   "questions": [
+    "C3.S8",
+    "C14.S1"
+   ],
+   "establishes": "Cyprian reads wars, famine and plague as foretold by Christ, holds the kingdom near, and offers Simeon as one glad to depart.",
+   "limit": "One pastor's exhortation; his expectation of a near end is his reading of the troubles of his time."
+  },
+  {
+   "id": "p2",
+   "label": "Christians suffer the sickness like everyone else",
+   "ref": "ch. 8-9",
+   "lines": [
+    301,
+    350
+   ],
+   "anchor": {
+    "line": 301,
+    "words": "At enim quosdam mouet quod aequaliter"
+   },
+   "speaker": "Cyprian, addressing his brothers",
+   "questions": [
+    "C14.S1",
+    "C12.S4"
+   ],
+   "establishes": "Believers share bodily ills with all people while in the flesh, and face harder struggle because the devil attacks them more.",
+   "limit": "His answer to a complaint, which is known here only as he reports it."
+  },
+  {
+   "id": "p3",
+   "label": "Endure without murmuring: Job, Tobit, Abraham",
+   "ref": "ch. 10-13",
+   "lines": [
+    351,
+    497
+   ],
+   "anchor": {
+    "line": 405,
+    "words": "Hanc tolerantiam iusti semper habuerunt"
+   },
+   "speaker": "Cyprian, addressing his brothers",
+   "questions": [
+    "C14.S1",
+    "C14.S3"
+   ],
+   "establishes": "Cyprian asks patient endurance without murmuring against God, and reads loss and sickness as tests that prove faith.",
+   "limit": "Exhortation from biblical examples; it shows what one leader urged, not how his people bore loss. He sets the Jewish people's murmuring as a contrast, which is his polemic."
+  },
+  {
+   "id": "p4",
+   "label": "The plague's symptoms, and death as release or punishment",
+   "ref": "ch. 14-15",
+   "lines": [
+    498,
+    582
+   ],
+   "anchor": {
+    "line": 498,
+    "words": "Hoc quod nunc corporis uires solutus"
+   },
+   "speaker": "Cyprian, addressing his brothers",
+   "questions": [
+    "C12.S4",
+    "C3.S1",
+    "C3.S7",
+    "C3.S5",
+    "C4.S5"
+   ],
+   "establishes": "He describes the disease. Those not reborn of water and Spirit face hell fire; the just are called to refreshment, the unjust to punishment. The plague is a bane to Jews, pagans and Christ's enemies.",
+   "limit": "Preaching to steady believers, not a medical report: he presents the symptoms as a proof of faith. The words on Jews and pagans are his hostile judgement."
+  },
+  {
+   "id": "p5",
+   "label": "The plague tests conduct; losing martyrdom",
+   "ref": "ch. 16-17",
+   "lines": [
+    583,
+    641
+   ],
+   "anchor": {
+    "line": 583,
+    "words": "Quid deinde illud, fratres dilectissimi"
+   },
+   "speaker": "Cyprian, addressing his brothers",
+   "questions": [
+    "C12.S4",
+    "C10.S4",
+    "C9.S2"
+   ],
+   "establishes": "The plague tests whether people care for the sick, kin and slaves. To those regretting lost martyrdom, he says God rewards the ready will.",
+   "limit": "The list is framed as what the plague examines; it does not report how people actually behaved."
+  },
+  {
+   "id": "p6",
+   "label": "God's will, and a dying colleague's vision",
+   "ref": "ch. 18-19",
+   "lines": [
+    642,
+    695
+   ],
+   "anchor": {
+    "line": 658,
+    "words": "Denique ut manifestius diuinae prouidentiae"
+   },
+   "speaker": "Cyprian; a youth seen in a vision speaks, as Cyprian reports it",
+   "questions": [
+    "C7.S3",
+    "C13.S3"
+   ],
+   "establishes": "Praying for God's will to be done should mean not resisting death. A radiant youth rebukes a dying colleague who had begged for more time.",
+   "limit": "One vision that Cyprian reports and turns into instruction; it shows how he argued, not a general practice."
+  },
+  {
+   "id": "p7",
+   "label": "Do not mourn the departed as lost",
+   "ref": "ch. 20-21",
+   "lines": [
+    696,
+    748
+   ],
+   "anchor": {
+    "line": 696,
+    "words": "Nobis quoque ipsis minimis et extremis"
+   },
+   "speaker": "Cyprian, addressing his brothers",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Cyprian says revelations told him to preach that the dead are sent ahead, not lost: no black clothes or hopeless lament.",
+   "limit": "His urging, backed by revelation he reports; it does not show what Christians actually did when mourning."
+  },
+  {
+   "id": "p8",
+   "label": "Paradise as homeland, with loved ones waiting",
+   "ref": "ch. 26",
+   "lines": [
+    882,
+    924
+   ],
+   "anchor": {
+    "line": 889,
+    "words": "patriam nos nostram paradisum conputamus"
+   },
+   "speaker": "Cyprian, addressing his brothers",
+   "questions": [
+    "C3.S6",
+    "C3.S5"
+   ],
+   "establishes": "He calls paradise the Christian's homeland, where parents, brothers, children, apostles, martyrs, virgins and the merciful await.",
+   "limit": "A closing hope in preaching; it pictures heaven and does not set out a full teaching on the state after death."
+  }
+ ]
+}

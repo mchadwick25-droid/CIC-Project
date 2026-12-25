@@ -1,0 +1,459 @@
+{
+ "schema_version": 1,
+ "work_key": "epiphanius-ancoratus-panarion-haer-1-33-gcs-bd1-gr/ptolemy-letter-to-flora-in-epiphanius-panarion-33-holl-1915",
+ "file": "epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt",
+ "title": "Ptolemy's Letter to Flora, as copied by Epiphanius",
+ "row_ids": [
+  "epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915--ptolemy-letter-to-flora-in-panarion-33-holl-1915"
+ ],
+ "work_lines": [
+  34016,
+  34746
+ ],
+ "in_brief": "A Greek letter from the teacher Ptolemy to Flora on who gave the law of Moses and how to read it. He divides it by author and by kind. It is preserved here by Epiphanius, a hostile witness, in Karl Holl's 1915 edition.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter is headed as Ptolemy's to Flora. Epiphanius, introducing it, presents it as Ptolemy's own words written to a woman named Flora.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34016,
+     "words": "Πτολεμαίου πρὸς Φλώραν"
+    },
+    {
+     "line": 34007,
+     "words": "Πτολεμαίου Φλώρᾳ τινὶ γυναικὶ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "This copy stands inside Epiphanius's Panarion, a work against heresies. He quotes the letter so that nobody will think he refutes Ptolemy from hearsay alone.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34007,
+     "words": "παραϑήσομαι τὰ ὑπ᾿ αὐτοῦ"
+    },
+    {
+     "line": 34009,
+     "words": "ἡμᾶς ἐξ ἀκοῆς μόνον τὸν ἀπατεῶνα ἐλέγχειν"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The letter's own year is an inference. Irenaeus writes against Ptolemy's disciples in a work his translators' introduction dates to 182 to 188, so Ptolemy was probably teaching before then.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 29872,
+     "words": "I refer especially to the disciples of Ptolemæus",
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml"
+    },
+    {
+     "line": 29703,
+     "words": "Eleutherus, that is, between",
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Holl dates Epiphanius's Panarion, which preserves the letter, to 375 to 377. The request that prompted the work, he thinks, came about a year before 376, the date its heading gives.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12243,
+     "words": "über die Abfassungszeit des Panarion (375—77)"
+    },
+    {
+     "line": 12245,
+     "words": "(376); der Brief muß in Wirklichkeit ein Jahr früher fallen"
+    },
+    {
+     "line": 12214,
+     "words": "Οὐαλεντινιανοῦ χαὶ Οὐάλεντος ἔτους δωσεχάτου"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Ptolemy writes to Flora, whom he calls his good sister, as a learner: he expects to teach her further about the origin of things.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34017,
+     "words": "ἀδελφή μου χαλὴ Φλώρα"
+    },
+    {
+     "line": 34729,
+     "words": "μαϑ'ήσῃ γάρ, ϑεοῦ διδόντος, ἑξῆς"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He writes because, he says, few have understood the law given through Moses, and opinions about who gave it conflict.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34017,
+     "words": "νόμον, ἀδελφή μου χαλὴ Φλώρα, ὅτι"
+    },
+    {
+     "line": 34060,
+     "words": "τὰς διαφωνούσας γνώμας περὶ αὐτοῦ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a teaching letter in ordered steps. It divides the law first by its three authors, then God's own part into three kinds, sums up, and turns again to Flora.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34185,
+     "words": "τριχῆ τοῦτον διαιρεῖσθαι"
+    },
+    {
+     "line": 34332,
+     "words": "αὐτοῦ τοῦ ϑεοῦ νόμος, διαιρεῖται"
+    },
+    {
+     "line": 34734,
+     "words": "ταῦτά σοι, ὦ ἀδελφή μου Φλώρα"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Ptolemy rejects both that the perfect God and Father gave the law and that the devil did. The divine law he assigns to the world's maker, who stands between them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34658,
+     "words": "μήτε μὴν ὑπὸ τοῦ διαβόλου"
+    },
+    {
+     "line": 34662,
+     "words": "οὗτος δὲ δημιουργὸς καὶ ποιητὴς τοῦδε τοῦ παντός"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The frame is hostile. Epiphanius calls Ptolemy a deceiver and the letter's words enticing and poisonous; that judgement is his, not part of the letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34006,
+     "words": "περισσότερον ἔλεγχον τοῦ ἀπατεῶνος"
+    },
+    {
+     "line": 34008,
+     "words": "γραφέντα ἐπαγωγά τε καὶ δηλητήρια ῥήματα"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Epiphanius places Ptolemy among the followers of Valentinus, teaching some things his teachers did not. Irenaeus, also an opponent, calls the school of Ptolemy a bud from that of Valentinus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33868,
+     "words": "τῶν κατὰ Οὐαλεντῖνον"
+    },
+    {
+     "line": 33869,
+     "words": "παρὰ τοὺς αὐτοῦ διδασκάλους ὑποτιϑέμενος"
+    },
+    {
+     "line": 29873,
+     "words": "may be described as a bud from that of Valentinus",
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Epiphanius answers the letter straight after it. He denies that the elders' traditions stand in the law, says Moses legislated by God's will, and refuses to separate justice from goodness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34872,
+     "words": "οὐδαμοῦ γὰρ ἐν νόμῳ ἐμφέρονται"
+    },
+    {
+     "line": 34935,
+     "words": "οὐκ ἐκτὸς βουλήσεως ϑεοῦ ἔγραψεν"
+    },
+    {
+     "line": 35053,
+     "words": "δείξῃ τὸ δίκαιον ἀγαϑὸν καὶ τὸ ἀγαϑὸν δίκαιον"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Ptolemy says he will prove his points from the Saviour's words. He also cites Paul, and promises Flora more through an apostolic tradition which, he says, \"we\" too received by succession.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34167,
+     "words": "τὰς ἀποδείξεις ἐκ τῶν τοῦ σωτῆρος"
+    },
+    {
+     "line": 34557,
+     "words": "δηλοῖ nal Παῦλος ὃ ἀπόστολος"
+    },
+    {
+     "line": 34731,
+     "words": "ἣν ἐκ διαδοχῆς καὶ ἡμεῖς παρειλήφαμεν"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The text held here is in Greek.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: grc"
+    },
+    {
+     "line": 34017,
+     "words": "νόμον, ἀδελφή μου χαλὴ Φλώρα"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Karl Holl's 1915 Greek edition of Epiphanius, with German notes. Its apparatus to the letter reports two manuscripts, Vaticanus 503 (V) and Marcianus 125 (M).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "edited by Karl Holl (title page)"
+    },
+    {
+     "line": 1124,
+     "words": "V --- Vaticanus 503"
+    },
+    {
+     "line": 1126,
+     "words": "M = Mareianus 125"
+    },
+    {
+     "line": 34047,
+     "words": "ϑεμέλιον αὐτοῦ VM"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Holl calls the transmission of Epiphanius's text bad, though curable. In the letter's first sentence he keeps a \"not\" that Harnack and Wilamowitz struck out, as earlier editions had, because the sense requires it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1069,
+     "words": "die Überlieferung des Epiphanius"
+    },
+    {
+     "line": 34040,
+     "words": "das μὴ, das auch Harnack-Wilamo"
+    },
+    {
+     "line": 34042,
+     "words": "den Sinn schlechthin unentbehrlich"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "This file is an uncorrected machine reading. Page heads and notes interrupt the Greek, some lines are broken, lost or out of order, and letters are misread. Check wording against the printed edition.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: the Greek is fair"
+    },
+    {
+     "line": 34017,
+     "words": "Ἱὸν διὰ Μωσέως N νόμον"
+    },
+    {
+     "line": 34529,
+     "words": "σωματικῆς, ἀλλὰ καρδίας τῆς πνευματικῆς"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the letter, lines 34016-34746, and Epiphanius's introductions to it and to Ptolemy, lines 33862-34015"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Two mistaken views of who gave the law",
+   "ref": "Panarion 33.3",
+   "lines": [
+    34016,
+    34177
+   ],
+   "anchor": {
+    "line": 34018,
+    "words": "μήτε τὸν ϑέμενον αὐτὸν ἐγνωχότες"
+   },
+   "speaker": "Ptolemy, writing to Flora",
+   "questions": [
+    "C2.S2"
+   ],
+   "establishes": "Ptolemy argues that the law is imperfect, so not from the perfect Father, and opposes injustice, so not from the devil. The world's maker is just and hates evil.",
+   "limit": "One Valentinian teacher's argument, preserved by an opponent. The two views are given as he reports them, to be refuted. The scan is broken and out of order in the middle."
+  },
+  {
+   "id": "p2",
+   "label": "The law of Moses has three authors",
+   "ref": "Panarion 33.4",
+   "lines": [
+    34179,
+    34330
+   ],
+   "anchor": {
+    "line": 34181,
+    "words": "Μωσέως πεντατεύχῳ οὐ πρὸς ἑνός τινος"
+   },
+   "speaker": "Ptolemy, citing sayings of the Saviour",
+   "questions": [
+    "C5.S3c",
+    "C5.S2a",
+    "C8.S4"
+   ],
+   "establishes": "Ptolemy argues that not all the Pentateuch is God's. Some is Moses's own, such as allowing divorce, against God's law, because of the people's weakness; some is the elders' tradition.",
+   "limit": "His reading of particular Gospel sayings, used to divide the law. Divorce is his example, not a ruling for couples. Epiphanius disputes the argument afterwards."
+  },
+  {
+   "id": "p3",
+   "label": "God's own law: pure, mixed with injustice, and symbolic",
+   "ref": "Panarion 33.5",
+   "lines": [
+    34332,
+    34500
+   ],
+   "anchor": {
+    "line": 34437,
+    "words": "συμπεπλεγμένος τῇ ἀδικίᾳ"
+   },
+   "speaker": "Ptolemy, writing to Flora",
+   "questions": [
+    "C5.S7a",
+    "C9.S4",
+    "C5.S2a"
+   ],
+   "establishes": "The Ten Commandments are pure but needed fulfilling. Retaliation, including killing a murderer, was given from necessity, is alien to the Father, and was abolished by the Son.",
+   "limit": "His judgement on Moses's law, not a rule for courts or judges of his day. He still calls these laws God's and, in their setting, just. Several lines are lost in the scan."
+  },
+  {
+   "id": "p4",
+   "label": "Sacrifice, circumcision, Sabbath, fasting and Passover as images",
+   "ref": "Panarion 33.5",
+   "lines": [
+    34507,
+    34559
+   ],
+   "anchor": {
+    "line": 34515,
+    "words": "φανερωϑείσης μετετέϑη"
+   },
+   "speaker": "Ptolemy, writing to Flora",
+   "questions": [
+    "C7.S5",
+    "C7.S6",
+    "C5.S2b",
+    "C5.S2c",
+    "C11.S1"
+   ],
+   "establishes": "Outward rites were images, now to be kept spiritually: praise, thanks and kindness as offerings, rest from evil as Sabbath. Bodily fasting is still kept among his people, if done with reason.",
+   "limit": "One teacher's account of his own circle. The fasting remark is brief; he warns against fasting from imitation, habit or an appointed day. Some lines are out of order in the scan."
+  },
+  {
+   "id": "p5",
+   "label": "Fulfilled, abolished or transformed: the summary",
+   "ref": "Panarion 33.6",
+   "lines": [
+    34561,
+    34626
+   ],
+   "anchor": {
+    "line": 34561,
+    "words": "Οὕτως γοῦν καὶ αὐτὸς"
+   },
+   "speaker": "Ptolemy, citing the Saviour and Paul",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "God's law is fulfilled in the sayings on anger and desire, abolished in retaliation, and transferred to spiritual sense in its symbols, with Paul cited in support.",
+   "limit": "A summary of one reading of Matthew and Paul. It repeats the scheme rather than adding independent evidence."
+  },
+  {
+   "id": "p6",
+   "label": "The lawgiver between the Father and the devil",
+   "ref": "Panarion 33.7",
+   "lines": [
+    34628,
+    34746
+   ],
+   "anchor": {
+    "line": 34662,
+    "words": "οὗτος δὲ δημιουργὸς καὶ ποιητὴς"
+   },
+   "speaker": "Ptolemy, writing to Flora",
+   "questions": [
+    "C2.S2",
+    "C2.S7",
+    "C6.S4"
+   ],
+   "establishes": "The world's maker is just, neither good nor evil: below the good Father, above the adversary. How such natures arose from one good source Flora will learn later, through apostolic tradition.",
+   "limit": "The question of where evil and the maker came from is raised and deferred, not answered here."
+  }
+ ]
+}

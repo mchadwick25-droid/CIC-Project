@@ -37,13 +37,17 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The poet says he once wandered in error and nearly became a maker of harmful charms, until he took up the book of the law and recognised one supreme God.",
+   "statement": "The poet says he once wandered in error and nearly became an enchanter using harmful herbs, until he took up the book of the law and recognised one supreme God.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 8605,
      "words": "Errabam ignarus spatians"
+    },
+    {
+     "line": 8651,
+     "words": "Paene fui factus herbas incantando malignas"
     },
     {
      "line": 8660,
@@ -54,7 +58,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Disputed. Dombart dates the author mid third century, Wallis 240, Brewer 458 to 466. Harnack sees traces after Diocletian's persecution, or at widest soon after 250 to about 350.",
+   "statement": "Disputed. Dombart dates the author to the mid third century, the English series' editor to 240, Brewer to 458–466. Harnack allows 260 to about 350, probably soon after Diocletian's persecution.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -68,19 +72,14 @@
      "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
     },
     {
-     "line": 24780,
-     "words": "bald nach 250 und bis um 350",
-     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
-    },
-    {
      "line": 1614,
      "words": "zwischen 458 und 466",
      "file": "brewer_kommodian-von-gaza-deu_1906.txt"
     },
     {
-     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
-     "line": 24776,
-     "words": "Erlöschen der großen"
+     "line": 24899,
+     "words": "die Gedichte Commodiaiis sind der",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
     }
    ]
   },
@@ -110,7 +109,7 @@
   {
    "id": "c5",
    "field": "place",
-   "statement": "The place is uncertain. Dombart says little is known; Harnack finds Africa possible; Brewer argues for southern Gaul.",
+   "statement": "The place is uncertain. Dombart says little is known; Harnack finds Africa possible but nothing sure; Brewer has the poet live in southern Gaul, though by origin from Gaza.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -126,6 +125,11 @@
     {
      "line": 1615,
      "words": "Südgallien als die Heimat",
+     "file": "brewer_kommodian-von-gaza-deu_1906.txt"
+    },
+    {
+     "line": 9645,
+     "words": "Der Beiname Gaseus = Gazaeus im Titel",
      "file": "brewer_kommodian-von-gaza-deu_1906.txt"
     }
    ]
@@ -242,9 +246,9 @@
   {
    "id": "c11",
    "field": "dependency",
-   "statement": "Dombart holds that the poet drew many biblical proofs from Cyprian's collection of testimonies and echoed classical writers such as Virgil, Horace and Lucretius.",
+   "statement": "Dombart holds that the poet drew many biblical proofs from Cyprian's Testimonies and echoed Virgil, Horace and Lucretius. He denies any debt to Lactantius; Harnack thinks one probable.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 279,
@@ -261,6 +265,15 @@
     {
      "line": 368,
      "words": "Vergilianae quoque et lectionis"
+    },
+    {
+     "line": 205,
+     "words": "At Lactantium aetate non prio"
+    },
+    {
+     "line": 24889,
+     "words": "es ist wahrscheinlich, daß Commodian",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
     }
    ]
   },
@@ -321,6 +334,42 @@
      "words": "COMMODIANI CARMINA"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The manuscript's worn closing note seems to call the work a tract of a holy bishop. Pitra and Ludwig printed the author as an African bishop; Harnack calls that inference very precarious.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13249,
+     "words": "SANCTI EPISC"
+    },
+    {
+     "line": 8616,
+     "words": "episcopys africanys"
+    },
+    {
+     "line": 24529,
+     "words": "daß er Bischof war, ist sehr prekär",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "genre",
+   "statement": "Brewer objects to the usual title. He reads the poem as mainly teaching for beginners in the faith, with a single apologetic section inserted.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11043,
+     "words": "katechetisches Gedicht mit einer einzigen apologe",
+     "file": "brewer_kommodian-von-gaza-deu_1906.txt"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -347,7 +396,7 @@
     "C6.S9"
    ],
    "establishes": "He tells of an aimless past, of being brought to one God by reading the law, and of writing to turn others from error though he claims no office.",
-   "limit": "His own brief account, in verse; it gives no names, places or dates."
+   "limit": "His own brief account, in verse, shaped to win readers. One line on his past rests on a disputed reading."
   },
   {
    "id": "p2",
@@ -366,8 +415,8 @@
     "C2.S3",
     "C1.S2"
    ],
-   "establishes": "God is one, unseen even by angels, called Father, Son and Holy Spirit, and makes himself visible as he chooses, even taking flesh.",
-   "limit": "One author's account, judged modalist by editors and historians. Do not use it as a common Christian statement of the Trinity."
+   "establishes": "God is one, called Father, Son and Holy Spirit. Even angels cannot know what he is like, yet he makes himself visible as he chooses, even taking flesh.",
+   "limit": "One author's account, judged modalist by Dombart and Harnack. Do not use it as a common Christian statement of the Trinity."
   },
   {
    "id": "p3",
@@ -375,7 +424,7 @@
    "ref": "Section on the cross",
    "lines": [
     9870,
-    9998
+    10000
    ],
    "anchor": {
     "line": 9931,
@@ -429,10 +478,10 @@
   {
    "id": "p6",
    "label": "Signs of the end: persecution, Goths, Nero and Elijah",
-   "ref": "Closing prophecy (from verse 805)",
+   "ref": "Closing prophecy (verses 805-936)",
    "lines": [
     11871,
-    12200
+    12390
    ],
    "anchor": {
     "line": 11877,
@@ -442,7 +491,7 @@
    "questions": [
     "C3.S8"
    ],
-   "establishes": "He foretells a seventh persecution, a Gothic invasion, Elijah preaching, and Nero returning to hunt Christians for three and a half years.",
+   "establishes": "He foretells a seventh persecution, Goths who feed Christians as brothers, Elijah preaching, and Nero hunting Christians for three and a half years. Nero is Antichrist for Christians, an eastern king for Jews.",
    "limit": "Prophecy, not history. Its persecution details may draw on real ones, and editors disagree on what period they reflect."
   },
   {
@@ -461,8 +510,8 @@
    "questions": [
     "C3.S1"
    ],
-   "establishes": "Fire falls on the wicked while the marked of Christ are spared; earth is cleansed, the dead rise, and the unbelievers burn while the just rejoice.",
-   "limit": "One writer's vivid expectation. The text near the end is damaged and partly supplied by editors, so check brackets before quoting."
+   "establishes": "Fire falls on the wicked while those marked for Christ are spared; earth is cleansed, the just rise, and those who crucified him burn in hell while the just rejoice.",
+   "limit": "One writer's vivid expectation, hostile to Jews at its close. The text near the end is damaged and partly supplied by editors, so check brackets before quoting."
   },
   {
    "id": "p8",
@@ -480,8 +529,8 @@
    "questions": [
     "C11.S3"
    ],
-   "establishes": "He says reading Virgil, Cicero and Terence does not teach how to live, and attacks advocates who win by gifts while the poor lose.",
-   "limit": "A polemic by a writer whom editors show to have used those authors himself."
+   "establishes": "He says Virgil, Cicero and Terence are read but are silent about life, and attacks advocates who win through gifts while the poor lose.",
+   "limit": "A polemic by a writer in whom Dombart finds echoes of Virgil and, less surely, Cicero."
   }
  ]
 }

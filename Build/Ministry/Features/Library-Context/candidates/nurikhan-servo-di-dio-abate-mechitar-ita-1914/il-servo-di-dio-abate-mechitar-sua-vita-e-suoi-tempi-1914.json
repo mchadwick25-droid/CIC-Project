@@ -1,0 +1,326 @@
+{
+ "schema_version": 1,
+ "work_key": "nurikhan-servo-di-dio-abate-mechitar-ita-1914/il-servo-di-dio-abate-mechitar-sua-vita-e-suoi-tempi-1914",
+ "file": "nurikhan_servo-di-dio-abate-mechitar-ita_1914.txt",
+ "title": "The Servant of God Abbot Mechitar: His Life and Times (Italian, 1914)",
+ "row_ids": [
+  "nurikhan_servo-di-dio-abate-mechitar-ita_1914--il-servo-di-dio-abate-mechitar-sua-vita-e-suoi-tempi-1914"
+ ],
+ "work_lines": [
+  13,
+  17768
+ ],
+ "in_brief": "A 1914 Italian life of Mechitar of Sebaste (born 1676, died 1749), Armenian founder of a Catholic monastic congregation, by Minas Nurikhan, a member of it who served the cause for Mechitar's beatification. It draws on the community's own manuscripts and sworn witnesses, and writes as a devoted son.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names the writer as the postulator, Father Minas Nurikhan, a Mechitarist of Venice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "SCRISSE   IL   POSTULATORE"
+    },
+    {
+     "line": 36,
+     "words": "P.  MFNAS   D.«   NURIKHAN"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page is dated 1914.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "NS8 1914 J9J4"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "Nurikhan calls himself a humble and devoted son of the Servant of God Mechitar. The book is written from inside Mechitar's own community.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1018,
+     "words": "Questo  sarà  il  compito  dell'umile  scrittore  e  devoto tìglio"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "A dedication to Pope Pius X voices the wish to see Abbot Mechitar raised to the altars. It is signed for his humblest sons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 187,
+     "words": "DI  •  VEDER  •  SV  •  GLI  •  ALTARI"
+    },
+    {
+     "line": 193,
+     "words": "I  •  PIV  •  VMILI  •  FIGLI"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a religious life written for a cause of sainthood. The author states that, save what Rome has approved, he claims only human authority for it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 157,
+     "words": "non  intende  di  dare  altra  autorità  che  puramente  umana"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The chief narrative source is a manuscript life by Matteo of Eudocia, Mechitar's secretary and confessor. Nurikhan says it becomes very brief from 1701.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 286,
+     "words": "del  suo  confessore,  e  segretario,  il  P.  Matteo"
+    },
+    {
+     "line": 729,
+     "words": "diventa  brevissima  al  cominciare  dell'anno  1701"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "He also uses Mechitar's letters, a later life by Abbot Stefano Akonz, and sworn testimony from the first beatification process.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 360,
+     "words": "Queste  lettere  sono  i  più  genuini"
+    },
+    {
+     "line": 885,
+     "words": "sono  le  testimonianze e  deposizioni  nel  Primo  Processo"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The beatification process was broken off during the siege of Venice and begun afresh in 1901 under Cardinal Sarto, who was Pope Pius X when Nurikhan wrote.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 926,
+     "words": "città  fu  assediata"
+    },
+    {
+     "line": 930,
+     "words": "auspice  il ben  amato  Patriarca  Cardinale  Giuseppe  Sarto"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The book is written in Italian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 971,
+     "words": "Tutte  queste  cose  dovevano  giungere  a  conoscenza  del lettore"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This digital text is uncorrected machine reading of a University of Toronto copy. Spelling is often garbled, and picture pages come through as noise.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "the item's own ilservodidioabat00nuri_djvu.txt full-text OCR derivative"
+    },
+    {
+     "line": 8,
+     "words": "no OCR error corrected, nothing retyped"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The book argues for Mechitar's side. It calls Armenians outside Rome's communion schismatics and presents Catholic belief as the true faith.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10803,
+     "words": "della  Comunicazione  in  divinis  con  i  scismatici"
+    },
+    {
+     "line": 990,
+     "words": "per  guidare  la  nazione  nella  via  della  vera  fede"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The author says his own birth, upbringing and long contact with the East have given him knowledge of its political and religious conditions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 978,
+     "words": "la nascita,  l' educazione  ed  un  lungo  contatto  col  mondo orientale"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "title pages, dedication and introduction, lines 13-1078; no intended readership was fixed from them beyond 'the reader'"
+  },
+  {
+   "field": "place",
+   "looked_in": "title page and introduction, lines 13-1078; Rome and Venice are printed as places of publication, not of writing"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Mechitar's own writings as sources",
+   "ref": "Introduction, sources",
+   "lines": [
+    299,
+    556
+   ],
+   "anchor": {
+    "line": 299,
+    "words": "LE  FONTI  PER  STORIA   DELLA  VITA"
+   },
+   "speaker": "Minas Nurikhan",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Nurikhan reviews the hymns, letters, rule and testament Mechitar left, and says the poems and letters are the most genuine witnesses to him.",
+   "limit": "The postulator's own appraisal of his community's sources. Most are manuscripts he reports, not texts printed here in full."
+  },
+  {
+   "id": "p2",
+   "label": "How an Armenian boy could get an education",
+   "ref": "Ch. I, section 4",
+   "lines": [
+    1195,
+    1262
+   ],
+   "anchor": {
+    "line": 1198,
+    "words": "In  quei  tempi  in  Armenia"
+   },
+   "speaker": "Minas Nurikhan",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "Nurikhan says Armenia under Muslim rule had no public schools for Christians; learning came privately from celibate teacher-monks (vardapiet) in monasteries.",
+   "limit": "A 1914 writer's general account of the late seventeenth century, not a witness of that time. He also says married town priests had very little training."
+  },
+  {
+   "id": "p3",
+   "label": "Setting up common life at Modon",
+   "ref": "Ch. VII, sections 1-2",
+   "lines": [
+    5103,
+    5280
+   ],
+   "anchor": {
+    "line": 5104,
+    "words": "La  Comunità  Mechitariana  a  Modone"
+   },
+   "speaker": "Minas Nurikhan, quoting Matteo of Eudocia",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Mechitar's monks settle at Venetian Modon under the rule of Saint Antony, add a fourth vow of mission, and keep set hours of prayer and study.",
+   "limit": "A founder's community described by its own member. It shows one new congregation, not Armenian monks in general."
+  },
+  {
+   "id": "p4",
+   "label": "Armenian Catholics under the Constantinople patriarchs",
+   "ref": "Ch. XV, sections 4-5",
+   "lines": [
+    11071,
+    11180
+   ],
+   "anchor": {
+    "line": 11071,
+    "words": "L' origine  di  questi  patriarchi"
+   },
+   "speaker": "Minas Nurikhan",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Nurikhan describes why Catholic Armenians in Turkey were driven to the national churches for baptisms, marriages and burials, with galleys and forced Muslim rites as risks.",
+   "limit": "One side's account of a church quarrel. The patriarchs and their clergy do not speak here."
+  },
+  {
+   "id": "p5",
+   "label": "May Catholics attend Armenian churches? The 1719 answer",
+   "ref": "Ch. XV, sections 6-7",
+   "lines": [
+    11172,
+    11350
+   ],
+   "anchor": {
+    "line": 11252,
+    "words": "Mechitar  scrisse  il  suo  voto  prima  in  armeno"
+   },
+   "speaker": "Minas Nurikhan, printing a Roman decree",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Missionaries were divided. Mechitar gave Rome an opinion, and the printed decree referred cases to learned local clergy while forbidding acts professing a false sect.",
+   "limit": "The decree is quoted by Nurikhan in Latin and Italian. His report of Mechitar's reasoning is brief, and he disputes a later printed version."
+  },
+  {
+   "id": "p6",
+   "label": "Mechitar's deathbed profession of loyalty to Rome",
+   "ref": "Ch. XXI, section 4",
+   "lines": [
+    15961,
+    16040
+   ],
+   "anchor": {
+    "line": 15961,
+    "words": "4.  Nel  1749  agli  ultimi  di  marzo"
+   },
+   "speaker": "Mechitar, as quoted by Nurikhan",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Facing death in 1749, Mechitar is quoted submitting to the Pope as Christ's vicar, withdrawing anything contrary to Rome, and charging disciples to spread Catholic faith among Armenians.",
+   "limit": "Given in Nurikhan's Italian as part of Mechitar's testament. It states one founder's conviction, not the belief of Armenians generally."
+  }
+ ]
+}

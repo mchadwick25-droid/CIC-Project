@@ -11,7 +11,7 @@
   11001,
   14108
  ],
- "in_brief": "A Latin record of an African church council at Carthage, with numbered canons, earlier African decisions and letters. It covers a dispute with Rome over appeals, measures about Donatists, and canons on grace. It gives the African bishops' side.",
+ "in_brief": "A Latin record of an African church council at Carthage, with numbered canons, earlier African decisions and letters. It covers a dispute with Rome over appeals, envoys sent to the emperors against Donatists, and canons on grace and infant baptism. It gives the African bishops' side.",
  "claims": [
   {
    "id": "c1",
@@ -108,7 +108,7 @@
   {
    "id": "c5",
    "field": "caution",
-   "statement": "Bruns's note identifies the appeal rule, quoted in Zosimus's instructions as Nicene, with a canon of the council of Sardica.",
+   "statement": "Where Zosimus's instructions quote two rules on appeals, by bishops and by lower clergy, this print gives only their opening words and refers the reader to canons of Sardica, not Nicaea.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -125,7 +125,7 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "The record gives the African bishops' side. In the closing letter they say the Nicene copies from Alexandria and Constantinople contain nothing about envoys sent from Rome to judge.",
+   "statement": "The record gives the African bishops' side. In the closing letter they say the Nicene copies from Alexandria and Constantinople contain nothing about envoys being sent from Rome.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -142,7 +142,7 @@
   {
    "id": "c7",
    "field": "audience",
-   "statement": "Besides its own minutes and canons, it holds letters to Boniface and Celestine, bishops of Rome, and instructions for envoys to the emperors.",
+   "statement": "Besides its own minutes and canons, it holds letters to Boniface and Celestine, bishops of Rome, and instructions for envoys sent to the emperors against the Donatists.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -163,7 +163,7 @@
   {
    "id": "c8",
    "field": "relationship",
-   "statement": "The letter to Celestine calls Boniface his predecessor and reports that the priest Apiarius, whose case had gone to Rome, confessed to the charges after a three-day hearing.",
+   "statement": "The letter to Celestine calls Boniface his predecessor. It reports that the priest Apiarius, whom Celestine had restored to communion, confessed to the charges after a three-day hearing.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -205,7 +205,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "Many canons appear here only as a heading or opening words with a reference to an earlier council. The full wording must be sought elsewhere.",
+   "statement": "Many canons appear only as a heading or opening words, with a reference to a council printed earlier in the volume. A compiler's notes say the acts of some councils are shortened or left out.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -216,13 +216,21 @@
     {
      "line": 11750,
      "words": "XXXV. Ut episcopi vel clerici non. facile filios suos"
+    },
+    {
+     "line": 8298,
+     "words": "idcirco deo propitio quia praesentes estis pari professione fides"
+    },
+    {
+     "line": 12772,
+     "words": "Hujus concilii gesta ideo non ex integro descripsi"
     }
    ]
   },
   {
    "id": "c11",
    "field": "edition",
-   "statement": "Bruns's 1839 Latin edition repeats the African councils from Mansi's collection, with variant readings in footnotes. Neander wrote the preface.",
+   "statement": "Bruns's 1839 volume takes its eastern and African councils from Mansi's collection, though four Carthage councils come from the Spanish collection. Variant readings are in footnotes. Neander wrote a preface.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -231,29 +239,37 @@
      "words": "Concilia igitur Orientalia atque Africana"
     },
     {
-     "line": 67,
-     "words": "CUM PRAEFATIONE D."
+     "line": 385,
+     "words": "nos assecutos esse speramus, ut Concilia"
     },
     {
-     "line": 11054,
-     "words": "bunc codicem ad utramque editionem Justellianam et mss. nonnullos"
+     "line": 67,
+     "words": "CUM PRAEFATIONE D."
     }
    ]
   },
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "The editorial note says Justel had published the collection from manuscripts, and that the text printed was checked against his editions and further manuscripts.",
+   "statement": "A note marked as Labbe's says the text was checked against Justel's two editions and some manuscripts. Its continuation, signed by Mansi, says Hardouin compared further manuscripts, making this text more correct.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 11052,
-     "words": "ruptum ediderat Chr. Justellus"
-    },
-    {
      "line": 11054,
      "words": "bunc codicem ad utramque editionem Justellianam et mss. nonnullos"
+    },
+    {
+     "line": 11056,
+     "words": "repraesentamus. Observatio"
+    },
+    {
+     "line": 11058,
+     "words": "Labbei, Harduinus hunc codicem contulit"
+    },
+    {
+     "line": 11065,
+     "words": "Inde nos eum emendatiorem exhibemus, MaNsr."
     }
    ]
   },
@@ -269,19 +285,19 @@
      "words": "remus Graeca exemplaria hujus synodi Nicaenae"
     },
     {
-     "line": 13829,
-     "words": "si aliis etiam tuae placuerit sanctitati"
-    },
-    {
      "line": 13823,
      "words": "quia hic in nullo codice Graeco"
+    },
+    {
+     "line": 13824,
+     "words": "orientalibus ecclesiis, ubi perhibentur eadem decreta posse"
     }
    ]
   },
   {
    "id": "c14",
    "field": "caution",
-   "statement": "This copy is a raw scan: words and names are often garbled, and footnotes break into the text. Check exact wording against a clean copy before quoting.",
+   "statement": "This raw scan is often garbled, and footnotes break into the text. Two printed pages (170-171) are missing: the end of canon 57 and nearly all of canons 58-65. Check wording before quoting.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -292,6 +308,52 @@
     {
      "line": 11355,
      "words": "Univershm concilium dixit: Deo propitio"
+    },
+    {
+     "line": 11980,
+     "words": "Sed hoc majori fratrum"
+    },
+    {
+     "line": 11990,
+     "words": "statu et salute ecclesiae. magis magisque ubique repellenda"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "A note credited to Hardouin says that Aurelius and others here seem to put forward, in their own names, opinions first given by other bishops at earlier councils.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11415,
+     "words": "8ub diverso genere Just."
+    },
+    {
+     "line": 11416,
+     "words": "alii aliorum episcopgrum e superioribus conciliis sententias synodo"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Among the canons on grace, a note reports an old manuscript with an extra canon denying any middle place of happiness to infants who die unbaptised. It says Dionysius left it out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13214,
+     "words": "Quidam pervetustus codex, inquit"
+    },
+    {
+     "line": 13218,
+     "words": "tbi beate vivant. parvuli qui sine baptismo"
+    },
+    {
+     "line": 13224,
+     "words": "Verum hoc capitulum nec Diomysius in suam collectionem inseruit"
     }
    ]
   }
@@ -321,21 +383,22 @@
   {
    "id": "p2",
    "label": "Those baptised as children among the Donatists",
-   "ref": "Canon 57",
+   "ref": "Canon 57, with the speech that leads into it",
    "lines": [
-    11946,
-    12014
+    11904,
+    11980
    ],
    "anchor": {
     "line": 11950,
     "words": "Unde quoniam superiori concilio"
    },
-   "speaker": "A single voice addressing the council, not named in these lines",
+   "speaker": "Aurelius of Carthage, addressing the council",
    "questions": [
     "C6.S5"
    ],
-   "establishes": "Those baptised as children among Donatists, received by laying on of hands and not rebaptised, should not be barred from becoming clergy.",
-   "limit": "A Catholic ruling about Donatists, argued from a shortage of clergy. It is not the Donatists' own account of their baptism."
+   "establishes": "Aurelius says those baptised as children among Donatists, then received by laying on of hands and not rebaptised, should not be barred from the clergy.",
+   "limit": "A Catholic ruling, argued partly from a shortage of clergy. The scan loses pages 170-171, so the canon breaks off here; the signatures printed next belong to canon 65.",
+   "read_with": "npnf214_seven-ecumenical-councils.xml, lines 34588-34637: the whole canon in English"
   },
   {
    "id": "p3",
@@ -353,7 +416,7 @@
    "questions": [
     "C6.S5"
    ],
-   "establishes": "The council chooses gentle dealing, asks judges to record Donatist divisions, tells Rome and others it needs to receive Donatist clergy in rank, and sends envoys.",
+   "establishes": "The council chooses gentle dealing, asks judges to record Donatist divisions, tells Rome and others it needs to receive Donatist clergy in rank where this serves unity, and sends envoys.",
    "limit": "Catholic policy at one stage of the quarrel. Calling Donatists in error is the council's judgement, and later canons here ask for legal pressure."
   },
   {
@@ -362,7 +425,7 @@
    "ref": "Canon 93",
    "lines": [
     12658,
-    12776
+    12765
    ],
    "anchor": {
     "line": 12670,
@@ -370,10 +433,9 @@
    },
    "speaker": "The council's written instructions to its envoys Theasius and Evodius",
    "questions": [
-    "C9.S5",
-    "C6.S7"
+    "C9.S5"
    ],
-   "establishes": "The bishops ask imperial protection against Circumcellion violence, fines for heretic ordinations and on landholders who host them, and limits on gifts and inheritance for persisting Donatists.",
+   "establishes": "The bishops ask for protection against Circumcellion violence, for an existing law fining heretics' ordinations and landholders who host them, and for renewed limits on gifts and inheritance for persisting Donatists.",
    "limit": "The Catholic bishops' own request and their account of Donatist violence. It shows what was asked, not what the emperors granted."
   },
   {
@@ -394,7 +456,7 @@
     "C4.S1"
    ],
    "establishes": "Anathemas on those who say Adam would have died anyway, deny original sin in infants, or say commandments can be kept without grace.",
-   "limit": "Condemnations framed by one side. They state what may not be said and do not give the opponents' arguments."
+   "limit": "Condemnations framed by one side. The opponents' views appear only as the council states them in order to reject them."
   },
   {
    "id": "p6",
@@ -412,8 +474,8 @@
    "questions": [
     "C6.S2"
    ],
-   "establishes": "The council reports restoring Apiarius and says it will observe the two rules Rome cited, on appeals and clergy cases, until the Nicene text is checked.",
-   "limit": "A courteous interim letter from the Africans. It records their position, not Rome's reply."
+   "establishes": "The council reports restoring Apiarius to communion but moving him from Sicca. It will observe the two rules Rome cited, on appeals and clergy cases, until the Nicene text is checked.",
+   "limit": "An interim letter from the African side, with a complaint about arrogance they do not expect to bear any longer, in matters they decline to describe. It records their position, not Rome's reply."
   },
   {
    "id": "p7",
@@ -431,7 +493,7 @@
    "questions": [
     "C6.S2"
    ],
-   "establishes": "The council asks Rome not to readmit those Africans have excommunicated or send envoys to judge, holding that cases belong in their own provinces.",
+   "establishes": "The council asks Rome not to admit too readily those who come from Africa, not to restore people Africans have excommunicated, and not to send envoys; cases should end in their own provinces.",
    "limit": "One regional church's letter in one dispute. It argues from Nicaea about jurisdiction; it is not a statement on everything Rome's bishop may do."
   },
   {
@@ -451,7 +513,7 @@
     "C8.S4",
     "C7.S3"
    ],
-   "establishes": "Separated spouses are not to marry another but remain so or be reconciled; prayers used at the altar should be ones approved or gathered by the prudent.",
+   "establishes": "Parted spouses may not marry another but must stay so or be reconciled; those who defy this do penance. Altar prayers should be those approved in council or gathered by wiser heads.",
    "limit": "Rules that show what bishops wanted, not what people did. The scan is damaged in places and the prayer canon has variant wordings."
   }
  ]

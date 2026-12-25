@@ -1,0 +1,513 @@
+{
+ "schema_version": 1,
+ "work_key": "barhadbeshabba-cause-de-la-fondation-des-ecoles-po/barhadbeshabba-the-cause-of-the-foundation-of-the-schools-la",
+ "file": "barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt",
+ "title": "The Cause of the Foundation of the Schools (Barhadbeshabba, on the school of Nisibis)",
+ "row_ids": [
+  "barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908--cause-fondation-ecoles"
+ ],
+ "work_lines": [
+  17166,
+  21554
+ ],
+ "in_brief": "A Syriac account, from inside the school of Nisibis, of why schools exist. It runs from God teaching the angels to the school's own teachers. Scher's edition names Barhadbeshabba as author and dates it to the late sixth century. Read it here in French.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Scher's edition names the author Mar Barhadbeshabba 'Arbaya, bishop of Halwan. Scher says he studied at Nisibis under Hnana and later became that bishop.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 17169,
+     "words": "COMPOSÉE PAR MAR BARHADBSABBA"
+    },
+    {
+     "line": 16930,
+     "words": "L'auteur du traité, Barhadbéabba"
+    },
+    {
+     "line": 16974,
+     "words": "il devint ensuite évêque de Halwan"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Scher dates it between 581 and 604: it mentions Ishoyahb's rise to patriarch, and the author later broke with Hnana. The series editors' note suggests about 590; Connolly (1909), some little time after 585.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 17019,
+     "words": "est postérieure à l’avènement"
+    },
+    {
+     "line": 17020,
+     "words": "puisqu'il y est question de son élévation au patriarcat"
+    },
+    {
+     "line": 17021,
+     "words": "antérieure à 604"
+    },
+    {
+     "line": 17130,
+     "words": "Nisibe vers l’an de grâce 590"
+    },
+    {
+     "file": "narsai_liturgical-homilies_connolly1909.txt",
+     "line": 313,
+     "words": "written some little time"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It explains why assemblies of learning exist: God teaching angels and humans, then schools from Adam to the apostles, and down to Nisibis. It closes by calling this, in brief, the cause of the assemblies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18663,
+     "words": "Venons maintenant à la nôtre"
+    },
+    {
+     "line": 19609,
+     "words": "Il a donc fallu que vint sur la terre"
+    },
+    {
+     "line": 21192,
+     "words": "Telle est, en abrégé, la cause des Assemblées"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The series editors' note reads it as a speech to hearers, perhaps an opening address for a school session, rather than a written piece. They find the title somewhat obscure.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 17116,
+     "words": "Le titre de l'ouvrage est un peu obscur"
+    },
+    {
+     "line": 17118,
+     "words": "semble bien être un discours"
+    },
+    {
+     "line": 17122,
+     "words": "le sens d'introduction ou"
+    },
+    {
+     "line": 17130,
+     "words": "un « discours d'ouverture de la session des écoles »"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The opening speaks to students who left countries and parents to study the divine books, and hopes they will teach others when they return home.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17342,
+     "words": "qui connaît votre application"
+    },
+    {
+     "line": 17358,
+     "words": "avez abandonné vos pays"
+    },
+    {
+     "line": 17529,
+     "words": "à votre retour dans vos pays"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Scher says the author wrote it in the school, at fellow students' request, while his master Hnana lived. Nau (1913) supposes instead that he gave or wrote it in old age, visiting Nisibis.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16993,
+     "words": "à la demande de ses condisciples"
+    },
+    {
+     "file": "po09_barhadbeshabba-ecclesiastical-history-part2-and-others-fra_1913.txt",
+     "line": 31606,
+     "words": "passages a Nisibe. Cela"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The author writes from inside the Nisibis school: he treats Theodore of Mopsuestia as the great organiser of scripture teaching and praises the director Hnana, praying for longer life for him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20262,
+     "words": "Dès que cet homme eut distingué"
+    },
+    {
+     "line": 21006,
+     "words": "Il fut remplacé par Hnana"
+    },
+    {
+     "line": 21121,
+     "words": "Nous prions tous Dieu de prolonger ses jours"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Scher says the author hides that the school's troubles came from Hnana rejecting Theodore of Mopsuestia's teaching. The Seert chronicle lists the author among those who later left Nisibis with Hnana's opponents.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17033,
+     "words": "d'avouer, comme on l'attendrait"
+    },
+    {
+     "line": 21073,
+     "words": "est probable que l’auteur dissimule"
+    },
+    {
+     "line": 21078,
+     "words": "était du nombre des élèves qui quittèrent Nisibe"
+    },
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-seconde-partie-po13-ara-fra_scher1919.txt",
+     "line": 28721,
+     "words": "catholicos % Hadbsabba ' 'Arbaya"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Scher reports that Mingana took it for part of Barhadbeshabba's history and Chabot for loosely joined older accounts. Scher holds it a separate, trustworthy work.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17046,
+     "words": "M. Mingana croit que ce docu"
+    },
+    {
+     "line": 17048,
+     "words": "juxtaposition mal coordonnée"
+    },
+    {
+     "line": 17057,
+     "words": "Rien ne nous empêche d'accorder"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Scher's text follows Seert manuscript 109. Most of the opening address comes only from manuscript 82, one of three other copies he describes, all with many gaps.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16824,
+     "words": "nombreuses lacunes, dans trois autres manuscrits"
+    },
+    {
+     "line": 16862,
+     "words": "Notre texte est établi d'après le manuscrit 109"
+    },
+    {
+     "line": 16865,
+     "words": "que dans le manuscrit 82"
+    },
+    {
+     "line": 17517,
+     "words": "Hic desinit introductio"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Syriac, printed with Scher's French translation. In the held scan the French is mostly readable, though one page, on Alexandria and Philo, is cut off; the Syriac is garbled.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "French translation; the Syriac is not recovered"
+    },
+    {
+     "line": 16795,
+     "words": "TEXTE SYRIAQUE PUBLIÉ ET TRADUIT"
+    },
+    {
+     "line": 20050,
+     "words": "e époque et qui commença"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The edition is Addai Scher's, in Patrologia Orientalis IV (1908). The series editors say they kept Scher's French as far as possible.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5,
+     "words": "Patrologia Orientalis IV), 1908"
+    },
+    {
+     "line": 17133,
+     "words": "Nous avons respecté autant que possible la traduction"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The author says the school's 'Tradition' means interpretations handed down by word of mouth from the beginning, not Theodore's commentaries, and that Narsai put them into his homilies and other works.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20498,
+     "words": "Et même ce que nous"
+    },
+    {
+     "line": 20544,
+     "words": "de la bouche à l'oreille"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Scher notes that Ebedjesus of Nisibis, listing Barhadbeshabba's books, does not mention this treatise on the schools. He infers that Ebedjesus did not know it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16986,
+     "words": "ne mentionne pas ici le traité"
+    },
+    {
+     "line": 16990,
+     "words": "n'aurait donc pas eu connaissance"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Scher suggests the author may have written chiefly to restore peace in the school, since its opening and close urge students to keep the rules, live in peace and respect their teachers.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 17038,
+     "words": "Ne pourrait-on pas excuser"
+    },
+    {
+     "line": 17039,
+     "words": "pour ramener la paix et la concorde"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Mingana's earlier printed text ends with passages on the school of Seleucia and three patriarchs. Scher's manuscripts lack them, and he thinks a copyist added them from the author's history.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17059,
+     "words": "les derniers passages de l'édition de M. Mingana"
+    },
+    {
+     "line": 17071,
+     "words": "ils ne sont pas"
+    },
+    {
+     "line": 17090,
+     "words": "insérés dans le manuscrit de M. Mingana"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Opening address to students who left home",
+   "ref": "Opening address",
+   "lines": [
+    17340,
+    17534
+   ],
+   "anchor": {
+    "line": 17358,
+    "words": "avez abandonné vos pays"
+   },
+   "speaker": "The author (Barhadbeshabba, as the edition names him)",
+   "questions": [
+    "C12.S3",
+    "C12.S6"
+   ],
+   "establishes": "Students at this school are addressed as people who left country and family, accept hardship and vigils for scripture study, keep inherited rules, and are to teach at home.",
+   "limit": "An encouraging address, most of it found in only one of Scher's manuscripts; it shows the school's ideal, not each student's experience."
+  },
+  {
+   "id": "p2",
+   "label": "God cannot be grasped unless he reveals himself",
+   "ref": "Treatise, on the divine knowledge",
+   "lines": [
+    17649,
+    17783
+   ],
+   "anchor": {
+    "line": 17717,
+    "words": "La pensée n'a pas de sentier"
+   },
+   "speaker": "The author (Barhadbeshabba, as the edition names him)",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Thought and speech cannot reach God's essence; some elementary knowledge comes only as God reveals it through the Son and the Spirit.",
+   "limit": "One author's theological reasoning, from the Nisibis school, read here in a French translation."
+  },
+  {
+   "id": "p3",
+   "label": "God's school for angels, Adam and Eve, Cain and Abel",
+   "ref": "Treatise, the first schools",
+   "lines": [
+    18436,
+    18801
+   ],
+   "anchor": {
+    "line": 18486,
+    "words": "nous en construisons des noms"
+   },
+   "speaker": "The author (Barhadbeshabba, as the edition names him)",
+   "questions": [
+    "C13.S4",
+    "C2.S7"
+   ],
+   "establishes": "Creation is pictured as lessons: angels learn to spell the Creator's name; one refuses and falls; he then deceives Adam and Eve; Cain fails as a pupil.",
+   "limit": "A teaching picture built on scripture, shaped to make all sacred history a school. Scher calls two sentences on the fallen angel's punishment obscure, with words perhaps missing."
+  },
+  {
+   "id": "p4",
+   "label": "Philosophers, Babylonians and Zoroaster as rival schools",
+   "ref": "Treatise, the schools of error",
+   "lines": [
+    19281,
+    19606
+   ],
+   "anchor": {
+    "line": 19330,
+    "words": "aux assemblées que réunirent les philosophes"
+   },
+   "speaker": "The author (Barhadbeshabba, as the edition names him)",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Plato is credited with true statements about God yet faulted for idolatry; Pythagoras is credited with some truths; these, other philosophers and Zoroaster are listed as schools that taught error.",
+   "limit": "A Christian summary of rivals. It shows how this author saw them, not reliably what they taught; Scher notes he seems to confuse Plato with Socrates."
+  },
+  {
+   "id": "p5",
+   "label": "Christ renews the first school; the apostles continue it",
+   "ref": "Treatise, Christ and the apostles",
+   "lines": [
+    19609,
+    20005
+   ],
+   "anchor": {
+    "line": 19609,
+    "words": "Il a donc fallu que vint sur la terre"
+   },
+   "speaker": "The author (Barhadbeshabba, as the edition names him)",
+   "questions": [
+    "C1.S1",
+    "C5.S2"
+   ],
+   "establishes": "Christ is the master who renews God's school, explains the figures of the Old Testament, teaches the Trinity and the future life, and sends the apostles to teach.",
+   "limit": "The author retells the Gospels and Acts in school terms (steward, reading master). He speaks of the old law's repeal, yet insists Christ completed rather than abolished it."
+  },
+  {
+   "id": "p6",
+   "label": "Arius, Nicaea, Antioch and Theodore",
+   "ref": "Treatise, schools after the apostles",
+   "lines": [
+    20114,
+    20323
+   ],
+   "anchor": {
+    "line": 20120,
+    "words": "On convoqua contre lui à Nicée"
+   },
+   "speaker": "The author (Barhadbeshabba, as the edition names him)",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "The author's line of teachers runs from Nicaea through Antioch and Diodore to Theodore, who gathered scattered interpretation into one whole.",
+   "limit": "A school's account of events long before it, including a three-year council at Nicaea; it is evidence of how the school remembered Nicaea, not a record of the council."
+  },
+  {
+   "id": "p7",
+   "label": "From Edessa to Nisibis: Narsai and Barsauma",
+   "ref": "Treatise, the schools of Edessa and Nisibis",
+   "lines": [
+    20435,
+    20747
+   ],
+   "anchor": {
+    "line": 20611,
+    "words": "Mar Narsaï quitta donc l'école"
+   },
+   "speaker": "The author (Barhadbeshabba, as the edition names him)",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "Ephrem opens a school at Edessa; its teachers use traditions said to go back to the apostle Addai; Narsai leaves after discord, Barsauma persuades him to open a school at Nisibis, and students follow.",
+   "limit": "The school's own founding story, favourable to its founders. Barsauma's persuading speech is told by a writer long after the event."
+  },
+  {
+   "id": "p8",
+   "label": "Summer and winter sessions, and how members should live",
+   "ref": "Closing exhortation",
+   "lines": [
+    21192,
+    21553
+   ],
+   "anchor": {
+    "line": 21194,
+    "words": "Ce n'est pas sans raison que la session"
+   },
+   "speaker": "The author (Barhadbeshabba, as the edition names him)",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "Study ran in summer and winter sessions, with harvest work between for bodily needs; members are urged to work, love one another and respect teachers.",
+   "limit": "An exhortation stating what members ought to do at this school; it does not show how well they did it."
+  }
+ ]
+}
