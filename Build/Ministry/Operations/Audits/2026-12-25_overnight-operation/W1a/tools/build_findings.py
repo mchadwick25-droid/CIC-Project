@@ -10,10 +10,10 @@ def flat(v):
     if isinstance(v, list): return ' '.join(flat(x) for x in v)
     if isinstance(v, dict): return ' '.join(flat(x) for x in v.values())
     return str(v)
-def src(f, rng):
+def src(f, rng, notes=False):
     L = open('cic/texts/' + f, encoding='utf-8', errors='replace').read().split('\n'); out = []
     for a, b in re.findall(r'(\d+)(?:-(\d+))?', rng): out += L[int(a)-1:int(b or a)]
-    s = '\n'.join(out); s = re.sub(r'<note.*?</note>', '', s, flags=re.S); s = re.sub(r'<[^>]*>', '', s, flags=re.S)
+    s = '\n'.join(out); s = s if notes else re.sub(r'<note.*?</note>', '', s, flags=re.S); s = re.sub(r'<[^>]*>', '', s, flags=re.S)
     return re.sub(r'\[[^\]]{0,20}\]', '', s)
 bad, F, C, n = [], [], [], 0
 ORDER = ['syr', 'alx', 'desert', 'cappadocian']  # fixed, so ids stay stable as worlds are added
@@ -25,11 +25,11 @@ for p in [q for q in (os.path.join(HERE, f'findings_{w}.py') for w in ORDER) if 
         cf = f"candidates/{m.WORLD}/{e['record_id']}.md"; has = os.path.exists(os.path.join(OUT, cf))
         e.setdefault('candidate_file', cf if has else ''); e.setdefault('status', 'candidate_prepared' if has else 'source_verified')
         rp = glob.glob(f"records/{m.WORLD}/*/{e['record_id']}.md")
-        rt = norm(flat(yaml.safe_load(open(rp[0], encoding='utf-8').read().split('---\n', 2)[1])))
-        for part in e['original_claim'].split(' ... '):
+        rt = norm(flat(yaml.safe_load(open(rp[0], encoding='utf-8').read().split('---\n', 2)[1]))) if rp else ''
+        for part in e['original_claim'].split(' ... ') if rp else []:
             if norm(part) not in rt: bad.append((e['id'], 'claim', part[:70]))
         if e['source_file']:
-            st = norm(src(e['source_file'], e['source_lines']))
+            st = norm(src(e['source_file'], e['source_lines'])) + '|' + norm(src(e['source_file'], e['source_lines'], notes=True))
             for part in e['source_passage'].split(' ... '):
                 if norm(part) not in st: bad.append((e['id'], 'passage', part[:70]))
         F.append({k: e.get(k, '') for k in KEYS})

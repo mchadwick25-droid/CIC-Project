@@ -1,24 +1,23 @@
 {
  "workstream": "W1a",
- "updated_utc": "2026-12-25T06:03Z",
+ "updated_utc": "2026-12-25T06:06Z",
  "done": [
   "screening of all four worlds",
-  "syr, alx, desert: every claim record read; highest-risk records checked against sources"
+  "all four worlds: every claim record read; highest-risk records checked against sources",
+  "first round of findings and candidates for all four worlds"
  ],
  "in_progress": [
-  "cappadocian"
+  "second pass: where the same faults recur (registry cards, world fronts, sibling records), then remaining risk"
  ],
- "remaining": [
-  "second pass in risk order"
- ],
+ "remaining": [],
  "blockers": [],
  "counts": {
   "screened": 455,
-  "examined": 311,
-  "source_verified": 67,
-  "candidate_prepared": 51,
+  "examined": 455,
+  "source_verified": 80,
+  "candidate_prepared": 63,
   "independently_checked": 0,
-  "unresolved": 0
+  "unresolved": 1
  },
  "paths": [
   "screening.csv",

@@ -1,0 +1,34 @@
+{
+ "candidates": 12,
+ "baseline_findings": 195,
+ "overlay_findings": 202,
+ "diff": {
+  "readability": {
+   "new": [],
+   "gone": [
+    "cappadocian.dw.baptism-and-new-birth: positions[1] scores FK grade 13.6, above the ceiling of 10",
+    "cappadocian.dw.baptism-and-new-birth: positions[1] scores FRE 43.8, below the floor of 60",
+    "cappadocian.dw.reading-scripture: positions[1] scores FK grade 14.8, above the ceiling of 10",
+    "cappadocian.dw.reading-scripture: positions[1] scores FRE 22.8, below the floor of 60",
+    "cappadocian.dw.who-was-jesus: positions[2] scores FK grade 11.3, above the ceiling of 10"
+   ]
+  },
+  "status-ready": {
+   "new": [
+    "cappadocian.core.cappadocian: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.demo.where-was-god: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.dw.baptism-and-new-birth: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.dw.end-of-punishment: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.dw.marriage-ending: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.dw.not-later-formulas: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.dw.power-and-its-discipline: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.dw.reading-scripture: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.dw.was-jesus-god: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.dw.where-record-thinnest: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.dw.who-was-jesus: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.limit.whose-voice-we-lack: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic"
+   ],
+   "gone": []
+  }
+ }
+}
