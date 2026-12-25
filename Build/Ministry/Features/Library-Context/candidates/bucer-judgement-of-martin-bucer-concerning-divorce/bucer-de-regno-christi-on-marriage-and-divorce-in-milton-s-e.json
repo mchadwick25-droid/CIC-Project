@@ -181,7 +181,7 @@
   {
    "id": "c11",
    "field": "dependency",
-   "statement": "Bucer argues from scripture, and also from the laws of Christian Roman emperors and from church fathers such as Jerome, Origen and Ambrose.",
+   "statement": "Bucer argues from scripture, and also from the laws of Christian Roman emperors and from church fathers, naming Jerome, Origen and, for a comment he quotes on 1 Corinthians 7, Ambrose.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -326,7 +326,7 @@
     "C8.S4"
    ],
    "establishes": "Bucer argues that early emperors allowed remarriage after divorce and that some fathers and bishops tolerated it, though Augustine and others taught against it.",
-   "limit": "A reformer's reading of the fathers in support of his case. He will not admit that Christ's command may be waived for the weak, and argues that remarriage agrees with it."
+   "limit": "A reformer's reading of the fathers for his own case. He denies that Christ's command may be waived, and argues that remarriage agrees with it. Line 7185 prints \"Austria\" for Austin (Augustine); compare line 7419."
   },
   {
    "id": "p4",
@@ -394,7 +394,7 @@
    "ref": "Ch. XXXVIII and XXXIX",
    "lines": [
     7855,
-    7955
+    7977
    ],
    "anchor": {
     "line": 7945,
@@ -425,7 +425,7 @@
    "questions": [
     "C8.S4"
    ],
-   "establishes": "A husband who leaves his wife for a year without cause, providing nothing, forfeits his right; a believer deserted without cause may seek another spouse.",
+   "establishes": "A husband who leaves his wife for a year without cause, neither supporting her nor, though able, signalling that he means to return, forfeits his right; a believer deserted without cause may seek another spouse.",
    "limit": "One reformer's ruling, read from 1 Corinthians 7. He says the emperors had not ruled this way for a husband who deserts; the year's term is his own reading."
   }
  ]

@@ -45,9 +45,9 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The letters run from January 1521, through the Diet at Worms, to 13 October 1521, when he writes from Louvain. Some letter dates are marked only as probable.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "Balan dates the letters from about 12 January to 13 October 1521, some only as probable. Wrede (1896) dates the first to 14 December 1520.",
+   "basis": "editor",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 2454,
@@ -56,6 +56,11 @@
     {
      "line": 16716,
      "words": "(13.  Octobris"
+    },
+    {
+     "file": "deutsche-reichstagsakten_juengere-reihe-bd-2-reichstag-zu-worms-1521-deu-lat-fra_wrede1896.txt",
+     "line": 49683,
+     "words": "Dies  ist  das  richtige  Datum"
     }
    ]
   },
@@ -236,7 +241,7 @@
   {
    "id": "p1",
    "label": "Burning Luther's books at Mainz, and pressing for a mandate",
-   "ref": "Letter of about 12 January 1521",
+   "ref": "Letter dated perhaps 12 January 1521 by Balan, 14 December 1520 by Wrede",
    "lines": [
     2450,
     2631
@@ -251,7 +256,7 @@
     "C6.S5"
    ],
    "establishes": "Why the envoy judged book burning useful, and his effort to get an imperial mandate against Luther without his being heard at the Diet.",
-   "limit": "The envoy's own view and strategy. The date is marked as uncertain."
+   "limit": "The envoy's own view and strategy. The two held editions disagree on the date."
   },
   {
    "id": "p2",
@@ -270,8 +275,8 @@
     "C10.S6",
     "C6.S8"
    ],
-   "establishes": "He advises Rome to revoke certain reservations of church posts because they stir up German anger.",
-   "limit": "Practical advice to Rome on particular grievances, not a general judgement on the papacy."
+   "establishes": "He advises Rome to revoke every reservation of church posts, above all those that set aside the concordats, because they stir up German anger.",
+   "limit": "Practical advice to Rome on grievances over church posts, not a general judgement on the papacy."
   },
   {
    "id": "p3",
@@ -296,7 +301,7 @@
   {
    "id": "p4",
    "label": "Politics behind the Emperor's caution",
-   "ref": "Letter of 19 March 1521",
+   "ref": "Letter dated 19 March 1521 by Balan, 8 March by Wrede",
    "lines": [
     8366,
     8455
@@ -310,12 +315,12 @@
     "C6.S7"
    ],
    "establishes": "Chievres, who serves the Emperor, tells him the Pope must do his part by the Emperor's affairs.",
-   "limit": "A conversation as Aleander reports it, followed by his own suspicion that the Luther question is being used."
+   "limit": "A conversation as Aleander reports it, followed by his own suspicion that the Luther question is being used. The two held editions disagree on the date."
   },
   {
    "id": "p5",
    "label": "Luther arrives and is first questioned",
-   "ref": "Letters of 16 and 18 April 1521",
+   "ref": "Letters of 16 April and of 17 April 1521 (Balan heads the second 18 April)",
    "lines": [
     10390,
     10596
@@ -329,7 +334,7 @@
     "C6.S5"
    ],
    "establishes": "Luther's entry; the questions whether the books are his and whether he will retract; his request for time.",
-   "limit": "A hostile account. The arrival is told at second hand through one of Aleander's men.",
+   "limit": "A hostile account. The arrival is told at second hand through one of Aleander's men. The second letter was written on the day of the first hearing, 17 April.",
    "read_with": "p6"
   },
   {
@@ -373,7 +378,7 @@
     "C6.S7"
    ],
    "establishes": "How the edict was read to the electors present, approved in the name of all, and signed by the Emperor, told by the man who had sought it.",
-   "limit": "His report of consent by all the estates should be weighed: he notes the electors of Saxony and the Palatinate had already left."
+   "limit": "Weigh his report of consent: his letter of 25 May says the envoys were shut out of the reading. The electors of Saxony and the Palatinate had left, though he says their deputies were there."
   }
  ]
 }

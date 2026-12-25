@@ -257,7 +257,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "The compilers do not always print an act whole. Closing formulas are cut to '&c.', and a note in Sixtus V's act on the congregations says the cardinals' names are left out.",
+   "statement": "The compilers do not always print an act whole. Closing formulas are often cut to '&c.', and a note in Sixtus V's act on the congregations says the cardinals' names are left out.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [

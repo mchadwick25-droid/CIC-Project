@@ -15,10 +15,14 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The tract signs itself 'Auxilium Patris'. The name Abiezer Coppe comes from the library's catalogue record, not from the passages read in this print.",
+   "statement": "The title page and preface use the name 'Auxilium Patris'. The Library's file takes the name Abiezer Coppe from the host library's record.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 234,
+     "words": "Ee,wbicbu. T(r AUXILIKM r ATRIS ^3"
+    },
     {
      "line": 1265,
      "words": "P^AUXILIUM PATRIS"
@@ -66,13 +70,17 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "The preface says that after four days of visions he was told to write to London, and that he swallowed a roll of a book and then brought it forth.",
+   "statement": "The preface says that during four days and nights of visions he was told to write to London. A roll was thrust into his mouth; he ate it and brought it forth as this work.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 199,
      "words": "for the fpace of foiirc daycs"
+    },
+    {
+     "line": 214,
+     "words": "h'svft?cn ^^ \"P ^^ LcrJcrJ^ * to LcHdon^x.\\\\2iX. great City, write,"
     },
     {
      "line": 219,
@@ -92,8 +100,8 @@
      "words": "All the Inhabitants of the earthy"
     },
     {
-     "line": 705,
-     "words": "wiTl^ now therefore"
+     "line": 414,
+     "words": "A word from the Lord to all the Great Ones"
     }
    ]
   },
@@ -124,6 +132,10 @@
     {
      "line": 1179,
      "words": "who d wcll.th in the form-e oC"
+    },
+    {
+     "line": 636,
+     "words": "Eternail God, who am Vniverfall Love"
     }
    ]
   },
@@ -179,6 +191,10 @@
     {
      "line": 1633,
      "words": "that I am hisbrother"
+    },
+    {
+     "line": 1655,
+     "words": "who went in to a whore"
     }
    ]
   },
@@ -220,6 +236,31 @@
      "words": "OCR fair to poor"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "He declares that sin is finished and ended. He says he can, if he wills, kiss ladies and love his neighbour's wife as himself without sin, but that the strict 'Precisian' dare not.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102,
+     "words": "is fioiihcd and ended"
+    },
+    {
+     "line": 792,
+     "words": "7 Th^itnnnesndtrsn'greriion' is finifli:, its a mecre riddle,"
+    },
+    {
+     "line": 1831,
+     "words": "love my neigh"
+    },
+    {
+     "line": 1835,
+     "words": "do but blow"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -235,7 +276,7 @@
    "ref": "Preface",
    "lines": [
     63,
-    290
+    234
    ],
    "anchor": {
     "line": 199,
@@ -325,7 +366,7 @@
   },
   {
    "id": "p6",
-   "label": "Giving all to a disfigured beggar",
+   "label": "Giving all to a poor deformed man",
    "ref": "Second roll, ch. 3",
    "lines": [
     1467,
@@ -339,7 +380,7 @@
    "questions": [
     "C10.S2"
    ],
-   "establishes": "He tells how, meeting a poor deformed man, an inner voice urged a small gift, but he gave all the money he had, then bowed to him.",
+   "establishes": "He tells how he met a poor deformed man, was urged inwardly to give little, and rode off. Feeling judged, he gave all his money, then bowed to him seven times.",
    "limit": "A first-person story told as both history and allegory. It shows his ideal of giving, not a church rule."
   },
   {
@@ -357,7 +398,7 @@
    "speaker": "The writer, partly speaking for God",
    "questions": [],
    "establishes": "He recounts embracing outcasts and argues from David's dancing that God chooses despised things to overturn respectable religion, including family duties and ordinances.",
-   "limit": "Deliberately shocking rhetoric, including sexual language. It should not be read as typical of any church."
+   "limit": "Deliberately shocking rhetoric, including sexual language and a claim to be free of sin. It should not be read as typical of any church."
   },
   {
    "id": "p8",

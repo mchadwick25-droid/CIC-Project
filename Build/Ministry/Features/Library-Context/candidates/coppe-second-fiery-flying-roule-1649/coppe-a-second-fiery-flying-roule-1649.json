@@ -242,6 +242,30 @@
      "words": "Ay,ſaith the wel-favour'd Harlot"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The Library holds a second scan of this tract, printed after the first Roll in one file. That scan comes from a 1973 facsimile of the British Museum copy, and its reading is also damaged.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "coppe_fiery-flying-roll-with-second-fiery-flying-roule_1649.txt",
+     "line": 6,
+     "words": "photographic facsimile published by The Rota"
+    },
+    {
+     "file": "coppe_fiery-flying-roll-with-second-fiery-flying-roule_1649.txt",
+     "line": 8,
+     "words": "the second roll printed with it"
+    },
+    {
+     "file": "coppe_fiery-flying-roll-with-second-fiery-flying-roule_1649.txt",
+     "line": 1229,
+     "words": "A    SECOND  jn Fiery  Fiying  Roule"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -282,7 +306,7 @@
    "ref": "Chap. III",
    "lines": [
     281,
-    449
+    437
    ],
    "anchor": {
     "line": 290,
@@ -379,7 +403,7 @@
   {
    "id": "p7",
    "label": "Lay all down: true levelling",
-   "ref": "Chap. VIII, sections 11-13",
+   "ref": "Chap. VIII, last sections",
    "lines": [
     1283,
     1356

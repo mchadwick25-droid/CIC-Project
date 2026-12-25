@@ -10,7 +10,7 @@
   188,
   23721
  ],
- "in_brief": "A Dutch satire of 1569 in which a pretended Catholic defends Rome so eagerly that the defence turns into attack. The 1858 editor gives it to Marnix. Every statement needs reading as irony. The edition marks later additions in brackets and adds other texts.",
+ "in_brief": "A Dutch satire of 1569 in which a pretended Catholic defends Rome so eagerly that the defence turns into attack. The 1858 editor gives it to Marnix. Its praise, insults and calls for burning are ironic, so no line should be quoted on its own. The edition marks later additions in brackets and adds other texts.",
  "claims": [
   {
    "id": "c1",
@@ -130,7 +130,7 @@
   {
    "id": "c8",
    "field": "language",
-   "statement": "Written in sixteenth-century Dutch, with Latin phrases and many marginal citations of Scripture, church law and Catholic writers.",
+   "statement": "Written in sixteenth-century Dutch, with Latin phrases and many citations, printed here as footnotes, of Scripture, church law and Catholic writers.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -139,8 +139,12 @@
      "words": "Language: nld"
     },
     {
-     "line": 1089,
-     "words": "hande bloemkens by een geraept is, so hebbe ick het selve"
+     "line": 995,
+     "words": "Per omnia, oft Dominus Vobiscum te singen"
+    },
+    {
+     "line": 1795,
+     "words": "Siet hier op de schrijvers der Sententien"
     }
    ]
   },
@@ -242,14 +246,27 @@
      "words": "translated into English by George Gilpin the Elder"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c15",
    "field": "place",
-   "looked_in": "a stated place of writing: the introduction, lines 188-677, and the front matter and dedication, lines 689-1180"
+   "statement": "A later Dutch church historian, Reitsma (1899), says Marnix finished the book at Lützburg near Norden on 5 January 1569. The 1858 editor reports only a story that he translated it into German there.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "reitsma_geschiedenis-van-de-hervorming-en-de-hervormde-kerk-der-nederlanden-2e-druk-nld_1899.txt",
+     "line": 5748,
+     "words": "aan zijn Byenkorf op Lützburg bij Norden 5 Januari 1569"
+    },
+    {
+     "line": 587,
+     "words": "Men verhaalt dat Marnix bij den edelman"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -316,8 +333,8 @@
    "label": "The church may add to and take from Scripture",
    "ref": "Part 1, chapter II, pages 30-33",
    "lines": [
-    1692,
-    1830
+    1689,
+    1811
    ],
    "anchor": {
     "line": 1703,
@@ -334,10 +351,10 @@
   {
    "id": "p5",
    "label": "Catholic doctors quarrel over 'this is my body'",
-   "ref": "Part 2, chapter V, pages 168-170",
+   "ref": "Part 2, chapter V, pages 168-171",
    "lines": [
     6993,
-    7110
+    7140
    ],
    "anchor": {
     "line": 7009,
@@ -356,7 +373,7 @@
    "ref": "Part 2, chapter VIII, pages 224-226",
    "lines": [
     9213,
-    9325
+    9312
    ],
    "anchor": {
     "line": 9215,

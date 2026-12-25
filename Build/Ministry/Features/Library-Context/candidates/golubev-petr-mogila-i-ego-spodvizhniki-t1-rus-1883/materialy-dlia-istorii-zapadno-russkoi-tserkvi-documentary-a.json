@@ -223,7 +223,7 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "Golubev argues that the Vilnius brotherhood statute is the one printed in 1588 and thought lost. He took it from a collection copied in 1657, and only infers that Patriarch Theophanes was shown it.",
+   "statement": "Golubev argues that the brotherhood statute he prints is the Vilnius one printed in 1588 and thought lost. His source is a 1657 copy. He only infers that Patriarch Theophanes was shown it.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -244,7 +244,7 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "Golubev disputes Koyalovich's view that King Sigismund III verbally allowed Theophanes to consecrate Orthodox bishops. He reads the 1620 charter as showing that the patriarch expected the Polish government to forbid it.",
+   "statement": "Golubev disputes Koyalovich's view that King Sigismund III verbally allowed Theophanes to consecrate Orthodox bishops. He reads the 1620 charter as showing the patriarch thought it most unwelcome to the Polish government, and so forbidden.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [

@@ -224,7 +224,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "He says Trent's decree should remove any scruple about reading this Bible. The rule he prints at the front lets bishop or inquisitor permit such reading, with the permission held in writing.",
+   "statement": "He says Trent's decree should remove any scruple about reading this Bible. The rule he prints at the front lets bishop or inquisitor permit Bibles by Catholic translators, with the permission held in writing.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -328,7 +328,7 @@
    "questions": [
     "C5.S6b"
    ],
-   "establishes": "The rule says free reading of common-tongue Bibles does more harm than good. Bishop or inquisitor may allow it to suitable readers, in writing; others who keep one get no absolution until they surrender it.",
+   "establishes": "The rule says free reading of common-tongue Bibles does more harm than good. Bishop or inquisitor may allow suitable readers, in writing, a Catholic translator's version; others get no absolution until they surrender theirs.",
    "limit": "A rule as reprinted here by a translator who wanted readers to feel free. It shows what was ordered, not how far it was enforced.",
    "read_with": "The translator's use of it in the Amonestación, lines 926-937"
   },
@@ -460,7 +460,7 @@
    },
    "speaker": "The translator, in the Amonestación",
    "questions": [],
-   "establishes": "He proposes that rulers have ten or twelve chosen scholars make one Latin and one common-tongue version, given sole authority by a council, printed by one approved printer, with faults corrected only through a council.",
+   "establishes": "He proposes that kings and pastors have ten or twelve scholars make one Latin and one common-tongue version, given sole authority by a council and printed by one approved printer, with faults corrected through councils.",
    "limit": "A proposal only, and one man's view. Menéndez Pelayo calls the wish hardly liberal or tolerant."
   }
  ]

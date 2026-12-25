@@ -252,7 +252,7 @@
   {
    "id": "c14",
    "field": "relationship",
-   "statement": "Several of the 1556 documents belong to one wider visitation: the editors say Pates, White and Brooks acted as commissioners or deputies for Cardinal Pole.",
+   "statement": "Several of the 1556 documents come from visitations made for Cardinal Pole: the editors say Pates, White and Brooks acted as his commissioners or deputy.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -261,8 +261,8 @@
      "words": "were  administered  by  him  as  Commissioner"
     },
     {
-     "line": 20125,
-     "words": "This  visitation  took  place  about  Easter  1556"
+     "line": 20126,
+     "words": "as  Pole's  commissioner"
     },
     {
      "line": 20304,
@@ -273,9 +273,9 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "The 1910 editors say recent research shows clergy lost their posts under Mary largely, if not entirely, because they were married, not because the Edwardian ordination service was thought defective.",
+   "statement": "The editors, writing in 1910, say recent research had shown that clergy lost their posts under Mary largely, if not entirely, because they were married, not because the Edwardian ordination service was thought defective.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 16530,
@@ -387,7 +387,7 @@
     "C7.S4",
     "C13.S5"
    ],
-   "establishes": "Priests must explain what ceremonies mean: holy bread recalls unity and communion, ashes penance, palms Christ's entry, creeping to the Cross redemption, holy water Christ's blood and baptism, the Pax peace.",
+   "establishes": "Priests must explain what ceremonies mean: holy bread recalls unity and communion, ashes penance, palms Christ's entry, creeping to the Cross humility, kissing it redemption, holy water Christ's blood and baptism, the Pax peace.",
    "limit": "One bishop's account for his diocese of what these rites signify."
   },
   {

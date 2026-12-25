@@ -230,8 +230,8 @@
   {
    "id": "c12",
    "field": "audience",
-   "statement": "The letters shown go to a prince, to envoys and to a relative. The Apology addresses all God-fearing and well-disposed lovers of truth, in the name of the Münster congregation.",
-   "basis": "text",
+   "statement": "The letters shown go to a prince, to two captains and to a relative. The captains' rank comes from Cornelius's index of names.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -243,12 +243,16 @@
      "words": "Aufschrift der Rückseite: An Albricht van Belzigk"
     },
     {
-     "line": 17914,
-     "words": "ven min nichte, Cornelis Claes dochter binnen"
+     "line": 28138,
+     "words": "v. Belzigk, Albrecht. Haupt"
     },
     {
-     "line": 27075,
-     "words": "Gnade von Got und ware erkentones Criste wenschen"
+     "line": 29974,
+     "words": "v. Wulframsdorf, Jorg. Haupt"
+    },
+    {
+     "line": 17914,
+     "words": "ven min nichte, Cornelis Claes dochter binnen"
     }
    ]
   },
@@ -279,6 +283,42 @@
     {
      "line": 9,
      "words": "documents of 1534-1535 and confessions of captured Anabaptists after it. OCR fair."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "audience",
+   "statement": "The Apology addresses all God-fearing and well-disposed lovers of truth, in the name of the Münster congregation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27075,
+     "words": "Gnade von Got und ware erkentones Criste wenschen"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "The Apology speaks as the congregation. The 1888 editor of Rothmann's Restitution counts it among the most important books Bernhard Rothmann wrote.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27076,
+     "words": "wir, di gemein von Monster"
+    },
+    {
+     "file": "rothmann_restitution-rechter-und-gesunder-christlicher-lehre-gml_niemeyer1888.txt",
+     "line": 362,
+     "words": "schrieb er dann"
+    },
+    {
+     "file": "rothmann_restitution-rechter-und-gesunder-christlicher-lehre-gml_niemeyer1888.txt",
+     "line": 374,
+     "words": "Bekentones des globens und lebens der gemein"
     }
    ]
   }
@@ -339,7 +379,7 @@
     "C4.S1"
    ],
    "establishes": "Christ is God's Son who became man, but did not take his flesh from Mary. Against papists and Lutherans, faith saves through Christ yet must be matched by following him in deeds.",
-   "limit": "A confession from a faulty manuscript copy. Its report of what Catholics and Lutherans teach is polemical."
+   "limit": "A confession from a faulty manuscript copy. Its report of what Catholics and Lutherans teach is polemical. It speaks as the congregation; the 1888 editor of Rothmann's Restitution counts it as his."
   },
   {
    "id": "p4",
@@ -359,7 +399,7 @@
     "C4.S5"
    ],
    "establishes": "Baptism belongs only to believers; water without faith is no baptism. Papal baptism is rejected, and they call baptism a pledge to live by God's will.",
-   "limit": "The congregation's own teaching in polemical form; the copy it rests on is faulty."
+   "limit": "The congregation's own teaching in polemical form; the copy it rests on is faulty. It speaks as the congregation; the 1888 editor of Rothmann's Restitution counts it as his."
   },
   {
    "id": "p5",
@@ -378,7 +418,7 @@
     "C8.S4"
    ],
    "establishes": "Members' sins are to be punished. Marriage is one man and one woman in the Lord; a believer is not bound to an unbelieving partner; community of wives is denied.",
-   "limit": "Written, by Cornelius's account, before polygamy came in. It states what was professed then, not later practice; Vinne's October 1534 confession defends having more than one wife.",
+   "limit": "Written, by Cornelius's account, before polygamy came in; Vinne's October 1534 confession defends having more than one wife. It speaks as the congregation; the 1888 editor of Rothmann's Restitution counts it as his.",
    "read_with": "Actenstück XXXIV, article 71, lines 18321-18337"
   },
   {
@@ -438,7 +478,7 @@
    "speaker": "Records of John of Leiden, Knipperdolling and Krechting under questioning",
    "questions": [],
    "establishes": "The prisoners answer questions on prophecy, the kingship, baptism and the city's rule; Knipperdolling, answering under torture, says he will live and die by his faith.",
-   "limit": "Interrogation records, one expressly under torture. Weigh each answer as given to captors, not as free testimony."
+   "limit": "Answers given to captors. One hearing is expressly under torture; at Knipperdolling's on 20 January, headed as without it, the executioner stood beside him; John of Leiden was questioned again under threat of it."
   }
  ]
 }

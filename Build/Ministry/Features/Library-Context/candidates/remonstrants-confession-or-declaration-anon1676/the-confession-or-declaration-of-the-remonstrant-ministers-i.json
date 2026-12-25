@@ -215,7 +215,7 @@
   {
    "id": "c11",
    "field": "perspective",
-   "statement": "The authors say they added no curses on persons, only stated their view or rejected errors with moderation.",
+   "statement": "The authors say they added no curses on persons to the Confession, only stated their view or rejected errors with moderation. They still pronounce anathema on the ungodly who do not love Christ.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -226,6 +226,10 @@
     {
      "line": 3020,
      "words": "thread-bare worn, Dammam, We"
+    },
+    {
+     "line": 3055,
+     "words": "unto all that love not the -Lord Jesus"
     }
    ]
   },
@@ -251,9 +255,9 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "Calder says two ministers objected to publishing any confession, as an infringement of Christian liberty; they had left the Remonstrants or refused to act with them.",
+   "statement": "Calder says only two ministers objected to publishing a confession, and that they had left the Remonstrants or would not act with them. Tideman names three opponents: Vezekius, Geesteranus and Camphuysen.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 16614,
@@ -264,6 +268,21 @@
      "line": 16618,
      "words": "as  they  had  left  the  Remonstrants,  or  had  refused",
      "file": "calder_memoirs-of-simon-episcopius_1838.txt"
+    },
+    {
+     "line": 8265,
+     "words": "was  niet  voor  zulk  eene  consessie",
+     "file": "tideman_stichting-der-remonstrantsche-broederschap-nld_1871.txt"
+    },
+    {
+     "line": 8267,
+     "words": "was  er  tegen:  maar  van  hem",
+     "file": "tideman_stichting-der-remonstrantsche-broederschap-nld_1871.txt"
+    },
+    {
+     "line": 8270,
+     "words": "wezen  met  Dirk  Rafaelsz  Camphuysen",
+     "file": "tideman_stichting-der-remonstrantsche-broederschap-nld_1871.txt"
     }
    ]
   },
@@ -346,7 +365,7 @@
     "C5.S1d"
    ],
    "establishes": "Forms of confession should have no unquestionable authority; they show what their authors believe, not what must be believed, and the authors say the earliest church creeds did the same.",
-   "limit": "The authors' view of creeds, argued partly against how Dort's side used them. Their claim about early creeds is not a historical study."
+   "limit": "The authors' own view of how confessions should be used, argued against abuse of them in general. Their claim about early creeds is not a historical study."
   },
   {
    "id": "p2",
@@ -354,7 +373,7 @@
    "ref": "Preface, causes of the declaration",
    "lines": [
     2405,
-    3030
+    3074
    ],
    "anchor": {
     "line": 2942,
@@ -365,7 +384,7 @@
     "C6.S5",
     "C4.S3"
    ],
-   "establishes": "They say Dort condemned them unheard, they were put from their places and banished for refusing to stay silent, and they publish to answer slanders, adding no curses on persons.",
+   "establishes": "They say Dort condemned them unheard and dismissed them, and they were banished for refusing silence. They publish to answer slanders, adding no curses on persons in the Confession, but pronounce anathema on the ungodly.",
    "limit": "The banished party's own account of the synod and the state's action. The other side is not heard here."
   },
   {
@@ -388,7 +407,7 @@
     "C5.S2a",
     "C5.S2b"
    ],
-   "establishes": "The canonical books alone try controversies; no visible judge binds consciences; unlearned readers should search them; the best reading gives the native, literal sense, which should not be drawn from creeds or councils.",
+   "establishes": "Only the canonical books try controversies; no visible judge binds consciences; unlearned readers should search them. The best reading gives the literal sense: the speaker's intention, even in figures, not drawn from creeds or councils.",
    "limit": "One church's doctrine of Scripture from 1621, stated against claims for a judge or binding synod."
   },
   {
@@ -407,7 +426,7 @@
    "questions": [
     "C4.S2"
    ],
-   "establishes": "Through Adam's one sin all except Christ are born liable to death and lack true righteousness, but God has provided a free remedy in Christ; they reject using this to ground reprobation.",
+   "establishes": "Through Adam's one sin all except Christ are born liable to eternal death and misery and lack true righteousness, but God has provided a free remedy in Christ; they reject using this to ground reprobation.",
    "limit": "Their own teaching on original sin, stated against those at Dort who, they say, used it to ground a decree of reprobation."
   },
   {
@@ -456,7 +475,7 @@
    "ref": "Chapter 24, paragraph 9",
    "lines": [
     13769,
-    13815
+    13827
    ],
    "anchor": {
     "line": 13777,
@@ -475,8 +494,8 @@
    "label": "Synods and the Christian magistrate",
    "ref": "Chapter 25",
    "lines": [
-    13845,
-    14145
+    13844,
+    14159
    ],
    "anchor": {
     "line": 14124,

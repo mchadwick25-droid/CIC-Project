@@ -49,9 +49,9 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Calderwood says the book was agreed at the first Assembly of 1578; the Assembly under 1581 ordered it registered after repeated unsuccessful suits for the magistrate's approval.",
+   "statement": "Calderwood says it was agreed at the first Assembly of 1578; the 1638 Assembly names April and October 1578. The Assembly under 1581 ordered it registered, after suits for the magistrate's approval had not succeeded.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 24560,
@@ -60,6 +60,11 @@
     {
      "line": 24548,
      "words": "diverse sutes have beene made to the"
+    },
+    {
+     "file": "church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt",
+     "line": 5148,
+     "words": "Assembly which was holden at Edinburgh, the twentie-foure of April"
     }
    ]
   },
@@ -228,17 +233,22 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "Agreement was not complete at first. A 1578 minute says most brethren approved the heads but some found difficulty over deacons; when objections were next invited, none was offered.",
+   "statement": "Accounts of agreement over deacons differ. Calderwood's April 1578 minute says no one offered an objection when invited; James Melville's diary says that Assembly left a little of that head for further advice.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 18787,
-     "words": "by  the  most  part  of  the  brethrein"
+     "line": 18788,
+     "words": "found  some  difficultie  in  the  heed,  De  Diaconatu"
     },
     {
      "line": 18795,
      "words": "none  offered  to  propone  anie  argument"
+    },
+    {
+     "file": "melville-james_autobiography-and-diary_pitcairn1842.txt",
+     "line": 5402,
+     "words": "a litle of the Diaconat to be farther advysit"
     }
    ]
   },
@@ -258,7 +268,7 @@
   {
    "id": "c16",
    "field": "transmission",
-   "statement": "Another copy is held in Peterkin's 1839 edition of the Assembly's acts, under the title Heads and Conclusions of the Policy of the Kirk. Its opening pages are badly garbled in the scan.",
+   "statement": "Two other copies are held: Peterkin's 1839 edition of the Assembly's acts, its opening badly garbled in the scan, and James Melville's diary, numbered and worded somewhat differently.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -271,6 +281,11 @@
      "line": 28201,
      "words": "The kirk of God",
      "file": "kirk-of-scotland_booke-of-the-universall-kirk-1560-1602_peterkin1839.txt"
+    },
+    {
+     "file": "melville-james_autobiography-and-diary_pitcairn1842.txt",
+     "line": 6436,
+     "words": "THE HEADS AND CONCLUSIONS OF THE POLECIE"
     }
    ]
   }

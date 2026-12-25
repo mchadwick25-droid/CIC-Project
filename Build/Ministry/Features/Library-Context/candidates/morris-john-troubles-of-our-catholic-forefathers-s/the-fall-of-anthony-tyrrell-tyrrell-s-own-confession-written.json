@@ -22,6 +22,10 @@
     {
      "line": 13417,
      "words": "The  main  staple  of  the  following  pages"
+    },
+    {
+     "line": 21354,
+     "words": "declaration  and  confession,  though  I  have  not  put"
     }
    ]
   },
@@ -237,6 +241,48 @@
      "words": "Probably  the  news  of  first  one  and  then  another"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Historians disputed Tyrrell's story that Pope Gregory XIII approved a plan to kill Elizabeth. Morris says Froude tells it as true; Morris calls it false, and Tyrrell at one time withdrew it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13493,
+     "words": "is  not  less  false,  that  Gregory"
+    },
+    {
+     "line": 22993,
+     "words": "I  accused  most  falsely  that  holy  Pastor"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Morris says Tyrrell then lived many years as a Protestant minister, but in old age his brother brought him to Belgium, where he died a Catholic. Father Weston reports this from hearsay.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23386,
+     "words": "He  lived  many"
+    },
+    {
+     "line": 23406,
+     "words": "he  was  induced  by  his  brother  to  leave"
+    },
+    {
+     "line": 23419,
+     "words": "corroborates  Father  Weston"
+    },
+    {
+     "line": 9771,
+     "words": "as  I have  heard  lately"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -271,8 +317,8 @@
    "label": "Seeing exorcisms at Denham",
    "ref": "Chapter II",
    "lines": [
-    15108,
-    15345
+    15113,
+    15340
    ],
    "anchor": {
     "line": 15145,
@@ -283,8 +329,7 @@
     "C13.S2"
    ],
    "establishes": "Tyrrell reports objects brought up from a possessed man and a devil speaking through a maid's tongue at exorcisms by Catholic priests.",
-   "limit": "A participant's claim, made within a repentant confession; Morris, earlier in the same volume, allows that deception was possible in such cases. Tyrrell later changed sides again.",
-   "read_with": "p5"
+   "limit": "A participant's claim within a repentant confession. Morris allows that such cases could involve deception, and says Tyrrell, examined on these exorcisms in 1602, spoke in the sense that would please his Protestant examiners."
   },
   {
    "id": "p3",
@@ -292,7 +337,7 @@
    "ref": "Chapter III",
    "lines": [
     15407,
-    15745
+    15737
    ],
    "anchor": {
     "line": 15438,
@@ -351,7 +396,7 @@
    "ref": "Chapter XIV",
    "lines": [
     20650,
-    20745
+    20754
    ],
    "anchor": {
     "line": 20718,
@@ -363,7 +408,7 @@
     "C9.S2",
     "C14.S7"
    ],
-   "establishes": "When shown his own handwriting he owns it, and he says the priests answered with tears, affection and help.",
+   "establishes": "Shown his own handwriting after long denial, he owns it, and he says the priests answered with tears, affection and readiness to help.",
    "limit": "His own telling of one reconciliation, which was followed by further changes of side.",
    "read_with": "p3"
   },

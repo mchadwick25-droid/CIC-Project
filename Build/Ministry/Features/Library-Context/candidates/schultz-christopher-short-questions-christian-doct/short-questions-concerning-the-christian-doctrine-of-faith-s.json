@@ -75,13 +75,28 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The held file names German editions of 1763 and 1855, neither of them held here; the English text is the 1863 printing.",
+   "statement": "Kriebel's 1904 history dates the first German edition 1763 and a revised second 1784, which added a question on baptism that matches question 446 here. This English text is the 1863 printing.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 8,
-     "words": "German editions Philadelphia 1763 and Skippackville 1855"
+     "file": "kriebel_schwenkfelders-in-pennsylvania_1904.txt",
+     "line": 4500,
+     "words": "issued  the  first  edition  of  his  catechism  in  1763"
+    },
+    {
+     "file": "kriebel_schwenkfelders-in-pennsylvania_1904.txt",
+     "line": 4503,
+     "words": "edition,  issued  1784,  he  answered  affirmatively"
+    },
+    {
+     "line": 4135,
+     "words": "446. Baptism, then belongs to the properly"
+    },
+    {
+     "file": "kriebel_schwenkfelders-in-pennsylvania_1904.txt",
+     "line": 8540,
+     "words": "1863.  Short  questions  concerning  the  Christian  Doctrine"
     }
    ]
   },
@@ -220,6 +235,19 @@
      "words": "2. OF THE TEN COMMANDMENTS"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held file also names a German edition of Skippackville, 1855, which it says Kriebel's bibliography calls the third edition.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "German editions Philadelphia 1763 and Skippackville 1855, the latter called the third edition in Kriebel's bibliography"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -229,7 +257,7 @@
   },
   {
    "field": "date",
-   "looked_in": "title page and preface, lines 40-358, for the year the German catechism was composed"
+   "looked_in": "title page and preface, lines 40-358, and Kriebel's 1904 history, lines 3130-3142, 4499-4505 and 8071-8102, for the year the German catechism was composed, as distinct from printed"
   }
  ],
  "passages": [
@@ -328,7 +356,8 @@
     "C4.S5"
    ],
    "establishes": "Answers that those instructed and believing should be baptised, after confessing faith, and links the washing to inward cleansing and new birth.",
-   "limit": "One community's catechism. Read it beside question 407, which says God can renew even infants inwardly."
+   "limit": "One community's teaching, not a report of its practice. Kriebel's 1904 history says the community did not observe the sacraments until one district began them in 1877.",
+   "read_with": "Question 407, lines 3782-3790: God can renew even infants inwardly. Kriebel, Schwenkfelders in Pennsylvania (1904), lines 4486-4566, on the non-use of the sacraments."
   },
   {
    "id": "p6",
@@ -347,7 +376,8 @@
     "C7.S2"
    ],
    "establishes": "Teaches that Christ's glorified body truly feeds the soul through faith, rejects that the baked bread is his body, and calls for self-examination.",
-   "limit": "A distinct community reading of 'This is my body'; the argument about the words is the catechism's own."
+   "limit": "A distinct community reading of 'This is my body', given as teaching, not a report of practice. Kriebel's 1904 history says the community did not observe the sacraments until one district began them in 1877.",
+   "read_with": "Kriebel, Schwenkfelders in Pennsylvania (1904), lines 4486-4566, on the non-use of the sacraments."
   },
   {
    "id": "p7",

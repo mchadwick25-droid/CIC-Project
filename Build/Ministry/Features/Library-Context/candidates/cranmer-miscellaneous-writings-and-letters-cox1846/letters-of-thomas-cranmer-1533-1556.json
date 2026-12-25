@@ -10,7 +10,7 @@
   22261,
   44571
  ],
- "in_brief": "Thomas Cranmer's letters from 1531 to his imprisonment under Mary, edited by J. E. Cox in 1846. They report embassy business, sermons, church reform and Bible licensing, and argue with Continental reformers. They are Cranmer's own voice, often shaped by whom he was addressing.",
+ "in_brief": "Letters of Thomas Cranmer from 1531 to his imprisonment under Mary, with some letters to him, edited by J. E. Cox in 1846. They include embassy reports, church business, sermon reports, theological argument, and pleas from prison. Some dates are disputed and some originals damaged.",
  "claims": [
   {
    "field": "authorship",
@@ -107,10 +107,18 @@
   },
   {
    "field": "perspective",
-   "statement": "These are Cranmer's own words: under Henry he upholds the king's supreme headship, and in 1536 preached that the bishop of Rome was not God's vicar.",
+   "statement": "Under Henry he upholds royal supremacy: he reports preaching at Canterbury, by the king's command, that the king is supreme head and the bishop of Rome not God's vicar.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 31120,
+     "words": "your grace commanded all"
+    },
+    {
+     "line": 31124,
+     "words": "is the supreme head of this church of England"
+    },
     {
      "line": 31136,
      "words": "that the bishop of Rome was not God's vicar"
@@ -189,7 +197,7 @@
   },
   {
    "field": "uncertainty",
-   "statement": "The date of the Canterbury sermons letter is disputed: Cox reports some name 1534 or 1535, while Jenkyns argued for 1536.",
+   "statement": "The date of the Canterbury sermons letter was disputed: some writers named 1534, Strype and Todd 1535; Cox prints Jenkyns's argument for 1536.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -200,6 +208,10 @@
     {
      "line": 31079,
      "words": "Some writers have named 1534"
+    },
+    {
+     "line": 31080,
+     "words": "Strype (Mem. of Abp. Cran"
     }
    ],
    "id": "c12"
@@ -254,6 +266,23 @@
     }
    ],
    "id": "c15"
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The 1555 prison letter to Peter Martyr was found at Zurich in 1843. Cox quotes a judgement that it appears undoubtedly to be in Cranmer's own hand, with the signature added by another.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44418,
+     "words": "The signature is added by another hand"
+    },
+    {
+     "line": 44433,
+     "words": "This letter was discovered at Zurich by the Rev."
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -272,7 +301,7 @@
    "speaker": "Cranmer, to Henry VIII",
    "questions": [],
    "establishes": "Urges patience; he had never thought better of a woman, but if guilty she must be hated as slandering the gospel. A postscript regrets such faults can be proved.",
-   "limit": "A careful letter to the king in a crisis, with fire damage filled from Burnet. It is not evidence of her guilt.",
+   "limit": "A careful letter to the king in a crisis, with fire damage filled from Burnet. It is not evidence of her guilt; Cox notes that historians judge the letter differently.",
    "id": "p1"
   },
   {
@@ -290,7 +319,7 @@
    "questions": [
     "C6.S2"
    ],
-   "establishes": "Sets out his sermons: the pope is not Christ's vicar, Rome's holiness is only a name, its laws and ceremonies do not remit sin; a friar preached the opposite.",
+   "establishes": "Sets out his sermons: the pope is not God's vicar, Rome's holiness is only a name, its laws and ceremonies do not remit sin. He says a prior preached the opposite.",
    "limit": "His own summary of preaching done at royal command, giving only his side of the quarrel with the prior.",
    "id": "p2"
   },
@@ -307,7 +336,7 @@
    },
    "speaker": "Cranmer, to Cromwell",
    "questions": [
-    "C5.S6"
+    "C5.S6b"
    ],
    "establishes": "He asks that a new translation be licensed for everyone to read until the bishops make a better one, then thanks Cromwell that the king has allowed it.",
    "limit": "Short letters among other business. They show the request and his joy, not how widely it was read.",
@@ -329,8 +358,9 @@
     "C7.S4"
    ],
    "establishes": "Sends a draft letter ending some rites and asks that teaching explain the change, or the ignorant will think honour to Christ is taken away.",
-   "limit": "Advice to the king; the year is disputed between editors Cox cites. The draft royal letter stands just before.",
-   "id": "p4"
+   "limit": "Advice to the king; editors dispute the year. In Foxe's account, quoted in Cox's note, Henry then declined to sign the letters for the time being.",
+   "id": "p4",
+   "read_with": "The draft royal letter just before, lines 39797-39828, and Cox's note, lines 39919-39974"
   },
   {
    "label": "Marriage and divorce, against polygamy",
@@ -348,7 +378,7 @@
     "C8.S4"
    ],
    "establishes": "Argues from scripture and the early church that marriage joins one to one until death, and challenges German reformers' allowances, asking why \"Philip\" let a husband take a second wife.",
-   "limit": "A private theological challenge in Latin, read here in the edition's translation; it gives only Cranmer's side.",
+   "limit": "A private theological challenge in Latin, read here in the edition's translation; it gives only Cranmer's side. Cox's note identifies \"Philip\" as Melanchthon.",
    "id": "p5"
   },
   {
@@ -364,11 +394,10 @@
    },
    "speaker": "Cranmer, to Melanchthon",
    "questions": [
-    "C6.S3",
-    "C7.S2"
+    "C6.S3"
    ],
-   "establishes": "Invites a meeting of learned reformers in England, after the apostles' example, to settle doctrine, especially disputes over the Lord's Supper, while Trent sits.",
-   "limit": "One invitation; it shows his aim and the king's promised support as he reports it, not that a synod met.",
+   "establishes": "Wishes learned reformers would meet, after the apostles' example, to settle doctrine, especially disputes over the Lord's Supper, while Trent sits; reports that the king offers England and his help.",
+   "limit": "One appeal; it shows his aim and the king's promised support as he reports it, not that a synod met.",
    "id": "p6"
   },
   {
@@ -384,14 +413,14 @@
    },
    "speaker": "Cranmer, to Queen Mary",
    "questions": [
-    "C9.S3"
+    "C6.S7"
    ],
-   "establishes": "Asks mercy for signing Edward's will, says he opposed it, denies plotting with Northumberland, and offers to write on religion while refusing sedition.",
+   "establishes": "Asks mercy for signing Edward's will, says he opposed it, denies plotting with Northumberland, and asks leave to write on religion, whose reform he says lies with the queen alone.",
    "limit": "A prisoner's plea, shaped to win pardon; his account of the signing should be compared with other witnesses.",
    "id": "p7"
   },
   {
-   "label": "Advising a friend to flee persecution",
+   "label": "Advising Mrs Wilkinson to flee persecution",
    "ref": "Letter CCCXI to Mrs Wilkinson",
    "lines": [
     42940,
@@ -403,8 +432,7 @@
    },
    "speaker": "Cranmer, to Mrs Wilkinson",
    "questions": [
-    "C9.S2",
-    "C9.S1"
+    "C9.S2"
    ],
    "establishes": "Urges her to go where God is truly served, citing Christ, Paul and the apostles, who fled when they could and stood firm when caught.",
    "limit": "Counsel to one woman from a prisoner; it does not say all should flee.",

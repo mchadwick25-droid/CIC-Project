@@ -2,7 +2,7 @@
  "schema_version": 1,
  "work_key": "russkaya-istoricheskaya-biblioteka-pamyatniki-pole/piotr-skarga-the-synod-of-brest-and-its-defence-1596-text-of",
  "file": "russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t7-rus_giltebrandt1882.txt",
- "title": "Piotr Skarga, The Synod of Brest and its defence (1596)",
+ "title": "Piotr Skarga, The Synod of Brest and its defence",
  "row_ids": [
   "russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t7-rus_giltebrandt1882--skarga-the-synod-of-brest-and-its-defence-1596"
  ],
@@ -10,7 +10,7 @@
   54398,
   57830
  ],
- "in_brief": "A Polish account of the 1596 Synod of Brest, where Ruthenian bishops declared union with Rome, followed by a defence of it in chapters. The 1882 editors give it to Piotr Skarga. It argues one side. The scan of the Polish is badly garbled.",
+ "in_brief": "A Polish account of the 1596 Synod of Brest, where Ruthenian bishops declared union with Rome, followed by a defence of it in chapters. The 1882 editors give it to Piotr Skarga. It argues one side. The scan of the Polish is badly garbled; a readable one is held in an 1874 reprint.",
  "claims": [
   {
    "id": "c1",
@@ -32,24 +32,38 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The editors date the work 1596. The synod's declaration within it is dated October 1596 by the old calendar.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "The 1882 editors date the work and its first edition 1596. The 1874 reprint, citing Kulesza, dates the first edition 1597. The declaration inside it is dated 9 October 1596, old calendar.",
+   "basis": "editor",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 54409,
      "words": "1596 года '."
     },
     {
+     "line": 200,
+     "words": "перваго издашя (1596)"
+    },
+    {
+     "file": "skarga_synod-brzeski-i-obrona-pol_rzepecki1874.txt",
+     "line": 37,
+     "words": "według świadectwa Kuleszy"
+    },
+    {
      "line": 55195,
      "words": "Райзезо 1596, ша 9 пме"
+    },
+    {
+     "file": "skarga_synod-brzeski-i-obrona-pol_rzepecki1874.txt",
+     "line": 1104,
+     "words": "1596. 9. dnia mieśiąca Oktobra"
     }
    ]
   },
   {
    "id": "c3",
    "field": "edition",
-   "statement": "The editors lacked the 1596 first edition and reprinted a later one. The scan reads its year as 1733 in their preface, but 1738 at the head and end of the text.",
+   "statement": "The editors lacked the first edition, which they date 1596, and reprinted a later one. The scan reads its year as 1733 in their preface, but 1738 at the head and end of the text.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -70,13 +84,18 @@
   {
    "id": "c4",
    "field": "language",
-   "statement": "The work is in Polish, printed in Latin letters. The scan mixes Cyrillic look-alikes into it, so quotations need the page images.",
-   "basis": "editor",
+   "statement": "The work is in Polish. This scan garbles it, mixing Cyrillic look-alikes into the Latin letters, so quotations need the page images.",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 9,
-     "words": "Polish passages in Latin script are badly garbled"
+     "line": 54678,
+     "words": "афу п 2тоупо па {еп зупой"
+    },
+    {
+     "file": "skarga_synod-brzeski-i-obrona-pol_rzepecki1874.txt",
+     "line": 577,
+     "words": "aby nikt zbroyno na ten Synod"
     }
    ]
   },
@@ -219,6 +238,30 @@
      "words": "у». Робу беппа@ и."
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "A readable Polish scan of the same work is held in the 1874 reprint, skarga_synod-brzeski-i-obrona-pol_rzepecki1874.txt. Its editor says he is publishing the Synod of Brest again as a historical document.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "skarga_synod-brzeski-i-obrona-pol_rzepecki1874.txt",
+     "line": 36,
+     "words": "Wydaję ponownie Synod Brzeski"
+    },
+    {
+     "file": "skarga_synod-brzeski-i-obrona-pol_rzepecki1874.txt",
+     "line": 312,
+     "words": "SYNOD BRZESKI."
+    },
+    {
+     "file": "skarga_synod-brzeski-i-obrona-pol_rzepecki1874.txt",
+     "line": 1327,
+     "words": "OBRONA SYNODU BRZESKIEGO."
+    }
+   ]
   }
  ],
  "gaps": [
@@ -230,7 +273,7 @@
  "passages": [
   {
    "id": "p1",
-   "label": "The Orthodox side's conditions and the refusal",
+   "label": "The palatine of Kyiv's requests, the king's answers, and the envoys' rebuke",
    "ref": "Narrative of the synod",
    "lines": [
     54671,
@@ -244,8 +287,9 @@
    "questions": [
     "C6.S3"
    ],
-   "establishes": "The palatine of Kyiv asks the king for a marshal, open attendance, admission of a certain Greek, and no decision before the diet. The king refuses; his envoys say a synod belongs to clergy.",
-   "limit": "A partisan report of an exchange. The scan is garbled; check every detail against the page images."
+   "establishes": "Asked to ban arms, admit all faiths and the Greek Nikifor, and allow appeal to the general diet, the king grants only the first. His envoys say a synod is the clergy's court.",
+   "limit": "A partisan report of an exchange. This scan is garbled; read it with the 1874 reprint and check quotations against the page images.",
+   "read_with": "The same passage, readable, in the 1874 reprint: skarga_synod-brzeski-i-obrona-pol_rzepecki1874.txt, lines 568-731"
   },
   {
    "id": "p2",
@@ -265,7 +309,8 @@
     "C6.S2"
    ],
    "establishes": "Speaking as Catholics, they urge the Orthodox side to leave the patriarchs of Constantinople and accept one church under Peter's successor.",
-   "limit": "One side's appeal, in the author's wording. The other side's answer is only briefly reported by the same author."
+   "limit": "One side's appeal, in the author's wording. The other side's answer is only briefly reported by the same author.",
+   "read_with": "The same passage, readable, in the 1874 reprint: skarga_synod-brzeski-i-obrona-pol_rzepecki1874.txt, lines 733-1047"
   },
   {
    "id": "p3",
@@ -285,7 +330,8 @@
     "C6.S3"
    ],
    "establishes": "They say Christ founded one church on Peter, recall the union of Florence, say they have sent two bishops to Pope Clement VIII, and celebrate the union with the Latin clergy.",
-   "limit": "The declaration of those bishops who accepted union, given inside its defender's book."
+   "limit": "The declaration of those bishops who accepted union, given inside its defender's book.",
+   "read_with": "The same passage, readable, in the 1874 reprint: skarga_synod-brzeski-i-obrona-pol_rzepecki1874.txt, lines 1092-1309"
   },
   {
    "id": "p4",
@@ -303,8 +349,9 @@
    "questions": [
     "C6.S3"
    ],
-   "establishes": "He argues the synod was lawfully gathered by the Metropolitan at the pope's direction, and that bishops, not lay people, rule the church.",
-   "limit": "A polemicist's legal argument for his own side."
+   "establishes": "He argues the synod was lawful because the pope ordered it, the primate knew of it, the king allowed it and bishops sat in it, and that bishops, not lay people, rule the church.",
+   "limit": "A polemicist's legal argument for his own side.",
+   "read_with": "The same passage, readable, in the 1874 reprint: skarga_synod-brzeski-i-obrona-pol_rzepecki1874.txt, lines 1363-1522"
   },
   {
    "id": "p5",
@@ -324,7 +371,8 @@
     "C6.S3"
    ],
    "establishes": "He argues from scripture and older church examples that laity and emperors should not judge matters of faith, which are for bishops to decide.",
-   "limit": "His selection of examples, used against lay opposition in 1596; it is not a history of the events he cites."
+   "limit": "His selection of examples, used against lay opposition in 1596; it is not a history of the events he cites.",
+   "read_with": "The same passage, readable, in the 1874 reprint: skarga_synod-brzeski-i-obrona-pol_rzepecki1874.txt, lines 1524-1696"
   },
   {
    "id": "p6",
@@ -341,7 +389,8 @@
    "speaker": "Gennadius, patriarch of Constantinople, as quoted by Skarga",
    "questions": [],
    "establishes": "The account says the Greeks abandoned the union of Florence, quotes a pope's warning letter of 1451 as fulfilled when the city fell in 1453, and blames the break with Rome for the fall.",
-   "limit": "A providential reading, quoted by a defender of Rome for his own case; the attribution to Gennadius is Skarga's. It does not settle why the city fell."
+   "limit": "A providential reading, quoted by a defender of Rome for his own case; the attribution to Gennadius is Skarga's. It does not settle why the city fell.",
+   "read_with": "The same passage, readable, in the 1874 reprint: skarga_synod-brzeski-i-obrona-pol_rzepecki1874.txt, lines 2912-3062"
   },
   {
    "id": "p7",
@@ -359,8 +408,9 @@
    "questions": [
     "C6.S3"
    ],
-   "establishes": "He says the two bishops who stayed away met in a heretic's house, went back on their own signatures, and had no power to undo a synod the Metropolitan called.",
-   "limit": "A hostile description of opponents. The Orthodox reply, the Apokrisis, follows in the volume."
+   "establishes": "He says the two bishops who stayed away met in a heretic's house, went back on their own signatures, and could not hold a synod themselves, since it was the Metropolitan who had called one.",
+   "limit": "A hostile description of opponents. The Orthodox reply, the Apokrisis, follows in the volume.",
+   "read_with": "The same passage, readable, in the 1874 reprint: skarga_synod-brzeski-i-obrona-pol_rzepecki1874.txt, lines 3538-3811"
   }
  ]
 }

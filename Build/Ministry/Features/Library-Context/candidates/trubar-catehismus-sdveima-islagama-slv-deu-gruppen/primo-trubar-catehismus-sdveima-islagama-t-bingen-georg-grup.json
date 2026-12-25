@@ -262,7 +262,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The held text looks incomplete. The library's record counts 531 pages, but the last page number we can read is 267, and the text stops shortly after, in the section on images.",
+   "statement": "The held text looks incomplete. The library's record counts 531 pages, but the last clearly legible page number is 267, and the text stops a few pages later, among pages on pagan gods and saints.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -273,6 +273,10 @@
     {
      "line": 10852,
      "words": "Od Pildou.Malanev 267"
+    },
+    {
+     "line": 10983,
+     "words": "Aydoiiski Maliki"
     }
    ]
   }

@@ -57,7 +57,7 @@
   {
    "id": "c3",
    "field": "perspective",
-   "statement": "The dedication presents the letters, with the two earlier collections, as a lasting monument to the deplorable state of the Jesuits already in Borromeo's time.",
+   "statement": "The dedication presents the letters, with the two earlier collections, as irrefutable testimony to the deplorable state of the Jesuits already in Borromeo's time.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -232,6 +232,29 @@
      "words": "fi guarentifce il Pubblico"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The volume dates Borromeo's plague letter to the Genoa provincial 13 November 1575. The held English Life of Borromeo puts the plague's arrival in Milan in 1576, so the printed year is doubtful.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2001,
+     "words": "1575. 13. Nouéìnbre"
+    },
+    {
+     "file": "giussano_life-of-st-charles-borromeo-v1_1884.txt",
+     "line": 16402,
+     "words": "MILAN  VISITED  BY  THE  PLAGUE."
+    },
+    {
+     "file": "giussano_life-of-st-charles-borromeo-v1_1884.txt",
+     "line": 16621,
+     "words": "This  occurred  on  August  12,  1576."
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -242,7 +265,7 @@
    "ref": "Borromeo to Ormaneto, 17 May 1570",
    "lines": [
     665,
-    1060
+    1062
    ],
    "anchor": {
     "line": 675,
@@ -275,7 +298,7 @@
   {
    "id": "p3",
    "label": "Priests for the plague-stricken",
-   "ref": "Borromeo to the Jesuit provincial at Genoa, 13 November 1575",
+   "ref": "Borromeo to the Jesuit provincial at Genoa, 13 November, printed as 1575",
    "lines": [
     2001,
     2110
@@ -290,7 +313,7 @@
     "C10.S4"
    ],
    "establishes": "He asks for more priests to give the sacraments during the plague, says a death in this work should not count as loss, and plans to divide the seminary to protect study.",
-   "limit": "His request and his argument; it does not show what the Jesuits then did."
+   "limit": "His request and argument, not what the Jesuits then did. The volume prints 1575, but the held Lives of Borromeo date the plague's outbreak in Milan to summer 1576, so the year is doubtful."
   },
   {
    "id": "p4",
@@ -310,8 +333,8 @@
     "C6.S8"
    ],
    "establishes": "He complains that fear of losing members keeps the Jesuits at Brera from hearing confessions and giving communion for over a year and delays the studies, scandalising the city.",
-   "limit": "Borromeo's side of an open quarrel, strongly worded; the Jesuits' reasons appear only as he reports them.",
-   "read_with": "Speciano's reply of November 1577, just after, reporting the Jesuit General and Father Benedetto, about lines 2932 to 2985."
+   "limit": "Borromeo's side of an open quarrel, strongly worded; in this passage the Jesuits' reasons appear only as he reports them.",
+   "read_with": "Speciano's reply of November 1577, about lines 2932 to 2966, and Adorno's own defence of the Brera fathers, about lines 2970 to 3110."
   },
   {
    "id": "p5",
@@ -319,7 +342,7 @@
    "ref": "Borromeo to Speciano, 1580",
    "lines": [
     6062,
-    6162
+    6146
    ],
    "anchor": {
     "line": 6066,
@@ -330,8 +353,8 @@
     "C7.S5"
    ],
    "establishes": "He reports that Jesuits put off a provincial decree to wear surplice and stole when hearing confessions, so he forbade them to hear confessions until they complied.",
-   "limit": "A dispute over one local rule. Another letter in the volume, of 3 October 1580, reports the fathers beginning to hear confessions in surplices.",
-   "read_with": "Giliero's letter from Milan of 3 October 1580, about lines 6727 to 6775."
+   "limit": "A dispute over one local rule, from Borromeo's side. The notes printed within these lines, praising the Saint and calling the Jesuits stubborn and ungrateful, are the 1763 editor's, not his.",
+   "read_with": "Giliero's letter from Milan of 3 October 1580, about lines 6727 to 6775, reporting the fathers beginning to hear confessions in surplices."
   },
   {
    "id": "p6",
@@ -349,7 +372,7 @@
    "questions": [
     "C10.S5"
    ],
-   "establishes": "An English Jesuit, backed by the Duke of Bavaria, is going to Rome without his superiors' leave to appeal against his order's conclusions, especially on usury; Borromeo asks Speciano to help him reach the Pope.",
+   "establishes": "An English Jesuit goes to Rome without leave, appealing against conclusions of some fathers of his order that he says contradict Catholic teaching, especially on usury. Borromeo asks Speciano to help him reach the Pope.",
    "limit": "It does not give the argument on either side. The printed note explaining the contract in dispute is the editor's."
   }
  ]

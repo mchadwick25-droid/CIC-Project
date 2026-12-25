@@ -10,7 +10,7 @@
   106,
   9039
  ],
- "in_brief": "A German account of faith and life written for the Hutterite brethren, which the 1902 publishers ascribe to Peter Riedemann. It treats the Creed, baptism, shared goods, government and war, answering slander. The digital scan is badly garbled, so check page images before quoting.",
+ "in_brief": "A German account of faith and life for the Hutterite brethren, ascribed to Peter Riedemann. Their chronicle says he wrote it in prison in Hesse; its date is disputed. It treats the Creed, baptism, shared goods, government and war, answering slander. The digital scan is badly garbled, so check page images before quoting.",
  "claims": [
   {
    "id": "c1",
@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "genre",
-   "statement": "After a preface, the first part takes up twelve chief points of the Christian Creed, then God, sin, repentance, baptism, offices, the Supper, shared goods and conduct.",
+   "statement": "After a preface, the first part takes up twelve chief points of the Creed, then topics such as baptism, the Supper, shared goods and conduct. A second part treats the people God has set apart.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -60,16 +60,7 @@
     {
      "line": 200,
      "words": "iekenntnb unfre0 ^lauben0,"
-    }
-   ]
-  },
-  {
-   "id": "c4",
-   "field": "genre",
-   "statement": "A second part treats how God wants to have a people whom he has set apart from the world and chosen as a bride.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
+    },
     {
      "line": 5204,
      "words": "3tx ?nieite teil."
@@ -81,7 +72,7 @@
    ]
   },
   {
-   "id": "c5",
+   "id": "c4",
    "field": "perspective",
    "statement": "The book speaks as 'we', the brethren themselves. They deny that they have left the church in Christ or started a sect, as their slanderers claim.",
    "basis": "text",
@@ -98,7 +89,7 @@
    ]
   },
   {
-   "id": "c6",
+   "id": "c5",
    "field": "occasion",
    "statement": "The preface says the brethren set out their faith chiefly because the truth is much slandered, and so that no one, the authorities too, should incur further guilt against them.",
    "basis": "text",
@@ -115,7 +106,7 @@
    ]
   },
   {
-   "id": "c7",
+   "id": "c6",
    "field": "audience",
    "statement": "The book closes by saying it has reported on the points and articles most asked about in the land of Hesse. We conclude it was written partly for questioners there.",
    "basis": "inference",
@@ -132,7 +123,55 @@
    ]
   },
   {
+   "id": "c7",
+   "field": "place",
+   "statement": "The Hutterite chronicle says Riedemann composed the account of the brethren's religion, teaching and faith while imprisoned at Marburg and Wolkersdorf in Hesse.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "hutterite-brethren_geschicht-buch-deu_wolkan1923.txt",
+     "line": 20401,
+     "words": "Er hat auch die Rechenschaft unserer ganzen"
+    },
+    {
+     "file": "hutterite-brethren_geschicht-buch-deu_wolkan1923.txt",
+     "line": 20403,
+     "words": "Gefängnis zu Marburg und Wolkersdorf in Hessen"
+    }
+   ]
+  },
+  {
    "id": "c8",
+   "field": "date",
+   "statement": "The date is disputed. A damaged margin note in the chronicle reads 'printed' and 1540. McGlothlin (1911) says written about 1545. Wolkan (1923) says perhaps printed in 1545, but knew no edition before 1565.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "hutterite-brethren_geschicht-buch-deu_wolkan1923.txt",
+     "line": 20403,
+     "words": "Jabr 1540. Gefängnis zu Marburg"
+    },
+    {
+     "file": "mcglothlin_baptist-confessions-of-faith_1911.txt",
+     "line": 926,
+     "words": "was drawn up about 1545"
+    },
+    {
+     "file": "hutterite-brethren_geschicht-buch-deu_wolkan1923.txt",
+     "line": 20365,
+     "words": "die vielleicht schon 1545 gedruckt wurde"
+    },
+    {
+     "file": "hutterite-brethren_geschicht-buch-deu_wolkan1923.txt",
+     "line": 20366,
+     "words": "deren erste uns bekannte Ausgabe aber erst 1565"
+    }
+   ]
+  },
+  {
+   "id": "c9",
    "field": "date",
    "statement": "The text speaks of the Münsterites, deceived by the devil, rebelling against the authorities 'in our times', so the writer presents that revolt as recent.",
    "basis": "text",
@@ -145,7 +184,7 @@
    ]
   },
   {
-   "id": "c9",
+   "id": "c10",
    "field": "language",
    "statement": "The work is in German.",
    "basis": "text",
@@ -158,7 +197,7 @@
    ]
   },
   {
-   "id": "c10",
+   "id": "c11",
    "field": "edition",
    "statement": "This is a print of 1902 from Berne, Indiana; its publishers call it an unaltered reprint.",
    "basis": "editor",
@@ -175,7 +214,7 @@
    ]
   },
   {
-   "id": "c11",
+   "id": "c12",
    "field": "transmission",
    "statement": "The publishers say the book was printed several times in the sixteenth century and later copied by hand; an earlier print at the University of Chicago is perhaps the only one left.",
    "basis": "editor",
@@ -192,7 +231,7 @@
    ]
   },
   {
-   "id": "c12",
+   "id": "c13",
    "field": "relationship",
    "statement": "The publishers explain that the community takes its name from Jakob Huter, who set up its community of goods about 1533 and was burned at Innsbruck.",
    "basis": "editor",
@@ -209,7 +248,7 @@
    ]
   },
   {
-   "id": "c13",
+   "id": "c14",
    "field": "edition",
    "statement": "After the second part the volume adds other matter, including a hymn of thanksgiving headed as made by Hans Hut and a register of the first part.",
    "basis": "text",
@@ -226,7 +265,25 @@
    ]
   },
   {
-   "id": "c14",
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "McGlothlin (1911) divides the work into three parts and thinks the last, largely a repetition, is apparently by another hand. The publishers ascribe the book to Riedemann without that reserve.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "mcglothlin_baptist-confessions-of-faith_1911.txt",
+     "line": 941,
+     "words": "a third part, which is largely a repetition of the second"
+    },
+    {
+     "line": 91,
+     "words": "Die ,,9le(^enf(%aft'' mürbe Don bem im ^al^re"
+    }
+   ]
+  },
+  {
+   "id": "c16",
    "field": "caution",
    "statement": "The digital text is an uncorrected scan of Fraktur type and badly garbled. Nothing should be quoted from it without checking the page image.",
    "basis": "text",
@@ -243,16 +300,7 @@
    ]
   }
  ],
- "gaps": [
-  {
-   "field": "date",
-   "looked_in": "title page and publishers' note (lines 11-104), preface (lines 106-199), the ends of both parts, and searches for Hesse and imprisonment; the year of writing was not found"
-  },
-  {
-   "field": "place",
-   "looked_in": "title page, publishers' note, preface (lines 11-199) and the ending (lines 9018-9039); where it was written was not found"
-  }
- ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -276,8 +324,8 @@
    "label": "Why the saints hold goods in common",
    "ref": "On community of goods (Von der Gemeinschaft der Güter)",
    "lines": [
-    3154,
-    3322
+    3153,
+    3323
    ],
    "anchor": {
     "line": 3154,
@@ -393,8 +441,8 @@
    "label": "Exclusion from the community and taking back",
    "ref": "On exclusion and on readmission (Vom Wiederaufnehmen)",
    "lines": [
-    5004,
-    5076
+    4993,
+    5072
    ],
    "anchor": {
     "line": 5004,
@@ -404,7 +452,7 @@
    "questions": [
     "C4.S4"
    ],
-   "establishes": "Gross sins bring exclusion and shunning; the excluded are still urged to repent, and after proof of real repentance are received again by laying on of hands.",
+   "establishes": "Members warn one another; those who refuse correction, and gross sinners at once, are excluded and shunned. The excluded are urged to repent and, after proof of repentance, received again by laying on of hands.",
    "limit": "The community's own rule of discipline; it does not show how individual cases went."
   }
  ]

@@ -286,7 +286,7 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "The main scan drops four stretches: First Head article 16 (end) to 18; Second Head article 1; its article 8 (end) and 9; and Fifth Head article 11 (end) to 15.",
+   "statement": "The main scan skips four pages: First Head articles 16 (end) to 18; Second Head articles 1, 8 (end) and 9; Fifth Head 11 (end) to 15; and the first rejections under Heads One, Two.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -353,7 +353,7 @@
   {
    "id": "c16",
    "field": "relationship",
-   "statement": "For the synod's history Niemeyer sends readers also to the writings the Remonstrant theologians published against it.",
+   "statement": "For the synod's history Niemeyer points to the well-known writings the Remonstrant theologians published against it, and above all to books listed by Haller.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

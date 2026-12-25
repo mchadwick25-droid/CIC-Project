@@ -10,7 +10,7 @@
   10,
   404
  ],
- "in_brief": "A 1575 English pamphlet in which the Family of Love answers accusers. It professes the Apostles' Creed, says the group uses the Church of England's sacraments, protests obedience to the Queen, and asks rulers to clear them. The held scan is damaged.",
+ "in_brief": "A 1575 English pamphlet in which the Family of Love answers accusers. It professes the Apostles' Creed, says the group uses the Church of England's sacraments, protests obedience to the Queen, and hopes for just treatment and release from its troubles. The held scan is damaged.",
  "claims": [
   {
    "id": "c1",
@@ -45,7 +45,7 @@
   {
    "id": "c3",
    "field": "occasion",
-   "statement": "The writers say slanderous people who had never spoken with them defamed them, stirred up rulers against some of them, and brought them to great trouble and expense.",
+   "statement": "The writers say slanderous people who had not yet talked with them about the charges defamed them, stirred up rulers against some of them, and brought them to great trouble and expense.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -241,6 +241,27 @@
     {
      "line": 391,
      "words": "iectlike and peaceablie vnder our Pz"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The writers close by hoping their cause will be justly considered, so that they are released from their present bondage, trouble and great charges, which they call undeserved.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 392,
+     "words": "ces Lawes ) that our Cause shall"
+    },
+    {
+     "line": 396,
+     "words": "turbation / and great Charges, whi"
+    },
+    {
+     "line": 398,
+     "words": "without iust cause of our part des"
     }
    ]
   }

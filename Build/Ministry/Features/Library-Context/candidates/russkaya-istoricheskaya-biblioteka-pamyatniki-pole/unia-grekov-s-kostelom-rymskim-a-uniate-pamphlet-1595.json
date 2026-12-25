@@ -10,12 +10,12 @@
   7453,
   10507
  ],
- "in_brief": "A pamphlet dated Vilnius, 1595, urging Orthodox Ruthenians toward union with Rome. It argues five disputed points, mostly from Greek fathers, and promises the Eastern rites will stay. The 1882 editors guess Ipatii Potii wrote it. It is polemic for one side.",
+ "in_brief": "A pamphlet dated Vilnius, 1595, urging Orthodox Ruthenians toward union with Rome. It argues five disputed points, mostly from Greek fathers, and promises the Eastern rites will stay. The 1882 preface gives it, by conjecture, to Ipatii Potii. It is polemic for one side.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The 1882 editors attribute the pamphlet to Ipatii Potii, and say this is a conjecture.",
+   "statement": "The 1882 editors' preface says the pamphlet belongs, \"according to conjectures\", to the pen of Ipatii Potii.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -202,13 +202,17 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "That copy carries an Orthodox reader's handwritten replies in the margins, which the 1882 editors print as footnotes.",
+   "statement": "That copy carries an Orthodox reader's handwritten replies in the margins. The 1882 editors print some as footnotes and only report others, which the binder had cut.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 8036,
      "words": "Рукою тогдалиняго православнато читателя"
+    },
+    {
+     "line": 8770,
+     "words": "талеля написала"
     },
     {
      "line": 8983,
@@ -266,7 +270,7 @@
     "line": 7567,
     "words": "и горкимъ подпасычомъ, чинити?! Одно"
    },
-   "speaker": "the anonymous writer of the Unia (the 1882 editors guess Ipatii Potii)",
+   "speaker": "the anonymous writer of the Unia (by conjecture Ipatii Potii, says the 1882 preface)",
    "questions": [
     "C15.S4",
     "C6.S8"
@@ -286,7 +290,7 @@
     "line": 8445,
     "words": "Отожъ, и мы теперъ, прыступуючы"
    },
-   "speaker": "the anonymous writer of the Unia (the 1882 editors guess Ipatii Potii)",
+   "speaker": "the anonymous writer of the Unia (by conjecture Ipatii Potii, says the 1882 preface)",
    "questions": [
     "C2.S5"
    ],
@@ -305,7 +309,7 @@
     "line": 8497,
     "words": "се молимо за усопшыхъ, и жертвы за"
    },
-   "speaker": "the anonymous writer of the Unia (the 1882 editors guess Ipatii Potii)",
+   "speaker": "the anonymous writer of the Unia (by conjecture Ipatii Potii, says the 1882 preface)",
    "questions": [
     "C3.S5"
    ],
@@ -324,12 +328,12 @@
     "line": 8637,
     "words": "Смотрижь тутъ пилне а розсуди самъ"
    },
-   "speaker": "the anonymous writer of the Unia (the 1882 editors guess Ipatii Potii)",
+   "speaker": "the anonymous writer of the Unia (by conjecture Ipatii Potii, says the 1882 preface)",
    "questions": [
     "C6.S2"
    ],
    "establishes": "Argues the bishop of Rome is first and chief, from the order of names at seven councils, Greek fathers, appeals to Rome and church canons.",
-   "limit": "His reading of councils, fathers and canons is partisan. The footnotes hold an Orthodox reader's replies, which are a different voice."
+   "limit": "His reading of councils, fathers and canons is partisan. The footnotes hold some of an Orthodox reader's replies, which are a different voice."
   },
   {
    "id": "p5",
@@ -343,7 +347,7 @@
     "line": 9012,
     "words": "артыкуль вфры: будь по старому, албо"
    },
-   "speaker": "the anonymous writer of the Unia (the 1882 editors guess Ipatii Potii)",
+   "speaker": "the anonymous writer of the Unia (by conjecture Ipatii Potii, says the 1882 preface)",
    "questions": [
     "C7.S6"
    ],
@@ -362,7 +366,7 @@
     "line": 9351,
     "words": "Нетымъ умыслом ||(06.28)"
    },
-   "speaker": "the anonymous writer of the Unia (the 1882 editors guess Ipatii Potii)",
+   "speaker": "the anonymous writer of the Unia (by conjecture Ipatii Potii, says the 1882 preface)",
    "questions": [
     "C3.S8"
    ],

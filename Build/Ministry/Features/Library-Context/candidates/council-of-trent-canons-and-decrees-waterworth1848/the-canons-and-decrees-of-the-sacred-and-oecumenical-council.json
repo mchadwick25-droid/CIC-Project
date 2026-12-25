@@ -13,7 +13,7 @@
   60,
   27699
  ],
- "in_brief": "The doctrinal and reform decrees of the Council of Trent, opened in 1545 and confirmed by the pope in 1564, in James Waterworth's English translation. They define Catholic teaching against positions called heresy. The volume begins with the translator's own long historical essays, which are not the council's words.",
+ "in_brief": "The doctrinal and reform decrees of the Council of Trent, opened in 1545, closed in 1563 and confirmed by the pope in 1564, in J. Waterworth's English translation. They define Catholic teaching against positions called heresy. The volume begins with the translator's own long historical essays, which are not the council's words.",
  "claims": [
   {
    "id": "c1",
@@ -35,13 +35,21 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The council's first session opened on 13 December 1545, and Pope Pius IV's confirmation of its decrees was petitioned and given on 26 January 1564.",
+   "statement": "The council opened on 13 December 1545 and closed on 4 December 1563, after sittings under three popes. Pius IV confirmed its decrees on 26 January 1564.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 12159,
      "words": "thirteenth day of the month of December, in"
+    },
+    {
+     "line": 21863,
+     "words": "terminated on the fourth day of"
+    },
+    {
+     "line": 24175,
+     "words": "as well under Paul III. and Julius III."
     },
     {
      "line": 24142,
@@ -51,6 +59,19 @@
   },
   {
    "id": "c3",
+   "field": "caution",
+   "statement": "The decrees were not made at one time. The confirming bull says the council was for a long time interrupted, so each decree should be dated by its own session.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24218,
+     "words": "it was, therefore, for a long time interrupted"
+    }
+   ]
+  },
+  {
+   "id": "c4",
    "field": "occasion",
    "statement": "The opening decree gives as aims the increase of faith, the removal of heresies, peace and union of the Church, and reform of clergy and people.",
    "basis": "text",
@@ -67,7 +88,7 @@
    ]
   },
   {
-   "id": "c4",
+   "id": "c5",
    "field": "genre",
    "statement": "The sessions set out doctrine in chapters, add canons that pronounce anathema on rejected positions, and issue separate decrees on reform.",
    "basis": "text",
@@ -84,7 +105,7 @@
    ]
   },
   {
-   "id": "c5",
+   "id": "c6",
    "field": "audience",
    "statement": "The papal confirmation commands that the decrees be received and inviolably observed by all the faithful.",
    "basis": "text",
@@ -97,7 +118,7 @@
    ]
   },
   {
-   "id": "c6",
+   "id": "c7",
    "field": "perspective",
    "statement": "The council speaks as an ecumenical synod under papal legates, defining Catholic doctrine against positions it calls heresies and errors.",
    "basis": "text",
@@ -110,11 +131,15 @@
     {
      "line": 12965,
      "words": "a certain erroneous doctrine disseminated"
+    },
+    {
+     "line": 15016,
+     "words": "pluck up by the roots those tares of exe"
     }
    ]
   },
   {
-   "id": "c7",
+   "id": "c8",
    "field": "language",
    "statement": "The text here is English. Waterworth aimed at a literal, nearly word-for-word translation, putting some alternative renderings in the margin; his footnotes quote Latin wording.",
    "basis": "editor",
@@ -131,9 +156,9 @@
    ]
   },
   {
-   "id": "c8",
+   "id": "c9",
    "field": "edition",
-   "statement": "Waterworth, whose preface is dated 1848, says he used Le Plat's copy, printed at Antwerp in 1779, of the authentic Rome edition of 1564.",
+   "statement": "Waterworth, whose preface is dated 1848, says he used Le Plat's copy, printed at Antwerp in 1779, of the authentic Rome edition of 1564. The scanned printing is a later impression, about 1888.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -144,11 +169,15 @@
     {
      "line": 24416,
      "words": "(From Le Plat's edition of the Council of"
+    },
+    {
+     "line": 6,
+     "words": "this scanned printing is"
     }
    ]
   },
   {
-   "id": "c9",
+   "id": "c10",
    "field": "edition",
    "statement": "He says he left out almost all his explanatory notes, for fear of breaking the ban on glosses in the Bull of Confirmation.",
    "basis": "editor",
@@ -161,7 +190,7 @@
    ]
   },
   {
-   "id": "c10",
+   "id": "c11",
    "field": "caution",
    "statement": "Two long historical essays stand before the decrees. They are the translator's work, drawing mainly on Pallavicino's history, and are not the council's.",
    "basis": "editor",
@@ -178,7 +207,7 @@
    ]
   },
   {
-   "id": "c11",
+   "id": "c12",
    "field": "perspective",
    "statement": "The translator writes as a Catholic: his preface calls the assembled prelates secured from error in matters of faith by the Holy Spirit.",
    "basis": "editor",
@@ -191,7 +220,7 @@
    ]
   },
   {
-   "id": "c12",
+   "id": "c13",
    "field": "dependency",
    "statement": "The decrees appeal to Scripture, the Fathers, approved councils and the judgment of the Church; the original sin decree says so expressly.",
    "basis": "text",
@@ -204,7 +233,7 @@
    ]
   },
   {
-   "id": "c13",
+   "id": "c14",
    "field": "caution",
    "statement": "The digital text keeps uncorrected scan errors, as the garbled title page shows, so wording should be checked before quotation.",
    "basis": "text",
@@ -217,9 +246,9 @@
    ]
   },
   {
-   "id": "c14",
+   "id": "c15",
    "field": "place",
-   "statement": "The council met at Trent, but a decree of one session moved it for a time to Bologna because of disease.",
+   "statement": "The council met at Trent. In March 1547 a decree moved it for a time to Bologna because of disease; the confirming bull says it was later recalled to Trent.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -230,6 +259,10 @@
     {
      "line": 12171,
      "words": "of Trent do begin,"
+    },
+    {
+     "line": 24214,
+     "words": "Having been, by his successor, re"
     }
    ]
   }
@@ -241,8 +274,8 @@
    "label": "Scripture, unwritten traditions, the canon and the Vulgate",
    "ref": "Session IV",
    "lines": [
-    12398,
-    12560
+    12392,
+    12554
    ],
    "anchor": {
     "line": 12398,
@@ -252,7 +285,8 @@
    "questions": [
     "C5.S1a",
     "C5.S1d",
-    "C6.S4"
+    "C6.S4",
+    "C5.S3b"
    ],
    "establishes": "Gospel truth is in written books and unwritten traditions, received with equal reverence; it lists the books, holds the Vulgate authentic, and reserves interpretation to the Church.",
    "limit": "The council's own definition, as Waterworth translates it. It states what is to be held, not how Catholics actually read."
@@ -262,8 +296,8 @@
    "label": "Original sin and the baptism of infants",
    "ref": "Session V",
    "lines": [
-    12565,
-    12705
+    12563,
+    12703
    ],
    "anchor": {
     "line": 12569,
@@ -275,7 +309,7 @@
     "C7.S1"
    ],
    "establishes": "Adam's sin passed to all by propagation; only Christ's merit, applied by baptism, removes it, and newborn infants are to be baptised.",
-   "limit": "A doctrinal definition with anathemas, aimed at positions the council rejects without naming their holders here."
+   "limit": "A definition with anathemas against rejected positions, whose holders it does not name here. The council says it does not intend to include the Virgin Mary in this decree."
   },
   {
    "id": "p3",
@@ -283,7 +317,7 @@
    "ref": "Session VI, chapters VII-IX",
    "lines": [
     13146,
-    13288
+    13287
    ],
    "anchor": {
     "line": 13152,
@@ -295,16 +329,15 @@
     "C4.S4"
    ],
    "establishes": "Justification renews the inner person and is not remission alone; faith begins it, nothing before it merits it, and no one knows with certainty of faith that he has grace.",
-   "limit": "Catholic teaching as defined against opponents; the decree's account of those opponents' view is the council's, not theirs.",
-   "read_with": "p1"
+   "limit": "Catholic teaching as defined against opponents; the decree's account of those opponents' view is the council's, not theirs."
   },
   {
    "id": "p4",
    "label": "The real presence and transubstantiation",
    "ref": "Session XIII, chapters I-IV",
    "lines": [
-    15002,
-    15178
+    14997,
+    15171
    ],
    "anchor": {
     "line": 15162,
@@ -323,7 +356,7 @@
    "ref": "Session XIV, doctrine on penance, opening",
    "lines": [
     15759,
-    15892
+    15880
    ],
    "anchor": {
     "line": 15792,
@@ -331,7 +364,8 @@
    },
    "speaker": "The council",
    "questions": [
-    "C7.S5"
+    "C7.S5",
+    "C4.S4"
    ],
    "establishes": "Penance was instituted for those who fall after baptism, and the power to forgive and retain sins passed to the apostles and their successors.",
    "limit": "The excerpt gives the start of the doctrine only; later chapters and canons of the session add detail."
@@ -342,7 +376,7 @@
    "ref": "Session XXV",
    "lines": [
     21861,
-    22048
+    22046
    ],
    "anchor": {
     "line": 21867,
@@ -382,8 +416,8 @@
    "label": "Canons on marriage, celibacy and virginity",
    "ref": "Session XXIV, canons on matrimony",
    "lines": [
-    20185,
-    20283
+    20140,
+    20282
    ],
    "anchor": {
     "line": 20199,
@@ -395,7 +429,7 @@
     "C6.S6",
     "C8.S4"
    ],
-   "establishes": "Marriage is a sacrament and indissoluble for adultery; clerics in sacred orders cannot marry validly; virginity or celibacy is called better than marriage.",
+   "establishes": "Marriage is defined as a sacrament whose bond adultery does not dissolve; clerics in sacred orders and professed religious cannot validly marry; virginity or celibacy is called better than marriage.",
    "limit": "Canons condemn contrary statements briefly; they are rulings, not a full account of marriage in Catholic life."
   }
  ]

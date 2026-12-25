@@ -61,7 +61,7 @@
   {
    "id": "c3",
    "field": "transmission",
-   "statement": "Schaff reports that Beza delivered it to Charles IX at Poissy in 1561, that La Rochelle adopted it, and that Henry IV sanctioned it.",
+   "statement": "Schaff says Beza gave it to Charles IX at Poissy in 1561, La Rochelle adopted it, and Henry IV sanctioned it. Niemeyer puts Henry's act at La Rochelle in 1571, as Prince of Navarre.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -72,6 +72,16 @@
     {
      "line": 16,
      "words": "and solemnly sanctioned by Henry IV."
+    },
+    {
+     "line": 2410,
+     "words": "etiam Rupellae. anno. 1571. ab Henrico IV. sollemni modo",
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt"
+    },
+    {
+     "line": 2428,
+     "words": "puissans Princes Henry Prince de",
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt"
     }
    ]
   },
@@ -154,13 +164,21 @@
   {
    "id": "c8",
    "field": "language",
-   "statement": "The original is French. Schaff prints a modern-spelling French text beside an English translation made for his work.",
+   "statement": "The original is French. Schaff prints the articles in modern spelling and the preface in its original form, beside an English translation made for his work.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 18,
      "words": "The French original, with the old spelling"
+    },
+    {
+     "line": 23,
+     "words": "We give the authoritative test, in modern spelling"
+    },
+    {
+     "line": 25,
+     "words": "The Preface we have supplied in its original form"
     },
     {
      "line": 29,

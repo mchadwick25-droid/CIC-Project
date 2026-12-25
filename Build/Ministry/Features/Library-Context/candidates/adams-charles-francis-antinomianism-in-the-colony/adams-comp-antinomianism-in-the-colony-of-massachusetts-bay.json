@@ -10,12 +10,12 @@
   119,
   18154
  ],
- "in_brief": "Documents on the so-called Antinomian quarrel in Massachusetts and Anne Hutchinson, edited in 1894. They include a hostile contemporary narrative, her examination before the court, her trial before the Boston church, part of John Cotton's later defence, and a church report on the exiles.",
+ "in_brief": "Documents on the so-called Antinomian quarrel in Massachusetts and Anne Hutchinson, edited in 1894. They include a hostile contemporary narrative, her examination before the court, her trial before the Boston church, part of John Cotton's later defence, and a report to the church by its envoys to the exiles.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "A collection: the Short Story, Anne Hutchinson's court examination and church trial, extracts from John Cotton's Way Cleared, and Robert Keayne's notes of the Boston church's report on the exiles.",
+   "statement": "A collection: the Short Story, Anne Hutchinson's court examination and church trial, extracts from John Cotton's Way Cleared, and Robert Keayne's notes of the envoys' report to the Boston church on the exiles.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -95,7 +95,7 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The events fell between November 1636 and May 1638. Adams thinks the Short Story was finished in Boston by March 1638 and then lay unprinted; its title page is dated London, 1644.",
+   "statement": "Adams dates the events behind the Short Story between November 1636 and May 1638. He thinks it was finished in Boston by March 1638; its title page is dated London, 1644.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -248,13 +248,21 @@
   {
    "id": "c14",
    "field": "language",
-   "statement": "The documents are in seventeenth-century English, with old spelling.",
+   "statement": "The documents are in seventeenth-century English. Most keep old spelling; the examination, taken from Governor Hutchinson's History, is in largely modern spelling.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 2794,
      "words": "have  drawne  up  this  following  Preface"
+    },
+    {
+     "line": 12862,
+     "words": "I  defire  to  know  wherefore  I  am  banifhed"
+    },
+    {
+     "line": 17732,
+     "words": "we  thinke  it  our  dutie  to  give  an"
     }
    ]
   },
@@ -422,7 +430,7 @@
     "C6.S5"
    ],
    "establishes": "Envoys report that exiles at Portsmouth denied one church's power over another's members, and Hutchinson would not own Boston's church as Christ's. Others on the island gave satisfactory answers. Cotton weighs cutting off the refusers.",
-   "limit": "The envoys' report of the meeting; the exiles' words come through them."
+   "limit": "The exiles' words come only through the envoys, who at Portsmouth were refused a meeting and gathered answers house by house. The whole, Cotton's speech included, is from Keayne's notes."
   }
  ]
 }

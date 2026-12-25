@@ -11,7 +11,7 @@
   46,
   100479
  ],
- "in_brief": "A Jesuit provincial's history of the Philippines and his order's first years there, condensed from Pedro Chirino's manuscripts and printed in 1663. In Spanish, with Pastells's many notes. It is a religious history told from the missionaries' side.",
+ "in_brief": "A Jesuit provincial's history of the Philippines and his order's first years there, condensed from Pedro Chirino's manuscripts with additions and printed in 1663. In Spanish, with Pastells's many notes. It is a religious history told from the missionaries' side.",
  "claims": [
   {
    "id": "c1",
@@ -209,7 +209,7 @@
    "id": "c13",
    "field": "language",
    "statement": "The text is in seventeenth-century Spanish. The held copy is uncorrected scanned text, so quotations need checking against the page image.",
-   "basis": "text",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
@@ -234,14 +234,43 @@
      "words": "El primer párrafo de este razonamiento"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c15",
    "field": "place",
-   "looked_in": "title pages, dedication, presentation to the King and preface, lines 46-500; Pastells's account of Colin's last years and his introduction's end, lines 55870-56460"
+   "statement": "Pastells says Colin spent his last years, from 1651, at San Pedro Macati, in pastoral work and writing, and composed this work there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55866,
+     "words": "desde 1651, los pasó en San Pedro Macati"
+    },
+    {
+     "line": 55867,
+     "words": "donde compuso la Labor"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Pastells, also a Jesuit, has his own purpose. He says the truth about the islands' past needs telling all the more now that Spain has had to give up its rule there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56123,
+     "words": "Si en todos tiempos fué conveniente dar á conocer la verdad"
+    },
+    {
+     "line": 56126,
+     "words": "precisada España"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -285,7 +314,7 @@
    "ref": "Book II, ch. 11",
    "lines": [
     82101,
-    82515
+    82513
    ],
    "anchor": {
     "line": 82101,
@@ -296,7 +325,7 @@
     "C9.S5"
    ],
    "establishes": "Sanchez argues the Crown may and must keep forces in the islands: among other reasons, to protect new converts and to compel them to persevere and hinder other rites.",
-   "limit": "One Jesuit's political case to the Crown. Pastells says the first paragraph is far from the words actually spoken."
+   "limit": "One Jesuit's political case to the Crown. Pastells, following Chirino, says the first paragraph is far from the words spoken, and prints Chirino's version; he calls the rest faithful."
   },
   {
    "id": "p4",
@@ -334,7 +363,7 @@
     "C10.S6"
    ],
    "establishes": "The petition describes a poor cathedral without tithes, needy hospitals and too few ministers; the King granted money and friars and set tributes partly to support church ministers.",
-   "limit": "An official record of requests and grants in the late sixteenth century, not a report of how Indians received them."
+   "limit": "Colin's summary of official requests and grants from the late sixteenth century. It shows what was asked and ordered, not what was carried out or how Indians received it."
   },
   {
    "id": "p6",

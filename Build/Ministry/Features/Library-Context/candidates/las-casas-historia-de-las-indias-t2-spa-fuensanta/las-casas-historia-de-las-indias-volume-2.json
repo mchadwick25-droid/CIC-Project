@@ -10,7 +10,7 @@
   169,
   21144
  ],
- "in_brief": "The second volume of Bartolomé de las Casas's Spanish history, chapters 83 to 183 of Book I, from Columbus's second voyage to his return in chains. Las Casas condemns the wars and forced labour, quotes others at length, and sometimes speaks as a witness.",
+ "in_brief": "The second volume of Bartolomé de las Casas's Spanish history, chapters 83 to 183 of Book I, from Columbus's second voyage to his return in chains. Las Casas condemns the wars and the allotment of Indians to settlers, quotes others at length, and sometimes speaks as a witness.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "genre",
-   "statement": "This volume is a middle stretch of his history: chapters 83 to 183 of Book I. It starts with Columbus preparing his second voyage and closes Book I.",
+   "statement": "This volume is a middle stretch of his history: chapters 83 to 183 of Book I. It runs from Columbus preparing his second voyage to his return to Spain in chains, and closes Book I.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -45,6 +45,14 @@
      "words": "Cuando se partió de Barcelona"
     },
     {
+     "line": 20527,
+     "words": "llegaron á 20 6 25 dias de Noviembre á Cáliz"
+    },
+    {
+     "line": 20532,
+     "words": "quisieron quitarle los grillos"
+    },
+    {
      "line": 21134,
      "words": "queremos dar conclusion al primer libro"
     }
@@ -53,7 +61,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The 1875 editors, in volume I, date the whole History 1552 to 1561. They report and reject the common view that he began it in 1527, and another writer's view that he finished in 1559.",
+   "statement": "The 1875 editors date the writing 1552 to 1561. Las Casas's own prologue speaks of beginning to write in 1527 and also calls 1552 'today'; the editors take 1527 to mean notes only.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -63,14 +71,36 @@
      "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
     },
     {
-     "line": 98,
-     "words": "Es comun opinion, y asi lo dicen los señores",
+     "line": 1616,
+     "words": "hasta el año de 1527, que yo comencé á escribirlas",
      "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
     },
     {
-     "line": 144,
-     "words": "acabó su «Historia» en 1559",
+     "line": 1489,
+     "words": "hoy, que es el",
      "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    },
+    {
+     "line": 101,
+     "words": "pero es indudable que no se refiere á su",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "One passage in this volume speaks of its own time as 1530, earlier than the editors' dates. The figure is from an uncorrected scan; check it against the page image.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7740,
+     "words": "hasta estos tiempos del"
+    },
+    {
+     "line": 7741,
+     "words": "año de 1530, que su nieto"
     }
    ]
   },
@@ -113,13 +143,17 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "He writes as an accuser: he calls the wars against the Indians utterly unjust and condemned by human, natural and divine law.",
+   "statement": "He writes as an accuser: he calls the wars against the Indians utterly unjust, and traces the ruin of these peoples to the allotment of Indians to settlers.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 4267,
      "words": "todas las guerras que se les hacian eran injustisimas"
+    },
+    {
+     "line": 13873,
+     "words": "repartimiento que agora llaman encomiendas"
     }
    ]
   },
@@ -299,7 +333,7 @@
     "C9.S6",
     "C11.S6"
    ],
-   "establishes": "After a man loses his ears and chiefs are seized and condemned, though later spared, he says the village had a just war, and that entry should have been peaceful, as the gospel teaches.",
+   "establishes": "After a man's ears are cut off and a chief and two kinsmen are condemned, though spared, he says the village had a just war, and entry should have been peaceful, as the gospel teaches.",
    "limit": "His judgment on events of 1494, written long after. He still says the admiral's intention was good."
   },
   {
@@ -398,7 +432,7 @@
     "C9.S6"
    ],
    "establishes": "He describes land and chiefs' labour granted to Spaniards, beatings, ear-cutting, women taken, flight hunted down and captives shipped to Castile as slaves.",
-   "limit": "His own account and judgment; 'present for many years' does not show that he saw each event of 1498-99 described."
+   "limit": "His own account and judgment. The dated events are of October 1499; the abuses are described as going on for many years, and 'present for many years' does not show that he saw each one."
   }
  ]
 }

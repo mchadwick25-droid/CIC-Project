@@ -79,7 +79,7 @@
   {
    "id": "c5",
    "field": "relationship",
-   "statement": "The title page calls the volume a continuation of the acts on the brotherhood.",
+   "statement": "The half-title calls the volume a continuation of the acts on the brotherhood.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -258,6 +258,40 @@
      "words": "клятых и по свфту розсЪяных Богу"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Older historians date the brotherhood's own exemption differently. Likowski gives Patriarch Joachim, 1586, but elsewhere credits Patriarch Jeremiah's visit. Pelesz gives Jeremiah's decree of 1593, but elsewhere 1586.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "likowski_unia-brzeska-pol_1907.txt",
+     "line": 3325,
+     "words": "lwowskie 1586 r., a potem bractwo"
+    },
+    {
+     "file": "likowski_unia-brzeska-pol_1907.txt",
+     "line": 3578,
+     "words": "wyniesieniem bractwa lwowskiego do"
+    },
+    {
+     "file": "likowski_unia-brzeska-pol_1907.txt",
+     "line": 4463,
+     "words": "wynosząc bractwa lwowskie i wileńskie"
+    },
+    {
+     "file": "pelesz_geschichte-der-union-bd2-deu_1880.txt",
+     "line": 7436,
+     "words": "vom Jahre 1593 zum Range der"
+    },
+    {
+     "file": "pelesz_geschichte-der-union-bd2-deu_1880.txt",
+     "line": 42321,
+     "words": "welche noch im Jahre 1586 der"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -360,7 +394,7 @@
     "C10.S6"
    ],
    "establishes": "The king orders the senior members to account for money. Strilets, a former senior, charges that they gave no account and used church property for themselves; they answer that he never properly accounted either.",
-   "limit": "Charge and countercharge by litigants. The Polish and Latin are badly scanned, so details and outcome need the page images."
+   "limit": "Charge and countercharge by litigants. The case runs on to line 30613, with further replies, a court ruling and an appeal. The Polish and Latin are badly scanned; details and outcome need the page images."
   },
   {
    "id": "p6",

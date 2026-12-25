@@ -224,7 +224,7 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "The book is in Czech. Its footnotes often give a foreign or older word where the text has a Czech one, as with \"theatrum\" for the execution scaffold.",
+   "statement": "The book is in Czech. Its footnotes often give a borrowed foreign word where the text has a Czech one, as with \"theatrum\" for the execution scaffold.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [

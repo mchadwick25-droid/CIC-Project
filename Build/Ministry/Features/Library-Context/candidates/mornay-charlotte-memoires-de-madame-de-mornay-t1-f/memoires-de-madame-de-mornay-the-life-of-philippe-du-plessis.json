@@ -56,6 +56,10 @@
     {
      "line": 492,
      "words": "Mon Filz, Dieu m'est tesmoing que"
+    },
+    {
+     "line": 504,
+     "words": "je vous voy prest à partir pour aller voir le"
     }
    ]
   },
@@ -302,7 +306,7 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "Tells how du Plessis hid, slipped out of Paris, was seized and questioned near Saint-Denis, and reached England.",
+   "establishes": "Tells how du Plessis hid, slipped out of Paris, was seized near La Villette and questioned in the faubourg Saint-Denis, and reached England.",
    "limit": "Her account, partly from what he told her; it shows one man's escape, not the numbers killed."
   },
   {
@@ -341,8 +345,8 @@
    "questions": [
     "C6.S2"
    ],
-   "establishes": "She judges Henry IV's change a political choice, and reports her husband's objections and his case that papal power blocked religious reunion.",
-   "limit": "A disappointed Huguenot's account of the king's motives; the king's side is heard only through it."
+   "establishes": "She judges Henry IV's change a political choice, and reports her husband's objections and his case that religious reunion needed a king firmly established and papal power ended in France.",
+   "limit": "A disappointed Huguenot's account of the king's motives. The editor's note says he had decided before the Suresnes conference, citing his letter of 26 April."
   },
   {
    "id": "p6",

@@ -248,7 +248,7 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "Taffin often voices a doubter's or sufferer's complaint before answering it. He marks one such speech as what the flesh says, coming from ignorance or weakness.",
+   "statement": "Taffin sometimes voices a doubter's or sufferer's complaint before answering it. He marks one such speech as what the flesh says, coming from ignorance or weakness.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -394,10 +394,10 @@
   {
    "id": "p7",
    "label": "Against hiding one's faith and neglecting the ministry",
-   "ref": "Chapter exhorting perseverance",
+   "ref": "Chapter 12, exhorting perseverance",
    "lines": [
     10521,
-    10776
+    10775
    ],
    "anchor": {
     "line": 10596,
@@ -405,7 +405,6 @@
    },
    "speaker": "Taffin",
    "questions": [
-    "C9.S2",
     "C6.S4"
    ],
    "establishes": "He rejects those who give their bodies to idolatry while saying their hearts belong to God. He urges readers to stay in the church, their mother, and says private reading is not enough.",

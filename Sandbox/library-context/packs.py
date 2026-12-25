@@ -8,6 +8,7 @@ Writes one text pack per work and `jobs.json`, ordered by how many world records
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 from collections import Counter, defaultdict
@@ -24,7 +25,8 @@ HELD = ("author", "work", "edition", "citation", "rights_status", "attribution_s
 
 
 def slug(text: str, size: int = 60) -> str:
-    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")[:size].strip("-")
+    plain = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")[:size].strip("-")
+    return plain or f"work-{hashlib.sha256(text.encode()).hexdigest()[:8]}"
 
 
 def map_rows() -> dict[str, list[dict]]:

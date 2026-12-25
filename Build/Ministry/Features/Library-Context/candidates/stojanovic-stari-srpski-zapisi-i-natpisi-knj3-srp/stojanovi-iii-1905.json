@@ -278,7 +278,7 @@
   {
    "id": "c16",
    "field": "date",
-   "statement": "The records are far older than the 1905 book: the dated entries of the first supplement alone run from before 1204 to at least 1791, as Stojanović heads them.",
+   "statement": "The records are far older than the 1905 book: the dated entries of the first supplement alone run from before 1204 to 1842, as Stojanović heads them.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -287,8 +287,8 @@
      "words": "пре  1204. \n\n5536  (жк>  црккх  к"
     },
     {
-     "line": 12952,
-     "words": "1791. \n\n5869  Знано  б8ди  кога  с"
+     "line": 13302,
+     "words": "1842. \n\n*6933  Ciia  книга"
     }
    ]
   }
@@ -366,7 +366,7 @@
    },
    "speaker": "Anonymous chronicle notes",
    "questions": [],
-   "establishes": "One list counts years since places fell to the Turks, from Gallipoli and Kosovo on. Another gives years for Adrianople, Constantinople and Bosnia, later wars and sieges, and the burning and plundering of Sarajevo.",
+   "establishes": "One list counts years since the Turks crossed the sea, naming Gallipoli, Kosovo and others. Another dates the taking of Adrianople, Constantinople and Bosnia, later wars and sieges, and the plundering of Sarajevo.",
    "limit": "Two short lists by unnamed writers, looking back over centuries. Many figures are unreliable in the scan, and the lists are not independent proof of the dates."
   },
   {
@@ -421,7 +421,7 @@
    },
    "speaker": "Manuscript notes",
    "questions": [],
-   "establishes": "Records famine with high food prices in 1686 and 1690, and says that in 1690 people ate horse and human flesh. A 1691 note tells of German forces plundering Sarajevo and doing much harm.",
+   "establishes": "Records famine with high prices in 1686 and 1690, and says that in 1690 people ate horse, human and other unclean flesh. A 1691 note tells of German forces plundering Sarajevo and doing much harm.",
    "limit": "A local note of hardship; its figures and some words are damaged in the scan."
   }
  ]

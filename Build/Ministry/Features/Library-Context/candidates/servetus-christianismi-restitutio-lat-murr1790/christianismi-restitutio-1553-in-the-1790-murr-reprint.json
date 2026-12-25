@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The title page carries the year 1553 in Roman numerals, and the close of the Apology gives 1553 again after the initials.",
+   "statement": "The title page gives the year in Roman numerals; the scan has damaged the first letter, but D. LIII is clear. The close of the Apology prints 1553 after the initials.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -43,6 +43,10 @@
     {
      "line": 34912,
      "words": "M. S. V."
+    },
+    {
+     "line": 34914,
+     "words": "1 5 5 3."
     }
    ]
   },
@@ -247,27 +251,47 @@
   {
    "id": "c13",
    "field": "relationship",
-   "statement": "The hostile English account before the title says Servetus was burned in 1553 by decree of several senates, after Calvin had reproved him at Geneva.",
+   "statement": "The hostile English account before the title says several senates decreed Servetus's burning in 1553. Rilliet's history prints the sentence as given by Geneva's Syndics, after Swiss churches and governments were consulted.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
-    {
-     "line": 190,
-     "words": "clares  himfelf  Prine  e of  the  Anab  apti  sis.  At  Geneva"
-    },
     {
      "line": 192,
      "words": "obflinate.  Anno  1553"
+    },
+    {
+     "file": "rilliet_calvin-and-servetus_tweedie1846.txt",
+     "line": 8588,
+     "words": "the  Syndics,  Judges  in  causes  criminal"
+    },
+    {
+     "file": "rilliet_calvin-and-servetus_tweedie1846.txt",
+     "line": 7832,
+     "words": "The  Governments  of  Berne  and  Zurich  did  the"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "A note in the 1846 English Rilliet says three copies of the first edition are said to exist, and that the 1790 reprint reproduces it page for page, to 734 pages.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "rilliet_calvin-and-servetus_tweedie1846.txt",
+     "line": 2933,
+     "words": "Three  copies  of  the  original  edition  are  said  to  exist"
+    },
+    {
+     "file": "rilliet_calvin-and-servetus_tweedie1846.txt",
+     "line": 2936,
+     "words": "There  was  published,  in  1790,  a  reprint"
     }
    ]
   }
  ],
- "gaps": [
-  {
-   "field": "transmission",
-   "looked_in": "file header, lines 1-10, and the pasted pages before the Latin title, lines 11-420; nothing there traces copies from 1553 to the 1790 reprint"
-  }
- ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -303,7 +327,7 @@
    },
    "speaker": "Servetus, in his own voice",
    "questions": [],
-   "establishes": "Within a discussion of spirit and soul, he says blood passes from the heart's right side to the left through the lungs, mixing with breathed air, and not through the middle wall as commonly believed.",
+   "establishes": "He says blood passes from the heart's right side to its left through the lungs, mixing with breathed air, and not, as commonly believed, through the middle wall, though something may seep through there.",
    "limit": "An anatomical account set inside theology. He says Galen did not notice this; that is his claim, and these lines do not settle who first found it."
   },
   {

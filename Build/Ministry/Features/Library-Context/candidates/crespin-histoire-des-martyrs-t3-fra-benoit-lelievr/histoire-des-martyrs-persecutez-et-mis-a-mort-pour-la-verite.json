@@ -240,13 +240,21 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "The martyrology is in old French with the editors' modern French notes mixed in. The scan reads the old long s as f, so wording needs checking against page images.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "The martyrology is in old French with the editors' modern French notes mixed in. The library's file header says the scan reads the old long s as f, so check exact wording against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 8,
      "words": "the OCR renders that typography's long s as f throughout"
+    },
+    {
+     "line": 266,
+     "words": "ont,  par  leur  fang,"
+    },
+    {
+     "line": 100412,
+     "words": "le  premier,  sont  l'œuvre  de  Simon  Goulart."
     }
    ]
   },
@@ -313,8 +321,8 @@
    "label": "How the book was made and re-edited",
    "ref": "Avertissement (1889)",
    "lines": [
-    71,
-    180
+    77,
+    188
    ],
    "anchor": {
     "line": 117,
@@ -353,7 +361,7 @@
    "ref": "Book VIII, the persecution of Vassy",
    "lines": [
     31714,
-    32361
+    32453
    ],
    "anchor": {
     "line": 31929,
@@ -363,7 +371,7 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "The Duke's troop attacks the barn where people are hearing a sermon; men, women and children are struck down, and the minister is wounded and seized. The account counts fifty to sixty dead.",
+   "establishes": "The Duke's troop attacks people at a barn sermon; the minister is wounded and seized. The account counts fifty to sixty dead, some dying weeks later, and over 250 others badly wounded, some fatally.",
    "limit": "A partisan account, written about a year later in the editor's view. His notes record other figures and a scholar's doubts."
   },
   {

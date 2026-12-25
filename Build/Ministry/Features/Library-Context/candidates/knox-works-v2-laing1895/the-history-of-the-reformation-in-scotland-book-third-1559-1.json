@@ -128,8 +128,8 @@
      "words": "publick thankis war gevin unto God"
     },
     {
-     "line": 10973,
-     "words": "With great diligence"
+     "line": 11059,
+     "words": "FORSAMEKLE as the Quenis Majestie hes understand"
     },
     {
      "line": 11255,
@@ -161,7 +161,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "The talks with Queen Mary are Knox's History's own report. At the first, only Lord James heard them, with two gentlewomen at the other end of the house.",
+   "statement": "The talks with Queen Mary are the History's own report. At the first, it says, only Lord James was present, with two gentlewomen at the other end of the house.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -259,6 +259,51 @@
      "words": "Instead of the 9th of June, the Queen Regent died on the 10th"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "In Books I-IV Laing follows a manuscript he dates mostly to 1566, with some notes he judges in Knox's hand. He says Book Fourth's latter part was copied no earlier than late 1571.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 845,
+     "words": "there is every reason to believe that the most considerable part",
+     "file": "knox_works-v1_laing1895.txt"
+    },
+    {
+     "line": 852,
+     "words": "Some of these notes, as well as a number",
+     "file": "knox_works-v1_laing1895.txt"
+    },
+    {
+     "line": 853,
+     "words": "but the latter",
+     "file": "knox_works-v1_laing1895.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Who compiled Book Fifth was disputed. The 1732 editor thought David Buchanan probably its author; Laing rejects that, and also rejects Knox's secretary, Richard Bannatyne.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18937,
+     "words": "says, \"It seems"
+    },
+    {
+     "line": 18929,
+     "words": "notion that it was written or even compiled by David Buchanan"
+    },
+    {
+     "line": 18930,
+     "words": "can we attribute it to Knox's Secretary"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -346,7 +391,7 @@
     "C10.S6"
    ],
    "establishes": "Courtiers questioned whether assemblies could meet without the Queen's allowance and refused the Book of Discipline; barons asked for provision for ministers, who had lived on people's goodwill.",
-   "limit": "A quarrel told from the ministers' side. The Queen herself does not speak in these lines."
+   "limit": "A quarrel told from the ministers' side. The Queen's position reaches us through courtiers whom the History calls her flatterers."
   },
   {
    "id": "p5",
@@ -364,7 +409,7 @@
    "questions": [
     "C10.S6"
    ],
-   "establishes": "Ministers were assigned small stipends from a third of church livings and complained they could not live on them; Knox preached that the arrangement gave two parts to the Devill.",
+   "establishes": "Ministers were assigned small stipends from a third of church livings and complained they could not live on them; Knox preached that the arrangement gave two parts to the Devil.",
    "limit": "A complaint by the party affected. The stipend figures and motives are as this History gives them."
   },
   {

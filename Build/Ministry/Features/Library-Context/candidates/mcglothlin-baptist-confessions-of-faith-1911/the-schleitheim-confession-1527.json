@@ -258,9 +258,9 @@
   {
    "id": "c15",
    "field": "place",
-   "statement": "McGlothlin places the meeting at Schlatten am Randen, near Schaffhausen. Böhmer places it at Schlatt, a village in Baden, in the district of Engen.",
+   "statement": "McGlothlin and Böhmer both place the meeting at Schlatt, or Schlatten, am Randen. McGlothlin says this is near Schaffhausen. Böhmer takes it as the village of Schlatt in Baden, in the district of Engen.",
    "basis": "other_source",
-   "confidence": "Contested",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 484,

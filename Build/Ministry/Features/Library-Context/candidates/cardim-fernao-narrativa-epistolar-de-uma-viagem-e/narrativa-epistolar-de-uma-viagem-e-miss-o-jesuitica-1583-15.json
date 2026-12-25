@@ -248,7 +248,7 @@
   {
    "id": "c14",
    "field": "edition",
-   "statement": "The 1925 editors name the 1847 editor as Francisco Adolpho de Varnhagen. They say he changed the title, left the prologue unsigned, and signed the closing note only with a V.",
+   "statement": "Rodolpho Garcia's introduction to the 1925 edition names the 1847 editor as Francisco Adolpho de Varnhagen. Garcia says he changed the title, left the prologue unsigned, and signed the closing note only with a V.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -267,7 +267,7 @@
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "The 1925 editors say the copy behind the 1847 printing was very incorrect, with many errors and omissions. They say their own edition corrects and fills it from the Évora copy.",
+   "statement": "Garcia, in the 1925 edition, says the copy behind the 1847 printing was very incorrect, with omissions. He says that edition mends it from Paulo Prado's copy, which had been compared with the Évora manuscript.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -291,7 +291,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "Readings in this printing can mislead. The 1925 editors say the church's paintings of \"the divinities\" should be paintings of the life of Christ, and list other wrong names and figures.",
+   "statement": "Readings in this printing can mislead. In the 1925 edition Garcia says the church's paintings of \"the divinities\" should be paintings of the life of Christ, and lists other wrong names and figures.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [

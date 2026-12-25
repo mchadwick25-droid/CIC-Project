@@ -245,9 +245,9 @@
   {
    "id": "c15",
    "field": "date",
-   "statement": "Arnold has no doubt that the letter to Pope Urban is authentic, and dates it to 1384, the last year of Wyclif's life, when paralysis kept him from travelling.",
+   "statement": "Arnold has no doubt that the letter to Pope Urban is authentic, and dates it to 1384. Matthew, writing in 1880, agrees with Lechler that it is not cast as a letter to the Pope.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 30721,
@@ -256,6 +256,11 @@
     {
      "line": 30725,
      "words": "in  1384,  the  last  year  of"
+    },
+    {
+     "file": "wyclif_english-works-hitherto-unprinted_matthew1880.txt",
+     "line": 1962,
+     "words": "form  in  which  the  paper  is  cast  is  certainly  not  such"
     }
    ]
   }

@@ -232,7 +232,7 @@
   {
    "id": "c14",
    "field": "edition",
-   "statement": "The editors print copyists' slips as they stand in the manuscripts, without marking them, and add notes only where a slip might confuse. The Latin summaries heading each item are theirs.",
+   "statement": "The editors print copyists' slips as they stand in the manuscripts, without marking them, and add notes where a slip might confuse or otherwise needs remark. The Latin summaries heading each item are theirs.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

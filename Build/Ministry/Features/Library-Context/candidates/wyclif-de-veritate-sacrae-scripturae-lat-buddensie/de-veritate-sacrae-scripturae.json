@@ -211,10 +211,14 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The editor remarks how carefully Wyclif avoids applying that claim to his own day, leaving it to statesmen and not to theologians.",
+   "statement": "The editor quotes R. Lane Poole on an earlier Wyclif book, On Civil Dominion: there Wyclif carefully avoids applying the doctrine to the present, leaving that to statesmen, not theologians.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 73,
+     "words": "Lane Poole de hac re profert De Dom. Civ. I"
+    },
     {
      "line": 136,
      "words": "observed how carefully he guards"

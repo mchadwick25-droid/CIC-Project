@@ -174,7 +174,7 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "Niemeyer's 1840 Leipzig collection prints the German from the third 1563 edition. Its Latin is from a 1584 edition, with Bible references corrected from the 1585 Neustadt edition.",
+   "statement": "Niemeyer's 1840 Leipzig collection prints the German from the third 1563 edition. Its Latin is from a 1584 edition, with Bible references added and corrected from the 1585 Neustadt edition.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

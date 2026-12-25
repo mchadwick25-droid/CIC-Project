@@ -43,6 +43,10 @@
     {
      "line": 1181,
      "words": "constat D. Mauritium hoc opus brevi tempore confecisse"
+    },
+    {
+     "line": 834,
+     "words": "Unus autem e monachis, cui praerepta fuit"
     }
    ]
   },
@@ -85,7 +89,7 @@
    "field": "date",
    "statement": "The 1888 editor reasons that Chauncy wrote the narrative in 1539 and added a few later events, such as Cromwell's execution, afterwards.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 1160,
@@ -182,6 +186,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 1144,
+     "words": "culta neque polita, ut ipse fatetur"
+    },
+    {
      "line": 1360,
      "words": "in ejus libello reperit, velut abs re alienum"
     },
@@ -211,7 +219,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The opening printer's notice and dedicatory letter come from the Mainz publishers, not from the London monk.",
+   "statement": "The opening notice is the Mainz printer's. The dedicatory letter is by the Prior and Procurator of the Mainz Charterhouse, not the London monk.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -220,8 +228,8 @@
      "words": "TyPOG^iC/iTHUS LECTO^BJ"
     },
     {
-     "line": 1814,
-     "words": "EPISTOLA NUNCUPATORIA"
+     "line": 1821,
+     "words": "Vitus a Dulken"
     }
    ]
   },
@@ -245,7 +253,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "The held scan appears to lack printed pages 29 to 33: page 28 is followed by page 34, so the opening of the Carthusian preface is missing.",
+   "statement": "The held scan appears to lack several printed pages. Among them are 29 to 33, with the opening of the Carthusian preface, and 99 and 101, within the account of the Prior's arrest and trial.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -256,6 +264,31 @@
     {
      "line": 2618,
      "words": "somno Paternitatem vestram oertiorem reddere"
+    },
+    {
+     "line": 4520,
+     "words": "Intimatum enim erat ei quod Prior cum Conventu"
+    },
+    {
+     "line": 4557,
+     "words": "tus contradixerunt dicentes se nullo pacto Legi Dei"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The writer reports that some said the Prior and his monks were justly punished for conspiring to kill the King. He calls this wholly false and says refusing the oath was the cause.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4775,
+     "words": "aliqui medio"
+    },
+    {
+     "line": 4778,
+     "words": "quod penitus falsum est"
     }
    ]
   }
@@ -272,8 +305,8 @@
    "label": "Why a fallen brother writes",
    "ref": "Carthusian narrative, preface (from page 34)",
    "lines": [
-    2612,
-    2759
+    2616,
+    2755
    ],
    "anchor": {
     "line": 2699,
@@ -291,8 +324,8 @@
    "label": "Consent to save the young, or die",
    "ref": "Chapter IX",
    "lines": [
-    4240,
-    4339
+    4246,
+    4326
    ],
    "anchor": {
     "line": 4246,
@@ -301,9 +334,9 @@
    "speaker": "The writer; the Prior and monks speak as he reports them",
    "questions": [
     "C9.S2",
-    "C9.S3"
+    "C6.S7"
    ],
-   "establishes": "When the oath of royal supremacy was ordered, the Prior weighed consenting to spare the younger monks, while the community said they would die.",
+   "establishes": "When Parliament ordered an oath to the King as head of the Church, the Prior thought of consenting to spare the younger monks, but love of God prevailed; the monks said they would die.",
    "limit": "Speeches recalled and shaped by one witness some years later, in praise of the Prior.",
    "read_with": "p3"
   },
@@ -312,8 +345,8 @@
    "label": "Confession, reconciliation and a Mass",
    "ref": "Chapter IX",
    "lines": [
-    4340,
-    4478
+    4328,
+    4494
    ],
    "anchor": {
     "line": 4367,
@@ -330,10 +363,10 @@
   {
    "id": "p4",
    "label": "Trial and death of the Prior",
-   "ref": "Chapter X",
+   "ref": "Chapter IX, end, and Chapter X",
    "lines": [
-    4478,
-    4804
+    4496,
+    4786
    ],
    "anchor": {
     "line": 4624,
@@ -347,7 +380,7 @@
     "C6.S2"
    ],
    "establishes": "Refusing to acknowledge the King as supreme head of the Church, the Prior and others are condemned and executed at Tyburn, May 1535.",
-   "limit": "A Carthusian's account honouring his Prior; the officials' words reach us only through it. The passage describes the execution in graphic detail.",
+   "limit": "A Carthusian's account honouring his Prior; the officials' words reach us only through it. Printed pages 99 and 101 are missing from the scan. The execution is described in graphic detail.",
    "read_with": "p2"
   },
   {
@@ -355,8 +388,8 @@
    "label": "Pressure on the house",
    "ref": "Chapter XI",
    "lines": [
-    4870,
-    5018
+    4863,
+    5015
    ],
    "anchor": {
     "line": 4938,
@@ -376,7 +409,7 @@
    "ref": "Chapter XII",
    "lines": [
     5019,
-    5254
+    5251
    ],
    "anchor": {
     "line": 5192,
@@ -407,7 +440,7 @@
     "C9.S1"
    ],
    "establishes": "Two monks are hanged in chains at York in 1537, and within a year of consenting the rest are expelled and the house put to other uses.",
-   "limit": "A member of the expelled house with a grievance over a broken promise; the lines do not say how he learned of the York deaths."
+   "limit": "Written by a member of the expelled house with a grievance over a broken promise. The 1888 editor prints 1538 for the expulsion; his note says the first edition had 1539."
   },
   {
    "id": "p8",
@@ -415,7 +448,7 @@
    "ref": "Account of More's captivity and death",
    "lines": [
     2172,
-    2403
+    2400
    ],
    "anchor": {
     "line": 2318,
@@ -424,10 +457,10 @@
    "speaker": "Thomas More as the account reports him; officials and More speak in turn",
    "questions": [
     "C6.S7",
-    "C6.S2"
+    "C6.S3"
    ],
-   "establishes": "More is reported saying a layman cannot be head of the spiritual order, and that general councils and Christendom stand against one realm's statute.",
-   "limit": "A report of a trial printed by Catholics on the Continent; its authorship is disputed and the writer of it need not have heard the words."
+   "establishes": "More is reported saying he found no approved Doctor who wrote that a layman could head the spiritual order, and that general councils and Christendom stood with him against one realm.",
+   "limit": "A trial report printed by Catholics at Mainz; who wrote it is disputed, and how the writer knew the words is not settled here. Printed page 15 is missing, so the charges are incomplete."
   }
  ]
 }

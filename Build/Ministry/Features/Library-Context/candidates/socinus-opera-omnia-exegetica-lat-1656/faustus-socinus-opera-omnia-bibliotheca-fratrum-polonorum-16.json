@@ -20,8 +20,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 89,
-     "words": "FAUSTI SOCINI SENENSIS."
+     "line": 49,
+     "words": "FAUSTI SOCINI"
     },
     {
      "line": 64,
@@ -84,10 +84,14 @@
   {
    "id": "c6",
    "field": "relationship",
-   "statement": "It opens with an admiring Life of the author by a writer styled only a Polish knight; the file's description names him as Samuel Przypkowski.",
+   "statement": "Near the front, after an introductory essay, stands an admiring Life of the author by a writer styled only a Polish knight; the file's description names him as Samuel Przypkowski.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 120,
+     "words": "SUPER HISCE OPERIBUS."
+    },
     {
      "line": 618,
      "words": "Confer ipt a ab Equite Eolono."

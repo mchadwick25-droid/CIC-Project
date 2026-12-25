@@ -33,7 +33,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The first National Synod met at Paris in 1559; its acts list a first draft of the Discipline in forty canons.",
+   "statement": "The first National Synod met at Paris in 1559. The contents list of its acts gives a first draft of the Discipline in forty canons; the acts as printed number the articles to forty-one.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -44,6 +44,10 @@
     {
      "line": 13463,
      "words": "Draught of the Church-"
+    },
+    {
+     "line": 13897,
+     "words": "Articles of Discipline are"
     }
    ]
   },
@@ -324,22 +328,23 @@
   },
   {
    "id": "p4",
-   "label": "Suspension and excommunication",
-   "ref": "Chap. V, canons XV-XVIII",
+   "label": "Suspension, excommunication, public penance and restoration",
+   "ref": "Chap. V, canons XV-XXX",
    "lines": [
     3055,
-    3192
+    3334
    ],
    "anchor": {
-    "line": 3130,
-    "words": "The Form of Excommunication to be used"
+    "line": 3242,
+    "words": "Publick Penance shall be undergone"
    },
    "speaker": "The French synods' canons, with the form read to the congregation",
    "questions": [
     "C7.S5"
    ],
-   "establishes": "Discipline moves from suspension to public warnings over several Sundays and then excommunication, with a set form of words pronounced before the church.",
-   "limit": "The severest end of the process, as prescribed. The form was added by a later synod."
+   "establishes": "Discipline moves from suspension to public warnings, then excommunication by a set form. Public sins need public acknowledgment; privately suspended people avoid public penance. Confessions are kept from the magistrate, except for high treason.",
+   "limit": "The process as prescribed; some cases are left to the consistory's judgment. A later synod added the form. Its scan is damaged, with words missing at lines 3150-3165.",
+   "read_with": "The form as drawn up at the Synod of Alez, lines 54892-54960"
   },
   {
    "id": "p5",
@@ -376,8 +381,8 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "Children under twelve are not admitted; Roman clergy must first acknowledge past errors; rules cover visitors, a deaf man, and those who cannot drink wine.",
-   "limit": "Conditions of admission as laid down. Some clauses appear only in certain editions."
+   "establishes": "Children under twelve are not admitted; Roman clergy must first make a public acknowledgment of their former life; rules cover visitors, a deaf man, and those who cannot drink wine.",
+   "limit": "Conditions of admission as laid down. Some clauses appear only in certain editions. Canon III's scan is damaged: 'first' and 'life' are supplied from the synod article at lines 29039-29042."
   },
   {
    "id": "p7",

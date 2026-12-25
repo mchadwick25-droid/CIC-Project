@@ -68,13 +68,17 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The narrative covers 1618 and 1619. The scan's title-page date is incomplete; the file header takes 1722 for this London printing from the host catalogue.",
+   "statement": "The narrative covers 1618 and 1619, including Oldenbarnevelt's execution on 13 May 1619. The scan's title-page date is incomplete; the file header takes 1722 for this London printing from the host catalogue.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 2263,
      "words": "On Tuesday the 13th of November"
+    },
+    {
+     "line": 53915,
+     "words": "He suffered with"
     },
     {
      "line": 69230,
@@ -139,13 +143,17 @@
   {
    "id": "c7",
    "field": "occasion",
-   "statement": "The son says the work was calculated and written only for the advantage of true Christianity.",
+   "statement": "The son says the work was written only for the advantage of true Christianity; his preface says it may lead readers to deal more gently with Christians who differ.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 1362,
      "words": "ot my late Father, which I trust will rend to the advantage"
+    },
+    {
+     "line": 1462,
+     "words": "inducing us for the future to proceed more gently"
     }
    ]
   },
@@ -340,12 +348,12 @@
     "line": 17486,
     "words": "Thus were the Fifteen Remonstrants turned out"
    },
-   "speaker": "Bogerman's speech, the Remonstrants' replies, and observers including Balcanqual and Crocius",
+   "speaker": "Bogerman's speech, the Remonstrants' replies, and letters or remarks by Hales, Balcanqual and Crocius, reported by Brandt",
    "questions": [
     "C6.S3",
     "C6.S5"
    ],
-   "establishes": "The president dismisses them as deceitful; Niellius and Neranus appeal to Christ's judgment; Hales, Balcanqual and Crocius of Bremen fault the harsh words or the irregular procedure.",
+   "establishes": "The president dismisses them as deceitful. Hales reports that several members disliked the rough handling and foreign divines felt unfairly treated. Balcanqual and Crocius of Bremen themselves fault the harsh words and the irregular procedure.",
    "limit": "Speeches and letters reported by a Remonstrant historian; the objections quoted are about manner and form, not agreement with Remonstrant doctrine."
   },
   {
@@ -364,7 +372,7 @@
    "questions": [
     "C6.S3"
    ],
-   "establishes": "English delegates question a rejected error and say they speak for their King, not their church; Hessians and Swiss raise wording points; the Canons are signed.",
+   "establishes": "English delegates question a rejected error and say their King, not their church, sent them, and that they gave only their private opinions; Hessians and Swiss raise wording points; the Canons are signed.",
    "limit": "A damaged scan of a partisan account, which reports the debates rather than printing the Canons. Check the wording of each reservation against the page images."
   },
   {
@@ -372,8 +380,8 @@
    "label": "Oldenbarnevelt is executed and Remonstrants and opponents react",
    "ref": "Book XLIII, 13 May 1619",
    "lines": [
-    53905,
-    54040
+    53914,
+    53994
    ],
    "anchor": {
     "line": 53915,
@@ -391,7 +399,7 @@
    "label": "A Remonstrant consolation answers the banishment of ministers",
    "ref": "Book XLIV, 1619",
    "lines": [
-    57283,
+    57281,
     57420
    ],
    "anchor": {

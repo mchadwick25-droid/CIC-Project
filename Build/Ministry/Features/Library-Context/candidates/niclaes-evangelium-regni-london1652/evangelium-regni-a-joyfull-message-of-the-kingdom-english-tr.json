@@ -32,18 +32,18 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "An editor's note of 1891 names Henry Nicholas, born in Amsterdam, as author of books Christopher Vivet translated into English, among them the Evangelium Regni.",
+   "statement": "An editor's note of 1891, citing Pagitt's Heresiography, names Henry Nicholas as author of books Christopher Vivet translated from Dutch into English, among them the Evangelium Regni.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 32808,
-     "words": "rose up one Henry Nicholas, born in Amsterdam",
+     "line": 32813,
+     "words": "books of Henry Nicholas, among which was his",
      "file": "rutherford_letters_bonar1891.txt"
     },
     {
-     "line": 32812,
-     "words": "books of Henry Nicholas, among which was his",
+     "line": 32814,
+     "words": "(Pagitt's \" Heresio",
      "file": "rutherford_letters_bonar1891.txt"
     }
    ]
@@ -203,13 +203,17 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "Words such as baptism, supper or resurrection may carry H.N.'s own inward meaning, so read each in its setting before comparing it with other churches' use.",
+   "statement": "Words such as baptism or resurrection may carry H.N.'s own inward meaning, so read each in its setting before comparing it with other churches' use.",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 5576,
      "words": "the Baptism of John 1s notin such"
+    },
+    {
+     "line": 10181,
+     "words": "In this present day, is this"
     }
    ]
   },
@@ -239,13 +243,18 @@
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "Rogers in 1579 says the Evangelium Regni itself was in Latin.",
+   "statement": "Rogers in 1579 says the Evangelium Regni was in Latin, and calls that Latin a translation.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 894,
      "words": "his Euangelium Regt is in",
+     "file": "rogers-john_displaying-of-an-horrible-secte_bishop1579.txt"
+    },
+    {
+     "line": 1596,
+     "words": "tranllated into Latin exactly",
      "file": "rogers-john_displaying-of-an-horrible-secte_bishop1579.txt"
     }
    ]

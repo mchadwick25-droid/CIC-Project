@@ -87,9 +87,9 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "Notes in this version date the first part to 1565, the second to 1566 and the third and fourth to 1573.",
+   "statement": "Notes here date the first part 1565, the second 1566, the third and fourth 1573. The 1861 Latin editor's copy has 1566 on the first part's title; Dorner, quoted there, puts the second in 1565.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 1273,
@@ -102,6 +102,16 @@
     {
      "line": 17826,
      "words": "der dritte, 1573 erſchien"
+    },
+    {
+     "file": "chemnitz-martin_examen-concilii-tridentini-lat_preuss1861.txt",
+     "line": 158922,
+     "words": "titulum primae partis non annum 1565 sed an"
+    },
+    {
+     "file": "chemnitz-martin_examen-concilii-tridentini-lat_preuss1861.txt",
+     "line": 159044,
+     "words": "erschien der zweite Theil, 1573 der dritte und vierte"
     }
    ]
   },
@@ -367,8 +377,8 @@
    "questions": [
     "C3.S5"
    ],
-   "establishes": "Chemnitz describes the Roman doctrine, traces purifying fire through pagan writers, Hermas and Origen, and says Augustine treated a fire between death and judgment as uncertain.",
-   "limit": "A polemical history in abridgement. A footnote of the 1884 version gives a different account of Augustine; read it alongside."
+   "establishes": "Chemnitz describes the Roman doctrine, traces the idea of purgatory through pagan writers, a first glimmer in Hermas, and Origen, and says Augustine treated purifying punishments between death and judgment as uncertain.",
+   "limit": "A polemical history in abridgement. A footnote quotes Dorner, who gives a different account of Augustine; read it alongside."
   },
   {
    "id": "p7",
@@ -387,8 +397,8 @@
     "C13.S5",
     "C7.S7"
    ],
-   "establishes": "Chemnitz says Lutheran churches honour the saints by thanking God, praising his gifts and imitating them, grants that they may pray for the church in general, and denies Scripture ground for calling on them.",
-   "limit": "Describes Lutheran teaching as Chemnitz states it; it does not show what people in the parishes did."
+   "establishes": "Chemnitz says Lutheran churches honour saints by thanking God, praising his gifts and imitating them. He finds no clear Scripture witness that saints pray for the church, and no Scripture ground for calling on them.",
+   "limit": "Lutheran teaching, not parish practice. He cites the Apology as granting that saints may pray for the church in general, but will not make this a required article of faith."
   },
   {
    "id": "p8",

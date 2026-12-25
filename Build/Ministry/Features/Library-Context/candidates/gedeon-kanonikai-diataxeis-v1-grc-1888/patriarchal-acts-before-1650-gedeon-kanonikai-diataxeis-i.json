@@ -86,7 +86,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The pre-1650 run goes from Gregory's will to a tome of Patriarch Ioannikios dated December 1647. A later act of Ioannikios in the volume is dated 1651.",
+   "statement": "The pre-1650 run goes from Gregory's will to a synodal tome dated December 1647, printed under Patriarch Ioannikios's name. A later act of Ioannikios in the volume is dated 1651.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -291,6 +291,11 @@
     {
      "line": 1951,
      "words": "άποδί'δοται δ' ύπο Κ. Ν. Σάθχ"
+    },
+    {
+     "file": "sathas_mesaionike-bibliotheke-v3-grc_1872.txt",
+     "line": 29447,
+     "words": "νοδικός άπαγορεύων τά,ν είς βασιλεύουσαν επιδημίαν άρχιε"
     }
    ]
   }
@@ -439,7 +444,7 @@
   {
    "id": "p8",
    "label": "Bishops crowding into the capital",
-   "ref": "Ioannikios's synodal tome, December 1647",
+   "ref": "Synodal tome printed under Ioannikios, December 1647",
    "lines": [
     1818,
     1947
@@ -448,7 +453,7 @@
     "line": 1926,
     "words": "χής, μη δ ένα έξ ημών τών αρχιερέων, οικειοθελώς τ ε και"
    },
-   "speaker": "Patriarch Ioannikios and the bishops present",
+   "speaker": "The bishops present in synod (the patriarch is named, not speaking)",
    "questions": [
     "C6.S8"
    ],

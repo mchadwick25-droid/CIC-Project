@@ -123,13 +123,17 @@
   {
    "id": "c8",
    "field": "audience",
-   "statement": "The opening preface speaks to people who want to know what the writers believe, and to those who revile their faith without knowing it.",
+   "statement": "The opening preface asks everyone who professes faith in Christ to read the confession. It was written because many want to know the writers' beliefs, while others revile their faith without really knowing it.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 1369,
      "words": "Inasmuch as many people for good and scriptural"
+    },
+    {
+     "line": 1383,
+     "words": "every one who professes faith in Christ and the gospel"
     }
    ]
   },
@@ -222,9 +226,9 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "One title page calls the treatise on the ban posthumous and names Dietrich Philip alone as writer. A later heading credits S. G. and Philip, so its authorship may be shared.",
+   "statement": "One title page and the ban treatise's own heading name Dietrich Philip alone. Another title page adds S. G., whose share is unclear. Menno credits Philip with an argument found in the treatise.",
    "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 25883,
@@ -235,8 +239,17 @@
      "words": "G. AND DIETRICH PHILIP."
     },
     {
-     "line": 27421,
-     "words": "After a translation from the French by C. B. M."
+     "line": 27443,
+     "words": "BY DIETRICH PHILIP."
+    },
+    {
+     "line": 27659,
+     "words": "Christians must not use the ban in the manner that"
+    },
+    {
+     "line": 62973,
+     "words": "Dietrich  Philip  that  we  should",
+     "file": "menno-simons_complete-works_funk1871.txt"
     }
    ]
   },
@@ -322,7 +335,7 @@
     "C1.S2"
    ],
    "establishes": "Christ is truly God and truly man, conceived in Mary by the Holy Ghost; but his flesh is the bread from heaven and could not be formed from Mary's seed.",
-   "limit": "This author's argued view, set against what he says the world thinks; he says the world brands his people heretics."
+   "limit": "This author's argued view, set against what he says the world thinks. In the preface just before this passage he says the world brands his people heretics and Jews."
   },
   {
    "id": "p4",

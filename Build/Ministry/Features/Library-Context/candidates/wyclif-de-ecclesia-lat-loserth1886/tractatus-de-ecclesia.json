@@ -224,7 +224,7 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "Loserth reports that, apart from a separate copy of chapter seven at Dublin, he knew no copy preserved in England; the Vienna and Prague manuscripts carry the text.",
+   "statement": "Loserth says no copy of the treatise has been preserved in England except a fragment. The one partial copy he describes, at Trinity College, Dublin, contains only chapter seven.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -233,8 +233,12 @@
      "words": "no copy of Wyclif's treatise on the Church has been"
     },
     {
-     "line": 690,
+     "line": 692,
      "words": "With the exception of a fragment"
+    },
+    {
+     "line": 957,
+     "words": "This Codex contains only the 7th chapter"
     }
    ]
   },

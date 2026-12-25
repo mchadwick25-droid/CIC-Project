@@ -286,7 +286,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "The English does not always match the Italian. It calls the man sent to the galleys \"the fourth prisoner\"; the Italian has four condemned to death and \"the other prisoner\" sent to the galleys.",
+   "statement": "The English can differ from the Italian. Both have four sentenced to death, but the English calls the man sent to the galleys \"the fourth prisoner\"; the Italian, \"the other prisoner\", not condemned.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [

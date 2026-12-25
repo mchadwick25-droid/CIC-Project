@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The notes are headed 10 December 1594, and look back over about twenty years of York imprisonments.",
+   "statement": "The notes are headed 10 December 1594. Most entries look back over some twenty-eight years of imprisonments; the earliest goes back to the first year of Elizabeth's reign.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -41,8 +41,12 @@
      "words": "of December, 1594"
     },
     {
-     "line": 14242,
-     "words": "About twenty years since"
+     "line": 14285,
+     "words": "committed the first year of"
+    },
+    {
+     "line": 14292,
+     "words": "Sir Nicholas Grene, priest, being committed"
     }
    ]
   },
@@ -164,7 +168,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "Another hand wrote on the paper that crossed names deserve no record because those persons did not prove well; a footnote calls Thomas Bell an apostate priest turned spy.",
+   "statement": "Another hand wrote on the paper that crossed names deserve no record, because those persons did not prove well to the end; a footnote says Thomas Bell became a notorious spy.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -276,7 +280,7 @@
    "ref": "Women in Ousebridge",
    "lines": [
     14409,
-    14510
+    14551
    ],
    "anchor": {
     "line": 14415,
@@ -285,10 +289,9 @@
    "speaker": "William Hutton",
    "questions": [
     "C9.S1",
-    "C8.S7",
-    "C13.S5"
+    "C8.S7"
    ],
-   "establishes": "Women prisoners are thrust into a low prison when displayed martyrs' heads disappear; magistrates frighten children with rods and question a boy about Mass.",
+   "establishes": "Women prisoners are thrust into a low prison when displayed martyrs' heads disappear. Magistrates threaten children with rods; a boy names his mother and two maids; Hutton says he spoke from fear.",
    "limit": "Told by a Catholic whose own wife and boy were involved. The passage does not itself settle who removed the heads."
   },
   {
@@ -368,7 +371,7 @@
     "C9.S1"
    ],
    "establishes": "A widow with five children is jailed repeatedly, charged fees, barred from brewing, and refused pity by the Lord Mayor.",
-   "limit": "A single case from a sympathiser; the mayor's words are reported as spoken before forty persons."
+   "limit": "A single case from a fellow Catholic, written on a separate sheet to be added to the notes. The mayor's words are reported as spoken before forty persons."
   },
   {
    "id": "p7",
@@ -384,12 +387,11 @@
    },
    "speaker": "Unnamed accounts given by Father Grene, printed by Morris",
    "questions": [
-    "C9.S1",
-    "C12.S4",
-    "C12.S5"
+    "C9.S1"
    ],
-   "establishes": "Dorothy Vavasour's house Mass and imprisonment; in October 1587 she, Mary Hutton and Alice Aldcorne die after confinement in an infected low prison.",
-   "limit": "Not Hutton's paper. Accounts collected by a later Jesuit, written to honour the sufferers."
+   "establishes": "Officers seize Catholics met for Mass at Dorothy Vavasour's house in 1578; she is later jailed. In October 1587 she, Mary Hutton and Alice Aldcorne die after confinement in an infected low prison.",
+   "limit": "Not Hutton's paper. Accounts collected by a later Jesuit, written to honour the sufferers.",
+   "read_with": "Hutton's own shorter entry on the same three women, lines 14402-14407"
   },
   {
    "id": "p8",
@@ -409,7 +411,7 @@
     "C9.S2",
     "C12.S6"
    ],
-   "establishes": "A son informs against his mother and sister; in prison the daughter relieves a priest and other prisoners, and dies after her mother.",
+   "establishes": "A son who left Catholicism and became a pursuivant arrests his mother and sister; in prison the daughter helps a priest and fellow prisoners, and dies a month after her mother.",
    "limit": "An edifying account that praises the two women; it is not from Hutton's own notes."
   }
  ]

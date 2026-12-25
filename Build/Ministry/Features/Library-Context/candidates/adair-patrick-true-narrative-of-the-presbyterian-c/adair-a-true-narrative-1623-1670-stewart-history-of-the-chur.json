@@ -78,9 +78,9 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "Killen says Greg was asked in 1670 to write a history of the gospel in the North; after Greg died the task seems to have passed to Stewart.",
+   "statement": "Greg was asked in 1670 to write a history of the gospel in the North. Killen thinks Stewart took over when Greg died; Reid says both made progress. Adair was asked to help in 1672.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 13101,
@@ -89,6 +89,18 @@
     {
      "line": 13105,
      "words": "year,  and  the  task  seems  to  have  then  devolved"
+    },
+    {
+     "line": 12653,
+     "words": "made  some  progress  in  this  work"
+    },
+    {
+     "line": 12655,
+     "words": "the  meeting  of  Antrim  in  April,  1672"
+    },
+    {
+     "line": 12656,
+     "words": "to  use  diligence  about  the  history"
     }
    ]
   },
@@ -117,7 +129,7 @@
    "id": "c6",
    "field": "genre",
    "statement": "Adair's title page calls it a narrative of the rise of Presbyterian government in the North and of the afflictions of those who held to it, planned in four parts.",
-   "basis": "editor",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
@@ -133,13 +145,17 @@
   {
    "id": "c7",
    "field": "dependency",
-   "statement": "Adair's title page says the narrative was collected from the records of the Presbytery. He also reports John Livingston's testimony about the Northern ministers and their people.",
+   "statement": "Adair's title page says the narrative was collected from the Presbytery's records. For Robert Blair's coming to Bangor he draws on Blair's own Narrative of his life; he also reports John Livingston's testimony.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 1246,
      "words": "Faithfully  collected  from  the  records  of  the"
+    },
+    {
+     "line": 1510,
+     "words": "own  Narrative  of  his  life  says"
     },
     {
      "line": 2798,
@@ -171,13 +187,13 @@
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "Both histories speak for the Presbyterian side. Adair's title names opponents as adversaries, and Killen grants that he was not free from his party's prejudices or his age's superstitions.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "Both histories speak from the Presbyterian side. Adair's title page calls opponents adversaries, and Killen grants he shared his party's prejudices. Stewart says the bishops outran all in violently pressing conformity to English order.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 1240,
-     "words": "troubles  and  afflictions  which"
+     "line": 1241,
+     "words": "from  the  adversaries  thereof"
     },
     {
      "line": 385,
@@ -230,10 +246,14 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "A footnote on Stewart's eyewitness words says that if he died at forty-six, he could have been no more than eight or nine at that time.",
+   "statement": "Stewart's nephew says his uncle, then a young man, could witness some of these events. A footnote says that, if Stewart died at forty-six, he was no more than eight or nine.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
+    {
+     "line": 13187,
+     "words": "had  the  opportunity  of  being  an  eye  witness"
+    },
     {
      "line": 13437,
      "words": "If  Mr.  Stewart  died  at  the  age  of  forty-six"
@@ -384,15 +404,15 @@
     "C6.S1"
    ],
    "establishes": "Communion four times a year in each parish, shared between two parishes, elders and deacons, public repentance, and the bishop's official overriding the session.",
-   "limit": "Two parishes in the 1620s, told decades later with sympathy for this discipline."
+   "limit": "The shared communions concern two parishes, the elders and discipline Blair's congregation only; told decades later with sympathy for this discipline."
   },
   {
    "id": "p4",
    "label": "The Solemn League and Covenant taken in Ulster",
    "ref": "Adair, chapter 7",
    "lines": [
-    5240,
-    5332
+    5239,
+    5340
    ],
    "anchor": {
     "line": 5289,
@@ -408,7 +428,7 @@
    "label": "Ejected ministers visit house to house and meet by night",
    "ref": "Adair, end of chapter 15",
    "lines": [
-    10990,
+    10980,
     11034
    ],
    "anchor": {
@@ -445,7 +465,7 @@
    "ref": "Adair, chapter 18",
    "lines": [
     12398,
-    12416
+    12421
    ],
    "anchor": {
     "line": 12405,

@@ -236,7 +236,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "Krasinski says Przypkowski was born in 1592. If so, he was a child when Socinus died in 1604, and could not have been an adult witness of the events.",
+   "statement": "Krasinski says Przypkowski was born in 1592. If so, he was a child when Socinus died in 1604, not an adult witness. A 1731 account, however, calls him one of Socinus's disciples.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -248,6 +248,11 @@
     {
      "line": 571,
      "words": "dyed in the уссг 1604"
+    },
+    {
+     "file": "socinus_argument-authority-holy-scripture_1731.txt",
+     "line": 987,
+     "words": "us, 2a Polish Knight, who was one"
     }
    ]
   }

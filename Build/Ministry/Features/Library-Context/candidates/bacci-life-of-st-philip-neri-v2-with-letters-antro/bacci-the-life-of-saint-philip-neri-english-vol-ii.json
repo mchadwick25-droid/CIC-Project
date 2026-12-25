@@ -74,9 +74,9 @@
   {
    "id": "c4",
    "field": "relationship",
-   "statement": "The book says Father Antonio Gallonio had published a Life of Philip, in Latin and Italian, five years after Philip's death.",
+   "statement": "The book puts Father Antonio Gallonio's Life of Philip, in Latin and Italian, five years after Philip's death. The Venetian preface in volume I puts the Italian version a year after the Latin.",
    "basis": "text",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 6189,
@@ -85,6 +85,11 @@
     {
      "line": 6192,
      "words": "was composed by Father Antonio Gallonio"
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 1268,
+     "words": "In the following year the same book"
     }
    ]
   },
@@ -105,7 +110,7 @@
   {
    "id": "c6",
    "field": "edition",
-   "statement": "Volume I's preface says the 1847 English series translated an enlarged and corrected Italian edition of Bacci published at Rome in 1837.",
+   "statement": "The 1847 English series translated an enlarged and corrected Italian edition published at Rome in 1837, says Father Faber's notice. Volume I's preface agrees, but its scan garbles the year.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -118,6 +123,11 @@
      "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
      "line": 392,
      "words": "published at Rome by Marini"
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_faber1847.txt",
+     "line": 235,
+     "words": "in 1837. Some apology is due to the"
     }
    ]
   },

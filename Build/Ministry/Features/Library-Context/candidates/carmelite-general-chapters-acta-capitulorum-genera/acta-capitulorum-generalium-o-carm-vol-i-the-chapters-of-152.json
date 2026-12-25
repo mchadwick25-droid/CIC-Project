@@ -79,6 +79,10 @@
     {
      "line": 29208,
      "words": "Cremonae, in die Sacratissimo Pentecostes"
+    },
+    {
+     "line": 21284,
+     "words": "Haec sunt acta et ordinata Capituli Generalis celebrati in"
     }
    ],
    "id": "c3"
@@ -153,20 +157,7 @@
   },
   {
    "field": "perspective",
-   "statement": "This is the governing body's view: what it ordered and condemned. It does not by itself show how friars or nuns actually lived.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
-   "anchors": [
-    {
-     "line": 114,
-     "words": "saepissime Decreta in Capitulis facta non denotare"
-    }
-   ],
-   "id": "c8"
-  },
-  {
-   "field": "caution",
-   "statement": "The editor warns that decrees often do not show the order's general state, being frequently proposed by an influential member for one particular case.",
+   "statement": "This is the governing body's view. The editor warns that decrees often do not show the order's general state, but were proposed by an influential member for one particular case.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -177,6 +168,19 @@
     {
      "line": 118,
      "words": "ex propositione alicujus"
+    }
+   ],
+   "id": "c8"
+  },
+  {
+   "field": "transmission",
+   "statement": "Wessels notes that the 1564 acts were also printed, in 1564 and again after the 1573 Constitutions. They differ slightly from the order's book in incidental points, and new statutes were added.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22590,
+     "words": "Acta typis impressa 1564 et iterum post Constitutiones 1573"
     }
    ],
    "id": "c9"
@@ -234,7 +238,7 @@
   },
   {
    "field": "relationship",
-   "statement": "The 1593 chapter still included a vicar general and three provincials of the Discalced Carmelites.",
+   "statement": "The 1593 chapter seated a vicar general and three provincials of the Discalced, and agreed by secret vote, with conditions, to their request for separation; Wessels notes papal confirmation that December.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -245,6 +249,18 @@
     {
      "line": 29266,
      "words": "tres Prov.ales sunt ex Congregatione"
+    },
+    {
+     "line": 30207,
+     "words": "ut a Paternitate Vestra R.ma, et a Capitulo"
+    },
+    {
+     "line": 30235,
+     "words": "Et per vota secreta decreverunt"
+    },
+    {
+     "line": 30266,
+     "words": "Concordia confirmata est a Clemente VIII"
     }
    ],
    "id": "c13"
@@ -312,7 +328,7 @@
    },
    "speaker": "The chapter of Venice, 1524",
    "questions": [
-    "C7.S4"
+    "C10.S3"
    ],
    "establishes": "Puts the Divine Office first, says friars had nearly forgotten ceremonies, and calls common life the base of reform, with fully reformed houses and transitional ones.",
    "limit": "A programme of reform and the chapter's own complaint; it does not show how far houses obeyed. Transitional houses could let some friars keep certain incomes.",
@@ -369,7 +385,7 @@
    "questions": [
     "C6.S5"
    ],
-   "establishes": "Priors must watch friars' conduct and words for heresy and may jail them; superiors or masters preaching against Catholic faith lose office.",
+   "establishes": "Priors must watch friars' conduct and words for heresy, strip offenders of place and vote, and may jail them; superiors or masters preaching against Catholic faith lose office.",
    "limit": "A rule for the order's own members, with worship rules before it; it does not say how often it was applied.",
    "id": "p4"
   },
@@ -406,8 +422,9 @@
    "speaker": "The chapter of Piacenza, 1575, with the editor's footnote",
    "questions": [],
    "establishes": "The chapter calls the Discalced at Granada, Seville and La Peñuela disobedient and orders them out within three days, invoking the secular arm if needed.",
-   "limit": "One side of a dispute. The editor's footnote says only the Andalusian friars' complaints were heard.",
-   "id": "p6"
+   "limit": "One side of a dispute. The end of the editor's long footnote says only the Andalusian friars' complaints were heard.",
+   "id": "p6",
+   "read_with": "The end of the footnote, lines 26285-26307, and the separation agreed in 1593, lines 30190-30242"
   },
   {
    "label": "Refusing the habit by ancestry: Moors and \"confessos\"",
@@ -425,7 +442,7 @@
     "C11.S4"
    ],
    "establishes": "No one born of Moorish descent or of those commonly called confessos is to be received, and such friars are barred from future governing office, with exceptions.",
-   "limit": "One chapter's rule; who the \"confessos\" were should be checked. Exceptions cover those already holding theology degrees or offices.",
+   "limit": "One chapter's rule, about ancestry rather than present faith; who the \"confessos\" were should be checked. Exceptions cover those already holding theology degrees or offices.",
    "id": "p7"
   },
   {
@@ -440,9 +457,7 @@
     "words": "Qui ex Regularibus more saecularium negotia"
    },
    "speaker": "The chapter of Rome, 1580",
-   "questions": [
-    "C6.S8"
-   ],
+   "questions": [],
    "establishes": "Punishes friars who seek outside patrons or secular courts, slander the general, trade, sleep away, or acknowledge a child.",
    "limit": "Penalties show what was forbidden, not how often these faults happened.",
    "id": "p8"

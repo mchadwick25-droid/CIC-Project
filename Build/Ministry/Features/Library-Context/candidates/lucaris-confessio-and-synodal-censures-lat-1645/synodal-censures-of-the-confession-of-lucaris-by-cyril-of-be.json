@@ -75,13 +75,17 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "This 1645 printing dates Berrhoea's sentence 1639 (September); Robertson's version of the 1672 Jerusalem acts gives September 1638, and Thomas Smith also writes 1638.",
+   "statement": "The 1645 editor dates Berrhoea's sentence 1639. The sentence's own year is scan-damaged, but it gives September, seventh indiction. Robertson's version of the 1672 Jerusalem acts and Thomas Smith give September 1638.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 3154,
      "words": "Anno falutis m pc xxxrix, menfe"
+    },
+    {
+     "line": 3155,
+     "words": "Septembri, Indictione vir"
     },
     {
      "line": 85,
@@ -119,7 +123,7 @@
   {
    "id": "c6",
    "field": "occasion",
-   "statement": "Both answer chapters that bore Cyril Lucaris's name. Parthenius's heading says they were wrongly received as the agreed faith of Greeks and Easterners.",
+   "statement": "Both answer chapters that bore Cyril Lucaris's name. Parthenius's heading says they were falsely reported to have been accepted by the agreement of Greeks and Easterners.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -130,6 +134,10 @@
     {
      "line": 3383,
      "words": "quot edita, falsò Grecorum"
+    },
+    {
+     "line": 3384,
+     "words": "lium confenfu recepta ferebantur"
     },
     {
      "line": 4317,
@@ -411,8 +419,8 @@
    "label": "A monk's account of how Cyril won the throne",
    "ref": "Letter of Arsenius",
    "lines": [
-    3652,
-    3961
+    3658,
+    3962
    ],
    "anchor": {
     "line": 3734,

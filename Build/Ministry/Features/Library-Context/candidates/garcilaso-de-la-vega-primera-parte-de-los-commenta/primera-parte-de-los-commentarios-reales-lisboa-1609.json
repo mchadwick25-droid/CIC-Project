@@ -155,7 +155,7 @@
   {
    "id": "c9",
    "field": "place",
-   "statement": "He writes in Spain: he speaks of pointing out from Spain the first principles of his language, and recalls talking with a friar at Cordoba.",
+   "statement": "He writes in Spain: he speaks of pointing out from Spain the first principles of his language, and in Book I he calls Cordoba \"this city\", in the year 1600.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -164,8 +164,13 @@
      "words": "de  Efpaña  los  principios  de  fu  lengua"
     },
     {
-     "line": 9584,
-     "words": "le  viíite  muchas  vezes  en  fan  Pa"
+     "line": 3479,
+     "words": "Efcrítuta  en  cfta  ciudad  ue  Ccr"
+    },
+    {
+     "file": "garcilaso-de-la-vega_comentarios-reales-de-los-incas-t1-spa_lima1918.txt",
+     "line": 2730,
+     "words": "este  año  de  mil  y  seiscientos"
     }
    ]
   },
@@ -193,10 +198,18 @@
   {
    "id": "c11",
    "field": "date",
-   "statement": "Near the end of Book IX he dates his writing to the end of March, after mentioning news from the start of 1604, which he calls this year.",
+   "statement": "In the last chapter, which he says he added many days after finishing Book IX, he dates his writing to the end of March, in the year he calls 1604.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 67339,
+     "words": "uenia  a  la  hiftoría,  y  afsi  lo  añadí"
+    },
+    {
+     "line": 67543,
+     "words": "cipio deíle  año  de  íeys  cientos"
+    },
     {
      "line": 67564,
      "words": "que  es  fin"
@@ -394,9 +407,7 @@
     "words": "dcfpues  de  auer  eferito  yo"
    },
    "speaker": "Garcilaso, quoting Indians he questioned",
-   "questions": [
-    "C11.S2"
-   ],
+   "questions": [],
    "establishes": "He reports Inca belief in an immortal soul, reward and punishment, and bodies rising again to this same earthly life, and why they saved cut hair and nails.",
    "limit": "He says he does not know how they came by this belief. It concerns Inca religion, not Christian teaching."
   },
@@ -422,8 +433,8 @@
    "label": "The surviving Inca line asks the king for relief",
    "ref": "Book IX, chs. 39-40",
    "lines": [
-    67215,
-    67671
+    67227,
+    67570
    ],
    "anchor": {
     "line": 67363,

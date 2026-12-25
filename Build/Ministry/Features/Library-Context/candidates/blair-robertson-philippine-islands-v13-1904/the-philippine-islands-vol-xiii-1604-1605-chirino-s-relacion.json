@@ -37,7 +37,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Chirino, a Jesuit, wrote the Relacion. The later documents are by others, including Governor Acuna, the king, Archbishop Benavides and Augustinian friars.",
+   "statement": "Chirino, a Jesuit, wrote the Relacion and, among the later documents, the petition for the Jesuit seminary at Cebu. The rest are by others, including Governor Acuna, the king, Archbishop Benavides and Augustinian friars.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -48,6 +48,14 @@
     {
      "line": 5592,
      "words": "LETTERS TO FELIPE III FROM PEDRO DE ACUNA"
+    },
+    {
+     "line": 6301,
+     "words": "GRANT TO THE JESUIT SEMINARY AT CEBU"
+    },
+    {
+     "line": 6306,
+     "words": "I Pedro Chirino, of the Society of Jesus, and procurator thereof"
     },
     {
      "line": 7284,
@@ -216,13 +224,18 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "A letter from Chinese officials in 1605 puts the Chinese killed in Luzon at more than thirty thousand. The figure is theirs, given in a protest.",
+   "statement": "Chinese officials in 1605 put the Chinese killed in Luzon at more than thirty thousand. Rizal's note in the held Morga reports more than 23,000, and quotes Argensola that some put it higher.",
    "basis": "text",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 7198,
      "words": "put to death more than thirty thousand Chinese in Luzon!"
+    },
+    {
+     "line": 12974,
+     "words": "that more than 23,000 Chinese were killed",
+     "file": "morga_sucesos-islas-filipinas_blair-robertson1907.txt"
     }
    ]
   },
@@ -309,7 +322,7 @@
   {
    "id": "p4",
    "label": "Tears, confession and self-scourging",
-   "ref": "Chirino, on ministries at this time",
+   "ref": "Chirino, ch. XXXXI, on the city of Santissimo Nombre de Jesus (Cebu)",
    "lines": [
     947,
     985
@@ -361,7 +374,7 @@
     "C9.S6"
    ],
    "establishes": "It calls the dead innocent, weighs vengeance, reports their king's refusal to make war, and asks that survivors be sent back and goods paid for, under threat of a fleet.",
-   "limit": "A diplomatic letter known here in English translation. It blames a deceiver, Tiognen, for the Spaniards' suspicion, but calls the killing cruel; it also reports the king's contempt for the dead."
+   "limit": "A diplomatic letter in English translation. It blames the deceiver Tiognen for the Spaniards' suspicion, and reports the king's contempt for the dead. The \"60\" at line 7243 looks like an error for \"so\"."
   },
   {
    "id": "p7",
@@ -369,7 +382,7 @@
    "ref": "Augustinians to Philip III, 4 May 1605",
    "lines": [
     7284,
-    7440
+    7470
    ],
    "anchor": {
     "line": 7296,
@@ -381,8 +394,8 @@
     "C6.S1"
    ],
    "establishes": "They charge Lorenso de Leon with forcing his own election as provincial, filling offices with his party and seeking money and a bishopric, and ask the king for a visitor and new election.",
-   "limit": "One faction's charges in an internal dispute; the accused does not answer in this letter. The editors' note 39 gives a favourable account of him.",
-   "read_with": "The editors' note 39 on Lorenzo de Leon, lines 8160 to 8174."
+   "limit": "One faction's charges in an internal dispute; the accused does not answer in this letter. A Dominican's letter supports the complaint; the editors' note 39 praises the accused and records his deposition.",
+   "read_with": "The Dominican commissary's letter supporting the complaint, lines 7476 to 7501, and the editors' note 39 on Lorenzo de Leon, lines 8160 to 8174."
   }
  ]
 }

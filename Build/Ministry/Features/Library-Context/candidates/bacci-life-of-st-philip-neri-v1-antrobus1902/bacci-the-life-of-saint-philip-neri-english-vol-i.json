@@ -280,7 +280,7 @@
    "ref": "Book I, ch. XIV",
    "lines": [
     4821,
-    4933
+    4927
    ],
    "anchor": {
     "line": 4875,
@@ -300,7 +300,7 @@
    "ref": "Book I, ch. XVI",
    "lines": [
     5431,
-    5626
+    5624
    ],
    "anchor": {
     "line": 5495,
@@ -329,7 +329,7 @@
    "questions": [
     "C7.S3"
    ],
-   "establishes": "Philip kept fixed hours, left prayer to serve people, loved the Lives of the Saints and Paul's letters, and urged short lifted-up prayers on those who could not meditate long.",
+   "establishes": "Philip kept fixed hours, left prayer to serve people, loved the Lives of the Saints and Paul's letters, and taught short lifted-up prayers to all, especially those who could not meditate long.",
    "limit": "A devotional portrait from canonization testimony; it shows an admired example, not how ordinary Romans prayed."
   },
   {
@@ -338,7 +338,7 @@
    "ref": "Book II, ch. X",
    "lines": [
     10537,
-    10745
+    10741
    ],
    "anchor": {
     "line": 10541,
@@ -349,7 +349,7 @@
     "C14.S8"
    ],
    "establishes": "Philip answered fear and gloom with company, affection, singing, running and confession, and told the scrupulous to stop re-examining themselves and to despise their scruples.",
-   "limit": "Stories chosen to show a saint's gift, some including possession and sudden cures; not evidence of what helps despair in general.",
+   "limit": "Stories chosen to show a saint's gift, one of them about a man who wrongly believed himself possessed, some with sudden cures; not evidence of what helps despair in general.",
    "read_with": "p3"
   },
   {
@@ -374,7 +374,7 @@
   },
   {
    "id": "p6",
-   "label": "A condemned heretic recants at the stake",
+   "label": "A condemned heretic recants on the way to the stake",
    "ref": "Book I, ch. XII",
    "lines": [
     4262,
@@ -398,7 +398,7 @@
    "ref": "Book I, ch. XIX",
    "lines": [
     6260,
-    6497
+    6489
    ],
    "anchor": {
     "line": 6288,
@@ -418,7 +418,7 @@
    "ref": "Book II, ch. XI",
    "lines": [
     10856,
-    11042
+    11041
    ],
    "anchor": {
     "line": 10861,
