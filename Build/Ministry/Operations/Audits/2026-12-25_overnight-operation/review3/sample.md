@@ -1,0 +1,12 @@
+# Sample and selection
+
+Reviewed: branch `claude/overnight-w4b` at `df954cac`. Five findings added later, at `e87f35a9`, were not reviewed.
+
+- **Blocking:** 11 of 13. The first reviewer had already confirmed W4b-007 and 011.
+- **Majors by seed:** 26, half of the 52. Seed 20261229 (Python `random.Random`), drawn from the 47 the first reviewer had not checked, in proportion to each era: 2, 2, 7, 5, 10.
+  - Era 1: 002, 012. Era 2: 018, 023. Era 3: 027, 028, 032, 034, 041, 044, 046.
+  - Era 4: 052, 057, 060, 063, 070. Era 5: 075, 083, 084, 085, 090, 093, 096, 100, 102, 103.
+- **Completing check (not a random sample):** 14 more majors: 021, 026, 035, 037, 047, 066, 071, 072, 076, 081, 088, 104, 105, 106. After the seeded sample, 12 stories were still counted as serious only on majors that nobody had rechecked. I checked those so that the rate by era would rest on checked findings.
+- **Faultless stories:** 15, same seed, from the 52 of 60 the first reviewer had not checked, by era 4, 2, 4, 4, 1. They are listed in `controls.jsonl`.
+- **Order of reading:** for the seeded findings and blocking findings I read the story and the source first, and the worker's reasoning after. The worker's line numbers were used to find the place. There are three exceptions. For the 14 in the completing check, the claims and sources were read in one step. For Hugh of Lincoln and Saint-Victor the finding was printed with the source. The titles of some faults were visible in the list used to draw the sample.
+- **Left unchecked:** seven majors (009, 030, 042, 053, 058, 095, 101), all in stories that are already serious on a checked finding.
