@@ -2,7 +2,7 @@
 
 Proposed work for Mark’s review. Nothing live was changed. Every entry gives the exact words on the page now and the words to put in their place. “Examined” means the correction rests on general knowledge, or on the text itself, and needs a source before release.
 
-## Major (13)
+## Major (15)
 
 ### W4d-001 · era 2 · Priscillianist Asceticism (`priscillianist-asceticism`, longDescription)
 
@@ -108,7 +108,23 @@ Proposed work for Mark’s review. Nothing live was changed. Every entry gives t
 - **Source:** `cic/texts/racki_bogomili-i-patareni-rad-x-hrv_jazu1870.txt`, 4655-4685: “hoc est secretum hereticorum de Concorezio, portatum de Bulgaria Nazario suo episcopo, plenum erroribus” (Widely Accepted; candidate_prepared)
 - **Still open:** The note is the copyist’s or an inquisitor’s. Whether the book is wholly Bogomil is debated.
 
-## Minor (15)
+### W4d-029 · era 7 · The Czech Churches' Last Century (Utraquists and Unitas) (`czech-churches-last-century`, longDescription)
+
+- **Now:** Its final century opens with real legal standing, the 1609 Letter of Majesty guaranteeing religious freedom, and closes in catastrophe:
+- **Fault:** The entry’s century runs from 1517, so the letter of 1609 comes near its end, not its opening. The next lines then place the Confession of 1575 and the Kralice Bible “in between” 1609 and 1620, which cannot be.
+- **Write:** For most of its final century the church was only tolerated. In 1609 the Letter of Majesty at last guaranteed religious freedom. It lasted eleven years:
+- **Source:** none opened (Documented; examined)
+- **Still open:** The later sentence must change too: for “In between, the church produced lasting work” write “In that century it had produced lasting work”. The Library’s Czech works were searched and do not date the letter.
+
+### W4d-033 · era 8 · Kongo Christianity after 1650 (`kongo-christianity-after-1650`, longDescription)
+
+- **Now:** Her later return to the church is not shown in the text read here.
+- **Fault:** It is shown at length in the very book the page cites. Cavazzi’s chapters tell that Queen Njinga gave up her errors in public, married by the church’s rite, built churches, sent an envoy toward Rome, received the pope’s letters and died a Catholic. Cavazzi himself served at her court. The page leaves her at “the most beastly” life of all.
+- **Write:** Then, he says, she came back. She gave up that life in public, married in the church’s way, built churches and wrote to the pope. She died a Catholic.
+- **Source:** `cic/texts/cavazzi_istorica-descrizione-tre-regni-congo-matamba-angola-ita_alamandini1687.txt; cic/texts/cavazzi_relation-historique-ethiopie-occidentale-t4-fra_labat1732.txt`, 37766-37795 (chapter summary, book 6), 43108; 7596-7620, 8882: “Abiurati gli errori della passata vita, promulgansi dalla Regina rigorosi decreti per abolire le Leggi de’ Giaghi: e prende Marito conforme il rito della Chiesa Romana (OCR corrected)” (Documented; candidate_prepared)
+- **Still open:** Everything here comes from the Capuchins who served her. Read in the chapter summaries and in Labat’s French, not in every page of the story.
+
+## Minor (21)
 
 ### W4d-002 · era 2 · Priscillianist Asceticism (`priscillianist-asceticism`, longDescription)
 
@@ -224,3 +240,53 @@ Proposed work for Mark’s review. Nothing live was changed. Every entry gives t
 - **Write:** Dominic de Guzmán was a Spanish cathedral canon who traveled through Languedoc with his bishop, Diego. The church’s preachers there rode with horses and baggage while the dissenters walked and fasted. Diego told them to go on foot, and Dominic made that life his own.
 - **Source:** none opened (Widely Accepted; examined)
 - **Still open:** From general knowledge (Jordan of Saxony, Libellus; Peter of les Vaux-de-Cernay). Neither is in the Library.
+
+### W4d-030 · era 7 · The Czech Churches' Last Century (Utraquists and Unitas) (`czech-churches-last-century`, longDescription)
+
+- **Now:** by 1627-28 the Habsburgs had outlawed the church outright, forcing its bishop, the scholar and educator Jan Amos Comenius, into permanent exile along with much of his flock.
+- **Fault:** Comenius went into exile in 1628 as a minister of the Brethren. He was made a bishop only in 1632, in exile at Leszno. He was never a bishop of the Utraquists, the “church” of this sentence.
+- **Write:** by 1627-28 the Habsburgs had outlawed both churches. The scholar and teacher Jan Amos Comenius, a minister of the Brethren, went into lasting exile with many others. He later became their last bishop.
+- **Same fault elsewhere:** why: “sending its last bishop, Jan Amos Comenius, into exile with much of his flock” Write: “sending the minister Jan Amos Comenius, later its last bishop, into exile with many of its people”. The teaser has the same slip.
+- **Source:** `cic/texts/comenius_labyrinth-of-the-world_lutzow1901.txt`, 1666: “In January, 1628, Komensky, accompanied by several other exiles, left Bohemia” (Widely Accepted; examined)
+- **Still open:** The date 1632 is from general knowledge.
+
+### W4d-031 · era 7 · Anti-Trinitarian Currents (Servetus; Polish Brethren/Socinians; Transylvanian Unitarians) (`anti-trinitarian-currents-servetus-polish-brethr`, longDescription)
+
+- **Now:** where the Transylvanian diet's Edict of Torda in 1568 gave a Unitarian church legal standing under the preaching of Ferenc Dávid.
+- **Fault:** The edict of 1568 let ministers preach as they understood the Gospel. It named no church. The editor of the diet’s acts says that the diet of 1571 made the Unitarian faith equal in law to the other three.
+- **Write:** where the Edict of Torda in 1568 let every minister preach as he understood the Gospel. Ferenc Dávid preached that God is one person, and in 1571 the diet gave the Unitarians the same legal standing as the other churches.
+- **Same fault elsewhere:** why: “Transylvania's 1568 Edict of Torda gave a Unitarian church legal standing under the preacher Ferenc Dávid” Write: “Transylvania’s 1568 Edict of Torda let ministers preach freely, and in 1571 the Unitarian church of the preacher Ferenc Dávid won legal standing”.
+- **Source:** `cic/texts/transylvanian-diet_erdelyi-orszaggyulesi-emlekek-10-1637-1648-hun-lat_szilagyi1884.txt`, 696-700: “Az unitaria vallást az 1571-iki országgyűlés tette a más bevett hárommal egyenjoguvá” (Widely Accepted; candidate_prepared)
+
+### W4d-032 · era 7 · Orthodoxy under the Ottomans - Parish, Millet & Neomartyrs (`orthodoxy-under-the-ottomans-parish-millet-and-n`, longDescription)
+
+- **Now:** The sultan recognized the Ecumenical Patriarch as head of the empire's Orthodox Christians — a civil as well as a religious office, taxing, judging and appointing.
+- **Fault:** Historians now dispute this. The full civil power over all the empire’s Orthodox is described only by much later writers. No grant of 1453 or 1454 survives, and the “millet system” took shape over centuries.
+- **Write:** The sultan recognized the Ecumenical Patriarch. Later writers say that he at once became civil as well as religious head of all the empire’s Orthodox Christians. Many historians now think that this power grew slowly.
+- **Same fault elsewhere:** why: “the sultan recognized the Ecumenical Patriarch as both civil and religious head of the empire's Orthodox Christians, who lived for centuries afterward” Write: “the sultan recognized the Ecumenical Patriarch, and in time the office gained civil as well as religious power. The empire’s Orthodox Christians lived for centuries afterward”.
+- **Source:** none opened (Contested; examined)
+- **Still open:** From general knowledge of the modern debate (Benjamin Braude, 1982, and after). No held source was found that settles it.
+
+### W4d-034 · era 8 · The Moravian Church at Herrnhut (`the-moravian-church-at-herrnhut`, longDescription)
+
+- **Now:** The Brethren had to leave in 1745.
+- **Fault:** Schmidt worked alone, and he left earlier. He was called to Holland in August 1743 to answer for his baptisms and reached it in June 1744. What came in the next year was the refusal to let him go back.
+- **Write:** He was called home in 1743, because other ministers objected to his baptisms, and he was not allowed to return.
+- **Source:** `cic/texts/hamilton-j-taylor_history-of-the-moravian-church_1900.txt`, 3772-3795: “In August, 1743, Schmidt himself was summoned to Holland … He reached Texel on June 17, 1744 … although the request was seconded by various persons of influence, it was refused” (Documented; candidate_prepared)
+
+### W4d-035 · era 8 · German Pietism - Spener, Francke, Halle (`german-pietism-spener-francke-halle`, longDescription)
+
+- **Now:** when Bartholomäus Ziegenbalg and Heinrich Plütschau sailed for the Danish trading post at Tranquebar in South India in 1706.
+- **Fault:** They sailed from Copenhagen late in 1705 and landed at Tranquebar in July 1706.
+- **Write:** when Bartholomäus Ziegenbalg and Heinrich Plütschau landed at the Danish trading post of Tranquebar in South India in 1706.
+- **Source:** none opened (Documented; examined)
+- **Still open:** From general knowledge. Their letters of 1706 are held (Boehm’s English) but the date of sailing was not found in them.
+
+### W4d-036 · era 9 · Indonesian Christianity (`indonesian-christianity`, longDescription)
+
+- **Now:** Further west, in Java, a Javanese teacher known as Kiai Sadrach gathered thousands of followers
+- **Fault:** Java lies to the south-east of North Sumatra, not to the west of it.
+- **Write:** Far to the south-east, in Java, a Javanese teacher known as Kiai Sadrach gathered thousands of followers
+- **Same fault elsewhere:** why: “Further west in Java, a teacher known as Kiai Sadrach” Write: “Far to the south-east, in Java, a teacher known as Kiai Sadrach”.
+- **Source:** none opened (Documented; examined)
+- **Still open:** Any map shows it.

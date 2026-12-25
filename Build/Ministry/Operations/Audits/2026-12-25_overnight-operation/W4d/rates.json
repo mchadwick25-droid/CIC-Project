@@ -1,21 +1,21 @@
 {
  "all": {
-  "examined": 137,
-  "rated": 115,
-  "any_fault": 23,
-  "any_pct": 20,
+  "examined": 235,
+  "rated": 166,
+  "any_fault": 30,
+  "any_pct": 18,
   "any_range": [
-   14,
-   28
+   13,
+   25
   ],
-  "serious": 11,
-  "serious_pct": 10,
+  "serious": 13,
+  "serious_pct": 8,
   "serious_range": [
    5,
-   16
+   13
   ],
-  "sentences": 1439,
-  "checked": 620
+  "sentences": 2247,
+  "checked": 815
  },
  "by_era": {
   "1": {
@@ -121,58 +121,58 @@
    "checked": 59
   },
   "7": {
-   "examined": 14,
-   "rated": 13,
-   "any_fault": 2,
-   "any_pct": 15,
+   "examined": 33,
+   "rated": 28,
+   "any_fault": 5,
+   "any_pct": 18,
    "any_range": [
-    4,
-    42
+    8,
+    36
    ],
-   "serious": 1,
-   "serious_pct": 8,
-   "serious_range": [
-    1,
-    33
-   ],
-   "sentences": 217,
-   "checked": 138
-  },
-  "8": {
-   "examined": 10,
-   "rated": 9,
-   "any_fault": 1,
-   "any_pct": 11,
-   "any_range": [
-    2,
-    44
-   ],
-   "serious": 0,
-   "serious_pct": 0,
-   "serious_range": [
-    0,
-    30
-   ],
-   "sentences": 120,
-   "checked": 66
-  },
-  "9": {
-   "examined": 16,
-   "rated": 14,
-   "any_fault": 2,
-   "any_pct": 14,
-   "any_range": [
-    4,
-    40
-   ],
-   "serious": 1,
+   "serious": 2,
    "serious_pct": 7,
    "serious_range": [
-    1,
+    2,
+    23
+   ],
+   "sentences": 304,
+   "checked": 173
+  },
+  "8": {
+   "examined": 47,
+   "rated": 29,
+   "any_fault": 4,
+   "any_pct": 14,
+   "any_range": [
+    5,
     31
    ],
-   "sentences": 136,
-   "checked": 51
+   "serious": 1,
+   "serious_pct": 3,
+   "serious_range": [
+    1,
+    17
+   ],
+   "sentences": 560,
+   "checked": 165
+  },
+  "9": {
+   "examined": 58,
+   "rated": 30,
+   "any_fault": 3,
+   "any_pct": 10,
+   "any_range": [
+    3,
+    26
+   ],
+   "serious": 1,
+   "serious_pct": 3,
+   "serious_range": [
+    1,
+    17
+   ],
+   "sentences": 417,
+   "checked": 112
   },
   "10": {
    "examined": 0,
@@ -223,14 +223,32 @@
    ],
    "sentences": 508,
    "checked": 146
+  },
+  "sensitive or remaining, eras 7 to 9": {
+   "examined": 98,
+   "rated": 51,
+   "any_fault": 7,
+   "any_pct": 14,
+   "any_range": [
+    7,
+    26
+   ],
+   "serious": 2,
+   "serious_pct": 4,
+   "serious_range": [
+    1,
+    13
+   ],
+   "sentences": 808,
+   "checked": 195
   }
  },
  "severity": {
-  "major": 13,
-  "minor": 15
+  "major": 15,
+  "minor": 21
  },
  "finding_status": {
-  "candidate_prepared": 22,
-  "examined": 6
+  "candidate_prepared": 25,
+  "examined": 11
  }
 }
