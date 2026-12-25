@@ -1,11 +1,32 @@
-# W1c summary (first batch)
+# W1c summary: ijc, hal, pahc, rzg, witt
 
-Worlds: `ijc`, `hal`, `pahc`, `rzg`, `witt`. All output is proposed work for review. Work continues; see `progress.json`.
+Proposed work for review. Nothing here is approved. Details: `findings.jsonl`, `candidates/`, `examined-correct.jsonl`, `validation.md`.
 
-Screened by script: 530 records in five worlds (`screening.csv`). Findings and candidate records so far cover `ijc` and `hal`.
+**Main pattern.** The quotations hold up. What fails is the speaker's statement that something is missing. Again and again a world tells a visitor "we have no such thing", and a source the world already cites, or one the corpus map gives it, has it. These often fall on the most personal questions: grief, divorce, unbelief, slavery, women and the Jews.
 
-Most serious so far:
-- `ijc.demo.woman-authority` says no woman held a church office. Chalcedon canon 15 regulates the ordination of deaconesses, and Sozomen names one.
-- `hal.demo.marriage-ending` tells a visitor that there was no ruling on marrying again. Jerome's Letter 55 is that ruling, and it is stricter than the story we tell.
-- `hal.demo.suffering` tells a grieving visitor that weeping was never called faithless. Jerome called it "unbelieving".
-- `ijc.story.altar-of-victory` ends "The altar stayed removed." Eugenius restored it.
+**Most serious**
+1. `hal.demo.marriage-ending` and `hal.dw.marriage-ending` tell a visitor there was no ruling on remarriage. Jerome's Letter 55 is that ruling, and it is stricter than the story told.
+2. `hal.demo.suffering` tells a grieving visitor that weeping was never called faithless. Jerome called it "unbelieving".
+3. `pahc` says no enslaved person and no woman speaks in its texts. In the account of Justin's trial, Euelpistus and Charito both do.
+4. `pahc.demo.lament-suffering` says no answer was ever given on why God allows suffering. Justin gives one.
+5. `ijc.demo.woman-authority` says no woman held a church office. Chalcedon canon 15 regulates ordaining deaconesses.
+6. `rzg` never says that Zurich's "civil force" meant drowning, and tells nobody that Geneva burned Servetus.
+7. `witt.demo.the-way-in` explains how a person joined and leaves out baptism. `witt.limit.record-thinnest` says it cannot report what the parish visits found; Luther did.
+8. No record of `pahc` or `hal` tells what their writers said against the Jews. Two new candidate records do. `witt.limit.1543-treatise-not-held` can add Luther's own letter of 1546.
+
+| World | Status | Records | Screened | Read with judgment | Source opened | Findings | Candidates |
+|---|---|---|---|---|---|---|---|
+| ijc | admitted | 158 | 88 | 88 | 19 | 15 | 15 |
+| hal | admitted | 163 | 101 | 101 | 20 | 15 | 20 |
+| pahc | admitted | 151 | 102 | 69 | 10 | 12 | 15 |
+| rzg | admitted | 122 | 84 | 67 | 20 | 14 | 15 |
+| witt | admitted | 263 | 155 | 37 | 13 | 10 | 10 |
+
+66 findings: 23 blocking, 37 major, 6 minor. 56 are new and 10 were already logged as open or partly known. "Records" includes quotes and sources, which were not screened. Candidate counts include new source records.
+
+**Needs a decision before use**
+- The 1543 limit (`witt`) sits under an existing ruling. The candidate adds letters and does not describe the treatise.
+- `ijc.dw.baptism-threshold` needs the Confessions licence widened by one chapter (IX.6).
+- The two new records on the Jews, and the Servetus story, are new content, not corrections.
+
+**Limits.** No independent reviewer has read this. Candidates pass the free gates with no new defects except the expected draft status. Only passages named in the findings were opened. Records in the last column but one were not all checked line by line, so "read with judgment" does not mean verified. For `witt`, the terms, forces, gravities and stories were only skimmed for risky sentences.

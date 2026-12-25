@@ -1,35 +1,36 @@
 {
  "workstream": "W1c",
- "updated_utc": "2026-12-25T06:07Z",
+ "updated_utc": "2026-12-25T06:10Z",
  "done": [
-  "screening of all five worlds",
-  "first findings and candidates in ijc, hal, pahc, rzg, witt",
-  "gate check of all candidates"
+  "screening",
+  "ijc and hal read in full",
+  "pahc, rzg and witt: doctrinal, contested, demonstration, story and limit records",
+  "candidate records and gate checks",
+  "source passages re-matched to their cited lines"
  ],
  "in_progress": [
-  "second pass: remaining doctrinal, story and force records in risk order"
+  "third pass: pahc forces and gravities, rzg terms, witt terms and stories"
  ],
  "remaining": [
-  "witt terms",
-  "figures",
-  "sources not reopened"
+  "witt gravities and forces beyond a skim"
  ],
  "blockers": [],
  "counts": {
   "screened": 530,
-  "findings": 62,
+  "findings": 66,
   "findings_by_status": {
-   "candidate_prepared": 60,
+   "candidate_prepared": 63,
    "examined": 1,
-   "source_verified": 1
+   "source_verified": 1,
+   "unresolved": 1
   },
   "findings_by_severity": {
-   "blocking": 21,
-   "major": 35,
+   "blocking": 23,
+   "major": 37,
    "minor": 6
   },
-  "candidate_files": 71,
-  "examined_correct": 23
+  "candidate_files": 75,
+  "examined_correct": 29
  },
  "paths": [
   "SUMMARY.md",
@@ -40,6 +41,7 @@
   "data_3_pahc.py",
   "data_4_rzg.py",
   "data_5_witt.py",
+  "data_6_second_pass.py",
   "examined-correct.jsonl",
   "findings.jsonl",
   "finish.py",

@@ -240,6 +240,5 @@ CORRECT = [
     ok("hal.dw.suffering", "a mother's tears pardoned, restraint asked, limitless grief called unbelieving", J, "8058-8060; 8125-8129", "Faithful after the October correction."),
     ok("hal.story.rome-crisis", "the funeral crowd's words", J, "8109-8117", "Faithful, and rightly said to be Jerome's own report."),
     ok("hal.story.journey-to-bethlehem", "Bishop Isidore and a crowd of monks met Paula at Nitria; she wished to stay among the monks; three years in a poor lodging", J, "21386-21412", "Faithful, including the caution about the famous names."),
-    ok("hal.dw.empire", "the church grown in wealth and shrunk in virtue under Christian emperors", J, "31100", "Read in the record; the cited prologue was not reopened. status examined."),
     ok("hal.limit.f5-women-own-words", "no text by the women; Ep. 46 in their names held to be Jerome's", J, "8731", "The limit is stated carefully and agrees with hal.contested.ep46-authorship. status examined."),
 ]
