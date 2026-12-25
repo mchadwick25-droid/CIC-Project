@@ -10,7 +10,7 @@
   60,
   34299
  ],
- "in_brief": "Ljubomir Stojanović's 1902 collection of dated Serbian colophons, notes and inscriptions from the twelfth to the seventeenth century. Its records carry scribes' and donors' own words, including prayers, building notices and complaints under Ottoman rule. The preface explains his markings. The scan of the Slavonic is poor.",
+ "in_brief": "Ljubomir Stojanović's 1902 collection of dated Serbian notes and inscriptions from the twelfth to the seventeenth century. It carries scribes' own words, including requests to readers and complaints about troubles to their churches. The preface explains his markings. The scan of the Slavonic is poor.",
  "claims": [
   {
    "id": "c1",
@@ -81,9 +81,26 @@
    ]
   },
   {
+   "id": "c13",
+   "field": "genre",
+   "statement": "The contents list runs the dated records century by century, from the twelfth to the seventeenth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 107,
+     "words": "ХП век (бр. 1—6)"
+    },
+    {
+     "line": 112,
+     "words": "ХУП век (бр. 912—2186)"
+    }
+   ]
+  },
+  {
    "id": "c5",
    "field": "edition",
-   "statement": "An asterisked number marks a first publication, a line under a number a fresh collation with the original, and square brackets a record the compiler judged not accurately published.",
+   "statement": "An asterisked number marks a record published for the first time, or first in full; a line under a number, a fresh collation; square brackets, one evidently not accurately published before.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -151,7 +168,7 @@
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "The complaints and blessings are the words of individual scribes and donors. One scribe writes that Hagar's children greatly trouble his community and its churches.",
+   "statement": "The complaints and blessings are the words of individual scribes and donors. One scribe writes that Hagar's children greatly trouble 'us' and the holy churches.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -164,7 +181,7 @@
   {
    "id": "c10",
    "field": "audience",
-   "statement": "At least one scribe addresses future readers and copyists, asking them to correct faults with a good heart and to bless him, not curse him.",
+   "statement": "At least one scribe addresses old, grown and young readers as brothers in Christ. He asks them to correct his faults with a good mind and not to curse him.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -202,7 +219,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "Year headings in the scan can be misread: headings reading 1521 and 1522 stand among entries of 1570 and 1573. Check each entry's own year.",
+   "statement": "Year headings in the scan do not run in order: ones reading 1521 and 1522 stand between ones reading 1570 and 1573. Check each entry's own year.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -223,16 +240,29 @@
      "words": "1573. Прунин сего"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The preface promises a second book of records and a third holding the registers, where the compiler will explain how the work was done.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 127,
+     "words": "писима и натписима, којих ће бити још једна књига"
+    },
+    {
+     "line": 128,
+     "words": "у трећу књигу доћи ће регистри"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "place",
    "looked_in": "title pages and preface, lines 60-202"
-  },
-  {
-   "field": "relationship",
-   "looked_in": "preface, lines 118-202"
   }
  ],
  "passages": [
@@ -268,12 +298,12 @@
     "line": 13296,
     "words": "Благоколтемьк МоЦА"
    },
-   "speaker": "A scribe's colophon; the writer's name is not established in these lines",
+   "speaker": "An afterword the compiler reports from an early printed Psalter; the writer's name is not established in these lines",
    "questions": [
     "C6.S1"
    ],
-   "establishes": "The colophon dates the book's completion at Mileševa monastery under abbot Daniel, names Makarije as archbishop holding the throne of St Sava, and names the reigning Ottoman sultan Suleiman.",
-   "limit": "One monastery's colophon. The OCR of the Slavonic is poor, so names and titles need the page image."
+   "establishes": "The afterword dates the book's completion at Mileševa monastery under abbot Daniel, names Makarije as archbishop holding the throne of St Sava, and names the reigning Ottoman sultan Suleiman.",
+   "limit": "One monastery's afterword. The OCR of the Slavonic is poor, so names and titles need the page image."
   },
   {
    "id": "p3",
@@ -291,13 +321,13 @@
    "questions": [
     "C10.S6"
    ],
-   "establishes": "A church of John the Forerunner was built through the labour of Kantakuzen, Andronik and their brothers, under an abbot Theodor; a second inscription says it was painted under Sultan Suleiman.",
+   "establishes": "A church of John the Forerunner was built through the labour of Kantakuzen, Andronik and his brothers, under an abbot Theodor; a second inscription says it was painted under Sultan Suleiman.",
    "limit": "The entry numbers stand in brackets, which the preface says marks inaccurately published records. The year differs between the two printed copies of this page."
   },
   {
    "id": "p4",
    "label": "A scribe's complaint about troubles to the churches",
-   "ref": "Gospel book colophon, 1595 (the compiler queries 1603)",
+   "ref": "Colophon in a manuscript of the Bistrica church, 1595 (the compiler queries 1603)",
    "lines": [
     17781,
     17830
@@ -331,7 +361,7 @@
     "C9.S1"
    ],
    "establishes": "The writer tells of a large army, including Tatars, marching against the Hungarians and then returning into the Serbian land, where villages, towns and churches were ruined, people killed and families carried apart.",
-   "limit": "One lament, written in strong language about wartime violence, not a count of losses or a persecution for faith. The OCR is poor."
+   "limit": "One writer's lament in strong language, not a count of losses. He blames the devil and tells of killing, plunder and spoiled holy places together. The OCR is poor."
   },
   {
    "id": "p6",
@@ -347,7 +377,7 @@
    },
    "speaker": "A monastery's record; writer not named",
    "questions": [
-    "C10.S6"
+    "C9.S1"
    ],
    "establishes": "The note sets out monastery boundaries, records a payment to the Turks in groschen, and says abbot Vasilije was held prisoner at Bač until money was given to them.",
    "limit": "A single monastery's note, printed among entries of about 1620. The OCR is badly broken, so the sum and boundary names need the page image."

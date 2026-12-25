@@ -53,7 +53,7 @@
   {
    "id": "c3",
    "field": "uncertainty",
-   "statement": "A reprinted bibliography reports that writers disagreed on when Symeon became prominent: one gave 1410, another 1418.",
+   "statement": "A reprinted bibliography reports that two writers differed on when Symeon flourished: one gave 1410, the other 1418.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -117,13 +117,17 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "The volume holds the Dialogue against heresies, treatises on sacraments, church building, prayer and burial, expositions of the creed, answers to Gabriel of Pentapolis, and a work on priesthood.",
+   "statement": "The volume holds the Dialogue against heresies, treatises on sacraments, church building, marriage, prayer and burial, expositions of the creed, answers to Gabriel of Pentapolis, and a work on priesthood.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 268,
      "words": "Symeonis Dialogus coptra omnes hereses"
+    },
+    {
+     "line": 284,
+     "words": "De honesto et legitimo conjugio"
     },
     {
      "line": 306,
@@ -236,7 +240,7 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "The 1683 printing carries a dedication by Dositheus to the ruler John Ducas, praising his care in bringing out Symeon's works.",
+   "statement": "Dositheus, patriarch of Jerusalem, oversaw the 1683 printing and dedicated it to the ruler John Ducas; Fabricius says Ducas paid for it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -245,8 +249,12 @@
      "words": "DOSITHEI NUNCUPATORIA"
     },
     {
-     "line": 1155,
-     "words": "Laudat ejus curam ac benignitatem in promovenda Symeonis editione"
+     "line": 808,
+     "words": "curante Dositheo, patriarcha Hierosolymitano"
+    },
+    {
+     "line": 815,
+     "words": "sumptu Joannis ducis"
     }
    ]
   },
@@ -264,6 +272,27 @@
     {
      "line": 16026,
      "words": "vc] quare linis unguento ?"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The reprinted notices judge Symeon in opposite ways: a eulogy read in the Thessalonian church praises his wisdom, while Allatius calls what it says of his learning and eloquence false.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 402,
+     "words": "excelluit, eamque eum summa virtute et laude"
+    },
+    {
+     "line": 480,
+     "words": "ille de doctrina et eloquentia tradit"
+    },
+    {
+     "line": 484,
+     "words": "Fides suspecta est"
     }
    ]
   }
@@ -292,7 +321,7 @@
     "C2.S8"
    ],
    "establishes": "God is invisible, but the prophets saw him in forms; what they saw may be painted on panels, walls and cloth and venerated.",
-   "limit": "A fifteenth-century Byzantine defence aimed at Bogomils; it includes hostile description of opponents."
+   "limit": "A fifteenth-century Byzantine defence aimed at Bogomils; it also answers Jews and pagans, and speaks of all these opponents with open hostility."
   },
   {
    "id": "p2",
@@ -311,7 +340,7 @@
     "C2.S5"
    ],
    "establishes": "Argues that the Spirit proceeds from the Father alone, as the Son is begotten by the Father alone.",
-   "limit": "One side of the East-West dispute, stated against the Latins; it does not give their case in their words."
+   "limit": "One side of the East-West dispute, stated against the Latins, not their case in their words. The chapter then turns to God's gifts and operations."
   },
   {
    "id": "p3",
@@ -355,10 +384,10 @@
   {
    "id": "p5",
    "label": "Christian marriage and its limits",
-   "ref": "treatise on marriage",
+   "ref": "treatise on marriage, chs. 276-278",
    "lines": [
     34940,
-    35260
+    35342
    ],
    "anchor": {
     "line": 34946,
@@ -366,9 +395,10 @@
    },
    "speaker": "the bishop instructing a cleric",
    "questions": [
-    "C8.S4"
+    "C8.S4",
+    "C8.S5"
    ],
-   "establishes": "Marriage is allowed and blessed for those living in the world, for children; the Orthodox should not marry one of other belief, and virginity is ranked higher.",
+   "establishes": "Marriage is blessed for those living in the world, for having children; an Orthodox may not marry one of other belief; third marriages are restricted; virginity is the Gospel's perfect aim.",
    "limit": "Teaching and liturgical explanation from a Byzantine bishop; it shows the ideal and the rite, not how households lived."
   },
   {
@@ -396,7 +426,7 @@
    "ref": "treatise on burial, chs. 369-372",
    "lines": [
     47360,
-    47700
+    47749
    ],
    "anchor": {
     "line": 47672,
@@ -408,7 +438,7 @@
     "C12.S5"
    ],
    "establishes": "Describes prayers and offerings for the dead, the eucharist offered for them, grain brought as a sign of resurrection, and third, ninth and fortieth day memorials.",
-   "limit": "A bishop's explanation of Byzantine custom; some reasons he gives are his own symbolic readings."
+   "limit": "A bishop's explanation of Byzantine custom; he gives symbolic reasons, some of them reported from others, and prefers the spiritual ones."
   },
   {
    "id": "p8",
@@ -416,7 +446,7 @@
    "ref": "chs. 295-296",
    "lines": [
     37673,
-    37800
+    37974
    ],
    "anchor": {
     "line": 37732,
@@ -427,7 +457,7 @@
     "C7.S3",
     "C2.S6"
    ],
-   "establishes": "Praises Callistus and Ignatius Xanthopoulos and their teaching, and explains the prayer 'Lord Jesus Christ, Son of God, have mercy on me' and its effects.",
+   "establishes": "Praises Callistus and Ignatius Xanthopoulos, whose faces witnesses saw shining, and explains how 'Lord Jesus Christ, Son of God, have mercy on me' brings cleansing, light and Christ's indwelling.",
    "limit": "Reflects the monastic prayer tradition Symeon favours; the scan of these pages is badly mixed with Greek."
   }
  ]

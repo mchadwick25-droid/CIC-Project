@@ -239,7 +239,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The library's file note rates this scan a second witness for quality and asks readers to check page images before quoting. Margin notes run into the main text throughout.",
+   "statement": "The library's file note counts this scan only as a second witness, because of its quality, and says to check page images before quoting. In places margin notes run into the main text.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

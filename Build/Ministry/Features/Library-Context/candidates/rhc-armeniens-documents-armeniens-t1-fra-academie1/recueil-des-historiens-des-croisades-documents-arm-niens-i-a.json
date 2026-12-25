@@ -254,7 +254,7 @@
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "The extract from Michael the Syrian is not by an Armenian: it comes from an Armenian translation of his Syriac chronicle, whose original Dulaurier in 1869 believed lost or not yet found.",
+   "statement": "The Michael the Syrian extract comes from an Armenian translation of his Syriac chronicle. Dulaurier thought the original lost or not yet found, and gives the last pages to an unknown continuator, Syrian or Armenian.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -265,6 +265,10 @@
     {
      "line": 41592,
      "words": "nous ne possédons plus l'original"
+    },
+    {
+     "line": 41625,
+     "words": "que les dernières pages sont l'œuvre d'un continuateur anonyme"
     }
    ]
   },

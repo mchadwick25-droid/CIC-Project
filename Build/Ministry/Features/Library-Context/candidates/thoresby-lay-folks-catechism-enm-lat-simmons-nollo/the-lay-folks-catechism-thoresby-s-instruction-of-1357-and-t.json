@@ -70,10 +70,14 @@
   {
    "id": "c4",
    "field": "audience",
-   "statement": "The text orders parish clergy to teach their parishioners six things, and parishioners to teach them to their children.",
+   "statement": "The text orders parish clergy to teach their parishioners six things, openly in English on Sundays, and parishioners to teach them to their children.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 3070,
+     "words": "Openly on Inglis opon sononndaies"
+    },
     {
      "line": 4068,
      "words": "And he comandes and biddes"
@@ -133,13 +137,17 @@
   {
    "id": "c7",
    "field": "language",
-   "statement": "There is a Latin original and a Middle English version in rude, almost unrhymed verse, which the editor thinks was made easy to learn by heart.",
+   "statement": "There is a Latin original and a Middle English version in rude, almost unrhymed verse. The editor calls the English a very wide expansion of the Latin, made for clearer understanding by lay people.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 1519,
      "words": "The English version of Thoresby's Instruction"
+    },
+    {
+     "line": 1534,
+     "words": "a very wide expansion of the original"
     },
     {
      "line": 1551,
@@ -201,7 +209,7 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "A Wycliffite adaptation put out under Thoresby's name expands the catechism. It adds, for example, expositions of the Lord's Prayer and Ave Maria with no counterpart in the York text.",
+   "statement": "A Wycliffite adaptation put out under Thoresby's name expands the catechism. It adds, for example, an exposition of the Ave Maria, where the editors print \"Nothing in original to correspond\".",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -210,19 +218,19 @@
      "words": "A WYCLIFFITE ADAPTATION OF THE CATECHISM"
     },
     {
-     "line": 3099,
-     "words": "qui es in cells. The Lord's"
-    },
-    {
      "line": 3492,
      "words": "THE AYE-MARIA. 13"
+    },
+    {
+     "line": 3406,
+     "words": "(Nothing in original to correspond with L.)"
     }
    ]
   },
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "Nolloth holds that Wyclif wrote the adaptation and had Thoresby's consent; he says Simmons ascribed it to Wyclif but appears to have thought it a forgery in Thoresby's name.",
+   "statement": "Nolloth argues, granting much is conjecture, that Wyclif wrote the adaptation with Thoresby's consent. He says Simmons also ascribed it to Wyclif but appears to have thought it a forgery in Thoresby's name.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -237,6 +245,10 @@
     {
      "line": 2013,
      "words": "Wyclif asked for and obtained the consent of the Archbishop,"
+    },
+    {
+     "line": 2026,
+     "words": "very much must for ever remain conjectural"
     }
    ]
   },
@@ -425,7 +437,7 @@
    },
    "speaker": "The Wycliffite adaptation",
    "questions": [
-    "C10.S6"
+    "C6.S8"
    ],
    "establishes": "The commandment also covers clergy who withhold God's word, backbiters, extortioners who rob the poor of their living, and lords and prelates who fail to stop wrongdoers.",
    "limit": "The Wycliffite expansion, not the York text; a moral judgment, not a record of particular cases."
@@ -435,8 +447,8 @@
    "label": "The Ave Maria and doubts about papal pardon",
    "ref": "Wycliffite text, Ave Maria",
    "lines": [
-    3380,
-    3600
+    3378,
+    3609
    ],
    "anchor": {
     "line": 3544,
@@ -448,7 +460,26 @@
     "C4.S7"
    ],
    "establishes": "It teaches that Christ does at Mary's prayer what is reasonable, then questions trusting a papal pardon for adding words to the angel's greeting.",
-   "limit": "The Wycliffite adaptation's view, absent from the York text on these pages; its argument is compressed and the scan is hard to read."
+   "limit": "The Wycliffite adaptation's view, not the York text's; its argument is compressed and the scan is hard to read."
+  },
+  {
+   "id": "p8",
+   "label": "Forty days' pardon for learning the six things",
+   "ref": "York and Wycliffite texts, conclusion",
+   "lines": [
+    8498,
+    8566
+   ],
+   "anchor": {
+    "line": 8505,
+    "words": "Fourti dales of pardon til al that kunnes tham"
+   },
+   "speaker": "Archbishop Thoresby's instruction in York English and Latin, with the Wycliffite text beside it",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "The archbishop grants forty days of pardon to those who learn the six things or try hard to. The Latin specifies people truly confessed, penitent and contrite.",
+   "limit": "One archbishop's grant, tied to learning the faith. It does not show how people understood or used it."
   }
  ]
 }

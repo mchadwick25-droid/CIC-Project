@@ -261,7 +261,7 @@
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "The earliest printed edition Arthur knows is from Nuremberg, 1492 to 1494. He says it holds no lives beyond those Sommalius gives.",
+   "statement": "Arthur gives the earliest printed edition as one from Nuremberg, 1492 to 1494. He says it holds no lives beyond those Sommalius gives.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -278,7 +278,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "Arthur warns that the Lives often take Bible passages out of their context and give them another sense, a mystical reading then thought legitimate.",
+   "statement": "Arthur notes that Bible passages in the Lives are taken out of their context and given a meaning other than their first one, a mystical reading then thought legitimate.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

@@ -1,0 +1,395 @@
+{
+ "schema_version": 1,
+ "work_key": "jeremias-ii-censura-orientalis-ecclesiae-lat-socol/censura-orientalis-ecclesiae-patriarch-jeremias-ii-s-first-a",
+ "file": "jeremias-ii_censura-orientalis-ecclesiae-lat_socolovius1582.txt",
+ "title": "Censure of the Eastern Church: Patriarch Jeremias II's first answer to the Lutherans, in Socolovius's Latin",
+ "row_ids": [
+  "jeremias-ii_censura-orientalis-ecclesiae-lat_socolovius1582--censura-orientalis-ecclesiae-first-answer-of-jeremias-ii-latin-2",
+  "jeremias-ii_censura-orientalis-ecclesiae-lat_socolovius1582--censura-orientalis-ecclesiae-first-answer-of-jeremias-ii-latin"
+ ],
+ "work_lines": [
+  36,
+  10780
+ ],
+ "in_brief": "Patriarch Jeremias II's 1576 reply to German Lutherans on their confession of faith, in Latin by the Catholic theologian Socolovius, printed at Cracow. Socolovius adds a dedication to the Pope and his own notes. The scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Answer speaks as Jeremias, Patriarch of Constantinople, writing to Jacob, a doctor of theology, and Martin Crusius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 528,
+     "words": "HIER EMI AS l"
+    },
+    {
+     "line": 539,
+     "words": "Crujsio , bene & feliciter agere."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "language",
+   "statement": "This is a Latin translation from Greek. The title page names Socolovius, theologian to King Stephen, as translator and says he added notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "c S7U KTSL A O autem SOCOtOVIO"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The Answer ends with a note that it was written at Constantinople on 15 May 1576 and signed by the Patriarch.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10357,
+     "words": "fto domino noftro 1576. Mcnfis Maij"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "The book was printed at Cracow by the Lazarus press. Socolovius's dedication is dated there in April 1581; the file header reads the printing year as 1582.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 68,
+     "words": "In officina TjpograpKica Lazari."
+    },
+    {
+     "line": 333,
+     "words": "Cmcouiae, tertio Idus Aprilis."
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1582"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The translation is dedicated to Pope Gregory XIII. The Patriarch's own letter answers Germans who had sent him a summary of their faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59,
+     "words": "ADGREGORIVM XIII."
+    },
+    {
+     "line": 630,
+     "words": "OSTEAQVAM LITERAS"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The Patriarch says the Germans sent him a letter and a short work on the chief points of their faith, and he will say where the sides agree and differ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 630,
+     "words": "OSTEAQVAM LITERAS"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Socolovius says a Greek archimandrite he met at Lwow told him of the Germans' approach to the Patriarch, and he asked for a copy of the reply.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 127,
+     "words": "Sarmatia noftra peragro"
+    },
+    {
+     "line": 174,
+     "words": "homo ille Graecus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The Patriarch says he will offer nothing from private judgment, only what comes from the seven general councils and the Church's approved Fathers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 651,
+     "words": "maxime elaborandum putauimus; vt nihil ex priuato"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Socolovius is a Catholic opponent of the Germans. He says he published to expose them and to show Western and Eastern agreement. His notes are his own, not the Patriarch's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 188,
+     "words": "asque iufiifimas ob c au fi as. Trimum vt ifios homines"
+    },
+    {
+     "line": 196,
+     "words": "Demum vt quam fitvtriusque Ecclejiee"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Socolovius says the Greek copy sent to him was very faultily written, so in a few places he followed the sense more than the words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 320,
+     "words": "difcefierit i cumque hoc ipfum exemplar valde incorrede"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "A point-by-point doctrinal reply, listed in twenty-one chapters and a closing section on disputed practices. Socolovius's annotations follow many of the chapters.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 433,
+     "words": "Epilogus de quibufdam, vt ifti vocant, abufibus."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The Tubingen theologians' 1584 volume attacks Socolovius's publication, says he obtained the reply furtively, and prints another Latin version with their own answers.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "acta-et-scripta-wirtembergensium_jeremias-ii-correspondence-lat_1584.txt",
+     "line": 92,
+     "words": "EAXMAN Sranislaws Socolouiaa"
+    },
+    {
+     "file": "acta-et-scripta-wirtembergensium_jeremias-ii-correspondence-lat_1584.txt",
+     "line": 99,
+     "words": "refpan[um , furtim comparat"
+    },
+    {
+     "file": "acta-et-scripta-wirtembergensium_jeremias-ii-correspondence-lat_1584.txt",
+     "line": 1,
+     "words": "Graece et Latine ab iisdem theologis edita"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan reads long s as f, garbles the italic front matter, and mixes running heads and margin notes into the text. Check quotations against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "HIEremie Conftantinopolitano Patriarchq,iudicij,&"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "In his notes Socolovius says two places in his Greek text of the chapter on saints and images were faulty, so there his Latin follows what he took to be the sense.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9505,
+     "words": "Non caruit menda hic locus"
+    },
+    {
+     "line": 9510,
+     "words": "quod certe nullum fenfum habere videtur"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Spirit proceeds from the Father alone",
+   "ref": "Answer, ch. 1",
+   "lines": [
+    796,
+    900
+   ],
+   "anchor": {
+    "line": 829,
+    "words": "Spiritum fandtum ex ipfb folo Patre procedere"
+   },
+   "speaker": "Patriarch Jeremias II, in Socolovius's Latin",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "He accepts the German confession of one God in three persons, but holds that the councils' creed has the Spirit proceeding from the Father alone, and keeps it unchanged.",
+   "limit": "One patriarch's reply through a Catholic translator. Socolovius's notes, starting right after, argue the opposite and are not Jeremias."
+  },
+  {
+   "id": "p2",
+   "label": "Original sin, triple immersion, chrism and communion",
+   "ref": "Answer, ch. 3",
+   "lines": [
+    1947,
+    2011
+   ],
+   "anchor": {
+    "line": 1968,
+    "words": "triplici merfionc baptifamus"
+   },
+   "speaker": "Patriarch Jeremias II, in Socolovius's Latin",
+   "questions": [
+    "C7.S1",
+    "C4.S2"
+   ],
+   "establishes": "He agrees all are bound by the first parent's sin, holds baptism should be by three immersions, faults the Latins' single one, and calls for immediate anointing and communion.",
+   "limit": "States his church's practice as he argues it in 1576. It does not show how every parish baptized."
+  },
+  {
+   "id": "p3",
+   "label": "Faith must show itself in works",
+   "ref": "Answer, ch. 5",
+   "lines": [
+    2411,
+    2785
+   ],
+   "anchor": {
+    "line": 2422,
+    "words": "per veram poenitentiam, fidemq. viuam"
+   },
+   "speaker": "Patriarch Jeremias II, in Socolovius's Latin",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Against forgiveness by faith alone, he holds that sins are forgiven through true repentance and living faith shown in works, that grace leads, and that human effort must join it.",
+   "limit": "A reply to the Lutheran article as he received it. It quotes Basil and Chrysostom at length."
+  },
+  {
+   "id": "p4",
+   "label": "Bread and wine become body and blood",
+   "ref": "Answer, ch. 10",
+   "lines": [
+    3795,
+    3863
+   ],
+   "anchor": {
+    "line": 3806,
+    "words": "in illud ipfum corpus Icfu Chrifti"
+   },
+   "speaker": "Patriarch Jeremias II, in Socolovius's Latin",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He holds that the Spirit changes leavened bread and wine into the true body and blood, that the body does not descend again from heaven, and rejects unleavened bread.",
+   "limit": "The Latin wording of the change is the translator's. Do not take it alone as proof of the Greek terms Jeremias used."
+  },
+  {
+   "id": "p5",
+   "label": "Grace and free will together",
+   "ref": "Answer, ch. 18",
+   "lines": [
+    8513,
+    8745
+   ],
+   "anchor": {
+    "line": 8513,
+    "words": "ECIMVMOCT AVVM CA-"
+   },
+   "speaker": "Patriarch Jeremias II, in Socolovius's Latin",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "He grants that no one is saved without God's help, but argues from Chrysostom that grace saves the willing, so human freedom to choose remains.",
+   "limit": "Argued mostly through Chrysostom's words. It answers one Lutheran article, not every later question on predestination."
+  },
+  {
+   "id": "p6",
+   "label": "How saints are invoked and images honoured",
+   "ref": "Answer, ch. 21",
+   "lines": [
+    9307,
+    9462
+   ],
+   "anchor": {
+    "line": 9341,
+    "words": "quidem vere & proprie foli Deo conuenire"
+   },
+   "speaker": "Patriarch Jeremias II, in Socolovius's Latin",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "He says invocation properly belongs to God alone, saints mediate by grace, Mary first, and images receive honour referred to those they show, not God's worship.",
+   "limit": "A theological account, not evidence of how ordinary people prayed. In his notes, which follow, Socolovius says the Greek was faulty at the image sentences and he gave the sense."
+  },
+  {
+   "id": "p7",
+   "label": "Communion in both kinds and married priests",
+   "ref": "Answer, closing section on practices",
+   "lines": [
+    9525,
+    9600
+   ],
+   "anchor": {
+    "line": 9533,
+    "words": "dicitis abufus refpondcntcs"
+   },
+   "speaker": "Patriarch Jeremias II, in Socolovius's Latin",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "He agrees communion should be in both kinds, lets those unable to remain virgin marry before ordination, and bars marriage after a vow of virginity.",
+   "limit": "His statement of church rule to Lutherans in 1576. It does not show how consistently it was kept."
+  },
+  {
+   "id": "p8",
+   "label": "Union on condition of holding the traditions",
+   "ref": "Answer, ending",
+   "lines": [
+    10290,
+    10365
+   ],
+   "anchor": {
+    "line": 10325,
+    "words": "Et vos igitur Germani viri dodiffimi"
+   },
+   "speaker": "Patriarch Jeremias II, in Socolovius's Latin",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He welcomes the Germans' wish for union, on condition that they follow the apostolic and conciliar traditions with his church and submit to them.",
+   "limit": "His terms in this first reply of 1576, through a Catholic translator. It does not show how the Germans answered."
+  }
+ ]
+}

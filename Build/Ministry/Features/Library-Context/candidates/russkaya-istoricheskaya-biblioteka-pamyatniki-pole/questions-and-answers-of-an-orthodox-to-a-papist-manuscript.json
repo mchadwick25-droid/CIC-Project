@@ -16,7 +16,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The 1882 editors present the work as written by an Orthodox. Their preface gives him no name.",
+   "statement": "The 1882 editors say an Orthodox wrote the work. They do not name him in their preface to the volume.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -110,9 +110,9 @@
   {
    "id": "c7",
    "field": "language",
-   "statement": "It is printed in Cyrillic in the Ruthenian and Church Slavonic mix of the western Rus lands, with Latin quoted here and there.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "It is printed in Cyrillic, in the written language of the western Rus lands, with some Latin quoted.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 2073,
@@ -187,7 +187,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The opening list of chapter titles is faulty. The editors say one title is wrongly repeated, which left the fiftieth place without its name.",
+   "statement": "The opening list of chapter titles does not match the text. The editors say chapter 37, like 36, is on the Presanctified Liturgy; the list omits this, so its later titles run one number early.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -211,6 +211,19 @@
     {
      "line": 7083,
      "words": "ного послушенства отводятъ овечки, мо-| Папежникъ"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "An earlier catalogue of the Moscow manuscripts asked whether opening verses about the prophet Elijah also hide the author's name. The editors repeat the question in a note.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1553,
+     "words": "на имя сочинителя?"
     }
    ]
   }
@@ -258,7 +271,7 @@
     "C6.S2",
     "C6.S4"
    ],
-   "establishes": "The reply: there is one universal church with Christ as head; the rock is Peter's confession; the other apostles and bishops received the same power; no local church, Rome included, owns that unity.",
+   "establishes": "The reply: there is one universal church with Christ as head; the rock is Christ, whom Peter confessed; the other apostles and bishops received the same power; no local church, Rome included, owns that unity.",
    "limit": "Orthodox polemic. The papist's argument is stated only to be answered. Its citations of the fathers are the author's readings."
   },
   {
@@ -344,7 +357,7 @@
    "ref": "Question on the metropolitan and bishops who submitted to the pope",
    "lines": [
     6860,
-    7081
+    7108
    ],
    "anchor": {
     "line": 6871,
@@ -355,7 +368,7 @@
     "C6.S8"
    ],
    "establishes": "The author says the bishops who went over to Rome broke their oath and the canons, bought their seats, were never true pastors, and need not be obeyed.",
-   "limit": "A hostile party's verdict on these bishops soon after the union; it does not give the bishops' own reasons. The scan's columns are mixed at the end."
+   "limit": "A hostile party's verdict on these bishops, not their own account of themselves. In the last lines the scan mixes this answer with the next question."
   },
   {
    "id": "p8",
@@ -369,7 +382,7 @@
     "line": 7127,
     "words": "Православный: Ачколвекъ нашего"
    },
-   "speaker": "The Orthodox speaker, then the papist, then the Orthodox speaker to the close",
+   "speaker": "The papist, then the Orthodox speaker, then the papist, then the Orthodox speaker to the close",
    "questions": [
     "C8.S7",
     "C12.S3"

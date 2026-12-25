@@ -51,7 +51,7 @@
    "field": "authorship",
    "statement": "Winkworth accepts Professor Schmidt's case that the History was written by the layman in it, whom Schmidt identifies as Nicolas of Basle. She notes many had doubted it was genuine.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 5383,
@@ -184,7 +184,7 @@
   {
    "id": "c10",
    "field": "perspective",
-   "statement": "Winkworth writes as a Protestant. She left out sermons on the Mass and the Virgin Mary and a few others for Catholic doctrine, but kept each chosen sermon whole.",
+   "statement": "Winkworth chose sermons for Protestant readers. She left out those on the Mass and the Virgin Mary, and a few others for Catholic doctrine, but kept each chosen sermon whole.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -290,6 +290,19 @@
      "words": "Tbit Sermon is bettered to be by Master Eckart"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Winkworth's History is not complete. Between the chapters numbered eleventh and fourteenth she leaves out two, holding sketches of other sermons by Tauler that she judged less valuable.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3893,
+     "words": "follow two chapters in the original, containing sketches of"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -350,8 +363,8 @@
     "C12.S3",
     "C10.S7"
    ],
-   "establishes": "Spinning, shoemaking and farming are gifts of God's Spirit; unrest comes from wrong aim, not work. Each should also keep a time for devotion.",
-   "limit": "One preacher's counsel to a mixed hearing; the priest's office of teaching is kept distinct from common Christians."
+   "establishes": "Spinning, shoemaking and every other art or work are gifts of God's Spirit; unrest comes from wrong aim, not work. Each should also keep a time for devotion.",
+   "limit": "One preacher's counsel, spoken partly to \"our sisters\"; the teacher's office is kept distinct from that of common Christians."
   },
   {
    "id": "p4",
@@ -370,7 +383,7 @@
     "C14.S1"
    ],
    "establishes": "Every pain, small or great, is foreseen and appointed by God to prepare a person; one should accept it, and not invent hardships of one's own.",
-   "limit": "A strong teaching of one preacher about accepting suffering. It does not address whether to seek help or remedy."
+   "limit": "One preacher's strong teaching on accepting suffering. He also faults those who think their own wisdom could have prevented it. It is not advice to refuse help or treatment."
   },
   {
    "id": "p5",
@@ -430,7 +443,7 @@
     "C6.S8"
    ],
    "establishes": "Private persons should judge themselves, not others. Office-holders must rebuke gently; many of them now act from arrogance and self-interest and only breed anger.",
-   "limit": "One preacher's judgment of rulers and pastors of his time, not a record of particular cases."
+   "limit": "One preacher's judgment of rulers and pastors of his time, not a record of cases. Winkworth takes this sermon from the 1521 Basle appendix, not the eighty-four manuscript sermons."
   },
   {
    "id": "p8",

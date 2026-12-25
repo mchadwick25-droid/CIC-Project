@@ -279,9 +279,9 @@
   {
    "id": "c16",
    "field": "transmission",
-   "statement": "Waitz says the genuine form of the Life of Rimbert is not certain, since its one surviving manuscript is not fully reliable. He holds the list of northern peoples in chapter 1 a later insertion.",
+   "statement": "Waitz calls the genuine form of the Life of Rimbert uncertain, its one surviving manuscript not being fully reliable. He thinks chapter 1's list of northern peoples a later insertion; Pertz had defended it.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 4438,
@@ -290,6 +290,10 @@
     {
      "line": 4442,
      "words": "c. 1. de populis"
+    },
+    {
+     "line": 4481,
+     "words": "ad ea tutanda"
     }
    ]
   }

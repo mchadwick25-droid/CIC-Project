@@ -1,0 +1,405 @@
+{
+ "schema_version": 1,
+ "work_key": "arkhiv-iugo-zapadnoi-rossii-ch1-t9-lithos-pol-golu/lithos-albo-kamien-kyiv-caves-press-1644-the-answer-to-sakov",
+ "file": "arkhiv-iugo-zapadnoi-rossii_ch1-t9-lithos-pol_golubev1893.txt",
+ "title": "Lithos, or the Stone (Kyiv, 1644): the Orthodox answer to Sakovych",
+ "row_ids": [
+  "arkhiv-iugo-zapadnoi-rossii_ch1-t9-lithos-pol_golubev1893--lithos-albo-kamien-kyiv-caves-press-1644-the-answer-to",
+  "arkhiv-iugo-zapadnoi-rossii_ch1-t9-lithos-pol_golubev1893--lithos-albo-kamien-kyiv-caves-press-1644-the-answer-to-2"
+ ],
+ "work_lines": [
+  6000,
+  24558
+ ],
+ "in_brief": "A 1644 Polish reply from Peter Mohyla's circle to Kassian Sakovych's attack on Orthodox rites, signed with a pseudonym. This 1893 reprint adds Sakovych's notes and a Russian introduction. The Polish scan is badly garbled; the introduction is readable.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page and dedication are signed Euzebi Pimin, which the 1893 editor Golubev calls without doubt a pseudonym, meaning an orthodox or godly pastor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2947,
+     "words": "Бржозовекому, — безъ сомнЪнтя, псевдонимъ."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Golubev concludes the book was composed on Metropolitan Peter Mohyla's initiative and with his active share, by one or more of the learned circle around him in Kyiv.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3105,
+     "words": "Такимъ образомъ, наше мнЪв!е по данному вопросу"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Contemporaries gave it to Mohyla himself: a 1645 Uniate protest names him, and Sakovych's marginal notes address him as author. A later Jesuit, Rutka, doubted it and named others.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3015,
+     "words": "мому митрополиту. 19 Поня 1645 года архимандрить"
+    },
+    {
+     "line": 3029,
+     "words": "нЪвалея, что его могучимъ литературнымъ"
+    },
+    {
+     "line": 2960,
+     "words": "сочинителями Аамия были Коссовы"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The Lithos was printed in 1644 at the Kyiv Caves monastery press.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "вышедшее изъ Кіево-Печерской типографіи въ 1644 году"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "It answers Kassian Sakovych's Perspektiwa, an attack on the rites and clergy of the Orthodox Ruthenian church by a former Uniate archimandrite who had become a Latin Catholic.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 111,
+     "words": "причины этого явлен!я.—Авторъ Перспективы, протинъ которой"
+    },
+    {
+     "line": 490,
+     "words": "что онъ перзшелъ въ католицизмъ (1641 г.)"
+    },
+    {
+     "line": 980,
+     "words": "титулярнаго Дубенскаго архимандрита"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The Lithos is written in Polish, with Latin and Church Slavonic quotations; Golubev's introduction is in Russian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "The Lithos itself is Polish (with Latin and Church Slavonic quotations)"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a polemical reply that follows Sakovych step by step, quoting his charges and answering them, to show that the church's rites rest on apostolic and patristic tradition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3747,
+     "words": "ПФль эта достигается слБдующимъ образомъ. Идя шагъ за"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Golubev reads it as holding that dogma cannot change while rites can differ and develop; it does not attack Latin rites and sometimes praises them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3666,
+     "words": "составители Лиеоса не олфлують примфру автора"
+    },
+    {
+     "line": 3681,
+     "words": "Догматы и обрядность— суть предметы различныя."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "On doctrine Golubev says the compilers firmly rejected the Filioque, the pope's headship and submission of the Ruthenian church to Rome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5714,
+     "words": "первосвященнику высказывались въ вамомь отрицательномъ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Golubev says it draws on Fathers, church historians, Baronius and Latin theologians such as Aquinas and Bellarmine, and, on church rites, leans heavily on Arcudius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3390,
+     "words": "нарда Клервоскаго, Гоанна Бонавентуры, Беллярмина"
+    },
+    {
+     "line": 3659,
+     "words": "мЬтно вмяне Аркудя, сочиненае котораго"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The polemic is harsh. Golubev says the compilers outdo Sakovych in coarse names for him, mocking even his lost ear and his parents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4416,
+     "words": "словахъ Саковичь, то грубостио эпитетовъ, въ изобили"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The 1893 edition prints below the text Sakovych's handwritten notes from a copy of the Lithos that had until recently been in the Warsaw University library.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "собетвенноручныя замфчантя Савовича къ разнымъ"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This file is the 1893 Kyiv reprint with Golubev's introduction. Golubev describes the 1644 original as a sizeable quarto with 424 pages of main text, whose copies differ in small details.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3120,
+     "words": "напечатань въ 4 д. листа"
+    },
+    {
+     "line": 3125,
+     "words": "скихъ слЪфдуеть отмЪгить, что извфетные экземпляры"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1893"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "audience",
+   "statement": "It is a printed Polish book, dedicated to Maximilian Brzozowski, a nobleman of Kyiv province, and has a preface and other preliminaries before the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3185,
+     "words": "2) Посвящене тому же Бржозовскому."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Golubev says its ritual part drew no printed refutation, but its short doctrinal additions drew Catholic replies. Later Orthodox readers valued it, including Metropolitan Platon of Moscow in 1805.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5688,
+     "words": "аловъ, ни со стороны католиковъ. Что касается до первыхъ"
+    },
+    {
+     "line": 5700,
+     "words": "ктя прибавления къ Лиеосу, касавпияся самыхъ"
+    },
+    {
+     "line": 5769,
+     "words": "ный Платонъ митрополить Московский начерталъ"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The Polish text in this file is badly garbled: the scan read Latin letters as Cyrillic look-alikes. Nothing should be quoted from it without checking page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "the Polish text of the Lithos is garbled throughout"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Dogma fixed, rites varied",
+   "ref": "Introduction, on the value of rites",
+   "lines": [
+    3665,
+    3732
+   ],
+   "anchor": {
+    "line": 3681,
+    "words": "Догматы и обрядность— суть предметы различныя."
+   },
+   "speaker": "Golubev (1893), summarising and translating the Lithos",
+   "questions": [
+    "C7.S8"
+   ],
+   "establishes": "The Lithos, as summarised, holds that churches may differ in rite and still agree in faith, yet may not swap their own rite for another; a minister's careless departure from it is a grave sin.",
+   "limit": "Golubev's reconstruction of a view he says the compilers never state formally; read it as an editor's account, not the Lithos's words."
+  },
+  {
+   "id": "p2",
+   "label": "Sinful clergy and the church's ordinances",
+   "ref": "Introduction, on the answer to charges against clergy",
+   "lines": [
+    3747,
+    3876
+   ],
+   "anchor": {
+    "line": 3770,
+    "words": "отдьляюте личность священнослужителя"
+   },
+   "speaker": "Golubev (1893), summarising and translating the Lithos",
+   "questions": [
+    "C6.S8",
+    "C14.S5"
+   ],
+   "establishes": "The compilers call Sakovych's picture exaggerated, allow that bad priests exist, separate a minister's person from the church's ordinances, blame past disorder on the Union, and say bishops now teach and watch their clergy.",
+   "limit": "An apologetic answer by one party, reported by its modern editor; it does not measure how common the faults were.",
+   "read_with": "Golubev's footnotes give page numbers of this 1893 edition; the Polish there is garbled."
+  },
+  {
+   "id": "p3",
+   "label": "Infant catechumens at the church door",
+   "ref": "Introduction, on the section on baptism",
+   "lines": [
+    3958,
+    4039
+   ],
+   "anchor": {
+    "line": 3969,
+    "words": "Составители Лиеоса заявляютъ, что ни въ одномъ русскомъ"
+   },
+   "speaker": "Golubev (1893), summarising and translating the Lithos",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Charged that infants not yet made catechumens are carried into church, the compilers deny any Ruthenian service book orders it. They cite the Muscovite book, Cyril of Jerusalem, the liturgies and Ambrose.",
+   "limit": "A defence of one rite on one point; the quotations reach you through Golubev's Russian, not the original."
+  },
+  {
+   "id": "p4",
+   "label": "Monasteries under the Union and under the Orthodox",
+   "ref": "Introduction, quoting pages 365-370 of this edition",
+   "lines": [
+    5188,
+    5312
+   ],
+   "anchor": {
+    "line": 5193,
+    "words": "обрисовано тоговременное положене монастырей и церквей"
+   },
+   "speaker": "Golubev (1893), summarising and translating the Lithos",
+   "questions": [],
+   "establishes": "The Lithos contrasts emptied, stripped or lost monasteries and churches held by Uniates with poor but full and strict Orthodox houses.",
+   "limit": "A polemical contrast from the Orthodox side. Golubev, who favours it, says even Sakovych did not deny the general likeness; the numbers are the compilers' own.",
+   "read_with": "Polish text, damaged scan, from about line 22354."
+  },
+  {
+   "id": "p5",
+   "label": "Christ the rock, Peter, the pope and Constantinople",
+   "ref": "Closing section on church authority, original pages 404-424",
+   "lines": [
+    23804,
+    24558
+   ],
+   "anchor": {
+    "line": 24181,
+    "words": "да]еко Фагдеу фаеу \\1а42у у азот Чотшиию Така {егаз"
+   },
+   "speaker": "The compilers of the Lithos, in Polish, with Sakovych's notes below",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Argues that Christ is the church's one foundation, that Peter had no absolute lordship over the other apostles, that councils speak for the church, and that Constantinople holds privileges like Rome's.",
+   "limit": "The Polish scan is badly garbled: trust only the drift, and check page images for wording. Objections put as \"you will say\" are the opponent's case, stated to be answered.",
+   "read_with": "Golubev's readable summary at lines 5698-5716."
+  },
+  {
+   "id": "p6",
+   "label": "Which rites come from the apostles, and which may change",
+   "ref": "Introduction, on the compilers' method",
+   "lines": [
+    3898,
+    3955
+   ],
+   "anchor": {
+    "line": 3938,
+    "words": "унаслВдованные оть временъ апостольскихъ, выражающие"
+   },
+   "speaker": "Golubev (1893), summarising the Lithos",
+   "questions": [
+    "C7.S8"
+   ],
+   "establishes": "The compilers trace disputed customs back to Christian antiquity. They divide rites into essential ones, inherited from the apostles and unchangeable, and lesser ones, brought in for solemnity and open to change.",
+   "limit": "Golubev's account of how one party argued. He adds that they explained away customs they disliked; it does not prove any rite's real age."
+  },
+  {
+   "id": "p7",
+   "label": "What bishops took from their priests",
+   "ref": "Introduction, on payments to bishops",
+   "lines": [
+    5314,
+    5393
+   ],
+   "anchor": {
+    "line": 5318,
+    "words": "Перспективы, что бЪлое духовенство оплачивало епископамъ"
+   },
+   "speaker": "Golubev (1893), in his own voice and quoting the Lithos",
+   "questions": [
+    "C10.S6",
+    "C6.S8"
+   ],
+   "establishes": "Golubev grants Sakovych's charge that priests paid bishops for ordination, church supplies and parishes. The Lithos defends the ordination money as the cost of a dinner and turns the charge back on Sakovych.",
+   "limit": "An editor's judgement of one church in one period, with a polemical defence quoted in his Russian; the Lithos's excuses are not a neutral report."
+  }
+ ]
+}

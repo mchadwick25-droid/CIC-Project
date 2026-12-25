@@ -1,0 +1,471 @@
+{
+ "schema_version": 1,
+ "work_key": "olevian-das-man-in-der-kirchen-zu-heidelberg-abend/olevian-german-pamphlet-on-the-lord-s-supper-1575",
+ "file": "olevian_das-man-in-der-kirchen-zu-heidelberg-abendmahl-deu_1575.txt",
+ "title": "Olevian's Heidelberg sermon on Christ's almighty power and the Lord's Supper",
+ "row_ids": [
+  "olevian_das-man-in-der-kirchen-zu-heidelberg-abendmahl-deu_1575--olevian-german-pamphlet-on-the-lord-s-supper-1575"
+ ],
+ "work_lines": [
+  13,
+  1736
+ ],
+ "in_brief": "A German sermon, attributed on its damaged title to Caspar Olevian, defends the Heidelberg church's teaching on the Lord's Supper. It answers slander and three claimed misuses of Christ's almighty power. The scan is poor, so check wording against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The damaged title page appears to name Caspar Olevian, in Latin form, as author. The scan cannot confirm every letter.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 28,
+     "words": "afparum Olcufanuni."
+    },
+    {
+     "line": 2,
+     "words": "Creator: Caspar Olevian (the first lines and the host record)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The preface to the reader calls what follows a sermon on Christ's almighty power and the meaning of his words in the holy Supper.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 45,
+     "words": "bigt t>on ber 2tllma«t"
+    },
+    {
+     "line": 44,
+     "words": "fftttfebmefgen btefe)3rc*"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The preface says the church at Heidelberg had for some years suffered slander from restless people, and this moved the author to publish.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 39,
+     "words": "t)ilfalti9cincfcrt|Mi*cfiftnni^ini9/"
+    },
+    {
+     "line": 40,
+     "words": "bannt MC Äfrdj Ju £eibf Iberg nun"
+    },
+    {
+     "line": 41,
+     "words": "biliar £trt>ontmrufjtgentm frirb*"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It opens by addressing the kindly reader, and aims that everyone may know what these churchmen hold, believe and teach from God's word.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "Urtct £cfcr / bic"
+    },
+    {
+     "line": 48,
+     "words": "alfo aueb ) ebe rman m ffc"
+    },
+    {
+     "line": 50,
+     "words": "puneten/ galten/ glauben Mb lehren"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The catalogue year held with this scan is 1575. The year printed at the end is garbled in the scan and cannot be read with certainty.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1575 (the host record's year"
+    },
+    {
+     "line": 1731,
+     "words": "A NNO i 7 7 y."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It denies that the Supper is a repeated sacrifice for the sins of the living and the dead, and calls it a public testimony.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 223,
+     "words": "3bcnDmal mt an nrror DJfrnfdjroc"
+    },
+    {
+     "line": 227,
+     "words": "rin öffentlich teugmu) fr p"
+    },
+    {
+     "line": 225,
+     "words": "t?nö Der £ oDtc n fcp"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It holds that believers in the Supper share not only Christ's merit but, by the Holy Spirit's working, enjoy Christ himself as food and drink of eternal life.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 929,
+     "words": "£um Driccen/frinD wir eine/Daß Die"
+    },
+    {
+     "line": 937,
+     "words": "e$ri|tam fc(6(t fampt feinem wrbfenjt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The quarrel with those who hold bodily eating is stated thus: the author finds nothing in Christ's words or meaning placing his body in, under or with the bread.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 957,
+     "words": "SBarinn i jl bann Oer ©freie"
+    },
+    {
+     "line": 959,
+     "words": "fönen Dag er gefaa.toDer gemeint gab"
+    },
+    {
+     "line": 904,
+     "words": "Docf> Der wäre ieibQrffli in ober"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "It points readers to a recent lengthy confession by the theologians and church ministers of Heidelberg on the person of Christ.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "»nlangtf weitleufftige befanntnußgetfcan"
+    },
+    {
+     "line": 152,
+     "words": "S>auon newlicf> auf fördere befannfnuß"
+    },
+    {
+     "line": 153,
+     "words": "Der Geologen unD &irdienDie*"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Against his opponents he quotes Luther's book on the Babylonian captivity at length, where Luther says a Cardinal of Cambrai led him to think bread remains bread.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1054,
+     "words": "fcnnei er felber imZdud) pon Der"
+    },
+    {
+     "line": 1055,
+     "words": "Daß Der (jarbinal oon"
+    },
+    {
+     "line": 1059,
+     "words": "Dcdit mihi quondam, cum Theologiam"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "It quotes the Württembergers from a printed report of a colloquy, apparently the one held at Maulbronn with the Elector Palatine's side, to answer their teaching.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1591,
+     "words": "von Dem ©efpree^ &wife$en Defi"
+    },
+    {
+     "line": 1592,
+     "words": "fcf>rciben Dir Wirf enbergifcfyn alfo"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Much of the book states opponents' views in order to answer them. Near the end the author prints their own words, so they cannot complain that he misstates or misunderstands them.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1585,
+     "words": "trollen wir jre eigene tr ort"
+    },
+    {
+     "line": 1586,
+     "words": "man reDe nieftt wie fie/"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The pamphlet is in German, with Latin quotations, for example from Luther.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: deu"
+    },
+    {
+     "line": 1059,
+     "words": "Dcdit mihi quondam, cum Theologiam"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held file is the archive's uncorrected reading of a Fraktur print. It is badly garbled in places; the page images are the true text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "OCR poor (Fraktur): second witness; the page images are the text."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "The author sets out to treat three misuses of God's almighty power in the Supper, and works through them in turn.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 103,
+     "words": "von bre pe rle p"
+    },
+    {
+     "line": 568,
+     "words": "Äererfle mi|braueft ifl"
+    },
+    {
+     "line": 1554,
+     "words": "£)er Dritte i$eil Deren"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "It quotes older church writers, Ambrose and Cyprian among them, to show how the bread and wine recall Christ's once-offered body.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 409,
+     "words": "De sacr. 3tm*rofiu*"
+    },
+    {
+     "line": 1516,
+     "words": "£ppriami0fcfy5n mit Die fm Worten"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the title lines 13-30 and the closing colophon, lines 1717-1736, which are too garbled to read a place of printing with certainty"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the sermon was published: slander and offence",
+   "ref": "Preface to the reader and opening",
+   "lines": [
+    36,
+    101
+   ],
+   "anchor": {
+    "line": 38,
+    "words": "Urtct £cfcr / bic"
+   },
+   "speaker": "The author, addressing the reader",
+   "questions": [],
+   "establishes": "He says slander against the Heidelberg church moved him to print, and that believers are offended on hearing that Christ's almighty power is doubted in the Supper.",
+   "limit": "The defending side's account of the quarrel. The scan is very rough here; check the page images before quoting."
+  },
+  {
+   "id": "p2",
+   "label": "Christ's person and the three great works of his power",
+   "ref": "Sermon, first part",
+   "lines": [
+    110,
+    208
+   ],
+   "anchor": {
+    "line": 167,
+    "words": "©faubene von vnferer vir ( dfung Drepcrle"
+   },
+   "speaker": "The author for his church",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He confesses Christ true God and true man, one person, citing the Athanasian Creed, then names his once-for-all redemption, present rule and coming to judge.",
+   "limit": "A preacher's confession of his church's belief in a polemical setting, not a full treatment of Christ's person."
+  },
+  {
+   "id": "p3",
+   "label": "The Supper as testimony and thanksgiving, like the Passover",
+   "ref": "Sermon, the first work and the Supper",
+   "lines": [
+    210,
+    413
+   ],
+   "anchor": {
+    "line": 227,
+    "words": "rin öffentlich teugmu) fr p"
+   },
+   "speaker": "The author for his church",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He says the Supper is no repeated sacrifice but a public witness to Christ's finished death and a thanksgiving, and compares the Passover lamb remembered in households.",
+   "limit": "One Reformed preacher's teaching. It shows what was taught, not how ordinary members experienced the meal."
+  },
+  {
+   "id": "p4",
+   "label": "The Supper as a sign and sworn pledge of union",
+   "ref": "Sermon, the second work and the Supper",
+   "lines": [
+    415,
+    497
+   ],
+   "anchor": {
+    "line": 440,
+    "words": "£>ae <3roDt Dae wir brechen"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He calls the Supper a sacrament of our union with Christ, who feeds believers with his once-offered body; bread and wine confirm the promise as an oath would.",
+   "limit": "The author's explanation of what the meal gives. Heavily garbled; read with the page images."
+  },
+  {
+   "id": "p5",
+   "label": "The Supper and the hope of bodily resurrection",
+   "ref": "Sermon, the third work and the Supper",
+   "lines": [
+    498,
+    564
+   ],
+   "anchor": {
+    "line": 545,
+    "words": "Daß tmfere fcic&nam$uDereipi3en"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C3.S6",
+    "C7.S2"
+   ],
+   "establishes": "He says Christ will return to raise the dead, and that the Supper assures believers their bodies will be raised and glorified like his.",
+   "limit": "A preacher's assurance drawn from the meal; one view within the argument of this pamphlet."
+  },
+  {
+   "id": "p6",
+   "label": "Against the claim that priests turn bread into flesh",
+   "ref": "Sermon, first misuse of God's almighty power",
+   "lines": [
+    566,
+    888
+   ],
+   "anchor": {
+    "line": 568,
+    "words": "Äererfle mi|braueft ifl"
+   },
+   "speaker": "The author, quoting mass priests to answer them",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He attacks the teaching that almighty power changes the bread into Christ's flesh, arguing from creation, scripture's figures of speech and Paul calling it bread.",
+   "limit": "A polemic against opponents, giving their view through his eyes; it is not evidence of how they would state it."
+  },
+  {
+   "id": "p7",
+   "label": "Agreement and dispute with those who hold bodily eating",
+   "ref": "Sermon, second misuse",
+   "lines": [
+    890,
+    1048
+   ],
+   "anchor": {
+    "line": 957,
+    "words": "SBarinn i jl bann Oer ©freie"
+   },
+   "speaker": "The author, stating opponents' view and replying",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He lists shared points, such as no propitiatory sacrifice and no change of bread, then says the dispute is only whether the body is in or with the bread.",
+   "limit": "His framing of the other side and of what is agreed; those opponents might not accept it."
+  },
+  {
+   "id": "p8",
+   "label": "Against the teaching that Christ's body is everywhere",
+   "ref": "Sermon, third misuse",
+   "lines": [
+    1554,
+    1645
+   ],
+   "anchor": {
+    "line": 1557,
+    "words": "t>a$Der»are fefD££rißialIeni"
+   },
+   "speaker": "The author, quoting opponents in their own words",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He rejects the view that Christ's body is present in all places, including all bread, and quotes the Württembergers and a printed sermon to show it.",
+   "limit": "Quotations chosen by an opponent to discredit; the preacher named with the printed sermon is not readable in this scan."
+  }
+ ]
+}

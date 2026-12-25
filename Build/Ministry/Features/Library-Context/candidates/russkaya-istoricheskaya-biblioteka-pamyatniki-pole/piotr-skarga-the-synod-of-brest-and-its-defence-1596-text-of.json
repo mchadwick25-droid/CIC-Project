@@ -185,7 +185,7 @@
   {
    "id": "c11",
    "field": "occasion",
-   "statement": "The defence opens by saying that holy synods have always met slander, that the recent Brest synod meets it too, and that a short defence therefore seemed right.",
+   "statement": "The defence opens by saying that holy general synods have never been without slanderers, that the Brest synod has its own, and that something should therefore be set out in its defence.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -202,7 +202,7 @@
   {
    "id": "c12",
    "field": "dependency",
-   "statement": "The defence gives long extracts from others. Chapter IX, on the fall of Constantinople, is presented as the account of Gennadius, patriarch of Constantinople.",
+   "statement": "Chapter IX of the defence, on the Greeks and Constantinople after the synod of Florence, is presented as the account of Gennadius, patriarch of Constantinople.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [

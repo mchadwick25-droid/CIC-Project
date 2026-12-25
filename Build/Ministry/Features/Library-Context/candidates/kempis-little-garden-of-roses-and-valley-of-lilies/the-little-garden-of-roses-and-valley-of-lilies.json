@@ -265,7 +265,7 @@
   {
    "id": "c16",
    "field": "authorship",
-   "statement": "Pohl cites an anonymous list of Thomas's books, which he dates to 1488, that includes the Little Garden of Roses.",
+   "statement": "Pohl cites an anonymous list of Thomas's books that includes the Little Garden of Roses. He dates it to 1488 in one place and between 1471 and 1488 in another.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -273,6 +273,11 @@
      "file": "kempis_opera-omnia-vallis-liliorum-epistulae-lat_pohl1918.txt",
      "line": 28640,
      "words": "ris Tabulae librorum et tractatuum fratris"
+    },
+    {
+     "file": "kempis_opera-omnia-vallis-liliorum-epistulae-lat_pohl1918.txt",
+     "line": 25560,
+     "words": "ab anonymo intra annos 1471"
     }
    ]
   }

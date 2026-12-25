@@ -118,12 +118,12 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1499,
-     "words": "scilicet congregacione omnium"
+     "line": 1639,
+     "words": "lice quod ipsa est omnes predestinati presentes, prete"
     },
     {
-     "line": 1655,
-     "words": "ent specialem revelacionem, non assereret se esse"
+     "line": 1760,
+     "words": "dicit quod Christus est caput tocius"
     }
    ]
   },
@@ -220,6 +220,40 @@
      "words": "mentioned passage the title of \"pseudo-monk\" is bestowed upon him"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Loserth reports that, apart from a separate copy of chapter seven at Dublin, he knew no copy preserved in England; the Vienna and Prague manuscripts carry the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 693,
+     "words": "no copy of Wyclif's treatise on the Church has been"
+    },
+    {
+     "line": 690,
+     "words": "With the exception of a fragment"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Loserth thinks some parts older than others: chapter twenty may be much earlier, and the last chapter was apparently written while Gregory XI, who died in March 1378, still lived.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1074,
+     "words": "Chapter xx, for example"
+    },
+    {
+     "line": 1077,
+     "words": "The last chapter was apparently written whilst"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -248,7 +282,7 @@
     "C4.S3",
     "C4.S4"
    ],
-   "establishes": "Defines the Church as all the predestinate; without special revelation no one can be sure of being one, so no pope should claim to head it.",
+   "establishes": "Defines the Church as all the predestinate with Christ alone as head; no pope should presume to call himself its head, or without special revelation even its member.",
    "limit": "Wyclif's own scholastic argument, the premise of the book; it shows his doctrine, not what the church of his day taught or what lay followers held."
   },
   {
@@ -297,7 +331,7 @@
    "ref": "ch. 19",
    "lines": [
     28041,
-    28200
+    28240
    ],
    "anchor": {
     "line": 28076,
@@ -308,7 +342,7 @@
     "C6.S8"
    ],
    "establishes": "Says one foreknown to damnation holds no office as part of the Church, yet like Judas can exercise within it real ministries that serve it.",
-   "limit": "Scholastic distinction about the damned in office; it does not tell anyone how to identify them, and must be read with the whole chapter."
+   "limit": "Scholastic distinction about the damned in office, only the opening of a long chapter. Loserth says the chapter goes on to ask how such a priest may be known and how lay people should act."
   },
   {
    "id": "p5",
@@ -316,7 +350,7 @@
    "ref": "ch. 23",
    "lines": [
     35312,
-    35365
+    35395
    ],
    "anchor": {
     "line": 35347,
@@ -328,8 +362,8 @@
     "C6.S2",
     "C6.S4"
    ],
-   "establishes": "Says Christ left his testament to rule the Church, and that pope and doctors are to be believed only as far as they ground themselves in Scripture.",
-   "limit": "A position taken inside the argument on indulgences; it also speaks of synods for doubts, so read the surrounding lines."
+   "establishes": "Says Christ left his testament to rule the Church, that pope and doctors are to be believed only as far as they ground themselves in Scripture, and that pope and cardinals often err.",
+   "limit": "A position taken inside the argument on indulgences. He goes on to name Christ, with his Scripture and the holy doctors, as the Church's rule in doubtful matters."
   },
   {
    "id": "p6",

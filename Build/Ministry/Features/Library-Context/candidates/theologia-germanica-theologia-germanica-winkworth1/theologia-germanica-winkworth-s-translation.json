@@ -54,7 +54,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Winkworth reasons that it was probably written after Tauler was already well known; her year is damaged in the scan. Pfeiffer, in the German edition, puts it at the century's end.",
+   "statement": "Winkworth reasons that it was probably written after Tauler was well known; her year is damaged in the scan. Kingsley counts about 170 years from it to the Reformation. Pfeiffer prefers the fourteenth century's end.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -65,6 +65,10 @@
     {
      "line": 1349,
      "words": "r efers to Ta uler. as already well known"
+    },
+    {
+     "line": 246,
+     "words": "during the hundred and seventy years"
     },
     {
      "file": "theologia-germanica_theologia-deutsch-gmh_pfeiffer1851.txt",
@@ -99,6 +103,10 @@
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "line": 572,
+     "words": "that he belonged to a class of"
+    },
     {
      "line": 571,
      "words": "attached to the Wurtzburg"
@@ -364,7 +372,7 @@
     "C4.S3"
    ],
    "establishes": "Adam fell by claiming something as his own, not by the apple. Healing needs God made man in me; I can only yield, and self-will hinders him.",
-   "limit": "One author's account of fall and restoration, not a church definition; it says nothing here about inherited guilt."
+   "limit": "One author's account of fall and restoration, not a church definition. It speaks of each person's own fall, and is not a treatment of inherited guilt."
   },
   {
    "id": "p4",
@@ -402,7 +410,7 @@
     "C14.S8"
    ],
    "establishes": "Christ did not promise outward ease, since his disciples suffered. No one lives without trouble; yield to it and seek the heart's peace.",
-   "limit": "Devotional counsel on bearing trouble; it does not explain why God allows suffering."
+   "limit": "Devotional counsel on bearing trouble with inward peace, not an account of why God allows suffering."
   },
   {
    "id": "p6",

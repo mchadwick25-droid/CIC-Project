@@ -142,13 +142,13 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "She often speaks of \"a person\" who received visions. A footnote on one such passage says the friend and Teresa are one and the same person.",
+   "statement": "She tells of \"a person\" she knew who received visions. A footnote on one such passage says the two are the same person, and Zimmerman says the book really records her own experiences.",
    "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 10997,
-     "words": "a person who is in no way expecting"
+     "line": 11002,
+     "words": "I knew a person to"
     },
     {
      "line": 11093,
@@ -157,6 +157,10 @@
     {
      "line": 11103,
      "words": "In fact, one and the same person"
+    },
+    {
+     "line": 1415,
+     "words": "While ostensibly dealing with general facts"
     }
    ]
   },
@@ -184,7 +188,7 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "Zimmerman says Gratian and Diego de Yanguas made many corrections to the manuscript, and that the first editor, Luis de Leon, restored her wording with few exceptions.",
+   "statement": "Zimmerman says Gratian and Diego de Yanguas made many corrections to the manuscript. Luis de Leon, editing it for the 1588 printing, says he restored her wording, keeping only a few changes she made herself.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -195,6 +199,10 @@
     {
      "line": 829,
      "words": "reason I have left out the additions, and have"
+    },
+    {
+     "line": 1048,
+     "words": "After the publication of the Interior Castle, in"
     }
    ]
   },
@@ -235,7 +243,7 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "Zimmerman says the manuscript now divides chapters only by figures. The chapter summaries printed here were put back from surviving copies, and he judges them hers.",
+   "statement": "Zimmerman says the manuscript now divides chapters only by figures. The chapter summaries printed here have come down to us separately, and he judges them her genuine work.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -252,7 +260,7 @@
   {
    "id": "c14",
    "field": "language",
-   "statement": "The translator's preface presents her as a classic writer in her own language; this file is an English translation of the Spanish.",
+   "statement": "Zimmerman's introduction calls her a classic in her own language. This file is an English translation; the introduction gives the Spanish title of the 1882 edition as El Castillo Ynterior.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -263,6 +271,10 @@
     {
      "line": 1539,
      "words": "has been made directly from this autograph"
+    },
+    {
+     "line": 1519,
+     "words": "El Castillo Ynterior"
     }
    ]
   },
@@ -327,7 +339,7 @@
    "label": "The castle and its gate",
    "ref": "First Mansions, ch. 1",
    "lines": [
-    1754,
+    1751,
     2055
    ],
    "anchor": {
@@ -338,7 +350,7 @@
    "questions": [
     "C7.S3"
    ],
-   "establishes": "Prayer and meditation lead into the soul. Spoken or silent, it is prayer only if the mind attends to whom one speaks and what one asks.",
+   "establishes": "Prayer and meditation are the gate into the castle of the soul. Spoken or silent, it is prayer only if the mind takes part, though practised people may pray devoutly without thinking it all through.",
    "limit": "One sixteenth-century nun's teaching for her convents. Zimmerman's footnotes are mixed into the lines."
   },
   {
@@ -346,8 +358,8 @@
    "label": "Love much rather than think much",
    "ref": "Fourth Mansions, ch. 1",
    "lines": [
-    4290,
-    4512
+    4272,
+    4511
    ],
    "anchor": {
     "line": 4307,
@@ -397,7 +409,7 @@
     "C2.S4",
     "C2.S6"
    ],
-   "establishes": "Heard words may be imagination, the devil or God. She gives signs for telling them apart, rejects what goes against Scripture, and requires a confessor's advice before acting.",
+   "establishes": "Heard words may be imagination, the devil or God. She gives signs for telling them apart, rejects what disagrees with Scripture, and wants a learned confessor consulted before acting on weighty matters.",
    "limit": "One teacher's rules, resting on her experience and her age's ideas of melancholy and the devil. Treat her language about sick persons as period language."
   },
   {
@@ -437,7 +449,7 @@
     "C8.S2"
    ],
    "establishes": "The highest prayer should bear good works. Nuns who cannot teach or preach can still serve God by prayer and by love toward their companions.",
-   "limit": "Addressed to enclosed nuns. She answers their imagined objection within the limits on women of her setting; it is not a general case about women's ministry."
+   "limit": "Addressed to enclosed nuns within her setting's limits on women; not a general case about women's ministry. Section 19 calls the Jews a wicked nation: her hostile words, not a fact to repeat."
   }
  ]
 }

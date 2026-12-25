@@ -1,0 +1,416 @@
+{
+ "schema_version": 1,
+ "work_key": "herminjard-correspondance-des-reformateurs-t2-1527/letters-of-the-french-speaking-reformers-1527-1532-herminjar",
+ "file": "herminjard_correspondance-des-reformateurs-t2-1527-1532-fra-lat_1868.txt",
+ "title": "Letters of the French-speaking reformers, 1527 to 1532 (Herminjard, volume 2)",
+ "row_ids": [
+  "herminjard_correspondance-des-reformateurs-t2-1527-1532-fra-lat_1868--letters-of-the-french-speaking-reformers-1527-1532-herminjard-2"
+ ],
+ "work_lines": [
+  150,
+  25743
+ ],
+ "in_brief": "Herminjard's 1868 edition of letters and documents on the French-speaking Reformation from 1527 to 1532, in French and Latin with his notes. Many hands write in it, Catholics among them, so weigh each letter by its own writer and date.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A collection of letters and related documents on the Reformation in French-speaking lands, with the editor's summaries and historical notes. This volume is the second, covering 1527 to 1532.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31,
+     "words": "D'AUTRES LETTRES RELATIVES A LA REFORME"
+    },
+    {
+     "line": 24709,
+     "words": "210. Guillaume Farel aux Religieuses de Ste. Claire"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A.-L. Herminjard collected and edited it. The letters are by many writers, including reformers, the council of Bern, a Catholic governor, Geneva's envoys and a papal nuncio.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Geneve: H. Georg"
+    },
+    {
+     "line": 2,
+     "words": "Creator: A.-L. Herminjard (editor)"
+    },
+    {
+     "line": 14429,
+     "words": "GEORGES DE RIVE à la Comtesse de Neucliâtel."
+    },
+    {
+     "line": 21025,
+     "words": "LE NONCE DU PAPE au Conseil de Genève."
+    },
+    {
+     "line": 20855,
+     "words": "LES DÉPUTÉS GENEVOIS au Coiiseil de Genève."
+    },
+    {
+     "line": 3167,
+     "words": "GUILLAUME FAREL aux Religieuses de Ste. Claire,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The pieces run from January 1527 to a letter of Farel that the editor places in 1532 or 1533.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 353,
+     "words": "LE SÉNAT DE BERNE ail Pape Clément VIL"
+    },
+    {
+     "line": 25239,
+     "words": "Guillaume Farel à l'église de * * * (1532 ou 1533)"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Where a letter is undated, Herminjard supplies a date in brackets or with 'vers', meaning about. Those dates are his reasoning, not the writer's.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5424,
+     "words": "De Strasbourg (vers la fin de février 1528"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The pieces are mainly in French and Latin. Some appear in French translation, such as Capito's dedication to Marguerite of Navarre, given in extracts from the Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: fra; lat"
+    },
+    {
+     "line": 5929,
+     "words": "(TRADXnT BU LATIN. EXTRAITS.)"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "The volume was published in Geneva and Paris in 1868. An asterisk in its chronological list marks letters not printed before.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Geneve: H. Georg"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1868"
+    },
+    {
+     "line": 24664,
+     "words": "Les lettres inédites sont distàngiiées par un astérisque"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Pieces are headed by their source: for example an autograph draft in the Bern archives, or a later copy in the library of Neuchâtel.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2674,
+     "words": "Minute autographe de Farel. Archives de Berne."
+    },
+    {
+     "line": 14432,
+     "words": "(]opie du manuscrit Choupard."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Each letter has its own reader: reformers such as Farel, town councils, a pope, the Queen of Navarre, the Countess of Neuchâtel or a community of nuns.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 353,
+     "words": "LE SÉNAT DE BERNE ail Pape Clément VIL"
+    },
+    {
+     "line": 5922,
+     "words": "w. F. CAPITON à Marguerite de Navarre."
+    },
+    {
+     "line": 14429,
+     "words": "GEORGES DE RIVE à la Comtesse de Neucliâtel."
+    },
+    {
+     "line": 3167,
+     "words": "GUILLAUME FAREL aux Religieuses de Ste. Claire,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The voices are not all Protestant. Alongside reformers stand Catholic officials and other opponents, so no one letter speaks for the collection.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14576,
+     "words": "que la pluspart de ceste cille, hommes,"
+    },
+    {
+     "line": 21025,
+     "words": "LE NONCE DU PAPE au Conseil de Genève."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The 'Sommaire' above each letter is Herminjard's summary, often worded as if the writer spoke. Neither it nor the footnotes should be quoted as the writer's words.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3172,
+     "words": "SoMMAiEE. Farel les exhorte"
+    },
+    {
+     "line": 22633,
+     "words": "Le passage qui prouve que Adamus est bien Antoine Saunier est"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The held text is an uncorrected scan. Its notes, page headings and letters run together, and French and Latin words are often misread.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: the French is fair to clean and the Latin fair"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Herminjard identifies the 'Adam' who wrote to Farel in November 1532 as the pastor Antoine Saunier, and says earlier historians had not seen that the name was assumed.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 22220,
+     "words": "ADAM' [ANTOINE SAUNIER] à Farel, à Morat."
+    },
+    {
+     "line": 22243,
+     "words": "Les historiens qui ont connu cette lettre ne se sont pas doutés"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Herminjard corrects his own volume. 'Additions and corrections' printed after the last letter change or withdraw some notes, so check a note there before relying on it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23989,
+     "words": "supprimez la note 15"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Herminjard's note reports that the Waldensians called a general assembly for 12 September 1532 in the Val d'Angrogna, and that Farel and Saunier were sent there. He cites later histories.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 22282,
+     "words": "assemblée générale des pasteurs et des"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the editor's reason for making the collection: title pages and opening, lines 13-150, and the end matter, lines 24300-25743"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Bern calls a public disputation and lists ten theses",
+   "ref": "No. 206",
+   "lines": [
+    2669,
+    2993
+   ],
+   "anchor": {
+    "line": 2820,
+    "words": "autre escripture n'aye n^'autorité ne foy, fors que"
+   },
+   "speaker": "Council of Bern, in Farel's French translation; theses to be defended by the Bern preachers",
+   "questions": [
+    "C5.S1d",
+    "C6.S3",
+    "C3.S5",
+    "C7.S2",
+    "C2.S8",
+    "C6.S6"
+   ],
+   "establishes": "Scripture alone is to judge the debate. The theses reject purgatory, images made for honour and mediators beyond this world, deny that Scripture proves bodily eating, and allow marriage for all.",
+   "limit": "A government order of November 1527 for one city and its lands. The theses are positions to be debated, not the outcome of the disputation."
+  },
+  {
+   "id": "p2",
+   "label": "Farel tells the Poor Clares of his clash with a friar",
+   "ref": "No. 210",
+   "lines": [
+    3165,
+    3624
+   ],
+   "anchor": {
+    "line": 3512,
+    "words": "Quant à moy je suys povre pécheur comme les"
+   },
+   "speaker": "Guillaume Farel, writing from Aigle to nuns at Vevey",
+   "questions": [
+    "C4.S1",
+    "C5.S1d"
+   ],
+   "establishes": "Farel says his trust is in Jesus's death, not his own good works, and urges the sisters to read the Gospels and apostles and test everything by them.",
+   "limit": "Farel's own account of a quarrel, including the friar's words and apology as he reports them. It is not the nuns' or the friar's version."
+  },
+  {
+   "id": "p3",
+   "label": "A governor reports the vote that ended the Mass at Neuchâtel",
+   "ref": "No. 317",
+   "lines": [
+    14427,
+    14690
+   ],
+   "anchor": {
+    "line": 14576,
+    "words": "que la pluspart de ceste cille, hommes,"
+   },
+   "speaker": "Georges de Rive, governor, writing to the Countess of Neuchâtel",
+   "questions": [
+    "C2.S8",
+    "C7.S4",
+    "C9.S5"
+   ],
+   "establishes": "He reports images and altars broken, a vote won by the evangelical side by eighteen, weeping Catholics, and pressure from Bern's envoys and young soldiers.",
+   "limit": "A Catholic official's report to his ruler, defending his own conduct. His figures and motives are his; the editor cites the formal settlement in a note."
+  },
+  {
+   "id": "p4",
+   "label": "Evangelicals of Payerne encourage those of Geneva",
+   "ref": "No. 384",
+   "lines": [
+    21137,
+    21482
+   ],
+   "anchor": {
+    "line": 21318,
+    "words": "bonnet une plume de coq. Par lequel signe"
+   },
+   "speaker": "The 'lovers of the Gospel' of Payerne to those of Geneva",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "They urge Geneva's evangelicals to persevere and tell of their own lot: threats, Catholics three times their number, and cock's feathers worn at the Duke of Savoy's entry to show their allegiance.",
+   "limit": "One minority group's letter in July 1532. The editor argues it was composed by their minister, Antoine Saunier."
+  },
+  {
+   "id": "p5",
+   "label": "A preacher reports from the Waldensian valleys",
+   "ref": "No. 393",
+   "lines": [
+    22218,
+    22600
+   ],
+   "anchor": {
+    "line": 22420,
+    "words": "Nos docemns ministros et plehemnon palàm"
+   },
+   "speaker": "'Adam', whom the editor identifies as Antoine Saunier, writing to Farel",
+   "questions": [
+    "C5.S6b",
+    "C12.S3"
+   ],
+   "establishes": "He describes a hard Alpine journey, private preaching that some walk two days to hear, plans for schools, and money sent for printing a French Bible.",
+   "limit": "One visitor's report of November 1532, in Latin that the scan damages in places. He says some leading people opposed the preachers."
+  },
+  {
+   "id": "p6",
+   "label": "Villagers of Bôle ask Bern to protect their preaching",
+   "ref": "No. 400",
+   "lines": [
+    23537,
+    23748
+   ],
+   "anchor": {
+    "line": 23742,
+    "words": "pouvres gens de villaige, qui ne sçavons si bien dire nous"
+   },
+   "speaker": "The village governors of Bôle, for Bôle and Les Grattes, to the council of Bern",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "They complain of their former priest, of disruption and violence at sermons, of a meagre offer for their minister's living, and of being refused a chalice at Christmas.",
+   "limit": "One side's complaint in a local conflict of December 1532. The draft is in their minister's hand, the editor says."
+  },
+  {
+   "id": "p7",
+   "label": "Capito writes to Marguerite of Navarre about faith under persecution",
+   "ref": "No. 227",
+   "lines": [
+    5920,
+    6112
+   ],
+   "anchor": {
+    "line": 6092,
+    "words": "que les plus cruelles persécutions sont,"
+   },
+   "speaker": "Wolfgang Capito, dedicating a commentary on Hosea, in French translation",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "He praises her protection of persecuted believers and calls the cross borne by France's hidden churches the way to glory and the food of a young church.",
+   "limit": "A dedication letter, given only in extracts translated from Latin. It shows how one Strasbourg reformer read French persecution."
+  }
+ ]
+}

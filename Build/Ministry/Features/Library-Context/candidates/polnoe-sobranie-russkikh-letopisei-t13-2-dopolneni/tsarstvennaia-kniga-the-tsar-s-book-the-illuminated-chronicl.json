@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The 1906 preface says the book covers September 1533 to 1553: the death of Vasily III, then the childhood and early rule of his son Ivan IV.",
+   "statement": "The 1906 preface gives the span as September 1533 to 1553. The book opens with Vasily III's last illness and death and goes on to the early reign of his son Ivan IV.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -193,7 +193,7 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "Metropolitan Macarius is central: the chronicle quotes his letter to the tsar on campaign and his speech of welcome after the capture of Kazan.",
+   "statement": "The chronicle quotes Metropolitan Macarius at length: his letter to the tsar on campaign, and his speech of welcome after the capture of Kazan.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -217,6 +217,19 @@
     {
      "line": 9,
      "words": "readable Cyrillic with the yat letter misread"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editors have no doubt that the corrector was the same person who corrected the years 1537-1557 in the illustrated Synodal manuscript.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 216,
+     "words": "безъ сомнфвя, тЬмъ же самымъ лицом"
     }
    ]
   }
@@ -260,7 +273,7 @@
    "questions": [
     "C12.S5"
    ],
-   "establishes": "The dying prince asks to be made a monk. Kin and courtiers object; Metropolitan Daniel overrides them, tonsures him as Varlaam, and he dies.",
+   "establishes": "The dying prince asks to be made a monk. Kin and courtiers object; Metropolitan Daniel overrides them, tonsures him as Varlaam, and he dies. Washing, weeping and laying-out follow.",
    "limit": "One ruler's death as the court chronicle tells it, with signs of holiness at the end. It is not evidence for how ordinary people died or were buried."
   },
   {
@@ -279,8 +292,8 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "During a boyar coup, stones are thrown at Metropolitan Ioasaf, who is sent to Beloozero. Macarius of Novgorod is then chosen by the hierarchs with the ruler's will.",
-   "limit": "A short account of one coup, told as part of the boyars' quarrel. It reports the violence and the outcome, not the metropolitan's own view."
+   "establishes": "During a boyar coup, Metropolitan Ioasaf is insulted, stones are thrown, and he is sent to Beloozero. Macarius of Novgorod is then chosen by the hierarchs with the ruler's will.",
+   "limit": "A short account of one coup, told as part of the boyars' quarrel, not the metropolitan's own view. The scan is damaged at the word saying where the stones were aimed."
   },
   {
    "id": "p3",
@@ -313,13 +326,13 @@
     "line": 8731,
     "words": "за умножене нашихъ согрёшевй не пощади Богъ"
    },
-   "speaker": "The chronicler; crowd accusations reported in an original and a corrected version",
+   "speaker": "The chronicler, in an original and a corrected version; accusations by boyars and the crowd",
    "questions": [
     "C14.S1",
     "C13.S6"
    ],
-   "establishes": "The fire is explained as God's anger at many sins. A crowd then accuses Anna Glinskaya of sorcery with human hearts and kills her son Iuri in church.",
-   "limit": "The sorcery charge is the crowd's, reported by a chronicler who blames boyar hostility. The two versions are printed side by side and the scan mixes them."
+   "establishes": "The fire is explained as God's anger at sins. The original has a crowd blame Iuri Glinsky's people for arson and stone him. The correction adds a sorcery charge and has him killed in church.",
+   "limit": "The sorcery charge against his mother Anna stands in the cursive correction, which says hostile boyars stirred up the crowd. The versions are printed side by side and the scan mixes them."
   },
   {
    "id": "p5",
@@ -359,7 +372,7 @@
     "C9.S4"
    ],
    "establishes": "Ivan thanks the clergy for their prayers and tells of the cross and churches set up in Kazan. Macarius answers by setting him beside Constantine, Vladimir, Dmitry Donskoi and Alexander Nevsky.",
-   "limit": "Ceremonial speeches in praise of conquest, as the court records them. No dissenting or Muslim voice appears."
+   "limit": "Ceremonial speeches in praise of conquest, as the court records them. Only the victors speak here."
   },
   {
    "id": "p7",

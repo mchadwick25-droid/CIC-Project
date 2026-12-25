@@ -225,7 +225,7 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "A fire at Leitomischl in 1546 damaged the Brethren's library. Goll says surviving copies were used to rebuild the archive, so its early letters come through sixteenth-century transcription.",
+   "statement": "A fire at Leitomischl in 1546 damaged the Brethren's library. Goll says surviving copies helped to rebuild the archive, so its older sources come through sixteenth-century copying.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -236,6 +236,10 @@
     {
      "line": 656,
      "words": "Abschriften der zu Grunde ge"
+    },
+    {
+     "line": 713,
+     "words": "man copirte, was man eben gefunden hatte"
     }
    ]
   }

@@ -268,7 +268,7 @@
   {
    "id": "c15",
    "field": "authorship",
-   "statement": "Pfeiffer had no outside evidence that Eckhart wrote the fourth part, the Liber Positionum. He gave it to him because its thought and outlook seemed unmistakably Eckhart's.",
+   "statement": "Pfeiffer had no outside evidence that Eckhart wrote the fourth part, the Liber Positionum. He gave it to him because its outlook seemed unmistakably Eckhart's and he met its pieces only among Eckhart's writings.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -285,7 +285,7 @@
   {
    "id": "c16",
    "field": "transmission",
-   "statement": "Evans says that after the condemnation of 1329 Eckhart's writings were passed on secretly and survived mostly under other names.",
+   "statement": "Evans says Eckhart's writings were passed on secretly for at least two generations after his death, and after 1329 survived mostly under other names.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [

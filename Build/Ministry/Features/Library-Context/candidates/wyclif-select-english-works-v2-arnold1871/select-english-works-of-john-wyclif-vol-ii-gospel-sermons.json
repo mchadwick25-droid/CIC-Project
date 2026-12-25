@@ -10,7 +10,7 @@
   139,
   27955
  ],
- "in_brief": "Middle English sermons on weekday gospels and Sunday epistles, followed by two tracts against friars, prelates and pope. Thomas Arnold's 1871 edition gives them to Wyclif. Besides Gospel teaching, they attack paid prayers, indulgences and papal claims in sharp terms.",
+ "in_brief": "Middle English sermons on weekday gospels and Sunday epistles, followed by two polemical tracts. Thomas Arnold, the 1871 editor, gives the sermons to Wyclif; one of the tracts names no author. The tracts call the friars false prophets and suppose that the pope is Antichrist.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Arnold holds Wyclif's authorship of the whole sermon collection highly probable, citing two references by Thomas Walden, an opponent who died in 1430, and the best and oldest manuscripts.",
+   "statement": "Arnold rates Wyclif's authorship of the whole sermon collection at the highest probability: Walden, an opponent who died in 1430, cites two volume I passages, and the best manuscripts support the rest.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -76,7 +76,7 @@
   {
    "id": "c5",
    "field": "audience",
-   "statement": "Arnold thinks, from passages early in volume I, that Wyclif wrote the sermons more as drafts which a preacher might fill out than as complete discourses.",
+   "statement": "Of the Sunday gospel sermons in volume I, Arnold says early passages suggest that Wyclif wrote them more as drafts which a preacher might fill out than as complete discourses.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -90,7 +90,7 @@
   {
    "id": "c6",
    "field": "occasion",
-   "statement": "The sermons follow readings appointed in the Sarum use: Arnold says nearly all the weekday gospels come from its missal, and the epistles follow its yearly order.",
+   "statement": "The sermons follow the Sarum use: Arnold says the weekday gospels are taken from its missal, and the epistles follow its yearly order.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -107,7 +107,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "The writing is openly partisan. It calls the newer religious orders, above all the friars, false prophets, and applies Christ's woes on the Pharisees to friars and prelates.",
+   "statement": "The tract Vae Octuplex is openly partisan. It calls the newer religious orders, above all the friars, false prophets, and turns Christ's woes on the Pharisees against them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -184,7 +184,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "Arnold notes that words the tract quotes as Jerome's, and likewise those given as Augustine's, do not appear to be in their genuine works.",
+   "statement": "Arnold notes that words Vae Octuplex quotes as Jerome's, and likewise those given as Augustine's, do not appear to be in their genuine works.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -195,6 +195,41 @@
     {
      "line": 25696,
      "words": "but the exact words given in the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Arnold says Vae Octuplex contains no indication of its author or date. Both tracts travel with nearly all the complete copies of the sermons and seem to have been treated as pendants to them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25195,
+     "words": "It contains no indication of authorship, nor of"
+    },
+    {
+     "line": 25862,
+     "words": "This tract, like the preceding one, is found in all complete copies of the"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Arnold's volumes disagree on whether the Sunday gospel and epistle sermons were written together: volume I sees no reason to think so, but a volume II note argues they were, from one recent indulgence.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 20191,
+     "words": "taken together go far to prove that"
+    },
+    {
+     "file": "wyclif_select-english-works-v1_arnold1869.txt",
+     "line": 613,
+     "words": "there  is  no  reason  to  think  that  the  two  sets  were  written  at  the"
     }
    ]
   }
@@ -263,7 +298,7 @@
     "C3.S5",
     "C10.S6"
    ],
-   "establishes": "Prayer cannot save the damned; good life in the church may help one in purgatory. A ploughman's good life is worth much to a soul; chantries and costly tombs do not profit it.",
+   "establishes": "Prayer cannot save the damned; a good life in the church may help one in purgatory. A ploughman's good life is worth as much as a friar's prayer; chantries and costly tombs bring no profit.",
    "limit": "A sermon against paid intercession. It keeps purgatory and allows that a friar's prayer may profit somewhat."
   },
   {
@@ -271,7 +306,7 @@
    "label": "Vows and absolution sold for money",
    "ref": "Vae Octuplex, fourth woe",
    "lines": [
-    25359,
+    25346,
     25456
    ],
    "anchor": {

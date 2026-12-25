@@ -10,7 +10,7 @@
   299,
   3890
  ],
- "in_brief": "Eight sermons attributed to the fourteenth-century preacher Tauler, in medieval German from several manuscripts and an early print, selected in 1914. They treat communion, the Holy Spirit, trials and the longing for God. The last two follow later, expanded wording, so check which witness a passage comes from.",
+ "in_brief": "Eight sermons attributed to the fourteenth-century preacher Tauler, in medieval German from several manuscripts and an early print, selected in 1914. Several are tied to church feasts. The last two follow later, expanded wording, so check which witness a passage comes from.",
  "claims": [
   {
    "id": "c1",
@@ -32,13 +32,17 @@
   {
    "id": "c2",
    "field": "uncertainty",
-   "statement": "Naumann takes the sermons in Vetter's edition as Tauler's, but warns that not everything may withstand study, naming the first Christmas sermon as probably not his.",
+   "statement": "Naumann thinks Tauler's surviving sermons fairly secure, unlike Eckhart's, but warns that not everything in Vetter's edition may withstand study. He names its first Christmas sermon as probably not Tauler's.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 231,
      "words": "darin der forschung standhalten wird"
+    },
+    {
+     "line": 216,
+     "words": "ziemlich gesichert gelten"
     }
    ]
   },
@@ -152,7 +156,7 @@
   {
    "id": "c10",
    "field": "place",
-   "statement": "A note with the 1435 manuscript, quoted by the editor, says Tauler preached in a house at Cologne, later went to Strasbourg and died there.",
+   "statement": "A note with the 1435 manuscript, quoted by the editor, says Tauler was a preacher in the convent of St Gertrude at Cologne, later went to Strasbourg and died there.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -187,14 +191,55 @@
      "words": "Genauer bezeichnet sind die einzelnen handschriften"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c13",
    "field": "occasion",
-   "looked_in": "Naumann's introduction, lines 190-300, and the headings of the eight sermons"
+   "statement": "Headings and openings tie several sermons to church days: Pentecost, Trinity Sunday, a fifth Sunday, and the Monday before Palm Sunday.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1614,
+     "words": "vsszlegunge von den pfinsten"
+    },
+    {
+     "line": 2103,
+     "words": "genanten fünften svnnendages"
+    },
+    {
+     "line": 2927,
+     "words": "Lieben kinder, ditz ist der"
+    },
+    {
+     "line": 3365,
+     "words": "euangelio des montags"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The copies differ in age. The editor reports a fourteenth-century dating for the first sermon's manuscript, 1435 for the Pentecost sermon's, and later fifteenth century for the seventh's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 312,
+     "words": "nach Hoffmann dem 14. jahrhundert"
+    },
+    {
+     "line": 1606,
+     "words": "geschriben in dem XXXV. ior (1435)"
+    },
+    {
+     "line": 2907,
+     "words": "hälfte des 15. jahrhunderts"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -288,7 +333,7 @@
    "questions": [
     "C14.S2"
    ],
-   "establishes": "When old temptations return and comfort is gone, he tells the hearer not to run for distraction or new advice, but to endure, since light follows darkness and birth is near.",
+   "establishes": "When old temptations return and comfort is gone, he tells the hearer not to run for distraction or new advice but to endure, since light follows darkness and God's birth within is near.",
    "limit": "Counsel for those further along the inward way. It is not advice about illness or about every kind of grief."
   },
   {
@@ -308,7 +353,7 @@
     "C14.S1"
    ],
    "establishes": "All suffering, inward or outward, down to a lost hair, is weighed and given by God's love and can serve a person if accepted; self-chosen burdens gain little.",
-   "limit": "A preacher's consolation addressed to devout hearers. It does not answer why particular harms happen."
+   "limit": "A preacher's counsel to devout hearers, resting on his belief that God sends each suffering. It is not a judgement on those who cause harm."
   },
   {
    "id": "p7",

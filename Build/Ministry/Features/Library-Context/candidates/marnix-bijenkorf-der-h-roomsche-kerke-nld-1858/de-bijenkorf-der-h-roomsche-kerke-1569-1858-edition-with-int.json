@@ -101,19 +101,19 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 397,
-     "words": "Een fransch theologant, Gentiaan Hervet"
+     "line": 411,
+     "words": "Terwijl hij den schijn aan"
     },
     {
-     "line": 922,
-     "words": "clagers der Ketteren ende Hugenoosen"
+     "line": 1020,
+     "words": "geweest, met alle vlijt ende arbeyt. Sy heeft de Inquisitien"
     }
    ]
   },
   {
    "id": "c7",
    "field": "caution",
-   "statement": "Praise, insults and calls for burning are ironic. A line quoted on its own would give the reverse of the author's view.",
+   "statement": "Praise, insults and calls for burning are ironic. A line quoted on its own can give the reverse of the author's view.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -203,6 +203,45 @@
      "words": "Wilhelmus van Nassouwe,"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The editor lists three printed Catholic replies: by Donckanus of Amsterdam in 1578, Jan Coens of Kortrijk in 1598, and the Jesuit Joannes David in 1600. He dismisses all three.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 641,
+     "words": "Corte Confutatie ende. Wederlegghinghe"
+    },
+    {
+     "line": 659,
+     "words": "door Jan Coeni, pastoor"
+    },
+    {
+     "line": 662,
+     "words": "Christelijcken Biekorf der H."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The 1858 editor says he found no trace of an English translation. One exists: George Gilpin's, held here in a 1623 London printing.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 631,
+     "words": "geen spoor gevonden"
+    },
+    {
+     "file": "marnix_beehive-of-the-romish-church_gilpin1623.txt",
+     "line": 2,
+     "words": "translated into English by George Gilpin the Elder"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -255,10 +294,10 @@
   {
    "id": "p3",
    "label": "Those who opposed Rome before, and what happened to them",
-   "ref": "Part 1, chapter I, pages 25-27",
+   "ref": "Part 1, chapter I, pages 24-27",
    "lines": [
     1472,
-    1600
+    1611
    ],
    "anchor": {
     "line": 1540,
@@ -267,7 +306,7 @@
    "speaker": "The mock-Catholic narrator, Rabbotenu",
    "questions": [
     "C9.S5",
-    "C6.S4"
+    "C6.S5"
    ],
    "establishes": "It runs through Wyclif, Hus, the Albigensians and others as heretics rightly burned or hunted, thereby offering the Reformed a line of forerunners.",
    "limit": "A polemical genealogy, partly in later bracketed additions. Its dates and numbers are not checked history."
@@ -346,7 +385,7 @@
    "questions": [
     "C7.S4"
    ],
-   "establishes": "It offers texts said to come from the Second Council of Nicaea, such as Jacob's staff and the cherubim, and makes their use for images look ridiculous.",
+   "establishes": "It offers texts said to come from the Second Council of Nicaea, such as Jacob bowing to Joseph's staff and the cherubim, and makes their use for images look ridiculous.",
    "limit": "The council's arguments are reported through an opponent, selected and coloured. Do not quote them as the council's words."
   },
   {
@@ -365,8 +404,8 @@
    "questions": [
     "C4.S7"
    ],
-   "establishes": "It says Rome welcomes anyone who pays the penitentiary's fees and lists prices for grave sins, and hints that Geneva punishes Roman vices with death.",
-   "limit": "A polemic using a fee list it cites from a jurist. It does not show how penance was actually given."
+   "establishes": "It says Rome welcomes anyone, except Lutherans and Huguenots, who pays the penitentiary's fees. It lists prices for grave sins, and hints that Geneva punishes Roman vices with death.",
+   "limit": "A polemic. It cites a jurist, Ludovicus Gomesius, on how the sums are reckoned. It does not show how penance was actually given."
   }
  ]
 }

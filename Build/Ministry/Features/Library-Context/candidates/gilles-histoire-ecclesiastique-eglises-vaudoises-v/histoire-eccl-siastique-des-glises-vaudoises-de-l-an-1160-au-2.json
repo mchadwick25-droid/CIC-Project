@@ -272,7 +272,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "Two ministers named Gilles appear. Gille des Gilles, whose son the Jesuits took, died in 1588; the author is Pierre Gilles, the later pastor of La Tour.",
+   "statement": "More than one minister named Gilles appears. Gilles des Gilles, whose son the Jesuits took, died in 1588; Jaques Gilles was pastor of Pérouse; the author is Pierre Gilles, pastor of La Tour.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -281,19 +281,23 @@
      "words": "ministre  Gille  des"
     },
     {
-     "line": 1108,
-     "words": "l'an  1588  elles  furent  affligées"
+     "line": 1112,
+     "words": "les  ministres  Gilles"
     },
     {
-     "line": 13305,
-     "words": "le  ministre  Gilles  pasteur  de  l'église  de  la  Tour"
+     "line": 9522,
+     "words": "le  sieur  Jaques  Gilles"
+    },
+    {
+     "line": 12592,
+     "words": "Pierre  Gilles  à  la  Tour"
     }
    ]
   },
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The 1881 editor repeats Muston's praise of Gilles as exact, impartial and moderate. The text itself calls his opponents' books slanderous, so weigh that praise.",
+   "statement": "The 1881 editor repeats Muston's praise of Gilles as exact, impartial and moderate. Gilles is still a party to the dispute: a chapter heading here calls his opponents' books slanderous.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -328,7 +332,7 @@
     "C7.S4"
    ],
    "establishes": "The Jesuit Vanin boasted he would confound the ministers, then missed the meeting he had set. Later a formal disputation took up a minister's thesis against honouring images, until the governor stopped it.",
-   "limit": "Gilles's partisan account: he reports the Jesuit as evasive and shamed; no Catholic record is given here."
+   "limit": "Gilles's partisan account: he reports the Jesuit as evasive and shamed, and the Jesuit's side reaches us here only through him."
   },
   {
    "id": "p2",

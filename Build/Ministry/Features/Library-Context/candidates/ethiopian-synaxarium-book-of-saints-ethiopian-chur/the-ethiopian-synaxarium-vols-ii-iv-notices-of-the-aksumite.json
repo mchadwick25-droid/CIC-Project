@@ -175,7 +175,7 @@
   {
    "id": "c10",
    "field": "dependency",
-   "statement": "Budge says scribes added Ethiopian saints after the calendar was translated from Arabic, and the oldest copy he names is late fifteenth century. The Aksumite notices therefore show later memory, not testimony from the time.",
+   "statement": "Budge thinks scribes added Ethiopian saints after the calendar was translated from Arabic, and the oldest copy he names is late fifteenth century. The Aksumite notices therefore show later memory, not testimony from the time.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -228,7 +228,7 @@
   {
    "id": "c13",
    "field": "date",
-   "statement": "The text translated here holds later material too: under 11 Genbot it commemorates Abba Asher, killed in the time of King Wanag Sagad, whose death Budge dates to 1540.",
+   "statement": "The text translated here holds later material too: under 11 Genbot it commemorates Abba Asher, killed in the time of King Wanag Sagad. Budge dates that king's death to 1540.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -271,7 +271,7 @@
     "C6.S9",
     "C16.S2"
    ],
-   "establishes": "Two youths from the Greeks' country, captive at Aksum, teach the king's children the faith. Athanasius makes Frumentius bishop; he returns, preaches 'the peace of Christ' and so is called Abba Salama.",
+   "establishes": "Two youths of a Greek traveller's family, captive at Aksum, teach the children there the faith. Athanasius makes Frumentius bishop; he returns, preaches 'the peace of Christ' and so is called Abba Salama.",
    "limit": "A late liturgical telling. It is how the Ethiopian church remembered its beginnings, not a witness from the time. Spellings are garbled in the scan."
   },
   {

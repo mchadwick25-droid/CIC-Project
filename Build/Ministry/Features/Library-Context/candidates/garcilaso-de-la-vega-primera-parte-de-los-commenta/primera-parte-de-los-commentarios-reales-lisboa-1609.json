@@ -266,7 +266,7 @@
   {
    "id": "c16",
    "field": "perspective",
-   "statement": "He stood between two sides. His mother's kin were of the Inca royal line, and he has an elder speak of the empire \"your father and his companions took from us\".",
+   "statement": "His mother's Inca kin counted themselves descendants of the first kings. He has one elder, her uncle, speak to him of the empire \"your father and his companions took from us\".",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -275,8 +275,8 @@
      "words": "que  tu  padre"
     },
     {
-     "line": 5447,
-     "words": "los  pocos  pa"
+     "line": 6098,
+     "words": "mos  defeéndemos  todos  nofotros"
     }
    ]
   }

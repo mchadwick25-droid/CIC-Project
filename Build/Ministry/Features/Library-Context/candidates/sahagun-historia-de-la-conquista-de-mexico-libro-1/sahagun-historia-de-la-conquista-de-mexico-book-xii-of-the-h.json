@@ -1,0 +1,394 @@
+{
+ "schema_version": 1,
+ "work_key": "sahagun-historia-de-la-conquista-de-mexico-libro-1/sahagun-historia-de-la-conquista-de-mexico-book-xii-of-the-h",
+ "file": "sahagun_historia-de-la-conquista-de-mexico-libro-12-spa_bustamante1829.txt",
+ "title": "Sahagún's history of the conquest of Mexico, Book XII (Bustamante, 1829)",
+ "row_ids": [
+  "sahagun_historia-de-la-conquista-de-mexico-libro-12-spa_bustamante1829--sahagun-historia-de-la-conquista-de-mexico-book-xii-of-the-historia-general-bustamante"
+ ],
+ "work_lines": [
+  13,
+  3296
+ ],
+ "in_brief": "Sahagún's account of the conquest of Mexico City, drawing on people who had lived through it, here in Spanish. Bustamante's 1829 edition adds a preface and notes and believes this is a revised, toned-down version.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page credits the Franciscan Bernardino de Sahagún, one of the first sent to New Spain; Carlos María de Bustamante published this book separately from his other works.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32,
+     "words": "POR  EL  R.  P.  Fr.  BERNARDINO  SAHAGUN"
+    },
+    {
+     "line": 37,
+     "words": "PUBLÍCALA  POR  SEPARADO  DE  SUS  DEMÁS  OBRAS"
+    },
+    {
+     "line": 39,
+     "words": "CARLOS  MARÍA  DE  BÜST AMANTE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "Sahagún says the account was written while people who had been in the conquest still lived, and that they, leading men of good judgement, gave it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 352,
+     "words": "eáta notoria, ta cual Je eóc?<iuió en tiemño aue"
+    },
+    {
+     "line": 355,
+     "words": "hrincihaieá u de uuen Juicio"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Sahagún says he wrote it in Mexican less to draw truths from the Indians' account than to record the language of war and weapons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 335,
+     "words": "ejcriuir en lengua meocicanaj no tanto hor fa*"
+    },
+    {
+     "line": 337,
+     "words": "to hor Jwner ev tenguaae"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "He adds that the conquered knew and reported many things that happened among them in the war, which the conquerors did not know.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 343,
+     "words": "*A/t/égase tamáien a &tto"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "Sahagún says he wrote it in the Mexican language. The text printed in this edition is Spanish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 335,
+     "words": "ejcriuir en lengua meocicanaj"
+    },
+    {
+     "line": 362,
+     "words": "LIBRO DOCENO."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a history of the conquest of Mexico City in forty-one chapters, the twelfth book of Sahagún's larger general history.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 362,
+     "words": "LIBRO DOCENO."
+    },
+    {
+     "line": 2748,
+     "words": "CAPITULO  XLI."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The book opens with a note to the reader, and the aim of supplying words and ways of speaking suggests readers who would use the Mexican language.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 332,
+     "words": "*A?ungue muchos nan escrito"
+    },
+    {
+     "line": 340,
+     "words": "cautos u maneras ae aecir"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "An attestation dated Madrid, October 1793, says Juan Bautista Muñoz took the only known manuscript from a Franciscan convent in Tolosa, Navarre; Diego García Panes had it copied.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 269,
+     "words": "hallaba  en  el  convento  de  S.  Francisco  de  Tolosa"
+    },
+    {
+     "line": 282,
+     "words": "Asi  la  he  hecho  copiar  á  la  letra"
+    },
+    {
+     "line": 318,
+     "words": "de  1793.  =zDiego  García  Panes."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The 1829 editor, relying on the chronicler Betancourt, judges that this is Sahagún's revised second writing of the conquest, which Betancourt dates to 1585.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 131,
+     "words": "1585  la  volvió  á  escribir  enmendala"
+    },
+    {
+     "line": 162,
+     "words": "Resulta  por  lo  dicho,  que  la  presente  obra"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The editor warns that Sahagún is guarded about some atrocities and cuts certain chapters short, and links this to pressure he suffered.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 124,
+     "words": "El  lector  de  él  notará  en  el  P.  Sahagun"
+    },
+    {
+     "line": 145,
+     "words": "quista que  escribió  reformó  la  primera"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "In 1829 the editor says he prints it so Mexicans remember these events and prevent their repetition by a Spain still refusing to recognise independence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "nosotros  los  mexicanos,  sí  debemos"
+    },
+    {
+     "line": 121,
+     "words": "He  aqui  la  mira  con  que  doy  á"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Bustamante's 1829 Mexico City printing, with his preface, footnotes and notes after the text. The notes carry his own opinions and legends.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57,
+     "words": "Imprenta  de  Galvan"
+    },
+    {
+     "line": 1434,
+     "words": "Se  conoce  que  este  capítulo  está  truncado"
+    },
+    {
+     "line": 2819,
+     "words": "Muchas  veces  me  aseguró"
+    },
+    {
+     "line": 2822,
+     "words": "tradición  constante"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "A passage headed 'Author' says Cortés plainly held back and dissembled with the Mexicans so as not to destroy them wholly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2662,
+     "words": "De las cosas arriba dichas, parece"
+    },
+    {
+     "line": 2663,
+     "words": "to temporizó  y  disimuló  el  capitán"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "In places the Spanish only summarises what a fuller 'letra', apparently the Mexican text, describes, as with the making of the god's image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1402,
+     "words": "da esta  letra  que  se  sigue  no  se  dice  otra  cosa"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Sahagún tells why he wrote and whom he relied on",
+   "ref": "Al lector (Sahagún's prologue)",
+   "lines": [
+    330,
+    360
+   ],
+   "anchor": {
+    "line": 335,
+    "words": "ejcriuir en lengua meocicanaj"
+   },
+   "speaker": "Sahagún",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "He gives language as his chief aim, adds that the conquered knew things the conquerors did not, and says leading men who had been in the conquest gave the account.",
+   "limit": "The friar's own claim for his sources; the scan is garbled here, so check the page image before quoting."
+  },
+  {
+   "id": "p2",
+   "label": "Moctezuma's welcome speech to Cortés",
+   "ref": "Book XII, ch. 16",
+   "lines": [
+    1222,
+    1312
+   ],
+   "anchor": {
+    "line": 1224,
+    "words": "De  como  Moethecuzoma  salió  de  paz"
+   },
+   "speaker": "Moctezuma, as the account reports him, and Cortés through Marina",
+   "questions": [],
+   "establishes": "Moctezuma greets Cortés with gifts and says earlier rulers foretold that he would return to reign; Cortés answers through the interpreter.",
+   "limit": "A speech reported years later through the memories of the conquered and a Spanish version; its wording is not a transcript."
+  },
+  {
+   "id": "p3",
+   "label": "The killing at Huitzilopochtli's festival",
+   "ref": "Book XII, chs. 19 to 20",
+   "lines": [
+    1383,
+    1446
+   ],
+   "anchor": {
+    "line": 1416,
+    "words": "De  como  los  Espolióles  hicieron  gran  matanza"
+   },
+   "speaker": "The account, told from the Mexican side",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "While leading Mexicans celebrate, the Spaniards close the gates and kill dancers and drummers, after which the city takes up arms.",
+   "limit": "The feast chapter is abridged, and the editor calls it truncated. The account is told from the Mexican side; it says Alvarado urged the feast because the Spaniards wished to see it."
+  },
+  {
+   "id": "p4",
+   "label": "Smallpox among the Indians",
+   "ref": "Book XII, ch. 29",
+   "lines": [
+    1933,
+    1974
+   ],
+   "anchor": {
+    "line": 1938,
+    "words": "viniesen  á  conquistar  á  México"
+   },
+   "speaker": "The account",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "Before the Spaniards returned, smallpox killed very many; the sick could not move, many died of hunger, survivors were scarred and some blinded.",
+   "limit": "One account of the epidemic in Mexico City and its spread to Chalco. Its measure of the dead is only 'people without number'."
+  },
+  {
+   "id": "p5",
+   "label": "A fire in the sky, surrender, and Cortés excused",
+   "ref": "Book XII, ch. 39",
+   "lines": [
+    2614,
+    2669
+   ],
+   "anchor": {
+    "line": 2662,
+    "words": "De  las  cosas  arriba  dichas,  parece"
+   },
+   "speaker": "The account, then a note headed 'Author'",
+   "questions": [],
+   "establishes": "A great fire is seen over the besieged; Cuauhtemoc comes by canoe to surrender; a closing note says Cortés held back from destroying them.",
+   "limit": "The closing judgement is the author's view and differs in tone from the narrative and from the editor's."
+  },
+  {
+   "id": "p6",
+   "label": "The end of the siege: plunder and enslavement",
+   "ref": "Book XII, ch. 40",
+   "lines": [
+    2670,
+    2747
+   ],
+   "anchor": {
+    "line": 2672,
+    "words": "í)e  como  los  de  Tlatilulco  se  dieron"
+   },
+   "speaker": "The account",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "Cortés proclaims that the besieged may go home freely. As they leave, Spaniards and allies seize gold and young women, take men as slaves and brand many on the face.",
+   "limit": "Told from the defeated side; it is one account of the fall, not a count of those harmed."
+  },
+  {
+   "id": "p7",
+   "label": "The editor explains his printing and the author's reticence",
+   "ref": "Editor's preface",
+   "lines": [
+    107,
+    170
+   ],
+   "anchor": {
+    "line": 124,
+    "words": "El  lector  de  él  notará  en  el  P.  Sahagun"
+   },
+   "speaker": "Carlos María de Bustamante",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "He states his political aim, says Sahagún tones down and cuts, and argues from Betancourt that this is the revised version.",
+   "limit": "A nineteenth-century editor with a stated political purpose; his judgement on the version is an argument, not proof."
+  }
+ ]
+}

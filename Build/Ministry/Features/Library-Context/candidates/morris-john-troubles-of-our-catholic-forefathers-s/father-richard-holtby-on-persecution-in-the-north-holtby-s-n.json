@@ -1,0 +1,428 @@
+{
+ "schema_version": 1,
+ "work_key": "morris-john-troubles-of-our-catholic-forefathers-s/father-richard-holtby-on-persecution-in-the-north-holtby-s-n",
+ "file": "morris-john_troubles-of-our-catholic-forefathers-ser3_1877.txt",
+ "title": "Father Richard Holtby on persecution in the North of England, with Ecclesiastical Commission extracts and an account of three martyrs",
+ "row_ids": [
+  "morris-john_troubles-of-our-catholic-forefathers-ser3_1877--holtby-on-persecution-in-the-north"
+ ],
+ "work_lines": [
+  5011,
+  10652
+ ],
+ "in_brief": "A Jesuit's reports from the 1590s on how Catholics in northern England were searched, imprisoned, tried and executed. John Morris printed them in 1877 with his own introduction and extracts from the Ecclesiastical Commission's records. The reports speak from a committed Catholic side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Morris says the long narrative is printed from the original in Holtby's handwriting, which Holtby sent to Father Henry Garnet.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5645,
+     "words": "original in Father Holtby’s hand, which was sent by him to Father"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "A note prints Father Grene's endorsement: the hand seems to be Richard Fetherston's, but the writer was certainly Holtby.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5693,
+     "words": "Endorsed in the handwriting of Father Grene"
+    },
+    {
+     "line": 5695,
+     "words": "Certainly ’twas Father R. Holtby"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The narrative is addressed to a \"Reverend Father\", whom Morris identifies as Henry Garnet.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5670,
+     "words": "Reverend Father, — Understanding by a friend that"
+    },
+    {
+     "line": 5645,
+     "words": "which was sent by him to Father"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The writer says his earlier letters were intercepted, so he writes again to give their contents and news of recent events.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5671,
+     "words": "my former letters being intercepted were not delivered"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The narrative reports the Durham trials of July 1594, so this text was finished no earlier than that month.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8970,
+     "words": "This same year, 1594, in the month of July"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The account of three martyrs was written in 1593: it says Anthony Page had been condemned at the Lent assizes but not yet executed.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 10205,
+     "words": "This year, being the year of our Lord 1593"
+    },
+    {
+     "line": 10247,
+     "words": "At the Assizes in Lent was Mr. Page arraigned and"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a report in letter form. It describes the general state of Catholics first, then turns to laws, officers, proceedings and executions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5988,
+     "words": "But to descend unto particulars. Let us consider"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Holtby writes as a committed Catholic about his own people's persecution. He calls officials persecutors and prays that God will stop their rage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5687,
+     "words": "mercy stay the rage of our persecutors"
+    },
+    {
+     "line": 7827,
+     "words": "The President and the false Bishops of York and"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Morris, a Jesuit priest editing a fellow Jesuit, shares the Catholic side. He calls the Lord President, the Earl of Huntingdon, an insatiable persecutor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59,
+     "words": "Priest of tJie Society of Jesus."
+    },
+    {
+     "line": 10156,
+     "words": "This last insatiable persecutor would pass from"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The extracts from the Ecclesiastical Commission of the North are Morris's own selection from its original Acts, added to illustrate Holtby's narrative.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9866,
+     "words": "We content ourselves with a very few extracts to illustrate Father"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Morris offers the extracts as proof of Holtby's accuracy. They are his chosen examples, and he says extracts cannot show how persistent the persecution was.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7890,
+     "words": "as specimens, showing the proof that exists of Father Holtby’s"
+    },
+    {
+     "line": 10140,
+     "words": "Extracts cannot"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Holtby sometimes passes on what others reported and says accounts differ, as with how John Spede behaved at his execution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8913,
+     "words": "for some affirm that he prayed sometimes with his"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Morris says part of the narrative had already been printed by Canon Tierney, but not in full.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5647,
+     "words": "A considerable portion of it has been"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The account of three martyrs comes from a separate Stonyhurst autograph. Morris calls it one of the letters that escaped interception.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10184,
+     "words": "Happily one of these letters"
+    },
+    {
+     "line": 10186,
+     "words": "which is preserved at Stonyhurst"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The narrative is in English, with Latin quotations from scripture that the edition translates in footnotes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5759,
+     "words": "On the other side our enemies go forward"
+    },
+    {
+     "line": 5969,
+     "words": "We in the meantime do expect"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "This is the text in Morris's Troubles of Our Catholic Forefathers, Third Series, dated London 1877. The held copy is a scan with some misread letters.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "LONDON; BURNS AND OATES. 1877."
+    },
+    {
+     "line": 5059,
+     "words": "Father Richai'd Holtby"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Morris's introduction (lines 5017-5660) and the openings and ends of both accounts (lines 5663-5700, 9820-9860, 10196-10265, 10610-10652)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Living under watch: informers, searches and isolation",
+   "ref": "Narrative, opening general account",
+   "lines": [
+    5759,
+    5986
+   ],
+   "anchor": {
+    "line": 5768,
+    "words": "home, if it be espied, we dare not"
+   },
+   "speaker": "Richard Holtby",
+   "questions": [
+    "C12.S6",
+    "C9.S1"
+   ],
+   "establishes": "Holtby describes being watched by officers and spies, searched and stripped of goods, barred from travel beyond five miles, and shunned by frightened kin.",
+   "limit": "One missioner's partisan summary of the North in the early 1590s, not a measured survey."
+  },
+  {
+   "id": "p2",
+   "label": "A great search and a woman in labour",
+   "ref": "Narrative, the Candlemas search",
+   "lines": [
+    6515,
+    6580
+   ],
+   "anchor": {
+    "line": 6553,
+    "words": "being in travail of child, the midwife being with her"
+   },
+   "speaker": "Richard Holtby",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Searches by very large bands, and the case of Mrs Foulthroppe, searched while giving birth, who he says never recovered and died not long after.",
+   "limit": "Holtby's report of others' experience. The link between the search and her death is his judgement."
+  },
+  {
+   "id": "p3",
+   "label": "Anthony Page: capture, prison and a letter to his mother",
+   "ref": "Narrative, on Anthony Page",
+   "lines": [
+    6583,
+    6788
+   ],
+   "anchor": {
+    "line": 6730,
+    "words": "“Dear Mother,"
+   },
+   "speaker": "Holtby narrating; then Anthony Page in his own letter of 30 March 1593",
+   "questions": [
+    "C3.S7",
+    "C12.S6",
+    "C9.S2"
+   ],
+   "establishes": "How a priest was found in a hay hiding place, how Holtby praises his conduct, and Page's plea that his mother return to the Catholic Church for her soul's sake.",
+   "limit": "The praise is Holtby's. The letter is one man's words before execution, copied by Holtby."
+  },
+  {
+   "id": "p4",
+   "label": "Husbands pressed to deliver their Catholic wives",
+   "ref": "Narrative, on the Commission and Catholic wives",
+   "lines": [
+    7868,
+    8054
+   ],
+   "anchor": {
+    "line": 7870,
+    "words": "for a more easy way to persecute those Catholic"
+   },
+   "speaker": "Richard Holtby",
+   "questions": [
+    "C8.S4",
+    "C9.S1"
+   ],
+   "establishes": "The President made conforming husbands bring in Catholic wives, who were held apart in prison; some husbands turned against them, and release came with strict religious conditions.",
+   "limit": "A Catholic critic's account, naming families in Yorkshire and Durham. It gives the wives' situation, not their own words."
+  },
+  {
+   "id": "p5",
+   "label": "John Boast answers at the Durham assizes",
+   "ref": "Narrative, trial of 23 July 1594",
+   "lines": [
+    9235,
+    9297
+   ],
+   "anchor": {
+    "line": 9276,
+    "words": "Boast : “ Woe"
+   },
+   "speaker": "Holtby reporting the exchange of John Boast, the judges and the clerk",
+   "questions": [
+    "C9.S3",
+    "C9.S1"
+   ],
+   "establishes": "A priest admits the charge of saying Mass as a seminary priest and says obedience to the Queen and true religion can stand together.",
+   "limit": "A trial exchange as a sympathiser reports it, not an official court record."
+  },
+  {
+   "id": "p6",
+   "label": "Ingram and Swallowell are executed",
+   "ref": "Narrative, 26 and 29 July 1594",
+   "lines": [
+    9734,
+    9860
+   ],
+   "anchor": {
+    "line": 9795,
+    "words": "to pray for the Queen, and he prayed God that she might"
+   },
+   "speaker": "Holtby narrating, with words he gives to Ingram, Swallowell and officials",
+   "questions": [
+    "C9.S2",
+    "C9.S3"
+   ],
+   "establishes": "Ingram declares he dies for the Catholic faith and prays for the Queen's long reign and Catholic death; Swallowell, once a minister, dies confessing the faith.",
+   "limit": "A hagiographic-style report of the scaffold by a fellow Catholic; speeches are as he received them."
+  },
+  {
+   "id": "p7",
+   "label": "Joseph Lampton's death at Newcastle",
+   "ref": "Account of Three Martyrs",
+   "lines": [
+    10404,
+    10492
+   ],
+   "anchor": {
+    "line": 10453,
+    "words": "unto it Then desiring all Catholics, our Blessed Lady,"
+   },
+   "speaker": "Holtby narrating, with Lampton's words at the gallows",
+   "questions": [
+    "C9.S2",
+    "C13.S5"
+   ],
+   "establishes": "Lampton says he came only to save souls, asks the saints to pray for him and is executed; Waterson then kisses his fellow's quarter.",
+   "limit": "Holtby's account, with a vision that he reports from the hangman. It shows how the death was remembered among Catholics."
+  },
+  {
+   "id": "p8",
+   "label": "What the Commission's own records say",
+   "ref": "Morris's extracts from the Acts, 1580 and 1592",
+   "lines": [
+    9862,
+    10129
+   ],
+   "anchor": {
+    "line": 9869,
+    "words": "On Saturday, March 25, 1592, in the manor house of the"
+   },
+   "speaker": "John Morris, quoting the Commission's official Acts",
+   "questions": [
+    "C16.S4",
+    "C9.S1"
+   ],
+   "establishes": "Official entries binding men to hold Prayer Book worship at home, committing wives and others to custody, and recording answers about church attendance.",
+   "limit": "A small selection chosen by a Catholic editor, with his comments between the quotations."
+  }
+ ]
+}

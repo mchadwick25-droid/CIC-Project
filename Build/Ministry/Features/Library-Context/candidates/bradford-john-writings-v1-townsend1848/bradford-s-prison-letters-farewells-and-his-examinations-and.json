@@ -260,7 +260,7 @@
   {
    "id": "c14",
    "field": "place",
-   "statement": "Foxe, quoted by the editor, says Bradford was sent to the Compter prison after his condemnation, and there wrote to London. The later conferences are also set at the Compter.",
+   "statement": "Foxe, quoted by the editor, says Bradford was sent to the Compter prison after his condemnation, and then wrote to London. Later talks, such as that with two Spanish friars, are set there.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -277,7 +277,7 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "Bradford states the grounds of his condemnation differently. To London he names the pope's headship and the sacrament; to the friars, only two points about the sacrament.",
+   "statement": "Bradford gives differing grounds for his condemnation. To London he names the pope's headship and the sacrament; to the friars, two points about the sacrament, his \"only\" grounds in the 1563 text, not in 1561.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -288,6 +288,10 @@
     {
      "line": 28945,
      "words": "but  now  am  I  condemned,  only^  because  I"
+    },
+    {
+     "line": 28964,
+     "words": "only,'  1563 :  not  in  1561."
     }
    ]
   }

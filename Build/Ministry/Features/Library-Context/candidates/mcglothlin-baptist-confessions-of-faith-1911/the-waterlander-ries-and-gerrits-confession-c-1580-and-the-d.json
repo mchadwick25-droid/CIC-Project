@@ -1,0 +1,378 @@
+{
+ "schema_version": 1,
+ "work_key": "mcglothlin-baptist-confessions-of-faith-1911/the-waterlander-ries-and-gerrits-confession-c-1580-and-the-d",
+ "file": "mcglothlin_baptist-confessions-of-faith_1911.txt",
+ "title": "The Waterlander Mennonite confession of Ries and Gerrits (McGlothlin's English)",
+ "row_ids": [
+  "mcglothlin_baptist-confessions-of-faith_1911--the-waterlander-confession-c-1580-and-the-dordrecht-confession-1632"
+ ],
+ "work_lines": [
+  1427,
+  2644
+ ],
+ "in_brief": "A forty-article Mennonite confession by Ries and Gerrits, in English from a Latin text. McGlothlin dates it about 1580; another held history says it was first drafted for English refugees in Amsterdam. The Dordrecht confession is mentioned here but not printed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The confession's heading says it was prepared by John de Rys and Lubbert Gerrits, ministers among those called Mennonites in the Belgian Confederacy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1482,
+     "words": "John  de  Rys  and  Lubbert  Gerrits,  Ministers"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "McGlothlin dates the confession about 1580 and calls it the earliest Mennonite confession.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1427,
+     "words": "I.  Earliest  Confession  c.  1580"
+    },
+    {
+     "line": 1444,
+     "words": "The  earliest  one  was  that  of  the  Waterlanders"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Against that date, Hoop Scheffer says Ries first drew up thirty-eight articles for the English refugees in Amsterdam, later adding the nineteenth and twenty-second. He quotes Ries saying he first wrote it for those Englishmen.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8080,
+     "words": "This  confession  contained  at  first  thirty-eight  articles,",
+     "file": "hoop-scheffer_history-of-the-free-churchmen-brownists-pilgrim-fathers-and-baptists_griffis1922.txt"
+    },
+    {
+     "line": 8083,
+     "words": "In  the  preface  to  the  edition  of  1610  (?)  he  says",
+     "file": "hoop-scheffer_history-of-the-free-churchmen-brownists-pilgrim-fathers-and-baptists_griffis1922.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "McGlothlin says disputes over discipline and the person of Christ split the Mennonites, and the parties then began stating their views in confessions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1439,
+     "words": "chiefly  over  questions  of  dis"
+    },
+    {
+     "line": 1442,
+     "words": "After  some  time  the  various  parties  began  to  put  forth"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a confession of faith in forty numbered articles, each with scripture references, running from God's nature to the last judgment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1478,
+     "words": "A    BRIEF    CONFESSION    OF    THE    PRINCIPAL"
+    },
+    {
+     "line": 2530,
+     "words": "ARTICLE  XL."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It speaks as \"we\" for one Mennonite party. McGlothlin calls the Waterlanders of north Holland the body's most liberal wing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1444,
+     "words": "that  of  the  Waterlanders"
+    },
+    {
+     "line": 1445,
+     "words": "the  most  liberal  wing  of  the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "This English is a translation of a Latin text printed by Schyn in his history of the Mennonites.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1460,
+     "words": "The  following  is  a  translation  of  the  Latin"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The text is in McGlothlin's Baptist Confessions of Faith (1911), included for its importance to Baptists. The held file is an OCR text with its errors left uncorrected.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1446,
+     "words": "It  has  special  interest  for  Baptists"
+    },
+    {
+     "line": 23,
+     "words": "Body text unaltered including its own OCR errors"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "McGlothlin says this and later confessions are fuller than Anabaptist ones because of Luther, Calvin and other Reformers, and the great Protestant confessions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1468,
+     "words": "influence  of  the  theological"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "McGlothlin links it to John Smyth's circle: Ries and Gerrits corresponded with them, and early English General Baptists came very close to its views.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1451,
+     "words": "were  the  pastors  with  whom  Smith"
+    },
+    {
+     "line": 1457,
+     "words": "Naturally  the  early"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "McGlothlin also prints a thirty-eight article confession signed by Smyth's group, calling it almost a reproduction of this one, without articles XIX and XXII.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2818,
+     "words": "in  Dutch,  signed  by  Smyth  and  forty-one  others."
+    },
+    {
+     "line": 2828,
+     "words": "It  is  almost  a  reproduc"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "McGlothlin mentions the Dordrecht confession of 1632 as the most important Mennonite one, but says the later Mennonite confessions are not reproduced in his book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2628,
+     "words": "of  all  the  Mennonite  Confessions  was  drawn  up"
+    },
+    {
+     "line": 2642,
+     "words": "These  later  Mennonite  Confessions  had  no  direct"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "In the article on civil magistracy, the words \"do not agree with\" stand in square brackets, marking an insertion in the printed English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2474,
+     "words": "[do  not  agree  with]"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "McGlothlin's introduction and the confession's heading, lines 1400-1487"
+  },
+  {
+   "field": "place",
+   "looked_in": "McGlothlin's introduction and the confession's heading, lines 1400-1487"
+  },
+  {
+   "field": "language",
+   "looked_in": "the language the confession was first written in: McGlothlin, lines 1427-1476 and 2566-2644; Hoop Scheffer in English, lines 8070-8090"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Fall, free will and who is lost",
+   "ref": "Articles IV-VII",
+   "lines": [
+    1550,
+    1691
+   ],
+   "anchor": {
+    "line": 1561,
+    "words": "his  posterity,  in  respect  of  this  restitution,  is  born  guilty"
+   },
+   "speaker": "The confession of Ries and Gerrits",
+   "questions": [
+    "C4.S2",
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "No descendant of Adam is born guilty; the offer of grace can still be accepted or rejected; God predestines no one to condemnation; sin comes from human choice.",
+   "limit": "One Mennonite party's doctrine as confessed. The scripture references are garbled in places by the scan."
+  },
+  {
+   "id": "p2",
+   "label": "Saving faith, new birth and good works",
+   "ref": "Articles XX-XXIII",
+   "lines": [
+    2032,
+    2141
+   ],
+   "anchor": {
+    "line": 2082,
+    "words": "a  true  illumination  of  the  mind"
+   },
+   "speaker": "The confession of Ries and Gerrits",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Faith working through love brings pardon and true righteousness; the Holy Spirit gives new birth without any creature's co-operation; the reborn live in good works.",
+   "limit": "A doctrinal statement, not a record of how members lived. Read with articles IV to VII on grace and human choice."
+  },
+  {
+   "id": "p3",
+   "label": "The church, its ministers and how they are chosen",
+   "ref": "Articles XXIV-XXVIII",
+   "lines": [
+    2143,
+    2240
+   ],
+   "anchor": {
+    "line": 2214,
+    "words": "Calling  or  election  to  the  aforesaid  ministries"
+   },
+   "speaker": "The confession of Ries and Gerrits",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Only the reborn are true members; ministers teach, give the sacraments and care for the poor; ministers and members choose them together, and elders confirm, mostly by laying on hands.",
+   "limit": "The order the confession prescribes. It does not show how any congregation actually chose or removed a minister."
+  },
+  {
+   "id": "p4",
+   "label": "Baptism and the Holy Supper",
+   "ref": "Articles XXX-XXXIV",
+   "lines": [
+    2268,
+    2388
+   ],
+   "anchor": {
+    "line": 2301,
+    "words": "for  such  Christ  commanded  to  be  bap"
+   },
+   "speaker": "The confession of Ries and Gerrits",
+   "questions": [
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "Two sacraments are outward signs of inward work; baptism is for penitent believers and not infants; the Supper is kept in memory of Christ, who feeds believing souls spiritually.",
+   "limit": "One party's teaching on what the two sacraments are and mean, not a description of how a service ran."
+  },
+  {
+   "id": "p5",
+   "label": "Excommunication and keeping apart from the excluded",
+   "ref": "Articles XXXV-XXXVI",
+   "lines": [
+    2390,
+    2440
+   ],
+   "anchor": {
+    "line": 2434,
+    "words": "the  married  do  not  separate  themselves"
+   },
+   "speaker": "The confession of Ries and Gerrits",
+   "questions": [
+    "C14.S7"
+   ],
+   "establishes": "After admonition the impenitent are excluded and others withdraw from them, though married couples do not separate; the church's judgement must only follow God's word.",
+   "limit": "Rules for discipline as stated, concerning impenitent sinners. No cases are reported."
+  },
+  {
+   "id": "p6",
+   "label": "Magistrates, war, oaths and marriage",
+   "ref": "Articles XXXVII-XXXIX",
+   "lines": [
+    2442,
+    2528
+   ],
+   "anchor": {
+    "line": 2496,
+    "words": "forbidden  to  Christians  every  oath"
+   },
+   "speaker": "The confession of Ries and Gerrits",
+   "questions": [
+    "C9.S4",
+    "C9.S3",
+    "C8.S4"
+   ],
+   "establishes": "Government is God's ordinance, to be obeyed and prayed for, yet members stay out of its offices; all oaths are forbidden; marriage is within the church, dissolved only for adultery.",
+   "limit": "What this party held members should do. Article XVIII, outside this passage, also speaks of not bearing the sword."
+  },
+  {
+   "id": "p7",
+   "label": "Christ's return and the last judgement",
+   "ref": "Article XL",
+   "lines": [
+    2530,
+    2590
+   ],
+   "anchor": {
+    "line": 2540,
+    "words": "will  manifest  himself  as  the  Judge"
+   },
+   "speaker": "The confession of Ries and Gerrits",
+   "questions": [
+    "C3.S1",
+    "C3.S6"
+   ],
+   "establishes": "All the dead rise, souls rejoined to their bodies; Christ judges; the just enter eternal life and the unrighteous go to eternal fire.",
+   "limit": "A confessional summary. It does not describe how this hope or warning was preached."
+  }
+ ]
+}

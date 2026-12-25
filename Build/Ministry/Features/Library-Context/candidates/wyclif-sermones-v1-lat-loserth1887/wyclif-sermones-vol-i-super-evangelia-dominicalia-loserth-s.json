@@ -1,0 +1,440 @@
+{
+ "schema_version": 1,
+ "work_key": "wyclif-sermones-v1-lat-loserth1887/wyclif-sermones-vol-i-super-evangelia-dominicalia-loserth-s",
+ "file": "wyclif_sermones-v1-lat_loserth1887.txt",
+ "title": "Wyclif's Latin sermons on the Sunday gospels (Sermones, volume I, Loserth's edition)",
+ "row_ids": [
+  "wyclif_sermones-v1-lat_loserth1887--wyclif-sermones-vol-i-super-evangelia-dominicalia-loserth-s"
+ ],
+ "work_lines": [
+  128,
+  36151
+ ],
+ "in_brief": "Latin sermons on the Sunday gospels through the church year, gathered late in Wyclif's life. The preface plans brief mystical explanation and answers to doubts. One sermon attacks the begging friars for resenting simple priests. Loserth, the 1887 editor, thinks the sermons were meant for travelling priests to use.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These are Latin sermons on the gospels for the Sundays of the church year. The preface takes the literal sense as given, then plans brief mystical explanation and answers to doubts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2812,
+     "words": "minicas  per  anni  circulum  transcurretur."
+    },
+    {
+     "line": 2855,
+     "words": "Primo  autem  in  dominicis  sermonibus  supposito  sensu"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Loserth takes it as certain that Wyclif gave his Latin sermons their present form only in the last years of his life, as this part's preface suggests.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1728,
+     "words": "as  certain  that  it  was  only  during"
+    },
+    {
+     "line": 1730,
+     "words": "Wyclif  himself  has,  in  the  preface"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Loserth dates the later parts of the sermons to 1382-1384. He gathers that this first part was not composed much earlier, and argues that it cannot be earlier than 1381.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 2039,
+     "words": "be  dated  within  the  years  1382"
+    },
+    {
+     "line": 2104,
+     "words": "the  Sermons  cannot  be  dated  earlier  than  1381"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The preface says that, now at leisure from scholastic work, the author is gathering plain sermons to the people, to build up the church in his last days.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2802,
+     "words": "quod  in  illo  ocio  quo  a  scolasticis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Loserth thinks it more probable that Wyclif composed these sermons for travelling priests to use than that he preached them all himself.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 2044,
+     "words": "if  one  could  believe  that  Wyclif  himself"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "audience",
+   "statement": "Loserth also infers an educated audience from the sermons' themes and the way they are handled, and says some treat difficult philosophical and theological problems.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 740,
+     "words": "It is evident from the themes themselves"
+    },
+    {
+     "line": 741,
+     "words": "that he had an educated audience before him."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "In Sermon XIII the author says a devout layman charged him to set out the meaning of the commandments in that sermon and the nine after it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9667,
+     "words": "et novem sequentes (ut man-"
+    },
+    {
+     "line": 9670,
+     "words": "datus sum a quodam devote layco)"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The author writes against the begging friars, saying they resent simple priests who preach the gospel without gain or the friars' form.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26321,
+     "words": "fratres  odiunt  quod  in  eadem  civitate"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The sermons are in Latin. Loserth finds the Latin ones more or less coloured by the language of the schools, unlike Wyclif's popular English sermons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 459,
+     "words": "for  whilst  his"
+    },
+    {
+     "line": 460,
+     "words": "the  language  of  the  schools,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Loserth's 1887 edition follows a Cambridge manuscript as the oldest and best of five, correcting it from others; F. D. Matthew supplied the English side-notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2505,
+     "words": "The  following  text  is  based  on  the  Cambridge  MS."
+    },
+    {
+     "line": 2515,
+     "words": "My  thanks  are  due  in  the  first  place"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "One Vienna copy was written by a Bohemian; later hands added notes in black ink that sometimes dispute the text and warn readers against heresies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2352,
+     "words": "The  scribe  was  a  Bohemian"
+    },
+    {
+     "line": 2355,
+     "words": "These  scribes  sometimes  controvert"
+    },
+    {
+     "line": 2353,
+     "words": "notes written with black ink proceed"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Loserth reports that John Hus took over sermons from Wyclif's Sunday collection, some nearly word for word; his examples reach beyond this volume.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1217,
+     "words": "are  taken  nearly  word  for  word"
+    },
+    {
+     "line": 1438,
+     "words": "Sennon. dominie II, 41."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Loserth's introduction discusses all four parts of the sermons. Its points about the later parts do not describe this volume, which holds only the first.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2041,
+     "words": "This  Part  contains  only  Sunday  sermons"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan has frequent letter errors, and margin notes and variant readings are mixed into the text. Check Latin quotations against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9901,
+     "words": "TM  UItT  tliink"
+    },
+    {
+     "line": 9947,
+     "words": "Ai  (jaocluiio."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "genre",
+   "statement": "The contents end with three sermons for the dedication of a church, the Sunday after it, and its octave.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2781,
+     "words": "Dedication  of  a  Church."
+    },
+    {
+     "line": 2788,
+     "words": "Octave  of  the  Dedication."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "In Sermon LIV the author says he held a different view of debt and forgiveness when younger, and now speaks in one way, now in another. Do not fix his doctrine from one sentence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32048,
+     "words": "Quando  autem  fui"
+    },
+    {
+     "line": 32124,
+     "words": "loquor  uno  modo  nunc  alio,"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Loserth's introduction, lines 1694-2060, and the author's preface, lines 2793-2865"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The author's plan for plain sermons",
+   "ref": "Praefatio, Part I",
+   "lines": [
+    2793,
+    2862
+   ],
+   "anchor": {
+    "line": 2805,
+    "words": "sint  sermones  rudes  ad  populum"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "He plans sermons Sunday by Sunday through the year: taking the literal sense as given, he will briefly explain the mystical sense and then answer doubts as Augustine did.",
+   "limit": "A statement of method, found in only two of the manuscripts. The scan breaks words and mixes in variant readings."
+  },
+  {
+   "id": "p2",
+   "label": "Images, and gold spent on them",
+   "ref": "Sermon XIII",
+   "lines": [
+    9826,
+    9920
+   ],
+   "anchor": {
+    "line": 9829,
+    "words": "quod  securum  foret,  ut  in  lege  veteri,"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C2.S8",
+    "C7.S4",
+    "C10.S6"
+   ],
+   "establishes": "Lay people often adore images as God; it would be safer to destroy them, though well-taught people could use them as books; wealth heaped on images and tombs defrauds the poor.",
+   "limit": "One preacher's judgement, put cautiously as what seems safer. It is not evidence of what was done."
+  },
+  {
+   "id": "p3",
+   "label": "The consecrated host: true bread and Christ's body",
+   "ref": "Sermon XIII, end",
+   "lines": [
+    9922,
+    9945
+   ],
+   "anchor": {
+    "line": 9931,
+    "words": "Est  igitur  ipsum"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He holds the sacrament is true bread, made Christ's body by the Lord's words though not identically so, and attacks religious who call it accidents without a subject.",
+   "limit": "Polemic reporting opponents' view. He calls \"This is my body\" figurative, citing Augustine; do not flatten this into bare symbol."
+  },
+  {
+   "id": "p4",
+   "label": "Christ answers the devil from scripture",
+   "ref": "Sermon XVIII (first Sunday in Lent)",
+   "lines": [
+    12681,
+    12718
+   ],
+   "anchor": {
+    "line": 12695,
+    "words": "Dicunt  enim  membra  diaboli  in"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C5.S3a",
+    "C13.S1"
+   ],
+   "establishes": "Believers should resist temptation as Christ did, from scripture; he calls those who say scripture is in great part false members of the devil.",
+   "limit": "He reports opponents without naming them. The charge is his."
+  },
+  {
+   "id": "p5",
+   "label": "Wills made at the point of death",
+   "ref": "Sermon XL",
+   "lines": [
+    24626,
+    24815
+   ],
+   "anchor": {
+    "line": 24725,
+    "words": "Notum  quidem  est"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C3.S5",
+    "C10.S6"
+   ],
+   "establishes": "Better, he argues, to give goods away while living; one's own merit helps far more than others' merit after death, which at most shortens purgatory; charging to confirm wills is simony.",
+   "limit": "A scholastic discussion aimed at bishops. It assumes purgatory. Read the whole before quoting a single step of the argument."
+  },
+  {
+   "id": "p6",
+   "label": "Friars against simple priests",
+   "ref": "Sermon XLIII (Pharisee and publican)",
+   "lines": [
+    26315,
+    26362
+   ],
+   "anchor": {
+    "line": 26321,
+    "words": "fratres  odiunt  quod  in  eadem  civitate"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "He charges friars with begging for gain, resenting simple priests who preach without it, entering houses, and blaming those who refuse them goods.",
+   "limit": "Hostile polemic using dog imagery; evidence of the quarrel, not of how friars in general behaved."
+  },
+  {
+   "id": "p7",
+   "label": "Confession to God and to a priest",
+   "ref": "Sermon XLVI (ten lepers)",
+   "lines": [
+    27687,
+    28004
+   ],
+   "anchor": {
+    "line": 27755,
+    "words": "autem  qui  sciunt  fundare"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "The sinner confesses to God, then humbly to fit priests; this gospel, he judges, gives no evidence of any other required confession, and none below Christ can simply absolve.",
+   "limit": "He calls this probable and leaves proof of the obligation to others. A side-note in one manuscript charges him with contradicting himself about confession."
+  },
+  {
+   "id": "p8",
+   "label": "No pardon beyond what God has forgiven",
+   "ref": "Sermon LIV (unforgiving servant)",
+   "lines": [
+    32137,
+    32158
+   ],
+   "anchor": {
+    "line": 32141,
+    "words": "nis  vel  absolvit,  nisi  hoc  fuerit"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "No prelate truly forgives or absolves except as far as God has first forgiven; to absolve what one does not know, or grant indulgences one is ignorant of, seems blasphemous presumption.",
+   "limit": "The end of a longer argument on two kinds of remission; the scan is rough here."
+  }
+ ]
+}

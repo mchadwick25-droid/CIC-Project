@@ -282,13 +282,17 @@
   {
    "id": "c16",
    "field": "perspective",
-   "statement": "The preface divides the ordinance in two. God's own ordinance, gospel and sacraments, may not be altered; the king's rules on persons, times, places and ceremonies may be changed.",
+   "statement": "The preface divides the ordinance in two. God's part, including gospel and sacraments, cannot be altered. The other is also called the king's: some things in it could change, though it too is God's.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 208,
      "words": "mamͤus hoc iudicium noſtrum. Duplex e(t"
+    },
+    {
+     "line": 356,
+     "words": "non debet oil"
     },
     {
      "line": 365,
@@ -450,7 +454,7 @@
    "ref": "King's preface",
    "lines": [
     204,
-    268
+    276
    ],
    "anchor": {
     "line": 238,

@@ -232,7 +232,7 @@
   {
    "id": "c13",
    "field": "audience",
-   "statement": "The narrative of the quarrel is written as a letter to an unnamed 'M. D.', who had asked for it. The writer hopes to correct opinions already formed against the facts.",
+   "statement": "The narrative of the quarrel is written as a letter to an unnamed 'M. D.', who had asked for it. The writer takes it up unwillingly, saying opinions already formed are hard to remove.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -283,7 +283,7 @@
   {
    "id": "c16",
    "field": "uncertainty",
-   "statement": "Cyril's note on the Bible he gave King Charles reports a tradition that an Egyptian lady named Thecla wrote it. Smith finds that tradition uncertain.",
+   "statement": "Cyril's note on the Bible he gave King Charles reports a tradition that a noble Egyptian lady named Thecla copied it by hand. Smith finds that tradition uncertain.",
    "basis": "text",
    "confidence": "Contested",
    "anchors": [
@@ -380,7 +380,7 @@
    "questions": [
     "C10.S6"
    ],
-   "establishes": "The writer says the Jesuits, backed by the French ambassador, had Cyril sent to Rhodes; the archbishop of Adrianople paid for the seat; Cyril's return left the Greeks deep in debt.",
+   "establishes": "The writer says the Jesuits, backed by the French ambassador, had Cyril exiled; Adrianople's archbishop paid part of the seat's price and wrung the rest from the Greeks; restoring Cyril left them deep in debt.",
    "limit": "A hostile account of the Jesuits by one party's friend. It is not a neutral record."
   },
   {

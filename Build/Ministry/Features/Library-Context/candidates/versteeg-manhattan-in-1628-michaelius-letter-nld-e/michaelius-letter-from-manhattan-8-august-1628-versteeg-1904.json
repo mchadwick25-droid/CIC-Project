@@ -83,7 +83,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "It is a personal letter to a patron and friend: family news, reports on the settlement, a recommendation for its bearer, errands, a gift and greetings.",
+   "statement": "It is a personal letter to a friend whose favour he has long had: family news, reports on the settlement, a recommendation for its bearer, errands, a gift and greetings.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -265,6 +265,23 @@
      "words": "Nothing has as yet been discovered to show how"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Versteeg knew one other existing letter by Michaelius, written on 11 August 1628, then in the Lenox Library in New York and more than once reprinted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 382,
+     "words": "his only other existing letter, written on"
+    },
+    {
+     "line": 406,
+     "words": "This second letter, now in the Lenox Library"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -280,7 +297,7 @@
    "ref": "English translation, pp. 61-64",
    "lines": [
     2320,
-    2407
+    2413
    ],
    "anchor": {
     "line": 2395,
@@ -293,7 +310,7 @@
     "C12.S5"
    ],
    "establishes": "How one Reformed minister spoke of his wife's death: he accepts it as the Lord's doing, leans on God's promise, and admits his feelings refuse comfort.",
-   "limit": "His own account to a friend, some weeks after the loss. It shows one man's words in grief, not a church teaching on suffering."
+   "limit": "His own account to a friend, within about three months of the loss. It shows one man's words in grief, not a church teaching on suffering."
   },
   {
    "id": "p2",
@@ -311,8 +328,8 @@
    "questions": [
     "C12.S1"
    ],
-   "establishes": "Scarce and dear food in the settlement's first years, dependence on supply from home, and the call for farmers and livestock.",
-   "limit": "One newcomer's report, written partly so that the Company's directors might send help."
+   "establishes": "Scarce and dear food at the settlement in 1628, the risk of depending on supply from home, and the call for farmers and livestock.",
+   "limit": "One newcomer's report. He hopes the Company's directors will agree to send cattle and people."
   },
   {
    "id": "p3",
@@ -330,7 +347,7 @@
    "questions": [
     "C9.S6"
    ],
-   "establishes": "A minister recommending that land be bought and also arguing that alleged offences give grounds to confiscate it, to the Company's advantage.",
+   "establishes": "A minister writing that much land can be bought cheaply, and also that alleged offences give grounds to confiscate it, to the Company's advantage.",
    "limit": "Only the colonists' side. The charges of treachery are his report and are not tested here. It does not show that land was confiscated."
   },
   {

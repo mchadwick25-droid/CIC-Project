@@ -1,0 +1,377 @@
+{
+ "schema_version": 1,
+ "work_key": "wyclif-de-veritate-sacrae-scripturae-lat-buddensie/de-veritate-sacrae-scripturae",
+ "file": "wyclif_de-veritate-sacrae-scripturae-lat_buddensieg1907.txt",
+ "title": "John Wyclif, On the Truth of Holy Scripture, third volume (Latin, Buddensieg's edition)",
+ "row_ids": [
+  "wyclif_de-veritate-sacrae-scripturae-lat_buddensieg1907--de-veritate-sacrae-scripturae"
+ ],
+ "work_lines": [
+  49,
+  18345
+ ],
+ "in_brief": "The third volume of Buddensieg's edition of Wyclif's Latin treatise on Scripture, opening at chapter twenty-five. It begins by arguing that lay people may sometimes take church goods from their prelates, and it holds that Scripture is the rule for judging heresy.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is edited as John Wyclif's treatise on the truth of Holy Scripture, printed from the manuscripts with notes by Rudolf Buddensieg.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21,
+     "words": "JOHN WYCLIF'S"
+    },
+    {
+     "line": 33,
+     "words": "RUDOLF BUDDENSIEG"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "This file is only the third volume. Its text opens at chapter twenty-five, so it does not hold the whole treatise or the earlier chapters' argument.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "THIRD VOLUME"
+    },
+    {
+     "line": 52,
+     "words": "CAP1TULUM VICE 8 1 MUM QUINTUM."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor's notes report that a later, apparently sixteenth-century, hand in one manuscript says the author wrote the treatise in 1378.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18349,
+     "words": "adnotavit Author istius libri scripsit hunc"
+    },
+    {
+     "line": 18350,
+     "words": "tractatum anno domini 1378"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The notes report that a manuscript was corrected at Oxford in 1407 by Nicolaus Faulfiss and George of Knyehnicz.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18346,
+     "words": "Oxonie per Nicolaum"
+    },
+    {
+     "line": 18347,
+     "words": "Faulfiss et Georgium de Knyehnicz"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a scholastic theological treatise in chapters that states conclusions, raises objections and answers them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2072,
+     "words": "parumper obicere."
+    },
+    {
+     "line": 9306,
+     "words": "secunda conclusio: quidquid Cristus operatus est"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "Near the end Wyclif says he has treated heresy in general and intends, God willing, to treat simony more fully.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18305,
+     "words": "Istud itaque dixerim pro nunc in comuni de heresi"
+    },
+    {
+     "line": 18339,
+     "words": "nia, quam, si deus voluerit, propono diffusius"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The author holds Scripture to be the rule by which heresy is best told from its opposite, so that judging heresy belongs to the theologian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16221,
+     "words": "scriptura enim est regula, per quam optime"
+    },
+    {
+     "line": 16226,
+     "words": "ex quo patet, quod solum ad theologum pertinet de"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The volume opens by drawing the conclusion that lay people may in some cases withdraw or take away church goods from their prelates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55,
+     "words": "serui, licet sit mundo odibilis, scilicet, quod licet laicis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The treatise is in Latin; the chapter side-notes are in English and the textual and source notes in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16213,
+     "words": "CAPITULUM TRICE SIMUM ALTERUM."
+    },
+    {
+     "line": 16221,
+     "words": "scriptura enim est regula, per quam optime"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Buddensieg's Wyclif Society edition; the file header dates it 1907. It is followed here by a glossary and indexes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42,
+     "words": "PUBLISHED FOR THE WYCLIF SOCIETY BY TRUBNER"
+    },
+    {
+     "line": 4,
+     "words": "Publisher: London: Trubner & Co. for the Wyclif Society, 1907"
+    },
+    {
+     "line": 18380,
+     "words": "I.   GLOSSARIUM."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scan is raw: line numbers, manuscript variants and English side-notes run into the Latin, so quotations need checking against the page.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15,
+     "words": "Body text unaltered including its own OCR errors"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The editor notes that the opening claim about taking goods from clergy recurs in Wyclif's earlier books, and was chief among nineteen propositions the pope condemned in five bulls.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 142,
+     "words": "propositionum undeviginti a papa bill Us"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The editor remarks how carefully Wyclif avoids applying that claim to his own day, leaving it to statesmen and not to theologians.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136,
+     "words": "observed how carefully he guards"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "title pages, lines 1-60; chapter openings and closing pages, lines 16213-18345"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "title pages, lines 1-60, which show no editor's introduction; chapter openings; closing pages, lines 18200-18360"
+  },
+  {
+   "field": "place",
+   "looked_in": "title pages, lines 1-60, and closing colophon notes, lines 18300-18360"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "May lay people withdraw church goods from a sinful prelate?",
+   "ref": "ch. 25, opening",
+   "lines": [
+    49,
+    230
+   ],
+   "anchor": {
+    "line": 57,
+    "words": "in casu tam subtrahere quam auferre bona ecclesie"
+   },
+   "speaker": "Wyclif, in his own voice",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "Argues that lay people may in some cases withdraw or remove church goods from their clergy, as when a prelate is notoriously sinful, since benefices are given for the sake of duty.",
+   "limit": "The opening of a long argument with objections answered later; it states a right in principle, not an event."
+  },
+  {
+   "id": "p2",
+   "label": "A rector who does not serve his parish",
+   "ref": "ch. 26",
+   "lines": [
+    2211,
+    2335
+   ],
+   "anchor": {
+    "line": 2268,
+    "words": "ex fide scripture, quod sufficit quoad spirituale mini-"
+   },
+   "speaker": "Wyclif, in his own voice",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "Attacks a foreign appointee who takes parish alms without teaching, and allows a rector to be away for a time to study, if the flock is cared for.",
+   "limit": "Polemic about absentee and foreign clergy in appointments; it shows Wyclif's standard for pastors, not how widespread the abuse was."
+  },
+  {
+   "id": "p3",
+   "label": "Circumcision fulfilled as circumcision of the heart",
+   "ref": "ch. 29",
+   "lines": [
+    8530,
+    8720
+   ],
+   "anchor": {
+    "line": 8598,
+    "words": "ex quibus verbis colligitur, quod omnis circumcisio"
+   },
+   "speaker": "Wyclif, in his own voice, quoting Robert of Lincoln's rules for reading",
+   "questions": [
+    "C5.S2b"
+   ],
+   "establishes": "Reads the bodily rite as a sign of spiritual circumcision, using Moses, the prophets and Paul, so that the lasting command is of the heart.",
+   "limit": "One worked example of how Wyclif reads an Old Testament ordinance; it answers an objection and is not a general manual of interpretation."
+  },
+  {
+   "id": "p4",
+   "label": "Every Christian, especially a priest, should be a theologian",
+   "ref": "ch. 29",
+   "lines": [
+    9300,
+    9440
+   ],
+   "anchor": {
+    "line": 9314,
+    "words": "quare oportet, omnem cristianum et"
+   },
+   "speaker": "Wyclif, in his own voice",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b"
+   ],
+   "establishes": "Says all Christ's works teach, some to be followed literally and some allegorically or morally, so every Christian, above all a priest, must be a theologian.",
+   "limit": "Wyclif's ideal of learning and imitation, not a report of practice. In the same passage he wants Christ's life set before every kind of person in schools, sermons and churches."
+  },
+  {
+   "id": "p5",
+   "label": "Why Christians keep Sunday, and what human customs may do",
+   "ref": "ch. 28",
+   "lines": [
+    6975,
+    7153
+   ],
+   "anchor": {
+    "line": 7019,
+    "words": "necesse fuit, apostolos spiritualiter sabbatizare"
+   },
+   "speaker": "Wyclif, in his own voice",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Defends Sunday as reasonably set in place of the sabbath, treats customs not against faith or morals as open, and complains of multiplied traditions.",
+   "limit": "Theological reasoning with quoted decrees and Augustine; it shows Wyclif's view, not how people actually kept Sunday."
+  },
+  {
+   "id": "p6",
+   "label": "Heresy is judged by Scripture",
+   "ref": "ch. 32",
+   "lines": [
+    16213,
+    16320
+   ],
+   "anchor": {
+    "line": 16221,
+    "words": "scriptura enim est regula, per quam optime"
+   },
+   "speaker": "Wyclif, in his own voice",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Makes Scripture the rule for knowing heresy, gives judgment to the theologian, and defines heresy as false teaching against Scripture, obstinately defended.",
+   "limit": "The start of a longer discussion with objections; lawyers may judge only as informed by theologians, in Wyclif's view."
+  },
+  {
+   "id": "p7",
+   "label": "Simony, excommunication for money and the sacraments",
+   "ref": "ch. 32, end",
+   "lines": [
+    18215,
+    18345
+   ],
+   "anchor": {
+    "line": 18302,
+    "words": "quod cum paucis episcopis vel clericis comunicabit"
+   },
+   "speaker": "Wyclif, in his own voice",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Argues that where prelates excommunicate mainly for money they endanger those who share sacraments with them, and that, simoniacs being heretics, the faithful can receive them from few clergy.",
+   "limit": "Severe closing polemic. Just before, he allows that a heretical priest's acts, though they harm himself, can by God's power profit those fit to receive. It is not evidence that anyone refused the sacraments."
+  }
+ ]
+}

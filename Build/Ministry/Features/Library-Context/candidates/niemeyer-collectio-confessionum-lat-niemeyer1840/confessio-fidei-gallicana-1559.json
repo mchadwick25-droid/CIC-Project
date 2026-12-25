@@ -10,7 +10,7 @@
   21122,
   22865
  ],
- "in_brief": "The French Reformed churches' confession of faith, printed by Niemeyer in French with a petition to the King, then in Latin with a preface to other churches. Its forty articles cover Scripture, salvation, the church, sacraments and rulers. The scan is often badly garbled.",
+ "in_brief": "The French Reformed churches' confession of faith, printed by Niemeyer in French with a petition to the King, then in Latin with a preface to fellow ministers. Its forty articles run from the one God to obedience owed to magistrates. Later editors differ on Calvin's share in it. The scan is often badly garbled.",
  "claims": [
   {
    "id": "c1",
@@ -34,7 +34,7 @@
    "field": "authorship",
    "statement": "Niemeyer says Chandieu, a minister at Paris, persuaded that church to call a meeting, where delegates of nearly all the Reformed churches then in France set the confession in writing.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 2355,
@@ -249,14 +249,52 @@
      "words": "Bin*  BMS  rtaioBs  gneta  i  Diea"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
-   "field": "place",
-   "looked_in": "editor's note, lines 2343-2440"
+   "id": "c15",
+   "field": "authorship",
+   "statement": "Later editors differ on who drafted it. Schaff names Calvin and Chandieu; Kidd says it was Chandieu's work, not Calvin's; Müller says the synod took Calvin's draft with small changes.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "schaff_gallican-confession-fra-eng_1877.txt",
+     "line": 14,
+     "words": "This  Confession  was  prepared  by  Calvin  and  his"
+    },
+    {
+     "file": "kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+     "line": 36342,
+     "words": "not  Calvin's  but  the  work  of  his"
+    },
+    {
+     "file": "mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt",
+     "line": 1771,
+     "words": "Vorlage   wurde   mit    geringen    redaktionellen"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The Confession also circulated in a shorter French form of thirty-five articles. Müller says the La Rochelle synod of 1571 declared the forty-article Paris text the authentic one.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "schaff_gallican-confession-fra-eng_1877.txt",
+     "line": 24,
+     "words": "The  shorter  French  recension,  which  has  only  thirty-five"
+    },
+    {
+     "file": "mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt",
+     "line": 1794,
+     "words": "beschlossenen   Text   für   authentisch"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -355,9 +393,11 @@
    "questions": [
     "C3.S5",
     "C4.S7",
-    "C7.S7"
+    "C7.S5",
+    "C7.S7",
+    "C13.S5"
    ],
-   "establishes": "Rejects the intercession of dead saints, purgatory, monastic vows, pilgrimages, required fasting and private confession, indulgences and similar means of earning grace.",
+   "establishes": "Rejects the intercession of dead saints, purgatory, monastic vows, pilgrimages, bans on marriage and foods, the ceremonial keeping of days, private confession, indulgences and similar means of earning grace.",
    "limit": "A polemical rejection from one side. It is not a fair account of what Catholics themselves taught about these things."
   },
   {
@@ -398,7 +438,7 @@
     "C7.S2"
    ],
    "establishes": "Two sacraments; infants of believers are to be baptised; in the Supper Christ truly feeds believers with his body and blood, spiritually and through faith.",
-   "limit": "The Reformed view as these churches confessed it, against both Roman doctrine and bare-sign views. Read the wording against the page image."
+   "limit": "The Reformed view as these churches confessed it; it rejects those who refuse the outward signs. Lines are missing or damaged between the two articles on baptism and the Supper, so check the page image."
   },
   {
    "id": "p8",
@@ -417,7 +457,7 @@
     "C9.S3",
     "C9.S4"
    ],
-   "establishes": "God gave rulers the sword, also against offences under the first table of the commandments; laws and taxes are owed even to unbelieving rulers, saving God's sovereignty.",
+   "establishes": "God gave rulers the sword, also against offences under the commandments' first table. Laws and taxes are owed even to unbelieving rulers, saving God's sovereignty. Rejecting authority or bringing in community of goods is condemned.",
    "limit": "A statement of duty presented with a petition to a king. Its condition, that God's rule stays whole, is stated but not worked out here."
   }
  ]

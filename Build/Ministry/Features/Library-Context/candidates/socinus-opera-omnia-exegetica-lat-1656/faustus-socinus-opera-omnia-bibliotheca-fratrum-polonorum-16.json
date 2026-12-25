@@ -10,7 +10,7 @@
   11,
   120541
  ],
- "in_brief": "A Latin volume of Faustus Socinus's commentaries, doctrinal tracts and letters, printed in the Polish Brethren's library with an admiring Life. It argues from scripture on Christ, justification, baptism and the magistrate. The scan is uncorrected, in two columns, so check quotations against the page.",
+ "in_brief": "A Latin volume of Faustus Socinus's commentaries, doctrinal tracts and letters, printed in the Library of the Polish Brethren with an admiring Life. Its tracts include works on scripture, justification and baptism. Some pieces are unfinished or were first printed elsewhere. The scan is uncorrected, so check quotations against the page.",
  "claims": [
   {
    "id": "c1",
@@ -84,20 +84,24 @@
   {
    "id": "c6",
    "field": "relationship",
-   "statement": "It opens with an admiring Life of the author by a writer styled a Polish knight.",
-   "basis": "text",
+   "statement": "It opens with an admiring Life of the author by a writer styled only a Polish knight; the file's description names him as Samuel Przypkowski.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 618,
      "words": "Confer ipt a ab Equite Eolono."
+    },
+    {
+     "line": 2,
+     "words": "Vita Authoris by Samuel Przypkowski"
     }
    ]
   },
   {
    "id": "c7",
    "field": "caution",
-   "statement": "The scan of the Life reads 1559 for Socinus's birth year, yet says he died in 1604 in his sixty-fifth year; the two do not agree.",
+   "statement": "The scan of the Life reads 1559 for Socinus's birth, yet says he was about fourteen years younger than his uncle Laelius and died in 1604 in his sixty-fifth year. These disagree.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -131,7 +135,7 @@
   {
    "id": "c9",
    "field": "genre",
-   "statement": "The volume gathers several kinds of writing, including commentaries, tracts on doctrine and letters to friends.",
+   "statement": "The volume gathers several kinds of writing, including commentaries, letters to friends, and tracts on scripture's authority, justification and baptism.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -140,8 +144,12 @@
      "words": "De Authoritate Sacrae Scripturae"
     },
     {
-     "line": 84,
-     "words": "C A T A L O G U S"
+     "line": 107,
+     "words": "De Juftificatione"
+    },
+    {
+     "line": 112,
+     "words": "De Baptilmo De Coena Domini"
     }
    ]
   },
@@ -195,6 +203,23 @@
      "words": "long-s is systematically read as f"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The title page describes two volumes, one of exegetical and teaching works and one of polemical works, and says some pieces not printed before have been added.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "Quorum prior continet ejus"
+    },
+    {
+     "line": 72,
+     "words": "quaedam ha&enus inedita"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -210,7 +235,7 @@
    "ref": "Explanation of Matthew 5:38",
    "lines": [
     5197,
-    5575
+    5600
    ],
    "anchor": {
     "line": 5498,
@@ -220,16 +245,16 @@
    "questions": [
     "C9.S4"
    ],
-   "establishes": "Argues that Christ's words turn Christians from revenge, and that even a Christian magistrate cannot impose the Mosaic penalty of like for like, as contrary to charity.",
-   "limit": "One dictated, unrevised commentary; it speaks of retaliatory penalty, not of every act of a magistrate."
+   "establishes": "Argues that Christ's words turn Christians from revenge, even through the courts, and that a Christian magistrate cannot impose like-for-like punishment, as contrary to charity and prudence.",
+   "limit": "One dictated, unrevised commentary. It forbids revenge, not every act of a magistrate; going to court simply to recover property is allowed. Two columns are mixed in the scan."
   },
   {
    "id": "p2",
    "label": "Who is 'the true God' in 1 John 5:20?",
    "ref": "On 1 John, chapter 5",
    "lines": [
-    38380,
-    38520
+    38385,
+    38545
    ],
    "anchor": {
     "line": 38400,
@@ -237,10 +262,9 @@
    },
    "speaker": "Socinus, commenting",
    "questions": [
-    "C1.S2",
-    "C2.S3"
+    "C1.S2"
    ],
-   "establishes": "Argues that 'This is the true God' refers to the Father, not to Jesus Christ, from grammar and from the verse's own distinction between God and his Son.",
+   "establishes": "Argues that 'This is the true God' does not call Jesus the true God: either it refers to the Father or, as Socinus prefers, to all that was said before.",
    "limit": "A polemical reading against those who use the verse to prove Christ's divinity; Socinus's view, not a settled exegesis."
   },
   {
@@ -287,7 +311,7 @@
    "ref": "On Water Baptism",
    "lines": [
     104845,
-    104990
+    104927
    ],
    "anchor": {
     "line": 104899,

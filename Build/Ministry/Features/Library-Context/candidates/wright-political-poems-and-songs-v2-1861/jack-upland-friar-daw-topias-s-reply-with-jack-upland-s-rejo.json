@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "genre",
-   "statement": "Jack Upland is a string of questions put to a friar. A reply under the name Friar Daw Topias and a rejoinder answer it, point by point.",
+   "statement": "Jack Upland is a string of questions put to a friar. A reply under the name Friar Daw Topias answers them, and a rejoinder in Jack Upland's name answers the reply.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -24,15 +24,19 @@
      "words": "in reason and holy writ"
     },
     {
-     "line": 11179,
-     "words": "Johannern Walssinghaon"
+     "line": 11178,
+     "words": "Explicit dictamen fratris Daw Topias"
+    },
+    {
+     "line": 6135,
+     "words": "An answere to this tretis"
     }
    ]
   },
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The first piece speaks as Jack Upland and the reply as Friar Daw. A closing Latin note to the reply connects Daw with a John Walsingham; authorship is otherwise unsettled.",
+   "statement": "The first piece speaks as Jack Upland, the reply as Friar Daw. A closing Latin note calls the reply's author John Walsingham, which Wright takes as a hint of his real name.",
    "basis": "text",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -43,13 +47,17 @@
     {
      "line": 11178,
      "words": "Explicit dictamen fratris Daw Topias"
+    },
+    {
+     "line": 815,
+     "words": "real name, it is intimated, was John of Walsingham"
     }
    ]
   },
   {
    "id": "c3",
    "field": "date",
-   "statement": "Wright dates all three English pieces to 1401, because the rejoinder speaks of the recent hanging of traitor friars by Henry IV.",
+   "statement": "Wright thinks it most probable that all three English pieces were written in 1401, because the rejoinder speaks of the recent hanging of traitor friars by Henry IV.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -60,6 +68,10 @@
     {
      "line": 4563,
      "words": "certain traitorous friars"
+    },
+    {
+     "line": 4588,
+     "words": "It is most"
     }
    ]
   },
@@ -113,7 +125,7 @@
   {
    "id": "c7",
    "field": "transmission",
-   "statement": "Wright knew no manuscript of Jack Upland. He prints it from early black-letter editions of Chaucer, where the old editor had altered the wording and lost much of the verse.",
+   "statement": "Wright knew no manuscript of Jack Upland. He prints it from early black-letter editions of Chaucer, where the old editor, or his source, had altered the wording and lost much of the verse.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -124,6 +136,10 @@
     {
      "line": 4544,
      "words": "I give it verbatim"
+    },
+    {
+     "line": 4534,
+     "words": "tive verse, and either he, or some one"
     }
    ]
   },
@@ -219,13 +235,34 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "The Latin verses on the Lollards are placed by Wright in the reign of Henry V, with some caution.",
+   "statement": "The Latin verses On the Lollards are a Lollard's lines and a churchman's parody in reply. Wright says they appear to belong to the reign of Henry V.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 11985,
      "words": "to the reign of Ilenn- V"
+    },
+    {
+     "line": 1732,
+     "words": "posed by a Lollard, and a parody upon them by a"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Other poems stand between the friar's reply and the verses On the Lollards, beginning with verses on Archbishop Scrope's execution. They are not part of this work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11183,
+     "words": "On the Execution of Richard Scrope"
+    },
+    {
+     "line": 11964,
+     "words": "THE LOLLAFtDS"
     }
    ]
   }
@@ -240,10 +277,10 @@
   {
    "id": "p1",
    "label": "Jack Upland's challenge to the friars",
-   "ref": "Jack Upland, opening and first questions",
+   "ref": "Jack Upland, opening and questions 1-13",
    "lines": [
     4513,
-    4800
+    4956
    ],
    "anchor": {
     "line": 4663,
@@ -253,7 +290,7 @@
    "questions": [
     "C4.S7"
    ],
-   "establishes": "Jack calls the friars the worst of Antichrist's sects, says they claim power to sell heaven and hell, and demands answers grounded in reason and holy writ.",
+   "establishes": "Jack calls the friars the worst of Antichrist's sects, claiming power to sell heaven and hell. He challenges paid masses said to bring souls out of hell or purgatory.",
    "limit": "A polemic from one side. It shows what a critic charged, not what friars held. The text is from a much altered printing."
   },
   {
@@ -262,7 +299,7 @@
    "ref": "Jack Upland, questions 14-17",
    "lines": [
     4960,
-    5075
+    5056
    ],
    "anchor": {
     "line": 4960,
@@ -273,7 +310,7 @@
     "C10.S6",
     "C14.S6"
    ],
-   "establishes": "Jack accuses friars of taking children into their orders, imprisoning brothers who follow God's law, and seeking the confessions and burials of the rich over the poor.",
+   "establishes": "Jack accuses friars of stealing children for their orders, imprisoning brothers who follow God's law, seeking the confessions and burials of the rich over the poor, and taking payment for prayer.",
    "limit": "Charges put as questions by an opponent. Wright says the taking of children is well attested elsewhere; the other charges are Jack's."
   },
   {
@@ -289,11 +326,10 @@
     "words": "28. Why be ye so hardie"
    },
    "speaker": "Jack Upland",
-   "questions": [
-    "C4.S7"
-   ],
+   "questions": [],
    "establishes": "Friars cannot promise others a share in their merits: they cannot know who will be saved, and God gives each what he is worthy of without their say.",
-   "limit": "One Wycliffite argument against one practice. It does not set out a whole teaching on merit or salvation."
+   "limit": "One Wycliffite argument against one practice. It does not set out a whole teaching on merit or salvation.",
+   "read_with": "p1, on paid masses and prayers"
   },
   {
    "id": "p4",
@@ -301,7 +337,7 @@
    "ref": "Reply and rejoinder, on costly houses",
    "lines": [
     8631,
-    8780
+    8778
    ],
    "anchor": {
     "line": 8631,
@@ -319,14 +355,14 @@
    "label": "A friar and a Lollard on punishing heretics",
    "ref": "Reply and rejoinder, on heresy",
    "lines": [
-    9540,
-    9735
+    9534,
+    9771
    ],
    "anchor": {
     "line": 9574,
     "words": "for to pursue an heretike"
    },
-   "speaker": "Friar Daw, then Jack Upland in reply",
+   "speaker": "Friar Daw and Jack Upland, by turns",
    "questions": [
     "C9.S5",
     "C6.S5"
@@ -340,13 +376,13 @@
    "ref": "Reply and rejoinder, on the sacrament",
    "lines": [
     10670,
-    11060
+    11020
    ],
    "anchor": {
     "line": 10692,
     "words": "Thou berist us on honde that we seien"
    },
-   "speaker": "Friar Daw, then Jack Upland in reply",
+   "speaker": "Friar Daw and Jack Upland, by turns",
    "questions": [
     "C7.S2"
    ],

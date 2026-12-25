@@ -1,0 +1,340 @@
+{
+ "schema_version": 1,
+ "work_key": "quick-synodicon-in-gallia-reformata-1692/the-acts-decisions-decrees-and-canons-of-the-national-synods",
+ "file": "quick_synodicon-in-gallia-reformata_1692.txt",
+ "title": "Acts and canons of the national synods of the French Reformed churches, 1559-1659 (Quick, 1692)",
+ "row_ids": [
+  "quick_synodicon-in-gallia-reformata_1692--acts-of-the-national-synods-of-the-reformed-churches-of-france"
+ ],
+ "work_lines": [
+  13432,
+  99981
+ ],
+ "in_brief": "The records of the French Reformed national synods from 1559 to 1659, gathered from manuscripts and put into English by John Quick in 1692. They show the church ruling on ministers, doctrine, sacraments, conduct and its dealings with the crown. The scan is rough, so check quotations against the page.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The records of national synods: deputies and officers, rules, amendments to the church Discipline, answers to particular cases, appeals, letters and accounts, arranged synod by synod.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13455,
+     "words": "Chap. I. The Lord of Callonges"
+    },
+    {
+     "line": 13466,
+     "words": "Chap. IIL Particular Matters. Twenty Five Cases"
+    },
+    {
+     "line": 52008,
+     "words": "Chap. VIII. Of Appeals. Of Mr. Gauslens"
+    },
+    {
+     "line": 72008,
+     "words": "Lord of Candall's Accompts"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "John Quick, a minister in London, says he collected and composed the Synodicon from original manuscript acts of the synods.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 309,
+     "words": "Composed out of Origunal Manuscript Atts of"
+    },
+    {
+     "line": 315,
+     "words": "By JO HN QUICK, Minister of the Gospel"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Quick says his main copy came from a newly arrived minister, was damaged by wet, and in places took hours to make out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13223,
+     "words": "presented me with what I had longed for"
+    },
+    {
+     "line": 13226,
+     "words": "it had suffered by the wet in some places"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "Quick reports that his copies differ in the order of their acts and that money accounts could not be reconciled, through copyists' negligence; he left them as he found them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13293,
+     "words": "did differ much in the order and"
+    },
+    {
+     "line": 13303,
+     "words": "even left them as I found them"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Quick lists twenty-nine national synods, from Paris in May 1559 to Loudun in November 1659.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13358,
+     "words": "There were nine and twenty National Synods"
+    },
+    {
+     "line": 13363,
+     "words": "At Paris, May 25. 1559"
+    },
+    {
+     "line": 13416,
+     "words": "At Loudun, Novemb, 10. 1659"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "Printed in London in 1692 in two volumes. Quick says the booksellers asked him to divide the synods into chapters with contents, so those divisions are his.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 314,
+     "words": "In Two VOLUMES"
+    },
+    {
+     "line": 320,
+     "words": "and the: Golden Lion in St. Pau!'s Church-yard, 16 9 2"
+    },
+    {
+     "line": 13334,
+     "words": "divide it into Chapters"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Quick says the synods themselves did not wish the body of their acts to be published.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13340,
+     "words": "were not willing that the body of their"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Quick says the first synod met in Paris amid executions and massacre of the Reformed, to consult on the weightiest business of their religion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 982,
+     "words": "the sight of those cruel Deaths"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Quick is a sympathetic witness: he calls the synods venerable councils and says he took great care not to corrupt their sense.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13229,
+     "words": "ceeding careful not to corrupt or pervert the sence"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Quick writes his preface to a \"Courteous Reader\" of this English book; the acts themselves are rulings addressed to the churches and provinces.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13199,
+     "words": "adding, Courteous Reader"
+    },
+    {
+     "line": 15232,
+     "words": "The Churches shall suppref$ Usaries"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The acts are in English, compiled from manuscripts that Quick had from ministers and a French church in London; the wording is best treated as his English version.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 313,
+     "words": "A Work never before Extant in any Language"
+    },
+    {
+     "line": 13245,
+     "words": "me they had in their Consistory a Manuscript Copy"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan's text is full of letter errors and garbled headings; any quotation must be checked against the page image.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "every quotation needs checking against the page image"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Paris 1559: the first rules on churches, ministers and synods",
+   "ref": "First National Synod, canons I onward",
+   "lines": [
+    13504,
+    13645
+   ],
+   "anchor": {
+    "line": 13535,
+    "words": "1O Church, nor Church-Officer"
+   },
+   "speaker": "The deputies of the first National Synod",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "No church or officer is to claim authority over another; a synod moderator serves only for that synod; ministers are chosen by several ministers or a synod and presented to the people.",
+   "limit": "The first draft of 1559; later synods amended these rules. The scan is damaged."
+  },
+  {
+   "id": "p2",
+   "label": "Orleans: burial prayers and lending at interest",
+   "ref": "Third Synod, at Orleans, 1562, general matters XV-XVII",
+   "lines": [
+    15205,
+    15245
+   ],
+   "anchor": {
+    "line": 15233,
+    "words": "may not condemn those who re"
+   },
+   "speaker": "The synod",
+   "questions": [
+    "C12.S5",
+    "C10.S5"
+   ],
+   "establishes": "Ministers are to use no prayers at burials; churches are to suppress usury and extortion but may not condemn moderate interest that keeps to royal law and charity.",
+   "limit": "Short rulings, without argument. Parts of the lines are badly scanned."
+  },
+  {
+   "id": "p3",
+   "label": "Alez 1620: the Canons of Dort received and sworn",
+   "ref": "Synod of Alez, chapter on the Canons of Dort",
+   "lines": [
+    54977,
+    55100
+   ],
+   "anchor": {
+    "line": 55027,
+    "words": "sworne and protested joyntly and"
+   },
+   "speaker": "The synod",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "After reading the Canons of Dort on predestination, the deputies approve and swear to them, require the oath of ministers and professors, and urge preachers not to pry into God's hidden decrees.",
+   "limit": "The synod's official position and test for office; it does not show what every member privately held."
+  },
+  {
+   "id": "p4",
+   "label": "Charenton 1631: Lutherans welcomed to the Lord's Table",
+   "ref": "Second Synod of Charenton, act in favour of the Lutherans",
+   "lines": [
+    75177,
+    75202
+   ],
+   "anchor": {
+    "line": 75190,
+    "words": "may be, without any abjuration at"
+   },
+   "speaker": "The synod, answering the province of Burgundy",
+   "questions": [
+    "C7.S2",
+    "C6.S4"
+   ],
+   "establishes": "Asked about marriages and baptisms too, the synod admits Lutherans to the Table and as baptismal sureties without renouncing their views, on a promise not to draw others from Reformed doctrine.",
+   "limit": "An act about Lutherans of the Augsburg Confession joining French Reformed worship; it does not settle the differences between the two."
+  },
+  {
+   "id": "p5",
+   "label": "Alencon 1637: whether slaves may be bought",
+   "ref": "Synod of Alencon, general matters, article 4",
+   "lines": [
+    79188,
+    79205
+   ],
+   "anchor": {
+    "line": 79189,
+    "words": "not condemned by the Word of God"
+   },
+   "speaker": "The synod, confirming a ruling of the Normandy provincial synod",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "The synod holds that keeping and buying slaves is not condemned by God's Word, urges buyers not to abuse this, to sell only to Christians, and to see the enslaved instructed.",
+   "limit": "A church ruling that permits slavery under conditions; nothing here records the voice of the enslaved. The opening words are garbled in the scan."
+  },
+  {
+   "id": "p6",
+   "label": "Loudun 1659: the King's commissioner limits the synod",
+   "ref": "Synod of Loudun, chapter III, Lord Commissioner's speech",
+   "lines": [
+    91177,
+    91468
+   ],
+   "anchor": {
+    "line": 91401,
+    "words": "National Synods cannot be held without very great"
+   },
+   "speaker": "The Lord of Magdelaine, the King's commissioner, speaking to the synod",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "The commissioner promises protection, forbids letters from abroad, says no national synod shall be held again unless the King thinks fit, and is ordered to shorten this one.",
+   "limit": "A royal official's speech, not the church's view. The moderator's reply follows.",
+   "read_with": "The moderator Daille's answer (file lines 91478-91700)"
+  }
+ ]
+}

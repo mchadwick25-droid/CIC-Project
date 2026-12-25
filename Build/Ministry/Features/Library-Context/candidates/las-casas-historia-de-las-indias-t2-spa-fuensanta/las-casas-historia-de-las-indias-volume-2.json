@@ -1,0 +1,404 @@
+{
+ "schema_version": 1,
+ "work_key": "las-casas-historia-de-las-indias-t2-spa-fuensanta/las-casas-historia-de-las-indias-volume-2",
+ "file": "las-casas_historia-de-las-indias-t2-spa_fuensanta-sancho-rayon1875.txt",
+ "title": "Las Casas, History of the Indies, volume 2 (Spanish, Madrid 1875)",
+ "row_ids": [
+  "las-casas_historia-de-las-indias-t2-spa_fuensanta-sancho-rayon1875--las-casas-historia-de-las-indias-volume-2"
+ ],
+ "work_lines": [
+  169,
+  21144
+ ],
+ "in_brief": "The second volume of Bartolomé de las Casas's Spanish history, chapters 83 to 183 of Book I, from Columbus's second voyage to his return in chains. Las Casas condemns the wars and forced labour, quotes others at length, and sometimes speaks as a witness.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page presents the History as written by Fray Bartolomé de las Casas, bishop of Chiapa.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "FRAY BARTOLOMÉ DE LAS CASAS"
+    },
+    {
+     "line": 41,
+     "words": "OBISPO DE CHIAPA"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "This volume is a middle stretch of his history: chapters 83 to 183 of Book I. It starts with Columbus preparing his second voyage and closes Book I.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 169,
+     "words": "CAPÍTULO LXXXIIL"
+    },
+    {
+     "line": 171,
+     "words": "Cuando se partió de Barcelona"
+    },
+    {
+     "line": 21134,
+     "words": "queremos dar conclusion al primer libro"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The 1875 editors, in volume I, date the whole History 1552 to 1561. They report and reject the common view that he began it in 1527, and another writer's view that he finished in 1559.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "Empezóla en 1552",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    },
+    {
+     "line": 98,
+     "words": "Es comun opinion, y asi lo dicen los señores",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    },
+    {
+     "line": 144,
+     "words": "acabó su «Historia» en 1559",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Closing Book I, he says these labours are for God's glory, the good of souls and witness to the truth of what happened in the Indies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21131,
+     "words": "y honra de Dios, y para provecho"
+    },
+    {
+     "line": 21132,
+     "words": "testimonio de la verdad de las cosas"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "A note of November 1559, printed in volume I, leaves the History to the College of San Gregorio and asks that no layman read it for forty years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 330,
+     "words": "que á ningun seglar la den",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    },
+    {
+     "line": 344,
+     "words": "Fecha por Noviembre de 1559",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He writes as an accuser: he calls the wars against the Indians utterly unjust and condemned by human, natural and divine law.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4267,
+     "words": "todas las guerras que se les hacian eran injustisimas"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He says he knew Columbus well and always judged his intention good, yet holds that the admiral erred very gravely about what was lawful.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1979,
+     "words": "por lo mucho que dél conoci"
+    },
+    {
+     "line": 1984,
+     "words": "fué por error grandisimo que tuvo cerca del derecho"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "At points he speaks as a witness: of the treatment of Indians under the settlers he says he was present for many years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15048,
+     "words": "desta manera estuvieron todos, yo presente"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Much of the narrative rests on others' words. He quotes the admiral's letters at length and, for one episode, draws on Hernando Colón and Peter Martyr.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9129,
+     "words": "Su alta potencia por su piedad me guie, dice él"
+    },
+    {
+     "line": 2576,
+     "words": "saqué, de lo que escribe D. Hernando Colon"
+    },
+    {
+     "line": 2577,
+     "words": "Décadas de Pedro Mártir"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "He often quotes people in order to answer them, such as Hernando Colón. Check whose voice is speaking before quoting a line as Las Casas's own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3917,
+     "words": "Estas son sus formaJes"
+    },
+    {
+     "line": 3952,
+     "words": "D. Hernando Colon estuvo bien remoto del"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Spanish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "Cuando se partió de Barcelona el Almirante"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is volume II of the 1875 Madrid printing by Fuensanta del Valle and Sancho Rayón. Chapter summaries are largely missing after chapter 83, so the editors added an outline.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48,
+     "words": "EL MARQUÉS DE LA FUENSANTA DEL VALLE"
+    },
+    {
+     "line": 58,
+     "words": "IMPRENTA DE MIGUEL GINESTA"
+    },
+    {
+     "line": 74,
+     "words": "adelante, tienen sumarios"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The edition flags some margin notes as not in Las Casas's hand. Such notes are not his text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7928,
+     "words": "Nota puesta al márgen, auuque no de letra de Las Casas"
+    },
+    {
+     "line": 20635,
+     "words": "Nota al márgen, aunque no de letra de Las Casas"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The file is uncorrected scan text with errors in words and figures. Check any quotation or number against the page image.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The editors say the Academy of History's manuscript of the first part is not in his hand but carries his own corrections. They printed from a modern copy and checked proofs against it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 202,
+     "words": "pues aunque no son autógrafas",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    },
+    {
+     "line": 223,
+     "words": "nos sirve para la impresión",
+     "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "volume II front matter and editors' outline, lines 30-165, and the end of Book I, lines 20948-21144"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The first injustice and the Indians' right to resist",
+   "ref": "Book I, ch. 93",
+   "lines": [
+    1833,
+    2005
+   ],
+   "anchor": {
+    "line": 1926,
+    "words": "sino que aquel Cacique y su pueblo tenia justo título"
+   },
+   "speaker": "Las Casas",
+   "questions": [
+    "C9.S6",
+    "C11.S6"
+   ],
+   "establishes": "After a man loses his ears and chiefs are seized and condemned, though later spared, he says the village had a just war, and that entry should have been peaceful, as the gospel teaches.",
+   "limit": "His judgment on events of 1494, written long after. He still says the admiral's intention was good."
+  },
+  {
+   "id": "p2",
+   "label": "An old Cuban lord on the life to come",
+   "ref": "Book I, ch. 96",
+   "lines": [
+    2514,
+    2596
+   ],
+   "anchor": {
+    "line": 2530,
+    "words": "hágote saber, que, segun lo que acá sentimos"
+   },
+   "speaker": "An old Cuban lord and Columbus, through interpreters, as retold by Las Casas",
+   "questions": [
+    "C4.S6"
+   ],
+   "establishes": "The old man says souls go to a dark place for those who harm others or a good place for the peaceful; Columbus agrees and explains why he was sent.",
+   "limit": "Reaches Las Casas from Hernando Colón and Peter Martyr, and passed through interpreters. It is not a direct record of the speaker's belief."
+  },
+  {
+   "id": "p3",
+   "label": "War with dogs and horses, then gold tribute",
+   "ref": "Book I, chs 104-105",
+   "lines": [
+    3788,
+    4165
+   ],
+   "anchor": {
+    "line": 3805,
+    "words": "y esta fué 20 lebreles de presa"
+   },
+   "speaker": "Las Casas, quoting Hernando Colón and Columbus",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He describes the 1495 campaign, mass killing and enslavement, rejects Hernando Colón's claim that God was served by the victory, and reports a gold and cotton tribute he calls impossible to bear.",
+   "limit": "His account and argument; the figures of armies and dead are as he gives them and are not checked here."
+  },
+  {
+   "id": "p4",
+   "label": "Flight, hunger, death and sale as slaves",
+   "ref": "Book I, ch. 106",
+   "lines": [
+    4166,
+    4272
+   ],
+   "anchor": {
+    "line": 4221,
+    "words": "creia, la tercera parte de todas ellas"
+   },
+   "speaker": "Las Casas",
+   "questions": [
+    "C9.S6",
+    "C8.S3"
+   ],
+   "establishes": "People stopped planting and fled; hunger and disease followed. He says it was believed less than a third of the islanders remained, and calls their captivity unjust.",
+   "limit": "The proportion is a belief he reports, not a count; the closing year in the scan is unclear."
+  },
+  {
+   "id": "p5",
+   "label": "How the allotment of Indians began",
+   "ref": "Book I, ch. 156",
+   "lines": [
+    13820,
+    14056
+   ],
+   "anchor": {
+    "line": 13873,
+    "words": "repartimiento que agora llaman encomiendas"
+   },
+   "speaker": "Las Casas, quoting Columbus",
+   "questions": [
+    "C9.S6",
+    "C8.S3"
+   ],
+   "establishes": "He traces the later encomienda to settlers taking Indian labour and slaves under Columbus and Roldán, and says the people were given to serve, not to be taught.",
+   "limit": "His explanation of a system's origin, argued from Columbus's letters. His view of its later history points ahead to Book II."
+  },
+  {
+   "id": "p6",
+   "label": "Grants to Roldán and life under Spanish masters",
+   "ref": "Book I, ch. 161",
+   "lines": [
+    14924,
+    15114
+   ],
+   "anchor": {
+    "line": 15048,
+    "words": "desta manera estuvieron todos, yo presente"
+   },
+   "speaker": "Las Casas",
+   "questions": [
+    "C8.S3",
+    "C9.S6"
+   ],
+   "establishes": "He describes land and chiefs' labour granted to Spaniards, beatings, ear-cutting, women taken, flight hunted down and captives shipped to Castile as slaves.",
+   "limit": "His own account and judgment; 'present for many years' does not show that he saw each event of 1498-99 described."
+  }
+ ]
+}

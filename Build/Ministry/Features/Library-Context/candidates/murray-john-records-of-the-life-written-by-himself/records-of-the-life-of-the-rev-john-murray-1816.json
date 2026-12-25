@@ -248,13 +248,17 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "The friend says Murray often denied believing in 'universal salvation', since most people were not saved, yet firmly believed in 'universal redemption'. She says this distinction brought charges that he was evading.",
+   "statement": "The friend says Murray often denied believing in 'universal salvation', since most people were not saved, yet firmly believed in 'universal redemption'. She says neglect of this distinction often brought him charges of evasion.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 11332,
      "words": "did  not  believe  in  universal  salvation"
+    },
+    {
+     "line": 11339,
+     "words": "It  was  the  neglecting  to  distinguish  between"
     },
     {
      "line": 11334,
@@ -265,7 +269,7 @@
   {
    "id": "c15",
    "field": "relationship",
-   "statement": "Universalists differed among themselves. The friend quotes Murray's sharp rejection of Winchester's teaching, which he called purgatorial, and knows of only two other preachers exactly in agreement with him.",
+   "statement": "Universalists differed among themselves. The friend quotes Murray's sharp rejection of Winchester's teaching, which he called purgatorial, and knows of only two living preachers in America exactly in agreement with him.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [

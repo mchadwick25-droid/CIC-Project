@@ -1,0 +1,421 @@
+{
+ "schema_version": 1,
+ "work_key": "church-of-england-visitation-articles-injunctions/visitation-articles-and-injunctions-vol-iii-1559-1575-the-ro",
+ "file": "church-of-england_visitation-articles-injunctions-v3-1559-1575_frere-kennedy1910.txt",
+ "title": "Church of England visitation articles and injunctions, 1559 to 1575 (Volume III, the Elizabethan documents)",
+ "row_ids": [
+  "church-of-england_visitation-articles-injunctions-v3-1559-1575_frere-kennedy1910--elizabethan-visitation-articles-and-injunctions-1559-1575"
+ ],
+ "work_lines": [
+  292,
+  19824
+ ],
+ "in_brief": "Orders and questions issued in Elizabeth I's Church of England from 1559 to 1575, by the Queen's government and by bishops, edited by Frere and Kennedy in 1910. They cover preaching, sacraments, church furnishings, clergy and parish conduct. They show what was required or asked, not how far people obeyed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume gathers royal and episcopal injunctions, visitation articles and related orders, among them the bishops' Interpretations and Archbishop Parker's Advertisements.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "I  Royal    Articles    of    Queen    Elizabeth"
+    },
+    {
+     "line": 3263,
+     "words": "The  Interpretations  of  the  Bishops"
+    },
+    {
+     "line": 8968,
+     "words": "Archbishop  Parker's  Advertisements"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The makers differ by document: the Queen's authority for the 1559 injunctions, and individual bishops or groups of them for others, such as Grindal for the province of York.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 701,
+     "words": "Injunctions   given  by  the  Queen's  Majesty  as  well  to  the"
+    },
+    {
+     "line": 14114,
+     "words": "Injunctions  given  by  the  most  Reverend  Father  in  Christ"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The documents begin with the royal articles and injunctions of 1559 and end with Parker's articles for Winchester, undated, which the editors place in 1575.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 333,
+     "words": "Anno  1559.  Residency."
+    },
+    {
+     "line": 19165,
+     "words": "These  articles  are  not  dated"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The editors say royal visitors carried articles of inquiry in 1559 and delivered injunctions, covering religious changes that the Acts of Parliament had not dealt with.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 313,
+     "words": "But  there  were  many"
+    },
+    {
+     "line": 318,
+     "words": "Following  the  precedent  set  by  the  Royal  visitation  of  1547"
+    },
+    {
+     "line": 692,
+     "words": "These  injunctions,  which  the  Royal  Visitors  administered"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Audiences differ. The 1559 royal injunctions address clergy and laity of the realm; other sets are given to cathedrals, colleges, dioceses or a province.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 701,
+     "words": "Injunctions   given  by  the  Queen's  Majesty  as  well  to  the"
+    },
+    {
+     "line": 1862,
+     "words": "Injunctions  given  by  the  Qtieen"
+    },
+    {
+     "line": 14116,
+     "words": "visitation  of  the  province  of  Tork  as  well  to  the  Clergy"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The editors say the 1559 royal injunctions are those of 1547 altered for the new government, with some twenty additions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 692,
+     "words": "These  injunctions,  which  the  Royal  Visitors  administered"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "These are commands and questions from those in authority. They show what was required or suspected, not how far parishes complied.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 711,
+     "words": "All  which  injunctions  her  Highness"
+    },
+    {
+     "line": 330,
+     "words": "Articles  to  be  enquired  in  the  visitation"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The documents are largely in English, but some are in Latin, such as the bishops' articles for ministers and Horne's injunctions for Oxford colleges.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3571,
+     "words": "The  Order  of  the  Articles"
+    },
+    {
+     "line": 9519,
+     "words": "Ut  nulli  sint  in  dicto  Collegio"
+    },
+    {
+     "line": 701,
+     "words": "Injunctions   given  by  the  Queen's  Majesty"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "W. H. Frere and W. P. M. Kennedy edited the volume, published in London in 1910. Their introductions, footnotes and margin references are mixed into the scanned text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29,
+     "words": "Edited  with  Introduction  and  Notes"
+    },
+    {
+     "line": 40,
+     "words": "LONGMANS  GREEN  &  COMPANY"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editors name a source for each text: printed copies, later collections such as Strype's, bishops' registers and manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 328,
+     "words": "Brit.  Mus.  5155"
+    },
+    {
+     "line": 4378,
+     "words": "[Transc.  Strvpe,  Parker"
+    },
+    {
+     "line": 7807,
+     "words": "Rochester  Register"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Some sets are not printed whole. Where a set closely follows an earlier one, the editors give only selections or differences, so it cannot be read alone.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1856,
+     "words": "As  they  are  based  on  the"
+    },
+    {
+     "line": 2151,
+     "words": "As  they  are  alhed  to  the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The editors report great controversy about the authority and scope of Parker's Advertisements of 1566.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8972,
+     "words": "Great  controversy  has  taken  place  about  these  Advertisements"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "How long the 1559 rule on clergy marriage stayed in force is unsure. The editors report Dixon's view that it lapsed at once, but think it clearly still working mid-reign.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1303,
+     "words": "It  is  not  quite  certain  how  long  this  regulation  continued"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a single place of composition for the collection: title page and contents, lines 16-290; places are stated set by set"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Asking about books burned and people who died",
+   "ref": "Royal Articles of 1559, items 45 to 56",
+   "lines": [
+    596,
+    672
+   ],
+   "anchor": {
+    "line": 616,
+    "words": "Item,  how  many  persons  for  religion  have  died  by  fire"
+   },
+   "speaker": "Elizabeth's royal visitors, asking",
+   "questions": [
+    "C9.S1",
+    "C9.S5"
+   ],
+   "establishes": "The visitors ask about hidden images, Bibles burned, bribes taken from people held for religion, goods seized under Mary, and how many died or were imprisoned for religion.",
+   "limit": "Questions, not answers: they show what the new government set out to learn about Mary's reign, from its own side."
+  },
+  {
+   "id": "p2",
+   "label": "Preaching, the English Bible and no foreign power",
+   "ref": "Royal Injunctions of 1559, items 1 to 9",
+   "lines": [
+    717,
+    883
+   ],
+   "anchor": {
+    "line": 806,
+    "words": "shall  provide  within  three  months  next"
+   },
+   "speaker": "The Queen's injunctions",
+   "questions": [
+    "C5.S6b",
+    "C6.S2",
+    "C7.S4",
+    "C13.S5"
+   ],
+   "establishes": "Clergy must preach against foreign power and superstition, preach monthly and in person quarterly or else read homilies, recite the Lord's Prayer, Creed and Commandments in English, and provide an English Bible.",
+   "limit": "A royal command of 1559 as printed with editors' notes. It shows requirements, not practice. Item 3 and item 4 set different preaching frequencies; the editors discuss this."
+  },
+  {
+   "id": "p3",
+   "label": "Rules for a minister who wished to marry",
+   "ref": "Royal Injunctions of 1559, item 29",
+   "lines": [
+    1241,
+    1317
+   ],
+   "anchor": {
+    "line": 1269,
+    "words": "no  manner  of  priest"
+   },
+   "speaker": "The Queen's injunctions",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "Clergy may lawfully marry, but because of offence caused, a priest or deacon needs approval from the bishop and two justices, and consent from the woman's family or employer.",
+   "limit": "A royal rule of 1559; the footnotes among the lines are the editors'. They doubt how long it was applied."
+  },
+  {
+   "id": "p4",
+   "label": "Singing in church and banning names of abuse",
+   "ref": "Royal Injunctions of 1559, items 49 and 50",
+   "lines": [
+    1498,
+    1563
+   ],
+   "anchor": {
+    "line": 1525,
+    "words": "that  there  be  a  modest  and  distinct  song"
+   },
+   "speaker": "The Queen's injunctions",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Endowments for church music stay; singing must be clear enough to be understood; a hymn may open or close prayer. Subjects must not use papist, heretic, schismatic or sacramentary as insults.",
+   "limit": "What the government ordered in 1559. It does not show how churches sang or how people spoke."
+  },
+  {
+   "id": "p5",
+   "label": "The holy table and the communion bread",
+   "ref": "Orders appended to the Royal Injunctions of 1559, for tables in the church",
+   "lines": [
+    1714,
+    1777
+   ],
+   "anchor": {
+    "line": 1730,
+    "words": "that  the  holy  table  in  every  church  be  decently  made"
+   },
+   "speaker": "The Queen's order",
+   "questions": [
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "Altars come down only under supervision; the table stands in their place, moving within the chancel for communion. Bread is plain, round, unstamped, and bigger than old wafers.",
+   "limit": "One order of 1559, seeking uniformity. It calls the question of altar or table of no great moment if the sacrament is reverently given. Footnotes are the editors'."
+  },
+  {
+   "id": "p6",
+   "label": "The bishops' Latin articles for ministers",
+   "ref": "Interpretations of the Bishops, 1560-1561, Petyt manuscripts",
+   "lines": [
+    3571,
+    3698
+   ],
+   "anchor": {
+    "line": 3619,
+    "words": "Cena  Dominica  non  est  tantum  symbolum"
+   },
+   "speaker": "The bishops, in articles for ministers to subscribe",
+   "questions": [
+    "C7.S2",
+    "C4.S1",
+    "C7.S1",
+    "C3.S5",
+    "C13.S5"
+   ],
+   "establishes": "In Latin they uphold infant baptism, true communion of Christ's body and blood for the faithful, and justification by faith alone; Scripture neither proves transubstantiation nor supports scholastic teaching on purgatory and invoking saints.",
+   "limit": "A manuscript draft of bishops' policy, with a heading the editors supply. The editors say it is based on the Edwardine Articles of Religion.",
+   "read_with": "The editors' introduction to the Interpretations, lines 3263-3303."
+  },
+  {
+   "id": "p7",
+   "label": "Who may come to communion in the north",
+   "ref": "Grindal's Injunctions for the Province of York, 1571, items 3 to 10",
+   "lines": [
+    14151,
+    14308
+   ],
+   "anchor": {
+    "line": 14234,
+    "words": "that  cannot  say  by  heart  at  the  least  the  Ten"
+   },
+   "speaker": "Edmund Grindal, Archbishop of York",
+   "questions": [
+    "C7.S2",
+    "C8.S7",
+    "C7.S1"
+   ],
+   "establishes": "Monthly communion, catechising of young people and servants, exclusion of open sinners and the unreconciled, and recitation from memory before communion, marriage or serving as godparent.",
+   "limit": "One archbishop's orders for one province in 1571. The editors quote his 1570 complaint that the north kept much old practice.",
+   "read_with": "The editors' introduction to Grindal's York articles, lines 13011-13023."
+  },
+  {
+   "id": "p8",
+   "label": "Communion, dress, font and passing bell",
+   "ref": "Parker's Advertisements, 1566, items 10 to 20",
+   "lines": [
+    9164,
+    9249
+   ],
+   "anchor": {
+    "line": 9194,
+    "words": "that  all  communicants  do  receive  kneeling"
+   },
+   "speaker": "Archbishop Parker with other bishops and commissioners",
+   "questions": [
+    "C7.S2",
+    "C7.S4",
+    "C12.S5"
+   ],
+   "establishes": "Cathedrals hold communion at least monthly; ministers wear surplices; communicants kneel; the font stays; no child is a godparent before receiving communion; a bell tolls for the dying.",
+   "limit": "Orders whose authority the editors say was much disputed. The preface calls them temporal church orders, not equal to God's word.",
+   "read_with": "The preface, lines 8989-9032."
+  }
+ ]
+}

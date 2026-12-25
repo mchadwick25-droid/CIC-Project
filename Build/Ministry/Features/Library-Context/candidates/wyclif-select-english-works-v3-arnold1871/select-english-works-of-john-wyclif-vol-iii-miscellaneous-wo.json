@@ -4,13 +4,13 @@
  "file": "wyclif_select-english-works-v3_arnold1871.txt",
  "title": "Miscellaneous English works ascribed to Wyclif (Arnold's Select English Works, volume III)",
  "row_ids": [
-  "wyclif_select-english-works-v3_arnold1871--select-english-works-of-john-wyclif-vol-iii-miscellaneous-wo"
+  "wyclif_select-english-works-v3_arnold1871--select-english-works-of-john-wyclif-vol-iii-miscellaneous"
  ],
  "work_lines": [
   99,
-  30960
+  31922
  ],
- "in_brief": "Thomas Arnold's 1871 selection of English tracts, expositions, letters and a petition ascribed to Wyclif. Authorship and date are firm for some pieces and doubtful for others, so each piece needs checking. The controversial tracts attack friars, pope and clerical wealth.",
+ "in_brief": "Thomas Arnold's 1871 selection of English treatises, controversial tracts, letters and a petition ascribed to Wyclif. He finds authorship and date firm for some pieces and doubtful for others, so check each piece. He calls the spirit vehement, above all against the friars.",
  "claims": [
   {
    "id": "c1",
@@ -113,7 +113,7 @@
   {
    "id": "c7",
    "field": "occasion",
-   "statement": "Arnold dates the tract on the two popes to late 1382, when southern and eastern England was preparing Bishop Spencer's indulgenced expedition to Flanders.",
+   "statement": "Arnold dates the tract on the schism of the popes to late 1382, when southern and eastern England was preparing Bishop Spencer's indulgenced expedition to Flanders.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -139,8 +139,8 @@
      "words": "pENKi]?  wisly,  5e  men"
     },
     {
-     "line": 30920,
-     "words": "the  King  and"
+     "line": 30876,
+     "words": "[A  PETITION  TO  THE  KING  AND"
     }
    ]
   },
@@ -241,6 +241,23 @@
      "words": "It  is  tBie  worst"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Arnold has no doubt that the letter to Pope Urban is authentic, and dates it to 1384, the last year of Wyclif's life, when paralysis kept him from travelling.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 30721,
+     "words": "Of  the  authenticity  of  the  letter  there  can  be  no  doubt."
+    },
+    {
+     "line": 30725,
+     "words": "in  1384,  the  last  year  of"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -264,11 +281,10 @@
    },
    "speaker": "The writer of the exposition",
    "questions": [
-    "C5.S6b",
-    "C7.S3"
+    "C5.S6b"
    ],
    "establishes": "If the gospel may be preached in English it may be written in English; those who hinder ordinary people from learning it are condemned as acting against Christ.",
-   "limit": "Arnold ascribes it to Wyclif mainly from style and its place with his sermons. One side of a quarrel; opponents' reasons are not given in their own words."
+   "limit": "One side of a quarrel. Arnold leaves the authorship open (\"if by Wyclif\"): his only grounds are the style and other internal evidence, and a copy found in a volume of Wyclif's sermons."
   },
   {
    "id": "p2",
@@ -284,7 +300,7 @@
    },
    "speaker": "The writer of the leaf",
    "questions": [
-    "C5.S1d"
+    "C5.S3a"
    ],
    "establishes": "Holy writ means first Christ, then the truths in Bibles, then the parchment books; books may be burned or thrown in the sea, but the truths cannot fail.",
    "limit": "A single short leaf, known to Arnold in one copy. It defends scripture's standing; it does not list the canon."
@@ -295,7 +311,7 @@
    "ref": "How Men Should Find Priests",
    "lines": [
     12642,
-    12716
+    12715
    ],
    "anchor": {
     "line": 12655,
@@ -347,7 +363,7 @@
     "C6.S4"
    ],
    "establishes": "The church has its parts in heaven, purgatory and earth and holds only the saved; no one living, not even a pope, knows for certain whether they belong.",
-   "limit": "One writer's doctrine, which Arnold sees little reason to doubt is Wyclif's. Side-notes and running heads interrupt the scan."
+   "limit": "One writer's doctrine, which Arnold sees little reason to doubt is Wyclif's. He allows that God might teach someone they will be saved, but thinks such people few or none. Side-notes interrupt the scan."
   },
   {
    "id": "p6",
@@ -363,8 +379,7 @@
    },
    "speaker": "Wyclif, as the manuscript heading and Arnold give it",
    "questions": [
-    "C7.S2",
-    "C6.S5"
+    "C7.S2"
    ],
    "establishes": "The sacrament is both true God's body and true bread; calling it an accident without a subject is named the greatest heresy; the king is urged to question the clergy.",
    "limit": "Arnold dates it between June 1382 and 1384. His note reads it as broadly asserting consubstantiation; that label is his."

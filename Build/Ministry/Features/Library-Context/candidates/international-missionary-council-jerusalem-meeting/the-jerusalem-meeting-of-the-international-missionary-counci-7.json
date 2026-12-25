@@ -211,7 +211,7 @@
   {
    "id": "c13",
    "field": "language",
-   "statement": "The volume is in English, the meeting's official language. It gives some constitutions in unofficial English translation, noting that the German, Swedish or Norwegian version is the authoritative one.",
+   "statement": "The volume is mainly in English, the meeting's official language. It prints some constitutions in unofficial English translation, noting that the German, Swedish or Norwegian version is the authoritative one.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [

@@ -1,0 +1,414 @@
+{
+ "schema_version": 1,
+ "work_key": "teresa-of-avila-libro-de-la-vida-spa-silverio1915/libro-de-la-vida-teresa-s-life-written-by-herself-spanish-te",
+ "file": "teresa-of-avila_libro-de-la-vida-spa_silverio1915.txt",
+ "title": "The Life of Teresa of Avila, written by herself (Spanish text, Silverio's edition of 1915)",
+ "row_ids": [
+  "teresa-of-avila_libro-de-la-vida-spa_silverio1915--libro-de-la-vida"
+ ],
+ "work_lines": [
+  6520,
+  22242
+ ],
+ "in_brief": "Teresa's own Spanish account of her life and prayer, written because her confessors told her to. It runs from childhood through her teaching on prayer and her visions to the founding of Saint Joseph's convent. This printing has a 1915 editor's introduction and notes, which are not her words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Teresa writes in the first person about her own life and says her confessors commanded this account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6553,
+     "words": "yo haga esta relación que mis confeso"
+    },
+    {
+     "line": 6528,
+     "words": "Quisiera yo que como me han mandado"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The book is a life account joined to teaching on prayer: she was told to write her way of prayer and the favours God had given her.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6529,
+     "words": "para que escriba el modo de oración y las mercedes"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "She says the person she addresses had pressed her to explain the favours God gave her in prayer, and she submits that explanation to the Catholic faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9387,
+     "words": "pues tanto me ha importu"
+    },
+    {
+     "line": 9390,
+     "words": "si fuere conforme a las verdades de nuestra"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Her first readers are the few who ordered it; she says only they know she is writing, and she addresses one of them directly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9368,
+     "words": "porque solos los que me lo mandan es"
+    },
+    {
+     "line": 9387,
+     "words": "tome vuestra merced para sí"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The text ends by saying it was finished in June 1562. A note after it, by Báñez, says this dates a first writing without chapters, later copied out with additions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22236,
+     "words": "Acabóse este libro en Junio"
+    },
+    {
+     "line": 22239,
+     "words": "Esta lecha se entiende de la primera vez que"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The 1915 editor holds that she probably began the final, longer account late in 1562 and did not finish it until the end of 1565.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5866,
+     "words": "Probablemente, la Santa comenzó a redactarla"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "place",
+   "statement": "The editor says she finished the earlier version, in June 1562, at the palace of Doña Luisa de la Cerda.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5788,
+     "words": "terminó, según testimonio de su autora"
+    },
+    {
+     "line": 5789,
+     "words": "Junio de 1562, en el palacio de"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "She writes as a woman without formal learning who calls herself very sinful, and says being a woman is enough to make her lose heart at writing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9386,
+     "words": "basta ser mujer para caérseme las alas"
+    },
+    {
+     "line": 9536,
+     "words": "a los que no saben letras, como yo"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "She says she was not allowed to tell her sins in detail, and she speaks of her own wickedness in strong terms throughout her opening.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6530,
+     "words": "me la dieran para que muy por menudo"
+    },
+    {
+     "line": 6532,
+     "words": "mas no han querido, antes atádome mucho"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text is Teresa's Spanish; the edition's header marks the language as Spanish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: spa"
+    },
+    {
+     "line": 6576,
+     "words": "El tener padres virtuosos"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Silverio de Santa Teresa's edition (Burgos 1915) says it corrects the text from photographs of the originals and notes only a few of the corrections.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6496,
+     "words": "La presente edición será corregida por los mismos"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editor reports that the autograph is kept at the Escorial, with Báñez's signed approval of 1575 at its end.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6309,
+     "words": "el autógrafo de la Vida"
+    },
+    {
+     "line": 6315,
+     "words": "Báñcz su confesor"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editor relates, from early witnesses, that the book was denounced to the Inquisition, and that the Inquisitor General, Quiroga, later told her its teaching was very safe.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6193,
+     "words": "Princesa por hacer daño"
+    },
+    {
+     "line": 6250,
+     "words": "es doctrina muy segura, verdadera y provechosa"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The introduction and footnotes are the editor's, not Teresa's. The text comes from a scan, so any quotation should be checked against the page image.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "the editor's apparatus is his and must not be quoted as Teresa's"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "David Lewis's English translation of this Life is also held in the library.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "The Life of St. Teresa",
+     "file": "teresa-of-avila_life_lewis1904.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "for readers Teresa intended beyond those who ordered the book: chapter 10, lines 9360-9435, and her covering letter, lines 22190-22235"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A childhood of saints' lives and plans for martyrdom",
+   "ref": "Chapter 1",
+   "lines": [
+    6576,
+    6740
+   ],
+   "anchor": {
+    "line": 6576,
+    "words": "El tener padres virtuosos"
+   },
+   "speaker": "Teresa, about her childhood",
+   "questions": [
+    "C8.S7",
+    "C8.S3"
+   ],
+   "establishes": "Her parents taught prayer and good books; her father would not keep slaves, out of pity; she and a brother planned to seek martyrdom and to play hermits.",
+   "limit": "One well-off family, recalled decades later by the daughter. The footnotes on the family are the editor's."
+  },
+  {
+   "id": "p2",
+   "label": "Mental prayer as friendship",
+   "ref": "Chapter 8",
+   "lines": [
+    8792,
+    8878
+   ],
+   "anchor": {
+    "line": 8809,
+    "words": "que no es otra cosa oración"
+   },
+   "speaker": "Teresa",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "She urges anyone who has begun mental prayer not to give it up, and calls it friendly, frequent, solitary conversation with the one we know loves us.",
+   "limit": "Her own definition, offered as her opinion and drawn from her experience, including years of struggle."
+  },
+  {
+   "id": "p3",
+   "label": "The wounded Christ, images and Augustine",
+   "ref": "Chapter 9",
+   "lines": [
+    8986,
+    9120
+   ],
+   "anchor": {
+    "line": 8997,
+    "words": "Era de Cristo muy llagado"
+   },
+   "speaker": "Teresa",
+   "questions": [
+    "C2.S8"
+   ],
+   "establishes": "Before an image of the wounded Christ she broke into tears; unable to picture things in her mind, she loved images; she was then given Augustine's Confessions.",
+   "limit": "One person's experience and her own defence of images. It shows how she used them, not church teaching as a whole."
+  },
+  {
+   "id": "p4",
+   "label": "A woman writing under orders",
+   "ref": "Chapter 10",
+   "lines": [
+    9343,
+    9434
+   ],
+   "anchor": {
+    "line": 9386,
+    "words": "basta ser mujer para caérseme las alas"
+   },
+   "speaker": "Teresa, to one who ordered the writing",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "She writes in secret, taking time from spinning, asks that her name not be given, and says being a woman makes her lose heart.",
+   "limit": "Words of humility addressed to a confessor who could correct or burn the text. They do not by themselves settle what she thought of women."
+  },
+  {
+   "id": "p5",
+   "label": "The garden and the four waters",
+   "ref": "Chapter 11",
+   "lines": [
+    9523,
+    9620
+   ],
+   "anchor": {
+    "line": 9567,
+    "words": "Paréceme a mí que se puede regar de cuatro ma"
+   },
+   "speaker": "Teresa",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "She pictures the soul as a garden watered four ways, from hauling water at a well to God's rain, standing for four degrees of prayer.",
+   "limit": "The opening of a long teaching; the degrees are explained in the chapters that follow. Offered as her own comparison."
+  },
+  {
+   "id": "p6",
+   "label": "When books in Spanish were taken away",
+   "ref": "Chapter 26",
+   "lines": [
+    14812,
+    14864
+   ],
+   "anchor": {
+    "line": 14817,
+    "words": "Cuando se quitaron muchos libros de ro"
+   },
+   "speaker": "Teresa; she reports words she heard in prayer",
+   "questions": [
+    "C5.S6b"
+   ],
+   "establishes": "She was grieved when many books in Spanish were forbidden, since she could not read them in Latin, and heard the Lord promise her a living book.",
+   "limit": "She does not say here which books were removed. The date and the Index of 1559 come from the editor's footnote."
+  },
+  {
+   "id": "p7",
+   "label": "A vision of her place in hell",
+   "ref": "Chapter 32",
+   "lines": [
+    17337,
+    17510
+   ],
+   "anchor": {
+    "line": 17349,
+    "words": "que me parecía estar metida en el infierno"
+   },
+   "speaker": "Teresa",
+   "questions": [
+    "C3.S1",
+    "C3.S7"
+   ],
+   "establishes": "She describes a narrow, dark place of fire and despair, and says it left her grieving for the many souls lost, Lutherans especially.",
+   "limit": "A vision as she reports it, nearly six years afterward. Her view of Lutherans is that of one Spanish Catholic nun."
+  },
+  {
+   "id": "p8",
+   "label": "How the plan for Saint Joseph's began",
+   "ref": "Chapter 32",
+   "lines": [
+    17511,
+    17640
+   ],
+   "anchor": {
+    "line": 17533,
+    "words": "fundada en su primer rigor"
+   },
+   "speaker": "Teresa; she reports words she heard in prayer",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "She tells of wanting to keep her Rule more strictly, of a house whose nuns often went out, of a conversation with others, and of a command to found Saint Joseph's.",
+   "limit": "Her account of her own convent and motives. The names of the other women are supplied in the editor's footnotes."
+  }
+ ]
+}

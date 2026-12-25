@@ -1,0 +1,419 @@
+{
+ "schema_version": 1,
+ "work_key": "niemeyer-collectio-confessionum-lat-niemeyer1840/consensus-tigurinus-1549-and-consensus-genevensis",
+ "file": "niemeyer_collectio-confessionum-lat_niemeyer1840.txt",
+ "title": "The Zurich Agreement on the sacraments (1549) and the Genevan Consensus on predestination, in Niemeyer's Latin",
+ "row_ids": [
+  "niemeyer_collectio-confessionum-lat_niemeyer1840--consensus-tigurinus-1549-and-consensus-genevensis"
+ ],
+ "work_lines": [
+  14173,
+  21114
+ ],
+ "in_brief": "Two Reformed statements in Latin: the agreement of Calvin and the Zurich pastors on the sacraments, and Calvin's treatise for Geneva's pastors on predestination and providence. Each argues a side. This scan is badly damaged; a clearer held scan of the same book should be read beside it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Two Latin works: the Zurich Agreement, short numbered heads on the sacraments with letters and a fuller exposition sent in 1554, and the Genevan Consensus, a treatise on predestination and providence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14232,
+     "words": "GONSENSIONIS CAPITA"
+    },
+    {
+     "line": 14847,
+     "words": "CONSENSIONIS CAPITUM EXPOSITIO"
+    },
+    {
+     "line": 15690,
+     "words": "DE AETERNJL DEI FRAEDESTINATIONB"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 18595,
+     "words": "Genevae 13, Cal. Decembris, M.D.LIV."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Calvin writes to the Zurich pastors that he set down the heads discussed on his visit, which Farel joined; their reply accepts the agreement.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14211,
+     "words": "^o vero capita, de quibus iater nos conlulimus"
+    },
+    {
+     "line": 14559,
+     "words": "mutuae nostrae Consensionis adfratres aliquot transmisimus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The heading presents the Genevan Consensus as that of Geneva's pastors, set out by John Calvin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15697,
+     "words": "C0N8ENSIJS PASTORVM 6ENBVENSIS ECCLESIAB"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The 1840 editor reports that Calvin's letter on the Zurich heads is dated 1 August 1549 and the Zurich reply 30 August.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 2216,
+     "words": "Praefixa est. teste eodem Calvini epistola ad Ministr."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editor records disagreement over when the Zurich Agreement was first printed: in 1549, or, according to Hessius, only in 1551.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 2224,
+     "words": "Aliae prodiisse dicuntur anno 1551."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The editor, quoting Beza, traces the Genevan Consensus to 1551, when Jerome Bolsec openly attacked the teaching on predestination at Geneva and was later expelled.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 2260,
+     "words": "Anno 1551. novum malum, ut Bezae verbis in vita Calvini"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 2272,
+     "words": "incitatus, palam ausus est in ipso congregationis coetu XVI."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The editor gives the Genevan Consensus's imprint as Geneva, from John Crispin's press, 1552.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 2342,
+     "words": "prodiit, in hunc modum; ,,Genevae, ex oflicina Ioannis Crispini"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The editor says Bern did not subscribe the Zurich articles and at first opposed printing them. It kept to the first position but dropped the second once the preface was changed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2186,
+     "words": "Sed et neque inter Gebennensem"
+    },
+    {
+     "line": 2189,
+     "words": "articulis non subscripserunt"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 2180,
+     "words": "vero mutarunt mutata, quae articulis praeposita fuit, praefatione"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The preface of the Genevan work says it takes on two writers in particular, Albert Pighius and Georgius Siculus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15793,
+     "words": "cum i iits aliit, ^lberto Pighia et Ceorgio Sicalo"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The Genevan Consensus is addressed to the rulers of Geneva by the ministers who serve the city and its countryside.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15700,
+     "words": "Clarlmmk VirU ei Magmficia sui$ Damim$"
+    },
+    {
+     "line": 15701,
+     "words": "SpMMfm Gemavemt Seeteaiae Fa$tore8"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Both works argue a Reformed position. The sacrament heads reject transubstantiation and any local presence of Christ in bread and wine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14433,
+     "words": "Praesertim vero tollenda est qaaeUbet localis praesoBtfait"
+    },
+    {
+     "line": 14462,
+     "words": "Hoc modo non tantum rcfutatur Papistarum commentOBi de"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Both works are printed here in Latin, with the editor's own preface also in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14495,
+     "words": "fiignis Itmm studtum, Calvine, fraler in Domino"
+    },
+    {
+     "line": 15976,
+     "words": "Qiid Dos £entiafaus, salis locuplcs"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Niemeyer says he printed both works from editions of Calvin's collected works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 2233,
+     "words": "denique in Calvini Operibus. (Tom. VIII."
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 2373,
+     "words": "quibus ego quoque in edendo illo usus sum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This machine-read text is badly garbled, especially in the Genevan work. Another held scan of the same 1840 book gives both works more clearly; wording still needs checking against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15838,
+     "words": "haoM [ilireueliea plaae audacia"
+    },
+    {
+     "line": 15829,
+     "words": "mAiti» wmtrat prmtridem"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 17877,
+     "words": "CONSENSUS TIGURINUS."
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 19593,
+     "words": "NSENSUS GENEVENSIS."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Calvin tells Zurich that many were offended because he seemed to teach something different from them. He went there with Farel to seek a shared testimony of agreement.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 17909,
+     "words": "offendi permultos, quod diversum a vobis"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 17917,
+     "words": "si familiari colloquio, rationem commu"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The editor says it may still be doubted whether Zurich and the other Swiss churches subscribed the Genevan Consensus in 1554.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 2304,
+     "words": "adhuc dubitari licet"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Calvin asks Zurich for a public agreement",
+   "ref": "Calvin's letter to the Zurich pastors, 1549",
+   "lines": [
+    14184,
+    14229
+   ],
+   "anchor": {
+    "line": 14199,
+    "words": "si familiari colloquio, ralionem"
+   },
+   "speaker": "John Calvin",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Calvin explains that rumours of difference on the sacraments led him to visit Zurich with Farel, and asks that their agreement be published so that good people are not left in doubt.",
+   "limit": "One party's account of its own talks. The scan is rough and names are misread."
+  },
+  {
+   "id": "p2",
+   "label": "What the sacraments are for and how they work",
+   "ref": "Heads VI to XV",
+   "lines": [
+    14296,
+    14389
+   ],
+   "anchor": {
+    "line": 14357,
+    "words": "Praeterea, siquid boni uobis pcr Sacramcnla conrertnr"
+   },
+   "speaker": "The Zurich Agreement",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Sacraments are marks and seals of grace that lead to the promise; they do nothing by their own power, since God alone works through them by the Spirit.",
+   "limit": "The agreed position of Zurich and Geneva, not of all Protestants; Bern did not sign."
+  },
+  {
+   "id": "p3",
+   "label": "Christ's body and the Lord's Supper",
+   "ref": "Heads XXI to XXVI",
+   "lines": [
+    14432,
+    14483
+   ],
+   "anchor": {
+    "line": 14455,
+    "words": "Qood autcm camis suae esu et saDgainis potione"
+   },
+   "speaker": "The Zurich Agreement",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Rejects a local presence, a purely literal reading of 'This is my body', transubstantiation and adoring Christ in the bread, while affirming that Christ feeds souls through faith by the Spirit.",
+   "limit": "A statement against Roman and other views; those opposed are described in the authors' terms."
+  },
+  {
+   "id": "p4",
+   "label": "Zurich answers Calvin",
+   "ref": "The Zurich pastors' reply, 1549",
+   "lines": [
+    14489,
+    14633
+   ],
+   "anchor": {
+    "line": 14559,
+    "words": "mutuae nostrae Consensionis adfratres aliquot transmisimus"
+   },
+   "speaker": "The pastors and teachers of the Zurich church",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Zurich welcomes the plan, saying frank conference and a published statement are the best way to end controversy, and pointing to the apostles' meeting in Acts 15.",
+   "limit": "Their own case for agreement. Lines are damaged in places."
+  },
+  {
+   "id": "p5",
+   "label": "Predestination and assurance",
+   "ref": "Genevan Consensus, opening part of the treatise",
+   "lines": [
+    15976,
+    16040
+   ],
+   "anchor": {
+    "line": 15989,
+    "words": "TuDC enim demum uobis cerla es( ooslra"
+   },
+   "speaker": "Calvin, for the Genevan pastors",
+   "questions": [
+    "C4.S3",
+    "C4.S4"
+   ],
+   "establishes": "Election is presented as a doctrine for faith, humility and praise: certainty of salvation rests on God's free choice, sought and found in Christ.",
+   "limit": "Calvin's defence of his teaching. This scan is heavily damaged here; read it beside the clearer held scan of the same book.",
+   "read_with": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt, from line 19940"
+  },
+  {
+   "id": "p6",
+   "label": "Is God the author of sin?",
+   "ref": "Genevan Consensus, on providence",
+   "lines": [
+    20909,
+    21114
+   ],
+   "anchor": {
+    "line": 20970,
+    "words": "am omoiam prima causa sit eius voluntas, peccali tamea"
+   },
+   "speaker": "Calvin, answering an objection",
+   "questions": [
+    "C2.S7",
+    "C4.S3"
+   ],
+   "establishes": "Calvin states the objection that God would be author of evil, holds that God's will is the first cause yet he is not author of sin, and argues from Job, David and Augustine.",
+   "limit": "The objection is quoted to be answered. This is Calvin's argument, not an agreed view of all Christians.",
+   "read_with": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt, from line 25027"
+  }
+ ]
+}

@@ -10,7 +10,7 @@
   228,
   4381
  ],
- "in_brief": "Two Portuguese letters by the Jesuit Fernão Cardim report to the provincial in Portugal on an official visitation of the Brazil province. They describe colleges, Indian villages, sugar plantations and voyages. This is a missionary insider's view, held in an uncorrected scan.",
+ "in_brief": "Two Portuguese letters by the Jesuit Fernão Cardim report to the provincial in Portugal on an official visitation of the Brazil province. They describe colleges, Indian villages, sugar plantations and voyages. This is a missionary insider's view. The 1847 printing rests on a faulty copy, and the held scan is uncorrected; the held 1925 edition says it mends the text.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "genre",
-   "statement": "These are two letters of report to the Jesuit provincial in Portugal: the first on the voyage and visitation, the second on what followed.",
+   "statement": "These are two letters of report to the Jesuit provincial in Portugal: the first on the voyage and on visits to colleges, Indian villages and sugar estates, the second on later events.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -43,6 +43,14 @@
     {
      "line": 3963,
      "words": "Continuarei nesta o que succedeu"
+    },
+    {
+     "line": 653,
+     "words": "quiz o padre vêr as aldêas"
+    },
+    {
+     "line": 1992,
+     "words": "Os engenhos deste reconcavo"
     }
    ]
   },
@@ -107,13 +115,17 @@
     {
      "line": 4005,
      "words": "me encarregasse deste collegio da Bahia"
+    },
+    {
+     "line": 1308,
+     "words": "confessar muitos indios e indias, por interprete"
     }
    ]
   },
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "He praises the Jesuits' work and the Christian villages warmly, while calling the Indians barbarous and fierce in places. This is a missionary's view, not the Indians' own account.",
+   "statement": "He praises the Jesuits' work and the Christian villages, calls the Indians fierce and barbarous, yet says they sin much less than the Portuguese. This is a missionary's view, not the Indians' own account.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -128,6 +140,10 @@
     {
      "line": 1382,
      "words": "domar-se gente tão fera"
+    },
+    {
+     "line": 1310,
+     "words": "vivem com muito menos pecca"
     }
    ]
   },
@@ -160,7 +176,7 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "This is a Lisbon printing by the Imprensa Nacional with an unsigned editor's prologue. The year 1847 comes from the library's record; the scanned title page does not show it legibly.",
+   "statement": "This is a Lisbon printing by the Imprensa Nacional with an unsigned editor's prologue. The held file takes the year 1847 from the archive's record, since the scanned title page does not show it legibly.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -171,6 +187,10 @@
     {
      "line": 71,
      "words": "pois seria ella suspeita sendo do Editor"
+    },
+    {
+     "line": 4,
+     "words": "1847 (the record's date"
     }
    ]
   },
@@ -211,7 +231,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The held text is an uncorrected scan of a small-format printing. Names, dates and figures are often garbled, so check quotations and numbers against the page images.",
+   "statement": "The held text is an uncorrected scan. Names, dates and figures are often garbled, so check quotations and numbers against the page images.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -222,6 +242,67 @@
     {
      "line": 2626,
      "words": "Sào passante de íiOO almas"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The 1925 editors name the 1847 editor as Francisco Adolpho de Varnhagen. They say he changed the title, left the prologue unsigned, and signed the closing note only with a V.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 436,
+     "words": "Francisco Adolpho de Varnhagen, que o dedicou",
+     "file": "cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925.txt"
+    },
+    {
+     "line": 448,
+     "words": "Mudando-lhe o titulo",
+     "file": "cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The 1925 editors say the copy behind the 1847 printing was very incorrect, with many errors and omissions. They say their own edition corrects and fills it from the Évora copy.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 496,
+     "words": "A copia de que se utilizou Varnhagen",
+     "file": "cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925.txt"
+    },
+    {
+     "line": 498,
+     "words": "era assãs incorrecta",
+     "file": "cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925.txt"
+    },
+    {
+     "line": 539,
+     "words": "todas essas falhas foram",
+     "file": "cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Readings in this printing can mislead. The 1925 editors say the church's paintings of \"the divinities\" should be paintings of the life of Christ, and list other wrong names and figures.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 578,
+     "words": "painéis das divin"
+    },
+    {
+     "line": 524,
+     "words": "painéis da vida de Christo apparecem uma vez",
+     "file": "cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925.txt"
     }
    ]
   }
@@ -253,7 +334,7 @@
    "ref": "First letter, Epiphany in Espírito Santo village",
    "lines": [
     1231,
-    1324
+    1315
    ],
    "anchor": {
     "line": 1231,
@@ -265,7 +346,7 @@
     "C7.S2",
     "C7.S5"
    ],
-   "establishes": "At one feast about thirty adults were baptised, couples married and 180 received communion; men whipped themselves beforehand, and women fasted.",
+   "establishes": "At one feast about thirty adults were baptised, some couples married and 180 received communion. Cardim says nearly all the men whip themselves the night before communion, and women fast two or three days.",
    "limit": "One feast day in one village, told approvingly by a visitor who heard confessions through an interpreter. The numbers come from an uncorrected scan."
   },
   {
@@ -286,7 +367,7 @@
     "C7.S3",
     "C7.S6"
    ],
-   "establishes": "The fathers taught boys reading, writing and music; villagers heard Mass daily and learned prayers; confraternities visited the sick and buried the dead; Ash Wednesday was especially loved.",
+   "establishes": "The fathers taught boys reading, writing and music; villagers heard Mass daily and learned prayers; confraternities visited the sick and helped bury the dead; Ash Wednesday was especially loved.",
    "limit": "Speaks of three villages in Jesuit care. The claims about devotion and obedience are a Jesuit's praise of his Society's own work."
   },
   {
@@ -306,12 +387,12 @@
     "C8.S3"
    ],
    "establishes": "Cardim counts the mills and their enslaved workers, calls the labour unbearable with many deaths, and says the sweetness is full of sins.",
-   "limit": "He notes the deaths as a cause of owners' debts, and had just enjoyed the owners' hospitality. Do not read it as a case for ending slavery."
+   "limit": "The sin he names is men living with women outside marriage. He mentions the deaths as a cause of owners' debts. Do not read it as a case for ending slavery."
   },
   {
    "id": "p5",
-   "label": "Lent, Holy Week processions and self-whipping",
-   "ref": "First letter, Bahia college and Espírito Santo village",
+   "label": "Holy Week processions and self-whipping",
+   "ref": "First letter, Espírito Santo village",
    "lines": [
     2143,
     2187
@@ -345,7 +426,7 @@
     "C7.S1"
    ],
    "establishes": "Drought drove thousands of Indians to the Portuguese, some kept there willingly or not; a headman, Mitaguaya, asked for baptism and fathers, and a village and church followed.",
-   "limit": "Cardim's telling of the headman's wishes and the elders' council. Its figure for those seeking baptism is damaged in the scan."
+   "limit": "Cardim's telling of the headman's wishes and the elders' council. The number seeking baptism is damaged in this scan; the 1925 edition prints over 800."
   },
   {
    "id": "p7",
@@ -381,7 +462,7 @@
    },
    "speaker": "Cardim, relaying the Visitor's letter and his companion",
    "questions": [
-    "C12.S6"
+    "C12.S3"
    ],
    "establishes": "French raiders seized the ship, beat the Jesuits, tried to force bacon on Gouvea on a Friday, and set them adrift; they reached Spain starving.",
    "limit": "Cardim was not aboard; he says he relies on the Visitor's letter and Father Francisco Soares. It is the Jesuits' side of the encounter."

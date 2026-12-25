@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The pieces differ in date: the Angrogna confession, 12 September 1532; a confession of Piedmont's Reformed churches, apparently 1655, the last figure unclear in the scan; the massacre papers, after April 1655.",
+   "statement": "The pieces differ in date: the Angrogna confession, 12 September 1532; a confession of Piedmont's Reformed churches, apparently 1655, the last figure unclear in the scan; the massacre papers, after the killings of April 1655.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -251,6 +251,10 @@
     {
      "line": 33633,
      "words": "infert  alfo  what  the"
+    },
+    {
+     "line": 33660,
+     "words": "falffty  thereof"
     },
     {
      "line": 33810,

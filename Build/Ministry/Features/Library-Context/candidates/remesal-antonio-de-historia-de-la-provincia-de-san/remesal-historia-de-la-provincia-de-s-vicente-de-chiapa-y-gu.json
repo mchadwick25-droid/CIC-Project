@@ -1,0 +1,379 @@
+{
+ "schema_version": 1,
+ "work_key": "remesal-antonio-de-historia-de-la-provincia-de-san/remesal-historia-de-la-provincia-de-s-vicente-de-chiapa-y-gu",
+ "file": "remesal-antonio-de_historia-de-la-provincia-de-san-vicente-de-chiapa-y-guatemala-spa_madrid1619.txt",
+ "title": "Remesal's history of the Dominican province of Chiapa and Guatemala (1619)",
+ "row_ids": [
+  "remesal-antonio-de_historia-de-la-provincia-de-san-vicente-de-chiapa-y-guatemala-spa_madrid1619--historia-de-la-provincia-de-chiapa-y-guatemala"
+ ],
+ "work_lines": [
+  30,
+  106803
+ ],
+ "in_brief": "A long Spanish history by the Dominican Antonio de Remesal of his order's province of Chiapa and Guatemala, licensed in 1619. He built it from chapter records, archives and others' accounts. It covers missions, the treatment of the Indians and the life of Las Casas. It favours the Dominicans, and the scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Order's licence names the author as Fray Antonio de Remesal, a Dominican, and says the history treats the province of San Vicente de Chiapa and Guatemala.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48,
+     "words": "Preientado  fray  Antonio  de  Remefal"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The Order's licence is dated at Madrid in March 1619, and the official price was set in February 1620.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58,
+     "words": "Marco  de  1 619."
+    },
+    {
+     "line": 95,
+     "words": "Madrid  a  diez  y  ocho  de  Febrero"
+    },
+    {
+     "line": 87,
+     "words": "Kiftoria  de  la  Prouinci"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Remesal says that reading the province's chapter acts and a book by Fray Tomás de la Torre on its beginnings led him to write a full history.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 285,
+     "words": "libro  q  eferiuio  el  P.Fr.Tomas  de  laTorrc"
+    },
+    {
+     "line": 287,
+     "words": "comencé  auer  los  Archibos  Reales"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "He says he used royal archives and government records, and twice travelled across New Spain to hear informed people and see their written accounts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 287,
+     "words": "comencé  auer  los  Archibos  Reales"
+    },
+    {
+     "line": 332,
+     "words": "anduuedos  vezes  todaláNue"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "He says he found papers that differed from printed histories of his order, and did not set out to contradict their authors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 337,
+     "words": "halle  cofas  diferentes  de  las  q"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a history of a religious province in books, ordered by the time events happened, with royal decrees woven in.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 355,
+     "words": "En  difponerlos,  guarde  el  orden"
+    },
+    {
+     "line": 214,
+     "words": "huyran  todos  de  ofenderlas  cédulas  y  priuilegiosReales"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He writes as a Dominican about his own order. He says its men were subject to human frailty and asks readers to excuse their faults.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 384,
+     "words": "fe  ponen  aqiH,como  hombres  íujetos"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He claims the impartiality a historian needs, saying he was neither born in those lands nor assigned to that province. That is his own claim.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 303,
+     "words": "hade  tener  JPatria,Ciudad,niRey"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "He dedicates the book to the Count of La Gomera, president of the Audiencia of Guatemala, who supplied books and papers. He also addresses lay readers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 167,
+     "words": "A  DON  ANTONIO  PERAZA"
+    },
+    {
+     "line": 186,
+     "words": "que  mas  fe  puede  llamar  Autor  fuyo"
+    },
+    {
+     "line": 393,
+     "words": "mas  el  feglar  que  leyere  cita"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "His sympathy for Bishop Las Casas is open: in telling of his trials he calls him the holy Bishop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37888,
+     "words": "todo  ello  fufria  el  fanto"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The history is in Spanish of its period, with some Latin, including passages from Las Casas's Latin treatise on calling peoples to the faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 348,
+     "words": "No  hago  Catalogo  de  los  Archibos"
+    },
+    {
+     "line": 15918,
+     "words": "E  LL  VM  autí  commitani"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Remesal says he writes while many witnesses are still living. The Las Casas events he tells are decades older than his book, so he is mostly not an eyewitness.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 397,
+     "words": "ay  muchos  teíligos  viuos"
+    },
+    {
+     "line": 16266,
+     "words": "Baroiome  de  las  Cafas  hizo  elte  ofrecimié"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held text is a scan of the Madrid printing. Columns, long s and accents are often misread, so quotations need checking against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 87,
+     "words": "Kiftoria  de  la  Prouinci"
+    },
+    {
+     "line": 15918,
+     "words": "E  LL  VM  autí  commitani"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The dedication mentions \"fantastical\" objections raised the year before, when the book was not yet widely known. Remesal calls them undone and says the book can now answer for itself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 201,
+     "words": "fechas  las  epoficionesfantafiieas  del  año  papado"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "edition",
+   "looked_in": "a title leaf with printer and place: the front matter, lines 1-415, and the price certificate, lines 76-92"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How Remesal came to write and what he used",
+   "ref": "Prologue",
+   "lines": [
+    236,
+    412
+   ],
+   "anchor": {
+    "line": 285,
+    "words": "libro  q  eferiuio  el  P.Fr.Tomas  de  laTorrc"
+   },
+   "speaker": "Remesal",
+   "questions": [],
+   "establishes": "He arrived at Santiago de Guatemala in 1613, gathered chapter acts, archives and oral reports, arranged events by time, and meant history to teach how to live.",
+   "limit": "The author's account of his own method; it does not test his accuracy."
+  },
+  {
+   "id": "p2",
+   "label": "Las Casas on the one way to call peoples",
+   "ref": "Book III, ch. 9",
+   "lines": [
+    15757,
+    16155
+   ],
+   "anchor": {
+    "line": 15777,
+    "words": "que  intituló,  De  vnico  vocationis"
+   },
+   "speaker": "Remesal, summarising and quoting Las Casas",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Remesal reports the argument: all nations are called, the Indians are capable, and the one way is persuading the mind and gently drawing the will. War on peoples who never harmed Christians is unjust.",
+   "limit": "A summary with Latin extracts inside a later history. In it Las Casas still allows war on those holding former Christian lands, and Church punishment of heretics. Check his treatise before quoting him."
+  },
+  {
+   "id": "p3",
+   "label": "Offering to bring the Land of War by preaching",
+   "ref": "Book III, chs. 10-11",
+   "lines": [
+    16156,
+    16601
+   ],
+   "anchor": {
+    "line": 16282,
+    "words": "afsi  lia  manan  cfta  de  Tuculutlan"
+   },
+   "speaker": "Remesal",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Challenged by the settlers, Las Casas offers to win the unconquered province without soldiers. The friars put creation, fall and redemption into verses in the local language and teach them to four Indian Christian merchants.",
+   "limit": "A Dominican telling of a Dominican venture, written some eighty years later. The aim was also to make these peoples willing, tribute-paying subjects of the King."
+  },
+  {
+   "id": "p4",
+   "label": "Were Indians rational? The appeal to Paul III",
+   "ref": "Book III, ch. 16",
+   "lines": [
+    18568,
+    18932
+   ],
+   "anchor": {
+    "line": 18584,
+    "words": "inhumana  y  cruel,  auian  mouido"
+   },
+   "speaker": "Remesal, then the pope's brief in Latin and Spanish",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Friars appealed against those who denied the Indians were men; the brief, as printed here, declares them true men, capable of the faith, not to be enslaved or stripped of goods.",
+   "limit": "The brief stands here in Latin and in a Spanish version, both badly scanned. The friars' opponents are described only by their critics."
+  },
+  {
+   "id": "p5",
+   "label": "The bishop refuses absolution to slaveholders",
+   "ref": "Book VI, ch. 2",
+   "lines": [
+    37649,
+    37920
+   ],
+   "anchor": {
+    "line": 37703,
+    "words": "Domingo  de  Páfsíon  priuó"
+   },
+   "speaker": "Remesal, reporting Las Casas and the townspeople",
+   "questions": [
+    "C8.S3",
+    "C7.S5"
+   ],
+   "establishes": "In 1545, moved by enslaved Indians' complaints, Las Casas limited confessors and reserved cases; penitents were refused absolution, and townspeople accused him and appealed to the papal grant.",
+   "limit": "Told by an admirer of the bishop; the colonists' case reaches us through his telling."
+  },
+  {
+   "id": "p6",
+   "label": "Dominicans judge war on the Lacandon lawful",
+   "ref": "Book X, ch. 10",
+   "lines": [
+    81959,
+    82042
+   ],
+   "anchor": {
+    "line": 81975,
+    "words": "Dudofe  en  tercer  lugar"
+   },
+   "speaker": "Remesal, reporting a chapter at Cobán",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "The friars held the King bound to defend Christian subjects and utterly destroy two unconverted peoples who raided them, though not for unbelief. Remesal says they left two friars' deaths out of it.",
+   "limit": "Their judgement as Remesal reports and praises it; the other side is not heard."
+  },
+  {
+   "id": "p7",
+   "label": "Examining adults before baptism; against child marriage",
+   "ref": "Provincial ordinances",
+   "lines": [
+    75222,
+    75268
+   ],
+   "anchor": {
+    "line": 75230,
+    "words": "qualquitr  Sacramento  d perfona  adulta"
+   },
+   "speaker": "Remesal, quoting Dominican chapter and provincial orders",
+   "questions": [
+    "C7.S1",
+    "C8.S4"
+   ],
+   "establishes": "A 1555 order tells friars to examine an adult's faith and way of life before baptism or any other sacrament. A later chapter told them to urge Indians not to marry off young children.",
+   "limit": "Rules on paper for this province; they do not show how far they were followed."
+  }
+ ]
+}

@@ -275,18 +275,22 @@
   },
   {
    "id": "c14",
-   "field": "uncertainty",
-   "statement": "The pieces do not hold one fixed line. The Protestation judges it harmful to accuse Benedict so as to depose him; On Unity says a council may set both rivals aside and elect one pope.",
+   "field": "caution",
+   "statement": "The Protestation judges it harmful to charge Benedict with heresy or schism so as to depose him. On Unity says that if both rivals refuse to appear or resign, a council may elect one pope.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 288,
+     "words": "Tertib : quia fama publica eft"
+    },
     {
      "line": 293,
      "words": "rentium & adhxfurorum. Ego coaftus confcientia"
     },
     {
-     "line": 10392,
-     "words": "Vicarium unum & ceitum femet"
+     "line": 10460,
+     "words": "legitimos. Quod fi utrumque contempferint"
     },
     {
      "line": 10461,

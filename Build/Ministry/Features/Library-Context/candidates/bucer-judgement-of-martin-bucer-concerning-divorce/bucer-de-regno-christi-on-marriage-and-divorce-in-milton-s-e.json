@@ -4,8 +4,7 @@
  "file": "bucer_judgement-of-martin-bucer-concerning-divorce-in-milton-doctrine-and-discipline-of-divorce_1820.txt",
  "title": "Martin Bucer on marriage and divorce, from The Kingdom of Christ, in John Milton's English",
  "row_ids": [
-  "bucer_judgement-of-martin-bucer-concerning-divorce-in-milton-doctrine-and-discipline-of-divorce_1820--bucer-de-regno-christi-on-marriage-and-divorce-in-milton-s",
-  "bucer_judgement-of-martin-bucer-concerning-divorce-in-milton-doctrine-and-discipline-of-divorce_1820--bucer-de-regno-christi-on-marriage-and-divorce-in-milton-s-2"
+  "bucer_judgement-of-martin-bucer-concerning-divorce-in-milton-doctrine-and-discipline-of-divorce_1820--bucer-de-regno-christi-on-marriage-and-divorce-in-milton-s"
  ],
  "work_lines": [
   6087,
@@ -78,6 +77,10 @@
     {
      "line": 6101,
      "words": "is  here  confirmed  and  justified  by  the  authority  of"
+    },
+    {
+     "line": 6605,
+     "words": "licentious,  new,  and  dangerous"
     }
    ]
   },
@@ -161,7 +164,7 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "The held text is an 1820 London printing of Milton's divorce tracts, edited by someone signing as a Civilian.",
+   "statement": "The held text is an 1820 London printing of Milton's divorce tracts. Its title page names the editor only as \"a Civilian\".",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -193,19 +196,27 @@
     {
      "line": 7361,
      "words": "Ye  see  Origen  and  the  doctors  of  his  age"
+    },
+    {
+     "line": 7213,
+     "words": "Jerome  also,  though  zealous  of"
     }
    ]
   },
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "Milton reports that Bucer's book was first published at Basel by Oporinus and dedicated to Christian III of Denmark.",
+   "statement": "Milton reports that Bucer's heirs and friends first published the book at Basel, through Oporinus, and dedicated it to Christian III of Denmark.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 6441,
      "words": "published  this  his  book  by  Oporinus  at  Basil"
+    },
+    {
+     "line": 6439,
+     "words": "of  his  heirs  and  learned  friends"
     },
     {
      "line": 6453,
@@ -216,7 +227,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "Short headnotes such as \"I omit\" or \"This is his third Axiom\" are Milton speaking, not Bucer. Some chapters survive only as Milton's summary.",
+   "statement": "Short headnotes such as \"I omit\" or \"This is his third Axiom\" are Milton speaking, not Bucer. Some chapters appear here only as a heading or Milton's summary.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -242,14 +253,22 @@
      "words": "That  adultery  is  to  be  punished  with  death"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c15",
    "field": "place",
-   "looked_in": "Milton's preface and testimonies, lines 6087-6856, and the chapters; the testimonies place Bucer's last years at Cambridge but do not say where he wrote this"
+   "statement": "Milton's postscript says Bucer wrote this treatise on divorce \"in England and for England\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8468,
+     "words": "in  England  and  for  England"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -257,7 +276,7 @@
    "ref": "Ch. XV",
    "lines": [
     6857,
-    6946
+    6938
    ],
    "anchor": {
     "line": 6878,
@@ -296,7 +315,7 @@
    "ref": "Ch. XXII to XXIV",
    "lines": [
     7150,
-    7480
+    7408
    ],
    "anchor": {
     "line": 7152,
@@ -307,15 +326,15 @@
     "C8.S4"
    ],
    "establishes": "Bucer argues that early emperors allowed remarriage after divorce and that some fathers and bishops tolerated it, though Augustine and others taught against it.",
-   "limit": "A reformer's reading of the fathers in support of his case. He rejects their idea that such remarriage goes against Christ's command."
+   "limit": "A reformer's reading of the fathers in support of his case. He will not admit that Christ's command may be waived for the weak, and argues that remarriage agrees with it."
   },
   {
    "id": "p4",
    "label": "Christ, Moses and divorce",
    "ref": "Ch. XXVI to XXVIII",
    "lines": [
-    7478,
-    7560
+    7450,
+    7556
    ],
    "anchor": {
     "line": 7483,
@@ -327,7 +346,7 @@
     "C5.S8"
    ],
    "establishes": "Argues that what God commanded Israel about divorce also belongs to Christians, and that Christ gave no new civil law but recalled men to the right meaning.",
-   "limit": "An argument about how to read Jesus' words, one side of a disputed question. Short chapter notes are Milton's."
+   "limit": "An argument about how to read Jesus' words, and one side of a disputed question. Bucer rests much on his reading of Deuteronomy 24 and Malachi 2."
   },
   {
    "id": "p5",
@@ -347,7 +366,7 @@
     "C5.S8"
    ],
    "establishes": "Bucer holds that since God's words cannot contradict each other, Christ must allow divorce for more than adultery, beginning with desertion in 1 Corinthians 7.",
-   "limit": "His own inference from scripture; churches of his day, Rome above all as he describes it, disagreed."
+   "limit": "His own inference from scripture. He grants that Matthew names adultery only, and argues that other passages must widen it."
   },
   {
    "id": "p6",
@@ -407,7 +426,7 @@
     "C8.S4"
    ],
    "establishes": "A husband who leaves his wife for a year without cause, providing nothing, forfeits his right; a believer deserted without cause may seek another spouse.",
-   "limit": "One reformer's ruling, read from 1 Corinthians 7 and imperial law; the year's term is his own."
+   "limit": "One reformer's ruling, read from 1 Corinthians 7. He says the emperors had not ruled this way for a husband who deserts; the year's term is his own reading."
   }
  ]
 }

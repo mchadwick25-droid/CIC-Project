@@ -1,0 +1,424 @@
+{
+ "schema_version": 1,
+ "work_key": "smotrycki-apologia-peregrinatiey-pol-1628/meletij-smotryc-kyj-apologia-of-my-journey-to-the-eastern-la",
+ "file": "smotrycki_apologia-peregrinatiey-pol_1628.txt",
+ "title": "Meletius Smotrycki, Apology for my journey to the Eastern lands (Polish, 1628)",
+ "row_ids": [
+  "smotrycki_apologia-peregrinatiey-pol_1628--apologia-peregrinatiey-pol_1628-2",
+  "smotrycki_apologia-peregrinatiey-pol_1628--apologia-peregrinatiey-pol_1628"
+ ],
+ "work_lines": [
+  34,
+  11800
+ ],
+ "in_brief": "Smotrycki defends his journey to the East in 1623-24, says false brethren slandered it, and argues to the Ruthenian nation for unity with the Western Church. Considerations on six differences between East and West follow. The held scan is badly garbled, so check wording against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer names himself Meletius Smotrzyski, archbishop of Polotsk, bishop of Vitebsk and Mstislavl, and archimandrite of Vilnius and Derman.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 347,
+     "words": "MELETIVSSMOTRZISKI"
+    },
+    {
+     "line": 349,
+     "words": "£.pifkop Witepfki y Mśófłón(ki / Ardvymóna"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page is dated 25 August 1628 at the Derman monastery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65,
+     "words": "UV A. 1628, Augufti, Die 25,"
+    },
+    {
+     "line": 66,
+     "words": "wMondfteru Dermaniu,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The book closes with the imprint of Jan Szeliga's press in Lviv, after a list of printing errors, and its title page says it has the superiors' licence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11795,
+     "words": "WDrukśrniey laná Szeligi"
+    },
+    {
+     "line": 72,
+     "words": "Cam Licentia Superiorum,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to the Ruthenian nation, clergy and lay, and dedicated to Tomasz Zamoyski; a preface speaks to the reader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "przezacnego Narodu Ruskie"
+    },
+    {
+     "line": 107,
+     "words": "e lafnie Wielmoznemu Panu,"
+    },
+    {
+     "line": 276,
+     "words": "Czytelnikowi łafkawemu."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The title presents it as a defence of his eastern journey of 1623-24, which false brethren had slandered in speech and writing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59,
+     "words": "s. Qileńjkiego y Dermón"
+    },
+    {
+     "line": 61,
+     "words": "flownie y ná pifmie [potwaroney"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He says he waited for a local council to set the matter before it, but in the third year after his return it could still not be gathered.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5782,
+     "words": "łem ná Sobor domówy"
+    },
+    {
+     "line": 5784,
+     "words": "Leh widzac nas bo cego Soboru bdrzo nie"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The volume joins the apology to Considerations on six differences of faith between the Eastern and Western Churches, and a short addition to them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7869,
+     "words": "YWAZANIA SZESCIYV"
+    },
+    {
+     "line": 7870,
+     "words": "Roznic , miedzy Cerkwią"
+    },
+    {
+     "line": 11640,
+     "words": "Pizydateł bo Confioeraciy."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He writes for unity with Rome, saying the Western Church, which calls the Eastern and especially the Ruthenian Church to union, is not in heresy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7913,
+     "words": "li 3e Sachodna Cerkiew"
+    },
+    {
+     "line": 7914,
+     "words": "świiiey ofobliwie nigo Ruffa Do tednośći"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The differences listed include the Spirit's procession from the Son, unleavened bread, the state of the just after death and the Roman bishop's primacy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7941,
+     "words": "wofa Bośnicć bierze fie"
+    },
+    {
+     "line": 7946,
+     "words": "wyznania fiórfeńfiwa Zufłua"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "On the Spirit he argues that 'from the Father through the Son' and 'from the Father and the Son' are both orthodox and catholic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7996,
+     "words": "oboie prówoftawne y Barbolickie"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "He cites a letter from Cyril, whom he calls the present patriarch, written at Lviv and given to the Latin archbishop Demetrius Solikowski, and since printed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8357,
+     "words": "we Lwowie pifiny/y w reku Arcys"
+    },
+    {
+     "line": 8358,
+     "words": "Demettiuga Bolitoroftiecgo"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "This is a polemic. He names Ruthenian writers, among them Philalet, Ortholog and Azariah, and warns readers that their books teach heresy and blasphemy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5820,
+     "words": "Bopotiewoyeobie iefi Zysdni pObilólet"
+    },
+    {
+     "line": 5825,
+     "words": "bluinierfiwbledorw y Hareżiy"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The book is in Polish, with scripture and church writers often quoted in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1260,
+     "words": "Chriftus dilexit Ecclefiam"
+    },
+    {
+     "line": 1103,
+     "words": "Bażem głuchy ná owe"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The held text is uncorrected OCR of the black-letter print from a Jagiellonian Library copy; the library's header says quotations need the page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "so quotes need the page images"
+    },
+    {
+     "line": 7,
+     "words": "fetched directly by the library/source-research thread"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "relationship",
+   "looked_in": "how his opponents answered this book: title page, preface and the closing pages, lines 34-420 and 11600-11800"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Prayer at the holy places for one Church",
+   "ref": "Apology, the journey",
+   "lines": [
+    650,
+    850
+   ],
+   "anchor": {
+    "line": 674,
+    "words": "tym G. mieyjcu Btworzycielowi memu Bogu polton"
+   },
+   "speaker": "Smotrycki",
+   "questions": [],
+   "establishes": "He tells of visiting Constantinople and Jerusalem, venerating the places of Christ's life, offering the liturgy in Slavonic and praying that his people be one.",
+   "limit": "His own later account of his motives and prayers. The scan is very rough here."
+  },
+  {
+   "id": "p2",
+   "label": "A bishop who did not know what he believed",
+   "ref": "Apology, answer to an objection",
+   "lines": [
+    1062,
+    1215
+   ],
+   "anchor": {
+    "line": 1084,
+    "words": "wiem temu. $e ia Epiptóp"
+   },
+   "speaker": "Smotrycki, first voicing a reader's objection",
+   "questions": [
+    "C14.S4",
+    "C6.S1"
+   ],
+   "establishes": "Answering the charge that he had no cause to go, he says that as bishop he did not know what he believed, and that a bishop must teach others.",
+   "limit": "A retrospective self-defence, shaped to justify the journey; the damaged OCR makes single phrases unreliable."
+  },
+  {
+   "id": "p3",
+   "label": "His charges against Ruthenian theologians",
+   "ref": "Apology, on Zyzani and Philalet",
+   "lines": [
+    1620,
+    1755
+   ],
+   "anchor": {
+    "line": 1663,
+    "words": "Drugi Theolog Rufi Brzygtópb Pbilólet"
+   },
+   "speaker": "Smotrycki, reporting and page-citing his opponents' books",
+   "questions": [
+    "C3.S5",
+    "C7.S2",
+    "C6.S5"
+   ],
+   "establishes": "He lists what he takes from Stefan Zyzani on the souls after death and from Philalet against transubstantiation and priestly authority, as errors.",
+   "limit": "Hostile summaries by their critic. Do not use them as the opponents' own words without checking those books."
+  },
+  {
+   "id": "p4",
+   "label": "Why he published, and what heresy costs",
+   "ref": "Apology, closing",
+   "lines": [
+    5748,
+    5895
+   ],
+   "anchor": {
+    "line": 5780,
+    "words": "Apologie dynie / fumnieniem przymupony"
+   },
+   "speaker": "Smotrycki",
+   "questions": [
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "Conscience drives him to publish; he begs clergy and laity to weigh their faith, citing Servetus and others put to death, to say a heretic who dies for error gains no crown.",
+   "limit": "His judgement on who counts as heretic is his own, and the scan is damaged."
+  },
+  {
+   "id": "p5",
+   "label": "Six differences, and the Spirit's procession",
+   "ref": "Considerations, preface and first difference",
+   "lines": [
+    7864,
+    8040
+   ],
+   "anchor": {
+    "line": 7996,
+    "words": "oboie prówoftawne y Barbolickie"
+   },
+   "speaker": "Smotrycki",
+   "questions": [
+    "C2.S5",
+    "C6.S4"
+   ],
+   "establishes": "He sets out six differences between East and West and argues that both ways of speaking of the Spirit's procession are orthodox.",
+   "limit": "His case for union, built on chosen Fathers; it was disputed ground, and the Greek and Latin citations need checking."
+  },
+  {
+   "id": "p6",
+   "label": "Peter and the Roman bishop's primacy",
+   "ref": "Considerations on the fifth difference",
+   "lines": [
+    9218,
+    9345
+   ],
+   "anchor": {
+    "line": 9268,
+    "words": "fam przesfie 4 piotr GS"
+   },
+   "speaker": "Smotrycki",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "He argues that Christ is the invisible head of the Church and Peter a visible second head, and that Christ's charge to Peter passes to his successors.",
+   "limit": "One side's argument in 1628; the text gives no reply from the other side here."
+  },
+  {
+   "id": "p7",
+   "label": "Patriarch Cyril's letter used for union",
+   "ref": "Considerations, end",
+   "lines": [
+    10773,
+    10935
+   ],
+   "anchor": {
+    "line": 10870,
+    "words": "nie brzydiim Stolica B. pietró"
+   },
+   "speaker": "Smotrycki quoting a letter of Patriarch Cyril",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "Smotrycki quotes Cyril as honouring the See of Peter and saying East and West share one faith, and urges the Ruthenians to hear their own patriarch.",
+   "limit": "An older letter chosen and framed by Smotrycki; the quotation does not show how Cyril stood in 1628."
+  },
+  {
+   "id": "p8",
+   "label": "What Ruthenians share with Rome against heretics",
+   "ref": "Addition to the Considerations",
+   "lines": [
+    11640,
+    11737
+   ],
+   "anchor": {
+    "line": 11653,
+    "words": "Rzymidny zgadzamy fie w Artytntich wióry"
+   },
+   "speaker": "Smotrycki",
+   "questions": [
+    "C13.S5",
+    "C7.S5"
+   ],
+   "establishes": "He lists shared beliefs and practices, such as the Trinity, seven sacraments, saints, images, monastic vows, confession and prayer hours, against Protestants.",
+   "limit": "A polemical comparison that stresses agreement; it describes what he says both sides hold, not every believer's practice."
+  }
+ ]
+}

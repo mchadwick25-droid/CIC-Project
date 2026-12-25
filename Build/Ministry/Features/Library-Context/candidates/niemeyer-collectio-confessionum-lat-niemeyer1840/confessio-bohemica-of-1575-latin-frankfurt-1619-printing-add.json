@@ -301,7 +301,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "Articles missing here but whole in the other scan include infant baptism (XIV), marriage for priests without the gift of continence (XXI), and a refusal to invoke the saints (XXII).",
+   "statement": "This scan lacks infant baptism (XIV), marriage for priests without the gift of continence (XXI, opening lines only) and the refusal to invoke the saints (XXII). The other scan has all three articles.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -429,7 +429,7 @@
    "questions": [
     "C5.S1d"
    ],
-   "establishes": "Church authority is spiritual, with no political power. The church may not set rites against God's word, nor require belief beyond the plain word as if salvation depended on it.",
+   "establishes": "Church ministry carries no political power. The church may not set rites against God's word, nor require belief beyond the plain word as if salvation depended on it.",
    "limit": "The confession's own rule. A page is missing in the middle of these lines, and Article XIX adds that lawful church rites should not be lightly broken.",
    "read_with": "Whole in the other held scan of Niemeyer 1840 (niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt), lines 60874-60992."
   },

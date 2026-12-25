@@ -274,13 +274,17 @@
   {
    "id": "c16",
    "field": "place",
-   "statement": "Marr identified Khandzta with a small cliff church called Nouka kilisse. Peeters finds the site very hard to square with the Life's descriptions.",
+   "statement": "Marr identified Khandzta with a small cliff chapel called Nouka kilisse. Peeters grants that its built-up rock ledge fits the Life well enough, but says the rest of the site fits its descriptions very badly.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 12412,
      "words": "La localité ou M. Marr a cru reconnaitre Khandxiha"
+    },
+    {
+     "line": 12419,
+     "words": "Ceci répond assez bien"
     },
     {
      "line": 12426,

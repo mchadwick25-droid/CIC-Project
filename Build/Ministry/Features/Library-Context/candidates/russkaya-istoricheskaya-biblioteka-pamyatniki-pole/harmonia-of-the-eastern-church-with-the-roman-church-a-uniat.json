@@ -219,7 +219,7 @@
   {
    "id": "c13",
    "field": "dependency",
-   "statement": "The writer leans on a work he gives to Patriarch Gennadius Scholarius, which he says defends the articles settled at Florence against the Greeks.",
+   "statement": "The writer leans on Patriarch Gennadius Scholarius. He sends readers to his book against his own Greeks, which he says defends the articles settled at Florence, and later quotes him on unleavened bread.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -230,6 +230,10 @@
     {
      "line": 11075,
      "words": "ковъ, боронечы тыхъ артыкуловъ, кото"
+    },
+    {
+     "line": 12413,
+     "words": "надей Школярей, патриарха, Царогород"
     }
    ]
   },

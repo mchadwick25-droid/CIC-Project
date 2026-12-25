@@ -116,7 +116,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "It is a teaching parable: a guide gives a pilgrim directions for a long and dangerous road to Jerusalem.",
+   "statement": "It is a teaching parable: a guide directs a pilgrim on a long and dangerous road to Jerusalem, with humility and charity as companions and temptations to be endured.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -127,6 +127,10 @@
     {
      "line": 375,
      "words": "and directions that I shall give you"
+    },
+    {
+     "line": 407,
+     "words": "two necessary instruments, Humility and"
     }
    ]
   },
@@ -201,7 +205,7 @@
   {
    "id": "c11",
    "field": "language",
-   "statement": "This version is in modern English. Underhill calls the Scale English religious literature and says she modernized its spelling.",
+   "statement": "This version is in modern English. The Scale it comes from is an English work, whose spelling Underhill modernized for her 1923 edition.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -235,6 +239,10 @@
     {
      "line": 53,
      "words": "THE ANGELUS COMPANY"
+    },
+    {
+     "line": 30,
+     "words": "die 14° Apritis, 1910"
     }
    ]
   },
@@ -255,14 +263,65 @@
      "file": "hilton_scale-of-perfection_underhill1923.txt"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c14",
+   "field": "caution",
+   "statement": "In Underhill's text of the chapter, Jerusalem means 'sight of peace' and stands for contemplation in perfect love of God; the 1910 foreword likewise speaks of the Vision of Peace.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "hilton_scale-of-perfection_underhill1923.txt",
+     "line": 11784,
+     "words": "for to say as sight of peace, and betokeneth"
+    },
+    {
+     "line": 350,
+     "words": "which Hilton designates as the Vision of"
+    }
+   ]
+  },
+  {
+   "id": "c15",
    "field": "place",
-   "looked_in": "the 1910 foreword and parable, lines 260-668; Underhill's introduction around lines 105-140"
+   "statement": "Underhill (1923) thinks Hilton's works were probably written at Thurgarton Priory in Nottinghamshire, though his last years may have been spent elsewhere.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "Thurgarton Priory near Southwell",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    },
+    {
+     "line": 130,
+     "words": "possibility, however, that his last years",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Underhill (1923) suggests Book II of the Scale, the parable's source, was written in the last quarter of the fourteenth century, probably after 1380.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1628,
+     "words": "that it was composed during the last quarter",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    },
+    {
+     "line": 1629,
+     "words": "of the fourteenth century",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",

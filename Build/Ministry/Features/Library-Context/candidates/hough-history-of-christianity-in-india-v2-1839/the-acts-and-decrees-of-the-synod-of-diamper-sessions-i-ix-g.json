@@ -270,7 +270,7 @@
   {
    "id": "c15",
    "field": "occasion",
-   "statement": "The opening address gives the synod's aims: to destroy heresies, purge books, bring the church to obey the pope, end simony, and reform the sacraments, clergy and people's customs.",
+   "statement": "The opening address gives the synod's aims: to destroy heresies, purge books, bring the church to obey the pope, end simony, regulate the sacraments, and reform the clergy and people's customs.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -287,7 +287,7 @@
   {
    "id": "c16",
    "field": "authorship",
-   "statement": "Hough says Menezes laid his prepared decrees before eight priests, then four lay procurators, before the synod met. He made only slight changes, and the decrees were given out as that committee's work.",
+   "statement": "Hough says Menezes first showed his prepared decrees to eight priests, and those on customs to four senior procurators. He made slight changes, and the decrees were given out as that committee's work.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [

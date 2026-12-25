@@ -10,7 +10,7 @@
   671,
   6566
  ],
- "in_brief": "A devotional dialogue in which a Servant questions Eternal Wisdom about Christ's Passion, sin, suffering, death, hell, heaven and the sacrament, followed by a hundred short meditations. This 1910 English version was made from a modern editor's German text, by an unnamed translator.",
+ "in_brief": "A devotional dialogue by the Dominican Henry Suso, in which a Servant questions Eternal Wisdom about Christ's Passion, repentance, suffering, dying, hell, heaven and the sacrament, followed by a hundred short meditations. This English version was made from Cardinal Diepenbrock's modern German text by an unnamed translator.",
  "claims": [
   {
    "id": "c1",
@@ -96,7 +96,7 @@
    "field": "audience",
    "statement": "Bihlmeyer reads the intended readers as chiefly members of religious houses, probably above all nuns, Suso's spiritual daughters.",
    "basis": "other_source",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 7162,
@@ -134,7 +134,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "The preface says the author speaks for all people, by turns as a sinner, a love-sick soul and a servant, so the speeches need not be his own life.",
+   "statement": "The preface says the author speaks for all people, by turns as a sinner, a love-sick soul and a servant, so that everyone may find what suits him.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -213,6 +213,10 @@
     {
      "line": 679,
      "words": "That it is a very imperfect reproduction of the"
+    },
+    {
+     "line": 676,
+     "words": "German text of Cardinal Melchior Diepenbrock"
     }
    ]
   },
@@ -251,6 +255,73 @@
     {
      "line": 344,
      "words": "The devout reader is earnestly requested to read"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "Its chapters treat Christ's Passion, repentance, the pains of hell, the joys of heaven, suffering, learning to die, and receiving God in the sacrament.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 104,
+     "words": "How the soul attains hearty repentance"
+    },
+    {
+     "line": 158,
+     "words": "On the everlasting pains of Hell"
+    },
+    {
+     "line": 159,
+     "words": "On the immeasurable joys of Heaven"
+    },
+    {
+     "line": 206,
+     "words": "How we should learn to die, and of the"
+    },
+    {
+     "line": 212,
+     "words": "How we ought lovingly to receive God"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Bihlmeyer says Suso later reworked the book in Latin as the Horologium Sapientiae, with so much added matter that it became a new work.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt",
+     "line": 7250,
+     "words": "Schrift ins Lateinische"
+    },
+    {
+     "file": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt",
+     "line": 7261,
+     "words": "ein neues Werk geworden"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Bihlmeyer judged Diepenbrock's edition, the German text behind this translation, of no scholarly value, since he had done almost nothing to improve the text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt",
+     "line": 10250,
+     "words": "keiner Bedeutung, da Diepenbrock"
+    },
+    {
+     "file": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt",
+     "line": 10251,
+     "words": "fast nichts getan hat"
     }
    ]
   }
@@ -338,7 +409,7 @@
     "C3.S1",
     "C3.S2"
    ],
-   "establishes": "Lost souls cry that their torment and separation never end; the Servant begs to be spared the separation and urges readers to turn to God.",
+   "establishes": "Lost souls cry that their torment and separation never end; the Servant begs to be spared the separation and calls sinners to turn to God.",
    "limit": "The laments are a devotional picture meant to move the reader to conversion, not an argued doctrine of hell."
   },
   {
@@ -377,7 +448,7 @@
     "C14.S1"
    ],
    "establishes": "Wisdom argues that suffering borne patiently purifies, humbles and joins the sufferer to Christ; the Servant protests that his own is beyond his strength.",
-   "limit": "A fourteenth-century devotional teaching in praise of suffering; it should not be read as advice about illness or abuse."
+   "limit": "Teaching in praise of suffering, voiced by Wisdom in a devotional dialogue; it weighs suffering by its good to the soul, as one Dominican writer saw it."
   },
   {
    "id": "p7",
@@ -414,8 +485,8 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "Wisdom says Christ is as truly present in the sacrament as in his mother's arms; the Servant asks how, and is told how to receive worthily.",
-   "limit": "A Dominican's devotional teaching in dialogue form; it shows how one writer taught reverent reception, not how often people communicated."
+   "establishes": "Wisdom says Christ is as truly in the sacrament as in his mother's arms, by a power no mind can grasp; teaches worthy preparation; and prefers weekly humble reception to yearly self-approving reception.",
+   "limit": "A Dominican's devotional teaching in dialogue form; it shows what one writer counselled, not how often people in fact communicated."
   }
  ]
 }

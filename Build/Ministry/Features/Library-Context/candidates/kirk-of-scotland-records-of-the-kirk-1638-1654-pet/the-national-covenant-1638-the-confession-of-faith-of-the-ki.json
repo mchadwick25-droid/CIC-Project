@@ -59,7 +59,7 @@
    "field": "authorship",
    "statement": "Editor Peterkin says Henderson and Johnston of Warriston composed the 1638 document, revised by Balmerino, Rothes and Loudon.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 784,
@@ -72,7 +72,7 @@
    "field": "dependency",
    "statement": "Peterkin says its chief model was a Confession framed under King James VI's direction, to which a bond was later added. The 1638 leaders added mutual defence and rejection of recent innovations.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 872,
@@ -125,9 +125,9 @@
   {
    "id": "c7",
    "field": "date",
-   "statement": "Peterkin says it was first sworn at Edinburgh on 28 February 1638. He notes that Laing and Cook give 1 March, and argues from records for February.",
+   "statement": "Peterkin says it was first sworn at Edinburgh on 28 February 1638; the Glasgow Assembly also names February. Laing and Cook, he notes, give 1 March, and a protest of June 1638 speaks of March.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 1533,
@@ -136,6 +136,18 @@
     {
      "line": 1565,
      "words": "Both IMr Laing and Dr Cook say it was the 1st"
+    },
+    {
+     "line": 1567,
+     "words": "Rothes’ Relation, and the minutes of"
+    },
+    {
+     "line": 5938,
+     "words": "confession of Faith renewed in Februar, 1638"
+    },
+    {
+     "line": 11489,
+     "words": "Thereafter in the Moneth of March, finding that"
     }
    ]
   },
@@ -144,7 +156,7 @@
    "field": "place",
    "statement": "Peterkin describes the first signing in Greyfriars church and churchyard in Edinburgh, with copies then sent to towns and parishes.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 1534,
@@ -265,6 +277,40 @@
      "words": "with our hands all the premisses,” &c."
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "By the Assembly's account, the King's Commissioner Hamilton printed a declaration that the confession was meant to defend bishops' government, not abjure it. The Assembly called this contrary to the confession's true meaning.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5995,
+     "words": "And that the Marques of Ham"
+    },
+    {
+     "line": 5999,
+     "words": "fession of Faith, is no wayes to abjure, but to de"
+    },
+    {
+     "line": 6005,
+     "words": "which is directly repugnant to"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Peterkin is not a neutral editor. He holds that the people of Scotland were fully justified in adopting the Covenant.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 938,
+     "words": "adopting the Covenant, the people of Scotland were"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -291,7 +337,7 @@
     "C3.S7",
     "C4.S5"
    ],
-   "establishes": "The signers affirm the gospel as revealed and reject papal authority, transubstantiation, purgatory, calling on saints, relics and the pope's judgement on infants who die unbaptised, then swear obedience to the Kirk's doctrine and discipline.",
+   "establishes": "The signers ground their faith only on God's written word. They reject papal authority, transubstantiation, purgatory, absolute need of baptism, the pope's judgement on infants who die unbaptised, calling on saints, and relics.",
    "limit": "A polemical list of what the signers rejected, in their own hostile terms. It is not a fair statement of Catholic teaching."
   },
   {
@@ -347,7 +393,7 @@
    },
    "speaker": "The 1638 subscribers",
    "questions": [],
-   "establishes": "They agree to defend the true religion, refrain from the new practices until tried in free Assemblies and Parliaments, and judge the innovations contrary to God's word and the confessions.",
+   "establishes": "They agree to defend true religion and to refrain from the new practices until free Assemblies and Parliaments have tried them. They judge the innovations contrary to God's word and the confessions.",
    "limit": "The subscribers' own case in a live dispute with the Crown."
   },
   {

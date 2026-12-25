@@ -79,6 +79,10 @@
     {
      "line": 191,
      "words": "concerning  this  most"
+    },
+    {
+     "line": 7741,
+     "words": "few  remarks  on  the  same  subject"
     }
    ]
   },
@@ -147,6 +151,19 @@
     {
      "line": 3,
      "words": "Publisher: London, n.d. (19th c.)"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "A footnote to a quotation from Ignatius's letter to the Romans cites an Oxford edition of 1840, so this printing is no earlier than 1840.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7988,
+     "words": "Oxford  Ed.  1840"
     }
    ]
   },

@@ -207,13 +207,17 @@
   {
    "id": "c13",
    "field": "relationship",
-   "statement": "The narrative says H. N., unsatisfied by the friars, kept his questions to himself and remained an earnest lover of the services and ceremonies of the Roman Catholic Church.",
+   "statement": "The narrative says the child H. N., unsatisfied by the friars, kept the matter to himself until his grey-haired age, and was ever more an earnest lover of the Roman Catholic Church's services and ceremonies.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 1391,
      "words": "child was not appeased with"
+    },
+    {
+     "line": 1405,
+     "words": "manly oldnesse with the gray haire"
     },
     {
      "line": 1411,

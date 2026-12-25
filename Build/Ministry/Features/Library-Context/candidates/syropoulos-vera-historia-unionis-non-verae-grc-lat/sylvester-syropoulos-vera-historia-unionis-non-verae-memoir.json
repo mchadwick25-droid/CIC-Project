@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "perspective",
-   "statement": "The author says he will set out in order what was done with himself and his colleagues, adding and removing nothing and putting nothing before bare truth.",
+   "statement": "On the signing, the author says he does not know why some without a vote signed, but will tell in order what happened to himself and his colleagues, adding and removing nothing.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -164,7 +164,7 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "The first section is entirely lost, and Creyghton's note says at least five or six leaves are missing at the start, with many gaps in the next chapters.",
+   "statement": "The first section is entirely lost. Creyghton's note says at least five or six leaves are missing at the start, and that the first two surviving chapters are full of gaps.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -213,6 +213,40 @@
     {
      "line": 105,
      "words": "Grace fcripta per"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Creyghton prints the author's name as Sguropulus. He argues that the form Syropulus, found in the printed signatures of the council, is a change made by copyists or printers.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1079,
+     "words": "Typographos, cum hanc vocem minus intelligerent"
+    },
+    {
+     "line": 1082,
+     "words": "nunc legitur in fubfcriptionibus Synodi publicatis Syropulus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Creyghton expected the pope's supporters to reject the book as something made up by a hungry Greek to weaken councils and the pope. He himself defends its truthfulness.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1173,
+     "words": "Pontificii hic nafum fubducent"
+    },
+    {
+     "line": 1174,
+     "words": "efuriente Grzculo, autoritati Conciliorum"
     }
    ]
   }
@@ -299,8 +333,7 @@
    },
    "speaker": "Syropoulos, speaking as \"we\"",
    "questions": [
-    "C6.S3",
-    "C6.S7"
+    "C6.S3"
    ],
    "establishes": "The Greeks gather and sign in order, Latin bishops watching closely. The author says many, himself included, signed with groans and tears, though pay was still owed and no money was mentioned.",
    "limit": "His own memory of his signing, written after he turned against it. Others' reasons for signing may have differed."
@@ -321,7 +354,7 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "Nicaea tells the pope that the Greeks agree Christ's words consecrate the elements. The author says this was not agreed by the Greeks, and the emperor kept it out of the definition.",
+   "establishes": "Nicaea tells the pope that the Greeks agree Christ's words consecrate the elements. The author says they had not; the emperor kept it out of the definition but arranged the speech.",
    "limit": "A hostile witness to the speaker. It reports what was said and how he judged it, not Greek eucharistic teaching as a whole."
   },
   {
@@ -359,27 +392,27 @@
    "questions": [
     "C6.S3"
    ],
-   "establishes": "People turn their faces from the new patriarch as tainted by Latinism. A priest who merely watched the installation finds no one bringing offerings, and swears never to approach the patriarch again.",
+   "establishes": "People turn their faces from the new patriarch as tainted by Latinism. A priest who says he only watched the installation finds no one bringing offerings, and swears never to approach the patriarch again.",
    "limit": "An anecdote chosen to show popular feeling. It comes from an opponent of the union and concerns one congregation."
   },
   {
    "id": "p8",
    "label": "The author gives up his office over the union",
-   "ref": "Section XII",
+   "ref": "Section XII, ch. 7",
    "lines": [
-    54096,
+    54033,
     54225
    ],
    "anchor": {
     "line": 54174,
     "words": "abrenuniavimus Magis"
    },
-   "speaker": "Syropoulos, speaking as \"we\", to the emperor's envoy",
+   "speaker": "Syropoulos, speaking as \"we\", to the emperor's minister Cantacuzenus",
    "questions": [
     "C6.S7"
    ],
    "establishes": "He recounts that they signed under the emperor's command, felt their consciences wounded, and give up office, honour and income, ready to bear punishment.",
-   "limit": "His own justification, reported by himself. The emperor's envoy argues against it, and no independent witness is given here."
+   "limit": "His own justification, reported by himself. The emperor's minister argues against the resignation, and his side too is known here only through the author."
   }
  ]
 }

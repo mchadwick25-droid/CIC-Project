@@ -10,7 +10,7 @@
   2221,
   20382
  ],
- "in_brief": "A large collection of letters, statements and day-by-day accounts, in Latin and German, about the Diet of Augsburg in 1530, with much of Luther's correspondence. Johann Aurifaber's manuscript preserves it, and Schirrmacher printed it in 1876. The voices are many, and the scan of the German is poor.",
+ "in_brief": "A large collection of letters, statements and day-by-day accounts, in Latin and German, about the Diet of Augsburg in 1530. It includes many letters of Luther, some given only by heading. Johann Aurifaber's manuscript preserves it, and Schirrmacher printed it in 1876. The voices are many, and the scan of the German is poor.",
  "claims": [
   {
    "id": "c1",
@@ -102,6 +102,10 @@
     {
      "line": 268,
      "words": "gefd^rieBencn  Tomum,  bon  ßutl^eri  Briefen"
+    },
+    {
+     "line": 299,
+     "words": "ju   Erfforth    am    freittage"
     },
     {
      "line": 303,
@@ -214,7 +218,7 @@
   {
    "id": "c12",
    "field": "date",
-   "statement": "The pieces belong mostly to 1530, from early letters such as one dated January to later ones dated in the autumn; some later documents are wrongly placed in 1530.",
+   "statement": "The pieces belong mostly to 1530, from letters dated in January to one dated in early December. Some later documents are wrongly placed in that year.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -227,8 +231,8 @@
      "words": "Wittenbergae,  2^  die  Jannarii"
     },
     {
-     "line": 20372,
-     "words": "Ex  Coburgo.  4.  Octobris"
+     "line": 20252,
+     "words": "Vigilia  S.  Nicolai  (Decemb."
     },
     {
      "line": 348,
@@ -269,6 +273,44 @@
      "words": "6^  ipat  aber  jum  erften"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Many of Luther's letters appear only as a heading. A footnote then gives the date, a reference to de Wette's edition and different readings, not the letter itself.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2234,
+     "words": "Domino  Michaeli  Stieffei"
+    },
+    {
+     "line": 2236,
+     "words": "Domino  Nicoiao  Hausman,  episcopo  ecclesiae  Cigneae"
+    },
+    {
+     "line": 2260,
+     "words": "3.  Januarii,  o^nno  1530."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Schirrmacher argues that the historian Sleidan copied several of the Latin reports from these records, and not the other way round.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 819,
+     "words": "ttma  SlurifaBer,  ober  ein  anberer"
+    },
+    {
+     "line": 822,
+     "words": "einfad^  bon  ©leiban  aBgefd^ricBen  tourben"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -305,7 +347,7 @@
    "ref": "Judicium of Doctor Eck",
    "lines": [
     11140,
-    11445
+    11448
    ],
    "anchor": {
     "line": 11159,
@@ -317,7 +359,7 @@
     "C7.S2"
    ],
    "establishes": "Eck marks where he finds agreement and disagreement, for example agreeing that our own strength cannot justify but rejecting justification by faith with merits denied.",
-   "limit": "One opposing theologian's private judgement, with his own proposals for agreement; printed partly from Coelestin."
+   "limit": "One opposing theologian's judgement, with his own proposals for agreement. Schirrmacher prints it from the manuscript and notes where Coelestin's printing reads differently."
   },
   {
    "id": "p3",
@@ -352,10 +394,11 @@
    },
    "speaker": "Martin Luther",
    "questions": [
-    "C6.S7"
+    "C6.S7",
+    "C9.S4"
    ],
    "establishes": "Luther advises answering that they will give God and Caesar what is theirs, and asking the other side to show that its demands belong to either.",
-   "limit": "One man's counsel on questions put to the Protestants; it does not show what they then answered."
+   "limit": "One man's counsel on questions sent to him; the editor's note links them to Queen Mary. It does not show what the Protestants then answered."
   },
   {
    "id": "p5",
@@ -401,7 +444,7 @@
    "label": "Saxony on Anabaptists, and the refused Apology",
    "ref": "22 September",
    "lines": [
-    16874,
+    16841,
     16921
    ],
    "anchor": {
@@ -435,7 +478,7 @@
     "C13.S1"
    ],
    "establishes": "The advice: sadness of spirit is better than worldly carelessness; Satan accuses the conscience; one should flee from one's own sin to Christ's righteousness and not face it alone.",
-   "limit": "Reported talk, not a treatise, and no substitute for care today. The editor says it was copied in another hand."
+   "limit": "Reported talk, not a treatise, and no substitute for care today. It includes a wild remark about hanging himself. The editor says only the heading is in Aurifaber's hand."
   }
  ]
 }

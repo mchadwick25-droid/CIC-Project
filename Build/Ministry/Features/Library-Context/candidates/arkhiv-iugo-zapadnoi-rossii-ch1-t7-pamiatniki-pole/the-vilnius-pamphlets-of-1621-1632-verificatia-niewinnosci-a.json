@@ -11,7 +11,7 @@
   8543,
   27708
  ],
- "in_brief": "Pieces from the quarrel over the church union with Rome, printed at Kyiv in 1887: Orthodox works, mostly, with Uniate ones beside them. They defend or attack papal headship and the restored Orthodox bishops. The Polish pamphlets are badly garbled in the scan.",
+ "in_brief": "Pieces from the quarrel over the church union with Rome, printed at Kyiv in 1887: mostly Orthodox works, with Uniate ones beside them. Many concern the Orthodox bishops whom Patriarch Theophanes restored. The Polish pamphlets are badly garbled in the scan.",
  "claims": [
   {
    "id": "c1",
@@ -100,13 +100,17 @@
   {
    "id": "c5",
    "field": "authorship",
-   "statement": "The 1616 reply's heading names a presbyter Andrei of Slutsk. The letter speaks as a mother to her son Jan, and one archive copy ends with a woman's name, Pelagia.",
+   "statement": "The 1616 reply's heading names a presbyter Andrei, writing from Slutsk. The letter speaks as a mother to her son Jan, and one archive copy ends with a woman's name, Pelagia.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 11516,
      "words": "Отписъ на листъ унитовъ Виленскихъ"
+    },
+    {
+     "line": 11520,
+     "words": "вйтѳрохъ Андреемъ"
     },
     {
      "line": 11529,
@@ -197,7 +201,7 @@
   {
    "id": "c10",
    "field": "audience",
-   "statement": "Justificatio is addressed to King Sigismund III; the Synopsis and Supplementum were issued for the diets after his death. The Key opens by addressing the Ruthenian peoples.",
+   "statement": "Justificatio petitions King Sigismund III; the Synopsis and Supplementum were issued for diets after his death. The Key is dedicated to Prince Ostrogsky and has a preface to the Ruthenian peoples.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -212,6 +216,10 @@
     {
      "line": 34975,
      "words": "избирательнаго сейма по смерти"
+    },
+    {
+     "line": 10060,
+     "words": "Посвятительная предмова князю А, К. Острожскому"
     },
     {
      "line": 10212,
@@ -294,7 +302,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "In the Polish pamphlets the scan reads Latin type as Cyrillic look-alikes, so the words are badly garbled. Check any wording against a page image.",
+   "statement": "In the Polish pamphlets the scan reads Latin type as Cyrillic look-alikes, so the words are badly garbled and no passage below comes from them. Check any wording against a page image.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -305,6 +313,23 @@
     {
      "line": 19002,
      "words": "Зотоііа шпа, іо іезі осіріз па зсгірі"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Two of the texts rest on damaged copies. The editor filled gaps in the 1476 letter from a later edition, and concludes that the only known copy of the Key lacks its last leaves.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 536,
+     "words": "Мы  пользовались  двумя  дефектными"
+    },
+    {
+     "line": 571,
+     "words": "этотъ  экземпляръ  есть  дефектъ,  безъ  конечныхъ"
     }
    ]
   }
@@ -328,7 +353,7 @@
     "line": 8549,
     "words": "Нетъ ничого чителнику милый"
    },
-   "speaker": "The 1605 publisher, and then the Vilnius town officials",
+   "speaker": "The 1605 publisher, Potii, and then the Vilnius town officials",
    "questions": [
     "C6.S2",
     "C6.S4"
@@ -372,8 +397,7 @@
    },
    "speaker": "The Orthodox author",
    "questions": [
-    "C6.S2",
-    "C6.S1"
+    "C6.S2"
    ],
    "establishes": "From Christ's words on binding and loosing and on two or three gathered, the author argues that the apostles were equal brothers with no single head, against the pope's claims.",
    "limit": "One side's reading of Matthew 18 in a polemic. The passage goes on to attack papal ceremony in sharp terms.",
@@ -412,9 +436,10 @@
    },
    "speaker": "A mother addressing her son Jan",
    "questions": [
-    "C6.S4"
+    "C6.S4",
+    "C14.S7"
    ],
-   "establishes": "The writer says Jan has fallen from the old Greek faith to Rome, rejects his claim that Uniate and Orthodox baptism agree, and says he has left the Church.",
+   "establishes": "The writer says Jan has fallen from the old Greek faith to Rome, tells him his baptism was Orthodox, not Uniate, and says he has left the true Church.",
    "limit": "A polemical letter; whether the mother is a real person or a voice for the Church is not settled by the print.",
    "read_with": "c5"
   },
@@ -444,7 +469,7 @@
    "ref": "Reply to the Vilnius Uniates, 1616",
    "lines": [
     11742,
-    11830
+    11812
    ],
    "anchor": {
     "line": 11742,

@@ -247,6 +247,10 @@
      "words": "copied  out  of  inannecripu,  bearing  date"
     },
     {
+     "line": 8004,
+     "words": "date Anno Domini 1120"
+    },
+    {
      "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
      "line": 9343,
      "words": "qui est tirée de documents"
@@ -280,6 +284,29 @@
      "words": "texte des décisions du synode d'Angrogne"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The volume dates the poem called the Noble Lesson to 1100. Montet places it in the fifteenth century, because the two oldest manuscripts read \"1400 years\", not \"1100\".",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16081,
+     "words": "year  1100,  which  was  in  the  public  Library"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 6854,
+     "words": "affirme qu'il écrit au"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 6873,
+     "words": "mil e cccc anz compli"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -295,7 +322,7 @@
    "ref": "Perrin's preface",
    "lines": [
     1210,
-    1293
+    1296
    ],
    "anchor": {
     "line": 1285,
@@ -305,7 +332,7 @@
    "questions": [
     "C6.S4"
    ],
-   "establishes": "Perrin argues that people persecuted by the popes, holding the creeds, scripture, two sacraments and a discipline, were the church in the ages before the Reformation.",
+   "establishes": "Perrin argues that people the popes put to death, who held the creed, God's law, the sacraments Christ instituted and a discipline, were the church in the ages before the Reformation.",
    "limit": "A statement of Perrin's thesis, made to answer Roman opponents. It announces the argument; it is not itself evidence for it."
   },
   {
@@ -322,12 +349,11 @@
    },
    "speaker": "The confessions, printed by Perrin",
    "questions": [
-    "C5.S1",
+    "C5.S1a",
     "C3.S5",
-    "C7.S2",
-    "C2.S3"
+    "C7.S2"
    ],
-   "establishes": "Two confessions affirm the Apostles' Creed and the Trinity, name Christ the only mediator, and hold two sacraments. The first lists canonical and apocryphal books and denies purgatory.",
+   "establishes": "Both confessions affirm the Apostles' Creed, name Christ mediator, and treat baptism and the Lord's Supper as sacraments. The first allows no others, lists canonical and apocryphal books, and denies purgatory.",
    "limit": "Presented as old. Footnotes name printed sources and Morel's memorials; Montet says a confession with these points rests on Reformation-period papers.",
    "read_with": "c14"
   },
@@ -369,7 +395,7 @@
     "C4.S4",
     "C7.S5"
    ],
-   "establishes": "After hearing what Oecolampadius and Bucer told their envoys, family heads and pastors swore to articles on election, free will, confession, fasting, marriage and two sacraments.",
+   "establishes": "After hearing what Oecolampadius and Bucer had told envoys of the Waldenses of Provence and Dauphiny, family heads and pastors swore to articles on election, free will, confession, fasting, marriage and two sacraments.",
    "limit": "The position after contact with the Reformers. Perrin calls it agreeable to inherited teaching; the date and wording are disputed.",
    "read_with": "c15"
   },
@@ -379,7 +405,7 @@
    "ref": "Part I, Book II, ch. 7",
    "lines": [
     6182,
-    6450
+    6453
    ],
    "anchor": {
     "line": 6190,
@@ -388,7 +414,8 @@
    "speaker": "Perrin",
    "questions": [
     "C9.S1",
-    "C9.S2"
+    "C9.S2",
+    "C9.S5"
    ],
    "establishes": "Perrin tells of settlers from Dauphiny in Calabria, their years under protecting lords, then torture, killings and burnings after 1560; some yielded, others refused.",
    "limit": "A Protestant martyr narrative. The figures and torture details are Perrin's; this passage gives little sign of where he got them."
@@ -452,10 +479,11 @@
    "questions": [
     "C6.S1",
     "C8.S7",
-    "C8.S4"
+    "C8.S4",
+    "C12.S1"
    ],
-   "establishes": "Rules for training and receiving pastors by laying on of hands, instructing children, choosing elders, holding alms in common, correcting and excommunicating, marriage, and taverns and dancing.",
-   "limit": "Rules, not a record of how people behaved. The heading says they come from manuscripts centuries older than Luther; no date is shown."
+   "establishes": "Rules for training and receiving pastors by laying on of hands, instructing children, choosing elders, handing over relief money at an assembly, correcting and excommunicating, marriage with parents' consent, and against taverns and dancing.",
+   "limit": "Rules, not a record of how people behaved. The heading says they come from manuscripts several hundred years older than Luther and Calvin, but gives no year."
   }
  ]
 }

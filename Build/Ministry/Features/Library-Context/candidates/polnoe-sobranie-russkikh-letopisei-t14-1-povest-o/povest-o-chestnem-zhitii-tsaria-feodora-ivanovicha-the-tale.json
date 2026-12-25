@@ -1,0 +1,382 @@
+{
+ "schema_version": 1,
+ "work_key": "polnoe-sobranie-russkikh-letopisei-t14-1-povest-o/povest-o-chestnem-zhitii-tsaria-feodora-ivanovicha-the-tale",
+ "file": "polnoe-sobranie-russkikh-letopisei_t14-1-povest-o-tsare-feodore-i-novyi-letopisets-rus_1910.txt",
+ "title": "Tale of the honourable life of Tsar Feodor Ivanovich",
+ "row_ids": [
+  "polnoe-sobranie-russkikh-letopisei_t14-1-povest-o-tsare-feodore-i-novyi-letopisets-rus_1910--povest-o-chestnem-zhitii-tsaria-feodora-ivanovicha-the-tale"
+ ],
+ "work_lines": [
+  136,
+  1307
+ ],
+ "in_brief": "A praising life of Tsar Feodor Ivanovich, whose heading names Patriarch Job as its writer. It tells of the tsar's piety, the founding of the Moscow patriarchate, victories over Germans and Crimeans, his death and his burial. Feodor is shown as holy and Boris Godunov as an excellent ruler.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading of the Tale says it was written by the humble Iev (Job), Patriarch of Moscow and all Russia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 146,
+     "words": "СМИРЕВНЫМЪ ИЕВОМЪ ПАТР!АРХОМЪ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Although the heading names Job as writer, the narrative speaks of him in the third person, as one of its actors.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1208,
+     "words": "Святзйний же Иевъ патр1архъ благочестивую царицу моляще"
+    },
+    {
+     "line": 146,
+     "words": "СМИРЕВНЫМЪ ИЕВОМЪ ПАТР!АРХОМЪ"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The narrative says Feodor's gift of his gold chain to Boris foreshadowed Boris's rule, and that this came true a few years later. So it was written after Boris became tsar.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 919,
+     "words": "симъ паки на немъ прообразуя царского своего достоявя"
+    },
+    {
+     "line": 920,
+     "words": "еже 3 посл$ди Божшимъ"
+    },
+    {
+     "line": 921,
+     "words": "царьское его на семъ пророчество совершися"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editors of 1910 say this Tale and the New Chronicle are independent works, composed considerably later than the Nikon Chronicle whose manuscripts they close.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88,
+     "words": "не имфютъ внутренней связи съ Никоновскимь"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The work presents itself as a tale of the tsar's honourable life, his royal piety, his virtues and his holy death, opening with the writer's plea of unworthiness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 144,
+     "words": "0 ЕГО ЦАРЬСКОМЪ БЛАГОЧЕСТ!И"
+    },
+    {
+     "line": 162,
+     "words": "Мы же убоз1и и груби"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It speaks to everyone who fears God and will hear what is told, calling on them to come, hear, and be told what God has done.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 166,
+     "words": "Пршдете, услышите, и повфмъ вамъ, вси боящеися"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The writer says he set the tale down in writing so that God's great mercy would not be covered by forgetfulness and would be known to later generations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 183,
+     "words": "забвешя глубина покрыетъ, но вмалф, писано предавше"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It is praise from inside the court and church. Feodor is pious and protected by God, and his brother-in-law Boris Godunov is an excellent, wise and brave ruler.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 434,
+     "words": "шуринъ его слуга и конюшей бояринъ Борисъ"
+    },
+    {
+     "line": 435,
+     "words": "звло предизрядною мудростшо украшенъ"
+    },
+    {
+     "line": 956,
+     "words": "БЪ же убо сей крестоносный царь зло. благочестивъ"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The Tale is in an ornate, bookish Russian full of Church Slavonic forms, scriptural quotation and long flourishes of praise.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 156,
+     "words": "Небеси^ убо величества и высота недостижна"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Printed in 1910 by the Imperial Archaeographic Commission, in volume 14 of the Complete Collection of Russian Chronicles, under the editorship of S. F. Platonov and P. G. Vasenko.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 116,
+     "words": "Первая половина четырнадцатаго тома «Полнаго Собраня"
+    },
+    {
+     "line": 118,
+     "words": "С. ©. Платонова и Ц. Г. Васенка"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editors printed it from three manuscripts of the Nikon Chronicle, which it closes, and they judge the text of these copies generally sound.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91,
+     "words": "были употреблены три названные"
+    },
+    {
+     "line": 92,
+     "words": "въ общемъ, можетъ быть названъ"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The writer traces the tsar's line from the Roman emperor Augustus, saying history tells this, and cites Gregory the Theologian in his closing praise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 191,
+     "words": "великого Августа"
+    },
+    {
+     "line": 1301,
+     "words": "якоже убо велишй"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held text is an uncorrected scan: letters are often misread and footnote variants break into the lines. Check any quotation against the printed page.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 146,
+     "words": "Пислдно СМИРЕВНЫМЪ ИЕВОМЪ"
+    },
+    {
+     "line": 9,
+     "words": "readable Cyrillic with the yat letter misread"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "heading and opening, lines 136-200; closing, lines 1280-1307; editors' preface, lines 83-118"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The tsar's private piety, vigils and fasting",
+   "ref": "opening praise",
+   "lines": [
+    221,
+    252
+   ],
+   "anchor": {
+    "line": 250,
+    "words": "убо свое повсегда удручаше церковными"
+   },
+   "speaker": "The writer of the Tale",
+   "questions": [
+    "C7.S3",
+    "C7.S5"
+   ],
+   "establishes": "Feodor is praised for keeping his mind on God amid royal riches, wearing down his body with church chant, daily rule, all-night vigils and fasting.",
+   "limit": "A stylised portrait of one ruler by an admirer; it is no evidence of how ordinary believers prayed or fasted."
+  },
+  {
+   "id": "p2",
+   "label": "How the Moscow patriarchate was set up",
+   "ref": "Jeremiah's visit, year 7097",
+   "lines": [
+    309,
+    431
+   ],
+   "anchor": {
+    "line": 371,
+    "words": "Иова въ лёто ‘7097-го, нарицая его быти"
+   },
+   "speaker": "The writer of the Tale, quoting prayers and a letter of the Eastern patriarchs",
+   "questions": [
+    "C6.S1",
+    "C6.S2",
+    "C6.S7",
+    "C10.S2"
+   ],
+   "establishes": "Tells how the tsar proposed a patriarch; Jeremiah, holding that Rome had fallen from the faith, installed Job as fourth patriarch; the other patriarchs agreed in writing.",
+   "limit": "The official Moscow side, written under Job's name; the speeches and letters are as the Tale reports them, not separate documents."
+  },
+  {
+   "id": "p3",
+   "label": "War against the Germans and the praise of conquest",
+   "ref": "seventh year of the reign",
+   "lines": [
+    473,
+    621
+   ],
+   "anchor": {
+    "line": 594,
+    "words": "первому во благочести просйявщему царю Костянтину"
+   },
+   "speaker": "The writer of the Tale, with prayers of the tsar and a speech of Patriarch Job",
+   "questions": [
+    "C9.S3",
+    "C9.S4",
+    "C9.S5",
+    "C6.S7"
+   ],
+   "establishes": "The tsar fights to win back towns, prays for victory without blood, and Job likens him to Constantine for putting churches where pagan shrines stood.",
+   "limit": "Court praise of a war; the religious meaning and the speeches are the writer's presentation, not a neutral account of the campaign."
+  },
+  {
+   "id": "p4",
+   "label": "The Don icon and the Crimean attack",
+   "ref": "year 7099, July 4",
+   "lines": [
+    739,
+    936
+   ],
+   "anchor": {
+    "line": 809,
+    "words": "БЪ жеубо тогда фто 7099-го"
+   },
+   "speaker": "The writer of the Tale, with prayers of the tsar and patriarch",
+   "questions": [
+    "C7.S3",
+    "C7.S7",
+    "C13.S3",
+    "C13.S5"
+   ],
+   "establishes": "The icon of the Mother of God is carried round the walls and to the camp; the khan's flight is credited to her and the wonderworkers; a monastery and yearly feast follow.",
+   "limit": "The deliverance is told as miracle by an admirer; the lines also describe heavy gunfire, which the reader should weigh alongside."
+  },
+  {
+   "id": "p5",
+   "label": "The daughter's death and the tsar's virtues",
+   "ref": "reign summary",
+   "lines": [
+    954,
+    984
+   ],
+   "anchor": {
+    "line": 979,
+    "words": "благородную дщерь благоврную царевну"
+   },
+   "speaker": "The writer of the Tale",
+   "questions": [
+    "C10.S4",
+    "C12.S4"
+   ],
+   "establishes": "Praises the tsar as merciful to the poor, widows and orphans, and records that his only child, Feodosia, died aged about four, to great grief.",
+   "limit": "Eulogy of one ruler; the list of virtues follows the manner of a saint's praise."
+  },
+  {
+   "id": "p6",
+   "label": "The tsar's last illness, vision, anointing and death",
+   "ref": "6 January, year 7106",
+   "lines": [
+    986,
+    1076
+   ],
+   "anchor": {
+    "line": 1044,
+    "words": "патр1арху святити себе масломъ"
+   },
+   "speaker": "The writer of the Tale, with words of Feodor and Job",
+   "questions": [
+    "C7.S5",
+    "C7.S7",
+    "C13.S4",
+    "C3.S5"
+   ],
+   "establishes": "Feodor sees a shining man in a bishop's vestments, is anointed, confesses, receives communion and dies quietly; bystanders take the visitor for an angel.",
+   "limit": "A holy-death narrative meant to show sanctity; it shows the rites expected at a ruler's deathbed, not a medical record."
+  },
+  {
+   "id": "p7",
+   "label": "Widow's lament, burial and alms for the soul",
+   "ref": "after the death",
+   "lines": [
+    1133,
+    1307
+   ],
+   "anchor": {
+    "line": 1271,
+    "words": "повел патр!арху и всему освященному собору давати"
+   },
+   "speaker": "The writer of the Tale, with laments of Tsaritsa Irina and the people",
+   "questions": [
+    "C12.S5",
+    "C10.S2",
+    "C13.S5"
+   ],
+   "establishes": "Shows the oath to Irina, her lament, the burial with psalms, alms and freeing of prisoners for his soul, and the writer asking the dead tsar to remember his realm.",
+   "limit": "The laments are literary speeches the writer composes or shapes; they are not a transcript of what was said."
+  }
+ ]
+}

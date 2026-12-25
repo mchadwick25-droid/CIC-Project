@@ -10,7 +10,7 @@
   1482,
   2413
  ],
- "in_brief": "The Welsh Calvinistic Methodists set out how their societies, monthly meetings and associations are governed, and what members must believe and do. The introduction says the rules were first published in 1801, but not every word here can be that old. This is an English version from a book of 1834.",
+ "in_brief": "The Welsh Calvinistic Methodists set out how their societies, monthly meetings and associations are governed, and what members must believe and do. The introduction says the rules were first published in 1801, but some wording here seems later. This is an English version from a book of 1834.",
  "claims": [
   {
    "id": "c1",
@@ -215,9 +215,9 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "The introduction says no confession of faith was yet drawn up in 1801, yet the fourth rule points to one. So the rules printed here are not in every word those of 1801.",
+   "statement": "The introduction says no confession of faith was yet drawn up in 1801, yet the fourth rule points to one. So the rules printed here seem not to be in every word those of 1801.",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 81,
@@ -232,7 +232,7 @@
   {
    "id": "c14",
    "field": "occasion",
-   "statement": "The introduction says associations at Aberystwyth and Bala agreed in 1823 to supply by print what was still lacking, above all a statement of doctrine, with a short history before it.",
+   "statement": "The introduction says associations at Aberystwyth and Bala agreed in 1823 to supply in print what had been lacking, a doctrinal code or confession, with a short history before it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

@@ -84,7 +84,7 @@
   {
    "id": "c6",
    "field": "transmission",
-   "statement": "The letter to the rulers has no known copy beyond Wadding's text of 1623. Robinson says the 1904 editors accepted it as genuine because its style and ideas fit Francis's writings.",
+   "statement": "Robinson says no copy of the letter to the rulers had been found beyond Wadding's text of 1623. The 1904 editors thought it genuine because its style and ideas fit Francis's writings.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -237,7 +237,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "Robinson says the First Rule's original form is lost; this text is that rule enlarged by changes over fourteen years. He rejects Müller and Sabatier's view that it is a separate rule of 1221.",
+   "statement": "Robinson says the First Rule's original form is lost; this text is that rule enlarged by years of changes and additions. He rejects Müller and Sabatier's view that it is a separate rule of 1221.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [

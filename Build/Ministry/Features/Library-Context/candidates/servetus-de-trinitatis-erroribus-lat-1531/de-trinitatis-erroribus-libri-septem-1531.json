@@ -147,7 +147,7 @@
   {
    "id": "c9",
    "field": "place",
-   "statement": "The sentence read at Geneva in 1553, as printed by Rilliet, says Servetus had a book against the Trinity printed at Haguenau. Rilliet identifies the place with this 1531 work.",
+   "statement": "The sentence read at Geneva in 1553, as printed by Rilliet, charges Servetus with having a book against the Trinity printed at Haguenau. Rilliet says this 1531 work was published there.",
    "basis": "other_source",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -276,7 +276,7 @@
   {
    "id": "c16",
    "field": "relationship",
-   "statement": "Rilliet, in an 1846 translation, says Servetus turned to print after the reformers Oecolampadius, Bucer and Capito had cooled towards him over the Trinity, and that opposition hardened afterwards.",
+   "statement": "Rilliet, in an 1846 translation, says Servetus turned to print after Oecolampadius broke with him over the Trinity and Bucer and Capito received him as coldly, and that opposition grew more determined after publication.",
    "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -373,8 +373,8 @@
    "questions": [
     "C2.S4"
    ],
-   "establishes": "Receiving the Holy Spirit, he argues, is receiving power from on high. Scripture speaks of the Spirit being increased, shared out and given in measure, so the name does not mark a separate third thing.",
-   "limit": "His argument against the teaching of three things in God, from scripture as he reads it. He defers part of his explanation to later books, and the scan is damaged."
+   "establishes": "Receiving the Holy Spirit, he argues, is receiving power from on high. Scripture speaks of the Spirit being increased, lessened and shared out, so the name does not in itself mark a separate third thing.",
+   "limit": "His argument against the teaching of three things in God, from scripture as he reads it. He puts off part of his explanation to what follows, and the scan is damaged."
   },
   {
    "id": "p4",

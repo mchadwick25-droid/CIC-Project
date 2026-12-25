@@ -1,0 +1,453 @@
+{
+ "schema_version": 1,
+ "work_key": "chirino-relacion-islas-filipinas-spa-manila1890/relacion-de-las-islas-filipinas-y-de-lo-que-en-ellas-han-tra",
+ "file": "chirino_relacion-islas-filipinas-spa_manila1890.txt",
+ "title": "Chirino's account of the Philippine Islands and the Jesuit mission there (Spanish, 1890 reprint)",
+ "row_ids": [
+  "chirino_relacion-islas-filipinas-spa_manila1890--chirino-relacion-spanish",
+  "chirino_relacion-islas-filipinas-spa_manila1890--chirino-relacion-spanish-2"
+ ],
+ "work_lines": [
+  134,
+  12326
+ ],
+ "in_brief": "Pedro Chirino, a Jesuit sent home as the mission's procurator, reports to his Superior General on the islands, their peoples and the Jesuits' work up to 1602. It is a missionary's view, first printed at Rome in 1604. This Spanish scan breaks off before the end.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Pedro Chirino wrote it as procurator of the Society of Jesus in the Philippines, after what he calls fourteen of the best years of his life there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 320,
+     "words": "obligación de mi oficio de Procurador, enviado para esto"
+    },
+    {
+     "line": 321,
+     "words": "como persona que he gastado en ellas catorce años"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The 1904 translators' note says Chirino was born at Osuna in 1557, studied law at Seville, joined the Jesuits and died in 1635.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8192,
+     "words": "Pedro Chirino was born in 1557 in Osuna of Andalucía",
+     "file": "blair-robertson_philippine-islands-v12_1904.txt"
+    },
+    {
+     "line": 8210,
+     "words": "site by him. His death occurred September 16, 1635",
+     "file": "blair-robertson_philippine-islands-v12_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The 1904 editors disagree with themselves on his arrival: their preface gives 1595, their biographical note 1590, with Governor Dasmariñas.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 121,
+     "words": "by the Jesuits, begun in 1581; Chirino himself arrived there in 1595",
+     "file": "blair-robertson_philippine-islands-v12_1904.txt"
+    },
+    {
+     "line": 8192,
+     "words": "Pedro Chirino was born in 1557",
+     "file": "blair-robertson_philippine-islands-v12_1904.txt"
+    },
+    {
+     "line": 8196,
+     "words": "in 1590 with the new governor, Gomez Perez Dasmariñas",
+     "file": "blair-robertson_philippine-islands-v12_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Chirino left the islands in July 1602. The English translation of his ending is dated Rome, 5 March 1604; the translators' note says he wrote it in 1603.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5546,
+     "words": "those islands--which, as I said in the beginning, was in the month of",
+     "file": "blair-robertson_philippine-islands-v13_1904.txt"
+    },
+    {
+     "line": 5565,
+     "words": "Roma, March 5, 1604.",
+     "file": "blair-robertson_philippine-islands-v13_1904.txt"
+    },
+    {
+     "line": 8206,
+     "words": "His relation was written in 1603",
+     "file": "blair-robertson_philippine-islands-v12_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is addressed to Claudio Aquaviva, Superior General of the Jesuits, as Chirino's account of where the Society stood in the Philippines.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 309,
+     "words": "PliErÓSITO GENERAL DE"
+    },
+    {
+     "line": 318,
+     "words": "Wabiendo de dar cuenta á V. P. del estado y punto"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Chirino says his office obliged him to report. He had been sent from the islands as procurator in July 1602.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 319,
+     "words": "que está nuestra mínima Compañía en las Filipinas"
+    },
+    {
+     "line": 321,
+     "words": "el Julio pasado de seiscientos dos"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a mission report in chapters: it follows the Society's fortunes and preaching, and also describes the islands, their peoples and some events.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 323,
+     "words": "guiré el hilo de los sucesos que la Compañía ha tenido"
+    },
+    {
+     "line": 330,
+     "words": "cahdades, y de las naciones, y gentes que las habitan"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "He says he only notes the history briefly, because Dr Antonio de Morga, a royal judge at Manila, has written it fully.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 344,
+     "words": "Porque la historia copiosa, y cumplida de aque"
+    },
+    {
+     "line": 346,
+     "words": "él I)r. Antonio de Morga, del Consejo del rey católico"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Besides what he saw, Chirino copies reports and letters from fellow Jesuits, naming them, such as Francisco de Otazo on preaching at Tinagon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6943,
+     "words": "Lo que se hacía por este tiempo en Tinagon, dice bien"
+    },
+    {
+     "line": 12016,
+     "words": "parte de una carta suya, en que dice algo"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "A Jesuit missionary's view: he calls the islanders' religion blindness, resting on tradition and custom brought in by the devil.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3489,
+     "words": "compadezcamos, de los que ciegos con sus tinieblas"
+    },
+    {
+     "line": 3501,
+     "words": "Religión se funda en tradición y en uso introducido"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "He wrote in Spanish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 318,
+     "words": "Wabiendo de dar cuenta á V. P. del estado"
+    },
+    {
+     "line": 2749,
+     "words": "Son tan dados todos estos isleños á escribir y leer"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is a second edition printed at Manila by Esteban Balbas, in the library of the Revista Católica de Filipinas; the first was Rome 1604.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 236,
+     "words": "Roma Año MDCIV"
+    },
+    {
+     "line": 243,
+     "words": "IMPRENTA DE D. ESTEBAN BALBÁS"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The file header gives 1890 for this reprint, from the host library's catalogue; the scanned title page appears to read 1880.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1890 (the host catalogue"
+    },
+    {
+     "line": 245,
+     "words": "Lotrau, nuinaro 17, esquina w, la Kaal"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan breaks off in the last chapter, mid-story, and jumps to the index. The held English translation carries the narrative on to Chirino's close.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12226,
+     "words": "miento de la bestia. Para esto, dejando el medio ordinario"
+    },
+    {
+     "line": 5564,
+     "words": "more sorrowful than can be told, to see them die without relief",
+     "file": "blair-robertson_philippine-islands-v13_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The text is raw scan: page headers and damaged letters run through it, and many chapter headings are garbled. Check wording against page images before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "page-boundary noise lines"
+    },
+    {
+     "line": 453,
+     "words": "Capítulo II."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and dedication, lines 134-365, and the last pages of this scan, lines 12090-12228"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Reading and writing among the islanders",
+   "ref": "Chapter XVII",
+   "lines": [
+    2741,
+    2846
+   ],
+   "anchor": {
+    "line": 2749,
+    "words": "Son tan dados todos estos isleños á escribir y leer"
+   },
+   "speaker": "Chirino, in his own voice",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "Says nearly all the islanders, women even more than men, read and wrote in Manila's own script, on cane or palm leaf, and learned Spanish writing quickly.",
+   "limit": "One missionary's sweeping estimate; the printed alphabet is wrecked in the scan. The lines just before say the Bisayans took letters from the Tagalogs only recently."
+  },
+  {
+   "id": "p2",
+   "label": "The old religion as a missionary saw it",
+   "ref": "Chapter XXI",
+   "lines": [
+    3475,
+    3722
+   ],
+   "anchor": {
+    "line": 3500,
+    "words": "Todo su gobierno"
+   },
+   "speaker": "Chirino, in his own voice",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Describes a chief god Bathala, ancestor and nature worship, songs carrying tradition, women and men priests, and house sacrifices without common temples.",
+   "limit": "A hostile outsider's account, framed as devilry; not the islanders' own words. Parts rest on what he saw, parts on report."
+  },
+  {
+   "id": "p3",
+   "label": "Secret idol worship at San Juan del Monte",
+   "ref": "Chapter XXII",
+   "lines": [
+    3723,
+    3895
+   ],
+   "anchor": {
+    "line": 3732,
+    "words": "Iba el demonio introduciendo en el pueblo de San Juan"
+   },
+   "speaker": "Chirino, in his own voice",
+   "questions": [
+    "C9.S5",
+    "C11.S2"
+   ],
+   "establishes": "Tells how a Jesuit, under church commission, searched out women priests' images and burned them, after which the women were reconciled and placed under Christians' care.",
+   "limit": "The winners' account; the women do not speak except as he reports them. It shows pressure used after baptism in one town, told with approval."
+  },
+  {
+   "id": "p4",
+   "label": "Burial and mourning customs",
+   "ref": "Chapter XXXIII",
+   "lines": [
+    4908,
+    5137
+   ],
+   "anchor": {
+    "line": 4914,
+    "words": "La primera y última diligencia que los Filipinos usaban"
+   },
+   "speaker": "Chirino, in his own voice",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Describes washing and dressing the dead, hired and family laments, burial under houses with goods, slaves killed for some, fasting and enforced silence.",
+   "limit": "A missionary's description of pre-Christian custom, followed by his comparisons with the Bible and classical writers, which are his interpretation."
+  },
+  {
+   "id": "p5",
+   "label": "Usury and debt slavery, and ransoms",
+   "ref": "Chapter XLVI",
+   "lines": [
+    6671,
+    6751
+   ],
+   "anchor": {
+    "line": 6679,
+    "words": "Entre los otros vicios, que comunmente tenian estas na"
+   },
+   "speaker": "Chirino, in his own voice",
+   "questions": [
+    "C8.S3",
+    "C10.S5"
+   ],
+   "establishes": "Describes compounding debts and war raids making slaves, says slavery troubled missionaries and hindered conversions, and reports ransoms, court remedies and reduced interest.",
+   "limit": "His closing claim that all this is now removed is a missionary's hopeful report; the same chapter says slaves are still held in very great number."
+  },
+  {
+   "id": "p6",
+   "label": "Marriage, dowry and divorce",
+   "ref": "Chapter XXX",
+   "lines": [
+    4578,
+    4701
+   ],
+   "anchor": {
+    "line": 4586,
+    "words": "Casi diez años estuve en Filipinas sin saber que hubiese"
+   },
+   "speaker": "Chirino, in his own voice",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Says most marry one wife, though some places allow more; husbands pay the dowry; divorce is easy; children are divided between the parents.",
+   "limit": "Observed customs before or outside church marriage, partly from other friars; his link of polygamy to Muslim influence is his own view."
+  },
+  {
+   "id": "p7",
+   "label": "How Jesuits preached, and a lay helper",
+   "ref": "Chapter L",
+   "lines": [
+    6934,
+    7032
+   ],
+   "anchor": {
+    "line": 6957,
+    "words": "dicar á esta gente, no es tanto razones y discursos seguidos"
+   },
+   "speaker": "Francisco de Otazo, S.J., quoted by Chirino",
+   "questions": [
+    "C7.S4",
+    "C8.S7"
+   ],
+   "establishes": "Preaching there was short points repeated and questioned back; a village chief serving as fiscal, Don Gonzalo, gathered nearly a hundred boys for daily prayer and learning.",
+   "limit": "One Jesuit's report from one district, written to show success; the claims about results are his."
+  },
+  {
+   "id": "p8",
+   "label": "Too few priests in Ibabao",
+   "ref": "Chapter LXXXII",
+   "lines": [
+    12090,
+    12228
+   ],
+   "anchor": {
+    "line": 12135,
+    "words": "fuese de propósito. Díjeles de las cosas de otra vida"
+   },
+   "speaker": "Chirino, quoting Father Juan de Torres in part",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "A missionary preached God, the soul's immortality, reward and torment; scarce priests left villages unvisited, and he taught a Christian to baptise in emergencies.",
+   "limit": "The scan breaks off mid-story at the passage's end. Counts and eagerness are the missionaries' report."
+  }
+ ]
+}

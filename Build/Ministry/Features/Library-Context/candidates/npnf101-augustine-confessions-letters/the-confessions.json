@@ -4,10 +4,10 @@
  "file": "npnf101_augustine-confessions-letters.xml",
  "title": "Augustine, Confessions",
  "row_ids": [
-  "npnf101_augustine-confessions-letters--the-confessions",
-  "npnf101_augustine-confessions-letters--the-confessions-2",
   "npnf101_augustine-confessions-letters--the-confessions-3",
-  "npnf101_augustine-confessions-letters--the-confessions-4"
+  "npnf101_augustine-confessions-letters--the-confessions-4",
+  "npnf101_augustine-confessions-letters--the-confessions",
+  "npnf101_augustine-confessions-letters--the-confessions-2"
  ],
  "work_lines": [
   3322,

@@ -1,0 +1,337 @@
+{
+ "schema_version": 1,
+ "work_key": "mcglothlin-baptist-confessions-of-faith-1911/the-schleitheim-confession-1527",
+ "file": "mcglothlin_baptist-confessions-of-faith_1911.txt",
+ "title": "The Schleitheim Confession: seven Anabaptist articles of 1527, in English from Zwingli's Latin",
+ "row_ids": [
+  "mcglothlin_baptist-confessions-of-faith_1911--the-schleitheim-confession-1527"
+ ],
+ "work_lines": [
+  481,
+  726
+ ],
+ "in_brief": "Seven articles agreed in 1527 by Swabian and Swiss Anabaptists, on baptism, the ban, the bread, separation, pastors, the sword and oaths. This English comes through the Latin of Zwingli, who wrote against them. In this scan two pages are unreadable, losing most of the articles on pastors and the sword.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "McGlothlin says the seven articles were drawn up by Swabian and Swiss brethren.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 483,
+     "words": "The  earliest  were  a  set  of  seven  articles  drawn  up  by"
+    },
+    {
+     "line": 484,
+     "words": "the  Swabian  and  Swiss  brethren"
+    },
+    {
+     "file": "boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt",
+     "line": 1713,
+     "words": "in  einer  Versammlung"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The German editor Böhmer (1910) says Michael Sattler, who led the meeting, sent the articles to Anabaptist congregations as a circular letter.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt",
+     "line": 1717,
+     "words": "Sattler,  den  täuferischen  gemeinden  mitgeteilt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The manuscript title McGlothlin quotes dates the articles 24 February 1527, and Böhmer gives the same day.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 496,
+     "words": "VII  Articles  from  Schlatten  am  Randen"
+    },
+    {
+     "file": "boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt",
+     "line": 1713,
+     "words": "wurden  am  24  Februar  1527  in  einer  Versammlung"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The closing words kept in one German manuscript speak to \"brethren and sisters\" among the Anabaptists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 501,
+     "words": "Dear  brethren  and  sisters,  these  are  the  articles"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "That closing says certain brethren had been in error and had not understood alike, many weak consciences were confused, and agreement in the Lord was needed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 503,
+     "words": "certain  brethren   hitherto   in   error"
+    },
+    {
+     "line": 505,
+     "words": "thereby  many  weak  consciences  have"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a short set of agreed articles under seven heads: baptism, excommunication, the breaking of bread, separation from evil, pastors, the sword and oaths.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 514,
+     "words": "The  Articles,  which  we  have  drawn  up"
+    },
+    {
+     "line": 516,
+     "words": "Baptism,  abstention,  breaking  of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The articles were written in German. McGlothlin warns that the old and sometimes incorrect German leaves some meanings uncertain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 477,
+     "words": "The  fact  that  they  were  written  in  old"
+    },
+    {
+     "line": 491,
+     "words": "were  never  printed,  but  Zwingli  says"
+    },
+    {
+     "line": 492,
+     "words": "almost  every  Anabaptist  had  a  copy  in  German"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "McGlothlin's 1911 English translates Zwingli's Latin translation, not the German, so it stands two steps from the original.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 512,
+     "words": "Zwingli  translated  them  faithfully,  he  says,  into  Latin"
+    },
+    {
+     "line": 513,
+     "words": "A  translation  of  his  translation  follows"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The articles are the Anabaptists' own statement, but Zwingli put them into Latin in order to refute them.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt",
+     "line": 1731,
+     "words": "Widerlegung  im  August  im  zweiten  teile"
+    },
+    {
+     "file": "zwingli_selected-works_jackson1901.txt",
+     "line": 7250,
+     "words": "superstition. I therefore shall expose them"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Böhmer says Zwingli received this form of the articles in April 1527 from Berchtold Haller, as the confession of the Bern Anabaptists.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt",
+     "line": 1725,
+     "words": "Zwingli  im  April  1527  von  Berchtold  Haller"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "McGlothlin says the articles were never printed, so far as known. Böhmer describes early German printings, two of which survive.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 490,
+     "words": "So  far  as  known,  they"
+    },
+    {
+     "file": "boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt",
+     "line": 1765,
+     "words": "deutscher  spräche  im  drucke  erschienen"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "In this scan the text breaks off early in the fifth article and resumes near the end of the sixth, so most of both is missing.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 625,
+     "words": "Fifth :  Concerning  pastors  of  the  church"
+    },
+    {
+     "line": 647,
+     "words": "be  disposed  toward  him  in  all  things"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Jackson's 1901 volume prints another English version within Zwingli's refutation, including the fifth and sixth articles missing here.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "zwingli_selected-works_jackson1901.txt",
+     "line": 7869,
+     "words": "We thus determine about pastors of the"
+    },
+    {
+     "file": "zwingli_selected-works_jackson1901.txt",
+     "line": 7986,
+     "words": "Sixth. We determine or decide about the sword"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The closing address is not in Zwingli's version. McGlothlin supplies it from a German manuscript at Pressburg, which had been published somewhat condensed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 493,
+     "words": "manuscript  copy  in  German  is  found  in  the  Pressburg"
+    },
+    {
+     "line": 498,
+     "words": "The  conclusion  of  this  manuscript,  not  given"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "place",
+   "statement": "McGlothlin places the meeting at Schlatten am Randen, near Schaffhausen. Böhmer places it at Schlatt, a village in Baden, in the district of Engen.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 484,
+     "words": "the  Swabian  and  Swiss  brethren,  at  Schlatten  am"
+    },
+    {
+     "file": "boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt",
+     "line": 1714,
+     "words": "in  dem  jetzigen  badischen  dorfe  Schlatt"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Baptism, the ban and the breaking of bread",
+   "ref": "Articles 1-3",
+   "lines": [
+    514,
+    576
+   ],
+   "anchor": {
+    "line": 520,
+    "words": "First  learn  concerning  baptism!"
+   },
+   "speaker": "The assembled Anabaptists, through Zwingli's Latin",
+   "questions": [
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "Baptism is for repentant believers who ask; infant baptism is rejected. Members in sin are warned twice privately, then corrected publicly, and may be excluded. Only those joined by baptism share the bread.",
+   "limit": "A group's agreed rules in a twice-translated form; not proof of practice or of all Anabaptists."
+  },
+  {
+   "id": "p2",
+   "label": "Separation from evil and laying down arms",
+   "ref": "Article 4",
+   "lines": [
+    578,
+    623
+   ],
+   "anchor": {
+    "line": 619,
+    "words": "the  vigor  of  this  regulation  there  fall"
+   },
+   "speaker": "The assembled Anabaptists, through Zwingli's Latin",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Members are to separate from whatever is not united with God, including papal worship, houses of feasting and alliances with unbelief. Weapons are to fall away, whether used for enemies or for friends.",
+   "limit": "The fuller article on the sword is mostly lost in this scan; read it in Jackson's version.",
+   "read_with": "zwingli_selected-works_jackson1901.txt, lines 7986-8008, 8136-8142 and 8186-8198"
+  },
+  {
+   "id": "p3",
+   "label": "Why they would not swear oaths",
+   "ref": "Article 7",
+   "lines": [
+    655,
+    726
+   ],
+   "anchor": {
+    "line": 661,
+    "words": "But  Christ  who  teaches  the  perfection  of  the"
+   },
+   "speaker": "The assembled Anabaptists, through Zwingli's Latin",
+   "questions": [],
+   "establishes": "Christ forbids all swearing because people cannot secure what they promise; objections from God's oath and from the apostles are answered; testifying differs from swearing.",
+   "limit": "Their own argument, twice translated, with Roman numerals printed inside the running text."
+  }
+ ]
+}

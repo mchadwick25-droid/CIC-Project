@@ -266,9 +266,9 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "Perrin reports an old Vaudois book on Antichrist dated 1120, some forty years before the year he gives for Valdo's first teaching. That date rests on his report.",
-   "basis": "text",
-   "confidence": "Inferential-Thin",
+   "statement": "Perrin reports an old Vaudois book on Antichrist dated 1120, some forty years before he has Valdo begin teaching. Montet, writing in 1885, rejects that date and calls the work Hussite in origin.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 6023,
@@ -281,6 +281,16 @@
     {
      "line": 6396,
      "words": "nce de noftre Seigneur Jefus"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 9402,
+     "words": "il n'hésite pas à déclarer que le traité"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 8788,
+     "words": "d'origine hussite"
     }
    ]
   }

@@ -10,7 +10,7 @@
   60,
   39827
  ],
- "in_brief": "Latin tracts attacking the religious orders, the rich clergy and the popes, including a sharp one against the 1383 crusade. Buddensieg's English introductions weigh date and genuineness tract by tract. The scan is rough.",
+ "in_brief": "Latin tracts attacking the religious orders, the endowed 'Caesarean' clergy and the popes, including one against the 1383 crusade. Buddensieg's English introductions weigh date and genuineness tract by tract. The scan is rough.",
  "claims": [
   {
    "id": "c1",
@@ -56,6 +56,10 @@
     {
      "line": 1521,
      "words": "these in the Imperial Lihrary at Vienna"
+    },
+    {
+     "line": 1525,
+     "words": "the latter in the Univ.-Lihr. at"
     }
    ]
   },
@@ -161,8 +165,8 @@
      "words": "secundum fidem catholicam"
     },
     {
-     "line": 32,
-     "words": "FOR THE FIRST TIME"
+     "line": 67,
+     "words": "In this second volume"
     }
    ]
   },
@@ -191,6 +195,23 @@
      "words": "Latin text, unaltered including its own OCR errors"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "Buddensieg thinks De Daemonio Meridiano sounds written soon after the Black Prince's death, but its complaint of hindered preachers points to 1382 or later. He leaves the date uncertain.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1462,
+     "words": "shortly after the death of the Black Prince"
+    },
+    {
+     "line": 1472,
+     "words": "would not suit this antagonism"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -217,7 +238,7 @@
     "C10.S6",
     "C4.S7"
    ],
-   "establishes": "Argues that rich clergy wrong the poor and neglect their office, that indulgences bought with money shut out the poor, and that faithful priests are barred from preaching.",
+   "establishes": "Argues that rich clergy wrong the poor and neglect their office, that if indulgences could be bought the rich would have all the hope of heaven, and that faithful priests are barred from preaching.",
    "limit": "A polemic calling on lords and people to act. Buddensieg accepts it as genuine with some reserve about style and leaves its date uncertain."
   },
   {
@@ -238,7 +259,7 @@
     "C4.S7"
    ],
    "establishes": "Argues that the war for one pope serves the devil, that lords should remove its worldly cause, and that the promised pardon from penalty and guilt is a lie.",
-   "limit": "Written against one campaign and two rival popes; it argues from that case and does not treat all war."
+   "limit": "Written against one campaign and two rival popes, and argued from that case. It is the writer's polemic, not a neutral account of the crusade."
   },
   {
    "id": "p3",
@@ -256,8 +277,8 @@
    "questions": [
     "C7.S5"
    ],
-   "establishes": "Holds penance always necessary but private confession to a priest a later rule under Innocent III; heartfelt contrition often suffices, yet the custom may be used where it helps.",
-   "limit": "A reply within an attack on indulgences; its history of the practice is the writer's own argument."
+   "establishes": "Holds penance always necessary but private confession to a priest a later rule under Innocent III. Heartfelt contrition often suffices without it, yet the newer custom too should be used as far as it helps.",
+   "limit": "A reply within an attack on indulgences; its history of the practice is the writer's own argument. One sentence calls confession, the new custom included, necessary for Christians, so he does not simply reject it."
   },
   {
    "id": "p4",

@@ -1,0 +1,390 @@
+{
+ "schema_version": 1,
+ "work_key": "bucer-treatise-how-christian-mens-almose-ought-to/bucer-a-treatise-how-almose-ought-to-be-distributed-english",
+ "file": "bucer_treatise-how-christian-mens-almose-ought-to-be-distributed_1557.txt",
+ "title": "Bucer on how Christians' alms ought to be distributed (English, 1557)",
+ "row_ids": [
+  "bucer_treatise-how-christian-mens-almose-ought-to-be-distributed_1557--bucer-a-treatise-how-almose-ought-to-be-distributed-english"
+ ],
+ "work_lines": [
+  1,
+  1161
+ ],
+ "in_brief": "A short English version of Martin Bucer's plan for poor relief from his book for Edward VI: deacons, a common chest, laws against begging. It has a translator's preface and an added section that is not Bucer's. The scan is poor.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The preface presents this as the mind and opinion of Martin Bucer on rightly giving alms and providing for the poor. The English translator is not named there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70,
+     "words": "Excellent clerte Maſter"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "The preface says the teaching comes from Bucer's book De regno Christi, made for King Edward.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73,
+     "words": "declared in his bote entitled De regno"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "Testimonies printed with Milton's Bucer extracts say Bucer came to England, taught divinity at Cambridge and died in 1551; Milton says the book was dedicated to Edward VI.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bucer_judgement-of-martin-bucer-concerning-divorce-in-milton-doctrine-and-discipline-of-divorce_1820.txt",
+     "line": 6195,
+     "words": "entertained  by  Edward  VI.  he  was  for  two  years"
+    },
+    {
+     "file": "bucer_judgement-of-martin-bucer-concerning-divorce-in-milton-doctrine-and-discipline-of-divorce_1820.txt",
+     "line": 6202,
+     "words": "men  until  his  death,   1551."
+    },
+    {
+     "file": "bucer_judgement-of-martin-bucer-concerning-divorce-in-milton-doctrine-and-discipline-of-divorce_1820.txt",
+     "line": 6338,
+     "words": "Bucer,  dedicated  to  Edward"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The host record gives 1557 for this English print. No year can be read in the scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "the host record's year; no year is readable in the OCR"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The preface complains that sturdy beggars, counterfeit sickness and crafty hypocrites abuse good people's charity, and so the translator set out Bucer's view in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "mame luſtie and ſturdie perſo"
+    },
+    {
+     "line": 63,
+     "words": "mane other, good mens charities be utterlie"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preface hopes good people will follow it; the part on restoring the practice opens by speaking of magistrates and governors who care for Christ's kingdom and their people's welfare.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75,
+     "words": "wbiche, if good people will folowe"
+    },
+    {
+     "line": 314,
+     "words": "i is not requyſite, that all Ma"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a proposal for church reform: first the order for the poor from scripture, then the means to restore it, through deacons, discipline and law.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 120,
+     "words": "THE ORDER OFF THE"
+    },
+    {
+     "line": 308,
+     "words": "THE MEANE TO RESTO"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "This is an English version; the preface says the translator set Bucer's mind forth in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68,
+     "words": "in Engliſbe the mynde and opinion"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It writes as a reformer: the early church's provision lasted until Antichrist overflowed the church, and monks and priests turned gifts for the poor to their own pleasure.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 143,
+     "words": "obſe rued, till Antichriſt with bis fluddes"
+    },
+    {
+     "line": 589,
+     "words": "wycked Montes and Proefies"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It wants alms put into the church's common chest and handed out by deacons, not given privately from one's own hand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 246,
+     "words": "ric man put into the Comen Cheſt"
+    },
+    {
+     "line": 846,
+     "words": "ma The third poyut. that it be forbodden"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "It argues from Acts and Paul, cites Gregory of Rome's practice, the old canons giving a quarter of church revenue to the poor, and an emperor's law against begging.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 559,
+     "words": "and in the tyme of Gregorie"
+    },
+    {
+     "line": 621,
+     "words": "by ſomanye Canons was lymeted"
+    },
+    {
+     "line": 636,
+     "words": "the Emperour valeheyngan, whiche forbiddeth,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The closing section, headed An addition, speaks of Master Bucer in the third person, as one who had already answered an objection, so another writer's voice is heard there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 945,
+     "words": "An addition. Ther be, that denye"
+    },
+    {
+     "line": 1024,
+     "words": "Matter. D. Bucer: yct it may be"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held text is an uncorrected scan of a microfilm of the early print, poor to fair in quality, with damaged title and margins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR poor to fair."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title leaf, preface and last leaf of the English print, lines 10-120 and 1100-1161"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The translator on abuses of charity",
+   "ref": "Preface",
+   "lines": [
+    49,
+    118
+   ],
+   "anchor": {
+    "line": 50,
+    "words": "mame luſtie and ſturdie perſo"
+   },
+   "speaker": "The unnamed English translator",
+   "questions": [],
+   "establishes": "He says sturdy beggars, false diseases and false collectors divert alms from orphans, widows and scholars, and offers Bucer's scheme as the remedy.",
+   "limit": "A translator's complaint to promote the book; it is not Bucer's text and does not measure how widespread the abuses were."
+  },
+  {
+   "id": "p2",
+   "label": "God's command and the first deacons",
+   "ref": "The order for the provision",
+   "lines": [
+    120,
+    205
+   ],
+   "anchor": {
+    "line": 126,
+    "words": "lie comma undeth his people"
+   },
+   "speaker": "Bucer, in an unnamed translator's English",
+   "questions": [
+    "C10.S4",
+    "C6.S6"
+   ],
+   "establishes": "God commands that none lack; the Jerusalem church relieved everyone's need, and the apostles, with its consent, appointed seven deacons; those who can work and will not are to be put out.",
+   "limit": "One reformer's reading of Acts and Paul to support a programme; it is not evidence for how the first church worked."
+  },
+  {
+   "id": "p3",
+   "label": "Put alms in the common chest",
+   "ref": "The order for the provision, end",
+   "lines": [
+    207,
+    305
+   ],
+   "anchor": {
+    "line": 246,
+    "words": "ric man put into the Comen Cheſt"
+   },
+   "speaker": "Bucer, in an unnamed translator's English",
+   "questions": [
+    "C10.S2"
+   ],
+   "establishes": "Private giving breaks fellowship, often reaches the unworthy and tempts givers to seek praise; all should put what they can spare into the church's box.",
+   "limit": "Bucer's argument for one system of relief; the reasons are his, and they do not report actual practice."
+  },
+  {
+   "id": "p4",
+   "label": "What deacons for the poor must do",
+   "ref": "The means to restore it",
+   "lines": [
+    308,
+    560
+   ],
+   "anchor": {
+    "line": 414,
+    "words": "who lacke in deade, and be not able"
+   },
+   "speaker": "Bucer, in an unnamed translator's English",
+   "questions": [
+    "C10.S4",
+    "C6.S6"
+   ],
+   "establishes": "Deacons find who truly lacks, send families to their duty, record names and needs, visit, give what suffices and account to ministers and elders.",
+   "limit": "A programme proposed for restoration, not a record of a working system; its history of the office is Bucer's own."
+  },
+  {
+   "id": "p5",
+   "label": "Who must fund relief of the poor",
+   "ref": "The means to restore it, on revenues",
+   "lines": [
+    560,
+    676
+   ],
+   "anchor": {
+    "line": 566,
+    "words": "in tyme longe paſt, the Fourth parte"
+   },
+   "speaker": "Bucer, in an unnamed translator's English",
+   "questions": [
+    "C10.S6",
+    "C10.S4"
+   ],
+   "establishes": "Magistrates should restore gifts misused by monks and priests, tax rich church posts, forbid begging and have towns and shires support their poor.",
+   "limit": "Bucer's proposals to a government; the scan is damaged in places, and nothing here shows they were adopted."
+  },
+  {
+   "id": "p6",
+   "label": "Private alms, shame and differing needs",
+   "ref": "The means to restore it, answers to objections",
+   "lines": [
+    677,
+    834
+   ],
+   "anchor": {
+    "line": 807,
+    "words": "moche gruen to euerie one, as is neceſſarie"
+   },
+   "speaker": "Bucer, in an unnamed translator's English",
+   "questions": [
+    "C10.S2",
+    "C10.S4"
+   ],
+   "establishes": "By law, anyone who gives privately should pay double into the chest; those who put in nothing face church discipline; the ashamed may tell one deacon; relief should fit each person's needs.",
+   "limit": "A reformer's answer to objections he expects; the severity proposed, double payment and discipline, is his recommendation."
+  },
+  {
+   "id": "p7",
+   "label": "Laws, and generosity beyond bare need",
+   "ref": "The means to restore it, summary of laws",
+   "lines": [
+    835,
+    944
+   ],
+   "anchor": {
+    "line": 916,
+    "words": "who for lack of dowrie"
+   },
+   "speaker": "Bucer, in an unnamed translator's English",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "After listing laws, he asks for dowries for poor women, schooling for gifted children, gifts or loans for craftsmen and training for all the baptised.",
+   "limit": "Aims stated for Christian congregations and laws proposed to rulers. They are Bucer's wishes, not a report of what any church or town did."
+  },
+  {
+   "id": "p8",
+   "label": "Must every church have deacons for the poor?",
+   "ref": "An addition",
+   "lines": [
+    945,
+    1161
+   ],
+   "anchor": {
+    "line": 952,
+    "words": "For ther br ſom Congregations"
+   },
+   "speaker": "The unnamed writer of the Addition",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "Against those who say rich congregations need no deacons, the writer holds the office is God's lasting ordinance and warns against altering it.",
+   "limit": "Not Bucer's words; another writer defending his scheme, with a heavily damaged scan."
+  }
+ ]
+}

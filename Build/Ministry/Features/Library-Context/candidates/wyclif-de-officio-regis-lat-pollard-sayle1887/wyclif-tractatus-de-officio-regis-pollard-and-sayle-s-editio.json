@@ -195,6 +195,36 @@
      "words": "Nothing was corrected, re-spaced or retyped"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editors hold that the treatise first ended at chapter eight, and that Wyclif later added chapters nine to twelve to answer further points.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 843,
+     "words": "originally came to an end"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editors note that Wyclif does not make the king supreme head of the church, though his arguments lean that way, nor say that the king finally judges what scriptural theology is.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1063,
+     "words": "position of its Supreme Head"
+    },
+    {
+     "line": 1073,
+     "words": "King must be the ultimate judge of what is scriptural"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -233,18 +263,16 @@
    "ref": "ch. 1",
    "lines": [
     1640,
-    1700
+    1735
    ],
    "anchor": {
     "line": 1691,
     "words": "paciencia est opiima medicina. Si pure in causa dei"
    },
-   "speaker": "Wyclif, in his own voice",
-   "questions": [
-    "C9.S4"
-   ],
-   "establishes": "Wrongs against oneself are best borne patiently; where the cause is purely God's, one should, after gospel admonition, resist the superior confidently and obediently, to death if need be.",
-   "limit": "A theological rule, set beside a condemnation of rebellion for temporal gain; it is not a call to armed revolt."
+   "speaker": "Wyclif, setting out and endorsing a distinction he takes from a gloss on Paul",
+   "questions": [],
+   "establishes": "Following the gloss, wrongs against oneself are borne patiently; where the cause is purely God's, one should, after gospel admonition, resist the superior confidently and obediently, to death if need be.",
+   "limit": "The rule is quoted from a commentary, then approved. He condemns those who rebel for personal temporal gain; it is not a call to armed revolt."
   },
   {
    "id": "p3",
@@ -264,7 +292,7 @@
     "C6.S8"
    ],
    "establishes": "Argues that king and realm may correct a mistaken distribution of goods to clergy, whatever donors intended, and that clergy must not hold civil lordship.",
-   "limit": "A case for the crown's power over church property; it answers objections and shows no confiscation actually carried out."
+   "limit": "A case for the crown's power over church property. In passing he says the richest religious in England hold goods taken from seculars by lords' authority; that is his report, not a record."
   },
   {
    "id": "p4",
@@ -282,8 +310,8 @@
    "questions": [
     "C6.S5"
    ],
-   "establishes": "Says only those contrary to Scripture are heretics, that rulers need theologians to judge this, and that anyone, even a layman, able to teach is one.",
-   "limit": "Said of counsel to the king; it does not show lay people actually teaching or judging heresy."
+   "establishes": "Says only those contrary to Scripture are heretics, that rulers need theologians to judge this, and that persecutors wrongly called the martyrs heretics. Anyone, even a layman, able to teach the faith is a theologian.",
+   "limit": "Counsel about the king's need of theologians. He adds that learned doctors are still needed, and that rulers might rightly have punished the martyrs had they truly erred."
   },
   {
    "id": "p5",
@@ -335,10 +363,10 @@
    },
    "speaker": "Wyclif, in his own voice",
    "questions": [
-    "C10.S6"
+    "C6.S2"
    ],
    "establishes": "States that the whole dispute turns on whether clergy and pope should be humble and poor, or splendid rulers who manage temporal goods as lords.",
-   "limit": "Wyclif's own summary, framed as a quarrel with an unnamed opponent; read with the chapters it summarises."
+   "limit": "Wyclif's own summary, setting his view against that of an opponent he calls a falsifier; read with the chapters it summarises."
   }
  ]
 }

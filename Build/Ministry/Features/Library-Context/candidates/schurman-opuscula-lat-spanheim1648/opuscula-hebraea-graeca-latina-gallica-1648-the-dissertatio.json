@@ -265,7 +265,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "She tells Rivet he misread her: she had not claimed that women are fitter for study than men, and she thinks such a claim would not suit modesty.",
+   "statement": "She tells Rivet he took her in a sense she did not mean, perhaps through her own obscurity: she never claimed women are fitter for study than men, which would not suit modesty.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -333,7 +333,7 @@
    "questions": [
     "C8.S2"
    ],
-   "establishes": "She sets limits: a woman of middling ability or better, with means and free time, seeking God's glory and salvation. She does not much press law, war or public speaking, in church or elsewhere.",
+   "establishes": "She limits it to women of at least middling ability, with means, time and godly aims. She does not much press practising law, war or public speaking, but would not bar women from the theory.",
    "limit": "Her own framing of a thesis. The limits narrow it to women with means and leisure.",
    "read_with": "schurman_learned-maid_1659.txt, the 1659 English of this disputation"
   },

@@ -1,0 +1,436 @@
+{
+ "schema_version": 1,
+ "work_key": "yelverton-mass-in-sweden-lat-swe-eng-yelverton1920/the-red-book-of-john-iii-1576-latin-and-english-and-the-comm",
+ "file": "yelverton_mass-in-sweden-lat-swe-eng_yelverton1920.txt",
+ "title": "John III's Red Book (1576) and Charles IX's communion office, in Yelverton's edition",
+ "row_ids": [
+  "yelverton_mass-in-sweden-lat-swe-eng_yelverton1920--red-book-of-john-iii-and-communion-office-of-charles-ix"
+ ],
+ "work_lines": [
+  4543,
+  10458
+ ],
+ "in_brief": "Two Swedish royal liturgies with Yelverton's English: John III's Red Book of 1576, in Latin and Swedish, and Charles IX's communion office of 1602. The Red Book stays close to the medieval mass and was rejected in 1593. Charles withdrew his office.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Yelverton holds that the 1576 Red Book was mainly King John III's work, made with his secretary Petrus Fecht, though the introduction bears the new archbishop's name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4553,
+     "words": "of  1576  was  mainly  the  work  of  King  John"
+    },
+    {
+     "line": 4649,
+     "words": "the  work  of  John  and  Fecht  in  collaboration"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Yelverton reports an older view, begun by Archbishop Angermannus, that the Red Book came from a Jesuit plot to restore Roman religion. He argues against it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4555,
+     "words": "view  initiated  by  Abraham  Angermannus"
+    },
+    {
+     "line": 4561,
+     "words": "this  can  scarcely  have  been  the  case"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Yelverton says the communion office printed for Charles IX came from the king and his chaplain Micronius, whom he calls a thorough Calvinist.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8411,
+     "words": "lain,  Theodoricus  Micronius,  a  thorough  Calvinist"
+    },
+    {
+     "line": 8372,
+     "words": "COMMUNION   OFFICE   OF  CHARLES   IX."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The Red Book is dated 1576. Charles IX's office printed here is his 1602 proposal, which followed an unsuccessful one of 1600.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4648,
+     "words": "catholicae  et  orthodoxae  conformis.    1576."
+    },
+    {
+     "line": 8419,
+     "words": "published  in  the  year"
+    },
+    {
+     "line": 8395,
+     "words": "communion  office  of  1600  which  was"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "In Yelverton's view John sought a middle way between Rome and Wittenberg, to correct an age that lightly set traditional practice aside.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4575,
+     "words": "John  endeavoured  to  mediate  between"
+    },
+    {
+     "line": 4576,
+     "words": "when  traditional  practice  was  lightly  set  aside"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "After the 1593 Uppsala meeting kept the 1571 Church Order, Charles IX wanted offices nearer his own views. His 1600 attempt failed, and he tried again more moderately.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8380,
+     "words": "after  rejecting  the  liturgy  of  the"
+    },
+    {
+     "line": 8389,
+     "words": "was  anxious  to  revise  the  existing  offices"
+    },
+    {
+     "line": 8407,
+     "words": "met  with  no  success"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Yelverton says the king seems to have got some clergy acceptance in 1577, after a year of opposition. The 1593 Uppsala meeting rejected the Red Book as superstitious and very like the popish mass.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4914,
+     "words": "Red  Book  was  rejected  on  the  ground"
+    },
+    {
+     "line": 4915,
+     "words": "was  superstitious  and  very  similar  to  the  popish  mass"
+    },
+    {
+     "line": 4654,
+     "words": "some  sort  of  acceptance  for  his  liturgy"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Yelverton says Charles, after a short talk with his archbishop, withdrew his 1602 office of his own accord.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8526,
+     "words": "of  his  own  accord  he"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The Red Book is a full order of mass with Latin and Swedish side by side. Charles's text is a communion office headed by the Lord's Supper, dropping the title mass.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4650,
+     "words": "Latin  and  Swedish^  in  parallel  columns"
+    },
+    {
+     "line": 8424,
+     "words": "disuse  of  the  title  \"  mass,\""
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The rubrics speak to the celebrating priest in the Red Book and to a preacher and people in Charles's office.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7271,
+     "words": "celehrans  sequentem  legit"
+    },
+    {
+     "line": 8781,
+     "words": "Then  the  Preacher  says  to"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Yelverton takes sides: he calls the Red Book a liturgical masterpiece with a Lutheran undercurrent, and Charles's office a glaring impropriety. He reports that another scholar, Quensel, judged the Red Book unlutheran.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4916,
+     "words": "a  liturgical  masterpiece"
+    },
+    {
+     "line": 8420,
+     "words": "is  a  glaring  examplf"
+    },
+    {
+     "line": 4871,
+     "words": "strongly  criticised  by"
+    },
+    {
+     "line": 4875,
+     "words": "mass  as  \"  unlutheran  \""
+    },
+    {
+     "line": 4583,
+     "words": "a  strong  Lutheran  undercurrent"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Yelverton says the canon excludes all eucharistic sacrifice, yet notes that a phrase offering the Son of God gave offence. Read the prayer itself.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4812,
+     "words": "to  exclude  all  reference  to  a  eucharistic  sacrifice"
+    },
+    {
+     "line": 4580,
+     "words": "such  as  the  propitiatory"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The Red Book is in Latin and Swedish, Charles's office in Swedish, both with Yelverton's English. He says the Red Book's Swedish, the version generally used, does not always match its Latin exactly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4696,
+     "words": "Swedish  version  is  not  always  an  exact"
+    },
+    {
+     "line": 187,
+     "words": "give  a  close  translation"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Yelverton says the Red Book's Latin is reprinted here for the first time since the sixteenth century. He leaves out its marginal commentary, and of its prefaces prints only the Easter one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122,
+     "words": "Latin  text  is  here  reprinted  for  the  first  time"
+    },
+    {
+     "line": 4699,
+     "words": "commentary  has  been  omitted  in  the  present  edition"
+    },
+    {
+     "line": 4799,
+     "words": "which  shows  the  Easter  Preface  only."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "Yelverton says the Red Book keeps the outline of the medieval mass and reuses, slightly altered, Olavus Petri's 1531 confession and exhortation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4860,
+     "words": "attempt  to  preserve  the"
+    },
+    {
+     "line": 4830,
+     "words": "Exhortation,  a  slightly  altered  version  of  Olavus"
+    },
+    {
+     "line": 4709,
+     "words": "prepared  by  Olavus  Petri  in  his  153  1  mass"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan runs the Latin and Swedish columns together and damages words. Quote Latin or Swedish only after checking the page image.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7275,
+     "words": "Therfore     wij     oc     o     Herre"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Yelverton's introductions to both texts, lines 4547-4870 and 8373-8535"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Prayer for the church and the Spirit on the gifts",
+   "ref": "Red Book: intercession and epiclesis",
+   "lines": [
+    6820,
+    7056
+   ],
+   "anchor": {
+    "line": 6892,
+    "words": "We  therefore  humbly  pray  thee"
+   },
+   "speaker": "The celebrating priest",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Before the preface the priest prays for the universal church and its rulers, then asks the Spirit to bless the bread and wine to be Christ's body and blood in right use.",
+   "limit": "A prayer set for use in John III's liturgy, rejected in 1593. It is not evidence of what parishes believed."
+  },
+  {
+   "id": "p2",
+   "label": "Remembering and offering Christ's sacrifice",
+   "ref": "Red Book: canon after the Sanctus",
+   "lines": [
+    7259,
+    7554
+   ],
+   "anchor": {
+    "line": 7367,
+    "words": "might  be  an  offering"
+   },
+   "speaker": "The celebrating priest",
+   "questions": [
+    "C7.S2",
+    "C1.S3"
+   ],
+   "establishes": "The prayer calls Christ's one offering on the cross the price of redemption, and says the church receives him by faith and offers him before God.",
+   "limit": "Its sense was disputed: Yelverton reads it as excluding a eucharistic sacrifice. Read the whole prayer."
+  },
+  {
+   "id": "p3",
+   "label": "Examine yourself before communion",
+   "ref": "Red Book: exhortation",
+   "lines": [
+    7625,
+    7779
+   ],
+   "anchor": {
+    "line": 7695,
+    "words": "examine  ourselves,  and"
+   },
+   "speaker": "The celebrant, to the people",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The people are told to consider their sins, hunger for forgiveness, intend to amend, and believe Christ's death was for them.",
+   "limit": "Read only if needed and time allows. It shows what was to be said, not how it was received."
+  },
+  {
+   "id": "p4",
+   "label": "Invitation and general confession",
+   "ref": "Charles IX, 1602: Preparation",
+   "lines": [
+    8785,
+    8957
+   ],
+   "anchor": {
+    "line": 8896,
+    "words": "confess  before  thee,  almighty"
+   },
+   "speaker": "The preacher and the confessing sinner",
+   "questions": [
+    "C7.S5",
+    "C7.S2"
+   ],
+   "establishes": "The preacher invites all to kneel, and each confesses sin in thought, word and deed and asks mercy through God's promise.",
+   "limit": "A proposed Swedish office that the king withdrew. Words set to be said, not a record of use."
+  },
+  {
+   "id": "p5",
+   "label": "Public examination before the Supper",
+   "ref": "Charles IX, 1602: Examination",
+   "lines": [
+    9345,
+    9755
+   ],
+   "anchor": {
+    "line": 9676,
+    "words": "Do  ye  believe  also  that  Jesus"
+   },
+   "speaker": "The preacher, with the people answering",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The people are questioned before communion, answering yes to fearing God, forgiving and serving neighbours and trusting Christ's death, then are told their sins are forgiven.",
+   "limit": "From a proposal that was withdrawn; it does not show a practice the Swedish church adopted."
+  },
+  {
+   "id": "p6",
+   "label": "Words said at giving bread and cup",
+   "ref": "Charles IX, 1602: Communion",
+   "lines": [
+    10135,
+    10308
+   ],
+   "anchor": {
+    "line": 10274,
+    "words": "and  preserve  your  soul  and  body"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The words are said aloud for all, once for the bread and once for the cup, asking Christ to strengthen faith and keep soul and body to eternal life.",
+   "limit": "One withdrawn office's rubric. Yelverton's introduction gives his reading of the change."
+  }
+ ]
+}

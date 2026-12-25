@@ -1,0 +1,385 @@
+{
+ "schema_version": 1,
+ "work_key": "barlow-william-summe-and-substance-hampton-court-c/the-summe-and-substance-of-the-conference-at-hampton-court-j",
+ "file": "barlow-william_summe-and-substance-hampton-court-conference_1804.txt",
+ "title": "Barlow's account of the Hampton Court Conference, January 1604",
+ "row_ids": [
+  "barlow-william_summe-and-substance-hampton-court-conference_1804--the-summe-and-substance-of-the-hampton-court-conference-1604-2",
+  "barlow-william_summe-and-substance-hampton-court-conference_1804--the-summe-and-substance-of-the-hampton-court-conference-1604"
+ ],
+ "work_lines": [
+  88,
+  3623
+ ],
+ "in_brief": "William Barlow, Dean of Chester, reports three days of talks in January 1604 between King James, bishops and deans, and four Puritan spokesmen. It is a shortened account that favours the King and bishops. An 1804 reprint adds a preface defending it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "It is a condensed report of a conference at Hampton Court, told day by day, followed by three other copies of reports that Barlow prints for comparison.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 616,
+     "words": "but as an Extract, wherein is the Subftance"
+    },
+    {
+     "line": 1209,
+     "words": "SECOND DAYES"
+    },
+    {
+     "line": 3433,
+     "words": "I give no Cenfure, neither know I the difper"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The title gives William Barlow, Doctor of Divinity and Dean of Chester. He calls his work a contraction of the conference.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 103,
+     "words": "CONTRACTED BY WILLIAM BARLOW"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "Barlow says for the first day he had only his own help; for the other two he selected from copies by the Bishop of London, several deans, an archdeacon and himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 623,
+     "words": "each anfwer, I gueffe I mifje not : For the"
+    },
+    {
+     "line": 633,
+     "words": "for the two laft out of divers"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Barlow says the work was first laid on him by one now dead, whom his footnote identifies as the Archbishop of Canterbury, and that false copies were circulating.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 545,
+     "words": "of the divulging, were many"
+    },
+    {
+     "line": 560,
+     "words": "Archiepifco. Cantuar."
+    },
+    {
+     "line": 672,
+     "words": "Many Copies of divers forts have been"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The conference met in January 1603 by the old reckoning, which the library header gives as 1604. The held text is an 1804 reprint.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100,
+     "words": "Privie-Chamber, at Hampton Court Jan. 14."
+    },
+    {
+     "line": 1,
+     "words": "that is, 1604 by the modern calendar"
+    },
+    {
+     "line": 533,
+     "words": "Dec. 17, 18C4."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It is addressed to a general reader, whom Barlow asks to trust its truth and to blame him, not the King, for any weakness in the royal speeches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 542,
+     "words": "Copy of the Conference in Ja"
+    },
+    {
+     "line": 682,
+     "words": "thee, good Reader, when thou commefi to"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Barlow writes for the Church as it stood: he praises the King at length and credits the Bishops of London and Winchester with helping the business.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 580,
+     "words": "ous King, whoje manifold gifts of Grace"
+    },
+    {
+     "line": 638,
+     "words": "Church, is very much obliged to the reverend"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Barlow says he neither could nor cared to record exactly what each man said, so speeches are his summaries, not a transcript.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 620,
+     "words": "jit : what every man faid, point devife"
+    },
+    {
+     "line": 621,
+     "words": "neither coidd, nor cared to obferve"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "The 1804 editors report that Puritan writers, Peirce and Neal, called it false or partial; the editors reply that it is true and faithful.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 155,
+     "words": "rative. The objecrions to this account of"
+    },
+    {
+     "line": 528,
+     "words": "the public, as well deferving attention ; it has"
+    },
+    {
+     "line": 530,
+     "words": "is found to be a true and faithful work."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This reprint was brought out by the editors of the Churchman's Remembrancer, who add a preface; it was printed by Bye and Law, Clerkenwell.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 139,
+     "words": "Editors of the \" Churchman's Remembrancer\""
+    },
+    {
+     "line": 3626,
+     "words": "Bye and Law, Printers, St. John's Square Clerkenwell."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "It is in English of the early seventeenth century, with some Latin phrases.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 542,
+     "words": "Copy of the Conference in Ja"
+    },
+    {
+     "line": 1606,
+     "words": "clofed it up with this Jhort Aphorifm, No Bifliop"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan prints the old long s as f and breaks many words. Check any quotation against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "Which it pleafed his Excellent Majeftie to have with the"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Confirmation, absolution and private baptism",
+   "ref": "First day",
+   "lines": [
+    849,
+    1148
+   ],
+   "anchor": {
+    "line": 1027,
+    "words": "ceeded to fpeak of Private Baptifm"
+   },
+   "speaker": "Barlow, reporting the King and bishops",
+   "questions": [
+    "C7.S1",
+    "C7.S5"
+   ],
+   "establishes": "The King questions confirmation, absolution and baptism by lay people or women; bishops defend practice, and they agree to consider limiting private baptism to a lawful minister.",
+   "limit": "Only King, bishops and deans are present. Barlow gives a summary from the bishops' side."
+  },
+  {
+   "id": "p2",
+   "label": "Falling from grace and predestination",
+   "ref": "Second day",
+   "lines": [
+    1214,
+    1462
+   ],
+   "anchor": {
+    "line": 1415,
+    "words": "from Grace ; The Bifhop of London took"
+   },
+   "speaker": "Barlow, reporting Reynolds, the Bishop of London and the King",
+   "questions": [
+    "C4.S4",
+    "C4.S3"
+   ],
+   "establishes": "Reynolds asks to add that the elect fall neither totally nor finally; London warns against presuming on predestination; the King wants the doctrine handled tenderly.",
+   "limit": "Reported by an opponent of the Puritans, who may not give Reynolds his full case."
+  },
+  {
+   "id": "p3",
+   "label": "A new translation of the Bible",
+   "ref": "Second day",
+   "lines": [
+    1838,
+    1895
+   ],
+   "anchor": {
+    "line": 1840,
+    "words": "might be a new Tranflation of the Bible"
+   },
+   "speaker": "Barlow, reporting Reynolds, the Bishop of London and the King",
+   "questions": [
+    "C5.S3b"
+   ],
+   "establishes": "Reynolds asks for a new translation; the King wishes one made by the universities, reviewed by bishops, passed by council, without marginal notes, and calls the Geneva the worst.",
+   "limit": "Barlow's report of an opening decision. It does not describe the translation as later made."
+  },
+  {
+   "id": "p4",
+   "label": "The books of the Apocrypha",
+   "ref": "Second day",
+   "lines": [
+    2207,
+    2306
+   ],
+   "anchor": {
+    "line": 2233,
+    "words": "general, for Apocrypha Books"
+   },
+   "speaker": "Barlow, reporting the Puritans, bishops and King",
+   "questions": [
+    "C5.S1a"
+   ],
+   "establishes": "The Puritans object to reading Apocrypha chapters that contain errors; the King would keep the clear ones and have the doubtful chapters noted.",
+   "limit": "A dispute within one national church; it shows these speakers' views only."
+  },
+  {
+   "id": "p5",
+   "label": "The sign of the cross, surplice and ring",
+   "ref": "Second day",
+   "lines": [
+    2375,
+    2670
+   ],
+   "anchor": {
+    "line": 2375,
+    "words": "Mafler Knewfiuhs took exceptions to the"
+   },
+   "speaker": "Barlow, reporting Knewstubs, Reynolds and the King",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Puritans object to the cross in baptism and the surplice; the King and bishops defend them as ancient, lawful ceremonies, and the King refuses to argue Christian liberty.",
+   "limit": "The replies are reported at much greater length than the objections."
+  },
+  {
+   "id": "p6",
+   "label": "Presbytery and the royal supremacy",
+   "ref": "Second day",
+   "lines": [
+    2697,
+    2886
+   ],
+   "anchor": {
+    "line": 2748,
+    "words": "they aymed at a Scotiih Prefbytery"
+   },
+   "speaker": "Barlow, reporting Reynolds and the King",
+   "questions": [
+    "C6.S1",
+    "C6.S7"
+   ],
+   "establishes": "Asked for clergy meetings with prophesyings, the King takes it for Scottish presbytery, ties bishops to monarchy and says the objectors must conform or be harried out.",
+   "limit": "The King's words as Barlow reports them, in a sharp moment; not a formal statute."
+  },
+  {
+   "id": "p7",
+   "label": "Conformity required",
+   "ref": "Third day",
+   "lines": [
+    3234,
+    3412
+   ],
+   "anchor": {
+    "line": 3255,
+    "words": "to both fides for Unity"
+   },
+   "speaker": "Barlow, reporting the King, Chaderton and Knewstubs",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The King announces the changes, urges unity, hears pleas for some ministers to be spared the surplice and cross, and requires conformity after a set time.",
+   "limit": "Told from the winning side. The Puritans' promise to obey is Barlow's report."
+  },
+  {
+   "id": "p8",
+   "label": "Other reports of the conference",
+   "ref": "Appended copies",
+   "lines": [
+    3438,
+    3621
+   ],
+   "anchor": {
+    "line": 3507,
+    "words": "Have fent you the declaration of the Confer"
+   },
+   "speaker": "Three unsigned copies that Barlow reprints",
+   "questions": [],
+   "establishes": "They give other reports: one calls the Bishop of London insolent, another lists claims put about on Reynolds's return to Oxford.",
+   "limit": "Barlow says some copies sent him were shamelessly untrue, that he chose the best, and gives no verdict. The third lists rumours."
+  }
+ ]
+}

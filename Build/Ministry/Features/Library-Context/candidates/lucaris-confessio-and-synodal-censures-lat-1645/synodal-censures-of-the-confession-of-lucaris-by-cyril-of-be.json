@@ -1,0 +1,489 @@
+{
+ "schema_version": 1,
+ "work_key": "lucaris-confessio-and-synodal-censures-lat-1645/synodal-censures-of-the-confession-of-lucaris-by-cyril-of-be",
+ "file": "lucaris_confessio-and-synodal-censures-lat_1645.txt",
+ "title": "The two synodal censures of Lucaris's Confession, under Cyril of Berrhoea and Parthenius (Latin)",
+ "row_ids": [
+  "lucaris_confessio-and-synodal-censures-lat_1645--synodal-censures-of-the-confession-of-lucaris-by-cyril-of-2",
+  "lucaris_confessio-and-synodal-censures-lat_1645--synodal-censures-of-the-confession-of-lucaris-by-cyril-of"
+ ],
+ "work_lines": [
+  2369,
+  5612
+ ],
+ "in_brief": "Two Constantinople condemnations of the Confession that circulated under Cyril Lucaris's name, printed in 1645 with it. Cyril of Berrhoea's sentence anathematises Lucaris by name. Parthenius's decree of 1642 rejects the chapters and their writer. A monk's letter and a legates' letter come with it. Held texts disagree on dates and authority.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The first censure is a synodal sentence under Cyril of Berrhoea, a string of anathemas. The second is a synodal decree under Parthenius that goes through the chapters one by one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2432,
+     "words": "Sententia Synodi Conflantinopolitane contra"
+    },
+    {
+     "line": 2600,
+     "words": "Cyrillo, dogmatizanti , & credenti,"
+    },
+    {
+     "line": 4324,
+     "words": "Quare univerfa hxc facra"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The first is issued as Cyril of Berrhoea's act as patriarch of Constantinople, with the names of other patriarchs, bishops and church officials after it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3157,
+     "words": "Cyrillus ex Berrhoca, miferatione"
+    },
+    {
+     "line": 3167,
+     "words": "Metrophanes , miferatione"
+    },
+    {
+     "line": 3171,
+     "words": "Theophanes , miferatione divina"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Parthenius's decree speaks for him presiding with bishops and clergy. A subscription by Peter Mogila, metropolitan of Kiev, and names of Moldavian and other clergy follow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4309,
+     "words": "R ÆSIDENTE fynodicè"
+    },
+    {
+     "line": 5099,
+     "words": "ego Petrus Mogilas , humilis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "This 1645 printing dates Berrhoea's sentence 1639 (September); Robertson's version of the 1672 Jerusalem acts gives September 1638, and Thomas Smith also writes 1638.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3154,
+     "words": "Anno falutis m pc xxxrix, menfe"
+    },
+    {
+     "line": 85,
+     "words": "prima quidem anno m nc xxxrx"
+    },
+    {
+     "line": 3440,
+     "words": "In the year of salvation 1638, on the 24th",
+     "file": "dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt"
+    },
+    {
+     "line": 662,
+     "words": "Septembre A. 1638",
+     "file": "smith-thomas_collectanea-de-cyrillo-lucario-lat_1707.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Parthenius's decree is dated May 1642.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5085,
+     "words": "Anno falutis millefimo fexcentefimo"
+    },
+    {
+     "line": 5086,
+     "words": "quadragefimo fecundo : menfe Maio"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Both answer chapters that bore Cyril Lucaris's name. Parthenius's heading says they were wrongly received as the agreed faith of Greeks and Easterners.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3382,
+     "words": "Que in Epiftola Cyrilli nomine"
+    },
+    {
+     "line": 3383,
+     "words": "quot edita, falsò Grecorum"
+    },
+    {
+     "line": 4317,
+     "words": "Capitula quedam infcripta nomine"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Berrhoea's sentence anathematises Lucaris by name. Parthenius's finds every chapter but the seventh Calvinist and judges their writer a stranger to the faith, rejecting the chapters as not the Eastern Church's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2594,
+     "words": "Cyrillo, cognomento Lucari , qui"
+    },
+    {
+     "line": 4384,
+     "words": "(prater feptimum ) Calvinicam"
+    },
+    {
+     "line": 4949,
+     "words": "qui ifta confcripfit exfortem fidei"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The 1672 Jerusalem acts, in Robertson's English, say Berrhoea's synod anathematised Cyril by name, while the Constantinople letter confirmed at Jassy condemned the writer without identifying him.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4146,
+     "words": "neither did the Synod then sitting",
+     "file": "dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt"
+    },
+    {
+     "line": 4172,
+     "words": "Berrhoea, Patriarch of Constantinople, and was",
+     "file": "dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Thomas Smith, defending Lucaris, argues that Berrhoea's sentence came from a few compromised bishops, others signing later, and doubts that Parthenius held a lawfully called synod.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 711,
+     "words": "libere dicam, videtur verisimillimum",
+     "file": "smith-thomas_collectanea-de-cyrillo-lucario-lat_1707.txt"
+    },
+    {
+     "line": 741,
+     "words": "Videtur autem Parthenius eadem prorsus",
+     "file": "smith-thomas_collectanea-de-cyrillo-lucario-lat_1707.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The 1645 editor says Berrhoea's censure follows a Greek manuscript sent from Rome by Leo Allatius, with the Latin version printed in a Jesuit's book of 1639; Parthenius's follows a Paris printing of 1643.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 104,
+     "words": "Berrhceenfis fecundüm"
+    },
+    {
+     "line": 107,
+     "words": "an. 1639 editis, Cenfuram denique Parthenii"
+    },
+    {
+     "line": 109,
+     "words": "fecundúm exemplar quod Parifiis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Parthenius's censure opens with its Latin publisher's note: a copy printed in Moldavia reached him through Venice, with a monk's letter. He calls the first chapter's Greek teaching on the Spirit's procession heresy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3424,
+     "words": "Leétor candide, communico. Mife funt"
+    },
+    {
+     "line": 3428,
+     "words": "in Moldavia earam exemplar"
+    },
+    {
+     "line": 3433,
+     "words": "Gracanicam de Spiritus"
+    },
+    {
+     "line": 3488,
+     "words": "ARSENIVS HIEROMONACHVS S."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "A letter from the legates of Constantinople and Russia praises John Basil, ruler of Moldavia, for gathering them against the chapters and publishing the condemnation; a line says it was printed at Iaşi.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5396,
+     "words": "Kues@ IOANNH"
+    },
+    {
+     "line": 5596,
+     "words": "Legati Conflantinopolitani, e Exarchi"
+    },
+    {
+     "line": 5609,
+     "words": "Excufum Iafii Moldaviz"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "The censures speak to the whole church. Parthenius's declares to all that stubborn holders of the chapters are to be kept from the gathering of the faithful.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4950,
+     "words": "omnibus declarantes"
+    },
+    {
+     "line": 5022,
+     "words": "àcongregatione fidelium"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "Greek and Latin stand on facing pages; this scan turns the Greek into nonsense, so only the Latin can be used here.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2384,
+     "words": "KTPIAAOY TOT"
+    },
+    {
+     "line": 2440,
+     "words": "Mnium quidem, que"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is a 1645 printing that binds both censures after Lucaris's Confession. Its unnamed editor says the censures show it was not the Greek churches' confession, and prints them in case anyone doubts them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 77,
+     "words": "Ecclefiarum tamen Grecarum"
+    },
+    {
+     "line": 92,
+     "words": "Verúm quia forté etiam de"
+    },
+    {
+     "line": 115,
+     "words": "MDCXLV. KI a"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan reads long s as f and garbles many headings and names. Check any quotation or signature against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2440,
+     "words": "Mnium quidem, que"
+    },
+    {
+     "line": 3154,
+     "words": "Anno falutis m pc xxxrix"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "who drafted either text, and who the 1645 editor was: prefaces, lines 39-130, and both censures' openings and closes"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Berrhoea's sentence: Calvin, a Church that errs, predestination",
+   "ref": "Censure of Cyril of Berrhoea, opening",
+   "lines": [
+    2432,
+    2724
+   ],
+   "anchor": {
+    "line": 2594,
+    "words": "Cyrillo, cognomento Lucari , qui"
+   },
+   "speaker": "Synod under Cyril of Berrhoea",
+   "questions": [
+    "C6.S4",
+    "C6.S5",
+    "C4.S3"
+   ],
+   "establishes": "Lucaris is anathematised for claiming the whole Eastern Church agreed with Calvin, for holding that the Church can err, and for teaching that God chose some and rejected others without regard to works.",
+   "limit": "A condemnation by his successor's synod. It states the positions as the censors read them. Greek pages are unreadable."
+  },
+  {
+   "id": "p2",
+   "label": "Saints, free will, sacraments, bread and wine, the dead, images",
+   "ref": "Censure of Cyril of Berrhoea",
+   "lines": [
+    2725,
+    3088
+   ],
+   "anchor": {
+    "line": 2878,
+    "words": "non tranfmutari panem propofitionis"
+   },
+   "speaker": "Synod under Cyril of Berrhoea",
+   "questions": [
+    "C13.S5",
+    "C4.S3",
+    "C7.S2",
+    "C3.S5",
+    "C7.S4"
+   ],
+   "establishes": "It upholds saints' intercession, free will, seven sacraments, a change of bread and wine into Christ's body and blood, prayers for the dead and honour to images.",
+   "limit": "What this synod required, stated by rejecting the contrary. It does not show what ordinary believers held or did."
+  },
+  {
+   "id": "p3",
+   "label": "Readers who defend the chapters, and who signed",
+   "ref": "Censure of Cyril of Berrhoea, close",
+   "lines": [
+    3090,
+    3357
+   ],
+   "anchor": {
+    "line": 3100,
+    "words": "Non credentibus Ecclefia contra"
+   },
+   "speaker": "Synod under Cyril of Berrhoea, then the signatories",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Anathema falls on those who take the chapters as right, or call Lucaris pious and the synod false. Signatures follow, headed by Cyril and the patriarchs of Alexandria and Jerusalem.",
+   "limit": "The list is as printed; names are scan-damaged in places, and Thomas Smith disputes how the signatures were gathered."
+  },
+  {
+   "id": "p4",
+   "label": "A monk's account of how Cyril won the throne",
+   "ref": "Letter of Arsenius",
+   "lines": [
+    3652,
+    3961
+   ],
+   "anchor": {
+    "line": 3734,
+    "words": "Cyrillum, Calvini deliramenta"
+   },
+   "speaker": "Arsenius, hieromonk, writing to a friend",
+   "questions": [],
+   "establishes": "Arsenius says the confession was not the Greeks' common mind, and that Cyril took the patriarchate with Calvinist money in return for professing their doctrine.",
+   "limit": "A hostile letter making charges against a dead opponent. It is evidence of what was alleged, not of what happened."
+  },
+  {
+   "id": "p5",
+   "label": "Parthenius's decree: Spirit, Scripture and predestination",
+   "ref": "Decree of Parthenius, chs. I-V",
+   "lines": [
+    4309,
+    4480
+   ],
+   "anchor": {
+    "line": 4392,
+    "words": "In fecundo vero fanctam"
+   },
+   "speaker": "Synod under Parthenius",
+   "questions": [
+    "C4.S3",
+    "C2.S5",
+    "C6.S4"
+   ],
+   "establishes": "It rejects the chapters' Spirit from Father and Son, Scripture without the Fathers and traditions, and predestination by will alone, which it says makes God unjust.",
+   "limit": "The censors' summary of each chapter, not the chapter's own words; compare the Confession itself."
+  },
+  {
+   "id": "p6",
+   "label": "Church, works, sacraments and the departed",
+   "ref": "Decree of Parthenius, chs. XII-XVIII",
+   "lines": [
+    4623,
+    4919
+   ],
+   "anchor": {
+    "line": 4855,
+    "words": "XVirr. Poftremum v"
+   },
+   "speaker": "Synod under Parthenius",
+   "questions": [
+    "C6.S4",
+    "C4.S1",
+    "C7.S2",
+    "C3.S5"
+   ],
+   "establishes": "It defends a Church taught through the Fathers, a place for works and free will, five further sacraments, the true body in the Eucharist, and memorials that help the dead.",
+   "limit": "One synod's answer. Its report that the chapters leave only a bare figure is the censors' reading of them."
+  },
+  {
+   "id": "p7",
+   "label": "The verdict and the penalty",
+   "ref": "Decree of Parthenius, close",
+   "lines": [
+    4920,
+    5095
+   ],
+   "anchor": {
+    "line": 5023,
+    "words": "àcongregatione fidelium, & tanquam"
+   },
+   "speaker": "Synod under Parthenius",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "It rejects the chapters and added questions as full of heresy, the questions also for dropping canonical books and image veneration. Stubborn defenders are excluded and anathematised. It denies the Church ever held such teaching.",
+   "limit": "A formal sentence; it shows the stated penalty, not how it was carried out."
+  }
+ ]
+}

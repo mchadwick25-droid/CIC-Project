@@ -10,31 +10,41 @@
   13,
   11780
  ],
- "in_brief": "An English version of a Latin attack on the Spanish Inquisition, printed in 1568. It describes the court's procedure and tells stories of accused people, mostly Protestants of Seville. Author and translator are openly hostile to the Inquisition. The scan text is poor, so check quotations against the page.",
+ "in_brief": "An English version, dated 1568, of a Latin attack on the Spanish Inquisition. It describes the court's procedure and tells of accused people at Seville. Author and translator are openly hostile. The author's name is thought to be assumed, and later writers disagree on how far to trust him. The scan is poor.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The book was set forth in Latin by Reginaldus Gonsalvius Montanus, the name on the Latin title page.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "The title page names Reginaldus Gonsalvius Montanus. In 1880 Menéndez Pelayo called this an assumed name and held that nothing certain could be said about who the author was.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
+    {
+     "line": 51,
+     "words": "Set forth in Latine, by"
+    },
     {
      "file": "gonsalvius-montanus_sanctae-inquisitionis-hispanicae-artes-lat_1567.txt",
      "line": 194,
      "words": "REGINALDO GONSALVIO"
     },
     {
-     "line": 51,
-     "words": "Set forth in Latine, by"
+     "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+     "line": 23453,
+     "words": "publicó, con el supuesto nombre de Reinaldo"
+    },
+    {
+     "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+     "line": 25677,
+     "words": "autor de este singularísimo libro? Nada puede afir"
     }
    ]
   },
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The English translator's address is headed as from the translator to the reader, and asks pardon for faults in the translation.",
-   "basis": "text",
+   "statement": "The file's description leaves the English translator unnamed. Menéndez Pelayo's 1880 list of editions names him as Vicente Skinner.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
@@ -42,8 +52,13 @@
      "words": "Thetranslatour to the Reader."
     },
     {
-     "line": 439,
-     "words": "And if in this translation,"
+     "line": 2,
+     "words": "English translator unnamed"
+    },
+    {
+     "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+     "line": 25591,
+     "words": "por Vicente Skinner"
     }
    ]
   },
@@ -80,24 +95,15 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The Latin original is dated 1567 on its title page, according to the held Latin file's description.",
+   "statement": "The Latin original is dated 1567 and this English version 1568. The file's description says the English date was read on the title-page image, as the scan text loses it.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
      "file": "gonsalvius-montanus_sanctae-inquisitionis-hispanicae-artes-lat_1567.txt",
-     "line": 4,
-     "words": "Publication Date: 1567"
-    }
-   ]
-  },
-  {
-   "id": "c6",
-   "field": "date",
-   "statement": "This English version is dated 1568. The file's description says the year was read on the title-page image and is not legible in the scan text.",
-   "basis": "other_source",
-   "confidence": "Documented",
-   "anchors": [
+     "line": 255,
+     "words": "M.D» LXV II."
+    },
     {
      "line": 4,
      "words": "1568 (read on the title-page image by the batch's search"
@@ -159,8 +165,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 466,
-     "words": "The Preface of the"
+     "line": 1351,
+     "words": "ondry policies practiſed in the"
     },
     {
      "line": 7399,
@@ -184,13 +190,17 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The special examples come, the book says, from the single Inquisition court at Seville, within six or seven years after it began persecuting the Lutherans.",
+   "statement": "The book says its examples come from the Seville court alone, within six or seven years, through reporters on whom most of its practices had been used.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 7442,
      "words": "at Siui, whoſe ſecrets alone"
+    },
+    {
+     "line": 7443,
+     "words": "hauing had the molt part of them"
     },
     {
      "line": 7449,
@@ -201,27 +211,27 @@
   {
    "id": "c14",
    "field": "perspective",
-   "statement": "The book says its reporters could reveal the Seville court's secrets because most of the practices had been used on them.",
+   "statement": "The author's preface defends people who have taken up arms to drive the Inquisition from their country, as having no other reasonable means to help themselves.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 7442,
-     "words": "whoſe ſecrets alone the repoꝛters hereof"
+     "line": 1258,
+     "words": "haue betaken them"
+    },
+    {
+     "line": 1259,
+     "words": "ſelues to their weapons and defence of armes"
     }
    ]
   },
   {
    "id": "c13",
    "field": "edition",
-   "statement": "The held text is scan text from a microfilm, rated poor in the file's description. For example, a young woman's age reads as two years.",
+   "statement": "The held text is microfilm scan text, rated poor. It reads \"scarcely 2\" for a young woman's age, where the Latin says she had barely reached her twenty-first year.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
-    {
-     "line": 7,
-     "words": "An Early English Books microfilm scan"
-    },
     {
      "line": 8,
      "words": "OCR poor: second witness."
@@ -229,6 +239,82 @@
     {
      "line": 8599,
      "words": "she was scarcely 2. peares"
+    },
+    {
+     "file": "gonsalvius-montanus_sanctae-inquisitionis-hispanicae-artes-lat_1567.txt",
+     "line": 16788,
+     "words": "tigerat vigefsimum primum annum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "In 1880 Menéndez Pelayo, hostile to the author, judged the facts mostly sound in substance but some torture scenes and life details exaggerated or false. He reports that Usoz defended the book's strict truthfulness.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+     "line": 25570,
+     "words": "especialmente en las descripciones de tormentos"
+    },
+    {
+     "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+     "line": 25622,
+     "words": "en lo sustancial de los hechos"
+    },
+    {
+     "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+     "line": 25669,
+     "words": "Usóz defiende la estricta veraci"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The inquisitors' own Seville report of 1560, printed in German by Schäfer, also records that Juana de Bohorques died in their cells and was acquitted.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v2-sevilla-deu-spa_1902.txt",
+     "line": 19716,
+     "words": "Juana de Bohorques"
+    },
+    {
+     "file": "schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v2-sevilla-deu-spa_1902.txt",
+     "line": 19718,
+     "words": "die in den Kerkern"
+    },
+    {
+     "file": "schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v2-sevilla-deu-spa_1902.txt",
+     "line": 19720,
+     "words": "Begleitschreiben der Inquisitoren zu vor"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "field": "uncertainty",
+   "statement": "The book says Juliano brought two barrels of Spanish Bibles to Seville. Menéndez Pelayo in 1880 says they were New Testaments, as Spanish Protestants had not yet printed a complete Bible.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8841,
+     "words": "full of Bibles pꝛinted in the Spaniſh tong"
+    },
+    {
+     "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+     "line": 23421,
+     "words": "de Biblias (como dice Montes)"
+    },
+    {
+     "file": "menendez-pelayo_historia-de-los-heterodoxos-espanoles-t2-spa_1880.txt",
+     "line": 23442,
+     "words": "protestantes ninguna completa en lengua castellana, sino de Nuevos"
     }
    ]
   }
@@ -256,7 +342,7 @@
    "questions": [
     "C9.S5"
    ],
-   "establishes": "Shows how one Protestant Englishman read the book: the Inquisition is spreading, England is at risk, and readers should pray and be ready to resist.",
+   "establishes": "Shows how one English Protestant used the book: the Inquisition is spreading, England is at risk, and readers should pray and be ready to resist.",
    "limit": "One translator's polemic, fiercely anti-papal; evidence for English reaction, not for what happened in Spain."
   },
   {
@@ -265,7 +351,7 @@
    "ref": "The Preface of the Author",
    "lines": [
     466,
-    735
+    692
    ],
    "anchor": {
     "line": 623,
@@ -276,7 +362,7 @@
     "C16.S1",
     "C16.S3"
    ],
-   "establishes": "The author asks the king to hear former prisoners, freed from their sworn silence, and admits his own side will be suspected.",
+   "establishes": "The author asks that a royal commission hear present and former prisoners, freed from their sworn silence, and admits his own side will be suspected.",
    "limit": "The author's own case for his reliability; he is a party, as he says, and his claims are not tested here."
   },
   {
@@ -284,8 +370,8 @@
    "label": "Should heretics be punished with death? Titus and Matthew",
    "ref": "The Preface of the Author",
    "lines": [
-    1000,
-    1090
+    997,
+    1086
    ],
    "anchor": {
     "line": 1040,
@@ -296,16 +382,16 @@
     "C6.S5",
     "C9.S5"
    ],
-   "establishes": "Argues that faith cannot be forced; an obstinate heretic should be admonished, then excommunicated, and that killing him cuts off his chance of salvation.",
-   "limit": "One persecuted writer's argument; the lines that follow allow that the ordinary magistrate might punish the obstinate more severely."
+   "establishes": "Argues that faith cannot be forced, that an obstinate heretic should be admonished and then excommunicated, and that killing him cuts off his chance of salvation.",
+   "limit": "One persecuted writer's argument. He adds that if anyone wanted to punish the obstinate more severely, the ordinary magistrate would be enough."
   },
   {
    "id": "p4",
-   "label": "María Bohórquez and three other women of Seville",
+   "label": "Maria Bohorquia and three other women of Seville",
    "ref": "Of 4 women of Seville",
    "lines": [
     8586,
-    8730
+    8724
    ],
    "anchor": {
     "line": 8626,
@@ -318,15 +404,15 @@
     "C9.S2"
    ],
    "establishes": "Describes a house where the congregation met to sing, a young woman's study of scripture in Latin, her torture, her refusal to recant and her execution.",
-   "limit": "A sympathetic account by the victims' own side; her age is damaged in the scan text."
+   "limit": "A sympathetic account by the victims' own side. The scan damages her age; the Latin says she had barely reached her twenty-first year."
   },
   {
    "id": "p5",
-   "label": "Julián Hernández carries Spanish Bibles into Seville",
+   "label": "Juliano Ferdinando carries Spanish Bibles into Seville",
    "ref": "Iuliano Ferdinando",
    "lines": [
     8823,
-    9010
+    9015
    ],
    "anchor": {
     "line": 8841,
@@ -337,16 +423,16 @@
     "C5.S6b",
     "C9.S2"
    ],
-   "establishes": "Tells how Julián brought two barrels of Spanish Bibles into Seville, was betrayed, imprisoned and tortured, and held firm.",
-   "limit": "Admiring martyr narrative; some details are given as report, and the numbers are not checked against other evidence."
+   "establishes": "Tells how Juliano brought two barrels of Spanish Bibles into Seville, was betrayed, imprisoned for over three years and tortured, and held firm to his death.",
+   "limit": "An admiring martyr story, partly given as report. A Spanish historian of 1880 says the books were New Testaments, not Bibles, and doubts the figure of 800 arrests."
   },
   {
    "id": "p6",
    "label": "A noblewoman dies after torture and is then declared innocent",
    "ref": "Certain special examples",
    "lines": [
-    7636,
-    7775
+    7640,
+    7764
    ],
    "anchor": {
     "line": 7671,
@@ -358,7 +444,7 @@
     "C9.S5"
    ],
    "establishes": "Tells how Joanna Bohorquia, taken while pregnant, was racked after childbirth, died, and was later publicly acquitted by the Inquisition.",
-   "limit": "One case as told by the Inquisition's opponents; the text is scan-damaged in places."
+   "limit": "One case told by the Inquisition's opponents, with scan damage. The inquisitors' own report confirms her death in prison and her acquittal; the details of torture are this book's."
   }
  ]
 }

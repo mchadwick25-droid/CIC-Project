@@ -1,0 +1,470 @@
+{
+ "schema_version": 1,
+ "work_key": "cardim-fernao-tratados-da-terra-e-gente-do-brasil/tratados-da-terra-e-gente-do-brasil-rio-de-janeiro-1925",
+ "file": "cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925.txt",
+ "title": "Treatises on the Land and People of Brazil (Rio de Janeiro, 1925)",
+ "row_ids": [
+  "cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925--cardim-tratados-da-terra-e-gente-do-brasil-por"
+ ],
+ "work_lines": [
+  13,
+  14346
+ ],
+ "in_brief": "Three Portuguese works gathered in 1925: on Brazil's land, on its Indians, and two Jesuit letters about a visitation. Purchas, who first printed the first two, in English, credited them to Brother Manuel Tristão; Capistrano de Abreu claimed them for Fernão Cardim. Cardim signs both letters. Modern introductions and notes surround the old texts.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume gathers three works it gives to Cardim: one on Brazil's climate and land, one on the Indians' origin and customs, and two letters reporting a Jesuit visitation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 737,
+     "words": "DO CLIMA E TERRA"
+    },
+    {
+     "line": 4290,
+     "words": "DO PRINCIPIO E ORIGEM DOS ÍNDIOS"
+    },
+    {
+     "line": 9324,
+     "words": "Escripta em duas Cartas ao P. Provincial em Portugal"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This 1925 Rio edition is said to join the three for the first time. Rodolpho Garcia annotated the first and third; the second carries Baptista Caetano's earlier notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72,
+     "words": "Pela primeira vez reunem-se, num só tomo,"
+    },
+    {
+     "line": 66,
+     "words": "cabendo-lhe annotar o primeiro e terceiro"
+    },
+    {
+     "line": 67,
+     "words": "fora, e superiormente, por Baptista"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Garcia says Purchas credited the first two treatises to Brother Manuel Tristão, who had signed medical recipes on the last leaves; Capistrano de Abreu later claimed them for Cardim.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 559,
+     "words": "xellins a certo mestre Hackett. Como nas ultimas"
+    },
+    {
+     "line": 570,
+     "words": "Fernão Cardim a autoria de seus escriptos"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Both letters of the third work close with Fernão Cardim's name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11868,
+     "words": "Christovão de Gouvéa. - - De V B. filho indigno"
+    },
+    {
+     "line": 12138,
+     "words": "FERNÃO CARDIM."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "According to Garcia, the English corsair Francis Cook took manuscripts from Cardim at sea in 1601, and Purchas printed the first two treatises in English in 1625.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 298,
+     "words": "Eram os corsários commandados pelo capitão Francis Cook,"
+    },
+    {
+     "line": 303,
+     "words": "Nessa occasião foi despojado dos manuscriptos"
+    },
+    {
+     "line": 549,
+     "words": "em inglez, na famosa collecção Purchas his Pilgrimes"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Capistrano de Abreu dates the first two treatises to 1584. The Indian treatise speaks of Paraíba as taken \"now\" in a year the scan garbles. Where the scan prints 1581, check the page image.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14115,
+     "words": "escripto em 1584 e Cardim estava no Brasil desde"
+    },
+    {
+     "line": 14126,
+     "words": "que os primeiros datados de 84"
+    },
+    {
+     "line": 5924,
+     "words": "mas agora n a era de"
+    },
+    {
+     "line": 14083,
+     "words": "obra, que estava sendo escripta em"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The two letters are dated from Bahia in October 1585 and on 1 May 1590. The scan reads the first day as 10; Capistrano's 1881 preface gives 16.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11867,
+     "words": "Deste collegio da Bahia, a 10 de Outubro de 85."
+    },
+    {
+     "line": 12138,
+     "words": "Da Bahia, a 1 de Maio de 90."
+    },
+    {
+     "line": 4391,
+     "words": "a primeira parte da Narrativa epistolar é de 16 de"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Christovão de Gouvêa was commissioned by the Jesuit general Aquaviva to visit the Brazil province, and Cardim was given him as companion; the letters report that mission.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9334,
+     "words": "Recebendo o p a d r e Christovão de (ionvea (II)"
+    },
+    {
+     "line": 9329,
+     "words": "Nesta com o favor divino darei conta a Vossa"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The letters are addressed to the Jesuit provincial in Portugal, and Cardim says he wishes to share them with the fathers and brothers of that province.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9329,
+     "words": "Nesta com o favor divino darei conta a Vossa"
+    },
+    {
+     "line": 9332,
+     "words": "das cousas desta província, e p a r a maior consolação minha"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The writer of the Indian treatise judges as an outsider: he calls the killing feasts unhappy ones, in which these people set their happiness and glory before knowing their Creator.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5881,
+     "words": "estas são as infelizes festas, em que estes triste"
+    },
+    {
+     "line": 5882,
+     "words": "antes de terem conhecimento de seu Creador põem"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Garcia writes with open admiration for the Jesuits, saying they defended Brazil's first people from the shame of slavery. That is the 1925 editor's judgement.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 180,
+     "words": "formando uma triade maravilhosa a dominar a legião"
+    },
+    {
+     "line": 182,
+     "words": "nossos primeiros patrícios, que os defenderam do"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Garcia says the earlier printed letters lacked words, phrases and closings, and that this edition corrects them from Paulo Prado's corrected copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 535,
+     "words": "Vários saltos de palavras e de phrases inteiras"
+    },
+    {
+     "line": 537,
+     "words": "Na presente edição, mercê da penhorante"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The works are in sixteenth-century Portuguese. Garcia says spelling and punctuation were partly regularised, while old terms and phrasing were kept.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 708,
+     "words": "Na presente edição da obra de Cardim visouse"
+    },
+    {
+     "line": 711,
+     "words": "a substituição dos termos antiquados que"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held text is a raw scan with spaced and garbled letters. Modern introductions, notes and a closing article surround the old works; their words are not Cardim's.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 18,
+     "words": "1NTRODUCÇÕES E NOTAS DE BAPTISTA"
+    },
+    {
+     "line": 6330,
+     "words": "Quando se estuda a manifestação"
+    },
+    {
+     "line": 12142,
+     "words": "I — O p a d r e p r o v i n c i a l"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Garcia says Purchas also prints a paper of proposals on Brazil, probably by Cardim, about restraining settlers' excesses against Indians; he knows no Portuguese original.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 606,
+     "words": "Em Purchas his Pilgrimes, volume IV ps. 1320"
+    },
+    {
+     "line": 610,
+     "words": "provavelmente escripto por"
+    },
+    {
+     "line": 612,
+     "words": "que o autor julgava conveniente para commedir os excessos"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "Capistrano de Abreu cautions that the first two treatises could rest only partly on the author's own observation; he also drew on written or spoken reports from fellow Jesuits.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14126,
+     "words": "em parte podiam fundarse em observações próprias"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the first two treatises were written: Garcia's introduction, lines 180-720, and Capistrano's 1881 preface, lines 4306-4400"
+  },
+  {
+   "field": "audience",
+   "looked_in": "readers of the first two treatises: their openings, lines 737-760 and 4800-4830, and Garcia's introduction, lines 543-615"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "why the first two treatises were written: Garcia's introduction, lines 543-720, and Capistrano's preface, lines 4306-4400"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the treatises reached print and whose they are",
+   "ref": "Garcia's introduction, section III",
+   "lines": [
+    543,
+    600
+   ],
+   "anchor": {
+    "line": 548,
+    "words": "Catalogo de Rivára, mas appareceram primeiro"
+   },
+   "speaker": "Rodolpho Garcia, 1925",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Garcia traces the English printing, Purchas's mistaken attribution and Capistrano de Abreu's case for Cardim.",
+   "limit": "A modern editor's account, not Cardim's text. Garcia calls Capistrano's proof complete; it rests on the capture of 1601 and on likeness in style."
+  },
+  {
+   "id": "p2",
+   "label": "Belief about God, the soul and demons",
+   "ref": "Principio e Origem, Do conhecimento que têm do Creador",
+   "lines": [
+    4805,
+    4872
+   ],
+   "anchor": {
+    "line": 4806,
+    "words": "Este gentio não tem conhecimento algum de"
+   },
+   "speaker": "The author of the treatise",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "He says they have no knowledge of a Creator and no worship or idols, though some reportedly leave offerings to a feared demon. They hold that the soul does not die, and call God Tupã.",
+   "limit": "An outsider's account in missionary categories; not the people's own voice. Scan garbles some words."
+  },
+  {
+   "id": "p3",
+   "label": "The inland peoples and how to reach them",
+   "ref": "Principio e Origem, close of the list of nations",
+   "lines": [
+    6291,
+    6327
+   ],
+   "anchor": {
+    "line": 6311,
+    "words": "tre e indomita, são contrarias quasi todas do gentio"
+   },
+   "speaker": "The author of the treatise",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "He calls the inland Tapuya peoples wild, says only certain friendlier groups, many already baptised, can yield converts, and proposes getting hold of others' children to learn the coastal language and interpret.",
+   "limit": "One writer's proposal, from the missionaries' side. These lines report no result and do not give the Tapuyas' own view."
+  },
+  {
+   "id": "p4",
+   "label": "Schools, sacraments and feasts in the Indian villages",
+   "ref": "Narrativa, first letter",
+   "lines": [
+    10380,
+    10439
+   ],
+   "anchor": {
+    "line": 10380,
+    "words": "Em todas estas Ires ahiéas lia escola de"
+   },
+   "speaker": "Cardim, reporting to the provincial",
+   "questions": [
+    "C8.S7",
+    "C3.S5",
+    "C7.S4",
+    "C7.S6"
+   ],
+   "establishes": "He describes schools for Indian boys, sung masses, confraternities, boys' night prayers for souls in purgatory, devout communicants, and three favourite feasts: St John's fires, Palm Sunday and Ash Wednesday.",
+   "limit": "A companion of the visitor praising his own order's villages. It does not give the Indians' own view."
+  },
+  {
+   "id": "p5",
+   "label": "Sugar mills and the enslaved",
+   "ref": "Narrativa, first letter",
+   "lines": [
+    10513,
+    10577
+   ],
+   "anchor": {
+    "line": 10548,
+    "words": "O serviço é insoffrivel, sempre os serventes andam"
+   },
+   "speaker": "Cardim",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "He says mill work is unbearable and many enslaved people die of it. He adds that sins in the mills are countless, naming men and women living together unmarried: sweetness full of sin.",
+   "limit": "An observer's remarks amid praise of the owners' hospitality. It does not call slavery itself wrong in these lines."
+  },
+  {
+   "id": "p6",
+   "label": "Baptisms, a planned descent and Christian Indians held by settlers",
+   "ref": "Narrativa, first letter, Espírito Santo",
+   "lines": [
+    11208,
+    11256
+   ],
+   "anchor": {
+    "line": 11224,
+    "words": "Ha nesta terra mais gentio para converter que"
+   },
+   "speaker": "Cardim",
+   "questions": [
+    "C7.S1",
+    "C8.S3"
+   ],
+   "establishes": "The visitor baptises and marries adults; the governor grants protection, land and pardon to inland Indians expected to come; Portuguese hold many of the Christian Indians as slaves.",
+   "limit": "One visit reported by the visitor's companion. The expected numbers coming from inland are a hope, not a count."
+  },
+  {
+   "id": "p7",
+   "label": "Portuguese violence against the coast peoples",
+   "ref": "Principio e Origem, Da diversidade de nações e línguas",
+   "lines": [
+    5889,
+    6029
+   ],
+   "anchor": {
+    "line": 6021,
+    "words": "tanto este credito que alguns Portuguezes de ruin"
+   },
+   "speaker": "The author of the treatise",
+   "questions": [
+    "C9.S6",
+    "C8.S3"
+   ],
+   "establishes": "He says the Portuguese have left almost all these peoples dead or in flight, enslaved some in a famine, and that some posed as Jesuit Fathers to lure people away and sell them.",
+   "limit": "One writer on the Jesuit side reporting on colonists. He also thanks God that the Portuguese are free of Potiguara attacks. Footnotes and scan noise interrupt the text."
+  }
+ ]
+}

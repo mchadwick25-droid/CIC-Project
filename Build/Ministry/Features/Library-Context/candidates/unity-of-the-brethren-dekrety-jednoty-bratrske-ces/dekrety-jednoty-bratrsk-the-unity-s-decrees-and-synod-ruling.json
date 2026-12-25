@@ -84,7 +84,7 @@
   {
    "id": "c5",
    "field": "transmission",
-   "statement": "Gindely says the compilation had four parts, meant to be kept in only three copies. The third and fourth, covering up to 1608 and 1609 to 1617, are lost.",
+   "statement": "Gindely says the compilation had four parts, meant to be kept in only three copies. The second reaches 1575; the third and fourth, running on to 1617, he could not find.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -99,6 +99,10 @@
     {
      "line": 189,
      "words": "určeno bylo, že dekrety tyto jen v 3 exemplářích"
+    },
+    {
+     "line": 192,
+     "words": "a dopátrá se ještě posud pohřešených dvou dílů"
     }
    ]
   },
@@ -129,6 +133,10 @@
     {
      "line": 145,
      "words": "Co se zde podaných dekretíi"
+    },
+    {
+     "line": 8,
+     "words": "the OCR text follows unchanged"
     }
    ]
   },
@@ -251,7 +259,7 @@
     "C5.S1d",
     "C6.S4"
    ],
-   "establishes": "Ministers follow scripture first, then the common faith, the apostolic example and the Unity's synods. Synod judgements rank far below prophets and apostles, yet are not changed without those who made them.",
+   "establishes": "Ministers follow scripture first, then the common faith, the first church's example and the Unity's synods. Synod judgements rank far below prophets and apostles, and change only with their makers' knowledge.",
    "limit": "A statement of the Unity's own rule of order. It does not show how disputes were in fact settled."
   },
   {
@@ -321,7 +329,7 @@
    "ref": "Rulings of 1494 and 1498 on the Lord's Supper",
    "lines": [
     3979,
-    4090
+    4087
    ],
    "anchor": {
     "line": 3979,
@@ -331,7 +339,7 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "The bread is Christ's body sacramentally, by figure or signification, and spiritually, powerfully and truly. Both kinds are to be received. Members must not kneel to the churches' sacrament in processions.",
+   "establishes": "The bread is Christ's body sacramentally, by figure or signification, and spiritually, powerfully and truly. Both kinds are to be received. Members must not kneel before the churches' sacrament.",
    "limit": "The Unity's teaching in its own terms. The words sacramentally and figuratively should not be read through later Protestant disputes."
   },
   {
@@ -340,7 +348,7 @@
    "ref": "O moci církve, 1499",
    "lines": [
     1271,
-    1345
+    1341
    ],
    "anchor": {
     "line": 1285,
@@ -348,11 +356,10 @@
    },
    "speaker": "A synod of 1499",
    "questions": [
-    "C9.S3",
-    "C9.S4"
+    "C9.S3"
    ],
-   "establishes": "Worldly power is from God when it rests on natural justice, and is otherwise the beast's power. Unjust commands are refused by disobedience. Church power used against truth is Antichrist's.",
-   "limit": "A theoretical ruling. The clause on overthrowing unjust power is terse and needs checking against the page before quotation."
+   "establishes": "Worldly power is God's when it rules by natural justice, otherwise the beast's. A subject resists wrong only by not obeying. Church power used against truth is Antichrist's.",
+   "limit": "A theoretical ruling. The clause on overthrowing unjust power, which allows it only through a higher power, is terse and needs checking against the page before quotation."
   },
   {
    "id": "p7",
@@ -391,7 +398,7 @@
     "C10.S2"
    ],
    "establishes": "The rich must ask whether they got wealth justly, restore what was wrongly taken or give it to the poor, see themselves as God's stewards, and give readily.",
-   "limit": "Moral instruction, undated in these lines. It assumes rich members and does not say wealth itself is sin."
+   "limit": "Moral instruction, undated in these lines. It tells rich members what they owe; it is not evidence of what they gave."
   }
  ]
 }

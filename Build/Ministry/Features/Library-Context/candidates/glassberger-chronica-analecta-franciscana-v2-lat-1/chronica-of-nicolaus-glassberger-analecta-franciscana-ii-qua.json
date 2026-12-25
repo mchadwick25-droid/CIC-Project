@@ -229,7 +229,7 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "The volume prints two appendices that the editors assign to other hands: a continuation of provincial chapter lists, and a description of the houses of upper Germany.",
+   "statement": "The volume prints two appendices from other hands than the main text: a continuation of provincial and general chapter records, and a description of the houses of upper Germany.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -246,10 +246,14 @@
   {
    "id": "c15",
    "field": "date",
-   "statement": "The printed chronicle runs on to a provincial chapter of 1517, nine years after the year in which Glassberger says he was writing.",
+   "statement": "The printed chronicle runs on to a general chapter of 1518 and a provincial chapter of 1517, years after 1508, when Glassberger says he was writing.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 37626,
+     "words": "anno 1518. Et ibidem electus"
+    },
     {
      "line": 37647,
      "words": "capitulariter electus anno Domini 1517"

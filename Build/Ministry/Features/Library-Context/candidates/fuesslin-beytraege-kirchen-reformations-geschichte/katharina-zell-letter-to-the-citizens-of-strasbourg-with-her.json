@@ -1,0 +1,373 @@
+{
+ "schema_version": 1,
+ "work_key": "fuesslin-beytraege-kirchen-reformations-geschichte/katharina-zell-letter-to-the-citizens-of-strasbourg-with-her",
+ "file": "fuesslin_beytraege-kirchen-reformations-geschichten-schweitzerland-theil-5-deu_1753.txt",
+ "title": "Katharina Zell's letter to the citizens of Strasbourg, with her answer to Ludwig Rabus",
+ "row_ids": [
+  "fuesslin_beytraege-kirchen-reformations-geschichten-schweitzerland-theil-5-deu_1753--katharina-zell-letter-to-the-citizens-of-strasbourg-with-her-answer-to-ludwig-rabus-printed-1557-in-fusslin-s-beytrage-5"
+ ],
+ "work_lines": [
+  9567,
+  16345
+ ],
+ "in_brief": "Katharina Zell, a preacher's widow in Strasbourg, publishes her quarrel with Ludwig Rabus to clear her name. It gives her own account of her church work, her marriage, and her plea not to drive out those who believe differently. Printed here in a 1753 German collection.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Katharina Zell writes as the widow of Matthew Zell, preacher of Strasbourg. The piece also holds a letter against her by Ludwig Rabus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9689,
+     "words": "S(K len, des abgeſchiedenen Bredigerg zu"
+    },
+    {
+     "line": 13118,
+     "words": "V. Antwort Hrn. Rabus. Weine Glory,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "A printed self-defence: an address to Strasbourg's people, her letters to Rabus with a postscript, his reply, and her answer to it point by point.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9575,
+     "words": "I. Anſprach der Frau Zellin"
+    },
+    {
+     "line": 11276,
+     "words": "III.P.S. DiefenBrief hab iſt euch lieber Herr!"
+    },
+    {
+     "line": 13118,
+     "words": "V. Antwort Hrn. Rabus. Weine Glory,"
+    },
+    {
+     "line": 13188,
+     "words": "VI. Erklärung der Frau Zellin: Rabus,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The opening address is to the church and citizens of Strasbourg, where she says she was born and still lives. The letters inside are addressed to Rabus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9694,
+     "words": "Straßburg, in deren ich gebohren und erjos"
+    },
+    {
+     "line": 10135,
+     "words": "1. Dem Wolgelehrten Herren Ludwig"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Her first letter answers a Christmas-day sermon by Rabus that attacked Caspar Schwenckfeld as denying Christ's true humanity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10158,
+     "words": "Herr Ludwig! ich habe auf Mittwoch den"
+    },
+    {
+     "line": 10159,
+     "words": "Wyenacht⸗Tag euer Predig von der heiligen"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "She says she printed the exchange because Rabus answered abusively and had spread talk that she had fallen away from the gospel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9965,
+     "words": "derbeit, fo hab ich ihn in Druck laffen kom⸗"
+    },
+    {
+     "line": 9994,
+     "words": "falſch Gefchrey über mich in Stadt und Land"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The letters are dated, as printed here, from the Friday after Christmas 1556 to April 1557, when Rabus wrote his reply.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11272,
+     "words": "Anno 1556. Catharina Zellin, Die alles gut"
+    },
+    {
+     "line": 11489,
+     "words": "nach Kiechtmeß , Anno 1557. Catharina Zellin."
+    },
+    {
+     "line": 13113,
+     "words": "nach dem Sonntag Oculi Anno 1557. das"
+    },
+    {
+     "line": 13173,
+     "words": "wie es fich gebührt. Den 19. April A. 1557."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "The dates do not sit easily together. Her March 1557 letter speaks of writing a year before, and the copy's title, as the scan reads, was finished on 30 December 1556.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11492,
+     "words": "IV. Lieber Herr Ludwig! ich hab euch zu"
+    },
+    {
+     "line": 953,
+     "words": "feines Briefs. Anno M.D.LVI. Hin:"
+    },
+    {
+     "line": 956,
+     "words": "ven. Amen. Getruͤkt und vollendet"
+    },
+    {
+     "line": 13113,
+     "words": "nach dem Sonntag Oculi Anno 1557. das"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is Zell's own defence. She speaks up for Schwenckfeld, whose writings she says she has read for twenty-six years, and for Zwingli and Oecolampadius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10637,
+     "words": "felden Zeugnuͤß vor GOtt und meinem Ges"
+    },
+    {
+     "line": 10636,
+     "words": "Das mache ihr ſelbſt. Ich gebe Schwenk⸗"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Rabus's words are not hers. In the last part she quotes him a piece at a time and then answers, so check who is speaking before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13118,
+     "words": "V. Antwort Hrn. Rabus. Weine Glory,"
+    },
+    {
+     "line": 13188,
+     "words": "VI. Erklärung der Frau Zellin: Rabus,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "She says Rabus had called Matthew Zell father, and that he had often lived, eaten and talked in her company before turning against her.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10302,
+     "words": "eueren Vater genannt habet ) an euch befahle"
+    },
+    {
+     "line": 13325,
+     "words": "er fo freundlich bey mir gewohnet, viel Ge⸗"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The piece is in German of the sixteenth century, printed here in an eighteenth-century reprint.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9689,
+     "words": "S(K len, des abgeſchiedenen Bredigerg zu"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Johann Conrad Füsslin printed it in Zurich in 1753, in volume five of his documents on the Swiss Reformation, from an earlier printed copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 924,
+     "words": "enten zu Ulm. Ich gebe dieſes nach"
+    },
+    {
+     "line": 925,
+     "words": "einem Abdruck, deſſen Aufſchrift iſt: Bin"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Füsslin says the quarrel is mainly about Schwenckfeld, yet he included it because Zell's letters praise the Swiss reformers and clear up their disputes with Luther.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 958,
+     "words": "Briefwechſel Haubtfächlich über Caſpar"
+    },
+    {
+     "line": 959,
+     "words": "Schwenffelden entitanden, den Ra⸗"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held text is a scan of German black letter. Letters and names are often misread, so check any quotation against a page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: the German black letter is fair to poor"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Zell tells Strasbourg how she has served its church",
+   "ref": "Address to the citizens",
+   "lines": [
+    9689,
+    10134
+   ],
+   "anchor": {
+    "line": 9820,
+    "words": "ſeit ich zehen Fahre alt, eine Kirchen, Mutter,"
+   },
+   "speaker": "Katharina Zell, to the church and citizens of Strasbourg",
+   "questions": [
+    "C8.S1",
+    "C8.S2",
+    "C4.S4"
+   ],
+   "establishes": "She says she was a 'church mother' from age ten, found no assurance of grace in works and sacraments until Luther, then served beside her husband in hosting, comforting and writing.",
+   "limit": "Her own account, written late in life to answer an attack on her. It shows how she chose to present herself."
+  },
+  {
+   "id": "p2",
+   "label": "Against driving out and forcing those who believe otherwise",
+   "ref": "Second letter to Rabus",
+   "lines": [
+    12758,
+    13100
+   ],
+   "anchor": {
+    "line": 12954,
+    "words": "Nun die armen Täufer, da ihr fo grimmig,"
+   },
+   "speaker": "Katharina Zell, to Ludwig Rabus",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Rulers should punish wrongdoing but not force belief, even of Anabaptists who confess Christ. She recalls her husband welcoming to his table anyone who confessed Christ as Son of God and only Saviour.",
+   "limit": "One woman's plea in a quarrel, not the policy of Strasbourg or of its preachers, several of whom she rebukes."
+  },
+  {
+   "id": "p3",
+   "label": "Caring for refugees and the sick",
+   "ref": "Answer to Rabus",
+   "lines": [
+    14160,
+    14330
+   ],
+   "anchor": {
+    "line": 14229,
+    "words": "den GOttes gethan, da einmal fünfzehen lies"
+   },
+   "speaker": "Katharina Zell, answering Rabus",
+   "questions": [
+    "C10.S4",
+    "C8.S1"
+   ],
+   "establishes": "She describes tending plague victims, visiting prisoners, taking in exiles from Baden and Kenzingen, and helping organise relief for people who fled to Strasbourg after the Peasants' War.",
+   "limit": "Her memory of events some thirty years earlier, given in her own defence. The numbers are hers."
+  },
+  {
+   "id": "p4",
+   "label": "Her marriage, and her share in her husband's work",
+   "ref": "Answer to Rabus",
+   "lines": [
+    14440,
+    14720
+   ],
+   "anchor": {
+    "line": 14521,
+    "words": "unſer Eheberedung , nitvon Widen, Mor"
+   },
+   "speaker": "Katharina Zell, answering Rabus",
+   "questions": [
+    "C8.S4",
+    "C8.S2"
+   ],
+   "establishes": "She says they agreed in faith, their marriage terms spoke of fire and water for confessing Christ, not of money, and she cooked for visiting reformers.",
+   "limit": "Her side only, answering the charge that she troubled her own husband. One couple, not marriage in general."
+  },
+  {
+   "id": "p5",
+   "label": "Rabus condemns her, and she begins to answer",
+   "ref": "Rabus's reply and her answer",
+   "lines": [
+    13118,
+    13420
+   ],
+   "anchor": {
+    "line": 13188,
+    "words": "VI. Erklärung der Frau Zellin: Rabus,"
+   },
+   "speaker": "Ludwig Rabus, then Katharina Zell",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Rabus calls her letter heathen and lying and leaves her to God's judgment. She replies that nobody has shown her errors, and suggests he would readily have sent Hus and Servetus to the fire.",
+   "limit": "Two hostile parties. Rabus is quoted in full first and then in pieces; the answers are Zell's."
+  }
+ ]
+}

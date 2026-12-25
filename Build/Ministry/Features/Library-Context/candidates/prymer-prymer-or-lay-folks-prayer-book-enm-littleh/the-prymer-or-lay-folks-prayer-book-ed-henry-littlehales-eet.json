@@ -250,13 +250,17 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "Littlehales says prymers vary in ways that look deliberate, and that a single critical text almost certainly cannot be made by comparing copies.",
+   "statement": "Littlehales says even prymers that claim the Use of Sarum vary slightly, and on purpose. He thinks a critical text almost certainly cannot be made by comparing copies.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 218,
      "words": "abandon the idea once entertained, that a critical text"
+    },
+    {
+     "line": 224,
+     "words": "being  clearly  intentional"
     }
    ]
   }

@@ -1,0 +1,379 @@
+{
+ "schema_version": 1,
+ "work_key": "church-of-ireland-articles-of-religion-1615-franck/the-irish-articles-of-religion-1615",
+ "file": "church-of-ireland_articles-of-religion-1615_franckton1615.txt",
+ "title": "The Irish Articles of Religion (Dublin, 1615)",
+ "row_ids": [
+  "church-of-ireland_articles-of-religion-1615_franckton1615--the-irish-articles-of-religion-1615"
+ ],
+ "work_lines": [
+  12,
+  2787
+ ],
+ "in_brief": "The Church of Ireland's confession agreed at Dublin in 1615. It sets out Scripture, predestination, justification, king, church, sacraments and the last things, against Roman teaching. Ministers who taught otherwise could be silenced. The scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title says the articles were agreed by the archbishops, bishops and other clergy of Ireland, in Convocation at Dublin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65,
+     "words": "biſhops, and Biſhops and the reſt of the Cleargie"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Schaff, writing in 1877, says Archbishop James Ussher, then professor of divinity in Dublin, probably composed them.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "schaff_creeds-of-christendom-v3-evangelical-protestant-creeds_1877.txt",
+     "line": 44826,
+     "words": "probably composed by the learDed Archbishop James Ussher"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The title dates the Dublin Convocation to 1615. Schaff adds that the Viceroy approved the articles that year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29,
+     "words": "geare of our LordGod 1615"
+    },
+    {
+     "file": "schaff_creeds-of-christendom-v3-evangelical-protestant-creeds_1877.txt",
+     "line": 44828,
+     "words": "approved by the Viceroy in 1615"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The title page gives the aim as avoiding diversity of opinions and settling agreement about true religion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "of diuerſities of opinions"
+    },
+    {
+     "line": 31,
+     "words": "And the eſtabliſhing of con-"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "This is a church confession in numbered topics, from Scripture and the creeds to the last judgment, closing with a synod's decree.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75,
+     "words": "Of the hol y Scripture and the"
+    },
+    {
+     "line": 2765,
+     "words": "_ Synod.\n\nF any miniſter"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The closing decree aims at ministers: one who teaches against the articles, and will not conform after warning, is silenced and loses his church promotions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2768,
+     "words": "F any miniſter, of what degree"
+    },
+    {
+     "line": 2773,
+     "words": "let him be ſilenced and depriucd"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Schaff reads the articles as showing the Calvinism that prevailed among the leading Irish divines of the time.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "schaff_creeds-of-christendom-v3-evangelical-protestant-creeds_1877.txt",
+     "line": 44829,
+     "words": "are important as a testimony of the prevailing"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Schaff says they link the Thirty-nine Articles to the Westminster Confession and were its chief source.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "schaff_creeds-of-christendom-v3-evangelical-protestant-creeds_1877.txt",
+     "line": 44831,
+     "words": "connecting link between the Thirty-nine Articles"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Schaff says the Dublin Convocation of 1615 accepted the Lambeth Articles of 1595 and built them into these.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "schaff_creeds-of-christendom-v3-evangelical-protestant-creeds_1877.txt",
+     "line": 44643,
+     "words": "They  were  accepted  by  the  Dublin"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The held 1615 print is in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "ZA He ground of our Religion"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The file is a rough scan of John Franckton's Dublin print. Schaff prints a clean modern-spelling text with 104 numbered articles.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40,
+     "words": "Printed at Dublin by Iohn Franckton"
+    },
+    {
+     "file": "schaff_creeds-of-christendom-v3-evangelical-protestant-creeds_1877.txt",
+     "line": 44841,
+     "words": "spelling  is  here  modernized"
+    },
+    {
+     "file": "schaff_creeds-of-christendom-v3-evangelical-protestant-creeds_1877.txt",
+     "line": 45783,
+     "words": "104.  When  the  last  judgment"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Parts of this scan are garbled, especially around creation and grace. Quote from Schaff's text or the page images, not from these lines.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 667,
+     "words": "vo EE er Pere bd"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Schaff reports that the articles were later practically superseded by the Thirty-nine Articles.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "schaff_creeds-of-christendom-v3-evangelical-protestant-creeds_1877.txt",
+     "line": 44828,
+     "words": "although  practically"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Scripture, the books and translation",
+   "ref": "Holy Scripture and the three Creeds",
+   "lines": [
+    75,
+    307
+   ],
+   "anchor": {
+    "line": 239,
+    "words": "The Scriptures oughtto be tranſlated"
+   },
+   "speaker": "The Convocation",
+   "questions": [
+    "C5.S1a",
+    "C5.S1d",
+    "C5.S6b"
+   ],
+   "establishes": "The articles list the canonical books, deny that the Apocrypha can prove doctrine, and say Scripture should be translated and read in every language.",
+   "limit": "One church's official statement of 1615. It shows its rule, not what ordinary people in Ireland did."
+  },
+  {
+   "id": "p2",
+   "label": "God's decree and predestination",
+   "ref": "Of Gods eternal decree and Predestination",
+   "lines": [
+    389,
+    579
+   ],
+   "anchor": {
+    "line": 432,
+    "words": "By the ſameeternall counſell God hath"
+   },
+   "speaker": "The Convocation",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "God predestined some to life and reprobated some to death, a fixed number, not on foreseen faith; the doctrine comforts the godly and endangers the curious.",
+   "limit": "A formal Reformed statement. Parts of the scan are broken; check the wording in Schaff."
+  },
+  {
+   "id": "p3",
+   "label": "Justification by faith and assurance",
+   "ref": "Of Iustification and Faith",
+   "lines": [
+    1059,
+    1255
+   ],
+   "anchor": {
+    "line": 1224,
+    "words": "atrue beleeuer may becertaine"
+   },
+   "speaker": "The Convocation",
+   "questions": [
+    "C4.S1",
+    "C4.S4"
+   ],
+   "establishes": "Believers are counted righteous only for Christ's merit; faith is not alone; a true believer may be sure, and saving faith is not finally lost.",
+   "limit": "Doctrine as the Convocation set it out against other views; it is not a record of anyone's experience."
+  },
+  {
+   "id": "p4",
+   "label": "King, Pope and the sword",
+   "ref": "Of the Ciuill Magiitrate",
+   "lines": [
+    1589,
+    1692
+   ],
+   "anchor": {
+    "line": 1665,
+    "words": "[he Pope neither of himſclte"
+   },
+   "speaker": "The Convocation",
+   "questions": [
+    "C6.S7",
+    "C9.S4"
+   ],
+   "establishes": "The King holds chief power over church and civil persons, but not preaching or sacraments; the Pope cannot depose him; capital punishment and war service are lawful.",
+   "limit": "A church established under the Crown speaking about its own ruler, in a country where many held with Rome."
+  },
+  {
+   "id": "p5",
+   "label": "Church, excommunication and private confession",
+   "ref": "Of the Church and outward miniſtery of the Goſpell",
+   "lines": [
+    1833,
+    2027
+   ],
+   "anchor": {
+    "line": 2021,
+    "words": "thecis it Goa . ethat bi"
+   },
+   "speaker": "The Convocation",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "One invisible catholic church and many visible ones; excommunication; no obligation to confess every known sin to a man, though a minister may be consulted.",
+   "limit": "The rule as taught by the articles. The last lines are badly scanned."
+  },
+  {
+   "id": "p6",
+   "label": "Church, councils and the Pope",
+   "ref": "Of the authoritie of the Church, generall Councells, and Biſhop of Rome",
+   "lines": [
+    2037,
+    2199
+   ],
+   "anchor": {
+    "line": 2187,
+    "words": "1heBifhop of Reme is lo farre"
+   },
+   "speaker": "The Convocation",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Councils can err; Rome's church has erred; the Pope's claimed headship is a usurpation, and the articles identify him as the man of sin.",
+   "limit": "Sharp Protestant controversy of its time. It states what this church held about Rome, not Rome's own case."
+  },
+  {
+   "id": "p7",
+   "label": "The Lord's Supper",
+   "ref": "Of the Lords Supper",
+   "lines": [
+    2482,
+    2640
+   ],
+   "anchor": {
+    "line": 2544,
+    "words": "In the outward part of the holy"
+   },
+   "speaker": "The Convocation",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Transubstantiation and the sacrifice of the Mass are rejected; Christ's body and blood are truly communicated to faith, in a spiritual manner; both kinds are for all.",
+   "limit": "One confession's teaching, argued against Roman practice."
+  },
+  {
+   "id": "p8",
+   "label": "The soul after death and judgment",
+   "ref": "Of the state of the soules of men",
+   "lines": [
+    2692,
+    2719
+   ],
+   "anchor": {
+    "line": 2698,
+    "words": "A Frer this lite is ended"
+   },
+   "speaker": "The Convocation",
+   "questions": [
+    "C3.S1",
+    "C3.S5",
+    "C13.S5"
+   ],
+   "establishes": "Souls go at once to heaven or to endless torment; limbo, purgatory, prayer for the dead, relics and invocation of saints are rejected; all will be judged.",
+   "limit": "A brief official statement; it gives little argument."
+  }
+ ]
+}

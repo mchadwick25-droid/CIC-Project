@@ -32,9 +32,9 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Robert Vaughan wrote the life and descriptions and edited the volume. Much of the Wyclif material sits inside his commentary, so check which voice is speaking.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "The Society asked Robert Vaughan to prepare the volume. His commentary surrounds much of the Wyclif material, so check which voice is speaking.",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 94,
@@ -83,7 +83,7 @@
   {
    "id": "c5",
    "field": "edition",
-   "statement": "The Trialogus part gives chosen chapters of Book IV in Vaughan's English. He says some chapters and parts were omitted and claims only general accuracy, especially for scholastic argument.",
+   "statement": "The Trialogus part gives chosen chapters of Book IV in English, with omissions. Vaughan claims general accuracy, but will not promise the precise meaning everywhere, least of all in the scholastic argument.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -94,13 +94,17 @@
     {
      "line": 157,
      "words": "Some  chapters  and  parts  of  chapters"
+    },
+    {
+     "line": 152,
+     "words": "in  the  scholastic  and  metaphysical  portions"
     }
    ]
   },
   {
    "id": "c6",
    "field": "transmission",
-   "statement": "The friars tract and the Complaint are reprinted from James's Oxford edition of 1608. The Wyckett and the other pieces come from older printed books.",
+   "statement": "The friars tract and the Complaint are reprinted from James's Oxford edition of 1608, and the Wyckett from an older Nuremberg one. The rest come from Lewis's Life of Wyclif and Foxe.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -121,7 +125,7 @@
   {
    "id": "c7",
    "field": "language",
-   "statement": "The manuscript pieces treated first are English writings, addressed to clergy, wealthy laity and people at large. The Trialogus is a Latin work, here translated.",
+   "statement": "The manuscript pieces treated first are English writings, mostly addressed to clergy, wealthy laity and people at large. The Trialogus is a Latin work, here translated.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -161,7 +165,7 @@
    "field": "date",
    "statement": "The pieces come from different times. One confession is headed as delivered at Oxford in 1382, and the Wyckett's title places it in Richard II's days.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 19027,
@@ -176,17 +180,17 @@
   {
    "id": "c10",
    "field": "perspective",
-   "statement": "Vaughan writes as an admirer and presents Wyclif as a Reformer crying out against abuses. His judgments on Wyclif and his opponents are his own.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "Vaughan writes as an admirer. Comparing Wyclif with his opponent Woodford, he sees bold innovation in one and abject submission in the other. Such judgments are Vaughan's own.",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
-    {
-     "line": 4813,
-     "words": "satisfied  to  think  of  him  as  of  a  voice  crying  in  the  wilderness"
-    },
     {
      "line": 11679,
      "words": "mental  contrast  between  the  Reformer  and  his  antagonist"
+    },
+    {
+     "line": 11680,
+     "words": "side  a  spirit  of  bold  innovation"
     }
    ]
   },
@@ -245,7 +249,7 @@
    "id": "c14",
    "field": "uncertainty",
    "statement": "The advertisement says the Wyckett is printed from a 1545 Nuremberg edition, but the note after the text speaks of the edition of 1546.",
-   "basis": "text",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -255,6 +259,19 @@
     {
      "line": 18445,
      "words": "[Note.]  The  Roman  numerals  in  the  margin"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Vaughan notes that a London synod in 1396 condemned eighteen articles taken from the Trialogus, some of them on the eucharist, and that the friar William Woodford wrote against them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11659,
+     "words": "is  on  the  eighteen  articles  from  the  Trialogus"
     }
    ]
   }
@@ -307,7 +324,7 @@
    "ref": "Trialogus IV, ch. XIII",
    "lines": [
     13199,
-    13251
+    13276
    ],
    "anchor": {
     "line": 13241,
@@ -317,7 +334,7 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "Says that in Paul's time priests and deacons were enough, and that presbyter and bishop were the same.",
+   "establishes": "Says that in Paul's time priests and deacons were enough, and that presbyter and bishop were the same; later ranks came from Caesar-like pride.",
    "limit": "Wyclif's reading of the early church, a polemical claim by him, not independent evidence about that church."
   },
   {

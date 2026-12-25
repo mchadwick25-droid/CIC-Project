@@ -1,0 +1,407 @@
+{
+ "schema_version": 1,
+ "work_key": "church-of-england-two-books-of-homilies-griffiths1/the-second-book-of-homilies-1563-1571-including-against-peri",
+ "file": "church-of-england_two-books-of-homilies_griffiths1859.txt",
+ "title": "The Second Book of Homilies of the Church of England (1563, with the 1570 homily against rebellion)",
+ "row_ids": [
+  "church-of-england_two-books-of-homilies_griffiths1859--the-second-book-of-homilies-1563-1571-2",
+  "church-of-england_two-books-of-homilies_griffiths1859--the-second-book-of-homilies-1563-1571"
+ ],
+ "work_lines": [
+  14380,
+  44172
+ ],
+ "in_brief": "Set sermons issued by royal authority to be read in English parish churches under Elizabeth I, on church buildings, images, prayer, sacraments, giving, marriage and more, with a homily against rebellion added after 1569. They state the official position of the Church of England.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Griffiths, the 1859 editor, says very little is known about who wrote the individual homilies, and outside evidence is very scanty.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1478,
+     "words": "Very little is known on this question"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Griffiths thinks Bishop Jewel, commonly believed to be its editor, probably wrote nearly half the volume, judging by style he admits is uncertain evidence.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 943,
+     "words": "Jewel, if he (as is commonly believed) were really its editor"
+    },
+    {
+     "line": 945,
+     "words": "thongh ancntain, evidence of style"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "Some homilies rework others' writing: Griffiths says the matrimony homily is half translated from Veit Dietrich of Nuremberg and half from Chrysostom.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2105,
+     "words": "19. Of Matrimony. Half of this Homily"
+    },
+    {
+     "line": 2106,
+     "words": "a Hortatory Address of Veit Dietrich of Nuremberg"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Griffiths says the book went to the Convocation of 1563 with the Thirty-nine Articles, was approved, and was issued before the end of July 1563.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 953,
+     "words": "it was submitted, together with the Thirty-nine Articles"
+    },
+    {
+     "line": 1265,
+     "words": "Midsummer, as he hoped"
+    },
+    {
+     "line": 1266,
+     "words": "end of July"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Griffiths says the homily against rebellion was written early in 1570, printed separately, and added to the Second Book in 1571.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1309,
+     "words": "written early in 1570, was first published separately"
+    },
+    {
+     "line": 1310,
+     "words": "and in 157 1 was annexed to the Se"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Griffiths says the rebellion homily was occasioned by the Rising in the North, which began in November 1569.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2164,
+     "words": "first published. It was occasioned by the Rising in the North"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The book was set out to be read in every parish church; an admonition tells ministers to choose homilies fit for the time and the people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1260,
+     "words": "Homilies, of such matters as were promised"
+    },
+    {
+     "line": 14413,
+     "words": "prudently also to choose out such HomiUes"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "These are prepared sermons, many divided into parts to be read at separate times.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14438,
+     "words": "THE TABLE OF HOMILIES ENSUING"
+    },
+    {
+     "line": 14415,
+     "words": "with such discretion, that where the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The homilies speak for the established church under royal authority, sharply against Rome on images, unknown tongues in worship and rebellion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28621,
+     "words": "till that usurped power of Rome began"
+    },
+    {
+     "line": 1261,
+     "words": "set out by the authority of the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The homilies are in English, and argue that common prayer and sacraments must be in a language the people understand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28490,
+     "words": "To this question we must answer"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Griffiths argues from a British Museum copy that the text approved by Convocation was further revised, by the Queen's authority, before general issue.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 966,
+     "words": "did not come from her hands unaltered"
+    },
+    {
+     "line": 1254,
+     "words": "two Houses of Convocation, and that it is the identical volume"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "One such change cut a sentence quoted from Augustine about unworthy receivers of communion; Griffiths attributes the cut to the Queen's interference.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1221,
+     "words": "And that fifth alteration, the omission of"
+    },
+    {
+     "line": 1226,
+     "words": "referred to the interference of the Queen"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is John Griffiths' Oxford University Press edition of 1859, printing both Books with his preface, catalogue of early editions and variant readings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Oxford: at the University Press"
+    },
+    {
+     "line": 8,
+     "words": "Griffiths' preface, his descriptive catalogue"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is uncorrected: footnotes, margin references and running heads break into sentences, and letters are often misread. Check wording against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "readable running text with scattered single-letter errors"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the church building still matters",
+   "ref": "Of the Right Use of the Church, Part 1",
+   "lines": [
+    14497,
+    14916
+   ],
+   "anchor": {
+    "line": 14578,
+    "words": "material church or temple is a place"
+   },
+   "speaker": "The unnamed preacher of the homily, speaking for the Church of England",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "God cannot be enclosed in buildings and dwells chiefly in believers, yet the church is the appointed place for hearing Scripture, common prayer, thanksgiving and sacraments.",
+   "limit": "An official exhortation against slack attendance and irreverence; it shows what was urged on parishioners, not how they behaved."
+  },
+  {
+   "id": "p2",
+   "label": "Against images: the case opened",
+   "ref": "Against Peril of Idolatry, Part 1",
+   "lines": [
+    15417,
+    15580
+   ],
+   "anchor": {
+    "line": 15484,
+    "words": "have nothiog at all profited"
+   },
+   "speaker": "The unnamed preacher of the homily, speaking for the Church of England",
+   "questions": [
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "Argues that images and costly decking in churches harm the simple and lead to idolatry, and that Scripture uses 'idol' and 'image' for one thing.",
+   "limit": "One side of a controversy, stated polemically; the defenders of images are presented only to be refuted."
+  },
+  {
+   "id": "p3",
+   "label": "Serve the poor, not images",
+   "ref": "Against Peril of Idolatry, end of Part 3",
+   "lines": [
+    22933,
+    23077
+   ],
+   "anchor": {
+    "line": 22933,
+    "words": "True religion then"
+   },
+   "speaker": "The unnamed preacher of the homily, speaking for the Church of England",
+   "questions": [
+    "C2.S8",
+    "C13.S5",
+    "C10.S4"
+   ],
+   "establishes": "Condemns kissing images, candles and asking saints for what only God gives, calls for removing images, and urges giving instead to poor neighbours.",
+   "limit": "Sweeping condemnation from the official Reformed side; it does not show how Catholics of the time explained their own practice."
+  },
+  {
+   "id": "p4",
+   "label": "Prayer in a tongue people understand",
+   "ref": "Of Common Prayer and Sacraments",
+   "lines": [
+    28478,
+    29236
+   ],
+   "anchor": {
+    "line": 28490,
+    "words": "To this question we must answer"
+   },
+   "speaker": "The unnamed preacher of the homily, speaking for the Church of England",
+   "questions": [
+    "C12.S2",
+    "C5.S6",
+    "C7.S3"
+   ],
+   "establishes": "Argues from Paul, early writers and Justinian that public prayer, sacraments and even private prayer must be understood by those who pray.",
+   "limit": "A polemical argument against Latin worship; its readings of early writers are the homilist's own."
+  },
+  {
+   "id": "p5",
+   "label": "Receiving the Lord's Supper",
+   "ref": "Of the Worthy Receiving of the Sacrament, Part 1",
+   "lines": [
+    33815,
+    34455
+   ],
+   "anchor": {
+    "line": 34081,
+    "words": "no bare sign"
+   },
+   "speaker": "The unnamed preacher of the homily, speaking for the Church of England",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "All must receive, not watch; it is no bare sign but communion in Christ's body and blood through faith by the Spirit, never to be made a sacrifice or a private eating.",
+   "limit": "The established church's teaching against the Mass, as published; Griffiths notes a sentence was dropped from this homily after approval."
+  },
+  {
+   "id": "p6",
+   "label": "Husbands, wives and violence",
+   "ref": "Of the State of Matrimony",
+   "lines": [
+    37733,
+    38780
+   ],
+   "anchor": {
+    "line": 38458,
+    "words": "But yet I mean not that a man should beat"
+   },
+   "speaker": "The unnamed preacher of the homily, speaking for the Church of England",
+   "questions": [
+    "C8.S4",
+    "C8.S8",
+    "C8.S2"
+   ],
+   "establishes": "Forbids wife-beating, noting that pagan laws freed a beaten wife, yet tells wives to obey and to bear a harsh husband, expecting reward.",
+   "limit": "Much of it is translated from Dietrich and Chrysostom. It reflects its age's view of women as weaker, and is no present safety counsel."
+  },
+  {
+   "id": "p7",
+   "label": "Do almsdeeds wash away sins?",
+   "ref": "Of Almsdeeds, Part 2",
+   "lines": [
+    30485,
+    30862
+   ],
+   "anchor": {
+    "line": 30626,
+    "words": "some will say unto me. If almsgiving"
+   },
+   "speaker": "The unnamed preacher of the homily, speaking for the Church of England",
+   "questions": [
+    "C4.S7",
+    "C4.S1"
+   ],
+   "establishes": "Explains that sayings about alms washing away sin do not mean merit: good deeds show a person already made good by God's grace.",
+   "limit": "A Reformed reading of texts from Tobit, Sirach and Cyprian; an opponent's objection is raised here in order to be answered."
+  },
+  {
+   "id": "p8",
+   "label": "Obedience to rulers, good or bad",
+   "ref": "Against Disobedience and Wilful Rebellion, Part 1",
+   "lines": [
+    41113,
+    41778
+   ],
+   "anchor": {
+    "line": 41481,
+    "words": "What shall subjects do then"
+   },
+   "speaker": "The unnamed preacher of the homily, speaking for the Church of England",
+   "questions": [
+    "C9.S4",
+    "C9.S3"
+   ],
+   "establishes": "Teaches that rulers are set by God, that subjects must not judge or rebel even against evil princes, and should amend their own sins instead.",
+   "limit": "Written for the crown just after the 1569 rising; it is government teaching in sermon form, not the view of those who rebelled."
+  }
+ ]
+}

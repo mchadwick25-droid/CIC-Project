@@ -1,0 +1,458 @@
+{
+ "schema_version": 1,
+ "work_key": "monumenta-fidei-ecclesiae-orientalis-confessions-g/acts-of-the-synod-of-jerusalem-1672-greek-with-latin",
+ "file": "monumenta-fidei-ecclesiae-orientalis_confessions-grc-lat_kimmel1850.txt",
+ "title": "Acts of the Synod of Jerusalem (1672), Greek with Latin",
+ "row_ids": [
+  "monumenta-fidei-ecclesiae-orientalis_confessions-grc-lat_kimmel1850--acts-of-the-synod-of-jerusalem-1672-greek-with-latin-2",
+  "monumenta-fidei-ecclesiae-orientalis_confessions-grc-lat_kimmel1850--acts-of-the-synod-of-jerusalem-1672-greek-with-latin"
+ ],
+ "work_lines": [
+  35608,
+  54654
+ ],
+ "in_brief": "The 1672 Synod of Jerusalem under Patriarch Dositheus answers Calvinist claims and the chapters circulated under Cyril Lucaris's name. It reproduces earlier condemnations and sets out a confession of eighteen decrees and four questions. Critics thought it too close to Rome; its 1850 editor disagreed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work calls itself a shield of the orthodox faith, or apology, composed by the Synod of Jerusalem under Patriarch Dositheus against Calvinist heretics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35651,
+     "words": "Clypeus orthodoxae fidei,"
+    },
+    {
+     "line": 35653,
+     "words": "Hierosolymitana sub"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "It closes at Jerusalem on 16 March 1672. The scan damages the year there; the work's own heading gives 1672.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35609,
+     "words": "anno MDCLXXII"
+    },
+    {
+     "line": 54579,
+     "words": "Anno salutis cIoIocLxxr. die"
+    },
+    {
+     "line": 54580,
+     "words": "XVI. Marti. Apud"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The closing statement is in the name of Dositheus, Patriarch of Jerusalem, who declares this to be the faith of the Eastern Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54584,
+     "words": "Dositheus miseralione"
+    },
+    {
+     "line": 54580,
+     "words": "XVI. Marti. Apud"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The synod says clergy had gathered to dedicate the church at Bethlehem, and that news from France of Calvinist claims about Eastern belief spurred it to write.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35935,
+     "words": "συνήλθομεν χάριν ἐγκαινί"
+    },
+    {
+     "line": 35919,
+     "words": "παρά τινι Κλαυδίῳ"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is addressed to all orthodox bishops everywhere, fellow ministers in the Spirit, and all pious and faithful Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35667,
+     "words": "Universis ubique terrarum, sive"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It is a polemic. It calls the Calvinists heretics and writes to refute them, so their positions appear here as the synod reports them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35659,
+     "words": "ticos, Orientalem"
+    },
+    {
+     "line": 36073,
+     "words": "retecto adversariorum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "It answers chapters circulated under the name of Cyril Lucaris, a former Patriarch of Constantinople, and denies that the Eastern Church ever knew him as agreeing with Calvin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37106,
+     "words": "chalem Constantinopoli"
+    },
+    {
+     "line": 37235,
+     "words": "Cyrillum itaque cum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The synod says an earlier synod under Cyril of Berrhoea anathematized Lucaris by name not because it knew him a heretic, but because he would not write against the chapters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46936,
+     "words": "lebrata est sub Cyrillo Ber"
+    },
+    {
+     "line": 46946,
+     "words": "so nomine Cyrillum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The acts reproduce earlier condemnations: a Constantinople synod's decree against the chapters, and the acts of a second synod held at Jassy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43994,
+     "words": "Decretum sytiodi Coi"
+    },
+    {
+     "line": 45136,
+     "words": "Acta Synodi. apud"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "After the narrative comes a confession under Dositheus's name: eighteen numbered decrees, then four questions with answers. The acts then go on to defend monks' prayers and other customs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47228,
+     "words": "Dosithei Confessio"
+    },
+    {
+     "line": 51974,
+     "words": "Decretum XVIII"
+    },
+    {
+     "line": 52645,
+     "words": "Qui de sanctis imaginibus"
+    },
+    {
+     "line": 53416,
+     "words": "monachos cum illis caussam"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The text is printed in Greek with a Latin version beside it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47307,
+     "words": "Credimus in unum Deum"
+    },
+    {
+     "line": 47277,
+     "words": "Dositheus, miseratlene"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Kimmel, the editor of this 1850 collection, says he gives Harduin's text with Paris variants up to the Jassy acts, then follows the Paris edition with Harduin's readings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4169,
+     "words": "primum Harduini textum"
+    },
+    {
+     "line": 4191,
+     "words": "Abhinc sectatus sum Paris. editionem"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Critics held that the decrees came from Roman Catholic mouths. Kimmel grants close ties with the French envoy and some borrowed Roman arguments, but denies the Greeks gave up their teaching.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4055,
+     "words": "quaevis ejus decreta ot argumenta ex Romanorum"
+    },
+    {
+     "line": 4057,
+     "words": "Concedimus el,"
+    },
+    {
+     "line": 4117,
+     "words": "argumenta formasquo"
+    },
+    {
+     "line": 4120,
+     "words": "non & pristina fide, non"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan cuts words at line ends and garbles much Greek, as at the opening. Check any wording against page images before quoting it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 35659,
+     "words": "ticos, Orientalem"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Kimmel rejects another scholar's view that Dositheus's confession was private, since many priests signed it with the acts. He counts seventy-one signers in all.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4039,
+     "words": "a JVeudeckero"
+    },
+    {
+     "line": 54641,
+     "words": "LXXI, viri nomina dederint"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "An English translation of these acts by J. N. W. B. Robertson, published in 1899, is also held. It follows Kimmel's text compared with Hardouin's, and takes from Hardouin the signatories' names Kimmel omits.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt",
+     "line": 295,
+     "words": "present translation is from the text of"
+    },
+    {
+     "file": "dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt",
+     "line": 299,
+     "words": "signatories omitted by Kimmel have been"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the synod wrote",
+   "ref": "Opening address",
+   "lines": [
+    35648,
+    36092
+   ],
+   "anchor": {
+    "line": 35667,
+    "words": "Universis ubique terrarum, sive"
+   },
+   "speaker": "The Synod of Jerusalem (1672)",
+   "questions": [],
+   "establishes": "The synod's own account: whom it addresses, the gathering at Bethlehem, the Calvinist claims from France and its purpose of setting out the Eastern faith.",
+   "limit": "The synod's own framing of a controversy; it is not a neutral report of what its opponents held."
+  },
+  {
+   "id": "p2",
+   "label": "Six propositions about Cyril Lucaris",
+   "ref": "Before and at the start of chapter I",
+   "lines": [
+    37095,
+    37319
+   ],
+   "anchor": {
+    "line": 37235,
+    "words": "Cyrillum itaque cum"
+   },
+   "speaker": "The Synod of Jerusalem (1672)",
+   "questions": [],
+   "establishes": "The synod sets out how it will argue: the Eastern Church did not know Cyril as Calvinists describe him, and the chapters are not its confession.",
+   "limit": "A defence with a stake in the answer. The lines do not settle who wrote the chapters. The scan cuts off words in the opening lines."
+  },
+  {
+   "id": "p3",
+   "label": "Scripture, Church and predestination",
+   "ref": "Decrees II and III",
+   "lines": [
+    47360,
+    47970
+   ],
+   "anchor": {
+    "line": 47434,
+    "words": "Credimus sacram 'Scri"
+   },
+   "speaker": "The confession issued under Dositheus, within the synod's acts",
+   "questions": [
+    "C5.S1d",
+    "C6.S4",
+    "C4.S3"
+   ],
+   "establishes": "Scripture is to be believed as the catholic church interprets it, the church's authority is not less than Scripture's, and predestination follows God's foreknowledge of how free will is used.",
+   "limit": "A 1672 statement written against Calvinist teaching; it does not by itself show what earlier centuries held."
+  },
+  {
+   "id": "p4",
+   "label": "Justified by faith and works",
+   "ref": "Decree XIII",
+   "lines": [
+    49857,
+    50023
+   ],
+   "anchor": {
+    "line": 49905,
+    "words": "Credimus non sola fide"
+   },
+   "speaker": "The confession issued under Dositheus, within the synod's acts",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "A person is justified not by faith alone but by faith working through love, that is, by faith and works.",
+   "limit": "Framed against a Protestant position as this synod understood it."
+  },
+  {
+   "id": "p5",
+   "label": "Christ present in the Eucharist",
+   "ref": "Decree XVII",
+   "lines": [
+    51204,
+    51972
+   ],
+   "anchor": {
+    "line": 51207,
+    "words": "Credimus sanctissimum"
+   },
+   "speaker": "The confession issued under Dositheus, within the synod's acts",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Christ is present truly and really, not as a figure; after consecration the bread and wine are changed in substance into his body and blood.",
+   "limit": "The synod's position in a seventeenth-century dispute. It uses the word transubstantiation, but says that word does not explain how the change happens."
+  },
+  {
+   "id": "p6",
+   "label": "The dead and prayer for them",
+   "ref": "Decree XVIII",
+   "lines": [
+    51974,
+    52224
+   ],
+   "anchor": {
+    "line": 51977,
+    "words": "Credimus defunctorum"
+   },
+   "speaker": "The confession issued under Dositheus, within the synod's acts",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Souls are in rest or in pain, with full reward only after the resurrection. Some who repented without bearing fruit suffer but can be freed by prayers, alms and above all the Eucharist.",
+   "limit": "This confession's teaching in 1672. It says the time of release is not known."
+  },
+  {
+   "id": "p7",
+   "label": "Who should read Scripture, and which books",
+   "ref": "Questions I to III",
+   "lines": [
+    52224,
+    52642
+   ],
+   "anchor": {
+    "line": 52227,
+    "words": "Decetne sacram scripturam"
+   },
+   "speaker": "The confession issued under Dositheus, within the synod's acts",
+   "questions": [
+    "C5.S6b",
+    "C5.S1a"
+   ],
+   "establishes": "Not all Christians should read all of Scripture, though all may hear it; it is not clear to every reader; the books called apocrypha are counted as Scripture.",
+   "limit": "A rule stated in a controversy by one synod; it is not evidence of how widely people read."
+  },
+  {
+   "id": "p8",
+   "label": "Images and honour paid to saints",
+   "ref": "Question IV, opening",
+   "lines": [
+    52642,
+    52900
+   ],
+   "anchor": {
+    "line": 52650,
+    "words": "Oratores nostri quum sint"
+   },
+   "speaker": "The confession issued under Dositheus, within the synod's acts",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "Saints are honoured as intercessors, Mary with a higher honour; images, the cross and holy places are venerated, and worship is kept for the Trinity.",
+   "limit": "The synod's own defence against the charge of idolatry. It separates worship (latria), kept for God, from honour given to saints and images. It is not evidence of how ordinary people understood this."
+  }
+ ]
+}

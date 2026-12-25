@@ -1,0 +1,452 @@
+{
+ "schema_version": 1,
+ "work_key": "wycliffite-bible-forshall-madden1850/the-wycliffite-bible-complete-edition-earlier-and-later-vers",
+ "file": "wycliffite-bible_forshall-madden1850.txt",
+ "title": "The Wycliffite Bible, Earlier and Later Versions (Forshall and Madden, 1850)",
+ "row_ids": [
+  "wycliffite-bible_forshall-madden1850--the-wycliffite-bible-complete-edition-earlier-and-later"
+ ],
+ "work_lines": [
+  23,
+  488517
+ ],
+ "in_brief": "Two fourteenth-century English Bibles made from the Latin, printed with prologues and the editors' long preface. The editors credit the work mainly to Wycliffe's direction, with Hereford and Purvey. A General Prologue explains the translating and attacks abuses. The digital text is badly mixed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editors credit the whole Bible mainly to Wycliffe's zeal and direction, while saying his own share as translator may be impossible to determine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 745,
+     "words": "For this invaluable gift England is indebted to John Wycliffe."
+    },
+    {
+     "line": 746,
+     "words": "to determine with certainty the exact share"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A note in a Bodleian copy gives the early Old Testament to Nicholas de Hereford; the editors accept it. Both copies break off in Baruch, and the editors judge that another hand finished it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2412,
+     "words": "assigning the translation to Nicholas de Hereford"
+    },
+    {
+     "line": 2414,
+     "words": "full credence to its statement"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The editors argue the Later Version and General Prologue are John Purvey's. They report earlier writers who assigned or dated the versions otherwise.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3490,
+     "words": "43. That the General Prologue is by Purvey"
+    },
+    {
+     "line": 3003,
+     "words": "but afterwards concluded that the later version"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editors say a prose version of the whole Bible was finished and circulating less than twenty-five years after 1360.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 741,
+     "words": "15. Down to the year 1360"
+    },
+    {
+     "line": 742,
+     "words": "Within less than twenty-five years"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editors date the General Prologue, and so the Later Version, to summer 1388. They report that Lewis had placed it soon after 1395.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3363,
+     "words": "they rather concur in pointing out the summer of 1388"
+    },
+    {
+     "line": 3229,
+     "words": "This last Lewis places, though not without"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The editors say the Later Version is built on the earlier one; in later Old Testament books and the New it is often little more than a revision.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4180,
+     "words": "upon the previous translation"
+    },
+    {
+     "line": 4184,
+     "words": "it is often little more than a mere revision"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The translation is from Latin into English. The General Prologue says it translates for meaning and not only word for word, keeping close to the letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12118,
+     "words": "latid the bible out of Latyn into English"
+    },
+    {
+     "line": 12126,
+     "words": "the best translating’ is out of Latyn into"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The General Prologue says unlearned people cry out for holy writ, and presents the English Bible as made to save everyone in the realm.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12115,
+     "words": "3it the lewid puple crieth aftir holi writ"
+    },
+    {
+     "line": 12117,
+     "words": "saue alle men in oure rewme"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The prologue asks why the English should not have the Bible in their mother tongue, as French, Bohemians and Britons do. It blames clerks' falseness and negligence, or the people's old sins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12259,
+     "words": "Also Frenshe men, Beemers, and"
+    },
+    {
+     "line": 12261,
+     "words": "whi shulden not English men haue the same"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The General Prologue writes against worldly clergy and lords, and complains that prelates and some lords call those who reprove sin lollards and heretics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10344,
+     "words": "not of Goddis lawe, and repreue not synne"
+    },
+    {
+     "line": 10350,
+     "words": "clepen hem lollardis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The 1850 editors admire these versions. They say they gave opponents of the papal system their best means of exposing its errors, and laid a foundation for the sixteenth-century reforms.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 74,
+     "words": "they diffused a great amount of scriptural truth"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editors examined nearly one hundred and fifty manuscripts with all or part of the Later Version, most written within forty years, and suppose many more were lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4644,
+     "words": "containing the whole or parts of Purvey’s Bible"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editors report that the versions were sought out and burnt and their owners persecuted, and that in 1408 Archbishop Arundel forbade reading recent English translations of Scripture.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4649,
+     "words": "measures' were take to suppress the version"
+    },
+    {
+     "line": 4702,
+     "words": "at a convocation in Oxford, archbishop Arundel published"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The editors printed the Earlier Version from four selected manuscripts and the Later from one, each collated with many others; the General Prologue rests mainly on two.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4787,
+     "words": "For this purpose, four copies have been"
+    },
+    {
+     "line": 4795,
+     "words": "62. For the later text, one manuscript"
+    },
+    {
+     "line": 4802,
+     "words": "63. In the General Prologue the text is printed"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "A translated Bible with apocryphal books, prologues and glosses. The editors judge that the General Prologue was designed as a preface to the Old Testament only.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 742,
+     "words": "including as well the apocryphal as"
+    },
+    {
+     "line": 4125,
+     "words": "46. The General Prologue was evidently designed"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The digital text runs parallel versions, variant readings and margin notes together, with scanning errors. Check every quotation against page images, especially Middle English spelling.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 767,
+     "words": "Ac hijs wylle was in the"
+    },
+    {
+     "line": 15,
+     "words": "Provenance note: Body text unaltered including its own OCR errors"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editors' preface, lines 63-5292, chiefly sections 15-60"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Which books are of authority, and the apocrypha",
+   "ref": "General Prologue, ch. 1",
+   "lines": [
+    7798,
+    7918
+   ],
+   "anchor": {
+    "line": 7802,
+    "words": "F YUE and twenty bookis of the olde testament"
+   },
+   "speaker": "The General Prologue's writer",
+   "questions": [
+    "C5.S1a",
+    "C5.S6b"
+   ],
+   "establishes": "Counts twenty-five Old Testament books of faith, noting other reckonings, calls others apocrypha following Jerome, and urges simple people not to fear studying holy writ.",
+   "limit": "One translator's view, resting largely on Jerome; the printed Bible still includes apocryphal books."
+  },
+  {
+   "id": "p2",
+   "label": "Four senses of holy scripture",
+   "ref": "General Prologue, ch. 12",
+   "lines": [
+    11107,
+    11244
+   ],
+   "anchor": {
+    "line": 11107,
+    "words": "holy scripture hath iiij. vndirstondingis"
+   },
+   "speaker": "The General Prologue's writer",
+   "questions": [
+    "C5.S2b",
+    "C5.S2a"
+   ],
+   "establishes": "Sets out literal, allegorical, moral and anagogical senses, with the literal as ground, and Augustine's rule that figurative speech serves charity.",
+   "limit": "Teaching drawn from Augustine and others, not a new theory; it shows how this writer read. Variants and another prologue in the notes interrupt the text at lines 11179-11211."
+  },
+  {
+   "id": "p3",
+   "label": "How and why the Bible was put into English",
+   "ref": "General Prologue, ch. 15",
+   "lines": [
+    12073,
+    12303
+   ],
+   "anchor": {
+    "line": 12124,
+    "words": "to translate as cleerli"
+   },
+   "speaker": "The translator, calling himself a simple creature",
+   "questions": [
+    "C5.S6b",
+    "C5.S3b"
+   ],
+   "establishes": "Describes correcting the Latin text, using glosses and Lyra, translating for sense, and answering those who say simple men may not translate.",
+   "limit": "The translator's own defence against critics; it describes the Later Version's method, not the earlier one."
+  },
+  {
+   "id": "p4",
+   "label": "Bad clergy, oaths by saints and offerings to images",
+   "ref": "General Prologue, ch. 10",
+   "lines": [
+    10246,
+    10406
+   ],
+   "anchor": {
+    "line": 10389,
+    "words": "and offren faste to dede ymagis"
+   },
+   "speaker": "The General Prologue's writer, applying Manasses's sins to his day",
+   "questions": [
+    "C2.S8",
+    "C6.S8",
+    "C10.S4"
+   ],
+   "establishes": "Attacks unfit curates, swearing by saints and offerings to images while the poor are robbed.",
+   "limit": "A polemical application of Old Testament kings to English lords and prelates, not a neutral report. Much of the attack on unfit curates is quoted from Grosseteste."
+  },
+  {
+   "id": "p5",
+   "label": "Three kinds of Christians and books in their tongue",
+   "ref": "Editors' preface, extracts from a tract",
+   "lines": [
+    1997,
+    2077
+   ],
+   "anchor": {
+    "line": 1997,
+    "words": "Alle cristene peple stant in"
+   },
+   "speaker": "An unnamed tract writer quoted by the editors",
+   "questions": [
+    "C5.S6a",
+    "C5.S6b",
+    "C2.S8"
+   ],
+   "establishes": "Says the unlettered learn from God's creatures, not pictures, and defends English books for those who can read a little.",
+   "limit": "Excerpts chosen by the editors from a Cambridge manuscript; they think the tracts may possibly be Wycliffe's.",
+   "read_with": "Read with the editors' introduction at lines 1972-1994."
+  },
+  {
+   "id": "p6",
+   "label": "Why the gospel should be in English",
+   "ref": "Editors' preface, prologue to the Gospel Harmony",
+   "lines": [
+    2079,
+    2236
+   ],
+   "anchor": {
+    "line": 2113,
+    "words": "men owe moche to traueile"
+   },
+   "speaker": "Writer of a prologue to the English Gospel Harmony, probably Wycliffe per the editors",
+   "questions": [
+    "C5.S6b"
+   ],
+   "establishes": "Argues that all Christians must learn the gospel in their mother tongue, and answers clerks who say lay people will err or rebel.",
+   "limit": "A partisan defence printed in the editors' preface; the attribution to Wycliffe is their judgment."
+  },
+  {
+   "id": "p7",
+   "label": "Spread and suppression of the English Bible",
+   "ref": "Editors' preface, sections 59-60",
+   "lines": [
+    4560,
+    4759
+   ],
+   "anchor": {
+    "line": 4650,
+    "words": "that they were burnt and destroyed"
+   },
+   "speaker": "The editors, Forshall and Madden",
+   "questions": [
+    "C5.S6b"
+   ],
+   "establishes": "Reports wide readership including royalty, then seizure, burning and Arundel's measures, and later tracts defending vernacular Scripture.",
+   "limit": "An 1850 editors' historical account with a Protestant outlook; check their cited records before leaning on details."
+  },
+  {
+   "id": "p8",
+   "label": "Early witnesses on Wyclif as translator, mostly hostile",
+   "ref": "Editors' preface, footnote to section 15",
+   "lines": [
+    865,
+    929
+   ],
+   "anchor": {
+    "line": 873,
+    "words": "Hic magister Joannes Wyclif evangelium"
+   },
+   "speaker": "Knighton, Hus and a letter said to be from Arundel, as quoted by the editors",
+   "questions": [
+    "C5.S6b"
+   ],
+   "establishes": "Quotes Knighton lamenting that Wyclif made the gospel common to lay people and women, Hus on what the English say, and a letter attacking Wyclif for devising translation.",
+   "limit": "Latin extracts in a footnote; Hus, unlike the others, is not attacking; he reports what the English say."
+  }
+ ]
+}

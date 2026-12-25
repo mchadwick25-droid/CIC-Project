@@ -1,0 +1,418 @@
+{
+ "schema_version": 1,
+ "work_key": "menno-simons-complete-works-funk1871/the-complete-works-of-menno-simon-s",
+ "file": "menno-simons_complete-works_funk1871.txt",
+ "title": "The Complete Works of Menno Simons (Funk's 1871 English translation)",
+ "row_ids": [
+  "menno-simons_complete-works_funk1871--the-complete-works-of-menno-simon-s"
+ ],
+ "work_lines": [
+  1,
+  82629
+ ],
+ "in_brief": "An 1871 English collection of the Dutch Anabaptist leader Menno Simons: his conversion story, treatises on baptism, the Supper, the ban and children, appeals to rulers, replies to opponents and letters. The scan is uncorrected, and parts of the Incarnation writings were condensed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume collects Menno Simons's writings in English. His account of leaving the Church of Rome is headed as written by himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "COMPLETE  WORKS"
+    },
+    {
+     "line": 353,
+     "words": "WRITTEN   BY   HIMSELF"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Menno says he wrote his conversion account because clergy slandered him, saying a seditious and heretical sect had called and ordained him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 920,
+     "words": "of  the  pious  reader,  because"
+    },
+    {
+     "line": 924,
+     "words": "and  heretical  sect"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Dates printed in the volume include 1554 for the conversion account, 1556 for two revised treatises, and a reply to Gellius Faber's book of 1552.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 359,
+     "words": "A.   D.  1554."
+    },
+    {
+     "line": 12054,
+     "words": "PRESENTED,  IN  THE  YEAR  1556"
+    },
+    {
+     "line": 32302,
+     "words": "WHICH  HE  PUBLISHED  IN  THE  YEAR  1552"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Different pieces address different readers, among them magistrates, church elders, brethren in Amsterdam, and named opponents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44872,
+     "words": "TO  ALL  THE  PIOUS,  KIND  AND  REASONABLE  MAGISTRATES"
+    },
+    {
+     "line": 30448,
+     "words": "Unto  all  eldees  and  joint-heirs"
+    },
+    {
+     "line": 30833,
+     "words": "living  at  Amsterdam"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It mixes a conversion narrative, doctrinal treatises, appeals to rulers, replies to named opponents, and pastoral letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1097,
+     "words": "FOUNDATION  AND  Plain  Instruction"
+    },
+    {
+     "line": 32290,
+     "words": "REPLY  TO  A  PUBLICATION"
+    },
+    {
+     "line": 30916,
+     "words": "LETTERS  BY  MENNO  SIMON"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Menno writes for those his opponents called Anabaptists. He insists he never accepted Münster's teachings on the sword, rebellion or polygamy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 364,
+     "words": "We  are  falsely  accused,  by  our  opponents"
+    },
+    {
+     "line": 370,
+     "words": "never  in  my  life"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "He says he consulted Luther, Bucer and Bullinger on infant baptism; their grounds differed, and he found none of them scriptural.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 474,
+     "words": "Luther.  He  tanght  me"
+    },
+    {
+     "line": 478,
+     "words": "Next  I  consulted  Bucer"
+    },
+    {
+     "line": 485,
+     "words": "I  then  consulted  Bullinger"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The publishers say the works were originally written in Dutch.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 215,
+     "words": "originally  written  in  the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Funk's 1871 translation follows Van Veen's Amsterdam edition of 1681. Part uses Rupp's earlier English, made from German, which was compared with the Dutch.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 249,
+     "words": "In  the  translation,  we  have  followed"
+    },
+    {
+     "line": 262,
+     "words": "I.  Daniel  Rupp"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The publishers say they condensed and left out parts of the writings on the Incarnation, without, they hold, changing the meaning.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82095,
+     "words": "liberty  to  condense  and  abridge"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The publishers say they included all his writings as far as known, except those he himself rejected.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 243,
+     "words": "all  his  writings,  as  far  as  known"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The account of his persecutions and death is not by Menno: it calls him 'our author' and reports his burial.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 950,
+     "words": "example  of  our  author  Menno  Simon"
+    },
+    {
+     "line": 1062,
+     "words": "calmly  fell  asleep  in  Jesus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "That account gives his death as 13 January 1561. A note to it says the Martyrs' Mirror and others give 1559, and argues for 1561.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1060,
+     "words": "being  Friday  the  13th  of  January,  1561"
+    },
+    {
+     "line": 1071,
+     "words": "T.  J.  vau  Braght"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The digital text is a scan with uncorrected errors, flagged as not checked beyond the opening pages. Check wording against the page before quoting.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16,
+     "words": "its  own  OCR  errors"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the pieces were written: publishers' preface, lines 140-330, and the conversion account, lines 378-935"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Menno's own account of doubt, conversion and call",
+   "ref": "Conversion and Renunciation",
+   "lines": [
+    378,
+    935
+   ],
+   "anchor": {
+    "line": 391,
+    "words": "In  the  year  1524,  being  then  in  my"
+   },
+   "speaker": "Menno Simons",
+   "questions": [
+    "C6.S9",
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "He tells of doubts over the mass and infant baptism, grief at Münster's dead, leaving Rome, and accepting a call from a small group.",
+   "limit": "His own retrospective account, written to answer slander. It is one leader's story, told partly to clear himself of Münster."
+  },
+  {
+   "id": "p2",
+   "label": "Baptism follows faith, so not infants",
+   "ref": "Concerning Baptism",
+   "lines": [
+    2528,
+    2660
+   ],
+   "anchor": {
+    "line": 2538,
+    "words": "Yonng  children  are  withont"
+   },
+   "speaker": "Menno Simons",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "He argues that Christ commands preaching, then baptism of believers; infants cannot be taught, and believing parents do not change this; Abraham's circumcising gives no warrant.",
+   "limit": "His argument against infant baptism, printed in the Foundation. The section continues beyond these lines."
+  },
+  {
+   "id": "p3",
+   "label": "The Supper as memorial, not Christ's real flesh",
+   "ref": "The Lord's Holy Supper",
+   "lines": [
+    4429,
+    4640
+   ],
+   "anchor": {
+    "line": 4432,
+    "words": "You  know,  beloved  sii-s,  friends"
+   },
+   "speaker": "Menno Simons",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He faults suppers open to all, rejects bread and wine as real flesh and blood, and calls them a memorial for penitent believers.",
+   "limit": "His view against other churches' practice. His picture of their suppers is polemic."
+  },
+  {
+   "id": "p4",
+   "label": "The ban: who is shunned and why",
+   "ref": "Excommunication",
+   "lines": [
+    27588,
+    27900
+   ],
+   "anchor": {
+    "line": 27590,
+    "words": "of  the  holy  Scriptures,  tliat  the  truly"
+   },
+   "speaker": "Menno Simons",
+   "questions": [
+    "C14.S7",
+    "C6.S5"
+   ],
+   "establishes": "He says the church must exclude and shun disturbers, offenders and apostates until they repent, for the church's safety and their recovery, even close family.",
+   "limit": "His position, defended against critics who called it contentious. It shows teaching, not what any congregation did."
+  },
+  {
+   "id": "p5",
+   "label": "Marks of the true church and the false",
+   "ref": "Reply to Gellius Faber",
+   "lines": [
+    42020,
+    42170
+   ],
+   "anchor": {
+    "line": 42081,
+    "words": "THE  TRUE  SIGNS  BY  WHICH"
+   },
+   "speaker": "Menno Simons",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He lists six signs of Christ's church, including pure doctrine, obedience, love and suffering, and six of the opposing church, including infant baptism and persecution.",
+   "limit": "Written against one opponent, Gellius Faber. The signs are arranged to favour his own side."
+  },
+  {
+   "id": "p6",
+   "label": "Many churches claim Christ; only one is true",
+   "ref": "Exhortation to All in Authority",
+   "lines": [
+    8786,
+    8960
+   ],
+   "anchor": {
+    "line": 8799,
+    "words": "A  CHRISTIAN  AND  AITECTIONATE"
+   },
+   "speaker": "Menno Simons",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He names papists, Lutherans, Zwinglians and others, holds that there is one church, and asks lords not to hinder God's people by mandates and powers.",
+   "limit": "A persecuted leader's appeal to rulers; his judgement of other churches is partisan."
+  },
+  {
+   "id": "p7",
+   "label": "Plea to magistrates: do not treat us as Münster",
+   "ref": "A Very Humble Supplication",
+   "lines": [
+    44924,
+    45070
+   ],
+   "anchor": {
+    "line": 44929,
+    "words": "It  is  well  known  to  many  persons"
+   },
+   "speaker": "Menno Simons, speaking for scattered believers",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He says laws made because of crimes are applied to his people for baptism alone, rejects Münster, and describes stake, wheel and exile.",
+   "limit": "An appeal for protection, so it stresses innocence and suffering. It gives no count of the dead."
+  },
+  {
+   "id": "p8",
+   "label": "Raising children in fear of the Lord",
+   "ref": "The Education of Children",
+   "lines": [
+    30445,
+    30650
+   ],
+   "anchor": {
+    "line": 30448,
+    "words": "Unto  all  eldees  and  joint-heirs"
+   },
+   "speaker": "Menno Simons, to elders",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "He says children share Adam's sinful nature; parents must correct, teach and set an example, or answer for their children's souls.",
+   "limit": "Prescribed duty, including correction and chastising. It does not show how families actually behaved."
+  }
+ ]
+}

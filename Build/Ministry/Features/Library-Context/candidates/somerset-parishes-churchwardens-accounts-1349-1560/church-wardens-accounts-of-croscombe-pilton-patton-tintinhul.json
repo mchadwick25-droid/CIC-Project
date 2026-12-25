@@ -67,7 +67,7 @@
    "id": "c4",
    "field": "date",
    "statement": "The date range misleads if read of every parish. Only Bath reaches 1349; the extracts from Tintinhull begin in 1433-4 and Croscombe's regular audits in 1475, while Morebath's vicar came in 1520.",
-   "basis": "text",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -83,8 +83,8 @@
      "words": "being  the  earliest  Warden's  Account  known"
     },
     {
-     "line": 21296,
-     "words": "compiled as they were, by one person"
+     "line": 21297,
+     "words": "viz.,  the  Vicar,  Sir  Christopher  Trychay,  who  being  instituted"
     }
    ]
   },

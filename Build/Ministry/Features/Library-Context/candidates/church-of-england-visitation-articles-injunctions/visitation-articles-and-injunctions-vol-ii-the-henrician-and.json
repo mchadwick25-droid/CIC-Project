@@ -66,20 +66,24 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The 1910 editors say the exact day of the 1536 injunctions is unknown, but that they certainly appeared after July 1536.",
+   "statement": "The 1910 editors say the exact day of the 1536 injunctions is unknown. They place them after July 1536 and report that the Record Office copy gives August.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 352,
      "words": "King's name, in 1536. The exa6t date is not known"
+    },
+    {
+     "line": 356,
+     "words": "the  copy  in  the  Record  Office  gives  August"
     }
    ]
   },
   {
    "id": "c5",
    "field": "audience",
-   "statement": "The royal orders are laid on the clergy who have care of souls, and through their sermons and duties reach parishioners.",
+   "statement": "Audiences differ. The 1536 royal orders are laid on clergy with care of souls; the 1547 set is addressed to the king's subjects, clergy and laity alike.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -139,13 +143,17 @@
   {
    "id": "c9",
    "field": "transmission",
-   "statement": "The editors name their sources document by document. For 1538 they cite Cranmer's and Bonner's registers; for 1547, Grafton's printed edition.",
+   "statement": "The editors name their copy-texts, which are often later printed books. The 1536 orders follow Burnet, the 1538 orders Gee and Hardy, and the 1547 orders Grafton's edition of that year.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1860,
-     "words": "are found in Cranmer's Register"
+     "line": 395,
+     "words": "[Transc.,  Burnet,  iv,  308.]"
+    },
+    {
+     "line": 1866,
+     "words": "[Transc.  Gee  and  Hardy,  p.  275.]"
     },
     {
      "line": 5682,
@@ -156,7 +164,7 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "The orders read here are mostly in English. Some, such as Cranmer's injunctions for All Souls College, are in Latin.",
+   "statement": "Most of the documents are in English. Some, such as Cranmer's injunctions for All Souls College, are in Latin.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -199,6 +207,40 @@
      "words": "as Wilkins does (Concilia, m, 813-815), leads to fatal mistakes."
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Wilkins left out the 1536 order to provide a Bible in churches, following Cranmer's register. The 1910 editors hold the order genuine, since Bonner's register, Foxe and a printed copy have it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 380,
+     "words": "Wilkins,  following  Cranmer's  Register,  omits"
+    },
+    {
+     "line": 382,
+     "words": "is  no  doubt  that  this  is  a  genuine  order"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Foxe put Ridley's London visitation after November 1550. The editors place it in May 1550, citing Wriothesley's chronicle and the king's journal.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11408,
+     "words": "tion  caused  by  Foxe,  who  dates  it  after  November,  1550."
+    },
+    {
+     "line": 11410,
+     "words": "visitation  took  place  in  May."
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -218,10 +260,11 @@
    "speaker": "Thomas Cromwell, in the king's name",
    "questions": [
     "C6.S2",
-    "C8.S7"
+    "C8.S7",
+    "C5.S6b"
    ],
-   "establishes": "Orders to preach against the Bishop of Rome's power, teach children the Lord's Prayer, Creed and Commandments in their own tongue, set up the Bible, and give to the poor.",
-   "limit": "A royal command with the editors' notes mixed in. It shows what was required, not what was done."
+   "establishes": "Orders to preach against the Bishop of Rome's power, teach children the Lord's Prayer, Creed and Commandments in their own tongue, and provide Latin and English Bibles; richer absent clergy must give to the poor.",
+   "limit": "A royal command with the editors' notes mixed in. It shows what was required, not what was done. Wilkins's older printing lacks the Bible order."
   },
   {
    "id": "p2",
@@ -239,9 +282,10 @@
    "questions": [
     "C2.S8",
     "C7.S4",
-    "C13.S5"
+    "C13.S5",
+    "C5.S6b"
    ],
-   "establishes": "Orders on an English Bible in church, quarterly sermons, removal of abused images while others stay as books for the unlearned, parish registers and saints' prayers in processions.",
+   "establishes": "Orders on an English Bible in church, quarterly sermons, removal of abused images while others stay as books for the unlearned, parish registers, and fewer appeals to saints in processions.",
    "limit": "A royal command of 1538, with editors' notes between the items. It allows some images and lights to remain."
   },
   {
@@ -289,7 +333,7 @@
   },
   {
    "id": "p5",
-   "label": "A conservative bishop's orders for London",
+   "label": "Bishop Bonner's orders for London",
    "ref": "Bonner's Injunctions for London Diocese, 1542, items 1 to 11",
    "lines": [
     4137,
@@ -302,11 +346,10 @@
    "speaker": "Edmund Bonner, bishop of London",
    "questions": [
     "C8.S7",
-    "C8.S4",
-    "C5.S6b"
+    "C8.S4"
    ],
    "establishes": "Clergy must study scripture, teach children to read English, guard against secret or second unlawful marriages, reconcile quarrels, and keep alehouses closed to games during service.",
-   "limit": "One diocese in 1542. The editors quote Burnet's doubt that Bonner drew them up himself.",
+   "limit": "One diocese in 1542. The editors quote Burnet's view that another hand probably drew them up and the king imposed them on Bonner.",
    "read_with": "Editors' introduction, lines 4120-4135."
   },
   {
@@ -345,9 +388,9 @@
    "questions": [
     "C7.S2",
     "C5.S6a",
-    "C7.S3"
+    "C12.S2"
    ],
-   "establishes": "Doctrine must be proved from God's word, services read so all can hear, clergy examined in Bible books, and communicants rehearse the Commandments, Creed and Lord's Prayer.",
+   "establishes": "Doctrine must be proved from God's word, English services read so all can hear, clergy examined in Bible books, and communicants rehearse Commandments, Creed and Lord's Prayer. No one may defend transubstantiation or bodily presence.",
    "limit": "One reforming bishop's demands. They imply what he thought was lacking, which is not a measured report."
   },
   {

@@ -262,7 +262,7 @@
   {
    "id": "c16",
    "field": "perspective",
-   "statement": "He hopes society will grow from its present individualism to 'a higher form of communism', and says Christianity should aid this. By communistic institutions he means things like family, school and church.",
+   "statement": "He says Christianity should help society evolve from its present individualism to 'a higher form of communism'. He calls the family, school and church communistic, and the State essentially so.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -273,6 +273,10 @@
     {
      "line": 15734,
      "words": "stitutions  in  modem  life"
+    },
+    {
+     "line": 15742,
+     "words": "The  State,  too,  is  essentially  communistic"
     }
    ]
   }
@@ -366,9 +370,7 @@
     "words": "Why,  then,  has  it  not  reconstituted"
    },
    "speaker": "Walter Rauschenbusch",
-   "questions": [
-    "C9.S6"
-   ],
+   "questions": [],
    "establishes": "He traces the Church's rise to power, then asks why it did not remake society. Some say it was impossible, others that it was done. He grants Christianity's great good but still sees failure.",
    "limit": "A sweeping summary that sets up his argument; his own explanation follows in the rest of the chapter."
   },

@@ -183,6 +183,19 @@
      "words": "Christ's com- Crist comandib"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Matthew says that reading more of Wyclif's Latin works while the book was printing made him lean more towards genuineness than most of his head-notes do.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2793,
+     "words": "to make me lean more"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -218,7 +231,7 @@
    "ref": "Tract XV, opening section",
    "lines": [
     20616,
-    20850
+    20819
    ],
    "anchor": {
     "line": 20618,
@@ -229,7 +242,7 @@
     "C9.S4"
    ],
    "establishes": "Servants and tenants must obey lords, even wicked or heathen ones, and pay rent and taxes; withholding tithes from bad priests is treated as a different case.",
-   "limit": "A defence of poor priests against a charge of stirring revolt. It speaks of servants and tenants under lords; the section on lords' duties follows."
+   "limit": "A defence of poor priests against a charge of stirring revolt. It speaks of servants and tenants under lords; the section on lords' duties follows these lines."
   },
   {
    "id": "p3",
@@ -276,7 +289,7 @@
    "ref": "Tract XXIII, Of Confession, early part",
    "lines": [
     28079,
-    28330
+    28328
    ],
    "anchor": {
     "line": 28177,

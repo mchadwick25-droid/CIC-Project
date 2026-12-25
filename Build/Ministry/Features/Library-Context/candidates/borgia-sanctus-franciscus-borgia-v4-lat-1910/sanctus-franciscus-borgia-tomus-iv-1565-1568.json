@@ -142,10 +142,14 @@
   {
    "id": "c8",
    "field": "audience",
-   "statement": "The editors describe letters on running provinces, colleges and missions, correcting and consoling Jesuits, and keeping princes' goodwill.",
+   "statement": "The editors say Borgia's letters go both to Jesuits under him and to outsiders. They cover running provinces, colleges and missions, correcting and consoling Jesuits, and keeping princes' goodwill.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 162,
+     "words": "praepositi  generalis  officia  vel  subditis"
+    },
     {
      "line": 163,
      "words": "namque  de  provinciarum"
@@ -207,12 +211,42 @@
    "id": "c12",
    "field": "caution",
    "statement": "The scan keeps its own reading errors, so wording and figures should be checked against the page image before quoting.",
-   "basis": "editor",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 17,
      "words": "Body unaltered, including its own OCR errors"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Not every letter printed under Borgia's name is in his own voice. The letter to Rogel of 30 December 1568 speaks of him as \"our Father\" and sends his greetings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34755,
+     "words": "Nuestro  Padre  desea  uer  el  principio"
+    },
+    {
+     "line": 34763,
+     "words": "particulares  reccomendationes  de  N.  P."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The edition is selective. The editors left out several letters of 1565 to nobles announcing Borgia's election, judging that they added nothing useful for history.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2850,
+     "words": "Plures  epistolae,  ad"
     }
    ]
   }
@@ -311,7 +345,7 @@
     "C12.S5",
     "C3.S6"
    ],
-   "establishes": "Borgia calls it a great thing to pass from the Lord's house on earth to the heavenly one, and asks her to weep not over the dead but over the living.",
+   "establishes": "Borgia calls it a great thing to pass from the Lord's house on earth to the heavenly one, and prays that she may weep not over the dead but over the living.",
    "limit": "Spiritual counsel inside a family and a convent. The editors name the two sisters' deaths and say the copy has many copyist's errors."
   },
   {
@@ -329,7 +363,7 @@
    "speaker": "Borgia, reporting his talk with Pope Pius V",
    "questions": [],
    "establishes": "The pope held the bull In coena Domini must be observed unless a sufficient royal privilege is shown. Borgia says Jesuits must not hear the viceroy if he acts against it.",
-   "limit": "Borgia's report of the pope's words; at one point he says he may not recall them well. The editors' note prints the Spanish king's 1568 order to religious superiors to delay applying the bull."
+   "limit": "Borgia's report of the pope's words; he marks one detail of it as given from memory. The editors' note prints the Spanish king's 1568 order to religious superiors to delay applying the bull."
   }
  ]
 }

@@ -87,7 +87,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "The second piece says that the king, as they had heard, ordered their lords to bring them before authorities in Prague, to give up their views and join another party or be expelled as heretics.",
+   "statement": "The second piece says the king, by report, ordered their lords to bring them before authorities in Prague, to give up their views and join one of two rival parties, or be expelled as heretics.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -244,9 +244,9 @@
   {
    "id": "c13",
    "field": "authorship",
-   "statement": "Zezschwitz counts both pieces among the confessions of the Bohemian Brethren. The library's file header likewise names the Brethren of the Unity as their makers.",
+   "statement": "Zezschwitz, in 1863, counts both pieces among the confessions of the Bohemian Brethren, and the library's file header names the Brethren of the Unity. The headings here call the authors Waldensian Brethren.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 4917,
@@ -256,6 +256,10 @@
     {
      "line": 3,
      "words": "Brethren of the Unity (the Confession to King Vladislav)"
+    },
+    {
+     "line": 17793,
+     "words": "FRATRUM WALDENSIUM"
     }
    ]
   },

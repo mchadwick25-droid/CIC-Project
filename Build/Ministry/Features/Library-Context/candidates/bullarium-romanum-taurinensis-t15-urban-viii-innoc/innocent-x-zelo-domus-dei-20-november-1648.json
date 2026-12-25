@@ -1,0 +1,267 @@
+{
+ "schema_version": 1,
+ "work_key": "bullarium-romanum-taurinensis-t15-urban-viii-innoc/innocent-x-zelo-domus-dei-20-november-1648",
+ "file": "bullarium-romanum_taurinensis-t15-urban-viii-innocent-x-with-zelo-domus-dei-lat_1868.txt",
+ "title": "Innocent X, Zelo domus Dei: the letter declaring articles of the Peace of Westphalia null (20 November 1648)",
+ "row_ids": [
+  "bullarium-romanum_taurinensis-t15-urban-viii-innocent-x-with-zelo-domus-dei-lat_1868--innocent-x-zelo-domus-dei-20-november-1648"
+ ],
+ "work_lines": [
+  88200,
+  88622
+ ],
+ "in_brief": "Pope Innocent X's Latin letter of 20 November 1648 against the Peace of Westphalia. He lists what the treaties grant to Protestants at the church's cost and declares the harmful articles null for ever, even where sworn. It gives the papal side, not the treaty text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter speaks in the name of Pope Innocent X, in the first person plural.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88207,
+     "words": "Innocentius Papa X"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "It is dated at Rome, St Mary Major, 20 November 1648, in the pope's fifth year. The year in the first dating line is misread in the scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88620,
+     "words": "Dat. die 20 novembris 1648, pontif. anno v."
+    },
+    {
+     "line": 88615,
+     "words": "Datum Romae, apud"
+    },
+    {
+     "line": 88617,
+     "words": "MDCXLVI , pontificatus nostri"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a papal letter for perpetual record, given under the Fisherman's ring, declaring null certain articles of the recent German peace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88209,
+     "words": "ad perpetuam rei memoriam"
+    },
+    {
+     "line": 88616,
+     "words": "sub annulo Piscatoris"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "It answers the treaties of Osnabrück and of Münster, whose articles the pope says gravely harm the Catholic religion, the Apostolic See and the churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88239,
+     "words": "Osnabrugis, die vr augusti praesentis"
+    },
+    {
+     "line": 88246,
+     "words": "pacis Monasterii ,Westphaliae, die xxiv"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "Among the grievances: seized church property is left to Protestants for ever, and Augsburg Confession worship is allowed in many places.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88263,
+     "words": "pacis huiusmodi, inter alia, bona"
+    },
+    {
+     "line": 88266,
+     "words": "tuum addicuntur , haereticis Augustanae"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "This copy dates the Münster treaty 24 October 1647 although it calls it the same year as 1648; the numeral is evidently wrong or damaged.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 88247,
+     "words": "octobris ciusdem anni MDCXLVII, inter"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The text calls the Protestants heretics and their worship heresy, and treats any church settlement made without the Apostolic See as null.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88266,
+     "words": "tuum addicuntur , haereticis Augustanae"
+    },
+    {
+     "line": 88364,
+     "words": "ecclesiasticis sine praefatae Sedis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "It says the pope's nuncio extraordinary to the Rhine and lower Germany, the bishop of Nardò, had already protested publicly against the articles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88348,
+     "words": "episcopus Neritonensis, noster et"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "It is for the record and for all concerned: judges, cardinals, legates and nuncios must rule by it, and certified copies are to be trusted everywhere.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88509,
+     "words": "Sicque et non aliter in praemissis"
+    },
+    {
+     "line": 88610,
+     "words": "fides ubique locorum et gentium"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The letter is in Latin, with the editors' Latin side headings running into the scanned text.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 88213,
+     "words": "Zelo domus Dei animum nostrum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This copy is the Turin edition of the Roman Bullarium, volume 15, printed in 1868; its footnotes correct readings of the earlier Mainardi edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59,
+     "words": "TOMUS XV Ab URBANO VIII"
+    },
+    {
+     "line": 105,
+     "words": "priorum voluminum editionis Mainardianae"
+    },
+    {
+     "line": 88278,
+     "words": "Pessime edit. Main. legit"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The letter says it may never be challenged on the ground that interested parties had not agreed to it, or had not been summoned or heard.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88484,
+     "words": "nec ad ea vocati, citati vel"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "He claims the fullness of apostolic power to declare the harmful articles null for ever, and says no one is bound to keep them, even if they were sworn.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88393,
+     "words": "deque apostolicae potestatis"
+    },
+    {
+     "line": 88434,
+     "words": "eliamsi iuramento vallata sint,"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What the pope says the peace gave away",
+   "ref": "No. CXVI, preamble and section 1",
+   "lines": [
+    88201,
+    88346
+   ],
+   "anchor": {
+    "line": 88238,
+    "words": "accepimus , quod per complures unius"
+   },
+   "speaker": "Innocent X",
+   "questions": [
+    "C9.S6",
+    "C9.S5"
+   ],
+   "establishes": "He complains that the treaties leave seized church property to Protestants for ever, grant Augsburg Confession worship in many places, admit them to offices and bishoprics, and add an eighth electorate.",
+   "limit": "The pope's account of the treaty terms, told as grievances. It is not the treaty text."
+  },
+  {
+   "id": "p2",
+   "label": "The articles declared null",
+   "ref": "No. CXVI, sections 2 and 3",
+   "lines": [
+    88346,
+    88476
+   ],
+   "anchor": {
+    "line": 88391,
+    "words": "motu proprio,"
+   },
+   "speaker": "Innocent X",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "After noting his nuncio's protest, he declares the harmful articles void for ever, binding on no one even if sworn, and restores the churches' former rights.",
+   "limit": "A claim of papal authority in one dispute. The letter itself does not show whether anyone obeyed it."
+  }
+ ]
+}

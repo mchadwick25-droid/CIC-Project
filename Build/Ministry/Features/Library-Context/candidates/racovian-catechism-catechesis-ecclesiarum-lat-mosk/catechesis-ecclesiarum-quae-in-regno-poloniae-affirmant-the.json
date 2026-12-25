@@ -224,7 +224,7 @@
    "field": "authorship",
    "statement": "Rees, in 1818, says the catechism was completed by Valentine Smalcius and Jerome Moscorovius, apparently with Volkelius, and that Moscorovius made this Latin version.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "file": "racovian-catechism_racovian-catechism_rees1818.txt",

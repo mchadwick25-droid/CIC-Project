@@ -248,13 +248,17 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "Chapter VIII, on the Montauban quarrel, is not part of the memoir. Crump notes that Madame du Plessis wrote it separately, in the third person; its last declaration is dated 9 April 1584.",
+   "statement": "Crump notes that Chapter VIII, on the Montauban quarrel, is not part of the memoir. Its last declaration is printed as 9 April 1584, though the chapter opens in June 1584.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 8658,
      "words": "The  following  chapter  was  written  by  Mlle  du  Plessis  but  is  not  included"
+    },
+    {
+     "line": 8628,
+     "words": "set  out  on  the  2nd  of  June  1584"
     },
     {
      "line": 9485,

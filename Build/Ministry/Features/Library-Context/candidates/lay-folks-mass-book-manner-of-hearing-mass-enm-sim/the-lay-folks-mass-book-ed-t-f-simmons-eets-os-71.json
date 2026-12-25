@@ -244,7 +244,7 @@
   {
    "id": "c14",
    "field": "language",
-   "statement": "Simmons thinks the translation was first made in a northern dialect. He takes texts B, E and F as Midland and C as later northern, while Dr Morris had called the book East Midland.",
+   "statement": "Simmons thinks the translation was made in a northern dialect. He takes texts B, E and F as Midland and C as later northern. Dr Morris, seeing only B, had called it East Midland.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -278,7 +278,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "Simmons points out that the book passes over the people's communion, and takes this as proof of how far hearing Mass had been separated from lay communion.",
+   "statement": "Simmons says the book's directions leave out the giving of communion, and takes this as proof of how far the celebration of Mass had been separated from lay communion.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [

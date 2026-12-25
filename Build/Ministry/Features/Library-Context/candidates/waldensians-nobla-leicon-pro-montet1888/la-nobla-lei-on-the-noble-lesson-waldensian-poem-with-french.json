@@ -4,8 +4,8 @@
  "file": "waldensians_nobla-leicon-pro_montet1888.txt",
  "title": "The Noble Lesson (La Nobla Leiçon), Waldensian poem, edited with a French translation by Édouard Montet",
  "row_ids": [
-  "waldensians_nobla-leicon-pro_montet1888--la-nobla-leicon-the-noble-lesson-waldensian-poem-with-french",
-  "waldensians_nobla-leicon-pro_montet1888--la-nobla-leicon-the-noble-lesson-waldensian-poem-with-french-2"
+  "waldensians_nobla-leicon-pro_montet1888--la-nobla-leicon-the-noble-lesson-waldensian-poem-with-french-2",
+  "waldensians_nobla-leicon-pro_montet1888--la-nobla-leicon-the-noble-lesson-waldensian-poem-with-french"
  ],
  "work_lines": [
   1284,
@@ -394,7 +394,7 @@
     "C4.S7",
     "C7.S5"
    ],
-   "establishes": "A dying man strikes a bargain with a priest, who for a small payment lets him off what he holds from others, promises pardon through masses and deceives him with absolution.",
+   "establishes": "A priest tells a dying man he must give back all he holds from others. Then, for a small payment, he lets him off, promises pardon and deceives him with absolution.",
    "limit": "A satirical type-scene, not a report of one event; it attacks sold absolution while still urging confession."
   },
   {

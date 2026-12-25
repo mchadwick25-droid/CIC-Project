@@ -11,7 +11,7 @@
   27454,
   36620
  ],
- "in_brief": "The Ethiopian church's calendar of saints for the month of Sane, in Ge'ez with a French translation edited by Guidi. It gathers short lives, martyrdoms and feast stories. The oldest copy he used may be late fifteenth century, and later copies add much. It shows how the church remembered, not eyewitness history.",
+ "in_brief": "The Ethiopian church's calendar of saints for the month of Sane, in Ge'ez with a French translation, edited by Guidi. It gathers notices of saints, martyrs, patriarchs and feasts. The oldest manuscript he used may be late fifteenth century, and later copies add much. Some stories are told long after the events they describe.",
  "claims": [
   {
    "id": "c1",
@@ -131,13 +131,17 @@
   {
    "id": "c8",
    "field": "edition",
-   "statement": "Guidi follows the oldest manuscript where all three agree, except for clear errors or gaps, and gives the other two manuscripts' variants in notes.",
+   "statement": "In passages shared by all three manuscripts, Guidi follows the oldest, except for clear errors or gaps. His notes give the more important variants that the other two manuscripts share.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 27566,
      "words": "Dans les parties communes aux trois manuscrits"
+    },
+    {
+     "line": 27569,
+     "words": "de 0 et P, qui se trouvent egalement"
     }
    ]
   },
@@ -196,6 +200,36 @@
      "words": "Fin de la lecturc scicree de Saue"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Guidi says the fuller later version was already formed at least a century before the two eighteenth-century copies, and that a good part of its additions are translated from Arabic.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27549,
+     "words": "duction de textes arabes"
+    },
+    {
+     "line": 27563,
+     "words": "seconde recension s'est bientot formee"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Some notices look back from long after the events. The story of Patriarch Alexander, set under Constantine, says his church lasted until Muslim rule in Egypt.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30757,
+     "words": "elle subsista jusqu'au regne des musulmans"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -243,10 +277,9 @@
    "speaker": "the compiler; speeches given to Patriarch Alexander",
    "questions": [
     "C11.S2",
-    "C7.S6",
     "C13.S4"
    ],
-   "establishes": "Alexandrians resist giving up an idol's yearly feast. Alexander proposes keeping the day for the angel Michael, breaking the idol, and giving the sacrificed animals to the poor.",
+   "establishes": "Alexandrians resist giving up an idol's yearly feast. Alexander proposes keeping the day for the angel Michael, breaking the idol, making the temple a church, and giving the sacrificed animals to the poor.",
    "limit": "An explanation of a feast told long after Alexander. It shows how the calendar accounted for the day, not proven events."
   },
   {
@@ -288,7 +321,7 @@
     "C6.S1",
     "C8.S4"
    ],
-   "establishes": "Bishops and elders seek a patriarch for two months, guided by a seer's vision. His metropolitan in Ethiopia leads the king and officers to keep one wife each and do penance.",
+   "establishes": "Bishops and elders seek a patriarch for two months, until a monk's vision names one. His metropolitan in Ethiopia leads the king and officers to keep one wife each and do penance.",
    "limit": "A brief notice in praise of the patriarch, not an independent account of the reform in Ethiopia."
   },
   {
@@ -347,8 +380,8 @@
     "C11.S4",
     "C9.S1"
    ],
-   "establishes": "Son of a Muslim father and Christian mother, he is baptised in secret, imprisoned, tortured and beheaded. His wife urges patience and warns him not to think himself like the martyrs.",
-   "limit": "A martyr's story told from the Christian side, without dates. It cannot show how Muslim rulers generally treated converts."
+   "establishes": "Son of a Muslim father and Christian mother, he goes away to be baptised, and is later imprisoned, tortured and beheaded. His wife urges patience and warns him not to think himself like the martyrs.",
+   "limit": "A martyr's story told from the Christian side, with miracles. It cannot show how Muslim rulers generally treated converts."
   }
  ]
 }

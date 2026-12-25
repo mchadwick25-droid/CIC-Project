@@ -266,7 +266,7 @@
   {
    "id": "c15",
    "field": "relationship",
-   "statement": "Penn copies in the rules Friends agreed at Amsterdam, first at the general meeting and then, on marriage and other matters, at a smaller meeting the next evening.",
+   "statement": "Penn copies in the rules Friends agreed at Amsterdam, first at the general meeting and then, on marriage and other matters, at a more select meeting the next evening.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -283,7 +283,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "Penn was no neutral witness to the Labadists. He had met de Labadie six years before, was kept from his people, and judged him unstable and a sect-master.",
+   "statement": "Penn had met de Labadie six years before and judged him unstable and a sect-master. He was not allowed to see de Labadie's people, though he says he believed well of some.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -294,6 +294,10 @@
     {
      "line": 1390,
      "words": "unftablenefs of the"
+    },
+    {
+     "line": 1424,
+     "words": "I  believed  well  of  fome"
     }
    ]
   }

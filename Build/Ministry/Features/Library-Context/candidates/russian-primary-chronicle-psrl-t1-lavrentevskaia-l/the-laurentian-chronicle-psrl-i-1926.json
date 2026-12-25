@@ -264,7 +264,7 @@
   {
    "id": "c14",
    "field": "authorship",
-   "statement": "Who first compiled the Tale is disputed. Some copies' heading credits a monk of Theodosius's Crypt Monastery; Cross in 1930 rejects Sylvester as original compiler and calls the compiler unknown.",
+   "statement": "The Tale's first compiler is disputed. Some copies' heading credits a monk of Theodosius's Crypt Monastery. Cross in 1930 rejects Sylvester as original compiler, and calls the compiler an otherwise unknown inmate of that monastery.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -306,13 +306,17 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The account of the Tatar taking of Vladimir shares wording with an earlier entry: the editors point readers to the matching passage under 6711 (1203), on the taking of Kiev.",
+   "statement": "The account of the Tatars taking Suzdal and Vladimir shares wording with an earlier entry: the editors twice point readers to the taking of Kiev under 6711 (1203).",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 19883,
      "words": "ср. выше подъ 6711 годомъ"
+    },
+    {
+     "line": 19976,
+     "words": "годомъ, описаніе взятія Кіева"
     },
     {
      "line": 18012,

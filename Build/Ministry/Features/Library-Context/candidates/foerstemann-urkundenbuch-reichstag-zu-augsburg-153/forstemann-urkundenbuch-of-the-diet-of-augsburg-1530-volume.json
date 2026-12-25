@@ -10,7 +10,7 @@
   22,
   45951
  ],
- "in_brief": "An 1835 printing of German and Latin papers from the Diet of Augsburg, from the handing over of the Augsburg Confession to the close. It holds letters, opinions, imperial recesses and reports by many hands, each with the editor's note on its source. The scan text needs checking.",
+ "in_brief": "An 1835 printing of German and Latin papers from the Diet of Augsburg, from the handing over of the Augsburg Confession to the close. It holds letters, opinions, imperial recesses and reports by many hands, with the editor's notes on their sources. Some pieces are cut or given only as variants. The scan text needs checking.",
  "claims": [
   {
    "id": "c1",
@@ -212,6 +212,32 @@
      "words": "Wir laflen diefen Bericht hier aus"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The recess of 13 October (No. 249) is not printed whole. After the opening the editor gives only its differences from the text printed by Müller.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35564,
+     "words": "Das Folgende ſtimmt mit dem Texte bei Müller"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held file is unaltered scan text of old German type, rated only fair in its description, so quotations need checking against the page.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: the German black letter is fair"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -240,10 +266,11 @@
    "speaker": "Martin Luther, as headed by the editor",
    "questions": [
     "C6.S7",
-    "C9.S5"
+    "C9.S5",
+    "C11.S1"
    ],
-   "establishes": "Luther argues that princes sure of the gospel had to stop these practices, that no one should be forced to believe, yet blasphemy against the teaching may be prevented.",
-   "limit": "One reformer's opinion defending his own side's princes; the editor is unsure of its date."
+   "establishes": "Luther argues that princes sure of the gospel had to stop these practices. No one should be forced to believe, but open blasphemy must be prevented. He says Jews are tolerated only as captives.",
+   "limit": "One reformer's opinion defending his own side's princes, printed from Spalatin's handwritten copy; the editor is unsure of its date."
   },
   {
    "id": "p2",
@@ -262,9 +289,10 @@
     "C4.S1",
     "C4.S3",
     "C7.S2",
-    "C13.S5"
+    "C13.S5",
+    "C6.S6"
    ],
-   "establishes": "Summarises article by article what was accepted or rejected, including justification by faith alone, free will, invocation of saints and communion in one kind.",
+   "establishes": "Summarises article by article what was accepted or rejected, including justification by faith alone, free will, the saints, communion in one kind, married priests and the Mass.",
    "limit": "A hurried summary, not the full Latin or German text; the writer himself says not to rely on it wholly."
   },
   {
@@ -273,7 +301,7 @@
    "ref": "No. 206",
    "lines": [
     23726,
-    23925
+    23927
    ],
    "anchor": {
     "line": 23745,
@@ -284,16 +312,17 @@
     "C6.S7",
     "C9.S5"
    ],
-   "establishes": "Declares the Protestant confession refuted, gives its signers until 15 April to consider the open articles, restricts new printing and change meanwhile, and promises a council.",
-   "limit": "The imperial side's statement of terms; it does not show how the Protestants answered."
+   "establishes": "Declares the Protestant confession refuted, gives its signers until 15 April to consider the open articles, restricts new printing and change meanwhile, and says the emperor will seek a council.",
+   "limit": "The imperial side's statement of terms, not the Protestant view of them.",
+   "read_with": "No. 207, from line 23933: Chancellor Brück's answer for the Protestant princes"
   },
   {
    "id": "p4",
-   "label": "The recess sent to the obedient cities, 13 October",
+   "label": "The recess announced to the obedient cities, 13 October",
    "ref": "No. 249",
    "lines": [
     35329,
-    35825
+    35561
    ],
    "anchor": {
     "line": 35344,
@@ -304,8 +333,8 @@
     "C6.S7",
     "C9.S5"
    ],
-   "establishes": "Condemns a list of religious changes, such as in the Mass, infant baptism and convents, and orders the old teaching and usages kept throughout the empire.",
-   "limit": "An imperial decree from one side; an order is not evidence of what towns then did. The heading's date is damaged."
+   "establishes": "Lists and condemns religious changes, among them changes to the Mass, rejection of infant baptism and closing of convents, and orders the old teaching and usages kept throughout the empire.",
+   "limit": "An imperial decree from one side; an order is not evidence of what towns then did. Only the opening is printed here; variants to another edition follow."
   },
   {
    "id": "p5",

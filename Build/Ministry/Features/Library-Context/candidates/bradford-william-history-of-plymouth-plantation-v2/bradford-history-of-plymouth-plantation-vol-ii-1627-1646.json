@@ -10,7 +10,7 @@
   517,
   19969
  ],
- "in_brief": "William Bradford, governor in Plymouth, records the colony year by year from 1627 to 1646, copying letters into his narrative. He reads events as God's providence and writes from his church's side. The 1912 editor's footnotes are mixed into the scanned text.",
+ "in_brief": "William Bradford, who served as governor at Plymouth, records the colony year by year from 1627 to 1646, copying letters into his narrative. He reads events as God's providence and writes from his church's side. The 1912 edition's footnotes are mixed into the scanned text.",
  "claims": [
   {
    "id": "c1",
@@ -95,7 +95,7 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "Bradford writes as a governor and member of the Plymouth church. He mourns his elder Brewster as a dear friend and reads events as God's providence.",
+   "statement": "Bradford writes as a member of the Plymouth church who also served as governor, though not in every year. He mourns Elder Brewster as a dear friend and reads events as God's providence.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -106,6 +106,14 @@
     {
      "line": 17146,
      "words": "the marvelous providence of God, that notwithstanding"
+    },
+    {
+     "line": 9555,
+     "words": "Bradford, was chosen Governor"
+    },
+    {
+     "line": 17833,
+     "words": "MR. EDWARD WINSLOW was chosen Gov"
     }
    ]
   },
@@ -126,7 +134,7 @@
   {
    "id": "c8",
    "field": "edition",
-   "statement": "Worthington Chauncey Ford edited this 1912 Society edition. The long footnotes and many inserted notes are the editor's, not Bradford's, and they interrupt the text on the scanned pages.",
+   "statement": "Worthington Chauncey Ford edited this 1912 edition. Most footnotes are his; others are marked as by Bradford, Thomas Prince or Charles Deane. Check who is speaking, since the notes interrupt the scanned text.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -134,6 +142,15 @@
      "file": "bradford-william_history-of-plymouth-plantation-v1_ford1912.txt",
      "line": 169,
      "words": "now been carried out by Mr."
+    },
+    {
+     "file": "bradford-william_history-of-plymouth-plantation-v1_ford1912.txt",
+     "line": 1430,
+     "words": "Notes by Bradford and Prince are not quoted"
+    },
+    {
+     "line": 5039,
+     "words": "Prince in Bradford MS"
     },
     {
      "file": "bradford-william_history-of-plymouth-plantation-v1_ford1912.txt",
@@ -205,6 +222,60 @@
      "words": "thus was this poo re church left"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The 1912 opening note says this edition prints the whole text in type for the first time, checked twice against a photographic facsimile of the manuscript. Earlier printed editions had omissions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1417,
+     "words": "In the present edition of the Bradford History the text is printed in its",
+     "file": "bradford-william_history-of-plymouth-plantation-v1_ford1912.txt"
+    },
+    {
+     "line": 1419,
+     "words": "has the printer’s proof been collated with the fac-simile",
+     "file": "bradford-william_history-of-plymouth-plantation-v1_ford1912.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The passenger list closes with entries dated 1679 to 1698. The edition says these are in a later hand, so they are not Bradford's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19956,
+     "words": "Twelfe persons liveing of the old stock"
+    },
+    {
+     "line": 19971,
+     "words": "The following memoranda are in a later hand"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The 1912 opening note says that from 1630 John Winthrop's History complements and enlarges Bradford's record. The footnotes often set Winthrop beside him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1392,
+     "words": "beginning with that year the History of",
+     "file": "bradford-william_history-of-plymouth-plantation-v1_ford1912.txt"
+    },
+    {
+     "line": 15161,
+     "words": "Winthrop makes the same complaint"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -214,8 +285,8 @@
    "label": "Prosperity scatters the town and divides the church",
    "ref": "Book II, annals of 1632",
    "lines": [
-    7480,
-    7605
+    7477,
+    7632
    ],
    "anchor": {
     "line": 7484,
@@ -223,9 +294,9 @@
    },
    "speaker": "Bradford",
    "questions": [
-    "C10.S1"
+    "C14.S7"
    ],
-   "establishes": "Bradford says rising cattle prices led settlers to spread out for land, leaving the town thin and dividing the church, which he fears will ruin New England's churches.",
+   "establishes": "Bradford says rising corn and cattle prices enriched many but led settlers to spread out for land, leaving the town thin and dividing the church. He fears this will ruin New England's churches.",
    "limit": "The governor's own judgment on his neighbours. A 1912 footnote cites a contemporary, Wood, who gave a milder reading of the moves."
   },
   {
@@ -265,7 +336,7 @@
     "C10.S4"
    ],
    "establishes": "Smallpox killed most of the Indians near the Connecticut trading house; the English there, though afraid, brought wood, water and food and buried the dead.",
-   "limit": "Bradford's report of his colony's own traders, who he says were praised and rewarded. It is not the Indians' account."
+   "limit": "Bradford's report of his colony's own traders, who he says were praised and rewarded. He credits God's providence that none of them caught it. It is not the Indians' account."
   },
   {
    "id": "p4",
@@ -283,7 +354,7 @@
    "questions": [
     "C9.S4"
    ],
-   "establishes": "English and Narragansett forces surrounded a Pequot fort and set it on fire; Bradford describes the deaths and says the English praised God for the victory.",
+   "establishes": "English and Narragansett forces surrounded a Pequot fort before dawn and the English set it on fire. Bradford calls the deaths a fearful sight, yet says the English praised God for the victory.",
    "limit": "Told in the third person from the victors' side. The death figure is given as what was conceived, not a count.",
    "read_with": "The Winthrop letter that follows, on captives sent away."
   },
@@ -344,7 +415,7 @@
     "C7.S4",
     "C6.S1"
    ],
-   "establishes": "Lacking another minister, Brewster taught twice each Sunday; he favoured shorter, more frequent prayers, and as ruling elder guarded order, doctrine and communion.",
+   "establishes": "When the church had no other minister, Brewster taught twice each Sunday; he favoured shorter, more frequent prayers, and guarded the church's order, its doctrine and the purity of its fellowship.",
    "limit": "A memorial by a close friend, warmly favourable, about one elder."
   },
   {

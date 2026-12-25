@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "relationship",
-   "statement": "Cano separates his subject from books of commonplaces on topics such as justification, grace, sin and faith, the kind he says Melanchthon and Calvin wrote.",
+   "statement": "Cano separates his subject from books of commonplaces on topics such as justification, grace, sin and faith. He says Lutherans, not only Philip but Calvin too, wrote such books.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -104,7 +104,7 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "A censor's approval in the front matter is dated 1562. The repository's host record gives 1563 for printing; the title-page year is cut off in this scan.",
+   "statement": "A censor's approval in the front matter is dated 1562. The host library's record gives 1563 for printing; the title-page year is cut off in this scan.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -147,22 +147,34 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 8721,
+     "words": "Concilium T ridentint"
+    },
+    {
      "line": 8798,
      "words": "Latina editione habentur pro facris"
     },
     {
      "line": 34982,
      "words": "manifefté colligi"
+    },
+    {
+     "line": 458,
+     "words": "inis Lutheranis non modo"
     }
    ]
   },
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "Cano recalls that his teacher, brother Francisco, delighted in his talent but feared that, elated, he might trample on his master's footsteps.",
+   "statement": "Cano recalls his teacher, brother Francisco de Vitoria, whose surname is garbled in this scan: delighted by Cano's talent, he feared Cano might boldly trample his master's footsteps.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 55694,
+     "words": "feum hiBoriaL"
+    },
     {
      "line": 55698,
      "words": "folità dicere audiui poftquá"
@@ -170,13 +182,17 @@
     {
      "line": 55704,
      "words": "ptoris veftigia conculcarem"
+    },
+    {
+     "line": 105,
+     "words": "Francifci à Vi&oria difcipulü"
     }
    ]
   },
   {
    "id": "c10",
    "field": "language",
-   "statement": "The work is in Latin, with occasional Greek and Hebrew matter.",
+   "statement": "The work is in Latin.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -210,10 +226,14 @@
   {
    "id": "c12",
    "field": "edition",
-   "statement": "The held file is an uncorrected scan of a Salamanca copy, with title page and many Latin words badly garbled. Check quotations against page images before use.",
+   "statement": "The held file is an uncorrected scan of the first edition, which the host record places at Salamanca. The title page and many words are badly garbled, so quotations need checking against page images.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 3,
+     "words": "Salamanca: Mathias Gastius (the host record"
+    },
     {
      "line": 8,
      "words": "is reproduced after this header unaltered"
@@ -255,7 +275,7 @@
    "ref": "Book I, last chapter",
    "lines": [
     431,
-    600
+    568
    ],
    "anchor": {
     "line": 488,
@@ -284,8 +304,7 @@
    "speaker": "Cano, citing Hegesippus, Ignatius, Tertullian and others",
    "questions": [
     "C6.S4",
-    "C5.S1d",
-    "C7.S8"
+    "C5.S1d"
    ],
    "establishes": "Cano gives reasons for unwritten apostolic teaching and says tradition serves better than Scripture against heretics, since they and Catholics dispute Scripture's meaning.",
    "limit": "His argument for one side of a Reformation quarrel. His reports of early writers are his own and need checking in those writers."
@@ -306,7 +325,7 @@
    "questions": [
     "C6.S3"
    ],
-   "establishes": "A general council neither gathered nor confirmed by the pope can err in faith; one confirmed by papal authority gives certain assurance of Catholic doctrine.",
+   "establishes": "A general council neither gathered nor confirmed by the pope can err in faith, nor is a papally gathered one safe without confirmation; one confirmed by papal authority gives certain assurance of Catholic doctrine.",
    "limit": "A papal-party position argued in the schools; the examples from early councils are Cano's reading of them."
   },
   {
@@ -314,8 +333,8 @@
    "label": "The Roman bishop as Peter's successor",
    "ref": "Book VI",
    "lines": [
-    34680,
-    35000
+    34684,
+    35032
    ],
    "anchor": {
     "line": 34687,
@@ -354,15 +373,16 @@
    "ref": "Book XI, on history",
    "lines": [
     53965,
-    54190
+    54245
    ],
    "anchor": {
     "line": 53993,
     "words": "Ludouici querella. de hiftorij"
    },
-   "speaker": "Cano, quoting a complaint of Vives (Ludovicus) and Pope Gelasius's rule",
+   "speaker": "Cano, quoting a complaint by one Ludovicus and Pope Gelasius's rule",
    "questions": [
-    "C13.S3"
+    "C13.S3",
+    "C16.S2"
    ],
    "establishes": "Cano agrees that inventing pious falsehoods harms belief in true accounts, faults writers who put feeling before truth, and reports why Rome did not read anonymous martyr accounts.",
    "limit": "A scholar's complaint about some church histories; it does not reject saints' lives as such. Where he quotes others, keep their words apart from his."
@@ -381,8 +401,8 @@
    },
    "speaker": "Cano",
    "questions": [],
-   "establishes": "Cano honours his teacher Francisco, reports the teacher's worry about him, and holds that a theologian need not swear to any master's every word.",
-   "limit": "A personal recollection by the pupil. The teacher's full name is not read in these lines."
+   "establishes": "Cano honours his teacher Francisco de Vitoria, reports the teacher's worry about him, and holds that a theologian need not swear to any master's every word.",
+   "limit": "A personal recollection by the pupil. The scan garbles the surname here; the censor's approval in the front matter names Vitoria as his teacher."
   }
  ]
 }

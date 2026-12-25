@@ -248,8 +248,8 @@
    "id": "c13",
    "field": "perspective",
    "statement": "Most letters here come from convinced Protestants, many of them bishops, writing to friends and allies. Jewel, for one, calls the bishops still in office under the old religion a great hindrance.",
-   "basis": "text",
-   "confidence": "Documented",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 1378,

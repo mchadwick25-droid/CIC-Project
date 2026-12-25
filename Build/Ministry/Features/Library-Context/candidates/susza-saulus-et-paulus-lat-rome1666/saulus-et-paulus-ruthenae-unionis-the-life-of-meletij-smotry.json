@@ -1,0 +1,336 @@
+{
+ "schema_version": 1,
+ "work_key": "susza-saulus-et-paulus-lat-rome1666/saulus-et-paulus-ruthenae-unionis-the-life-of-meletij-smotry",
+ "file": "susza_saulus-et-paulus-lat_rome1666.txt",
+ "title": "Saul and Paul of the Ruthenian Union: Susza's life of Meletij Smotrytsky (Rome, 1666)",
+ "row_ids": [
+  "susza_saulus-et-paulus-lat_rome1666--saulus-et-paulus-ruthenae-unionis-the-life-of-meletij-2",
+  "susza_saulus-et-paulus-lat_rome1666--saulus-et-paulus-ruthenae-unionis-the-life-of-meletij"
+ ],
+ "work_lines": [
+  16,
+  7165
+ ],
+ "in_brief": "Bishop Susza's Latin life of Meletij Smotrytsky, who wrote against the union with Rome and later joined it. Told as Saul turned Paul, it is Uniate advocacy, built on letters and witnesses, and ends with a claimed miracle. The scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Jacob Susza, bishop of Chełm and Bełz, united with the Roman Church, as the one who brought this life to light.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "1 ACOBVM SVSZA"
+    },
+    {
+     "line": 40,
+     "words": "Epifcopum Cbelmenfcm & Belienfcm"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "This printing is Rome, Varesius, dated 1666 on the title page. The scan garbles the Roman numeral.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "Ex Typ ogr aphia Varefi j . MDCLXVL"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Susza dedicates the book to Cardinal Francesco Barberini, and addresses a preface to the well-disposed Catholic reader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 253,
+     "words": "FRANCISCO BARBERINO"
+    },
+    {
+     "line": 444,
+     "words": "Quocirca benigne &* catholice LeElor"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Susza says he sets out to rescue from oblivion the life of Smotrytsky, first hostile to God and harmful to the Church, afterwards friendly and useful.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 530,
+     "words": "Nimicam Deo, noxiam Ecclefia"
+    },
+    {
+     "line": 533,
+     "words": "dicaturus obiiuion"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a life in two parts, Smotrytsky as Saul, persecutor of the union, and then as Paul, following a pattern Susza credits to the Jesuit Kortycki and witnesses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 580,
+     "words": "Dc Mcletio Saulo Vnionis"
+    },
+    {
+     "line": 2996,
+     "words": "De Meletio , Paulo Vnionis"
+    },
+    {
+     "line": 550,
+     "words": "Ec quemadmodum,, prarccJIens vir AI-"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "This is advocacy from the Uniate side: it calls the Orthodox position schism and tells Smotrytsky's turn to Rome as God's work.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 828,
+     "words": "matur . Hic grauirer lamentabile lamentum"
+    },
+    {
+     "line": 3082,
+     "words": "Atque ita demum Smotrifcium ex lupo"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Susza says he drew on weighty testimonies. Chapters name their sources: Smotrytsky's Apology, Metropolitan Rutsky's letters and the Jesuit Kortycki's sermon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 390,
+     "words": "fed e grauifsimis"
+    },
+    {
+     "line": 4021,
+     "words": "Haec omnia excerpta ex Apologia Melctij"
+    },
+    {
+     "line": 6473,
+     "words": "Melctij mors & prodigia , ex litteris Ruticij"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Susza claims more than human certainty for his sequence of events, above all for the wonder of the papal brief held in Smotrytsky's dead hand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 393,
+     "words": "Atque ita certam illitu rerum feriem"
+    },
+    {
+     "line": 398,
+     "words": "grandibus dextra Meletiana prodigijs"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work is in Latin. It says Smotrytsky's Lament was written in polished Polish, which in Susza's view made it more harmful.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 833,
+     "words": "infigni Polonic* lingna? cultu"
+    },
+    {
+     "line": 829,
+     "words": "quod dudum conceperat"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "A second held edition, Brussels 1864, edited by the Jesuit Joannes Martinov, is described in its file as emended and enlarged. This file lets readers check it against the 1666 printing.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "susza_saulus-et-paulus-ruthenae-unionis-lat_martynov1864.txt",
+     "line": 2,
+     "words": "editio nova, emendatior et auctior"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held text is an uncorrected scan of the 1666 printing, with long s read as f and many broken words. Wording needs checking against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "OCR sampled at five points: readable Latin"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Susza reports that Rutsky let Smotrytsky keep the union hidden under an outward appearance of schism, for the good of souls.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3066,
+     "words": "Donec autem pedta fu* firmarentur"
+    },
+    {
+     "line": 3068,
+     "words": "Schifmads pallio"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, dedication and preface, lines 16-600, for where Susza wrote; only the Rome printing is shown there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Monk at Vilnius and the Lament",
+   "ref": "Part I, ch. 2",
+   "lines": [
+    815,
+    956
+   ],
+   "anchor": {
+    "line": 828,
+    "words": "matur . Hic grauirer lamentabile lamentum"
+   },
+   "speaker": "Susza, narrating",
+   "questions": [],
+   "establishes": "Susza tells how Smotrytsky became a monk and issued the Lament, read eagerly by Orthodox and heretics, and how Catholic replies began to weaken his zeal.",
+   "limit": "A Uniate opponent's account of the book and its reception. The book itself is not quoted here at length; the scan is rough."
+  },
+  {
+   "id": "p2",
+   "label": "Flight and inner struggle",
+   "ref": "Part I, ch. 4",
+   "lines": [
+    1199,
+    1326
+   ],
+   "anchor": {
+    "line": 1232,
+    "words": "Poft necem vero Iofaphat"
+   },
+   "speaker": "Susza, narrating",
+   "questions": [
+    "C14.S4"
+   ],
+   "establishes": "After Josaphat Kuntsevych's killing, Smotrytsky left Vilnius for Kyiv, long troubled about faith, and resolved to travel east to learn what he had believed.",
+   "limit": "Susza reads the inner doubts as God calling Smotrytsky, like Saul. This is the biographer's interpretation of another man's mind."
+  },
+  {
+   "id": "p3",
+   "label": "Profession at Dubno, kept secret",
+   "ref": "Part II, ch. 1",
+   "lines": [
+    2996,
+    3092
+   ],
+   "anchor": {
+    "line": 3027,
+    "words": "icriptam normam"
+   },
+   "speaker": "Susza, narrating",
+   "questions": [],
+   "establishes": "Susza describes Smotrytsky's profession of the Catholic faith before Metropolitan Rutsky at Dubno in 1627, and Rutsky's leave to hide it for a time.",
+   "limit": "A Uniate narrator's account. The letters that follow in the text give the participants' own words."
+  },
+  {
+   "id": "p4",
+   "label": "Forced abdication at the Kyiv synod",
+   "ref": "Part II, ch. 5",
+   "lines": [
+    5064,
+    5366
+   ],
+   "anchor": {
+    "line": 5136,
+    "words": "Smotrifcius impos fui"
+   },
+   "speaker": "Susza, narrating, with Smotrytsky's protest",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Susza says that at the 1628 Kyiv synod Smotrytsky, in fear, signed away his Apology, which was torn up and anathematised, and later published a retraction at Lviv.",
+   "limit": "The Uniate side's telling of an Orthodox synod. The Orthodox leaders' own account is not given here."
+  },
+  {
+   "id": "p5",
+   "label": "Last illness and the burned books",
+   "ref": "Part II, ch. 9",
+   "lines": [
+    6471,
+    6671
+   ],
+   "anchor": {
+    "line": 6577,
+    "words": "Schifma redolerent"
+   },
+   "speaker": "Susza, drawing on Rutsky and Kortycki",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Susza relates Smotrytsky's illness of 1633, talk of poison, his confessions, his burning of writings that smelled of heresy or schism, and death on 27 December.",
+   "limit": "The poison talk is reported, not proved. The account is written to show a holy Catholic death."
+  },
+  {
+   "id": "p6",
+   "label": "The brief in the dead hand",
+   "ref": "Part II, ch. 9",
+   "lines": [
+    6672,
+    6945
+   ],
+   "anchor": {
+    "line": 6683,
+    "words": "Rem miram digiti"
+   },
+   "speaker": "Susza, narrating",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Susza tells that the dead man's fingers gripped a papal brief and would release it only to Metropolitan Rutsky, with witnesses sworn and crowds coming to see.",
+   "limit": "A miracle story told as proof of papal authority by a partisan writer about thirty years later. It shows what was claimed."
+  }
+ ]
+}
