@@ -555,6 +555,954 @@
   "ED-0139": {
    "file": "zwingli_selected-works_jackson1901.txt",
    "sha256": "8e429061f733336dbb77ef1d580d2af9e20cb4b5fd54a0af8134fbbe1a06beaa"
+  },
+  "ED-0140": {
+   "file": "abdisho-iv_approbatio-et-professio-fidei-concilio-tridentino-lat_1562.txt",
+   "sha256": "2e4956c5ac5b7b523e1aecb804e26df4de1693f06f34a2c426c94373df4edb54"
+  },
+  "ED-0141": {
+   "file": "acta-apostolicae-sedis_v18-lat_1926.txt",
+   "sha256": "25c024c2a38628a1ea74cde76617056d7ebfbf44e4f80a5535ad93ffb96eaeed"
+  },
+  "ED-0142": {
+   "file": "adomnan_life-of-saint-columba_huyshe1905.txt",
+   "sha256": "3b4338ae6875d0387f74c7c0bd1a93b47cee79f426b2b07fb4cdd0e4673da178"
+  },
+  "ED-0143": {
+   "file": "akathist-hymn_little-compline-grc-eng_london1919.txt",
+   "sha256": "3cc3a42ee3df10ecaefd12aae8793b60a563833b546448dce9696805eedbb647"
+  },
+  "ED-0144": {
+   "file": "all-saints-bristol_pre-reformation-records-part1_burgess1995.txt",
+   "sha256": "614531467a0fca4879ba9a5091f93d8b85189df5739256da61ccc56fa541db5f"
+  },
+  "ED-0145": {
+   "file": "annales-regum-iyasu-ii-et-iyoas_versio-fra_guidi1912.txt",
+   "sha256": "bbc58d772f20277b113f0ba1c78ce680fb9566727dc0b1f3d4d34bce3b17ff8f"
+  },
+  "ED-0146": {
+   "file": "annals-of-ulster_annala-uladh-v1-431-1056-gle-lat-eng_hennessy1887.txt",
+   "sha256": "a1ef1c006342b219e4b92960f1b0755fc02e4cad4165134f6f3a67d3615cc714"
+  },
+  "ED-0147": {
+   "file": "antiphonary-of-bangor-pt2-lat_warren1895.txt",
+   "sha256": "eb0af4e1e5ea0a16578c0dd0dd550901f6457b64ebdc43742d1f5dc524fde763"
+  },
+  "ED-0148": {
+   "file": "antony-of-choziba_vita-georgii-chozibitae-analecta-bollandiana-7-grc_1888.txt",
+   "sha256": "e59de387f761fe8b8d0f23b15c60744fbbc9c202684c9649f67630a89aa9a0cc"
+  },
+  "ED-0149": {
+   "file": "arakel-davrizhetsi_girk-patmuteants-xcl_amsterdam1669.txt",
+   "sha256": "5086afa03c2f557f676a8180803479a6811025beac3caa3949233fca5ae5c81c"
+  },
+  "ED-0150": {
+   "file": "armenian-church_divine-liturgy_1908.txt",
+   "sha256": "b56f006f2e4dd702479154f69cdb9d9a2d79782d15e9d2579ce437778d30c74b"
+  },
+  "ED-0151": {
+   "file": "assemblies-of-god_minutes-of-the-general-council-st-louis_1916.txt",
+   "sha256": "bb80329213c14eeeca8bc3e4b22fa36b714bae3894793e3af1565c050bd24924"
+  },
+  "ED-0152": {
+   "file": "avitus-vienne_opera-mgh-aa-6-2-lat_peiper1883.txt",
+   "sha256": "456e00c4b06b72e623445ee5464272807b388c73d98bf3cee9eabe8c378cc7a8"
+  },
+  "ED-0153": {
+   "file": "badger_nestorians-and-their-rituals-v2_1852.txt",
+   "sha256": "a837bd4eea8452ce9643c17ba251036492d4812fbe77a818e612217d19068f2a"
+  },
+  "ED-0154": {
+   "file": "barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt",
+   "sha256": "988005f8ebccc41067dd5d0a18fba9967b35527f44657c12a4de72622cf6c310"
+  },
+  "ED-0155": {
+   "file": "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872.txt",
+   "sha256": "527d8d3a47ffc02845fb38f08388a3e3eda6b42addfe918675eca5fa99c2ed1f"
+  },
+  "ED-0156": {
+   "file": "bavinck_philosophy-of-revelation_1909.txt",
+   "sha256": "054cbb9289b139447561bf7686ee297fb923835a600823cee28f3a06c9747bf4"
+  },
+  "ED-0157": {
+   "file": "bede_lives-of-the-first-five-abbots-of-wearmouth-and-jarrow_wilcock1910.txt",
+   "sha256": "76019297a42b2d0015529664957615b4bade25b3aed0e2171efaab47ec963381"
+  },
+  "ED-0158": {
+   "file": "benedict_rule-of-saint-benedict_gasquet1925.txt",
+   "sha256": "5947706a6298bf1c08d30c983e88499f2f1f79ffd49f090d018735a9fb367148"
+  },
+  "ED-0159": {
+   "file": "benedict_rule-of-st-benedict-lat-eng_hunter-blair1907.txt",
+   "sha256": "d805cc3c7545cde39d752c991c5bc3ccf27e9170c43b407356810903ca3f2a7d"
+  },
+  "ED-0160": {
+   "file": "bleby_death-struggles-of-slavery_3rd-ed1868.txt",
+   "sha256": "ed3851cd3105b3ca849cdbdec58e09a99e76ba8fad1c6e5f91b2c1776dc5d8cc"
+  },
+  "ED-0161": {
+   "file": "bod-peter_historia-hungarorum-ecclesiastica-t1-lib1-2-lat_rauwenhoff1888.txt",
+   "sha256": "b4f0ee686ddf63639abaebbdbd098ecbcfcc70a23bbdd7bbd7baf861d94b3e4b"
+  },
+  "ED-0162": {
+   "file": "boniface_english-correspondence_kylie1911.txt",
+   "sha256": "9145c3beaffc7e7bcbe01d918f95db7bc93305d160b96f582ec20125351ebc48"
+  },
+  "ED-0163": {
+   "file": "bruno-cologne_opera-omnia-with-acta-pl152-lat_migne1879.txt",
+   "sha256": "e6fb5818aa6c83672ce671e28e316976338293c39debdbd324c5ce5790d4a88e"
+  },
+  "ED-0164": {
+   "file": "bruns_canones-apostolorum-et-conciliorum-pars-altera-lat_1839.txt",
+   "sha256": "d3383435bce6b60f67679051ef96ff3b6c7d5e5ea16ab5a3a9b6466199d6a8b0"
+  },
+  "ED-0165": {
+   "file": "caesarius-arles_sermons-pseudo-augustinian_migne-pl39.txt",
+   "sha256": "dd552636e5e351f4baa2a2d095552d99e4ef8783369ad6e39c844bede3777b7f"
+  },
+  "ED-0166": {
+   "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+   "sha256": "caf42bcaf240a20508857b326ff1b46a14b1281c1abeb3a3ee00854c8ee2bc45"
+  },
+  "ED-0167": {
+   "file": "camisards_manifesto-of-the-cevennois_1703.txt",
+   "sha256": "d8250ede9106c4e86cbdecd982751d2b481b64f2a9a10212c5d3bf2d565bc7cb"
+  },
+  "ED-0168": {
+   "file": "capitulatio-de-partibus-saxoniae_pertz1881.txt",
+   "sha256": "6852ae62c366a62f5063919b3216bd822c191c830020f91424e195fc6dc3847a"
+  },
+  "ED-0169": {
+   "file": "cassian_institutes-and-contra-nestorium_petschenig1888.txt",
+   "sha256": "d57493e69e9c3db8c84df18fd65359ff9a7b552821836f5f48653ad60c1403eb"
+  },
+  "ED-0170": {
+   "file": "catherine-of-siena_selected-letters_scudder1905.txt",
+   "sha256": "983ba0823ad253a576830957a5fdd491f0e00a7884ea849c732422cf3b07ee24"
+  },
+  "ED-0171": {
+   "file": "catholic-worker_v37-no2-june-1969.txt",
+   "sha256": "be276c1880dc32622feaa00ccc0aef2bd52569f184d75cc14b5341128e652eb4"
+  },
+  "ED-0172": {
+   "file": "christian-east_v7-no1-april-1926.txt",
+   "sha256": "c190e5829bcffac8d816ba223ccb4a5379de3c95a213e1885a7d9b7f1850a6ea"
+  },
+  "ED-0173": {
+   "file": "chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894.txt",
+   "sha256": "d742a2ea3d4ac58b1a220fc81611dcd608b547bd64f1eb8be35ea92ca60e69d1"
+  },
+  "ED-0174": {
+   "file": "chronica-minora-liber-genealogus_mommsen1892.txt",
+   "sha256": "f8bbd27c9a19b6834d559ffdee33cdf50c34113316110e3a16a04849c11c9a84"
+  },
+  "ED-0175": {
+   "file": "chronica-minora-pars-prior-versio-lat_guidi1903.txt",
+   "sha256": "65ae83b2fe22a823a6d9de9dab17a61a38f1882ca651c9595f79072bbfe4f8f9"
+  },
+  "ED-0176": {
+   "file": "chronicle-of-seert_histoire-nestorienne-seconde-partie-po13-ara-fra_scher1919.txt",
+   "sha256": "2832f604adb8b5ad79859ea149954b954608eb686bb0c8ae9bee60a9fdb024e8"
+  },
+  "ED-0177": {
+   "file": "church-of-utrecht_acta-et-decreta-secundae-synodi-lat_1764.txt",
+   "sha256": "b10f14a8ccc07b5ef79a18cdc9241faa4abaca3cf06a54acaa9e4b25be930413"
+  },
+  "ED-0178": {
+   "file": "clareno_expositio-regulae-fratrum-minorum-lat_oliger1912.txt",
+   "sha256": "57c07939e0b02da178a8b6fdac4017fc6a6363a18e59f4ee495fcccce209e6ae"
+  },
+  "ED-0179": {
+   "file": "codex-canonum-ecclesiae-africanae_bruns-pars1-1839.txt",
+   "sha256": "c884ffe2a96ad390117a255b736a8d15ec471710f850f25908c0b478d892cb9b"
+  },
+  "ED-0180": {
+   "file": "collectio-avellana_epistulae-imperatorum-pontificum-v2-lat_guenther1898.txt",
+   "sha256": "31ebc66fa097deb9db8748162f2d01008317a0b804954f34e31a1c7cc7ab4b62"
+  },
+  "ED-0181": {
+   "file": "collectio-avellana_epistulae-imperatorum-pontificum-v1-lat_guenther1895.txt",
+   "sha256": "3b25a770359fe80be97f94d746f8f2a6be54f4f6bb08f09e4993827258c875fa"
+  },
+  "ED-0182": {
+   "file": "collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808.txt",
+   "sha256": "1fdb42945484ab4740f1196e8e84494d0c6e0603f66f5978d019a46d6043f402"
+  },
+  "ED-0183": {
+   "file": "commodian_carmen-apologeticum-lat_dombart1887-csel-tei.txt",
+   "sha256": "801fd5ea6d8f827e3b478ef21ca2cf48652becaa405fdcfacdf347172894cf56"
+  },
+  "ED-0184": {
+   "file": "commodian_carmina-lat_dombart-csel15.txt",
+   "sha256": "14fbf3ad135741944e3e785aef09c360929bb13b278d702c24da366820aeb1d7"
+  },
+  "ED-0185": {
+   "file": "commodian_instructiones-lat_dombart1887-csel-tei.txt",
+   "sha256": "fdeae5ddcf67fd1e13f9ac2de89342eadbf9b0a35fffeeb30adb8308e007876d"
+  },
+  "ED-0186": {
+   "file": "concilia-aevi-merovingici-mgh-concilia-1-lat_maassen1893.txt",
+   "sha256": "3c63d78a1e096245f0c4401c951406affda9286877444207aa590fb7c8a76c70"
+  },
+  "ED-0187": {
+   "file": "coptic-apocrypha-upper-egypt-life-of-pisentius_budge1913.txt",
+   "sha256": "127750bc4e063a43e54b7139dfb9d913649ab32732e30597762c05427a022e6b"
+  },
+  "ED-0188": {
+   "file": "corpus-reformatorum_v27-confutatio-et-apologia-confessionis-augustanae-lat-deu_bindseil1859.txt",
+   "sha256": "a2fb998747a293d2c690025f7242d67f5e0ff758107c7bf517596bf8b138668c"
+  },
+  "ED-0189": {
+   "file": "council-of-ephesus-449_akten-der-ephesinischen-synode-449-deu_flemming-hoffmann1917.txt",
+   "sha256": "f7d8198812035f77de30cf72b25fa01416f318122521e584bd027b898f830b7d"
+  },
+  "ED-0190": {
+   "file": "council-of-ephesus-449_second-synod-of-ephesus-syriac-acts_perry1881.txt",
+   "sha256": "5e289eefc2fc91c53cd36af9e275b132145f88598b6ee3882bcba34735fa86ed"
+  },
+  "ED-0191": {
+   "file": "cyprian_ad-donatum-lat_hartel1868-csel3-tei.txt",
+   "sha256": "cc49643ec27b230ce415a8f164eb74d5d6ffcfa53c84bca2ae0da3a5ce4c5102"
+  },
+  "ED-0192": {
+   "file": "cyprian_de-bono-patientiae-lat_hartel1868-csel3-tei.txt",
+   "sha256": "de790bdc663bf610d5017a35ea66f908df7aa31f0c86883f8b75f24c2dc6fcbf"
+  },
+  "ED-0193": {
+   "file": "cyprian_de-disciplina-et-habitu-virginum-lat_hartel1868-csel3-tei.txt",
+   "sha256": "ac05509dc2bb8334974b57523cfa44371c2ee690ebd60bd45c0907c8140f99b2"
+  },
+  "ED-0194": {
+   "file": "cyprian_de-dominica-oratione-lat_hartel1868-csel3-tei.txt",
+   "sha256": "347ce90fa6456d951763c95fcdc6e038191a82e216427450b0b5b80a11a2c1e9"
+  },
+  "ED-0195": {
+   "file": "cyprian_de-exhortatione-martyrii-lat_hartel1868-csel3-tei.txt",
+   "sha256": "f349fc1b77b76b728b6bd05be367b6093e90ef802c4c1200ea4af63655a647a8"
+  },
+  "ED-0196": {
+   "file": "cyprian_de-mortalitate-lat_hartel1868-csel3-tei.txt",
+   "sha256": "9b8e7847f63bb36340398401bcee25e3b57f29c174d8c20e4d1b377cad4c7ab4"
+  },
+  "ED-0197": {
+   "file": "cyprian_de-opere-et-eleemosynis-lat_hartel1868-csel3-tei.txt",
+   "sha256": "079c30d4088672ce5d75119cf82a3366182011a393078761468ff8fbcc5cedb5"
+  },
+  "ED-0198": {
+   "file": "cyprian_de-zelo-et-livore-lat_hartel1868-csel3-tei.txt",
+   "sha256": "3658760cd51ce4d3209b2e41afb51812755dc1e469be726336309b6a8ca57386"
+  },
+  "ED-0199": {
+   "file": "cyprian_quod-idola-dii-non-sint-lat_hartel1868-csel3-tei.txt",
+   "sha256": "cddf3ddf8a6e35deb892f6b8dfb3700425a9b533f63925e6980245913e0e8536"
+  },
+  "ED-0200": {
+   "file": "cyprian_testimoniorum-libri-tres-adversus-judaeos-lat_hartel1868-csel3-tei.txt",
+   "sha256": "481f35ebe9eb044fdc594849ba1b927dffb855be63e2c98b8e8ff97b39fe81ec"
+  },
+  "ED-0201": {
+   "file": "cyril-alexandria_five-tomes-against-nestorius-scholia-christ-is-one_pusey1881.txt",
+   "sha256": "df0ff2d40776241bc75d91955540efe3bbb2e627fbb56b1b78e647f0c4ea8c98"
+  },
+  "ED-0202": {
+   "file": "cyril-alexandria_three-epistles-grc-eng_pusey1872.txt",
+   "sha256": "5fa083d12f7f0a35c1f5dba2f38d58fb5c9617431f08095f2dffccacf2ee4f59"
+  },
+  "ED-0203": {
+   "file": "cyril-scythopolis_vita-euthymii-cotelier-monumenta-v2-grc-lat_1681.txt",
+   "sha256": "a12f524e26682fba6b17feb463e468274f03552bb51751a85dceb9414c0e7778"
+  },
+  "ED-0204": {
+   "file": "dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt",
+   "sha256": "1421b0fc8ea03b4245675335e4ccba0cc957d29bb0cb8c0cf3288519f0acfcea"
+  },
+  "ED-0205": {
+   "file": "didascalia-apostolorum_didascalia-apostolorum-in-english_gibson1903.txt",
+   "sha256": "028c6ecd8c0ce0cf03c2e0a9aa0a487e985b767f475260710f5ff4356ac1aa3b"
+  },
+  "ED-0206": {
+   "file": "didymus-alexandria_de-trinitate-lat-grc_mingarelli1769.txt",
+   "sha256": "16684e5ac3623b1ef51bdfca4cefbb3b813b416bea2e8632f2318ab4370b686b"
+  },
+  "ED-0207": {
+   "file": "dorotheus-gaza_doctrinae-barsanuphius-climacus-agathias-grc-lat_migne-pg88.txt",
+   "sha256": "6c90d08c3a710017d59186d73162c784c4039a74d5f501451036b5df0ee808ff"
+  },
+  "ED-0208": {
+   "file": "eddy_retrospection-and-introspection_1892.txt",
+   "sha256": "55f45b6b4bf9f5b5d736e5a6c8655c7ef52542586c30bc04cdbed52c9b2cb22b"
+  },
+  "ED-0209": {
+   "file": "egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt",
+   "sha256": "d7618e6bdd42259cc82efa92052700b9d28581e5499b5a815456b1e3a66b585e"
+  },
+  "ED-0210": {
+   "file": "eghishe_history-of-vartan-and-the-armenian-war_neumann1830.txt",
+   "sha256": "c0e59c093d73aad7ed784eb701e7706655617634cd479a1d9d565e02e7fa37d5"
+  },
+  "ED-0211": {
+   "file": "emerson_address-before-the-senior-class-in-divinity-college_1838.txt",
+   "sha256": "00a931294026529a2836655c4d64deba943417d2482909f4d584ac514baf21b3"
+  },
+  "ED-0212": {
+   "file": "epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt",
+   "sha256": "2812733eb32e258dae75085b15565ae1f6a37080f3b1229f4e2f23d5a7b84188"
+  },
+  "ED-0213": {
+   "file": "eucherius-lyon_de-contemptu-mundi_vaughan1654.txt",
+   "sha256": "443027143dbb6083601279b7b4cba8d592693a88da7d139ea15b52b46b18bb9a"
+  },
+  "ED-0214": {
+   "file": "eucherius-lyon_de-laude-eremi_migne-pl50.txt",
+   "sha256": "07e58481522cbc089041dd215be0f27a7f9519c17401ed09ba3dcc750bcd3f20"
+  },
+  "ED-0215": {
+   "file": "eugippius_life-of-saint-severinus_robinson1914.txt",
+   "sha256": "c063d703531a0389670e1f7544050041981463793cae54d042b7aaa2632683d0"
+  },
+  "ED-0216": {
+   "file": "eunomius_first-apology_whiston1711.txt",
+   "sha256": "78106dcaaf61ad2d2d9f77b7430b899446cf2fc7b211fbb39780f796d6764f56"
+  },
+  "ED-0217": {
+   "file": "eusebius_praeparatio-evangelica-t1-libri-1-9-grc_gifford1903.txt",
+   "sha256": "c3c76f06e816aa777ae16e43e1b4165755ac9eca3841924188c1d022ccc4edcb"
+  },
+  "ED-0218": {
+   "file": "eusebius_preparation-for-the-gospel-t3-pt1-books-1-9_gifford1903.txt",
+   "sha256": "8d0b94712f2fed43f941f00e64919c31df1106d3f8db05bdf059fdae4ee55b0c"
+  },
+  "ED-0219": {
+   "file": "evagrius-scholasticus_ecclesiastical-history_walford1846.txt",
+   "sha256": "6198ace497a4157289b44a542d6af9a4093f482eb6d96db25629d9d1406c18a0"
+  },
+  "ED-0220": {
+   "file": "evagrius-scholasticus_historia-ecclesiastica-grc_bidez-parmentier1898.txt",
+   "sha256": "52f6c247e0cee45de8fd74572268d2bb6b7de332f08cea79e1de0e11fffe90a6"
+  },
+  "ED-0221": {
+   "file": "family-of-love_supplication-examined-and-confuted_1606.txt",
+   "sha256": "41b875b8c57886d955e56e8562b9cc64f070473c70ae8e883573f51c449b1ea3"
+  },
+  "ED-0222": {
+   "file": "faustus-riez_de-gratia-and-collected-works_engelbrecht1891.txt",
+   "sha256": "13d7e51b9c060c30dd74d8c96956ce257fcaf4674939cbd281d8e58d8f1cbcfc"
+  },
+  "ED-0223": {
+   "file": "ferotin_liber-mozarabicus-sacramentorum-lat-fra_1912.txt",
+   "sha256": "3abc73ffc77efff83b53bb5a186eb13e6bc5d93d770b9ef4591dd93543339f8a"
+  },
+  "ED-0224": {
+   "file": "fredegar-liber-historiae-francorum-vitae-mgh-srm-2-lat_krusch1888.txt",
+   "sha256": "9f544991066d47fbdb21fc3a0f20521904a1b356c58ab57577f1a51fc03d5d85"
+  },
+  "ED-0225": {
+   "file": "french-reformed-synods_synodes-du-desert-t1-fra_hugues1885.txt",
+   "sha256": "4a75086d2a64555d4315f1c9fd05970396eec3d640fff60c088c2ede634344a9"
+  },
+  "ED-0226": {
+   "file": "gildas_de-excidio-britanniae-lorica-penitential-lat-eng_williams1899.txt",
+   "sha256": "0989d142ce54f081c5bc16c1cc1353482fb2b10523a5dfdefa48255cecd3fc27"
+  },
+  "ED-0227": {
+   "file": "ginzel_geschichte-der-slawenapostel-cyrill-und-method-deu-lat_1861.txt",
+   "sha256": "75866775329b9281697ff50686a4456e42c9666444274e83c597b93a7a111ac9"
+  },
+  "ED-0228": {
+   "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt",
+   "sha256": "ccdf4f843cb60c7151d4b9b41ca2d17c1061e714877b399d7b5d7f41efeddf60"
+  },
+  "ED-0229": {
+   "file": "gregory-great_dialogues_gardner1911.txt",
+   "sha256": "f5e646ea9dd15d6300bfe5300eb5f84ec4bc66419ab78f1a8f15f2b7883a0db7"
+  },
+  "ED-0230": {
+   "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt",
+   "sha256": "7acae3048cba7712d2bf541c1a09d96e879a685b233114c9644fc7690908a9bd"
+  },
+  "ED-0231": {
+   "file": "gregory-great_moralia-in-job-books-xi-xxii_bliss1845.txt",
+   "sha256": "cf99bb5e1a46162132b1a113a4a8a6a47a5dfc0c1a5e4b304a119d0e6de28875"
+  },
+  "ED-0232": {
+   "file": "gregory-great_moralia-in-job-books-xxiii-xxix_bliss1847.txt",
+   "sha256": "899825bf4f77a7d2d1a54a0fd64ba677039675ee71f907311709fd1aefaee674"
+  },
+  "ED-0233": {
+   "file": "gregory-great_moralia-in-job-books-xxx-xxxv_bliss1850.txt",
+   "sha256": "577dcdfc472eab98739c607ecd7e59daa8e14fc10eb413061abba7edb438365f"
+  },
+  "ED-0234": {
+   "file": "gregory-great_registrum-epistolarum-t2-pars1-libri-8-9-lat_ewald-hartmann1893.txt",
+   "sha256": "0b55c10152cc01a3c2ce9b9d833131f027e8bb7e61a82fe9a287a463c6897088"
+  },
+  "ED-0235": {
+   "file": "gregory-great_registrum-epistolarum-t2-pars2-libri-10-14-lat_ewald-hartmann1895.txt",
+   "sha256": "ada5e8fde901f2a01e9f5a6a0cb6df873d8ab291a4a636140a3153bcadeba9ae"
+  },
+  "ED-0236": {
+   "file": "gregory-nazianzen_first-invective-against-julian_king1888.txt",
+   "sha256": "497c9de976871b9d199c8c32935e27315ce6cb09f90bfc9f09acb6dc9e82007c"
+  },
+  "ED-0237": {
+   "file": "gregory-nazianzen_orationes-27-45-pg36-grc-lat_migne1858.txt",
+   "sha256": "9ad8522106980d906e9deec8ee99eefc23d2192d03963d4ef5cd91e01202134d"
+  },
+  "ED-0238": {
+   "file": "gregory-nazianzen_orationes-pg35-grc-lat_migne1857.txt",
+   "sha256": "8fad9e26f482d634dc8a3092094a56954f62d6f9ee790d84ed7d02b478675b3d"
+  },
+  "ED-0239": {
+   "file": "gregory-nazianzen_second-invective-against-julian_king1888.txt",
+   "sha256": "f1aeee1c7865b246fa70a64d1d837873a98770dbd417fe94b42b87a252115889"
+  },
+  "ED-0240": {
+   "file": "gregory-nyssa_life-of-macrina-introduction-only_clarke1916.txt",
+   "sha256": "cdae175d607745cd0fcfa2fae2ca62459744fa8f58f3d4b035221cac3b23fa9e"
+  },
+  "ED-0241": {
+   "file": "gregory-nyssa_opera-omnia-pg44-grc-lat_migne1858.txt",
+   "sha256": "8057be36d92508cb8cf7d9b30990e1617021cf3be320b282ca34d1a61e8a3b24"
+  },
+  "ED-0242": {
+   "file": "gregory-tours_history-of-the-franks-selections_brehaut1916.txt",
+   "sha256": "bf7d50296ce54b2b43998c6dab02e87be5a0617f859ea8f9b455f7b4f4318e34"
+  },
+  "ED-0243": {
+   "file": "gregory-tours_history-of-the-franks-v2_dalton1927.txt",
+   "sha256": "ea772c8e2abc1a9f7c4c42bf0407435f249645c0fc3033e63f2422e01dddbe3e"
+  },
+  "ED-0244": {
+   "file": "gregory-tours_opera-mgh-srm-1-lat_arndt-krusch1885.txt",
+   "sha256": "ec02c440bd6e09eb6dc6982b9d935eba17992d15f7225bc8d137e49c194df14b"
+  },
+  "ED-0245": {
+   "file": "guebre-sellassie_chronique-du-regne-de-menelik-ii-t1-fra_coppet1930.txt",
+   "sha256": "d490a8963dc4498488f9f3a97cbf53df092922493b27b124d1f6a7143b8c662d"
+  },
+  "ED-0246": {
+   "file": "harris_odes-and-psalms-of-solomon_harris1911.txt",
+   "sha256": "8e6856ef7625dc12df09342b3f4f76fbc096ffdcf09d35923833fa9daf55eb0c"
+  },
+  "ED-0247": {
+   "file": "herminjard_correspondance-des-reformateurs-t5-1538-1539-fra-lat_1878.txt",
+   "sha256": "7929d051da8bec62fb54dd23da041e2f282540742ed7544cf18e1c42a596a90d"
+  },
+  "ED-0248": {
+   "file": "hilary-arles_sermo-de-vita-sancti-honorati_migne-pl50.txt",
+   "sha256": "a79ea0b57b02bb802b35814387f6900c5cd6a556d5073a59b226689e985122a5"
+  },
+  "ED-0249": {
+   "file": "hilary_collectanea-antiariana-parisina-fragmenta-historica-lat_feder1916-csel65.txt",
+   "sha256": "b5b6b8d29ea10a73bbf271173b826b44ca78fba7744d6c14163d4ffb65967fbc"
+  },
+  "ED-0250": {
+   "file": "ilarion-kiev_slovo-o-zakone-i-blagodati-chu-rus_gorskii1844.txt",
+   "sha256": "69b4ef3199f6fdb990e4755f5e19df1c3c808142a0407fb7c6e805afc9d01a8a"
+  },
+  "ED-0251": {
+   "file": "ildefonsus-julian-toledo-pl96-lat_migne1862.txt",
+   "sha256": "7248c733962278f27c5a6a02f015bd9cef5d907961a456ea9b570180822f0435"
+  },
+  "ED-0252": {
+   "file": "innocent-iii_opera-t3-regesta-xiii-xvi-pl216-lat_migne1891.txt",
+   "sha256": "df62748fa43bde0277dd699fb90d0cabbdac1e3c1446b9b74a5021b3cd7adfdd"
+  },
+  "ED-0253": {
+   "file": "irving_collected-writings-v5_carlyle1866.txt",
+   "sha256": "038c31b9e4b3673b18f61694b224a7b8123f92e122f390402a3777d3f4913ced"
+  },
+  "ED-0254": {
+   "file": "ishoyahb-iii_liber-epistularum-versio-lat_duval-csco1905.txt",
+   "sha256": "2d7fd149aacbf41edd7bde895448d3f7f889299af7f6c2d4e46e54121a96c3ac"
+  },
+  "ED-0255": {
+   "file": "isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912.txt",
+   "sha256": "4a542c5052ce3bfaa518fe2b5d925ea92174b8e13e94716cf517a590f842793d"
+  },
+  "ED-0256": {
+   "file": "isidore-seville_etymologiae-origines-lat_lindsay1911.txt",
+   "sha256": "650c4cdced476284c90a32479f6cdfe79e86bcf0da3c8c8e50c88da2fd8bd105"
+  },
+  "ED-0257": {
+   "file": "isidore-seville_sententiae-eccl-officiis-historia-gothorum-pl83-lat_migne1860.txt",
+   "sha256": "43665e9328f34f00f7ba977a30d0c8540c5d1325b4ed37e06b5587c8bf6dfa6e"
+  },
+  "ED-0258": {
+   "file": "jessup_fifty-three-years-in-syria-v1_1910.txt",
+   "sha256": "b7506876bcce77b80f9671f4b0b6167bab054285daa784566278580f9a2a1424"
+  },
+  "ED-0259": {
+   "file": "john-biclaro-leander-pl72-lat_migne1878.txt",
+   "sha256": "9300bc595d47d3e7a795aaed7dc24b01eb9cb4772bec7e52d00877418f3a67ea"
+  },
+  "ED-0260": {
+   "file": "john-chrysostom_homily-martyr-lucian-grc-lat_migne-pg50.txt",
+   "sha256": "372848754febaa3a72724f40d23e8f585c6ac7c1815103b01f2cdab7d89d262a"
+  },
+  "ED-0261": {
+   "file": "john-ephesus_ecclesiastical-history-part3_paynesmith1860.txt",
+   "sha256": "700029d0de3c6180a12f4c242ab9364adcef5395d4dfd9147e81d4874e1ed1f4"
+  },
+  "ED-0262": {
+   "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt",
+   "sha256": "2339193af3dee07618aece0e7c3d76d0f2c8571862169a3c226a091520901210"
+  },
+  "ED-0263": {
+   "file": "john-ephesus_lives-eastern-saints-po18_brooks1924.txt",
+   "sha256": "382ea2143f6d3956ab6b26b4d3c73d666709916c8d9e89a14df277ae1dd07090"
+  },
+  "ED-0264": {
+   "file": "john-ephesus_lives-eastern-saints-po19-mixed-issue_brooks1926.txt",
+   "sha256": "6871c1c4eb93f35726d993a595506c28cb488e270a7d1650fa76ce0f2f8d8e39"
+  },
+  "ED-0265": {
+   "file": "john-moschus_pratum-spirituale-sophronius-opera-grc-lat_migne-pg87-3.txt",
+   "sha256": "0b730b7e3ff09aae8a648cc516c79a4e6b6cee2e6b8e529f20d130b22fc68f87"
+  },
+  "ED-0266": {
+   "file": "john-nikiu_chronicle_charles1916.txt",
+   "sha256": "fcc7fbfc11c329f18dcaf5591700b6bd56020e94ac461cb11ef0ae086ee23168"
+  },
+  "ED-0267": {
+   "file": "john-odzun_opera-arm-lat_aucher1834.txt",
+   "sha256": "402af86f851c32b220d00abf9fa361c22890e22b589fe8faef2d252a57adcc82"
+  },
+  "ED-0268": {
+   "file": "john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt",
+   "sha256": "4262fd28cc02cbf1349da1ccbd0b1e182a07d8a07495fe0b3cae5434f34eebd4"
+  },
+  "ED-0269": {
+   "file": "john-of-ephesus_lives-of-the-eastern-saints_brooks1923.txt",
+   "sha256": "5fa83048e58a06d42703e3b35d9df6f0b40c4a0174b3a643a3c6fe2304cff091"
+  },
+  "ED-0270": {
+   "file": "jonas-bobbio_life-of-st-columban_munro1895.txt",
+   "sha256": "eb035aca2fa3fdbdfe9b72055ba5466d96c10763ea1d40debe74b0cf672de376"
+  },
+  "ED-0271": {
+   "file": "juana-ines-de-la-cruz_fama-y-obras-posthumas-spa_castorena1700.txt",
+   "sha256": "a18aa3837afe4834d00c59e15b1324776ce3b8b6bf0a16e3e46e377bf1316c06"
+  },
+  "ED-0272": {
+   "file": "justin-martyr_dialogue-with-trypho-grc_archambault1909.txt",
+   "sha256": "632be60033946ea92f13a1213c296ed4048d5cabd15c1a8b50f533c6005c200a"
+  },
+  "ED-0273": {
+   "file": "justin-martyr_first-apology-grc_rauschen1911.txt",
+   "sha256": "dcb89cca47191da2ec9bf95703c4df7918d579ffa80326ddfcad7e317ed3e25d"
+  },
+  "ED-0274": {
+   "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+   "sha256": "e773deefff508512d85484cf19435716e7bcfd9e25dc933c7a56df502bfcc141"
+  },
+  "ED-0275": {
+   "file": "justin-martyr_second-apology-grc_rauschen1911.txt",
+   "sha256": "8bb0caf6507a738561f9568a4c9d6d84dd0c128c7e0d58c04f14294e25fae1cb"
+  },
+  "ED-0276": {
+   "file": "justinian_novellae-corpus-iuris-civilis-v3-lat-grc_schoell-kroll1895.txt",
+   "sha256": "9b19d920cfec743a8795262dafeb20d896d40d3d4a37561a41eb622ad2b476da"
+  },
+  "ED-0277": {
+   "file": "kagawa_before-the-dawn_fukumoto-satchell1925.txt",
+   "sha256": "a50444eb0578e61a800e567c4a5315de0c2783ad4feab1c6d1647f5ad39c998e"
+  },
+  "ED-0278": {
+   "file": "kempis_opera-omnia-vallis-liliorum-epistulae-lat_pohl1918.txt",
+   "sha256": "cd6321c760e5dd1c25b71726d0b96ed3b54ea33568d9f4481fc565248e577ff4"
+  },
+  "ED-0279": {
+   "file": "kihn_theodor-von-mopsuestia-junilius-africanus-instituta-lat-deu_1880.txt",
+   "sha256": "6040168d0c6b8e2f43c6f4ba185dfb89c5ed3647e9afd97f28f744a91318368c"
+  },
+  "ED-0280": {
+   "file": "korea-mission-field_v6-no4-april-1910.txt",
+   "sha256": "83c43ccc4c984458610674d2841752b0c60e9e69964c8d4102b85baf10d826f2"
+  },
+  "ED-0281": {
+   "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+   "sha256": "95dfd7003f626f08b4026057305e8b35d3139bf980ea29e8a8811b20bc3e7c43"
+  },
+  "ED-0282": {
+   "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+   "sha256": "4d31df32eb67925beb3c46007ab490965657c1ce011ec07a32344f8ab32fa477"
+  },
+  "ED-0283": {
+   "file": "lactantius_divinae-institutiones-epitome-lat_brandt-csel19.txt",
+   "sha256": "5f37aa3b7e3ab55ca3f87194bb83d530671a1e6284a551d3cf2942d0df7bf6e1"
+  },
+  "ED-0284": {
+   "file": "lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt",
+   "sha256": "84e00291846fe4827f6203091d020c5e16f20b599be4cf02452a053db55e2362"
+  },
+  "ED-0285": {
+   "file": "langlois_collection-historiens-armenie-tome2-fra_1869.txt",
+   "sha256": "5dea578d37a7d3337405fc995067d417b74deee57ad60f9ad11f298897963405"
+  },
+  "ED-0286": {
+   "file": "lausanne-movement_cape-town-commitment_2011.txt",
+   "sha256": "68475342891956f5c42f9a43e81f9e8e19529716e6126c94dc89f57569bbf818"
+  },
+  "ED-0287": {
+   "file": "lefebvre_recueil-inscriptions-grecques-chretiennes-egypte-grc-fra_1907.txt",
+   "sha256": "e816efeacb5e8e5ba894bc4857b59a95a25bc60061a1b2fe8e038aaf196e2e1b"
+  },
+  "ED-0288": {
+   "file": "liberatus-victor-tunnunensis-primasius-junillus-pl68-lat_migne1866.txt",
+   "sha256": "be651ba2e1aed7b34ff30fa7ca71d344c9d59acd9c4fd6eac05bd027ccfd73fe"
+  },
+  "ED-0289": {
+   "file": "life-of-peter-the-iberian_petrus-der-iberer-deu_raabe1895.txt",
+   "sha256": "b07c07e509bc03b91887d28ef7b18996a9247e1542506e51473be6d212bdca12"
+  },
+  "ED-0290": {
+   "file": "lipscomb_queries-and-answers_shepherd1910.txt",
+   "sha256": "e5dd4cffd9861df0995abba3901ac7f76bce24b9320b5f2558190b35adae7078"
+  },
+  "ED-0291": {
+   "file": "love_mirror-of-the-blessed-life-of-jesus-christ-enm_powell1908.txt",
+   "sha256": "de5db1d7ea6d676f295cd0263ec4f50cf39bb8f4a397ad28736096c52033e9da"
+  },
+  "ED-0292": {
+   "file": "luther_letters-of-martin-luther_currie1908.txt",
+   "sha256": "f3f72156d25d776d94378b5e83fc3dbd0f9757c43358e6f33b7f2958b64ef8f2"
+  },
+  "ED-0293": {
+   "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+   "sha256": "35b1cf95ef61bf58004df2a13000d9bf93adc86b410812b405e2f2902091d523"
+  },
+  "ED-0294": {
+   "file": "mai_scriptorum-veterum-nova-collectio-tomus10-ebedjesu-synodus-timothei-lat_mai1838.txt",
+   "sha256": "d0c435506d298633cc95e10c1423f1e7d5811a457f63935aacb3ae56f332d1fe"
+  },
+  "ED-0295": {
+   "file": "manichaean-texts_dr-steins-turkish-khuastuanift-in-jras-1911_le-coq1911.txt",
+   "sha256": "843f0613588fc649935d76dde3d88156e7222d881de104d0be7effae48e2cd16"
+  },
+  "ED-0296": {
+   "file": "manichaean-texts_traite-manicheen-retrouve-en-chine-pt1-in-journal-asiatique-10-18-fra_chavannes-pelliot1911.txt",
+   "sha256": "9fa46be34eb5a3359588537e5021d886b812d9c6b4121bba4951123f89581ab5"
+  },
+  "ED-0297": {
+   "file": "manichaean-texts_traite-manicheen-retrouve-en-chine-pt2-in-journal-asiatique-11-1-fra_chavannes-pelliot1913.txt",
+   "sha256": "0bd1083ae205b222deff9dca00a0e46b91574793cc6ae5b995bb0bc849c1ff0c"
+  },
+  "ED-0298": {
+   "file": "manichaean-texts_tuerkische-manichaica-aus-chotscho-1-in-abhandlungen-preuss-akademie-1911-deu-oui_le-coq1911.txt",
+   "sha256": "fc4afe3b3876fcb74db0b530369191e5c4ad99f254dbd2b7d9d1ace2294426ae"
+  },
+  "ED-0299": {
+   "file": "mansi_sacrorum-conciliorum-collectio-tomus-10-lat_welter-facsimile1901.txt",
+   "sha256": "916cda6630b2f2012e340257dd04ceab92fdb7e2179fe8381726024a6fe42cfd"
+  },
+  "ED-0300": {
+   "file": "mansi_sacrorum-conciliorum-collectio-tomus-25-1300-1344-lat_welter-facsimile1903.txt",
+   "sha256": "2014cc3eed5761a3ab268e9397d468ca9408070c8ec45a6b10eda93ed980f7b4"
+  },
+  "ED-0301": {
+   "file": "mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901.txt",
+   "sha256": "79f4fda9603a84070dfde85204bab900cf7d209f6e9554773f3ef47f092a436b"
+  },
+  "ED-0302": {
+   "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+   "sha256": "daa0c5971fa958024735083e54aea2a776a44d9bbc1119ce7847f7780171f2b8"
+  },
+  "ED-0303": {
+   "file": "mansi_sacrorum-conciliorum-collectio-tomus-6-441-451-lat_welter-facsimile1901.txt",
+   "sha256": "28f221b275d8de51be35c88206c010581aa84be5d967982618b59bafec2bfed5"
+  },
+  "ED-0304": {
+   "file": "mansi_sacrorum-conciliorum-collectio-tomus-8-492-536-lat_welter-facsimile1901.txt",
+   "sha256": "5fbae6f3215dff4d3a5b6b31e9e75dd06c86d1ec70890b4cee6dd1a349873bd0"
+  },
+  "ED-0305": {
+   "file": "marie-de-l-incarnation-compiegne_histoire-des-carmelites-de-compiegne-fra_1836.txt",
+   "sha256": "095cb2a2590aeeda956ac3df525b36f790d172fa4eb8777edd5e29281006095a"
+  },
+  "ED-0306": {
+   "file": "maruta-of-maipherqat_de-sancta-nicaena-synodo-syrische-texte-deu_braun1898.txt",
+   "sha256": "868acb57306885cb8b6f993bce2d8d86bea0cea99a695f1458ce016a4ec47b49"
+  },
+  "ED-0307": {
+   "file": "matthew-of-edessa_chronique-with-gregory-the-priest-fra_dulaurier1858.txt",
+   "sha256": "7c2aafcdadfe64213f3820b9f836b30f1a16b264ac71c2c1a1ab84148149f523"
+  },
+  "ED-0308": {
+   "file": "mercati_raccolta-di-concordati-ita-fra-lat_1919.txt",
+   "sha256": "96c0ad74b2f36cebaf6bcb9f965c3821c7cc5ee96b060ccb418193a4c90c7c45"
+  },
+  "ED-0309": {
+   "file": "mgh-aa-3_victor-vitensis-corippus-halm1879.txt",
+   "sha256": "6a01c3f556db4735d7c4fd4c61eb552c615134bd8a82dd291e12a37405126697"
+  },
+  "ED-0310": {
+   "file": "michael-the-syrian_chronique-tome2-livres-viii-xi-fra_chabot1901.txt",
+   "sha256": "51f2dcd39866236fa70a64523be7b581c29ee4b614c32590d59b9a3ed09b41b2"
+  },
+  "ED-0311": {
+   "file": "mikhail_copts-and-moslems-under-british-control_1911.txt",
+   "sha256": "4ddd0c2a868e266146733b18ed38c0c145cbeda7c0b70fe498bb4bf0226ffdc8"
+  },
+  "ED-0312": {
+   "file": "minucius-felix_octavius-lat_boenig1903.txt",
+   "sha256": "d096b06b670594ea527eca4cb400755af34add6a746c89ee8caeb1aaa8ff8961"
+  },
+  "ED-0313": {
+   "file": "minucius-felix_octavius-lat_halm1867-csel2-tei.txt",
+   "sha256": "de337b861b00c890f8ab41f5d17952342e5cb2c5d98c5ea6cc87d6ee2b86939e"
+  },
+  "ED-0314": {
+   "file": "minucius-felix_octavius-lat_waltzing1912.txt",
+   "sha256": "2540dcf4178e01034f61cd1b394d32168783479700c11ccd5961c75525785fe6"
+  },
+  "ED-0315": {
+   "file": "mirror-of-simple-souls_english-version-kirchberger1927.txt",
+   "sha256": "62ddc18771bd29a89e31beac65353ff342c6ade1a681465e66b225c3a1a097c6"
+  },
+  "ED-0316": {
+   "file": "miscellaneous-coptic-texts-upper-egypt_budge1915.txt",
+   "sha256": "520e1914babcfb2e35a72c7c816f892096756e2f629abe666cf20ab9ccf8f35c"
+  },
+  "ED-0317": {
+   "file": "montfort_true-devotion-to-the-blessed-virgin_faber1863.txt",
+   "sha256": "a19814b577226f397f71496182a28cf7b4b5770a1e0422df007318c73bf34027"
+  },
+  "ED-0318": {
+   "file": "monumenta-vetera-donatistarum-303-340_migne-pl8.txt",
+   "sha256": "90709c117c7b0eebb4e239c337436986a4a7735dc3faf83153fe7268507f2c6e"
+  },
+  "ED-0319": {
+   "file": "movses-daskhurantsi_beitraege-zur-albanischen-geschichte-deu_manandian1897.txt",
+   "sha256": "b0dcf0bbaddcbce3740871d9e3057e44a94ccf0ef89e6b1ccdea41c21b61fdf0"
+  },
+  "ED-0320": {
+   "file": "niceta-remesiana_life-and-works-lat_burn1905.txt",
+   "sha256": "648ee56475ff67f7641815eb427f9824009a9a3e2d141d810f25887743c2d36e"
+  },
+  "ED-0321": {
+   "file": "nikodemos-hagiorite_synaxaristes-vol2-mar-aug-grc_1900.txt",
+   "sha256": "c2bc91d41bb834aefa5610a8942d05a13d9775b88e2ffd24f1ce5b9f976dbc73"
+  },
+  "ED-0322": {
+   "file": "norbert-xanten_vita-b-and-sermons-in-pl170-lat_migne1894.txt",
+   "sha256": "4eec89df79582d27c413326245540e34ce761e1a09994285126d1b1042fb82bd"
+  },
+  "ED-0323": {
+   "file": "npnf209_hilary-poitiers-john-damascus.xml",
+   "sha256": "e5cd50dc8903f8dbe7128ed9b3b089fe21763e4c8d4fb4d1522300bc4db8cb51"
+  },
+  "ED-0324": {
+   "file": "nurikhan_servo-di-dio-abate-mechitar-ita_1914.txt",
+   "sha256": "c2ae54592114d76f90ab775d72b715aabafb9d5ad3c117f1398081e5f6bdaf17"
+  },
+  "ED-0325": {
+   "file": "odo-cluny_occupatio-lat_swoboda1900.txt",
+   "sha256": "8736a94f2e155e766f9fa848b20d85b6e7bcf6dddba3900c0898fde1bb784432"
+  },
+  "ED-0326": {
+   "file": "origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836.txt",
+   "sha256": "63d2bfeaf4b2b1d53fb37756e16f7f3e0e290ef53f4b40cdcfdb3a872a15ed06"
+  },
+  "ED-0327": {
+   "file": "origen_commentarii-in-epistolam-ad-romanos-libri-6-10-lat_lommatzsch1837.txt",
+   "sha256": "03833108a7712f84337f11e032800b553f2d77c1d74be4a5ecc49287a587fe2b"
+  },
+  "ED-0328": {
+   "file": "origen_commentarii-in-evangelium-joannis-tomus2-grc_lommatzsch1832.txt",
+   "sha256": "07ed4449ea34d2a40af78e4718cdb9fad5c577119c7a51a3e698b16a087929b1"
+  },
+  "ED-0329": {
+   "file": "origen_commentarii-in-evangelium-matthaei-tomus3-grc-lat_lommatzsch1834.txt",
+   "sha256": "afbae31310bde50f16159b35989f47247050a4026adaa45d2fe7dbc65a7f5d1f"
+  },
+  "ED-0330": {
+   "file": "origen_commentarii-in-evangelium-matthaei-tomus4-grc-lat_lommatzsch1834.txt",
+   "sha256": "ce64d0e42c1846c502893c745cb66716614234ad18fc88d3a2c90654dd24d598"
+  },
+  "ED-0331": {
+   "file": "origen_commentarii-in-evangelium-matthaei-tomus5-lat_lommatzsch1835.txt",
+   "sha256": "a14d437b383b120cdb4631893df2dc4481db053eb198cf08bdb3a4c1ec9d745f"
+  },
+  "ED-0332": {
+   "file": "origen_de-oratione-grc_koetschau1899.txt",
+   "sha256": "358ed25849d3ef3d2e47420557cac69d2ce319d2e18d7dc162739184409a3408"
+  },
+  "ED-0333": {
+   "file": "origen_opera-omnia-t7-pamphilus-apologia-pg17-grc-lat_migne1857.txt",
+   "sha256": "b20be6f3e1484cfd55c21f50650823c2bb6558100a370af5b0a952ad76fa7846"
+  },
+  "ED-0334": {
+   "file": "pages_histoire-religion-chretienne-japon-annexes-fra_1870.txt",
+   "sha256": "639fea7c2ad7ae5ff580a4d8c72a4983ca23e33e34d27ba990dfc9d91130675c"
+  },
+  "ED-0335": {
+   "file": "paiva-manso_historia-do-congo-documentos-por_1877.txt",
+   "sha256": "e869c5de1f18ab9a304e7210897f676354bede890aea56d6982529a13dde9283"
+  },
+  "ED-0336": {
+   "file": "pallu_relation-abregee-des-missions-et-des-voyages-des-evesques-francois-fra_1682.txt",
+   "sha256": "dd9adbc784ae6c2fbd85ab337a18c0b534f84b2d182f3a41ff248813e75757aa"
+  },
+  "ED-0337": {
+   "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+   "sha256": "01c250f19d1d87c04b6666f4bcf59b21f5de98cc7f27e3557eefb0be3234cc36"
+  },
+  "ED-0338": {
+   "file": "passiones-vitaeque-sanctorum-merovingici-mgh-srm-3-lat_krusch1896.txt",
+   "sha256": "edd6922ef47f95da3b80215dea81fc66d431225ae2889bc7e6b73655d0f1084c"
+  },
+  "ED-0339": {
+   "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+   "sha256": "ef5d36ee303f57f1c65e9e230c8661a98df0f14025da429c30a03f37c092df99"
+  },
+  "ED-0340": {
+   "file": "patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt",
+   "sha256": "b991cfe32436c339c8373af7e51b5b47a6d4b4e03eda5e6d2a3be9b2d4b32b33"
+  },
+  "ED-0341": {
+   "file": "paul-samosata_paul-de-samosate-etude-historique-fra-grc_bardy1923.txt",
+   "sha256": "7910b724780e5132f92ea38e36a8644aded24e71949c3210b78298c592f5d629"
+  },
+  "ED-0342": {
+   "file": "paul-samosata_paulus-von-samosata-fragmente-tu44-5-deu-grc_loofs1924.txt",
+   "sha256": "e70601cee144eb28b96f3025f4688b0567aec30de631db04eeaa9f005d1f6246"
+  },
+  "ED-0343": {
+   "file": "peeters_histoires-monastiques-georgiennes-in-analecta-bollandiana-36-37-lat-fra_1917-1919.txt",
+   "sha256": "6946931c749923eb6ddb6ec67a7c33f7e7cab311215eef0b8eabf7938ccc23b3"
+  },
+  "ED-0344": {
+   "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt",
+   "sha256": "0f90199624915dd807530fbfda24d60eecf3592e9d045e05d1f7f7bd03a1830e"
+  },
+  "ED-0345": {
+   "file": "philostorgius_ecclesiastical-history_walford1855.txt",
+   "sha256": "d961d2cc6cecc90189a5fb3c6721a45c1dfdf304bedf843076ad0b86dc65b26a"
+  },
+  "ED-0346": {
+   "file": "philoxenus-of-mabbug_discourses_budge1894.txt",
+   "sha256": "c6bb4b8802b948c0f7fb5a5edecff4d9c2e398ab117a91dfed5ab338a6e3df71"
+  },
+  "ED-0347": {
+   "file": "pseudo-justin_epistle-to-diognetus-grc_lake1917.txt",
+   "sha256": "f9765709c3e7ccfee6cf1d800a2001fffef0522fec62c816b9454b9216979da5"
+  },
+  "ED-0348": {
+   "file": "racovian-catechism_racovian-catechism_rees1818.txt",
+   "sha256": "a8368cff42cc31e0f7a9397aa143abca5470f05a5509a0093c374557f1632f13"
+  },
+  "ED-0349": {
+   "file": "ridgley-thomas_unreasonableness-of-the-charge-of-imposition_1719.txt",
+   "sha256": "17a3f87e1c8b66c15d2218504d40b6ffca31430674b3f31fb99463847846c5f9"
+  },
+  "ED-0350": {
+   "file": "robert-molesme_vita-et-epistolae-in-pl157-lat_migne1899.txt",
+   "sha256": "cce8dd31ffa87a31f7d538472401437b6d96212da2eee57302b1f6c9bcf7930c"
+  },
+  "ED-0351": {
+   "file": "roberts-robert_ways-of-providence_1881.txt",
+   "sha256": "8133b131db1d57b3c7b6de9a213b8082a5b1d38581f6b9424c01736619743544"
+  },
+  "ED-0352": {
+   "file": "rufinus-aquileia_origenes-werke-bd7-homilien-numeri_baehrens1921.txt",
+   "sha256": "f93447e958b827d254c4593472f2563fb13a20a3c16cfc700b038ae6cc99c243"
+  },
+  "ED-0353": {
+   "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+   "sha256": "2017d6ac95b7a576b622a6013457f8501c50c4f144e11a981c260a066e07452a"
+  },
+  "ED-0354": {
+   "file": "russell_millennial-dawn-v1-plan-of-the-ages_1886.txt",
+   "sha256": "0424e3464dcfa7165f219fae7ebfe035ccdb7a1a8305f7b975d3a6a72c60cb79"
+  },
+  "ED-0355": {
+   "file": "russian-primary-chronicle_cross1930.txt",
+   "sha256": "628f732e842712c3d6016e81d61bcb7f47dd8eefb8111538e1d4e526223ccb98"
+  },
+  "ED-0356": {
+   "file": "salimbene_from-st-francis-to-dante_coulton1907.txt",
+   "sha256": "639a8f45cb34bc9160f4692bdc28dc52bc6005aab3e8d25a554379142e70151f"
+  },
+  "ED-0357": {
+   "file": "scheibel_nachrichten-vom-neuesten-zustande-der-lutherischen-kirche-in-schlesien-deu_nuernberg1833.txt",
+   "sha256": "905b721e31890dfd7bd60f919c7620291441b4e96519b8350722835672cfd1e5"
+  },
+  "ED-0358": {
+   "file": "scopes-trial_worlds-most-famous-court-trial-tennessee-evolution-case-3e_1925.txt",
+   "sha256": "a87765a4af81b2dc7f59aeb585b1796ccefe0b5d0eab7d58d258116d875bff07"
+  },
+  "ED-0359": {
+   "file": "speculum-perfectionis_mirror-of-perfection_evans1899.txt",
+   "sha256": "cd4a7c4186498d6654ca290643bd2e154ea51ed5551b96daf4602826576cd139"
+  },
+  "ED-0360": {
+   "file": "spener_geistliches-priesterthum-deu_steinkopf1851.txt",
+   "sha256": "baaabc71378dfcbdc3629516308a0090fdf7d019f6d92e988da93b64a1c4e1fd"
+  },
+  "ED-0361": {
+   "file": "stepanos-taron_armenische-geschichte-deu_gelzer-burckhardt1907.txt",
+   "sha256": "dc804dbde5a652970b806a0f0638cdd5eb62a9c47136cae0370c256af37a52dd"
+  },
+  "ED-0362": {
+   "file": "synaxaire-arabe-jacobite_po1-thout-babeh-synaxaire-ethiopien-fra_basset-guidi1907.txt",
+   "sha256": "02564ee30f8f914cc4c490e93dc8f1d8dac3ee25e51d3d0425e38459032c1f73"
+  },
+  "ED-0363": {
+   "file": "teresa-of-avila_way-of-perfection_stanbrook1919.txt",
+   "sha256": "f5d139758941dac86a7698feadf64deca080d1d927a8cfdae130d1e02ba89dc0"
+  },
+  "ED-0364": {
+   "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+   "sha256": "48e5972c83e62c614d3e4926467f5e5c3117a19dc5618c76007b79286c6ab6e9"
+  },
+  "ED-0365": {
+   "file": "theodore-studite_epistolae-et-fragmenta-in-nova-patrum-bibliotheca-t8-lat_cozza1871.txt",
+   "sha256": "45b2babc1b32d712338a7f40e47e447b0804154beef6824b01e29c8ec684ebe8"
+  },
+  "ED-0366": {
+   "file": "trumbull_life-story-of-c-i-scofield_1920.txt",
+   "sha256": "aa5574c5d1c65fca1cdf1c1b1a1b8ca0c995933cf5e8011a4f8cd803747b2b58"
+  },
+  "ED-0367": {
+   "file": "tucker_eighteen-years-in-uganda-and-east-africa-v2_1908.txt",
+   "sha256": "4754d14d9c4c77c74b8daf87e706f58ca754b005ee44a146d3a17a76e8dcb9fd"
+  },
+  "ED-0368": {
+   "file": "uchimura_how-i-became-a-christian_1922.txt",
+   "sha256": "c099f85838f00655cd632dbaf475a7ee17a0040b3eb90a52d852328919238338"
+  },
+  "ED-0369": {
+   "file": "utraquist-consistory_jednani-a-dopisy-konsistore-pod-oboji-1562-1570-ces_pazout1906.txt",
+   "sha256": "32ffc4070bc3c20b8326721ff0753e93b2dc9f750863e57f0c5788a414add640"
+  },
+  "ED-0370": {
+   "file": "veniaminov_zapiski-ob-ostrovakh-unalashkinskago-otdela-ch1-rus_1840.txt",
+   "sha256": "c0daaf078397e45e99d2e74a78fb654ebaea1a28a8f5197e9f99d409561a786d"
+  },
+  "ED-0371": {
+   "file": "vita-euthymii-patriarchae_anecdoton-zur-geschichte-leos-des-weisen-grc-deu_de-boor1888.txt",
+   "sha256": "57cd98adabeab107693a1579e2ff4cde5e06f880775ca6a19869e6bb2730dcbd"
+  },
+  "ED-0372": {
+   "file": "waldenstrom_blood-of-jesus_princell1888.txt",
+   "sha256": "5784c19f242155a0542de9a5e826c22af7f606b017e1112d664fbc4352ba27c1"
+  },
+  "ED-0373": {
+   "file": "winchester-elhanan_universal-restoration-in-dialogues_1788.txt",
+   "sha256": "60ff50cde265de3aa932189bd031fd1c3834546ddaeb1446c29e92da4837373a"
+  },
+  "ED-0374": {
+   "file": "zakaria_memoires-historiques-sur-les-sofis-fra_brosset1876.txt",
+   "sha256": "9d200b8f2f448cfaccf000915096ad12ec05bf5392b95cf85f6f982903abfb40"
+  },
+  "ED-0375": {
+   "file": "zenahu-la-galla_geschichte-der-galla-deu_schleicher1893.txt",
+   "sha256": "3ab4f53295d0f76e149c97b9bd26bfd363ccb239f0483399e08c3766cdaf127f"
+  },
+  "ED-0376": {
+   "file": "zwingli_latin-works-correspondence-vol3_heller1929.txt",
+   "sha256": "79dbb5fa4f781530844a2a7b96d008bad09811f0e578b47730a2bc6a4250c676"
   }
  },
  "works": {
@@ -5797,6 +6745,2288 @@
    "record": "zwingli-selected-works-jackson1901/the-sixty-seven-articles-of-zwingli-1523",
    "map_rows": [
     "zwingli_selected-works_jackson1901--the-sixty-seven-articles-of-zwingli-1523"
+   ]
+  },
+  "LW-00640": {
+   "edition": "ED-0140",
+   "title": "Abdisho IV's profession of faith and oath for the Council of Trent, with Cardinal Amulio's letter (1562)",
+   "record": "abdisho-iv-approbatio-et-professio-fidei-concilio/approbatio-et-professio-of-the-patriarch-of-the-orientalium",
+   "map_rows": [
+    "abdisho-iv_approbatio-et-professio-fidei-concilio-tridentino-lat_1562--approbatio-et-professio-fidei-abdisho-iv-1562",
+    "abdisho-iv_approbatio-et-professio-fidei-concilio-tridentino-lat_1562--approbatio-et-professio-fidei-abdisho-iv-1562-3",
+    "abdisho-iv_approbatio-et-professio-fidei-concilio-tridentino-lat_1562--approbatio-et-professio-fidei-abdisho-iv-1562-2"
+   ]
+  },
+  "LW-00641": {
+   "edition": "ED-0141",
+   "title": "Pius XI on the missions, China and its newly consecrated bishops (Acta Apostolicae Sedis, 1926)",
+   "record": "acta-apostolicae-sedis-v18-lat-1926/acta-apostolicae-sedis-volume-18-1926-pius-xi-to-the-chinese",
+   "map_rows": [
+    "acta-apostolicae-sedis_v18-lat_1926--acta-apostolicae-sedis-volume-18-1926-pius-xi-to-the-chinese"
+   ]
+  },
+  "LW-00642": {
+   "edition": "ED-0142",
+   "title": "Adomnan, Life of Saint Columba (Huyshe's English, 1905)",
+   "record": "adomnan-life-of-saint-columba-huyshe1905/adomnan-life-of-saint-columba-english",
+   "map_rows": [
+    "adomnan_life-of-saint-columba_huyshe1905--life-of-columba"
+   ]
+  },
+  "LW-00643": {
+   "edition": "ED-0143",
+   "title": "The Akathist Hymn with Little Compline (Greek and English, London 1919)",
+   "record": "akathist-hymn-little-compline-grc-eng-london1919/the-akathist-hymn-akathistos-greek-with-english",
+   "map_rows": [
+    "akathist-hymn_little-compline-grc-eng_london1919--akathist-hymn"
+   ]
+  },
+  "LW-00644": {
+   "edition": "ED-0144",
+   "title": "The Church Book of All Saints', Bristol (Burgess edition, Part I)",
+   "record": "all-saints-bristol-pre-reformation-records-part1-b/the-pre-reformation-records-of-all-saints-bristol-part-i-the",
+   "map_rows": [
+    "all-saints-bristol_pre-reformation-records-part1_burgess1995--the-pre-reformation-records-of-all-saints-bristol-part-i-the-church-book-ed-clive-burgess-brs-46"
+   ]
+  },
+  "LW-00645": {
+   "edition": "ED-0145",
+   "title": "Annals of King Iyasu II, in Guidi's French (1912)",
+   "record": "annales-regum-iyasu-ii-et-iyoas-versio-fra-guidi19/annals-of-iyasu-ii-french-guidi-1912",
+   "map_rows": [
+    "annales-regum-iyasu-ii-et-iyoas_versio-fra_guidi1912--annals-of-iyasu-ii-french-guidi-1912"
+   ]
+  },
+  "LW-00646": {
+   "edition": "ED-0146",
+   "title": "The Annals of Ulster, volume 1 (431 to 1056), in Hennessy's English",
+   "record": "annals-of-ulster-annala-uladh-v1-431-1056-gle-lat/the-annals-of-ulster-vol-i-431-1056-english-of-hennessy-1887",
+   "map_rows": [
+    "annals-of-ulster_annala-uladh-v1-431-1056-gle-lat-eng_hennessy1887--the-annals-of-ulster-vol-i-431-1056-english-of-hennessy-1887"
+   ]
+  },
+  "LW-00647": {
+   "edition": "ED-0147",
+   "title": "The Antiphonary of Bangor: a Latin service book from an Irish monastery",
+   "record": "antiphonary-of-bangor-pt2-lat-warren1895/the-antiphonary-of-bangor-c-680-691-latin",
+   "map_rows": [
+    "antiphonary-of-bangor-pt2-lat_warren1895--antiphonary-of-bangor"
+   ]
+  },
+  "LW-00648": {
+   "edition": "ED-0148",
+   "title": "Life of George of Choziba, by Antony",
+   "record": "antony-of-choziba-vita-georgii-chozibitae-analecta/antony-of-choziba-life-of-george-of-choziba-vita-sancti-geor",
+   "map_rows": [
+    "antony-of-choziba_vita-georgii-chozibitae-analecta-bollandiana-7-grc_1888--life-of-george-of-choziba"
+   ]
+  },
+  "LW-00649": {
+   "edition": "ED-0149",
+   "title": "Arakel of Tabriz, Book of Histories (Amsterdam, 1669)",
+   "record": "arakel-davrizhetsi-girk-patmuteants-xcl-amsterdam1/arakel-of-tabriz-girk-patmut-eants-amsterdam-1669",
+   "map_rows": [
+    "arakel-davrizhetsi_girk-patmuteants-xcl_amsterdam1669--girk-patmuteants",
+    "arakel-davrizhetsi_girk-patmuteants-xcl_amsterdam1669--girk-patmuteants-new-julfa"
+   ]
+  },
+  "LW-00650": {
+   "edition": "ED-0150",
+   "title": "The Divine Liturgy of the Holy Apostolic Church of Armenia (English, 1908)",
+   "record": "armenian-church-divine-liturgy-1908/the-divine-liturgy-of-the-holy-apostolic-church-of-armenia-e",
+   "map_rows": [
+    "armenian-church_divine-liturgy_1908--the-divine-liturgy-of-the-holy-apostolic-church-of-armenia"
+   ]
+  },
+  "LW-00651": {
+   "edition": "ED-0151",
+   "title": "Minutes of the General Council of the Assemblies of God, St. Louis, October 1916",
+   "record": "assemblies-of-god-minutes-of-the-general-council-s/minutes-of-the-general-council-of-the-assemblies-of-god",
+   "map_rows": [
+    "assemblies-of-god_minutes-of-the-general-council-st-louis_1916--minutes-of-the-general-council-of-the-assemblies-of-god"
+   ]
+  },
+  "LW-00652": {
+   "edition": "ED-0152",
+   "title": "Avitus of Vienne: letters, sermons, writings against heresy and poems",
+   "record": "avitus-vienne-opera-mgh-aa-6-2-lat-peiper1883/avitus-of-vienne-letters-homilies-and-the-books-against-the",
+   "map_rows": [
+    "avitus-vienne_opera-mgh-aa-6-2-lat_peiper1883--avitus-opera"
+   ]
+  },
+  "LW-00653": {
+   "edition": "ED-0153",
+   "title": "The Nestorians and their Rituals, volume II: doctrine and rites of the Church of the East (Badger, 1852)",
+   "record": "badger-nestorians-and-their-rituals-v2-1852/the-nestorians-and-their-rituals-volume-ii-badger-1852-the-r",
+   "map_rows": [
+    "badger_nestorians-and-their-rituals-v2_1852--the-rituals-and-doctrine-of-the-church-of-the-east-in-english-2"
+   ]
+  },
+  "LW-00654": {
+   "edition": "ED-0154",
+   "title": "The Cause of the Foundation of the Schools (Barhadbeshabba, on the school of Nisibis)",
+   "record": "barhadbeshabba-cause-de-la-fondation-des-ecoles-po/barhadbeshabba-the-cause-of-the-foundation-of-the-schools-la",
+   "map_rows": [
+    "barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908--cause-fondation-ecoles"
+   ]
+  },
+  "LW-00655": {
+   "edition": "ED-0155",
+   "title": "Barhebraeus, Church Chronicle, volume I: the patriarchs of Antioch (Latin translation)",
+   "record": "barhebraeus-chronicon-ecclesiasticum-vol1-lat-abbe/chronicon-ecclesiasticum-volume-i-the-patriarchs-of-antioch",
+   "map_rows": [
+    "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872--chronicon-ecclesiasticum-volume-i-the-patriarchs-of-antioch-3",
+    "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872--chronicon-ecclesiasticum-volume-i-the-patriarchs-of-antioch-2",
+    "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872--chronicon-ecclesiasticum-volume-i-the-patriarchs-of-antioch"
+   ]
+  },
+  "LW-00656": {
+   "edition": "ED-0156",
+   "title": "Bavinck, The Philosophy of Revelation (Stone Lectures, 1908-1909)",
+   "record": "bavinck-philosophy-of-revelation-1909/the-philosophy-of-revelation-the-stone-lectures-for-1908-190",
+   "map_rows": [
+    "bavinck_philosophy-of-revelation_1909--the-philosophy-of-revelation-the-stone-lectures-for-1908"
+   ]
+  },
+  "LW-00657": {
+   "edition": "ED-0157",
+   "title": "Bede, Lives of the Abbots of Wearmouth and Jarrow (Wilcock's translation)",
+   "record": "bede-lives-of-the-first-five-abbots-of-wearmouth-a/bede-lives-of-the-abbots-tr-wilcock-1910",
+   "map_rows": [
+    "bede_lives-of-the-first-five-abbots-of-wearmouth-and-jarrow_wilcock1910--bede-lives-of-the-abbots-tr-wilcock-1910"
+   ]
+  },
+  "LW-00658": {
+   "edition": "ED-0158",
+   "title": "The Rule of Saint Benedict (Gasquet's English)",
+   "record": "benedict-rule-of-saint-benedict-gasquet1925/the-rule-of-saint-benedict-english",
+   "map_rows": [
+    "benedict_rule-of-saint-benedict_gasquet1925--rule-of-benedict"
+   ]
+  },
+  "LW-00659": {
+   "edition": "ED-0159",
+   "title": "The Rule of Saint Benedict (Latin with Hunter Blair's English)",
+   "record": "benedict-rule-of-st-benedict-lat-eng-hunter-blair1/the-rule-of-saint-benedict-latin-with-english-hunter-blair",
+   "map_rows": [
+    "benedict_rule-of-st-benedict-lat-eng_hunter-blair1907--rule-latin-english"
+   ]
+  },
+  "LW-00660": {
+   "edition": "ED-0160",
+   "title": "Death Struggles of Slavery: Henry Bleby's account of the 1831-32 Jamaica revolt and its aftermath",
+   "record": "bleby-death-struggles-of-slavery-3rd-ed1868/death-struggles-of-slavery-a-narrative-of-facts-and-incident",
+   "map_rows": [
+    "bleby_death-struggles-of-slavery_3rd-ed1868--death-struggles-of-slavery-a-narrative-of-facts-and"
+   ]
+  },
+  "LW-00661": {
+   "edition": "ED-0161",
+   "title": "Peter Bod, Church History of the Hungarians, Volume I (Books I and II)",
+   "record": "bod-peter-historia-hungarorum-ecclesiastica-t1-lib/petrus-bod-historia-hungarorum-ecclesiastica-tomus-i-lib-i-i",
+   "map_rows": [
+    "bod-peter_historia-hungarorum-ecclesiastica-t1-lib1-2-lat_rauwenhoff1888--historia-hungarorum-ecclesiastica"
+   ]
+  },
+  "LW-00662": {
+   "edition": "ED-0162",
+   "title": "The English Correspondence of Saint Boniface (Kylie's translation, 1911)",
+   "record": "boniface-english-correspondence-kylie1911/the-english-correspondence-of-saint-boniface",
+   "map_rows": [
+    "boniface_english-correspondence_kylie1911--the-english-correspondence-of-saint-boniface"
+   ]
+  },
+  "LW-00663": {
+   "edition": "ED-0163",
+   "title": "Commentary on the Psalms, printed under the name of Bruno the Carthusian (Migne, PL 152)",
+   "record": "bruno-cologne-opera-omnia-with-acta-pl152-lat-mign/bruno-commentarium-in-psalmos-pl-152",
+   "map_rows": [
+    "bruno-cologne_opera-omnia-with-acta-pl152-lat_migne1879--bruno-acta-s-brunonis-and-commentarium-in-psalmos-pl-152"
+   ]
+  },
+  "LW-00664": {
+   "edition": "ED-0164",
+   "title": "Church councils in Gaul in the 6th century (Agde, Orange II, Epaon, Orleans, Macon, Tours II, Clermont II)",
+   "record": "bruns-canones-apostolorum-et-conciliorum-pars-alte/the-gallic-councils-of-the-6th-century-agde-orange-ii-epaon",
+   "map_rows": [
+    "bruns_canones-apostolorum-et-conciliorum-pars-altera-lat_1839--gallic-councils"
+   ]
+  },
+  "LW-00665": {
+   "edition": "ED-0164",
+   "title": "Church councils in Spain outside Toledo (Braga, Seville, Saragossa, Lerida, Tarragona and others)",
+   "record": "bruns-canones-apostolorum-et-conciliorum-pars-alte/the-spanish-councils-outside-toledo-braga-i-iii-seville-i-ii",
+   "map_rows": [
+    "bruns_canones-apostolorum-et-conciliorum-pars-altera-lat_1839--spanish-councils"
+   ]
+  },
+  "LW-00666": {
+   "edition": "ED-0165",
+   "title": "Sermons printed under Augustine's name, some attributed to Caesarius of Arles",
+   "record": "caesarius-arles-sermons-pseudo-augustinian-migne-p/sermones-pseudo-augustinian-attributed-to-caesarius-of-arles",
+   "map_rows": [
+    "caesarius-arles_sermons-pseudo-augustinian_migne-pl39--sermones-pseudo-augustinian-attributed-to-caesarius-of-arles"
+   ]
+  },
+  "LW-00667": {
+   "edition": "ED-0166",
+   "title": "Institutes of the Christian Religion, Book I: knowing God the Creator",
+   "record": "calvin-institutes-christian-religion-vol1-beveridg/institutes-of-the-christian-religion-book-i-of-the-knowledge",
+   "map_rows": [
+    "calvin_institutes-christian-religion-vol1_beveridge1845--institutes-of-the-christian-religion-book-i-of-the-knowledge"
+   ]
+  },
+  "LW-00668": {
+   "edition": "ED-0167",
+   "title": "The Manifesto of the Cevennois (London, 1703)",
+   "record": "camisards-manifesto-of-the-cevennois-1703/the-manifesto-of-the-cevennois-1703",
+   "map_rows": [
+    "camisards_manifesto-of-the-cevennois_1703--the-manifesto-of-the-cevennois-1703"
+   ]
+  },
+  "LW-00669": {
+   "edition": "ED-0168",
+   "title": "Laws and a letter of the Merovingian Frankish kings (Capitularies, volume 1, first section)",
+   "record": "capitulatio-de-partibus-saxoniae-pertz1881/capitularia-i-the-merovingian-section-clovis-s-letter-to-the",
+   "map_rows": [
+    "capitulatio-de-partibus-saxoniae_pertz1881--clovis-letter-and-merovingian-legislation"
+   ]
+  },
+  "LW-00670": {
+   "edition": "ED-0169",
+   "title": "Cassian's Institutes of the monasteries and the eight principal faults (Latin)",
+   "record": "cassian-institutes-and-contra-nestorium-petschenig/john-cassian-de-institutis-coenobiorum-the-institutes-latin",
+   "map_rows": [
+    "cassian_institutes-and-contra-nestorium_petschenig1888--institutes-latin"
+   ]
+  },
+  "LW-00671": {
+   "edition": "ED-0170",
+   "title": "Saint Catherine of Siena as seen in her Letters (Vida Scudder's selection in English)",
+   "record": "catherine-of-siena-selected-letters-scudder1905/selected-letters-of-catherine-of-siena-scudder-s-translation",
+   "map_rows": [
+    "catherine-of-siena_selected-letters_scudder1905--selected-letters-of-catherine-of-siena-scudder-s-translation"
+   ]
+  },
+  "LW-00672": {
+   "edition": "ED-0171",
+   "title": "The Catholic Worker, June 1969 (one issue of the paper)",
+   "record": "catholic-worker-v37-no2-june-1969/the-catholic-worker-june-1969",
+   "map_rows": [
+    "catholic-worker_v37-no2-june-1969--the-catholic-worker-june-1969"
+   ]
+  },
+  "LW-00673": {
+   "edition": "ED-0172",
+   "title": "Two letters of Metropolitan Evlogios from Paris, 1926 (in The Christian East)",
+   "record": "christian-east-v7-no1-april-1926/evlogios-metropolitan-two-letters-from-paris-1926-in-the-chr",
+   "map_rows": [
+    "christian-east_v7-no1-april-1926--evlogios-two-letters-1926"
+   ]
+  },
+  "LW-00674": {
+   "edition": "ED-0173",
+   "title": "Isidore of Seville, History of the Goths, Vandals and Sueves, and the Greater Chronicle",
+   "record": "chronica-minora-2-marcellinus-victor-tunnunensis-b/isidore-of-seville-historia-gothorum-wandalorum-sueborum-and",
+   "map_rows": [
+    "chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894--isidore-historia-gothorum"
+   ]
+  },
+  "LW-00675": {
+   "edition": "ED-0173",
+   "title": "John of Biclaro, Chronicle (567-590)",
+   "record": "chronica-minora-2-marcellinus-victor-tunnunensis-b/john-of-biclaro-chronicon-567-590",
+   "map_rows": [
+    "chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894--john-biclaro"
+   ]
+  },
+  "LW-00676": {
+   "edition": "ED-0173",
+   "title": "Victor of Tunnuna, Chronicle (from 444 to the death of Justinian)",
+   "record": "chronica-minora-2-marcellinus-victor-tunnunensis-b/victor-of-tunnuna-chronicon-444-566",
+   "map_rows": [
+    "chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894--victor-tunnuna"
+   ]
+  },
+  "LW-00677": {
+   "edition": "ED-0174",
+   "title": "The Book of Genealogies (Liber Genealogus)",
+   "record": "chronica-minora-liber-genealogus-mommsen1892/liber-genealogus",
+   "map_rows": [
+    "chronica-minora-liber-genealogus_mommsen1892--liber-genealogus"
+   ]
+  },
+  "LW-00678": {
+   "edition": "ED-0175",
+   "title": "The Chronicle of Edessa, in Guidi's Latin",
+   "record": "chronica-minora-pars-prior-versio-lat-guidi1903/chronicon-edessenum-guidi-s-latin-chronica-minora-i-csco-190",
+   "map_rows": [
+    "chronica-minora-pars-prior-versio-lat_guidi1903--chronicon-edessenum-latin-for-syriac-edessa-nisibis"
+   ]
+  },
+  "LW-00679": {
+   "edition": "ED-0175",
+   "title": "The East Syrian (Khuzistan) Chronicle, in Guidi's Latin",
+   "record": "chronica-minora-pars-prior-versio-lat-guidi1903/the-east-syrian-khuzistan-chronicle-latin-version",
+   "map_rows": [
+    "chronica-minora-pars-prior-versio-lat_guidi1903--khuzistan-chronicle"
+   ]
+  },
+  "LW-00680": {
+   "edition": "ED-0176",
+   "title": "The Chronicle of Seert, second part (II.2): a history of the Church of the East, in Scher's French",
+   "record": "chronicle-of-seert-histoire-nestorienne-seconde-pa/chronique-de-seert-histoire-nestorienne-ii-2-with-french",
+   "map_rows": [
+    "chronicle-of-seert_histoire-nestorienne-seconde-partie-po13-ara-fra_scher1919--chronicle-of-seert-ii2--voice",
+    "chronicle-of-seert_histoire-nestorienne-seconde-partie-po13-ara-fra_scher1919--chronicle-of-seert-ii2"
+   ]
+  },
+  "LW-00681": {
+   "edition": "ED-0177",
+   "title": "Acts and decrees of the second Provincial Synod of Utrecht (1763)",
+   "record": "church-of-utrecht-acta-et-decreta-secundae-synodi/acta-et-decreta-secundae-synodi-provinciae-ultrajectensis-17",
+   "map_rows": [
+    "church-of-utrecht_acta-et-decreta-secundae-synodi-lat_1764--acta-et-decreta-secundae-synodi-provinciae-ultrajectensis"
+   ]
+  },
+  "LW-00682": {
+   "edition": "ED-0178",
+   "title": "Angelo Clareno's commentary on the Franciscan Rule (Latin)",
+   "record": "clareno-expositio-regulae-fratrum-minorum-lat-olig/expositio-regulae-fratrum-minorum-of-angelo-clareno-oliger-1",
+   "map_rows": [
+    "clareno_expositio-regulae-fratrum-minorum-lat_oliger1912--expositio-regulae-fratrum-minorum-of-angelo-clareno-oliger"
+   ]
+  },
+  "LW-00683": {
+   "edition": "ED-0179",
+   "title": "The Code of Canons of the African Church (Carthage, 419), Latin text",
+   "record": "codex-canonum-ecclesiae-africanae-bruns-pars1-1839/the-code-of-canons-of-the-african-church-codex-canonum-eccle",
+   "map_rows": [
+    "codex-canonum-ecclesiae-africanae_bruns-pars1-1839--the-code-of-canons-of-the-african-church-codex-canonum-2",
+    "codex-canonum-ecclesiae-africanae_bruns-pars1-1839--the-code-of-canons-of-the-african-church-codex-canonum"
+   ]
+  },
+  "LW-00684": {
+   "edition": "ED-0179",
+   "title": "The councils of Toledo, third to seventeenth (589-694): royal speeches and canons, Latin text",
+   "record": "codex-canonum-ecclesiae-africanae-bruns-pars1-1839/the-councils-of-toledo-iii-589-to-xvii-694-reccared-s-speech",
+   "map_rows": [
+    "codex-canonum-ecclesiae-africanae_bruns-pars1-1839--toledo-iii-xvii"
+   ]
+  },
+  "LW-00685": {
+   "edition": "ED-0180",
+   "title": "Avellana Collection, letters 105-244: Hormisda's correspondence, with Justinian's letters",
+   "record": "collectio-avellana-epistulae-imperatorum-pontificu/collectio-avellana-ii-justinian-s-letters-and-edicts-to-rome",
+   "map_rows": [
+    "collectio-avellana_epistulae-imperatorum-pontificum-v2-lat_guenther1898--avellana-ii-justinian-letters"
+   ]
+  },
+  "LW-00686": {
+   "edition": "ED-0181",
+   "title": "Letter of Reparatus of Carthage and the African bishops to Pope John II",
+   "record": "collectio-avellana-epistulae-imperatorum-pontificu/letter-of-reparatus-of-carthage-and-the-council-of-217-afric",
+   "map_rows": [
+    "collectio-avellana_epistulae-imperatorum-pontificum-v1-lat_guenther1895--avellana-ep-85-carthage-535"
+   ]
+  },
+  "LW-00687": {
+   "edition": "ED-0182",
+   "title": "The other councils of the Spanish canon collection (Elvira to Toledo XVII, with eastern, African and Gallic councils)",
+   "record": "collectio-canonum-ecclesiae-hispanae-toledo-iii-la/the-other-councils-of-the-hispana-collection-toledo-iv-xvii",
+   "map_rows": [
+    "collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808--spanish-councils-collection"
+   ]
+  },
+  "LW-00688": {
+   "edition": "ED-0182",
+   "title": "The Third Council of Toledo (589): the complete acts",
+   "record": "collectio-canonum-ecclesiae-hispanae-toledo-iii-la/the-third-council-of-toledo-589-complete-acts-reccared-s-sta",
+   "map_rows": [
+    "collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808--toledo-iii-complete"
+   ]
+  },
+  "LW-00689": {
+   "edition": "ED-0183",
+   "title": "Commodian's verse exposition of the faith (Carmen apologeticum)",
+   "record": "commodian-carmen-apologeticum-lat-dombart1887-csel/carmen-apologeticum-commodian",
+   "map_rows": [
+    "commodian_carmen-apologeticum-lat_dombart1887-csel-tei--carmen-apologeticum-commodian"
+   ]
+  },
+  "LW-00690": {
+   "edition": "ED-0184",
+   "title": "Commodian's long apologetic poem (Carmen apologeticum)",
+   "record": "commodian-carmina-lat-dombart-csel15/carmen-apologeticum-commodian",
+   "map_rows": [
+    "commodian_carmina-lat_dombart-csel15--carmen-apologeticum-commodian"
+   ]
+  },
+  "LW-00691": {
+   "edition": "ED-0184",
+   "title": "The Instructions of Commodian (verse lessons against the gods and for Christians)",
+   "record": "commodian-carmina-lat-dombart-csel15/the-instructions-of-commodianus-instructiones",
+   "map_rows": [
+    "commodian_carmina-lat_dombart-csel15--the-instructions-of-commodianus-instructiones"
+   ]
+  },
+  "LW-00692": {
+   "edition": "ED-0185",
+   "title": "Commodian's Instructions: short acrostic poems against the gods and for church members",
+   "record": "commodian-instructiones-lat-dombart1887-csel-tei/the-instructions-of-commodianus-instructiones",
+   "map_rows": [
+    "commodian_instructiones-lat_dombart1887-csel-tei--the-instructions-of-commodianus-instructiones"
+   ]
+  },
+  "LW-00693": {
+   "edition": "ED-0186",
+   "title": "Church councils of the Merovingian age, 511 to 695 (Maassen's edition of the Latin acts)",
+   "record": "concilia-aevi-merovingici-mgh-concilia-1-lat-maass/the-merovingian-councils-from-orleans-511-to-the-7th-century",
+   "map_rows": [
+    "concilia-aevi-merovingici-mgh-concilia-1-lat_maassen1893--merovingian-councils"
+   ]
+  },
+  "LW-00694": {
+   "edition": "ED-0187",
+   "title": "The Life of Bishop Pisentius of Coptos, told by his disciple John",
+   "record": "coptic-apocrypha-upper-egypt-life-of-pisentius-bud/the-life-of-bishop-pisentius-of-coptos-by-john-the-elder-sah",
+   "map_rows": [
+    "coptic-apocrypha-upper-egypt-life-of-pisentius_budge1913--life-of-pisentius"
+   ]
+  },
+  "LW-00695": {
+   "edition": "ED-0188",
+   "title": "The Catholic Confutation of the Augsburg Confession, 1530 (Latin)",
+   "record": "corpus-reformatorum-v27-confutatio-et-apologia-con/confutatio-confessionis-augustanae-1530-latin-corpus-reforma",
+   "map_rows": [
+    "corpus-reformatorum_v27-confutatio-et-apologia-confessionis-augustanae-lat-deu_bindseil1859--confutatio-confessionis-augustanae-1530-latin-corpus-reformatorum-27"
+   ]
+  },
+  "LW-00696": {
+   "edition": "ED-0188",
+   "title": "Melanchthon's Apology of the Augsburg Confession, printed after the Confutation it answers",
+   "record": "corpus-reformatorum-v27-confutatio-et-apologia-con/melanchthon-apologia-confessionis-augustanae-with-the-confut",
+   "map_rows": [
+    "corpus-reformatorum_v27-confutatio-et-apologia-confessionis-augustanae-lat-deu_bindseil1859--melanchthon-apologia-confessionis-augustanae-with-the-confutatio-it-answers-corpus-reformatorum-27"
+   ]
+  },
+  "LW-00697": {
+   "edition": "ED-0189",
+   "title": "Acts of the Second Council of Ephesus (449), Syriac record with German translation",
+   "record": "council-of-ephesus-449-akten-der-ephesinischen-syn/akten-der-ephesinischen-synode-vom-jahre-449-syriac-acts-wit",
+   "map_rows": [
+    "council-of-ephesus-449_akten-der-ephesinischen-synode-449-deu_flemming-hoffmann1917--akten-449-cyrilline"
+   ]
+  },
+  "LW-00698": {
+   "edition": "ED-0190",
+   "title": "The Second Council of Ephesus (449): Syriac acts of the August session, in Perry's English",
+   "record": "council-of-ephesus-449-second-synod-of-ephesus-syr/the-second-synod-of-ephesus-449-the-syriac-acts-of-the-sessi",
+   "map_rows": [
+    "council-of-ephesus-449_second-synod-of-ephesus-syriac-acts_perry1881--ephesus-449-syriac-acts-cyrilline"
+   ]
+  },
+  "LW-00699": {
+   "edition": "ED-0191",
+   "title": "Cyprian, To Donatus (Latin text)",
+   "record": "cyprian-ad-donatum-lat-hartel1868-csel3-tei/ad-donatum-csel-3-latin-text-tei",
+   "map_rows": [
+    "cyprian_ad-donatum-lat_hartel1868-csel3-tei--ad-donatum-csel-3-latin-text-tei"
+   ]
+  },
+  "LW-00700": {
+   "edition": "ED-0192",
+   "title": "On the Good of Patience, by Cyprian (Latin text, Hartel's edition)",
+   "record": "cyprian-de-bono-patientiae-lat-hartel1868-csel3-te/de-bono-patientiae-csel-3-latin-text-tei",
+   "map_rows": [
+    "cyprian_de-bono-patientiae-lat_hartel1868-csel3-tei--de-bono-patientiae-csel-3-latin-text-tei"
+   ]
+  },
+  "LW-00701": {
+   "edition": "ED-0193",
+   "title": "On the Dress of Virgins (Cyprian)",
+   "record": "cyprian-de-disciplina-et-habitu-virginum-lat-harte/de-habitu-virginum-the-tei-title-reads-de-disciplina-et-habi",
+   "map_rows": [
+    "cyprian_de-disciplina-et-habitu-virginum-lat_hartel1868-csel3-tei--de-habitu-virginum-the-tei-title-reads-de-disciplina-et"
+   ]
+  },
+  "LW-00702": {
+   "edition": "ED-0194",
+   "title": "On the Lord's Prayer (Cyprian), Latin text",
+   "record": "cyprian-de-dominica-oratione-lat-hartel1868-csel3/de-dominica-oratione-csel-3-latin-text-tei",
+   "map_rows": [
+    "cyprian_de-dominica-oratione-lat_hartel1868-csel3-tei--de-dominica-oratione-csel-3-latin-text-tei"
+   ]
+  },
+  "LW-00703": {
+   "edition": "ED-0195",
+   "title": "To Fortunatus: an exhortation to martyrdom (Latin)",
+   "record": "cyprian-de-exhortatione-martyrii-lat-hartel1868-cs/ad-fortunatum-the-tei-title-reads-de-exhortatione-martyrii-c",
+   "map_rows": [
+    "cyprian_de-exhortatione-martyrii-lat_hartel1868-csel3-tei--ad-fortunatum-the-tei-title-reads-de-exhortatione-martyrii"
+   ]
+  },
+  "LW-00704": {
+   "edition": "ED-0196",
+   "title": "Cyprian, On the Mortality (Latin text)",
+   "record": "cyprian-de-mortalitate-lat-hartel1868-csel3-tei/de-mortalitate-csel-3-latin-text-tei",
+   "map_rows": [
+    "cyprian_de-mortalitate-lat_hartel1868-csel3-tei--de-mortalitate-csel-3-latin-text-tei"
+   ]
+  },
+  "LW-00705": {
+   "edition": "ED-0197",
+   "title": "Cyprian, On Works and Alms (Latin text)",
+   "record": "cyprian-de-opere-et-eleemosynis-lat-hartel1868-cse/de-opere-et-eleemosynis-csel-3-latin-text-tei",
+   "map_rows": [
+    "cyprian_de-opere-et-eleemosynis-lat_hartel1868-csel3-tei--de-opere-et-eleemosynis-csel-3-latin-text-tei"
+   ]
+  },
+  "LW-00706": {
+   "edition": "ED-0198",
+   "title": "Cyprian, On Jealousy and Envy (Latin text)",
+   "record": "cyprian-de-zelo-et-livore-lat-hartel1868-csel3-tei/de-zelo-et-livore-csel-3-latin-text-tei",
+   "map_rows": [
+    "cyprian_de-zelo-et-livore-lat_hartel1868-csel3-tei--de-zelo-et-livore-csel-3-latin-text-tei"
+   ]
+  },
+  "LW-00707": {
+   "edition": "ED-0076",
+   "title": "Cyprian's works in Hartel's critical Latin edition: the treatises and the letters",
+   "record": "cyprian-opera-omnia-critical-hartel-csel3-pars1-2/s-thasci-caecili-cypriani-opera-omnia-hartel-s-critical-edit",
+   "map_rows": [
+    "cyprian_opera-omnia-critical_hartel-csel3-pars1-2--s-thasci-caecili-cypriani-opera-omnia-hartel-s-critical"
+   ]
+  },
+  "LW-00708": {
+   "edition": "ED-0199",
+   "title": "That Idols Are Not Gods (Latin text)",
+   "record": "cyprian-quod-idola-dii-non-sint-lat-hartel1868-cse/quod-idola-dii-non-sint-csel-3-latin-text-tei",
+   "map_rows": [
+    "cyprian_quod-idola-dii-non-sint-lat_hartel1868-csel3-tei--quod-idola-dii-non-sint-csel-3-latin-text-tei-2",
+    "cyprian_quod-idola-dii-non-sint-lat_hartel1868-csel3-tei--quod-idola-dii-non-sint-csel-3-latin-text-tei"
+   ]
+  },
+  "LW-00709": {
+   "edition": "ED-0200",
+   "title": "To Quirinus: three books of scripture testimonies (often called 'Against the Jews')",
+   "record": "cyprian-testimoniorum-libri-tres-adversus-judaeos/ad-quirinum-testimoniorum-libri-tres-adversus-judaeos-csel-3",
+   "map_rows": [
+    "cyprian_testimoniorum-libri-tres-adversus-judaeos-lat_hartel1868-csel3-tei--ad-quirinum-testimoniorum-libri-tres-adversus-judaeos-csel-3"
+   ]
+  },
+  "LW-00710": {
+   "edition": "ED-0201",
+   "title": "Cyril of Alexandria against Nestorius: Five Books, Scholia on the Incarnation, Christ is One, and fragments",
+   "record": "cyril-alexandria-five-tomes-against-nestorius-scho/five-tomes-against-nestorius-scholia-on-the-incarnation-chri",
+   "map_rows": [
+    "cyril-alexandria_five-tomes-against-nestorius-scholia-christ-is-one_pusey1881--five-tomes-cyrilline"
+   ]
+  },
+  "LW-00711": {
+   "edition": "ED-0202",
+   "title": "Three letters of Cyril of Alexandria: two to Nestorius and one to John of Antioch (Pusey, 1872)",
+   "record": "cyril-alexandria-three-epistles-grc-eng-pusey1872/the-three-epistles-of-cyril-second-and-third-letters-to-nest",
+   "map_rows": [
+    "cyril-alexandria_three-epistles-grc-eng_pusey1872--three-epistles-cyrilline"
+   ]
+  },
+  "LW-00712": {
+   "edition": "ED-0203",
+   "title": "Chapters from John Moschus's Spiritual Meadow (Cotelier's selection)",
+   "record": "cyril-scythopolis-vita-euthymii-cotelier-monumenta/chapters-from-john-moschus-s-pratum-spirituale-cotelier-s-se",
+   "map_rows": [
+    "cyril-scythopolis_vita-euthymii-cotelier-monumenta-v2-grc-lat_1681--moschus-chapters"
+   ]
+  },
+  "LW-00713": {
+   "edition": "ED-0203",
+   "title": "Life of Euthymius (Cyril of Scythopolis, in Cotelier's Greek and Latin)",
+   "record": "cyril-scythopolis-vita-euthymii-cotelier-monumenta/vita-euthymii",
+   "map_rows": [
+    "cyril-scythopolis_vita-euthymii-cotelier-monumenta-v2-grc-lat_1681--vita-euthymii"
+   ]
+  },
+  "LW-00714": {
+   "edition": "ED-0204",
+   "title": "Li Zhizao, After Reading the Stele of the Luminous Teaching (1625)",
+   "record": "dias-manuel-tang-jingjiao-beisong-zhengquan-lzh-sh/1625-in-shanghai-1878",
+   "map_rows": [
+    "dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878--li-zhizao-du-jingjiao-bei-shuhou"
+   ]
+  },
+  "LW-00715": {
+   "edition": "ED-0205",
+   "title": "The Didascalia Apostolorum (Teaching of the Apostles), in Gibson's English of 1903",
+   "record": "didascalia-apostolorum-didascalia-apostolorum-in-e/the-didascalia-apostolorum-in-english-gibson-1903",
+   "map_rows": [
+    "didascalia-apostolorum_didascalia-apostolorum-in-english_gibson1903--the-didascalia-apostolorum-in-english-gibson-1903"
+   ]
+  },
+  "LW-00716": {
+   "edition": "ED-0206",
+   "title": "On the Trinity, in three books (Mingarelli's 1769 edition)",
+   "record": "didymus-alexandria-de-trinitate-lat-grc-mingarelli/de-trinitate-on-the-trinity-three-books",
+   "map_rows": [
+    "didymus-alexandria_de-trinitate-lat-grc_mingarelli1769--de-trinitate-on-the-trinity-three-books"
+   ]
+  },
+  "LW-00717": {
+   "edition": "ED-0207",
+   "title": "Barsanuphius and John of Gaza: replies to Dorotheus's questions",
+   "record": "dorotheus-gaza-doctrinae-barsanuphius-climacus-aga/barsanuphius-and-john-of-gaza-answers-to-the-questions-of-do",
+   "map_rows": [
+    "dorotheus-gaza_doctrinae-barsanuphius-climacus-agathias-grc-lat_migne-pg88--barsanuphius-john-answers"
+   ]
+  },
+  "LW-00718": {
+   "edition": "ED-0207",
+   "title": "Dorotheus of Gaza: instructions to monks and letters",
+   "record": "dorotheus-gaza-doctrinae-barsanuphius-climacus-aga/dorotheus-of-gaza-doctrinae-diversae-instructions-and-letter",
+   "map_rows": [
+    "dorotheus-gaza_doctrinae-barsanuphius-climacus-agathias-grc-lat_migne-pg88--dorotheus-doctrinae"
+   ]
+  },
+  "LW-00719": {
+   "edition": "ED-0207",
+   "title": "John Climacus: The Ladder of Divine Ascent",
+   "record": "dorotheus-gaza-doctrinae-barsanuphius-climacus-aga/john-climacus-scala-paradisi-the-ladder-of-divine-ascent",
+   "map_rows": [
+    "dorotheus-gaza_doctrinae-barsanuphius-climacus-agathias-grc-lat_migne-pg88--climacus-ladder"
+   ]
+  },
+  "LW-00720": {
+   "edition": "ED-0207",
+   "title": "John the Faster: penitential and sermons on repentance (attributed)",
+   "record": "dorotheus-gaza-doctrinae-barsanuphius-climacus-aga/john-iv-the-faster-patriarch-of-constantinople-penitential-a",
+   "map_rows": [
+    "dorotheus-gaza_doctrinae-barsanuphius-climacus-agathias-grc-lat_migne-pg88--john-the-faster"
+   ]
+  },
+  "LW-00721": {
+   "edition": "ED-0208",
+   "title": "Retrospection and Introspection, by Mary Baker Eddy",
+   "record": "eddy-retrospection-and-introspection-1892/retrospection-and-introspection-by-mary-baker-g-eddy-author",
+   "map_rows": [
+    "eddy_retrospection-and-introspection_1892--retrospection-and-introspection-by-mary-baker-g-eddy-author"
+   ]
+  },
+  "LW-00722": {
+   "edition": "ED-0209",
+   "title": "The Pilgrimage of Etheria (Egeria's travel account)",
+   "record": "egeria-pilgrimage-of-etheria-mcclure-feltoe1919/peregrinatio-aetheriae-pilgrimage-of-etheria",
+   "map_rows": [
+    "egeria_pilgrimage-of-etheria_mcclure-feltoe1919--peregrinatio-aetheriae-pilgrimage-of-etheria-3",
+    "egeria_pilgrimage-of-etheria_mcclure-feltoe1919--peregrinatio-aetheriae-pilgrimage-of-etheria",
+    "egeria_pilgrimage-of-etheria_mcclure-feltoe1919--peregrinatio-aetheriae-pilgrimage-of-etheria-2"
+   ]
+  },
+  "LW-00723": {
+   "edition": "ED-0210",
+   "title": "Elishe, History of Vartan and of the Battle of the Armenians (Neumann's 1830 English)",
+   "record": "eghishe-history-of-vartan-and-the-armenian-war-neu/elishe-history-of-vartan-and-of-the-battle-of-the-armenians",
+   "map_rows": [
+    "eghishe_history-of-vartan-and-the-armenian-war_neumann1830--history-of-vartan"
+   ]
+  },
+  "LW-00724": {
+   "edition": "ED-0211",
+   "title": "Emerson, Address before the Senior Class in Divinity College, Cambridge (1838)",
+   "record": "emerson-address-before-the-senior-class-in-divinit/an-address-delivered-before-the-senior-class-in-divinity-col",
+   "map_rows": [
+    "emerson_address-before-the-senior-class-in-divinity-college_1838--an-address-delivered-before-the-senior-class-in-divinity"
+   ]
+  },
+  "LW-00725": {
+   "edition": "ED-0212",
+   "title": "Ptolemy's Letter to Flora, as copied by Epiphanius",
+   "record": "epiphanius-ancoratus-panarion-haer-1-33-gcs-bd1-gr/ptolemy-letter-to-flora-in-epiphanius-panarion-33-holl-1915",
+   "map_rows": [
+    "epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915--ptolemy-letter-to-flora-in-panarion-33-holl-1915"
+   ]
+  },
+  "LW-00726": {
+   "edition": "ED-0213",
+   "title": "On contempt for the world: Eucherius's letter to his kinsman Valerianus",
+   "record": "eucherius-lyon-de-contemptu-mundi-vaughan1654/de-contemptu-mundi-the-world-contemned-an-epistle-to-his-kin",
+   "map_rows": [
+    "eucherius-lyon_de-contemptu-mundi_vaughan1654--de-contemptu-mundi-the-world-contemned-an-epistle-to-his"
+   ]
+  },
+  "LW-00727": {
+   "edition": "ED-0214",
+   "title": "In praise of the desert: Eucherius's letter to Hilary of Lerins",
+   "record": "eucherius-lyon-de-laude-eremi-migne-pl50/de-laude-eremi-ad-hilarium-lirinensem-presbyterum-in-praise",
+   "map_rows": [
+    "eucherius-lyon_de-laude-eremi_migne-pl50--de-laude-eremi-ad-hilarium-lirinensem-presbyterum-in-praise"
+   ]
+  },
+  "LW-00728": {
+   "edition": "ED-0215",
+   "title": "Eugippius, Life of Saint Severinus",
+   "record": "eugippius-life-of-saint-severinus-robinson1914/eugippius-life-of-saint-severinus",
+   "map_rows": [
+    "eugippius_life-of-saint-severinus_robinson1914--life-of-severinus"
+   ]
+  },
+  "LW-00729": {
+   "edition": "ED-0216",
+   "title": "Eunomius's First Apology (his defence of his teaching)",
+   "record": "eunomius-first-apology-whiston1711/the-first-apology-liber-apologeticus",
+   "map_rows": [
+    "eunomius_first-apology_whiston1711--the-first-apology-liber-apologeticus",
+    "eunomius_first-apology_whiston1711--the-first-apology-liber-apologeticus-2"
+   ]
+  },
+  "LW-00730": {
+   "edition": "ED-0217",
+   "title": "Bardesanes on fate and free will, as quoted by Eusebius (Preparation for the Gospel VI.10)",
+   "record": "eusebius-praeparatio-evangelica-t1-libri-1-9-grc-g/praeparatio-evangelica-vi-10-the-greek-extract-from-bardesan",
+   "map_rows": [
+    "eusebius_praeparatio-evangelica-t1-libri-1-9-grc_gifford1903--praeparatio-vi-10-bardesanes-grc"
+   ]
+  },
+  "LW-00731": {
+   "edition": "ED-0218",
+   "title": "Preparation for the Gospel VI.10: Eusebius's extract from Bardesanes on fate (Gifford's English)",
+   "record": "eusebius-preparation-for-the-gospel-t3-pt1-books-1/preparation-for-the-gospel-vi-10-gifford-s-english-the-extra",
+   "map_rows": [
+    "eusebius_preparation-for-the-gospel-t3-pt1-books-1-9_gifford1903--preparation-vi-10-bardesanes"
+   ]
+  },
+  "LW-00732": {
+   "edition": "ED-0219",
+   "title": "Evagrius's church history, A.D. 431 to 594",
+   "record": "evagrius-scholasticus-ecclesiastical-history-walfo/the-ecclesiastical-history-of-evagrius-a-d-431-594",
+   "map_rows": [
+    "evagrius-scholasticus_ecclesiastical-history_walford1846--the-ecclesiastical-history-of-evagrius-a-d-431-594",
+    "evagrius-scholasticus_ecclesiastical-history_walford1846--the-ecclesiastical-history-of-evagrius-a-d-431-594-2"
+   ]
+  },
+  "LW-00733": {
+   "edition": "ED-0220",
+   "title": "Evagrius's church history, 431 to 594, in Greek",
+   "record": "evagrius-scholasticus-historia-ecclesiastica-grc-b/the-ecclesiastical-history-of-evagrius-431-594-greek-text-wi",
+   "map_rows": [
+    "evagrius-scholasticus_historia-ecclesiastica-grc_bidez-parmentier1898--evagrius-grc-justinianic"
+   ]
+  },
+  "LW-00734": {
+   "edition": "ED-0221",
+   "title": "A petition of the Family of Love to King James, printed with a hostile answer (1606)",
+   "record": "family-of-love-supplication-examined-and-confuted/a-supplication-of-the-family-of-love-examined-and-confuted-1",
+   "map_rows": [
+    "family-of-love_supplication-examined-and-confuted_1606--a-supplication-of-the-family-of-love-examined-and-confuted-1606",
+    "family-of-love_supplication-examined-and-confuted_1606--a-supplication-of-the-family-of-love-examined-and-confuted-1606-2"
+   ]
+  },
+  "LW-00735": {
+   "edition": "ED-0222",
+   "title": "Faustus of Riez, Two Books on the Grace of God",
+   "record": "faustus-riez-de-gratia-and-collected-works-engelbr/de-gratia-libri-duo-two-books-on-grace",
+   "map_rows": [
+    "faustus-riez_de-gratia-and-collected-works_engelbrecht1891--de-gratia-libri-duo-two-books-on-grace"
+   ]
+  },
+  "LW-00736": {
+   "edition": "ED-0222",
+   "title": "Letters of Ruricius of Limoges, with letters written to him",
+   "record": "faustus-riez-de-gratia-and-collected-works-engelbr/ruricius-of-limoges-letters-c-485-507-including-two-to-caesa",
+   "map_rows": [
+    "faustus-riez_de-gratia-and-collected-works_engelbrecht1891--ruricius-limoges-letters"
+   ]
+  },
+  "LW-00737": {
+   "edition": "ED-0223",
+   "title": "The Mozarabic Sacramentary: the old Spanish mass prayers, in Ferotin's 1912 Latin edition",
+   "record": "ferotin-liber-mozarabicus-sacramentorum-lat-fra-19/liber-mozarabicus-sacramentorum-the-mozarabic-sacramentary-l",
+   "map_rows": [
+    "ferotin_liber-mozarabicus-sacramentorum-lat-fra_1912--liber-mozarabicus-sacramentorum"
+   ]
+  },
+  "LW-00738": {
+   "edition": "ED-0224",
+   "title": "The chronicle known as Fredegar's, with its continuations",
+   "record": "fredegar-liber-historiae-francorum-vitae-mgh-srm-2/fredegar-chronicle-latin",
+   "map_rows": [
+    "fredegar-liber-historiae-francorum-vitae-mgh-srm-2-lat_krusch1888--fredegar-lhf"
+   ]
+  },
+  "LW-00739": {
+   "edition": "ED-0224",
+   "title": "The Book of the History of the Franks (Liber historiae Francorum)",
+   "record": "fredegar-liber-historiae-francorum-vitae-mgh-srm-2/liber-historiae-francorum-latin",
+   "map_rows": [
+    "fredegar-liber-historiae-francorum-vitae-mgh-srm-2-lat_krusch1888--liber-historiae-francorum"
+   ]
+  },
+  "LW-00740": {
+   "edition": "ED-0224",
+   "title": "The Life of Chrothild and Baudonivia's second book of the Life of Radegund",
+   "record": "fredegar-liber-historiae-francorum-vitae-mgh-srm-2/vita-chrothildis-and-baudonivia-s-de-vita-radegundis-libri-i",
+   "map_rows": [
+    "fredegar-liber-historiae-francorum-vitae-mgh-srm-2-lat_krusch1888--lives-chrothildis-radegundis"
+   ]
+  },
+  "LW-00741": {
+   "edition": "ED-0225",
+   "title": "Acts and regulations of the Synods of the Desert, 1715-1750 (volume 1)",
+   "record": "french-reformed-synods-synodes-du-desert-t1-fra-hu/actes-et-r-glements-des-synodes-du-d-sert-1715-1750",
+   "map_rows": [
+    "french-reformed-synods_synodes-du-desert-t1-fra_hugues1885--actes-et-reglements-des-synodes-du-desert-1715-1750"
+   ]
+  },
+  "LW-00742": {
+   "edition": "ED-0226",
+   "title": "Gildas, The Ruin of Britain, with the letter fragments, the penitential and the Lorica",
+   "record": "gildas-de-excidio-britanniae-lorica-penitential-la/gildas-de-excidio-britanniae-the-ruin-of-britain-the-fragmen",
+   "map_rows": [
+    "gildas_de-excidio-britanniae-lorica-penitential-lat-eng_williams1899--de-excidio"
+   ]
+  },
+  "LW-00743": {
+   "edition": "ED-0227",
+   "title": "Sources on Saints Cyril and Methodius and the Slavonic liturgy (Ginzel's Latin appendix, 1861)",
+   "record": "ginzel-geschichte-der-slawenapostel-cyrill-und-met/codex-legendarum-et-monumentorum-de-ss-cyrillo-et-methodio-g",
+   "map_rows": [
+    "ginzel_geschichte-der-slawenapostel-cyrill-und-method-deu-lat_1861--codex-legendarum-et-monumentorum-de-ss-cyrillo-et-methodio"
+   ]
+  },
+  "LW-00744": {
+   "edition": "ED-0228",
+   "title": "The Apology of Aristides the Philosopher (Goodspeed's 1914 edition, Latin from the Syriac)",
+   "record": "goodspeed-aeltesten-apologeten-grc-lat-deu-1914/the-apology-of-aristides-the-philosopher",
+   "map_rows": [
+    "goodspeed_aeltesten-apologeten-grc-lat-deu_1914--the-apology-of-aristides-the-philosopher"
+   ]
+  },
+  "LW-00745": {
+   "edition": "ED-0229",
+   "title": "Gregory the Great's Dialogues, Book II: the life of Benedict of Nursia",
+   "record": "gregory-great-dialogues-gardner1911/dialogues-book-ii-the-life-of-st-benedict-of-nursia",
+   "map_rows": [
+    "gregory-great_dialogues_gardner1911--book-ii-benedict"
+   ]
+  },
+  "LW-00746": {
+   "edition": "ED-0229",
+   "title": "The Dialogues of Gregory the Great (all four books)",
+   "record": "gregory-great-dialogues-gardner1911/the-dialogues-of-saint-gregory-surnamed-the-great-all-four-b",
+   "map_rows": [
+    "gregory-great_dialogues_gardner1911--the-dialogues-of-saint-gregory-surnamed-the-great-all-four"
+   ]
+  },
+  "LW-00747": {
+   "edition": "ED-0230",
+   "title": "Gregory the Great, Morals on the Book of Job, Books 1-10",
+   "record": "gregory-great-moralia-in-job-books-i-x-bliss1844/morals-on-the-book-of-job-moralia-in-job-books-i-x",
+   "map_rows": [
+    "gregory-great_moralia-in-job-books-i-x_bliss1844--morals-on-the-book-of-job-moralia-in-job-books-i-x"
+   ]
+  },
+  "LW-00748": {
+   "edition": "ED-0231",
+   "title": "Gregory the Great, Morals on the Book of Job, Books 11-22",
+   "record": "gregory-great-moralia-in-job-books-xi-xxii-bliss18/morals-on-the-book-of-job-moralia-in-job-books-xi-xxii",
+   "map_rows": [
+    "gregory-great_moralia-in-job-books-xi-xxii_bliss1845--morals-on-the-book-of-job-moralia-in-job-books-xi-xxii"
+   ]
+  },
+  "LW-00749": {
+   "edition": "ED-0232",
+   "title": "Gregory the Great, Morals on the Book of Job, Books XXIII-XXIX",
+   "record": "gregory-great-moralia-in-job-books-xxiii-xxix-blis/morals-on-the-book-of-job-moralia-in-job-books-xxiii-xxix",
+   "map_rows": [
+    "gregory-great_moralia-in-job-books-xxiii-xxix_bliss1847--morals-on-the-book-of-job-moralia-in-job-books-xxiii-xxix"
+   ]
+  },
+  "LW-00750": {
+   "edition": "ED-0233",
+   "title": "Gregory the Great, Morals on the Book of Job, Books XXX to XXXV",
+   "record": "gregory-great-moralia-in-job-books-xxx-xxxv-bliss1/morals-on-the-book-of-job-moralia-in-job-books-xxx-xxxv",
+   "map_rows": [
+    "gregory-great_moralia-in-job-books-xxx-xxxv_bliss1850--morals-on-the-book-of-job-moralia-in-job-books-xxx-xxxv"
+   ]
+  },
+  "LW-00751": {
+   "edition": "ED-0234",
+   "title": "Gregory the Great's Register of Letters, Books VIII and IX (Latin)",
+   "record": "gregory-great-registrum-epistolarum-t2-pars1-libri/gregory-i-registrum-epistolarum-books-viii-ix-latin-ewald-ha",
+   "map_rows": [
+    "gregory-great_registrum-epistolarum-t2-pars1-libri-8-9-lat_ewald-hartmann1893--registrum-epistolarum-books-viii-ix-latin"
+   ]
+  },
+  "LW-00752": {
+   "edition": "ED-0235",
+   "title": "Gregory the Great's Register of Letters, Books X to XIV with appendices (Latin)",
+   "record": "gregory-great-registrum-epistolarum-t2-pars2-libri/gregory-i-registrum-epistolarum-books-x-xiv-with-appendices",
+   "map_rows": [
+    "gregory-great_registrum-epistolarum-t2-pars2-libri-10-14-lat_ewald-hartmann1895--registrum-epistolarum-books-x-xiv-latin"
+   ]
+  },
+  "LW-00753": {
+   "edition": "ED-0236",
+   "title": "Gregory Nazianzen's First Invective against the Emperor Julian (Oration 4)",
+   "record": "gregory-nazianzen-first-invective-against-julian-k/first-invective-against-julian-the-emperor-oration-4",
+   "map_rows": [
+    "gregory-nazianzen_first-invective-against-julian_king1888--first-invective-against-julian-the-emperor-oration-4"
+   ]
+  },
+  "LW-00754": {
+   "edition": "ED-0237",
+   "title": "Gregory of Nazianzus, Orations 27 to 45, in Greek (Migne, Patrologia Graeca 36)",
+   "record": "gregory-nazianzen-orationes-27-45-pg36-grc-lat-mig/orations-27-45-pg-36-greek",
+   "map_rows": [
+    "gregory-nazianzen_orationes-27-45-pg36-grc-lat_migne1858--orations-27-45-pg-36-greek",
+    "gregory-nazianzen_orationes-27-45-pg36-grc-lat_migne1858--orations-27-45-pg-36-greek-2"
+   ]
+  },
+  "LW-00755": {
+   "edition": "ED-0238",
+   "title": "Gregory of Nazianzus, early orations in Greek (Patrologia Graeca 35)",
+   "record": "gregory-nazianzen-orationes-pg35-grc-lat-migne1857/gregory-of-nazianzus-orations-pg-35-greek-including-oration",
+   "map_rows": [
+    "gregory-nazianzen_orationes-pg35-grc-lat_migne1857--orations-pg-35-greek"
+   ]
+  },
+  "LW-00756": {
+   "edition": "ED-0239",
+   "title": "Second Invective Against Julian the Emperor (Oration 5)",
+   "record": "gregory-nazianzen-second-invective-against-julian/second-invective-against-julian-the-emperor-oration-5",
+   "map_rows": [
+    "gregory-nazianzen_second-invective-against-julian_king1888--second-invective-against-julian-the-emperor-oration-5"
+   ]
+  },
+  "LW-00757": {
+   "edition": "ED-0240",
+   "title": "Clarke's introduction to the Life of St. Macrina (introduction only)",
+   "record": "gregory-nyssa-life-of-macrina-introduction-only-cl/the-life-of-st-macrina-clarke-s-introduction-only-not-the-bi",
+   "map_rows": [
+    "gregory-nyssa_life-of-macrina-introduction-only_clarke1916--the-life-of-st-macrina-clarke-s-introduction-only-not-the"
+   ]
+  },
+  "LW-00758": {
+   "edition": "ED-0241",
+   "title": "Gregory of Nyssa: Life of Moses and homilies on Ecclesiastes, the Song of Songs, the Beatitudes and the Lord's Prayer (Greek, Migne)",
+   "record": "gregory-nyssa-opera-omnia-pg44-grc-lat-migne1858/gregory-of-nyssa-pg-44-greek-homilies-on-ecclesiastes-and-th",
+   "map_rows": [
+    "gregory-nyssa_opera-omnia-pg44-grc-lat_migne1858--homilies-ecclesiastes-song-of-songs-life-of-moses-pg-44-greek"
+   ]
+  },
+  "LW-00759": {
+   "edition": "ED-0242",
+   "title": "Gregory of Tours, History of the Franks (abridged) with selections from his books of miracles",
+   "record": "gregory-tours-history-of-the-franks-selections-bre/gregory-of-tours-history-of-the-franks-abridged-and-selectio",
+   "map_rows": [
+    "gregory-tours_history-of-the-franks-selections_brehaut1916--history-selections-and-miracles"
+   ]
+  },
+  "LW-00760": {
+   "edition": "ED-0243",
+   "title": "Gregory of Tours, The History of the Franks (Dalton's English, volume II)",
+   "record": "gregory-tours-history-of-the-franks-v2-dalton1927/the-history-of-the-franks-volume-ii",
+   "map_rows": [
+    "gregory-tours_history-of-the-franks-v2_dalton1927--the-history-of-the-franks-volume-ii"
+   ]
+  },
+  "LW-00761": {
+   "edition": "ED-0244",
+   "title": "Gregory of Tours: the ten books of Histories and the miracle books, in Latin",
+   "record": "gregory-tours-opera-mgh-srm-1-lat-arndt-krusch1885/gregory-of-tours-historiarum-libri-x-and-the-miracle-books-g",
+   "map_rows": [
+    "gregory-tours_opera-mgh-srm-1-lat_arndt-krusch1885--gregory-tours-historiae-and-miracula"
+   ]
+  },
+  "LW-00762": {
+   "edition": "ED-0245",
+   "title": "Chronicle of the reign of Menelik II, king of kings of Ethiopia (volume I, in French)",
+   "record": "guebre-sellassie-chronique-du-regne-de-menelik-ii/chronique-du-r-gne-de-m-n-lik-ii-roi-des-rois-d-thiopie-trad",
+   "map_rows": [
+    "guebre-sellassie_chronique-du-regne-de-menelik-ii-t1-fra_coppet1930--chronique-du-regne-de-menelik-ii-roi-des-rois-d-ethiopie"
+   ]
+  },
+  "LW-00763": {
+   "edition": "ED-0246",
+   "title": "The Odes of Solomon and the Psalms of Solomon, translated from the Syriac by Rendel Harris",
+   "record": "harris-odes-and-psalms-of-solomon-harris1911/the-odes-and-psalms-of-solomon-published-from-the-syriac-ver",
+   "map_rows": [
+    "harris_odes-and-psalms-of-solomon_harris1911--the-odes-and-psalms-of-solomon-published-from-the-syriac"
+   ]
+  },
+  "LW-00764": {
+   "edition": "ED-0247",
+   "title": "Letters of the French-speaking reformers, 1538-1539 (Herminjard, volume 5)",
+   "record": "herminjard-correspondance-des-reformateurs-t5-1538/letters-of-the-french-speaking-reformers-1538-1539-herminjar",
+   "map_rows": [
+    "herminjard_correspondance-des-reformateurs-t5-1538-1539-fra-lat_1878--letters-of-the-french-speaking-reformers-1538-1539-herminjard-5"
+   ]
+  },
+  "LW-00765": {
+   "edition": "ED-0247",
+   "title": "Marie Dentière, A very useful epistle to Marguerite of Navarre (1539), abridged",
+   "record": "herminjard-correspondance-des-reformateurs-t5-1538/marie-dentiere-epistre-tres-utile-to-marguerite-de-navarre-1",
+   "map_rows": [
+    "herminjard_correspondance-des-reformateurs-t5-1538-1539-fra-lat_1878--marie-dentiere-epistre-tres-utile-to-marguerite-de-navarre-1539-abridged-herminjard-5-no-785"
+   ]
+  },
+  "LW-00766": {
+   "edition": "ED-0248",
+   "title": "Hilary of Arles's sermon on the life of Saint Honoratus",
+   "record": "hilary-arles-sermo-de-vita-sancti-honorati-migne-p/sermo-de-vita-sancti-honorati-episcopi-arelatensis-sermon-on",
+   "map_rows": [
+    "hilary-arles_sermo-de-vita-sancti-honorati_migne-pl50--sermo-de-vita-sancti-honorati-episcopi-arelatensis-sermon-on"
+   ]
+  },
+  "LW-00767": {
+   "edition": "ED-0249",
+   "title": "Hilary's historical dossier on the Arian dispute, his two books to Constantius, and hymns",
+   "record": "hilary-collectanea-antiariana-parisina-fragmenta-h/collectanea-antiariana-parisina-fragmenta-historica-with-lib",
+   "map_rows": [
+    "hilary_collectanea-antiariana-parisina-fragmenta-historica-lat_feder1916-csel65--collectanea-antiariana-parisina-fragmenta-historica-latin"
+   ]
+  },
+  "LW-00768": {
+   "edition": "ED-0249",
+   "title": "Letters and statements of Germinius, Valens and Ursacius kept in Hilary's dossier",
+   "record": "hilary-collectanea-antiariana-parisina-fragmenta-h/collectanea-antiariana-the-letters-of-germinius-of-sirmium-a",
+   "map_rows": [
+    "hilary_collectanea-antiariana-parisina-fragmenta-historica-lat_feder1916-csel65--danube-homoian-bishops"
+   ]
+  },
+  "LW-00769": {
+   "edition": "ED-0250",
+   "title": "Ilarion of Kiev, Sermon on Law and Grace, with his Confession of faith",
+   "record": "ilarion-kiev-slovo-o-zakone-i-blagodati-chu-rus-go/ilarion-sermon-on-law-and-grace-and-confession-1844",
+   "map_rows": [
+    "ilarion-kiev_slovo-o-zakone-i-blagodati-chu-rus_gorskii1844--ilarion-sermon-on-law-and-grace-and-confession-1844"
+   ]
+  },
+  "LW-00770": {
+   "edition": "ED-0251",
+   "title": "Ildefonsus of Toledo: On Mary's Perpetual Virginity and On Illustrious Men",
+   "record": "ildefonsus-julian-toledo-pl96-lat-migne1862/ildefonsus-of-toledo-de-virginitate-mariae-de-viris-illustri",
+   "map_rows": [
+    "ildefonsus-julian-toledo-pl96-lat_migne1862--ildefonsus-julian"
+   ]
+  },
+  "LW-00771": {
+   "edition": "ED-0251",
+   "title": "Julian of Toledo: Foreknowledge of the World to Come and History of King Wamba",
+   "record": "ildefonsus-julian-toledo-pl96-lat-migne1862/julian-of-toledo-prognosticon-historia-wambae-latin",
+   "map_rows": [
+    "ildefonsus-julian-toledo-pl96-lat_migne1862--julian-toledo"
+   ]
+  },
+  "LW-00772": {
+   "edition": "ED-0252",
+   "title": "Innocent III, Registers Books XII to XVI (Patrologia Latina 216)",
+   "record": "innocent-iii-opera-t3-regesta-xiii-xvi-pl216-lat-m/innocent-iii-registers-pl-216-with-the-summons-vineam-domini",
+   "map_rows": [
+    "innocent-iii_opera-t3-regesta-xiii-xvi-pl216-lat_migne1891--innocent-iii-registers-pl-216-with-the-summons-vineam-domini"
+   ]
+  },
+  "LW-00773": {
+   "edition": "ED-0253",
+   "title": "Edward Irving, Collected Writings, volume 5: the Incarnation, the Church and the gifts of the Spirit",
+   "record": "irving-collected-writings-v5-carlyle1866/the-collected-writings-of-edward-irving-edited-by-his-nephew",
+   "map_rows": [
+    "irving_collected-writings-v5_carlyle1866--the-collected-writings-of-edward-irving-edited-by-his-nephew"
+   ]
+  },
+  "LW-00774": {
+   "edition": "ED-0254",
+   "title": "Ishoyahb III's Book of Letters (Duval's Latin translation)",
+   "record": "ishoyahb-iii-liber-epistularum-versio-lat-duval-cs/ishoyahb-iii-liber-epistularum-tr-duval-1905",
+   "map_rows": [
+    "ishoyahb-iii_liber-epistularum-versio-lat_duval-csco1905--ishoyahb-iii-liber-epistularum-tr-duval-1905"
+   ]
+  },
+  "LW-00775": {
+   "edition": "ED-0255",
+   "title": "Isidore of Seville, Etymologies: English extracts translated by Ernest Brehaut (1912)",
+   "record": "isidore-seville-encyclopedist-of-the-dark-ages-ext/isidore-of-seville-etymologiae-english-extracts-books-vi-vii",
+   "map_rows": [
+    "isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912--etymologiae-english-extracts"
+   ]
+  },
+  "LW-00776": {
+   "edition": "ED-0256",
+   "title": "Isidore of Seville, Etymologies (Origins), Books I-XX, in Latin",
+   "record": "isidore-seville-etymologiae-origines-lat-lindsay19/isidore-of-seville-etymologiae-origines-books-i-xx-latin",
+   "map_rows": [
+    "isidore-seville_etymologiae-origines-lat_lindsay1911--etymologiae"
+   ]
+  },
+  "LW-00777": {
+   "edition": "ED-0257",
+   "title": "Isidore of Seville: Sentences, Church Offices, Synonyms, Monks' Rule, Letters and History of the Goths (Latin)",
+   "record": "isidore-seville-sententiae-eccl-officiis-historia/isidore-of-seville-sententiae-de-ecclesiasticis-officiis-syn",
+   "map_rows": [
+    "isidore-seville_sententiae-eccl-officiis-historia-gothorum-pl83-lat_migne1860--isidore-works-pl83"
+   ]
+  },
+  "LW-00778": {
+   "edition": "ED-0258",
+   "title": "Fifty-Three Years in Syria, volume I",
+   "record": "jessup-fifty-three-years-in-syria-v1-1910/fifty-three-years-in-syria-in-two-volumes-volume-i",
+   "map_rows": [
+    "jessup_fifty-three-years-in-syria-v1_1910--fifty-three-years-in-syria-in-two-volumes-volume-i"
+   ]
+  },
+  "LW-00779": {
+   "edition": "ED-0259",
+   "title": "Leander of Seville: counsel to his sister on virginity, and a sermon in praise of the Church",
+   "record": "john-biclaro-leander-pl72-lat-migne1878/leander-of-seville-regula-de-institutione-virginum-and-homil",
+   "map_rows": [
+    "john-biclaro-leander-pl72-lat_migne1878--leander-regula-homilia"
+   ]
+  },
+  "LW-00780": {
+   "edition": "ED-0260",
+   "title": "Sermon on the holy martyr Lucian",
+   "record": "john-chrysostom-homily-martyr-lucian-grc-lat-migne/in-sanctum-lucianum-martyrem",
+   "map_rows": [
+    "john-chrysostom_homily-martyr-lucian-grc-lat_migne-pg50--in-sanctum-lucianum-martyrem"
+   ]
+  },
+  "LW-00781": {
+   "edition": "ED-0261",
+   "title": "Church History, Part III, Book IV: Alexandria, Nubia and the split among the opponents of Chalcedon",
+   "record": "john-ephesus-ecclesiastical-history-part3-paynesmi/ecclesiastical-history-part-iii-book-iv-theodosius-of-alexan",
+   "map_rows": [
+    "john-ephesus_ecclesiastical-history-part3_paynesmith1860--iv-alexandria-theodosius-damian"
+   ]
+  },
+  "LW-00782": {
+   "edition": "ED-0261",
+   "title": "The Third Part of the Church History of John, bishop of Ephesus",
+   "record": "john-ephesus-ecclesiastical-history-part3-paynesmi/the-third-part-of-the-ecclesiastical-history-of-john-bishop",
+   "map_rows": [
+    "john-ephesus_ecclesiastical-history-part3_paynesmith1860--the-third-part-of-the-ecclesiastical-history-of-john-bishop"
+   ]
+  },
+  "LW-00783": {
+   "edition": "ED-0262",
+   "title": "Mark of Ephesus against the Union of Florence, and related documents (Petit's edition, Documents VII-XXIV)",
+   "record": "john-ephesus-lives-eastern-saints-po17-brooks1923/documents-relatifs-au-concile-de-florence-documents-vi-xxiv",
+   "map_rows": [
+    "john-ephesus_lives-eastern-saints-po17_brooks1923--documents-relatifs-au-concile-de-florence-documents-vi-xxiv"
+   ]
+  },
+  "LW-00784": {
+   "edition": "ED-0262",
+   "title": "Lives of the Eastern Saints, first part (John of Ephesus)",
+   "record": "john-ephesus-lives-eastern-saints-po17-brooks1923/lives-of-the-eastern-saints-i",
+   "map_rows": [
+    "john-ephesus_lives-eastern-saints-po17_brooks1923--lives-of-the-eastern-saints-i"
+   ]
+  },
+  "LW-00785": {
+   "edition": "ED-0263",
+   "title": "John of Ephesus, Lives of the Eastern Saints, part two (histories 24 to 49)",
+   "record": "john-ephesus-lives-eastern-saints-po18-brooks1924/lives-of-the-eastern-saints-ii",
+   "map_rows": [
+    "john-ephesus_lives-eastern-saints-po18_brooks1924--lives-of-the-eastern-saints-ii"
+   ]
+  },
+  "LW-00786": {
+   "edition": "ED-0264",
+   "title": "John of Ephesus, Lives of the Eastern Saints: the third and last part (lives 50 to 58, with appendix)",
+   "record": "john-ephesus-lives-eastern-saints-po19-mixed-issue/lives-of-the-eastern-saints-x",
+   "map_rows": [
+    "john-ephesus_lives-eastern-saints-po19-mixed-issue_brooks1926--lives-of-the-eastern-saints-x"
+   ]
+  },
+  "LW-00787": {
+   "edition": "ED-0265",
+   "title": "John Moschus, The Spiritual Meadow (Pratum Spirituale)",
+   "record": "john-moschus-pratum-spirituale-sophronius-opera-gr/john-moschus-pratum-spirituale-the-spiritual-meadow",
+   "map_rows": [
+    "john-moschus_pratum-spirituale-sophronius-opera-grc-lat_migne-pg87-3--pratum-spirituale"
+   ]
+  },
+  "LW-00788": {
+   "edition": "ED-0265",
+   "title": "Sophronius of Jerusalem: Synodical Letter to Sergius, sermons, miracles of Cyrus and John, Life of Mary of Egypt and poems",
+   "record": "john-moschus-pratum-spirituale-sophronius-opera-gr/sophronius-of-jerusalem-epistola-synodica-ad-sergium-634-ora",
+   "map_rows": [
+    "john-moschus_pratum-spirituale-sophronius-opera-grc-lat_migne-pg87-3--sophronius-synodical-letter-and-works"
+   ]
+  },
+  "LW-00789": {
+   "edition": "ED-0266",
+   "title": "The Chronicle of John, Bishop of Nikiu",
+   "record": "john-nikiu-chronicle-charles1916/the-chronicle-of-john-bishop-of-nikiu",
+   "map_rows": [
+    "john-nikiu_chronicle_charles1916--the-chronicle-of-john-bishop-of-nikiu"
+   ]
+  },
+  "LW-00790": {
+   "edition": "ED-0267",
+   "title": "John of Odzun, Synodal Speech and Canons (Latin of 1834)",
+   "record": "john-odzun-opera-arm-lat-aucher1834/john-of-odzun-oratio-synodalis-and-canons-aucher-1834",
+   "map_rows": [
+    "john-odzun_opera-arm-lat_aucher1834--john-of-odzun-oratio-synodalis-and-canons-aucher-1834"
+   ]
+  },
+  "LW-00791": {
+   "edition": "ED-0268",
+   "title": "Church History, Part Three, by John of Ephesus",
+   "record": "john-of-ephesus-ecclesiastical-history-part3-payne/ecclesiastical-history-part-iii",
+   "map_rows": [
+    "john-of-ephesus_ecclesiastical-history-part3_paynesmith1860--ecclesiastical-history-part-iii"
+   ]
+  },
+  "LW-00792": {
+   "edition": "ED-0269",
+   "title": "Lives of the Eastern Saints, by John of Ephesus",
+   "record": "john-of-ephesus-lives-of-the-eastern-saints-brooks/lives-of-the-eastern-saints",
+   "map_rows": [
+    "john-of-ephesus_lives-of-the-eastern-saints_brooks1923--lives-of-the-eastern-saints"
+   ]
+  },
+  "LW-00793": {
+   "edition": "ED-0270",
+   "title": "Jonas of Bobbio, Life of St. Columban (English)",
+   "record": "jonas-bobbio-life-of-st-columban-munro1895/jonas-of-bobbio-life-of-st-columban-english",
+   "map_rows": [
+    "jonas-bobbio_life-of-st-columban_munro1895--life-of-columban"
+   ]
+  },
+  "LW-00794": {
+   "edition": "ED-0271",
+   "title": "Sor Juana Inés de la Cruz: the reply to Sor Filotea, her devotions and poems (Fama, 1700)",
+   "record": "juana-ines-de-la-cruz-fama-y-obras-posthumas-spa-c/respuesta-a-sor-filotea-de-la-cruz-exercicios-devotos-for-th",
+   "map_rows": [
+    "juana-ines-de-la-cruz_fama-y-obras-posthumas-spa_castorena1700--respuesta-a-sor-filotea-de-la-cruz-exercicios-devotos-for"
+   ]
+  },
+  "LW-00795": {
+   "edition": "ED-0272",
+   "title": "Justin Martyr, Dialogue with Trypho (Greek)",
+   "record": "justin-martyr-dialogue-with-trypho-grc-archambault/dialogue-with-trypho",
+   "map_rows": [
+    "justin-martyr_dialogue-with-trypho-grc_archambault1909--dialogue-with-trypho"
+   ]
+  },
+  "LW-00796": {
+   "edition": "ED-0273",
+   "title": "Justin Martyr's First Apology",
+   "record": "justin-martyr-first-apology-grc-rauschen1911/the-first-apology",
+   "map_rows": [
+    "justin-martyr_first-apology-grc_rauschen1911--the-first-apology"
+   ]
+  },
+  "LW-00797": {
+   "edition": "ED-0274",
+   "title": "Letter to Diognetus (Otto's Latin translation)",
+   "record": "justin-martyr-opera-addubitata-grc-lat-otto1879/epistle-to-diognetus",
+   "map_rows": [
+    "justin-martyr_opera-addubitata-grc-lat_otto1879--epistle-to-diognetus"
+   ]
+  },
+  "LW-00798": {
+   "edition": "ED-0274",
+   "title": "Hortatory Address to the Greeks (Otto's Latin translation)",
+   "record": "justin-martyr-opera-addubitata-grc-lat-otto1879/hortatory-address-to-the-greeks",
+   "map_rows": [
+    "justin-martyr_opera-addubitata-grc-lat_otto1879--hortatory-address-to-the-greeks",
+    "justin-martyr_opera-addubitata-grc-lat_otto1879--hortatory-address-to-the-greeks-2"
+   ]
+  },
+  "LW-00799": {
+   "edition": "ED-0274",
+   "title": "On the Sole Government of God (Otto's Latin translation)",
+   "record": "justin-martyr-opera-addubitata-grc-lat-otto1879/on-the-sole-government-of-god",
+   "map_rows": [
+    "justin-martyr_opera-addubitata-grc-lat_otto1879--on-the-sole-government-of-god"
+   ]
+  },
+  "LW-00800": {
+   "edition": "ED-0274",
+   "title": "Discourse to the Greeks (Otto's Latin translation)",
+   "record": "justin-martyr-opera-addubitata-grc-lat-otto1879/the-discourse-to-the-greeks",
+   "map_rows": [
+    "justin-martyr_opera-addubitata-grc-lat_otto1879--the-discourse-to-the-greeks"
+   ]
+  },
+  "LW-00801": {
+   "edition": "ED-0275",
+   "title": "Justin Martyr, Second Apology (Greek text)",
+   "record": "justin-martyr-second-apology-grc-rauschen1911/the-second-apology",
+   "map_rows": [
+    "justin-martyr_second-apology-grc_rauschen1911--the-second-apology"
+   ]
+  },
+  "LW-00802": {
+   "edition": "ED-0276",
+   "title": "Justinian's Novels: new laws, including those on the church",
+   "record": "justinian-novellae-corpus-iuris-civilis-v3-lat-grc/justinian-novellae-the-novels-especially-the-ecclesiastical",
+   "map_rows": [
+    "justinian_novellae-corpus-iuris-civilis-v3-lat-grc_schoell-kroll1895--novellae-church-law"
+   ]
+  },
+  "LW-00803": {
+   "edition": "ED-0277",
+   "title": "Toyohiko Kagawa, Before the Dawn (a novel, English translation of 1925)",
+   "record": "kagawa-before-the-dawn-fukumoto-satchell1925/kagawa-before-the-dawn-1925",
+   "map_rows": [
+    "kagawa_before-the-dawn_fukumoto-satchell1925--kagawa-before-the-dawn-1925"
+   ]
+  },
+  "LW-00804": {
+   "edition": "ED-0278",
+   "title": "Thomas a Kempis: Valley of Lilies and other short Latin works, songs and letters (Pohl, volume 4)",
+   "record": "kempis-opera-omnia-vallis-liliorum-epistulae-lat-p/opera-omnia-vallis-liliorum-and-further-minor-works",
+   "map_rows": [
+    "kempis_opera-omnia-vallis-liliorum-epistulae-lat_pohl1918--opera-omnia-vallis-liliorum-and-further-minor-works"
+   ]
+  },
+  "LW-00805": {
+   "edition": "ED-0279",
+   "title": "Junilius (Junillus), a handbook on studying the divine law (Latin, edited by Kihn)",
+   "record": "kihn-theodor-von-mopsuestia-junilius-africanus-ins/junillus-africanus-instituta-regularia-divinae-legis-latin-c",
+   "map_rows": [
+    "kihn_theodor-von-mopsuestia-junilius-africanus-instituta-lat-deu_1880--instituta-regularia"
+   ]
+  },
+  "LW-00806": {
+   "edition": "ED-0280",
+   "title": "The Korea Mission Field, April 1910 (with a post-card by Pastor Kil)",
+   "record": "korea-mission-field-v6-no4-april-1910/the-korea-mission-field-april-1910-with-a-postcard-by-pastor",
+   "map_rows": [
+    "korea-mission-field_v6-no4-april-1910--the-korea-mission-field-april-1910-with-a-postcard-by-pastor"
+   ]
+  },
+  "LW-00807": {
+   "edition": "ED-0281",
+   "title": "On the Anger of God (Latin text, Brandt 1893)",
+   "record": "lactantius-de-opificio-de-ira-carmina-lat-brandt-c/a-treatise-on-the-anger-of-god",
+   "map_rows": [
+    "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1--a-treatise-on-the-anger-of-god"
+   ]
+  },
+  "LW-00808": {
+   "edition": "ED-0281",
+   "title": "Fragments of Lactantius's lost works",
+   "record": "lactantius-de-opificio-de-ira-carmina-lat-brandt-c/fragments-of-lactantius",
+   "map_rows": [
+    "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1--fragments-of-lactantius"
+   ]
+  },
+  "LW-00809": {
+   "edition": "ED-0281",
+   "title": "On the Workmanship of God (Latin text, Brandt 1893)",
+   "record": "lactantius-de-opificio-de-ira-carmina-lat-brandt-c/on-the-workmanship-of-god",
+   "map_rows": [
+    "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1--on-the-workmanship-of-god"
+   ]
+  },
+  "LW-00810": {
+   "edition": "ED-0282",
+   "title": "Lactantius, Divine Institutes and Epitome (Brandt's Latin, second scan with page 411)",
+   "record": "lactantius-divinae-institutiones-epitome-csel19-se/lactantius-divinae-institutiones-latin-brandt-1890-csel-19-a",
+   "map_rows": [
+    "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890--divine-institutes-csel-19-second-scan-with-page-411"
+   ]
+  },
+  "LW-00811": {
+   "edition": "ED-0283",
+   "title": "The Divine Institutes, by Lactantius (Latin text)",
+   "record": "lactantius-divinae-institutiones-epitome-lat-brand/the-divine-institutes",
+   "map_rows": [
+    "lactantius_divinae-institutiones-epitome-lat_brandt-csel19--the-divine-institutes"
+   ]
+  },
+  "LW-00812": {
+   "edition": "ED-0284",
+   "title": "The Divine Institutes (Lactantius), Latin text of Brandt's edition",
+   "record": "lactantius-divinae-institutiones-lat-brandt1890-cs/the-divine-institutes",
+   "map_rows": [
+    "lactantius_divinae-institutiones-lat_brandt1890-csel-tei--the-divine-institutes"
+   ]
+  },
+  "LW-00813": {
+   "edition": "ED-0285",
+   "title": "Elishe, History of Vartan and the Armenian War (Langlois's French)",
+   "record": "langlois-collection-historiens-armenie-tome2-fra-1/elishe-history-of-vartan-langlois-s-french-translation",
+   "map_rows": [
+    "langlois_collection-historiens-armenie-tome2-fra_1869--elishe-french"
+   ]
+  },
+  "LW-00814": {
+   "edition": "ED-0285",
+   "title": "Eznik of Koghb, against the Persian religion (extract in French)",
+   "record": "langlois-collection-historiens-armenie-tome2-fra-1/eznik-of-kolb-extract-from-on-god-french",
+   "map_rows": [
+    "langlois_collection-historiens-armenie-tome2-fra_1869--eznik-extract"
+   ]
+  },
+  "LW-00815": {
+   "edition": "ED-0285",
+   "title": "Koriun's Life of Mashtots (Mesrob), in French",
+   "record": "langlois-collection-historiens-armenie-tome2-fra-1/koriun-life-of-mesrop-mashtots-french",
+   "map_rows": [
+    "langlois_collection-historiens-armenie-tome2-fra_1869--koriun-life-of-mashtots"
+   ]
+  },
+  "LW-00816": {
+   "edition": "ED-0285",
+   "title": "Lazar of Parp, History of Armenia (Ghesarian's French)",
+   "record": "langlois-collection-historiens-armenie-tome2-fra-1/lazar-of-parp-history-of-armenia-french",
+   "map_rows": [
+    "langlois_collection-historiens-armenie-tome2-fra_1869--lazar-of-parp"
+   ]
+  },
+  "LW-00817": {
+   "edition": "ED-0286",
+   "title": "The Cape Town Commitment: A Confession of Faith and a Call to Action",
+   "record": "lausanne-movement-cape-town-commitment-2011/the-cape-town-commitment-2011",
+   "map_rows": [
+    "lausanne-movement_cape-town-commitment_2011--the-cape-town-commitment-2011"
+   ]
+  },
+  "LW-00818": {
+   "edition": "ED-0287",
+   "title": "Greek inscriptions of Nubia: King Silko, the Philae temple made a church, and Ibrim",
+   "record": "lefebvre-recueil-inscriptions-grecques-chretiennes/the-nubian-inscriptions-silko-at-kalabsha-the-philae-temple",
+   "map_rows": [
+    "lefebvre_recueil-inscriptions-grecques-chretiennes-egypte-grc-fra_1907--nubian-inscriptions"
+   ]
+  },
+  "LW-00819": {
+   "edition": "ED-0288",
+   "title": "Liberatus of Carthage, Short Account of the Nestorian and Eutychian Dispute",
+   "record": "liberatus-victor-tunnunensis-primasius-junillus-pl/liberatus-of-carthage-breviarium-causae-nestorianorum-et-eut",
+   "map_rows": [
+    "liberatus-victor-tunnunensis-primasius-junillus-pl68-lat_migne1866--liberatus-breviarium"
+   ]
+  },
+  "LW-00820": {
+   "edition": "ED-0289",
+   "title": "The Syriac Life of Peter the Iberian, in Raabe's German translation",
+   "record": "life-of-peter-the-iberian-petrus-der-iberer-deu-ra/the-syriac-life-of-peter-the-iberian-c-500-german-with-syria",
+   "map_rows": [
+    "life-of-peter-the-iberian_petrus-der-iberer-deu_raabe1895--peter-the-iberian-syriac-orthodox"
+   ]
+  },
+  "LW-00821": {
+   "edition": "ED-0290",
+   "title": "Queries and Answers by David Lipscomb (edited by J. W. Shepherd, 1910)",
+   "record": "lipscomb-queries-and-answers-shepherd1910/queries-and-answers-by-david-lipscomb-editor-of-the-gospel-a",
+   "map_rows": [
+    "lipscomb_queries-and-answers_shepherd1910--queries-and-answers-by-david-lipscomb-editor-of-the-gospel"
+   ]
+  },
+  "LW-00822": {
+   "edition": "ED-0291",
+   "title": "The Mirror of the Blessed Life of Jesus Christ, by Nicholas Love (Middle English, ed. Powell, 1908)",
+   "record": "love-mirror-of-the-blessed-life-of-jesus-christ-en/the-mirrour-of-the-blessed-lyf-of-jesu-christ-nicholas-love",
+   "map_rows": [
+    "love_mirror-of-the-blessed-life-of-jesus-christ-enm_powell1908--the-mirrour-of-the-blessed-lyf-of-jesu-christ-nicholas-love-middle-english-ed-l-f-powell--carthusian",
+    "love_mirror-of-the-blessed-life-of-jesus-christ-enm_powell1908--the-mirrour-of-the-blessed-lyf-of-jesu-christ-nicholas-love-middle-english-ed-l-f-powell-2",
+    "love_mirror-of-the-blessed-life-of-jesus-christ-enm_powell1908--the-mirrour-of-the-blessed-lyf-of-jesu-christ-nicholas-love-middle-english-ed-l-f-powell-3",
+    "love_mirror-of-the-blessed-life-of-jesus-christ-enm_powell1908--the-mirrour-of-the-blessed-lyf-of-jesu-christ-nicholas-love-middle-english-ed-l-f-powell"
+   ]
+  },
+  "LW-00823": {
+   "edition": "ED-0292",
+   "title": "Letters of Martin Luther, selected and translated by Margaret A. Currie (1908)",
+   "record": "luther-letters-of-martin-luther-currie1908/luther-letters-in-english-currie",
+   "map_rows": [
+    "luther_letters-of-martin-luther_currie1908--luther-letters-in-english-currie"
+   ]
+  },
+  "LW-00824": {
+   "edition": "ED-0293",
+   "title": "Luther's writings of 1529 to 1532 (Weimar edition, volume 30, part 3)",
+   "record": "luther-werke-kritische-gesamtausgabe-bd-30-abt-3-d/luther-writings-of-1529-1532-weimar-edition-30-3",
+   "map_rows": [
+    "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910--luther-writings-of-1529-1532-weimar-edition-30-3"
+   ]
+  },
+  "LW-00825": {
+   "edition": "ED-0293",
+   "title": "The Marburg Colloquy of 1529: the participants' reports and the fifteen Marburg Articles",
+   "record": "luther-werke-kritische-gesamtausgabe-bd-30-abt-3-d/the-marburg-colloquy-the-reports-of-hedio-the-anonymous-coll",
+   "map_rows": [
+    "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910--the-marburg-colloquy-the-reports-of-hedio-the-anonymous-collin-osiander-and-brenz-and-the-marburg-articles-with-their-signatures-weimar-edition-30-3"
+   ]
+  },
+  "LW-00826": {
+   "edition": "ED-0294",
+   "title": "Ebedjesu's collection of church canons, with the acts and canons of Timothy II's synod of 1318",
+   "record": "mai-scriptorum-veterum-nova-collectio-tomus10-ebed/ebedjesu-s-collection-of-canons-with-the-acts-and-canons-of",
+   "map_rows": [
+    "mai_scriptorum-veterum-nova-collectio-tomus10-ebedjesu-synodus-timothei-lat_mai1838--ebedjesu-s-collection-of-canons-with-the-acts-and-canons-of"
+   ]
+  },
+  "LW-00827": {
+   "edition": "ED-0295",
+   "title": "The Khuastuanift, a Manichaean lay confession (Le Coq's 1911 translation)",
+   "record": "manichaean-texts-dr-steins-turkish-khuastuanift-in/the-khuastuanift-the-manichaean-hearers-confession-turkish-w",
+   "map_rows": [
+    "manichaean-texts_dr-steins-turkish-khuastuanift-in-jras-1911_le-coq1911--khuastuanift-manichaean-confession-english-le-coq-1911"
+   ]
+  },
+  "LW-00828": {
+   "edition": "ED-0296",
+   "title": "A Manichaean treatise from Dunhuang, in French (Chavannes and Pelliot 1911, first part)",
+   "record": "manichaean-texts-traite-manicheen-retrouve-en-chin/a-manichaean-treatise-found-in-china-french-translation-firs",
+   "map_rows": [
+    "manichaean-texts_traite-manicheen-retrouve-en-chine-pt1-in-journal-asiatique-10-18-fra_chavannes-pelliot1911--chinese-manichaean-treatise-part-1-chavannes-pelliot-1911"
+   ]
+  },
+  "LW-00829": {
+   "edition": "ED-0297",
+   "title": "A Manichaean treatise found in China: Chavannes and Pelliot's French study, second part (1913)",
+   "record": "manichaean-texts-traite-manicheen-retrouve-en-chin/a-manichaean-treatise-found-in-china-french-translation-seco",
+   "map_rows": [
+    "manichaean-texts_traite-manicheen-retrouve-en-chine-pt2-in-journal-asiatique-11-1-fra_chavannes-pelliot1913--chinese-manichaean-treatise-part-2-chavannes-pelliot-1913"
+   ]
+  },
+  "LW-00830": {
+   "edition": "ED-0298",
+   "title": "Turkish Manichaean texts from Chotscho, with German translation (Le Coq 1911)",
+   "record": "manichaean-texts-tuerkische-manichaica-aus-chotsch/turkish-manichaean-texts-from-chotscho-with-german-translati",
+   "map_rows": [
+    "manichaean-texts_tuerkische-manichaica-aus-chotscho-1-in-abhandlungen-preuss-akademie-1911-deu-oui_le-coq1911--turkish-manichaean-texts-from-chotscho-le-coq-1911"
+   ]
+  },
+  "LW-00831": {
+   "edition": "ED-0299",
+   "title": "African church letters against the one-will teaching, 646 (in Mansi, volume 10)",
+   "record": "mansi-sacrorum-conciliorum-collectio-tomus-10-lat/the-african-synodal-letters-of-646-against-the-one-will-doct",
+   "map_rows": [
+    "mansi_sacrorum-conciliorum-collectio-tomus-10-lat_welter-facsimile1901--african-synods-646"
+   ]
+  },
+  "LW-00832": {
+   "edition": "ED-0300",
+   "title": "The acts of the Armenian councils of Sis (1307) and Adana, in Latin (Mansi, volume 25)",
+   "record": "mansi-sacrorum-conciliorum-collectio-tomus-25-1300/mansi-tomus-25-1300-1344-the-councils-of-sis-1307-and-adana",
+   "map_rows": [
+    "mansi_sacrorum-conciliorum-collectio-tomus-25-1300-1344-lat_welter-facsimile1903--mansi-tomus-25-1300-1344-the-councils-of-sis-1307-and-adana"
+   ]
+  },
+  "LW-00833": {
+   "edition": "ED-0301",
+   "title": "A late summary of a Carthage council under Aurelius (in Mansi, volume 3)",
+   "record": "mansi-sacrorum-conciliorum-collectio-tomus-3-347-4/aurelius-s-carthage-synod-in-mansi-tom-3",
+   "map_rows": [
+    "mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901--aurelius-s-carthage-synod-in-mansi-tom-3"
+   ]
+  },
+  "LW-00834": {
+   "edition": "ED-0301",
+   "title": "The first Council of Carthage under Bishop Gratus (in Mansi, volume 3)",
+   "record": "mansi-sacrorum-conciliorum-collectio-tomus-3-347-4/carthage-i-sub-grato-in-mansi-tom-3",
+   "map_rows": [
+    "mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901--carthage-i-sub-grato-in-mansi-tom-3"
+   ]
+  },
+  "LW-00835": {
+   "edition": "ED-0301",
+   "title": "The Code of Canons of the African Church (in Mansi, volume 3)",
+   "record": "mansi-sacrorum-conciliorum-collectio-tomus-3-347-4/codex-canonum-ecclesiae-africanae-in-mansi-tom-3",
+   "map_rows": [
+    "mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901--codex-canonum-ecclesiae-africanae-in-mansi-tom-3"
+   ]
+  },
+  "LW-00836": {
+   "edition": "ED-0301",
+   "title": "A second Council of Hippo: one surviving canon (in Mansi, volume 3)",
+   "record": "mansi-sacrorum-conciliorum-collectio-tomus-3-347-4/council-of-hippo-ii-in-mansi-tom-3",
+   "map_rows": [
+    "mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901--council-of-hippo-ii-in-mansi-tom-3"
+   ]
+  },
+  "LW-00837": {
+   "edition": "ED-0302",
+   "title": "Augustine's sermon after the conference with the Donatists",
+   "record": "mansi-sacrorum-conciliorum-collectio-tomus-4-410-4/augustine-sermo-post-collationem-in-mansi-tom-4",
+   "map_rows": [
+    "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901--augustine-sermo-post-collationem-in-mansi-tom-4"
+   ]
+  },
+  "LW-00838": {
+   "edition": "ED-0302",
+   "title": "Canons of a council of Hippo Regius",
+   "record": "mansi-sacrorum-conciliorum-collectio-tomus-4-410-4/hippo-regiense-council-in-mansi-tom-4",
+   "map_rows": [
+    "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901--hippo-regiense-council-in-mansi-tom-4"
+   ]
+  },
+  "LW-00839": {
+   "edition": "ED-0302",
+   "title": "The Persian synod that barred appeals against the catholicos",
+   "record": "mansi-sacrorum-conciliorum-collectio-tomus-4-410-4/the-synod-of-the-persian-bishops-under-the-catholicos-dadish",
+   "map_rows": [
+    "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901--markabta-424"
+   ]
+  },
+  "LW-00840": {
+   "edition": "ED-0303",
+   "title": "The minutes of the Second Council of Ephesus (449), as read at Chalcedon",
+   "record": "mansi-sacrorum-conciliorum-collectio-tomus-6-441-4/acts-of-the-second-council-of-ephesus-449-as-read-at-chalced",
+   "map_rows": [
+    "mansi_sacrorum-conciliorum-collectio-tomus-6-441-451-lat_welter-facsimile1901--ephesus-449-acts-in-chalcedon"
+   ]
+  },
+  "LW-00841": {
+   "edition": "ED-0304",
+   "title": "Acts of the Synod of Constantinople of 536 under Menas (in Mansi, volume 8)",
+   "record": "mansi-sacrorum-conciliorum-collectio-tomus-8-492-5/the-synod-of-constantinople-of-536-under-menas-the-acts-in-m",
+   "map_rows": [
+    "mansi_sacrorum-conciliorum-collectio-tomus-8-492-536-lat_welter-facsimile1901--synod-of-constantinople-536-in-mansi-8"
+   ]
+  },
+  "LW-00842": {
+   "edition": "ED-0305",
+   "title": "History of the Carmelite nuns of Compiègne, guillotined in 1794 (published 1836)",
+   "record": "marie-de-l-incarnation-compiegne-histoire-des-carm/histoire-des-religieuses-carm-lites-de-compi-gne-posthumous",
+   "map_rows": [
+    "marie-de-l-incarnation-compiegne_histoire-des-carmelites-de-compiegne-fra_1836--histoire-des-religieuses-carmelites-de-compiegne-posthumous"
+   ]
+  },
+  "LW-00843": {
+   "edition": "ED-0306",
+   "title": "Syriac texts on the Council of Nicaea attributed to Marutha of Maipherqat (Braun's German translation)",
+   "record": "maruta-of-maipherqat-de-sancta-nicaena-synodo-syri/de-sancta-nicaena-synodo-the-syriac-texts-on-the-council-of",
+   "map_rows": [
+    "maruta-of-maipherqat_de-sancta-nicaena-synodo-syrische-texte-deu_braun1898--syriac-nicene-dossier-german-2",
+    "maruta-of-maipherqat_de-sancta-nicaena-synodo-syrische-texte-deu_braun1898--syriac-nicene-dossier-german"
+   ]
+  },
+  "LW-00844": {
+   "edition": "ED-0307",
+   "title": "Matthew of Edessa's Chronicle, with the continuation by Gregory the Priest (French)",
+   "record": "matthew-of-edessa-chronique-with-gregory-the-pries/matthew-of-edessa-chronicle-with-the-continuation-of-gregory",
+   "map_rows": [
+    "matthew-of-edessa_chronique-with-gregory-the-priest-fra_dulaurier1858--matthew-of-edessa-chronicle-french-dulaurier-1858"
+   ]
+  },
+  "LW-00845": {
+   "edition": "ED-0308",
+   "title": "Collection of concordats between the Holy See and civil powers (Mercati, 1919)",
+   "record": "mercati-raccolta-di-concordati-ita-fra-lat-1919/raccolta-di-concordati-su-materie-ecclesiastiche-tra-la-sant",
+   "map_rows": [
+    "mercati_raccolta-di-concordati-ita-fra-lat_1919--raccolta-di-concordati-su-materie-ecclesiastiche-tra-la"
+   ]
+  },
+  "LW-00846": {
+   "edition": "ED-0309",
+   "title": "Corippus, the Iohannis: a Latin epic on John's war in Africa",
+   "record": "mgh-aa-3-victor-vitensis-corippus-halm1879/corippus-iohannis-seu-de-bellis-libycis-latin-epic",
+   "map_rows": [
+    "mgh-aa-3_victor-vitensis-corippus-halm1879--corippus-iohannis"
+   ]
+  },
+  "LW-00847": {
+   "edition": "ED-0310",
+   "title": "Michael the Syrian's Chronicle, Books VIII to XI (Chabot's French)",
+   "record": "michael-the-syrian-chronique-tome2-livres-viii-xi/chronique-de-michel-le-syrien-tome-ii-books-viii-to-xi-frenc",
+   "map_rows": [
+    "michael-the-syrian_chronique-tome2-livres-viii-xi-fra_chabot1901--chronicle-books-viii-to-xi-french-2",
+    "michael-the-syrian_chronique-tome2-livres-viii-xi-fra_chabot1901--chronicle-books-viii-to-xi-french"
+   ]
+  },
+  "LW-00848": {
+   "edition": "ED-0311",
+   "title": "Copts and Moslems under British Control (Kyriakos Mikhail, 1911)",
+   "record": "mikhail-copts-and-moslems-under-british-control-19/kyriakos-mikhail-copts-and-moslems-under-british-control-191",
+   "map_rows": [
+    "mikhail_copts-and-moslems-under-british-control_1911--kyriakos-mikhail-copts-and-moslems-under-british-control"
+   ]
+  },
+  "LW-00849": {
+   "edition": "ED-0312",
+   "title": "The Octavius of Minucius Felix (Latin, Boenig's edition)",
+   "record": "minucius-felix-octavius-lat-boenig1903/the-octavius-of-minucius-felix",
+   "map_rows": [
+    "minucius-felix_octavius-lat_boenig1903--the-octavius-of-minucius-felix"
+   ]
+  },
+  "LW-00850": {
+   "edition": "ED-0313",
+   "title": "The Octavius of Minucius Felix",
+   "record": "minucius-felix-octavius-lat-halm1867-csel2-tei/the-octavius-of-minucius-felix",
+   "map_rows": [
+    "minucius-felix_octavius-lat_halm1867-csel2-tei--the-octavius-of-minucius-felix"
+   ]
+  },
+  "LW-00851": {
+   "edition": "ED-0314",
+   "title": "The Octavius of Minucius Felix (Waltzing's Latin text, 1912)",
+   "record": "minucius-felix-octavius-lat-waltzing1912/the-octavius-of-minucius-felix",
+   "map_rows": [
+    "minucius-felix_octavius-lat_waltzing1912--the-octavius-of-minucius-felix"
+   ]
+  },
+  "LW-00852": {
+   "edition": "ED-0315",
+   "title": "The Mirror of Simple Souls, in the fifteenth-century English version (edited 1927)",
+   "record": "mirror-of-simple-souls-english-version-kirchberger/the-mirror-of-simple-souls-english-version-of-an-anonymous-f",
+   "map_rows": [
+    "mirror-of-simple-souls_english-version-kirchberger1927--the-mirror-of-simple-souls-english-version-of-an-anonymous-frenc"
+   ]
+  },
+  "LW-00853": {
+   "edition": "ED-0316",
+   "title": "Encomium on Saint Michael the Archangel, under the name of Theodosius of Alexandria",
+   "record": "miscellaneous-coptic-texts-upper-egypt-budge1915/encomium-on-st-michael-the-archangel-attributed-to-theodosiu",
+   "map_rows": [
+    "miscellaneous-coptic-texts-upper-egypt_budge1915--theodosius-encomium-michael"
+   ]
+  },
+  "LW-00854": {
+   "edition": "ED-0317",
+   "title": "Treatise on the True Devotion to the Blessed Virgin (Faber's English, 1863)",
+   "record": "montfort-true-devotion-to-the-blessed-virgin-faber/treatise-on-the-true-devotion-to-the-blessed-virgin-c-1712-f",
+   "map_rows": [
+    "montfort_true-devotion-to-the-blessed-virgin_faber1863--treatise-on-the-true-devotion-to-the-blessed-virgin-c-1712"
+   ]
+  },
+  "LW-00855": {
+   "edition": "ED-0318",
+   "title": "Old documents on the origins of the Donatist schism, from 303 (Migne's printing)",
+   "record": "monumenta-vetera-donatistarum-303-340-migne-pl8/monumenta-vetera-ad-donatistarum-historiam-pertinentia-303-3",
+   "map_rows": [
+    "monumenta-vetera-donatistarum-303-340_migne-pl8--monumenta-vetera-ad-donatistarum-historiam-pertinentia-303"
+   ]
+  },
+  "LW-00856": {
+   "edition": "ED-0319",
+   "title": "The canons of Aghuen under King Vachagan of Albania (German of 1897)",
+   "record": "movses-daskhurantsi-beitraege-zur-albanischen-gesc/the-canons-of-aghuen-under-king-vachagan-movses-daskhurantsi",
+   "map_rows": [
+    "movses-daskhurantsi_beitraege-zur-albanischen-geschichte-deu_manandian1897--canons-of-aghuen-in-movses-daskhurantsi-german-manandian-1897"
+   ]
+  },
+  "LW-00857": {
+   "edition": "ED-0320",
+   "title": "Works of Niceta of Remesiana: baptismal instructions, treatises, two sermons and the Te Deum (Burn's edition)",
+   "record": "niceta-remesiana-life-and-works-lat-burn1905/niceta-of-remesiana-works-burn-1905-the-instructions-for-tho",
+   "map_rows": [
+    "niceta-remesiana_life-and-works-lat_burn1905--works-lat"
+   ]
+  },
+  "LW-00858": {
+   "edition": "ED-0321",
+   "title": "Synaxaristes of the Twelve Months, volume 2: saints' days from March to August (Greek)",
+   "record": "nikodemos-hagiorite-synaxaristes-vol2-mar-aug-grc/synaxaristes-of-the-twelve-months-volume-2-march-to-august-g",
+   "map_rows": [
+    "nikodemos-hagiorite_synaxaristes-vol2-mar-aug-grc_1900--synaxaristes-of-the-twelve-months-volume-2-march-to-august-2",
+    "nikodemos-hagiorite_synaxaristes-vol2-mar-aug-grc_1900--synaxaristes-of-the-twelve-months-volume-2-march-to-august-3"
+   ]
+  },
+  "LW-00859": {
+   "edition": "ED-0322",
+   "title": "Life of Saint Norbert, by a Premonstratensian canon (Migne, Latin)",
+   "record": "norbert-xanten-vita-b-and-sermons-in-pl170-lat-mig/vita-s-norberti-by-a-premonstratensian-canon-of-his-time-pl",
+   "map_rows": [
+    "norbert-xanten_vita-b-and-sermons-in-pl170-lat_migne1894--vita-s-norberti-by-a-premonstratensian-canon-of-his-time-pl-170"
+   ]
+  },
+  "LW-00860": {
+   "edition": "ED-0323",
+   "title": "An Exact Exposition of the Orthodox Faith (John of Damascus)",
+   "record": "npnf209-hilary-poitiers-john-damascus/an-exact-exposition-of-the-orthodox-faith-de-fide-orthodoxa",
+   "map_rows": [
+    "npnf209_hilary-poitiers-john-damascus--an-exact-exposition-of-the-orthodox-faith-de-fide-orthodoxa"
+   ]
+  },
+  "LW-00861": {
+   "edition": "ED-0323",
+   "title": "On the Councils, or The Faith of the Easterns (Hilary of Poitiers)",
+   "record": "npnf209-hilary-poitiers-john-damascus/de-synodis-on-the-councils",
+   "map_rows": [
+    "npnf209_hilary-poitiers-john-damascus--de-synodis-on-the-councils",
+    "npnf209_hilary-poitiers-john-damascus--de-synodis-on-the-councils-2",
+    "npnf209_hilary-poitiers-john-damascus--de-synodis-on-the-councils-3"
+   ]
+  },
+  "LW-00862": {
+   "edition": "ED-0323",
+   "title": "On the Trinity (Hilary of Poitiers)",
+   "record": "npnf209-hilary-poitiers-john-damascus/de-trinitate-on-the-trinity",
+   "map_rows": [
+    "npnf209_hilary-poitiers-john-damascus--de-trinitate-on-the-trinity",
+    "npnf209_hilary-poitiers-john-damascus--de-trinitate-on-the-trinity-2"
+   ]
+  },
+  "LW-00863": {
+   "edition": "ED-0323",
+   "title": "Homilies on Psalms 1, 53 and 130 (Hilary of Poitiers)",
+   "record": "npnf209-hilary-poitiers-john-damascus/homilies-on-psalms-i-liii-cxxx",
+   "map_rows": [
+    "npnf209_hilary-poitiers-john-damascus--homilies-on-psalms-i-liii-cxxx"
+   ]
+  },
+  "LW-00864": {
+   "edition": "ED-0324",
+   "title": "The Servant of God Abbot Mechitar: His Life and Times (Italian, 1914)",
+   "record": "nurikhan-servo-di-dio-abate-mechitar-ita-1914/il-servo-di-dio-abate-mechitar-sua-vita-e-suoi-tempi-1914",
+   "map_rows": [
+    "nurikhan_servo-di-dio-abate-mechitar-ita_1914--il-servo-di-dio-abate-mechitar-sua-vita-e-suoi-tempi-1914"
+   ]
+  },
+  "LW-00865": {
+   "edition": "ED-0325",
+   "title": "The Occupatio, a long Latin poem attributed to Abbot Odo of Cluny",
+   "record": "odo-cluny-occupatio-lat-swoboda1900/odo-of-cluny-occupatio-swoboda-1900",
+   "map_rows": [
+    "odo-cluny_occupatio-lat_swoboda1900--odo-of-cluny-occupatio-swoboda-1900"
+   ]
+  },
+  "LW-00866": {
+   "edition": "ED-0326",
+   "title": "Origen's Commentary on Romans, Books I to V (Rufinus's Latin)",
+   "record": "origen-commentarii-in-epistolam-ad-romanos-libri-1/commentary-on-the-epistle-to-the-romans-books-i-to-v-rufinus",
+   "map_rows": [
+    "origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836--commentary-on-romans-books-i-v",
+    "origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836--commentary-on-romans-books-i-v-transmission"
+   ]
+  },
+  "LW-00867": {
+   "edition": "ED-0327",
+   "title": "Origen's Commentary on Romans, Books VI to X (Rufinus's Latin)",
+   "record": "origen-commentarii-in-epistolam-ad-romanos-libri-6/commentary-on-the-epistle-to-the-romans-books-vi-to-x-rufinu",
+   "map_rows": [
+    "origen_commentarii-in-epistolam-ad-romanos-libri-6-10-lat_lommatzsch1837--commentary-on-romans-books-vi-x",
+    "origen_commentarii-in-epistolam-ad-romanos-libri-6-10-lat_lommatzsch1837--commentary-on-romans-books-vi-x-transmission"
+   ]
+  },
+  "LW-00868": {
+   "edition": "ED-0328",
+   "title": "Origen's Commentary on John's Gospel, Greek, part two (Books 13, 19, 20, 28 and 32)",
+   "record": "origen-commentarii-in-evangelium-joannis-tomus2-gr/commentary-on-the-gospel-of-john-greek-part-ii",
+   "map_rows": [
+    "origen_commentarii-in-evangelium-joannis-tomus2-grc_lommatzsch1832--commentary-on-the-gospel-of-john-greek-part-ii"
+   ]
+  },
+  "LW-00869": {
+   "edition": "ED-0329",
+   "title": "Origen's Commentary on Matthew, Greek books, first part (tomes X to XV with two early extracts)",
+   "record": "origen-commentarii-in-evangelium-matthaei-tomus3-g/commentary-on-the-gospel-of-matthew-greek-part-i",
+   "map_rows": [
+    "origen_commentarii-in-evangelium-matthaei-tomus3-grc-lat_lommatzsch1834--commentary-on-the-gospel-of-matthew-greek-part-i"
+   ]
+  },
+  "LW-00870": {
+   "edition": "ED-0330",
+   "title": "Origen's Commentary on Matthew, Part II (Greek, then old Latin)",
+   "record": "origen-commentarii-in-evangelium-matthaei-tomus4-g/commentary-on-the-gospel-of-matthew-greek-and-latin-part-ii",
+   "map_rows": [
+    "origen_commentarii-in-evangelium-matthaei-tomus4-grc-lat_lommatzsch1834--commentary-on-the-gospel-of-matthew-greek-and-latin-part-ii"
+   ]
+  },
+  "LW-00871": {
+   "edition": "ED-0331",
+   "title": "Origen's commentary on Matthew (last part), homilies on Luke, and fragments",
+   "record": "origen-commentarii-in-evangelium-matthaei-tomus5-l/commentary-on-the-gospel-of-matthew-part-iii-with-the-homili",
+   "map_rows": [
+    "origen_commentarii-in-evangelium-matthaei-tomus5-lat_lommatzsch1835--commentary-on-the-gospel-of-matthew-part-iii-with-the-homilies-on-luke"
+   ]
+  },
+  "LW-00872": {
+   "edition": "ED-0332",
+   "title": "On Prayer, by Origen (Koetschau's Greek text)",
+   "record": "origen-de-oratione-grc-koetschau1899/de-oratione-on-prayer",
+   "map_rows": [
+    "origen_de-oratione-grc_koetschau1899--de-oratione-on-prayer"
+   ]
+  },
+  "LW-00873": {
+   "edition": "ED-0333",
+   "title": "Pamphilus, Defence of Origen, Book I (Rufinus's Latin)",
+   "record": "origen-opera-omnia-t7-pamphilus-apologia-pg17-grc/pamphilus-apologia-pro-origene-book-i-in-rufinus-s-latin-mig",
+   "map_rows": [
+    "origen_opera-omnia-t7-pamphilus-apologia-pg17-grc-lat_migne1857--apologia-pro-origene-book-1"
+   ]
+  },
+  "LW-00874": {
+   "edition": "ED-0334",
+   "title": "Letters of Japanese Christians and catechists, 1598-1651, in Pages's French annexes",
+   "record": "pages-histoire-religion-chretienne-japon-annexes-f/annexes-letters-of-japanese-christians-and-catechists-1598-1",
+   "map_rows": [
+    "pages_histoire-religion-chretienne-japon-annexes-fra_1870--annexes-letters-of-japanese-christians-1598-1651-in-french-translation"
+   ]
+  },
+  "LW-00875": {
+   "edition": "ED-0335",
+   "title": "Letters and records of King Afonso I of Kongo, 1512-1540",
+   "record": "paiva-manso-historia-do-congo-documentos-por-1877/letters-charters-and-inquests-of-d-afonso-i-mvemba-a-nzinga",
+   "map_rows": [
+    "paiva-manso_historia-do-congo-documentos-por_1877--letters-charters-and-inquests-of-d-afonso-i-of-kongo",
+    "paiva-manso_historia-do-congo-documentos-por_1877--letters-charters-and-inquests-of-d-afonso-i-of-kongo-2"
+   ]
+  },
+  "LW-00876": {
+   "edition": "ED-0336",
+   "title": "Pallu, Short Report of the Missions and Journeys of the French Bishops",
+   "record": "pallu-relation-abregee-des-missions-et-des-voyages/pallu-relation-abr-g-e-des-missions-et-des-voyages-des-vesqu",
+   "map_rows": [
+    "pallu_relation-abregee-des-missions-et-des-voyages-des-evesques-francois-fra_1682--pallu-relation-abregee-des-missions"
+   ]
+  },
+  "LW-00877": {
+   "edition": "ED-0337",
+   "title": "Pamphilus, Defence of Origen, Book I, in Rufinus's Latin",
+   "record": "pamphilus-apologia-pro-origene-rufinus-lat-lommatz/pamphilus-apologia-pro-origene-book-i-in-rufinus-s-latin-lom",
+   "map_rows": [
+    "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846--apologia-pro-origene-book-1"
+   ]
+  },
+  "LW-00878": {
+   "edition": "ED-0338",
+   "title": "Passions and Lives of saints of the Merovingian age (the rest of Krusch's volume, Latin)",
+   "record": "passiones-vitaeque-sanctorum-merovingici-mgh-srm-3/the-other-lives-in-the-volume-passiones-and-vitae-of-the-mer",
+   "map_rows": [
+    "passiones-vitaeque-sanctorum-merovingici-mgh-srm-3-lat_krusch1896--other-merovingian-lives"
+   ]
+  },
+  "LW-00879": {
+   "edition": "ED-0338",
+   "title": "The Life of Caesarius, bishop of Arles, in two books (Latin)",
+   "record": "passiones-vitaeque-sanctorum-merovingici-mgh-srm-3/vita-caesarii-episcopi-arelatensis-libri-duo-latin",
+   "map_rows": [
+    "passiones-vitaeque-sanctorum-merovingici-mgh-srm-3-lat_krusch1896--vita-caesarii"
+   ]
+  },
+  "LW-00880": {
+   "edition": "ED-0339",
+   "title": "Muirchu's Life of Patrick, in English",
+   "record": "patrick-writings-and-life-with-muirchu-eng-white19/muirchu-life-of-patrick-english",
+   "map_rows": [
+    "patrick_writings-and-life-with-muirchu-eng_white1920--muirchu-life-of-patrick"
+   ]
+  },
+  "LW-00881": {
+   "edition": "ED-0339",
+   "title": "Patrick's Confession and Letter to the soldiers of Coroticus, with the Lorica and Sayings",
+   "record": "patrick-writings-and-life-with-muirchu-eng-white19/patrick-confession-and-letter-to-the-soldiers-of-coroticus-e",
+   "map_rows": [
+    "patrick_writings-and-life-with-muirchu-eng_white1920--patrick-confession-letter"
+   ]
+  },
+  "LW-00882": {
+   "edition": "ED-0340",
+   "title": "The Book of the Laws of Countries (Bardaisan's dialogue on fate), with Nau's Latin translation",
+   "record": "patrologia-syriaca-pars1-t2-aphrahat-dem23-bardesa/the-book-of-the-laws-of-countries-liber-legum-regionum-syria",
+   "map_rows": [
+    "patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907--liber-legum-regionum-nau"
+   ]
+  },
+  "LW-00883": {
+   "edition": "ED-0341",
+   "title": "The fragments of Paul of Samosata, with Bardy's French commentary",
+   "record": "paul-samosata-paul-de-samosate-etude-historique-fr/paul-of-samosata-the-fragments-text-and-french-commentary-ba",
+   "map_rows": [
+    "paul-samosata_paul-de-samosate-etude-historique-fra-grc_bardy1923--paul-of-samosata-fragments-bardy-1923"
+   ]
+  },
+  "LW-00884": {
+   "edition": "ED-0342",
+   "title": "Paul of Samosata: the fragments, with the letter of Hymenaeus (Loofs, 1924)",
+   "record": "paul-samosata-paulus-von-samosata-fragmente-tu44-5/paul-of-samosata-the-fragments-with-the-letter-of-hymenaeus",
+   "map_rows": [
+    "paul-samosata_paulus-von-samosata-fragmente-tu44-5-deu-grc_loofs1924--paul-of-samosata-fragments-loofs-1924"
+   ]
+  },
+  "LW-00885": {
+   "edition": "ED-0343",
+   "title": "Lives of John and Euthymius and of George the Hagiorite, Georgian monks of Athos (Peeters's Latin)",
+   "record": "peeters-histoires-monastiques-georgiennes-in-anale/life-of-john-and-euthymius-life-of-george-the-hagiorite-lati",
+   "map_rows": [
+    "peeters_histoires-monastiques-georgiennes-in-analecta-bollandiana-36-37-lat-fra_1917-1919--life-of-john-and-euthymius-life-of-george-the-hagiorite"
+   ]
+  },
+  "LW-00886": {
+   "edition": "ED-0344",
+   "title": "The Philokalia of the holy neptic fathers, volume two (Athens, 1893)",
+   "record": "philokalia-ton-ieron-neptikon-v2-grc-tzelatis1893/philokalia-ton-hieron-neptikon-vol-2-venice-1782-athens-2nd",
+   "map_rows": [
+    "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893--philokalia-ton-hieron-neptikon-vol-2-venice-1782-athens-2nd"
+   ]
+  },
+  "LW-00887": {
+   "edition": "ED-0344",
+   "title": "Philokalia, volume two: the Gregory of Sinai, Gregory Palamas and Xanthopouloi section",
+   "record": "philokalia-ton-ieron-neptikon-v2-grc-tzelatis1893/philokalia-vol-2-gregory-of-sinai-gregory-palamas-kallistos",
+   "map_rows": [
+    "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893--philokalia-vol-2-gregory-of-sinai-gregory-palamas-kallistos"
+   ]
+  },
+  "LW-00888": {
+   "edition": "ED-0345",
+   "title": "Philostorgius' Church History, as summarized by Photius",
+   "record": "philostorgius-ecclesiastical-history-walford1855/ecclesiastical-history-surviving-only-as-photius-epitome",
+   "map_rows": [
+    "philostorgius_ecclesiastical-history_walford1855--ecclesiastical-history-surviving-only-as-photius-epitome",
+    "philostorgius_ecclesiastical-history_walford1855--ecclesiastical-history-surviving-only-as-photius-epitome-2",
+    "philostorgius_ecclesiastical-history_walford1855--ecclesiastical-history-surviving-only-as-photius-epitome-3"
+   ]
+  },
+  "LW-00889": {
+   "edition": "ED-0346",
+   "title": "The Discourses of Philoxenus on Christian life and character",
+   "record": "philoxenus-of-mabbug-discourses-budge1894/the-discourses-of-philoxenus",
+   "map_rows": [
+    "philoxenus-of-mabbug_discourses_budge1894--the-discourses-of-philoxenus"
+   ]
+  },
+  "LW-00890": {
+   "edition": "ED-0347",
+   "title": "Letter to Diognetus (Greek text)",
+   "record": "pseudo-justin-epistle-to-diognetus-grc-lake1917/epistle-to-diognetus",
+   "map_rows": [
+    "pseudo-justin_epistle-to-diognetus-grc_lake1917--epistle-to-diognetus"
+   ]
+  },
+  "LW-00891": {
+   "edition": "ED-0348",
+   "title": "The Racovian Catechism, in Thomas Rees's 1818 English",
+   "record": "racovian-catechism-racovian-catechism-rees1818/the-racovian-catechism-1680-latin-recension-english-by-thoma",
+   "map_rows": [
+    "racovian-catechism_racovian-catechism_rees1818--the-racovian-catechism"
+   ]
+  },
+  "LW-00892": {
+   "edition": "ED-0349",
+   "title": "The Unreasonableness of the Charge of Imposition (1719)",
+   "record": "ridgley-thomas-unreasonableness-of-the-charge-of-i/the-unreasonableness-of-the-charge-of-imposition-1719",
+   "map_rows": [
+    "ridgley-thomas_unreasonableness-of-the-charge-of-imposition_1719--the-unreasonableness-of-the-charge-of-imposition-1719"
+   ]
+  },
+  "LW-00893": {
+   "edition": "ED-0350",
+   "title": "Life of Robert of Molesme by a monk of Molesme, with Robert's letters (PL 157)",
+   "record": "robert-molesme-vita-et-epistolae-in-pl157-lat-mign/life-of-robert-of-molesme-by-a-monk-of-molesme-with-robert-s",
+   "map_rows": [
+    "robert-molesme_vita-et-epistolae-in-pl157-lat_migne1899--life-of-robert-of-molesme-by-a-monk-of-molesme-with-robert-s"
+   ]
+  },
+  "LW-00894": {
+   "edition": "ED-0351",
+   "title": "The Ways of Providence",
+   "record": "roberts-robert-ways-of-providence-1881/the-ways-of-providence-authentically-illustrated",
+   "map_rows": [
+    "roberts-robert_ways-of-providence_1881--the-ways-of-providence-authentically-illustrated"
+   ]
+  },
+  "LW-00895": {
+   "edition": "ED-0352",
+   "title": "Origen's Homilies on Numbers, in Rufinus's Latin",
+   "record": "rufinus-aquileia-origenes-werke-bd7-homilien-numer/homilies-on-numbers",
+   "map_rows": [
+    "anf09_gospel-of-peter-diatessaron-origen-commentaries--homilies-on-numbers",
+    "rufinus-aquileia_origenes-werke-bd7-homilien-numeri_baehrens1921--homilies-on-numbers"
+   ]
+  },
+  "LW-00896": {
+   "edition": "ED-0353",
+   "title": "Martyr accounts from the Danube: Irenaeus, Pollio, Serenus and Quirinus, with Prudentius's hymn (Ruinart)",
+   "record": "ruinart-acta-martyrum-sincera-lat-grc-ratisbon1859/ruinart-acta-sincera-the-passio-of-irenaeus-of-sirmium-of-po",
+   "map_rows": [
+    "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859--danube-martyr-acts"
+   ]
+  },
+  "LW-00897": {
+   "edition": "ED-0354",
+   "title": "Millennial Dawn, volume 1: The Plan of the Ages",
+   "record": "russell-millennial-dawn-v1-plan-of-the-ages-1886/millennial-dawn-the-path-of-the-just-is-as-the-shining-light",
+   "map_rows": [
+    "russell_millennial-dawn-v1-plan-of-the-ages_1886--millennial-dawn-the-path-of-the-just-is-as-the-shining-light"
+   ]
+  },
+  "LW-00898": {
+   "edition": "ED-0355",
+   "title": "The Russian Primary Chronicle (Tale of Bygone Years), translated by Cross",
+   "record": "russian-primary-chronicle-cross1930/the-russian-primary-chronicle-tr-cross-1930",
+   "map_rows": [
+    "russian-primary-chronicle_cross1930--the-russian-primary-chronicle-tr-cross-1930-1054-1240",
+    "russian-primary-chronicle_cross1930--the-russian-primary-chronicle-tr-cross-1930"
+   ]
+  },
+  "LW-00899": {
+   "edition": "ED-0356",
+   "title": "From St. Francis to Dante: extracts from Salimbene's Chronicle, translated by G. G. Coulton",
+   "record": "salimbene-from-st-francis-to-dante-coulton1907/salimbene-extracts-from-the-chronicle-english-coulton-1907",
+   "map_rows": [
+    "salimbene_from-st-francis-to-dante_coulton1907--salimbene-extracts-from-the-chronicle-english-coulton-1907"
+   ]
+  },
+  "LW-00900": {
+   "edition": "ED-0357",
+   "title": "Scheibel's news of the Lutheran church in Silesia, 1832-1833, with original letters",
+   "record": "scheibel-nachrichten-vom-neuesten-zustande-der-lut/scheibel-nachrichten-vom-neuesten-zustande-der-lutherischen",
+   "map_rows": [
+    "scheibel_nachrichten-vom-neuesten-zustande-der-lutherischen-kirche-in-schlesien-deu_nuernberg1833--scheibel-nachrichten-vom-neuesten-zustande-der-lutherischen-kirche-in-schlesien-1833"
+   ]
+  },
+  "LW-00901": {
+   "edition": "ED-0358",
+   "title": "The World's Most Famous Court Trial: the Tennessee Evolution Case (1925)",
+   "record": "scopes-trial-worlds-most-famous-court-trial-tennes/the-world-s-most-famous-court-trial-tennessee-evolution-case",
+   "map_rows": [
+    "scopes-trial_worlds-most-famous-court-trial-tennessee-evolution-case-3e_1925--the-world-s-most-famous-court-trial-tennessee-evolution-case"
+   ]
+  },
+  "LW-00902": {
+   "edition": "ED-0359",
+   "title": "The Mirror of Perfection (English by Sebastian Evans, 1899)",
+   "record": "speculum-perfectionis-mirror-of-perfection-evans18/the-mirror-of-perfection-speculum-perfectionis-english-by-se",
+   "map_rows": [
+    "speculum-perfectionis_mirror-of-perfection_evans1899--the-mirror-of-perfection-speculum-perfectionis-english-by"
+   ]
+  },
+  "LW-00903": {
+   "edition": "ED-0360",
+   "title": "The Spiritual Priesthood, in seventy questions and answers (Spener, German, 1851 reprint)",
+   "record": "spener-geistliches-priesterthum-deu-steinkopf1851/das-geistliche-priesterthum-siebenzig-fragen-und-antworten-1",
+   "map_rows": [
+    "spener_geistliches-priesterthum-deu_steinkopf1851--das-geistliche-priesterthum-siebenzig-fragen-und-antworten"
+   ]
+  },
+  "LW-00904": {
+   "edition": "ED-0361",
+   "title": "Stephanos of Taron, Universal History (German translation of 1907)",
+   "record": "stepanos-taron-armenische-geschichte-deu-gelzer-bu/stepanos-of-taron-universal-history-tr-gelzer-and-burckhardt",
+   "map_rows": [
+    "stepanos-taron_armenische-geschichte-deu_gelzer-burckhardt1907--stepanos-of-taron-universal-history-tr-gelzer-and-burckhardt"
+   ]
+  },
+  "LW-00905": {
+   "edition": "ED-0362",
+   "title": "The Coptic Arabic Synaxarium, part 1: months of Tout and Babeh (Basset's French)",
+   "record": "synaxaire-arabe-jacobite-po1-thout-babeh-synaxaire/le-synaxaire-arabe-jacobite-i-months-of-tout-and-babeh-with",
+   "map_rows": [
+    "synaxaire-arabe-jacobite_po1-thout-babeh-synaxaire-ethiopien-fra_basset-guidi1907--synaxaire-arabe-tout-babeh--voice",
+    "synaxaire-arabe-jacobite_po1-thout-babeh-synaxaire-ethiopien-fra_basset-guidi1907--synaxaire-arabe-tout-babeh"
+   ]
+  },
+  "LW-00906": {
+   "edition": "ED-0363",
+   "title": "The Way of Perfection, by Teresa of Avila (Stanbrook English, 1919)",
+   "record": "teresa-of-avila-way-of-perfection-stanbrook1919/the-way-of-perfection-camino-de-perfeccion-stanbrook-transla",
+   "map_rows": [
+    "teresa-of-avila_way-of-perfection_stanbrook1919--way-of-perfection"
+   ]
+  },
+  "LW-00907": {
+   "edition": "ED-0364",
+   "title": "On the Soul (Tertullian, De anima), Latin text",
+   "record": "tertullian-opera-pars1-lat-reifferscheid-wissowa-c/a-treatise-on-the-soul-de-anima",
+   "map_rows": [
+    "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20--a-treatise-on-the-soul-de-anima"
+   ]
+  },
+  "LW-00908": {
+   "edition": "ED-0364",
+   "title": "To the Nations (Tertullian, Ad nationes), two books, Latin text",
+   "record": "tertullian-opera-pars1-lat-reifferscheid-wissowa-c/ad-nationes",
+   "map_rows": [
+    "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20--ad-nationes"
+   ]
+  },
+  "LW-00909": {
+   "edition": "ED-0365",
+   "title": "George Metochites, Dogmatic History, Books I and II",
+   "record": "theodore-studite-epistolae-et-fragmenta-in-nova-pa/george-metochites-historia-dogmatica-books-i-and-ii-mai-nova",
+   "map_rows": [
+    "theodore-studite_epistolae-et-fragmenta-in-nova-patrum-bibliotheca-t8-lat_cozza1871--george-metochites-historia-dogmatica-books-i-and-ii-mai"
+   ]
+  },
+  "LW-00910": {
+   "edition": "ED-0366",
+   "title": "Trumbull, The Life Story of C. I. Scofield",
+   "record": "trumbull-life-story-of-c-i-scofield-1920/trumbull-the-life-story-of-c-i-scofield",
+   "map_rows": [
+    "trumbull_life-story-of-c-i-scofield_1920--trumbull-the-life-story-of-c-i-scofield"
+   ]
+  },
+  "LW-00911": {
+   "edition": "ED-0367",
+   "title": "Eighteen Years in Uganda and East Africa, volume II (Bishop Alfred Tucker)",
+   "record": "tucker-eighteen-years-in-uganda-and-east-africa-v2/tucker-eighteen-years-in-uganda-and-east-africa-volume-ii",
+   "map_rows": [
+    "tucker_eighteen-years-in-uganda-and-east-africa-v2_1908--tucker-eighteen-years-in-uganda-and-east-africa-volume-ii"
+   ]
+  },
+  "LW-00912": {
+   "edition": "ED-0368",
+   "title": "How I Became a Christian: Out of My Diary",
+   "record": "uchimura-how-i-became-a-christian-1922/uchimura-how-i-became-a-christian",
+   "map_rows": [
+    "uchimura_how-i-became-a-christian_1922--uchimura-how-i-became-a-christian"
+   ]
+  },
+  "LW-00913": {
+   "edition": "ED-0369",
+   "title": "Acts and letters of the Utraquist consistory in Prague, 1562-1570 (Pažout's edition)",
+   "record": "utraquist-consistory-jednani-a-dopisy-konsistore-p/jedn-n-a-dopisy-konsisto-e-pod-oboj-1562-1570-pa-out-1906",
+   "map_rows": [
+    "utraquist-consistory_jednani-a-dopisy-konsistore-pod-oboji-1562-1570-ces_pazout1906--jedn-n-a-dopisy-konsisto-e-pod-oboj-1562-1570-pa-out-1906"
+   ]
+  },
+  "LW-00914": {
+   "edition": "ED-0370",
+   "title": "Veniaminov, Notes on the Islands of the Unalaska District, Part One",
+   "record": "veniaminov-zapiski-ob-ostrovakh-unalashkinskago-ot/i",
+   "map_rows": [
+    "veniaminov_zapiski-ob-ostrovakh-unalashkinskago-otdela-ch1-rus_1840--i"
+   ]
+  },
+  "LW-00915": {
+   "edition": "ED-0371",
+   "title": "Life of Patriarch Euthymius (Vita Euthymii), edited by C. de Boor, 1888",
+   "record": "vita-euthymii-patriarchae-anecdoton-zur-geschichte/vita-euthymii-de-boor-1888",
+   "map_rows": [
+    "vita-euthymii-patriarchae_anecdoton-zur-geschichte-leos-des-weisen-grc-deu_de-boor1888--vita-euthymii-de-boor-1888"
+   ]
+  },
+  "LW-00916": {
+   "edition": "ED-0372",
+   "title": "The Blood of Jesus: What Is Its Significance?",
+   "record": "waldenstrom-blood-of-jesus-princell1888/the-blood-of-jesus-what-is-its-significance-meditations-on-a",
+   "map_rows": [
+    "waldenstrom_blood-of-jesus_princell1888--the-blood-of-jesus-what-is-its-significance-meditations-on"
+   ]
+  },
+  "LW-00917": {
+   "edition": "ED-0373",
+   "title": "The Universal Restoration, in dialogues (Elhanan Winchester, 1788)",
+   "record": "winchester-elhanan-universal-restoration-in-dialog/the-universal-restoration-1788",
+   "map_rows": [
+    "winchester-elhanan_universal-restoration-in-dialogues_1788--the-universal-restoration-1788",
+    "winchester-elhanan_universal-restoration-in-dialogues_1788--the-universal-restoration-1788-2"
+   ]
+  },
+  "LW-00918": {
+   "edition": "ED-0374",
+   "title": "Deacon Zakaria of Kanaker's history of the Safavid kings and Armenian life under them (French translation, 1876)",
+   "record": "zakaria-memoires-historiques-sur-les-sofis-fra-bro/m-moires-historiques-sur-les-sofis-par-le-diacre-zakaria-de",
+   "map_rows": [
+    "zakaria_memoires-historiques-sur-les-sofis-fra_brosset1876--memoires-historiques-sur-les-sofis-2",
+    "zakaria_memoires-historiques-sur-les-sofis-fra_brosset1876--memoires-historiques-sur-les-sofis"
+   ]
+  },
+  "LW-00919": {
+   "edition": "ED-0375",
+   "title": "History of the Galla (Zenahu la-Galla), in Schleicher's German (1893)",
+   "record": "zenahu-la-galla-geschichte-der-galla-deu-schleiche/history-of-the-galla-zenahu-la-galla-german-translation-by-s",
+   "map_rows": [
+    "zenahu-la-galla_geschichte-der-galla-deu_schleicher1893--history-of-the-galla-zenahu-la-galla-ger"
+   ]
+  },
+  "LW-00920": {
+   "edition": "ED-0376",
+   "title": "Zwingli's Commentary on True and False Religion, with his reply to Emser (Latin Works, volume 3)",
+   "record": "zwingli-latin-works-correspondence-vol3-heller1929/the-latin-works-of-huldreich-zwingli-vol-iii-de-vera-et-fals",
+   "map_rows": [
+    "zwingli_latin-works-correspondence-vol3_heller1929--the-latin-works-of-huldreich-zwingli-vol-iii-de-vera-et"
    ]
   }
  }
