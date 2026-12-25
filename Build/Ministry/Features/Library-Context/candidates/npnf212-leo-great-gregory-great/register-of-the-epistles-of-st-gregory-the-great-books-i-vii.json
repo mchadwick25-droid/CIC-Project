@@ -279,6 +279,44 @@
      "words": "This letter is not found in the"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Gregory says the Council of Chalcedon offered Rome's bishops the title of universal. Barmby's note quotes the historian Giesler, who says Gregory was mistaken.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 40811,
+     "words": "Was it not the case, as your Fraternity knows,"
+    },
+    {
+     "line": 40816,
+     "words": "Gregory was mistaken in believing that at the Council of"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Barmby says one controversy especially troubled Gregory: the condemnation of the Three Chapters, over which several western churches had broken communion with Rome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22433,
+     "words": "subject of controversy there was, which especially troubled him"
+    },
+    {
+     "line": 22434,
+     "words": "the three Chapters"
+    },
+    {
+     "line": 22456,
+     "words": "several Churches of the West had renounced communion with Rome"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -302,8 +340,8 @@
    },
    "speaker": "Gregory, to Theoctista, the emperor's sister",
    "questions": [],
-   "establishes": "Gregory says office has thrown him back into the world, contrasts contemplative and active life, and calls the emperor's order an ape made a lion.",
-   "limit": "His own account of his feelings, written to a member of the imperial family. It does not tell how the election happened."
+   "establishes": "Gregory says office has thrown him back into the world, contrasts contemplative and active life, and says the emperor has ordered an ape to be made a lion.",
+   "limit": "His own account of his feelings, written to a member of the imperial family. It is not an account of how he was elected."
   },
   {
    "id": "p2",
@@ -359,8 +397,8 @@
    "questions": [
     "C9.S3"
    ],
-   "establishes": "Gregory praises part of a law, objects that barring soldiers from becoming monks closes the way to heaven, and says he has nevertheless sent the law out as ordered.",
-   "limit": "A protest about monastic entry, not doctrine. It shows one bishop both obeying and objecting; the law is known here through his words."
+   "establishes": "Gregory praises part of a law, objects that barring soldiers from becoming monks closes the way to heaven against many, and says he has nevertheless sent the law out as ordered.",
+   "limit": "A protest about monastic entry, not doctrine. It shows one bishop both obeying and objecting; the law is known here through his words. Barmby's note says a compromise had been reached by 597."
   },
   {
    "id": "p5",
@@ -379,7 +417,8 @@
     "C6.S2"
    ],
    "establishes": "Gregory says Chalcedon offered the title to Rome, no predecessor used it, and if one patriarch is called universal the others are diminished.",
-   "limit": "One party to the quarrel, seeking allies against John of Constantinople. It does not give John's case or show what Chalcedon did."
+   "limit": "One party to the quarrel, seeking allies against John of Constantinople, whose case is not heard. An editor's note at V.18 quotes a historian who says Gregory was mistaken about Chalcedon.",
+   "read_with": "Book V, Ep. 18, lines 40811-40844, with the note on Chalcedon"
   },
   {
    "id": "p6",
@@ -397,8 +436,8 @@
    "questions": [
     "C8.S3"
    ],
-   "establishes": "Gregory calls manumission a saving act, since nature made people free, frees two slaves of the Roman church, and attaches property conditions.",
-   "limit": "A grant to two named people. It does not say slavery should end or that the church freed all its slaves."
+   "establishes": "Gregory calls freeing slaves a salutary deed, since nature made people free, frees two slaves of the Roman church, and attaches property conditions.",
+   "limit": "A grant to two named people. It shows Gregory's reasons for freeing them, and that the Roman church held slaves; it is not a general ruling on slavery."
   },
   {
    "id": "p7",
@@ -434,7 +473,7 @@
     "C6.S2"
    ],
    "establishes": "Gregory reports more than ten thousand English baptised at Christmas, then asks Eulogius not to write as though commanded, or call him Universal Pope.",
-   "limit": "The number and the miracles are reports Gregory had received. His refusal of the title does not by itself settle what authority Rome claimed."
+   "limit": "The number and the miracles are reports Gregory had received. His claim about Chalcedon is disputed in the note at V.18. Refusing the title does not by itself settle what authority Rome claimed."
   }
  ]
 }

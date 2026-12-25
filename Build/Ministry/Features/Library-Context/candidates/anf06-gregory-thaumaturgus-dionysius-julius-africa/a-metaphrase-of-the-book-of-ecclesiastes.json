@@ -10,7 +10,7 @@
   1036,
   1980
  ],
- "in_brief": "A free retelling of Ecclesiastes in twelve chapters, with Solomon speaking to the whole Church of God. Jerome knew it as Gregory's work. It smooths hard sayings, often by presenting them as errors or past thoughts, and adds judgment and two places for the dead.",
+ "in_brief": "A free retelling of Ecclesiastes in twelve chapters, with Solomon speaking to the whole Church of God. Jerome knew it as Gregory's work, though most manuscripts name Gregory of Nazianzus. It presents some bleak sayings as the errors of foolish men, and ends with each person judged.",
  "claims": [
   {
    "id": "c1",
@@ -81,7 +81,7 @@
   {
    "id": "c5",
    "field": "perspective",
-   "statement": "It puts some bleak lines in the mouths of men of vanity, and calls the writer's earlier thought that all share one end a foolish reflection.",
+   "statement": "It puts some bleak lines in the mouths of men of vanity, and calls the speaker's own earlier thought, that all come to a similar end, the reflections of fools.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -149,9 +149,9 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "Notes on chapter 12 call the paraphrase turgid and say it misses the sense of nearly every line. Read it as evidence of Gregory's reading, not as Ecclesiastes itself.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "A note on chapter 12 calls the metaphrase turgid and says it misses the kernel of almost every line of that chapter's poem.",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 1974,
@@ -190,6 +190,71 @@
     {
      "line": 1042,
      "words": "Gallandi, Biblioth. Vet. Patr."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Harnack (1904) says most manuscripts give the paraphrase to Gregory of Nazianzus, but that Rufinus and Jerome support Gregory Thaumaturgus so strongly that his authorship is not to be doubted.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 6002,
+     "words": "in den meisten Handschriften dem Gregor"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 6003,
+     "words": "die Autorschaft unseres Gregors"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "Harnack says it is not known when Gregory wrote it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 6026,
+     "words": "niedergeschrieben hat. weiß man nicht"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "Harnack says it rests on the Greek Septuagint, not on the Hebrew text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 6027,
+     "words": "Nicht der hebräische Text"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Notes in the held volumes report that Jerome's commentary on Ecclesiastes cites this work, and that Cyril of Jerusalem likewise read the old-age poem as the end of the world.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1375,
+     "words": "Jerome cites the passage in his Commentary"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 17272,
+     "words": "is interpreted by Cyril of the end of the world"
     }
    ]
   }
@@ -241,7 +306,7 @@
     "C3.S5",
     "C3.S1"
    ],
-   "establishes": "The paraphrase adds a pit of punishment for the impious and another place for the pious, beside lines saying humans and beasts alike die.",
+   "establishes": "The paraphrase speaks of a pit of punishment for the impious and another place for the pious, beside lines saying humans and beasts alike die.",
    "limit": "The speaker also calls the soul's upward course uncertain and praises present pleasure. Do not quote one line as settled teaching.",
    "read_with": "p3"
   },
@@ -261,7 +326,7 @@
    "questions": [
     "C5.S2"
    ],
-   "establishes": "A way of reading a hard book: the denial of reward after death is reported as a past temptation and as error, then rejected.",
+   "establishes": "A way of reading a hard book: that all share one end is reported as the speaker's past suspicion, denial of any reward after death is given to fools, and both are rejected.",
    "limit": "One paraphraser's handling of one book. It does not state a general rule of interpretation."
   },
   {
@@ -299,9 +364,8 @@
    "questions": [
     "C8.S2"
    ],
-   "establishes": "That the paraphrase sharpens Ecclesiastes on women: the speaker calls woman a snare and says he found proper chastity in none.",
-   "limit": "A harsh saying retold from the biblical book, with a damaged Greek text at one point. A later editor objects to it.",
-   "read_with": "p3"
+   "establishes": "The speaker calls woman a snare and says he found the chastity proper to women in none, though one man in a thousand may be chaste.",
+   "limit": "A harsh saying in a paraphrase, with corrupt Greek at one point. The editor says the Greek word means discretion or balance of mind, and that the English Bible gives no such idea."
   },
   {
    "id": "p6",

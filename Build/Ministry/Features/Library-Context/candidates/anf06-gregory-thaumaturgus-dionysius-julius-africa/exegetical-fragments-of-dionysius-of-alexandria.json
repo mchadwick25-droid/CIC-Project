@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "uncertainty",
-   "statement": "The piece on receiving the lapsed is only probably by Dionysius of Alexandria, according to the note. It may come from a work On Penitence mentioned by Jerome.",
+   "statement": "The piece on receiving the lapsed is only probably by Dionysius of Alexandria, according to the note. It seems to be an excerpt from his works On Penitence, which Jerome mentions.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -49,13 +49,13 @@
   {
    "id": "c3",
    "field": "caution",
-   "statement": "One passage on Gethsemane argues from what 'the fathers' call a disposition and attacks talk of a 'gnomic will' in the Lord. This may be a later voice; treat it warily.",
-   "basis": "inference",
+   "statement": "One passage on Gethsemane asks how some can say the Lord has a 'gnomic will'. The American editor takes it as quoting Alexandrian Fathers and showing how early a question settled in 681 arose.",
+   "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 12311,
-     "words": "For if the fathers"
+     "line": 12312,
+     "words": "This seems to be a quotation from the Alexandrian Fathers"
     },
     {
      "line": 12319,
@@ -227,6 +227,65 @@
      "words": "[Translated by the Rev. S. D. F."
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "In the Gethsemane comment, a sentence on two natures, not two persons, is supposed to be an insertion by the compiler of the chain of extracts, a note says.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12264,
+     "words": "He says, “one thing and another,”"
+    },
+    {
+     "line": 12267,
+     "words": "sentence is supposed to be an interpolation"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The images of eternal light, and of plant and river, also appear in excerpts from Dionysius's defence to Dionysius of Rome, printed earlier in the volume.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12713,
+     "words": "But God is eternal light,"
+    },
+    {
+     "line": 9230,
+     "words": "But God is"
+    },
+    {
+     "line": 9289,
+     "words": "I said that the plant, whether it grows up from seed"
+    },
+    {
+     "line": 12743,
+     "words": "his explanations in the epistle to Dionysius"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The American editor compares the Ecclesiastes comment with the Metaphrase of Ecclesiastes in the same volume, and asks whether both were exercises from the Alexandrian school.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11721,
+     "words": "are not these twin specimens"
+    },
+    {
+     "line": 11722,
+     "words": "exegetical exercises in the school at Alexandria?"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -243,7 +302,7 @@
   {
    "id": "p1",
    "label": "What remains when pleasures and possessions pass",
-   "ref": "On Ecclesiastes 2:4-12",
+   "ref": "On Ecclesiastes 2:4-10",
    "lines": [
     11838,
     11902
@@ -298,7 +357,7 @@
     "C1.S3"
    ],
    "establishes": "He reads the prayer as submission, not ignorance; takes the sweat as proof of a real body; and denies that the Son's will differs from the Father's.",
-   "limit": "The text's history is uncertain, and another, longer form of the comment on the cup follows it."
+   "limit": "The text's history is uncertain: a note suspects one sentence, on the two natures, is a compiler's insertion, and a longer form of the comment on the cup follows."
   },
   {
    "id": "p4",
@@ -318,7 +377,7 @@
     "C14.S1"
    ],
    "establishes": "Trouble comes to all, especially saints; to be tempted is not to fall. God tries people to train them, while the devil drives them toward destruction.",
-   "limit": "A fragment from one manuscript, expounding the prayer about temptation."
+   "limit": "A fragment from one manuscript, expounding the prayer about temptation. Much of the same explanation also stands in the preceding Gethsemane comment, so it is not a separate witness."
   },
   {
    "id": "p5",
@@ -334,7 +393,6 @@
    },
    "speaker": "The writer of the two notes",
    "questions": [
-    "C2.S3",
     "C2.S5",
     "C1.S2"
    ],

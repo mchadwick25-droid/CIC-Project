@@ -10,7 +10,7 @@
   15957,
   16101
  ],
- "in_brief": "Very little of Pierius, a presbyter of Alexandria, appears here: one sentence on celibacy quoted by Jerome, and Photius's later review of a twelve-book work. Old sources disagree about whether he headed the Alexandrian school.",
+ "in_brief": "Very little of Pierius, a presbyter of Alexandria, appears here: one sentence on celibacy quoted by Jerome, and Photius's later review of a twelve-book work. Writers disagree about whether he headed the Alexandrian school.",
  "claims": [
   {
    "id": "c1",
@@ -70,7 +70,7 @@
   {
    "id": "c4",
    "field": "uncertainty",
-   "statement": "The held Eusebius translator, McGiffert, thinks Photius wrong that Pierius headed the school, since Eusebius places Achillas over it. Harnack in 1904 calls the matter obscure.",
+   "statement": "The held Eusebius translator, McGiffert, thinks Photius probably wrong that Pierius headed the school, since Eusebius places Achillas over it. Harnack in 1904 calls the matter obscure.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [

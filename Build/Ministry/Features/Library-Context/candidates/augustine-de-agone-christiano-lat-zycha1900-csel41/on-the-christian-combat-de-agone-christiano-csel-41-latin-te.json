@@ -1,0 +1,488 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-de-agone-christiano-lat-zycha1900-csel41/on-the-christian-combat-de-agone-christiano-csel-41-latin-te",
+ "file": "augustine_de-agone-christiano-lat_zycha1900-csel41-tei.txt",
+ "title": "On the Christian Combat (Augustine)",
+ "row_ids": [
+  "augustine_de-agone-christiano-lat_zycha1900-csel41-tei--on-the-christian-combat-de-agone-christiano-csel-41-latin"
+ ],
+ "work_lines": [
+  106,
+  1766
+ ],
+ "in_brief": "Augustine's short Latin book on the Christian's fight with the devil, written as bishop for brothers with little Latin learning. It sets out the faith and how to live, then answers many views he rejects, one by one. The rejected views come in an opponent's words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is Augustine's. The edition gives it under his name, and he later reviews it in his Retractations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18,
+     "words": "<author>Augustine</author>"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 9196,
+     "words": "Liber de agone Christiano"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "Looking back, Augustine says he wrote it in humble language for brothers who were not learned in Latin speech.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 9196,
+     "words": "fratribus in eloquio latino ineruditis humili sermone"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "Augustine describes the book as containing the rule of faith and the precepts for living.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 9197,
+     "words": "conscriptus est fidei regulam continens"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 9198,
+     "words": "et praecepta uiuendi"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Augustine says his review follows the order of writing, as far as he can. It lists this third in the second book, which opens with works written as bishop.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 1685,
+     "words": "opuscula mea ordine, quo scripta sunt, legerit"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 1224,
+     "words": "XXVIIII. De agone liber I."
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 9007,
+     "words": "Librorum, quos episcopus elaboraui"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The Benedictine editors date it to 396 or 397, starting from its place in the Retractations. One Nicene and Post-Nicene Fathers introduction gives 396.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "augustine_opera-minora-catechetica-lat_migne-pl40.txt",
+     "line": 19813,
+     "words": "aut  nonagesimo  sexto,  aut  nonagesimo  septimo"
+    },
+    {
+     "file": "augustine_opera-minora-catechetica-lat_migne-pl40.txt",
+     "line": 19814,
+     "words": "tertio  loco  positus  in  Retractationum"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 2593,
+     "words": "De agone Christiano (396);"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He writes as a catholic. Faith is what first places the soul under God, and what cannot yet be understood must first be believed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 838,
+     "words": "prima, quae subiugat animam deo"
+    },
+    {
+     "line": 865,
+     "words": "purgetur, debemus credere quod intellegere nondum ualemus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "After stating the faith briefly, much of the book is a run of short answers to opinions he rejects, almost all opening \"Let us not listen to those who\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 873,
+     "words": "Fides in ecclesia breuissime traditur"
+    },
+    {
+     "line": 886,
+     "words": "Nec eos audiamus, qui dicunt patrem tantummodo"
+    },
+    {
+     "line": 1693,
+     "words": "Nec eos audiamus, qui carnis resurrectionem"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The rejected views are reported in his words, as an opponent. He names some groups, such as Manichaeans and Donatus's party; several chapters give only the opinion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 279,
+     "words": "Sic enim errauerunt Manichaei"
+    },
+    {
+     "line": 1476,
+     "words": "in sola Africa, hoc est in parte Donati"
+    },
+    {
+     "line": 968,
+     "words": "humani. nec eos audiamus, qui filium dei"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "In his later review Augustine qualifies the chapter on flesh and blood: it should not be read as if the substance of flesh will not exist in the resurrection.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1793,
+     "words": "Retract. II 3. In quo quod positum est"
+    },
+    {
+     "line": 1801,
+     "words": "corpus, non sic accipiendum est, quasi carnis non sit futura"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 109,
+     "words": "Corona uictoriae non promittitur nisi certantibus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Joseph Zycha's 1900 Latin edition (CSEL 41) in a University of Leipzig machine-corrected transcription, under a CC BY-SA licence. A scan of the printed volume is also held.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "printed edition: Prague, Vienna and Leipzig"
+    },
+    {
+     "line": 8,
+     "words": "machine-corrected transcription of the CSEL scan"
+    },
+    {
+     "line": 5,
+     "words": "CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Zycha lists many manuscripts for this work. The first is a codex once at Corbie, then at Petersburg, which he dates to the fifth or sixth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+     "line": 6798,
+     "words": "codex  olim  Corbeiensis  nunc  PetropolitanuB"
+    },
+    {
+     "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+     "line": 6800,
+     "words": "s.  V-VI.  p  =  codex  Palatinus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The transcription has slips from scanning, such as a stray stop inside \"incommutabilem\". Check any quotation against the scan of the printed volume.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 966,
+     "words": "Credentes ergo incom.mutabilem trinitatem"
+    },
+    {
+     "line": 8,
+     "words": "not a fresh human edition"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "The book opens on the crown promised only to those who fight. The adversary is the devil, whom Christ defeated first so that we might defeat him too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "Corona uictoriae non promittitur nisi certantibus"
+    },
+    {
+     "line": 116,
+     "words": "ipse est enim, quem dominus noster prior uicit"
+    },
+    {
+     "line": 142,
+     "words": "quorum diabolus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "The Benedictine editors think Augustine wrote it chiefly against the Manichaeans, to turn ordinary people away from them.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "augustine_opera-minora-catechetica-lat_migne-pl40.txt",
+     "line": 19829,
+     "words": "contra  Manichxos  prxsertim  fecisse  librum  videtur"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Zycha bases his text on the Corbie codex as the best, not merely the oldest. He says copyists of this work altered it too freely.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+     "line": 989,
+     "words": "textus  fundandus  est  codice  C  non"
+    },
+    {
+     "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+     "line": 984,
+     "words": "iusto  plus  indulgerent"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Retractations II.3 (lines 9186-9230 of the Knoll file) and the opening and closing of the work"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "Augustine's own word on a particular event or request behind the book: Retractations II.3 and the work's opening, lines 106-184, and closing, lines 1724-1766"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Defeating the devil by defeating desire",
+   "ref": "Chapters 1-2",
+   "lines": [
+    109,
+    227
+   ],
+   "anchor": {
+    "line": 208,
+    "words": "triumphare de illo in semet ipso. eos enim, qui foris nos"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "The devil, beaten first by Christ, rules people through desire for passing things. The unseen enemy is overcome within, by overcoming those desires.",
+   "limit": "One bishop's teaching on temptation for unlearned readers. It does not show how those readers understood the devil."
+  },
+  {
+   "id": "p2",
+   "label": "Against the Manichaean war of light and darkness",
+   "ref": "Chapter 4",
+   "lines": [
+    279,
+    367
+   ],
+   "anchor": {
+    "line": 290,
+    "words": "creaturam, quam fecerit, sed per ipsam naturam suam bellasse"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Augustine retells the Manichaean account of God's war with a people of darkness, rejects it as sacrilege, and says a well-taught catholic cannot be deceived by their questions.",
+   "limit": "A rival's teaching as told by an opponent in order to refute it. It is not a Manichaean source."
+  },
+  {
+   "id": "p3",
+   "label": "Why the just suffer in a world God governs",
+   "ref": "Chapters 7-8",
+   "lines": [
+    435,
+    597
+   ],
+   "anchor": {
+    "line": 545,
+    "words": "corporis malas animas miserabiliter adfligit, bonas autem fortiter"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "All creatures serve God's providence, willingly or not. The just suffer no real evil in their hardships; bodily torment wretchedly afflicts bad souls but purifies good ones.",
+   "limit": "A theological argument, not pastoral counsel to a particular sufferer."
+  },
+  {
+   "id": "p4",
+   "label": "Why the Son of God was born and suffered",
+   "ref": "Chapter 11",
+   "lines": [
+    695,
+    807
+   ],
+   "anchor": {
+    "line": 734,
+    "words": "et in illo humana perpessus est. haec medicina hominum"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C1.S3",
+    "C8.S2"
+   ],
+   "establishes": "God could have freed people otherwise, but the Son's humility, poverty, patience, love and resurrection are medicine for human ills. Neither men nor women should despise themselves.",
+   "limit": "One argument for the incarnation. The words on men and women concern Christ's taking humanity, not roles in the church."
+  },
+  {
+   "id": "p5",
+   "label": "One God, three: the faith and three errors",
+   "ref": "Chapters 13-16",
+   "lines": [
+    873,
+    959
+   ],
+   "anchor": {
+    "line": 914,
+    "words": "quia non tres deos colendos dicimus. nesciunt enim, quid sit"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "He states one God, Father, Son and Holy Spirit, of one substance. He rejects a Father alone under three names, worshipping three gods, and a Son and Spirit who are lesser, made beings.",
+   "limit": "Short, firm answers for simple readers, not a full treatment. The opposing views are in his wording."
+  },
+  {
+   "id": "p6",
+   "label": "The church through the world, against Donatus's party",
+   "ref": "Chapter 29",
+   "lines": [
+    1474,
+    1587
+   ],
+   "anchor": {
+    "line": 1476,
+    "words": "in sola Africa, hoc est in parte Donati"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He argues from scripture that the one catholic church is spread through all nations, not left only in Africa with Donatus's party, and says Donatus failed to prove his charges at Rome.",
+   "limit": "One side of a live African quarrel, with sharp language. The history of the hearing is his telling."
+  },
+  {
+   "id": "p7",
+   "label": "Welcoming back those who fell, with Peter as the pattern",
+   "ref": "Chapter 30",
+   "lines": [
+    1591,
+    1650
+   ],
+   "anchor": {
+    "line": 1642,
+    "words": "qui perfidiae Arrianorum in illa persecutione consenserant"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S4",
+    "C6.S2"
+   ],
+   "establishes": "Against the Luciferians, he says the church should pardon the corrected as Peter was pardoned, including bishops who had consented to the Arians. The keys given to Peter were given to the church.",
+   "limit": "His defence of one policy of readmission. Peter stands here as a figure of the church; the passage is not evidence about the bishop of Rome."
+  },
+  {
+   "id": "p8",
+   "label": "All sins forgivable, widows free to marry, the body raised",
+   "ref": "Chapters 31-32",
+   "lines": [
+    1656,
+    1722
+   ],
+   "anchor": {
+    "line": 1678,
+    "words": "uiduas, si nupserint, tamquam adulteras damnant et super"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S4",
+    "C8.S4",
+    "C3.S6"
+   ],
+   "establishes": "He rejects denying that the church can forgive all sins or condemning widows who remarry. The flesh will rise and be changed into a heavenly body.",
+   "limit": "Brief answers to unnamed opponents. Read the resurrection lines with Augustine's later qualification of them.",
+   "read_with": "Augustine's qualification from Retractations II.3, printed at lines 1788-1808"
+  }
+ ]
+}

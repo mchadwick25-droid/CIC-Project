@@ -1,0 +1,430 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/on-prayer",
+ "file": "anf03_tertullian.xml",
+ "title": "On Prayer",
+ "row_ids": [
+  "anf03_tertullian--on-prayer"
+ ],
+ "work_lines": [
+  58029,
+  59144
+ ],
+ "in_brief": "Tertullian explains the Lord's Prayer clause by clause to fellow Christians, then rules on prayer customs: washing, posture, fasting, the veiling of virgins, kneeling and hours. This is Thelwall's English translation. It shows one teacher's judgments, including where Christians of his day did things differently.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints this treatise as Tertullian's, in S. Thelwall's translation. Neander's and Kaye's lists of his works include it as De Oratione.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 58036,
+     "words": "Translated by the Rev. S. Thelwall."
+    },
+    {
+     "line": 1061,
+     "words": "2. De Oratione."
+    },
+    {
+     "line": 1098,
+     "words": "2. De Oratione."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A bracketed editor's note in this volume dates the treatise to about AD 192.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 58044,
+     "words": "We may date it <i>circa</i>"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Neander lists it among writings before Tertullian became a Montanist, and Kaye says probably so. Thelwall warns that such sorting of the works meets formidable obstacles.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1061,
+     "words": "2. De Oratione."
+    },
+    {
+     "line": 1098,
+     "words": "2. De Oratione."
+    },
+    {
+     "line": 1003,
+     "words": "there are two formidable obstacles"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The writer addresses fellow believers as \"blessed brethren\" and calls them disciples of the New Testament who have been given a new form of prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58055,
+     "words": "for us, the disciples of the New Testament"
+    },
+    {
+     "line": 58095,
+     "words": "so, blessed <i>brethren</i>, let us consider"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It explains the Lord's Prayer clause by clause, then turns to other prayers, bodily customs, veiling, kneeling, place and time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58070,
+     "words": "composed by Christ has been composed of three parts"
+    },
+    {
+     "line": 58412,
+     "words": "Chapter X.—We May"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writer judges customs that rest on no precept of the Lord or the apostles to be superstition rather than religion, and argues against several practised by some Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58538,
+     "words": "observed without the authority of any precept"
+    },
+    {
+     "line": 58539,
+     "words": "belong not to religion, but to"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The writer reports that practice differed: over veiling virgins across the churches, and over kneeling on the Sabbath. His rulings are one side of live disputes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58694,
+     "words": "that point which is promiscuously observed"
+    },
+    {
+     "line": 58907,
+     "words": "subject to diversity of observance"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The treatise contrasts Christians sharply with Israel, saying Israel's hands are stained with the blood of the prophets and of the Lord.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58509,
+     "words": "Albeit Israel washed daily"
+    },
+    {
+     "line": 58511,
+     "words": "dyed with the blood of the prophets"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "He discusses a custom some drew from The Shepherd of Hermas, sitting after prayer, and denies that the book's narrative sets a rule.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58564,
+     "words": "For what if that Hermas,"
+    },
+    {
+     "line": 58572,
+     "words": "not as a model"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "A translator's note says the Codex Ambrosianus comes in partway through the treatise, and that the headings of the remaining chapters are taken from it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58390,
+     "words": "Codex Ambrosianus, with the title"
+    },
+    {
+     "line": 58392,
+     "words": "from it are taken the headings"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Thelwall's English in Ante-Nicene Fathers volume 3. Its notes record difficult or disputed wording and say which readings are followed, often Oehler's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 875,
+     "words": "Mr. Thelwall, the translator of the Third volume"
+    },
+    {
+     "line": 58075,
+     "words": "punctuation. The edition of Pamelius"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The volume's preface speaks of Tertullian's difficult Latin; this text is an English translation.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 445,
+     "words": "The crabbed Latin of the great Tertullian"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "A translator's note says some ancient forms of the Lord's Prayer lacked the word \"as\". Here \"Thy will be done in the heavens and on the earth\" comes before \"Thy kingdom come\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58188,
+     "words": "We learn from"
+    },
+    {
+     "line": 58187,
+     "words": "subjoin, “Thy will be done in the heavens"
+    },
+    {
+     "line": 58231,
+     "words": "“Thy kingdom come” has also reference"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The library also holds Latin texts of this treatise: the CSEL 20 edition of 1890 and Oehler's of 1853, both as raw scan text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Content note: Contents per the volume's own Index",
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt"
+    },
+    {
+     "line": 9,
+     "words": "Content note: Contents per the volume's own Index",
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the treatise, lines 58023-59144, and the editor's opening note"
+  },
+  {
+   "field": "place",
+   "looked_in": "the treatise and its notes, lines 58023-59144"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A new form of prayer that sums up the gospel",
+   "ref": "ch. 1",
+   "lines": [
+    58040,
+    58112
+   ],
+   "anchor": {
+    "line": 58108,
+    "words": "For it has embraced not only"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Christ gave a new, brief prayer, to be prayed privately and in faith; its few words hold a summary of the whole Gospel.",
+   "limit": "One Latin writer's exposition; the contrast of new with old, and Christ as God's Spirit, Word and Reason, are his argument."
+  },
+  {
+   "id": "p2",
+   "label": "Thy kingdom come: hoping for the end",
+   "ref": "ch. 5",
+   "lines": [
+    58229,
+    58260
+   ],
+   "anchor": {
+    "line": 58238,
+    "words": "how do some pray for some protraction"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "He wants the age ended soon and questions those who pray for it to last; he links this to the martyrs' cry.",
+   "limit": "It also shows some prayed for delay; it does not say how many or who."
+  },
+  {
+   "id": "p3",
+   "label": "Daily bread understood as Christ and as food",
+   "ref": "ch. 6",
+   "lines": [
+    58264,
+    58309
+   ],
+   "anchor": {
+    "line": 58281,
+    "words": "For Christ is our Bread"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He reads daily bread first spiritually, as Christ and his body, while allowing the bodily sense of food.",
+   "limit": "His interpretation of one petition; it is not an account of the eucharistic meal."
+  },
+  {
+   "id": "p4",
+   "label": "Forgiving debts, and temptation from the Evil One",
+   "ref": "chs. 7-8",
+   "lines": [
+    58313,
+    58385
+   ],
+   "anchor": {
+    "line": 58355,
+    "words": "in order that we should supplicate"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S3",
+    "C13.S1"
+   ],
+   "establishes": "Asking pardon confesses guilt and binds the asker to forgive; God does not tempt, and temptation belongs to the devil.",
+   "limit": "A short exposition of two petitions by one teacher."
+  },
+  {
+   "id": "p5",
+   "label": "Fasting, the kiss of peace, and Station days",
+   "ref": "chs. 18-19",
+   "lines": [
+    58619,
+    58672
+   ],
+   "anchor": {
+    "line": 58621,
+    "words": "Another custom has now become prevalent."
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S5",
+    "C7.S2"
+   ],
+   "establishes": "Some fasting people withheld the kiss; most, he says, avoided the sacrificial prayers on Station days; he proposes receiving and reserving the Lord's Body.",
+   "limit": "His advice against these habits. He calls the first prevalent and says most hold the second, but gives no places or numbers."
+  },
+  {
+   "id": "p8",
+   "label": "Should virgins be veiled?",
+   "ref": "chs. 21-22",
+   "lines": [
+    58692,
+    58901
+   ],
+   "anchor": {
+    "line": 58694,
+    "words": "But that point which is promiscuously observed"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "Churches differed over veiling virgins. He argues that Paul's \"every woman\" includes them, once they are past childhood, and that betrothed girls should be veiled too.",
+   "limit": "His side of an open dispute, resting on his reading of Paul and Genesis. He also reports the argument of those who left virgins unveiled."
+  },
+  {
+   "id": "p6",
+   "label": "Kneeling and hours of prayer",
+   "ref": "chs. 23-25",
+   "lines": [
+    58905,
+    59003
+   ],
+   "anchor": {
+    "line": 58966,
+    "words": "certain hours will not be unprofitable"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S3",
+    "C7.S4",
+    "C7.S6"
+   ],
+   "establishes": "No kneeling on the Lord's Day or in Pentecost, kneeling at fasts and Stations; he commends morning and evening prayer, and at least three further hours.",
+   "limit": "He says no precept fixes the hours, and some differed over kneeling on the Sabbath."
+  },
+  {
+   "id": "p7",
+   "label": "Prayer as sacrifice, and what prayer can do",
+   "ref": "chs. 28-29",
+   "lines": [
+    59050,
+    59144
+   ],
+   "anchor": {
+    "line": 59095,
+    "words": "but it supplies the suffering"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S3",
+    "C9.S3",
+    "C14.S1"
+   ],
+   "establishes": "Prayer is the Christian sacrifice; it gives sufferers endurance rather than removing suffering, yet also heals, and intercedes for enemies and persecutors.",
+   "limit": "Rhetorical praise closing a treatise; the claimed effects are his convictions."
+  }
+ ]
+}

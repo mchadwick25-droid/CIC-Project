@@ -1,0 +1,344 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf109-chrysostom-priesthood-ascetic-homilies-sta/eulogy-on-s-ignatius",
+ "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+ "title": "Eulogy on Saint Ignatius (John Chrysostom)",
+ "row_ids": [
+  "npnf109_chrysostom-priesthood-ascetic-homilies-statutes--eulogy-on-s-ignatius"
+ ],
+ "work_lines": [
+  9928,
+  10419
+ ],
+ "in_brief": "A festival sermon by John Chrysostom praising Ignatius, bishop of Antioch, who died at Rome. It honours him as bishop, teacher and martyr, tells of his remains coming home, and urges hearers to visit them. It shows how a later Antioch remembered him.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives the eulogy as one of many sermons Chrysostom preached on the festivals of saints and martyrs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9800,
+     "words": "selected out of a large number delivered by Chrysostom on the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "It was preached on the martyr's feast. The preacher says the young woman martyr Pelagia had been celebrated shortly before, and Ignatius now follows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9953,
+     "words": "Lately, for instance, a maiden quite young"
+    },
+    {
+     "line": 9955,
+     "words": "To-day again, this blessed and noble martyr Ignatius has"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "He addresses people of Ignatius's own city, Antioch: the city Ignatius governed as bishop and which now has his remains.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10189,
+     "words": "entrusted with our own native city"
+    },
+    {
+     "line": 10355,
+     "words": "Ye sent forth a Bishop, and received a martyr"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The translator-editor thinks it was probably delivered in the chapel holding the martyr's remains, not in Antioch's great church where Chrysostom usually preached.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9822,
+     "words": "seems to imply that his discourse"
+    },
+    {
+     "line": 9824,
+     "words": "contain the martyr’s remains, not in the “Great Church” of"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "It belongs to Chrysostom's years at Antioch, which the volume puts at 381 to 398; he was made presbyter there in 386.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9992,
+     "words": "he presided over the Church among us"
+    },
+    {
+     "line": 1130,
+     "words": "Chrysostom as Deacon, Priest and Preacher at Antioch. A.D. 381–398"
+    },
+    {
+     "line": 1138,
+     "words": "deacon by Meletius in 380 or 381"
+    },
+    {
+     "line": 1139,
+     "words": "presbyter by Flavian (386)"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a eulogy built as a series of crowns: the importance of the bishop's office, those who ordained him, the hard times, the great city, his predecessor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10212,
+     "words": "reckoned up then five crowns, from the importance of the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The 1889 editor says very little is really known of Ignatius beyond his being bishop of Antioch and dying a martyr at Rome under Trajan, about 110.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9804,
+     "words": "There is really very little known about Ignatius beyond the fact"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The editor says the tradition that the remains were brought to Antioch cannot be traced earlier than the late fourth century, and that Chrysostom accepted it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9814,
+     "words": "According to a tradition which cannot be traced back"
+    },
+    {
+     "line": 9820,
+     "words": "that Chrysostom accepted this tradition"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The sermon makes Ignatius a companion of the apostles, ordained by them. The editor finds no trustworthy evidence he was John’s disciple, though nothing improbable in the idea.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10001,
+     "words": "He held true converse with the apostles"
+    },
+    {
+     "line": 10026,
+     "words": "of the blessed apostles touched his sacred head"
+    },
+    {
+     "line": 9810,
+     "words": "disciple of St. John does not rest on any trustworthy evidence"
+    },
+    {
+     "line": 9811,
+     "words": "on the other hand there is nothing inherently impossible"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "It quotes a saying of Ignatius about joy in the wild beasts, which the translator's note traces to Ignatius's letter to the Romans.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10328,
+     "words": "may I have joy"
+    },
+    {
+     "line": 10329,
+     "words": "Quoted from Epistle of Ignatius to the Romans"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "It speaks from a settled church: bishops are now in no danger and rulers keep the faith, in contrast with Ignatius's perilous day.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10105,
+     "words": "For now, by the grace of"
+    },
+    {
+     "line": 10108,
+     "words": "and our rulers keep the faith with"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The preacher holds that saints' tombs are filled with grace and urges anyone, troubled or prosperous, to come to the martyr with faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10382,
+     "words": "sepulchres of the saints have been filled with spiritual grace"
+    },
+    {
+     "line": 10395,
+     "words": "let him come hither with faith"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The volume counts Chrysostom among the Greek Fathers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1742,
+     "words": "Chrysostom was the most fruitful author among the"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The English is W. R. W. Stephens's, with introduction and notes, assisted by T. P. Brandram, in the 1889 Nicene and Post-Nicene Fathers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9776,
+     "words": "translated with introduction and"
+    },
+    {
+     "line": 9787,
+     "words": "rev. t. p. brandram"
+    },
+    {
+     "line": 483,
+     "words": "New York, March, 1889"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "editor's introduction, lines 9796-9925; volume preface, lines 455-485"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What a bishop should be",
+   "ref": "Ch. 2",
+   "lines": [
+    10020,
+    10096
+   ],
+   "anchor": {
+    "line": 10040,
+    "words": "and showing what kind of man the bishop ought to be"
+   },
+   "speaker": "Chrysostom, quoting Paul",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The bishop's virtues are read from Titus and Timothy; Ignatius is said to have had them all, and those who ordain answer for a bad choice.",
+   "limit": "An ideal of the office applied to a revered bishop in a feast-day sermon, not a report of how Ignatius was chosen."
+  },
+  {
+   "id": "p2",
+   "label": "Antioch, Peter and the succession",
+   "ref": "Ch. 4",
+   "lines": [
+    10188,
+    10218
+   ],
+   "anchor": {
+    "line": 10200,
+    "words": "the master of the whole world, Peter"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "Peter, holder of the keys, stayed long in Antioch, and Ignatius received the office after him as a worthy successor.",
+   "limit": "An Antiochene preacher's account of his own city's standing, given about Ignatius."
+  },
+  {
+   "id": "p3",
+   "label": "A death at Rome as proof of the resurrection",
+   "ref": "Chs. 4-5",
+   "lines": [
+    10284,
+    10345
+   ],
+   "anchor": {
+    "line": 10298,
+    "words": "is the greatest proof of the resurrection"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C1.S4",
+    "C9.S2"
+   ],
+   "establishes": "He argues that Christ's power to make people, Ignatius among them, give up life gladly shows he is risen, and describes the death in the theatre.",
+   "limit": "Sermon argument and retelling; the details of the trial and death are the preacher's, centuries after the event."
+  },
+  {
+   "id": "p4",
+   "label": "Come to the martyr's remains",
+   "ref": "Ch. 5",
+   "lines": [
+    10343,
+    10419
+   ],
+   "anchor": {
+    "line": 10381,
+    "words": "For not the bodies only, but the very"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "The remains returned from Rome are honoured; saints' tombs are filled with grace, and hearers in any trouble or prosperity are urged to come in faith.",
+   "limit": "Direct evidence for this preacher's teaching about relics in fourth-century Antioch, not for Ignatius's own time."
+  }
+ ]
+}

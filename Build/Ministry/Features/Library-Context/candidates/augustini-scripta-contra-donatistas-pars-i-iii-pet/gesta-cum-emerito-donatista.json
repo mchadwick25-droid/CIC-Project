@@ -10,7 +10,7 @@
   72034,
   73255
  ],
- "in_brief": "A written record of a public meeting in the great church at Caesarea in Mauretania in 418. Augustine challenges Emeritus, the town's Donatist bishop, to defend his side; Emeritus says very little. Augustine then has a letter from 411 read and presses the case of the Maximianist split.",
+ "in_brief": "A written record of a public meeting in the great church at Caesarea in Mauretania in 418. Augustine challenges Emeritus, the town's Donatist bishop, who says very little. The Catholic bishops' letter from before the 411 conference is read out, and Augustine presses the Donatists' own quarrel with the Maximianists.",
  "claims": [
   {
    "id": "c1",
@@ -53,7 +53,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The heading in Petschenig's text dates it 20 September 418. The Retractations quotes a different heading giving 21 September and other consuls' names.",
+   "statement": "The heading in Petschenig's text dates it 20 September 418. The Retractations quotes a heading with 21 September and a different second consul. Petschenig and Monceaux accept 20 September.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -72,6 +72,15 @@
     {
      "line": 60780,
      "words": "contra prima uerba Gestorum"
+    },
+    {
+     "line": 60750,
+     "words": "Anno 418 a. d. XII Kal. Octobres"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt",
+     "line": 26190,
+     "words": "20 septembre 418"
     }
    ]
   },
@@ -185,7 +194,7 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "This is Petschenig's Latin text (CSEL 53, 1910). He found one thirteenth-century Grenoble manuscript, very late and of little use, and also used older printed editions.",
+   "statement": "This is Petschenig's Latin text (CSEL 53, 1910). He knew one manuscript, from thirteenth-century Grenoble. He calls it very late and of little profit, yet follows it, and also uses the Froben printing.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -200,6 +209,10 @@
     {
      "line": 60765,
      "words": "et recentissimus est et fructus exigui"
+    },
+    {
+     "line": 60797,
+     "words": "itaque r praetuli"
     },
     {
      "line": 60801,
@@ -221,6 +234,48 @@
     {
      "line": 72819,
      "words": "episcopatum pro Christi unitate deponere"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The record takes in other documents: the Catholic bishops' letter to Marcellinus before the 411 conference, and the Donatist council of Bagai's sentence on the Maximianists, which the editor says Augustine quotes by memory.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72235,
+     "words": "dignamini prius audire ante collationem quas litte"
+    },
+    {
+     "line": 72244,
+     "words": "tribuno et notario Marcellino"
+    },
+    {
+     "line": 72597,
+     "words": "sententiam concilii Bagaitani ex memoria recitat"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Petschenig warns that the bishops' letter reads very differently here from the edition of Augustine's letters, which follows a ninth-century manuscript. He printed this manuscript's version rather than mix the two.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60787,
+     "words": "non minor est dis"
+    },
+    {
+     "line": 60790,
+     "words": "qui eam ad fidem codicis Parisiensis 1546"
+    },
+    {
+     "line": 60797,
+     "words": "itaque r praetuli"
     }
    ]
   }
@@ -277,13 +332,13 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "Before 411 the Catholic bishops wrote that if they won, Donatist bishops could keep office, sharing it or both stepping down; Augustine says hardly two disliked this.",
-   "limit": "A letter in all the Catholic bishops' name and Augustine's memory of the debate about it."
+   "establishes": "The Catholic bishops wrote that if proved wrong they would give up office; if proved right, Donatist bishops could keep theirs, sharing it, or both would step down. Augustine says scarcely two objected.",
+   "limit": "A letter in all the Catholic bishops' name, sent before the 411 conference, and Augustine's memory of the debate about it."
   },
   {
    "id": "p4",
    "label": "The Maximianists taken back",
-   "ref": "Sections 9-11",
+   "ref": "Sections 8-11",
    "lines": [
     72479,
     72730

@@ -10,7 +10,7 @@
   7870,
   11705
  ],
- "in_brief": "Excerpts from books and letters of Dionysius, bishop of Alexandria, much of it preserved by Eusebius. They treat an earthly millennium, the author of Revelation, the Trinity, fasting, persecution, the fallen, rebaptism and plague. Readers hear a bishop often defending his own conduct.",
+ "in_brief": "Excerpts from books and letters of Dionysius, bishop of Alexandria, much of it preserved by Eusebius. One book answers hopes of Christ's earthly reign, another the Epicureans; letters deal with persecution, exile and disputes over baptism. In places he defends his own conduct, and some lines are others' reports of him.",
  "claims": [
   {
    "id": "c1",
@@ -53,9 +53,9 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "In a passage given under the letter to Hermammon, the writer says the emperor Gallienus has passed seven years and is now in his ninth.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "In a passage under the letter to Hermammon, the writer says the emperor has passed seven years and is now in his ninth. A note reckons this as before Easter 262.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 11373,
@@ -64,6 +64,10 @@
     {
      "line": 11124,
      "words": "Epistle XI.—To"
+    },
+    {
+     "line": 11392,
+     "words": "falls consequently before the Paschal season of 262"
     }
    ]
   },
@@ -108,13 +112,17 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "These are excerpts, not whole books: parts of treatises, answers to a bishop's questions since received as canons, and letters or pieces of letters.",
+   "statement": "These are excerpts, not whole books: parts of treatises, one of them against the Epicureans; answers to a bishop's questions, since received as canons; and letters or pieces of letters.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 7881,
      "words": "Containing Various"
+    },
+    {
+     "line": 8345,
+     "words": "Against the Epicureans."
     },
     {
      "line": 9784,
@@ -129,7 +137,7 @@
   {
    "id": "c7",
    "field": "occasion",
-   "statement": "The book On the Promises answers a work by Nepos that some held up as proof that Christ would reign on earth.",
+   "statement": "The book On the Promises answers a work by Nepos that some held up as proof that Christ would reign on earth. The printed heading names Noëtus instead.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -140,6 +148,10 @@
     {
      "line": 7922,
      "words": "there will be a (temporal) reign of"
+    },
+    {
+     "line": 7887,
+     "words": "opposition to Noëtus, a bishop in Egypt"
     }
    ]
   },
@@ -165,7 +177,7 @@
   {
    "id": "c9",
    "field": "uncertainty",
-   "statement": "The translator says zeal against the Sabellians led Dionysius into views hard to square with orthodoxy, which he acknowledged. Athanasius, in a held text, insists Dionysius did not hold with Arius.",
+   "statement": "The translator says zeal against the Sabellians led Dionysius into statements hard to square with orthodoxy, an error he acknowledged. Athanasius, in a held text, insists Dionysius did not hold with Arius.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -293,6 +305,23 @@
      "words": "The Same, Otherwise Rendered."
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "A note by Valesius says Eusebius wrongly placed the letter to Domitius and Didymus in Valerian's persecution. Valesius argues it describes Dionysius's seizure under Decius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9832,
+     "words": "This happened in the first persecution under Decius"
+    },
+    {
+     "line": 9837,
+     "words": "Hence Eusebius is in error in thinking that"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -320,7 +349,7 @@
     "C6.S3",
     "C5.S5"
    ],
-   "establishes": "He praises Nepos yet disputes him; in Arsinoe he examined the book with presbyters, teachers and other brethren until Coracion, who had introduced the teaching, gave it up.",
+   "establishes": "He praises Nepos yet disputes him; in the Arsinoe district he examined the book with presbyters, teachers and other brethren until Coracion, who had introduced the teaching, gave it up.",
    "limit": "Dionysius's own account of a dispute he won; the other side speaks only through him."
   },
   {
@@ -341,7 +370,7 @@
     "C5.S3c",
     "C5.S1a"
    ],
-   "establishes": "He will not reject the book, takes it as inspired and by a John, but argues from style and Greek that this was not the apostle.",
+   "establishes": "He will not reject the book, takes it as inspired and by a John, but argues from how the writer names himself, his ideas and his Greek that this was not the apostle.",
    "limit": "One bishop's judgement. The charge that Cerinthus wrote it belongs to earlier critics, not to him."
   },
   {
@@ -362,8 +391,8 @@
     "C2.S5",
     "C1.S2"
    ],
-   "establishes": "He says God was always Father and the Son eternal, admits weak illustrations and not finding 'consubstantial' in scripture, and speaks of a Unity expanded into a Trinity.",
-   "limit": "Excerpts from a self-defence. They do not give the accusers' case in their own words."
+   "establishes": "He says God was always Father and the Son eternal. He grants that 'consubstantial' is not in scripture, but says his reasoning agrees with it, and speaks of a Unity expanded into a Trinity.",
+   "limit": "Excerpts from a self-defence, some chosen by Athanasius; the accusers are heard only through his answers."
   },
   {
    "id": "p4",

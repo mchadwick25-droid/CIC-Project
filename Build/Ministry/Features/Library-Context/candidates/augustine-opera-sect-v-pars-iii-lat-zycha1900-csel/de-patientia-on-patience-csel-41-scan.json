@@ -1,0 +1,362 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-opera-sect-v-pars-iii-lat-zycha1900-csel/de-patientia-on-patience-csel-41-scan",
+ "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+ "title": "On Patience (Latin, CSEL 41 scan)",
+ "row_ids": [
+  "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41--de-patientia-on-patience-csel-41-scan"
+ ],
+ "work_lines": [
+  32564,
+  33956
+ ],
+ "in_brief": "A short Latin discourse under Augustine's name on what true patience is. It sets patience for a good cause against endurance driven by lust or crime, and argues that true patience is God's gift, not a product of free will alone. Some have doubted its authorship on grounds of style.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine, writing to Darius, lists a work on patience among books he is sending that Darius had not asked for.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "Misi et alios libros, qnos non petisti",
+     "file": "augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+     "line": 18984
+    },
+    {
+     "words": "patieutia. de continentia. de prouideutia",
+     "file": "augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+     "line": 18986
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "The NPNF translator reports that Erasmus denied it was Augustine's from its style, while the Benedictines admitted suspicious features but kept it on Augustine's own testimony in his letter to Darius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "words": "Erasmus infers from the style",
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 42642
+    },
+    {
+     "words": "they feel themselves bound to retain it among the genuine works by",
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 42651
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Our inference: if the Darius letter means this work, it existed before that letter was written. Bardenhewer (1924) lists it among pulpit discourses from various times and gives it no year.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "words": "patieutia. de continentia. de prouideutia",
+     "file": "augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+     "line": 18986
+    },
+    {
+     "words": "Kanzel vortrage aus verschiedenen Zeiten",
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 3187
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The text calls itself a discourse (sermo) of limited length, and Bardenhewer classes it as a pulpit address.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "tribuit  et  quantum  patitur  breuitas  praesentis  sermonis",
+     "line": 32610
+    },
+    {
+     "words": "Kanzel vortrage aus verschiedenen Zeiten",
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 3187
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The speaker addresses his hearers as \"dearly beloved\" (carissimi) and urges them to consider how much people endure for things they love wrongly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "Intueamiir  itaque,  carissimi,  quanta  in  laboribus",
+     "line": 32654
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The stated aim is to set out what human patience, which people can grasp and ought to have, is like, as far as the Lord grants and a short discourse allows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "humana  patientia,  quam  ca^ere",
+     "line": 32608
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It argues from within the Catholic church: it praises patience under suffering even in a schismatic who will not deny Christ, but says this does not win him the kingdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "quo  catholica  ecclesia",
+     "line": 33761
+    },
+    {
+     "words": "ad  regnum  caelorum  obtinendum,  non  ad  extremi",
+     "line": 33794
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It rejects the view, which it quotes in order to answer it, that human free will without God's help can give true patience.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "error  autem  iste",
+     "line": 33204
+    },
+    {
+     "words": "Sed  respondent  et  loquuntur  dicentes",
+     "line": 33257
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "It draws heavily on Scripture, including Job, David, the Gospels and Paul; chapter 4 also cites secular writers on a parricide of his country who could bear hunger and cold.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "Talem  illum  lob  sanctus  expertus  est",
+     "line": 33009
+    },
+    {
+     "words": "saecularium  litterarum  loquuntur  auctores",
+     "line": 32716
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "Yirtus  animi,  qnae  patientia  dicitur",
+     "line": 32566
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Joseph Zycha's text in CSEL 41 (Vienna, 1900), read here from a machine-read scan with the textual notes mixed into the lines; letters are often misread.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "Joseph Zycha (Editor)",
+     "line": 2
+    },
+    {
+     "words": "apparatus criticus and Latin praefatio",
+     "line": 6
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Zycha's preface describes several manuscripts of this work and says the Leiden copy he had collated suffers from many gaps.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "Codex  Vossianus  Latinus  Leidensis  n.  98",
+     "line": 2096
+    },
+    {
+     "words": "tamen  codex  compluribus",
+     "line": 2103
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The translator reports that the work is not named in the Retractations, which he explains by its apparently being a sermon; Augustine did not live to review his popular discourses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "words": "That it is not named in the",
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 42654
+    },
+    {
+     "words": "delivered as a sermon",
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 42656
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the Latin text's opening, closing and cited chapters, lines 32564-33956; Zycha's preface, lines 2092-2140; the NPNF103 translator's preface; the Bardenhewer 1924 slice"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God's patience without suffering, and human patience defined",
+   "ref": "chs. 1-2",
+   "lines": [
+    32564,
+    32652
+   ],
+   "anchor": {
+    "words": "Yirtus  animi,  qnae  patientia  dicitur",
+    "line": 32566
+   },
+   "speaker": "Augustine, in his own voice",
+   "questions": [
+    "C2.S2"
+   ],
+   "establishes": "God is called patient though he cannot suffer; human patience bears evils with an even mind so as not to give up the goods that lead higher.",
+   "limit": "One Latin preacher's account; the brief treatment of God's impassible nature says such patience cannot be put into words."
+  },
+  {
+   "id": "p2",
+   "label": "Patience of mind and body: David, Christ, Job and the martyrs",
+   "ref": "chs. 8-9",
+   "lines": [
+    32875,
+    33068
+   ],
+   "anchor": {
+    "words": "Maius  sane  patientiae  certamen  est",
+    "line": 32975
+   },
+   "speaker": "Augustine, retelling biblical examples",
+   "questions": [
+    "C14.S1",
+    "C13.S1"
+   ],
+   "establishes": "The devil may attack directly, as with Job, who lost goods, children and health yet held that the power to harm came from God.",
+   "limit": "A sermon's use of Job and martyr sufferings as examples; it is not a report of any particular persecution.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p3",
+   "label": "Against taking one's own life to win a martyr's glory",
+   "ref": "ch. 10",
+   "lines": [
+    33069,
+    33153
+   ],
+   "anchor": {
+    "words": "Hunc  intueantur,  qui  sibi  ingerunt  mortem",
+    "line": 33069
+   },
+   "speaker": "Augustine, against people who kill themselves and seek martyrs' glory",
+   "questions": [
+    "C9.S2",
+    "C3.S7"
+   ],
+   "establishes": "Augustine argues that Job did not kill himself, that self-killing is loss of patience, and that even under persecution it would earn a woe, not a crown.",
+   "limit": "His argument against a group he does not name here; do not identify them from this passage alone. It concerns self-killing sought as martyrdom or escape."
+  },
+  {
+   "id": "p4",
+   "label": "True patience comes from God, not from free will alone",
+   "ref": "chs. 12-15",
+   "lines": [
+    33201,
+    33416
+   ],
+   "anchor": {
+    "words": "Sed  uera  patientia,  quae  huius  est  nomine  digna",
+    "line": 33201
+   },
+   "speaker": "Augustine, quoting objectors in ch. 13 to answer them",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Endurance driven by worldly desire may come from the will alone, but true patience flows from the love of God that the Holy Spirit pours into hearts.",
+   "limit": "The long question in ch. 13 is the objectors' argument, not Augustine's; his answer starts in ch. 14."
+  },
+  {
+   "id": "p5",
+   "label": "Election by grace before any merit; the just of old",
+   "ref": "chs. 17-18",
+   "lines": [
+    33463,
+    33595
+   ],
+   "anchor": {
+    "words": "Vnde  et  antiqui  iusti  ante  incarnationem  uerbi",
+    "line": 33546
+   },
+   "speaker": "Augustine, expounding Paul and John",
+   "questions": [
+    "C4.S3",
+    "C4.S1",
+    "C4.S6"
+   ],
+   "establishes": "Grace goes before all human merit, even faith; the righteous before Christ were justified by faith in the Christ still to come, and no one is righteous without it.",
+   "limit": "A strong statement of one side of Augustine's teaching on grace, inside a sermon on patience; not a full account of it."
+  },
+  {
+   "id": "p6",
+   "label": "Suffering outside the Catholic church: is it God's gift?",
+   "ref": "chs. 23-25",
+   "lines": [
+    33760,
+    33886
+   ],
+   "anchor": {
+    "words": "Si  quis  autem  non  habens  caritatem",
+    "line": 33760
+   },
+   "speaker": "Augustine, about schismatics who suffer rather than deny Christ",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "A schismatic's endurance rather than deny Christ is praised as better than denial, and as God's gift, but of the kind Abraham gave his concubines' sons, not the inheritance.",
+   "limit": "A Catholic judgment on separated Christians; he says it will perhaps make their judgment more tolerable, not that they reach the kingdom."
+  }
+ ]
+}

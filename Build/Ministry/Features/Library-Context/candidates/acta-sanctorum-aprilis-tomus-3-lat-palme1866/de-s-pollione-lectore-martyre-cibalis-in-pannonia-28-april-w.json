@@ -1,0 +1,413 @@
+{
+ "schema_version": 1,
+ "work_key": "acta-sanctorum-aprilis-tomus-3-lat-palme1866/de-s-pollione-lectore-martyre-cibalis-in-pannonia-28-april-w",
+ "file": "acta-sanctorum_aprilis-tomus-3-lat_palme1866.txt",
+ "title": "The martyrdom of Pollio, a reader of Cibalae in Pannonia, with the Bollandists' commentary",
+ "row_ids": [
+  "acta-sanctorum_aprilis-tomus-3-lat_palme1866--de-s-pollione-cibalis"
+ ],
+ "work_lines": [
+  131706,
+  132053
+ ],
+ "in_brief": "A Latin account of how Pollio, chief of the readers at Cibalae, was questioned by the governor Probus, refused to sacrifice and was burned. It sets out what he says God commands. The scan mixes the columns, so read with care.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "In a governor's examination, question and answer, Pollio, chief of the readers, sets out God's commands and refuses to sacrifice. A narrative opening and an account of his burning frame it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 131841,
+     "words": "Quo  adstante  Probus  Praeses  dixit."
+    },
+    {
+     "line": 131845,
+     "words": "Primicerius  L'?cIoruni."
+    },
+    {
+     "line": 131895,
+     "words": "ego  lioc  f;icturus  non  sum."
+    },
+    {
+     "line": 132025,
+     "words": "flammis  eumjussit  exuri."
+    },
+    {
+     "line": 132026,
+     "words": "Moxque  raptus  a  ministris  diaboli,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Ruinart, who says he copied the Passio from the Bollandists' April volume, holds that some collector added its short preface to the governor's proceedings.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+     "line": 44471,
+     "words": "praesidialia, cum brevi Praefatione ab aliquo Collectore adjuncta"
+    },
+    {
+     "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+     "line": 44472,
+     "words": "ad diem 28. Aprilis Bollandiani, ex quo loco eam"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The ending speaks of celebrating today, with joy, the deaths of Pollio and of Eusebius, an earlier bishop there, and asks God for a share in their merits.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 132029,
+     "words": "ejus  venerabilem  passionem,  sed  et  saucti"
+    },
+    {
+     "line": 132032,
+     "words": "quam  hodie  cum  gauilio"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "As it stands, the text seems meant for a Christian community keeping the anniversary: its closing lines speak as \"we\" who celebrate and pray.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 132032,
+     "words": "quam  hodie  cum  gauilio"
+    },
+    {
+     "line": 132033,
+     "words": "brantes,  ileprecaraur  divinam  potentiam,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The Passio places the death at Cibalae under the emperors Diocletian and Maximian, with Probus as the governor who sentences Pollio.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 132040,
+     "words": "autem  .\\cta  sunt  in  civitate  Cibalitana"
+    },
+    {
+     "line": 132024,
+     "words": "bus  Praese.s  data  sententia  flammis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Ruinart dates the death to the year 304, shortly after that of Irenaeus, bishop of Sirmium.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+     "line": 44476,
+     "words": "Ejus mortem ad annum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The opening calls Cibalae the birthplace of the most Christian emperor Valentinian, so that sentence was written no earlier than a Valentinian's reign.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 131828,
+     "words": "de  qua  Valentinianus  Chri-"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The Passio dates the death to 27 April. Ruinart says martyrologies mostly keep 28 April and cannot settle whether copyists erred; a Bollandist note reports that others read the 28th.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+     "line": 44474,
+     "words": "meminerunt ut plurimum ad diem 28. Aprilis"
+    },
+    {
+     "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+     "line": 44475,
+     "words": "an id errore amanuensium contigerit"
+    },
+    {
+     "line": 132040,
+     "words": "autem  .\\cta  sunt  in  civitate  Cibalitana"
+    },
+    {
+     "line": 132052,
+     "words": "alii  lcgisse  die  quarto  Kalendarum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The writer stands wholly with Pollio: the officers are ministers of the devil, the governor's cruelty is condemned, and Pollio is called a fearless martyr.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 132026,
+     "words": "Moxque  raptus  a  ministris  diaboli,"
+    },
+    {
+     "line": 132028,
+     "words": "iyv  b  intrepidus ;  laiidans,"
+    },
+    {
+     "line": 131825,
+     "words": "satiata  cnidelitas  non"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The opening links Pollio to Montanus and Bishop Irenaeus, put to death at Sirmium by the same governor, and to Eusebius, bishop of Cibalae, killed in an earlier persecution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 132007,
+     "words": "S.  Montauum  Pie^bylerum  ec<'lesia'  Singidunensis"
+    },
+    {
+     "line": 132009,
+     "words": "llneimnim  qiioque  Episcopuni"
+    },
+    {
+     "line": 131830,
+     "words": "pprsecurionfi  Kusftliius  ejusdem"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The Passio and commentary are in Latin. The Passio writes the reader's name as Pullio; the Bollandist editor thinks it should be Pollio, and reports Apollio in some lists.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 132001,
+     "words": "Piocletianus  et  Maximianus  pegnantes"
+    },
+    {
+     "line": 131842,
+     "words": "ris?  Respondit  :"
+    },
+    {
+     "line": 131832,
+     "words": "PuIIione,  (fuod  nic  etinm  in  AcUs"
+    },
+    {
+     "line": 131752,
+     "words": "aliis  Apoltio :"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Victor Palmé's 1866 reprint of the Bollandists' Acta Sanctorum, third volume for April. The entry covers Eusebius, Pollio and Tiballus together, with commentary before the Passio.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Aprilis tomus tertius (Palmé's reprint"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1866"
+    },
+    {
+     "line": 131706,
+     "words": "DE  S.  EUSEBIO  EPISCOPO,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The Bollandists print the Passio from a manuscript of the monastery of Saint Bertin, which they call very old.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 131943,
+     "words": "e.r  vetu.sli.nimo  MS.  Hrvtiniano."
+    },
+    {
+     "line": 131999,
+     "words": "codice  MS.  BerUniani  inonaslerii."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "The Bollandist editor judges these Acts somewhat fuller than Petrus de Natalibus's summary, and taken almost word for word from the proconsular records.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 131939,
+     "words": "Aliquanto  mujora"
+    },
+    {
+     "line": 131941,
+     "words": "Actnel  verhnlrnns  fere  ej-  Actis  Proconanlanhus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The scan is damaged and mixes the columns. The Passio begins at lines 132001-132012, continues at 131823-131900, partly beside commentary, and ends at 132023-132044.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 131997,
+     "words": "VCTA    PASSIONIS"
+    },
+    {
+     "line": 131823,
+     "words": "praecepta  contemnentem,  varioformentorum"
+    },
+    {
+     "line": 132023,
+     "words": "sequi  tota  veritate  vestigia"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The editor's notes say one corrupted place naming Irenaeus was restored, and another also needed some correction. Ruinart's print reads more cleanly here, but he copied it from the Bollandists.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 132046,
+     "words": "hk  sil  romiptus  erat,"
+    },
+    {
+     "line": 132050,
+     "words": "Hxc  etiam  periotius  correctione"
+    },
+    {
+     "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+     "line": 44493,
+     "words": "I. Diocletianus et Maximianus regnantes decreverunt"
+    },
+    {
+     "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+     "line": 44472,
+     "words": "ad diem 28. Aprilis Bollandiani, ex quo loco eam"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the Passio was written: the entry, lines 131706-132053, and Ruinart, lines 44462-44581"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A reader explains his office and what God commands",
+   "ref": "Passio, sections 1-2",
+   "lines": [
+    131841,
+    131882
+   ],
+   "anchor": {
+    "line": 131845,
+    "words": "Primicerius  L'?cIoruni."
+   },
+   "speaker": "Pollio and the governor Probus, in the Passio's dialogue",
+   "questions": [
+    "C5.S6a",
+    "C9.S1",
+    "C4.S1",
+    "C11.S2",
+    "C8.S3",
+    "C9.S4"
+   ],
+   "establishes": "Pollio leads the readers, who read God's word to the people. Its commands: one God, not wood or stone; chastity; masters kind, not raging, toward slaves; obedience to just rulers; mercy; pardon for enemies.",
+   "limit": "Speeches as one martyr account gives them, shaped by an admiring writer. Slavery is taken for granted, though masters are told to remember a shared condition. The scan is damaged."
+  },
+  {
+   "id": "p2",
+   "label": "Refusal to sacrifice, death by fire, and yearly remembrance",
+   "ref": "Passio, sections 3 and end",
+   "lines": [
+    131884,
+    132044
+   ],
+   "anchor": {
+    "line": 131895,
+    "words": "ego  lioc  f;icturus  non  sum."
+   },
+   "speaker": "Pollio and Probus, then the Passio's writer",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C3.S6",
+    "C13.S5",
+    "C11.S2"
+   ],
+   "establishes": "Pollio prefers eternal light to brief life and refuses to sacrifice, citing scripture against sacrifice to demons. He is burned a mile outside the city. The closing celebrates, praying to share the martyrs' merits.",
+   "limit": "One admiring account of one death. Commentary and the Passio's own opening (lines 131905-132012) interrupt the text in this scan; skip from 131900 to 132023."
+  },
+  {
+   "id": "p3",
+   "label": "The persecution moves from Sirmium to Cibalae",
+   "ref": "Passio, section 1",
+   "lines": [
+    131823,
+    132012
+   ],
+   "anchor": {
+    "line": 132002,
+    "words": "iniliis  sub  persecutinno  oinnes  Christianos"
+   },
+   "speaker": "The Passio's writer",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "The emperors decree that Christians be destroyed or turned from faith. Probus begins with clergy at Sirmium, then reaches Cibalae, where Pollio is arrested and accused of blaspheming gods and rulers.",
+   "limit": "A Christian retelling of the decree, not the decree itself. Read lines 132001-132012 first, then the right-hand column from 131823 to 131839; what lies between is commentary and the later examination."
+  }
+ ]
+}

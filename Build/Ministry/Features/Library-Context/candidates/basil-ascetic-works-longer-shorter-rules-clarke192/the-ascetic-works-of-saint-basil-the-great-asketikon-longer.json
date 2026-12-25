@@ -10,12 +10,12 @@
   56,
   29370
  ],
- "in_brief": "Writings on the committed Christian life under Basil's name, in Clarke's 1925 English. They include question-and-answer Rules for communities on prayer, work, children, slaves, illness and forgiveness. Clarke doubts some of the shorter pieces.",
+ "in_brief": "Writings on the committed Christian life under Basil's name, in Clarke's 1925 English. They include the Morals and two sets of Rules, which answer questions on life in a religious community. Clarke accepts the Rules as Basil's but rejects or doubts several of the shorter pieces.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "The volume gathers Basil's ascetic writings: introductory discourses, pieces on judgment and faith, the Morals, and the Longer and Shorter Rules, with the translator's introduction.",
+   "statement": "The volume gathers introductory discourses, pieces on judgment and faith, the Morals, two Ascetic Discourses, and the Longer and Shorter Rules, with the translator's introduction.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "edition",
-   "statement": "This is W. K. L. Clarke's English translation of 1925. Clarke calls it the first translation into any modern language.",
+   "statement": "This is W. K. L. Clarke's 1925 English translation of the printed Benedictine text. He regrets giving up a check of that text in places against ancient manuscripts, but thinks it mainly satisfactory.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -45,45 +45,65 @@
      "words": "Printed in Great Britain"
     },
     {
-     "line": 218,
-     "words": "the translation, the first made into any"
+     "line": 206,
+     "words": "abandon the idea of checking"
+    },
+    {
+     "line": 214,
+     "words": "that the printed text is in"
     }
    ]
   },
   {
    "id": "c3",
-   "field": "edition",
-   "statement": "Clarke worked from the printed Benedictine text. He says he had to give up checking it against ancient manuscripts, though he thought it mainly satisfactory.",
-   "basis": "editor",
+   "field": "genre",
+   "statement": "The Rules answer questions on life in a religious community. Topics include runaway slaves, married applicants, children, work and prayer, and medicine.",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 206,
-     "words": "abandon the idea of checking"
+     "line": 14042,
+     "words": "CONCERNING SLAVES"
     },
     {
-     "line": 212,
-     "words": "that the printed text is in"
+     "line": 14102,
+     "words": "How THE MARRIED ARE TO BE RECEIVED"
+    },
+    {
+     "line": 16970,
+     "words": "WHETHER WE MUST NEGLECT WORK FOR THE SAKE OF"
+    },
+    {
+     "line": 18680,
+     "words": "WHETHER THE USE OF MEDICAL REMEDIES"
     }
    ]
   },
   {
    "id": "c4",
    "field": "authorship",
-   "statement": "Clarke says Basil's authorship of the pieces on judgment and faith, the Morals and both sets of Rules has never been seriously challenged.",
+   "statement": "Clarke accepts the pieces on judgment and faith, the Morals and both Rules as Basil's. He reports that Zöckler denied this of the Rules in their present form, and some doubted the piece on faith.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 620,
      "words": "since their authenticity has never been seriously challenged"
+    },
+    {
+     "line": 174,
+     "words": "without any arguments declares that none of"
+    },
+    {
+     "line": 974,
+     "words": "genuineness of this treatise has been doubted by some"
     }
    ]
   },
   {
    "id": "c5",
    "field": "authorship",
-   "statement": "Clarke rejects Basil's authorship of the piece on renouncing the world and doubts the discourse on ascetic discipline and the two Ascetic Discourses.",
+   "statement": "Clarke rejects Basil's authorship of the piece on renouncing the world, though Garnier and Morison accept it. He thinks the discourse on ascetic discipline probably not Basil's, and calls the two Ascetic Discourses unauthentic.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -92,12 +112,16 @@
      "words": "The treatise is not by"
     },
     {
+     "line": 488,
+     "words": "Morison also accepts"
+    },
+    {
      "line": 552,
      "words": "confidence about so short a work, but the presumption is against"
     },
     {
-     "line": 582,
-     "words": "The voice of criticism is uniformly"
+     "line": 440,
+     "words": "that of the certainly unauthentic"
     }
    ]
   },
@@ -121,10 +145,14 @@
   {
    "id": "c7",
    "field": "date",
-   "statement": "Clarke favours 363 to 365 for the Longer Rules but says there is no certain evidence; he reports a suggestion by Holl that Basil was already bishop.",
+   "statement": "Clarke puts the Morals and the pieces on judgment and faith in 362 to 365. He favours 363 to 365 for the Longer Rules, without certain evidence; Holl hears Basil writing as a bishop.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
+    {
+     "line": 796,
+     "words": "The first group of the genuine Ascetica is to be ascribed to"
+    },
     {
      "line": 1012,
      "words": "There is no evidence enabling us to fix the date of the Longer"
@@ -214,7 +242,7 @@
   {
    "id": "c12",
    "field": "perspective",
-   "statement": "The Longer Rules argue that a shared life with like-minded people is better than solitude, and expect members to accept or openly question a Superior's decisions.",
+   "statement": "The Longer Rules argue that a shared life with like-minded people is better than solitude. Members must obey a Superior's decisions unless they have a strong reason, in keeping with Scripture, to object.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -328,11 +356,10 @@
    },
    "speaker": "Basil, answering those gathered with him",
    "questions": [
-    "C8.S3",
-    "C8.S4"
+    "C8.S3"
    ],
-   "establishes": "Runaway slaves are corrected and returned; under an evil master, they are readied to suffer or their hosts bear trouble. Married applicants need a wife's consent sought, but obedience to God comes first.",
-   "limit": "Rules for admission to these brotherhoods only, not church law for slaves or marriages in general. Clarke's footnotes on how they were received are his own."
+   "establishes": "Runaway slaves are corrected and returned. If the master commands sin, the slave is prepared to suffer or the hosts accept the trouble. A resisting wife's objection does not outweigh obedience to God.",
+   "limit": "Rules for admission to these brotherhoods, not church law. Garnier thought a husband's reception lapsed without his wife's consent; Clarke says the text does not support that."
   },
   {
    "id": "p3",
@@ -419,7 +446,7 @@
    "ref": "Shorter Rules, preface and 1",
    "lines": [
     19070,
-    19226
+    19238
    ],
    "anchor": {
     "line": 19142,
@@ -427,11 +454,10 @@
    },
    "speaker": "Basil",
    "questions": [
-    "C5.S1d",
-    "C6.S4"
+    "C5.S1d"
    ],
    "establishes": "What Scripture commands or forbids may not be changed by anyone. For matters it passes over, the answer applies Paul's rule that not all lawful things help, and asks for mutual submission.",
-   "limit": "This answers a question about conduct in these communities. It is not a full account of how Basil weighed unwritten church tradition."
+   "limit": "An answer about conduct, given to people in these communities. Clarke calls it typical of Basil's attitude to Scripture; the passage alone does not settle how he weighed church tradition."
   },
   {
    "id": "p8",
@@ -448,10 +474,10 @@
    "speaker": "Basil",
    "questions": [
     "C4.S4",
-    "C14.S5"
+    "C4.S5"
    ],
    "establishes": "No one should despair after sinning since baptism, because God's mercy has no measure. Every sin is forgiven to those who repent worthily, but authority to forgive depends on the penitent's obedience and agreement.",
-   "limit": "Answers given within the brotherhoods, where authority to forgive is tied to the person entrusted with the penitent's soul. Clarke's footnote on earlier practice is his own."
+   "limit": "Answers given within the brotherhoods. The last concerns authority to forgive a penitent under someone's care, not forgiving a wrongdoer who is not sorry. Clarke's footnote on earlier practice is his own."
   }
  ]
 }

@@ -1,0 +1,412 @@
+{
+ "schema_version": 1,
+ "work_key": "acta-martyrum-selecta-gebhardt1902/passio-ss-mariani-et-iacobi",
+ "file": "acta-martyrum-selecta_gebhardt1902.txt",
+ "title": "The Passion of Saints Marianus and James",
+ "row_ids": [
+  "acta-martyrum-selecta_gebhardt1902--passio-ss-mariani-et-iacobi"
+ ],
+ "work_lines": [
+  6377,
+  6921
+ ],
+ "in_brief": "A companion's Latin account of the reader Marianus and the deacon James: arrest near Cirta, torture, dreams and visions in prison, and execution after being sent to Lambaesis. The writer says they asked him to tell it. Monceaux dates the deaths to 259.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A martyrdom story told by a companion, with arrest, torture, prison dreams and execution, and a closing praise of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6415,
+     "words": "Nam pergebamus in Numidiam simul"
+    },
+    {
+     "line": 6584,
+     "words": "expergefactus nobis sic ipse narrauit"
+    },
+    {
+     "line": 6904,
+     "words": "His peraetis Machabaico gaudio Mariani"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The writer speaks as a friend who travelled with Marianus and James and was taken with them; he says they asked him to report their struggle.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6396,
+     "words": "in notitiam fraternitatis per nos"
+    },
+    {
+     "line": 6415,
+     "words": "Nam pergebamus in Numidiam simul"
+    },
+    {
+     "line": 6509,
+     "words": "pertrahebamur a Muguis in Cirtensem"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "His identity is disputed: Tillemont saw a disciple of Cyprian, Monceaux a half-educated man; Delehaye finds the case for the deacon Pontius not decisive.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9376,
+     "words": "En réalité, l'auteur est un demi-lettré",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 9353,
+     "words": "l'opinion de Tillemont, qui le considérait comme un disciple"
+    },
+    {
+     "line": 3286,
+     "words": "Aucun des arguments apportés en faveur",
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt"
+    },
+    {
+     "line": 3282,
+     "words": "traités anonymes publiés dans l'appendice",
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "He addresses fellow Christians as dearest brothers, who he says knew how closely Marianus and James were bound to him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6390,
+     "words": "quos mihi scitis praeter communem"
+    },
+    {
+     "line": 6503,
+     "words": "fratres dilectissimi, gaudia"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writer says the martyrs ordered the account, not to boast, but so that God's people might be armed by these examples of faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6397,
+     "words": "uenire iusserunt, non quod in terris uellent"
+    },
+    {
+     "line": 6398,
+     "words": "suae gloriam per iactantiam praedicari"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Monceaux dates the martyrdom to 6 May 259, following the calendar of Carthage.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 9277,
+     "words": "Le martyre de Marianus et de Jacobus ayant eu lieu",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Morin's 1930 edition of Augustine's sermons argues that Sermon 284 was preached at Carthage on 8 May 418, just after the feast of Marianus and James.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 55721,
+     "words": "Carthagine die dominico, 5 maii 418",
+     "file": "augustine_sermones-post-maurinos-reperti-lat_morin1930.txt"
+    },
+    {
+     "line": 55722,
+     "words": "sermonem vero CCLXXXIV die tertio natalis sanctorum",
+     "file": "augustine_sermones-post-maurinos-reperti-lat_morin1930.txt"
+    },
+    {
+     "line": 55723,
+     "words": "martyrum Mariani et Iacobi, i. e. feria quarta, die 8 maii",
+     "file": "augustine_sermones-post-maurinos-reperti-lat_morin1930.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "A late rock inscription near Cirta names both martyrs with a September date. Delehaye says it would contradict the account's Lambaesis setting, and prefers the account.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3377,
+     "words": "l'inscription gravée sur",
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt"
+    },
+    {
+     "line": 3421,
+     "words": "que est d'époque tardive tandis que la passion",
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The writer casts the persecution as the devil's rage working through the governor, and treats the martyrs' visions as God's favour to them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6423,
+     "words": "et auidis faucibus ad tentandam iustorum fidem"
+    },
+    {
+     "line": 6682,
+     "words": "Nec in uno hoc aut alio fuit ista dignatio"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "Much of the story is dreams and visions, several told in the dreamer's own first person inside the writer's narrative.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6585,
+     "words": "Ostensum est, inquit, mihi, fratres, tribunalis"
+    },
+    {
+     "line": 6655,
+     "words": "Perturbatus sum, inquit, non sine"
+    },
+    {
+     "line": 6699,
+     "words": "Producto mihi,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Monceaux calls it very valuable history, matching Valerian's edicts. Delehaye defends it against critics who saw an artificial African style modelled on Perpetua's passion.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9282,
+     "words": "Considérée dans son ensemble, la Passio Jacobi",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
+    },
+    {
+     "line": 3271,
+     "words": "Pas plus que ceux-ci, elle n'a trouvé",
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The account is written in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6415,
+     "words": "Nam pergebamus in Numidiam simul"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "place",
+   "statement": "The martyrs are arrested at Muguas near Cirta, tortured at Cirta, sent on to the governor and held in the prison at Lambaesis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6419,
+     "words": "locum qui appellatur Muguas"
+    },
+    {
+     "line": 6509,
+     "words": "pertrahebamur a Muguis in Cirtensem"
+    },
+    {
+     "line": 6771,
+     "words": "Lambesitanus carcer accepit"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Gebhardt says he had Franchi de' Cavalieri's new manuscript-based text (1900) and marks under the text where he departs from it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 315,
+     "words": "Passio SS. Mariani et Iacobi (XIII) sowie für die"
+    },
+    {
+     "line": 346,
+     "words": "Roma 1900, p. 47ss"
+    },
+    {
+     "line": 319,
+     "words": "Verfügung; wo ich davon abweiche"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the writer tells it",
+   "ref": "Ch. I",
+   "lines": [
+    6380,
+    6406
+   ],
+   "anchor": {
+    "line": 6399,
+    "words": "cedentibus experimentis multitudo plebis"
+   },
+   "speaker": "The unnamed companion writing the account",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "The writer says the two martyrs, his close companions, told him to make their struggle known so the faithful could be strengthened by example.",
+   "limit": "His own claim to closeness and commission; it cannot be checked from the passage."
+  },
+  {
+   "id": "p2",
+   "label": "Torture at Cirta over church rank",
+   "ref": "Ch. V",
+   "lines": [
+    6520,
+    6559
+   ],
+   "anchor": {
+    "line": 6529,
+    "words": "tantum, sed et diaconum confiteri"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "A guard soldier, helped by a centurion and city magistrates, tortures the prisoners; James declares himself a deacon, and Marianus, who says he is only a reader, is hung and weighted.",
+   "limit": "A Christian account, praising its heroes; the torments are described rhetorically."
+  },
+  {
+   "id": "p3",
+   "label": "Marianus dreams of a high white tribunal",
+   "ref": "Ch. VI",
+   "lines": [
+    6561,
+    6637
+   ],
+   "anchor": {
+    "line": 6595,
+    "words": "prouiso mihi sedens ad dexteram eius iudicis Cyprianus"
+   },
+   "speaker": "Marianus, as the writer reports him",
+   "questions": [
+    "C3.S6",
+    "C13.S7"
+   ],
+   "establishes": "In the dream confessors are sentenced on a high platform; Cyprian, seated by the judge, draws Marianus up, and later gives him a cup from a spring.",
+   "limit": "A prisoner's dream reported by his friend; it is not teaching laid down by a church."
+  },
+  {
+   "id": "p4",
+   "label": "Aemilianus on fasting and unequal reward",
+   "ref": "Ch. VIII",
+   "lines": [
+    6682,
+    6751
+   ],
+   "anchor": {
+    "line": 6721,
+    "words": "est. sed uelim scire, inquit, an omnibus"
+   },
+   "speaker": "Aemilianus, as the writer reports him",
+   "questions": [
+    "C3.S6",
+    "C7.S5"
+   ],
+   "establishes": "A fasting prisoner dreams his pagan brother asks whether all martyrs get equal reward; he answers that stars differ in brightness though the light is one.",
+   "limit": "One man's dream; the passage does not show a settled doctrine of heavenly ranks."
+  },
+  {
+   "id": "p5",
+   "label": "Laity killed first; Agapius appears to James",
+   "ref": "Ch. X-XI",
+   "lines": [
+    6775,
+    6825
+   ],
+   "anchor": {
+    "line": 6791,
+    "words": "ut laicos a clerieis separatos"
+   },
+   "speaker": "The writer, with James's dream reported",
+   "questions": [
+    "C9.S1",
+    "C13.S7",
+    "C3.S6"
+   ],
+   "establishes": "Lay people are executed while clergy wait, to weaken the laity; James dreams of the martyred bishop Agapius at a joyful banquet and hears he will join it next day.",
+   "limit": "The governor's motive is the writer's interpretation; the banquet is a dream."
+  },
+  {
+   "id": "p6",
+   "label": "Execution by the river and Marianus's mother",
+   "ref": "Ch. XI-XIII",
+   "lines": [
+    6825,
+    6921
+   ],
+   "anchor": {
+    "line": 6904,
+    "words": "His peraetis Machabaico gaudio Mariani"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C9.S1",
+    "C12.S5"
+   ],
+   "establishes": "Victims are beheaded in rows in a river valley; Marianus foretells vengeance on the world; his mother rejoices and kisses the wounds on his neck.",
+   "limit": "Idealised praise of the mother; it does not show how other families mourned."
+  }
+ ]
+}

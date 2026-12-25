@@ -34,7 +34,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "McGiffert, earlier than Harnack's 1904 verdict in these held works, calls it commonly and without doubt correctly ascribed to Theonas of Alexandria.",
+   "statement": "McGiffert, the editor of the held Eusebius, calls it commonly and without doubt correctly ascribed to Theonas of Alexandria.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -70,7 +70,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The translator dates Theonas's episcopate about 282 to 300 and thinks Diocletian the emperor meant; Cave and others thought of Constantius Chlorus. All assumes the letter is genuine.",
+   "statement": "The translator dates Theonas's episcopate about 282 to 300 and thinks Diocletian the emperor meant; Cave and others thought of Constantius Chlorus. Using these to date the letter assumes it is genuine.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -106,19 +106,27 @@
     {
      "line": 16264,
      "words": "keeps the private moneys of"
+    },
+    {
+     "line": 16197,
+     "words": "entrusted the care of his life and person to these same Christians"
     }
    ]
   },
   {
    "id": "c6",
    "field": "occasion",
-   "statement": "The writer says peace has been granted to the churches by a gracious prince, and that palace servants have come to the faith; he offers advice on their duties.",
+   "statement": "The writer says a gracious prince, not yet a Christian himself, has granted peace to the churches, and that many in the palace have come to the faith. He offers advice on their duties.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 16177,
      "words": "peace being granted to the churches by our gracious prince"
+    },
+    {
+     "line": 16196,
+     "words": "emperor himself, though not yet attached"
     },
     {
      "line": 16190,
@@ -185,7 +193,7 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "The translator says it was first published in d'Achery's Spicilegium and again in Galland's collection. His notice names no manuscript.",
+   "statement": "The translator says it was first published in d'Achery's Spicilegium and again in Galland's collection.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -260,7 +268,7 @@
   },
   {
    "id": "p2",
-   "label": "A Christian librarian and pagan literature",
+   "label": "How a Christian librarian should treat pagan literature, if one is appointed",
    "ref": "Chapter VII",
    "lines": [
     16339,
@@ -273,7 +281,7 @@
    "speaker": "The letter's writer",
    "questions": [],
    "establishes": "Advises that a believing librarian praise pagan poets, orators, philosophers and historians, commend the scriptures when occasion offers, and care well for the books.",
-   "limit": "Disputed text, judged a modern forgery by Harnack. Its view of pagan learning cannot be attributed to third-century Alexandria without settling that."
+   "limit": "Disputed: Harnack calls it a modern forgery, so do not attribute it to third-century Alexandria. The case is hypothetical: chapter III says the present keeper of the books is not yet a believer (lines 16266-16267)."
   },
   {
    "id": "p3",

@@ -1,0 +1,475 @@
+{
+ "schema_version": 1,
+ "work_key": "athenagoras-de-resurrectione-grc-otto1857/the-resurrection-of-the-dead",
+ "file": "athenagoras_de-resurrectione-grc_otto1857.txt",
+ "title": "On the Resurrection of the Dead (Athenagoras, Greek text)",
+ "row_ids": [
+  "athenagoras_de-resurrectione-grc_otto1857--the-resurrection-of-the-dead"
+ ],
+ "work_lines": [
+  97,
+  1227
+ ],
+ "in_brief": "A Greek treatise, headed with the name of Athenagoras of Athens, defending bodily resurrection. Some question that he wrote it. It first answers doubts, including the problem of bodies eaten by animals, then argues from why humans were made, what they are, just judgment and life's goal.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work's Greek heading names Athenagoras, an Athenian, a philosopher and a Christian, as its author.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "ΑΘΗΝΑΓΟΡΟΥ ΑΘΗΝΑΙΟΥ"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The library's own header note says many hold that Athenagoras wrote this work, while some question it. The note does not name them or give their reasons.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Attribution to Athenagoras is held by many but questioned by some"
+    },
+    {
+     "line": 2,
+     "words": "the authorship of this work is disputed by some scholars"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The work is an argued treatise in two parts: first answering objections to the resurrection, then, from chapter 11, setting out the case for its truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 142,
+     "words": "καὶ νῦν ἐπὶ τῶν τῆς ἀναστάσεως λόγων οὐκ ἀχρεῖον φαίνεται"
+    },
+    {
+     "line": 540,
+     "words": "Ἰτέον δὲ ἐπὶ τὸ προκείμενον"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The author says arguments in defence of the truth are for disbelievers and doubters, and arguments about the truth for fair-minded people who receive it with goodwill.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118,
+     "words": "πρὸς τοὺς ἀπιστοῦντας"
+    },
+    {
+     "line": 120,
+     "words": "πρὸς τοὺς εὐγνωμονοῦντας"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Chapter 23 speaks of showing those who have come together what to think about resurrection, and of fitting the arguments to the capacity of those present.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1149,
+     "words": "ὑποδεῖξαι τοῖς συνελθοῦσιν"
+    },
+    {
+     "line": 1150,
+     "words": "καὶ τῇ δυνάμει τῶν παρόντων"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He puts the defence first because, he says, some disbelieve the resurrection entirely, some doubt it, and some who accept the first premises are as much at a loss as the doubters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 144,
+     "words": "τοὺς μὲν ἀπιστοῦντας πάντη"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "One objection he answers: bodies eaten by fish and animals pass into people who eat those animals, so the same parts cannot rise in two bodies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 239,
+     "words": "ἰχθύσι γενέσθαι τροφήν"
+    },
+    {
+     "line": 249,
+     "words": "τοῖς τῶν μετειληφότων σώμασιν"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer, a Christian, argues from God's knowledge, power and will, then from why humans were made, what they are, just judgment and life's goal. He grounds proof in common natural ideas.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98,
+     "words": "ΑΘΗΝΑΙΟΥ ΦΙΛΟΣΟΦΟΥ ΧΡΙΣΤΙΑΝΟΥ"
+    },
+    {
+     "line": 170,
+     "words": "ἢ ἀδύνατον ὂν τῷ θεῷ ἢ ἀβούλητον"
+    },
+    {
+     "line": 665,
+     "words": "ἕπεται δὲ κατὰ τὴν ἐξέτασιν"
+    },
+    {
+     "line": 678,
+     "words": "ἐκ τῆς κοινῆς καὶ φυσικῆς"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "He cites \"the apostle\" for the perishable putting on incorruption, so that each may justly receive what was done through the body, good or bad.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 941,
+     "words": "κατὰ τὸν ἀπόστολον"
+    },
+    {
+     "line": 942,
+     "words": "ἐνδύσασθαι ἀφθαρσίαν"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The treatise is in Greek, and this file gives the Greek only. The held ANF volume 2 prints an English translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99,
+     "words": "ΠΕΡΙ ΑΝΑΣΤΑΣΕΩΣ ΝΕΚΡΩΝ"
+    },
+    {
+     "line": 9,
+     "words": "chapters 1-25, Greek only"
+    },
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 13460,
+     "words": "on the Resurrection of the Dead"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This file is a TEI transcription of Otto's 1857 Jena edition, made for the Perseus and Open Greek and Latin projects, without the printed apparatus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "apparatus, where present, is not included"
+    },
+    {
+     "line": 3,
+     "words": "Jena, Mauke, 1857"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Athenagoras's Plea for the Christians, at the end of chapter 36, argues briefly about bodily resurrection and then sets the full discussion of it aside.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "athenagoras_legatio-grc_otto1857.txt",
+     "line": 1590,
+     "words": "ἀνακείσθω μὲν ὁ περὶ τῆς ἀναστάσεως"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "date",
+   "statement": "The ANF introduction thinks it probably somewhat later than the Plea, dated about 177, with no exact date possible. Goodspeed in 1914 also calls it later, dating the Plea between 177 and 180.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 11366,
+     "words": "was presented to the Emperors Aurelius and Commodus about"
+    },
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 11368,
+     "words": "It is probable that"
+    },
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 11370,
+     "words": "though its exact date cannot be determined"
+    },
+    {
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt",
+     "line": 15576,
+     "words": "hat zwischen 177 und"
+    },
+    {
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt",
+     "line": 15579,
+     "words": "geschriebenen Traktat De Resurrectione Mortuorum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Goodspeed (1914) traces every other manuscript of both works to one codex, Paris 451, written in 914. McGiffert's 1890 note had them reappear under Athenagoras's name only in the eleventh century.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt",
+     "line": 15580,
+     "words": "stehen in dem beriihmten Arethas-Codex, Paris. Graec. 451"
+    },
+    {
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt",
+     "line": 15582,
+     "words": "Alle anderen Handschriften der beiden Schriften"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24256,
+     "words": "This Apology and his treatise on the resurrection"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24257,
+     "words": "first appear again under his name in the eleventh century"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The ANF introduction knows only two early references to Athenagoras, in Methodius and in Philip of Side. The ANF note on the Methodius passage points to the Plea, chapter 24.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 11347,
+     "words": "Only two references"
+    },
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 11351,
+     "words": "The other notice of him is found in the"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 35909,
+     "words": "cap. xxiv. vol. ii. p. 142"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The reply to the eaten-bodies objection leans heavily on an ancient account of digestion: what is against nature is expelled or decays and never truly joins the eater's body.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 344,
+     "words": "ὡς οὐδὲν τῶν παρὰ φύσιν ἑνωθείη"
+    },
+    {
+     "line": 387,
+     "words": "οὔτ᾿ ἂν συγκραθείη ποτὲ τὰ τῶν ἀνθρώπων σώματα"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "heading, chapters 1, 23 and 25, the ANF introduction (anf02 lines 11194-11400) and Goodspeed's introduction (lines 15572-15590)"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "who questions the attribution and on what grounds: file header lines 1-9, the ANF introduction (anf02 lines 11194-11400) and Goodspeed's introduction (lines 15572-15590)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God knows where bodies go and can raise them",
+   "ref": "chs. 2-3",
+   "lines": [
+    154,
+    237
+   ],
+   "anchor": {
+    "line": 170,
+    "words": "ἢ ἀδύνατον ὂν τῷ θεῷ ἢ ἀβούλητον"
+   },
+   "speaker": "The author, arguing in his own voice",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Disbelief must show God unable or unwilling. He who made bodies knows where every part goes and has the power to reunite them.",
+   "limit": "One writer's argument from creation, addressed to doubters. These chapters answer only that God is able; whether God is willing comes in chapter 10."
+  },
+  {
+   "id": "p2",
+   "label": "The objection from eaten bodies, and his answer",
+   "ref": "chs. 4-8",
+   "lines": [
+    238,
+    433
+   ],
+   "anchor": {
+    "line": 239,
+    "words": "ἰχθύσι γενέσθαι τροφήν"
+   },
+   "speaker": "The author, reporting objectors in chapter 4 and answering in chapters 5-8",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Objectors say eaten bodies cannot be restored to two owners. He answers that human flesh never truly becomes part of another human body, and God can separate and rejoin what is scattered.",
+   "limit": "Chapter 4 states the opponents' case, not the author's. The answer leans heavily on ancient ideas of digestion, and on the claim that eating human flesh is against nature."
+  },
+  {
+   "id": "p3",
+   "label": "Why humans were made: to live and endure",
+   "ref": "chs. 12-13",
+   "lines": [
+    552,
+    672
+   ],
+   "anchor": {
+    "line": 609,
+    "words": "ἀγαλματοφοροῦσι"
+   },
+   "speaker": "The author, arguing in his own voice",
+   "questions": [
+    "C3.S6",
+    "C12.S7"
+   ],
+   "establishes": "God made humans neither idly nor from need, but to live on for ever, knowing their maker; lasting existence requires resurrection.",
+   "limit": "A philosophical argument about purpose from one Christian apologist, not a report of what congregations believed."
+  },
+  {
+   "id": "p4",
+   "label": "Resurrection is not only for judgment; soul and body are one",
+   "ref": "chs. 14-15",
+   "lines": [
+    673,
+    787
+   ],
+   "anchor": {
+    "line": 708,
+    "words": "τῷ τρίτῳ μόνῳ"
+   },
+   "speaker": "The author, arguing in his own voice",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "All who die rise, though not all are judged: very young children have done neither sin nor good. A human is an immortal soul and a body together, so both must last.",
+   "limit": "He corrects others who rest the case on judgment alone. His remark on children serves that argument and gives no fuller account of their state."
+  },
+  {
+   "id": "p5",
+   "label": "Death as an interruption, like sleep",
+   "ref": "chs. 16-17",
+   "lines": [
+    788,
+    874
+   ],
+   "anchor": {
+    "line": 822,
+    "words": "τοῦ θανάτου τὸν ὕπνον ὀνομάζουσιν"
+   },
+   "speaker": "The author, arguing in his own voice",
+   "questions": [
+    "C3.S6",
+    "C3.S5"
+   ],
+   "establishes": "Death parts soul from body for a time. He likens the dead to sleepers, still and unaware. As life passes through sleep and growth from human seed, death's break need not end hope of rising.",
+   "limit": "The sleep likeness explains a common saying and is offered as an analogy, not a full account of the soul after death. He ranks reasoning above experience as proof."
+  },
+  {
+   "id": "p6",
+   "label": "Justice needs the whole person judged, body and soul",
+   "ref": "chs. 18-21",
+   "lines": [
+    875,
+    1079
+   ],
+   "anchor": {
+    "line": 941,
+    "words": "κατὰ τὸν ἀπόστολον"
+   },
+   "speaker": "The author, arguing in his own voice",
+   "questions": [
+    "C3.S1",
+    "C3.S6"
+   ],
+   "establishes": "Just judgment does not happen in this life or to a soul alone, so the body must rise to share reward or penalty.",
+   "limit": "An argument from fairness that judgment must include the body. It reasons about why, and is one apologist's case, partly aimed at people who doubt providence."
+  },
+  {
+   "id": "p7",
+   "label": "The goal of human life",
+   "ref": "chs. 24-25",
+   "lines": [
+    1154,
+    1227
+   ],
+   "anchor": {
+    "line": 1218,
+    "words": "ἀπαύστως ἐπαγάλλεσθαι"
+   },
+   "speaker": "The author, arguing in his own voice",
+   "questions": [
+    "C3.S6",
+    "C12.S7"
+   ],
+   "establishes": "Life's goal is neither freedom from pain, nor bodily pleasure, nor the soul's bliss apart from the body. It is to rejoice without end in contemplating God, as a whole person raised.",
+   "limit": "One apologist's account. The Greek phrase can mean \"him who is\" or \"what is\"; the ANF translator takes it as God. He adds that many miss this goal, and each is judged."
+  }
+ ]
+}

@@ -1,0 +1,427 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/on-baptism",
+ "file": "anf03_tertullian.xml",
+ "title": "On Baptism",
+ "row_ids": [
+  "anf03_tertullian--on-baptism"
+ ],
+ "work_lines": [
+  56936,
+  58013
+ ],
+ "in_brief": "A treatise for new and settled believers, written after a woman of the Cainite heresy drew many away from baptism. It explains the grounds of baptism, answers objections, and gives rules on who may baptise and how. It is Thelwall's English with editorial notes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints it as Tertullian's, and the writer names himself \"Tertullian the sinner\" at the close, asking for the newly baptised to remember him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57994,
+     "words": "you be mindful likewise of Tertullian"
+    },
+    {
+     "line": 56943,
+     "words": "Translated by the Rev. S."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A bracketed editor's note dates the treatise to about AD 193 and mentions that Allix suspects Montanism in it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 56972,
+     "words": "Dr. Allix suspects Montanism"
+    },
+    {
+     "line": 56973,
+     "words": "We may date it"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Neander lists it as pre-Montanist and Kaye as probably so; Thelwall warns that such dating cannot be certain.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1095,
+     "words": "I. Pre-Montanist (probably)."
+    },
+    {
+     "line": 1062,
+     "words": "3. De Baptismo."
+    },
+    {
+     "line": 1099,
+     "words": "3. De Baptismo."
+    },
+    {
+     "line": 1003,
+     "words": "there are two formidable obstacles"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "A woman of the Cainite heresy, lately active in the writer's area, had carried away many with teaching aimed at destroying baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56957,
+     "words": "a viper of the Cainite heresy"
+    },
+    {
+     "line": 56958,
+     "words": "has carried away a great number"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is meant to instruct those just being formed in the faith and also those who believed without examining the grounds of what was handed down.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56953,
+     "words": "instructing not only such as are just"
+    },
+    {
+     "line": 56954,
+     "words": "content with having simply believed"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a teaching treatise on baptism: its grounds and figures in Scripture, objections to its necessity, and rules for giving and receiving it, including who may baptise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57401,
+     "words": "the generals which form the groundwork"
+    },
+    {
+     "line": 57740,
+     "words": "put you in mind also of the"
+    },
+    {
+     "line": 57746,
+     "words": "has the right: in the next place, the presbyters and deacons"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer argues as a defender of church practice against those who deny baptism, using sharp names for opponents such as \"viper\" and \"miscreants\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56957,
+     "words": "a viper of the Cainite heresy"
+    },
+    {
+     "line": 57607,
+     "words": "Here, then, those miscreants"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The writer says the question of heretics' baptism has already been discussed more fully by him in Greek.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57698,
+     "words": "already received a fuller discussion"
+    },
+    {
+     "line": 1322,
+     "words": "A Book on Baptism."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "He says some used Thecla's example, in a writing wrongly under Paul's name, to let women teach and baptise. Its author, a presbyter in Asia, confessed and lost his office.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57781,
+     "words": "under Paul’s name, claim Thecla’s example"
+    },
+    {
+     "line": 57788,
+     "words": "confessing that he had done it from love"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Thelwall's English; the American editor says he sometimes removed the translator's bracketed additions to restore the force of the original.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57996,
+     "words": "encumbers the text with"
+    },
+    {
+     "line": 57999,
+     "words": "I have occasionally restored"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The volume's preface speaks of Tertullian's difficult Latin; the text here is an English translation.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 445,
+     "words": "The crabbed Latin of the great Tertullian"
+    },
+    {
+     "line": 56943,
+     "words": "Translated by the Rev. S."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The treatise speaks harshly of Jews, saying Israel bathes daily because it is daily defiled, and reads the wilderness fast as a reproach against Israel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57702,
+     "words": "But the Jewish Israel bathes daily"
+    },
+    {
+     "line": 57965,
+     "words": "the Lord figuratively retorted upon"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "He handles Scripture freely. Notes here say he quotes inexactly, seems to confuse Judas with Simon, and seems to mix up Philip the deacon with Philip the apostle.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 57680,
+     "words": "but very inexactly quoted"
+    },
+    {
+     "line": 57830,
+     "words": "Tertullian seems to"
+    },
+    {
+     "line": 57836,
+     "words": "he seems to have confounded"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the treatise, lines 56936-58003, and its notes"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "the treatise's notes and Elucidation and the volume's introductions, lines 560-1430"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the treatise was written",
+   "ref": "ch. 1",
+   "lines": [
+    56947,
+    56980
+   ],
+   "anchor": {
+    "line": 56957,
+    "words": "a viper of the Cainite heresy"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C4.S5",
+    "C11.S7"
+   ],
+   "establishes": "Baptism washes away sins and admits to eternal life; a Cainite woman teacher had drawn many from it, which prompted this writing.",
+   "limit": "His account of an opponent; her teaching is known here only through him."
+  },
+  {
+   "id": "p2",
+   "label": "Water, the Spirit and washing from sin",
+   "ref": "chs. 3-4",
+   "lines": [
+    57027,
+    57131
+   ],
+   "anchor": {
+    "line": 57113,
+    "words": "after invocation of God, attain the sacramental"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "After prayer to God any water can sanctify, sea, pool or stream. The Spirit rests on it, and in it, he says, the spirit is bodily washed and the flesh spiritually cleansed.",
+   "limit": "His theology of the rite, argued from creation and Scripture figures."
+  },
+  {
+   "id": "p3",
+   "label": "Anointing and laying on of hands",
+   "ref": "chs. 7-8",
+   "lines": [
+    57253,
+    57343
+   ],
+   "anchor": {
+    "line": 57289,
+    "words": "In the next place the hand is laid on us"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "After the font the baptised are anointed, then hands are laid on them with blessing, inviting the Holy Spirit.",
+   "limit": "It shows the order this writer knew, not the practice of every church."
+  },
+  {
+   "id": "p4",
+   "label": "Is baptism needed to be saved?",
+   "ref": "chs. 12-13",
+   "lines": [
+    57506,
+    57641
+   ],
+   "anchor": {
+    "line": 57630,
+    "words": "the necessity of baptism"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C4.S5",
+    "C4.S1"
+   ],
+   "establishes": "He argues baptism is now a law tied to faith, answering those who say the apostles were unbaptised or that Abraham's faith sufficed.",
+   "limit": "The doubts are opponents' words he reports in order to answer; his answer on the apostles is partly conjecture."
+  },
+  {
+   "id": "p5",
+   "label": "One baptism, and the second of blood",
+   "ref": "chs. 15-16",
+   "lines": [
+    57668,
+    57734
+   ],
+   "anchor": {
+    "line": 57714,
+    "words": "We have indeed, likewise, a second"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C4.S5",
+    "C9.S2"
+   ],
+   "establishes": "There is one washing, not repeated; heretics do not have it; martyrdom is a second baptism that supplies or restores it.",
+   "limit": "His stance on heretics' baptism is one side of a question he calls worth treating."
+  },
+  {
+   "id": "p6",
+   "label": "Who may baptise",
+   "ref": "ch. 17",
+   "lines": [
+    57738,
+    57794
+   ],
+   "anchor": {
+    "line": 57746,
+    "words": "the presbyters and deacons, yet not"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C6.S1",
+    "C8.S2",
+    "C7.S1"
+   ],
+   "establishes": "The bishop has the right, then presbyters and deacons with his authority; lay men may in need; he denies women the right to teach or baptise.",
+   "limit": "A ruling that also shows some claimed Thecla for women baptising."
+  },
+  {
+   "id": "p7",
+   "label": "Wait to baptise, especially little children",
+   "ref": "ch. 18",
+   "lines": [
+    57798,
+    57883
+   ],
+   "anchor": {
+    "line": 57844,
+    "words": "preferable; principally, however, in the case of little"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S1",
+    "C4.S2",
+    "C4.S5"
+   ],
+   "establishes": "He advises delay for little children, the unmarried and the widowed, asking why the innocent age should hasten to the remission of sins.",
+   "limit": "Advice against a practice; it implies children were being baptised with sponsors, without saying how often."
+  },
+  {
+   "id": "p8",
+   "label": "Feast days and preparation",
+   "ref": "chs. 19-20",
+   "lines": [
+    57887,
+    57996
+   ],
+   "anchor": {
+    "line": 57932,
+    "words": "who are about to enter baptism ought to pray"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S1",
+    "C7.S6",
+    "C7.S5"
+   ],
+   "establishes": "Passover and Pentecost are fitting days, though any day serves; candidates prepare with prayers, fasting, night vigils and confession of sins.",
+   "limit": "One teacher's counsel on preparation; he allows that every time is apt."
+  }
+ ]
+}

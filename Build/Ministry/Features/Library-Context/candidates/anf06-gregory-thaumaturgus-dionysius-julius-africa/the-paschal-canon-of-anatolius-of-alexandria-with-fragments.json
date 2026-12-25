@@ -10,7 +10,7 @@
   14762,
   15605
  ],
- "in_brief": "A treatise on fixing the date of Easter, given under the name of Anatolius, bishop of Laodicea, with short fragments on arithmetic. The whole Canon survives in Latin, and that version's date and worth have been disputed.",
+ "in_brief": "A treatise on fixing the date of Easter, given under the name of Anatolius, bishop of Laodicea, with short fragments on arithmetic. The whole Canon survives only in Latin. Scholars have disagreed whether that Latin is an early translation or a later forgery.",
  "claims": [
   {
    "id": "c1",
@@ -171,34 +171,40 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "The Canon names Isidore, Jerome and Clement as predecessors. The translator cites a Jerome who wrote about Anatolius; if the same man is meant, this wording cannot be Anatolius's.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "The Canon names Isidore, Jerome and Clement as predecessors. Harnack held that Isidore must be a later insertion, and that Jerome's name could easily fall with it.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 14790,
      "words": "the Hebrews and Greeks,—I mean Isidore and Jerome"
     },
     {
-     "line": 14712,
-     "words": "we learn that Anatolius flourished"
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 4835,
+     "words": "eine  Interpolation,"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 4838,
+     "words": "daß  auch  Hieronymus  fallen"
     }
    ]
   },
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The ninth line of the Easter table gives 14 March, before the equinox the Canon requires, so the figure looks wrong.",
+   "statement": "The ninth line of the Easter table prints 14 March beside a Roman date, the eighteenth before the Kalends of May, that points to 14 April. The English date looks like a slip.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 15280,
-     "words": "May, i.e., 14th March"
+     "words": "XVIIIth before the Kalends of"
     },
     {
-     "line": 15319,
-     "words": "viz., that the"
+     "line": 15262,
+     "words": "XVth before the Kalends of May, i.e., 17th April"
     }
    ]
   },
@@ -252,6 +258,68 @@
      "words": "edited from ancient manuscript by Ægidius Bucherius"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Harnack, in 1904, thought the Latin Canon a forgery of the sixth century or earlier, tied to the British-Roman Easter dispute. He allowed it might be a reworked text by Anatolius.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 4871,
+     "words": "wird  im  6.  Jahrhundert  oder  schon  früher"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 4873,
+     "words": "gefälscht  worden  sein"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 4900,
+     "words": "Vielleicht  haben  wir"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "Harnack held that the Canon's historical parts clearly depend on Eusebius's Church History, where its reports of Victor, Polycrates and Irenaeus can all be read.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 4850,
+     "words": "schichtlichen  Partien  des  Buches"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 4868,
+     "words": "kann  man  alles  bei  Euse"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Harnack thought no sure judgment possible on whether the arithmetic fragments are genuine, but saw no reason why they must be spurious.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 4928,
+     "words": "Ein  sicheres  Urteil"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 4929,
+     "words": "warum  sie  unecht  sein  müssen"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -287,7 +355,7 @@
     "line": 14878,
     "words": "is this an opinion confined to ourselves"
    },
-   "speaker": "Anatolius",
+   "speaker": "Anatolius, as the edition ascribes it",
    "questions": [
     "C7.S6"
    ],
@@ -306,7 +374,7 @@
     "line": 15006,
     "words": "To us, however, with whom it is impossible for all"
    },
-   "speaker": "Anatolius",
+   "speaker": "Anatolius, as the edition ascribes it",
    "questions": [
     "C7.S6"
    ],
@@ -325,13 +393,13 @@
     "line": 15099,
     "words": "the present time all the bishops of Asia"
    },
-   "speaker": "Anatolius",
+   "speaker": "Anatolius, as the edition ascribes it",
    "questions": [
     "C7.S6",
     "C6.S3"
    ],
    "establishes": "Reports that the bishops of Asia followed John in keeping the fourteenth, others only the Lord's day, and that Irenaeus settled the quarrel so each kept its order.",
-   "limit": "His account of an earlier dispute, in Latin; it shows difference of practice tolerated, not a council ruling."
+   "limit": "The Canon's account of an earlier dispute, in Latin; Harnack thought its history came from Eusebius. It shows difference of practice tolerated, not a council ruling."
   },
   {
    "id": "p5",
@@ -345,7 +413,7 @@
     "line": 15150,
     "words": "with the day on which the Lord rose"
    },
-   "speaker": "Anatolius",
+   "speaker": "Anatolius, as the edition ascribes it",
    "questions": [
     "C7.S6"
    ],
@@ -358,13 +426,13 @@
    "ref": "Paschal Canon, secs. XV and XVI",
    "lines": [
     15307,
-    15362
+    15365
    ],
    "anchor": {
     "line": 15317,
     "words": "followed, but to be detested and overturned"
    },
-   "speaker": "Anatolius",
+   "speaker": "Anatolius, as the edition ascribes it",
    "questions": [
     "C7.S6"
    ],
@@ -388,7 +456,7 @@
     "C11.S3"
    ],
    "establishes": "Defines mathematics with Aristotle, the Peripatetics and the Pythagoreans, and lists its branches.",
-   "limit": "Short fragments, with gaps, on school learning; they say nothing about faith."
+   "limit": "Short fragments, with gaps, on school learning. They report what philosophers held about mathematics, and Harnack left their authorship open."
   }
  ]
 }

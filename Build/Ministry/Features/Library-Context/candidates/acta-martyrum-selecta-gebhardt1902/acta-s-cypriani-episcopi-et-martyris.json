@@ -10,12 +10,12 @@
   6005,
   6169
  ],
- "in_brief": "A short Latin account of Cyprian of Carthage before two proconsuls, his exile, sentence and beheading. Monceaux, writing in 1902, sees three older documents joined together. Gebhardt's printed text follows Hartel's, which Delehaye reports to be defective.",
+ "in_brief": "A short Latin account of Cyprian of Carthage before two proconsuls, his exile, sentence and beheading. Monceaux, writing in 1902, sees three older documents joined together. Gebhardt's text follows Hartel's, which Delehaye reports to be defective; he doubts part of the second hearing.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "The account gives a first hearing before the proconsul Paternus, exile to Curubis, a second hearing and sentence under Galerius Maximus, and Cyprian's death and burial.",
+   "statement": "The account gives a first hearing before the proconsul Paternus at Carthage, exile to Curubis, a second hearing and sentence under Galerius Maximus, and Cyprian's death and burial.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -36,9 +36,9 @@
   {
    "id": "c2",
    "field": "genre",
-   "statement": "Monceaux calls it a compilation of three pieces: the report of the first hearing, the report of the arrest and second hearing, and a short notice of the execution, with small joining additions.",
+   "statement": "Monceaux (1902) says it is usually taken as one account written at once. He sees three pieces joined: the first hearing, the arrest and second hearing, and a notice of the execution.",
    "basis": "other_source",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 10457,
@@ -48,6 +48,11 @@
     {
      "line": 10639,
      "words": "En dehors de ces trois documents",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
+    },
+    {
+     "line": 10437,
+     "words": "On considère ordinairement cel",
      "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
     }
    ]
@@ -133,13 +138,13 @@
   {
    "id": "c7",
    "field": "transmission",
-   "statement": "Monceaux shows Augustine quoting the account, almost always word for word, in a sermon for Cyprian's feast, and takes it to have had its present shape by the fourth century.",
+   "statement": "Monceaux shows Augustine quoting the account, almost always word for word, in a sermon for Cyprian's feast. He notes that the sermon quotes nothing from the last part, on the execution.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 10392,
-     "words": "Enfin, il est certain que, dès le ivG siècle",
+     "line": 10473,
+     "words": "même sermon 309, Augustin ne",
      "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
     },
     {
@@ -154,7 +159,7 @@
    "field": "audience",
    "statement": "Monceaux judges it an almost liturgical document of the Carthaginian church, a brief account read at gatherings of the faithful on the martyr's anniversary.",
    "basis": "other_source",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 10310,
@@ -168,7 +173,7 @@
    "field": "occasion",
    "statement": "Monceaux thinks almost wholly authentic pieces, close to the events, were joined together for the needs of worship.",
    "basis": "other_source",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 10440,
@@ -180,7 +185,7 @@
   {
    "id": "c10",
    "field": "perspective",
-   "statement": "It is written from the Christian side: it calls Cyprian a holy martyr chosen by God, and closes by naming Christ as the true reigning lord.",
+   "statement": "It is written from the Christian side: it calls Cyprian a holy martyr chosen by God, and closes its dating with the words 'our Lord Jesus Christ reigning'.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -246,13 +251,18 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "In the second hearing some manuscripts, Delehaye says, combine two versions of the exchange; the printed text has both the 'papa' question and the order to sacrifice.",
+   "statement": "Delehaye, with Reitzenstein, trusts only the shorter second hearing, where the judge asks about the 'papa' title. He thinks the order to sacrifice, printed here beside it, was added later.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 3650,
      "words": "Certains manuscrits de A combinent les deux",
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt"
+    },
+    {
+     "line": 3720,
+     "words": "Nous croyons donc que B seul",
      "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt"
     },
     {
@@ -296,7 +306,7 @@
     "C9.S2",
     "C9.S3"
    ],
-   "establishes": "Cyprian confesses one God, says Christians pray for the emperors, accepts exile, refuses to name his presbyters, and hears meetings and cemeteries forbidden on pain of death.",
+   "establishes": "Cyprian confesses one God, says Christians pray for the emperors, accepts exile, refuses to name his presbyters, saying discipline forbids anyone to offer himself unasked, and hears meetings and cemeteries forbidden on pain of death.",
    "limit": "One hearing of one bishop, as a Christian account records it; how exactly it was taken down is disputed."
   },
   {
@@ -315,8 +325,8 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "Officers take Cyprian to the proconsul; the people gather overnight at the house, and he orders the young women watched over.",
-   "limit": "A narrative joint; Delehaye reports its opening transition sentence is an interpolation in the printed text."
+   "establishes": "Officers take Cyprian to the proconsul, who puts the case off a day; Christians gather overnight at the officer's house, and Cyprian orders the young women watched over.",
+   "limit": "A Christian narrator's report. Monceaux takes only the opening sentences, on exile and return, as joining matter, and the arrest as part of the 258 report. Delehaye judges the opening transition an interpolation."
   },
   {
    "id": "p3",
@@ -335,8 +345,8 @@
     "C9.S1",
     "C9.S2"
    ],
-   "establishes": "Cyprian again refuses the rites; the proconsul, reluctantly the account says, sentences him to the sword for leading others against Rome's gods, and Cyprian thanks God.",
-   "limit": "The judge's reluctance is the Christian narrator's description; the text of this exchange differs between manuscripts."
+   "establishes": "Cyprian owns that he acted as 'papa' to people the judge calls sacrilegious, and refuses the rites. Galerius, speaking 'with difficulty' (uix et aegre), sentences him to the sword as ringleader against Rome's gods.",
+   "limit": "A Christian narrator's report. Delehaye thinks the order to sacrifice and Cyprian's refusal were added later. Monceaux takes 'uix et aegre' as reluctance; Corssen, Delehaye notes, as the proconsul's poor health."
   },
   {
    "id": "p4",
@@ -354,8 +364,8 @@
    "questions": [
     "C12.S5"
    ],
-   "establishes": "The brothers ask to die with him; he pays the executioner; the body is laid nearby, then carried off at night with candles and buried.",
-   "limit": "Describes this one burial of a bishop; it shows nothing about ordinary Christian funerals."
+   "establishes": "The brothers ask to die with him; he has the executioner paid; the body is laid nearby, then carried off at night with candles and buried.",
+   "limit": "Describes this one burial of a bishop; ordinary Christian funerals may have differed."
   }
  ]
 }

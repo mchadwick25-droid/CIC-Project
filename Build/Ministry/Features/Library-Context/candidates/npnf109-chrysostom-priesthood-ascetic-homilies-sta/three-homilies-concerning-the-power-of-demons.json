@@ -1,0 +1,412 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf109-chrysostom-priesthood-ascetic-homilies-sta/three-homilies-concerning-the-power-of-demons",
+ "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+ "title": "Three homilies concerning the power of demons",
+ "row_ids": [
+  "npnf109_chrysostom-priesthood-ascetic-homilies-statutes--three-homilies-concerning-the-power-of-demons"
+ ],
+ "work_lines": [
+  12619,
+  14372
+ ],
+ "in_brief": "Three sermons Chrysostom preached, his editor says, as a presbyter at Antioch. Against people who blame demons, fate or God for evil and hardship, he argues that the devil cannot harm the watchful, that wrong comes from choice and carelessness, and that God's providence governs all.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives these three homilies as Chrysostom's: one against saying demons govern human affairs, two on the human power to resist the devil.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12629,
+     "words": "against those who say that demons"
+    },
+    {
+     "line": 12634,
+     "words": "on the power of man to resist the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "place",
+   "statement": "Stephens says all three were spoken at Antioch while Chrysostom was a presbyter there under Bishop Flavian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12660,
+     "words": "have been spoken at Antioch, since Chrysostom"
+    },
+    {
+     "line": 12667,
+     "words": "were all spoken at Antioch when Chrysostom was a presbyter"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "No year is given. Stephens places them in Chrysostom's years as a presbyter, before he was a bishop.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12662,
+     "words": "clearly imply that he was not then a"
+    },
+    {
+     "line": 12667,
+     "words": "when Chrysostom was a presbyter there"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "Stephens says the third was preached two days after the second, but that it cannot be told whether the one printed first really came before them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12656,
+     "words": "are closely connected in subject, and the opening"
+    },
+    {
+     "line": 12659,
+     "words": "first was really delivered before the other two"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The hearers are a large gathered congregation that applauds and shouts; he asks the weaker among them to leave quietly when they have taken in enough.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12781,
+     "words": "The acclamations at least which took place at the end"
+    },
+    {
+     "line": 12802,
+     "words": "But since it happens that there are in so great a"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The second homily opens by welcoming an elder whom the preacher calls father and asks for a blessing; Stephens says a bishop was present.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13470,
+     "words": "But I was commanded to bring it, and brought it too. Bless"
+    },
+    {
+     "line": 12664,
+     "words": "delivered in the presence of a Bishop"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The first homily takes up business left over from a long sermon the previous Lord's Day, where he had also spoken against speaking ill of one another.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12743,
+     "words": "that day particularly"
+    },
+    {
+     "line": 12827,
+     "words": "to that business which remained over to us"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The third homily was preached after some people had gone to the theatre while others attended his sermon on the devil.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13834,
+     "words": "But others, the day before yesterday while these"
+    },
+    {
+     "line": 13836,
+     "words": "theatre, and were looking on at the Devil"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "These are connected sermons that argue from Scripture, answer objections put in the voice of an imagined speaker, and end in moral appeal and praise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13257,
+     "words": "And what is the use of all this, says one, when"
+    },
+    {
+     "line": 13482,
+     "words": "discourse concerning the Devil, which we started two days ago"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "He argues against those who say demons, necessity or fate drive people, holding that each person's purpose is the cause of both evil and virtue.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13196,
+     "words": "But nevertheless some dare to say that Demons"
+    },
+    {
+     "line": 14074,
+     "words": "Is there a Demon? a Devil? chance? or Fate?"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Stephens notes that some thought Chrysostom's stress on free will came near the Pelagian heresy, but says he also taught that people need divine grace.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12680,
+     "words": "And Chrysostom did this to an extent which some thought"
+    },
+    {
+     "line": 12683,
+     "words": "the insufficiency of man to"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Chrysostom preached in Greek here, to judge by Stephens's introduction, which explains his argument with his own Greek terms.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12688,
+     "words": "δύναμις ἐνυπόστατος"
+    },
+    {
+     "line": 12693,
+     "words": "Sin comes through defect in the moral purpose"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "English translation by T. P. Brandram with an introduction by W. R. W. Stephens, in volume 9 of the Nicene and Post-Nicene Fathers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12637,
+     "words": "translated by"
+    },
+    {
+     "line": 12652,
+     "words": "introduction by rev. w. r. w."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Schaff says of Chrysostom's sermons generally that he published some himself, but most were taken down by shorthand writers. This does not say how these particular ones were recorded.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1768,
+     "words": "He published some of his sermons himself, but most"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Evil that is only called evil",
+   "ref": "Homily I, sections 4-5",
+   "lines": [
+    13056,
+    13134
+   ],
+   "anchor": {
+    "line": 13080,
+    "words": "There is then evil, which is really evil"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C14.S1",
+    "C2.S7"
+   ],
+   "establishes": "He separates sin, which God does not make, from famine, disease and death, which he says God sends as correction, like a physician.",
+   "limit": "A preacher's defence of providence. Its account of disasters as God's medicine is his argument, stated without qualification for particular sufferers."
+  },
+  {
+   "id": "p2",
+   "label": "Demons do not run the world",
+   "ref": "Homily I, section 6",
+   "lines": [
+    13195,
+    13255
+   ],
+   "anchor": {
+    "line": 13203,
+    "words": "Certain men possessed of Demons coming forth"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C13.S1",
+    "C13.S2"
+   ],
+   "establishes": "From the swine, Job and the order of the heavens he argues that demons act only as far as God permits and do not govern human affairs.",
+   "limit": "He takes demon possession as real. The passage answers a view he attributes to some; it does not record their own words."
+  },
+  {
+   "id": "p3",
+   "label": "Why the wicked prosper",
+   "ref": "Homily I, section 7",
+   "lines": [
+    13257,
+    13337
+   ],
+   "anchor": {
+    "line": 13275,
+    "words": "For if he were to chasten all the"
+   },
+   "speaker": "Chrysostom, preaching, answering an imagined objector",
+   "questions": [
+    "C14.S1",
+    "C3.S1"
+   ],
+   "establishes": "He answers that God punishes and honours only some now, so that people will expect a resurrection and a later judgment and have time to repent.",
+   "limit": "An answer to a stated complaint, within one sermon. It reasons from Scripture and from what a just God must do."
+  },
+  {
+   "id": "p4",
+   "label": "The devil is wicked by choice",
+   "ref": "Homily II, sections 2-3",
+   "lines": [
+    13539,
+    13661
+   ],
+   "anchor": {
+    "line": 13542,
+    "words": "Let the Devil be allowed to be exceeding wicked"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C13.S1",
+    "C2.S7"
+   ],
+   "establishes": "He teaches that the devil became wicked by choice, not nature, and that the careless are hurt even by good things such as creation and the cross.",
+   "limit": "His teaching to one congregation, aimed at moral effort. He says believers themselves dispute these matters."
+  },
+  {
+   "id": "p5",
+   "label": "Five ways of repentance",
+   "ref": "Homily II, section 6",
+   "lines": [
+    13757,
+    13819
+   ],
+   "anchor": {
+    "line": 13758,
+    "words": "of repentance? They are many, and various"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C7.S5",
+    "C10.S2"
+   ],
+   "establishes": "He lists five ways: condemning one's sins, forgiving others, prayer, almsgiving and humility, and says poverty bars nobody from them.",
+   "limit": "A sermon's practical list, not a church discipline or rite of penance."
+  },
+  {
+   "id": "p6",
+   "label": "The theatre and the mixing of good and wicked",
+   "ref": "Homily III, section 1",
+   "lines": [
+    13832,
+    13920
+   ],
+   "anchor": {
+    "line": 13883,
+    "words": "be also heresies among you that they which"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "He contrasts theatre-goers with his hearers and argues that God leaves the wicked among the good so that both may gain.",
+   "limit": "A preacher's rebuke of the theatre. It shows that some who belonged with his hearers attended it, not how many."
+  },
+  {
+   "id": "p7",
+   "label": "Adam, Eve and Job",
+   "ref": "Homily III, sections 3-4",
+   "lines": [
+    14084,
+    14187
+   ],
+   "anchor": {
+    "line": 14109,
+    "words": "See what an evil it is to commit ourselves"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C13.S1",
+    "C4.S3"
+   ],
+   "establishes": "He argues that Adam fell through sloth in ease while Job stood in ruin, and lays the blame for Eve's deceit on her own desire.",
+   "limit": "His reading of Genesis and Job, including a sharp judgment on Eve, offered to rouse vigilance."
+  },
+  {
+   "id": "p8",
+   "label": "Job as medicine for sufferers",
+   "ref": "Homily III, sections 5-7",
+   "lines": [
+    14189,
+    14372
+   ],
+   "anchor": {
+    "line": 14344,
+    "words": "Let the sufferings of that man then be the"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C14.S1",
+    "C14.S2"
+   ],
+   "establishes": "He goes through Job's poverty, disease, bereavement and mockery and tells hearers to take comfort from him and give thanks in every loss.",
+   "limit": "Exhortation to endurance. It asks thankfulness of sufferers and also lets Job's complaints stand."
+  }
+ ]
+}

@@ -1,0 +1,480 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-opera-minora-catechetica-lat-migne-pl40/augustine-s-opera-minora-migne-pl-40-including-de-catechizan",
+ "file": "augustine_opera-minora-catechetica-lat_migne-pl40.txt",
+ "title": "Augustine's shorter works on faith, teaching and conduct (Latin, Migne volume 40)",
+ "row_ids": [
+  "augustine_opera-minora-catechetica-lat_migne-pl40--augustine-s-opera-minora-migne-pl-40-including-de"
+ ],
+ "work_lines": [
+  1,
+  109421
+ ],
+ "in_brief": "A Latin volume of Augustine's shorter works, among them a guide to teaching enquirers, a handbook of faith, and writings on marriage, monks' work and the dead. It also holds works its editors doubt or reject. The scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume gathers shorter works printed under Augustine's name: treatises, answers to questions, a handbook on faith, and sermons, including sermons on the creed to catechumens.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 286,
+     "words": "Dl DIVERSIS QU/E8TIONlBtJS OCTOGINTA TRIBUS LIBER UNUS"
+    },
+    {
+     "line": 294,
+     "words": "Enchiridion de Fide. Spe et Charitate liber urbs"
+    },
+    {
+     "line": 323,
+     "words": "De Symbolo ad Catechumenos tractatus IV"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The volume ends with an appendix it labels as falsely attributed writings. Do not take a work there as Augustine's merely because it stands in his volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49514,
+     "words": "APPENDIX TOMI SEXTI OPERUM SANCTI AUGUSTINI"
+    },
+    {
+     "line": 49524,
+     "words": "SUBDITITIA QUiEDAM OPUSCULA"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The Maurist editors judge the first creed sermon wholly Augustine's but not the other three, although manuscripts and earlier printings gave him all four.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 42328,
+     "words": "Quatuor isti sermones conjunctim vulgati alias"
+    },
+    {
+     "line": 42329,
+     "words": "Augustinum omnino refert : non ita vero tres alii"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editors date works separately: On Continence about 395, The Good of Marriage about 401, On Faith and Works early 413, Care for the Dead about 421.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 23826,
+     "words": "Scriptus circiter Christi annum 395"
+    },
+    {
+     "line": 25324,
+     "words": "quod opus circiter annum 401 perfecisse"
+    },
+    {
+     "line": 13328,
+     "words": "Ad initium anni 413 referendus est iste liber"
+    },
+    {
+     "line": 40084,
+     "words": "Scriptus circiter annum Christi 421"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The catechising book answers a Carthaginian deacon, Deogratias, according to the editors. The text shows its recipient had complained that his long instructions bored even himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 576,
+     "words": "editum rogatu diaconi Carlhaginensis Deogratias"
+    },
+    {
+     "line": 21151,
+     "words": "Saepe autem tibi accidisse confessus atque conquestus es"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "On the Work of Monks was written at the prompting of Aurelius, bishop of Carthage, against monks who would not work with their hands and lived on gifts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37146,
+     "words": "episcopi cartbaginensis impulsu Augustinus monachorum causam"
+    },
+    {
+     "line": 37178,
+     "words": "Jussioni tute, sandle frater Aureli"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Care for the Dead answers Paulinus, bishop of Nola, who asked whether burial near a saint's shrine helps the dead person.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40031,
+     "words": "Interrogatus a Paulmo episcopo Nolano"
+    },
+    {
+     "line": 40045,
+     "words": "Diu Sanctitati tu"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The Enchiridion answers Laurentius, who asked for a small book to keep at hand on what to hold and which heresies to avoid.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15680,
+     "words": "nes Augustini. Vis enim tibi, ut scribis, librum"
+    },
+    {
+     "line": 15682,
+     "words": "de tuis manibus non recedat"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Readers and hearers differ from work to work: a named correspondent in some, and in the creed sermons people preparing for baptism, told to learn the creed by heart.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15636,
+     "words": "optat Laurentio. Dici non potest, dilectissime fili"
+    },
+    {
+     "line": 42386,
+     "words": "regulam fidei"
+    },
+    {
+     "line": 42387,
+     "words": "in corde scribite, et quotidie dicite apud vos"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The works give one Latin Christian teacher's side of arguments. In On Faith and Works, for instance, opposing views appear as Augustine reports them in order to refute them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13389,
+     "words": "Quibusdam videtur indiscrete omnes admit"
+    },
+    {
+     "line": 13473,
+     "words": "hoc primum dico, ne quis ea testi"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The works are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 21146,
+     "words": "pacto commode intimandum sil"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Migne's Paris printing, Patrologia Latina volume 40, of the text prepared by the Benedictine monks of Saint-Maur, known as the Maurists.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 212,
+     "words": "PATHOLOGICE TOMUS XL"
+    },
+    {
+     "line": 251,
+     "words": "MONACHORUM ORDINIS SANCTI BENEDICTI"
+    },
+    {
+     "line": 257,
+     "words": "ACCURANTE J.-P. MIGNE"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editors say they corrected works against manuscripts and earlier printed editions; for the Enchiridion they report checking thirty-six old manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15692,
+     "words": "recognovimus ad veteres codices triginta sex"
+    },
+    {
+     "line": 40075,
+     "words": "correctus de novo est collatis Mss. Gallicanis quindecim"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "In this scan On the Christian Struggle breaks off and the next page is already inside chapter 1 of the catechising book, whose title and first lines were not found.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21133,
+     "words": "Non enim prudeotiores habendi sunt"
+    },
+    {
+     "line": 21146,
+     "words": "pacto commode intimandum sil"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "In Care for the Dead, Augustine refers to the first book of his City of God and repeats from it a passage on unburied bodies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40170,
+     "words": "Unde in primo iibro de Civitate"
+    },
+    {
+     "line": 40177,
+     "words": "Totum itaque istum de sepultura locum"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan is uncorrected: words are often misread, the two columns sometimes run together, and editors' footnotes sit among Augustine's lines. Check wording against the page before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "scan notices, library stamps and OCR errors remain as scanned"
+    },
+    {
+     "line": 9,
+     "words": "OCR interleaves columns at points"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a date for the catechising book: the volume's preface and contents, lines 282-600, and the surviving opening, lines 21133-21270"
+  },
+  {
+   "field": "place",
+   "looked_in": "preface lines 536-600 and the admonitions read for On Faith and Works, Care for the Dead and the creed sermons"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A warning to a new enquirer, then the rite of admission",
+   "ref": "De catechizandis rudibus, ch. 25-26",
+   "lines": [
+    23384,
+    23520
+   ],
+   "anchor": {
+    "line": 23398,
+    "words": "dum est ne per homines qui sunt in ipsa catholica"
+   },
+   "speaker": "Augustine, giving a model address to an enquirer, then directions to the teacher",
+   "questions": [
+    "C14.S5",
+    "C7.S1"
+   ],
+   "establishes": "The newcomer is warned of drunkards, cheats and adulterers inside the church, told not to copy or rest hope in people; if he assents, he is signed by church custom.",
+   "limit": "A model Augustine offers to a teacher, not a record of one admission. Footnotes and a column heading interrupt the scan."
+  },
+  {
+   "id": "p2",
+   "label": "Should those unwilling to change their lives be baptised?",
+   "ref": "De fide et operibus, ch. 1-3",
+   "lines": [
+    13387,
+    13562
+   ],
+   "anchor": {
+    "line": 13394,
+    "words": "ros aperta etiam professione declaraverint"
+   },
+   "speaker": "Augustine, first reporting others' view, then answering it",
+   "questions": [
+    "C7.S1",
+    "C4.S1",
+    "C8.S4"
+   ],
+   "establishes": "Some would baptise people who openly mean to stay in adultery or with a prostitute, and teach morals afterwards. Augustine answers that tolerating bad members does not cancel church discipline.",
+   "limit": "The opening view is his opponents', as he reports it. These chapters begin his case; they do not give all of it."
+  },
+  {
+   "id": "p3",
+   "label": "The dead between death and resurrection, and prayer for them",
+   "ref": "Enchiridion, ch. 109-113",
+   "lines": [
+    19364,
+    19528
+   ],
+   "anchor": {
+    "line": 19372,
+    "words": "negandum est defunctorum animas pietate suorum"
+   },
+   "speaker": "Augustine, writing to Laurentius",
+   "questions": [
+    "C3.S5",
+    "C3.S2"
+   ],
+   "establishes": "Souls wait hidden, at rest or distressed; the altar's sacrifice and alms help some of the dead; punishment of the damned has no end, though he lets others suppose it is eased at times.",
+   "limit": "One bishop's teaching. The long Latin note at the foot of one page is the editors', on later interpretation, not Augustine."
+  },
+  {
+   "id": "p4",
+   "label": "Do the dead really appear in dreams?",
+   "ref": "De cura pro mortuis gerenda, ch. 10-12",
+   "lines": [
+    40617,
+    40758
+   ],
+   "anchor": {
+    "line": 40620,
+    "words": "Feruntur quippe mortui nonnulli vel in somnis"
+   },
+   "speaker": "Augustine, writing to Paulinus",
+   "questions": [
+    "C13.S7",
+    "C3.S5"
+   ],
+   "establishes": "He weighs reports of the dead asking for burial and of a dead father showing a son a receipt, and argues an image may appear while the person knows nothing of it.",
+   "limit": "His own reasoning about reports, some heard second-hand. He says he does not know how such things happen."
+  },
+  {
+   "id": "p5",
+   "label": "What is good about marriage",
+   "ref": "De bono coniugali, ch. 3-5",
+   "lines": [
+    25466,
+    25621
+   ],
+   "anchor": {
+    "line": 25484,
+    "words": "videtur propter solam filiorum procreationem"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S5",
+    "C8.S4"
+   ],
+   "establishes": "Marriage is good not only for children but for companionship of man and woman; both owe fidelity; it restrains desire and puts it to honourable use.",
+   "limit": "Augustine's argument about what marriage should be, not evidence of how couples lived. The work also ranks continence higher, according to the editors' summary."
+  },
+  {
+   "id": "p6",
+   "label": "Three ways sins are forgiven in the church",
+   "ref": "De symbolo ad catechumenos, first sermon, ch. 6-8",
+   "lines": [
+    42896,
+    42961
+   ],
+   "anchor": {
+    "line": 42945,
+    "words": "tribus modis dimittuntur"
+   },
+   "speaker": "Augustine, preaching to those preparing for baptism",
+   "questions": [
+    "C4.S5",
+    "C7.S5",
+    "C6.S4"
+   ],
+   "establishes": "Baptism forgives all sins, the Lord's Prayer daily light ones, and public penance grave ones such as adultery; heretics are not baptised again.",
+   "limit": "What candidates were told in one sermon. The scan is rough here; check wording against the page."
+  },
+  {
+   "id": "p7",
+   "label": "Who came to the monasteries, and must they work?",
+   "ref": "De opere monachorum, ch. 21-22",
+   "lines": [
+    38485,
+    38587
+   ],
+   "anchor": {
+    "line": 38520,
+    "words": "veniunt plerumque ad hanc professionem servitutis"
+   },
+   "speaker": "Augustine, against monks who refused manual work",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "Many entrants had been slaves, freedmen, peasants or craftsmen; they should be admitted, but cannot plead weak health to avoid work they did before.",
+   "limit": "A polemical picture from one side of a quarrel among monks; it gives no numbers."
+  },
+  {
+   "id": "p8",
+   "label": "Why did God not spare Rome?",
+   "ref": "De urbis excidio, ch. 2-5",
+   "lines": [
+    49077,
+    49345
+   ],
+   "anchor": {
+    "line": 49112,
+    "words": "eont, maxime de recenti excidio"
+   },
+   "speaker": "Augustine preaching, voicing critics' question and answering it",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Asked why fifty righteous people did not save Rome, he says the city was chastened, not destroyed like Sodom, many escaped, and the faithful dead reached rest.",
+   "limit": "A preacher's answer soon after the sack, relying on reports. The pointed question is raised by critics of the Scriptures, as he puts it."
+  }
+ ]
+}

@@ -10,7 +10,7 @@
   19282,
   24375
  ],
- "in_brief": "Scattered pieces of a second-century bishop of Sardis: a plea to the emperor, a list of Old Testament books, lines on Easter, on Christ and on Isaac. Some Syriac pieces are disputed, and Otto doubts that a whole Syriac defence under Melito's name is his.",
+ "in_brief": "Scattered pieces of a second-century bishop of Sardis: a plea to the emperor, a list of Old Testament books, short pieces on Easter, Christ and Isaac. Some are disputed. Otto doubts the Syriac defence under Melito's name, and rejects several later books that borrowed it.",
  "claims": [
   {
    "id": "c1",
@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "audience",
-   "statement": "The defence addresses the emperor, asking him to examine the accusers' targets himself and not to allow public plunder of Christians.",
+   "statement": "The defence addresses the emperor, asking him to look into the matter himself before judging, and not to leave Christians exposed to public plunder.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -75,7 +75,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "The remains are of several kinds: an apology, a dedicatory letter to Onesimus with extracts, and lines from treatises and a sermon on the Passion.",
+   "statement": "The remains are of several kinds: an apology, a letter to Onesimus listing Old Testament books, and short pieces on Easter, the incarnation, Isaac and the Passion.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -90,13 +90,21 @@
     {
      "line": 21477,
      "words": "Ex sermone De passione"
+    },
+    {
+     "line": 21363,
+     "words": "Ex inilio Iractalus De pascha"
+    },
+    {
+     "line": 21525,
+     "words": "Nam sicut aries vinetus est,"
     }
    ]
   },
   {
    "id": "c6",
    "field": "transmission",
-   "statement": "The pieces come through others: Eusebius, Origen and Anastasius of Sinai for Greek ones, and Syriac manuscripts in the British Museum for others.",
+   "statement": "The Greek pieces come through others: Eusebius, Origen, the Paschal Chronicle, Anastasius of Sinai and collections of comments on Genesis. The Syriac ones come from British Museum manuscripts.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -107,13 +115,29 @@
     {
      "line": 23237,
      "words": "Britannici Nitriaco n. 12,156"
+    },
+    {
+     "line": 22705,
+     "words": "tum exhibet Origenes ad inscriptionem Psalmi 3"
+    },
+    {
+     "line": 22730,
+     "words": "mentum servavit Anastasius cognomento Sinaitae"
+    },
+    {
+     "line": 22519,
+     "words": "ad Apologiam Melitonis pertinere"
+    },
+    {
+     "line": 22913,
+     "words": "quattuor fragmenta, ex Catenis in Genesin"
     }
    ]
   },
   {
    "id": "c7",
    "field": "caution",
-   "statement": "Otto says no firm testimony shows that the Syriac oration to Antoninus under Melito's name is his. Others, including its first editor Cureton, accept it.",
+   "statement": "Otto says no firm testimony shows that the Syriac oration to Antoninus under Melito's name is his. Others, including its editors Cureton and Pitra, accept it.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -124,13 +148,17 @@
     {
      "line": 19634,
      "words": "toniana adhuc sub indice lis est"
+    },
+    {
+     "line": 19646,
+     "words": "Neque dubilant de auihentia Pitra"
     }
    ]
   },
   {
    "id": "c8",
    "field": "uncertainty",
-   "statement": "Ewald denied that three Syriac fragments (XIV to XVI) are Melito's. Otto reports the dispute and ties XVI to the author of XV.",
+   "statement": "Ewald denied Melito three Syriac fragments (XIV to XVI) and put them in the fourth century; Otto finds their style no bar. Other versions give XV to Irenaeus or Hierotheus.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -139,8 +167,16 @@
      "words": "Fragmenta XIV. XV."
     },
     {
-     "line": 23430,
-     "words": "originem ab eodem"
+     "line": 23327,
+     "words": "Stilum quod attinet"
+    },
+    {
+     "line": 20948,
+     "words": "At vero nomen"
+    },
+    {
+     "line": 20964,
+     "words": "praeposito Hierothei"
     }
    ]
   },
@@ -148,7 +184,7 @@
    "id": "c9",
    "field": "caution",
    "statement": "One item printed as a fragment is another, unnamed writer speaking of the books of Irenaeus and Melito. It is testimony about Melito, not his words.",
-   "basis": "inference",
+   "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
     {
@@ -158,6 +194,10 @@
     {
      "line": 22905,
      "words": "Fragmentum Vlll. 47."
+    },
+    {
+     "line": 22773,
+     "words": "dias anonymum ap. Euseb. I. V. c. 28 (Fragm. VIII)"
     }
    ]
   },
@@ -216,6 +256,61 @@
      "words": "read the Greek as a legible second witness to be checked against the page image"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Otto rejects later books that carry Melito's name: a Latin Key to Scripture, a commentary on Revelation, and accounts of the apostle John's passion and Mary's passing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20030,
+     "words": "Memorandi hoc loco sunt libri Melitonis subditieii"
+    },
+    {
+     "line": 20061,
+     "words": "passione S. Ioannis evangelistae"
+    },
+    {
+     "line": 20096,
+     "words": "liber De transitu beatae"
+    },
+    {
+     "line": 20879,
+     "words": "Itaque optimo iure etiam"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "In the Easter dispute, Otto says, Melito taught that the Pasch should be kept on the fourteenth of Nisan. He draws this from Polycrates's letter in Eusebius.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 20473,
+     "words": "in quo docuit, ut patet"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Scholars Otto cites disagree whether Melito was a Montanist, was not, or stood between. Otto says the surviving fragments have nothing in common with Montanism.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19865,
+     "words": "quantum inter se dissentiant viri eruditi"
+    },
+    {
+     "line": 19978,
+     "words": "nihil habent cum montanismo"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -230,7 +325,7 @@
    "label": "Plea to the emperor against new decrees",
    "ref": "Fragment I (from the Apology, via Eusebius)",
    "lines": [
-    21003,
+    20993,
     21232
    ],
    "anchor": {
@@ -242,7 +337,7 @@
     "C9.S1",
     "C9.S3"
    ],
-   "establishes": "Melito protests new decrees in Asia and informers, asks the emperor to judge for himself, and argues the faith has prospered alongside the empire since Augustus.",
+   "establishes": "Melito protests new decrees and informers in Asia, asks the emperor to judge for himself, says empire and faith have prospered together, and names only Nero and Domitian as its imperial accusers.",
    "limit": "One bishop's plea, shaped to persuade the ruler. Its account of earlier emperors is advocacy. Latin here translates the Greek."
   },
   {
@@ -250,27 +345,27 @@
    "label": "Christians worship God, not senseless stones",
    "ref": "Fragment II (from the Apology)",
    "lines": [
-    21233,
-    21258
+    21235,
+    21253
    ],
    "anchor": {
     "line": 21247,
     "words": "Non sumus lapidum nullo"
    },
-   "speaker": "Melito",
+   "speaker": "Melito, as quoted in the Paschal Chronicle",
    "questions": [
     "C1.S2"
    ],
    "establishes": "Christians serve the one God and his Christ, who is God's Word before the ages.",
-   "limit": "A two-line excerpt from a defence addressed outward. It does not give the reasoning behind it."
+   "limit": "One sentence from a defence addressed outward. Otto renders 'God's Word'; others he cites read 'truly God the Word'. The reasoning behind it is not given here."
   },
   {
    "id": "p3",
    "label": "Melito's list of Old Testament books",
    "ref": "Fragment III (letter to Onesimus)",
    "lines": [
-    21260,
-    21360
+    21259,
+    21351
    ],
    "anchor": {
     "line": 21338,
@@ -281,7 +376,7 @@
     "C5.S1a"
    ],
    "establishes": "A second-century list of the old covenant books, drawn up after enquiry in the East, for a believer who wanted their number and order.",
-   "limit": "One bishop's list, answering one request. It concerns the Old Testament only; compare it book by book before drawing conclusions."
+   "limit": "One bishop's list, answering one request, for the Old Testament only. A scholar Otto quotes says it matches the Hebrew canon if Ezra includes Nehemiah, but lacks Esther."
   },
   {
    "id": "p4",
@@ -289,13 +384,13 @@
    "ref": "Fragment IV (On Pascha, opening)",
    "lines": [
     21363,
-    21388
+    21383
    ],
    "anchor": {
     "line": 21376,
     "words": "Servilio Paulo proconsule"
    },
-   "speaker": "Melito",
+   "speaker": "Melito, as quoted by Eusebius",
    "questions": [
     "C7.S6"
    ],
@@ -307,8 +402,8 @@
    "label": "True God and true man",
    "ref": "Fragment VI (On the Incarnation, book 3)",
    "lines": [
-    21405,
-    21475
+    21408,
+    21471
    ],
    "anchor": {
     "line": 21424,
@@ -327,28 +422,28 @@
    "label": "Isaac as a figure of Christ",
    "ref": "Fragments IX and X",
    "lines": [
-    21515,
-    21712
+    21514,
+    21636
    ],
    "anchor": {
     "line": 21525,
     "words": "Nam sicut aries vinetus est,"
    },
-   "speaker": "Melito",
+   "speaker": "Melito, as excerpted in collections of comments on Genesis",
    "questions": [
     "C5.S2c",
     "C1.S3"
    ],
    "establishes": "The bound ram and Isaac are read as figures: Isaac did not suffer, Christ did; the ram redeemed Isaac as the Lord's death saved us.",
-   "limit": "Short excerpts of unnamed origin in Otto's heading. Read the Latin beside the Greek and check the page image."
+   "limit": "Otto marks their source as uncertain, perhaps the Extracts. Dupin and Tillemont thought these pieces unworthy of Melito; Otto and others accept them. Check the Greek against the page image."
   },
   {
    "id": "p7",
    "label": "The Jews blamed for the death of Christ",
    "ref": "Fragment XVI (Syriac, in Otto's Latin)",
    "lines": [
-    21838,
-    21912
+    21840,
+    21911
    ],
    "anchor": {
     "line": 21885,
@@ -359,7 +454,7 @@
     "C11.S1",
     "C1.S3"
    ],
-   "establishes": "A sermon charges Israel with killing its Lord and Creator, saying God was slain by an Israelite hand.",
+   "establishes": "A sermon charges Israel with killing its Lord and Creator: God was killed, and the King of Israel was slain by an Israelite right hand.",
    "limit": "Harsh anti-Jewish preaching. Its authorship is disputed. It survives in Syriac; this is Otto's Latin."
   }
  ]

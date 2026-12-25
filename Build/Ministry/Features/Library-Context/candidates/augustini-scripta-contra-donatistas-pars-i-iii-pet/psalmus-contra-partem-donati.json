@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "genre",
-   "statement": "It is an alphabetical song: stanzas run through the letters up to U (V), with a sung refrain, a prelude and a closing epilogue spoken as Mother Church.",
+   "statement": "It is an alphabetical song. Augustine says its stanzas run through the letters to U (V), with a sung refrain, a prelude, and a closing epilogue spoken as Mother Church.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -64,6 +64,10 @@
     {
      "line": 2070,
      "words": "tamquam eos mater adloqueretur ecclesia"
+    },
+    {
+     "line": 2071,
+     "words": "quod respondetur, et prooemium causae"
     }
    ]
   },
@@ -87,7 +91,7 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "Petschenig (1908) dates it to 393 or 394, from its place in Augustine's Retractations. Monceaux (1922) puts it at the end of 393.",
+   "statement": "Petschenig (1908) thinks it was written in 393 or 394, from its place in Augustine's Retractations. Monceaux (1922) puts it at the end of 393.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -180,7 +184,7 @@
   {
    "id": "c10",
    "field": "dependency",
-   "statement": "Monceaux judged that the poem's history and arguments are taken from Optatus of Milevis, and that Augustine then knew the dispute only slightly.",
+   "statement": "Monceaux judged that the poem's history and arguments are taken from Optatus of Milevis, and that Augustine was then not yet very familiar with the dispute.",
    "basis": "other_source",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -237,6 +241,27 @@
      "words": "PSALMUS— DONATI August. Retract. I 18 (20)"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Petschenig knew six surviving manuscripts, all late, the oldest from the twelfth century. The prelude Augustine mentions is missing from the text we have.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 272,
+     "words": "Codices Psalmi manserunt sex, omnes recentiores"
+    },
+    {
+     "line": 275,
+     "words": "codex capituli Coloniensis 77 saec. XII"
+    },
+    {
+     "line": 248,
+     "words": "desideratur uero"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -283,9 +308,9 @@
   {
    "id": "p3",
    "label": "How the split began, as the song tells it",
-   "ref": "Stanzas on the ordination of Caecilian",
+   "ref": "Stanzas D and E, on the ordination of Caecilian",
    "lines": [
-    1399,
+    1372,
     1441
    ],
    "anchor": {
@@ -294,13 +319,13 @@
    },
    "speaker": "Augustine",
    "questions": [],
-   "establishes": "Numidian bishops, finding Caecilian already ordained at Carthage, joined to charge that his ordainer had handed over the books.",
+   "establishes": "Numidian bishops, themselves surrenderers of the books by this account, found Caecilian already ordained at Carthage. In anger they joined with his enemies to charge that his ordainer had surrendered them.",
    "limit": "A hostile, sung summary written many decades after the events. It is not a neutral record."
   },
   {
    "id": "p4",
    "label": "Violence on both sides",
-   "ref": "Stanzas on Macarius and the sticks",
+   "ref": "Stanzas L to N, on Macarius and the clubs",
    "lines": [
     1629,
     1736
@@ -319,7 +344,7 @@
   {
    "id": "p5",
    "label": "Why not baptise again; count the bishops from Peter",
-   "ref": "Stanzas on the vine and the see of Peter",
+   "ref": "Stanza S, on the vine and the see of Peter",
    "lines": [
     1864,
     1888

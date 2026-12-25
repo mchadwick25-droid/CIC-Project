@@ -1,0 +1,478 @@
+{
+ "schema_version": 1,
+ "work_key": "acta-sanctorum-martii-tomus-3-lat-grc-palme1865/acta-sanctorum-march-iii-s-irenaeus-bishop-of-sirmium-25-mar",
+ "file": "acta-sanctorum_martii-tomus-3-lat-grc_palme1865.txt",
+ "title": "Acta Sanctorum, March III: Irenaeus of Sirmium, and Montanus, Maxima and forty other martyrs",
+ "row_ids": [
+  "acta-sanctorum_martii-tomus-3-lat-grc_palme1865--sirmium-martyrs-irenaeus-montanus"
+ ],
+ "work_lines": [
+  143149,
+  157843
+ ],
+ "in_brief": "Two Bollandist dossiers on martyrs at Sirmium. Irenaeus, the bishop, has a commentary and acts in Latin and Greek telling of his trial and death under Diocletian. Montanus, Maxima and their companions have only a commentary on martyr-list entries. The day of Irenaeus's death varies between witnesses.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The Irenaeus dossier has a preliminary commentary and acts of trial and death. The Montanus dossier compares martyr-list entries; its writer says acts perhaps existed but are not yet found.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 143153,
+     "words": "Commentarius przevius."
+    },
+    {
+     "line": 143409,
+     "words": "Ex MS. Bodecensi Canonic."
+    },
+    {
+     "line": 157838,
+     "words": "Forsan similia de his Martyribus extiterunt"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The volume's front matter presents this March set as begun by Joannes Bollandus, then enlarged, arranged and explained by the Jesuits Godefrid Henschen and Daniel Papebroch.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 924,
+     "words": "aucta porro, digesta et illustrata a Godefrido Henschenio et Daniele Papebrochio"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Joannes Gamans supplied the Latin acts from a Bodecken passionary; the editors compared two other Latin and two Greek manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 143209,
+     "words": "excepta, suppeditavit nobis Joannes Gamansius"
+    },
+    {
+     "line": 143213,
+     "words": "cum duplici alio Latino MS."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The Bollandist editor judges the acts taken almost word for word from the governor's official records, as far as can be gathered. Ruinart's edition repeats this.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 143208,
+     "words": "Acta ejus antiquissima eL ez ipsis Proconsularibus"
+    },
+    {
+     "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+     "line": 44279,
+     "words": "ex Praesidialibus Actis paene verbotenus exceptam"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The Latin acts set the martyrdom in the persecution under the emperors Diocletian and Maximian, with Probus as governor of Pannonia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 143414,
+     "words": "(5s esset persecutio sub Diocletiano"
+    },
+    {
+     "line": 143423,
+     "words": "oblatus est Probo Prsidi"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "The day varies: printed Latin acts 6 April, many martyr lists 25 March, Greek witnesses 21 or 23 August. The commentator doubts August and leaves the spring date undecided.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 143641,
+     "words": "die octavo ἢ Idus Aprilis sub"
+    },
+    {
+     "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+     "line": 44291,
+     "words": "omnibus fere Martyrologiis die 25. Martii"
+    },
+    {
+     "line": 233505,
+     "words": "Αὐγούστῳ εἰκάδι πρώτῃ"
+    },
+    {
+     "line": 143187,
+     "words": "Nam ad xxim Augusti"
+    },
+    {
+     "line": 143263,
+     "words": "hoc hzremus ambigui inter ipsos Latinos"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Ruinart's edition says the year of Irenaeus's death is nowhere stated, and judges it to be 304 because the month is March under Diocletian and Maximian.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+     "line": 44296,
+     "words": "Annus autem ejus martyrii nusquam exprimitur"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The acts stand here in Latin and Greek. The editor judges both drew on the same sources, the Paris Greek copy being somewhat more ornate with the same sense.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 143216,
+     "words": "cum duplici MS. Graco"
+    },
+    {
+     "line": 143236,
+     "words": "Ornatius utique aliquanto et cultius quam"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is the 1865 \"newest edition\" from Victor Palmé, Paris and Rome, under Joannes Carnandet. It reprints a work whose dedication and printing permission date from the 1660s.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 601,
+     "words": "APVD VICTOREM PALME. M. DCCC.LXV."
+    },
+    {
+     "line": 657,
+     "words": "EDITIO NOVISSIMA CUM ANIMADVERSIONIBUS"
+    },
+    {
+     "line": 658,
+     "words": "QURANTE JOANNE CARNANDET"
+    },
+    {
+     "line": 905,
+     "words": "Incarnationis M pcLxvit"
+    },
+    {
+     "line": 929,
+     "words": "Jacobo Meursio, Typographo Antuerpiensi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The scan is rough: footnote letters run into the Latin, and the Greek is badly garbled in places. Check any quotation against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 143641,
+     "words": "die octavo ἢ Idus Aprilis sub"
+    },
+    {
+     "line": 233453,
+     "words": "μεμένγκας U6pecw"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The printed Greek is partly the editor's work. His notes say he moved an obscure passage out of the text, added words to make sense, and corrected a reading by conjecture.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 233517,
+     "words": "intricata cum viderentur"
+    },
+    {
+     "line": 233522,
+     "words": "MS. περιπλέχονται, et aberant"
+    },
+    {
+     "line": 233525,
+     "words": "quod correxi per conjecturam"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "Two manuscripts open the acts by telling an unnamed plural 'you' that the writer will now set out Irenaeus's contest and victory.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 143649,
+     "words": "jam nunc certamen vobis pandam"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The Latin acts speak from the Christian side: they call Irenaeus perfect in catholic faith and religion and say he earned the palm of victory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 143419,
+     "words": "Episcopus, Catholica fide et"
+    },
+    {
+     "line": 143421,
+     "words": "digna confessione palmam"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Martyr lists differ on whether Montanus and Maxima were drowned in sea or river; the commentator concludes 'sea' means a deep lake near Sirmium draining to the Save.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 157660,
+     "words": "aliis MSS. d.cuntur. in fluvium non in mare projecti"
+    },
+    {
+     "line": 157683,
+     "words": "colligimus per mare apud. Usuardum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Ruinart prints the acts from six other manuscripts, noting variants. His Irenaeus gives his pleading family and friends no answer; here he answers them. The commentary's own notes report the silent version in two manuscripts.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+     "line": 44281,
+     "words": "quam nos ex sex aliis codd. mss. descriptam exhibemus"
+    },
+    {
+     "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+     "line": 44340,
+     "words": "nulli eorum respondit"
+    },
+    {
+     "line": 143452,
+     "words": "dicens ad om"
+    },
+    {
+     "line": 143655,
+     "words": "ergo despiciens, nulli eorum respondit"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The commentator sets aside a move of Montanus and Maxima to Spain, tied to a chronicle lately put together under Flavius Dexter's name. Proof is lacking, so he will not refute it at length.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 157723,
+     "words": "nuper sub nomine Flavii Dextri concinnarunt"
+    },
+    {
+     "line": 157732,
+     "words": "deficiente probatione nolumus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Irenaeus commentary, lines 143149-143403; Latin acts, lines 143406-143668; Greek acts and notes, lines 233393-233528"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "who wrote the acts of Irenaeus: commentary, lines 143149-143403, and Latin acts with notes, lines 143406-143668"
+  },
+  {
+   "field": "date",
+   "looked_in": "when the acts of Irenaeus were written down: commentary, lines 143149-143403, and Ruinart's preface, lines 44269-44298"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Feast days and manuscripts behind the acts",
+   "ref": "Irenaeus, Commentarius praevius 2-4",
+   "lines": [
+    143184,
+    143268
+   ],
+   "anchor": {
+    "line": 143208,
+    "words": "Acta ejus antiquissima eL ez ipsis Proconsularibus"
+   },
+   "speaker": "The Bollandist commentator",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Which church books record Irenaeus and on what days, which manuscripts were compared, and the commentator's judgement that the acts stand close to court records.",
+   "limit": "A seventeenth-century Jesuit judgement reprinted in 1865; it is an argument about manuscripts, not independent proof of the events."
+  },
+  {
+   "id": "p2",
+   "label": "Arrest and first examination",
+   "ref": "Latin acts 1",
+   "lines": [
+    143406,
+    143439
+   ],
+   "anchor": {
+    "line": 143425,
+    "words": "ceptis divinis saerifica Diis"
+   },
+   "speaker": "Narrator of the acts, with Probus and Irenaeus as they report them",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Irenaeus is brought before governor Probus, ordered to sacrifice, refuses, and is tortured.",
+   "limit": "A Christian account of one bishop's trial; the dialogue is as the acts give it.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p3",
+   "label": "Family and friends beg him to give way",
+   "ref": "Latin acts 2",
+   "lines": [
+    143437,
+    143467
+   ],
+   "anchor": {
+    "line": 143445,
+    "words": "Advenientes interea parentes"
+   },
+   "speaker": "Narrator of the acts, relatives and Irenaeus",
+   "questions": [
+    "C12.S6",
+    "C9.S2"
+   ],
+   "establishes": "Parents, wife, children, household, neighbours and friends plead with the young bishop to spare himself; he cites Christ's words and refuses.",
+   "limit": "One martyr's story told in praise of him. Two other manuscripts say he answered none of them. It does not show how families or other Christians generally responded.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p4",
+   "label": "Second hearing: denying family ties",
+   "ref": "Latin acts 3-4",
+   "lines": [
+    143469,
+    143522
+   ],
+   "anchor": {
+    "line": 143488,
+    "words": "Probus dixit : Uxorem habes?"
+   },
+   "speaker": "Probus and Irenaeus as the acts report them",
+   "questions": [
+    "C12.S6",
+    "C9.S1"
+   ],
+   "establishes": "Irenaeus answers that he has no wife, children or parents, explains this by Jesus's sayings, then entrusts his children to God.",
+   "limit": "Read the denials with his own explanation and the line about his children; they are not plain biography.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p5",
+   "label": "Sentence, prayer on the bridge, death",
+   "ref": "Latin acts 4-6",
+   "lines": [
+    143601,
+    143644
+   ],
+   "anchor": {
+    "line": 143626,
+    "words": "Domine Jesu Christe, qui pro mundi"
+   },
+   "speaker": "Narrator of the acts, Probus and Irenaeus",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Probus changes drowning to beheading and the river; Irenaeus gives thanks, prays for the people of Sirmium on a bridge, and dies.",
+   "limit": "The prayer and speeches are the acts' report; the date line at the end disagrees with other witnesses."
+  },
+  {
+   "id": "p6",
+   "label": "Montanus and Maxima in the martyr lists",
+   "ref": "Montanus commentary 1-2",
+   "lines": [
+    157610,
+    157700
+   ],
+   "anchor": {
+    "line": 157650,
+    "words": "Genus martyrii indicat. Usuardus"
+   },
+   "speaker": "The Bollandist commentator, quoting martyr lists",
+   "questions": [
+    "C16.S3",
+    "C16.S4"
+   ],
+   "establishes": "What the lists record: Montanus, presbyter in most and bishop in some, and Maxima his wife, drowned at Sirmium in sea or river, with forty others in some copies.",
+   "limit": "Brief calendar entries of differing wording, sorted by a later editor who had found no acts of these martyrs."
+  },
+  {
+   "id": "p7",
+   "label": "Greek acts of Irenaeus",
+   "ref": "Appendix, Martyrion of Irenaeus",
+   "lines": [
+    233393,
+    233528
+   ],
+   "anchor": {
+    "line": 233505,
+    "words": "Αὐγούστῳ εἰκάδι πρώτῃ"
+   },
+   "speaker": "Greek narrator, with Irenaeus and the governor; editor's notes follow",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "A Greek telling of Irenaeus's trial and death, dated 21 August, printed from a Paris manuscript with the editor's textual notes.",
+   "limit": "The scan of the Greek is badly garbled and the editor mended the text in places; do not quote from this file unchecked.",
+   "read_with": "p5"
+  }
+ ]
+}

@@ -11,7 +11,7 @@
   8912,
   9825
  ],
- "in_brief": "Three short pieces from Apollinaris, bishop of Hierapolis: a report of rain given to a praying legion, and two passages on the date of the Passover. Routh adds what later writers said of his works, and long notes on the disputes.",
+ "in_brief": "Three short pieces linked to Apollinaris, bishop of Hierapolis: a notice on how a praying legion got its name, and two passages on the date of the Passover. Routh adds what later writers said of his works, and long notes on the disputes.",
  "claims": [
   {
    "id": "c1",
@@ -33,7 +33,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Routh places him at the same time as Melito.",
+   "statement": "Routh places him at the same time as Melito; Jerome says he flourished under the emperor Marcus Antoninus.",
    "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -50,7 +50,7 @@
   {
    "id": "c3",
    "field": "relationship",
-   "statement": "Eusebius lists an address to the emperor, five books to the Greeks, two On Truth, two to the Jews and later writings against the Phrygian heresy.",
+   "statement": "Eusebius lists an address to the emperor, five books to the Greeks, two On Truth, two to the Jews and later writings against the Phrygian heresy. Some manuscripts omit those to the Jews.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -65,6 +65,10 @@
     {
      "line": 9186,
      "words": "veritate duo. Duo item adversus"
+    },
+    {
+     "line": 8931,
+     "words": "duos libros adversum Judeos, a codd. nonnullis"
     }
    ]
   },
@@ -122,7 +126,7 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "The fragments are a short historical notice, apparently from an unnamed book, and two arguments from a book on the Passover.",
+   "statement": "The fragments are a short historical notice from a book not identified, and two arguments from a book on the Passover.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -211,9 +215,9 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "Jerome names an Apollinaris among believers in an earthly thousand-year reign; Routh argues this is the later Apollinaris of Laodicea, not the bishop of Hierapolis.",
+   "statement": "Jerome names an Apollinaris among believers in an earthly thousand-year reign. Routh thinks this is probably the later Apollinaris of Laodicea, not the bishop of Hierapolis.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 9817,
@@ -275,6 +279,31 @@
      "words": "sunt tamen multa in"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Eusebius quotes long extracts from an unnamed work against the Phrygians. Some credited it to Apollinaris; Routh's notes report Valesius, Halloix and Gallandius as rejecting this.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9776,
+     "words": "excerpsit Eusebius ex opere quodam eontra Cataphrygas"
+    },
+    {
+     "line": 9777,
+     "words": "quod Apollinari quidem aliqui attribuere solent"
+    },
+    {
+     "line": 9779,
+     "words": "hoe opus ab ipso abjudieandum"
+    },
+    {
+     "line": 9782,
+     "words": "sententia est Gallandius"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -297,8 +326,8 @@
     "C13.S3"
    ],
    "establishes": "Eusebius says Christian writers, Apollinaris among them, credit the rain to prayer; Apollinaris says the legion received a 'thunder' name from the emperor.",
-   "limit": "Only the clause on the name is quoted from Apollinaris. The legion's name and story are disputed in the notes.",
-   "read_with": "The note at lines 9400-9470"
+   "limit": "Apollinaris is reported in one indirect sentence, about the legion's prayer and its name. The naming and the story are disputed in the notes.",
+   "read_with": "Eusebius's fuller story at lines 9297-9321 and the notes at lines 9350-9483"
   },
   {
    "id": "p2",
@@ -317,7 +346,7 @@
     "C7.S6",
     "C1.S3"
    ],
-   "establishes": "Rejects the view that Jesus ate the lamb and died on the feast day; calls the fourteenth the true Passover, with Christ as sacrifice, water and blood flowing.",
+   "establishes": "Rejects the view that the Lord ate the lamb on the fourteenth and suffered on the great feast day; calls the fourteenth the true Passover, with Christ as sacrifice, water and blood flowing.",
    "limit": "One side in the Passover dispute, known through a later chronicle. The authorship was questioned by some older scholars."
   },
   {
@@ -357,7 +386,7 @@
     "C1.S6"
    ],
    "establishes": "Socrates says the ancients, including Apollinaris of Hierapolis, wrote that the incarnate Christ had a soul, as something already agreed.",
-   "limit": "A later historian's summary, made in a fourth-century setting. It quotes nothing from Apollinaris."
+   "limit": "A later historian's summary, given in connection with a fourth-century council. It quotes nothing from Apollinaris."
   }
  ]
 }

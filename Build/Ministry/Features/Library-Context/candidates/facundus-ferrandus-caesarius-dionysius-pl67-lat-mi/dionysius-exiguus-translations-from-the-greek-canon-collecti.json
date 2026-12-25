@@ -1,0 +1,403 @@
+{
+ "schema_version": 1,
+ "work_key": "facundus-ferrandus-caesarius-dionysius-pl67-lat-mi/dionysius-exiguus-translations-from-the-greek-canon-collecti",
+ "file": "facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865.txt",
+ "title": "Dionysius Exiguus: translations from Greek, church-law collections and writings on the date of Easter",
+ "row_ids": [
+  "facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865--dionysius-exiguus"
+ ],
+ "work_lines": [
+  409,
+  41373
+ ],
+ "in_brief": "A large Latin collection under the name of the monk Dionysius: church canons and papal rulings, translations of Greek letters and books, and letters on reckoning Easter. Short prefaces say for whom each was made. Later editors' material is printed among them.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor's notice calls Dionysius a Scythian by birth, a monk and Roman abbot, and a friend and fellow student of Cassiodorus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 415,
+     "words": "Dionysius Exiguus, natione Seytha"
+    },
+    {
+     "line": 418,
+     "words": "monachus, et abbas Romanus, Cassiodori familiaris"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "Cassiodorus, quoted here, calls him Scythian by birth but wholly Roman in ways, very learned in Greek and Latin, and says Stephen of Salona asked for his canons.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11044,
+     "words": "ribus omnino Romanus, in utraque lingua"
+    },
+    {
+     "line": 11054,
+     "words": "petitus a. Stephano episcopo Salonitano, ex Gracis"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "In the preface to the canons Dionysius tells bishop Stephen that a brother, Laurentius, urged him to translate them, being troubled, he believes, by the confusion of the old version.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11135,
+     "words": "Domino venerando mihi Patri Stephano episcopo"
+    },
+    {
+     "line": 11139,
+     "words": "Quamvis charissimus frater noster Laurentius"
+    },
+    {
+     "line": 11158,
+     "words": "confusione credo prisc:e translationis offensus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The volume's contents list gathers under his name Cyril's letter against Nestorius, Easter letters, canon and decretal collections, and translated lives, sermons and treatises.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 319,
+     "words": "Epistola S. Cyrilli Alexandrini contra Nestorium"
+    },
+    {
+     "line": 325,
+     "words": "Codex canonum ecclesiasticorum, sive Codex canonum vetus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "His prefaces name particular readers: a bishop Peter, bishop Stephen, the Roman presbyter Julian, the presbyter Eugippius, Felician and abbot Gaudentius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 523,
+     "words": "Domino beatissimo Patri Petro episcopo Dionysius"
+    },
+    {
+     "line": 18475,
+     "words": "Domino venerabili mihi Juliano presbytero"
+    },
+    {
+     "line": 27742,
+     "words": "sacro Eugipio presbytero Dionysius Exiguus"
+    },
+    {
+     "line": 32267,
+     "words": "Dionysius Exiguus Romanus, Feliciano Pastori"
+    },
+    {
+     "line": 32948,
+     "words": "Domino venerando mihi Gau lentio abbati"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The first letter on Easter, to bishop Petronius, is headed in this edition as written in AD 525, in the consulship of Probus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1099,
+     "words": "SCRIPTA ANNO CIRISTI 525. PROBO CONSULE"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The editor's notice says Dionysius died before 556, when Cassiodorus praised him as already dead; the year of his flourishing is damaged in the scan.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 420,
+     "words": "Obiit ante annum 556"
+    },
+    {
+     "line": 421,
+     "words": "librum de Divinis Lectionibus scripsit"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Much of the collection is Latin translated from Greek; he says the Cyril letter was lately turned from Greek because Latin readers did not know it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 554,
+     "words": "quium transtuli, per veneratorem vestrum fratrem"
+    },
+    {
+     "line": 558,
+     "words": "Grecis jamdudum bene comperta"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He writes as a partisan of Cyril: his preface calls Nestorius's teaching a stain and a perfidy that troubles the peace of the catholic church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 559,
+     "words": "tinis hactenus innotescat : ut Nestoriana labes"
+    },
+    {
+     "line": 563,
+     "words": "errore tranquillitatem"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The decretal collection carries an appendix of later papal rulings added to Dionysius's own, reaching a Pope Gregory of the eighth century. Those are not his work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24765,
+     "words": "AD COLLECTIONEM DIONYSIANAM"
+    },
+    {
+     "line": 24772,
+     "words": "COLLECTIONI I DIONYSH EXIGUI ADDITA"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Two works listed under him, the Life of Pachomius and Proclus's sermon on Mary, are not printed here; the edition sends the reader elsewhere.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32250,
+     "words": "(Hanc Vitam simul ac Vitas Patrum Rosweydi"
+    },
+    {
+     "line": 32260,
+     "words": "(Quam legesis inter opera Marii Mercatoris"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The notice reports that Garnier held the Latin of Proclus's sermon on Mary to be by Marius Mercator, not by Dionysius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 470,
+     "words": "Oratio Procli de (audibus Deipare"
+    },
+    {
+     "line": 471,
+     "words": "non ab Exiguo, sed a Mario Mercatore, versam esse"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Migne's 1865 volume prints these among later editors' prefaces and studies. The held copy is uncorrected scan text, two columns often run together.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1846,
+     "words": "IN CODICEM CANONUM UNIV. EGLES. JUSTELLI PRAEFATIO"
+    },
+    {
+     "line": 35652,
+     "words": "EPISTOLA DEDICATOR!A"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The volume warns that the Latin of Gregory of Nyssa's work on the making of man, copied from a Paris manuscript, swarms with faults, often past mending.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 397,
+     "words": "interpretationem Dionysianam lihri de Opificio hominis"
+    },
+    {
+     "line": 400,
+     "words": "exemplari exsceriptam, mendis scatere"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "His Easter tables continue Cyril of Alexandria's ninety-five-year cycle and rest on the nineteen-year rule he ascribes to the council of Nicaea.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1110,
+     "words": "tra vesaniam Arii convenerunt"
+    },
+    {
+     "line": 1173,
+     "words": "quem fecimus"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why he made the canons: the preface to Stephen",
+   "ref": "Preface to the Code of Canons",
+   "lines": [
+    11131,
+    11205
+   ],
+   "anchor": {
+    "line": 11139,
+    "words": "Quamvis charissimus frater noster Laurentius"
+   },
+   "speaker": "Dionysius, to bishop Stephen",
+   "questions": [
+    "C6.S3",
+    "C6.S4"
+   ],
+   "establishes": "He commends the canons for governing clergy and people, includes Sardica and the African canons, and notes many did not readily accept the Apostles' canons.",
+   "limit": "The translator's own account of his aims. It does not show how widely the collection was used."
+  },
+  {
+   "id": "p2",
+   "label": "The first Apostolic canons: ordination, offerings, clergy marriage",
+   "ref": "Canons of the Apostles, opening canons",
+   "lines": [
+    11210,
+    11465
+   ],
+   "anchor": {
+    "line": 11261,
+    "words": "VI. Episcopus, aut presbyter uxorem propriam"
+   },
+   "speaker": "Church rules under the apostles' names, as Dionysius translated them",
+   "questions": [
+    "C6.S1",
+    "C6.S6",
+    "C7.S2"
+   ],
+   "establishes": "A bishop is ordained by two or three bishops; a cleric may not put away his wife on religious grounds; those attending must communicate; a second marriage after baptism bars from orders.",
+   "limit": "Rules that claim apostolic authorship, not proof that the apostles made them or that all churches followed them."
+  },
+  {
+   "id": "p3",
+   "label": "Collecting the popes' rulings: preface to Julian",
+   "ref": "Preface to the decretals",
+   "lines": [
+    18472,
+    18507
+   ],
+   "anchor": {
+    "line": 18475,
+    "words": "Domino venerabili mihi Juliano presbytero"
+   },
+   "speaker": "Dionysius, to the Roman presbyter Julian",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "He gathered past Roman bishops' decisions under headings and praises Gelasius, whom he knew only through pupils like Julian, as a serving, fasting, generous pastor.",
+   "limit": "A warm portrait at second hand, written to a disciple of Gelasius."
+  },
+  {
+   "id": "p4",
+   "label": "Reckoning Easter and counting years from the Incarnation",
+   "ref": "First letter on Easter",
+   "lines": [
+    1096,
+    1405
+   ],
+   "anchor": {
+    "line": 1160,
+    "words": "persecutoris inneetere ; sed magis elegimus ab"
+   },
+   "speaker": "Dionysius, to bishop Petronius",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "He defends the Alexandrian reckoning he traces to Nicaea, and chooses to number years from Christ's Incarnation, not from Diocletian, a persecutor.",
+   "limit": "One computist's proposal; it does not show that others at once counted years this way."
+  },
+  {
+   "id": "p5",
+   "label": "One of the Trinity: preface to Proclus's letter",
+   "ref": "Preface to Proclus to the Armenians",
+   "lines": [
+    32263,
+    32372
+   ],
+   "anchor": {
+    "line": 32289,
+    "words": "filios procul dubio pr:dicaremt"
+   },
+   "speaker": "Dionysius, to Felician",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "He argues that Christ may be called one of the Trinity, the Trinity naming three persons of one being, against Sabellius and followers of Nestorius.",
+   "limit": "A position in a live dispute of his day, argued by the translator, with Augustine cited in support."
+  },
+  {
+   "id": "p6",
+   "label": "Gregory of Nyssa and the philosophers",
+   "ref": "Preface to Eugippius",
+   "lines": [
+    27733,
+    27806
+   ],
+   "anchor": {
+    "line": 27745,
+    "words": "obsecutus, beati Gregorii Nysseui episcopi librum De"
+   },
+   "speaker": "Dionysius, to the presbyter Eugippius",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "He says Gregory drew much on philosophers, approving right points and correcting wrong ones, with a few faults of his own; translating is not endorsing.",
+   "limit": "One translator's view of one Greek father's book."
+  }
+ ]
+}

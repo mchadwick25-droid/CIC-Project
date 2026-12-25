@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Monceaux concludes that the narrator was a layman, which is why he did not share his companions' fate.",
+   "statement": "Monceaux and Harnack both conclude that the narrator was a layman, which is why he did not share his companions' fate.",
    "basis": "other_source",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -40,6 +40,11 @@
      "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
      "line": 9087,
      "words": "C'est qu'il était laïque. Les deux édits de Yalérien, dirigés"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 26344,
+     "words": "Er  war  Laie  und  daher  von  der  Verfolgung"
     }
    ]
   },
@@ -255,6 +260,49 @@
      "words": "4s. in quo quidam iudieis ad uicem praesidebat R."
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "Harnack calls Marianus's vision an imitation of the Passion of Perpetua. Delehaye (1921) grants a possible literary influence but says the visions here were not copied.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 26360,
+     "words": "in  den  eigenen  Worten  desselben  erzählt  (c.  6,  Nachbildung  des"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3424,
+     "words": "parler du style, peuvent relever d'une influence littéraire"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3436,
+     "words": "Les visions racontées"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "Monceaux says some placed the deaths at Cirta because of a rock inscription there naming both martyrs; he argues that the account clearly puts them near Lambaesis.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 9001,
+     "words": "On a dit que Jacobus et Marianus avaient succombé à Cirta"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 9010,
+     "words": "De la relation, il résulte clairement"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -295,7 +343,7 @@
     "C9.S1"
    ],
    "establishes": "Soldiers seize the group; Jacobus says he is a deacon; Marianus, saying he is only a reader, is hung by his thumbs with weights on his feet.",
-   "limit": "One case at Cirta, told by a friend in a heightened style. It is not a measure of how prisoners were treated generally."
+   "limit": "One case at Cirta, told by a companion in a heightened style. It is not a measure of how prisoners were treated generally."
   },
   {
    "id": "p3",
@@ -315,7 +363,7 @@
     "C3.S6"
    ],
    "establishes": "Marianus dreams of a judge sentencing confessors, of Cyprian seated beside the judge, and of a green meadow and a spring from which Cyprian gives him drink.",
-   "limit": "One prisoner's dream as his friend retells it. Harnack says it can no longer be settled what in the visions goes back to the martyrs."
+   "limit": "One prisoner's dream as his companion retells it. Harnack says it can no longer be settled what in the visions goes back to the martyrs."
   },
   {
    "id": "p4",

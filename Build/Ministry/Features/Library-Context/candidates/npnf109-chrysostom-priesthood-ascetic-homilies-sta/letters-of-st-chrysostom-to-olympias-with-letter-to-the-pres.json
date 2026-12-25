@@ -1,0 +1,417 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf109-chrysostom-priesthood-ascetic-homilies-sta/letters-of-st-chrysostom-to-olympias-with-letter-to-the-pres",
+ "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+ "title": "Chrysostom's exile letters to Olympias and to presbyters of Antioch",
+ "row_ids": [
+  "npnf109_chrysostom-priesthood-ascetic-homilies-statutes--letters-of-st-chrysostom-to-olympias-with-letter-to-the"
+ ],
+ "work_lines": [
+  20251,
+  21716
+ ],
+ "in_brief": "Letters John Chrysostom wrote in exile: five to the deaconess Olympias and one to presbyters of Antioch. He urges her out of deep dejection, reports his health and hardships, describes his expulsion from Caesarea and gives her church business to handle.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The salutation of the first letter names the writer as John, bishop, and the addressee as the deaconess Olympias.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20350,
+     "words": "The most reverend and divinely favored deaconess"
+    },
+    {
+     "line": 20351,
+     "words": "I John, Bishop, send greeting in the Lord"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "Stephens describes Olympias as a deaconess of high-ranking pagan family, born about 368, widowed young, who gave her wealth and time to the Church and the poor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20275,
+     "words": "the most eminent of his female friends"
+    },
+    {
+     "line": 20286,
+     "words": "in 384 at the age of sixteen"
+    },
+    {
+     "line": 20304,
+     "words": "Henceforward her time and wealth were devoted"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The last letter is not to Olympias. It is addressed to Castus, Valerius, Diophantus and Cyriacus, presbyters of Antioch.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21670,
+     "words": "to castus, valerius, diophantus, cyriacus"
+    },
+    {
+     "line": 21672,
+     "words": "presbyters of antioch"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Stephens says seventeen letters to Olympias survive. This volume prints five headed to her, and adds the presbyters' letter as one specimen of many to close friends.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20274,
+     "words": "whom seventeen of Chrysostom’s extant letters are addressed"
+    },
+    {
+     "line": 21663,
+     "words": "The following letter is added as a specimen"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Stephens says all Chrysostom's surviving letters were written during his exile. His introduction dates the expulsion from Constantinople to 404.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21666,
+     "words": "All his extant letters were written during his"
+    },
+    {
+     "line": 20323,
+     "words": "After the expulsion of Chrysostom from"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "On the second letter, which mentions a monk Pelagius, Stephens's note says it must have been written no later than 405 or 406.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21043,
+     "words": "But as Pelagius was in Rome from 401 to 409"
+    },
+    {
+     "line": 21045,
+     "words": "must have been written not later than 405 or 406"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "The printed order is probably not the order of writing: the second letter looks back past Arabissus, while the fourth tells of the journey towards Cucusus.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 20983,
+     "words": "what I endured after my arrival"
+    },
+    {
+     "line": 21305,
+     "words": "my journey so as to reach Cucusus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The letters to Olympias answer her dejection. In the first he sets out to relieve her despondency over the storm that has overtaken the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20354,
+     "words": "relieve the wound of thy despondency"
+    },
+    {
+     "line": 20357,
+     "words": "fierce black storm which has overtaken the Church"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Stephens says Olympias suffered in the persecution of Chrysostom's followers after his expulsion, and was accused of a part in the fire that destroyed the cathedral.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20324,
+     "words": "through the intrigues of his enemies, Olympias"
+    },
+    {
+     "line": 20326,
+     "words": "accused of having been concerned in causing the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "These are personal letters that also work as treatment: he calls letters a remedy and asks her to reread them. They carry health news and requests as well.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20721,
+     "words": "For letters are"
+    },
+    {
+     "line": 21476,
+     "words": "received these letters then go over them"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The account of events at Caesarea is Chrysostom's own. He blames Bishop Pharetrius's envy, and says he suspects this rather than positively declares it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21418,
+     "words": "I suppose these things irritated"
+    },
+    {
+     "line": 21421,
+     "words": "for I do not positively declare it"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Schaff's Prolegomena say the letters praise Olympias's virtues lavishly, in a way that offends modern taste as flattery.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1586,
+     "words": "upon her virtues he"
+    },
+    {
+     "line": 1587,
+     "words": "lavished extravagant praise"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "Chrysostom wrote in Greek here: Stephens's note explains the sense in which he uses the Greek word behind 'philosophy' in the third letter.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 21102,
+     "words": "Here, as often elsewhere, St. Chrysostom uses the"
+    },
+    {
+     "line": 21103,
+     "words": "in the sense of Christian"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "English translation with introduction and notes by W. R. W. Stephens, in volume 9 of the Nicene and Post-Nicene Fathers, edited by Philip Schaff, preface dated 1889.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20259,
+     "words": "translated with introduction and"
+    },
+    {
+     "line": 468,
+     "words": "The translations are entirely new, or thoroughly"
+    },
+    {
+     "line": 483,
+     "words": "New York, March, 1889"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The translation leaves out a short passage in the fourth letter, about business between Olympias and a bishop named Heracleides.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21488,
+     "words": "A short passage is omitted here in the translation"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "He sent Olympias his recent treatise that no one can harm the man who does not injure himself, and asked her to go over it constantly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21009,
+     "words": "I sent you the treatise which I have lately written"
+    },
+    {
+     "line": 21012,
+     "words": "go over it constantly"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "the letters and Stephens's introduction and notes, lines 20251-21716, for any source the letters draw on beyond the Scripture they quote"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The storm over the Church and the one thing to fear",
+   "ref": "To My Lady, section 1",
+   "lines": [
+    20348,
+    20412
+   ],
+   "anchor": {
+    "line": 20388,
+    "words": "one real trial, and"
+   },
+   "speaker": "John Chrysostom, writing to Olympias",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "He tells a dejected friend that God lets evils grow before acting, that sin is the only real trial, and that exile and confiscation pass.",
+   "limit": "One exiled bishop's consolation to one woman, argued from his reading of Scripture."
+  },
+  {
+   "id": "p2",
+   "label": "Sickness, despondency and the wish to die",
+   "ref": "To Olympias (second letter), sections 1-3",
+   "lines": [
+    20733,
+    20969
+   ],
+   "anchor": {
+    "line": 20867,
+    "words": "Think not however that it is an excuse"
+   },
+   "speaker": "John Chrysostom, writing to Olympias",
+   "questions": [
+    "C14.S8",
+    "C12.S4"
+   ],
+   "establishes": "He urges doctors and medicine, ranks bodily sickness as the hardest trial to bear, and tells her that praying for death now is not free from blame.",
+   "limit": "Advice to one sick and grieving woman who, as he reports it, wished to leave this world. It is not general medical or pastoral teaching."
+  },
+  {
+   "id": "p3",
+   "label": "Shake off despondency: reading as remedy",
+   "ref": "To Olympias (second letter), section 4",
+   "lines": [
+    20971,
+    21049
+   ],
+   "anchor": {
+    "line": 21012,
+    "words": "go over it constantly"
+   },
+   "speaker": "John Chrysostom, writing to Olympias",
+   "questions": [
+    "C14.S8",
+    "C12.S6"
+   ],
+   "establishes": "He forbids neglect of cure and harsh self-penance, promises they will meet again, describes his own hardships, and prescribes repeated reading of his treatise.",
+   "limit": "His pressure on her includes withholding long letters unless she recovers. His hope of reunion is his own expectation."
+  },
+  {
+   "id": "p4",
+   "label": "Olympias praised for her courage",
+   "ref": "To Olympias (third letter)",
+   "lines": [
+    21054,
+    21207
+   ],
+   "anchor": {
+    "line": 21185,
+    "words": "Thus women have been crowned victors"
+   },
+   "speaker": "John Chrysostom, writing to Olympias",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "He says her example from a small house instructs both sexes in the city, and that virtue depends on spirit, not age or bodily strength.",
+   "limit": "Warm praise from a friend, which also speaks of her fragile woman's body. It is not her own account."
+  },
+  {
+   "id": "p5",
+   "label": "Driven out of Caesarea",
+   "ref": "To Olympias (fourth letter), sections 1-3",
+   "lines": [
+    21249,
+    21422
+   ],
+   "anchor": {
+    "line": 21317,
+    "words": "dawn a rabble"
+   },
+   "speaker": "John Chrysostom, writing to Olympias",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "He reports that monks, said to be acting on Bishop Pharetrius's instructions, forced him out while sick, and that clergy hid or later escorted him.",
+   "limit": "His side only, told in confidence. The link to Pharetrius rests on what others said and on his own suspicion."
+  },
+  {
+   "id": "p6",
+   "label": "Church business from exile: Persia and the Goths",
+   "ref": "To Olympias (fourth letter), section 5",
+   "lines": [
+    21507,
+    21577
+   ],
+   "anchor": {
+    "line": 21533,
+    "words": "after achieving many great exploits"
+   },
+   "speaker": "John Chrysostom, writing to Olympias",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "He asks her to win over Bishop Maruthas for affairs in Persia, to use delay so that his opponents do not appoint a bishop for the Goths, and to see letters delivered.",
+   "limit": "Shows what he asked of her. The letter does not show what she then did."
+  }
+ ]
+}

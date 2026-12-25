@@ -10,7 +10,7 @@
   12944,
   13246
  ],
- "in_brief": "Julius Africanus explains why Matthew and Luke give Joseph different ancestors, using a Jewish law of raising children for a dead brother. He rejects any pious invention. He reports a family account from the Saviour's relatives, while admitting it lacks testimony to support it.",
+ "in_brief": "Julius Africanus explains why Matthew and Luke give Joseph different fathers, using the law of raising children for a dead brother. He rejects any pious invention. He admits that no testimony supports his explanation. He also reports what the Saviour's relatives handed down, parts of which later editors reject as history.",
  "claims": [
   {
    "id": "c1",
@@ -89,17 +89,21 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "It is a letter of biblical criticism: it argues from the law of levirate marriage and a handed-down family account that both genealogies are true.",
-   "basis": "inference",
-   "confidence": "Dominant Modern Reconstruction",
+   "statement": "It is a letter arguing a point of scripture: Matthew gives Joseph's father by nature, Luke his father by law, a dead man whose brother raised up a son for him. So neither errs.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
+    {
+     "line": 13029,
+     "words": "another raised up children to the name of a brother dying childless"
+    },
     {
      "line": 13037,
      "words": "Thus neither of the evangelists is in"
     },
     {
-     "line": 13126,
-     "words": "Nor indeed is this incapable of proof"
+     "line": 13093,
+     "words": "the one Jacob having taken the wife of"
     }
    ]
   },
@@ -117,6 +121,10 @@
     {
      "line": 12995,
      "words": "lie should be contrived for the praise and glory of Christ"
+    },
+    {
+     "line": 12987,
+     "words": "both orders of the ancestors enumerated are the"
     }
    ]
   },
@@ -209,7 +217,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "Africanus is sometimes called bishop of Emmaus, after Dionysius Bar-Salibi. Harnack holds that such later reports deserve no weight.",
+   "statement": "Dionysius Bar-Salibi calls Africanus bishop of Emmaus. Harnack gives such later reports no weight, and McGiffert says no early authority makes him a bishop.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -221,6 +229,11 @@
      "line": 5536,
      "words": "die den Africanus zum Bischof machen",
      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 36702,
+     "words": "does not appear to have been a clergyman, or at any rate not a bishop",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
    ]
   },
@@ -238,6 +251,48 @@
     {
      "line": 13074,
      "words": "these two names were not found in the copy used by"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Eusebius took the explanation as received by tradition. McGiffert says that is a mistake: Africanus rests it on no testimony, and calls on the Saviour's relatives only to confirm the genealogies themselves.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8159,
+     "words": "Eusebius makes a mistake in saying that Africanus had received the",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 8588,
+     "words": "that he does not rest his interpretation of the genealogies",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Africanus says Herod burned the family registers. McGiffert says history contradicts this, since Josephus drew his own lineage from the public records long afterwards, and that Africanus is its sole surviving witness.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13176,
+     "words": "burned the registers of their"
+    },
+    {
+     "line": 8463,
+     "words": "the records given by Africanus is contradicted by history",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 8472,
+     "words": "Africanus is the sole extant witness of",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
    ]
   }
@@ -277,8 +332,8 @@
     13124
    ],
    "anchor": {
-    "line": 13030,
-    "words": "for because no clear hope of resurrection was yet given them"
+    "line": 13093,
+    "words": "the one Jacob having taken the wife of"
    },
    "speaker": "Julius Africanus",
    "questions": [
@@ -304,8 +359,8 @@
    "questions": [
     "C1.S5"
    ],
-   "establishes": "He reports that relatives of the Saviour kept and spread the genealogy after Herod burned family registers, and admits this explanation lacks supporting testimony.",
-   "limit": "Second-hand family tradition. The editors reject the Antipater story within it, so it cannot be used as proven history."
+   "establishes": "He reports what the Saviour's relatives told of Herod's origins, and that after Herod burned family registers they spread the genealogy. He admits his own explanation of the two lists lacks supporting testimony.",
+   "limit": "Second-hand family tradition. The translation's note and McGiffert reject the story of Antipater's origins, and McGiffert also rejects the burning of the registers, so neither can be used as proven history."
   }
  ]
 }

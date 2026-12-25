@@ -220,11 +220,10 @@
    },
    "speaker": "the preacher",
    "questions": [
-    "C7.S6",
-    "C7.S4"
+    "C7.S6"
    ],
-   "establishes": "The preacher calls the faithful from their fasting to a feast of the entry, with psalms, hymns and shouts of blessing, for every age.",
-   "limit": "One sermon of doubtful authorship and unsettled date; it does not show when this feast began or how widely it was kept."
+   "establishes": "The preacher says the prophets' trumpet summons the faithful from holy fasting to this feast, and calls every age to meet the King with psalms, hymns and shouts of blessing.",
+   "limit": "One sermon of doubtful authorship and date. The preacher says churches everywhere among the nations rejoice today, but this is festal rhetoric, not proof of how widely the feast was kept or when it began."
   },
   {
    "id": "p2",
@@ -283,6 +282,25 @@
    ],
    "establishes": "Christ is praised as shepherd who offers himself, binds the strong man through the weakness of flesh and the cross, and saves humanity himself.",
    "limit": "Festal praise built from images, not a worked-out account of how the death saves."
+  },
+  {
+   "id": "p5",
+   "label": "From the temple to the saving death",
+   "ref": "section VII",
+   "lines": [
+    38490,
+    38552
+   ],
+   "anchor": {
+    "line": 38536,
+    "words": "For all this was done that the"
+   },
+   "speaker": "the preacher, putting words in the mouths of the priests and Christ",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "The preacher retells the priests' anger at the children's praise and their plot, then says Christ came willingly to his Passion to redeem the world as the passover sacrifice.",
+   "limit": "A sermon's retelling of Matthew with invented speech, and hostile to the priests; its authorship is doubted."
   }
  ]
 }

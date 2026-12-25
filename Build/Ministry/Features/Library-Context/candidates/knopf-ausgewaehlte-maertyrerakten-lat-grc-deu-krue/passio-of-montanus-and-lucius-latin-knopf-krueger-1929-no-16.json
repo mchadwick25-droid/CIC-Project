@@ -10,7 +10,7 @@
   5629,
   6244
  ],
- "in_brief": "A Latin account in two parts. First the arrested Christians write from prison about hunger, dreams and quarrels. Then another writer, at Flavian's request, tells their executions and Flavian's own death. Cyprian is already dead, and the writers look to his teaching.",
+ "in_brief": "A Latin account in two parts. First the arrested Christians write from prison about hunger, dreams and a quarrel. Then another writer, at Flavian's request, tells their executions and Flavian's own death. Cyprian is already dead, and appears in their dreams. Some scholars called it an imitation of Perpetua's Passion; Delehaye (1921) defends it.",
  "claims": [
   {
    "id": "c1",
@@ -102,7 +102,7 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "It is a prison letter followed by a martyr narrative, with dream reports, an exhortation to unity, final speeches and a closing doxology.",
+   "statement": "It is a prison letter followed by a martyr narrative, with dream reports, an exhortation to unity, final speeches and closing praise of the martyrs as new examples.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -111,8 +111,8 @@
      "words": "Iam nunc, dilectissimi fratres, et de amore"
     },
     {
-     "line": 6193,
-     "words": "Sic consummatis omnibus fratribus et pace perfecta"
+     "line": 6209,
+     "words": "martyrum gloriosa documenta"
     }
    ]
   },
@@ -136,13 +136,17 @@
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "The account says the people had learned their faith and devotion from Cyprian's teaching, and Montanus reports a dream in which he questions Cyprian.",
+   "statement": "The account says the Christians who gathered had learned their faith and devotion from Cyprian's teaching. Montanus dreams of meeting Cyprian; Flavian dreams of asking him whether the death blow hurts.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 5918,
      "words": "quam Cypriano docente didicerant"
+    },
+    {
+     "line": 5858,
+     "words": "occurrerunt Cyprianus et Leucius"
     },
     {
      "line": 6136,
@@ -196,6 +200,81 @@
      "words": "Text nach P. Franthi de’ Cavalieri(F.), Gli atti"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "place",
+   "statement": "Delehaye places these deaths at Carthage. In the account itself the prisoners are led about the forum before being heard by the procurator.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3034,
+     "words": "souffrirent pour la foi à Carthage plus d'un demi-siècle"
+    },
+    {
+     "line": 5732,
+     "words": "circumducti sumus huc atque illue per totum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Delehaye (1921) reports that likenesses to the Passion of Perpetua led some scholars to call this work a mere imitation. He judges it an authentic record of Valerian's persecution.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3134,
+     "words": "savants elle a produit l'effet d'un simple pastiche"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3230,
+     "words": "nument authentique de la persécution de Valérien"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Delehaye thinks Flavian wrote the prisoners' letter. From its prose rhythm he allows that the later writer smoothed its style, except in the visions, rather than copying it word for word.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3109,
+     "words": "difficile de deviner qui il est : c'est Flavianus"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3255,
+     "words": "permettrait de conclure que la lettre des martyrs n'a"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Delehaye reports an attempt to show that one writer, the deacon Pontius, wrote both this Passion and that of Marianus and James. He finds none of the arguments decisive.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3280,
+     "words": "* On a essayé de démontrer que les deux Passions"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3287,
+     "words": "ble thèse ne nous a paru décisif"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -237,7 +316,7 @@
     "C9.S1",
     "C13.S7"
    ],
-   "establishes": "Prisoners go hungry and sick; food reaches them from their dear Lucian by a subdeacon and a catechumen; dreams of a youth and milk comfort them.",
+   "establishes": "Prisoners go hungry and sick. Victor dreams of a radiant youth; Quartillosia dreams of her martyred son and of unfailing milk. Food then comes from Lucian through a subdeacon and a catechumen.",
    "limit": "One prison's experience; the dreams are told as God's comfort by those who had them or heard them."
   },
   {
@@ -254,11 +333,10 @@
    },
    "speaker": "The prisoners, with Montanus reporting his dream",
    "questions": [
-    "C6.S8",
     "C14.S5"
    ],
    "establishes": "Montanus quarrels with Julian over a woman not in communion who had crept in, dreams of stains on his own heart, and urges peace.",
-   "limit": "A frank letter from one group; it does not explain who the woman was or how the case ended."
+   "limit": "A frank letter from one group, telling the quarrel from Montanus's side. These lines leave the woman unnamed."
   },
   {
    "id": "p4",
@@ -278,7 +356,7 @@
     "C6.S4",
     "C6.S8"
    ],
-   "establishes": "Going to death, Montanus warns against sacrifice, tells heretics to return to the church, holds back peace for the lapsed until full penance, urges bishops to keep peace, and prays Flavian will follow.",
+   "establishes": "Going to death, Montanus warns against sacrifice, calls heretics back to the church, delays peace for the lapsed until full penance and Christ's judgement, urges leaders to agree, and prays that Flavian will follow.",
    "limit": "One confessor's exhortation as reported by an admirer; its view of heretics and lapsed is his."
   },
   {
@@ -318,7 +396,7 @@
     "C9.S2",
     "C11.S2"
    ],
-   "establishes": "Flavian's fellow students beg him to sacrifice and keep living; he answers that death is better than worshipping stones. He insists he is a deacon against a forged note.",
+   "establishes": "Flavian's fellow students beg him to sacrifice; he answers that being killed is better than worshipping stones. Before the governor he insists he is a deacon, against a written note he calls false.",
    "limit": "The friends' arguments come through a Christian reporter who means to answer them."
   },
   {
@@ -327,7 +405,7 @@
    "ref": "Chapters XXI-XXIII",
    "lines": [
     6132,
-    6216
+    6213
    ],
    "anchor": {
     "line": 6139,

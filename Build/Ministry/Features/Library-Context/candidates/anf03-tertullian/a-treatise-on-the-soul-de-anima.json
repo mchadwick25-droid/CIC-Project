@@ -1,0 +1,457 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/a-treatise-on-the-soul-de-anima",
+ "file": "anf03_tertullian.xml",
+ "title": "A Treatise on the Soul (De Anima)",
+ "row_ids": [
+  "anf03_tertullian--a-treatise-on-the-soul-de-anima"
+ ],
+ "work_lines": [
+  15166,
+  19822
+ ],
+ "in_brief": "A long treatise printed as Tertullian's on where the soul comes from, what it is and where it goes. He argues against philosophers and others, says the soul has a body, and appeals to new prophecy. A bracketed note says it is not safe to date it before 203.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition prints it as Tertullian's. The author speaks of having already argued with Hermogenes about the origin of the soul.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15202,
+     "words": "Having discussed with"
+    },
+    {
+     "line": 15203,
+     "words": "single point of the origin of the soul"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a long treatise on the origin, nature and destiny of the human soul, described by the translator as Tertullian's speculations on those questions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15184,
+     "words": "we have Tertullian’s speculations on the origin"
+    },
+    {
+     "line": 19817,
+     "words": "encountered every human opinion concerning the soul"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "A bracketed note says it is not safe to date the treatise before 203, and perhaps unsafe to date it later.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15172,
+     "words": "It is not safe"
+    },
+    {
+     "line": 15174,
+     "words": "unsafe to assign a later date"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "Tables in the volume's introduction show both Neander and Bishop Kaye placing it among Tertullian's Montanist works, Kaye as certainly so. A footnote says On the Resurrection of the Flesh refers to it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1075,
+     "words": "II. Montanist."
+    },
+    {
+     "line": 1077,
+     "words": "22. De Anima."
+    },
+    {
+     "line": 1108,
+     "words": "II. Montanist (certainly)"
+    },
+    {
+     "line": 1122,
+     "words": "12. De Anima."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Having dealt with Hermogenes on where the soul comes from, he turns to the other questions, expecting mostly to contend with the philosophers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15209,
+     "words": "questions incidental to the subject"
+    },
+    {
+     "line": 15210,
+     "words": "have mostly to contend with the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He writes as one who holds that a true system of prophecy has arisen in the present age, and he appeals to what the Paraclete has pressed on his community.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15336,
+     "words": "agree with the true system of prophecy"
+    },
+    {
+     "line": 19813,
+     "words": "This point the Paraclete has also pressed"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He argues that the soul is breathed out by God and immortal, yet has a body and a shape.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17048,
+     "words": "define to be sprung from the breath of God"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The translator warns that modern readers will find startling paradoxes, such as the soul having a body, and some weak and inconclusive arguments.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15185,
+     "words": "paradoxes startling"
+    },
+    {
+     "line": 15187,
+     "words": "weak and inconclusive arguments"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The author says he knows how much the philosophers have written on the soul and has looked into medical science. He wants every question brought back to God's inspired standard.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15372,
+     "words": "I am not unaware what a vast mass of"
+    },
+    {
+     "line": 15377,
+     "words": "have looked into Medical Science also"
+    },
+    {
+     "line": 15367,
+     "words": "questions to God’s inspired"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The volume treats Tertullian as a Latin writer. This is an English translation, with Greek terms kept here and there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 445,
+     "words": "The crabbed Latin of the great Tertullian"
+    },
+    {
+     "line": 15177,
+     "words": "Translated by Peter Holmes"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The English is by Peter Holmes, in volume 3 of the Ante-Nicene Fathers, with footnotes and bracketed editorial additions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15177,
+     "words": "Translated by Peter Holmes"
+    },
+    {
+     "line": 376,
+     "words": "ANTE-NICENE FATHERS"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "He refers to another work of his own on Paradise. The volume's introduction lists a book on Paradise among Tertullian's works that are lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19474,
+     "words": "You have a treatise by us"
+    },
+    {
+     "line": 1245,
+     "words": "A Book on Paradise, named in the Index"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "He says Perpetua, in her revelation of Paradise, saw only fellow martyrs there. In the Passion printed later here, a garden vision told by Saturus has martyrs and also \"many brethren\", with Perpetua beside him.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19459,
+     "words": "Perpetua on the day of her passion saw only"
+    },
+    {
+     "line": 59847,
+     "words": "the blessed Saturus related this his"
+    },
+    {
+     "line": 59870,
+     "words": "There we found Jocundus and Saturninus"
+    },
+    {
+     "line": 59915,
+     "words": "many brethren, and moreover martyrs"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "audience",
+   "statement": "Much of the argument is aimed at philosophers. From chapter XXVI he turns to Scripture to prove his answers to the Christian reader, whom he addresses as a brother.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17391,
+     "words": "of proving to the Christian"
+    },
+    {
+     "line": 17392,
+     "words": "Philosophers and the Physicians. Brother"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The notes give a different reading from the Agobardine manuscript in chapter LVIII, and mention other variant readings elsewhere.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19752,
+     "words": "in the Agobardine"
+    },
+    {
+     "line": 15888,
+     "words": "We have here combined two readings"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work's title notes and chapters I-II, IX and LV-LVIII, and the introductory note, lines 465-1330"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why knowledge of the soul comes from God, not philosophers",
+   "ref": "Chapters I-II",
+   "lines": [
+    15169,
+    15404
+   ],
+   "anchor": {
+    "line": 15280,
+    "words": "From God you may learn about"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "He contrasts Socrates in prison with Christian teaching, grants that philosophers sometimes agree with it, and says questions are to be brought back to God's inspired standard.",
+   "limit": "One writer's position in a polemic. It does not speak for how all Christians of his time treated philosophy."
+  },
+  {
+   "id": "p2",
+   "label": "A sister who sees visions during the Sunday service",
+   "ref": "Chapter IX",
+   "lines": [
+    15766,
+    15877
+   ],
+   "anchor": {
+    "line": 15805,
+    "words": "We have now amongst us a sister"
+   },
+   "speaker": "Tertullian, quoting the sister's report",
+   "questions": [
+    "C2.S4",
+    "C7.S4",
+    "C8.S2"
+   ],
+   "establishes": "A woman in his church receives visions during services, reports them after the people are dismissed, and they are carefully examined. He cites one as support for the soul's having a bodily shape.",
+   "limit": "His account of one woman in one community that claims new prophecy. It tells of visions and remedies, not church office. Her words reach us only through him."
+  },
+  {
+   "id": "p3",
+   "label": "Life in the womb, and the surgeon's instruments",
+   "ref": "Chapter XXV",
+   "lines": [
+    17246,
+    17383
+   ],
+   "anchor": {
+    "line": 17309,
+    "words": "by a cruel necessity, whilst yet in the womb"
+   },
+   "speaker": "Tertullian, against those who place the soul's arrival at birth",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "He argues the child is alive and ensouled before birth, appealing to mothers. He describes destroying a child in the womb, of necessity, when otherwise the mother would die.",
+   "limit": "An argument about when the soul begins, using medical knowledge. It is not a rule about abortion in general."
+  },
+  {
+   "id": "p4",
+   "label": "Against souls passing into new bodies",
+   "ref": "Chapters XXVIII-XXIX",
+   "lines": [
+    17538,
+    17670
+   ],
+   "anchor": {
+    "line": 17545,
+    "words": "reciprocal migration of souls"
+   },
+   "speaker": "Tertullian, against Pythagoras and Plato",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "He rejects the transmigration of souls, calling Pythagoras a deceiver and arguing that the living do not come from the dead.",
+   "limit": "Polemic against philosophers, with ridicule. The story about Pythagoras hiding underground is told as part of the attack."
+  },
+  {
+   "id": "p5",
+   "label": "Born into uncleanness, reborn by water and Spirit",
+   "ref": "Chapters XXXIX-XLI",
+   "lines": [
+    18441,
+    18575
+   ],
+   "anchor": {
+    "line": 18489,
+    "words": "its nature in Adam until it is born again"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C4.S2",
+    "C4.S5",
+    "C13.S1"
+   ],
+   "establishes": "An evil spirit besets everyone from birth, and pagan birth customs devote infants to demons. Every soul is unclean until reborn, yet keeps some good; believers' children are designed for holiness.",
+   "limit": "His teaching in a treatise on the soul. It is not a direction about when children should be baptized."
+  },
+  {
+   "id": "p6",
+   "label": "Where the dead wait, and why martyrs alone enter Paradise",
+   "ref": "Chapter LV",
+   "lines": [
+    19411,
+    19480
+   ],
+   "anchor": {
+    "line": 19470,
+    "words": "The sole key to"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C3.S5",
+    "C3.S6",
+    "C9.S2"
+   ],
+   "establishes": "He places Hades inside the earth, where the souls of the faithful wait for the resurrection; only those who die for Christ go at once to Paradise.",
+   "limit": "He is arguing against Christians who hold otherwise, so this was disputed. It is his view."
+  },
+  {
+   "id": "p7",
+   "label": "Magic, ghosts and the dead seen at night",
+   "ref": "Chapter LVII",
+   "lines": [
+    19587,
+    19719
+   ],
+   "anchor": {
+    "line": 19698,
+    "words": "Hades is not in"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C3.S5",
+    "C13.S6",
+    "C13.S2",
+    "C13.S7"
+   ],
+   "establishes": "He calls magic an imposture of demons who pose as the dead, cites exorcism as proof, and denies that souls return from Hades to sorcerers or dreamers.",
+   "limit": "A theological argument, not a record of particular cases. It allows that God's power has sometimes recalled souls to bodies."
+  },
+  {
+   "id": "p8",
+   "label": "Comfort and punishment before the resurrection",
+   "ref": "Chapter LVIII",
+   "lines": [
+    19720,
+    19822
+   ],
+   "anchor": {
+    "line": 19810,
+    "words": "some compensatory"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C3.S5",
+    "C3.S1"
+   ],
+   "establishes": "Souls in Hades already taste punishment or consolation while awaiting judgment, and pay there for even small offences before the body rises.",
+   "limit": "One early writer's view. He says the Paraclete has also pressed this point on them."
+  }
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf109-chrysostom-priesthood-ascetic-homilies-sta/two-homilies-on-eutropius",
+ "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+ "title": "Two homilies on Eutropius (John Chrysostom)",
+ "row_ids": [
+  "npnf109_chrysostom-priesthood-ascetic-homilies-statutes--two-homilies-on-eutropius"
+ ],
+ "work_lines": [
+  17363,
+  18984
+ ],
+ "in_brief": "Two sermons by John Chrysostom at Constantinople on the fall of Eutropius, a powerful court official who fled to the church. The first was preached with him beside the altar and pleads for mercy; the second, after his capture, defends the Church and turns to wealth, baptism and ways of life.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are two sermons by John Chrysostom, preached while he was bishop of Constantinople. Socrates and Sozomen both report a discourse of his on Eutropius.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 17324,
+     "words": "oration which he pronounced at that time against Eutropius"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 43132,
+     "words": "While he was lying beneath the table, John pronounced"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Eutropius, the eunuch chamberlain and consul, fell from power and fled to the church for refuge. Homily I was preached with him clinging by the altar.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17510,
+     "words": "Eutropius was deprived of his official"
+    },
+    {
+     "line": 17553,
+     "words": "when the curtain of the sanctuary was"
+    },
+    {
+     "line": 17555,
+     "words": "Eutropius clinging to one of the columns of the Holy Table"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Homily II came a few days after Eutropius left the sanctuary and was captured.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17575,
+     "words": "of the two following discourses was delivered a few days after"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The events fall in 399, the year of Eutropius's consulship, according to a note on Socrates' account.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 17362,
+     "words": "though bearing the consulate, was decapitated"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 17363,
+     "words": "that of Theodore his colleague being"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 17363,
+     "words": "for that year. 399 a.d."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "They were preached to a mixed city congregation. Homily I describes women and men crowding in, a gathering as large as at Easter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17756,
+     "words": "as large a gathering here to-day as at the Holy"
+    },
+    {
+     "line": 17759,
+     "words": "and ye have all thronged hither to-day"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "They are sermons: the first turns Eutropius's fall into a lesson and a plea for mercy; the second treats the Church, wealth, baptism and a psalm.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17699,
+     "words": "Now I say these things not by way of reproaching"
+    },
+    {
+     "line": 18324,
+     "words": "For observe the Church"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The preacher defends his own act: some blamed him for admitting a man who had attacked the Church, and he had withstood those seeking him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17704,
+     "words": "to find fault with me for having admitted"
+    },
+    {
+     "line": 17900,
+     "words": "here the refugee was sought, and we withstood them"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Why Eutropius left the church is not certainly known, says the translator: he may have tried to escape, or surrendered expecting exile.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17564,
+     "words": "Whether he mistrusted the security of his shelter"
+    },
+    {
+     "line": 17567,
+     "words": "that exile would be substituted for capital punishment"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Homily II insists Eutropius was taken outside the church. A note on Socrates says Zosimus, who reports he was dragged out of it, is mistaken.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17915,
+     "words": "the Church he would not have been surrendered"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 17340,
+     "words": "statements it appears that Zosimus is in error"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Socrates and Sozomen report that the sermon against the fallen man drew blame on John, as adding insult to misfortune.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 17360,
+     "words": "compassion to the unfortunate, but added insult to cruelty"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 43135,
+     "words": "hence took occasion to cast reproach on him"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The translator says Eutropius had advised John's appointment to Constantinople and had abolished the church's right of asylum that he later sought.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17454,
+     "words": "It was by his advice that on the death of"
+    },
+    {
+     "line": 17441,
+     "words": "by abolishing the right of the Church to afford shelter"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The sermons' original language is Greek; the translator's notes quote the Greek wording behind his English.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 17907,
+     "words": "τόπον μὀνον ‡λλὰ καὶ τρόπον"
+    },
+    {
+     "line": 18177,
+     "words": "slightly altered by"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is W. R. W. Stephens's English translation with his introduction, in volume 9 of the first Nicene and Post-Nicene Fathers series.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17378,
+     "words": "translated by"
+    },
+    {
+     "line": 17389,
+     "words": "INTRODUCTION TO THE TWO HOMILIES ON"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the Church sheltered its enemy",
+   "ref": "Homily I, ch. 3",
+   "lines": [
+    17699,
+    17766
+   ],
+   "anchor": {
+    "line": 17715,
+    "words": "she whom he attacked"
+   },
+   "speaker": "Chrysostom, preaching; he voices objectors in order to answer them",
+   "questions": [],
+   "establishes": "He presents asylum for a former attacker as the Church's mercy and victory, citing Christ's prayer for those who crucified him.",
+   "limit": "One bishop's defence of his own decision in a tense moment. The imagined objector's words are not Chrysostom's view."
+  },
+  {
+   "id": "p2",
+   "label": "A plea that the congregation ask mercy for him",
+   "ref": "Homily I, chs. 4-5",
+   "lines": [
+    17802,
+    17863
+   ],
+   "anchor": {
+    "line": 17840,
+    "words": "for the sake of the Church, for the sake of the altar"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [],
+   "establishes": "He reports the emperor calming soldiers who wanted execution, and urges hearers who pray to be forgiven to seek the man's life.",
+   "limit": "The account of the emperor comes from a preacher seeking his favour. It is a plea made while the man's fate was still open."
+  },
+  {
+   "id": "p3",
+   "label": "The Church under armed pressure",
+   "ref": "Homily II, ch. 1",
+   "lines": [
+    17895,
+    17949
+   ],
+   "anchor": {
+    "line": 17907,
+    "words": "I mean not"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "He says soldiers sought the refugee and were withstood; he applies Christ's words to Peter about the rock to the Church, its laws and life.",
+   "limit": "A sermon's reading of the verse in one crisis. It does not discuss the bishop of Rome."
+  },
+  {
+   "id": "p4",
+   "label": "Rich and rapacious are not the same",
+   "ref": "Homily II, ch. 3",
+   "lines": [
+    17999,
+    18060
+   ],
+   "anchor": {
+    "line": 18040,
+    "words": "but those who make a bad use of their riches"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C10.S1",
+    "C10.S2"
+   ],
+   "establishes": "He tells hearers to give wealth to the poor, and says he denounces those who seize others' goods, not rich people as such.",
+   "limit": "Said after a great official's fall, to a city audience. It is one preacher's exhortation in a sermon."
+  },
+  {
+   "id": "p5",
+   "label": "Human words for God",
+   "ref": "Homily II, chs. 7-8",
+   "lines": [
+    18249,
+    18322
+   ],
+   "anchor": {
+    "line": 18259,
+    "words": "is God jealous?"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C2.S2",
+    "C5.S2"
+   ],
+   "establishes": "When Scripture calls God jealous, angry or asleep, the words are borrowed from human speech and must be understood as befits God.",
+   "limit": "A short explanation inside a sermon on the Church. It gives one preacher's way of reading such texts."
+  },
+  {
+   "id": "p6",
+   "label": "Baptism remoulds the clay",
+   "ref": "Homily II, ch. 11",
+   "lines": [
+    18489,
+    18532
+   ],
+   "anchor": {
+    "line": 18507,
+    "words": "by means of the laver of"
+   },
+   "speaker": "Chrysostom, preaching; he speaks for Christ and the soul in dialogue",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "He describes baptism as remaking a human nature spoiled by the devil, hardening it by the Spirit's fire.",
+   "limit": "A picture drawn from pottery in a sermon. It does not settle questions such as who should be baptised or when."
+  },
+  {
+   "id": "p7",
+   "label": "Many roads within the one Church",
+   "ref": "Homily II, chs. 14-15",
+   "lines": [
+    18727,
+    18781
+   ],
+   "anchor": {
+    "line": 18739,
+    "words": "mayest by means of a second marriage"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C8.S5",
+    "C8.S4"
+   ],
+   "establishes": "Virginity, single and second marriage, almsgiving and fasting are ways into the kingdom; married life he calls not much inferior to celibacy.",
+   "limit": "One sermon's encouragement. He still ranks the ways, so it does not show that he held them equal."
+  }
+ ]
+}

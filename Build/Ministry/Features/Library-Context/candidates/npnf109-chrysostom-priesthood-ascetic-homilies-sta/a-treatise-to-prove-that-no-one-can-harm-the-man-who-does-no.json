@@ -1,0 +1,383 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf109-chrysostom-priesthood-ascetic-homilies-sta/a-treatise-to-prove-that-no-one-can-harm-the-man-who-does-no",
+ "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+ "title": "No one can harm the man who does not injure himself (John Chrysostom)",
+ "row_ids": [
+  "npnf109_chrysostom-priesthood-ascetic-homilies-statutes--a-treatise-to-prove-that-no-one-can-harm-the-man-who-does"
+ ],
+ "work_lines": [
+  18985,
+  20248
+ ],
+ "in_brief": "A treatise by John Chrysostom, written in exile and sent to the deaconess Olympias. It argues that others cannot damage a person's virtue, though wrongdoers do injure and are punished. It answers objections with examples mostly from Scripture.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The treatise is John Chrysostom's: in a letter to Olympias he says he has lately written it and sent it to her.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21009,
+     "words": "I sent you the treatise which I have lately written"
+    },
+    {
+     "line": 18990,
+     "words": "St. Chrysostom"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "He wrote it in exile, shortly before a letter to Olympias that speaks of his hardships at Cucusus and Arabissus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21009,
+     "words": "I sent you the treatise which I have lately written"
+    },
+    {
+     "line": 20984,
+     "words": "after my removal from Cucusus, and after my sojourn in"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The 1889 volume's introduction places it probably not long before his death; a note on the covering letter says that letter was written not later than 405 or 406.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 19012,
+     "words": "was composed when St. Chrysostom was in exile, probably not long"
+    },
+    {
+     "line": 21044,
+     "words": "must have been written not later than 405 or 406"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The introduction says it was sent with a letter to Olympias, a deaconess in Constantinople. The treatise itself anticipates readers who will laugh at its claim.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19013,
+     "words": "and was sent with a letter to his great friend"
+    },
+    {
+     "line": 19174,
+     "words": "and they will laugh"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "His letter urges Olympias to shake off despondency. It asks her to go over what he has sent, saying it may prove an effectual remedy.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21007,
+     "words": "consideration pray shake off the despondency"
+    },
+    {
+     "line": 21011,
+     "words": "go over it constantly"
+    },
+    {
+     "line": 21013,
+     "words": "it may prove an effectual remedy for you"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is an argued treatise: it states a paradox, voices objections and answers them with examples, mostly from Scripture, then repeats its thesis at the end.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 19224,
+     "words": "ours of necessity comes in by way of direct opposition"
+    },
+    {
+     "line": 19353,
+     "words": "What then? some one will say"
+    },
+    {
+     "line": 20238,
+     "words": "will now conclude my discourse by repeating what I said at the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Its thesis: no one wronged is wronged by another, only by himself. Human virtue is true doctrine and upright life; not even the devil can take these from someone who guards them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19229,
+     "words": "no one of those who are wronged is wronged by another"
+    },
+    {
+     "line": 19313,
+     "words": "carefulness in holding true"
+    },
+    {
+     "line": 19314,
+     "words": "Of these things not even the devil"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The claim is not that nobody does wrong. He says wrongdoers do injure and are punished for their malice; the sufferer is not injured unless he betrays himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19388,
+     "words": "did not say that no one injures, but that no one is injured"
+    },
+    {
+     "line": 19395,
+     "words": "not abolish penalties on account of the virtue"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "He contrasts the Ninevites and the three youths with the Jews of the Old Testament, whom he portrays as ungrateful despite great benefits, turning to idols and sacrificing their children.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20003,
+     "words": "being ungrateful and senseless they worshipped a calf"
+    },
+    {
+     "line": 20223,
+     "words": "and having sacrificed their sons and daughters"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The translator-editor judges that Chrysostom had in mind Plato's argument in Republic book 10, that the soul cannot be destroyed by an alien evil.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 19018,
+     "words": "so nearly resembling a portion of this treatise that I can"
+    },
+    {
+     "line": 19019,
+     "words": "scarcely doubt St. Chrysostom had it in his mind"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Chrysostom is counted among the Greek Fathers, and the introduction speaks of the treatise's original as distinct from its translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1742,
+     "words": "Chrysostom was the most fruitful author among the"
+    },
+    {
+     "line": 19150,
+     "words": "is more apparent in the original than it can be in translation"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the English of W. R. W. Stephens in the Nicene and Post-Nicene Fathers volume prefaced by Philip Schaff, New York, March 1889.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 468,
+     "words": "The translations are entirely new, or thoroughly"
+    },
+    {
+     "line": 18999,
+     "words": "rev. w. r. w. stephens"
+    },
+    {
+     "line": 483,
+     "words": "New York, March, 1889"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction to the treatise, lines 19008-19157; the treatise's opening and close, lines 19162-19300 and 20156-20248"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "introduction to the treatise, lines 19008-19157; volume preface, lines 455-485"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The paradox and the common complaint",
+   "ref": "Ch. 1",
+   "lines": [
+    19170,
+    19230
+   ],
+   "anchor": {
+    "line": 19228,
+    "words": "for what I undertake is to prove"
+   },
+   "speaker": "Chrysostom; lines 19204-19223 voice the common opinion he opposes",
+   "questions": [],
+   "establishes": "He sets out the complaint that the weak are wronged and that some accuse God's providence, then proposes that no one is wronged except by himself.",
+   "limit": "The complaint is put in the mouth of common opinion, which he opposes; that speech itself calls those who accuse providence senseless. This opening only states the thesis; the argument follows."
+  },
+  {
+   "id": "p2",
+   "label": "Job: the devil could not injure him",
+   "ref": "Ch. 3",
+   "lines": [
+    19305,
+    19351
+   ],
+   "anchor": {
+    "line": 19317,
+    "words": "he robbed Job"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C14.S1",
+    "C13.S1"
+   ],
+   "establishes": "Virtue is true doctrine and right living; the devil stripped Job of goods, children and health yet could not injure him, and left him more glorious.",
+   "limit": "One preacher's reading of Job, serving his thesis. It depends on the sufferer guarding himself with care."
+  },
+  {
+   "id": "p3",
+   "label": "Why there are penalties and hell, if no one is injured",
+   "ref": "Ch. 4",
+   "lines": [
+    19384,
+    19429
+   ],
+   "anchor": {
+    "line": 19385,
+    "words": "What is the purpose of hell?"
+   },
+   "speaker": "Chrysostom, answering an imagined objector",
+   "questions": [
+    "C3.S1",
+    "C14.S1"
+   ],
+   "establishes": "Wrongdoers are punished for their malice even when their victims are not harmed; Scripture sayings are offered for each kind of loss, and unjust suffering borne bravely expiates sins.",
+   "limit": "A short answer within an argument, about why punishment exists rather than what it is like."
+  },
+  {
+   "id": "p4",
+   "label": "Poverty does not stop almsgiving",
+   "ref": "Ch. 6",
+   "lines": [
+    19489,
+    19507
+   ],
+   "anchor": {
+    "line": 19492,
+    "words": "For if you grieve on this account"
+   },
+   "speaker": "Chrysostom; the chapter opens with an objector's words",
+   "questions": [
+    "C10.S2"
+   ],
+   "establishes": "To someone who says robbery stops him giving alms, he answers that poverty is no bar, pointing to the widow's meal and the two mites.",
+   "limit": "A brief answer to one objection, not a full teaching on giving."
+  },
+  {
+   "id": "p5",
+   "label": "The three youths: their own purpose and God's help",
+   "ref": "Ch. 15",
+   "lines": [
+    20049,
+    20110
+   ],
+   "anchor": {
+    "line": 20104,
+    "words": "God also henceforth contributed his strength"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "Captive in Babylon without temple or prophets, the three youths refused forbidden food; he says they began by their own purpose and so won God's help.",
+   "limit": "He is arguing that circumstances excuse no one; this is not a treatment of grace for its own sake."
+  },
+  {
+   "id": "p6",
+   "label": "The furnace: victory before deliverance",
+   "ref": "Chs. 16-17",
+   "lines": [
+    20156,
+    20244
+   ],
+   "anchor": {
+    "line": 20171,
+    "words": "Nevertheless the reason why I admire those"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C9.S2",
+    "C11.S1"
+   ],
+   "establishes": "He honours the youths because they entered the fire for true doctrine and had won before being rescued; he contrasts them with Israelites who had the temple and fell into idolatry.",
+   "limit": "A preacher's use of an Old Testament story; the harsh contrast with the Jews serves his argument and is his own."
+  },
+  {
+   "id": "p7",
+   "label": "Why riches are not worth pursuing",
+   "ref": "Chs. 7-10",
+   "lines": [
+    19595,
+    19764
+   ],
+   "anchor": {
+    "line": 19602,
+    "words": "man, do riches seem to thee worthy such diligent pursuit"
+   },
+   "speaker": "Chrysostom, answering reasons people give for wanting wealth",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "He argues that riches teach no virtue, spoil the pleasure of eating, win only feigned honour and make revenge easy, so they are better shunned than sought.",
+   "limit": "Moral persuasion inside the argument that poverty harms no one. It is aimed at the craving for wealth and the uses rich people make of it."
+  }
+ ]
+}

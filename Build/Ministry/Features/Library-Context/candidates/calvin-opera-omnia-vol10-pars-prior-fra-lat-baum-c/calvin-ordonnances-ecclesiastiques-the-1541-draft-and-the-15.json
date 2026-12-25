@@ -78,7 +78,7 @@
   {
    "id": "c4",
    "field": "authorship",
-   "statement": "The editors say a copyist wrote the 1537 Articles and that their wording is not directly Calvin's, yet hold that he is their real author.",
+   "statement": "The editors say a copyist wrote the 1537 Articles, not directly in Calvin's wording, yet call him their real author. The council, they add, did not accept them all.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -89,13 +89,17 @@
     {
      "line": 744,
      "words": "mais on ne saurait méconnaître qu'il en est"
+    },
+    {
+     "line": 751,
+     "words": "ne furent pas acceptés dans"
     }
    ]
   },
   {
    "id": "c5",
    "field": "date",
-   "statement": "Headings date the Articles to January 1537, the draft to September and October 1541, the rural church ordinances to February 1547, and the revised ordinances' confirmation to 13 November 1561.",
+   "statement": "Headings date the Articles to January 1537, the draft to September and October 1541, the rural church ordinances to February 1547, the school order to June 1559 and the revised ordinances to 13 November 1561.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -110,6 +114,10 @@
     {
      "line": 4028,
      "words": "3 FÉVRIER 1547"
+    },
+    {
+     "line": 5045,
+     "words": "Le Lundi cinquième iour de Luin M. D."
     },
     {
      "line": 6773,
@@ -158,17 +166,21 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "The church ordinances speak as lawmakers: ministers and councillors drafted them and magistrates enacted them, stating how church life ought to be ordered.",
+   "statement": "At points the 1541 draft speaks for its drafters, asking the council to act; the 1561 ordinances speak as the city's rulers. Both say how church life ought to be ordered.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 2324,
+     "words": "messieurs, les pryans neantmoins de vouloir"
+    },
     {
      "line": 1425,
      "words": "Pourtant si nous voulons avoir esglise"
     },
     {
-     "line": 6785,
-     "words": "nostre peuple assemblé au son de la trompette"
+     "line": 6782,
+     "words": "Nous Syndiques, petit et grand Conseil"
     }
    ]
   },
@@ -219,6 +231,10 @@
     {
      "line": 102,
      "words": "1 8 7 1."
+    },
+    {
+     "line": 8,
+     "words": "Extracted unaltered"
     }
    ]
   },
@@ -263,7 +279,7 @@
   {
    "id": "c13",
    "field": "dependency",
-   "statement": "The editors say the 1541 ordinances were apparently never printed; later edicts and disputed changes led to one collected text, which the council register says Calvin reviewed in November 1561.",
+   "statement": "The editors say the 1541 ordinances were apparently never printed; later edicts and disputed changes led to one collected text, which Calvin had reviewed by 10 November 1561, as the council register reports.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -337,7 +353,7 @@
    "ref": "1541 draft, offices and pastors",
    "lines": [
     1362,
-    1603
+    1669
    ],
    "anchor": {
     "line": 1368,
@@ -348,7 +364,7 @@
     "C6.S1"
    ],
    "establishes": "Names pastors, doctors, elders and deacons; pastors are examined in doctrine and life, chosen by ministers, presented to the council and received by the faithful's common consent.",
-   "limit": "A 1541 proposal for Geneva; footnotes show the council's changes. It describes a rule, not how elections went."
+   "limit": "A 1541 proposal for Geneva; footnotes show additions in another hand and the final wording. It describes a rule, not how elections went."
   },
   {
    "id": "p2",
@@ -362,7 +378,7 @@
     "line": 2231,
     "words": "Puys que la cène a este jnstituee"
    },
-   "speaker": "The draft of ministers and commission, with a council change noted",
+   "speaker": "The draft of ministers and commission, with a change in another hand noted",
    "questions": [
     "C7.S2"
    ],
@@ -381,7 +397,7 @@
     "line": 2561,
     "words": "Sil y a quelqun qui dogmatise"
    },
-   "speaker": "The draft of ministers and commission; final wording in note 1",
+   "speaker": "The draft of ministers and commission; final wording in the last footnote",
    "questions": [
     "C6.S5",
     "C7.S2"
@@ -444,9 +460,10 @@
    "speaker": "The Syndics and councils of Geneva, answering the ministers' requests",
    "questions": [
     "C6.S1",
-    "C7.S2"
+    "C7.S2",
+    "C9.S2"
    ],
-   "establishes": "The councils rule that a syndic sits in Consistory as an elder without his baton, ministers are consulted in choosing elders, and obstinate excommunicates are declared in the churches.",
+   "establishes": "If chosen for Consistory, a syndic sits only as elder, without his baton; ministers are consulted in choosing elders; obstinate excommunicates are declared in church; those who renounced faith to save their lives confess publicly.",
    "limit": "A magistrates' edict, reprinted in the 1561 collection. It gives the council's account of the abuses it corrects."
   },
   {
@@ -465,7 +482,7 @@
    "questions": [
     "C10.S5"
    ],
-   "establishes": "Calvin argues Scripture does not condemn all interest, judges it by equity and charity, and sets limits, the first being that no interest be taken from the poor.",
+   "establishes": "Calvin wishes interest were gone but argues Scripture does not condemn all of it. He judges it by equity and charity and sets limits, the first being that none be taken from the poor.",
    "limit": "Private, hedged advice. The editors note that the French word usure does not carry today's sense of usury."
   },
   {
@@ -485,7 +502,7 @@
     "C8.S4"
    ],
    "establishes": "Advises that a believer should not leave a spouse lightly, only under pressing danger; such separation does not dissolve the marriage or permit remarrying without proven cause for divorce.",
-   "limit": "One reply to questions from a time of persecution; the editors say the minute bears no address."
+   "limit": "One reply to questions about fleeing persecution or idolatry; the editors say the minute bears no address."
   }
  ]
 }

@@ -1,0 +1,320 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/ad-martyras",
+ "file": "anf03_tertullian.xml",
+ "title": "To the Martyrs (Ad Martyras)",
+ "row_ids": [
+  "anf03_tertullian--ad-martyras"
+ ],
+ "work_lines": [
+  59160,
+  59416
+ ],
+ "in_brief": "A short exhortation to Christians in prison, printed as Tertullian's. It urges them to keep peace among themselves, to see the world as the worse prison, and to treat hardship as training. A bracketed note in this edition suggests a date about 197.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This edition prints the work among Tertullian's writings, in a volume given to him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 412,
+     "words": "works of the great founder of Latin Christianity"
+    },
+    {
+     "line": 59166,
+     "words": "Written in his early ministry, and strict orthodoxy"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A bracketed note in this edition says the work may be dated about 197, as external evidence will show.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 59167,
+     "words": "It may be dated <i>circa</i>"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Chapter six points to many persons of rank recently dying in a human being's cause. A bracketed note links this to the deaths that followed Albinus's defeat at Lyons.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 59411,
+     "words": "when so many persons of rank have met with death"
+    },
+    {
+     "line": 59408,
+     "words": "After the defeat and suicide of Albinus, at Lyons"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to Christians in prison, whom the translation calls \"Blessed Martyrs Designate\". Women are among those addressed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59175,
+     "words": "Martyrs Designate,—Along with the provision"
+    },
+    {
+     "line": 59328,
+     "words": "you, O holy women, may be worthy of your sex"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writer sends encouragement for their spirit, alongside the food and other help the Church and individual brothers give for their bodily needs in prison.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59178,
+     "words": "makes for your bodily wants in the prison"
+    },
+    {
+     "line": 59179,
+     "words": "some contribution to your spiritual sustenance"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a short exhortation in six chapters, addressed directly to the prisoners to strengthen them for the coming struggle.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59182,
+     "words": "Not that I am specially entitled to exhort"
+    },
+    {
+     "line": 59288,
+     "words": "You are about to pass through a noble struggle"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer offers the prisoners something from his side to feed their spirit, disclaims any special right to exhort them, and argues that prison is safer for them than the world.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59178,
+     "words": "accept also from me"
+    },
+    {
+     "line": 59182,
+     "words": "Not that I am specially entitled to exhort"
+    },
+    {
+     "line": 59229,
+     "words": "translated from a prison to, we may say, a place of safety"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The volume treats Tertullian as a Latin writer. What is printed here is an English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 445,
+     "words": "The crabbed Latin of the great Tertullian"
+    },
+    {
+     "line": 59170,
+     "words": "Translated by the Rev. S. Thelwall"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The English is by the Rev. S. Thelwall, printed in volume 3 of the Ante-Nicene Fathers, with bracketed editorial notes added.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59170,
+     "words": "Translated by the Rev. S. Thelwall"
+    },
+    {
+     "line": 376,
+     "words": "ANTE-NICENE FATHERS"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The argument draws on the training of soldiers and athletes, with the apostle's words about a crown, and on stories of pagans who endured or sought death for glory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59295,
+     "words": "the athletes, too, are set apart to a more stringent"
+    },
+    {
+     "line": 59301,
+     "words": "that they may obtain a corruptible crown"
+    },
+    {
+     "line": 59331,
+     "words": "the violated Lucretia"
+    },
+    {
+     "line": 59345,
+     "words": "Regulus, a Roman general"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "A bracketed note says Tertullian favours the custom of seeking peace from imprisoned martyrs, and that in Cyprian's day it caused greater evils and Cyprian had to discourage it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 59204,
+     "words": "He favours this resource as sanctioned by custom"
+    },
+    {
+     "line": 59208,
+     "words": "this practice led to greater evils"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The statement that the prisoners had already disagreed about restoring offenders comes from a bracketed note. The chapter itself urges them not to let the devil set them at variance.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59187,
+     "words": "Some differences had risen between these holy sufferers"
+    },
+    {
+     "line": 59201,
+     "words": "setting you at variance with each other"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Tables in the volume's introduction show both Neander and Bishop Kaye placing it among the works written before Tertullian became a Montanist; Kaye's heading says \"probably\".",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1065,
+     "words": "6. Ad Martyres."
+    },
+    {
+     "line": 1095,
+     "words": "I. <i>Pre-Montanist</i> (probably)"
+    },
+    {
+     "line": 1102,
+     "words": "6. Ad Martyres."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work and its notes, lines 59160-59416, and the volume's introductory note on Tertullian, lines 465-1000"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "the work and its notes, lines 59160-59416, and the volume's preface and introductory note, lines 406-1000"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Keeping peace in prison, and peace sought from the martyrs",
+   "ref": "Chapter I",
+   "lines": [
+    59163,
+    59212
+   ],
+   "anchor": {
+    "line": 59203,
+    "words": "Some, not able to find this peace in the"
+   },
+   "speaker": "Tertullian, to the imprisoned Christians",
+   "questions": [
+    "C9.S2",
+    "C7.S5"
+   ],
+   "establishes": "Church and brothers supply the prisoners' bodily needs. The writer urges concord, and says some without peace in the Church have been used to seek it from imprisoned martyrs.",
+   "limit": "A brief remark within an exhortation. The link to offenders seeking restoration to communion is drawn in the bracketed note."
+  },
+  {
+   "id": "p2",
+   "label": "The world as the real prison",
+   "ref": "Chapter II",
+   "lines": [
+    59214,
+    59270
+   ],
+   "anchor": {
+    "line": 59221,
+    "words": "the world is more really the prison"
+   },
+   "speaker": "Tertullian, to the imprisoned Christians",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "Relatives may have come to the prison gate; the prisoners are now cut off from them and worldly life. The writer argues that prison frees them from idolatry and temptation and serves prayer.",
+   "limit": "Encouragement written to make prison bearable. It is not a description of prison conditions or of how prisoners felt."
+  },
+  {
+   "id": "p3",
+   "label": "Training for the contest and enduring what others endured for glory",
+   "ref": "Chapters III-IV",
+   "lines": [
+    59272,
+    59373
+   ],
+   "anchor": {
+    "line": 59303,
+    "words": "look upon the prison as our training-ground"
+   },
+   "speaker": "Tertullian, to the imprisoned Christians",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Prison is training like a soldier's or athlete's. The writer names sword, cross, wild beasts, fire and torture as what the flesh may dread, and urges that people have borne these for glory.",
+   "limit": "Exhortation with stock examples from pagan story and history, several of them people who killed themselves. The list of punishments is what a prisoner might fear, not a record of what happened to these people."
+  }
+ ]
+}

@@ -68,7 +68,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The translator puts Phileas's martyrdom at Alexandria about 307. McGiffert says the date cannot be fixed exactly, but was very likely not before 307.",
+   "statement": "The translator puts Phileas's martyrdom at Alexandria about 307. McGiffert calls the exact date unknown, but very likely not before 307. A bracketed note points to Neale's view of two men named Phileas.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -80,6 +80,10 @@
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
      "line": 44343,
      "words": "cannot be determined with exactness"
+    },
+    {
+     "line": 16538,
+     "words": "for his view of two"
     }
    ]
   },
@@ -192,13 +196,17 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "A footnote says the Meletius letter was first edited by Maffei from an old Verona manuscript. Other footnotes propose corrections to the Latin where its readings are doubtful.",
+   "statement": "A footnote says the Meletius letter was first edited by Maffei from an old Verona manuscript, where a fragment of a history of the Meletian schism is given. Other footnotes propose corrections to the Latin.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 16704,
      "words": "was first edited by Scipio Maffeius"
+    },
+    {
+     "line": 16706,
+     "words": "Fragment of a History of the"
     },
     {
      "line": 16793,
@@ -269,6 +277,23 @@
      "words": "Translator’s Biographical"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Accounts of Meletius's break differ. A footnote elsewhere in this volume says Athanasius has him sacrifice to idols and be deposed; Epiphanius has him and Peter disagree in prison over restoring the lapsed.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 24339,
+     "words": "yielded to fear and sacrificed to"
+    },
+    {
+     "line": 24343,
+     "words": "Epiphanius, on the other hand"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -289,7 +314,7 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "Phileas describes beatings, racking, iron claws and hanging, carried on through much of the day under the governor's orders.",
+   "establishes": "Phileas describes beatings, racking, iron claws and hanging, carried on through almost the whole day, and the governor's orders to chain the victims and drag them along when dying.",
    "limit": "An imprisoned bishop's account of what was done at Alexandria in his time, written to praise the sufferers. It should not be stretched to other places or used to count victims."
   },
   {
@@ -309,7 +334,7 @@
     "C9.S1",
     "C9.S2"
    ],
-   "establishes": "Some died under torture or afterwards in prison; survivors, ordered to sacrifice or face death, are said to have gone cheerfully to death, citing scripture against other gods.",
+   "establishes": "Some died under torture or soon after in prison. The rest recovered and, told to sacrifice or face death, went cheerfully to death, Phileas says, knowing scripture's sentence on sacrifice to other gods.",
    "limit": "This honours those who held out. It is one leader's picture and does not by itself show how all Christians behaved. The bracketed remark on numbers of martyrs is a modern editor's."
   },
   {
@@ -347,7 +372,7 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "Four imprisoned bishops state a rule against ordaining outside one's own territory, ask that candidates be carefully examined, and say any neglect should have been reported by the people for the bishops to weigh.",
+   "establishes": "Four imprisoned bishops state a law against ordaining in another bishop's territory. They want candidates carefully examined, and say Meletius should have written to them and waited for Peter of Alexandria's judgment.",
    "limit": "One side of a dispute, in a Latin version with some doubtful readings. It shows the order these bishops claimed; Meletius's answer is only imagined by them."
   },
   {
@@ -365,7 +390,7 @@
    "speaker": "An unnamed narrator",
    "questions": [],
    "establishes": "The narrator says Meletius sent no reply, entered Alexandria after the bishops' deaths, was sought out by Isidorus and Arius, and ordained two men in place of Peter's appointees.",
-   "limit": "Hostile to Meletius and not part of the bishops' letter. The held text does not name its writer in these lines."
+   "limit": "Hostile to Meletius, and not part of the bishops' letter although printed under a heading that says so. Athanasius and Epiphanius are reported elsewhere in the volume as telling his story differently."
   }
  ]
 }

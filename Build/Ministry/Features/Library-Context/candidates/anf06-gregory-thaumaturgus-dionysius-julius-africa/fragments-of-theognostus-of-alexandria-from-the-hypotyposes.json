@@ -1,0 +1,340 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/fragments-of-theognostus-of-alexandria-from-the-hypotyposes",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "Fragments of Theognostus of Alexandria, from his Outlines (Hypotyposes)",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--fragments-of-theognostus-of-alexandria-from-the-hypotyposes"
+ ],
+ "work_lines": [
+  15788,
+  15939
+ ],
+ "in_brief": "Three short extracts from Theognostus, a third-century Alexandrian teacher, all preserved by Athanasius. One treats the Son's origin from the Father; two treat blasphemy against the Spirit. Later writers judged his teaching very differently.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "transmission",
+   "statement": "The three fragments given here all come through Athanasius, who quotes Theognostus in his defence of the Nicene council and in his fourth letter to Serapion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15861,
+     "words": "From book ii. In Athanasius, On the Decrees of the"
+    },
+    {
+     "line": 15898,
+     "words": "Athanasius, Epist. 4, to Serapion, sec. 11"
+    },
+    {
+     "line": 15922,
+     "words": "Athanasius, as above, p. 155"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Theognostus's Outlines was a work in seven books. Photius describes it as moving from the Father, Son and Spirit through angels and demons and the incarnation to a book on God's creation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "photius_library-v1_freese1920.txt",
+     "line": 10857,
+     "words": "Read the work by Theognostus of Alexandria"
+    },
+    {
+     "file": "photius_library-v1_freese1920.txt",
+     "line": 10892,
+     "words": "talks similar nonsense about angels and demons"
+    },
+    {
+     "file": "photius_library-v1_freese1920.txt",
+     "line": 10899,
+     "words": "In the seventh"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The volume prints all three under the Outlines. Harnack, though, says the small treatise on blasphemy against the Spirit, which Athanasius mentions, cannot easily be identified as part of that work.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15856,
+     "words": "From His Seven Books of"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 4415,
+     "words": "Athanasius  erwähnt  (ep.  4  ad  Serap.  c.  11),  kann  nicht  leicht  als"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Athanasius introduces the first fragment to show Arians that the learned Theognostus had already used the phrase \"of the substance\" about the Son.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15863,
+     "words": "Athanasius introduces this fragment in"
+    },
+    {
+     "line": 15865,
+     "words": "Theognostus, a man of learning, did not decline to use the expression"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The other two come from Athanasius on blasphemy against the Spirit. He says Origen and Theognostus both held it to be the baptised turning back into sin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "athanasius_opera-omnia-pg26-grc-lat_migne1857.txt",
+     "line": 54115,
+     "words": "χαὶ φιλόπονος, χαὶ Θεόγνωττος ὁ θαυμάσιος χαὶ"
+    },
+    {
+     "file": "athanasius_opera-omnia-pg26-grc-lat_migne1857.txt",
+     "line": 54113,
+     "words": "ὅταν οἱ χαταξιωθέντες ἐν τῷ βαπτίσματι τῆς δω-"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Athanasius does not simply endorse these two: the editor of his works says he rejects the view of Origen and Theognostus that sin after baptism is meant.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 7332,
+     "words": "Theognostus) that post-baptismal sin is meant"
+    },
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 7331,
+     "words": "Rejecting the view (Origen,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "In the first fragment the italic words, on the Son being neither the Father nor alien, were inserted by Routh from a chain of comments on Hebrews ascribed to Theognostus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15884,
+     "words": "words in italics were inserted by Routh from a Catena"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Athanasius adds that Theognostus set down the first passage's view after first examining the matter as an exercise.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 28421,
+     "words": "Theognostus then, after previously investigating"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Photius, a later and hostile reader, says Theognostus calls the Son a creation, while allowing that he may have argued so as an exercise or for a weak hearer's sake.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "photius_library-v1_freese1920.txt",
+     "line": 10864,
+     "words": "he demonstrates that He is a creation"
+    },
+    {
+     "file": "photius_library-v1_freese1920.txt",
+     "line": 10869,
+     "words": "rhetorical exercise, not as the expression of his real opinion"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The notice reports that Photius condemns Theognostus and Gregory of Nyssa faults him on the Son and creation, while Bull defends him and Athanasius cites him for the Homoousian teaching.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15837,
+     "words": "Photius has much to say in"
+    },
+    {
+     "line": 15845,
+     "words": "Nyssa has also charged him with holding the same error"
+    },
+    {
+     "line": 15849,
+     "words": "adduced, however, by Athanasius as a defender of the Homo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "date",
+   "statement": "The notice in this edition places him in Alexandria in the latter half of the third century, probably about 260. Harnack suggests the Outlines may date from about 260 to 280.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15813,
+     "words": "latter half of the third century, probably about"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 4413,
+     "words": "mögen  etwa  zwischen  260  und  280  verfaßt  sein"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "authorship",
+   "statement": "Whether he headed the Alexandrian school is inferred: the notice reports Dodwell and others reading his title \"exegete\" that way. Harnack notes only Philip of Side names him head, probably rightly.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15825,
+     "words": "Dodwell and others are of opinion that by this"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 4261,
+     "words": "Nur  Philippus  Sidetes  bezeichnet"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 4265,
+     "words": "Doch  Avird  die  Bezeichnung"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The notice says Photius makes clear that he was a disciple of Origen, or at least a devoted student of his works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15813,
+     "words": "That he was a disciple of Origen, or at"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "Theognostus's words on blasphemy against the Spirit survive in Greek inside Athanasius's letter; the text printed here is an English translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "athanasius_opera-omnia-pg26-grc-lat_migne1857.txt",
+     "line": 54299,
+     "words": "Ὁ δὲ Θεόγνωστος χαὶ αὐτὸς προστιθείς φησι"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is the English of Ante-Nicene Fathers volume 6, in the group of minor writers marked as translated by S. D. F. Salmond; its notes point to the Paris 1698 Athanasius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14665,
+     "words": "[Translated by the Rev. S. D. F."
+    },
+    {
+     "line": 15862,
+     "words": "From the edition BB., Paris, 1698"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "whom Theognostus wrote for: lines 15788-15939 of this volume, Photius cod. 106, Harnack's Chronologie II, Theognost section"
+  },
+  {
+   "field": "place",
+   "looked_in": "a statement of where the Outlines was written: lines 15788-15939, Photius cod. 106, Harnack's Theognost section"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Son born of the Father's substance",
+   "ref": "Fragment I (Outlines, book 2)",
+   "lines": [
+    15860,
+    15893
+   ],
+   "anchor": {
+    "line": 15879,
+    "words": "but it was born of the substance of the Father, as the reflection of"
+   },
+   "speaker": "Theognostus, introduced by Athanasius; italic words added by the editor Routh",
+   "questions": [
+    "C2.S3",
+    "C2.S5",
+    "C1.S2"
+   ],
+   "establishes": "The Son's substance is not from outside or from nothing but from the Father's, like light's reflection or water's steam, without dividing or changing the Father.",
+   "limit": "A short extract Athanasius chose for his own argument against Arians. It does not show the whole of Theognostus's teaching on the Son."
+  },
+  {
+   "id": "p2",
+   "label": "Why sin against the Spirit is not forgiven",
+   "ref": "Fragments II and III (from Athanasius, Serapion 4)",
+   "lines": [
+    15897,
+    15938
+   ],
+   "anchor": {
+    "line": 15907,
+    "words": "third is meant the doctrine committed to us with"
+   },
+   "speaker": "Theognostus, quoted by Athanasius; bracketed and footnoted remarks are editorial",
+   "questions": [
+    "C4.S8",
+    "C4.S4",
+    "C2.S4"
+   ],
+   "establishes": "Those who despise the Spirit's teaching find no pardon: not because the Spirit ranks above the Son, but because the perfected, unlike the imperfect, have no excuse.",
+   "limit": "One teacher's view, which Athanasius quotes in order to weigh it and, per his editor, reject its reading. The extracts begin mid-argument."
+  }
+ ]
+}

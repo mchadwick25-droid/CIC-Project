@@ -10,7 +10,7 @@
   4820,
   4973
  ],
- "in_brief": "A short Latin account of Bishop Cyprian before two proconsuls at Carthage: a first hearing and exile, then recall, arrest, sentence and beheading. Much of it is direct question and answer. It was compiled by a Christian hand, and whether Cyprian's biographer knew it is disputed.",
+ "in_brief": "A short Latin account of Bishop Cyprian before two Roman proconsuls: a hearing and exile, then recall, arrest, sentence and beheading. Much is direct question and answer, told by a Christian narrator. Delehaye, writing in 1921, says printed versions blend two forms of the second hearing. Whether Cyprian's biographer knew the Acts is disputed.",
  "claims": [
   {
    "id": "c1",
@@ -191,6 +191,90 @@
      "words": "den Bericht über das erste Verhör"
     }
    ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Delehaye (1921), using Reitzenstein's manuscript study, says some copies hold all three parts, others only the second hearing, with or without the execution. He calls Hartel's text faulty and thin in manuscript support.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3443,
+     "words": "Combien elle est défectueuse, combien"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3485,
+     "words": "crits, les catégories suivantes : actes complets(A)"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Delehaye says printed editions combine two versions of the second hearing. He thinks the shorter one alone is faithful, and that the order to sacrifice and Cyprian's refusal were supplied later.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3651,
+     "words": "dans nos éditions. Après"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3720,
+     "words": "Nous croyons donc que B seul a conservé fidèlement"
+    },
+    {
+     "line": 4896,
+     "words": "caeremoniari. Cyprianus episcopus dixit: Non facio"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Delehaye agrees with Reitzenstein that the sentence joining Cyprian's exile to his recall by Galerius Maximus is an insertion, though Delehaye thinks it older than Reitzenstein does.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3602,
+     "words": "nuscrits examinés par M. Reitzensteint qui la regarde"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3606,
+     "words": "transition doit être plus ancienne, et sous d'autres"
+    },
+    {
+     "line": 4851,
+     "words": "exilium deportari. cumque diu ibidem moraretur"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Delehaye holds it impossible to settle whether the first hearing copies an official shorthand record, private notes, or an account by Cyprian himself, but says the testimony goes back to the event.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3586,
+     "words": "une sténographie officielle plutôt que des notes privées"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3592,
+     "words": "où le témoignage remonte à l'événement, ce qui n'est"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -206,7 +290,7 @@
    "ref": "Chapter I",
    "lines": [
     4823,
-    4848
+    4851
    ],
    "anchor": {
     "line": 4828,
@@ -218,7 +302,7 @@
     "C9.S2",
     "C9.S3"
    ],
-   "establishes": "Cyprian confesses one God, says Christians pray for the emperors, refuses to inform on his presbyters, and notes that church discipline forbids offering oneself.",
+   "establishes": "Cyprian confesses one God, says Christians pray for the emperors' safety, and will not name his presbyters; discipline forbids offering oneself. The proconsul bans meetings and cemetery visits on pain of death.",
    "limit": "A record kept and framed by Christians of one bishop's hearing; the answers are his as this account reports them."
   },
   {
@@ -226,7 +310,7 @@
    "label": "Recall, arrest, sentence",
    "ref": "Chapters II-IV",
    "lines": [
-    4851,
+    4850,
     4911
    ],
    "anchor": {
@@ -238,7 +322,7 @@
     "C9.S1"
    ],
    "establishes": "After exile at Curubis, Cyprian is arrested, held overnight while the brothers wait outside, tried, and sentenced to the sword as a ringleader against Rome's gods.",
-   "limit": "One famous bishop's case at Carthage under this order; it does not show how ordinary Christians were tried."
+   "limit": "One famous bishop's case. Delehaye thinks the exchange about sacrificing was added to the hearing later, so the dialogue here should not be read as a court transcript."
   },
   {
    "id": "p3",

@@ -1,0 +1,525 @@
+{
+ "schema_version": 1,
+ "work_key": "calvin-letters-vol2-bonnet1858/letters-of-john-calvin-compiled-from-the-original-manuscript",
+ "file": "calvin_letters-vol2_bonnet1858.txt",
+ "title": "Letters of John Calvin, Volume II (1545-1553)",
+ "row_ids": [
+  "calvin_letters-vol2_bonnet1858--letters-of-john-calvin-compiled-from-the-original"
+ ],
+ "work_lines": [
+  1,
+  21155
+ ],
+ "in_brief": "Calvin's letters from 1545 to 1553 in Bonnet's 1858 English edition, to friends, ministers, nobles, rulers, congregations and prisoners. They cover bereavement, persecution, doctrine and church discipline, and the cases of Bolsec and Servetus, from Calvin's side. Some are signed with an assumed name. The text is a raw scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Letters of John Calvin, numbered CXLIV to CCCXXXIX, running from September 1545 into 1553, with the editor's headings and notes. The English set was planned as four volumes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 924,
+     "words": "CXLIT.— To ViEET"
+    },
+    {
+     "line": 928,
+     "words": "[Geneva, Sej>temher 1545.]"
+    },
+    {
+     "line": 21085,
+     "words": "CCCXXXIX. — To A Seigneur of Jersey"
+    },
+    {
+     "file": "calvin_letters-vol1_bonnet1858.txt",
+     "line": 610,
+     "words": "The English edition of Calvin's collected Correspondence will form"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Calvin is the letter-writer, but not every letter speaks for him alone. The Bolsec letter to Swiss ministers calls him 'our brother'; a Bern letter is signed for all Geneva's ministers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15183,
+     "words": "The Institutes o£ our brother Calvin"
+    },
+    {
+     "line": 10162,
+     "words": "Signed in the name of all your brethren"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Many letters are signed Charles d'Espeville, among them the one to Frellon about a man the editor identifies as Servetus. Bonnet's first volume explains the name as a pseudonym Calvin adopted in the 1530s.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1690,
+     "words": "Charles d'Espeville"
+    },
+    {
+     "line": 4592,
+     "words": "Charles D'Espeville"
+    },
+    {
+     "line": 20446,
+     "words": "Charles D'Espeville"
+    },
+    {
+     "line": 1647,
+     "words": "is pointed at in this letter, is no other than Michael Servetus"
+    },
+    {
+     "file": "calvin_letters-vol1_bonnet1858.txt",
+     "line": 3193,
+     "words": "Charles d'Espeville. Pseudonyme adopted by Calvin"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The letters are arranged by year from 1545 to 1553. Some carry no date of their own; the editor supplies one in brackets or in a note, sometimes with a question mark.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 928,
+     "words": "[Geneva, Sej>temher 1545.]"
+    },
+    {
+     "line": 996,
+     "words": "Letter without date, written at the same time as the following"
+    },
+    {
+     "line": 21108,
+     "words": "Without date : 1553 ?"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Readers range from fellow ministers such as Viret, Farel and Bullinger to nobles, England's Protector and king, congregations and imprisoned believers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1244,
+     "words": "CXLYIII.— To Farel"
+    },
+    {
+     "line": 8702,
+     "words": "To THE Protector Somerset"
+    },
+    {
+     "line": 14012,
+     "words": "To THE King of England"
+    },
+    {
+     "line": 16366,
+     "words": "To THE Five Prisoners of Lyons"
+    },
+    {
+     "line": 16804,
+     "words": "To THE French Church in London"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Each letter has its own occasion, among them bereavement, imprisonment for the faith, disputes over doctrine and worship, and struggles over church discipline at Geneva.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10178,
+     "words": "Death of Idelette de Bure, the wife of Calvin"
+    },
+    {
+     "line": 13444,
+     "words": "on the subject of the abolition of the great festivals"
+    },
+    {
+     "line": 20601,
+     "words": "Account of the struggles at Geneva for the maintenance of ecclesiastical discipline"
+    },
+    {
+     "line": 18845,
+     "words": "To THE Five Prisoners of Lyons"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Calvin writes as a party to live quarrels, often in harsh words about opponents at Geneva and about Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20645,
+     "words": "for a certain wretch, of abandoned"
+    },
+    {
+     "line": 16909,
+     "words": "We bestow too much honour upon"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Bonnet's preface is admiring. He aimed to show Calvin as he was: inflexible but, he says, not intolerant, with the failings of his age and his own.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_letters-vol1_bonnet1858.txt",
+     "line": 543,
+     "words": "Calvin live again in his letters"
+    },
+    {
+     "file": "calvin_letters-vol1_bonnet1858.txt",
+     "line": 544,
+     "words": "yet were far from intolerant"
+    },
+    {
+     "file": "calvin_letters-vol1_bonnet1858.txt",
+     "line": 547,
+     "words": "with the failings which were the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Bonnet's notes pull two ways. One names Gentili, Servetus and Bolsec as principal victims of Calvinistic intolerance; another calls Calvin's error over Servetus's death altogether that of his age.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15846,
+     "words": "Gentili, Servetus, Bolsec, is to recall the principal victims of Calvinistic intolerance"
+    },
+    {
+     "line": 20345,
+     "words": "The error of Calvin in the death of Servetus was"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The letters were written in Latin and French and are read here in English translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Title: Letters of John Calvin"
+    },
+    {
+     "line": 4,
+     "words": "Latin and French languages"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the 1858 Philadelphia printing. The first volume's preface credits the translation to Mr. Constable, revised by Dr. Cunningham; a note says Constable translated the first two volumes.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Presbyterian Board of Publication, 1858"
+    },
+    {
+     "file": "calvin_letters-vol1_bonnet1858.txt",
+     "line": 593,
+     "words": "labour of Mr. Constable, revised by the Rev. Dr. Cunningham"
+    },
+    {
+     "file": "calvin_letters-vol1_bonnet1858.txt",
+     "line": 621,
+     "words": "Mr. Constable translated only the first two volumes"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Letters carry source notes: autograph originals or copies in libraries such as Geneva and Zurich, or earlier printed books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20804,
+     "words": "[Lat. orig. autogr. — Archives of Zuricli"
+    },
+    {
+     "line": 19019,
+     "words": "[Fr. copy. — Library of Geneva"
+    },
+    {
+     "line": 13963,
+     "words": "[Fr. Printed in Histoire des MaHyrs"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Bonnet says Jonvillers, supervised by Beza, produced a Latin correspondence in 1575 that was faithful but incomplete; Bonnet's collection adds many letters unpublished until then.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_letters-vol1_bonnet1858.txt",
+     "line": 317,
+     "words": "lant superintendence of Beza"
+    },
+    {
+     "file": "calvin_letters-vol1_bonnet1858.txt",
+     "line": 359,
+     "words": "the privilege of oflFering to the public, for the first"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "In 1546 Calvin wrote that if Servetus came, and Calvin's authority counted, he would not let him leave alive. In October 1553 he reports 'we' tried vainly to change the manner of execution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1781,
+     "words": "if he shall come, I shall never permit him to"
+    },
+    {
+     "line": 20324,
+     "words": "We endeavoured to alter the mode of his death"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The text is an uncorrected scan: numbers, names and dates are often garbled, and at least one letter lacks its ending. Check details against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15,
+     "words": "Raw, uncorrected djvu OCR"
+    },
+    {
+     "line": 924,
+     "words": "CXLIT.— To ViEET"
+    },
+    {
+     "line": 18857,
+     "words": "The end of this letter is wanting"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "In August 1553, soon after Servetus was detained, Calvin told Farel he hoped for at least a death sentence, but wished the severity of the punishment softened.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19433,
+     "words": "I hope that sentence of death"
+    },
+    {
+     "line": 19434,
+     "words": "I desire that the severity"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a single place of writing for the whole collection: the title page and the headings of the letters read, lines 1-960 and the passages cited"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The death of Idelette de Bure",
+   "ref": "Letters CCXXXVIII-CCXXXIX, to Viret and Farel",
+   "lines": [
+    10176,
+    10325
+   ],
+   "anchor": {
+    "line": 10189,
+    "words": "I could not have borne up so long"
+   },
+   "speaker": "Calvin, writing to Viret and then Farel",
+   "questions": [
+    "C12.S4",
+    "C12.S5"
+   ],
+   "establishes": "Calvin calls her the best companion of his life, tells of his grief and self-control, and describes her concern for her children, her words and the prayers at her deathbed.",
+   "limit": "A husband's own account to two close friends, shortly afterwards. It is one death, not a description of Genevan custom. The footnotes are the editor's."
+  },
+  {
+   "id": "p2",
+   "label": "To five men awaiting death at Lyons",
+   "ref": "Letter CCCXVIII, May 1553",
+   "lines": [
+    18847,
+    19005
+   ],
+   "anchor": {
+    "line": 18893,
+    "words": "as though God would use your blood to sign his truth"
+   },
+   "speaker": "Calvin, writing to five prisoners",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "He reports that the French king refused Bern's requests, urges them to prepare to die, and presents their death as witness God will not waste, with heaven as their inheritance.",
+   "limit": "Encouragement from a man not in prison to those who were, written while he says the outcome is still unknown. The footnote on their deaths is the editor's, quoting a martyr history, not Calvin."
+  },
+  {
+   "id": "p3",
+   "label": "Answers for a prisoner on grace, saints and the Supper",
+   "ref": "Letter CCLXXII, to Richard Le Fevre, 1551",
+   "lines": [
+    13642,
+    13964
+   ],
+   "anchor": {
+    "line": 13784,
+    "words": "Concerning the intercession of the Virgin Mary"
+   },
+   "speaker": "Calvin, writing to an imprisoned believer",
+   "questions": [
+    "C4.S1",
+    "C7.S2",
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "Calvin supplies replies on justification by faith, James and works, wages, the intercession of Mary and the saints, appeals to Ignatius, and transubstantiation and the Mass.",
+   "limit": "Arguments for one side, drafted for use under examination. The opponents' case appears only as Calvin reports it in order to answer it."
+  },
+  {
+   "id": "p4",
+   "label": "Why Geneva's weekday feasts were abolished",
+   "ref": "Letter CCLXX, to Haller, January 1551",
+   "lines": [
+    13442,
+    13558
+   ],
+   "anchor": {
+    "line": 13501,
+    "words": "there were no festivals but the Lord's day"
+   },
+   "speaker": "Calvin, writing to Haller, a minister",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Calvin says the abolition came without his knowledge or wish, though he had urged the Senate to settle disagreement over feasts. He had kept Christ's birthday as Bern did, and is not sorry.",
+   "limit": "His own account, given while blamed for the change. It concerns Geneva and its disagreement with Bern, not practice among all Reformed churches."
+  },
+  {
+   "id": "p5",
+   "label": "Calling Mary Mother of God, and praying for the pope",
+   "ref": "Letter CCC, to the French church in London, 1552",
+   "lines": [
+    16804,
+    16943
+   ],
+   "anchor": {
+    "line": 16879,
+    "words": "proving the way of speaking of the Virgin Mary as the"
+   },
+   "speaker": "Calvin, writing to a French congregation in London",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "He urges conformity to local usages not contrary to God's word, judges the title Mother of God unfitting in sermons and apt to feed superstition, and thinks special prayer for the pope wasted time.",
+   "limit": "Calvin's counsel in one congregation's quarrel; he says he lays down laws for no one about the prayer. His language about Rome is polemical."
+  },
+  {
+   "id": "p6",
+   "label": "The case against Bolsec on election",
+   "ref": "Letter CCLXXXV, to the Swiss ministers, 1551",
+   "lines": [
+    15085,
+    15235
+   ],
+   "anchor": {
+    "line": 15119,
+    "words": "to overthrow the doctrine of God's free election"
+   },
+   "speaker": "Geneva's ministers, writing as 'we' and calling Calvin 'our brother'; printed among Calvin's letters",
+   "questions": [
+    "C4.S3",
+    "C6.S5"
+   ],
+   "establishes": "The letter reports Bolsec's objections, his imprisonment, and the request for Swiss judgment, and states that faith flows from God's election while human sin is never God's fault.",
+   "limit": "The accusers' account of their opponent, sent to win support. Bolsec's views are given as they summarise them. The footnotes are the editor's."
+  },
+  {
+   "id": "p7",
+   "label": "Why Servetus should be restrained",
+   "ref": "Letter CCCXXVII, to Sulzer, September 1553",
+   "lines": [
+    19902,
+    20031
+   ],
+   "anchor": {
+    "line": 19948,
+    "words": "at my instigation, one of"
+   },
+   "speaker": "Calvin, writing to Sulzer",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Calvin says Servetus was imprisoned at his prompting, and argues that Christian magistrates should restrain blasphemy, while not imitating the fury of Rome's defenders.",
+   "limit": "Calvin's own argument, written while the case was open, to win backing outside Geneva. The footnote comments are the editor's.",
+   "read_with": "Letter CCCXXII to Farel, August 1553, lines 19368-19440, hoping for a death sentence but a milder punishment; Letter CCCXXXI to Farel, lines 20268-20330, on the sentence."
+  },
+  {
+   "id": "p8",
+   "label": "Defending excommunication against Geneva's Council",
+   "ref": "Letter CCCXXXV, to the Zurich pastors, November 1553",
+   "lines": [
+    20597,
+    20806
+   ],
+   "anchor": {
+    "line": 20639,
+    "words": "The Consistory was instituted, and charged with"
+   },
+   "speaker": "Calvin, writing to the pastors of Zurich",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Calvin describes the Consistory, with no civil power and excommunication as its last penalty, a man's attempt to force his way to communion, and the Greater Council's breaking the established order in his favour.",
+   "limit": "A plea for Zurich's support, which he asks them to keep quiet. He grants that some pious, learned men think excommunication unnecessary under Christian princes. His opponents' motives are as he judges them."
+  }
+ ]
+}

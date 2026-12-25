@@ -10,7 +10,7 @@
   36648,
   38947
  ],
- "in_brief": "Scattered excerpts ascribed to Methodius, gathered from later compilers: on Jonah and resurrection, against Origen's eternal creation, against Porphyry, on martyrdom and the cross, and on Job. Some are marked uncertain. They come in two blocks of the volume, with other works between.",
+ "in_brief": "Scattered excerpts ascribed to Methodius, gathered from later writers: on Jonah and Job, against Origen's eternal world, against Porphyry, on martyrdom and on the cross. Some are marked uncertain, and editors doubt others. They come in two blocks of the volume, with other works between.",
  "claims": [
   {
    "id": "c1",
@@ -32,13 +32,17 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The translator says Methodius suffered martyrdom about 312, and that he wrote against Porphyry in Diocletian's reign. These fragments carry no dates of their own here.",
+   "statement": "The translator dates Methodius's martyrdom about 312. He rejects others who placed it under Decius and Valerian, because Methodius wrote against Porphyry in Diocletian's reign.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 29763,
      "words": "about the year 312, he suffered martyrdom"
+    },
+    {
+     "line": 29767,
+     "words": "Others affirm that he suffered under Decius"
     },
     {
      "line": 29769,
@@ -49,7 +53,7 @@
   {
    "id": "c3",
    "field": "transmission",
-   "statement": "The pieces come through later writers and collections, named in the headings and notes: Photius, parallels under John Damascene's name, Theodoret, and Nicetas's chain of comments on Job.",
+   "statement": "The pieces come through later writers and collections, named in the notes: Photius, John Damascene's Parallels, Theodoret, Nicetas's chain of comments on Job, and modern collectors such as Gretser and Allatius.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -68,15 +72,19 @@
     {
      "line": 38764,
      "words": "Ex Nicetæ Catena on Job"
+    },
+    {
+     "line": 38583,
+     "words": "Apud. Gretserum"
     }
    ]
   },
   {
    "id": "c4",
    "field": "uncertainty",
-   "statement": "A note quotes Dupin that fragments against Porphyry drawn from Damascene and Nicetas cannot be relied on, because those two authors are not very exact.",
+   "statement": "A note quotes Dupin on fragments said to come from the books against Porphyry. He says Damascene and Nicetas, who cite them, cannot be depended on, because they are not very exact.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 38590,
@@ -87,7 +95,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "This is a gathering of excerpts of different kinds: interpretation of scripture, argument in dialogue form, moral sayings, and passages said to come from a homily on the cross.",
+   "statement": "This is a gathering of different kinds of excerpt: interpretation of Jonah and Job, argument against an eternal world, moral sayings, a line on martyrdom, and passages from a homily on the cross.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -102,6 +110,14 @@
     {
      "line": 38759,
      "words": "Some Other Fragments"
+    },
+    {
+     "line": 36654,
+     "words": "On the History of Jonah"
+    },
+    {
+     "line": 37012,
+     "words": "For martyrdom is so admirable"
     }
    ]
   },
@@ -244,7 +260,7 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "The volume prints these pieces in two separate blocks, with other works of Methodius between them; a general note after the first block opens with remarks on the Banquet.",
+   "statement": "The volume prints these pieces in two separate blocks, with other works under Methodius's name between them.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -253,12 +269,46 @@
      "words": "On the History of Jonah"
     },
     {
-     "line": 37024,
-     "words": "The Banquet appears"
+     "line": 37071,
+     "words": "Oration Concerning Simeon and Anna"
     },
     {
      "line": 38580,
      "words": "Three Fragments from the Homily on the Cross"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "An editor's general note suspects that a ninth-century Methodius, a monk and missionary, was often copied into his earlier namesake's works. It quotes Dupin's doubt about a passage on God's image.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37027,
+     "words": "there can be little doubt that Methodius the monkish"
+    },
+    {
+     "line": 37038,
+     "words": "I very much question whether the passage"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The first cross excerpt says our kings have made standards because of the cross's power. The volume's closing note sets this beside the Labarum, which it traces to Justin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38652,
+     "words": "our kings, perceiving that the figure of the cross"
+    },
+    {
+     "line": 38958,
+     "words": "our author reflects Justin Martyr"
     }
    ]
   }
@@ -267,6 +317,10 @@
   {
    "field": "occasion",
    "looked_in": "fragment headings and notes, lines 36648-37056 and 38576-38947, and the introductory notice, lines 29729-29819"
+  },
+  {
+   "field": "date",
+   "looked_in": "dates of the separate fragments: headings and notes, lines 36648-37056 and 38576-38968, and the introductory notice, lines 29729-29819"
   }
  ],
  "passages": [
@@ -284,10 +338,11 @@
    },
    "speaker": "Methodius, from the book on the resurrection",
    "questions": [
-    "C3.S6"
+    "C3.S6",
+    "C5.S2b"
    ],
    "establishes": "Reads Jonah as the first man fallen into death, and his delivery as the promise that our bodies, though dissolved by time, will be raised incorrupt.",
-   "limit": "One figurative reading, from a fragment. It shows how this author argued for bodily resurrection, not a general teaching of his region."
+   "limit": "One figurative reading, from a fragment. It shows how this author argued for bodily resurrection. An editor's note discusses doubts about a related passage on God's image."
   },
   {
    "id": "p2",
@@ -339,12 +394,12 @@
     "line": 36991,
     "words": "repentance effaces every sin"
    },
-   "speaker": "Methodius, as cited under Damascene's name",
+   "speaker": "Methodius, as cited in John Damascene's Parallels",
    "questions": [
     "C4.S4"
    ],
-   "establishes": "Repentance wipes out every sin when it follows the fall quickly, and human good lies in likeness to God.",
-   "limit": "Short sayings without their setting, from a source an editor's note calls inexact."
+   "establishes": "Repentance wipes out every sin when it follows the fall without delay, and human good lies in likeness to God.",
+   "limit": "Short sayings without their setting, taken from John Damascene's Parallels. Dupin, quoted in a note further on, calls Damascene not very exact."
   },
   {
    "id": "p5",
@@ -400,7 +455,7 @@
    "questions": [
     "C11.S3"
    ],
-   "establishes": "The arts and reason are God's gift to just and unjust alike, but true piety cannot be found by human strength, as the Greek sages show.",
+   "establishes": "Skill in the arts and reason are God's gift to just and unjust alike. True piety exceeds human strength, as the Greek sages show; God taught it through visions, angels and prophets.",
    "limit": "A comment on Job preserved in a later compilation. It speaks of the Greek sages only briefly."
   },
   {

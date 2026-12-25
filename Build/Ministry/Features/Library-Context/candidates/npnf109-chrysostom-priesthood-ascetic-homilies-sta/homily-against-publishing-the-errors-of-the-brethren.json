@@ -1,0 +1,332 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf109-chrysostom-priesthood-ascetic-homilies-sta/homily-against-publishing-the-errors-of-the-brethren",
+ "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+ "title": "Chrysostom's homily against exposing others' sins and against praying for harm to enemies",
+ "row_ids": [
+  "npnf109_chrysostom-priesthood-ascetic-homilies-statutes--homily-against-publishing-the-errors-of-the-brethren"
+ ],
+ "work_lines": [
+  16698,
+  17362
+ ],
+ "in_brief": "A sermon in English likening the church to a surgery that treats sins without exposing anyone. It then returns to the previous day's theme of prayer, using Isaac's long prayer for children and the barren mothers, and rebukes those who ask God to take revenge on their enemies.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints this as a homily of St. Chrysostom, translated by R. Blackburn.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16703,
+     "words": "St. Chrysostom: Homily"
+    },
+    {
+     "line": 16711,
+     "words": "translated by"
+    },
+    {
+     "line": 16713,
+     "words": "r. blackburn, m.a.,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The hearers are a congregation that had flocked to church, including rich and poor; the preacher had addressed them the day before.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16734,
+     "words": "I account you happy"
+    },
+    {
+     "line": 16773,
+     "words": "And the rich and the poor man share the benefit alike"
+    },
+    {
+     "line": 16870,
+     "words": "You at all events heard yesterday how I extolled"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The day's reading told of Isaac praying for his barren wife, which the preacher links to the previous day's sermon on prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17006,
+     "words": "This has to-day been read to you; yesterday the"
+    },
+    {
+     "line": 17008,
+     "words": "sermon was about prayer"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A sermon using the image of medicine for souls, with scriptural exposition and a rebuke of prayers against enemies.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 16737,
+     "words": "school of the Church is an admirable surgery"
+    },
+    {
+     "line": 17000,
+     "words": "noble and great Isaac overcame"
+    },
+    {
+     "line": 17310,
+     "words": "Now do thou consider in how much more"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The preacher says he deliberately teaches in general terms, naming no sinner, so that each hearer may apply the medicine privately.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16848,
+     "words": "expose those who come to this surgery."
+    },
+    {
+     "line": 16856,
+     "words": "after putting forth our teaching, as common to all"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "It follows a sermon of the day before on prayer, which praised earnest prayer and rebuked listless prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16870,
+     "words": "You at all events heard yesterday how I extolled"
+    },
+    {
+     "line": 17216,
+     "words": "Yesterday I was saying"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The preacher says Mary was worthy to bear Christ because she had known no husband: virginity is superior, though marriage is not an evil.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17077,
+     "words": "serve this ministry, not because marriage is an evil"
+    },
+    {
+     "line": 17078,
+     "words": "virginity is superior"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "This is an English translation from Greek; the volume's footnotes repeatedly discuss the Greek wording.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16740,
+     "words": "In Chrysostom equivalent to the"
+    },
+    {
+     "line": 17194,
+     "words": "waiting; as it were, like a beggar at the door"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This English stands in volume IX of Schaff's Nicene and Post-Nicene Fathers; its preface, dated 1889, says Stephens, aided by two friends, newly translated or thoroughly revised the translations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 468,
+     "words": "The translations are entirely new, or thoroughly"
+    },
+    {
+     "line": 472,
+     "words": "pains, with the aid of two friends"
+    },
+    {
+     "line": 483,
+     "words": "New York, March, 1889."
+    },
+    {
+     "line": 16713,
+     "words": "r. blackburn, m.a.,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The volume says of Chrysostom's sermons generally that he published some himself, but most were taken down by shorthand writers.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1768,
+     "words": "He published some of his sermons himself, but most"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the homily's title pages and footnotes, lines 16698-17362, the volume preface, lines 455-485, and a search of the volume for the homily's title"
+  },
+  {
+   "field": "place",
+   "looked_in": "the homily's title pages and footnotes, lines 16698-17362"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "how this particular homily came down: the homily's title pages and footnotes, lines 16698-17362, and the volume preface, lines 455-485"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Rich and poor before the same medicine",
+   "ref": "sections 1-2",
+   "lines": [
+    16734,
+    16833
+   ],
+   "anchor": {
+    "line": 16792,
+    "words": "neither is wealth an evil, but the having made a bad use"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "He says Scripture heals rich and poor freely, the poor often listening better; wealth and poverty are neither good nor evil in themselves but become so by use.",
+   "limit": "One preacher's moral view; he stresses it is neither an accusation of the rich nor blanket praise of the poor."
+  },
+  {
+   "id": "p2",
+   "label": "Correct without exposing the sinner",
+   "ref": "sections 3-4",
+   "lines": [
+    16835,
+    16936
+   ],
+   "anchor": {
+    "line": 16911,
+    "words": "Sufficient is the conscience"
+   },
+   "speaker": "Chrysostom",
+   "questions": [],
+   "establishes": "He explains that the church does not expose those who sin, because public shame hardens people; he cites Matthew 18:15 and Paul's indirect rebukes.",
+   "limit": "It concerns how he preaches and how one corrects a brother; it is not a full account of church discipline."
+  },
+  {
+   "id": "p3",
+   "label": "The devil attacks prayer with distractions",
+   "ref": "section 5",
+   "lines": [
+    16938,
+    16993
+   ],
+   "anchor": {
+    "line": 16964,
+    "words": "Prayer with earnestness is a light"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C7.S3",
+    "C13.S1"
+   ],
+   "establishes": "He says the devil fills the mind with stray thoughts during prayer, and tells hearers to guard the mind as one shields a lamp from wind.",
+   "limit": "Pastoral advice in pictures, recalling what he said the day before."
+  },
+  {
+   "id": "p4",
+   "label": "Childlessness is not proof of sin",
+   "ref": "section 6",
+   "lines": [
+    17011,
+    17060
+   ],
+   "anchor": {
+    "line": 17031,
+    "words": "do not suppose that"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Using the barren wives of the patriarchs, he tells hearers not to think a godly couple's childlessness is punishment; God's reasons are often unknown to us.",
+   "limit": "A remark about childlessness. He goes on to give a reason for these biblical women: preparing belief in the virgin birth."
+  },
+  {
+   "id": "p5",
+   "label": "Isaac prayed twenty years",
+   "ref": "sections 9-10",
+   "lines": [
+    17158,
+    17215
+   ],
+   "anchor": {
+    "line": 17188,
+    "words": "that his wife had remained barren for twenty years"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C14.S2",
+    "C7.S3"
+   ],
+   "establishes": "From the ages in Genesis he reckons Isaac prayed twenty years, and shames those who give up after one or two requests.",
+   "limit": "His calculation from the text, used to urge persistence; it is not a promise that every request is granted."
+  },
+  {
+   "id": "p6",
+   "label": "Do not ask God to harm your enemies",
+   "ref": "sections 10-12",
+   "lines": [
+    17216,
+    17360
+   ],
+   "anchor": {
+    "line": 17269,
+    "words": "insult to God, the making a request to God against thine enemies"
+   },
+   "speaker": "Chrysostom, quoting a prayer he rejects",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He calls praying for revenge a breach of the command to pray for enemies, compares it to the unforgiving servant, and tells hearers to remember their own sins and overlook others' faults.",
+   "limit": "The quoted prayer, asking God to avenge, is what he condemns, not what he commends."
+  }
+ ]
+}

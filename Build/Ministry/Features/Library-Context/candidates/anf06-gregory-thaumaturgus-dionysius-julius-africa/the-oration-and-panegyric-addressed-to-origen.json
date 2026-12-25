@@ -34,21 +34,28 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The edition's heading dates it about 238, citing Gallandi. The translator's notice puts Gregory's studies with Origen at about 234 and his ordination as bishop at about 240.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "The edition's heading has a bracketed date, about 238. Harnack in 1904 put the speech between 240 and 242. A note to Eusebius reports the case for 239 but says the matter cannot be decided.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 2297,
      "words": "238.] Gallandi"
     },
     {
-     "line": 841,
-     "words": "The date of his studies under Origen is"
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36657,
+     "words": "the oration must be put as late as 239"
     },
     {
-     "line": 843,
-     "words": "ordination as bishop at about 240"
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5782,
+     "words": "wenn  man  die  Dankrede"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36665,
+     "words": "The truth is, the matter cannot be decided"
     }
    ]
   },
@@ -172,6 +179,11 @@
     {
      "line": 2423,
      "words": "the rendering according to the Latin version. The text is"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36641,
+     "words": "Original Greek in Migne"
     }
    ]
   },
@@ -251,13 +263,47 @@
      "words": "The passage is considered by some to be mutilated"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "Harnack, writing in 1904, called the speech's authenticity undisputed. He says it was given before Origen and a large audience in Caesarea.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5943,
+     "words": "die  Echtheit  ist  unbestritten"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5944,
+     "words": "einem  großen  Publikum"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Harnack thought the speech probably survives because Pamphilus took it into his defence of Origen; he cites the church historian Socrates for its being attached to that work.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5950,
+     "words": "Ihre  Erhaltung  verdanken  wir  wohl"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 6343,
+     "words": "Nach  Socrat."
+    }
+   ]
   }
  ],
  "gaps": [
-  {
-   "field": "transmission",
-   "looked_in": "Gregory introductory note and translator's notice, lines 600-904; the oration's heading and notes, lines 2288-2300"
-  },
   {
    "field": "dependency",
    "looked_in": "introductory note, lines 600-904; the oration, lines 2288-4265"
@@ -281,8 +327,8 @@
     "C1.S2",
     "C13.S4"
    ],
-   "establishes": "The speaker offers thanks to the Father through the Only-begotten Word, called God and equal in honour, then thanks a guardian angel for bringing him to the teacher.",
-   "limit": "One pupil's theology, offered in a speech of praise. It is not a creed, and the guardian angel is his reading of his own life."
+   "establishes": "Thanks go to the Father only through the Word: God the Word, one with the Father and equal in power, yet first of all creatures. The speaker then thanks his guardian angel.",
+   "limit": "One pupil's theology in a speech of praise; an editor's note calls it the unformed theology of a youth. The guardian angel is his reading of his own life."
   },
   {
    "id": "p2",
@@ -339,7 +385,7 @@
     "C12.S3"
    ],
    "establishes": "Describes moral training: watching one's own impulses, rooting out passions early, cultivating prudence, temperance, justice and fortitude, led by the teacher's example.",
-   "limit": "A pupil's picture of one school; it draws on the philosophers' cardinal virtues."
+   "limit": "A grateful pupil's picture of one school. He sets this teacher above other philosophers, whom he charges with teaching virtue only in words."
   },
   {
    "id": "p5",
@@ -377,7 +423,7 @@
     "C5.S2",
     "C5.S2a"
    ],
-   "establishes": "The teacher told pupils to rest on God and the prophets, explained obscure sayings, and needed the same Spirit as the prophets to hear them rightly.",
+   "establishes": "The teacher told pupils to rest on God and the prophets, and explained obscure sayings. The speaker holds that hearing a prophet rightly takes the same Spirit who prophesies.",
    "limit": "A pupil's praise of one interpreter's gift; it shows the ideal more than worked examples of exegesis."
   },
   {
@@ -393,9 +439,7 @@
     "words": "But why should I utter such lamentations?"
    },
    "speaker": "Gregory, the speaker",
-   "questions": [
-    "C12.S6"
-   ],
+   "questions": [],
    "establishes": "Likens departure to Adam leaving paradise, the prodigal son and the exile to Babylon, then takes comfort in the Word and in what was learned.",
    "limit": "Deliberately heightened rhetoric about one pupil's parting; he says he also goes of his own will."
   },
@@ -413,10 +457,11 @@
    },
    "speaker": "Gregory, the speaker",
    "questions": [
-    "C13.S4"
+    "C13.S4",
+    "C12.S6"
    ],
    "establishes": "Asks the teacher to pray for the departing pupil, and for God to send a good angel as companion on the way.",
-   "limit": "A personal prayer request to a living teacher; it says nothing about asking the dead to pray."
+   "limit": "A personal request to a living teacher at a parting. An editor's note thinks the speaker may still have been only a catechumen."
   }
  ]
 }

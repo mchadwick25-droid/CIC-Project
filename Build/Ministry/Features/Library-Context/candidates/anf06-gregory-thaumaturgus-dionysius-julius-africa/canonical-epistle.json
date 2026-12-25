@@ -11,12 +11,12 @@
   1981,
   2287
  ],
- "in_brief": "A letter of church discipline after Boradi and Goths raided Pontus. It rules on captives, raped women, plunder, lost property, detaining escapees and Christians who joined the raiders. The last canon, on stages of penance, is judged spurious by the editors.",
+ "in_brief": "A letter of church discipline after Boradi and Goths raided Pontus. It rules on captives, raped women, plunder, lost property, detaining escapees and Christians who joined the raiders. The held editors reject the last canon, on stages of penance, as not Gregory's.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "The letter gives practical rulings, later numbered as canons, on wrongs committed or suffered during a barbarian invasion, with scripture given for several.",
+   "statement": "The letter gives practical rulings, set out here as canons, on wrongs committed or suffered during a barbarian invasion, with scripture given for several.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -33,7 +33,7 @@
   {
    "id": "c2",
    "field": "occasion",
-   "statement": "Raiders identified as Boradi and Goths had brought war; people had been taken captive, killed and stripped of property.",
+   "statement": "Raiders, named as Boradi and Goths, had brought war. People had been taken captive, killed and stripped of property, and some Christians from Pontus had joined the raiders.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -44,6 +44,10 @@
     {
      "line": 2076,
      "words": "inroads by the barbarians"
+    },
+    {
+     "line": 2168,
+     "words": "forgetting that they were from Pontus"
     }
    ]
   },
@@ -71,7 +75,7 @@
   {
    "id": "c4",
    "field": "uncertainty",
-   "statement": "The addressee is unnamed. One editor supposes a bishop of an apostolic see; others thought a subordinate bishop; Johnson thought it went to every bishop of the province.",
+   "statement": "The addressee is unnamed. The ANF editor supposes the bishop of Antioch or another apostolic see; Johnson, every bishop of the province; Harnack, probably the metropolitan of Pontus.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -87,13 +91,18 @@
      "file": "npnf214_seven-ecumenical-councils.xml",
      "line": 43247,
      "words": "Encyclical sent to every bishop of his province"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5978,
+     "words": "richtet sich aber wohl an den Metropoliten"
     }
    ]
   },
   {
    "id": "c5",
    "field": "authorship",
-   "statement": "The ANF editor calls the epistle genuine, all except the eleventh canon.",
+   "statement": "The ANF editor calls the epistle genuine, all except the eleventh canon. Harnack (1904) also finds that canon not well enough attested, and thinks the letter seems to come from a synod.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -104,6 +113,16 @@
     {
      "line": 2256,
      "words": "all but the eleventh canon"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5974,
+     "words": "der 11. Kanon ist nicht"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5977,
+     "words": "Der Brief scheint von einer Synode"
     }
    ]
   },
@@ -121,13 +140,18 @@
     {
      "line": 2262,
      "words": "The last canon is an"
+    },
+    {
+     "file": "npnf214_seven-ecumenical-councils.xml",
+     "line": 43298,
+     "words": "but an addition by"
     }
    ]
   },
   {
    "id": "c7",
    "field": "date",
-   "statement": "The held editors disagree: one note gives 258 or 262, the Elucidation places the ravages in 259 to 267, and Johnson says about 240.",
+   "statement": "The held editors disagree. One note gives 258 or 262, the Elucidation places the ravages in 259 to 267, Johnson says about 240, and Harnack allows only after 254.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -143,6 +167,11 @@
      "file": "npnf214_seven-ecumenical-councils.xml",
      "line": 43245,
      "words": "was about the year of grace 240"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5891,
+     "words": "nähere Bestimmung als nach"
     }
    ]
   },
@@ -204,13 +233,17 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "Balsamon's comment, quoted in a note, says Basil's canonical epistles give an accurate account of penance, which this letter's last canon only outlines.",
+   "statement": "Balsamon, quoted in a note, takes the last canon as Gregory's. He says it gives neither times nor sins for the five positions, and that Basil's canonical epistles treat these accurately.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 1991,
      "words": "by Theodorus Balsamon and Joannes Zonaras"
+    },
+    {
+     "line": 1992,
+     "words": "The present saint has defined shortly five several positions"
     },
     {
      "line": 1995,
@@ -221,31 +254,36 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "Latin scholia by Balsamon and Zonaras comment on these canons; the Seven Ecumenical Councils volume prints an epitome of the letter.",
-   "basis": "editor",
+   "statement": "Harnack says the division into canons is not original, and that pieces of the letter may have been lost when it was cut up for the canon collections.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1990,
-     "words": "There are scholia in Latin"
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 6008,
+     "words": "Einteilung in Canones ist nicht"
     },
     {
-     "file": "npnf214_seven-ecumenical-councils.xml",
-     "line": 43239,
-     "words": "The Canonical Epistle of St. Gregory"
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 6010,
+     "words": "Stücke des Briefs verloren gegangen sein"
     }
    ]
   },
   {
    "id": "c13",
    "field": "language",
-   "statement": "The notes give Greek words for key terms of penance, reward and hearing, so the English rests on a Greek text.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "The notes print Greek words from the text, among them its terms for the repentant and for admitting accusations.",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 2216,
-     "words": "the reward for bringing back a runaway slave"
+     "line": 2191,
+     "words": "τῶν ὑποστρεφόντων"
+    },
+    {
+     "line": 2142,
+     "words": "κατηγορίας προσίεσθαι"
     }
    ]
   },
@@ -263,6 +301,23 @@
     {
      "line": 1990,
      "words": "Gallandi, iii. p. 400"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The old title speaks of people who ate things sacrificed to idols. Canon I says every report was that these raiders had not sacrificed to idols.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1987,
+     "words": "concerning those who, in the inroad of the barbarians"
+    },
+    {
+     "line": 2009,
+     "words": "there is one report from all"
     }
    ]
   }

@@ -1,0 +1,462 @@
+{
+ "schema_version": 1,
+ "work_key": "schaff-second-helvetic-confession-heidelberg-catec/the-second-helvetic-confession-1566",
+ "file": "schaff_second-helvetic-confession-heidelberg-catechism_1919.txt",
+ "title": "The Second Helvetic Confession (1566), in Schaff's condensed English",
+ "row_ids": [
+  "schaff_second-helvetic-confession-heidelberg-catechism_1919--the-second-helvetic-confession-1566"
+ ],
+ "work_lines": [
+  47,
+  1592
+ ],
+ "in_brief": "A thirty-chapter Reformed confession by Heinrich Bullinger of Zurich, published in 1566. This file gives Philip Schaff's history of it and his condensed English version, not the full Latin.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Schaff says Henry Bullinger, Zwingli's successor at Zurich, was the sole author.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82,
+     "words": "It is the work of Henry Bullinger"
+    },
+    {
+     "line": 189,
+     "words": "Confession, and the sole author of the Second."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Schaff says Bullinger wrote it in Latin in 1562 for his own use, enlarged it two years later in a time of plague, and it appeared on 12 March 1566.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193,
+     "words": "Bullinger composed the Second Helvetic Confession in 1562"
+    },
+    {
+     "line": 242,
+     "words": "The new Confession appeared at Zurich, March 12, 1566"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "It was published at Zurich, in Latin and German, at public expense.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 242,
+     "words": "The new Confession appeared at Zurich, March 12, 1566"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Schaff says the Elector Frederick III, threatened over his Reformed faith, asked Bullinger in 1565 for a clear statement of it; the Swiss also wanted a closer bond of union.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 223,
+     "words": "requested Bullinger (1565) to prepare a clear and"
+    },
+    {
+     "line": 231,
+     "words": "In the mean time the Swiss felt the need"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The Latin title, quoted by Schaff, presents it in the name of ministers of the churches, published to testify to all the faithful.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 252,
+     "words": "Confessio et Expositio"
+    },
+    {
+     "line": 257,
+     "words": "edita in hoe, ut universis testentur fidelibus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a confession of faith in thirty chapters; Schaff says it grows beyond a popular creed into a lengthy theological treatise.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 377,
+     "words": "It consists of thirty chapters"
+    },
+    {
+     "line": 286,
+     "words": "Confession is expanded beyond the limits of a popular creed"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "A Reformed statement. Schaff calls it uncompromising towards Rome's errors, moderate in dissent from Lutherans, and convinced it agrees with the ancient catholic faith.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 292,
+     "words": "simple and clear, uncompromising towards the errors of Rome"
+    },
+    {
+     "line": 323,
+     "words": "viction that the Keformed faith is in harmony"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The original is Latin; Bullinger prepared the German version, and a French translation soon appeared at Geneva under Beza's care.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193,
+     "words": "Bullinger composed the Second Helvetic Confession in 1562, in"
+    },
+    {
+     "line": 237,
+     "words": "freely consented to a few changes, and prepared also the German"
+    },
+    {
+     "line": 244,
+     "words": "A French translation appeared soon afterwards"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The English here is Schaff's condensed translation; he sends readers to his Volume III for the full Latin text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 376,
+     "words": "In view of the importance of this Confession"
+    },
+    {
+     "line": 418,
+     "words": "The full Latin text will be found in Vol. III."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The file header names Volume III, but this section sends readers to Volume III for the Latin, and a page signature reads \"Vol. I\". The pages seem to come from Volume I.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Notes, Vol. III: The Evangelical Protestant Creeds"
+    },
+    {
+     "line": 418,
+     "words": "The full Latin text will be found in Vol. III."
+    },
+    {
+     "line": 2909,
+     "words": "Vol. I.— N"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Schaff calls it in substance a restatement of the First Helvetic Confession, in the same order of topics, much improved.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 289,
+     "words": "a restatement of the First Helvetic Confession"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Schaff reports approval in Switzerland, the Palatinate, France, Hungary, Poland and Scotland, and a good reception in Holland and England, though he finds no evidence of formal Anglican sanction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 273,
+     "words": "exception of the Heidelberg Catechism. Besides the Swiss Cantons"
+    },
+    {
+     "line": 277,
+     "words": "gave it their sanction. It was"
+    },
+    {
+     "line": 301,
+     "words": "I find no evidence of a formal sanction by the Anglican Church"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "By Schaff's note, bracketed sentences in chapter 17 are Bullinger's marginal replacement for a sharper attack on the pope, which he wanted cancelled. Other brackets, as in chapter 16, hold summary notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1094,
+     "words": "The passage in brackets, according to the Zurich MS."
+    },
+    {
+     "line": 1096,
+     "words": "We reject the Romish fiction concerning an official head"
+    },
+    {
+     "line": 957,
+     "words": "Then follow a number of Scripture proofs"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Schaff judges chapter 10 on predestination moderately Calvinistic, neither Arminian nor synergistic, though he notes some have claimed it was.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 723,
+     "words": "This Tenth Article is moderately"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "Schaff says it is preceded by the imperial edict of 380 against heresy and a short Trinitarian creed ascribed to Pope Damasus, to show agreement with the ancient church.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 326,
+     "words": "Hence it is preceded by the Imperial edict of 380"
+    },
+    {
+     "line": 329,
+     "words": "It inserts also the brief Trinitarian creed"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Schaff says churches in brackets in the title, such as Basle, Poland, Hungary and Scotland, approved it later; the first edition does not name them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 261,
+     "words": "Giants, Basle, Appenzell"
+    },
+    {
+     "line": 262,
+     "words": "which we have included in brackets, approved the Confession at"
+    },
+    {
+     "line": 263,
+     "words": "are not mentioned in the first edition"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Scripture, its interpretation, the fathers and traditions",
+   "ref": "Chapters 1-2",
+   "lines": [
+    381,
+    456
+   ],
+   "anchor": {
+    "line": 384,
+    "words": "We believe and confess that the Canonical Scriptures"
+   },
+   "speaker": "The Confession, in Schaff's condensed English",
+   "questions": [
+    "C5.S1a",
+    "C5.S1d",
+    "C5.S2a",
+    "C6.S4"
+   ],
+   "establishes": "Canonical Scripture is God's word and sufficient; Old Testament apocrypha may be read, not used as authority; fathers and councils are honoured but subordinate to Scripture.",
+   "limit": "A condensed translation of one Reformed confession; views it rejects are stated from its own side. A German footnote quoted by Schaff interrupts the text."
+  },
+  {
+   "id": "p2",
+   "label": "Images, worship of God alone, saints and relics",
+   "ref": "Chapters 4-5",
+   "lines": [
+    479,
+    508
+   ],
+   "anchor": {
+    "line": 496,
+    "words": "Hence we neither adore nor invoke the departed saints"
+   },
+   "speaker": "The Confession, in Schaff's condensed English",
+   "questions": [
+    "C2.S8",
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "God may not be pictured, nor Christ; saints are honoured and loved as examples, but neither adored nor invoked; worship of relics and swearing by saints are refused.",
+   "limit": "What these churches taught, not evidence of how people behaved."
+  },
+  {
+   "id": "p3",
+   "label": "Election in Christ and comfort for the tempted",
+   "ref": "Chapter 10",
+   "lines": [
+    653,
+    697
+   ],
+   "anchor": {
+    "line": 684,
+    "words": "Let, therefore, Christ be the mirror"
+   },
+   "speaker": "The Confession, in Schaff's condensed English",
+   "questions": [
+    "C4.S3",
+    "C4.S4"
+   ],
+   "establishes": "God freely predestines the saved in Christ; hope well of all; look to Christ, not God's hidden decree, for assurance.",
+   "limit": "One chapter in condensed form; a footnote gives one sentence of the Latin, and Schaff's notes add his own reading."
+  },
+  {
+   "id": "p4",
+   "label": "Justification by faith alone and the place of good works",
+   "ref": "Chapters 15-16",
+   "lines": [
+    908,
+    1005
+   ],
+   "anchor": {
+    "line": 926,
+    "words": "We therefore teach and believe, with the Apostle, that the sinner is"
+   },
+   "speaker": "The Confession, in Schaff's condensed English",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Sinners are justified by faith alone in Christ; good works follow from living faith, are done partly from gratitude, and merit nothing.",
+   "limit": "A Reformed statement, condensed; its account of opponents is not their own."
+  },
+  {
+   "id": "p5",
+   "label": "The church, its one head and its ministers",
+   "ref": "Chapters 17-18",
+   "lines": [
+    1006,
+    1223
+   ],
+   "anchor": {
+    "line": 1055,
+    "words": "The Church can have no other head than Christ."
+   },
+   "speaker": "The Confession, in Schaff's condensed English",
+   "questions": [
+    "C6.S2",
+    "C6.S4",
+    "C6.S1"
+   ],
+   "establishes": "Christ alone heads one catholic church, so no vicar is needed; ministers are called, ordained by elders, and equal in power.",
+   "limit": "A confessional argument against Rome. A bracketed passage here is Bullinger's marginal substitution, as Schaff's note explains."
+  },
+  {
+   "id": "p6",
+   "label": "Baptism and the Lord's Supper",
+   "ref": "Chapters 19-21",
+   "lines": [
+    1225,
+    1394
+   ],
+   "anchor": {
+    "line": 1314,
+    "words": "This eating is not corporeal and Capernaitic, by the mouth and the"
+   },
+   "speaker": "The Confession, in Schaff's condensed English",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C4.S5"
+   ],
+   "establishes": "Sacraments are signs and seals; believers' children are to be baptised; Christ's body is in heaven, yet he is present spiritually and eaten by faith, not hidden in the bread.",
+   "limit": "Reformed teaching set against Anabaptist, Roman and Lutheran views, condensed by Schaff. The footnotes and the bracketed label \"Against the Lutheran theory\" are not the confession's text."
+  },
+  {
+   "id": "p7",
+   "label": "The dead, purgatory and apparitions",
+   "ref": "Chapter 26",
+   "lines": [
+    1475,
+    1496
+   ],
+   "anchor": {
+    "line": 1482,
+    "words": "We believe that the faithful after death go directly to Christ"
+   },
+   "speaker": "The Confession, in Schaff's condensed English",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The faithful go directly to Christ and need no prayers; purgatory is rejected and appearances of the dead seeking help are called deceptions.",
+   "limit": "A short condensed statement of one confession's teaching."
+  },
+  {
+   "id": "p8",
+   "label": "The duty of the civil magistrate",
+   "ref": "Chapter 30",
+   "lines": [
+    1557,
+    1592
+   ],
+   "anchor": {
+    "line": 1562,
+    "words": "The duty of the magistrate is to preserve peace and public order;"
+   },
+   "speaker": "The Confession, with a note by Schaff",
+   "questions": [
+    "C9.S4",
+    "C9.S5"
+   ],
+   "establishes": "Magistrates protect religion and punish offenders, including incorrigible heretics if truly heretics; war only in self-defence; Christians may hold office, against the Anabaptists.",
+   "limit": "The Anabaptist position is as its opponents state it; Schaff's footnote comparing Reformers and Catholics is his own view."
+  }
+ ]
+}

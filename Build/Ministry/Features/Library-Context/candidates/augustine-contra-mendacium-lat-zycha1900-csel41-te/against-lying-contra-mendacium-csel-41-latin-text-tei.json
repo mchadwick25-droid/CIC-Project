@@ -1,0 +1,467 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-contra-mendacium-lat-zycha1900-csel41-te/against-lying-contra-mendacium-csel-41-latin-text-tei",
+ "file": "augustine_contra-mendacium-lat_zycha1900-csel41-tei.txt",
+ "title": "Augustine, Against Lying (to Consentius), Latin text",
+ "row_ids": [
+  "augustine_contra-mendacium-lat_zycha1900-csel41-tei--against-lying-contra-mendacium-csel-41-latin-text-tei",
+  "augustine_contra-mendacium-lat_zycha1900-csel41-tei--against-lying-contra-mendacium-csel-41-latin-text-tei-2"
+ ],
+ "work_lines": [
+  105,
+  2686
+ ],
+ "in_brief": "Augustine answers Consentius in Latin. Catholics should not pretend to be Priscillianists in order to expose them. He works through scriptural examples offered in defence of lying and holds that in religious matters one must never lie.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine wrote it. His Retractations lists a book Against Lying with the same opening words as this text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 13381,
+     "words": "Tunc et contra mendacium scripsi librum"
+    },
+    {
+     "line": 109,
+     "words": "Multa mihi legenda misisti, Consenti frater carissime"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 13388,
+     "words": "mihi legenda misisti"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 19th-century NPNF edition's note dates the work to 420, from its place in the Retractations.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 38855,
+     "words": "i.e. A.D. 420, the work mentioned"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It answers Consentius, addressed as a dearest brother, whose writings Leonas, a servant of God, had brought to Augustine. Augustine says a year passed while he was preparing his reply.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "Multa mihi legenda misisti, Consenti frater carissime"
+    },
+    {
+     "line": 115,
+     "words": "quae mihi Leonas dei famulus abs te adtulit"
+    },
+    {
+     "line": 112,
+     "words": "emensus est annus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Augustine says some Catholics thought they should pose as Priscillianists to get into their hiding places. He wrote the book to forbid this.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 13382,
+     "words": "causa extitit, quod ad Priscilianistas hereticos uestigandos"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 13386,
+     "words": "quod ego fieri prohibens hunc librum condidi"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a written reply to Consentius that argues a case. Augustine refers to it as a volume of argument.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2685,
+     "words": "tam multa in hoc uolumine disputauimus"
+    },
+    {
+     "line": 110,
+     "words": "quibus rescripta dum praeparo"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Augustine writes against the Priscillianists. What he reports of their teaching, including that lying to outsiders is no sin, is an opponent's account.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "Priscillianistarum est enim, sicut ipse monstrasti"
+    },
+    {
+     "line": 226,
+     "words": "dicunt in corde retinendum esse, quod uerum est"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "His position is that all kinds of lies are to be hated, since none is not contrary to truth, though they differ in how much harm they do.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 324,
+     "words": "Mendaciorum genera multa sunt, quae quidem omnia"
+    },
+    {
+     "line": 330,
+     "words": "uerumtamen sunt quaedam mendacia"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Even if a weak person is granted some pardonable lie, he insists that in matters of religion one must never lie.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2678,
+     "words": "si tantum sibi usurpat infirmitas"
+    },
+    {
+     "line": 2680,
+     "words": "tamen ut inconcusse teneas et defendas in diuina religione"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He answers arguments for lying drawn from scripture, and names Dictinius's book, the Libra, saying it would take too long to treat everything in it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2263,
+     "words": "quoniam nimis longum est omnia"
+    },
+    {
+     "line": 198,
+     "words": "cui comprobandae adhibent testimonia"
+    },
+    {
+     "line": 2657,
+     "words": "librum, cui nomen est"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "Multa mihi legenda misisti, Consenti frater carissime"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This file is a Leipzig project's machine-corrected transcription of Zycha's 1900 CSEL 41 text; the printed footnotes are kept inside note elements.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "The text is the Leipzig project's machine-corrected transcription"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Zycha's preface describes manuscripts of the work from the ninth century onward and finds two families. He says even old witnesses show some interpolation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+     "line": 1618,
+     "words": "scriptus opuscula de mendacio et"
+    },
+    {
+     "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+     "line": 1813,
+     "words": "Omnes codices quibus in textu refingendo usus sum"
+    },
+    {
+     "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+     "line": 1819,
+     "words": "codices RM interpolationis non"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "In the Retractations he contrasts it with his earlier book On Lying: this one attacks lying openly throughout, while much of the earlier one weighs the question.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 8943,
+     "words": "alterum, cuius titulus est: contra mendacium"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 8948,
+     "words": "propterea uero illius inscriptio est: contra mendacium"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "His language about Priscillian is hostile: he calls him impious, detestable and condemned for wicked crimes. These are a controversialist's words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 443,
+     "words": "hominem inpium et detestabilem"
+    },
+    {
+     "line": 444,
+     "words": "suis nefariis sceleribus criminibusque damnatum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "Augustine draws on what Consentius told and sent him. He cites him for the Priscillianist defence of lying, and takes sample cases chiefly from the writings he sent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "Priscillianistarum est enim, sicut ipse monstrasti"
+    },
+    {
+     "line": 411,
+     "words": "aliqua exempli gratia proponamus et ex eis"
+    },
+    {
+     "line": 1810,
+     "words": "quod commemorasti eos dicere"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Augustine says the Libra handles twelve questions and holds dreadful blasphemies. He adds that its author, the bishop Dictinius, is thought to have been a Catholic, corrected from that error.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 420,
+     "words": "Dictinii episcopi uel cogniti uitam"
+    },
+    {
+     "line": 421,
+     "words": "quia ille putatur fuisse"
+    },
+    {
+     "line": 450,
+     "words": "Dictinii librum, cuius nomen est Libra"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "text lines 105-2686; Retractations entry (Knoll, lines 13381-13388); NPNF preface, lines 38845-38866"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why heretics should not be unmasked by lies",
+   "ref": "sections 1-3",
+   "lines": [
+    109,
+    318
+   ],
+   "anchor": {
+    "line": 141,
+    "words": "sed non mihi persuadetur"
+   },
+   "speaker": "Augustine, writing to Consentius",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Augustine praises Consentius's zeal but rejects lying to unearth hidden heretics, and argues that the Priscillianist defence of lying would abolish martyrdom.",
+   "limit": "One writer's argument to one correspondent; the Priscillianist view is given as their opponent reports it."
+  },
+  {
+   "id": "p2",
+   "label": "How to find hidden heretics without lying",
+   "ref": "sections 11-12",
+   "lines": [
+    714,
+    808
+   ],
+   "anchor": {
+    "line": 717,
+    "words": "inuenire non possumus"
+   },
+   "speaker": "Augustine, writing to Consentius",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "He says many Priscillianists are already exposed and condemned, and countless others corrected, truly or seemingly. More can be found through people they tried to win, repentant converts and written refutations.",
+   "limit": "Augustine's advice and his general report, without names or figures. He gives the opposing suggestion, that Catholics pose as heretics, only to answer it."
+  },
+  {
+   "id": "p3",
+   "label": "Those who denied Christ aloud but believed inwardly",
+   "ref": "section 13",
+   "lines": [
+    810,
+    828
+   ],
+   "anchor": {
+    "line": 816,
+    "words": "omnes, qui Christum coram persecutoribus negauerunt"
+   },
+   "speaker": "Augustine, writing to Consentius",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Augustine says nearly all who denied Christ before persecutors kept their belief at heart, yet perished by not confessing, unless they came back to life through repentance. Peter's tears are his example.",
+   "limit": "Augustine's judgement, made in passing to show that inward belief does not excuse a spoken denial. It does not describe how the church received such people back."
+  },
+  {
+   "id": "p4",
+   "label": "Lot's offer of his daughters is not to be copied",
+   "ref": "sections 20-22",
+   "lines": [
+    1143,
+    1352
+   ],
+   "anchor": {
+    "line": 1160,
+    "words": "dubitet esse grande peccatum"
+   },
+   "speaker": "Augustine, writing to Consentius",
+   "questions": [
+    "C5.S7"
+   ],
+   "establishes": "Augustine judges that Lot, shaken by fear, should not have offered his daughters to the men of Sodom, and that not every deed of the just is a model.",
+   "limit": "His reading of one Genesis story, arguing against small sins done to prevent greater ones. One plea he weighs for Lot treats rape of women as a lesser evil than of men."
+  },
+  {
+   "id": "p5",
+   "label": "Figures of speech and prophetic acts are not lies",
+   "ref": "section 24",
+   "lines": [
+    1429,
+    1568
+   ],
+   "anchor": {
+    "line": 1430,
+    "words": "Iacob autem quod matre fecit auctore"
+   },
+   "speaker": "Augustine, writing to Consentius",
+   "questions": [
+    "C5.S2"
+   ],
+   "establishes": "He reads Jacob's disguise as a prophetic sign pointing to Christ, who bore others' sins, and compares metaphor and other figures that say one thing to mean another.",
+   "limit": "A figurative reading used to answer opponents who cite the patriarchs as examples of lying."
+  },
+  {
+   "id": "p6",
+   "label": "No lie is just; Rahab and the midwives",
+   "ref": "sections 31-33",
+   "lines": [
+    1958,
+    2162
+   ],
+   "anchor": {
+    "line": 2005,
+    "words": "Sed quod scriptum est bene deum fecisse"
+   },
+   "speaker": "Augustine, writing to Consentius",
+   "questions": [],
+   "establishes": "He argues no lie can be just: Rahab and the Hebrew midwives were rewarded for mercy to God's people, not for deceiving, and their lie was pardoned.",
+   "limit": "Augustine's interpretation. He still grants that someone who lies only to help another, and to harm nobody, comes much nearer to justice."
+  },
+  {
+   "id": "p7",
+   "label": "The sick man who asks about his dead son",
+   "ref": "sections 36-37",
+   "lines": [
+    2296,
+    2424
+   ],
+   "anchor": {
+    "line": 2300,
+    "words": "ecce graui morbo periclitatur aegrotus"
+   },
+   "speaker": "Augustine, writing to Consentius",
+   "questions": [],
+   "establishes": "He admits this case moves him deeply, yet refuses the helpful lie, warning that allowing it would let worse lies and even perjury grow step by step.",
+   "limit": "A supposed case put to him, answered by argument; it records no actual event."
+  },
+  {
+   "id": "p8",
+   "label": "Lying to reach someone awaiting baptism",
+   "ref": "sections 40-41",
+   "lines": [
+    2527,
+    2686
+   ],
+   "anchor": {
+    "line": 2529,
+    "words": "si quisquam baptizandus"
+   },
+   "speaker": "Augustine, writing to Consentius",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "Augustine says that even to bring baptism to someone held by unbelievers one may not lie, just as one may not commit adultery for that end.",
+   "limit": "A hypothetical case. He takes the person's eternal salvation to be at stake, but the passage does not set out a full teaching on baptism."
+  }
+ ]
+}

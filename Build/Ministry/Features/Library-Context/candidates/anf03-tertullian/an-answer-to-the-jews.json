@@ -1,0 +1,418 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/an-answer-to-the-jews",
+ "file": "anf03_tertullian.xml",
+ "title": "An Answer to the Jews",
+ "row_ids": [
+  "anf03_tertullian--an-answer-to-the-jews"
+ ],
+ "work_lines": [
+  12507,
+  14706
+ ],
+ "in_brief": "A case from Scripture that Moses' law was temporary and the Christ has come, prompted by a debate between a Christian and a Gentile convert to Judaism. It blames Jews for Christ's death. Editors disagree about its date and whether the later chapters are Tertullian's.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This edition prints it as Tertullian's, in Thelwall's translation. Neander held that from the quotation of Isaiah opening chapter IX another hand finished it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12527,
+     "words": "[Translated by the Rev. S."
+    },
+    {
+     "line": 12517,
+     "words": "Neander thinks the work, after the quotation from"
+    },
+    {
+     "line": 12519,
+     "words": "author's , but was finished by another hand"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Thelwall agrees that at least from chapter IX it is spurious, and argues that Jerome's quoting it as Tertullian's is compatible with that.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1205,
+     "words": "I agree with Neander in thinking that"
+    },
+    {
+     "line": 1210,
+     "words": "compatible with the fact thus stated to recognize"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The American editor accepts Pamelius's date of 198; he reports that Allix, following Baronius, puts it as late as 208.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12515,
+     "words": "Let us accept Pamelius"
+    },
+    {
+     "line": 12517,
+     "words": "following Baronius, will have it"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The American editor thinks it was written before Tertullian's Montanism, as Kaye's list also has it; Neander's list puts it among the Montanist works.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12514,
+     "words": "was written while our author was a Catholic"
+    },
+    {
+     "line": 1075,
+     "words": "II. Montanist."
+    },
+    {
+     "line": 1092,
+     "words": "37. Adv. Judæos."
+    },
+    {
+     "line": 1104,
+     "words": "8. Adv. Judæos."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "A day-long dispute between a Christian and a Gentile who had become a Jew, clouded by noisy partisans, led the writer to treat the questions in writing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12533,
+     "words": "It happened very recently a"
+    },
+    {
+     "line": 12544,
+     "words": "that the man who set up to vindicate God"
+    },
+    {
+     "line": 12540,
+     "words": "the pen should determine, for"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It is written to be read, and argues as if with Jews, addressing them at times as 'you'.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12540,
+     "words": "the pen should determine, for"
+    },
+    {
+     "line": 14525,
+     "words": "Learn now (over and above the immediate question)"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "An argument from Scripture that the law given through Moses was temporary, and that the announced Christ has already come.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13078,
+     "words": "precepts had been given carnally, in time preceding"
+    },
+    {
+     "line": 13123,
+     "words": "Therefore upon this issue plant we foot to foot"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is a Christian's case against Jewish positions; the Jewish replies in it are voiced by the writer himself.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12950,
+     "words": "But the Jews are sure to say"
+    },
+    {
+     "line": 13465,
+     "words": "Accordingly the Jews say"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "It charges that all the synagogue of Israel killed Christ. A later chapter, of disputed authorship, reads the Jews' ruined land and dispersion as suffered on his account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13441,
+     "words": "the synagogue of Israel did slay Him"
+    },
+    {
+     "line": 14509,
+     "words": "manifest it is that it is on Christ's account"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The American editor reports Neander's view that the later chapters take over, with little change, what Against Marcion, book three, says on Isaiah.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12519,
+     "words": "author's , but was finished by another hand"
+    },
+    {
+     "line": 12520,
+     "words": "what is said on the same chapter of Isaiah in the Third Book"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The English says Christ suffered in the 'fiftieth year' of Tiberius. Oehler's Latin has the fifteenth, so 'fiftieth' looks like a slip in the English edition, not Tertullian's figure.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13409,
+     "words": "(In the fiftieth year of his empire Christ suffered"
+    },
+    {
+     "file": "tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt",
+     "line": 50084,
+     "words": "Huius quintodecimo anno imperii"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The preface speaks of Tertullian's difficult Latin; what stands here is an English translation by the Rev. S. Thelwall.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 445,
+     "words": "The crabbed Latin of the great Tertullian"
+    },
+    {
+     "line": 12527,
+     "words": "[Translated by the Rev. S."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "ANF volume 3 prints it with Thelwall's notes; the American editor says his own notes are very few.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12524,
+     "words": "This treatise is sufficiently"
+    },
+    {
+     "line": 12526,
+     "words": "My own notes are therefore very few"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work, lines 12507-14706; editors' introductions, lines 465-1420"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The dispute, and the 'greater' serving the 'less'",
+   "ref": "Chapter I",
+   "lines": [
+    12531,
+    12612
+   ],
+   "anchor": {
+    "line": 12533,
+    "words": "It happened very recently a"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Gives the occasion, then reads Rebecca's two peoples as Jews and Gentiles, with the younger Gentiles overtaking the elder through turning from idols.",
+   "limit": "A Christian polemical reading of Genesis, stated by one side of the dispute."
+  },
+  {
+   "id": "p2",
+   "label": "A law before Moses",
+   "ref": "Chapter II",
+   "lines": [
+    12616,
+    12743
+   ],
+   "anchor": {
+    "line": 12678,
+    "words": "I contend that there was a law unwritten"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Argues that God gave all nations one law from Adam, and that righteous people before Moses pleased God without circumcision or Sabbath.",
+   "limit": "Argued to show Moses' law was temporary; it is not a general answer about people who never heard."
+  },
+  {
+   "id": "p3",
+   "label": "Circumcision, the new law and peace",
+   "ref": "Chapter III",
+   "lines": [
+    12747,
+    12899
+   ],
+   "anchor": {
+    "line": 12851,
+    "words": "are understood but we , who, fully taught by the new"
+   },
+   "speaker": "Tertullian, answering Jewish objections",
+   "questions": [
+    "C11.S1",
+    "C9.S4"
+   ],
+   "establishes": "Argues carnal circumcision was a temporary sign, and reads Isaiah's swords into ploughshares as Christians' peaceable practice under the new law.",
+   "limit": "His claim about Christians' conduct serves the argument; it does not show what all Christians did about soldiering."
+  },
+  {
+   "id": "p4",
+   "label": "Was the Sabbath for ever?",
+   "ref": "Chapter IV",
+   "lines": [
+    12903,
+    12983
+   ],
+   "anchor": {
+    "line": 12914,
+    "words": "we still more ought to observe a sabbath"
+   },
+   "speaker": "Tertullian, answering Jewish objections",
+   "questions": [
+    "C7.S6",
+    "C11.S1"
+   ],
+   "establishes": "Argues that the weekly Sabbath was temporary and that Christians keep a lasting rest from servile work at all times.",
+   "limit": "A polemical argument; it does not describe how any congregation spent Sunday."
+  },
+  {
+   "id": "p5",
+   "label": "Christ believed among many nations",
+   "ref": "Chapter VII",
+   "lines": [
+    13149,
+    13217
+   ],
+   "anchor": {
+    "line": 13166,
+    "words": "the Britons—inaccessible"
+   },
+   "speaker": "Tertullian",
+   "questions": [],
+   "establishes": "Lists peoples said to believe in Christ, including places beyond Roman rule, and contrasts his reach with that of earthly kingdoms.",
+   "limit": "Rhetorical proof of prophecy; it is not a reliable measure of how far Christianity had spread."
+  },
+  {
+   "id": "p6",
+   "label": "Daniel's weeks, the passion and blame",
+   "ref": "Chapter VIII",
+   "lines": [
+    13397,
+    13445
+   ],
+   "anchor": {
+    "line": 13441,
+    "words": "the synagogue of Israel did slay Him"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S1",
+    "C1.S3"
+   ],
+   "establishes": "Dates Christ's death and Jerusalem's fall within Daniel's weeks, and lays the death on the whole synagogue of Israel.",
+   "limit": "A collective charge made in polemic. In the reckoning, 'fiftieth year' of Tiberius should be fifteenth, as in Oehler's Latin.",
+   "read_with": "Chapter XIII"
+  },
+  {
+   "id": "p7",
+   "label": "The cross and the curse",
+   "ref": "Chapter X",
+   "lines": [
+    13803,
+    13855
+   ],
+   "anchor": {
+    "line": 13809,
+    "words": "credible that God should have exposed His own Son"
+   },
+   "speaker": "The writer, answering an objection he attributes to Jews (Tertullian as printed; disputed from chapter IX)",
+   "questions": [
+    "C1.S3",
+    "C11.S1"
+   ],
+   "establishes": "Answers that the curse on one hanged applies to a criminal's own sins, while Christ suffered without fault, as Scripture foretold.",
+   "limit": "The objection is stated by the writer who answers it; he goes on to blame his opponents for the outrages. Some editors deny this chapter to Tertullian."
+  },
+  {
+   "id": "p8",
+   "label": "Two comings: humble, then glorious",
+   "ref": "Chapter XIV",
+   "lines": [
+    14523,
+    14663
+   ],
+   "anchor": {
+    "line": 14525,
+    "words": "Learn now (over and above the immediate question)"
+   },
+   "speaker": "The writer (Tertullian as printed; disputed from chapter IX)",
+   "questions": [
+    "C11.S1",
+    "C5.S2c"
+   ],
+   "establishes": "Explains that the prophets foretold a lowly first coming and a glorious second, and says Jews fixed only on the second.",
+   "limit": "One side's account of why the other disagrees; from chapter IX on, authorship is disputed."
+  }
+ ]
+}

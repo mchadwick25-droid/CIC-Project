@@ -1,0 +1,489 @@
+{
+ "schema_version": 1,
+ "work_key": "calvin-institutes-christian-religion-vol2-beveridg/institutes-of-the-christian-religion-books-ii-iii-of-the-kno",
+ "file": "calvin_institutes-christian-religion-vol2_beveridge1845.txt",
+ "title": "Calvin, Institutes of the Christian Religion: Book II (from chapter 12) and Book III, on Christ and how his grace is received",
+ "row_ids": [
+  "calvin_institutes-christian-religion-vol2_beveridge1845--institutes-of-the-christian-religion-books-ii-iii-of-the"
+ ],
+ "work_lines": [
+  412,
+  28856
+ ],
+ "in_brief": "The second volume of Calvin's Institutes in Beveridge's English: the later chapters of Book II, on Christ as Mediator and Redeemer, and Book III, on faith, repentance, justification, prayer and election. Calvin argues his own position, often against Roman teaching and Osiander. The scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the work to John Calvin, in a new English translation by Henry Beveridge.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 387,
+     "words": "BY JOHN CALVIN."
+    },
+    {
+     "line": 390,
+     "words": "A NEW TRANSLATION,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Calvin's letter to the reader for his final revision is dated Geneva, 1 August 1559. Beveridge says that edition was printed at Geneva under Calvin's own eye.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 6086,
+     "words": "Geneva, 1st August 1559."
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 1872,
+     "words": "edition printed at Geneva under Calvin's own eye by Robert"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "This volume opens partway through Book II, at chapter 12, and then gives Book III; the earlier chapters of Book II are not in this file.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 418,
+     "words": "BOOK SECOND CONTINUED."
+    },
+    {
+     "line": 422,
+     "words": "CHAPTER XII."
+    },
+    {
+     "line": 4103,
+     "words": "BOOK THIRD. THE MODE OF OBTAINING"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A treatise of doctrine in books and chapters. These parts treat Christ as Mediator and Redeemer, then how his grace is received: faith, repentance, justification, prayer, election and the final resurrection.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 425,
+     "words": "CHRIST, TO PERFORM THE OFFICE OF MEDIATOR"
+    },
+    {
+     "line": 4105,
+     "words": "THE MODE OF OBTAINING THE GRACE OF CHRIST."
+    },
+    {
+     "line": 4062,
+     "words": "Faith being, as it were, the hand by which we embrace Christ the"
+    },
+    {
+     "line": 4080,
+     "words": "V. The Twentieth Chapter is devoted to Prayer"
+    },
+    {
+     "line": 4093,
+     "words": "the subject of the Resurrection is considered in the Twenty-Fifth"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "In 1559, as in 1539, Calvin says he aimed to prepare candidates for the sacred office for the study of Scripture. He says this of the whole Institutes, not these books alone.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 6063,
+     "words": "been, so to prepare and train candidates for the sacred office,"
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 5867,
+     "words": "work was to prepare and train students of theology for the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Calvin tells King Francis he first meant only to teach rudiments, chiefly to the French; when persecution grew, he also meant the work as a confession of the attacked doctrine. This explains the first edition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 4747,
+     "words": "And I toiled at the task chiefly for the sake of my"
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 4763,
+     "words": "and also lay before your Majesty a Confes"
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 4742,
+     "words": "When I first engaged in this work, nothing was"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Calvin says the work received some improvement in every edition after the first, and that he was not satisfied until it was arranged in its final order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 5990,
+     "words": "This I attempted not only in the Second Edition,"
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 5993,
+     "words": "never felt satisfied until the work was"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Calvin says he wrote the work first in Latin and afterwards translated it into French himself. What is held here is Beveridge's English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 5936,
+     "words": "view have composed the present book. And first I wrote it"
+    },
+    {
+     "line": 390,
+     "words": "A NEW TRANSLATION,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Beveridge says he used a copy of the 1559 edition as a guard, but took the Amsterdam edition of 1671, with its headings, as his standard.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 2186,
+     "words": "adulteration, the Translator availed himself of a copy of the"
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 2194,
+     "words": "Works, published at Amsterdam in 1671, it has been regarded"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Beveridge says he took the headings from the 1671 edition and gathered section headings under each chapter. Do not quote these numbered summaries as Calvin's running text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 2195,
+     "words": "all the headings of books,"
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 2199,
+     "words": "gin, where they would have overloaded"
+    },
+    {
+     "line": 428,
+     "words": "The two divisions of this chapter are"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Calvin argues his own case against named or described opponents, among them Osiander, the Schoolmen and Roman teaching. Their views appear as he reports them in order to answer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14224,
+     "words": "5. But as Osiander has introduced a kind of monstrosity"
+    },
+    {
+     "line": 9542,
+     "words": "15. What say the Roman theologians"
+    },
+    {
+     "line": 5044,
+     "words": "Schoolmen as to formed and unformed faith"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Calvin argues from Scripture and also quotes earlier writers, for example Augustine on God's love in reconciliation and Bernard on election.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14098,
+     "words": "3. In confirmation of this there are many clear passages of"
+    },
+    {
+     "line": 2645,
+     "words": "Church, I will quote a passage of Augustine to the same"
+    },
+    {
+     "line": 26887,
+     "words": "Bernard. After speaking of the reprobate"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The file is raw, uncorrected scanned text. Page heads and footnotes, including Latin and French variants of the wording, break into sentences, so check quotations against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15,
+     "words": "OCR quality: Raw, uncorrected djvu OCR."
+    },
+    {
+     "line": 5505,
+     "words": "Latin, \" Praesentim ubi ad rem ventum est."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Beveridge says the Institutes grew from six chapters in 1536 to seventeen in 1539, when chapters on repentance, justification and predestination were added. The 1559 title page announces a new division into four books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 493,
+     "words": "printed at Basle in 1536 is truly the first"
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 1691,
+     "words": "doubled, and the six chapters are expanded into seventeen."
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 1699,
+     "words": "\" De Praedestinatione et Providentia Dei.\""
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 1893,
+     "words": "in libros quatuor nunc primum digesta"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The footnotes are not all Calvin's. Beveridge brought in notes from Tholuck's edition and added others showing where Calvin's own French version differs from the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 2211,
+     "words": "Tholuck, who has added a few occasional notes"
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 2233,
+     "words": "seemed deserving of notice being given in foot notes"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How Christ saved: obedience, death and the curse",
+   "ref": "Book II, ch. 16, sec. 5-6",
+   "lines": [
+    2670,
+    2878
+   ],
+   "anchor": {
+    "line": 2670,
+    "words": "5. When it is asked"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Christ redeemed by his whole obedience and especially his death; condemned before Pilate, he bore in our place the guilt and curse due to sinners.",
+   "limit": "Calvin's own doctrine of substitution and propitiation, argued from Scripture. The descent into hell is treated in the sections that follow."
+  },
+  {
+   "id": "p2",
+   "label": "Faith as assurance that still struggles with doubt",
+   "ref": "Book III, ch. 2, sec. 15-18",
+   "lines": [
+    5459,
+    5695
+   ],
+   "anchor": {
+    "line": 5565,
+    "words": "17. But it will be said that this differs widely"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C14.S4",
+    "C4.S4"
+   ],
+   "establishes": "Calvin calls faith a sure confidence, yet says believers struggle constantly with doubt and fear without finally losing faith, with David as his example.",
+   "limit": "Calvin's account of believers' experience, built on his own definition of faith. The picture of David is his reading of the Psalms."
+  },
+  {
+   "id": "p3",
+   "label": "Confession to a pastor: free, not compulsory",
+   "ref": "Book III, ch. 4, sec. 12-18",
+   "lines": [
+    9386,
+    9790
+   ],
+   "anchor": {
+    "line": 9386,
+    "words": "12. Two other forms of private confession"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Calvin commends voluntary private confession, chiefly to a pastor, for a troubled conscience, and rejects the required yearly listing of every sin to a priest.",
+   "limit": "His judgment, against the Roman rule as he states it; section 15 reports his opponents' view. The effects he describes of compulsory confession are a polemical account."
+  },
+  {
+   "id": "p4",
+   "label": "Purgatory and prayer for the dead",
+   "ref": "Book III, ch. 5, sec. 6-10",
+   "lines": [
+    11337,
+    11762
+   ],
+   "anchor": {
+    "line": 11605,
+    "words": "10. But the observance of it in the Church"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Calvin rejects purgatory as making Christ's cross void, answers its proof texts, and grants prayer for the dead is ancient but not to be imitated.",
+   "limit": "Polemic against Roman teaching. His readings of the early writers, including their hesitation, are his own; he admits they did pray for the dead."
+  },
+  {
+   "id": "p5",
+   "label": "What justification by faith means",
+   "ref": "Book III, ch. 11, sec. 1-4",
+   "lines": [
+    14029,
+    14223
+   ],
+   "anchor": {
+    "line": 14057,
+    "words": "2. Lest we should stumble at the very threshold"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Justification is God receiving sinners as righteous through forgiveness and the crediting of Christ's righteousness; sanctification is a second, distinct benefit of faith.",
+   "limit": "A definition Calvin argues from Scripture. Objections, including Osiander's, are taken up in the sections after these."
+  },
+  {
+   "id": "p6",
+   "label": "Asking departed saints to intercede",
+   "ref": "Book III, ch. 20, sec. 20-26",
+   "lines": [
+    22138,
+    22622
+   ],
+   "anchor": {
+    "line": 22209,
+    "words": "21. In regard to the saints who having died"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "Calvin holds Christ the only Mediator and rejects invoking dead saints, while the living may pray for one another; departed saints may long for God's kingdom.",
+   "limit": "His argument against practice under 'Popery'. What the departed saints do he offers only as probable, not as known."
+  },
+  {
+   "id": "p7",
+   "label": "Predestination to life and to death",
+   "ref": "Book III, ch. 21, sec. 5-7",
+   "lines": [
+    24535,
+    24824
+   ],
+   "anchor": {
+    "line": 24535,
+    "words": "5. The predestination by which God adopts"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Calvin defines predestination as God's eternal decree ordaining some to life, others to damnation. The elect are chosen by free mercy, not worth; the rest are shut out by a just but incomprehensible judgment.",
+   "limit": "His own position, stated against those who make foreknowledge the cause. Further proofs and objections follow in chapters 22 to 24."
+  },
+  {
+   "id": "p8",
+   "label": "How to be sure of being chosen",
+   "ref": "Book III, ch. 24, sec. 4-7",
+   "lines": [
+    26822,
+    27100
+   ],
+   "anchor": {
+    "line": 26822,
+    "words": "4. Therefore, as those are in error who make"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C4.S4",
+    "C4.S3"
+   ],
+   "establishes": "Calvin tells anxious believers not to pry into God's secret counsel but to look to God's call and to Christ, and holds the elect do not finally fall away.",
+   "limit": "Pastoral counsel within his doctrine of election. He grants some who seemed Christ's do fall, and says they never had that sure confidence."
+  }
+ ]
+}

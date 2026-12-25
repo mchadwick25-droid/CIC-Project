@@ -1,0 +1,453 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/on-idolatry",
+ "file": "anf03_tertullian.xml",
+ "title": "On Idolatry",
+ "row_ids": [
+  "anf03_tertullian--on-idolatry"
+ ],
+ "work_lines": [
+  4968,
+  6503
+ ],
+ "in_brief": "A practical treatise warning Christians that idolatry reaches far beyond sacrifice: into crafts, trade, teaching, holidays, public office, army service and everyday speech. It gives one strict writer's rulings, often against other Christians who defended these things. This is Thelwall's English translation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints the treatise as Tertullian's De Idololatria in Thelwall's translation; Neander and Kaye both list it among his works.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4974,
+     "words": "Translated by the Rev. S."
+    },
+    {
+     "line": 1068,
+     "words": "9. De Idololatria."
+    },
+    {
+     "line": 1150,
+     "words": "30. De Idololatria."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Editors here disagree whether it shows Montanism: Neander lists it as pre-Montanist and the American editor agrees, while Kaye places it among probably Montanist works.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1068,
+     "words": "9. De Idololatria."
+    },
+    {
+     "line": 1150,
+     "words": "30. De Idololatria."
+    },
+    {
+     "line": 1143,
+     "words": "III. Montanist (probably)."
+    },
+    {
+     "line": 6480,
+     "words": "is mildly questioned by Bp."
+    },
+    {
+     "line": 4994,
+     "words": "Idololatria is free from Montanism"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "The treatise says a volume on spectacles is already filled, while the American editor's note says De Spectaculis was written after this treatise.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5715,
+     "words": "spectacles, moreover, and pleasures of that kind"
+    },
+    {
+     "line": 4989,
+     "words": "De Spectaculis was written after this treatise"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It instructs fellow Christians and those entering the faith, saying its rule must be set before converts and impressed on them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6418,
+     "words": "This Law must be set before such as approach"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writer protests that idol-makers come into the Church from their workshops and are even chosen into the church's orders.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5320,
+     "words": "bewailing that a Christian should come from"
+    },
+    {
+     "line": 5328,
+     "words": "Idol-artificers are chosen even"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A moral treatise on conduct. It defines idolatry broadly, then takes up crafts, teaching, trade, holidays, public office, soldiering and speech, answering those who defend them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5079,
+     "words": "the abundance of that adversary quality"
+    },
+    {
+     "line": 5194,
+     "words": "We will certainly take more pains in answering"
+    },
+    {
+     "line": 5487,
+     "words": "we must inquire likewise touching"
+    },
+    {
+     "line": 5718,
+     "words": "handled the subject of holidays"
+    },
+    {
+     "line": 6017,
+     "words": "should take the administration of any"
+    },
+    {
+     "line": 6149,
+     "words": "whether a believer may turn himself unto"
+    },
+    {
+     "line": 6189,
+     "words": "idolatry must be foreguarded against"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It takes a strict line: no art, profession or trade that serves the equipping or forming of idols escapes the charge of idolatry.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5637,
+     "words": "No art, then, no profession, no trade"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Other Christians disagreed. The writer answers their defences and says most now think it pardonable to do as pagans do at times, for fear God's name be blasphemed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5780,
+     "words": "the majority (of Christians) have by"
+    },
+    {
+     "line": 5410,
+     "words": "these days has challenged us"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The writer explains the Greek word for idol by comparing a like diminutive \"in our language\"; the volume's preface speaks of his Latin.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5111,
+     "words": "by an equivalent process in our language"
+    },
+    {
+     "line": 445,
+     "words": "The crabbed Latin of the great Tertullian"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Thelwall's English in Ante-Nicene Fathers volume 3, with bracketed editorial insertions and closing Elucidations by the American editor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 875,
+     "words": "Mr. Thelwall, the translator of the Third volume"
+    },
+    {
+     "line": 4981,
+     "words": "This solemn sentence"
+    },
+    {
+     "line": 6439,
+     "words": "teaching agrees with that of Clement"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The writer argues from Scripture and also quotes Enoch as a prophet who foretold idolatry.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5141,
+     "words": "Enoch had preceded, predicting that"
+    },
+    {
+     "line": 5910,
+     "words": "prophet Enoch, that even entrances"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The rulings are argued in heated rhetoric, including a charge that idol-makers who handle the Lord's body mangle it daily, set beside what the Jews did once.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5329,
+     "words": "Once did the Jews lay"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The translator calls the lines on written oaths in chapter 23 perhaps the most obscure in the work. He says the readings differ widely and doubts whether any is correct.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6320,
+     "words": "This is, perhaps, the"
+    },
+    {
+     "line": 6323,
+     "words": "but the readings are widely different, and it is doubtful"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He is not strict on everything. He allows Christians to attend coming-of-age, betrothal, wedding and naming ceremonies, even as onlookers at a sacrifice, if invited for another reason.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5961,
+     "words": "as those of the white toga, of espousals"
+    },
+    {
+     "line": 5991,
+     "words": "I shall be merely a spectator of the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the treatise, lines 4968-6432, and the closing Elucidations, lines 6434-6503"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "the treatise's opening note and Elucidations, and the volume's introductions, lines 560-1430"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Idol-makers in the Church",
+   "ref": "chs. 6-7",
+   "lines": [
+    5281,
+    5336
+   ],
+   "anchor": {
+    "line": 5328,
+    "words": "Idol-artificers are chosen even"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "He holds that making idols is worshipping them, and grieves that makers are admitted, receive the Lord's body, and are chosen for church office.",
+   "limit": "A protest against local practice; it shows that others admitted people he would keep out."
+  },
+  {
+   "id": "p2",
+   "label": "Schoolmasters and pagan literature",
+   "ref": "ch. 10",
+   "lines": [
+    5485,
+    5557
+   ],
+   "anchor": {
+    "line": 5528,
+    "words": "Learning literature is allowable for believers"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C10.S7",
+    "C8.S7",
+    "C11.S3"
+   ],
+   "establishes": "A Christian may learn pagan literature as necessary, but should not teach it, since teaching commends the gods and schools keep their festivals.",
+   "limit": "His ruling, answering an objection; it shows the question was raised, not what Christian teachers did."
+  },
+  {
+   "id": "p3",
+   "label": "Trade and the incense seller",
+   "ref": "ch. 11",
+   "lines": [
+    5561,
+    5640
+   ],
+   "anchor": {
+    "line": 5625,
+    "words": "With what mouth will a Christian"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "He links covetousness with idolatry and rules out trade that supplies idols, including selling incense for sacrifice.",
+   "limit": "One strict view; he allows that the same goods have other uses, such as medicine and burial."
+  },
+  {
+   "id": "p4",
+   "label": "But how am I to live?",
+   "ref": "ch. 12",
+   "lines": [
+    5644,
+    5708
+   ],
+   "anchor": {
+    "line": 5693,
+    "words": "Faith fears not famine"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C10.S7",
+    "C12.S6"
+   ],
+   "establishes": "Answering believers who plead need for themselves and their families, he says faith must leave trades and even family behind rather than serve idols.",
+   "limit": "An exhortation; it shows the cost some feared, not how many gave up their work."
+  },
+  {
+   "id": "p5",
+   "label": "Pagan holidays and Christian feasts",
+   "ref": "chs. 13-14",
+   "lines": [
+    5712,
+    5855
+   ],
+   "anchor": {
+    "line": 5818,
+    "words": "To live with heathens is lawful"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S2",
+    "C7.S6"
+   ],
+   "establishes": "Christians may live among pagans but not share their Saturnalia, New Year and other festivals; he says Christians have their own frequent feast days.",
+   "limit": "His complaint shows that Christians did join these festivals."
+  },
+  {
+   "id": "p6",
+   "label": "Lamps, laurels and honouring the emperor",
+   "ref": "ch. 15",
+   "lines": [
+    5858,
+    5955
+   ],
+   "anchor": {
+    "line": 5887,
+    "words": "the image of Cæsar, which is on the coin"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S3",
+    "C11.S2"
+   ],
+   "establishes": "Lamps and laurel on doors honour false gods; obedience to rulers holds within limits, and Caesar gets money while God gets the person.",
+   "limit": "A strict reading for a disputed custom; the vision he reports about a brother is his own witness."
+  },
+  {
+   "id": "p7",
+   "label": "Sacrifices, offices and official dress",
+   "ref": "chs. 17-18",
+   "lines": [
+    5998,
+    6136
+   ],
+   "anchor": {
+    "line": 6016,
+    "words": "a dispute whether a servant of God"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S3",
+    "C9.S4",
+    "C11.S2"
+   ],
+   "establishes": "He reports a recent dispute over holding office, doubts it can be done without idolatry, and says Christ rejected worldly dignity and power.",
+   "limit": "His side of a live argument; others appealed to Joseph and Daniel."
+  },
+  {
+   "id": "p8",
+   "label": "Can a Christian be a soldier?",
+   "ref": "ch. 19",
+   "lines": [
+    6145,
+    6177
+   ],
+   "anchor": {
+    "line": 6169,
+    "words": "But how will a Christian man war"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "He answers that a believer cannot serve, even in the lower ranks or in peacetime, since the Lord disarmed Peter and every soldier.",
+   "limit": "One writer's short ruling. The question was being asked, and he answers those who pointed to biblical soldiers. His Apology, ch. 42, says Christians \"fight with you\"."
+  }
+ ]
+}

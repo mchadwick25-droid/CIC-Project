@@ -1,0 +1,306 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/to-scapula",
+ "file": "anf03_tertullian.xml",
+ "title": "To Scapula (Tertullian)",
+ "row_ids": [
+  "anf03_tertullian--to-scapula"
+ ],
+ "work_lines": [
+  8640,
+  8964
+ ],
+ "in_brief": "A short appeal and warning to Scapula, whom the editor identifies as proconsul of Carthage, during action against Christians. It argues that worship cannot be forced, that Christians are loyal to the emperor, and that persecuting them brings God's anger. Its date is uncertain.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints this as Tertullian's work. The two scholars' chronologies it tabulates, Neander's and Kaye's, both list To Scapula among his writings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1088,
+     "words": "33. Ad Scapulam."
+    },
+    {
+     "line": 1145,
+     "words": "28. Ad Scapulam."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The writer sends it to Scapula, out of concern for him and for all enemies of the Christians. The volume's editor identifies Scapula as proconsul of Carthage.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8665,
+     "words": "We have sent, therefore, this tract to you in no alarm"
+    },
+    {
+     "line": 8922,
+     "words": "Scapula was Proconsul of"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Christians are suffering legal action. The writer says Scapula has condemned Mavilus of Adrumetum to the beasts, and that governors of Legio and Mauritania are persecuting now.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8792,
+     "words": "condemned Mavilus of Adrumetum to the wild beasts"
+    },
+    {
+     "line": 8870,
+     "words": "enduring persecution from the governors of Legio and"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It calls itself a tract sent to its reader. It aims to warn him against fighting with God, and closes by urging him to spare himself, Carthage and the province.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8665,
+     "words": "We have sent, therefore, this tract to you"
+    },
+    {
+     "line": 8800,
+     "words": "to frighten you, but we would save all men if possible"
+    },
+    {
+     "line": 8898,
+     "words": "Spare thyself, if not us poor Christians! Spare Carthage"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The writer speaks as \"we\", a Christian pleading for his own community before those acting against it. The claims about Christian conduct and about persecutors' misfortunes are his side's account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8681,
+     "words": "We are worshippers of one God"
+    },
+    {
+     "line": 8761,
+     "words": "signs of God’s impending wrath"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The volume's editor calls the date conjectural and suggests 217. He reasons that it was written after the death of the emperor Severus, to whom chapter four looks back.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8923,
+     "words": "Carthage, and though its date is conjectural"
+    },
+    {
+     "line": 8924,
+     "words": "It was composed after the death of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "The editor's footnote says the tract shows no trace of Montanism. The Neander and Kaye chronologies printed in the same volume both place it among Tertullian's Montanist writings.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8646,
+     "words": "this tract contains no trace of Montanism"
+    },
+    {
+     "line": 1075,
+     "words": "II. Montanist."
+    },
+    {
+     "line": 1143,
+     "words": "III. Montanist (probably)."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work is Latin. This volume gives Thelwall's English translation; a Latin text is held in Oehler's 1853 edition.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8651,
+     "words": "Translated by the Rev. S."
+    },
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 51193,
+     "words": "neqae  eipa^schmiB  neque  pertimescinms"
+    },
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 51207,
+     "words": "Septimii  Florentis  Terlnlliani  ad  Scapulam"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The English is by S. Thelwall in Ante-Nicene Fathers volume 3, with the volume editor's bracketed footnotes and a closing note on Scapula and the date.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8651,
+     "words": "Translated by the Rev. S."
+    },
+    {
+     "line": 8917,
+     "words": "Elucidations."
+    },
+    {
+     "line": 8922,
+     "words": "Scapula was Proconsul of"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The writer says Christians are nearly the majority in every city. This is an advocate's claim inside a plea, made to show their patience despite their numbers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8736,
+     "words": "though our numbers are so great—constituting all but the majority"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "He tells of persecuting rulers who lost their sight, fell sick or were painfully reminded of their sin, as warnings. The link to God's anger is his reading of events.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8771,
+     "words": "of some provincial rulers, who in their last hours"
+    },
+    {
+     "line": 8777,
+     "words": "Vigellius Saturninus, who first here used the sword against us"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "It names officials who had dealt leniently with Christians, such as Cincius Severus, Vespronius Candidus, Asper and Pudens, and offers them as examples for Scapula.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8815,
+     "words": "But how many rulers, men more resolute and more cruel"
+    },
+    {
+     "line": 8825,
+     "words": "Pudens, too, at once dismissed a Christian"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "the work and its notes, lines 8640-8964, and the heading of Oehler's apparatus for Ad Scapulam"
+  },
+  {
+   "field": "place",
+   "looked_in": "the work, lines 8655-8913: it speaks of Carthage but no line read states where it was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Worship cannot be forced; Christians pray for the emperor",
+   "ref": "Chapter II",
+   "lines": [
+    8680,
+    8742
+   ],
+   "anchor": {
+    "line": 8685,
+    "words": "a fundamental human right, a privilege of nature"
+   },
+   "speaker": "The writer, for the Christians, to Scapula",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "Each should worship by conviction, and compelled sacrifice does the gods no service. Christians honour the emperor as second to God and offer prayer, not blood, for his safety.",
+   "limit": "A plea from a persecuted side, made to a Roman official. It states what this writer claims for his community, not how Christians later used power."
+  },
+  {
+   "id": "p2",
+   "label": "Governors who let Christians go, and help Christians gave",
+   "ref": "Chapter IV",
+   "lines": [
+    8798,
+    8873
+   ],
+   "anchor": {
+    "line": 8815,
+    "words": "But how many rulers, men more resolute and more cruel"
+   },
+   "speaker": "The writer, to Scapula",
+   "questions": [
+    "C9.S1",
+    "C13.S2",
+    "C13.S3"
+   ],
+   "establishes": "He lists officials who avoided condemning Christians, cures and deliverance from demons, rain after Christian prayer, and his community's conduct, and says persecution continues elsewhere with the sword.",
+   "limit": "An advocate's selection of cases to move a judge. The cures and the rain are his reports and his interpretation."
+  },
+  {
+   "id": "p3",
+   "label": "A crowd that offered itself, and why martyrs draw others",
+   "ref": "Chapter V",
+   "lines": [
+    8877,
+    8913
+   ],
+   "anchor": {
+    "line": 8882,
+    "words": "When Arrius Antoninus was driving things hard in"
+   },
+   "speaker": "The writer, to Scapula",
+   "questions": [
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "He tells of Christians in Asia presenting themselves together to a judge, warns that thousands in Carthage might do the same, and says martyrs' patience leads onlookers to enquire and join.",
+   "limit": "One writer's rhetoric of warning. The episode in Asia is told very briefly, and the line about converts is his general claim."
+  }
+ ]
+}

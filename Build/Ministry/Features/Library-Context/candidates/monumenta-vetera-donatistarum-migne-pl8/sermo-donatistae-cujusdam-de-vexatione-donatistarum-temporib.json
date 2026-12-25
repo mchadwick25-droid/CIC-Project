@@ -10,7 +10,7 @@
   89,
   727
  ],
- "in_brief": "A Latin sermon by an unnamed Donatist preacher for the yearly memorial of people killed when troops took churches in Carthage. It tells the violence from the victims' side and attacks the Catholics. Its date and title are disputed.",
+ "in_brief": "A Latin sermon by an unnamed Donatist preacher for the yearly memorial of people killed by soldiers in church at Carthage. It tells the violence from the victims' side and attacks the Catholics. Its date and title are disputed.",
  "claims": [
   {
    "id": "c1",
@@ -56,7 +56,7 @@
   {
    "id": "c3",
    "field": "genre",
-   "statement": "A sermon for the yearly commemoration of Donatist dead, headed 12 March, telling of killings by soldiers in Carthage churches, set inside exhortation and attack.",
+   "statement": "A sermon for the yearly commemoration of Donatist dead, headed 12 March. It tells of killings by soldiers in church at Carthage, set inside exhortation and attack.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -199,13 +199,17 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "Honoratus, bishop of Sicilibba, is wounded; a bishop from Advocata is killed. A note in this edition takes them as one man; Monceaux treats them as two.",
+   "statement": "Honoratus, bishop of Sicilibba, is wounded; a bishop arriving from Abvocata is killed. A note in this edition takes them as one man; Monceaux treats them as two.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 527,
      "words": "episcopi jugulum tribuni gladius elsi non penetravit"
+    },
+    {
+     "line": 621,
+     "words": "At vero memoratus episcopus ex Abvocatensi"
     },
     {
      "line": 743,
@@ -285,6 +289,24 @@
      "words": "Ursatium aliis priorem fuisse osten"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Monceaux calls it the only fairly precise information we have on the persecution of 317. That value rests on his date, which this edition's editor does not share.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 3263,
+     "words": "seuls renseignements un peu précis"
+    },
+    {
+     "line": 185,
+     "words": "runtur contigisse circa annum $40, aut paulo post,"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -295,16 +317,14 @@
    "ref": "Sermon, opening (§ I)",
    "lines": [
     229,
-    299
+    324
    ],
    "anchor": {
     "line": 249,
     "words": "cur non magis subdolæ fraudes"
    },
    "speaker": "The preacher",
-   "questions": [
-    "C13.S5"
-   ],
+   "questions": [],
    "establishes": "He asks that hidden frauds be written and read like open persecutions, to warn the unwary, strengthen the faithful and prepare beginners for trials.",
    "limit": "One Donatist preacher's reason for commemoration. Footnotes and page headings are mixed into these lines."
   },
@@ -313,7 +333,7 @@
    "label": "The call to unity, money, soldiers and a profaned basilica",
    "ref": "Sermon, §§ II-IV",
    "lines": [
-    308,
+    299,
     397
    ],
    "anchor": {
@@ -326,7 +346,7 @@
     "C9.S2"
    ],
    "establishes": "He presents unity as the devil's scheme: lapsed clergy restored, money offered, judges and troops brought in, the rich threatened, a basilica turned into a place of revelry.",
-   "limit": "A polemical account from the losing side; the words about unity are the preacher's invention for the devil. Columns are interleaved, with editor's notes."
+   "limit": "A polemical account from the injured side. The words about unity are put in the devil's mouth by the preacher. Columns are interleaved, with editor's notes."
   },
   {
    "id": "p3",
@@ -343,7 +363,8 @@
    "speaker": "The preacher",
    "questions": [
     "C9.S5",
-    "C9.S1"
+    "C9.S1",
+    "C13.S5"
    ],
    "establishes": "Worshippers gather knowing what may come; soldiers kill with clubs; a bishop's throat is wounded; the dead are buried inside, and the day is kept yearly.",
    "limit": "A partisan account. Sections are out of order in the scan, and notes are mixed in."

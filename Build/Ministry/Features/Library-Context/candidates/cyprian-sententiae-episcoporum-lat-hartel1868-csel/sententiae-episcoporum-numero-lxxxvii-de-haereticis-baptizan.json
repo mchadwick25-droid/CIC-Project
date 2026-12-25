@@ -1,0 +1,485 @@
+{
+ "schema_version": 1,
+ "work_key": "cyprian-sententiae-episcoporum-lat-hartel1868-csel/sententiae-episcoporum-numero-lxxxvii-de-haereticis-baptizan",
+ "file": "cyprian_sententiae-episcoporum-lat_hartel1868-csel3-tei.txt",
+ "title": "Opinions of eighty-seven bishops on baptizing heretics (Council of Carthage under Cyprian)",
+ "row_ids": [
+  "cyprian_sententiae-episcoporum-lat_hartel1868-csel3-tei--sententiae-episcoporum-numero-lxxxvii-de-haereticis-2",
+  "cyprian_sententiae-episcoporum-lat_hartel1868-csel3-tei--sententiae-episcoporum-numero-lxxxvii-de-haereticis"
+ ],
+ "work_lines": [
+  105,
+  1521
+ ],
+ "in_brief": "A Latin record of a church meeting at Carthage on 1 September. Bishops from Africa, Numidia and Mauretania give their views one by one on baptizing people who come from heresy, with Cyprian opening and closing. It gives one side of a disputed question.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work records the opinions of eighty-seven bishops on baptizing heretics. Each opinion stands under its speaker's name, and they range from one line to a short argument.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105,
+     "words": "SENTENTIAE EPISCOPORVM NVMERO LXXXVII DE HAERETICIS BAPTIZANDIS"
+    },
+    {
+     "line": 156,
+     "words": "Ego unum baptismum in ecclesia sola scio"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Cyprian of Carthage opens the meeting, and the opinions then follow under their speakers' names. Cyprian gives his own opinion last.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "idem rescripserit, Cyprianus"
+    },
+    {
+     "line": 1514,
+     "words": "Cyprianus a Cartagine dixit"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "Natalis of Oea says he speaks also for Pompeius of Sabrata and Dioga of Leptis Magna, who were absent and had charged him with this.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1474,
+     "words": "Tam ego praesens, quam pompeius Sabratensis"
+    },
+    {
+     "line": 1475,
+     "words": "Dioga Leptimagnensis, qui mihi mandauerunt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The meeting at Carthage gathered many bishops from the province of Africa, Numidia and Mauretania, with presbyters and deacons, while a very large part of the laity was present.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 107,
+     "words": "Cum in unum Cartaginem conuenissent"
+    },
+    {
+     "line": 108,
+     "words": "episcopi plurimi ex prouincia Africa Numidia Mauritania"
+    },
+    {
+     "line": 109,
+     "words": "praesentibus etiam plebis maxima"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Scholars disagree whether the meeting answered a letter from Stephen of Rome on baptism by heretics, or met before it arrived. Koch in 1910 lists names on both sides.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "koch_cyprian-und-der-roemische-primat-deu_1910.txt",
+     "line": 2708,
+     "words": "dritte  karthagische  Konzil,  der  Ankunft"
+    },
+    {
+     "file": "koch_cyprian-und-der-roemische-primat-deu_1910.txt",
+     "line": 2724,
+     "words": "Datierung  des  Konzils  vor  der  Ankunft"
+    },
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 56833,
+     "words": "When Stephen, Bishop of Rome, Had by His Letters Condemned"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The opening dates the meeting to the Kalends of September, that is, 1 September.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 107,
+     "words": "Cartaginem conuenissent kalendis Septem"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Held works differ on the year. Hartel's heading and Bardenhewer give 256, and Bardenhewer notes that Nelke gives 255. A heading in the Ante-Nicene Fathers translation gives 258.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 15556,
+     "words": "CHR. N. CCLVl HABITVM"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2517,
+     "words": "1.  September  256  (nach  Nelke  255)"
+    },
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 56838,
+     "words": "Kalends of September, <span class=\"sc\" id=\"iv.vi.i-p5.3\">a.d.</span> 258"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Jubaianus's letters and Cyprian's reply on baptizing heretics were read, and Cyprian asked each bishop for his view. Crescens of Cirta also mentions a letter to Stephen among those read.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "lectae essent litterae Iubaiani ad Cyprianum factae"
+    },
+    {
+     "line": 121,
+     "words": "superest ut de hac ipsa"
+    },
+    {
+     "line": 378,
+     "words": "dilectissimi nostri ad Iubaianum itemque ad Stephanum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Cyprian says they will judge no one and remove no one from communion for differing, since no bishop among them sets himself up as bishop of bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 138,
+     "words": "neminem iudicantes aut a"
+    },
+    {
+     "line": 140,
+     "words": "neque enim quisquam nostrum episcopum se episcoporum constituit"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Benson in 1897 notes that all eighty-seven opinions go one way, though the Book on Rebaptism shows that an informed opposing view existed and was not represented.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 25194,
+     "words": "the  eighty-seven  sentences  voiced  only  one"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 25198,
+     "words": "evidence  which  the  Book  on  Rebaptism  gives"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Augustine later quoted the council's opinions and answered them in Books VI and VII of his work on baptism, holding that Cyprian was mistaken on this point.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 13312,
+     "words": "In which is considered the Council of Carthage"
+    },
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 14308,
+     "words": "In which the remaining judgments of the Council of Carthage are examined"
+    },
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 13348,
+     "words": "baptism of schismatics and heretics was contrary"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The Ante-Nicene Fathers note reads the words about a bishop of bishops as a rebuke to Stephen. Benson reports writers who see no allusion to Stephen there.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 56873,
+     "words": "Of course this implies a rebuke to the assumption of Stephen"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 21948,
+     "words": "It  is  impossible  for  me  to"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The text is in Latin. Bardenhewer reports that it was put into Greek, and from Greek into Syriac in 687.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2550,
+     "words": "sind  aus  dem  Lateinischen  ins  Griechische  und  im  Jahre  687"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Hartel's manuscript list notes that one witness, the Seguierianus, lacks opinions 53 to 67. He also lists Augustine's quotations as a witness.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 15559,
+     "words": "deest sententia 53—67"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 15565,
+     "words": "A = Augustinus de baptismo contra Donatistas"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This file is a machine-corrected transcription of Hartel's 1868 Vienna edition. It omits the list of manuscript signs, leaves footnotes untied to their lines, and keeps slips such as \"i eccatorum\".",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "machine-corrected transcription of the printed edition"
+    },
+    {
+     "line": 9,
+     "words": "This file omits the manuscript sigla lists"
+    },
+    {
+     "line": 1039,
+     "words": "i eccatorum dare qui potestatem"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Von Soden in 1909 judged Hartel's edition of this document a failure and announced a new one. Bardenhewer lists that new edition.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "vonsoden_ketzertaufstreit-rom-karthago-deu_1909.txt",
+     "line": 761,
+     "words": "da die von Hartel besorgte misslungen ist"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2538,
+     "words": "neue  Ausgabe  der  Sententiae  bei  v.  Soden"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "who wrote down the proceedings: preface and ending of the text (lines 105-150, 1500-1534), Bardenhewer lines 2510-2545, Benson lines 21875-22000"
+  },
+  {
+   "field": "audience",
+   "looked_in": "who the written record was meant for: opening and ending of the text (lines 105-150, 1489-1534), Bardenhewer lines 2510-2560"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Cyprian opens the meeting",
+   "ref": "Preface",
+   "lines": [
+    105,
+    150
+   ],
+   "anchor": {
+    "line": 140,
+    "words": "neque enim quisquam nostrum episcopum se episcoporum constituit"
+   },
+   "speaker": "Cyprian of Carthage, after the narrator's opening",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Who met and why. Cyprian asks each bishop for his view, says none is bishop over the others, and leaves judgment to Christ.",
+   "limit": "This is how Cyprian frames this one meeting; it does not show how disputes were decided elsewhere. The laity are recorded as present, while the opinions are asked of the bishops."
+  },
+  {
+   "id": "p2",
+   "label": "Water and Spirit together",
+   "ref": "Opinion 5, Nemesianus",
+   "lines": [
+    244,
+    326
+   ],
+   "anchor": {
+    "line": 282,
+    "words": "Spiritus sine aqua separatim"
+   },
+   "speaker": "Nemesianus of Thubunae",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "One bishop argues that new birth needs both water and Spirit, so laying on hands alone is not enough. Those from heresy or schism cannot be saved without baptism in the catholic church.",
+   "limit": "One bishop's opinion at this council, argued against people who receive converts by laying on of hands. Hartel's note gives the words separatim operari as his own restoration."
+  },
+  {
+   "id": "p3",
+   "label": "Heretics baptized, returning members restored",
+   "ref": "Opinion 22, Cassius",
+   "lines": [
+    592,
+    606
+   ],
+   "anchor": {
+    "line": 601,
+    "words": "in ecclesiam recipi, absque his qui de ecclesia"
+   },
+   "speaker": "Cassius of Macomades",
+   "questions": [
+    "C4.S4",
+    "C6.S5"
+   ],
+   "establishes": "Cassius would baptize heretics who come to the church, but restore by laying on of hands the faithful who had gone over to heresy.",
+   "limit": "One bishop's brief statement. It shows the distinction he draws, not how restoration was carried out."
+  },
+  {
+   "id": "p4",
+   "label": "Truth over custom",
+   "ref": "Opinion 30, Libosus",
+   "lines": [
+    748,
+    756
+   ],
+   "anchor": {
+    "line": 752,
+    "words": "ego sum consuetudo. itaque ueritate manifestata cedat consuetudo"
+   },
+   "speaker": "Libosus of Vaga",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Libosus says Christ called himself truth, not custom. So custom must give way: anyone in the church who did not baptize heretics before should begin to do so now.",
+   "limit": "One bishop's argument. It implies that some in the church had followed another practice, without saying who or where."
+  },
+  {
+   "id": "p5",
+   "label": "Peter and the power to baptize",
+   "ref": "Opinion 17, Fortunatus",
+   "lines": [
+    526,
+    535
+   ],
+   "anchor": {
+    "line": 530,
+    "words": "filius super Petrum aedificauit ecclesiam"
+   },
+   "speaker": "Fortunatus of Thuccabor",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "Fortunatus says Christ built the church on Peter, not on heresy, and gave the power to baptize to bishops, not to heretics.",
+   "limit": "One bishop's reading. He speaks of bishops in general; the lines give his view of who may baptize, not a ruling about Rome."
+  },
+  {
+   "id": "p6",
+   "label": "Not baptizing again",
+   "ref": "Opinion 35, Adelphius",
+   "lines": [
+    824,
+    831
+   ],
+   "anchor": {
+    "line": 828,
+    "words": "tam ut rebaptizare nos dicant"
+   },
+   "speaker": "Adelphius of Thasualthe",
+   "questions": [],
+   "establishes": "Adelphius rejects the charge that they rebaptize. In his view the church does not baptize heretics again, it baptizes them.",
+   "limit": "This is the speaker's own side answering a charge. He calls the critics only some people, and their case is given only in his words."
+  },
+  {
+   "id": "p7",
+   "label": "Cyprian's closing opinion",
+   "ref": "Opinion 87, Cyprian",
+   "lines": [
+    1513,
+    1521
+   ],
+   "anchor": {
+    "line": 1516,
+    "words": "Meam sententiam plenissime exprimit epistula"
+   },
+   "speaker": "Cyprian of Carthage",
+   "questions": [],
+   "establishes": "Cyprian refers to his letter to Jubaianus: those who come from heresy are to receive the church's one baptism, so that enemies may become friends.",
+   "limit": "A short closing that leans on the letter for its reasons; the letter is not part of this text."
+  },
+  {
+   "id": "p8",
+   "label": "Bishops as successors of the apostles",
+   "ref": "Opinion 79, Clarus",
+   "lines": [
+    1406,
+    1414
+   ],
+   "anchor": {
+    "line": 1411,
+    "words": "quibus nos successimus eadem potestate"
+   },
+   "speaker": "Clarus of Mascula",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Clarus says Christ gave his power to the apostles alone, and that bishops have succeeded them and govern the church with the same power. So heretics cannot give Christ's baptism.",
+   "limit": "One bishop's claim, made to argue against baptism by heretics. He asserts the succession; he does not trace it."
+  }
+ ]
+}

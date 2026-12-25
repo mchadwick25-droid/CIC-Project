@@ -10,7 +10,7 @@
   5166,
   5628
  ],
- "in_brief": "A Latin account by a companion of Marianus, a reader, and James, a deacon, who were arrested near Cirta in Numidia, tortured, imprisoned and executed. The writer addresses fellow Christians and says the martyrs asked him to tell their struggle. Much space goes to dreams and visions in prison.",
+ "in_brief": "A Latin account by a companion of Marianus, a reader, and James, a deacon, who were arrested near Cirta in Numidia, tortured, imprisoned and executed. The writer addresses fellow Christians and says the martyrs asked him to tell their struggle. Dreams and visions fill much of it. Some critics thought it artificial; Delehaye (1921) defends it.",
  "claims": [
   {
    "id": "c1",
@@ -89,7 +89,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "It is a martyr narrative in a letter-like address, telling arrest, torture, prison visions and executions, and ending in a doxology.",
+   "statement": "It is a martyr narrative in a letter-like address, telling arrest, torture, dreams and visions, and executions, and ending in a doxology.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -162,6 +162,89 @@
      "words": "Text nach P. Franchi de’ Cavalieri (F), Passio SS. Mariani"
     }
    ]
+  },
+  {
+   "id": "c11",
+   "field": "place",
+   "statement": "The arrest comes at Muguas, close to Cirta. The prisoners are held at Cirta, then sent to the governor and into prison at Lambaesis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5190,
+     "words": "ueneramus ad locum qui appellatur Muguas"
+    },
+    {
+     "line": 5284,
+     "words": "a Muguis in Cirtensem coloniam"
+    },
+    {
+     "line": 5508,
+     "words": "iterum Lambesitanus carcer accepit"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Delehaye (1921) reports that some critics saw this Passion as part of an artificial African genre modelled on Perpetua's. He admits literary influence but judges the account ancient and its visions not copied.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3272,
+     "words": "certains critiques5 qui déduisent des analogies"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3422,
+     "words": "tique et que le contrôle de l'histoire la met dans un"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3438,
+     "words": "chet propre, et on n'est pas admis à prétendre"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Delehaye reports an attempt to show that one writer, the deacon Pontius, wrote both this Passion and that of Montanus and Lucius. He finds none of the arguments decisive.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3280,
+     "words": "* On a essayé de démontrer que les deux Passions"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3287,
+     "words": "ble thèse ne nous a paru décisif"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Delehaye notes a late rock inscription near Cirta naming Marianus and James under 2 September. Read as marking their death there, it would contradict this account, which sets it near Lambaesis.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3379,
+     "words": "le rocher près de Cirta sur les bords de l'Amsaga"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3385,
+     "words": "laquelle Marianus et Jacques sont tombés aux environs"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -172,7 +255,7 @@
    "ref": "Chapter I",
    "lines": [
     5166,
-    5183
+    5186
    ],
    "anchor": {
     "line": 5178,
@@ -191,7 +274,7 @@
    "ref": "Chapters II-IV",
    "lines": [
     5188,
-    5277
+    5309
    ],
    "anchor": {
     "line": 5191,
@@ -201,8 +284,8 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "A persecution around Cirta, pressing also on exiles; bishops Agapius and Secundinus, brought from exile, lodge with the group; soon soldiers come for Marianus and James.",
-   "limit": "One local outbreak as a sympathiser saw it, in heated language about the governor and officials."
+   "establishes": "Persecution around Cirta reaches even those already exiled. Two bishops, brought back from exile, lodge with the group. Two days later centurions and a crowd raid the farmhouse; Marianus and James confess and are jailed.",
+   "limit": "One local outbreak as a companion of the martyrs saw it, in heated language about the governor and officials."
   },
   {
    "id": "p3",
@@ -241,8 +324,8 @@
     "C13.S7",
     "C3.S6"
    ],
-   "establishes": "A prisoner reports seeing Cyprian at a heavenly tribunal and a green, well-watered place, and drinking there with thanks to God.",
-   "limit": "One dream, reported by a companion; it shows hope among these prisoners, not a settled teaching about heaven."
+   "establishes": "A prisoner reports a dream of a high white tribunal where Cyprian sits beside the judge, then of a green, wooded place with a spring, where he drinks and gives thanks to God.",
+   "limit": "One dream, reported by a companion; it shows hope among these prisoners, not a settled teaching about life after death."
   },
   {
    "id": "p5",
@@ -278,9 +361,10 @@
    "speaker": "The companion, quoting James's dream",
    "questions": [
     "C9.S1",
-    "C9.S2"
+    "C9.S2",
+    "C13.S7"
    ],
-   "establishes": "Lay Christians are executed first and clergy held back; James dreams of a joyful feast with the dead, and he and Marianus are then sentenced.",
+   "establishes": "Lay Christians are executed first and clergy held back. James dreams of the martyred Agapius at a joyful feast, to which a martyred boy invites him and Marianus; both are then sentenced.",
    "limit": "The governor's motive is the writer's interpretation; the dream is reported speech."
   },
   {

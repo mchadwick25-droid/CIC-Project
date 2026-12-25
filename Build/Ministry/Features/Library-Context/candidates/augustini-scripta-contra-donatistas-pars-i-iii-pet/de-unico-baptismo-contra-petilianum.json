@@ -10,7 +10,7 @@
   60949,
   62769
  ],
- "in_brief": "Augustine's reply, written for his friend Constantine, to a book on baptism by Petilian, Donatist bishop of Constantine. Augustine argues that baptism given outside the Catholic Church is still Christ's and must not be repeated, though it does not save while a person stays apart.",
+ "in_brief": "Augustine's reply, written for a friend, Constantine, to a book on baptism said to be by Petilian, Donatist bishop of Constantine. Augustine argues that baptism given outside the Catholic Church is still Christ's and must not be repeated, though it does not save while a person stays apart. He later corrected one point of history in it.",
  "claims": [
   {
    "id": "c1",
@@ -205,7 +205,7 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "This is Petschenig's Latin text (CSEL 53, 1910). He rates an eleventh-century Orleans manuscript best, as lacking gaps found in the others.",
+   "statement": "This is Petschenig's Latin text (CSEL 53, 1910). He rates an eleventh-century Orleans manuscript best: it lacks some gaps found in all the others, though it has gaps of its own.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -224,6 +224,10 @@
     {
      "line": 60564,
      "words": "hic liber aliquot lacunas, quae"
+    },
+    {
+     "line": 60566,
+     "words": "contra lacunae codicis 0 per"
     }
    ]
   },
@@ -241,6 +245,27 @@
     {
      "line": 61252,
      "words": "De codicum praescriptionibus cf. Praefalio"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Augustine later corrected the order of events given here. The emperor Constantine had Felix's case heard first, by a proconsul, and only afterwards heard Caecilian's case himself and found him innocent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62527,
+     "words": "tunc Constantinus nec huic"
+    },
+    {
+     "line": 62750,
+     "words": "in ordine temporum postea consideratum aliter inuentum est"
+    },
+    {
+     "line": 62751,
+     "words": "nam prius memoratus imperator causam Felicis fecit audiri"
     }
    ]
   }
@@ -292,7 +317,7 @@
   {
    "id": "p3",
    "label": "True baptism outside the church that does not save",
-   "ref": "Section 8 and chapter 6",
+   "ref": "Section 8 (chapters 5-6)",
    "lines": [
     61509,
     61554
@@ -307,7 +332,7 @@
     "C6.S4"
    ],
    "establishes": "Baptism given outside the church is real, yet harms rather than saves those who hold it apart from unity.",
-   "limit": "One bishop's view of those outside his church; not a statement about people who never heard."
+   "limit": "One bishop's view. He argues by comparison with pagans who worshipped the true God unknowingly, and says that worship did not bring them salvation either."
   },
   {
    "id": "p4",
@@ -349,20 +374,23 @@
   },
   {
    "id": "p6",
-   "label": "Charges against the bishops of Rome",
-   "ref": "Chapter 16",
+   "label": "Charges against bishops of Rome and Africa",
+   "ref": "Chapter 16, sections 27-30",
    "lines": [
     62436,
-    62480
+    62622
    ],
    "anchor": {
     "line": 62440,
     "words": "Marcellinus et presbyteri eius Miltiades"
    },
    "speaker": "Augustine",
-   "questions": [],
-   "establishes": "Petilian accused Marcellinus, Miltiades and other Roman clergy of surrendering books and offering incense; Augustine denies it and says no proof was attempted.",
-   "limit": "A denial by one side. It reports the charge through the opponent's reply."
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Petilian accused Marcellinus, Miltiades and others of surrendering books and offering incense. Augustine calls them innocent, says no proof was tried, and adds that such men, good or bad, neither crown nor condemn the church.",
+   "limit": "A denial by one side, reporting the charge through the reply. Augustine later corrected the order of events in section 28.",
+   "read_with": "Augustine's own correction, printed after the work, lines 62734-62759"
   }
  ]
 }

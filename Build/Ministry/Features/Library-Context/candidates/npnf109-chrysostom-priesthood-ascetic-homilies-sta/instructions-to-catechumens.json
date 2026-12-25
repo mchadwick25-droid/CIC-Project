@@ -1,0 +1,380 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf109-chrysostom-priesthood-ascetic-homilies-sta/instructions-to-catechumens",
+ "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+ "title": "Two Instructions to Catechumens (John Chrysostom)",
+ "row_ids": [
+  "npnf109_chrysostom-priesthood-ascetic-homilies-statutes--instructions-to-catechumens"
+ ],
+ "work_lines": [
+  11514,
+  12618
+ ],
+ "in_brief": "Two addresses to people soon to be baptized, printed under Chrysostom's name. The first explains baptism and attacks oath-taking. The second urges a changed life, plain dress among women, and an end to omens and amulets.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints both addresses as St. Chrysostom's instructions to catechumens, translated with notes by W. R. W. Stephens, assisted by T. P. Brandram.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11519,
+     "words": "St. Chrysostom:"
+    },
+    {
+     "line": 11524,
+     "words": "translated with introduction, and"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "Both instructions are headed as addressed to those about to be illuminated, which the translator's note explains as those about to be baptized.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11550,
+     "words": "To those about to be illuminated"
+    },
+    {
+     "line": 12048,
+     "words": "To those about to be illuminated; and concerning"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The translator says the hearers were catechumens in the last stage of preparation, called the competentes or elect.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11559,
+     "words": "of their preparation. It is to those who were in the final stage,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "When the first instruction was given, the speaker says, the hearers' baptism was thirty days away.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11592,
+     "words": "shall be set to pour out the wine of a tyrant, but yet thirty days,"
+    },
+    {
+     "line": 11866,
+     "words": "So then, in your case these thirty days are like some wrestling"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The second instruction looks back to the first after an interval of ten days and asks what fruit it has borne.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12053,
+     "words": "I have come to ask"
+    },
+    {
+     "line": 12065,
+     "words": "surprised if, after an interval of ten days only, we have come"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "The second instruction recalls families pleading in court for people who had reviled the emperor. This suggests Antioch after the statue riot, which the volume dates to 387.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12464,
+     "words": "happens now. When, then, they who thought fit to revile the emperor"
+    },
+    {
+     "line": 1262,
+     "words": "vices. These are his twenty-one"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "These are spoken instructions before baptism, each closing in praise to God: teaching on the rite joined to sharp moral exhortation.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12038,
+     "words": "Jesus Christ, with whom be glory to the Father together with the"
+    },
+    {
+     "line": 12615,
+     "words": "our Lord Jesus Christ, with whom be glory to the Father and to the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The preacher treats every oath as forbidden, even a truthful one sworn in the cause of justice, whoever takes it, priest or apostle.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11938,
+     "words": "say not perjury merely, but those too which happen in the cause of"
+    },
+    {
+     "line": 11956,
+     "words": "and to wipe out a long-standing evil"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The translator's notes treat the address as spoken in Greek, saying a play on the Greek word for instruction cannot be kept in English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12060,
+     "words": "Catechism, or oral instruction"
+    },
+    {
+     "line": 12064,
+     "words": "impossible to preserve the play upon words in the translation"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The text read here is the English of the Nicene and Post-Nicene Fathers volume 9, whose 1889 preface calls its translations new or thoroughly revised.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 468,
+     "words": "The translations are entirely new, or thoroughly"
+    },
+    {
+     "line": 483,
+     "words": "New York, March, 1889."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "A Benedictine editor's preface says one older 'Homily on the Statues', the twenty-first, was really a catechesis, placed second of two. It may be the Second Instruction.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 23044,
+     "words": "the Statues. But the twenty-first is a Catechesis, which we have"
+    },
+    {
+     "line": 23047,
+     "words": "on the Statues, and in front of the Catechetical Lectures; since"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The account of the renunciation formula from the Apostolic Constitutions, about candidates facing west, is the translator's note, not part of the address.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12264,
+     "words": "converts at baptism. A specimen of this vow may be read in the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "title page and both instructions, lines 11514-12618"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why prepare now, not wait for the deathbed",
+   "ref": "First Instruction, 1",
+   "lines": [
+    11567,
+    11656
+   ],
+   "anchor": {
+    "line": 11611,
+    "words": "your prudence in that you have not come to your illumination"
+   },
+   "speaker": "Chrysostom, addressing candidates",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "The preacher praises candidates who come in health, and contrasts them with those baptized on the sickbed amid weeping, who may be past answering.",
+   "limit": "One preacher's picture, drawn to praise his hearers. He says the grace given is the same; the difference lies in intention and preparation."
+  },
+  {
+   "id": "p2",
+   "label": "The washing that makes new: why 'regeneration'",
+   "ref": "First Instruction, 3",
+   "lines": [
+    11748,
+    11810
+   ],
+   "anchor": {
+    "line": 11789,
+    "words": "but a laver of regeneration? Because it does not simply take away"
+   },
+   "speaker": "Chrysostom, answering an imagined question",
+   "questions": [
+    "C4.S5",
+    "C4.S1"
+   ],
+   "establishes": "Baptism is said to cleanse every kind of sin and to remake the person, making people just without toil or good works.",
+   "limit": "A baptismal address on grace given at the font. Read with the next instruction, which demands a changed life before and after."
+  },
+  {
+   "id": "p3",
+   "label": "Those who fall can be restored",
+   "ref": "First Instruction, 4",
+   "lines": [
+    11812,
+    11856
+   ],
+   "anchor": {
+    "line": 11850,
+    "words": "of clay, through the laver of regeneration, but to bring back again"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C4.S4",
+    "C4.S5"
+   ],
+   "establishes": "God can bring back, on careful repentance, those who received the Spirit and then lapsed, though the preacher hopes his hearers never need this.",
+   "limit": "A brief aside; he says this is not the time to speak about repentance, so no procedure is described."
+  },
+  {
+   "id": "p4",
+   "label": "Change your habits before you are baptized",
+   "ref": "Second Instruction, 2-3",
+   "lines": [
+    12235,
+    12292
+   ],
+   "anchor": {
+    "line": 12243,
+    "words": "baptized. For the laver is able to remit former sins, but there is"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "He tells anyone who has not corrected his morals not to be baptized, since sin after such grace draws heavier punishment.",
+   "limit": "A preacher's warning to candidates. It shows what he asked of them, not what was in fact required or checked."
+  },
+  {
+   "id": "p5",
+   "label": "No poverty or slavery bars virtue or grace",
+   "ref": "Second Instruction, 3",
+   "lines": [
+    12292,
+    12345
+   ],
+   "anchor": {
+    "line": 12340,
+    "words": "anybody be a slave, he is rejected. But the King of Heaven seeks"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C8.S3",
+    "C13.S1"
+   ],
+   "establishes": "Unlike an army, the heavenly King takes slaves, the aged and the maimed; no one, not even the devil, can injure a faithful soul.",
+   "limit": "Speaks of access to grace and virtue. These lines call slavery not one's own doing and do not argue for or against freeing anyone."
+  },
+  {
+   "id": "p6",
+   "label": "Confess to God alone; sing psalms at work",
+   "ref": "Second Instruction, 4",
+   "lines": [
+    12376,
+    12420
+   ],
+   "anchor": {
+    "line": 12379,
+    "words": "the midst, and to tell out our errors, but bids us make our defense"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C7.S5",
+    "C10.S7"
+   ],
+   "establishes": "At this remission God does not make the person tell sins before others; a craftsman can sing psalms in his workshop as in a monastery.",
+   "limit": "Said of the forgiveness given in baptism to these candidates. It should not be stretched into a rule about sins committed afterwards."
+  },
+  {
+   "id": "p7",
+   "label": "Pearls and the hungry poor",
+   "ref": "Second Instruction, 4",
+   "lines": [
+    12420,
+    12495
+   ],
+   "anchor": {
+    "line": 12433,
+    "words": "mayest wear one pearl drop, countless poor people are pinched with"
+   },
+   "speaker": "Chrysostom, addressing women",
+   "questions": [
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "He urges women to give ornaments to Christ through the poor, and to adorn themselves instead with modesty and kindness.",
+   "limit": "Moral exhortation aimed at women's dress and marriage, with the period's assumptions about husbands; it does not show how hearers responded."
+  },
+  {
+   "id": "p8",
+   "label": "Renounce Satan: omens, amulets, charms",
+   "ref": "Second Instruction, 5",
+   "lines": [
+    12506,
+    12616
+   ],
+   "anchor": {
+    "line": 12571,
+    "words": "And what is one to say about them who use charms and"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C13.S6",
+    "C7.S1"
+   ],
+   "establishes": "Candidates renounce Satan and his pomp; the preacher condemns omens, amulets with coins of Alexander and incantations, rejecting the defence that the woman who uses them is a Christian.",
+   "limit": "Shows that such practices were found close enough to his hearers to be rebuked; it is the preacher's judgement of them."
+  }
+ ]
+}

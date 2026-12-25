@@ -60,9 +60,9 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Older editors place him differently within the second century: Routh about its middle, Grabius from late Hadrian into Antoninus, Gallandius about 136, the ANF editor its first half.",
+   "statement": "Older editors date within the second century: Routh places Aristo about its middle, Grabius from late Hadrian into Antoninus, the ANF editor its first half; Gallandius dates the dialogue about 136.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 5918,
@@ -86,7 +86,7 @@
   {
    "id": "c4",
    "field": "dependency",
-   "statement": "Origen quotes the critic Celsus saying he had read a dispute of one Papiscus and Jason, so the work was already circulating when Celsus wrote.",
+   "statement": "Origen quotes the critic Celsus saying he knew a dispute of one Papiscus and Jason, so the work was already circulating when Celsus wrote.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -154,17 +154,25 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "Two writers called Celsus appear: the critic whom Origen answers, and the later translator who wrote the Latin preface. Do not merge them.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "Two writers called Celsus appear: the critic Origen answers, and the later Latin translator. The notes cannot identify the translator, and place him anywhere from the third century to the late fifth.",
+   "basis": "editor",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 5899,
      "words": "quod Celsus, qui Hadriani"
     },
     {
-     "line": 6056,
-     "words": "Celsus quidam in Praefatione"
+     "line": 6576,
+     "words": "Quis qualisve Celsus ille fuerit non constat"
+    },
+    {
+     "line": 6582,
+     "words": "certum autem, quod cirea eadem tempora vixerit"
+    },
+    {
+     "line": 6594,
+     "words": "finem szculo quinto"
     }
    ]
   },
@@ -279,6 +287,25 @@
      "words": "sunt tamen multa in"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The ANF editor passes on a supposition that Aristo was a Jew writing to help the failing Judaism of his country, though he also reports that the Jew in the dialogue asks for baptism.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 70053,
+     "words": "been a Jew, whose work was designed to help the failing Judaism"
+    },
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 70063,
+     "words": "concludes by a request to be baptized"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -328,7 +355,7 @@
    "questions": [
     "C11.S1"
    ],
-   "establishes": "Says Jason's rebuke softened Papiscus's hard heart; Papiscus believed in Jesus as Son of God and asked Jason for the seal.",
+   "establishes": "Says gentle rebuke softened a hard Jewish heart; Papiscus believed in Jesus as Son of God and asked Jason for the seal.",
    "limit": "A Christian translator's summary of a Christian work, speaking of Jewish obstinacy. It is not evidence of an actual conversion."
   },
   {
@@ -346,7 +373,7 @@
    "speaker": "Eusebius, citing Aristo of Pella",
    "questions": [],
    "establishes": "After Bar Cochba's defeat, Hadrian's decree barred the whole Jewish nation from the region around Jerusalem, even from seeing it from afar.",
-   "limit": "Reaches us through Eusebius, who gives no title. How much of the surrounding account is Aristo's is disputed."
+   "limit": "Reaches us through Eusebius, who gives no title; Routh marks it only perhaps from the dialogue. How much surrounding account is Aristo's is disputed."
   },
   {
    "id": "p4",
@@ -365,7 +392,7 @@
     "C5.S2c"
    ],
    "establishes": "Jerome reports the wording that one hanged is God's curse, and a reading of Genesis 1:1 as 'In the Son', which he rejects.",
-   "limit": "Jerome names the dialogue, not Aristo, and gives fragments without their setting, so the speaker of the first saying is unknown."
+   "limit": "Jerome names the dialogue, not Aristo, and gives no setting. In the notes Grabius infers that Papiscus spoke the first saying, and thinks Jerome misremembered the second."
   }
  ]
 }

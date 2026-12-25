@@ -1,0 +1,469 @@
+{
+ "schema_version": 1,
+ "work_key": "calvin-geneva-council-ordonnances-ecclesiastiques/ordonnances-ecclesiastiques-de-l-eglise-de-geneve-1576-revis",
+ "file": "calvin-geneva-council_ordonnances-ecclesiastiques-fra_tournes1735.txt",
+ "title": "Ecclesiastical Ordinances of the Church of Geneva (1576 revision)",
+ "row_ids": [
+  "calvin-geneva-council_ordonnances-ecclesiastiques-fra_tournes1735--ordonnances-ecclesiastiques-de-l-eglise-de-geneve-1576"
+ ],
+ "work_lines": [
+  55,
+  2631
+ ],
+ "in_brief": "Geneva's church law as passed by its councils in 1576, in French. It sets four offices (pastors, teachers, elders, deacons) and rules on sacraments, discipline, marriage and poor relief. It shows what was ordered. It revises earlier Geneva ordinances and should not be quoted as their wording. This later printing marks some marriage articles as since changed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is church law: numbered articles under four titles, one each for pastors, teachers, elders and deacons, with rules on sacraments, marriage and care of the poor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 133,
+     "words": "il y a quatre Ordres ou"
+    },
+    {
+     "line": 2364,
+     "words": "deux efpeces de Diacres"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "It speaks for the Syndics, the Small and Great Councils and the people of Geneva. They say they first had the pastors' advice, which they judged to agree with God's word.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "Nous Syndiques Petit"
+    },
+    {
+     "line": 117,
+     "words": "avoir eu des Pafteürs & Minières de cette"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The 1871 editors of Calvin's works say the 1541 draft of Geneva's ordinances was drawn up by Calvin and the other ministers with six councillors appointed for it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871.txt",
+     "line": 1381,
+     "words": "par Calvin et les ministres ses collègues"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The title says the ordinances were passed and reviewed in the General Council on 3 June. The scan damages the year; Calvin's 1871 editors date this revision to 3 June 1576.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86,
+     "words": "De l’Eglife de Geneve , paCées"
+    },
+    {
+     "line": 88,
+     "words": "le 3. de Juin 157^."
+    },
+    {
+     "file": "calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871.txt",
+     "line": 6873,
+     "words": "Une nouvelle révision des Ordonnances fut faite en 1576"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "The held copy was printed at Geneva by the De Tournes brothers, long after 1576. The scan garbles the end of the title-page year (M.DCC and more); the file's header gives 1735.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67,
+     "words": "Chez LES FRERES DETOURNES"
+    },
+    {
+     "line": 74,
+     "words": "M. DCC. xxxr."
+    },
+    {
+     "line": 9,
+     "words": "Print Basis: Geneva: Chez les Freres de Tournes, 1735"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "Footnotes in this printing say some marriage articles, on parental consent and on cousins, had since been changed by Civil Edicts. Check the later law before treating them as in force.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1509,
+     "words": "les deux fui vans ont été"
+    },
+    {
+     "line": 1725,
+     "words": "Cét Article a été changé par l’Article III."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The 1561 text in Calvin's works has nearly the same Supper article. It calls rare celebration a fault to be corrected; the 1576 wording calls it a fault without those last words.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871.txt",
+     "line": 7738,
+     "words": "qu'on doit corriger, que de la célébrer tant"
+    },
+    {
+     "file": "calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871.txt",
+     "line": 7740,
+     "words": "qu'elle soit administrée quatre fois l'année,"
+    },
+    {
+     "line": 719,
+     "words": "que de la celebrer"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The preamble gives the aims: to keep the Gospel's teaching pure, order the church well, instruct the young and run the hospital for the poor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 101,
+     "words": "que la Doôlrine du S."
+    },
+    {
+     "line": 113,
+     "words": "aufli que la jeunelTe pour l’avenir"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The law is set for the city of Geneva and its territory. It is to be read to the General Council every five years, and may be changed only through the councils.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 126,
+     "words": "de fuivre & garder en noftre"
+    },
+    {
+     "line": 2525,
+     "words": "Et afin que cet ordre ôc police"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It is a Reformed city government's law. It says the devil overturned the ancient church's practice by setting up the Mass in the Supper's place, and forbids any act of the papist religion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 716,
+     "words": "diable a tout"
+    },
+    {
+     "line": 994,
+     "words": "Que nul aâe de la religion papiftîque ne foit"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "It joins civil and spiritual rule but forbids confusing them: the Consistory has no power to compel, and cases needing punishment go to the Council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1227,
+     "words": "n’aura nulle"
+    },
+    {
+     "line": 1449,
+     "words": "Que toutes les remonftrances Ecclelîaftiques"
+    },
+    {
+     "line": 1464,
+     "words": "toutesfois elles ne"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The text is in older French, without an English translation in this edition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "Language: fra"
+    },
+    {
+     "line": 31,
+     "words": "Original French; no English translation in this edition."
+    },
+    {
+     "line": 95,
+     "words": "Nous Syndiques Petit"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The file is raw OCR with misreadings, including some article numbers: Article CXLII, for one, reads CXLIX. Check wording and numbers against the page images before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "the source is a raw OCR (djvu) text layer"
+    },
+    {
+     "line": 2052,
+     "words": "CXLIX Que par faute du dot"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The preamble closely follows the one Calvin's 1871 editors print from the official 1541 text, so its stated aims were already in Geneva's law then.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100,
+     "words": "deré que c’eft chofè digne"
+    },
+    {
+     "file": "calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871.txt",
+     "line": 1460,
+     "words": "de recommendation sur toutes les aultres"
+    },
+    {
+     "file": "calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871.txt",
+     "line": 1464,
+     "words": "ordonne en bon estât pour la sustentation des pauvres"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Do not quote the 1576 rules as those of 1561. A wife whose travelling husband is presumed dead waits seven years here before remarrying; the 1561 text says ten.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2207,
+     "words": "jufques aprèsle terme defept ans accomplis"
+    },
+    {
+     "file": "calvin_opera-omnia-vol10-pars-prior-fra-lat_baum-cunitz-reuss1871.txt",
+     "line": 8260,
+     "words": "terme de dix ans passez"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "what prompted the 1576 review: title, preamble and closing article, lines 55-145 and 2523-2537, and the 1871 editors' note on the ordinances' history in Calvin's works, vol. 10, lines 6788-6875"
+  },
+  {
+   "field": "edition",
+   "looked_in": "what text this reprint follows: title page and file header, lines 1-90, and the index, lines 2540-2643"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The four offices, and how a pastor is chosen and sworn",
+   "ref": "Articles I-XVI",
+   "lines": [
+    91,
+    357
+   ],
+   "anchor": {
+    "line": 133,
+    "words": "il y a quatre Ordres ou"
+   },
+   "speaker": "The Syndics and Councils of Geneva, enacting law, with the minister's oath",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Four offices are set. Ministers choose a pastor, the Small Council must be satisfied, the people may object, and he swears to preach faithfully and obey the laws, keeping freedom to teach.",
+   "limit": "Geneva's prescribed order; it does not show how particular elections went. That Christ instituted the four offices is the enactors' claim."
+  },
+  {
+   "id": "p2",
+   "label": "Who may marry: age, parents' consent, refusal, widows",
+   "ref": "Title III, ch. 3, Articles XCVIII-CXII",
+   "lines": [
+    1478,
+    1659
+   ],
+   "anchor": {
+    "line": 1493,
+    "words": "Que nul jeune homme ne"
+   },
+   "speaker": "The Syndics and Councils of Geneva",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Men must be eighteen, girls fourteen. First marriages need the father's leave, unless children past twenty or eighteen asked and were ignored. Fathers may not force a match. Widows normally wait six months.",
+   "limit": "Law for Geneva, not a record of actual marriages. A footnote says Articles C to CII, on parents' consent, were later changed by Civil Edict."
+  },
+  {
+   "id": "p3",
+   "label": "Correcting ministers who do wrong",
+   "ref": "Title I, ch. 2, Articles XIX-XXVI",
+   "lines": [
+    419,
+    520
+   ],
+   "anchor": {
+    "line": 445,
+    "words": "Les ■■premiers font."
+   },
+   "speaker": "The Syndics and Councils of Geneva",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "Ministers are subject to correction: listed grave faults are intolerable, lesser ones get brotherly warning, and crimes are punished by the city and cost the office.",
+   "limit": "Rules on paper. They do not show how often ministers were charged or how fairly cases went."
+  },
+  {
+   "id": "p4",
+   "label": "Baptism and the Lord's Supper",
+   "ref": "Title I, ch. 4, Articles XXXVIII-XLVI",
+   "lines": [
+    654,
+    765
+   ],
+   "anchor": {
+    "line": 714,
+    "words": "en plus fre'quent"
+   },
+   "speaker": "The Syndics and Councils of Geneva",
+   "questions": [
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "Baptism is given by ministers at preaching time. The Supper should be frequent, yet for the present is held four times a year; those barred from it may not present infants.",
+   "limit": "Geneva's rule. The words 'for the present' suggest that four times a year was a concession, not the ideal."
+  },
+  {
+   "id": "p5",
+   "label": "Catechism and the yearly examination before Easter",
+   "ref": "Title I, ch. 6-7, Articles XLVIII-LVII",
+   "lines": [
+    778,
+    912
+   ],
+   "anchor": {
+    "line": 874,
+    "words": "il fe face"
+   },
+   "speaker": "The Syndics and Councils of Geneva",
+   "questions": [
+    "C8.S7",
+    "C7.S2"
+   ],
+   "establishes": "Heads of households must bring young dependants, servants included, to catechism; children profess their faith before first Communion; yearly house visits examine people's faith before Easter.",
+   "limit": "A requirement laid on households. It does not show how far people complied or what they believed."
+  },
+  {
+   "id": "p6",
+   "label": "Elders and Consistory: admonition, exclusion from the Supper",
+   "ref": "Title III, ch. 2, Articles LXXX-XCVII",
+   "lines": [
+    1206,
+    1475
+   ],
+   "anchor": {
+    "line": 1278,
+    "words": "Quant eft des vices notoires & publics"
+   },
+   "speaker": "The Syndics and Councils of Geneva",
+   "questions": [
+    "C7.S2",
+    "C7.S5",
+    "C6.S5"
+   ],
+   "establishes": "Faults meet private, then Consistory warning, then exclusion from the Supper; long refusal to seek it can bring a year's banishment. False teachers who persist are reported. Those who renounced the faith confess publicly.",
+   "limit": "Prescribed discipline, which also asks that it be gentle and healing. It is not a record of cases."
+  },
+  {
+   "id": "p7",
+   "label": "Divorce for adultery and quarrels in marriage",
+   "ref": "Title III, ch. 9-10, Articles CXLV-CXLIX",
+   "lines": [
+    2092,
+    2190
+   ],
+   "anchor": {
+    "line": 2114,
+    "words": "l’obligation efl; mutuelle &"
+   },
+   "speaker": "The Syndics and Councils of Geneva",
+   "questions": [
+    "C8.S4",
+    "C8.S8"
+   ],
+   "establishes": "A wife may seek divorce for adultery as a husband may, with exceptions. A husband who beats or threatens his wife, known for violent anger, is sent to the Council to be forbidden.",
+   "limit": "Law for Geneva. It does not show how courts applied it or what wives experienced."
+  },
+  {
+   "id": "p8",
+   "label": "Deacons, the hospital and care of the poor",
+   "ref": "Title IV, Articles CLVI-CLXVII",
+   "lines": [
+    2357,
+    2521
+   ],
+   "anchor": {
+    "line": 2364,
+    "words": "deux efpeces de Diacres"
+   },
+   "speaker": "The Syndics and Councils of Geneva",
+   "questions": [
+    "C10.S4",
+    "C6.S6"
+   ],
+   "establishes": "Following two ancient kinds of deacon, procurators handle poor funds and hospitallers tend the sick; a hospital, doctor, surgeon and children's teacher are provided, and begging is opposed.",
+   "limit": "The intended system of relief. It does not show how well it was funded or run."
+  }
+ ]
+}

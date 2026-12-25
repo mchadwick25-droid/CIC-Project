@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Jerome calls Melito bishop of Sardis and lists many works, saying Tertullian mocked or praised his elegant style and said many Christians thought him a prophet.",
+   "statement": "Jerome calls Melito bishop of Sardis and lists many works. He reports that Tertullian mocked (or praised: copies differ) his style and said most of \"our people\" thought him a prophet.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -54,14 +54,10 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Valesius, in Routh's notes, argues the petition came after Lucius Verus's death, since it names only Marcus's son; Eusebius's Chronicle places it in Marcus's tenth year.",
+   "statement": "Valesius puts the petition after Lucius Verus's death, in Marcus's tenth year, since it names only Marcus's son. The Paschal Chronicle, as Routh reads it, has it given to both emperors.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
-    {
-     "line": 7739,
-     "words": "P. 117. l. 3."
-    },
     {
      "line": 7748,
      "words": "manifestum est, ut dixi"
@@ -69,13 +65,17 @@
     {
      "line": 7756,
      "words": "Veri Marco oblatum fuisse"
+    },
+    {
+     "line": 7921,
+     "words": "(Mareo Aurelio et Vero)"
     }
    ]
   },
   {
    "id": "c4",
    "field": "date",
-   "statement": "The book on the Passover says it was written when Servilius Paulus was proconsul of Asia, at the time Sagaris was martyred.",
+   "statement": "The book on the Passover says it was written when Servilius Paulus was proconsul of Asia, at the time Sagaris was martyred. The notes report that Rufinus calls the proconsul Sergius.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -86,6 +86,10 @@
     {
      "line": 6706,
      "words": "Servilio Paulo, inquit, Asiz Pro"
+    },
+    {
+     "line": 7591,
+     "words": "eundem vero Rufinus Sergiwm nominat"
     }
    ]
   },
@@ -211,13 +215,13 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "Routh notes that Anastasius's works on the incarnation and passion are missing from Eusebius's list; he does not think the three-year ministry in one is ground to call it spurious.",
+   "statement": "Routh notes that the works on the incarnation and passion quoted by Anastasius are missing from Eusebius's list. He does not think the three-year ministry in one is ground to call it spurious.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 8526,
-     "words": "P. 122. l. 3."
+     "line": 8527,
+     "words": "ratur, ut dixi, Melitonis liber iste inscriptus"
     },
     {
      "line": 8507,
@@ -293,6 +297,27 @@
      "words": "sunt tamen multa in"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Whose decrees Melito complains of is disputed in the notes: Mosheim says the emperor's, others say provincial governors' or cities'. Melito himself leaves open whether the emperor ordered them.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7680,
+     "words": "hzee jussa impera"
+    },
+    {
+     "line": 7682,
+     "words": "nullis video de edietis preefectorum provincialium"
+    },
+    {
+     "line": 6787,
+     "words": "Quod si, inquit"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -315,7 +340,7 @@
     "C9.S3"
    ],
    "establishes": "Protests plundering by informers under new decrees in Asia, asks for a fair hearing, and argues that Christianity has prospered alongside the empire since Augustus.",
-   "limit": "A bishop's plea to an emperor, shaped to persuade. His claim that only Nero and Domitian attacked Christians is his own argument."
+   "limit": "A bishop's plea to an emperor, shaped to persuade. That only Nero and Domitian set out to slander Christianity is his own argument."
   },
   {
    "id": "p2",
@@ -334,7 +359,7 @@
     "C1.S2",
     "C11.S2"
    ],
-   "establishes": "Sets Christians apart from worshippers of lifeless stones: they worship the one God, and his Christ, truly God the Word before the ages.",
+   "establishes": "Sets Christians apart from worshippers of lifeless stones: they worship the only God, and his Christ, who is God the Word before the ages.",
    "limit": "Two lines preserved by a later chronicle, spoken in a defence to the emperor."
   },
   {
@@ -354,8 +379,9 @@
     "C5.S1a",
     "C5.S2c"
    ],
-   "establishes": "Melito went east to learn the number and order of the old books, lists them, and says he drew six books of extracts concerning the Saviour.",
-   "limit": "One bishop's list, from his own inquiry. Read the list itself; the scan and the Latin differ in small details from the Greek."
+   "establishes": "Melito says he went east, to the place where these things happened, learned the Old Testament books accurately, lists them, and drew from them six books of extracts on the Saviour and the faith.",
+   "limit": "One bishop's list, on a damaged scan. Routh's notes report a dispute over Esther: left out as doubted, or counted under Esdras.",
+   "read_with": "The note at lines 8065-8080"
   },
   {
    "id": "p4",
@@ -394,8 +420,8 @@
     "C1.S3",
     "C11.S1"
    ],
-   "establishes": "One sentence: God has suffered by an Israelite right hand. It states both that Christ is God and who is blamed for his death.",
-   "limit": "A single sentence without context, from a work missing in Eusebius's list. It is a charge against Jews that later readers need handled with care."
+   "establishes": "One sentence: God has suffered by an Israelite right hand. It speaks of the sufferer as God and puts the blame on an Israelite hand.",
+   "limit": "One sentence without context, from a work missing in Eusebius's list. Routh calls it obscure and reads the right hand as the people of Israel. It lays blame on Israel and needs careful handling."
   },
   {
    "id": "p6",
@@ -434,7 +460,8 @@
     "C7.S6"
    ],
    "establishes": "Dates the work to a proconsul's term and the martyrdom of Sagaris, when a dispute about the Passover arose at Laodicea.",
-   "limit": "Only the opening notice. It does not say what side Melito took."
+   "limit": "Only the opening notice. These lines do not state what side Melito took; Routh's notes say he shared the Asian churches' custom.",
+   "read_with": "The note at lines 7627-7636"
   }
  ]
 }

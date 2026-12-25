@@ -1,0 +1,415 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/against-the-valentinians",
+ "file": "anf03_tertullian.xml",
+ "title": "Against the Valentinians",
+ "row_ids": [
+  "anf03_tertullian--against-the-valentinians",
+  "anf03_tertullian--against-the-valentinians-2"
+ ],
+ "work_lines": [
+  42892,
+  44595
+ ],
+ "in_brief": "Tertullian sets out Valentinian teaching about a family of divine beings and mocks it. He says he mostly exposes it, and that he wishes to follow earlier refuters closely. It is an opponent's account, useful for how Valentinians looked to him and only indirectly for what they taught.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This edition prints the treatise as Tertullian's, translated by Dr. Roberts. Its notes treat him as the author.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42904,
+     "words": "[Translated by Dr. Roberts.]"
+    },
+    {
+     "line": 43168,
+     "words": "Tertullian appropriates the work of Irenæus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The American editor's note assigns it to a date not earlier than 207.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 42915,
+     "words": "tract may be assigned to any date not earlier"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "A short exposure of Valentinian teaching about the divine beings, with mockery; the writer says he will mostly set it out, not refute it in full.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43192,
+     "words": "undertake to propound this"
+    },
+    {
+     "line": 43203,
+     "words": "although I must postpone all discussion"
+    },
+    {
+     "line": 43212,
+     "words": "mirth be excited, this will be"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Tertullian calls the Valentinians a very large body of heretics with many apostates from the truth, who guard their teaching in secrecy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42912,
+     "words": "no doubt a very large body of heretics"
+    },
+    {
+     "line": 42920,
+     "words": "The officiousness with which they guard their doctrine"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He seems to write for fellow Christians, whom he calls the simple folk. He speaks of arming 'us' for an encounter, and tells the reader to take the book as a skirmish before the battle.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 43089,
+     "words": "As for us, however, who are the simple folk"
+    },
+    {
+     "line": 43090,
+     "words": "In short, this is the very first weapon with which we are"
+    },
+    {
+     "line": 43210,
+     "words": "regard it as the skirmish before the battle"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "An opponent's account written to ridicule; Valentinians speak here only as Tertullian reports them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 43214,
+     "words": "deserve refutation in such a way as to have no gravity"
+    },
+    {
+     "line": 43215,
+     "words": "Vain and silly topics are met with especial fitness by laughter"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "He names Justin, Miltiades, Irenaeus and Proculus as earlier refuters he wishes to follow closely.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43162,
+     "words": "for instance Justin, philosopher and"
+    },
+    {
+     "line": 43170,
+     "words": "our own Proculus, the model"
+    },
+    {
+     "line": 43172,
+     "words": "All these it would be my desire closely to follow"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Tertullian says Valentinus, able and eloquent, broke with the church after another man, a confessor, obtained the office of bishop he expected.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43109,
+     "words": "Valentinus had expected to become a"
+    },
+    {
+     "line": 43113,
+     "words": "broke with the church of the true faith"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "He reports divisions among Valentinians: most are divided, and teachers such as Ptolemy and Secundus differ, so one system here is not all of them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 43138,
+     "words": "And thus we clearly"
+    },
+    {
+     "line": 43153,
+     "words": "My own path, however, lies along the original"
+    },
+    {
+     "line": 44555,
+     "words": "Secundus is a trifle more human"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The writer says he will keep most of the Valentinians' Greek names, with Latin equivalents; this is an English translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43197,
+     "words": "For the most part, therefore, we"
+    },
+    {
+     "line": 43199,
+     "words": "Nor will the Greek be unaccompanied with the Latin"
+    },
+    {
+     "line": 42904,
+     "words": "[Translated by Dr. Roberts.]"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "ANF volume 3 prints Roberts's translation; a translator's note admits uncertainty over at least one compressed Latin sentence and gives the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42921,
+     "words": "We are far from"
+    },
+    {
+     "line": 42923,
+     "words": "that the reader may judge for himself"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "A translator's table shows Neander listing it among Tertullian's Montanist works, and Kaye as only probably Montanist.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1075,
+     "words": "II. Montanist."
+    },
+    {
+     "line": 1089,
+     "words": "34. Adv. Valentinianos."
+    },
+    {
+     "line": 1143,
+     "words": "III. Montanist (probably)."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The American editor says Tertullian simply takes over the first book of Irenaeus against the Gnostics, apart from translating it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 43168,
+     "words": "Tertullian appropriates the work of Irenæus"
+    },
+    {
+     "line": 43169,
+     "words": "against the Gnostics without further ceremony"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work, lines 42892-44595; editors' introductions, lines 610-1420 and 19850-20022"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Secrecy compared with the Eleusinian mysteries",
+   "ref": "Chapter I",
+   "lines": [
+    42907,
+    42974
+   ],
+   "anchor": {
+    "line": 42971,
+    "words": "Not even to their own disciples do they commit a secret"
+   },
+   "speaker": "Tertullian",
+   "questions": [],
+   "establishes": "Tertullian describes Valentinians as guarding teaching in silence, answering questions evasively and persuading people before they instruct them.",
+   "limit": "An opponent's portrait, sharpened by comparison with pagan mysteries; it is not evidence of what Valentinians said of themselves."
+  },
+  {
+   "id": "p2",
+   "label": "'Simple' Christians and the serpent and dove",
+   "ref": "Chapters II-III",
+   "lines": [
+    42978,
+    43096
+   ],
+   "anchor": {
+    "line": 42981,
+    "words": "by them as simple, and as being merely so"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Tertullian says Valentinians called other Christians simple, and defends simplicity as the better way to know God.",
+   "limit": "The charge is reported by the side accused; it shows one quarrel about wisdom and simplicity."
+  },
+  {
+   "id": "p3",
+   "label": "Valentinus and the many branches of his school",
+   "ref": "Chapter IV",
+   "lines": [
+    43100,
+    43146
+   ],
+   "anchor": {
+    "line": 43111,
+    "words": "that another obtained the dignity by reason of a"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Gives Tertullian's account of why Valentinus left the church, names later teachers, and says the school is divided.",
+   "limit": "A hostile story of motives from one opponent; treat the account of ambition and revenge with care."
+  },
+  {
+   "id": "p4",
+   "label": "Sources and method: exposing, not yet refuting",
+   "ref": "Chapters V-VI",
+   "lines": [
+    43150,
+    43221
+   ],
+   "anchor": {
+    "line": 43162,
+    "words": "for instance Justin, philosopher and"
+   },
+   "speaker": "Tertullian",
+   "questions": [],
+   "establishes": "Names earlier writers he wishes to follow closely, answers the charge of inventing the material, and justifies ridicule.",
+   "limit": "His own statement of method and sources; it does not show how closely he follows each. An editor's note says he takes over Irenaeus.",
+   "read_with": "Chapter I"
+  },
+  {
+   "id": "p5",
+   "label": "The first eight divine beings",
+   "ref": "Chapter VII",
+   "lines": [
+    43225,
+    43310
+   ],
+   "anchor": {
+    "line": 43275,
+    "words": "second person in himself and with himself, Ennoea"
+   },
+   "speaker": "Tertullian, reporting Valentinian teaching with mockery",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Sets out Bythos and Silence, Mind and Truth, Word and Life, Man and Church as the source of the rest.",
+   "limit": "A summary by an opponent, with mocking comments mixed into the report."
+  },
+  {
+   "id": "p6",
+   "label": "Sophia's passion and her rescue by Horos",
+   "ref": "Chapters IX-X",
+   "lines": [
+    43391,
+    43506
+   ],
+   "anchor": {
+    "line": 43411,
+    "words": "the youngest by birth"
+   },
+   "speaker": "Tertullian, reporting Valentinian teaching and variants of it",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Recounts how Sophia overreached in seeking the Father, was checked by Horos, and how, in another version, her distress helped give rise to matter.",
+   "limit": "Two versions reported at second hand; jokes are woven in."
+  },
+  {
+   "id": "p7",
+   "label": "Three natures and who is saved",
+   "ref": "Chapters XXIX-XXX",
+   "lines": [
+    44232,
+    44325
+   ],
+   "anchor": {
+    "line": 44293,
+    "words": "For this reason it is that they neither regard"
+   },
+   "speaker": "Tertullian, reporting Valentinian teaching",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Reports material, animal and spiritual natures, and charges that the spiritual think works and martyrdom unnecessary.",
+   "limit": "The charge of loose living is an opponent's accusation, not evidence of practice."
+  },
+  {
+   "id": "p8",
+   "label": "Many opinions about who Jesus was",
+   "ref": "Chapter XXXIX",
+   "lines": [
+    44564,
+    44595
+   ],
+   "anchor": {
+    "line": 44567,
+    "words": "Now, concerning even the Lord Jesus"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Lists differing Valentinian accounts of how the Lord Jesus was composed and why he was called Son of man.",
+   "limit": "A brief catalogue by an opponent, written to show their disagreement."
+  }
+ ]
+}

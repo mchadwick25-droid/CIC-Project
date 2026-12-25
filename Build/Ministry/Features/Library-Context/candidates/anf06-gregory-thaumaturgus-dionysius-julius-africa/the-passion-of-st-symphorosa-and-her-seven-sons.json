@@ -10,7 +10,7 @@
   14439,
   14576
  ],
- "in_brief": "A short Christian story of a widow and her seven sons put to death under Hadrian. Manuscripts name Julius Africanus as author, but the edition's own notes show this is doubtful. It tells the events wholly from the martyrs' side.",
+ "in_brief": "A short Christian story of a widow and her seven sons put to death under Hadrian. Manuscripts name Julius Africanus as author, but the edition's own notes leave this in doubt. Harnack counted her husband's story among forgeries. It tells the events wholly from the martyrs' side.",
  "claims": [
   {
    "id": "c1",
@@ -121,7 +121,7 @@
   {
    "id": "c7",
    "field": "transmission",
-   "statement": "Ruinart printed it from the editions of Mombritius, Surius and Cardulus, compared with two Colbert manuscripts and one at the Sorbonne. The manuscripts differ in places.",
+   "statement": "Ruinart printed it from three earlier editions, compared with two Colbert manuscripts and one at the Sorbonne. The manuscripts differ; two insert a passage on Hadrian's death.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -132,13 +132,17 @@
     {
      "line": 14524,
      "words": "response, along with the next interrogation"
+    },
+    {
+     "line": 14563,
+     "words": "In one of the Colbert codices, and in another from the Sorbonne"
     }
    ]
   },
   {
    "id": "c8",
    "field": "edition",
-   "statement": "The English follows Ruinart's text in the Ante-Nicene Fathers, volume 6. The translator's notice on Africanus says it does not clearly appear who translated.",
+   "statement": "The English follows Ruinart's text in the Ante-Nicene Fathers, volume 6. The American editor could not make out clearly who translated the Africanus section, and inferred Roberts and Donaldson.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -149,6 +153,10 @@
     {
      "line": 12891,
      "words": "It does not clearly appear, from the Edinburgh edition"
+    },
+    {
+     "line": 14639,
+     "words": "I am unable to make out very clearly who is the translator"
     }
    ]
   },
@@ -185,16 +193,45 @@
      "words": "and which still retains the title"
     }
    ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Ruinart's edition, which the English follows, prints the account in Latin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+     "line": 7509,
+     "words": "Cum fabricasset Hadrianus palatium"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Harnack, in 1906, named Getulius, Symphorosa's husband, and his brother Amantius among examples of forgery in stories of soldier martyrs.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_mission-und-ausbreitung-des-christentums-band2-deu_2e-aufl1906.txt",
+     "line": 2436,
+     "words": "Fälschungen  sind  außerdem  gerade"
+    },
+    {
+     "file": "harnack_mission-und-ausbreitung-des-christentums-band2-deu_2e-aufl1906.txt",
+     "line": 2438,
+     "words": "den  Gemahl  der  Symphorosa"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "audience",
    "looked_in": "Ruinart's preface and the account, lines 14447-14576; Africanus notice, lines 12895-12940"
-  },
-  {
-   "field": "language",
-   "looked_in": "heading, preface and account, lines 14439-14576"
   },
   {
    "field": "dependency",
@@ -220,7 +257,7 @@
     "C9.S2"
    ],
    "establishes": "The account has the demons name the widow, Hadrian urge sacrifice, and Symphorosa recall her husband and his brother, martyred tribunes.",
-   "limit": "A martyr account of disputed authorship; the dialogue is as the story gives it, not a court record."
+   "limit": "A martyr account of disputed authorship; the dialogue is as the story gives it, not a court record. Harnack counted the two tribunes among forged soldier martyrs."
   },
   {
    "id": "p2",
@@ -261,7 +298,7 @@
     "C13.S5"
    ],
    "establishes": "Each son is killed differently; the bodies are thrown into a pit, later honoured in tombs, and kept in memory on 18 July.",
-   "limit": "The burial site and feast are as the account and its editors report them."
+   "limit": "The deaths, burial site and feast are as this account of disputed authorship gives them; old martyr lists, Ruinart notes, give different feast days."
   }
  ]
 }

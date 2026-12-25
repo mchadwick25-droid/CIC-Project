@@ -10,7 +10,7 @@
   4336,
   7635
  ],
- "in_brief": "A mixed group of confessions, anathemas, a treatise on the soul, sermons and fragments that the edition files as dubious or spurious. Editors assign several to other authors or later times. Check each piece on its own before using it; none should be quoted as securely Gregory's.",
+ "in_brief": "A mixed group of confessions, anathemas, a treatise on the soul, sermons and fragments that the edition files as dubious or spurious. Held scholars assign several to other authors or later times. Harnack in 1904 thought the treatise on the soul genuine. Check each piece on its own before using it.",
  "claims": [
   {
    "id": "c1",
@@ -63,18 +63,19 @@
   {
    "id": "c4",
    "field": "authorship",
-   "statement": "Lietzmann's 1904 collection lists under Apollinaris the kata meros pistis, the Greek title that the ANF note gives this sectional confession.",
+   "statement": "Lietzmann (1904) prints the sectional confession as a work of Apollinaris preserved under Gregory's name, and says Theodoret and Leontius independently attest this.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
      "file": "apollinaris-laodicea_fragmente-apollinaris-von-laodicea-und-seine-schule-grc-deu_lietzmann1904.txt",
-     "line": 420,
-     "words": "Apollinaris ἡ κατὰ μέρος πίστις"
+     "line": 6692,
+     "words": "ein unter dem namen des Gregorius Thaumaturgus"
     },
     {
-     "line": 4361,
-     "words": "rendered the phrase"
+     "file": "apollinaris-laodicea_fragmente-apollinaris-von-laodicea-und-seine-schule-grc-deu_lietzmann1904.txt",
+     "line": 6693,
+     "words": "dass die schrift ein werk des Apollinaris sei, bezeugen unabhängig"
     }
    ]
   },
@@ -97,18 +98,19 @@
   },
   {
    "id": "c6",
-   "field": "authorship",
-   "statement": "On the discourse on the soul, the editor quotes Dupin: it reads like a philosopher's work, from an age when Aristotle was gaining repute.",
+   "field": "uncertainty",
+   "statement": "The discourse on the soul is disputed. Dupin, quoted here, calls it rather a philosopher's work than a bishop's; Harnack (1904) holds that it may be taken as Gregory's genuine work.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 6079,
      "words": "rather the work of a philosopher than a bishop"
     },
     {
-     "line": 6080,
-     "words": "He assigns it to an age"
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 6046,
+     "words": "Für echt darf man auch den rein philosophischen"
     }
    ]
   },
@@ -166,7 +168,7 @@
   {
    "id": "c10",
    "field": "occasion",
-   "statement": "The All Saints sermon speaks to a crowded festival gathering, at a father's request and with the martyrs' strength.",
+   "statement": "The All Saints sermon speaks to a crowded festival gathering. The preacher says 'the Father' asked him to speak; a note takes this to be the bishop.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -175,8 +177,8 @@
      "words": "this solemnity is a glorious one"
     },
     {
-     "line": 7474,
-     "words": "requests me, and the Church is with me"
+     "line": 7470,
+     "words": "supposed by the Latin annotator to refer to the bishop"
     }
    ]
   },
@@ -200,10 +202,14 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "The pieces come down in different forms; the Trinity fragment, for instance, is taken from an Arabic codex published by Mai.",
+   "statement": "The originals reached the edition in different forms. The sectional confession is given in Greek from a Vatican manuscript; the Trinity fragment comes from an Arabic one.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 4349,
+     "words": "given in Greek from the Codex Vaticanus"
+    },
     {
      "line": 5236,
      "words": "from the Arabic"
@@ -213,7 +219,7 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "One fragment of the sectional confession comes through Leontius of Jerusalem's book against the Monophysites, cited as Gregory's with the words as they say.",
+   "statement": "One fragment of the sectional confession comes from Leontius of Jerusalem's book against the Monophysites. Its heading cites it as Gregory's only 'as they say'.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -243,13 +249,49 @@
      "words": "Edited in Latin by Gerardus Vossius"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "Harnack says no genuine homilies of Gregory survive. He rejects the three on the Annunciation, the one on the Theophany and the one on All Saints.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 6109,
+     "words": "überhaupt keine echten Homilien"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 6111,
+     "words": "Predigten auf Maria Verkündigung (drei)"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "A note says the first homily has been cited to prove the antiquity of the Annunciation festival, and that Pellicia objects because it is spurious.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6126,
+     "words": "This very homily has been cited to prove the antiquity"
+    },
+    {
+     "line": 6128,
+     "words": "But even Pellicia objects"
+    }
+   ]
   }
  ],
  "gaps": [],
  "passages": [
   {
    "id": "p1",
-   "label": "A confession against Arian-style and Sabellian-style errors",
+   "label": "A confession against errors about the Son and the Trinity",
    "ref": "A Sectional Confession of Faith, sections I-III",
    "lines": [
     4346,
@@ -265,7 +307,7 @@
     "C1.S2"
    ],
    "establishes": "A detailed statement that the Son is not created, that there are three persons in one God, and that the Word took flesh without changing.",
-   "limit": "Held editors connect it with Apollinaris or call it falsely attributed. It is not third-century evidence for Gregory's teaching."
+   "limit": "Held scholars give it to Apollinaris or call it falsely attributed to Gregory. It is not third-century evidence for Gregory's teaching."
   },
   {
    "id": "p2",
@@ -303,7 +345,7 @@
     "C11.S3"
    ],
    "establishes": "A Christian writer agrees to argue from common modes of reasoning, not scripture, so as to answer those who reject scripture's authority.",
-   "limit": "Filed as doubtful; Dupin, quoted by the editor, calls it a philosopher's work. It shows one method, not a church's rule."
+   "limit": "Filed as doubtful, though Harnack thought it genuine; Dupin calls it a philosopher's work. It shows one writer's method, not a church's rule."
   },
   {
    "id": "p4",
@@ -319,11 +361,10 @@
    },
    "speaker": "A preacher, speaking partly in the Father's voice",
    "questions": [
-    "C1.S2",
-    "C4.S5"
+    "C1.S2"
    ],
    "establishes": "The sermon has the Father declare the Son of one substance with him and with us, and reads 'greater than I' as belonging to the incarnation.",
-   "limit": "A homily judged probably later than Nicaea; the Father's speech is the preacher's invention around the gospel words."
+   "limit": "A homily the editor dates after Nicaea and probably after Ephesus. The Father's speech is the preacher's expansion of the gospel words."
   },
   {
    "id": "p5",
@@ -331,7 +372,7 @@
    "ref": "On All the Saints",
    "lines": [
     7449,
-    7510
+    7558
    ],
    "anchor": {
     "line": 7477,
@@ -341,7 +382,7 @@
    "questions": [
     "C9.S2"
    ],
-   "establishes": "A sermon praising martyrs, old people, women and children among them, as proof that Christ has overcome death.",
+   "establishes": "A sermon praises martyrs who faced death with joy as proof that Christ has overcome it. It says they inspired aged men, women and children to finish their course.",
    "limit": "Festival preaching in a group marked doubtful. It is praise, not a record of particular martyrdoms or their numbers."
   }
  ]

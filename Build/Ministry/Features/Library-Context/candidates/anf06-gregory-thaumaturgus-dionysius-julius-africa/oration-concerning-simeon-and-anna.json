@@ -74,7 +74,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The introduction says Methodius suffered martyrdom about the year 312. If the oration is his, it was preached before then; the edition's notes doubt that for at least parts of it.",
+   "statement": "The introduction says Methodius was martyred about the year 312. If the oration is his, it was preached before then; one of the edition's notes thinks the whole of it probably later than 431.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -150,7 +150,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "The preacher speaks of the Son and Spirit as of one essence with the Father, calls Mary mother of God, and speaks to her and to Simeon directly.",
+   "statement": "The preacher speaks of the Son and Spirit as sharing one essence or substance with the Father, calls Mary mother of God, and speaks to her and to Simeon directly.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -159,8 +159,8 @@
      "words": "who is of one and the same essence with Him"
     },
     {
-     "line": 37696,
-     "words": "unchangeably like to Thee, and of one substance with Thee"
+     "line": 38046,
+     "words": "Light of one substance with God and the Father"
     },
     {
      "line": 38119,
@@ -247,6 +247,32 @@
      "words": "remembrance. O holy mother of God, remember us"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The translator, unlike the added notes, treats the sermon as Methodius's: he suggests its \"storms of the enemy\" may allude to Diocletian's persecution, in which Methodius died.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 38085,
+     "words": "Methodius perhaps alludes to Diocletian"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "An editorial note says the oration was published by Pantinus in 1598.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37077,
+     "words": "Published by Pantinus, 1598"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -280,9 +306,9 @@
   {
    "id": "p2",
    "label": "The virgin birth and the Son",
-   "ref": "sections III-IV",
+   "ref": "sections III (end) and IV",
    "lines": [
-    37303,
+    37298,
     37372
    ],
    "anchor": {

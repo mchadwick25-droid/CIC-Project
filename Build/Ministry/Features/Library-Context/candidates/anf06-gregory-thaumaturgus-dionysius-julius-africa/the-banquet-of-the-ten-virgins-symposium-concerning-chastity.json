@@ -10,7 +10,7 @@
   29822,
   34627
  ],
- "in_brief": "A dialogue printed as Methodius's, in which virgins at a garden banquet praise chastity in turn. It sets virginity above marriage without forbidding marriage, argues for free will against fate, and ends with a hymn to Christ.",
+ "in_brief": "A dialogue printed as Methodius's, in which virgins at a garden banquet praise chastity in turn. It sets virginity above marriage without forbidding marriage, argues for free will against fate, and has a hymn to Christ near its end.",
  "claims": [
   {
    "id": "c1",
@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The introduction says Methodius suffered martyrdom about 312, which would put the dialogue before then. The held introduction and notes, where read, give no year of writing.",
+   "statement": "The introduction says Methodius was martyred about the year 312. If the dialogue is his, it was written before then.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -98,6 +98,10 @@
     {
      "line": 30279,
      "words": "altogether abolish the generation of children"
+    },
+    {
+     "line": 30561,
+     "words": "he will know not to despise the procreation of children"
     }
    ]
   },
@@ -168,7 +172,7 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "This English translation follows Migne's text almost entirely; at Thekla's hymn a note says Jahn's text is followed instead.",
+   "statement": "This English translation follows Migne's text almost entirely; at Thekla's hymn to Christ, near the end, a note says Jahn's text is followed instead.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -215,7 +219,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "Some speeches disparage Jews, saying they have fallen from the hope of future good and calling them uncircumcised in heart.",
+   "statement": "Tusiane's speech disparages Jews, saying they have fallen from the hope of future good and calling them uncircumcised in heart.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -226,6 +230,44 @@
     {
      "line": 33597,
      "words": "uncircumcised in heart, think that the most beautiful"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "The introduction says Methodius was also called Eubulius; the editor thinks this only a pen name taken for the Banquet, where Euboulios is a speaker. The closing talk also names a Methodios.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29754,
+     "words": "Methodius, who is also called Eubulius"
+    },
+    {
+     "line": 29755,
+     "words": "But this seems"
+    },
+    {
+     "line": 34389,
+     "words": "report is that she was present with Methodios"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Where Tusiane expects the resurrection in the seventh thousand years, an editorial note says Methodius did not adopt the errors of the Chiliasts but kept up witness to an early idea.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 33473,
+     "words": "the earth, which at length, in the seventh thousand of years"
+    },
+    {
+     "line": 33478,
+     "words": "Methodius did not adopt the errors of the Chiliasts"
     }
    ]
   }
@@ -258,13 +300,13 @@
     "C8.S5"
    ],
    "establishes": "Marcella argues that Christ first taught virginity, lived it, and leads a choir of virgins fewer than the countless other saints.",
-   "limit": "One character's case in a literary work; the next discourse corrects what it leaves out about marriage.",
+   "limit": "One character's case in a literary work; the next speaker disputes its claim that people should no longer beget children.",
    "read_with": "p2"
   },
   {
    "id": "p2",
    "label": "Marriage is not abolished",
-   "ref": "Discourse II, chs. 1 and 7",
+   "ref": "Discourse II, chs. 1-7",
    "lines": [
     30265,
     30604
@@ -278,7 +320,7 @@
     "C8.S5"
    ],
    "establishes": "Theophila defends marriage and childbearing as God's continuing work, while still placing virginity above them.",
-   "limit": "A third-century style of argument within one book, not a ruling of any church; it includes frank talk of conception."
+   "limit": "A character's argument within one book, not a ruling of any church; it includes frank talk of conception."
   },
   {
    "id": "p3",
@@ -315,8 +357,8 @@
    "questions": [
     "C4.S5"
    ],
-   "establishes": "The woman of Revelation 12 is read as the Church, who gives birth to the baptised, stamped with Christ's likeness.",
-   "limit": "An allegorical reading of Revelation; the translator thinks taking the child as Christ is probably right, and a bracketed note sides with Methodius."
+   "establishes": "The woman of Revelation 12 is read as the Church, who gives birth to the baptised, stamped with Christ's likeness. Thekla denies that the child is Christ himself.",
+   "limit": "An allegorical reading of Revelation. The translator thinks taking the child as Christ is probably right; a bracketed note answers that Methodius has strong support among the ancients."
   },
   {
    "id": "p5",
@@ -336,7 +378,7 @@
     "C2.S7"
    ],
    "establishes": "Thekla argues that people choose good or evil by their own power, and that blaming the stars makes God the author of evil.",
-   "limit": "Aimed at astrology and fate; it does not discuss election or Romans 9."
+   "limit": "Its target is astrology and fate, so it answers a question about free will from that side only; it is one character's argument."
   },
   {
    "id": "p6",
@@ -373,7 +415,7 @@
    },
    "speaker": "Thekla, leading a chorus of virgins",
    "questions": [],
-   "establishes": "A hymn with a repeated refrain in which virgins go with torches to meet Christ, naming biblical examples of chastity.",
+   "establishes": "A hymn with a repeated refrain in which virgins go with torches to meet Christ, naming biblical figures such as Joseph, Judith and Susanna.",
    "limit": "A hymn inside a literary dialogue; it does not show that any congregation sang it."
   },
   {

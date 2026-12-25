@@ -10,7 +10,7 @@
   7492,
   8211
  ],
- "in_brief": "A letter from imprisoned Christians, followed by a narrator's account of their deaths, in Latin. It tells of prison, visions, quarrels and last exhortations among people taught by Cyprian. Its genuineness was debated around 1900.",
+ "in_brief": "A letter from imprisoned Christians, followed by a narrator's account of their deaths, in Latin. It tells of prison, visions, a quarrel and last exhortations among Christians taught by Cyprian. Its genuineness was debated around 1900.",
  "claims": [
   {
    "id": "c1",
@@ -44,13 +44,18 @@
      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
      "line": 26424,
      "words": "aber  Monceaux  wird  recht  haben:  Flavianus  wird  diesen  Brief"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 26429,
+     "words": "das  natürlich  manche  Stilkorrekturen  erforderte"
     }
    ]
   },
   {
    "id": "c3",
    "field": "caution",
-   "statement": "Harnack reports that Harris and Gifford called the work a forgery and Schultze held the letter forged and the whole late; Franchi, Monceaux and Harnack defend it.",
+   "statement": "Harnack reports that Harris and Gifford called the work a forgery, and that Schultze held the letter forged and the whole from about Diocletian's time; Franchi, Monceaux and Harnack defend it.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -74,7 +79,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "Monceaux places the arrests in autumn 258 and the deaths on 23 and 25 May 259, using the calendar of Carthage.",
+   "statement": "Monceaux places the arrests in autumn 258 and the deaths on 23 and 25 May 259, using the calendar of Carthage. He rejects the Roman Martyrology's 24 February.",
    "basis": "other_source",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -87,13 +92,18 @@
      "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
      "line": 9715,
      "words": "le 14 septembre 258, on est amené à placer l'arrestation de"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 9670,
+     "words": "Quant à la date, le Martyrologe Romain"
     }
    ]
   },
   {
    "id": "c5",
    "field": "place",
-   "statement": "Monceaux places the events at Carthage; the text says the martyrs learned their faith from Cyprian's teaching.",
+   "statement": "Monceaux places the events at Carthage, though the text does not name the place outright. It says the brothers who gathered had learned their faith from Cyprian's teaching.",
    "basis": "other_source",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -101,6 +111,11 @@
      "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
      "line": 9512,
      "words": "ramène à Carthage, et met en scène un groupe de martyrs qui"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 9660,
+     "words": "Quoique le lieu du martyre ne soit pas indiqué expressément"
     },
     {
      "line": 7845,
@@ -111,13 +126,17 @@
   {
    "id": "c6",
    "field": "occasion",
-   "statement": "The letter says a popular uproar, stirred by the governor, and a fierce hunt for Christians led to the arrests; a procurator was then acting for a dead proconsul.",
+   "statement": "The letter sets the arrests after a popular uproar and, the next day, a fierce persecution of Christians. A procurator who was acting for a dead proconsul later heard the prisoners.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 7506,
-     "words": "10 praesidis in necem coneitauit, postque sequentis diei"
+     "line": 7504,
+     "words": "II Post popularem tumultum quem ferox uultus"
+    },
+    {
+     "line": 7507,
+     "words": "acerrimam persecutionem Christianorum, praeuaricata"
     },
     {
      "line": 7593,
@@ -132,6 +151,10 @@
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 7495,
+     "words": "I. Et nobis est apud uos certamen, dilectissimi"
+    },
     {
      "line": 7500,
      "words": "nos impulit litteras, ut fratribus post futuris et"
@@ -237,6 +260,29 @@
      "words": "15 timere] coni. amare"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "In Gebhardt's text the governor's fierce look stirs the crowd to killing. Delehaye (1921) takes the uproar as a revolt against the governor, and quotes the phrase as fierce mob.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7504,
+     "words": "II Post popularem tumultum quem ferox uultus"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3059,
+     "words": "suite d'une émeute populaire contre le"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3769,
+     "words": "mais d'un mouvement de révolte du ferox vulgus"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -296,7 +342,7 @@
     "C9.S2",
     "C6.S4"
    ],
-   "establishes": "Montanus condemns sacrifice, rebukes heretics and the haste of the lapsed, holds their peace back until full penance, and asks all to honour their leaders.",
+   "establishes": "Montanus condemns sacrifice, rebukes heretics and the haste of the lapsed, puts off their peace until full penance and Christ's judgement, and asks all to honour their leaders and leaders to agree.",
    "limit": "One martyr's counsel as a sympathetic narrator reports it, not a council's ruling. Gebhardt's note shows the word for the lapsed's bargaining for peace is a correction of the manuscripts."
   },
   {
@@ -311,12 +357,12 @@
     "line": 8038,
     "words": "lacrymis etiam ut praesumptione deposita sacrificaret"
    },
-   "speaker": "the narrator, with Flavian and pagan friends reported",
+   "speaker": "the narrator, with Flavian and pagan fellow students reported",
    "questions": [
     "C9.S2",
     "C9.S1"
    ],
-   "establishes": "Pagan friends beg Flavian to sacrifice for now; a document is produced to show he is not a deacon; he insists, and is sentenced.",
+   "establishes": "Pagan fellow students beg Flavian to sacrifice for now. A document is produced to show he is not a deacon; he insists that he told the truth, and is sentenced.",
    "limit": "The narrator's account of one trial; the friends' motives and words reach us through him."
   },
   {
@@ -333,8 +379,7 @@
    },
    "speaker": "Flavian, as dictated to the narrator",
    "questions": [
-    "C13.S7",
-    "C9.S2"
+    "C13.S7"
    ],
    "establishes": "Flavian tells of asking Cyprian, in a vision, whether the blow hurts, and hearing that the body feels nothing when the mind is given wholly to God.",
    "limit": "One man's vision and the comfort he drew from it; not a teaching about pain or death in general."

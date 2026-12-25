@@ -10,7 +10,7 @@
   909,
   1035
  ],
- "in_brief": "A short creed on Father, Son and Holy Spirit, printed under the name of Gregory, bishop of Neocaesarea. Its authorship is disputed: some older scholars accept it, another calls it a fourth-century fabrication. A title addition and a story in Gregory of Nyssa say he received it by revelation.",
+ "in_brief": "A short creed on Father, Son and Holy Spirit, printed under the name of Gregory, bishop of Neocaesarea. Its authorship is disputed. The volume's Elucidation doubts it; Harnack in 1904 thought it probably genuine. A title addition and a story in Gregory of Nyssa say he received it by revelation.",
  "claims": [
   {
    "id": "c1",
@@ -32,13 +32,13 @@
   {
    "id": "c2",
    "field": "perspective",
-   "statement": "The creed says nothing in the Trinity is created or in servitude, and nothing is added later, as though it had once not existed.",
+   "statement": "The creed insists that nothing in the Trinity is created or in servitude, or added later as though it had once not existed.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 960,
-     "words": "and eternity and sovereignty, neither divided nor estranged"
+     "words": "Wherefore there is nothing either"
     },
     {
      "line": 974,
@@ -157,7 +157,7 @@
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "Basil writes that his grandmother Macrina taught him the words of the blessed Gregory, as far as memory had preserved them. These lines do not name a creed.",
+   "statement": "Basil says his grandmother Macrina taught him the words of the blessed Gregory. The introduction to the NPNF Gregory of Nyssa takes this to mean that she taught him this creed.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -165,6 +165,11 @@
      "file": "npnf208_basil-letters-select-works.xml",
      "line": 37062,
      "words": "I mean the celebrated Macrina who taught me the words"
+    },
+    {
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+     "line": 564,
+     "words": "tells us that as a child she taught him a Creed"
     }
    ]
   },
@@ -199,6 +204,67 @@
     {
      "line": 977,
      "words": "In one codex we find the following addition"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Later held scholars favour it. The NPNF editor of Eusebius treats its authenticity as established by Caspari's defence; Harnack (1904) finds genuineness more probable, though the early testimony is not free from doubt.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36637,
+     "words": "since Caspari’s defense of it"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5982,
+     "words": "nicht ohne Bedenken"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5994,
+     "words": "Die Echtheit scheint"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "Harnack reports that Caspari dated the creed between 260 and 270, and calls his reasons not decisive.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5987,
+     "words": "Die Gründe aber, die Caspari dafür beibringt"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5989,
+     "words": "sind nicht durchschlagend"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Gregory of Nazianzus quotes 'one of the wise' as saying that nothing in the Trinity is servile or created. The notes in both volumes link this to Gregory and this creed.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 39196,
+     "words": "there is nothing servile in the Trinity"
+    },
+    {
+     "line": 963,
+     "words": "with reference apparently to our author"
     }
    ]
   }
@@ -246,8 +312,8 @@
    },
    "speaker": "The ANF editor's Elucidation",
    "questions": [],
-   "establishes": "That the edition itself doubts the creed, reports Lardner and Cave on opposite sides, and prints Cave's translation from Gregory of Nyssa.",
-   "limit": "An old editor's judgment and his report of older scholars; it is not today's settled view."
+   "establishes": "That the added Elucidation doubts the creed, reports Lardner and Cave on opposite sides, and prints Cave's translation of the text in Gregory of Nyssa.",
+   "limit": "One old editor's judgment and his report of older scholars. The translator's notice in the same volume lists the creed as well accredited, and later held scholars defend it."
   }
  ]
 }

@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "genre",
-   "statement": "They are fifteen numbered rulings on penance and church standing, headed as given in Peter's sermon on penitence.",
+   "statement": "They are fifteen numbered rulings, mostly on penance and church standing after a fall, headed as given in Peter's sermon on penitence.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -65,8 +65,8 @@
   },
   {
    "id": "c4",
-   "field": "audience",
-   "statement": "An added note treats them, like Basil's canonical letters, as canons accepted by the churches of Peter's jurisdiction.",
+   "field": "uncertainty",
+   "statement": "An added note says that, like Basil's canonical letters, these are compilations of canons accepted by the churches of Peter's jurisdiction.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -200,6 +200,99 @@
      "words": "canons treat of those who have in the persecution"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "Peter speaks to people who share his teaching, with phrases like \"as ye know\", and the heading says the canons come from a sermon.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 26827,
+     "words": "as ye know, when another infant"
+    },
+    {
+     "line": 26600,
+     "words": "as They are Given in His Sermon on"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Later readers disagree on the penance in Canon III. Balsamon counts three years, Zonaras puts restoration after the fourth, and a summary in another held volume adds four years to earlier penance.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 26741,
+     "words": "repentance, the canon punishes with three years"
+    },
+    {
+     "line": 26751,
+     "words": "they shall be profited; that is, after the"
+    },
+    {
+     "line": 43178,
+     "words": "If they fell voluntarily, without torments or",
+     "file": "npnf214_seven-ecumenical-councils.xml"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Another held volume prints short summaries of the same fifteen canons. It quotes Johnson's remark, at Canon XI, that the Greek is certainly corrupted.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43161,
+     "words": "The Canons of the Blessed Peter",
+     "file": "npnf214_seven-ecumenical-councils.xml"
+    },
+    {
+     "line": 43214,
+     "words": "The truth is, there is occasion for a critic",
+     "file": "npnf214_seven-ecumenical-councils.xml"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Canon XIII says Herod had Zacharias killed after his child escaped with Elisabeth. A note in another held volume calls this a legend that Jerome refuted.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27598,
+     "words": "sought to kill another infant that had been previously born"
+    },
+    {
+     "line": 43221,
+     "words": "This canon contains",
+     "file": "npnf214_seven-ecumenical-councils.xml"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The translator says Peter himself was beheaded in the ninth year of the persecution, which he puts in 311, some years after these canons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25768,
+     "words": "twelve years as bishop, and in the ninth year of the persecution"
+    },
+    {
+     "line": 25770,
+     "words": "in the year of our Lord 311"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -227,8 +320,8 @@
     "C4.S4",
     "C7.S5"
    ],
-   "establishes": "Penance is graded: forty more days after long torture and three years' mourning, a further year for those only imprisoned, and more for those who fell from fear.",
-   "limit": "One Alexandrian bishop's rules in one persecution; the comments under each canon are later Byzantine readings."
+   "establishes": "Penance is graded: forty more days after torture and three years' mourning, a further year for those only imprisoned. Those who fell from fear are set the parable of the barren fig-tree.",
+   "limit": "One Alexandrian bishop's rules in one persecution. The comments are later, and later readers count the years for those who fell from fear differently."
   },
   {
    "id": "p2",
@@ -267,8 +360,8 @@
     "C8.S3",
     "C9.S2"
    ],
-   "establishes": "Slaves forced to sacrifice for their masters get a year's penance; the free masters who forced them get three years.",
-   "limit": "It takes slaveholding among Christians for granted and rules only on this act; it says nothing about freeing slaves."
+   "establishes": "Slaves forced to sacrifice for their masters get a year's penance; the masters who forced them get three. Peter calls them fellow-servants under one Master and says the masters failed to be just.",
+   "limit": "A ruling on this act alone, from one bishop. It takes for granted that Christians own Christian slaves."
   },
   {
    "id": "p4",
@@ -303,7 +396,8 @@
    },
    "speaker": "Peter; the long comment is Zonaras's and Balsamon's",
    "questions": [
-    "C6.S8"
+    "C6.S8",
+    "C9.S2"
    ],
    "establishes": "Clergy who deserted by their own choice, lapsed and then returned to the struggle lose their office but keep communion.",
    "limit": "The later comment goes on to attack bishops who resigned their sees; that is a much later quarrel, not Peter's."
@@ -322,11 +416,10 @@
    },
    "speaker": "Peter; comments by Balsamon and Zonaras",
    "questions": [
-    "C9.S2",
-    "C9.S1"
+    "C9.S2"
    ],
    "establishes": "Those who paid to be left alone, or left everything and withdrew, are not to be accused, even if others were then held.",
-   "limit": "Peter's defence, argued from Scripture; it implies the point could be disputed but names no opponent."
+   "limit": "Peter's defence, argued from Scripture, against any who \"persist in contending with them\"; it shows his judgment, not general agreement."
   },
   {
    "id": "p7",
@@ -362,6 +455,7 @@
    "speaker": "Peter; comments by Balsamon and Zonaras",
    "questions": [
     "C7.S6",
+    "C7.S5",
     "C7.S4"
    ],
    "establishes": "Wednesday and Friday are fasts by tradition, for the plot to betray Christ and his suffering; Sunday is a day of joy without kneeling.",

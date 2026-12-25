@@ -1,0 +1,437 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/the-extant-fragments-of-the-five-books-of-the-chronography-o",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "Surviving fragments of Julius Africanus's Chronography",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--the-extant-fragments-of-the-five-books-of-the-chronography-o"
+ ],
+ "work_lines": [
+  13573,
+  14440
+ ],
+ "in_brief": "Pieces of a five-book chronicle by Julius Africanus, setting Hebrew events beside Greek and Persian ones and counting the years from Adam to Christ. They survive in excerpts by later writers. The text is damaged in places and its figures do not always agree.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The fragments are printed as Julius Africanus's. The writer speaks in the first person, for instance of having seen places linked with the Ark.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13576,
+     "words": "The Extant Fragments"
+    },
+    {
+     "line": 13683,
+     "words": "of Phrygia, and I have seen both places"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a chronicle. From the first Olympiad it sets Hebrew events beside Greek ones by date, noting Greeks and Persians of the time, and treats the Hebrew story more closely.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13879,
+     "words": "time of the first Olympiad, and rapidly run over them"
+    },
+    {
+     "line": 13880,
+     "words": "after that period, at least those that are notable"
+    },
+    {
+     "line": 13887,
+     "words": "what Greek or Persian of note, or remarkable"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Africanus says he means to tell the Greeks' history side by side with the Hebrews'. McGiffert thinks the motive was to prove the Jewish religion ancient, against the charge that Christianity was new.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14001,
+     "words": "intend to narrate the history of the Greeks side by side"
+    },
+    {
+     "line": 36761,
+     "words": "The work seems to have been caused by the common",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "He sets Egyptian and Chaldean claims of vast ages aside as mythical, preferring the Hebrew histories' count of 5500 years up to Christ's coming. A later excerpt gives 5531 years from Adam.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13607,
+     "words": "For why should I speak of the three myriad years"
+    },
+    {
+     "line": 13612,
+     "words": "handed down to us, by their extant Hebrew histories"
+    },
+    {
+     "line": 14412,
+     "words": "The period, then, to the advent of the Lord from Adam"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Harnack puts publication in 221 and ends the work at Elagabalus's fourth year; McGiffert agrees. The translator's notice, citing Photius, says it summarised events down to Macrinus.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12926,
+     "words": "It summarized also the events from the time of Christ to"
+    },
+    {
+     "line": 5491,
+     "words": "Publizierung  der  Chronographie",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 5508,
+     "words": "reicht  bis  zur  250",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 36759,
+     "words": "It actually extended",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The notes trace the excerpts to later writers, mostly George Syncellus, also works of Eusebius, the Paschal Chronicle and Basil.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13581,
+     "words": "In Georgius Syncellus"
+    },
+    {
+     "line": 13867,
+     "words": "From Georgius Syncellus"
+    },
+    {
+     "line": 14025,
+     "words": "p. 104, ed. Paris"
+    },
+    {
+     "line": 14420,
+     "words": "Basil, De Spiritu Sancto"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The text is damaged in places. Notes mark breaks and corrupt readings, one calling the start of a calendar section hopelessly corrupt.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13630,
+     "words": "text here is manifestly corrupt"
+    },
+    {
+     "line": 14332,
+     "words": "text in the beginning of this section is hopelessly corrupt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The English gives differing Olympiad figures for the same seventy-weeks reckoning: the 202nd in one excerpt, the 102nd in another. Check before quoting dates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14109,
+     "words": "second year of the 202d Olympiad"
+    },
+    {
+     "line": 14303,
+     "words": "the 2d year of the 102d Olympiad"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He draws on pagan historians, naming among others Diodorus, Thallus, Castor, Polybius and Phlegon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13897,
+     "words": "Bibliothecæ of Diodorus"
+    },
+    {
+     "line": 13898,
+     "words": "histories of Thallus and Castor, and also from Polybius and Phlegon"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Harnack calls the work, now lost as a whole and already used by Hippolytus, the root of Christian chronography.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5548,
+     "words": "Das  als  Ganzes  leider  verlorene",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 5550,
+     "words": "Wurzel  der  christlichen",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "His life dates are disputed: the American editor reckons birth about 200, while Harnack argues for between 160 and 170.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12862,
+     "words": "We may then venture to reckon his birth as circa"
+    },
+    {
+     "line": 5499,
+     "words": "zwischen  160  und  170  geboren  sein",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The notes quote the underlying Greek of the excerpts, so the English is a translation from Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13593,
+     "words": "text is:… συμπίπτουσι"
+    },
+    {
+     "line": 13830,
+     "words": "is, ὃς τοῦ πρωτοῦ"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is the Ante-Nicene Fathers volume 6 English. Its American editor could not tell who translated Africanus and infers Roberts and Donaldson.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14640,
+     "words": "to make out very clearly who is the translator"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The last fragment, a doxology, comes from Basil, who places it in the fifth book. Notes record differing readings: three manuscripts lack \"and our Lord\", and another reading has \"gave to our fathers\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14420,
+     "words": "Basil, De Spiritu Sancto"
+    },
+    {
+     "line": 14434,
+     "words": "are wanting in three"
+    },
+    {
+     "line": 14430,
+     "words": "to Him who gave to"
+    },
+    {
+     "line": 14573,
+     "words": "the Fifth Book of his",
+     "file": "npnf208_basil-letters-select-works.xml"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the introductory notices, lines 12825-12943, the fragments, lines 13573-14440, and Harnack on Africanus, lines 5451-5600"
+  },
+  {
+   "field": "place",
+   "looked_in": "the same lines, for where the Chronography was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Against myriads of years: the Hebrew reckoning",
+   "ref": "Fragment I",
+   "lines": [
+    13583,
+    13615
+   ],
+   "anchor": {
+    "line": 13607,
+    "words": "For why should I speak of the three myriad years"
+   },
+   "speaker": "Julius Africanus",
+   "questions": [
+    "C5.S4"
+   ],
+   "establishes": "He rejects Egyptian, Phoenician and Chaldean ages as myth and gives 5500 years, from the Hebrew histories, as the span up to Christ.",
+   "limit": "One chronographer's reckoning of the world's age, preserved in an excerpt by a much later writer."
+  },
+  {
+   "id": "p2",
+   "label": "The sons of God and the daughters of men",
+   "ref": "Fragment II",
+   "lines": [
+    13621,
+    13641
+   ],
+   "anchor": {
+    "line": 13624,
+    "words": "descendants of Seth are called the sons of"
+   },
+   "speaker": "Julius Africanus",
+   "questions": [
+    "C5.S8"
+   ],
+   "establishes": "He reads the sons of God as Seth's descendants and the seed of men as Cain's, then allows for a reading about angels.",
+   "limit": "His opinion on one verse, with an alternative. The note says the text is corrupt at one point."
+  },
+  {
+   "id": "p3",
+   "label": "Setting Hebrew history beside Greek",
+   "ref": "Fragment XIII, sections 1-4",
+   "lines": [
+    13870,
+    13949
+   ],
+   "anchor": {
+    "line": 13884,
+    "words": "Taking up some single event in Hebrew history"
+   },
+   "speaker": "Julius Africanus",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "He explains his method: Greek dates are certain only from the Olympiads, so he matches Hebrew events with Greek ones, using named pagan historians.",
+   "limit": "His method and claims about synchronisms; his matching of Ogygus with Moses is his own argument, not established history."
+  },
+  {
+   "id": "p4",
+   "label": "Moses older than the Greek legends",
+   "ref": "Fragment XIII, sections 6-7",
+   "lines": [
+    13965,
+    14019
+   ],
+   "anchor": {
+    "line": 13992,
+    "words": "It should be observed, further, that all"
+   },
+   "speaker": "Julius Africanus",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "He cites pagan writers for an early Moses and argues that the legends the Greeks prize as oldest all come after him.",
+   "limit": "An argument made by a Christian writer; his reading of the pagan authors is not checked here against them."
+  },
+  {
+   "id": "p5",
+   "label": "The seventy weeks of Daniel and Christ",
+   "ref": "Fragment XVI",
+   "lines": [
+    14057,
+    14121
+   ],
+   "anchor": {
+    "line": 14060,
+    "words": "That the passage speaks then of the"
+   },
+   "speaker": "Julius Africanus",
+   "questions": [
+    "C5.S2c"
+   ],
+   "establishes": "He reads Daniel's seventy weeks as announcing Christ, counted from Artaxerxes' order to rebuild Jerusalem, using lunar years.",
+   "limit": "One computation of a disputed prophecy. Some of its figures differ from those in the later passion fragment."
+  },
+  {
+   "id": "p6",
+   "label": "The darkness at the crucifixion",
+   "ref": "Fragment XVIII, section 1",
+   "lines": [
+    14268,
+    14297
+   ],
+   "anchor": {
+    "line": 14274,
+    "words": "This darkness Thallus, in the third book of his"
+   },
+   "speaker": "Julius Africanus, answering Thallus",
+   "questions": [
+    "C1.S5"
+   ],
+   "establishes": "He says Thallus called the darkness an eclipse and argues that could not be at Passover; he takes Phlegon's eclipse to be this event, and ascribes it to God.",
+   "limit": "Thallus and Phlegon are known here only through Africanus as excerpted by Syncellus. It is not their own words."
+  },
+  {
+   "id": "p7",
+   "label": "Daniel's days, and a complaint against Jews and Marcionites",
+   "ref": "Fragment XVIII, section 4",
+   "lines": [
+    14384,
+    14415
+   ],
+   "anchor": {
+    "line": 14409,
+    "words": "But I am amazed that the"
+   },
+   "speaker": "Julius Africanus",
+   "questions": [
+    "C11.S1",
+    "C11.S7",
+    "C5.S2c"
+   ],
+   "establishes": "He reads days in Daniel as months, then wonders that Jews deny the Lord has come and Marcion's followers deny He was foretold.",
+   "limit": "A Christian's polemic; it does not report how Jews or Marcionites argued their own case."
+  }
+ ]
+}

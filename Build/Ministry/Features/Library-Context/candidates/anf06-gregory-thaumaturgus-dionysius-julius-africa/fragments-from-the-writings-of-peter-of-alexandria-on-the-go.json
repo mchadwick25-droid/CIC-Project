@@ -10,7 +10,7 @@
   27779,
   28156
  ],
- "in_brief": "A letter from Peter, bishop of Alexandria, warning his church against Meletius, and short excerpts on Christ as God and man, the date of the Passover, and the making of soul and body. Most excerpts survive as quotations in later works, so their original setting is largely lost.",
+ "in_brief": "A letter from Peter, bishop of Alexandria, warning his church against Meletius, and short excerpts on Christ as God and man, the date of the Passover, and the making of soul and body. Most pieces survive as quotations in later works.",
  "claims": [
   {
    "id": "c1",
@@ -116,7 +116,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "The collection is mixed: one short pastoral letter, excerpts on Christ's divinity and humanity, an argument on the date of the Passover, and brief scraps.",
+   "statement": "The collection is mixed: one short pastoral letter, excerpts on Christ's divinity and humanity, an argument on the date of the Passover, a piece on soul and body, and brief scraps.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -131,6 +131,10 @@
     {
      "line": 27872,
      "words": "V.—That Up to the Time"
+    },
+    {
+     "line": 28085,
+     "words": "VI.—Of the Soul"
     },
     {
      "line": 28111,
@@ -166,7 +170,7 @@
   {
    "id": "c8",
    "field": "transmission",
-   "statement": "These quoting works include writings against Nestorius, Eutyches and the Monophysites, so the Christ excerpts were chosen to serve later arguments.",
+   "statement": "These quoting works include writings against Nestorius, Eutyches and the Monophysites, so the Christ excerpts were probably chosen to serve later arguments.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -187,7 +191,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "The pieces numbered III and VIII quote the same remarks on Judas's kiss, and IV repeats their closing point. Do not count them as three separate statements.",
+   "statement": "Pieces III and VIII quote the same remarks on Judas's kiss, and IV repeats their closing point. IX likewise overlaps II. Do not count these as separate statements.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -202,6 +206,10 @@
     {
      "line": 28129,
      "words": "betrayed Him: “Betrayest thou the Son of Man"
+    },
+    {
+     "line": 28145,
+     "words": "this we learn that the angel, when he saluted the Virgin"
     }
    ]
   },
@@ -281,6 +289,44 @@
      "words": "After Gallandi, by the translator"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The translator says Peter is said to have written the letter after one to Meletius. He thinks its promised inquiry most probably points to a later synod at Alexandria that deposed Meletius.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 25805,
+     "words": "Peter is said to have written this epistle after one"
+    },
+    {
+     "line": 25810,
+     "words": "alluding, most probably, to the synod"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The Paschal piece says the evangelist John's own handwritten copy of his Gospel was still kept and honoured at Ephesus. This is the text's claim, reaching us through a later chronicle.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28045,
+     "words": "correct books render it, and the copy itself"
+    },
+    {
+     "line": 28076,
+     "words": "the autograph copy itself of the"
+    },
+    {
+     "line": 27876,
+     "words": "Ex Chronico Paschal."
+    }
+   ]
   }
  ],
  "gaps": [
@@ -358,7 +404,7 @@
   {
    "id": "p4",
    "label": "Soul and body were made together",
-   "ref": "Fragments VI",
+   "ref": "Fragment VI",
    "lines": [
     28085,
     28107
@@ -372,7 +418,7 @@
     "C5.S4"
    ],
    "establishes": "From Genesis he argues that the inner and outer man were made at once, so the soul did not exist before the body.",
-   "limit": "A single excerpt from a longer demonstration; it names no opponent in these lines."
+   "limit": "A single excerpt from a longer demonstration. The heading note supplies the words that the soul was not pre-existent."
   }
  ]
 }

@@ -144,7 +144,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "The fragment says the emperor named the legion for the answered prayer. A scholar Otto quotes judges this mistaken, as the legion bore the name earlier.",
+   "statement": "The fragment says the emperor named the legion for the answered prayer. Clossius calls this mistaken, as the name was older; Neander suspects Eusebius misread Apollinaris.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -155,6 +155,10 @@
     {
      "line": 24899,
      "words": "ist die Angabe ein historischer Irrthum"
+    },
+    {
+     "line": 24970,
+     "words": "nea empfangen habe, entsteht der Verdacht"
     }
    ]
   },
@@ -213,12 +217,33 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 3,
+     "words": "Jena: in libraria Maukii"
+    },
+    {
      "line": 24682,
      "words": "Equidem relinguo"
     },
     {
      "line": 9,
      "words": "read the Greek as a legible second witness to be checked against the page image"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Otto counts Apollinaris with the newer party in Asia, which had given up the old Passover observance. His phrase 'the fourteenth is the true Pasch' need not mean that he kept that day.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 24657,
+     "words": "quibuscum Apollinaris fa"
+    },
+    {
+     "line": 24821,
+     "words": "Decima quarta est verum"
     }
    ]
   }
@@ -244,11 +269,10 @@
    },
    "speaker": "Apollinaris, as quoted by Eusebius",
    "questions": [
-    "C13.S3",
-    "C9.S4"
+    "C13.S3"
    ],
    "establishes": "The legion through whose prayer the wonder happened received from the emperor a name meaning thunder-bearing.",
-   "limit": "One sentence, out of context; the lines themselves do not call the soldiers Christians. The name's origin is disputed.",
+   "limit": "One sentence, which itself does not call the soldiers Christians; Eusebius's surrounding account does. The name's origin is disputed.",
    "read_with": "p2"
   },
   {
@@ -307,9 +331,28 @@
     "C7.S6",
     "C1.S3"
    ],
-   "establishes": "The fourteenth is the Lord's true Pasch: the Son of God in place of the lamb, pierced, pouring out water and blood, buried that day.",
-   "limit": "A dense excerpt from a polemical work. Latin is Otto's translation; check the Greek against the page image.",
+   "establishes": "The fourteenth is the Lord's true Pasch: God's child, or servant, in place of the lamb, pierced, pouring out water and blood, buried that day.",
+   "limit": "A dense excerpt from a polemical work. It concerns the day Christ died; Otto does not count its author among those who kept the fourteenth. Check the Greek against the page image.",
    "read_with": "p3"
+  },
+  {
+   "id": "p5",
+   "label": "Christ had a human soul",
+   "ref": "Fragment II (Socrates, Church History 3.7)",
+   "lines": [
+    24723,
+    24747
+   ],
+   "anchor": {
+    "line": 24739,
+    "words": "Irenaeus et Clemens, Apolli"
+   },
+   "speaker": "Socrates, the church historian, reporting several writers",
+   "questions": [
+    "C1.S6"
+   ],
+   "establishes": "A later historian lists Apollinaris among writers who took it as agreed that Christ, made man, had a soul.",
+   "limit": "A summary by Socrates, not Apollinaris's own words. Otto only suggests it may come from the defence."
   }
  ]
 }

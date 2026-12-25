@@ -10,12 +10,12 @@
   104,
   12366
  ],
- "in_brief": "A Latin defence of Christianity in seven books by a convert, identified by Jerome as a rhetoric teacher at Sicca in Africa. It answers the charge that Christians brought disasters, then attacks pagan gods, temples and sacrifices. The text survives poorly, and its ending seems unfinished.",
+ "in_brief": "A Latin defence of Christianity by a convert, identified by Jerome as a rhetoric teacher at Sicca in Africa. It answers the charge that Christians brought disasters, then attacks pagan gods, temples and sacrifices. Its editor calls the text very corrupt and thinks its ending holds rough notes.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Jerome, in his list of writers, says Arnobius taught rhetoric with great success at Sicca in Africa under Diocletian and wrote books Against the nations.",
+   "statement": "Jerome, in his list of writers, says Arnobius taught rhetoric with great success at Sicca in Africa under Diocletian and wrote books Against the nations. He calls Lactantius his disciple.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -23,6 +23,11 @@
      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
      "line": 41022,
      "words": "successful teacher of rhetoric at Sicca in Africa during the reign of"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41034,
+     "words": "known also as Lactantius, a disciple of"
     }
    ]
   },
@@ -109,10 +114,15 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "The translator places the writing at the end of the third and start of the fourth century. He reads Book IV's burnt writings and broken meetings as echoing the edict of 303.",
+   "statement": "The translator rejects Jerome's Chronicle date, 326, as a mistake. He places the writing at the end of the third and start of the fourth century, hearing the edict of 303 in Book IV.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 39078,
+     "words": "mistake, for Arnobius is put some twenty-three years later"
+    },
     {
      "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
      "line": 39188,
@@ -237,7 +247,7 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "Reifferscheid says the work survives in one ninth-century Paris manuscript, which also holds Minucius Felix's Octavius as an eighth book. Sabaeus first printed it at Rome in 1543 (the older translator says 1542).",
+   "statement": "Reifferscheid says the text rests on one Paris manuscript of the early ninth century, which adds Minucius Felix's Octavius as an eighth book. He dates Sabaeus's first edition 1543; the English translator says 1542.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -288,7 +298,7 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "Reifferscheid calls the text extremely corrupt. He judges that Book VII's end, after chapters 35 to 37, holds badly arranged drafts; the translator likewise thinks the work was never revised.",
+   "statement": "Reifferscheid calls the text extremely corrupt. He judges that after chapters 35 to 37 Book VII's end holds badly arranged rough notes; the translator likewise thinks the work was never revised or finished.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -311,15 +321,30 @@
   },
   {
    "id": "c16",
-   "field": "relationship",
-   "statement": "Jerome calls Lactantius a disciple of Arnobius.",
-   "basis": "other_source",
-   "confidence": "Documented",
+   "field": "caution",
+   "statement": "The translator thinks Arnobius knew nothing of the Old Testament but knew Christ's life well. The American editor replies that he had studied Scripture's facts, citing it little because pagans gave it no weight.",
+   "basis": "editor",
+   "confidence": "Contested",
    "anchors": [
     {
-     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
-     "line": 41034,
-     "words": "known also as Lactantius, a disciple of"
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 39306,
+     "words": "Old Testament Arnobius was in a state of perfect ignorance"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 39312,
+     "words": "He was evidently well acquainted with the life of"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 39044,
+     "words": "not freely cite the Scriptures, which had no force with them"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 39045,
+     "words": "references to the facts of Scripture show that he had studied them"
     }
    ]
   }
@@ -407,10 +432,11 @@
    "speaker": "Arnobius, answering questions pagans put",
    "questions": [
     "C4.S3",
-    "C4.S6"
+    "C4.S6",
+    "C11.S5"
    ],
-   "establishes": "He says mercy reached earlier souls too, though how is not for his questioners to know now. Christ calls all equally; God forces no one, and salvation is given through Christ alone.",
-   "limit": "Short answers to objectors. He puts questions about the manner and time of earlier souls' rescue aside rather than explaining them."
+   "establishes": "He says mercy reached earlier souls too, and tells his questioners to leave the how and when alone. Christ calls all equally; God forces no one, and salvation is given through Christ alone.",
+   "limit": "Short answers to objectors. On how earlier souls were rescued he gives no account, saying only that less arrogant hearers could have learned it from Christ."
   },
   {
    "id": "p5",
@@ -448,10 +474,11 @@
    "questions": [
     "C9.S1",
     "C9.S3",
-    "C7.S4"
+    "C7.S4",
+    "C3.S5"
    ],
-   "establishes": "Stage mockery of the gods is rewarded, yet Christian writings are burned and meetings destroyed, where people pray for peace and pardon for officials, armies, kings, friends and enemies.",
-   "limit": "An advocate's picture of Christian gatherings, written to show their harmlessness."
+   "establishes": "Stage mockery of the gods is rewarded, yet Christian writings are burned and meetings destroyed, where peace and pardon are asked for all: officials, armies, kings, friends and enemies, the living and the dead.",
+   "limit": "An advocate's picture of Christian gatherings, written to show their harmlessness. The prayer for the dead is a passing phrase, left unexplained here."
   },
   {
    "id": "p7",
@@ -490,7 +517,7 @@
     "C5.S3",
     "C13.S3"
    ],
-   "establishes": "He argues eyewitnesses handed the deeds down, rapid spread supports them, pagan writings can be doubted equally, and unpolished style does not make a report false.",
+   "establishes": "He argues that eyewitnesses handed the deeds down, rapid spread supports them, and plain style does not make a report false. He grants that demons and men altered some written accounts.",
    "limit": "An apologist's argument for trusting the accounts; the passage gives reasons, not independent evidence that the events happened."
   }
  ]

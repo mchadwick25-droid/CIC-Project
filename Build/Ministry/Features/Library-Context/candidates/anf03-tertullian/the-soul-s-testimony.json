@@ -1,0 +1,326 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/the-soul-s-testimony",
+ "file": "anf03_tertullian.xml",
+ "title": "The Soul's Testimony (Tertullian)",
+ "row_ids": [
+  "anf03_tertullian--the-soul-s-testimony"
+ ],
+ "work_lines": [
+  14722,
+  15165
+ ],
+ "in_brief": "A short defence of Christian belief that calls the untaught human soul as a witness. From everyday phrases about God, demons and the dead, it argues that even non-Christians already sense what Christians teach, and are answerable for not following it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints this as Tertullian's work. The two scholars' chronologies it tabulates, Neander's and Kaye's, both list it among his writings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14728,
+     "words": "The Soul’s Testimony."
+    },
+    {
+     "line": 1071,
+     "words": "13. De Testimonio Animæ."
+    },
+    {
+     "line": 1182,
+     "words": "36. De Testimonio Animæ."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume's editor thinks it was written before the author turned Montanist. Because it refers back to the Apology, he suggests it may be a sequel to that work.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14728,
+     "words": "It was written in Orthodoxy"
+    },
+    {
+     "line": 14728,
+     "words": "perhaps we shall not greatly err if we consider it a sequel to the Apology"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Its place in order is unsettled in this volume. Neander's table puts it among the earlier writings, after the Apology; Kaye's lists it where nothing certain can be said.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1071,
+     "words": "13. De Testimonio Animæ."
+    },
+    {
+     "line": 1153,
+     "words": "IV. Works respecting which nothing certain can"
+    },
+    {
+     "line": 1182,
+     "words": "36. De Testimonio Animæ."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It addresses the soul directly, and argues against people who fear to become Christians and slight their own authors when these support Christian arguments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14781,
+     "words": "Stand forth, O soul, whether thou art"
+    },
+    {
+     "line": 15085,
+     "words": "Since, then, you fear to become a Christian"
+    },
+    {
+     "line": 14758,
+     "words": "But the unbelieving hardness of the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Learned pagan writings, he finds, do not persuade, so he calls another witness. He wants it to shame those who hate and mock Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14774,
+     "words": "For all are not"
+    },
+    {
+     "line": 14778,
+     "words": "I call in a new testimony"
+    },
+    {
+     "line": 14801,
+     "words": "that they may be put to shame before thee, for hating and"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is an argument for the faith shaped as a summons: the soul is called to give evidence, and its ordinary exclamations are treated as that evidence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14790,
+     "words": "thought and knowledge,—stand forth and give thy witness"
+    },
+    {
+     "line": 14799,
+     "words": "a man becomes a"
+    },
+    {
+     "line": 14801,
+     "words": "a testimony; they press thee, though an alien"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer speaks for Christians, as \"we\". The soul does not answer in its own voice; he chooses the sayings and says what they mean.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 14809,
+     "words": "We give offence by proclaiming that there is one"
+    },
+    {
+     "line": 14815,
+     "words": "Bear thy testimony, if thou knowest this to be the truth"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work is Latin, and it speaks of \"our language\" alongside Greek. A Latin text is held in the 1890 Vienna edition.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15097,
+     "words": "It is utter folly—denying a universal nature—to ascribe"
+    },
+    {
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+     "line": 8012,
+     "words": "DE  TESTIMONIO  ANIMAE."
+    },
+    {
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+     "line": 8034,
+     "words": "INCIPIT  :DETESTIMONIO  ANIMAE  FELICITER"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The English is by S. Thelwall in Ante-Nicene Fathers volume 3. The editor's footnotes include one saying the translation was somewhat simplified at one point.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14738,
+     "words": "[Translated by the Rev. S."
+    },
+    {
+     "line": 14900,
+     "words": "I have been obliged, somewhat, to simplify the translation here"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The writer says some Christians had already published works gathering support from pagan literature. He chooses not to rest his case on that method.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14750,
+     "words": "Indeed, some of our people"
+    },
+    {
+     "line": 14770,
+     "words": "We shall lay no"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "He says he has shown elsewhere that the Jewish and Christian scriptures are older than secular literature, and argues that any borrowing therefore ran from them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15055,
+     "words": "the Scriptures of God, whether belonging to Christians or to Jews"
+    },
+    {
+     "line": 15058,
+     "words": "date, as we have shown in its proper place"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The sayings quoted, such as \"God grant\" and \"God sees all\", come from a polytheist setting. Reading them as witness to the one God is the writer's argument.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 14818,
+     "words": "grant,” and, “If God so will.”"
+    },
+    {
+     "line": 14859,
+     "words": "exclaim, “God sees all,”"
+    },
+    {
+     "line": 14861,
+     "words": "How happens this, since thou"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work and its notes, lines 14722-15165"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "the work and its notes, lines 14722-15165, and the apparatus at the opening of the 1890 Latin text"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The soul called as witness to one God",
+   "ref": "Chapters I-II",
+   "lines": [
+    14742,
+    14871
+   ],
+   "anchor": {
+    "line": 14778,
+    "words": "I call in a new testimony"
+   },
+   "speaker": "The writer, addressing the soul",
+   "questions": [
+    "C11.S3",
+    "C2.S6",
+    "C2.S2"
+   ],
+   "establishes": "Learned authorities fail to persuade, so he turns to the untaught soul. Its phrases show, he argues, one God who is good, who sees, is angered and judges.",
+   "limit": "An apologist's argument from common speech. It reports phrases of his neighbours as he hears them and draws his own conclusions."
+  },
+  {
+   "id": "p2",
+   "label": "Demons, the fall, and what comes after death",
+   "ref": "Chapters III-IV",
+   "lines": [
+    14875,
+    15004
+   ],
+   "anchor": {
+    "line": 14908,
+    "words": "Even now, as the matter refers to thy opinion"
+   },
+   "speaker": "The writer, addressing the soul",
+   "questions": [
+    "C13.S1",
+    "C4.S2",
+    "C3.S1",
+    "C3.S6",
+    "C12.S5"
+   ],
+   "establishes": "Curses point to demons and Satan, who trapped the first man, whose sin passed condemnation to all. He teaches judgement, endless bliss or misery and the body's return, citing talk of the dead.",
+   "limit": "One writer's statement of the teaching, set beside pagan habits he reads in his own way."
+  },
+  {
+   "id": "p3",
+   "label": "Every soul is witness and also guilty",
+   "ref": "Chapters V-VI",
+   "lines": [
+    15008,
+    15117
+   ],
+   "anchor": {
+    "line": 15108,
+    "words": "we are not permitted to speak above our breath"
+   },
+   "speaker": "The writer, addressing the reader and the soul",
+   "questions": [
+    "C2.S6",
+    "C4.S6"
+   ],
+   "establishes": "Nature teaches the soul, and God teaches nature. People of every tongue say such things, so each soul testifies to truth and will have no excuse at God's judgement.",
+   "limit": "Addressed to those who know these phrases but reject Christians. It argues about their accountability and does not take up every case of those who never heard."
+  }
+ ]
+}

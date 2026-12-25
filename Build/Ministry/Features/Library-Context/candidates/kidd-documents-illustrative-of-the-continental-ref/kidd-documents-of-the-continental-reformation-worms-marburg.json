@@ -1,0 +1,484 @@
+{
+ "schema_version": 1,
+ "work_key": "kidd-documents-illustrative-of-the-continental-ref/kidd-documents-of-the-continental-reformation-worms-marburg",
+ "file": "kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+ "title": "Documents on Worms, Marburg and Augsburg (from B. J. Kidd's source book, 1911)",
+ "row_ids": [
+  "kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911--kidd-documents-of-the-continental-reformation-worms-marburg-and-augsburg"
+ ],
+ "work_lines": [
+  5694,
+  17273
+ ],
+ "in_brief": "Kidd's 1911 source book prints documents on Luther at Worms in 1521, the Marburg debate of 1529 and the Diet of Augsburg in 1530. Voices include Luther, the Emperor, the Lutheran signers and papal envoys. Most are Latin, some in English or extracts only.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This work gathers three groups from Part I of Kidd's source book: the Diet of Worms, the Marburg Colloquy and the Diet of Augsburg. Items on other matters stand between them in the volume.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5694,
+     "words": "Aleander's Instructions."
+    },
+    {
+     "line": 6174,
+     "words": "Philip Schwarzerd"
+    },
+    {
+     "line": 14489,
+     "words": "Relatio Rodolphi CoUini de CoUoquio"
+    },
+    {
+     "line": 15147,
+     "words": "The Confession of Augsburg, 25 June"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Most Worms pieces belong to 1521, but Aleander's first impressions of Charles come from Antwerp in September 1520. The Marburg pieces belong to 1529, the Augsburg ones to 1530.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5649,
+     "words": "his first interview with the Emperor,"
+    },
+    {
+     "line": 6020,
+     "words": "The Edict of Worms, 26 May."
+    },
+    {
+     "line": 14909,
+     "words": "3 Octob. anno 1529."
+    },
+    {
+     "line": 17153,
+     "words": "The Recess, 22 Sept. 1530."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "Kidd's volume was printed at the Clarendon Press, Oxford, with a title page dated 1911 and a prefatory note dated Easter 1911.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "AT THE CLARENDON PRESS"
+    },
+    {
+     "line": 58,
+     "words": "M CM XI"
+    },
+    {
+     "line": 119,
+     "words": "Oxford: Easter 1911."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Kidd says the book was first meant for a lecturer and his class, and he hopes a wider audience of English readers will also welcome it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "will be welcome to a wider audience than the lecturer"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The voices come from opposed sides, including a papal envoy, the Emperor, Luther, a Zurich professor, the signers of the Confession and a papal legate.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5780,
+     "words": "Aleander on the anti-papal sentiment"
+    },
+    {
+     "line": 5826,
+     "words": "Respondit D. Martinus et ipse latine et germanice"
+    },
+    {
+     "line": 5954,
+     "words": "The Emperor's declaration of policy,"
+    },
+    {
+     "line": 16688,
+     "words": "representations of the Legate,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "Luther's answer at Worms is an account that speaks of him in the third person while giving his speech. Kidd cites the 'Acta' in Luther's Latin works.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5679,
+     "words": "in Lutheri Op. Lat."
+    },
+    {
+     "line": 5826,
+     "words": "Respondit D. Martinus et ipse latine et germanice"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "authorship",
+   "statement": "Kidd says the Marburg report is by Rodolphus Collinus, a professor at Zurich who accompanied Zwingli, and cites it from Zwingli's works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14377,
+     "words": "It turned upon the Eucharistie"
+    },
+    {
+     "line": 14378,
+     "words": "as appears from the Relatio Rodolphi"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "authorship",
+   "statement": "Kidd says the Augsburg Confession began as Melanchthon's 'Apology', and was presented on 25 June over the signatures of seven princes and two cities.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14966,
+     "words": "Melanchthon's Apology, henceforth to be"
+    },
+    {
+     "line": 14969,
+     "words": "and two cities, and read to the assembled Estates."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Kidd says Charles V came back to Germany in 1530 to settle the religious question in person, at the height of his power and as the Pope's ally.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14931,
+     "words": "settle in person the religious question."
+    },
+    {
+     "line": 14932,
+     "words": "and as the ally of the Pope"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Most pieces are in Latin. Some, among them the Emperor's declaration at Worms and the Legate's advice, are in English, and Luther's answer ends with a few words of German.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5957,
+     "words": "My predecessors, the most Christian Emperors"
+    },
+    {
+     "line": 16691,
+     "words": "Most Invincible, Imperial, and Catholic Majesty"
+    },
+    {
+     "line": 5951,
+     "words": "Hie stehe ich."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "Kidd says Philip of Hesse wanted a lasting union of Lutheran princes with towns nearer the Swiss. He invited Zwingli to Marburg and prevailed on the hesitant Luther and Melanchthon to come.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14370,
+     "words": "Philip saw the importance of making it permanent."
+    },
+    {
+     "line": 14374,
+     "words": "They hesitated : but the Landgrave at length"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "English phrases stand inside the Latin Marburg report, such as 'roast pork' and 'bosh'. They can hardly be the words spoken in 1529, so do not quote them as such.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14538,
+     "words": "and like roast pork."
+    },
+    {
+     "line": 14623,
+     "words": "allegoriae sunt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The Edict of Worms appears only in Latin extracts; Kidd replaces sections 5 to 25 with a note that they recite the proceedings in Luther's case.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6033,
+     "words": "[here follows"
+    },
+    {
+     "line": 6034,
+     "words": "proceedings in Luther's case.]"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "No. 110 prints only the fifteenth Marburg article. Kidd says the Saxons and Swiss agreed on all fifteen articles except that one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14880,
+     "words": "The Articles of Marburg, No. 15,"
+    },
+    {
+     "line": 14381,
+     "words": "on all of which Saxon and Swiss"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The Catholic reply to the Confession is reported in No. 119, which summarises what was accepted, rejected and demanded when it was read on 3 August.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16953,
+     "words": "and the Confutation of the Protestant Confession was read"
+    },
+    {
+     "line": 16949,
+     "words": "The Fifth Session, 3 August, 1530."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan has errors and lets page headings and footnotes run into the documents, especially around Greek words. Check any quotation against a page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14760,
+     "words": "Zuinglius Paulum adducit ad Philipp. ii,"
+    },
+    {
+     "line": 14754,
+     "words": "Lutherus pro o-x^y/xan in repetendo"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Luther's answer at Worms",
+   "ref": "No. 42, 18 April 1521",
+   "lines": [
+    5791,
+    5953
+   ],
+   "anchor": {
+    "line": 5945,
+    "words": "Nisi convictus fuero testi"
+   },
+   "speaker": "Luther, as reported; the Official of Trier questions him",
+   "questions": [
+    "C5.S1",
+    "C6.S3",
+    "C6.S4"
+   ],
+   "establishes": "Luther sorts his books into three kinds and refuses to recant unless convinced by Scripture or clear reason, since popes and councils have erred.",
+   "limit": "A printed account favourable to Luther's bearing, not a text from his own hand here. It shows his stand before the Diet on this day.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p2",
+   "label": "The Emperor's declaration against Luther",
+   "ref": "No. 43, 19 April 1521",
+   "lines": [
+    5954,
+    5990
+   ],
+   "anchor": {
+    "line": 5970,
+    "words": "A single monk, led astray by private judgement,"
+   },
+   "speaker": "Charles V",
+   "questions": [
+    "C6.S5",
+    "C6.S7"
+   ],
+   "establishes": "Charles stakes his dominions and life on upholding his forefathers' faith and the councils. He regrets delaying action, will not hear Luther again, and will send him home under safe-conduct, forbidden to preach.",
+   "limit": "The Emperor's own stated policy, printed here in English. It states intention, not what was carried out."
+  },
+  {
+   "id": "p3",
+   "label": "The Edict of Worms",
+   "ref": "No. 45, 26 May 1521",
+   "lines": [
+    6020,
+    6127
+   ],
+   "anchor": {
+    "line": 6049,
+    "words": "manifestum pertinacemque haereticum"
+   },
+   "speaker": "The edict, in the name of Charles V",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Luther is declared a heretic; no one may shelter him; he is to be seized; his books are to be burned; new books on faith need church approval.",
+   "limit": "A legal command in extracts. It shows what was ordered, not how far it was obeyed. Kidd's footnote calls its claim of the Estates' unanimous consent misleading."
+  },
+  {
+   "id": "p4",
+   "label": "Luther and Zwingli at Marburg",
+   "ref": "Nos. 109-110, 1529",
+   "lines": [
+    14489,
+    14910
+   ],
+   "anchor": {
+    "line": 14876,
+    "words": "de modo praesentiae corporis et sanguinis"
+   },
+   "speaker": "Collinus reporting; Luther, Zwingli, Oecolampadius and others speaking",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The argument over 'This is my body' and John 6, and the fifteenth article: agreement against the Mass as a work for others, disagreement on bodily presence, a promise of charity.",
+   "limit": "The debate is one participant-side report from the Zurich party, shortened. The article is the signed common statement."
+  },
+  {
+   "id": "p5",
+   "label": "The Augsburg Confession on sin, faith and sacraments",
+   "ref": "No. 116, articles II-X, 1530",
+   "lines": [
+    15300,
+    15410
+   ],
+   "anchor": {
+    "line": 15338,
+    "words": "sed gratis iustificentur"
+   },
+   "speaker": "The Lutheran signers of the Confession",
+   "questions": [
+    "C4.S1",
+    "C4.S2",
+    "C4.S5",
+    "C7.S1",
+    "C7.S2",
+    "C6.S4"
+   ],
+   "establishes": "Original sin, justification by faith, the ministry, the church, baptism including children, and the body and blood truly present in the Supper.",
+   "limit": "The signers' formal statement to the Emperor. It condemns other views, including Anabaptist ones, in its own terms."
+  },
+  {
+   "id": "p6",
+   "label": "Why priests may marry",
+   "ref": "No. 116, Part II, article II",
+   "lines": [
+    15778,
+    15849
+   ],
+   "anchor": {
+    "line": 15790,
+    "words": "duxerunt uxores"
+   },
+   "speaker": "The Lutheran signers of the Confession",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "The case for clergy marriage from Scripture, human weakness and the early church, and against forced celibacy and vows.",
+   "limit": "An argument for one side, including its own account of church history, which these lines do not test."
+  },
+  {
+   "id": "p7",
+   "label": "The Legate advises the Emperor",
+   "ref": "No. 117, July 1530",
+   "lines": [
+    16688,
+    16920
+   ],
+   "anchor": {
+    "line": 16888,
+    "words": "extirpate these heresies"
+   },
+   "speaker": "Cardinal Campeggio, papal legate",
+   "questions": [
+    "C9.S5",
+    "C6.S7"
+   ],
+   "establishes": "Campeggio urges that theologians refute the articles, that endless disputing be refused and, if the Protestants will not yield, that the heresies be rooted out.",
+   "limit": "One adviser's counsel, in an English translation by Norah Leeson. It is advice, not a decision of the Diet."
+  },
+  {
+   "id": "p8",
+   "label": "The Recess of Augsburg",
+   "ref": "No. 123, 22 September 1530",
+   "lines": [
+    17153,
+    17273
+   ],
+   "anchor": {
+    "line": 17267,
+    "words": "intra semestre tempus"
+   },
+   "speaker": "The Diet's decree in the Emperor's name",
+   "questions": [
+    "C9.S5",
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "Protestants have until 15 April to say whether they will conform until a council, which Charles will seek. Meanwhile new religious printing is banned, monks and nuns protected, joint action sought against Anabaptists.",
+   "limit": "The Diet's decree, told from the Emperor's side, with its own claim to have refuted the Confession from Scripture. Kidd's next introduction tells how the Protestants responded."
+  }
+ ]
+}

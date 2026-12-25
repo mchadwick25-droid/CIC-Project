@@ -193,7 +193,7 @@
   {
    "id": "c9",
    "field": "transmission",
-   "statement": "A note refers the first letter to Theodoret's Church History, Book I, chapter 4. The held translation of Theodoret does print Alexander's letter to the bishop of Constantinople.",
+   "statement": "A note refers the first letter to Theodoret's Church History, Book I, chapter 4. The held translation of Theodoret prints Alexander's letter to the bishop of Constantinople, there numbered chapter III.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -216,7 +216,7 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "The volume's notes take the second and third letters from editions of Athanasius, and print the letter to Æglon as two fragments from the works of Maximus.",
+   "statement": "The volume's notes take the second and third letters from an edition of Athanasius's works, and print the letter to Æglon as two fragments from the works of Maximus.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -324,6 +324,25 @@
      "file": "npnf204_athanasius-select-works-letters.xml"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The 1892 editor points out that the circular letter does not use the word homoousion ('of one substance'), later the test word at Nicaea. He counts this important for the word's history.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18942,
+     "words": "It should be noted that the",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    },
+    {
+     "line": 18944,
+     "words": "in this document, a fact of importance",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -375,7 +394,7 @@
     "C1.S2"
    ],
    "establishes": "He argues the Father was always Father, so the Son always was, and that the Son's sonship is by nature while others become sons by adoption.",
-   "limit": "One bishop's argument from scripture in a controversy letter; it predates any answer in this text from those he attacks."
+   "limit": "One bishop's argument from scripture in a controversy letter. The teaching he answers is stated in his words, not his opponents'."
   },
   {
    "id": "p3",
@@ -435,7 +454,7 @@
     "C6.S3"
    ],
    "establishes": "Presbyters and deacons sign for Arius's deposition; Alexander gathers the city and Mareotis clergy to declare consent, since some of their number had joined Arius.",
-   "limit": "The names shown are presbyters and deacons; the passage says nothing about how lay believers took part."
+   "limit": "The names listed are presbyters and deacons, so this shows clergy consent. Those who refused are seen only through Alexander's words."
   },
   {
    "id": "p6",
@@ -451,10 +470,11 @@
    },
    "speaker": "The preacher of the discourse, given to Alexander",
    "questions": [
-    "C1.S3"
+    "C1.S3",
+    "C11.S1"
    ],
-   "establishes": "God sent the Son to save lost humanity; he suffered to free people from death, and in his Spirit loosed the souls held in Hades.",
-   "limit": "A vivid homily known through Syriac and Arabic and a Latin version; its wording is several steps from the Greek. It also casts blame on Israel."
+   "establishes": "God sent the Son to save lost humanity; he suffered to free people from death, and in his Spirit loosed the souls held in Hades. It charges Israel with killing its benefactor.",
+   "limit": "A vivid homily known through Syriac and Arabic and a Latin version; its wording is several steps from the Greek. The charge against Israel is the preacher's rhetoric, not a report of events."
   }
  ]
 }

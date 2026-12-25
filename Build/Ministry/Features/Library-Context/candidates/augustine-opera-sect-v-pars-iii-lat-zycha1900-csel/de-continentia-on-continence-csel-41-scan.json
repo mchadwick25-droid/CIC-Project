@@ -1,0 +1,343 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-opera-sect-v-pars-iii-lat-zycha1900-csel/de-continentia-on-continence-csel-41-scan",
+ "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+ "title": "On Continence",
+ "row_ids": [
+  "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41--de-continentia-on-continence-csel-41-scan"
+ ],
+ "work_lines": [
+  8656,
+  10682
+ ],
+ "in_brief": "Augustine teaches that continence is God's gift and governs the heart's consent, not only sexual acts. Much of the discourse answers the Manichaeans, insisting that flesh is good though now at war with spirit.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine's letter 231 to Darius says he has sent him, unasked, several books, among them one on continence.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+     "line": 18984,
+     "words": "Misi et alios libros, qnos non petisti"
+    },
+    {
+     "file": "augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+     "line": 18986,
+     "words": "de continentia."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It reads as a spoken discourse. The older Benedictine note calls it evidently a discourse, and Bardenhewer counts it among pulpit addresses.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 31054,
+     "words": "It is evidently a discourse"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 3187,
+     "words": "sind  Kanzel  vortrage"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Bardenhewer (1924) dates it to about 395. The older Benedictine note says it attacks the Manichaeans in the manner of Augustine's early works.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 3188,
+     "words": "etwa  aus  dem  Jahre  395"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 31056,
+     "words": "is impugned after the manner of his early works"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The same older note says it does not appear in the Retractations, probably because it is a sermon, and rejects Erasmus's ascription of it to Hugo.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 31052,
+     "words": "Erasmus is therefore wrong in ascribing it to Hugo"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 31055,
+     "words": "unnoticed in the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Continence is taught as God's gift, proved from the Book of Wisdom, and needed both in marriage and outside it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8665,
+     "words": "donum esse continentiam primum dicimus"
+    },
+    {
+     "line": 8667,
+     "words": "libro Sapientiae scriptum habemus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Continence is wider than sexual restraint. It guards the mouth of the heart against consent, and curbs every desire that opposes the love of wisdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8712,
+     "words": "ponenda est continentia, ubi et tacentium"
+    },
+    {
+     "line": 10438,
+     "words": "unde angustius eam sine dubitatione metiuntur"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "A large part argues against the Manichaeans, who held two opposed natures. Augustine answers that flesh and spirit are both good, though now at war.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9621,
+     "words": "Manichaeorum credit insania"
+    },
+    {
+     "line": 9624,
+     "words": "duo ambo sunt bona: et spiritus bonum est et caro bonum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Augustine denies the name of continence to restraint that rests on a false faith, naming heretics among those so deceived.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10348,
+     "words": "sunt omnes haeretici"
+    },
+    {
+     "line": 10356,
+     "words": "quae igitur non habet fidem, nec continentia"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work is in Latin. The held copy is scanned text with variant notes mixed into the pages, so wording needs checking against the print.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8658,
+     "words": "De uirtute animae, quae continentia nominatur"
+    },
+    {
+     "line": 6,
+     "words": "lat (with Latin apparatus criticus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held text is Zycha's edition (CSEL 41, 1900). Zycha reports few manuscripts and says none he used preserved a sound, complete text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1066,
+     "words": "Huiirs  opusculi  pauci  codices"
+    },
+    {
+     "line": 1121,
+     "words": "Cum  nullus  codicum  ad  crisin  adhibitorum"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the opening and ending of the work (lines 8656-8760, 10660-10682), the praefatio section on it (lines 1065-1162), the NPNF headnote (npnf103, lines 31038-31060), Bardenhewer lines 3185-3200"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the same places"
+  },
+  {
+   "field": "place",
+   "looked_in": "the same places"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Continence as God's gift, begun in the heart",
+   "ref": "chs. 1.1-2.3",
+   "lines": [
+    8658,
+    8757
+   ],
+   "anchor": {
+    "line": 8704,
+    "words": "parum est quippe os corporis continere"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "Continence is God's gift, and it must guard not only the body but the inner mouth of the heart, where consent to sin is already a deed before God.",
+   "limit": "A teaching discourse; it sets out Augustine's definition, not common usage."
+  },
+  {
+   "id": "p2",
+   "label": "Law, grace and the struggle with desire",
+   "ref": "chs. 3.7-8",
+   "lines": [
+    8954,
+    9058
+   ],
+   "anchor": {
+    "line": 9011,
+    "words": "non ergo regnet, inquit, peccatum in uestro"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "The law shows sin but cannot overcome it; grace gives what the law commands, and under grace a person can refuse consent to wrong desire.",
+   "limit": "Augustine's exposition of Romans and Galatians."
+  },
+  {
+   "id": "p3",
+   "label": "Daily sins of believers and honest confession",
+   "ref": "ch. 5.13",
+   "lines": [
+    9336,
+    9397
+   ],
+   "anchor": {
+    "line": 9340,
+    "words": "peccatorum, propter quae sananda cotidie"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Even good fighters receive wounds of sin, for which they daily pray for forgiveness; before God, excuses are useless and only true confession serves.",
+   "limit": "Speaks of the Christian life in general; it describes no formal penance."
+  },
+  {
+   "id": "p4",
+   "label": "Excuses: fate, chance, the devil, and why God permits sin",
+   "ref": "chs. 5.14-6.16",
+   "lines": [
+    9417,
+    9556
+   ],
+   "anchor": {
+    "line": 9417,
+    "words": "qui sua consueuerunt excusare peccata"
+   },
+   "speaker": "Augustine, stating others' excuses in order to answer them",
+   "questions": [
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "He rejects blaming the stars, fortune, the devil or an evil substance, and argues that God permits sin through free will and can bring good out of evil.",
+   "limit": "The excuses are reported by Augustine as their critic, including his picture of Manichaean teaching."
+  },
+  {
+   "id": "p5",
+   "label": "Two wills from one fall, not two natures",
+   "ref": "ch. 8.21",
+   "lines": [
+    9830,
+    9894
+   ],
+   "anchor": {
+    "line": 9854,
+    "words": "in Adam, antequam natura suo deceptore"
+   },
+   "speaker": "Augustine, against the Manichaeans",
+   "questions": [
+    "C4.S2",
+    "C11.S7"
+   ],
+   "establishes": "The war of flesh against spirit is a division in one nature, the penalty of Adam's fall, and will end when evil is wholly removed and both are healed.",
+   "limit": "Augustine's account of the fall, argued against a rival teaching."
+  },
+  {
+   "id": "p6",
+   "label": "Flesh, marriage and both sexes are God's work",
+   "ref": "chs. 9.22-10.24",
+   "lines": [
+    9907,
+    10070
+   ],
+   "anchor": {
+    "line": 9963,
+    "words": "Tres quasdam copulas nobis insinuauit apostolus"
+   },
+   "speaker": "Augustine, addressing the Manichaeans",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Using Paul's three pairs (Christ and church, husband and wife, spirit and flesh), he argues that each member of each pair is good, and that bodily nature is not from the devil.",
+   "limit": "A polemic: the Manichaean positions are stated by an opponent."
+  },
+  {
+   "id": "p7",
+   "label": "Restraint inside marriage",
+   "ref": "ch. 12.27",
+   "lines": [
+    10376,
+    10406
+   ],
+   "anchor": {
+    "line": 10387,
+    "words": "concupiscentia debuit a coniugio continere"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Continence moderates desire even within marriage, keeping intercourse to what is owed to a spouse's weakness or ordered to having children.",
+   "limit": "Brief and prescriptive; it says nothing about how couples behaved."
+  }
+ ]
+}

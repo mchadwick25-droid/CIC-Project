@@ -109,7 +109,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "The fragment argues from the Saviour's works: they were lasting because they were real, and people who had been healed or raised could still be found.",
+   "statement": "The fragment argues from the Saviour's works: they were lasting because they were real, and people he had healed or raised lived on, some into the writer's own time.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -122,7 +122,7 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "Jerome reports that Quadratus says he saw many of those healed or raised. Otto notes the fragment does not say this, only that they survived to his times.",
+   "statement": "Jerome reports that Quadratus says he saw many of those healed or raised. Otto notes that he does not expressly say so, only that they survived to his times.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -139,7 +139,7 @@
   {
    "id": "c9",
    "field": "uncertainty",
-   "statement": "Jerome treats the apologist and a later bishop of Athens named Quadratus as one man. Otto lists scholars who distinguish them and others who opposed that.",
+   "statement": "Jerome treats the apologist and a later bishop of Athens named Quadratus as one man. Otto treats them as two, listing scholars who agree; Cave and Grabe opposed that.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -150,13 +150,21 @@
     {
      "line": 17645,
      "words": "distinguunt Quadratum Atheniensem episcopum"
+    },
+    {
+     "line": 17672,
+     "words": "ambos illos diversos"
+    },
+    {
+     "line": 17686,
+     "words": "Repugnarunt inprimis Caveus"
     }
    ]
   },
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "Dorner suggested Quadratus may have written part of the Epistle to Diognetus, chapter 11. Otto does not agree.",
+   "statement": "Dorner suggested that Quadratus might have written the Epistle to Diognetus, pointing to its chapter 11. Otto does not agree.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -173,10 +181,14 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "A later martyrology says Quadratus ruled that Christians need reject no food. Otto reports Grabe's judgement that it wrongly moved a saying about a Roman bishop to him.",
+   "statement": "A martyrology falsely under Bede's name says Quadratus ruled that Christians should reject no food fit for people. Otto agrees with Grabe that a saying of Eleutherus of Rome was carelessly moved to him.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 17845,
+     "words": "Hic firmavit, ut nulla esca"
+    },
     {
      "line": 17850,
      "words": "iam Grabius recte admonuit consarcinatorem istum ea"
@@ -204,12 +216,33 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 262,
-     "words": "fectrice rerum omnium vetustate perierunt"
+     "line": 3,
+     "words": "Jena: in libraria Maukii"
     },
     {
      "line": 9,
      "words": "read the Greek as a legible second witness to be checked against the page image"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "From old Greek service books, Otto places the apologist's home at Magnesia. The later Greek books he quotes mix him with the bishop of Athens or move him to another century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 17660,
+     "words": "Quadratum apostolum (quo epitheto"
+    },
+    {
+     "line": 17712,
+     "words": "Quadrati Magnetis Apologiam"
+    },
+    {
+     "line": 17703,
+     "words": "Magis a veritate recedit"
     }
    ]
   }
@@ -274,7 +307,7 @@
    "questions": [],
    "establishes": "The evidence for a bishop Quadratus of Athens, and Jerome's joining of him with the apologist.",
    "limit": "A disputed identification. Jerome's account of the apology adds detail that the fragment itself does not give.",
-   "read_with": "p1"
+   "read_with": "p2"
   }
  ]
 }

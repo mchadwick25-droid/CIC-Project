@@ -1,0 +1,474 @@
+{
+ "schema_version": 1,
+ "work_key": "calvin-zurich-pastors-consensus-tigurinus-mutual-c/mutual-consent-in-regard-to-the-sacraments-the-consensus-tig",
+ "file": "calvin-zurich-pastors_consensus-tigurinus-mutual-consent-sacraments_beveridge1844.txt",
+ "title": "Mutual Consent on the Sacraments: the Zurich Agreement (Consensus Tigurinus)",
+ "row_ids": [
+  "calvin-zurich-pastors_consensus-tigurinus-mutual-consent-sacraments_beveridge1844--mutual-consent-in-regard-to-the-sacraments-the-consensus"
+ ],
+ "work_lines": [
+  60,
+  2060
+ ],
+ "in_brief": "Calvin and the pastors of Zurich set out their agreed teaching on baptism and the Lord's Supper in twenty-six short articles, with letters and a longer defence. It is their own case, partly sharp polemic, read here in an uncorrected scan of an 1844 English translation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work gathers Calvin's 1549 letter, Zurich's reply, a 1554 letter from Calvin, twenty-six Heads of Agreement on the sacraments, and an Exposition of them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "Although I speak with you repeatedly"
+    },
+    {
+     "line": 149,
+     "words": "LETTER FROM THE PASTORS OF ZURICH TO CALVIN"
+    },
+    {
+     "line": 301,
+     "words": "Four years ago we caused to be printed"
+    },
+    {
+     "line": 644,
+     "words": "HEADS OF AGREEMENT"
+    },
+    {
+     "line": 997,
+     "words": "EXPOSITION OF THE HEADS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Calvin writes that he collected and digested the leading articles discussed when he and William Farel visited Zurich, and says he trusts the Zurich pastors to confirm the record.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "I for this purpose paid you a visit, my venerable"
+    },
+    {
+     "line": 128,
+     "words": "The leading articles on wliich we conferred I have deemed"
+    },
+    {
+     "line": 132,
+     "words": "I set down I give a faithful record of the conference"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Calvin says in 1554 that he composed a fuller account of the shared confession. We take this to be the Exposition, which speaks for the Zurich and Geneva pastors.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 619,
+     "words": "fession at greater length, to render it more clear"
+    },
+    {
+     "line": 632,
+     "words": "I have, however, proceeded boldly to compose this short treatise"
+    },
+    {
+     "line": 1013,
+     "words": "we, the Pastors of the Churches of Zurich and Geneva"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "In 1549 Calvin states that all the colleagues serving under Geneva's jurisdiction or in Neuchatel had approved the articles by their subscription.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 138,
+     "words": "nothing is here contained which our colleagues"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The printed letters are dated 1 August 1549 (Calvin), 30 August 1549 (Zurich) and 28 November 1554 (Calvin). The title page reads M.D.LIV (1554).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 146,
+     "words": "Geneva, 1st August 1549"
+    },
+    {
+     "line": 288,
+     "words": "Zurich, 30th August 1549"
+    },
+    {
+     "line": 641,
+     "words": "28th November 1554"
+    },
+    {
+     "line": 81,
+     "words": "NOW PUBLISHED BY THOSE WHO FRAMED IT. M.D.LIV."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Calvin's letter of November 1554 says that a brief statement of the agreement had been printed four years earlier.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 301,
+     "words": "Four years ago we caused to be printed a brief statement"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Calvin says in 1549 that many were troubled because his teaching seemed to differ somehow from Zurich's, so he sought a friendly conference and a public testimony of agreement.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102,
+     "words": "mentioned that, for a slight cause"
+    },
+    {
+     "line": 110,
+     "words": "Thinking no means"
+    },
+    {
+     "line": 122,
+     "words": "there should be some public testimony"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The 1554 letter answers renewed attacks by men who, Calvin says, claim to maintain the doctrine preached in Saxony and Lower Germany.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 364,
+     "words": "For the hot-headed men to whom I refer"
+    },
+    {
+     "line": 366,
+     "words": "pretend to maintain the doctrine which is preached"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Calvin addresses the 1554 letter to the pastors of Zurich, Berne, Basle, Schaffhausen, the Grisons, St. Gall, Bienne, Mulhouse and Neuchatel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 293,
+     "words": "To THE Pastors of the Town and Territory of Zurich"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "This is the agreeing parties' own presentation and defence of their teaching. Zurich's expectation that other Swiss ministers would agree is stated there as a confidence, not a recorded result.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 265,
+     "words": "ministers of other churches in Switzerland will"
+    },
+    {
+     "line": 1017,
+     "words": "We published a brief compendium, which"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The Exposition claims that the Agreement contains everything in the Augsburg Confession as published at Ratisbon, provided that confession is not read as composed under fear, to gain the Papists' favour.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1175,
+     "words": "readers will find in our"
+    },
+    {
+     "line": 1178,
+     "words": "only that it be not interpreted as having been composed"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The Exposition repeatedly calls on Augustine as a witness, for example that Christ alone baptizes inwardly and that a sacrament is a kind of visible word.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1204,
+     "words": "assent to the words of Augustine"
+    },
+    {
+     "line": 1413,
+     "words": "What we subjoin from Augustine"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "A translator's footnote marks Calvin's 1554 letter to the Swiss pastors as translated from the French.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 304,
+     "words": "From the French."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is Henry Beveridge's English translation in Tracts Relating to the Reformation, volume II (Edinburgh, Calvin Translation Society, 1844), here as a bounded extract.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10,
+     "words": "Henry Beveridge (Translator)"
+    },
+    {
+     "line": 11,
+     "words": "Edinburgh: The Calvin Translation Society, 1844"
+    },
+    {
+     "line": 34,
+     "words": "this file is a bounded extract"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The file is uncorrected machine-read text of the 1844 printing, with scanning errors left standing. Check wording against page images before quoting.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27,
+     "words": "Raw, uncorrected djvu OCR"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Calvin's 1554 letter is harsh polemic, calling one unnamed opponent a blockhead and likening him to a mad dog. Its account of his arguments is an adversary's report.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 381,
+     "words": "I shall here refer to only one individual"
+    },
+    {
+     "line": 621,
+     "words": "This blockhead, of whom I am sorry to speak"
+    },
+    {
+     "line": 455,
+     "words": "like a mad dog who bites"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "file header lines 1-58, title pages and letters lines 60-642, Heads and Exposition lines 644-2060, for the original language of the Heads, Exposition and 1549 letters"
+  },
+  {
+   "field": "uncertainty",
+   "looked_in": "Calvin's 1554 letter, lines 291-641, for the name of the opponent answered"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Calvin sought a public agreement",
+   "ref": "Calvin to the Zurich pastors, 1 August 1549",
+   "lines": [
+    88,
+    146
+   ],
+   "anchor": {
+    "line": 103,
+    "words": "very many are offended because my"
+   },
+   "speaker": "John Calvin",
+   "questions": [],
+   "establishes": "Calvin explains the worry over seeming disagreement, his visit with Farel, his drafting of articles, and the Geneva and Neuchatel colleagues' subscription.",
+   "limit": "Calvin's own account to partners in the agreement; it shows his motives and record, not how others received it."
+  },
+  {
+   "id": "p2",
+   "label": "Zurich accepts and explains how disputes end",
+   "ref": "Zurich pastors to Calvin, 30 August 1549",
+   "lines": [
+    149,
+    288
+   ],
+   "anchor": {
+    "line": 189,
+    "words": "ending religious controversy or suppressing vague suspicions"
+   },
+   "speaker": "The pastors, doctors and ministers of the Church of Zurich",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Zurich commends open mutual explanation by speech and writing, then a public statement, citing the Fathers and the apostles' settlement in Acts 15.",
+   "limit": "One church's view of how to settle this controversy between teachers; it is not a general rule on who may decide disputes."
+  },
+  {
+   "id": "p3",
+   "label": "What the sacraments are for and do",
+   "ref": "Heads of Agreement 6-15",
+   "lines": [
+    718,
+    847
+   ],
+   "anchor": {
+    "line": 735,
+    "words": "among other ends the principal one is"
+   },
+   "speaker": "The agreed Heads of Agreement",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The sacraments testify and seal grace; signs and realities are distinct but not disjoined; the whole power to act remains with God's Spirit.",
+   "limit": "A negotiated statement by Reformed pastors in Switzerland; it speaks for those who agreed it, not for all Protestants of the time."
+  },
+  {
+   "id": "p4",
+   "label": "Who receives; infant baptism and lasting benefit",
+   "ref": "Heads of Agreement 16-20",
+   "lines": [
+    849,
+    920
+   ],
+   "anchor": {
+    "line": 852,
+    "words": "does not exert his"
+   },
+   "speaker": "The agreed Heads of Agreement",
+   "questions": [
+    "C4.S3",
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "God works only in the elect; sacraments do not confer grace on all; believers commune without them; baptism's benefit lasts through life.",
+   "limit": "States the signers' position and rejects a view it assigns to the sophists; it does not give the opposing side's own account."
+  },
+  {
+   "id": "p5",
+   "label": "Christ's presence: figurative words, heaven, no adoration",
+   "ref": "Heads of Agreement 21-26",
+   "lines": [
+    922,
+    995
+   ],
+   "anchor": {
+    "line": 941,
+    "words": "precisely literal sense, we repudiate"
+   },
+   "speaker": "The agreed Heads of Agreement",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Rejects local presence, a strictly literal reading of 'This is my body', transubstantiation and worship of Christ in the bread.",
+   "limit": "The signers' teaching, framed against other positions; its labels for opponents are polemical."
+  },
+  {
+   "id": "p6",
+   "label": "Unworthy ministers and the sacraments",
+   "ref": "Exposition of the Heads of Agreement",
+   "lines": [
+    1517,
+    1557
+   ],
+   "anchor": {
+    "line": 1528,
+    "words": "ministers as to whom it was at one"
+   },
+   "speaker": "The Exposition, in the name of the agreeing pastors",
+   "questions": [
+    "C6.S8",
+    "C7.S2"
+   ],
+   "establishes": "An ungodly minister does not cancel what Christ gives, yet the Church should try to remove such men; only faith receives what is offered.",
+   "limit": "A theological judgment about sacramental validity, not evidence of how often ministers failed or how discipline worked."
+  },
+  {
+   "id": "p7",
+   "label": "Without the sacraments; baptism's lifelong reach",
+   "ref": "Exposition of the Heads of Agreement",
+   "lines": [
+    1673,
+    1738
+   ],
+   "anchor": {
+    "line": 1677,
+    "words": "When martyrs shut"
+   },
+   "speaker": "The Exposition, in the name of the agreeing pastors",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "Believers may receive what sacraments figure without them, yet must not despise the signs; baptism's fruit may appear long after and lasts a whole life.",
+   "limit": "Doctrinal argument with appeal to Augustine; it is the agreeing pastors' defence, not a record of practice."
+  },
+  {
+   "id": "p8",
+   "label": "The nature of communion in the Supper",
+   "ref": "Exposition of the Heads of Agreement",
+   "lines": [
+    1740,
+    1938
+   ],
+   "anchor": {
+    "line": 1756,
+    "words": "Christ truly performs"
+   },
+   "speaker": "The Exposition, in the name of the agreeing pastors",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Christ truly feeds believers with his flesh and blood, spiritually and by the Spirit, without mixing of substance, while his body remains in heaven.",
+   "limit": "The signers' defence against critics who call it empty show; the opposing views appear only as they report them."
+  }
+ ]
+}

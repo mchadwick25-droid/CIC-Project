@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "uncertainty",
-   "statement": "Maximus, as Otto quotes him, also reports that Clement of Alexandria said Luke wrote it. Otto cannot see how that could be and reports Grabe's emendation.",
+   "statement": "Maximus, as printed, also says Clement of Alexandria credited Luke with it. Otto finds this hard to square with its date; Grabe's emendation makes Luke only mention Jason.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -66,7 +66,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "Otto judges it was written between about 136 and 160: after events Eusebius dates under Hadrian, and before a pagan writer, Celsus, mentioned it.",
+   "statement": "Otto judges it was written between about 136 and 160: after events Eusebius dates under Hadrian, and before the critic Celsus mentioned it.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -117,7 +117,7 @@
   {
    "id": "c7",
    "field": "relationship",
-   "statement": "The pagan Celsus scorned the book, and Origen defended it in his reply to him.",
+   "statement": "Celsus, the critic Origen answers, scorned the book, and Origen defended it in his reply to him.",
    "basis": "other_source",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -173,7 +173,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "Eusebius cites Aristo about Hadrian's ban on Jews near Jerusalem without naming a book, as printed. Otto and Routh disagree how much of it is Aristo's.",
+   "statement": "As printed, Eusebius cites Aristo on Hadrian's ban on Jews near Jerusalem without a book title. Grabe, Routh and Otto differ over how much of the passage is Aristo's.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -190,7 +190,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "Jerome reports that the debate read Genesis 1:1 as 'In the Son God made heaven and earth' in Hebrew, which he calls false. Otto suspects a slip of Jerome's memory.",
+   "statement": "Jerome says the debate, among others, claimed that the Hebrew of Genesis 1:1 reads 'In the Son God made heaven and earth', which he calls false. Grabe suspects Jerome's memory or haste.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -206,44 +206,52 @@
   },
   {
    "id": "c13",
-   "field": "audience",
-   "statement": "The debate answers Jewish objections in dialogue form; Origen's account suggests readers who might weigh a Christian case against a Jewish one.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
-   "anchors": [
-    {
-     "line": 18254,
-     "words": "ἐὰν δ᾽ ἀδεκάστως τις ἐντυγχάνῃ"
-    }
-   ]
-  },
-  {
-   "id": "c14",
-   "field": "occasion",
-   "statement": "The Latin translator says the book records a clash in which Papiscus opposed the truth and Jason defended what concerns Christ.",
-   "basis": "other_source",
-   "confidence": "Inferential-Thin",
-   "anchors": [
-    {
-     "line": 18482,
-     "words": "Probat hoc scriptura Concertationis"
-    }
-   ]
-  },
-  {
-   "id": "c15",
    "field": "edition",
    "statement": "Otto's 1872 Jena volume prints the testimonies with Latin versions and his commentary. The scanned Greek has errors and needs checking against the page.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 262,
-     "words": "fectrice rerum omnium vetustate perierunt"
+     "line": 3,
+     "words": "Jena: in libraria Maukii"
     },
     {
      "line": 9,
      "words": "read the Greek as a legible second witness to be checked against the page image"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "Otto takes Origen's reply to show the book's purpose: to argue from the Jewish Scriptures that the prophecies about the Christ belong to Jesus.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18240,
+     "words": "ita respondet ut quo consilio"
+    },
+    {
+     "line": 18244,
+     "words": "atque ex ipsis Iudaeorum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The Paschal Chronicle, as commonly printed, says Aristo gave Hadrian an apology for Christians. Otto thinks its author rashly inferred this from Eusebius's citation of him.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18329,
+     "words": "Aliud insuper opus Aristo edidisse fertur"
+    },
+    {
+     "line": 18348,
+     "words": "temere oollegit"
     }
    ]
   }
@@ -252,6 +260,10 @@
   {
    "field": "place",
    "looked_in": "Otto's Aristo section, lines 18145-18816: Pella is given as his home, not as where the debate was written or set"
+  },
+  {
+   "field": "audience",
+   "looked_in": "Otto's Aristo section, lines 18145-18816"
   }
  ],
  "passages": [
@@ -274,7 +286,7 @@
     "C11.S1"
    ],
    "establishes": "Origen's account: a Christian argues from the Jewish Scriptures that prophecies about the Christ fit Jesus, while the Jewish speaker answers in character.",
-   "limit": "One Christian reader's description, written to answer an attack on the book. The Latin here is Otto's version of Origen."
+   "limit": "One Christian reader's description, written to answer an attack on the book. The Latin is a free version; Origen's Greek follows it in a rough scan."
   },
   {
    "id": "p2",
@@ -288,7 +300,7 @@
     "line": 18479,
     "words": "Qua Papiscus ad intellectum verilatis admissus"
    },
-   "speaker": "Celsus, the Christian translator (not the pagan critic)",
+   "speaker": "Celsus, the Christian translator (not the critic Origen answers)",
    "questions": [
     "C7.S1",
     "C11.S1"
@@ -330,8 +342,8 @@
    "questions": [
     "C5.S2c"
    ],
-   "establishes": "Jerome found there 'the curse of God is he who is hanged', and names it regarding a reading of Genesis 1:1 as 'In the Son'.",
-   "limit": "Short citations from memory by a later writer; he rejects the Genesis claim. They do not show which speaker said what."
+   "establishes": "Jerome reports finding there 'the curse of God is he who is hanged', and says the debate, among others, claimed that the Hebrew of Genesis 1:1 has 'In the Son'.",
+   "limit": "Brief citations by a later writer, who rejects the Genesis claim. Otto gives the 'curse' text to Papiscus as an objection; these lines name no speaker."
   },
   {
    "id": "p5",

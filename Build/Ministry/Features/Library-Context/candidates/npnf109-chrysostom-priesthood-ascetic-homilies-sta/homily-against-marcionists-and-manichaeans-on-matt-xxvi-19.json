@@ -1,0 +1,342 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf109-chrysostom-priesthood-ascetic-homilies-sta/homily-against-marcionists-and-manichaeans-on-matt-xxvi-19",
+ "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+ "title": "Homily on \"Father, if it be possible, let this cup pass\", against Marcionists and Manichaeans (John Chrysostom)",
+ "row_ids": [
+  "npnf109_chrysostom-priesthood-ascetic-homilies-statutes--homily-against-marcionists-and-manichaeans-on-matt-xxvi-19",
+  "npnf109_chrysostom-priesthood-ascetic-homilies-statutes--homily-against-marcionists-and-manichaeans-on-matt-xxvi-19-2"
+ ],
+ "work_lines": [
+  14378,
+  14972
+ ],
+ "in_brief": "A sermon by John Chrysostom on Christ's prayer that the cup might pass. He answers that Christ went willingly to the cross and shared one purpose with the Father, but prayed as a man to prove his flesh real and to teach submission to God's will.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints the sermon as John Chrysostom's, translated by W. R. W. Stephens.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14386,
+     "words": "St. Chrysostom:"
+    },
+    {
+     "line": 14396,
+     "words": "rev. w. r. w. stephens"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "He preached on the passage just read. He had lately rebuked the grasping, and now turns to a doctrinal question to give them some respite.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14418,
+     "words": "I lately inflicted"
+    },
+    {
+     "line": 14431,
+     "words": "Following their example let me today"
+    },
+    {
+     "line": 14457,
+     "words": "the meaning of the passage which has"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "He speaks to a congregation, expecting many to be puzzled by these words and suggesting that heretics present may seize on them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14434,
+     "words": "For I imagine that many feel perplexed"
+    },
+    {
+     "line": 14436,
+     "words": "heretics who are present may pounce upon the words"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The translator's note says attacking the grasping was so common a topic with Chrysostom that it gives no clue to the sermon's date.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14420,
+     "words": "This was such a very common topic with Chrysostom"
+    },
+    {
+     "line": 14421,
+     "words": "that it affords no clue to the date of the Homily"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a sermon that explains one hard saying: it sets out the difficulty, argues from Scripture, then draws a practical lesson and closes in praise.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 14459,
+     "words": "we ought to unlock the passage by"
+    },
+    {
+     "line": 14755,
+     "words": "How then does He say"
+    },
+    {
+     "line": 14963,
+     "words": "these things then let us pray that we may never"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He holds that the Son and the Father have one will, and that Christ prayed this according to his manhood, not his Godhead, which cannot suffer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14740,
+     "words": "equivalent to saying that the"
+    },
+    {
+     "line": 14941,
+     "words": "not because He had one will and the"
+    },
+    {
+     "line": 14935,
+     "words": "He Himself also offered"
+    },
+    {
+     "line": 14937,
+     "words": "the divine nature is impassable"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He gives reasons for the prayer: it shows that Christ truly had human flesh and feeling, and it teaches people to put God's will before their own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14846,
+     "words": "wishing to prove the reality of the fleshly"
+    },
+    {
+     "line": 14944,
+     "words": "to postpone their own will to the will of God"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "He presents Marcion, Valentinus, Manichaeus and others as mouthpieces of the devil who denied that Christ truly took flesh; this is an opponent's account of them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14828,
+     "words": "devil speaking through Marcion of Pontus, and Valentinus, and"
+    },
+    {
+     "line": 14831,
+     "words": "that He did not become flesh"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He quotes Old Testament texts as prophecies of Christ. The translator notes his wording of Jacob's blessing as the Septuagint rendering, and he quotes Baruch as standing in the book of Jeremiah.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14482,
+     "words": "Out of a tender shoot didst thou spring"
+    },
+    {
+     "line": 14484,
+     "words": "Septuagint rendering"
+    },
+    {
+     "line": 14796,
+     "words": "in the book of Jeremiah says"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The volume says of Chrysostom's sermons generally that he published some himself but most were taken down by shorthand writers.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1768,
+     "words": "He published some of his sermons himself, but most"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The volume counts Chrysostom among the Greek Fathers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1742,
+     "words": "Chrysostom was the most fruitful author among the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The English is Stephens's, in the 1889 Nicene and Post-Nicene Fathers volume prefaced by Philip Schaff.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14396,
+     "words": "rev. w. r. w. stephens"
+    },
+    {
+     "line": 483,
+     "words": "New York, March, 1889"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the homily's title page and whole text, lines 14378-14972"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The prophets foretold the cross",
+   "ref": "Ch. 1-2",
+   "lines": [
+    14480,
+    14588
+   ],
+   "anchor": {
+    "line": 14582,
+    "words": "The prophets then knew the cross"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C5.S2c",
+    "C1.S3"
+   ],
+   "establishes": "He reads Genesis, the Psalms, Isaiah and Zechariah as announcing the cross, its cause, the resurrection and ascension; so Christ could not have been ignorant of it.",
+   "limit": "A preacher's Christian reading of these texts, used to answer the difficulty."
+  },
+  {
+   "id": "p2",
+   "label": "What the cross achieved",
+   "ref": "Ch. 2",
+   "lines": [
+    14645,
+    14687
+   ],
+   "anchor": {
+    "line": 14650,
+    "words": "For the cross destroyed the enmity of God"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "The cross reconciles God and humanity, defeats death, the devil and sin, founds the churches and opens Paradise.",
+   "limit": "A hymn-like list within the argument that Christ cannot have wished to avoid it."
+  },
+  {
+   "id": "p3",
+   "label": "Willingly to the cross, one purpose with the Father",
+   "ref": "Ch. 3",
+   "lines": [
+    14701,
+    14755
+   ],
+   "anchor": {
+    "line": 14750,
+    "words": "to prove the concord of his purpose"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C1.S3",
+    "C1.S2"
+   ],
+   "establishes": "Christ surrendered by choice, not force; sayings such as 'I can of my own self do nothing' show agreement with the Father, not lack of authority.",
+   "limit": "The difficulty is only stated and partly answered here; the solution follows.",
+   "read_with": "Chs. 3-4"
+  },
+  {
+   "id": "p4",
+   "label": "Real flesh, real fear",
+   "ref": "Ch. 4",
+   "lines": [
+    14809,
+    14848
+   ],
+   "anchor": {
+    "line": 14838,
+    "words": "so also did He deprecate death"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C1.S6",
+    "C11.S7"
+   ],
+   "establishes": "Birth, growth, hunger, sleep, sweat and dread of death show the incarnation was no illusion, against Marcion, Valentinus and Manichaeus.",
+   "limit": "Polemic against teachers reported in the preacher's own words."
+  },
+  {
+   "id": "p5",
+   "label": "Do not rush into danger; prefer God's will",
+   "ref": "Ch. 4",
+   "lines": [
+    14905,
+    14972
+   ],
+   "anchor": {
+    "line": 14919,
+    "words": "thus teaching all the saints not to"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C7.S3",
+    "C9.S2",
+    "C14.S2"
+   ],
+   "establishes": "Christ's prayer teaches believers not to throw themselves into dangers, to pray for deliverance, and to bear bravely what God does not remove, as Paul did when his request was refused.",
+   "limit": "A moral lesson drawn from Christ's prayer in Gethsemane and Paul's prayer to be spared, about dangers in general; how it applies to any one situation is left to the hearer."
+  }
+ ]
+}

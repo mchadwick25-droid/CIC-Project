@@ -1,0 +1,477 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf109-chrysostom-priesthood-ascetic-homilies-sta/an-exhortation-to-theodore-after-his-fall",
+ "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+ "title": "Two letters of exhortation to Theodore after his fall (John Chrysostom)",
+ "row_ids": [
+  "npnf109_chrysostom-priesthood-ascetic-homilies-statutes--an-exhortation-to-theodore-after-his-fall"
+ ],
+ "work_lines": [
+  6798,
+  9099
+ ],
+ "in_brief": "Two letters from the young John Chrysostom to a friend who had left their ascetic brotherhood and wished to marry. They urge him not to despair, argue that God welcomes repentance however far one has fallen, and warn of endless punishment. The editor says Theodore returned.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The translator-editor presents both letters as Chrysostom's and calls them the earliest of his works that survive.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6823,
+     "words": "These two letters, which are the earliest of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The editor identifies the friend as Theodore, a fellow student under Libanius and later bishop of Mopsuestia.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6828,
+     "words": "Theodore, like Maximus, afterwards Bishop of Isaurian Seleucia"
+    },
+    {
+     "line": 6850,
+     "words": "thirty-three years of age, he was ordained priest"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Tillemont held that only the second letter was to the later bishop; Montfaucon, Dupin and Savile held both were. The editor sides with them, citing Leontius and Isidore.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6867,
+     "words": "Tillemont was of opinion that of the two letters of"
+    },
+    {
+     "line": 6869,
+     "words": "Montfaucon, however, Dupin, and"
+    },
+    {
+     "line": 6873,
+     "words": "mention two letters of Chrysostom to Theodore of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The second letter says its reader has not yet completed his twentieth year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8962,
+     "words": "present time, when thou hast not yet completed thy twentieth year"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Theodore had left the brethren and broken a covenant with Christ. The editor says he wished to marry Hermione, whom the first letter names.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8692,
+     "words": "have blotted out your name from the list of the brethren"
+    },
+    {
+     "line": 6836,
+     "words": "named Hermione, whom he was anxious to marry"
+    },
+    {
+     "line": 8006,
+     "words": "Hermione, and thou judgest that there is nothing in the world to be"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "These are personal letters of exhortation: the writer grieves, argues from Scripture and recent examples, and pleads with his friend to return.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8689,
+     "words": "to express tears and groans by means of writing I would have filled"
+    },
+    {
+     "line": 8350,
+     "words": "But I will tell thee also of events which have"
+    },
+    {
+     "line": 8309,
+     "words": "Therefore I entreat you, before you"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The 1889 editor calls them the work of a youthful enthusiast, for which allowance must be made, yet praises their passages on God's forbearance.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6841,
+     "words": "productions of a youthful enthusiast, and as such allowances must"
+    },
+    {
+     "line": 6843,
+     "words": "power, especially upon the infinite love and forbearance of God"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The first letter holds that God welcomes real repentance however far one has fallen, and that hell, made for the devil, punishes without end those who do not repent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7228,
+     "words": "never turns his face away from a sincere repentance"
+    },
+    {
+     "line": 7418,
+     "words": "Thus hell has not been made for us"
+    },
+    {
+     "line": 7575,
+     "words": "and there will not be any"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The second letter calls his marrying worse than adultery because he had joined himself to Christ; it also says God has not forbidden marriage as such.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8875,
+     "words": "deserts him, and joins himself to a wife the act is adultery"
+    },
+    {
+     "line": 8879,
+     "words": "I know this as well as you; He has not forbidden to marry"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "To turn Theodore from Hermione, the first letter describes bodily beauty in deliberately repellent physical terms and sets the soul's beauty far above it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8012,
+     "words": "For the groundwork of this corporeal beauty"
+    },
+    {
+     "line": 8020,
+     "words": "straight nose, and the mouth and the cheeks, you will affirm the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The second letter names Valerius, Florentius and Porphyrius among those who sympathize, encourage him and pray for him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8945,
+     "words": "Valerius the holy man of God"
+    },
+    {
+     "line": 8946,
+     "words": "Florentius who is in every respect his brother, Porphyrius who is"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The editor reports that the appeal, with other friends' efforts, succeeded: Theodore gave up his marriage plans and returned to the brotherhood.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6846,
+     "words": "The appeal of Chrysostom, combined with the efforts of his"
+    },
+    {
+     "line": 6847,
+     "words": "Theodore once more renounced the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "Chrysostom is counted among the Greek Fathers; the translator's notes give Greek words from the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1742,
+     "words": "Chrysostom was the most fruitful author among the"
+    },
+    {
+     "line": 6993,
+     "words": "lit. the mill-stone turned by an ass"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "W. R. W. Stephens translated the letters, with an introduction and notes, for this 1889 Nicene and Post-Nicene Fathers volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6809,
+     "words": "translated with introduction and"
+    },
+    {
+     "line": 6812,
+     "words": "rev. w. r. w. stephens"
+    },
+    {
+     "line": 483,
+     "words": "New York, March, 1889"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "The volume's dates pull apart. Schaff puts Chrysostom's earliest writings in 374-381; the letters' introduction makes Theodore about 33 in 383, so under twenty only before about 370.",
+   "basis": "inference",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1116,
+     "words": "In this period, from 374 to 381, Chrysostom"
+    },
+    {
+     "line": 6849,
+     "words": "In A.D. 383, when he was about"
+    },
+    {
+     "line": 8962,
+     "words": "present time, when thou hast not yet completed thy twentieth year"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Schaff's Prolegomena to the volume says the second letter is milder and was written earlier than the first, and finds it somewhat doubtful whether the first concerns the same case.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 947,
+     "words": "milder than the first, and was written earlier"
+    },
+    {
+     "line": 948,
+     "words": "doubtful whether the first refers to the same case"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's introduction, lines 6819-6875; Letter II, lines 8684-9099"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "editor's introduction, lines 6819-6875"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Weeping for a fallen soul, yet not despairing",
+   "ref": "Letter I, ch. 1",
+   "lines": [
+    6884,
+    6968
+   ],
+   "anchor": {
+    "line": 6935,
+    "words": "despair of the most perfect change"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C4.S4",
+    "C14.S7"
+   ],
+   "establishes": "He mourns Theodore as a desolated temple and insists that God can raise him higher than before.",
+   "limit": "Spoken to one friend who had left a vowed life, in the heightened language of lament."
+  },
+  {
+   "id": "p2",
+   "label": "God punishes without anger, to heal",
+   "ref": "Letter I, ch. 4",
+   "lines": [
+    7079,
+    7119
+   ],
+   "anchor": {
+    "line": 7090,
+    "words": "passion, one might well despair"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C2.S2",
+    "C4.S4"
+   ],
+   "establishes": "Even a believer fallen into every vice should not despair, because God is passionless and his punishments aim at the sinner's good.",
+   "limit": "One point in an argument against despair; read it with his account of endless punishment later in the same letter.",
+   "read_with": "Letter I, chs. 9-10"
+  },
+  {
+   "id": "p3",
+   "label": "Hell, its fire and its endlessness",
+   "ref": "Letter I, chs. 9-10",
+   "lines": [
+    7406,
+    7618
+   ],
+   "anchor": {
+    "line": 7530,
+    "words": "is continually burning those who have once been seized by it"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S4"
+   ],
+   "establishes": "Hell was made for the devil, not for us; repentance avails only in this life; the punishment does not consume body or soul and has no end.",
+   "limit": "A warning meant to move one man to return. It also calls losing heaven the heavier loss."
+  },
+  {
+   "id": "p4",
+   "label": "A picture of the world to come",
+   "ref": "Letter I, ch. 11",
+   "lines": [
+    7620,
+    7724
+   ],
+   "anchor": {
+    "line": 7627,
+    "words": "It is not possible there to fear poverty and"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "No want, strife, decay or death; fellowship with Christ and the angels, a renewed creation and incorruptible bodies.",
+   "limit": "He says words cannot describe it and offers it as an indistinct vision drawn from Scripture."
+  },
+  {
+   "id": "p5",
+   "label": "Fallen ascetics who came back",
+   "ref": "Letter I, chs. 17-18",
+   "lines": [
+    8350,
+    8481
+   ],
+   "anchor": {
+    "line": 8413,
+    "words": "This man indeed fell and rose again while he was"
+   },
+   "speaker": "Chrysostom, narrating",
+   "questions": [
+    "C4.S4",
+    "C14.S7"
+   ],
+   "establishes": "He tells of a young Phoenician ascetic won back by holy men who kept approaching him, and an older solitary whose companion embraced him without rebuke; both were restored to ascetic life.",
+   "limit": "Stories told to encourage; he says Theodore may have witnessed some such events, and they show his circle's ideal."
+  },
+  {
+   "id": "p6",
+   "label": "Confession, good deeds and the balance",
+   "ref": "Letter I, ch. 19",
+   "lines": [
+    8560,
+    8635
+   ],
+   "anchor": {
+    "line": 8615,
+    "words": "For a balance will be"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C4.S1",
+    "C7.S5",
+    "C3.S1"
+   ],
+   "establishes": "Confession needs hope and a changed life; at judgment good and evil deeds are weighed, and good ones lighten punishment or save.",
+   "limit": "Said to one man to keep him from despair, with weight laid on deeds. The translator says the words 'right action' are supplied."
+  },
+  {
+   "id": "p7",
+   "label": "A soldier may be wounded but must not desert",
+   "ref": "Letter II, chs. 1-2",
+   "lines": [
+    8688,
+    8767
+   ],
+   "anchor": {
+    "line": 8703,
+    "words": "There is nothing strange, beloved Theodore"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C4.S4",
+    "C14.S7"
+   ],
+   "establishes": "Breaking the covenant is like desertion and draws heavy punishment, yet a fall is no disgrace if one rises; some who denied Christ under torture later died as martyrs.",
+   "limit": "Addressed to one who had enlisted in the ascetic life, not to all Christians."
+  },
+  {
+   "id": "p8",
+   "label": "Marriage after a vow to Christ",
+   "ref": "Letter II, chs. 3-5",
+   "lines": [
+    8868,
+    9066
+   ],
+   "anchor": {
+    "line": 8874,
+    "words": "marriage. For if he who has been attached to a heavenly bridegroom"
+   },
+   "speaker": "Chrysostom; 'Marriage is right' is Theodore's plea as he reports it",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "For one bound to Christ, marrying is adultery; he contrasts the cares of wife, children and slaves with the freedom of living only for Christ.",
+   "limit": "The judgment turns on Theodore's prior commitment; the picture of family cares is a young ascetic's persuasion."
+  }
+ ]
+}

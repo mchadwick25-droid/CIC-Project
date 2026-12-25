@@ -14,12 +14,12 @@
   43,
   447
  ],
- "in_brief": "Twenty-seven chapters of extracts from Origen on reading scripture, answering Celsus, free will, fate and providence, in Lewis's English. Older editors credit Basil and Gregory of Nazianzus with the collection. Some pages quote other writers, and the file seems to lack the footnotes.",
+ "in_brief": "Twenty-seven chapters of extracts from Origen, in Lewis's English, on reading scripture, answering Celsus, free will, fate and evil. Older editors mostly credit Basil and Gregory of Nazianzus with the collection. Some pages quote other writers, and the file seems to lack the footnotes.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "An anthology of Origen's writing in twenty-seven chapters on scripture, replies to critics, free will, fate, evil and providence. Most chapter headings name the work the extracts come from.",
+   "statement": "An anthology of extracts in twenty-seven chapters, on scripture, critics, free will, fate and evil. Most headings name a source. Chapter I itself joins \"Principles\" with pieces of two homilies and a commentary.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -28,17 +28,29 @@
      "words": "From the work on \"Principles\" and various other works of Origen."
     },
     {
-     "line": 99,
-     "words": "From the Commentary on the 1st Psalm."
+     "line": 42,
+     "words": "XXVII. The Hardening of Pharaoh"
+    },
+    {
+     "line": 93,
+     "words": "From the 39th Homily on Jeremiah."
+    },
+    {
+     "line": 95,
+     "words": "From the Commentary on the 50th Psalm"
+    },
+    {
+     "line": 97,
+     "words": "From the 5th Homily on Leviticus"
     }
    ]
   },
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Not every page is Origen speaking. Chapter XXIII quotes a passage from Clement of Rome's \"Travels\", in which a father and his son argue about astrology.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "Not every page is Origen speaking. Chapter XXIII quotes an astrology dialogue it credits to Clement of Rome. An editor assigns the quotation to the Recognitions and says most think its author cannot be known.",
+   "basis": "editor",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 355,
@@ -47,37 +59,47 @@
     {
      "line": 357,
      "words": "I answered, consider with me, father, what the nature of Astrology"
+    },
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 6239,
+     "words": "there is no possibility of discovering who was the author"
+    },
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 6248,
+     "words": "is quoted by Origen"
     }
    ]
   },
   {
    "id": "c3",
    "field": "authorship",
-   "statement": "Older editors say Basil and Gregory of Nazianzus compiled the collection. Gregory's letter sends a copy as a keepsake; the words saying the two edited it are an editor's headnote.",
+   "statement": "Several older editors name Basil and Gregory of Nazianzus as compilers of the collection. One, introducing the letter to Gregory, names Gregory of Nyssa with Basil instead.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
-    {
-     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
-     "line": 47442,
-     "words": "works edited by himself and S. Basil."
-    },
-    {
-     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
-     "line": 47449,
-     "words": "that you may have some small thing to remember us"
-    },
     {
      "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
      "line": 22031,
      "words": "and executed by Basil the Great and"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 51951,
+     "words": "books. Its compilers were Gregory Nazianzen"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20186,
+     "words": "collection of extracts from Origen"
     }
    ]
   },
   {
    "id": "c4",
    "field": "date",
-   "statement": "An editor of Basil places the compiling probably in Basil's early monastic retreat. An editor of Gregory's letters dates the sending of a copy to about Easter 382.",
+   "statement": "Basil's editor places the compiling probably in Basil's early monastic years; a 1912 study gives 358-361. Gregory's editor dates the sending of a copy to about Easter 382.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -85,6 +107,11 @@
      "file": "npnf208_basil-letters-select-works.xml",
      "line": 1466,
      "words": "about this time, in conjunction with his friend Gregory"
+    },
+    {
+     "file": "morison_st-basil-and-his-rule_1912.txt",
+     "line": 372,
+     "words": "358-361. Monastic Life. Composition of Philocalia"
     },
     {
      "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
@@ -113,10 +140,19 @@
   {
    "id": "c6",
    "field": "language",
-   "statement": "Another held English edition prints the free-will and inspiration discussions as translated from the Greek, apart from Rufinus's paraphrase. Their openings match chapters XXI and I here.",
+   "statement": "This is an English translation. An older editor says the Greek was printed at Paris in 1618. Another held volume also translates the Greek of matter in chapters I and XXI, beside Rufinus's Latin paraphrase.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
+    {
+     "line": 15,
+     "words": "English translation"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 22064,
+     "words": "afterwards in Greek by Tarinus at Paris in 1618"
+    },
     {
      "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
      "line": 33018,
@@ -136,7 +172,7 @@
   {
    "id": "c7",
    "field": "transmission",
-   "statement": "An editor of Gregory says the collection is valuable for preserving many passages otherwise lost or surviving only in Latin translation.",
+   "statement": "An editor of Gregory says the collection preserves many passages otherwise lost or surviving only in Latin. Another says the one surviving fragment of the Hosea commentary is in chapter VIII.",
    "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -144,16 +180,26 @@
      "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
      "line": 22756,
      "words": "preserving for us many passages otherwise lost, or existing"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 37189,
+     "words": "only one fragment of the commentary on Hosea is extant"
     }
    ]
   },
   {
    "id": "c8",
    "field": "audience",
-   "statement": "The source works had their own readers. Chapter XV's passage against Celsus addresses \"holy Ambrose\"; chapter XIII is a letter to Gregory, called \"my good lord and most reverend son\".",
-   "basis": "text",
+   "statement": "Gregory of Nazianzus's letter calls the volume \"useful to students of literature\". The source works had their own readers: chapter XV addresses \"holy Ambrose\", and chapter XIII is a letter to Gregory.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 47451,
+     "words": "selection of passages useful to students of literature"
+    },
     {
      "line": 157,
      "words": "we desire, holy Ambrose, to meet the charges brought by Celsus"
@@ -167,7 +213,7 @@
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "An editor of another held translation identifies the letter's Gregory as Gregory Thaumaturgus, afterwards bishop of Neo-Caesarea.",
+   "statement": "Editors of two other held translations identify the letter's Gregory as Gregory Thaumaturgus, later a bishop. One puts his see at Neo-Caesarea, the other at Caesarea.",
    "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -175,23 +221,37 @@
      "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
      "line": 35738,
      "words": "This Gregory, styled"
+    },
+    {
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20184,
+     "words": "This letter to Gregory, afterwards bishop of"
     }
    ]
   },
   {
    "id": "c10",
    "field": "occasion",
-   "statement": "Much of chapters XV to XX answers Celsus, a writer against Christians, quoting his charges and replying to them one by one.",
-   "basis": "text",
+   "statement": "An older editor says the collection was meant to explain difficult passages of Scripture. Chapters XV to XX and XXII come from Origen's reply to Celsus, who wrote against Christians.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 22029,
+     "words": "intended to explain the difficult"
+    },
     {
      "line": 156,
      "words": "From the treatise against Celsus, who wrote against Christians"
     },
     {
-     "line": 178,
-     "words": "Concerning those who slander Christianity on account of the heresies in the Church."
+     "line": 225,
+     "words": "From Book IV. against Celsus."
+    },
+    {
+     "line": 315,
+     "words": "From Book v. against Celsus."
     }
    ]
   },
@@ -232,8 +292,8 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "Chapter XXIV, on matter and evil, comes from Eusebius, who assigns it to a Christian, Maximus. A closing note says it is also found word for word in Origen's discussion with Marcionites.",
-   "basis": "text",
+   "statement": "Chapter XXIV, on matter and evil, is taken from Eusebius, who credits Maximus. A closing note also finds it in Origen's discussion with Marcionites, a dialogue Eusebius's editor calls \"Pseudo-Origenistic\".",
+   "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
@@ -243,27 +303,30 @@
     {
      "line": 414,
      "words": "But it has been discovered word"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 31824,
+     "words": "same is to be said of the Pseudo-Origenistic"
     }
    ]
   },
   {
    "id": "c14",
-   "field": "dependency",
-   "statement": "Chapter I is not all from \"Principles\": it closes with extracts from a homily on Jeremiah, a commentary on Psalm 50 and a homily on Leviticus.",
-   "basis": "text",
-   "confidence": "Documented",
+   "field": "date",
+   "statement": "Older editors date two of the source works: the commentary on Genesis to 231, and the letter to Gregory, following Dräseke, to about 235.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 93,
-     "words": "From the 39th Homily on Jeremiah."
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 6249,
+     "words": "written in 231"
     },
     {
-     "line": 95,
-     "words": "From the Commentary on the 50th Psalm"
-    },
-    {
-     "line": 97,
-     "words": "From the 5th Homily on Leviticus"
+     "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+     "line": 20193,
+     "words": "was written about 235"
     }
    ]
   },
@@ -279,12 +342,36 @@
      "words": "This text was transcribed by Roger Pearse, 2003."
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Gregory's letter sends the volume as a small keepsake. The Greek printed by Basil's editor makes it a reminder of Basil too; the words saying the two edited it are an editor's headnote.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 47449,
+     "words": "that you may have some small thing to remember us"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 47443,
+     "words": "works edited by himself and S. Basil."
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 1473,
+     "words": "Of this work Gregory says, in sending"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "date",
-   "looked_in": "when Origen wrote the works excerpted: chapter headings and the file header, lines 1-60 and the headings to line 447"
+   "looked_in": "when Origen wrote the other works excerpted: chapter headings and the file header, lines 1-60 and the headings to line 447"
   },
   {
    "field": "place",
@@ -332,7 +419,7 @@
     "C5.S4"
    ],
    "establishes": "Origen holds that some things in the creation story, the Law and the Gospels could not happen or be kept literally, and that these push readers to a deeper meaning.",
-   "limit": "He also insists that far more is historically true than not, and that many commands are to be kept literally. Read section 20 with section 17."
+   "limit": "He also insists that far more is historically true than not, and that certain commands are to be kept literally. Read section 20 with section 17."
   },
   {
    "id": "p3",
@@ -348,10 +435,11 @@
    },
    "speaker": "Origen",
    "questions": [
-    "C5.S2a"
+    "C5.S2a",
+    "C5.S2e"
    ],
    "establishes": "Preaching to hearers, Origen urges them not to tire of hard readings: hearing Scripture strengthens the soul like a charm, even when the mind gets nothing from it.",
-   "limit": "Encouragement from one homily about hearing difficult lists and names. It does not describe how readings were arranged or who could read."
+   "limit": "Encouragement from one homily, about hearing passages such as the lists of names in Joshua. He gives it as a matter of faith, by comparison with charms and diet."
   },
   {
    "id": "p4",
@@ -371,7 +459,7 @@
     "C5.S2a"
    ],
    "establishes": "Origen asks Gregory to take from Greek philosophy and the sciences what serves Christianity, warns that few do so safely, and urges attentive reading of Scripture with prayer.",
-   "limit": "Private advice to one pupil. It both welcomes and warns against Greek learning, so neither side should be quoted alone."
+   "limit": "Private advice to one man, whom he calls his son. It both welcomes and warns against Greek learning, so neither side should be quoted alone."
   },
   {
    "id": "p5",
@@ -408,8 +496,8 @@
    "questions": [
     "C4.S3"
    ],
-   "establishes": "Origen answers the potter image: God does not make some for ruin from the start; people who purge themselves become vessels of honour, and God's help and human choice work together.",
-   "limit": "His answer also appeals to causes before birth, including for Jacob and Esau. That is his own speculation and should not be passed over or generalised."
+   "establishes": "Origen answers the potter image: God does not make some for ruin from the start; people who purge themselves become vessels of honour, and neither God's power nor human choice does it alone.",
+   "limit": "His answer against those who teach fixed natures. It also appeals to causes before birth, including for Jacob and Esau, and to change in another age; do not quote him without that."
   },
   {
    "id": "p7",
@@ -428,7 +516,7 @@
     "C4.S3"
    ],
    "establishes": "Origen rejects rule by the stars as destroying free will and argues that God foreknows what people will do without causing it.",
-   "limit": "In the same chapter he also holds that the stars can be signs, read by higher powers. From a commentary on Genesis."
+   "limit": "In the same passage he also holds that the stars can be signs, read by higher powers and not accurately by men. From a commentary on Genesis."
   },
   {
    "id": "p8",
@@ -445,11 +533,10 @@
    "speaker": "Origen",
    "questions": [
     "C4.S3",
-    "C14.S1",
     "C2.S2"
    ],
    "establishes": "To explain Pharaoh's hardened heart, Origen pictures God as a physician whose severe treatments, including what is called anger, aim at the sufferer's good.",
-   "limit": "He offers this as a suggestion and invites better arguments. It is an explanation of particular texts, not a full teaching on the final judgment."
+   "limit": "He offers this as a suggestion and invites better arguments. It concerns punishment for sin, argued from particular texts; it is not a full teaching on suffering or the final judgment."
   }
  ]
 }

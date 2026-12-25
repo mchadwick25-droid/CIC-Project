@@ -10,7 +10,7 @@
   8221,
   8383
  ],
- "in_brief": "A short Latin account of Bishop Irenaeus of Sirmium before the governor Probus under Diocletian and Maximian. His family and friends beg him to sacrifice. He refuses and is killed at a bridge over the Save.",
+ "in_brief": "A short Latin account of Bishop Irenaeus of Sirmium before the governor Probus under Diocletian and Maximian. His family and friends beg him to spare himself. He refuses to sacrifice, is killed with the sword at a bridge, and is thrown into the Save.",
  "claims": [
   {
    "id": "c1",
@@ -32,10 +32,20 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Ruinart judged that the account was taken almost word for word from the governor's official records.",
+   "statement": "The Bollandist editors judged, as far as one could gather, that the acts were taken almost word for word from official records; Ruinart repeats this.",
    "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "file": "acta-sanctorum_martii-tomus-3-lat-grc_palme1865.txt",
+     "line": 143208,
+     "words": "Acta ejus antiquissima"
+    },
+    {
+     "file": "acta-sanctorum_martii-tomus-3-lat-grc_palme1865.txt",
+     "line": 143209,
+     "words": "quantum. colligere licet, pene verbotenus"
+    },
     {
      "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
      "line": 44279,
@@ -45,10 +55,10 @@
   },
   {
    "id": "c3",
-   "field": "authorship",
+   "field": "caution",
    "statement": "Harnack (1904) judges the acts essentially reliable.",
    "basis": "other_source",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
@@ -60,7 +70,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The text places the death under Diocletian, eight days before the Ides of April; Ruinart says other manuscripts read the Kalends instead.",
+   "statement": "The text dates the death to the eighth day before the Ides of April, under Diocletian. Ruinart says other manuscripts read the eighth before the Kalends, and that Greeks keep 23 August.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -72,6 +82,11 @@
      "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
      "line": 44295,
      "words": "pro octavo Idus legunt octavo Kalendas Aprilis."
+    },
+    {
+     "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+     "line": 44290,
+     "words": "Graeca quidem die 23. Augusti"
     }
    ]
   },
@@ -179,7 +194,7 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "Gebhardt (1902) says he reprints this Passion from Ruinart.",
+   "statement": "Gebhardt (1902) says he reprints this Passion from Ruinart; his notes mark a few places where he corrects or questions Ruinart's wording.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -190,6 +205,14 @@
     {
      "line": 267,
      "words": "miensis (XV) ist nach Ruinart"
+    },
+    {
+     "line": 8347,
+     "words": "6 accipio R.] accipere codd."
+    },
+    {
+     "line": 8348,
+     "words": "18 parentem coni. H.] praesentem R."
     }
    ]
   },
@@ -214,6 +237,23 @@
      "words": "junger  Manu  war,  verheiratet  war  und  Kinder  hatte"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The text has wives weeping over Irenaeus. Gebhardt notes that other copies read mothers, and that Ruinart conjectured his wife.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8274,
+     "words": "pater; inde uxores lugentes"
+    },
+    {
+     "line": 8306,
+     "words": "6 uxores (al, matres)| con. uxor eius R."
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -236,8 +276,8 @@
     "C9.S2",
     "C9.S1"
    ],
-   "establishes": "Irenaeus refuses to sacrifice under torture while boys who call him father, weeping wives (so the plural reads), household and friends beg him to spare himself, and he does not answer them.",
-   "limit": "One bishop's case in a praising account. It shows a cost as this narrator presents it, not the families' later view."
+   "establishes": "Irenaeus refuses to sacrifice and is tortured. Boys who call him father, weeping wives (so the text), household and friends beg him to spare himself. He answers none of them.",
+   "limit": "One bishop's case in a praising account. The word wives is uncertain: Gebhardt notes a reading mothers, and Ruinart's guess, his wife."
   },
   {
    "id": "p2",
@@ -256,7 +296,7 @@
     "C12.S6",
     "C9.S2"
    ],
-   "establishes": "Irenaeus says he has no wife, children or parents, cites Christ's words on loving family more than him, and says God can save his children.",
+   "establishes": "Irenaeus says he has no wife, children or parents, cites Christ's words on loving family more than him, and says God can save his children. Sentenced to drowning, he asks for the sword.",
    "limit": "A speech under interrogation in this account; it is not a general rule about leaving family."
   },
   {
@@ -275,7 +315,7 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "Irenaeus is beheaded after praying at a bridge that heaven receive him and that his people in the catholic church of Sirmium be strengthened.",
+   "establishes": "Irenaeus prays at a bridge that angels receive his spirit and that his people, of the catholic church of Sirmium, be strengthened. He is struck with the sword and thrown into the river.",
    "limit": "The prayer is given as the account reports it; no witness is named for its wording."
   }
  ]

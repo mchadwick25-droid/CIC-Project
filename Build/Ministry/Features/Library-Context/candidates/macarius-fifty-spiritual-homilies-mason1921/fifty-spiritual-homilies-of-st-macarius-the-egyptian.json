@@ -1,0 +1,502 @@
+{
+ "schema_version": 1,
+ "work_key": "macarius-fifty-spiritual-homilies-mason1921/fifty-spiritual-homilies-of-st-macarius-the-egyptian",
+ "file": "macarius_fifty-spiritual-homilies_mason1921.txt",
+ "title": "Fifty Spiritual Homilies ascribed to Macarius the Egyptian",
+ "row_ids": [
+  "macarius_fifty-spiritual-homilies_mason1921--fifty-spiritual-homilies-of-st-macarius-the-egyptian"
+ ],
+ "work_lines": [
+  1496,
+  11329
+ ],
+ "in_brief": "Fifty pieces of teaching on prayer, grace and the struggle with sin, addressed to monks, translated from Greek by A. J. Mason in 1921. Mason defends their ascription to Macarius the Egyptian, while reporting a challenge linking them to the condemned Massalians. A note added to this copy says modern scholarship generally treats that ascription as pseudonymous.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Mason, the translator, says the ascription to Macarius the Egyptian has no external evidence. It rests on the manuscripts and on internal evidence, which he thinks fits Macarius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 553,
+     "words": "The ascription of our Homilies to Macarius the Egyptian"
+    },
+    {
+     "line": 554,
+     "words": "rests upon no external evidence"
+    },
+    {
+     "line": 621,
+     "words": "inconsistent with their attribution to the great"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Mason's added note reports that Villecourt and Wilmart argued the Homilies are a manual of the Massalians, or Euchites, a condemned sect, and that Marriott agreed. Mason rejects this as reason to doubt Macarius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1446,
+     "words": "two French scholars, Dom Villecourt and Dom"
+    },
+    {
+     "line": 1447,
+     "words": "manual of the sect of the Massalians or"
+    },
+    {
+     "line": 1451,
+     "words": "accepted as convincing"
+    },
+    {
+     "line": 1483,
+     "words": "Because they lent themselves to such treatment is not a sufficient"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "A note added to this vendored copy says modern scholarship generally treats the Homilies as pseudonymous, by a Syrian or Mesopotamian writer. They are not securely the words of Macarius of Scetis.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 48,
+     "words": "Modern scholarship went the other way"
+    },
+    {
+     "line": 54,
+     "words": "milieu, not securely the words of Macarius the Egyptian of Scetis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "Mason says statements drawn from these Homilies, and from seven others, were used by the Euchites and condemned as used by them. He argues the Homilies cannot themselves be the book John of Damascus quotes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1453,
+     "words": "That certain propositions taken from these Homilies"
+    },
+    {
+     "line": 1473,
+     "words": "Homilies cannot themselves be the Euchite book"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Mason places the author in fourth-century Egypt: he knew men who had suffered in Diocletian's persecution, and the scenery is Egyptian. The vendored copy's note instead reports a late fourth or early fifth century date.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 561,
+     "words": "the persecution of Diocletian"
+    },
+    {
+     "line": 566,
+     "words": "The scenery is exactly that of the Egypt"
+    },
+    {
+     "line": 49,
+     "words": "pseudonymous, by a Syrian or Mesopotamian author of the late fourth or early"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Mason judges that the Homilies record addresses really given, often with questions and answers, and infers that a disciple took notes. He finds it hard to say whether Macarius wrote them in their present form.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 581,
+     "words": "That they represent addresses actually delivered appears"
+    },
+    {
+     "line": 594,
+     "words": "Some disciple skilled in"
+    },
+    {
+     "line": 575,
+     "words": "difficult to make sure whether Macarius"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Mason reports that a Bodleian manuscript titles the collection a first epistle of Macarius the Egyptian to Abbot Symeon of Mesopotamia of Syria. The last homily closes as if written to readers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 601,
+     "words": "First Epistle of our holy father Macarius the Egyptian to"
+    },
+    {
+     "line": 598,
+     "words": "Homilies concludes by describing either that Homily itself or"
+    },
+    {
+     "line": 11316,
+     "words": "We might write at greater length concerning these things"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Mason thinks a later editor may have shaped the material into fifty homilies and may have written their headings. He notes that some are very long, others seem fragments, and some hang loosely together.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 630,
+     "words": "Perhaps it was the same hand which threw"
+    },
+    {
+     "line": 637,
+     "words": "The headings of the Homilies may be the work of the same"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Mason says those addressed are all monks. One homily speaks of brethren living together, some thirty perhaps under one government, who pray, read, work and serve.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 659,
+     "words": "The persons to whom they are addressed are all monks"
+    },
+    {
+     "line": 1991,
+     "words": "Some thirty, perhaps, are under"
+    },
+    {
+     "line": 1980,
+     "words": "THE brethren ought to dwell together in much charity"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Mason says the Homilies are not dogmatic, controversial or expository, and aim to bring individual souls to God in self-subdual and devotion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 650,
+     "words": "dogmatic; they are not controversial"
+    },
+    {
+     "line": 656,
+     "words": "They have but one object"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "These are fifty pieces of spiritual teaching, under headings, some breaking into marked questions and answers about prayer, grace, sin, free will and growth toward perfection.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3554,
+     "words": "Concerning things which befall Christians at prayer, and"
+    },
+    {
+     "line": 3557,
+     "words": "A MAN goes in to bend the knee"
+    },
+    {
+     "line": 3571,
+     "words": "Question. Can any one enter into these things at all"
+    },
+    {
+     "line": 7716,
+     "words": "Question. If a man who is still at war"
+    },
+    {
+     "line": 8070,
+     "words": "I assure you that freedom of choice remains even"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The series names these as Greek texts. Mason took the Greek text printed in Migne's Patrologia Graeca, volume 34, as the basis of his translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Translations of Christian Literature, Series I: Greek Texts"
+    },
+    {
+     "line": 1377,
+     "words": "The text as given in Migne has been taken as the basis"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Mason's 1921 translation also uses two manuscripts in English libraries, one copied from the other. He generally follows them where they differ from the printed Greek, usually without saying so.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1379,
+     "words": "the two MSS. now to be found in English"
+    },
+    {
+     "line": 1383,
+     "words": "The Holkham MS. is a direct"
+    },
+    {
+     "line": 1386,
+     "words": "their reading has generally been found superior"
+    },
+    {
+     "line": 1389,
+     "words": "has usually refrained from calling attention to textual points"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Mason says he took some freedom. He made no attempt to give the same Greek word the same English word throughout, because recurring words shift in meaning with their context.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1428,
+     "words": "Perhaps some apology is needed for a certain freedom"
+    },
+    {
+     "line": 1429,
+     "words": "represent the same Greek word by the same English one"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Mason notes that neither Evagrius nor Palladius mentions any writing by Macarius, and that Gennadius knew of only one epistle by him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 537,
+     "words": "would prove to be a great writer. Neither Evagrius nor"
+    },
+    {
+     "line": 540,
+     "words": "only one epistle"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "Mason says the Homilies were not composed in Mesopotamia, arguing from the Bodleian title. The note added to this copy reports instead a Syrian or Mesopotamian author.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1475,
+     "words": "Our Homilies were not composed in"
+    },
+    {
+     "line": 1479,
+     "words": "that they came from elsewhere"
+    },
+    {
+     "line": 49,
+     "words": "pseudonymous, by a Syrian or Mesopotamian author"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Life together, and the fight against sin within",
+   "ref": "Homily III",
+   "lines": [
+    1976,
+    2096
+   ],
+   "anchor": {
+    "line": 1980,
+    "words": "THE brethren ought to dwell together in much charity"
+   },
+   "speaker": "The homilist (ascribed in this edition to Macarius the Egyptian)",
+   "questions": [
+    "C4.S1",
+    "C4.S3",
+    "C12.S3"
+   ],
+   "establishes": "Brethren who pray, read, work and serve should not judge one another. A person must fight sin within; only God's power can root it out; the mind is a fair match for the enemy.",
+   "limit": "One homily's counsel to a community of brethren. The figure of thirty under one government is given with 'perhaps' and describes no particular house."
+  },
+  {
+   "id": "p2",
+   "label": "What happens at prayer, and whether anyone is perfect",
+   "ref": "Homily VIII",
+   "lines": [
+    3553,
+    3674
+   ],
+   "anchor": {
+    "line": 3557,
+    "words": "A MAN goes in to bend the knee"
+   },
+   "speaker": "The homilist (ascribed in this edition to Macarius the Egyptian)",
+   "questions": [
+    "C2.S6",
+    "C7.S3"
+   ],
+   "establishes": "Describes rapture, light and sweetness in prayer, which come and go. The speaker says he has never yet seen a perfect, wholly free Christian, though he has at times in part reached that measure.",
+   "limit": "One teacher's account of experience. The homily also speaks of a rare person who stays in perfect measures, so read the report of never seeing a free one beside that."
+  },
+  {
+   "id": "p3",
+   "label": "Sin after baptism, falling, and coming back",
+   "ref": "Homily XV, sections 14-17",
+   "lines": [
+    5055,
+    5111
+   ],
+   "anchor": {
+    "line": 5055,
+    "words": "14. But you say that the Lord came and condemned"
+   },
+   "speaker": "The homilist (ascribed in this edition to Macarius the Egyptian)",
+   "questions": [
+    "C4.S5",
+    "C4.S4"
+   ],
+   "establishes": "Baptism does not end evil's voice in the heart: all the baptized have had bad thoughts at times. A careless person with grace can fall; God moves the fallen to weep and repent.",
+   "limit": "A reply to a view put to the hearers as 'you say', with two short answers after it. It is not a full teaching on what baptism does."
+  },
+  {
+   "id": "p4",
+   "label": "Force yourself to prayer and to every good",
+   "ref": "Homily XIX",
+   "lines": [
+    6544,
+    6725
+   ],
+   "anchor": {
+    "line": 6549,
+    "words": "THE man who desires to come to the Lord"
+   },
+   "speaker": "The homilist (ascribed in this edition to Macarius the Egyptian)",
+   "questions": [
+    "C4.S1",
+    "C7.S3"
+   ],
+   "establishes": "A person should compel himself to pray, to be humble, merciful and patient, even against the heart's wish; God, seeing this, gives the Spirit so that these come without forcing.",
+   "limit": "Addressed to those who have renounced the world or mean to. It is one homily's method of growth, not a church rule of prayer."
+  },
+  {
+   "id": "p5",
+   "label": "Dying with sin and grace both within; man's work and God's",
+   "ref": "Homily XXVI, sections 18-21",
+   "lines": [
+    7716,
+    7791
+   ],
+   "anchor": {
+    "line": 7716,
+    "words": "Question. If a man who is still at war, and who"
+   },
+   "speaker": "The homilist (ascribed in this edition to Macarius the Egyptian)",
+   "questions": [
+    "C3.S5",
+    "C4.S1"
+   ],
+   "establishes": "A man who dies still struggling goes where his love aims; the Lord takes the striver to himself. Human effort is needed but bears no fit fruit without the Spirit.",
+   "limit": "One short answer about a believer still struggling, then a picture of human and divine work. It is not a general account of what follows death."
+  },
+  {
+   "id": "p6",
+   "label": "Gifted ascetics and confessors who fell",
+   "ref": "Homily XXVII, sections 14-16",
+   "lines": [
+    8179,
+    8222
+   ],
+   "anchor": {
+    "line": 8179,
+    "words": "14. Question. What does the apostle mean by saying,"
+   },
+   "speaker": "The homilist (ascribed in this edition to Macarius the Egyptian)",
+   "questions": [
+    "C4.S4",
+    "C13.S3"
+   ],
+   "establishes": "Those with spiritual gifts can still fall unless they reach perfect love. The speaker tells of unnamed people who fell: a nobleman, confessors from a persecution, and a healer who had lived with him.",
+   "limit": "Cautionary stories told to teach, without names or places. The claim of healings and driving out devils is the speaker's own testimony."
+  },
+  {
+   "id": "p7",
+   "label": "The bread and wine, and the Spirit",
+   "ref": "Homily XXVII, section 17",
+   "lines": [
+    8223,
+    8241
+   ],
+   "anchor": {
+    "line": 8223,
+    "words": "17. Question. What is the meaning of the things which"
+   },
+   "speaker": "The homilist (ascribed in this edition to Macarius the Egyptian)",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Prophets and kings expected a Redeemer, but not his crucifixion, the baptism of fire and Spirit, or bread and wine offered in church, symbol of his flesh and blood, whose partakers eat his flesh spiritually.",
+   "limit": "A passing remark inside an answer about what eye has not seen, not a treatise on the eucharist. 'Symbol' is Mason's English word."
+  },
+  {
+   "id": "p8",
+   "label": "Degrees in the kingdom and in punishment",
+   "ref": "Homily XL, sections 3-4",
+   "lines": [
+    9778,
+    9813
+   ],
+   "anchor": {
+    "line": 9778,
+    "words": "3. Question. Since there are some who sell their goods,"
+   },
+   "speaker": "The homilist (ascribed in this edition to Macarius the Egyptian)",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "Against those who say there is one kingdom and one hell, the speaker holds that there are many grades in both, and that God as just judge rewards or punishes by measure.",
+   "limit": "The speaker's side of a disagreement; he reports the other view only briefly. His point is degrees of reward and punishment, not how long they last."
+  }
+ ]
+}

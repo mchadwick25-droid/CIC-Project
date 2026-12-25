@@ -40,6 +40,11 @@
      "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
      "line": 4550,
      "words": "C'est à celui-là qu'on attribue ordinairement la relation"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome2-fra_3e-ed1907.txt",
+     "line": 9206,
+     "words": "Macrobe, évêque donatiste de Rome"
     }
    ]
   },
@@ -141,10 +146,15 @@
   {
    "id": "c8",
    "field": "date",
-   "statement": "Monceaux thinks the letter was written some twenty years later, probably about 366, when Donatists were again threatened.",
+   "statement": "Monceaux thinks Macrobius wrote the letter at Rome some twenty years later, probably about 366, when Donatists were again persecuted or threatened.",
    "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 4667,
+     "words": "La  Passio  a  donc  été  composée  à  Rome  par  Macrobius"
+    },
     {
      "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
      "line": 4670,
@@ -199,7 +209,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The letter says Maximian was thrown into the sea alive with the dead Isaac. Monceaux judges this unbelievable and thinks both were already dead.",
+   "statement": "The letter says Maximian was thrown into the sea alive with the dead Isaac. Duchesne has both die in prison, and Monceaux too thinks both were already dead.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -216,6 +226,11 @@
      "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
      "line": 4357,
      "words": "ce sont deux morts"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome2-fra_3e-ed1907.txt",
+     "line": 9210,
+     "words": "moururent en prison"
     }
    ]
   },
@@ -290,13 +305,38 @@
      "words": "llli sunt procul dubio duo isti"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "It takes the Donatist side. The devil stirs up the proconsul, the enforced unity is a sacrilege, and the traditors hand Isaac over and advise denying the dead burial.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1400,
+     "words": "diabolus iterum fremens"
+    },
+    {
+     "line": 1430,
+     "words": "proposito sacrilegæ"
+    },
+    {
+     "line": 1646,
+     "words": "Sed non deerant. traditores"
+    },
+    {
+     "line": 1739,
+     "words": "nisi 6 contra uradite"
+    }
+   ]
   }
  ],
  "gaps": [],
  "passages": [
   {
    "id": "p1",
-   "label": "A letter from afar, and the peace at Carthage broken",
+   "label": "Why he writes, and the peace at Carthage broken",
    "ref": "Letter, preface and the proconsul's edict",
    "lines": [
     1380,
@@ -319,7 +359,7 @@
    "ref": "Letter, Maximian",
    "lines": [
     1462,
-    1545
+    1584
    ],
    "anchor": {
     "line": 1468,
@@ -367,9 +407,9 @@
    "speaker": "Macrobius, retelling what Isaac said he saw",
    "questions": [
     "C9.S2",
-    "C9.S3"
+    "C6.S7"
    ],
-   "establishes": "Isaac dreams of fighting the emperor's servants and the emperor himself, tearing out his eye, being crowned, and hearing an old voice cry woe to the world.",
+   "establishes": "Isaac dreams of fighting the emperor's servants, refusing the emperor's own order, tearing out his eye and being crowned. He then hears an old man cry woe to the world.",
    "limit": "Visions retold to honour the dead. The columns are badly interleaved here."
   },
   {
@@ -408,7 +448,6 @@
    "speaker": "Macrobius",
    "questions": [
     "C13.S3",
-    "C13.S5",
     "C12.S5"
    ],
    "establishes": "Soldiers sink the two weighted with jars of sand; after six days the waves bring them ashore together, where the brothers receive and bury them.",
@@ -431,7 +470,7 @@
     "C9.S2"
    ],
    "establishes": "After saying the sea would not take part in the cruelty, he tells the Carthaginians the martyrs stretch out their arms and urges them to hasten to join them.",
-   "limit": "One leader's exhortation to his own community; it shows what he urged, not what they did."
+   "limit": "One writer's appeal to his own community; it shows what he urged, not what they did."
   }
  ]
 }

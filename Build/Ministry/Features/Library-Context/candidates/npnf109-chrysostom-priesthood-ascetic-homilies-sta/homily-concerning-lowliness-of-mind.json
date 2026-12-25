@@ -1,0 +1,338 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf109-chrysostom-priesthood-ascetic-homilies-sta/homily-concerning-lowliness-of-mind",
+ "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+ "title": "Chrysostom's homily on humility, and on Philippians 1:18 (Concerning Lowliness of Mind)",
+ "row_ids": [
+  "npnf109_chrysostom-priesthood-ascetic-homilies-statutes--homily-concerning-lowliness-of-mind"
+ ],
+ "work_lines": [
+  10685,
+  11513
+ ],
+ "in_brief": "A sermon in English praising humility, then answering people who used Paul's words 'whether in pretence, or in sincerity, Christ is preached' to say false teaching did not matter. It ends urging persistent, direct prayer. The volume's introduction places it at Antioch, probably just before Christmas 386.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints this as a homily of St. Chrysostom, translated by R. Blackburn.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10690,
+     "words": "St. Chrysostom: Homily concerning"
+    },
+    {
+     "line": 10696,
+     "words": "translated by"
+    },
+    {
+     "line": 10698,
+     "words": "r. blackburn, m.a.,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume's introduction dates it probably just before Christmas 386, because its opening recalls remarks in Chrysostom's fifth homily against the Anomoeans, a set dated from internal evidence.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10722,
+     "words": "Chrysostom’s fifth Homily against the Anomœans"
+    },
+    {
+     "line": 10725,
+     "words": "was delivered at Antioch, probably just before Christmas"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The volume's introduction says the homily was delivered at Antioch.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10725,
+     "words": "was delivered at Antioch"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The preacher addresses hearers as 'beloved' and says his counsel is meant both for those who are ruled and for those who rule.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10778,
+     "words": "Knowing therefore these things, beloved"
+    },
+    {
+     "line": 11055,
+     "words": "and not to the ruled only,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The preacher turns to Philippians 1:18, read that day, because it seemed to many to excuse indolence and some used it to calm people's fears about leaving sound faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10836,
+     "words": "But since it is also necessary to make clear and manifest the"
+    },
+    {
+     "line": 10837,
+     "words": "apostolic saying which has been to-day read"
+    },
+    {
+     "line": 10850,
+     "words": "indolent. For attempting to seduce them from the sound faith"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a preached sermon: a praise of humility, then an explanation of one Pauline sentence in its setting, then an exhortation to prayer.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10736,
+     "words": "When lately we made mention"
+    },
+    {
+     "line": 10885,
+     "words": "What ever then is what is meant?"
+    },
+    {
+     "line": 11371,
+     "words": "But thou art unworthy."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The preacher holds that heresy is dangerous, and answers people who used Paul's sentence to treat differences of teaching as harmless. Their case is reported only by him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10845,
+     "words": "This many wrest absolutely"
+    },
+    {
+     "line": 10861,
+     "words": "For that Paul does not"
+    },
+    {
+     "line": 10878,
+     "words": "and granted no allowance."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "This is an English translation from Greek; the volume's footnotes repeatedly discuss the Greek wording.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10758,
+     "words": "The word used at Athens of orators"
+    },
+    {
+     "line": 10842,
+     "words": "here is that of Aristotle"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This English stands in volume IX of Schaff's Nicene and Post-Nicene Fathers; its preface, dated 1889, says Stephens, aided by two friends, newly translated or thoroughly revised the translations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 468,
+     "words": "The translations are entirely new, or thoroughly"
+    },
+    {
+     "line": 472,
+     "words": "pains, with the aid of two friends"
+    },
+    {
+     "line": 483,
+     "words": "New York, March, 1889."
+    },
+    {
+     "line": 10698,
+     "words": "r. blackburn, m.a.,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The homily picks up the preacher's earlier talk on the Pharisee and the publican, which the volume identifies with his fifth homily against the Anomoeans.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10736,
+     "words": "When lately we made mention"
+    },
+    {
+     "line": 10720,
+     "words": "beginning of this Homily to some remarks recently made"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The account of Paul's rivals, who preached sound doctrine so that Nero would execute Paul sooner, is the preacher's reading of Philippians 1, not an independent historical report.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11189,
+     "words": "state, some of the enemies of Paul"
+    },
+    {
+     "line": 11196,
+     "words": "might the sooner have Paul led away to execution"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The volume says of Chrysostom's sermons generally that he published some himself, but most were taken down by shorthand writers.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1768,
+     "words": "He published some of his sermons himself, but most"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "how this particular homily came down: the homily's title pages and introduction, lines 10685-10735, its footnotes, and the volume preface, lines 455-485"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Humility under every virtue; pride undoes righteousness",
+   "ref": "sections 1-2",
+   "lines": [
+    10736,
+    10825
+   ],
+   "anchor": {
+    "line": 10805,
+    "words": "sober-minded. For humbleness of mind is the foundation"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [],
+   "establishes": "He teaches that humility is the foundation: without it almsgiving, prayer, fasting and even virginity fall to nothing. He adds that this is no licence to neglect righteousness or to sin.",
+   "limit": "One preacher's moral teaching in a sermon. The sharp contrasts serve exhortation."
+  },
+  {
+   "id": "p2",
+   "label": "Christ preached 'in pretence' is no permission for heresy",
+   "ref": "section 3",
+   "lines": [
+    10836,
+    10882
+   ],
+   "anchor": {
+    "line": 10861,
+    "words": "For that Paul does not"
+   },
+   "speaker": "Chrysostom, answering people he reports",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "He faults those who quote the sentence cut off from its setting, argues that Paul reports rather than commands, and cites Galatians and 2 Corinthians to show false teaching is dangerous.",
+   "limit": "His argument against people known here only through him. The historical explanation follows in sections 9-10."
+  },
+  {
+   "id": "p3",
+   "label": "Every person matters because Christ died for them",
+   "ref": "section 5",
+   "lines": [
+    10968,
+    10994
+   ],
+   "anchor": {
+    "line": 10969,
+    "words": "a runaway slave, or a robber or thief"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C1.S8"
+   ],
+   "establishes": "He tells hearers not to dismiss anyone as a runaway slave, thief or beggar: Christ died for that person, so every trouble should be taken for them.",
+   "limit": "A preacher's appeal to care for persons. A runaway slave is one example in a list; slavery is not the subject here."
+  },
+  {
+   "id": "p4",
+   "label": "Paul's rivals preached sound faith from bad motives",
+   "ref": "sections 9-10",
+   "lines": [
+    11188,
+    11281
+   ],
+   "anchor": {
+    "line": 11222,
+    "words": "preaching were not preaching corrupt doctrine"
+   },
+   "speaker": "Chrysostom, explaining Paul",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "He argues that Paul rejoiced because his rivals taught sound doctrine, though their motive was to harm him, so the sentence cannot cover heresy.",
+   "limit": "A reconstruction of motives by a later preacher, built from Paul's words and Paul's situation under Nero."
+  },
+  {
+   "id": "p5",
+   "label": "Persist in prayer; come to God yourself",
+   "ref": "sections 11-12",
+   "lines": [
+    11304,
+    11460
+   ],
+   "anchor": {
+    "line": 11346,
+    "words": "is to thee no need of mediators"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C7.S3",
+    "C14.S2"
+   ],
+   "establishes": "He urges constant prayer in trouble and in ease, persistence when unanswered, and says God assents more to one's own plea than to others' pleas; the Canaanite woman is his proof.",
+   "limit": "The remark on mediators serves a point about praying for oneself, and the woman herself pleads for her daughter. Do not stretch it into a ruling on saints' intercession."
+  }
+ ]
+}

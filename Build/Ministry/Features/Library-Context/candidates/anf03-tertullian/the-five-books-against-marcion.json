@@ -1,0 +1,466 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/the-five-books-against-marcion",
+ "file": "anf03_tertullian.xml",
+ "title": "Against Marcion (five books)",
+ "row_ids": [
+  "anf03_tertullian--the-five-books-against-marcion",
+  "anf03_tertullian--the-five-books-against-marcion-2",
+  "anf03_tertullian--the-five-books-against-marcion-3"
+ ],
+ "work_lines": [
+  22297,
+  40509
+ ],
+ "in_brief": "Tertullian's large reply to Marcion, who taught a second god apart from the Creator. Five books defend one God, the Creator, and his Christ, using Luke and Paul as Marcion had them. Book I dates itself to Severus's fifteenth year. It is hostile polemic with New Prophecy sympathies.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This edition gives the five books to Tertullian; the translator Peter Holmes calls them the largest of his extant works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22305,
+     "words": "[Translated by Dr. Holmes.]"
+    },
+    {
+     "line": 22361,
+     "words": "largest of the extant works"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "In Book I the writer speaks of the time up to the fifteenth year of the Emperor Severus as that in which he is arguing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23459,
+     "words": "discovered up to the fifteenth of the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "This edition dates Book I to 207; its introduction notes that Pamelius preferred 208. It adds that the books were nearly certainly issued separately, so the year may date only the first.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 22488,
+     "words": "[Written A.D."
+    },
+    {
+     "line": 709,
+     "words": "This year is assigned to the year of our Lord"
+    },
+    {
+     "line": 711,
+     "words": "i. 204; or 208, Pamelius"
+    },
+    {
+     "line": 712,
+     "words": "it is far from clear that it describes more"
+    },
+    {
+     "line": 714,
+     "words": "certain that the other books"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The writer says this is the third form of the work: a hasty first tract, then a fuller one lost through a brother who later turned apostate and published part with mistakes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22502,
+     "words": "My original tract,"
+    },
+    {
+     "line": 22504,
+     "words": "This latter I lost, before it was completely"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "It answers Marcion of Pontus, who taught two gods: the Creator, and another god of his own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22609,
+     "words": "The heretic of Pontus introduces two Gods"
+    },
+    {
+     "line": 22611,
+     "words": "to deny, i.e. our Creator"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a controversial work in five books: on Marcion's god, on the Creator, on Christ, then on Luke's Gospel and on Paul's letters as Marcion had them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 22491,
+     "words": "Wherein is described the god of"
+    },
+    {
+     "line": 26781,
+     "words": "Wherein Christ is shown to be the Son"
+    },
+    {
+     "line": 36291,
+     "words": "Wherein Tertullian proves, with respect"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "It speaks to a reader, asking him to weigh the whole work, while often turning to argue directly with Marcion's followers.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 40398,
+     "words": "I beg you to"
+    },
+    {
+     "line": 24997,
+     "words": "Now then, ye dogs, whom the apostle puts"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer counts the new prophecy as part of his belief, and claims prophecy and other spiritual gifts, including from women, on his side against Marcion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28749,
+     "words": "new prophecy which is a part of our belief"
+    },
+    {
+     "line": 37901,
+     "words": "woman of boastful tongue"
+    },
+    {
+     "line": 37903,
+     "words": "Now all these signs"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "How far he had broken with the wider church when writing is disputed. The American editor denies a complete break; he reports that Bishop Bull thought him lapsed even at Book I.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36217,
+     "words": "cannot give him up to Montanism"
+    },
+    {
+     "line": 19915,
+     "words": "of the Nicene Faith (Bp. Bull) does indeed speak"
+    },
+    {
+     "line": 26808,
+     "words": "Surely Tertullian"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "This is one opponent's polemic. It opens by deriding Marcion's homeland and calling him more barbarous than anything there, so its portrait of him is hostile.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 22554,
+     "words": "Nothing, however, in Pontus is so barbarous"
+    },
+    {
+     "line": 22569,
+     "words": "Almighty God, is mangled"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "In the last two books the writer argues from the Gospel of Luke and the letters of Paul as Marcion received them, and tests Marcion's Antitheses by them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28896,
+     "words": "Every opinion and the"
+    },
+    {
+     "line": 36304,
+     "words": "The Argument, as in the Case of the Gospel"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "He refers to another of his works against heretics, and to a work on the hope of the faithful where the restoration of Judea is treated.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22588,
+     "words": "But another brief"
+    },
+    {
+     "line": 28727,
+     "words": "which we entitle"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The English was translated from Oehler's edition of Tertullian; the translator's notes and preface discuss his Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22463,
+     "words": "made always from Oehler"
+    },
+    {
+     "line": 22446,
+     "words": "view is taken of Tertullian"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is Holmes's translation in the Ante-Nicene Fathers volume 3, where the American editor removed many brackets and condensed some headings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19984,
+     "words": "translations are all so heavily bracketed"
+    },
+    {
+     "line": 20008,
+     "words": "headings have sometimes been condensed"
+    },
+    {
+     "line": 376,
+     "words": "ANTE-NICENE FATHERS"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The elucidations after book four argue later church controversies, for example on Peter and Rome and on purgatory. They are the editor's views, not the work's.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 36131,
+     "words": "no countenance"
+    },
+    {
+     "line": 36267,
+     "words": "by the Trent creed, the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work's prefaces and openings and endings of its books, lines 22297-22604, 26776-26845, 28871-28905, 36285-36330 and 40385-40509, and the introductory note, lines 465-1000"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why there is a third edition, and who Marcion is",
+   "ref": "Book I, ch. 1",
+   "lines": [
+    22496,
+    22602
+   ],
+   "anchor": {
+    "line": 22504,
+    "words": "This latter I lost, before it was completely"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "The writer explains the lost earlier form of the work, attacks Pontus and Marcion, says Marcion first shared the Church's faith, and states that later teaching is heresy.",
+   "limit": "Invective from an opponent. It gives his account of Marcion's break, not Marcion's own."
+  },
+  {
+   "id": "p2",
+   "label": "Marcion's refusal of marriage, and marriage defended",
+   "ref": "Book I, ch. 29",
+   "lines": [
+    24533,
+    24652
+   ],
+   "anchor": {
+    "line": 24549,
+    "words": "we do not reject marriage, but simply"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C8.S4",
+    "C8.S5",
+    "C11.S7"
+   ],
+   "establishes": "He says Marcion baptizes only virgins, widows, celibates or the divorced. He calls continence better but marriage good, and speaks of one marriage under the Paraclete.",
+   "limit": "An opponent's report of Marcion's rule. His own view carries the marks of the new prophecy."
+  },
+  {
+   "id": "p3",
+   "label": "Why a good God let humanity fall",
+   "ref": "Book II, chs. 5-6",
+   "lines": [
+    24993,
+    25181
+   ],
+   "anchor": {
+    "line": 25038,
+    "words": "by God constituted free, master of his own will"
+   },
+   "speaker": "Tertullian, quoting a Marcionite objection he answers",
+   "questions": [
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "Answering why God allowed the fall, he says God made humans free, in his image, so that goodness could be their own and reward or punishment just.",
+   "limit": "The opening objection is the opponent's case. The answer is one writer's argument about freedom."
+  },
+  {
+   "id": "p4",
+   "label": "Two kinds of evil: sin and punishment",
+   "ref": "Book II, ch. 14",
+   "lines": [
+    25636,
+    25690
+   ],
+   "anchor": {
+    "line": 25654,
+    "words": "devil as the author of the sinful evils"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S7",
+    "C5.S7a"
+   ],
+   "establishes": "He assigns sinful evils to the devil and penal evils to God, and defends the flood, the plagues of Egypt and other judgments as just.",
+   "limit": "An argument to clear the Creator of Marcionite charges. It treats these judgments as deserved."
+  },
+  {
+   "id": "p5",
+   "label": "The Jews' dispersion read as punishment",
+   "ref": "Book III, ch. 23",
+   "lines": [
+    28610,
+    28699
+   ],
+   "anchor": {
+    "line": 28612,
+    "words": "predicted as about to bring on themselves"
+   },
+   "speaker": "Tertullian, addressing Marcion",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "He reads Isaiah and the Psalms to say the Jews' desolation and dispersion came because they rejected and killed Christ, and uses this against Marcion.",
+   "limit": "Harsh anti-Jewish polemic from one writer. It blames a people and should not be repeated as fact."
+  },
+  {
+   "id": "p6",
+   "label": "A thousand-year kingdom and then heaven",
+   "ref": "Book III, ch. 24",
+   "lines": [
+    28705,
+    28854
+   ],
+   "anchor": {
+    "line": 28736,
+    "words": "a kingdom is promised to us upon the earth"
+   },
+   "speaker": "Tertullian, after a Marcionite reply in lines 28705-28711",
+   "questions": [
+    "C3.S8",
+    "C3.S6",
+    "C5.S5"
+   ],
+   "establishes": "He expects the saints to rise and reign a thousand years in a heaven-sent Jerusalem, then pass to heaven, and cites the new prophecy and a sky-city seen in Judea.",
+   "limit": "He says \"we confess\" this, leaning on Ezekiel, Paul and John as well as the new prophecy. The sky-city is a report he says rests partly on pagan witnesses."
+  },
+  {
+   "id": "p7",
+   "label": "The older Gospel is the true one",
+   "ref": "Book IV, chs. 4-5",
+   "lines": [
+    29198,
+    29395
+   ],
+   "anchor": {
+    "line": 29209,
+    "words": "that the authority lies with that which shall"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C5.S1c",
+    "C1.S7",
+    "C6.S4",
+    "C11.S7"
+   ],
+   "establishes": "He argues that what is older is true, appeals to the churches founded by apostles, and names Matthew, John, Mark and Luke against Marcion's Gospel.",
+   "limit": "A case made against one opponent. It is an argument from church usage as he knew it."
+  },
+  {
+   "id": "p8",
+   "label": "\"The figure of my body\"",
+   "ref": "Book IV, ch. 40",
+   "lines": [
+    35348,
+    35479
+   ],
+   "anchor": {
+    "line": 35418,
+    "words": "Then, having taken the bread and given it"
+   },
+   "speaker": "Tertullian, against Marcion",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He says Christ made the bread his body by saying so, explains it as the figure of his body, and argues that a figure needs a real body.",
+   "limit": "Said to disprove a phantom body. It is not a full account of how he understood the Eucharist."
+  }
+ ]
+}

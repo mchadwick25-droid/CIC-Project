@@ -1,0 +1,296 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf109-chrysostom-priesthood-ascetic-homilies-sta/on-the-holy-martyr-s-babylas",
+ "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+ "title": "On the Holy Martyr, S. Babylas",
+ "row_ids": [
+  "npnf109_chrysostom-priesthood-ascetic-homilies-statutes--on-the-holy-martyr-s-babylas"
+ ],
+ "work_lines": [
+  10422,
+  10682
+ ],
+ "in_brief": "A sermon at Antioch on the bishop and martyr Babylas. The preacher leaves his life to older teachers and tells what followed his death: Julian ordered the body moved from Daphne, fire struck Apollo's shrine, and the city turned out to meet the relics.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints this as Chrysostom's: the introduction places it among a selection of his many sermons on the festivals of saints and martyrs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9799,
+     "words": "The following have"
+    },
+    {
+     "line": 9800,
+     "words": "been selected out of a large number delivered by Chrysostom"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The preacher says he will tell of things that happened within his own lifetime, and calls himself a young man.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10448,
+     "words": "For the more remote matters, the aged can relate"
+    },
+    {
+     "line": 10450,
+     "words": "young man will relate to you"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor says Chrysostom preached about twenty years after the fire at Apollo's shrine, which followed Julian's visit of 362. That points to about 382.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9883,
+     "words": "Emperor Julian visited Antioch 362"
+    },
+    {
+     "line": 9905,
+     "words": "At the time when Chrysostom"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "He addresses hearers in the martyr's own city: he speaks of the Church 'which is among us' and counts 'your city' blessed for its zeal.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 10442,
+     "words": "How, indeed, he presided over the Church which is"
+    },
+    {
+     "line": 10637,
+     "words": "wherefore I count your city blessed"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He had promised to pay a debt from an earlier visit, but turns aside because the commemoration of Babylas has come.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10427,
+     "words": "I was anxious"
+    },
+    {
+     "line": 10430,
+     "words": "appeared, and has called me to himself"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a festival sermon on a martyr, one that leaves Babylas's life and death to older speakers and dwells on wonders after his burial.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10446,
+     "words": "these things and such as these, we will leave"
+    },
+    {
+     "line": 10450,
+     "words": "mean those after death, those after"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The preacher argues against pagans, whom he calls Greeks: a martyr's deeds after death show unbelievers that such a death begins a better life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10452,
+     "words": "And I know indeed that the Greeks will"
+    },
+    {
+     "line": 10462,
+     "words": "death of the martyrs is not death"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Julian's fate, the famine, failing springs and the emperor's fear of Babylas are the preacher's reading of events, offered to show Christ's words and the martyr's power.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 10527,
+     "words": "corrupted, and is now in Hades"
+    },
+    {
+     "line": 10595,
+     "words": "that these things were an excuse, and pretence"
+    },
+    {
+     "line": 10624,
+     "words": "he did not rectify that which had happened, but fear"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The editor says Babylas was bishop of Antioch about 237 to 250, once kept the Emperor Philip from the church until he did penance, and died under Decius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9833,
+     "words": "He had been Bishop of Antioch"
+    },
+    {
+     "line": 9834,
+     "words": "The heroic courage with which he had once"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The sermon praises, without naming him, a later bishop who helped build the martyr's church; the editor's note identifies him as Meletius of Antioch.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10656,
+     "words": "Wherefore he obtained the same abode as he"
+    },
+    {
+     "line": 10651,
+     "words": "Meletius, Bishop of Antioch, a man of very saintly"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Chrysostom was a Greek writer: Schaff's Prolegomena count him the most fruitful author among the Greek Fathers.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1742,
+     "words": "Chrysostom was the most fruitful author among the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "English translation in volume 9 of the Nicene and Post-Nicene Fathers. The title page of these two sermons credits introduction, translation and notes to W. R. W. Stephens, assisted by T. P. Brandram.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9776,
+     "words": "translated with introduction and"
+    },
+    {
+     "line": 9785,
+     "words": "assisted by rev. t. p. brandram"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Schaff says of Chrysostom's sermons generally that he published some himself, but most were taken down by shorthand writers. This does not say how these particular ones were recorded.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1768,
+     "words": "He published some of his sermons himself, but most"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What a dead martyr can do",
+   "ref": "section 1",
+   "lines": [
+    10427,
+    10478
+   ],
+   "anchor": {
+    "line": 10461,
+    "words": "but that thou, the unbeliever mayest learn"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C13.S5",
+    "C3.S6"
+   ],
+   "establishes": "He holds that God's grace works wonders beside a martyr's dead body, and that these plead for the resurrection.",
+   "limit": "A preacher's defence of martyr honour on a feast, aimed at pagan mockery. It describes what he teaches, not what every hearer believed."
+  },
+  {
+   "id": "p2",
+   "label": "Julian, the silent oracle and the burnt shrine",
+   "ref": "sections 2-3",
+   "lines": [
+    10521,
+    10636
+   ],
+   "anchor": {
+    "line": 10554,
+    "words": "prevent me from"
+   },
+   "speaker": "Chrysostom, preaching; he also quotes the oracle and answers it",
+   "questions": [
+    "C13.S5",
+    "C11.S2",
+    "C13.S3"
+   ],
+   "establishes": "He tells how Apollo's oracle demanded the bones be moved, how Julian moved only the martyr, and how a thunderbolt then burnt the god's image, leaving the temple roofless.",
+   "limit": "A Christian preacher's telling, with his own motives assigned to Julian and the demon. The words of the oracle come through him."
+  },
+  {
+   "id": "p3",
+   "label": "The city meets the relics; a bishop builds",
+   "ref": "section 3, end",
+   "lines": [
+    10636,
+    10682
+   ],
+   "anchor": {
+    "line": 10638,
+    "words": "For then, when he returned from Daphne"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "He recalls the whole city pouring out to meet the relics, and a bishop working by hand on the martyr's church and imitating the martyrs' virtue.",
+   "limit": "He appeals to what his hearers remember. The crowd's size is stated in a sermon's sweeping terms."
+  }
+ ]
+}

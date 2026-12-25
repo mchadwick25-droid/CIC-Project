@@ -1,0 +1,493 @@
+{
+ "schema_version": 1,
+ "work_key": "tyconius-liber-regularum-burkitt1894/the-book-of-rules-liber-regularum",
+ "file": "tyconius_liber-regularum_burkitt1894.txt",
+ "title": "The Book of Rules (Tyconius's seven rules for reading scripture)",
+ "row_ids": [
+  "tyconius_liber-regularum_burkitt1894--the-book-of-rules-liber-regularum"
+ ],
+ "work_lines": [
+  6734,
+  12239
+ ],
+ "in_brief": "Seven Latin rules for reading scripture by Tyconius, an African Donatist who disagreed with his own party. Burkitt dates it before 383. It treats Christ and the church as one body, holding good and bad together. The held file is uncorrected scan text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Book of Rules is by Tyconius. Burkitt describes him as an African of the later fourth century and a member of the Donatist church.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 345,
+     "words": "Tyconius the African lived in the latter half"
+    },
+    {
+     "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+     "line": 53019,
+     "words": "a Donatist himself, has written most triumphantly"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Burkitt infers from a reckoning of years in Rule V that Tyconius wrote before 383. Gennadius says he flourished under Theodosius and his sons.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 648,
+     "words": "A passage in Rule v"
+    },
+    {
+     "line": 666,
+     "words": "that is 350 years"
+    },
+    {
+     "line": 667,
+     "words": "brings us to 383 AD at the latest"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 42527,
+     "words": "This man flourished at"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Rule VI says that what Daniel spoke of is being carried out in Africa, which points to an African setting for the writer.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 10882,
+     "words": "dixit in Africa geritur, neque in eodem tempore finis"
+    },
+    {
+     "line": 345,
+     "words": "Tyconius the African lived"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The preface speaks to any reader who will accept the rules, so that someone walking through the vast forest of prophecy may be kept from going astray.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6742,
+     "words": "quarum si ratio regularum sine"
+    },
+    {
+     "line": 6744,
+     "words": "ut quis prophetiae inmensam siluam"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Tyconius says nothing seemed to him so necessary as a little book of rules, to make keys and lights for the hidden places of the law.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6737,
+     "words": "NECESSARIVM duxiante omnia quae mihi uidentur libellum"
+    },
+    {
+     "line": 6738,
+     "words": "regularem scribere, et secretorum legis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A handbook of seven rules for reading scripture: the Lord and his body; the twofold body; promises and law; species and genus; times; recapitulation; the devil and his body.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6747,
+     "words": "Sunt autem regulae istae"
+    },
+    {
+     "line": 6750,
+     "words": "III. De promissis et lege"
+    },
+    {
+     "line": 6754,
+     "words": "VII. De diabolo et eius corpore"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Augustine says Tyconius, though a Donatist, saw from scripture that the church was spread through the whole world, and that no person's sin could cancel God's promises.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+     "line": 2138,
+     "words": "euigilauit et uidit ecclesiam dei"
+    },
+    {
+     "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+     "line": 2137,
+     "words": "enim omnibus sanctarum paginarum uocibus circumtunsus"
+    },
+    {
+     "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+     "line": 2141,
+     "words": "quo perspecto suscepit aduersus ipsos"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Burkitt says Tyconius seems to have quarrelled with his own party over recognising the true church outside Africa, yet did not join the Catholics.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 381,
+     "words": "Tyconius appears to have recognised the existence"
+    },
+    {
+     "line": 384,
+     "words": "without joining himself to the Catholics"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Parmenian wrote a letter correcting Tyconius for preaching a church spread through the world. Augustine reports it as said that a Donatist council later condemned him.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+     "line": 2184,
+     "words": "postea uero etiam concilio eorum perhibent esse damnatum"
+    },
+    {
+     "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+     "line": 2185,
+     "words": "epistulae itaque Parmeniani quam scripsit"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Augustine set out these seven rules in On Christian Doctrine, calling the book a great help but warning readers about what its author advances as a Donatist.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+     "line": 53019,
+     "words": "One Tichonius, who, although"
+    },
+    {
+     "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+     "line": 53077,
+     "words": "Certainly it must be read with caution"
+    },
+    {
+     "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+     "line": 53079,
+     "words": "heresies which he advances as a"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Augustine judged that Rule III falls short on grace: it makes faith our own, not God's gift. He adds that Tyconius had not met the Pelagian teaching.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+     "line": 53169,
+     "words": "faith itself was so far our"
+    },
+    {
+     "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+     "line": 53166,
+     "words": "Pelagian heresy"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The book is in Latin. Burkitt treats its biblical quotations as the only large body of evidence for the African Latin Prophets between Cyprian and Augustine.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "and have tried to vindicate for the quotations"
+    },
+    {
+     "line": 199,
+     "words": "for the Latin text of the Prophets current in Africa"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Burkitt's 1894 Latin text replaces printings that all came from one late, faulty manuscript. The held file is uncorrected scan text with notes mixed into it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 187,
+     "words": "editions hitherto printed are derived from a single late"
+    },
+    {
+     "line": 42,
+     "words": "OCR quality: Raw, uncorrected OCR"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Burkitt knows two independent manuscripts, one at Reims (ninth century) and one in the Vatican (tenth), plus a shortened version and quotations. The Reims copy lacks most of Rule VII.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 432,
+     "words": "Two independent MSS survive"
+    },
+    {
+     "line": 999,
+     "words": "R never contained the last two-thirds of Reg vir"
+    },
+    {
+     "line": 1089,
+     "words": "CODEX VATICANUS REGINENSIS 590"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Gennadius credits Tyconius with eight rules for studying scripture, while the book's own list and Augustine give seven.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 42508,
+     "words": "He composed also eight"
+    },
+    {
+     "line": 6747,
+     "words": "Sunt autem regulae istae"
+    },
+    {
+     "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+     "line": 53019,
+     "words": "One Tichonius, who, although"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "Burkitt judged the work entirely original in appearance, with hardly any trace of earlier writers, and held that it deeply influenced Latin writers from Augustine onward.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 205,
+     "words": "The work of Tyconius seems"
+    },
+    {
+     "line": 207,
+     "words": "influence of previous writers in it"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Keys to scripture, and Christ and his church as one",
+   "ref": "Preface and Rule I, opening",
+   "lines": [
+    6737,
+    6915
+   ],
+   "anchor": {
+    "line": 6737,
+    "words": "NECESSARIVM duxiante omnia quae mihi uidentur libellum"
+   },
+   "speaker": "Tyconius",
+   "questions": [
+    "C5.S2a",
+    "C5.S2c",
+    "C6.S4"
+   ],
+   "establishes": "A prophecy may speak of the Lord and then of his church; reason must tell which. Against unnamed people, he says Christ filled the world through his body, not by power alone.",
+   "limit": "One writer's method. The people he answers are called only 'some'. The scan mixes manuscript notes into the Latin."
+  },
+  {
+   "id": "p2",
+   "label": "Good and bad together in one church",
+   "ref": "Rule II",
+   "lines": [
+    7132,
+    7359
+   ],
+   "anchor": {
+    "line": 7324,
+    "words": "Hoe itaque mysterio accipiendum est per omnes"
+   },
+   "speaker": "Tyconius",
+   "questions": [
+    "C14.S5",
+    "C6.S4"
+   ],
+   "establishes": "The Lord's body has a right and a left part. Scripture passes from one to the other and back, so one body is addressed both as beloved and as blameworthy.",
+   "limit": "A rule for reading texts, argued from Isaiah, the Song, the Gospels and Paul. It does not describe any particular congregation."
+  },
+  {
+   "id": "p3",
+   "label": "No one justified by law; the just lived by faith",
+   "ref": "Rule III, opening",
+   "lines": [
+    7371,
+    7700
+   ],
+   "anchor": {
+    "line": 7374,
+    "words": "Auctoritas est diuina neminem aliquando ex operibus"
+   },
+   "speaker": "Tyconius",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Nobody could ever be justified by works of the law, yet there were always just people who did it, by faith, grace and God's Spirit, before Christ as after.",
+   "limit": "Tyconius's argument from Paul. Augustine judged its account of faith and grace incomplete."
+  },
+  {
+   "id": "p4",
+   "label": "God's promise to Abraham does not hang on free choice",
+   "ref": "Rule III",
+   "lines": [
+    8072,
+    8200
+   ],
+   "anchor": {
+    "line": 8085,
+    "words": "Manifestum est praescisse Deum futuros de libero arbitrio"
+   },
+   "speaker": "Tyconius",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Against some who make the promise depend on keeping the law, he argues that God foreknew those he promised; a conditional promise would not be firm, nor Abraham's faith whole.",
+   "limit": "He answers people he calls only 'some'. Later in this rule he also guards free choice, so read the two together.",
+   "read_with": "Lines 8370-8380, where he denies that some were made for death apart from free choice."
+  },
+  {
+   "id": "p5",
+   "label": "False brothers remain until the harvest",
+   "ref": "Rule III, close",
+   "lines": [
+    8430,
+    8621
+   ],
+   "anchor": {
+    "line": 8521,
+    "words": "Oportet autem ambos simul crescere usque ad messem"
+   },
+   "speaker": "Tyconius",
+   "questions": [
+    "C14.S5",
+    "C3.S8",
+    "C4.S3"
+   ],
+   "establishes": "Two peoples struggle within one mother church and grow together until the harvest. False brothers persecute spiritual ones; he says the falling away that reveals the man of sin is near.",
+   "limit": "His reading of Jacob, Esau, Isaac and Ishmael, applied to the church of his own time."
+  },
+  {
+   "id": "p6",
+   "label": "Antichrist shown by hatred of the brother",
+   "ref": "Rule VI",
+   "lines": [
+    10872,
+    11106
+   ],
+   "anchor": {
+    "line": 10882,
+    "words": "dixit in Africa geritur, neque in eodem tempore finis"
+   },
+   "speaker": "Tyconius",
+   "questions": [
+    "C3.S8",
+    "C14.S5"
+   ],
+   "establishes": "What Daniel foretold is happening in Africa, though the end is not yet. Denying Christ came in flesh means, in deeds, hating a brother, whatever one's words profess.",
+   "limit": "One African writer's reading of his own day, framed in general terms about brothers good and bad."
+  },
+  {
+   "id": "p7",
+   "label": "Prophecy moving from one place to the whole world",
+   "ref": "Rule IV",
+   "lines": [
+    8622,
+    8960
+   ],
+   "anchor": {
+    "line": 8625,
+    "words": "De specie et genere loquimur, non secundum artem"
+   },
+   "speaker": "Tyconius",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b"
+   ],
+   "establishes": "A prophecy about one city or nation can pass, sometimes unmarked, to the whole world; Ezekiel's promise of return is read as also gathering all nations.",
+   "limit": "Tyconius's own method, which he grounds in the Spirit's way of speaking, not in the rhetoric of the schools."
+  },
+  {
+   "id": "p8",
+   "label": "The devil and his body",
+   "ref": "Rule VII, opening",
+   "lines": [
+    11108,
+    11320
+   ],
+   "anchor": {
+    "line": 11111,
+    "words": "Diaboli et corporis eius ratio breuiter"
+   },
+   "speaker": "Tyconius",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "What holds for Christ and his body holds for the devil: words about Babylon's king pass between the devil and the wicked people who make up his body.",
+   "limit": "A rule for reading prophecy, drawn from Isaiah and Ezekiel. It is not practical advice on facing temptation."
+  }
+ ]
+}

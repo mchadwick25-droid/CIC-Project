@@ -1,0 +1,396 @@
+{
+ "schema_version": 1,
+ "work_key": "acta-martyrum-selecta-gebhardt1902/passio-ss-montani-et-lucii",
+ "file": "acta-martyrum-selecta_gebhardt1902.txt",
+ "title": "The Passion of Saints Montanus and Lucius and companions",
+ "row_ids": [
+  "acta-martyrum-selecta_gebhardt1902--passio-ss-montani-et-lucii"
+ ],
+ "work_lines": [
+  6934,
+  7584
+ ],
+ "in_brief": "A Latin account in two parts: a letter from Christians in prison, then a continuation that Flavian asked for, telling how they died. Cyprian's teaching and figure run through it. Monceaux places it at Carthage in 258 and 259.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "It joins a letter sent by the imprisoned confessors to their brothers with a continuation that narrates the trials, last speeches and deaths.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6941,
+     "words": "hoc officium ad has"
+    },
+    {
+     "line": 7208,
+     "words": "Haec omnes de carcere simul scripserant"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The continuation says the confessors had written the first part together, and that Flavian charged the writer to add what their letter left out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7208,
+     "words": "Haec omnes de carcere simul scripserant"
+    },
+    {
+     "line": 7213,
+     "words": "priuatim hoe nobis munus iniunxit"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Delehaye says neither writer names himself, and judges it easy to guess that Flavian drafted the confessors' letter.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3107,
+     "words": "Ni le rédacteur de la passion ni l'auteur",
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt"
+    },
+    {
+     "line": 3109,
+     "words": "difficile de deviner qui il est",
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The letter addresses dearest brothers; its writers wish to leave later Christians a faithful record of God's greatness and of what they endured.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6937,
+     "words": "Et nobis est apud uos certamen, dilectissimi"
+    },
+    {
+     "line": 6942,
+     "words": "ut fratribus post futuris"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The prisoners say they were arrested after a popular riot and a fierce persecution of Christians the next day; they wrote from prison.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6946,
+     "words": "Post popularem tumultum quem ferox"
+    },
+    {
+     "line": 7208,
+     "words": "Haec omnes de carcere simul scripserant"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Monceaux places Montanus and Lucius on 23 May and Flavian on 25 May 259, using the calendar of Carthage and rejecting the Roman martyrology's 24 February.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9706,
+     "words": "Le calendrier de Carthage place le martyre",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
+    },
+    {
+     "line": 9710,
+     "words": "le 23 mai; Flavianus, le 25 mai",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "place",
+   "statement": "Monceaux concludes that these events took place at Carthage, from the governor's part, Cyprian's place in the story and help from Carthage's clergy.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 9661,
+     "words": "on ne peut douter que toute la série",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writers are Christians who read their hardships as God's trial and the devil's attack. The continuator says the local brothers had learned their faith from Cyprian's teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7246,
+     "words": "testibus pro religione et fide, quam Cypriano docente"
+    },
+    {
+     "line": 7049,
+     "words": "praelio uictus diabolus ad alteras"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Cyprian appears in the prisoners' visions, and bishop Successus, already killed, appears to Flavian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7177,
+     "words": "nobis occurrerunt Cyprianus et Leucius"
+    },
+    {
+     "line": 7474,
+     "words": "ostensum est mihi"
+    },
+    {
+     "line": 7506,
+     "words": "domum meam Suceessum episcopum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "It shares much with the passion of Perpetua. Some called it imitation; Monceaux and Delehaye judge the echoes memories of a text read aloud, not forgery.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3133,
+     "words": "beaucoup plus intimes, à ce point que sur quelques",
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt"
+    },
+    {
+     "line": 3228,
+     "words": "vons continuer à lire la Passio Montani",
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt"
+    },
+    {
+     "line": 9724,
+     "words": "on a prétendu que la Passio Montani",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "From the rhythm of the sentences, Delehaye concludes the letter may not be copied word for word: the continuator seems to have evened its style, sparing the visions.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3253,
+     "words": "principalement dans les visions",
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt"
+    },
+    {
+     "line": 3256,
+     "words": "pas été insérée textuellement",
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The text is Latin; Delehaye says its style shows strong influence from Cyprian, without touching the substance.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3116,
+     "words": "Le style de la Passio Montant",
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt"
+    },
+    {
+     "line": 3118,
+     "words": "de Cyprien. Mais cette dépendance toute superficielle",
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Gebhardt says he had Franchi de' Cavalieri's new text, built on many manuscripts (1898), and marks under the text where he departs from it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 316,
+     "words": "Passio SS. Montani et Lucii (XIV) stand die neue"
+    },
+    {
+     "line": 347,
+     "words": "Quartalschrift. 1898"
+    },
+    {
+     "line": 319,
+     "words": "Verfügung; wo ich davon abweiche"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "One scholar ascribed this passion and that of Marianus and James to a single writer, the deacon Pontius. Delehaye finds none of the arguments decisive.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3280,
+     "words": "On a essayé de démontrer que les deux Passions sont"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 3286,
+     "words": "Aucun des arguments apportés en faveur"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Arrest and baptisms before death",
+   "ref": "Ch. II",
+   "lines": [
+    6946,
+    6958
+   ],
+   "anchor": {
+    "line": 6954,
+    "words": "spiritum reddidit, ab aquae baptismo"
+   },
+   "speaker": "The imprisoned confessors",
+   "questions": [
+    "C4.S5",
+    "C9.S1"
+   ],
+   "establishes": "After a riot the group is arrested; a catechumen baptised in prison dies at once, and Primolus is said to have been baptised by his confession.",
+   "limit": "The prisoners' own view of two cases; not a full teaching on baptism."
+  },
+  {
+   "id": "p2",
+   "label": "Hunger in prison and relief from outside",
+   "ref": "Ch. IX",
+   "lines": [
+    7122,
+    7137
+   ],
+   "anchor": {
+    "line": 7130,
+    "words": "uelut per duas fialas, per Herennianum"
+   },
+   "speaker": "The imprisoned confessors",
+   "questions": [
+    "C9.S1",
+    "C10.S4"
+   ],
+   "establishes": "When no food came, Lucian sent an unfailing supply through the subdeacon Herennianus and the catechumen Januarius, restoring those who had fallen sick.",
+   "limit": "One prison, described by those helped. Monceaux reads the supplies as including the Eucharist; the word used here is 'alimentum', food."
+  },
+  {
+   "id": "p3",
+   "label": "Montanus's quarrel and his dream",
+   "ref": "Ch. X-XI",
+   "lines": [
+    7138,
+    7206
+   ],
+   "anchor": {
+    "line": 7194,
+    "words": "meum uideo quasdam sordes"
+   },
+   "speaker": "The imprisoned confessors, with Montanus's dream",
+   "questions": [
+    "C13.S7"
+   ],
+   "establishes": "After a quarrel with Julian over a woman who had slipped into their communion, Montanus dreams of meeting Cyprian, then of stains on his shining body: his failure, he says, to make peace at once.",
+   "limit": "The dream is read by the dreamer himself; the appeal for concord is the prisoners' own."
+  },
+  {
+   "id": "p4",
+   "label": "Montanus's last instructions",
+   "ref": "Ch. XIV",
+   "lines": [
+    7268,
+    7304
+   ],
+   "anchor": {
+    "line": 7282,
+    "words": "hoc frequenter iterabat, insinuans"
+   },
+   "speaker": "Montanus, as the continuator reports him",
+   "questions": [
+    "C9.S2",
+    "C6.S4"
+   ],
+   "establishes": "Near death Montanus forbids idol sacrifice, calls heretics back to the church, warns the fallen against quick readmission, and urges unity among leaders and respect for them.",
+   "limit": "Speeches as a sympathetic writer reports them; one confessor's voice, not a council's ruling."
+  },
+  {
+   "id": "p5",
+   "label": "Friends urge Flavian to sacrifice",
+   "ref": "Ch. XIX",
+   "lines": [
+    7414,
+    7434
+   ],
+   "anchor": {
+    "line": 7418,
+    "words": "lacrymis etiam ut praesumptione deposita sacrificaret"
+   },
+   "speaker": "Flavian and his fellow disciples, as the continuator reports them",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "His fellow disciples, whose arguments the writer calls pagan talk, beg him in tears to sacrifice for now and do as he likes later. He thanks them but says dying is better than worshipping stones.",
+   "limit": "The friends' and Flavian's words as a Christian admirer gives them."
+  },
+  {
+   "id": "p6",
+   "label": "Flavian's farewell: peace and Lucian",
+   "ref": "Ch. XXIII",
+   "lines": [
+    7547,
+    7584
+   ],
+   "anchor": {
+    "line": 7561,
+    "words": "sermonis sui fide signauit, quod Lucianum"
+   },
+   "speaker": "Flavian, as the continuator reports him",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Before dying Flavian urges peace and unity, quotes Christ's command of love, and commends the presbyter Lucian for the 'sacerdotium', which Monceaux and Delehaye take as Cyprian's vacant see.",
+   "limit": "A dying man's recommendation; the passage does not show that it settled any election."
+  }
+ ]
+}

@@ -1,0 +1,476 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/the-passion-of-the-holy-martyrs-perpetua-and-felicitas",
+ "file": "anf03_tertullian.xml",
+ "title": "The Passion of Perpetua and Felicitas",
+ "row_ids": [
+  "anf03_tertullian--the-passion-of-the-holy-martyrs-perpetua-and-felicitas"
+ ],
+ "work_lines": [
+  59431,
+  60146
+ ],
+ "in_brief": "An account of Christians put to death in North Africa, including writing it attributes to Perpetua and Saturus themselves. It tells of arrest, prison, visions and the arena. The compiler is unknown. The translator dates the deaths to about 202, and Montanist leanings are disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The compiler says Perpetua narrates her martyrdom as she left it written in her own hand, and that Saturus committed his own vision to writing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59562,
+     "words": "From this point onward she shall herself"
+    },
+    {
+     "line": 59848,
+     "words": "which he himself committed to writing"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The translator says the writer of the rest of the account is not known; some have assigned it to Tertullian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59475,
+     "words": "Who the writer of the remaining portion"
+    },
+    {
+     "line": 59476,
+     "words": "Some have assigned the work to Tertullian"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The note placed before the work by the volume's editor gives his opinion that Tertullian edited the story but did not write it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 59449,
+     "words": "think Tertullian was the editor of the story"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The translator dates the deaths to about 202, under Septimius Severus, citing Geta Caesar's birthday in the account. He rejects a view that placed them under Valerian and Gallienus.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 59461,
+     "words": "reign of Septimius Severus, about the year 202"
+    },
+    {
+     "line": 59464,
+     "words": "birth-day of “Geta the Cæsar,”"
+    },
+    {
+     "line": 59465,
+     "words": "good reason for rejecting the"
+    },
+    {
+     "line": 59753,
+     "words": "Then was the birth-day of Geta"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "The translator says some place the deaths at Tuburbium in Mauritania, but more at Carthage. Robinson's 1891 edition also favours Carthage and thinks the Tuburbium link probably a later fiction.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 59467,
+     "words": "Some think that they suffered at Tuburbium"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 1569,
+     "words": "omission in itself suggests that they were Carthaginians"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 1756,
+     "words": "statement as probably the fiction of a later time"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "What is held here is English. The translator quotes Dean Milman, who saw strong signs that the account was translated from Greek because of its untranslated Greek words and idioms.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 59485,
+     "words": "indications that the acts of these African martyrs"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a martyr account: a preface, the martyrs' own narratives of prison and visions, and a narrator's report of the deaths, meant for reading and edification.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59533,
+     "words": "commemorate them in reading to God"
+    },
+    {
+     "line": 59925,
+     "words": "The above were the more eminent visions"
+    },
+    {
+     "line": 60109,
+     "words": "to read these examples for the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The narrator addresses brethren and little children, both those concerned in the events and those who know the martyrs only by report.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59539,
+     "words": "declare also to you, brethren and little"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The writer says new examples of faith and new revelations should be collected, and that he writes obeying Perpetua's charge to complete the account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59510,
+     "words": "why should not new"
+    },
+    {
+     "line": 59962,
+     "words": "obey as it were the command of"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The preface holds that modern visions are promised like prophecy and that the Holy Spirit still works in the Church, especially in the last times.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59517,
+     "words": "since some things of later date"
+    },
+    {
+     "line": 59527,
+     "words": "modern visions as equally promised to us"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Whether martyrs or narrator were Montanists is disputed: the translator reports that some argued it, and bracketed notes affirm it of Perpetua and Felicitas.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 59477,
+     "words": "and some have tried"
+    },
+    {
+     "line": 59501,
+     "words": "[Both Perpetua and"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Bracketed notes and an elucidation argue that the Dinocrates visions give no support to purgatory or prayers for Christian dead. They are answering later controversy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59718,
+     "words": "[This vision, it must be observed, has"
+    },
+    {
+     "line": 60123,
+     "words": "writers seize upon this fanciful passage"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The translator names earlier editions by Possinus, Valesius and the Bollandists, and calls that of \"Ruissart\" (so printed) the best and latest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59489,
+     "words": "The Passion of Perpetua and Felicitas was edited by"
+    },
+    {
+     "line": 59491,
+     "words": "The best and latest edition is by Ruissart"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The English is by the Rev. R. E. Wallis, printed as an appendix in volume 3 of the Ante-Nicene Fathers with added notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59440,
+     "words": "[Translated by the Rev. R. E. Wallis,"
+    },
+    {
+     "line": 59444,
+     "words": "blame me for"
+    },
+    {
+     "line": 376,
+     "words": "ANTE-NICENE FATHERS"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Robinson's 1891 edition, held in Latin and Greek, argues that the Latin is the original and the Greek a later translation. He reports that Harris, who first argued the reverse, changed his mind.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 297,
+     "words": "support the view that the Latin is the original"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 312,
+     "words": "his view of the matter, and to regard the Latin"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "Robinson argues in 1891 that the visions are the martyrs' own and that Tertullian probably wrote the rest, while admitting that no tradition names him.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 2854,
+     "words": "for a moment to leave the authorship of the Visions"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 3358,
+     "words": "highest degree probable that we have in this beautiful"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 3371,
+     "words": "Tertullian himself; and that, forsooth, only because"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why new visions and martyrdoms should be written down",
+   "ref": "Preface",
+   "lines": [
+    59501,
+    59547
+   ],
+   "anchor": {
+    "line": 59535,
+    "words": "divine grace abode only among the ancients"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "The narrator argues from Joel that the Spirit still gives visions and raises martyrs, and that recent examples should be written and read like ancient ones.",
+   "limit": "The compiler's case for his own book. A bracketed note reads it as showing Montanist leanings."
+  },
+  {
+   "id": "p2",
+   "label": "Arrest, baptism, dungeon and a nursing child",
+   "ref": "Chapter I, sections 1-2",
+   "lines": [
+    59551,
+    59600
+   ],
+   "anchor": {
+    "line": 59581,
+    "words": "we were baptized, and to me the Spirit"
+   },
+   "speaker": "The narrator, then Perpetua",
+   "questions": [
+    "C8.S1",
+    "C9.S2",
+    "C12.S6"
+   ],
+   "establishes": "Perpetua, about twenty-two with an infant, resists her father, is baptized with others, and describes fear, heat and anxiety for her child in the dungeon.",
+   "limit": "Her own account as the compiler gives it, in English translation. It concerns one group of prisoners."
+  },
+  {
+   "id": "p3",
+   "label": "Perpetua's vision of the ladder",
+   "ref": "Chapter I, section 3",
+   "lines": [
+    59601,
+    59641
+   ],
+   "anchor": {
+    "line": 59609,
+    "words": "golden ladder of marvellous height"
+   },
+   "speaker": "Perpetua",
+   "questions": [
+    "C8.S1",
+    "C9.S2"
+   ],
+   "establishes": "Asked by her brother to seek a vision, she sees a narrow ladder, a dragon, Saturus and a shepherd, and understands that she will suffer.",
+   "limit": "A vision as she reports and reads it. A note compares the scene with the allegory of Hermas."
+  },
+  {
+   "id": "p4",
+   "label": "Her father's pleading and the hearing",
+   "ref": "Chapter II, sections 1-2",
+   "lines": [
+    59645,
+    59697
+   ],
+   "anchor": {
+    "line": 59678,
+    "words": "And Hilarianus the procurator"
+   },
+   "speaker": "Perpetua",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C12.S6",
+    "C8.S1"
+   ],
+   "establishes": "At the hearing Perpetua refuses to sacrifice for the emperors, says she is a Christian, and is condemned with the others to the wild beasts.",
+   "limit": "One hearing as a defendant remembered it. It is not an official court record."
+  },
+  {
+   "id": "p5",
+   "label": "Praying for her dead brother Dinocrates",
+   "ref": "Chapter II, sections 3-4",
+   "lines": [
+    59698,
+    59770
+   ],
+   "anchor": {
+    "line": 59735,
+    "words": "This Dinocrates had been my brother after"
+   },
+   "speaker": "Perpetua",
+   "questions": [
+    "C3.S5",
+    "C13.S7",
+    "C8.S1"
+   ],
+   "establishes": "Perpetua prays for a brother dead at seven, sees him thirsty in a gloomy place, prays daily, and later sees him refreshed, freed from punishment.",
+   "limit": "Two visions and one martyr's prayer. The bracketed notes dispute what doctrine, if any, may be drawn from them."
+  },
+  {
+   "id": "p6",
+   "label": "Saturus sees paradise and a quarrel to settle",
+   "ref": "Chapter IV",
+   "lines": [
+    59843,
+    59917
+   ],
+   "anchor": {
+    "line": 59892,
+    "words": "saw before the"
+   },
+   "speaker": "Saturus, quoted by the narrator",
+   "questions": [
+    "C3.S6",
+    "C6.S8",
+    "C9.S2"
+   ],
+   "establishes": "Saturus sees himself and Perpetua brought before the throne. A bishop and a presbyter ask them to make peace, and angels tell the bishop to rebuke his disputing people.",
+   "limit": "A vision. It shows tension as the visionary saw it, with the bishop's people likened to a crowd back from the circus. It is not an outside report of the dispute."
+  },
+  {
+   "id": "p7",
+   "label": "Felicitas gives birth, and the last meal",
+   "ref": "Chapter V",
+   "lines": [
+    59921,
+    59988
+   ],
+   "anchor": {
+    "line": 59955,
+    "words": "there will be another in me"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C8.S1",
+    "C9.S2"
+   ],
+   "establishes": "Felicitas, earlier called Revocatus's fellow-servant, bears a daughter in prison, whom a sister raises. The prisoners turn their last meal into an agape.",
+   "limit": "The narrator's admiring report. The agape is only named, so it does not show how such a meal was held.",
+   "read_with": "Chapter I, section 1"
+  },
+  {
+   "id": "p8",
+   "label": "Deaths in the amphitheatre",
+   "ref": "Chapter VI",
+   "lines": [
+    60000,
+    60114
+   ],
+   "anchor": {
+    "line": 60014,
+    "words": "might not be restrained. For this reason"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C8.S1"
+   ],
+   "establishes": "The prisoners refuse priestly dress of pagan gods, are scourged and exposed to beasts, exchange the kiss of peace and die by the sword.",
+   "limit": "An edifying narrative by a writer who praises the martyrs; details are shaped to show their courage."
+  }
+ ]
+}

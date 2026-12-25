@@ -1,0 +1,520 @@
+{
+ "schema_version": 1,
+ "work_key": "basil-opera-omnia-pg31-grc-lat-migne1857/basil-opera-omnia-pg-31-greek-homily-in-time-of-famine-and-d",
+ "file": "basil_opera-omnia-pg31-grc-lat_migne1857.txt",
+ "title": "Basil: sermons on famine, wealth, and the martyrs Julitta and Mamas (Greek, Migne PG 31)",
+ "row_ids": [
+  "basil_opera-omnia-pg31-grc-lat_migne1857--moral-famine-and-martyr-homilies-pg-31-greek"
+ ],
+ "work_lines": [
+  17136,
+  45562
+ ],
+ "in_brief": "Five Greek sermons the 1894 English volume treats as Basil's: on the rich fool, to the rich, in time of drought, and on the martyrs Julitta and Mamas. The preacher holds that stored surplus belongs to the needy. The scan text must be checked against the page before quoting.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1894 English volume of Basil treats all five as his: the homilies on Luke 12:18, to the rich, on famine, on Julitta and on Mamas.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 6227,
+     "words": "Homily VI., on"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 6848,
+     "words": "Homily VII., against the rich"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 6926,
+     "words": "Homily VIII., on the Famine and Drought"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 7590,
+     "words": "Homily V. is on Julitta"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 7878,
+     "words": "on Saint Mamas, commemorated on"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "These are five spoken sermons: on a Gospel parable, to the rich, in time of famine and drought, and on the martyrs Julitta and Mamas.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19021,
+     "words": "ΕΙΣ ΤῸ ΡΗΤῸΝ ΤΟΥ͂ ΚΑΤΑ ΛΟΥ͂ΚΑΝ"
+    },
+    {
+     "line": 20367,
+     "words": "ΟΜΙΛΙΑ ΠΡῸΣ ΤΟΥ͂Σ ΠΛΟΥΤΟΥ͂ΝΤΑΣ"
+    },
+    {
+     "line": 22463,
+     "words": "ΟΜΙΛΙΔ ΡΗΘΕΙΣΑ ΕΝ ΔΙΜῷ"
+    },
+    {
+     "line": 17136,
+     "words": "ΕΙΣ ΤῊΝ ΜΑΡΤΥ͂ΡΑ ἸΟΥΛΙΤΤΑΝ"
+    },
+    {
+     "line": 44758,
+     "words": "Εἰς τὸν ἅγιον μάρτυρα Μάμαντα"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The famine sermon answers a drought: a cloudless sky, cracked and barren earth, failed springs, shrunken rivers, and many without drinking water.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22531,
+     "words": "Οὐρανὸν ὁρῶμεν, ἀδελφοὶ, στεγανὸν"
+    },
+    {
+     "line": 22547,
+     "words": "τοὺς δὲ πολλοὺς ἡμῶν χαὶ τὸ ποτὸν"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The Julitta sermon marks the day of her contest and also finishes a sermon on thanksgiving that the preacher had left incomplete the day before.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17137,
+     "words": "καὶ εἰς τὰ λειπόμενα τῆς προκλεχθείσης"
+    },
+    {
+     "line": 17506,
+     "words": "Πολλὰ περὶ τῆς μάρτυρος εἰπεῖν ὡρμημένον"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The 1894 editor dates the drought and famine at Caesarea, and with them the famine sermon, to 368. His table puts Basil's election as bishop there in 370.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 1842,
+     "words": "consequent famine which befell Cæsarea in 368"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 6926,
+     "words": "Homily VIII., on the Famine and Drought"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 686,
+     "words": "Election and consecration of Basil to the see of"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The same editor says Julitta was a woman of Caesarea, martyred in 306 and commemorated on 30 July. That dates her death, not the sermon.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 7590,
+     "words": "a lady of Cæsarea martyred"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The famine preacher calls his hearers children he begot through the Gospel. He says few men or women join him in prayer, while schoolchildren come as to a holiday.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22518,
+     "words": "ἐφ᾽ ἡμῶν, παῖδες"
+    },
+    {
+     "line": 22851,
+     "words": "ἄνδρες, πλὴν ὀλίγων, ταῖς ἐμπορίαις σχολάζετε"
+    },
+    {
+     "line": 22858,
+     "words": "Οἱ δὲ δὴ παῖδες"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The famine preacher reads the drought as God's correction: people receive gifts but give nothing to the needy, so God does not open his hand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22771,
+     "words": "ταύτας ἡμῖν ὁ θεὸς τὰς"
+    },
+    {
+     "line": 22837,
+     "words": "Διὰ τοῦτο ἡμῖν ἀπειλεῖ τὸ"
+    },
+    {
+     "line": 22838,
+     "words": "Διὰ τοῦτο χαὶ ὁ Θεὸς οὐχ ἀνοίγει"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "In the Luke 12:18 sermon the preacher holds that what the owner stores up belongs to those who lack it: the bread to the hungry, the cloak to the naked.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20278,
+     "words": "ἔστιν ὁ ἄρτος, ὃν σὺ χατέχεις"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Gregory of Nazianzus, in his funeral oration on Basil, says that in a severe famine Basil's words opened owners' stores and that he fed the victims.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 41970,
+     "words": "There was a famine, the most severe one ever"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 42005,
+     "words": "For by his word and advice he"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 42017,
+     "words": "set before them basins of soup"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The famine sermon takes its opening from the prophet Amos and calls him its helper against troubles like those Amos treated.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22466,
+     "words": "Λέων ἐρεύξεται, καὶ τίς οὗ φοδηθήσεται"
+    },
+    {
+     "line": 22469,
+     "words": "τὸν θεοφορούμενον ᾿Αμὼς συνεργὸν"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The sermons are in Greek. The file header reports that the Latin translation column is garbled and cannot be used.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: grc (Greek column"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Migne's Patrologia Graeca 31 (1857), in uncorrected scan text. The file warns that nothing is quotable until checked against the scanned page.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Paris: J.-P. Migne"
+    },
+    {
+     "line": 8,
+     "words": "SCAN QUALITY: second witness only"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The five sermons are not all side by side. Julitta, Luke, the rich and famine run from line 17136 to 24371; Mamas begins far later, at line 44755.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17136,
+     "words": "ΕΙΣ ΤῊΝ ΜΑΡΤΥ͂ΡΑ ἸΟΥΛΙΤΤΑΝ"
+    },
+    {
+     "line": 24370,
+     "words": "δόξα, κράτος καὶ προσχύνησις"
+    },
+    {
+     "line": 44758,
+     "words": "Εἰς τὸν ἅγιον μάρτυρα"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The 1894 prolegomena give accounts of these sermons, with English extracts from some, including the Luke 12:18 and Julitta homilies.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 6230,
+     "words": "Beware, says the preacher"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 6926,
+     "words": "Homily VIII., on the Famine and Drought"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 7601,
+     "words": "The homily, which recommends patience and"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The famine sermon retells from Josephus how a starving mother in Jerusalem ate her child. It calls the city's sufferings a just punishment for impiety against the Lord.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23969,
+     "words": "μητέρα δὲ παῖδα, ὃν ἐχ τῆς"
+    },
+    {
+     "line": 23972,
+     "words": "ἣν Ἰώσηπος ἡμῖν ὁ σπουδαῖος συνεγράψατο"
+    },
+    {
+     "line": 23974,
+     "words": "ἐνδίχους τιμωρίας τιννύν"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "dates for the sermons on Luke 12:18, to the rich and on Mamas: their openings in this file and the 1894 prolegomena, lines 6225-6305, 6848-6925, 7824-7900"
+  },
+  {
+   "field": "audience",
+   "looked_in": "a named city in the sermons' own words: openings of the five sermons and the passages cited; not every line was read"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "manuscript history of these sermons: file header lines 1-9 and the variant-reading notes beside the passages cited"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Drought, its cause, and a thinly attended prayer",
+   "ref": "Homily in time of famine and drought",
+   "lines": [
+    22531,
+    23048
+   ],
+   "anchor": {
+    "line": 22531,
+    "words": "Οὐρανὸν ὁρῶμεν, ἀδελφοὶ, στεγανὸν"
+   },
+   "speaker": "The preacher of the famine sermon",
+   "questions": [
+    "C14.S1",
+    "C2.S2"
+   ],
+   "establishes": "He describes dry fields and weeping farmers, says God strikes to correct rather than destroy, blames neglect of the needy, complains that few men come to pray, and holds up Nineveh's repentance.",
+   "limit": "One preacher's reading of one drought. It shows what he urged and complained of, not how far his hearers agreed."
+  },
+  {
+   "id": "p2",
+   "label": "Share even the last loaf",
+   "ref": "Homily in time of famine and drought",
+   "lines": [
+    23718,
+    24134
+   ],
+   "anchor": {
+    "line": 23725,
+    "words": "Πένης εἴ; ΓἌλλον ἔχεις"
+   },
+   "speaker": "The preacher, urging rich and poor hearers",
+   "questions": [
+    "C10.S2",
+    "C10.S3",
+    "C10.S4"
+   ],
+   "establishes": "He asks even the poor to share, ranks death by hunger worst, likens a delaying hoarder to a killer, and holds up the first Christians' common life and table.",
+   "limit": "A sermon's appeal in a famine. Holding up the first Christians' common life does not show this congregation practised it. The passage also calls Jerusalem's past sufferings deserved, a hostile judgement on Jews."
+  },
+  {
+   "id": "p3",
+   "label": "A starving father decides which child to sell",
+   "ref": "Homily on Luke 12:18",
+   "lines": [
+    19605,
+    19694
+   ],
+   "anchor": {
+    "line": 19623,
+    "words": "πρῶτον (51) ἀπεμπολήσω"
+   },
+   "speaker": "The preacher, imagining a poor father's thoughts for a rich hearer",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "He pictures a father with nothing to sell but a child, weighing which one, while the holder of grain delays and bargains for more. He likens that man's love of gold to madness.",
+   "limit": "A dramatised case in a sermon, with an invented inner speech. It is not a record of a particular family."
+  },
+  {
+   "id": "p4",
+   "label": "Whose is the bread you keep",
+   "ref": "Homily on Luke 12:18",
+   "lines": [
+    20216,
+    20285
+   ],
+   "anchor": {
+    "line": 20278,
+    "words": "ἔστιν ὁ ἄρτος, ὃν σὺ χατέχεις"
+   },
+   "speaker": "The preacher, answering a hoarder's objection",
+   "questions": [
+    "C10.S1",
+    "C10.S4"
+   ],
+   "establishes": "Answering 'Whom do I wrong by keeping my own?', he calls common goods seized first and held as private, and surplus bread and clothing the property of the needy.",
+   "limit": "One preacher's moral argument. The objector's question is raised to be answered; it is not the preacher's view."
+  },
+  {
+   "id": "p5",
+   "label": "Leaving money to the poor by will",
+   "ref": "Homily to the rich",
+   "lines": [
+    22134,
+    22240
+   ],
+   "anchor": {
+    "line": 22146,
+    "words": "μαι τῶν ἐμοὶ προσόντων τοὺς πένητας"
+   },
+   "speaker": "The preacher, answering a childless rich person who plans a bequest",
+   "questions": [
+    "C10.S2"
+   ],
+   "establishes": "He rejects generosity put off until death: death may come suddenly, the dying may be unable to speak, and a will can be altered or set aside.",
+   "limit": "The bequest plan is the objector's, quoted to be refuted. The sermon addresses the wealthy."
+  },
+  {
+   "id": "p6",
+   "label": "Julitta's lawsuit, refusal and death",
+   "ref": "Homily on the martyr Julitta",
+   "lines": [
+    17136,
+    17504
+   ],
+   "anchor": {
+    "line": 17454,
+    "words": "Κατ᾽ εἰχόνα Θεοῦ γεγόναμεν"
+   },
+   "speaker": "The preacher, with Julitta's words to the women around her",
+   "questions": [
+    "C9.S1",
+    "C8.S2",
+    "C13.S5"
+   ],
+   "establishes": "Barred from suing unless she denies Christ, Julitta refuses and is burned. Her reported speech says women are as capable of virtue as men. The preacher says her body hallows its resting place.",
+   "limit": "A festival sermon's telling of a martyrdom, with a speech as the preacher gives it; not a court record. In his own voice the preacher also speaks of women's nature as weaker."
+  },
+  {
+   "id": "p7",
+   "label": "Giving thanks when a child dies",
+   "ref": "Homily on Julitta, on thanksgiving",
+   "lines": [
+    17754,
+    18007
+   ],
+   "anchor": {
+    "line": 17761,
+    "words": "᾿Ανήρπασται τὸ παιδίον ἄωρον"
+   },
+   "speaker": "The preacher, answering a reported objection about a mother's grief",
+   "questions": [
+    "C14.S1",
+    "C12.S4",
+    "C12.S5"
+   ],
+   "establishes": "To a bereaved mother he answers that God is the child's closer father and the child is given back. Loss should be borne with pain, not without feeling, but lamenting a parting is unreasonable.",
+   "limit": "A preacher's consolation and ideal of conduct. It does not show how mourners actually responded."
+  },
+  {
+   "id": "p8",
+   "label": "What people asked of the martyr Mamas",
+   "ref": "Homily on the martyr Mamas",
+   "lines": [
+    44760,
+    44804
+   ],
+   "anchor": {
+    "line": 44785,
+    "words": "Μνήσθητέ μοι"
+   },
+   "speaker": "The preacher, calling on the crowd at the martyr's feast",
+   "questions": [
+    "C13.S5",
+    "C13.S7"
+   ],
+   "establishes": "He calls on hearers to remember help from Mamas: in dreams, in prayer at the place, when called by name, for travellers and the sick, in dead children given back and in longer life.",
+   "limit": "Claims as the preacher voices them at a feast; they show devotion and expectation at one shrine, not verified events."
+  }
+ ]
+}

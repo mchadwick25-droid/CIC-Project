@@ -1,0 +1,462 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-de-sancta-virginitate-lat-zycha1900-csel/of-holy-virginity-de-sancta-virginitate-csel-41-latin-text-t",
+ "file": "augustine_de-sancta-virginitate-lat_zycha1900-csel41-tei.txt",
+ "title": "Augustine, On Holy Virginity (Latin)",
+ "row_ids": [
+  "augustine_de-sancta-virginitate-lat_zycha1900-csel41-tei--of-holy-virginity-de-sancta-virginitate-csel-41-latin-text"
+ ],
+ "work_lines": [
+  106,
+  3142
+ ],
+ "in_brief": "Augustine's one-book Latin treatise, written soon after On the Good of Marriage. It ranks consecrated virginity above marriage while defending marriage as good, and then presses those vowed to virginity to be humble, since their gift comes from God.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine lists this one-book work, On Holy Virginity, among his own writings in his Retractations, quoting its opening words.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10775,
+     "words": "DE SANCTA VIEGINITATE LIBEE VNVS."
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10786,
+     "words": "Hic liber sic incipit: Lihrum de hono coniugali nuper"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "It is a companion to On the Good of Marriage. Augustine says people expected him to write on holy virginity next, and he did so without delay.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10781,
+     "words": "Posteaquam scripsi de bono coniugali, expectabatur"
+    },
+    {
+     "line": 110,
+     "words": "Librum de Bono Coniugali nuper edidimus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The Benedictine editors' note, printed in the old English preface, dates On the Good of Marriage to about 401. Since this book followed without delay, it probably belongs to about then.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 32385,
+     "words": "finished about the year 401"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 32403,
+     "words": "Deserts and Remission of Sins</i>, c. 29.—<i>Bened."
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10781,
+     "words": "Posteaquam scripsi de bono coniugali, expectabatur"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Augustine says his aim was to show that virginity is God's gift, how great a gift it is, and with what humility it must be guarded.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10782,
+     "words": "scriberem de sancta uirginitate, nec distuli atque id dei"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The companion book answered Jovinian's teaching, which made consecrated virgins' merit equal to married chastity. The English preface places this book, too, against what remained of that teaching.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10607,
+     "words": "louiniani heresis sacrarum uirginum meritum aequando"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 32366,
+     "words": "treatise, and the following, were written against somewhat"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a sustained teaching discourse in one book, which praises virginity and then warns those who profess it against pride.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 157,
+     "words": "Hoc isto sermone suscepimus; adiuuet Christus"
+    },
+    {
+     "line": 149,
+     "words": "ergo praedicanda est uirginitas, ut ametur"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Augustine often addresses those vowed to God directly, holy boys and girls, men and women. He also urges those not yet vowed, if they are able, to take it up.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1384,
+     "words": "Pergite itaque sancti dei, pueri ac puellae"
+    },
+    {
+     "line": 1566,
+     "words": "Vos etiam qui hoc nondum uouistis"
+    },
+    {
+     "line": 2956,
+     "words": "Quapropter hoc agite, uirgines dei, hoc agite"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He ranks consecrated virginity above marriage, yet insists marriage is no sin, and rejects both those who make them equal and those who condemn marriage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 911,
+     "words": "nam cum error uterque sit, uel aequare sanctae uirginitati"
+    },
+    {
+     "line": 930,
+     "words": "auctoritate nec peccatum esse nuptias inuenimus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He rejects the view that virginity helps only with the troubles of this present life. He argues it is to be chosen for the life to come.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 587,
+     "words": "Vnde mirabiliter desipiunt, qui putant huius continentiae"
+    },
+    {
+     "line": 1089,
+     "words": "clarius adpareat non propter praesentem huius"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "A large later part turns from praising virginity to urging humility on those who profess it, above all against pride and envy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1609,
+     "words": "uerum etiam de tutissima"
+    },
+    {
+     "line": 2887,
+     "words": "Hic dicet aliquis: non est hoc iam de uirginitate."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "Librum de Bono Coniugali nuper edidimus"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Zycha's CSEL 41 text of 1900 in a machine-corrected digital transcription under a share-alike licence, with the volume scan held as the print check.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "CSEL 41, work VI in the volume's own Conspectus"
+    },
+    {
+     "line": 5,
+     "words": "CC BY-SA 4.0"
+    },
+    {
+     "line": 8,
+     "words": "machine-corrected transcription"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Zycha's preface lists many manuscript witnesses for this work, the earliest he names a sixth-century book once at Corbie, and judges that a sound text of it can be restored.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+     "line": 1358,
+     "words": "De codice olim Corbeiensi nunc Parisino 13367 s. VI"
+    },
+    {
+     "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+     "line": 262,
+     "words": "textum integnim restitui posse"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "In On the Good of Widowhood Augustine tells a widow that her consecrated daughter has a large book on Holy Virginity to read.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 36963,
+     "words": "holy virgin your child, if she desire aught concerning her"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "From Mary's question to the angel, Augustine argues that she had already vowed virginity to God. This is his reading of the Gospel account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 242,
+     "words": "sibi fetum adnuntianti angelo Maria reddidit"
+    },
+    {
+     "line": 244,
+     "words": "quod profecto non diceret, nisi deo uirginem se ante uouisset"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Here Augustine says he does not contest those who assert a person can live in this life without any sin, though he insists the greatest must be humble.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2869,
+     "words": "Sed non contendo cum eis, qui adserunt hominem posse"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the treatise's opening (lines 110-172) and close (lines 2956-3142), Retractations on this work and its companion (lines 10605-10790), and the English translator's prefaces to both"
+  },
+  {
+   "field": "date",
+   "looked_in": "a year stated for this book itself: its opening, Retractations lines 10775-10790, and the English translator's preface to this work (npnf103, lines 33784-33800)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Mary, Christ's true kin, and a freely chosen virginity",
+   "ref": "Chapters 3-4",
+   "lines": [
+    193,
+    284
+   ],
+   "anchor": {
+    "line": 245,
+    "words": "sed quia hoc Israhelitarum mores adhuc recusabant"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "Mary was more blessed by faith than by bearing Christ's flesh. Augustine argues she had vowed virginity beforehand, so that it would be freely chosen, not commanded.",
+   "limit": "One writer's reading of the Gospels. Mary's prior vow is his argument from her question, not something he quotes the Gospel as stating."
+  },
+  {
+   "id": "p2",
+   "label": "Why virgins are honoured, and what is good in marriage",
+   "ref": "Chapters 8-12",
+   "lines": [
+    402,
+    585
+   ],
+   "anchor": {
+    "line": 503,
+    "words": "Nec nos hoc in uirginibus praedicamus"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Virginity is honoured because it is dedicated to God. Marriage's good lies in lawful, faithful life together, raising children and an unviolated bond; virginal continence he ranks higher.",
+   "limit": "A theological ranking by one writer. It shows what he taught, not how married or vowed people lived."
+  },
+  {
+   "id": "p3",
+   "label": "Two opposite errors about marriage and virginity",
+   "ref": "Chapters 19-21",
+   "lines": [
+    898,
+    1085
+   ],
+   "anchor": {
+    "line": 933,
+    "words": "Alii quippe adpetendo uirginitatem nuptias tamquam"
+   },
+   "speaker": "Augustine, answering two opposed positions he reports",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Some detested marriage to exalt virginity; others made married chastity its equal. Augustine rejects both, defending marriage with Susanna's story and keeping virginity higher.",
+   "limit": "The opponents' views are given in his words, to be refuted; these lines are not their own statement."
+  },
+  {
+   "id": "p4",
+   "label": "One penny for all, yet differing glory in heaven",
+   "ref": "Chapter 26",
+   "lines": [
+    1331,
+    1382
+   ],
+   "anchor": {
+    "line": 1373,
+    "words": "ipsa uita aeterna pariter erit omnibus sanctis"
+   },
+   "speaker": "Augustine, answering an objection from the parable of the vineyard",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "The equal wage is eternal life, shared by all the saints alike; within it they shine differently, as stars differ, in the Father's many mansions.",
+   "limit": "His answer to one objection, about rank among the saved. It is not a general account of heaven."
+  },
+  {
+   "id": "p5",
+   "label": "Faults among the vowed that come before pride",
+   "ref": "Chapter 34",
+   "lines": [
+    1827,
+    1917
+   ],
+   "anchor": {
+    "line": 1882,
+    "words": "est quidam placendi adpetitus aut elegantiore uestitu"
+   },
+   "speaker": "Augustine, citing Paul on young widows",
+   "questions": [],
+   "establishes": "He names vowed women who long to marry but fear disgrace, and others given to drink, greed or showy dress and hair; these need correcting before lessons in humility.",
+   "limit": "A moral warning naming kinds of fault. It does not say how common any of them was."
+  },
+  {
+   "id": "p6",
+   "label": "Continence, obedience and repentance are God's gifts",
+   "ref": "Chapters 42-43",
+   "lines": [
+    2369,
+    2502
+   ],
+   "anchor": {
+    "line": 2440,
+    "words": "si ergo et oboedientia, qua eius"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "A virgin must count her state as God's gift. Obedience, repentance, continence and the wisdom to know this all come from God, who directs or forsakes by a hidden, not unjust, judgement.",
+   "limit": "Said to guard virgins against pride. It is a brief statement on grace, not a full account of free will or predestination."
+  },
+  {
+   "id": "p7",
+   "label": "Martyrs above virgins, and gifts not yet tested",
+   "ref": "Chapters 44-47",
+   "lines": [
+    2503,
+    2738
+   ],
+   "anchor": {
+    "line": 2595,
+    "words": "ecclesiastica auctoritas, in qua fidelibus notum est"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "At the altar martyrs and departed consecrated women are named in different places. No one, he thinks, would rank virginity above martyrdom, and a married woman may be readier for it than a virgin.",
+   "limit": "His remark on the naming of the dead is brief. On the hundredfold, sixtyfold and thirtyfold fruit he weighs several readings, thinking it likelier that God's gifts outnumber three grades."
+  },
+  {
+   "id": "p8",
+   "label": "Even virgins must pray daily for forgiveness",
+   "ref": "Chapters 48-51",
+   "lines": [
+    2739,
+    2886
+   ],
+   "anchor": {
+    "line": 2775,
+    "words": "esse confidimus, nos praecepit orare dicentes"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C7.S3",
+    "C7.S5"
+   ],
+   "establishes": "The baptised, leaders and people alike, pray the Lord's forgiveness petition, so none may boast of being sinless. Pride makes small sins heavy; if humility destroys them, the priest in heaven cleanses them.",
+   "limit": "It speaks of small sins that slip in, not a rule of penance for grave ones. He declines to dispute claims that sinlessness is possible."
+  }
+ ]
+}

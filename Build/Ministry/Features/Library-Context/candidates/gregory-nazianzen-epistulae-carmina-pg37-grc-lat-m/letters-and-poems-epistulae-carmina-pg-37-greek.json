@@ -1,0 +1,460 @@
+{
+ "schema_version": 1,
+ "work_key": "gregory-nazianzen-epistulae-carmina-pg37-grc-lat-m/letters-and-poems-epistulae-carmina-pg-37-greek",
+ "file": "gregory-nazianzen_epistulae-carmina-pg37-grc-lat_migne1857.txt",
+ "title": "Letters and Poems of Gregory of Nazianzus (Patrologia Graeca 37)",
+ "row_ids": [
+  "gregory-nazianzen_epistulae-carmina-pg37-grc-lat_migne1857--letters-and-poems-pg-37-greek-2",
+  "gregory-nazianzen_epistulae-carmina-pg37-grc-lat_migne1857--letters-and-poems-pg-37-greek"
+ ],
+ "work_lines": [
+  13,
+  135978
+ ],
+ "in_brief": "Migne's volume of Gregory of Nazianzus gives his letters, his will and his poems in Greek. They include letters against Apollinarian teaching and his own verse account of his troubles at Constantinople. Only the Greek is usable in this scan; check any quotation against the page image.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume presents these as works of Gregory the Theologian, archbishop of Constantinople; its first part is headed as his letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 203,
+     "words": "ΓΡΠΗΓΟΡΙΟΥ͂ \n\n\n᾿ ΤΟΥ͂ ΘΕΟΛΟΓΟΥ͂"
+    },
+    {
+     "line": 210,
+     "words": "ΤΑ ΕΥ̓ΡΙΣΚΟΜΕΝΑ ΠΑΝΤΑ"
+    },
+    {
+     "line": 703,
+     "words": "ΑΡΧΙΕΠΙΣΚΟΠΟΥ͂ ΚΩΝΣΤΑΝΤΙΝΟΥΠΟΛΕΈΩΣ ἘΠΙΣΤΟΛΑΙ."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The volume holds letters, then a copy of Gregory's will, then poems, arranged as theological poems and historical poems.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 718,
+     "words": "ΒΑΣΙΛΕΙΩ ΕΤΑΙΡΩ"
+    },
+    {
+     "line": 30842,
+     "words": "ΙΣΟΝ ΤΗΣ ΔΙΑΘΗΚΗ͂Σ"
+    },
+    {
+     "line": 31415,
+     "words": "ΒΙΒΛΟΣ Α,. ἘΠΗ ΘΕΟΛΟΓΙ͂ΚΑ."
+    },
+    {
+     "line": 80489,
+     "words": "ΒΙΒΛΟΣ Β.. ΕἘΠΗ ἹΣΤΟΡΙ͂ΚΑ."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "In one letter to Nicobulus, Gregory says need should set a letter's length, and that letters should be clear, near to talk, and have some grace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7299,
+     "words": "Ἔστι δὲ μέτρον ἐπιστολῶν, ἡ χρεία"
+    },
+    {
+     "line": 7311,
+     "words": "περὶ δὲ σαφηνίας, ἔχεινο"
+    },
+    {
+     "line": 7319,
+     "words": "Τρίτον ἐστὶ τῶν"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "A poem on his verses gives reasons: to discipline his own excess, to draw the young with something pleasant, not to yield letters to outsiders, and comfort in sickness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 111952,
+     "words": "Πρῶτον μὲν ἠθέλησα, τοῖς ἄλλοις καμὼν"
+    },
+    {
+     "line": 111941,
+     "words": "Καμὼν τὸ μέτρον. Δεύτερον δὲ τοῖς νέοις"
+    },
+    {
+     "line": 112024,
+     "words": "Πλέον δίδωμι τοὺς ξένους ἡμῶν ἔχειν"
+    },
+    {
+     "line": 112034,
+     "words": "Τέταρτον εὗρον τῇ νόσῳ πονούμενος"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The long poem on his own life sets out to tell the course of his misfortunes, or good fortunes, so that false accounts may not prevail against him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85706,
+     "words": "Τὸ τοῦ λόγου βούλημα, τῶν ἐμῶν καχῶν"
+    },
+    {
+     "line": 85987,
+     "words": "Τοῦ μὴ χαθ᾽ ἡμῶν ἰσχύσαι ψευδεῖς λόγους"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "That poem addresses those once his own and now estranged, and calls on the people of Constantinople, the new Rome, to hear him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85721,
+     "words": "Τοὺς ἦν ὅθ᾽ ἡμῶν, ἀλλὰ νῦν ἀλλοτρίους"
+    },
+    {
+     "line": 85854,
+     "words": "Ῥώμη νεουργὴς, εὐγενῶν ἄλλων ἕδος"
+    },
+    {
+     "line": 85856,
+     "words": "᾿Αχούσατ᾽, ἄνδρες, ἀνδρὸς ἀψευδεστάτου"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The letters go to named people, among them Basil, Gregory of Nyssa, and Nectarius as bishop of Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 718,
+     "words": "ΒΑΣΙΛΕΙΩ ΕΤΑΙΡΩ"
+    },
+    {
+     "line": 2222,
+     "words": "ΓΡΗΓΟΡΙΩ ΝΥ͂ΣΣΗΣ"
+    },
+    {
+     "line": 26088,
+     "words": "ΠΡῸΣ ΝΕΚΤΑΡΙ͂ΟΝ ἘΠΙΣΚΟΠΟΝ"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The historical poems speak in Gregory's own person about his conflicts; the close of his life poem speaks as a defeated man seeking solitude.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96886,
+     "words": "Πέρας λόγου \" πάρειμι νεχρὸς ἔμπνοος"
+    },
+    {
+     "line": 97027,
+     "words": "Ζητῶ τιν᾽ οἰκεῖν ἐχ χαχῶν ἐρημίαν"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The will is dated by consuls: the consulship of Flavius Eucherius and Flavius Evagrius, the day before the Kalends of January.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30857,
+     "words": "Ὑπατείᾳ Φλαδίου Ε' ὑχερίου καὶ Φλαδίου Εὐα-"
+    },
+    {
+     "line": 30860,
+     "words": "γρίου, τῶν λαμπροτάτων, πρὸ μιᾶς Κααγδῶν"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The works are in Greek, with a Latin translation and Latin notes printed alongside. The scan turns much of the Latin into Greek-looking characters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Greek column recovered: 2.75 million Greek characters; the parallel Latin translation column is garbled"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is J.-P. Migne's Paris printing. The title page, as far as the damaged scan can be read, credits the work of Benedictine monks of the congregation of St Maur.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Paris: J.-P. Migne"
+    },
+    {
+     "line": 227,
+     "words": "ΜΟΝΑΟΗΟΆΌΝ ΟἈΡΙΜ8 8. ΒΕΝΕΡΙΟΤῚ"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan is a second witness only: it confuses the Greek letters kappa and chi, and nothing should be quoted before checking the page image.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "SCAN QUALITY: second witness only."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The will is headed as a copy transcribed from the original document, which preserves the autograph signatures of Gregory and of the witnesses who signed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30845,
+     "words": "ΜΕΤΑΓΡΑΦΕΝ ΕΚ ΤΟΥ͂ ΑΡΧΕΤΥΠΟΥ͂ ΔΙΚΑΙΩΜΑΤΟΣ"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Bishops Amphilochius of Iconium and Optimus of Antioch are among those who sign Gregory's will as witnesses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31170,
+     "words": "᾿Αμφυλόχιος ἐπίσχοπος τῆς καθολιχῆς Ἐχχλησίας"
+    },
+    {
+     "line": 31175,
+     "words": "Ὄπτιμος ἐπίσχοπας τῆς κατὰ ᾿Αντιόχειαν"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "These texts give Gregory's side of his quarrels; what they say of Apollinarians and other opponents is his report, as in his summary of a book of Apollinarius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26323,
+     "words": "ὅτι μοι πτυχτίον ἦλθεν ἐν χερσὶ"
+    },
+    {
+     "line": 85987,
+     "words": "Τοῦ μὴ χαθ᾽ ἡμῶν ἰσχύσαι ψευδεῖς λόγους"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "Dates of most letters and poems: the headings and opening of the letters and of the life poem; the editor's Latin footnotes are too damaged in this scan to read safely"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "the header, the title pages, and the passages listed here"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The council at Constantinople: Meletius dies and Gregory offers to step down",
+   "ref": "De vita sua (Carm. II.1.11)",
+   "lines": [
+    94700,
+    95295
+   ],
+   "anchor": {
+    "line": 94731,
+    "words": "Οὔ μοι δοχεῖτε ταυτὰ γινώσχειν, φίλοι"
+   },
+   "speaker": "Gregory, narrating in verse and quoting his own speech to the bishops",
+   "questions": [
+    "C6.S3",
+    "C6.S8"
+   ],
+   "establishes": "After Meletius's death a faction pushes to set another bishop beside the one already seated; Gregory objects, asks leave to give up his throne, and the assembly clamours.",
+   "limit": "One participant's retrospective and self-defending account, in verse, of a dispute in which he lost. His speech is his own later rendering, not a record."
+  },
+  {
+   "id": "p2",
+   "label": "Gregory's attack on unworthy bishops",
+   "ref": "On himself and the bishops (Carm. II.1.12)",
+   "lines": [
+    97048,
+    98430
+   ],
+   "anchor": {
+    "line": 97993,
+    "words": "Οἱ δ᾽ ἐξ ἀρότρων. ἡλίῳ χεχαυμένοι"
+   },
+   "speaker": "Gregory, in verse, in his own person",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "He mocks men who passed from tax rolls, counters, ploughs, the oar or the army to steering the people, and answers the plea that apostles were fishermen and tax collectors.",
+   "limit": "Satire by an aggrieved former bishop. He says he will not name names and that he knows many better men. It is no survey of the clergy."
+  },
+  {
+   "id": "p3",
+   "label": "Against Apollinarian teaching: God and man, one and the same",
+   "ref": "Letter 101, to Cledonius",
+   "lines": [
+    13148,
+    13700
+   ],
+   "anchor": {
+    "line": 13696,
+    "words": "ἀπρόσληπτον, ἀθεράτι υτον\" ὅ δὲ ἤἥνωται τῷ Θεῷ"
+   },
+   "speaker": "Gregory, writing to the presbyter Cledonius",
+   "questions": [
+    "C1.S2",
+    "C6.S5"
+   ],
+   "establishes": "Gregory protests at teachers claiming his agreement, asks for proof that any synod received them, and argues that what Christ did not take on is not healed.",
+   "limit": "A controversialist's reply; the opposing view appears only as he reports it. The excerpt stops before the letter ends."
+  },
+  {
+   "id": "p4",
+   "label": "Holding to Nicaea, with the Holy Spirit and one Son",
+   "ref": "Letter 102, to Cledonius",
+   "lines": [
+    14650,
+    14830
+   ],
+   "anchor": {
+    "line": 14673,
+    "words": "ὅτι ἡμεῖς τῆς κατὰ Νίκαιαν"
+   },
+   "speaker": "Gregory, answering Cledonius's request for a short rule of faith",
+   "questions": [
+    "C2.S5",
+    "C2.S3"
+   ],
+   "establishes": "He says he has never preferred anything to the faith of Nicaea, adds what it left incompletely said about the Spirit, and refuses to speak of two sons.",
+   "limit": "One bishop's statement of his own rule of faith, written in controversy. It shows what he held, not what every church held."
+  },
+  {
+   "id": "p5",
+   "label": "Why he avoids gatherings of bishops",
+   "ref": "Letter 130, to Procopius",
+   "lines": [
+    17293,
+    17325
+   ],
+   "anchor": {
+    "line": 17306,
+    "words": "πάντα σύλλογον φεύγειν ἐπισχόπων"
+   },
+   "speaker": "Gregory, writing to Procopius",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "He says he flees every assembly of bishops, having seen no synod end well, pleads illness, and asks that the emperor be persuaded to excuse him.",
+   "limit": "One man's sour judgement from his own experience, in a letter asking to be excused. It is not the church's view of councils."
+  },
+  {
+   "id": "p6",
+   "label": "Asking Nectarius to get the emperor to act",
+   "ref": "Letter 202, to Nectarius",
+   "lines": [
+    26088,
+    26460
+   ],
+   "anchor": {
+    "line": 26311,
+    "words": "πατὸν ἐν ταῖς ἐχχλησιαστιχαῖς συμφοραῖς"
+   },
+   "speaker": "Gregory, writing to the bishop of Constantinople",
+   "questions": [
+    "C6.S5",
+    "C6.S7"
+   ],
+   "establishes": "Gregory complains that Arians, Macedonians, Eunomius and above all Apollinarians act boldly, reports a book of Apollinarius, and urges Nectarius to inform the emperor.",
+   "limit": "A party appeal for the authorities to act against rivals. The report of the book is an opponent's summary."
+  },
+  {
+   "id": "p7",
+   "label": "Gregory's will: property for the poor, and freed household servants",
+   "ref": "Testament",
+   "lines": [
+    30842,
+    31180
+   ],
+   "anchor": {
+    "line": 30871,
+    "words": "τὴν οὐσίαν καθιέρωσα τῇ καθολιχῇ"
+   },
+   "speaker": "Gregory, in a legal will, followed by witnesses' signatures",
+   "questions": [
+    "C8.S3",
+    "C10.S4"
+   ],
+   "establishes": "Gregory gives his property to the Nazianzus church for the poor, keeps free those already freed, declares Euprakius and Theodosius free, and leaves legacies to several people.",
+   "limit": "One well-off bishop's legal disposition of his own household. It shows that he had held people in servitude; it gives no teaching on slavery."
+  },
+  {
+   "id": "p8",
+   "label": "Why a bishop writes verse",
+   "ref": "On his verses (Carm. II.1.39)",
+   "lines": [
+    111744,
+    112335
+   ],
+   "anchor": {
+    "line": 111759,
+    "words": "Αὐτῶν ἔχεσθαι τῶν θεοπνεύστων μόνον"
+   },
+   "speaker": "Gregory, answering critics",
+   "questions": [],
+   "establishes": "He says he would most gladly advise all to drop other writing for scripture alone, but explains why he writes verse, including as a sweet way of leading the young to God.",
+   "limit": "A defence of his own practice as a writer, addressed to critics. It does not describe worship or church singing."
+  }
+ ]
+}

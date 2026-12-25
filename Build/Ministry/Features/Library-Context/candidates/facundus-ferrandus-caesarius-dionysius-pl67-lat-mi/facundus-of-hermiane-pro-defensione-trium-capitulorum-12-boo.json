@@ -1,0 +1,416 @@
+{
+ "schema_version": 1,
+ "work_key": "facundus-ferrandus-caesarius-dionysius-pl67-lat-mi/facundus-of-hermiane-pro-defensione-trium-capitulorum-12-boo",
+ "file": "facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865.txt",
+ "title": "Facundus of Hermiane, In Defence of the Three Chapters, with his reply to Mocianus and a letter",
+ "row_ids": [
+  "facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865--facundus-three-chapters"
+ ],
+ "work_lines": [
+  41375,
+  67746
+ ],
+ "in_brief": "An African bishop argues to the emperor Justinian that condemning three sets of writings undermines the council of Chalcedon. A shorter reply to Mocianus and a letter, written later, defend breaking communion with those who condemned those writings. These are the pleas of one side in a bitter dispute.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor's notice identifies Facundus as bishop of Hermiane in the African province of Byzacena, who worked at Constantinople for the Three Chapters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41381,
+     "words": "provineia Byzacena claruit"
+    },
+    {
+     "line": 41400,
+     "words": "Constantinopoli agens hic"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The twelve books are addressed to the emperor Justinian, whom Facundus speaks to directly while opposing the condemnation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41866,
+     "words": "AD JUSTINIANUM IMPERATOREM."
+    },
+    {
+     "line": 42202,
+     "words": "Sed rogo, clementissime imperator, ut rationes"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "He says he wrote at Constantinople, urged by brothers, when opponents of Chalcedon sought anathemas on Ibas's letter, Theodore of Mopsuestia and writings of Theodoret.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41873,
+     "words": "impugnatores ejus Acephali"
+    },
+    {
+     "line": 41880,
+     "words": "opus suadentibus fratribus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "His preface says the Roman bishop was brought in before the books were finished; the editor, using an old chronicle, puts Vigilius's arrival early in 547.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41882,
+     "words": "Quo necdum finito ac"
+    },
+    {
+     "line": 41414,
+     "words": "anno 547 ineunte"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "He warns that a seven-day written answer he drew from these unfinished books quotes some authorities differently, through faulty copies or translators, and asks readers to trust the books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41906,
+     "words": "septem dierum induci date sunt"
+    },
+    {
+     "line": 41912,
+     "words": "fuerant iidem libri"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The main work is a twelve-book argument from council records and earlier Fathers; a short answer to Mocianus and a letter on the catholic faith follow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41872,
+     "words": "Cum in przjudicium sancti concilii"
+    },
+    {
+     "line": 66116,
+     "words": "LIBER CONTRA MOCIANUM SCHOLASTICUM"
+    },
+    {
+     "line": 67176,
+     "words": "EPISTOLA FIDEI CATHOLICAE"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "In the reply, a messenger has told him that Mocianus attacks African bishops for leaving communion with the condemners and turns Augustine's words against Donatists on them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66147,
+     "words": "episcopi Afrieani aliarumque proviuciarum indigne"
+    },
+    {
+     "line": 66174,
+     "words": "beati Augustini dieta cireumferat"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "place",
+   "statement": "He wrote the reply to Mocianus later, as a hunted man in hiding, ill, without the books he needed for quotations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66222,
+     "words": "requirenda, tanquam fugato et in latebris constituto"
+    },
+    {
+     "line": 66131,
+     "words": "tem vos nosse quia nuntius quem misistis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He is a committed party: he holds the condemnation is an attack on Chalcedon, and blames followers of Eutyches and Origen for stirring it up.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42221,
+     "words": "Christiano lateater in Ecclesia gentile Origenis"
+    },
+    {
+     "line": 42240,
+     "words": "Horum igitur satellitio fungens"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "By the letter on faith he names the Roman bishops Vigilius and Pelagius as transgressors, a much harsher judgement than in the books to Justinian.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 67195,
+     "words": "atque Pelagii Romanorum przvaricatorum"
+    },
+    {
+     "line": 45640,
+     "words": "in defensionem atque ultionem, primam accepit"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The editor says Facundus seems to have died in schism, and leaves open to God's judgement whether he returned to communion at the end.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 41535,
+     "words": "lorum, ille in schismate occubuisse videtur"
+    },
+    {
+     "line": 41558,
+     "words": "item sub vite finem resipuerit"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is in Latin and often quotes Greek writers in Latin translation; a note on one passage cited from Athanasius says Facundus, here as often, used a faulty translator.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41872,
+     "words": "Cum in przjudicium sancti concilii"
+    },
+    {
+     "line": 62016,
+     "words": "In hac, ut in aliis sape, vitioso usus est interprete"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Migne prints Sirmond's text with notes and readings from a Verona manuscript; the held copy is uncorrected scan text, with two columns and notes run together.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41768,
+     "words": "primum quidem Sirmondi"
+    },
+    {
+     "line": 41773,
+     "words": "posteriori editione notis Sirmondianis variantes"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The edition's chronological summary and notice of Facundus are later editorial work, not his. They also judge the quarrel from the side of the later Roman church.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 66001,
+     "words": "SYNOPSIS CHRONICA ANNORUM VIII"
+    },
+    {
+     "line": 41587,
+     "words": "bus. Qui vero postea ab his dissensere, ut schismatici"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why and how the books were written",
+   "ref": "Preface",
+   "lines": [
+    41869,
+    41936
+   ],
+   "anchor": {
+    "line": 41882,
+    "words": "rem Constantinopoli scripsi. Quo necdum finito ac"
+   },
+   "speaker": "Facundus",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "He wrote for Justinian; then the Roman bishop arrived, stopped the debate and asked each bishop for a written answer, which Facundus had seven days to give.",
+   "limit": "His own account of his circumstances, written as preface to his defence."
+  },
+  {
+   "id": "p2",
+   "label": "One of the Trinity crucified, and who stirred the quarrel",
+   "ref": "Book I, ch. 1-2",
+   "lines": [
+    41940,
+    42245
+   ],
+   "anchor": {
+    "line": 42096,
+    "words": "es unum de Trinitate pro nobis crucifixum"
+   },
+   "speaker": "Facundus, to Justinian",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "He approves the emperor's confession of one of the Trinity crucified, two natures, Mary truly Mother of God, then blames Origenists and Eutychians for the condemnations.",
+   "limit": "His reading of the motives of opponents; praise of the emperor's creed opens a plea against the emperor's decree."
+  },
+  {
+   "id": "p3",
+   "label": "What the Roman bishop's authority is for",
+   "ref": "Book II, ch. 6",
+   "lines": [
+    45621,
+    45970
+   ],
+   "anchor": {
+    "line": 45640,
+    "words": "in defensionem atque ultionem, primam accepit"
+   },
+   "speaker": "Facundus, to Justinian",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Waiting for Vigilius is needless, since he will not leave Leo's path: his great power is to defend, not destroy, that ruling.",
+   "limit": "One African bishop's view, written while Vigilius had not yet settled the matter."
+  },
+  {
+   "id": "p4",
+   "label": "What makes a heretic: stubbornness, not ignorance",
+   "ref": "Book XII, ch. 1",
+   "lines": [
+    63920,
+    64030
+   ],
+   "anchor": {
+    "line": 63985,
+    "words": "sed potius obstinata defensio falsitatis"
+   },
+   "speaker": "Facundus",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Someone teachable who errs on hard questions is no heretic; heresy is obstinate defence of falsehood, so no teachable person, living or dead in the Church, should be judged heretic for that.",
+   "limit": "Argued to protect Theodore and others; he says he is not giving a full definition of heresy."
+  },
+  {
+   "id": "p5",
+   "label": "Emperors obey; bishops in council decide faith",
+   "ref": "Book XII, ch. 3-4",
+   "lines": [
+    64934,
+    65770
+   ],
+   "anchor": {
+    "line": 64953,
+    "words": "Ozix regi non impune cessisse, quia sacrificare"
+   },
+   "speaker": "Facundus, to Justinian",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "He praises Marcian for enforcing canons without making them, warns from Uzziah and Korah, and blames Zeno's decree for a long schism.",
+   "limit": "A plea to one emperor; the histories are told to serve it."
+  },
+  {
+   "id": "p6",
+   "label": "Ambrose and Theodosius held up to Justinian",
+   "ref": "Book XII, ch. 5",
+   "lines": [
+    65771,
+    66000
+   ],
+   "anchor": {
+    "line": 65853,
+    "words": "cujus semper memorabilis erit. in Ecclesia Christi"
+   },
+   "speaker": "Facundus, to Justinian",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Theodosius's public penance under Ambrose shows a ruler may be corrected by a priest; he asks Justinian to listen even though the speaker is lowly.",
+   "limit": "A rhetorical appeal at the end of the work; it shows what Facundus hoped, not how the emperor acted."
+  },
+  {
+   "id": "p7",
+   "label": "At Vigilius's hearing: an eyewitness account",
+   "ref": "Reply to Mocianus",
+   "lines": [
+    66500,
+    66660
+   ],
+   "anchor": {
+    "line": 66628,
+    "words": "responsa. Oculis nos hzc vidimus. Acephalos coram"
+   },
+   "speaker": "Facundus, partly quoting his own earlier statement to Vigilius",
+   "questions": [
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "He recalls asking to prove Chalcedon had received Ibas's letter, being refused, and bishops then pressed separately to give written verdicts while opponents looked on.",
+   "limit": "A hostile witness remembering, from hiding, a hearing that went against him."
+  },
+  {
+   "id": "p8",
+   "label": "Breaking communion without being Donatists",
+   "ref": "Reply to Mocianus, opening",
+   "lines": [
+    66116,
+    66300
+   ],
+   "anchor": {
+    "line": 66224,
+    "words": "placeat. Si autem. videtur quia nos Donatistis similes"
+   },
+   "speaker": "Facundus",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Answering Mocianus's use of Augustine, he says Donatists left over no decree against the faith, while Africans now avoid those who decreed against Chalcedon.",
+   "limit": "One side's defence of a split; Mocianus's case is heard only through Facundus."
+  }
+ ]
+}

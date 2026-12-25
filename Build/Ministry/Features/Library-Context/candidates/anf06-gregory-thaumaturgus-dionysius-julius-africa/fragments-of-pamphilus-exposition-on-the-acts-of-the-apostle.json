@@ -134,7 +134,7 @@
   {
    "id": "c8",
    "field": "transmission",
-   "statement": "The footnotes record differences between the manuscripts and editions. The asterisks are wholly lacking in the Coislin manuscript but found in the Vatican one.",
+   "statement": "The footnotes record differences between manuscripts and editions. The asterisks are wholly lacking in the Coislin manuscript but found in the Vatican one; the Euthalius text marks chapters and sections by black and vermilion instead.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -145,6 +145,10 @@
     {
      "line": 16982,
      "words": "they are found in the Vatican"
+    },
+    {
+     "line": 16976,
+     "words": "by the different colours of black and vermilion"
     }
    ]
   },
@@ -181,7 +185,7 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "The translator says Pamphilus studied at Alexandria under Pierius, became a presbyter at Caesarea, founded a great library there and was devoted to Origen's writings.",
+   "statement": "By the common account the translator gives, Pamphilus studied at Alexandria under Pierius, became a presbyter at Caesarea, founded a great library there and was devoted to Origen's writings.",
    "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -209,6 +213,40 @@
     {
      "line": 16886,
      "words": "year 309, when he suffered martyrdom"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The translator also reports, from Photius, that Pamphilus compiled the first five books of an Apology for Origen with Eusebius while in prison, and that Eusebius added the sixth.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 16918,
+     "words": "Apology for Origen"
+    },
+    {
+     "line": 16920,
+     "words": "the first five books were compiled by"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Some headings draw a lesson as well as naming an event: that the Holy Spirit is given to saints by faith and not for money, and that the Lord helps the good and believing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17076,
+     "words": "That the Lord helps the good and the believing"
+    },
+    {
+     "line": 17073,
+     "words": "hypocrites, but to saints by faith"
     }
    ]
   }
@@ -256,11 +294,11 @@
    "speaker": "The writer of the exposition",
    "questions": [],
    "establishes": "How the first chapters are summarised, including Matthias chosen by lot with prayer, salvation by baptism, and a unity of spirit promoting the common good.",
-   "limit": "Headings restating Acts, not an explanation of it. They show how one outline divided the book."
+   "limit": "Summary headings that mostly restate Acts, by a writer whose identity is disputed. They show how one outline divided the book."
   },
   {
    "id": "p3",
-   "label": "The closing count of chapters",
+   "label": "The last chapters and the closing count",
    "ref": "Chapters KK-NN and count",
    "lines": [
     17224,
@@ -272,8 +310,8 @@
    },
    "speaker": "The writer of the exposition",
    "questions": [],
-   "establishes": "The last chapters cover Paul before Agrippa and his voyage to Rome, and the outline totals forty chapters and forty-eight marked sections.",
-   "limit": "A table of contents to Acts; it offers no interpretation of these events."
+   "establishes": "The last chapters cover Paul before Agrippa, his voyage and shipwreck, and his meeting with the Jews in Rome. The outline counts forty chapters and forty-eight marked sections.",
+   "limit": "Summary headings to the end of Acts, by a writer whose identity is disputed. The variant readings in the footnotes are editorial."
   }
  ]
 }

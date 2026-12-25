@@ -1,0 +1,476 @@
+{
+ "schema_version": 1,
+ "work_key": "aphrahat-demonstrations-2-7-hallock1932/demonstration-vii-on-penitents",
+ "file": "aphrahat_demonstrations-2-7_hallock1932.txt",
+ "title": "Aphrahat, Demonstration VII: On Penitents",
+ "row_ids": [
+  "aphrahat_demonstrations-2-7_hallock1932--demonstration-vii-on-penitents",
+  "aphrahat_demonstrations-2-7_hallock1932--demonstration-vii-on-penitents-2"
+ ],
+ "work_lines": [
+  32,
+  67
+ ],
+ "in_brief": "A Syriac homily on repentance by Aphrahat, the 'Persian Sage', in Hallock's English. It urges wounded sinners to confess, tells those who grant penance to heal and not expose them, warns candidates before baptism, and says repentance ends with this life.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Gwynn's 1898 introduction says fifth- and sixth-century manuscripts call the Demonstrations' author 'the Persian Sage', sometimes 'Mar Jacob'; the name Aphrahat emerges in the tenth century.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 12983,
+     "words": "of the fifth and sixth centuries the"
+    },
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 12994,
+     "words": "It is not until the tenth century that the true name of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "Gwynn says these writings were long ascribed to an earlier Jacob, the bishop of Nisibis in Constantine's day. He treats their author, Aphrahat, as a different man.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 12990,
+     "words": "confusion of identity"
+    },
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 12992,
+     "words": "to an earlier Jacob, the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "In Demonstration XXII the author dates his first ten discourses, which include the one on repentance, to the year 648 of Alexander's kingdom. The note before this translation gives A.D. 336-337.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 28556,
+     "words": "The first ten I wrote in the six hundred and"
+    },
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 28530,
+     "words": "Monks, I have written about"
+    },
+    {
+     "line": 37,
+     "words": "issued in 336-337 A.D."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The note printed before it calls it a homily. The text calls itself an exhortation that guides penitents and admonishes the righteous, and its closing line calls it a demonstration.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37,
+     "words": "The following Homily"
+    },
+    {
+     "line": 64,
+     "words": "Receive this exhortation, beloved, which conducts the penitents"
+    },
+    {
+     "line": 65,
+     "words": "The demonstration concerning penitents is completed"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is written to one 'beloved' reader, and turns in places to physicians who heal sin, to penitents, to those holding the keys of heaven, to preachers and to shepherds.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "All these things I have written unto thee, beloved"
+    },
+    {
+     "line": 41,
+     "words": "to you physicians also, disciples of our illustrious Physician"
+    },
+    {
+     "line": 48,
+     "words": "ye who hold the keys of the gates of heaven"
+    },
+    {
+     "line": 63,
+     "words": "O shepherds, disciples of the Lord, feed the flock"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He writes, he says, because some now choose to be solitaries; in that struggle some are beaten and will not repent, while another confesses and is refused penance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "because in our age there are those who themselves choose to become solitaries"
+    },
+    {
+     "line": 62,
+     "words": "and penitence is not given to him"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He writes as one inside the struggle: 'we have engaged in conflict against our adversary', and some 'of us' have been beaten.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "we have engaged in conflict against our adversary"
+    },
+    {
+     "line": 62,
+     "words": "there are some of us who are vanquished"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He urges sinners to confess and healers to keep it private, wants candidates warned before baptism, and says repentance ends at departure from this life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41,
+     "words": "when he has revealed to you do not publish it"
+    },
+    {
+     "line": 57,
+     "words": "before baptism, and to those who choose for themselves virginity"
+    },
+    {
+     "line": 64,
+     "words": "there is not again repentance"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Gwynn argues from Demonstration XIV that the author was a cleric, probably a bishop. He reports that scholars dispute how to read two passages there.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 13306,
+     "words": "have been written by one of lower rank than that of Bishop"
+    },
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 13307,
+     "words": "translation of the opening sentence of this discourse"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Gwynn says the author, a Persian by nationality, wrote in Syriac. This file gives Frank H. Hallock's English translation.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 12977,
+     "words": "wrote in Syriac as a Christian theologian"
+    },
+    {
+     "file": "aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt",
+     "line": 1,
+     "words": "Syriac text with Latin translation and prefaces"
+    },
+    {
+     "line": 35,
+     "words": "Translated by Frank H. Hallock"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The file gives the source as Journal of the Society of Oriental Research 16 (1932), pages 43-56. It was transcribed by Roger Pearse in 2006.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32,
+     "words": "Journal of the Society of Oriental Research 16 (1932)"
+    },
+    {
+     "line": 119,
+     "words": "This text was transcribed by Roger Pearse"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The translator warns that the argument of section 17 is far from clear, and marks several scripture quotations as loose.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54,
+     "words": "The argument of this section is far from clear"
+    },
+    {
+     "line": 46,
+     "words": "these are all loose quotations"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "A footnote says 'covenant of God' before baptism probably refers to monks, citing Chabot and Burkitt. The text there also addresses people who intend to marry.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 67,
+     "words": "The reference is probably to monks"
+    },
+    {
+     "line": 57,
+     "words": "let him become united before baptism"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Gwynn, writing in 1898, knew one complete and two incomplete copies of the twenty-three treatises. The oldest, dated 474, contains the first ten, the group this one belongs to.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 13055,
+     "words": "one complete and two incomplete"
+    },
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 13079,
+     "words": "contains the first ten, and is dated 474"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Parisot's 1894 preface takes the 'physicians' to be priests and reads the work as proof of sacramental confession in the early church. That is his argument; the text speaks of physicians, wounds and medicine.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt",
+     "line": 2753,
+     "words": "Medici,  seu  sacerdotes"
+    },
+    {
+     "file": "aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt",
+     "line": 2759,
+     "words": "Immerito  ergo  sacramentum  paenitentiae"
+    },
+    {
+     "line": 39,
+     "words": "there is the medicine of penitence"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "Gwynn infers that the author lived in a frontier region where Syriac was spoken, or moved to a Syriac-speaking country young. A scribe's heading of 1364 makes him bishop of Mar Mathai.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 13286,
+     "words": "he must have lived in a frontier region where Syriac was"
+    },
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 13225,
+     "words": "of the Sage Aphrahat, who is Jacob, Bishop of Mar Mathai"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Only Christ was never struck down",
+   "ref": "Dem. VII, sect. 1",
+   "lines": [
+    38,
+    38
+   ],
+   "anchor": {
+    "line": 38,
+    "words": "there is only One innocent, that is our Lord Jesus Christ"
+   },
+   "speaker": "The author of the Demonstration, in his own voice",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "Aphrahat says only Christ is innocent. Sin has reigned since Adam's transgression and struck every other contender. The Saviour nailed it to the cross, yet its sting wounds many until the end.",
+   "limit": "One author's view in a sermon on repentance. It speaks of sin's reign and universal wounding; read it as that, not as a worked doctrine of inherited guilt.",
+   "read_with": "Section 8, on death decreed against Adam's offspring."
+  },
+  {
+   "id": "p2",
+   "label": "Penance as medicine; confession and secrecy",
+   "ref": "Dem. VII, sects. 2-6",
+   "lines": [
+    39,
+    43
+   ],
+   "anchor": {
+    "line": 41,
+    "words": "when he has revealed to you do not publish it"
+   },
+   "speaker": "The author of the Demonstration, in his own voice",
+   "questions": [
+    "C7.S5",
+    "C4.S5",
+    "C4.S4"
+   ],
+   "establishes": "Sinners should confess without shame; 'physicians' must give penance and keep what is shown them private. A second wound is hard to heal, and even if healed the man cannot bear arms.",
+   "limit": "A teacher's instruction on how penance ought to work, in military and medical images. It does not show how often this was practised."
+  },
+  {
+   "id": "p3",
+   "label": "God calls back, so restore gently",
+   "ref": "Dem. VII, sects. 8-11",
+   "lines": [
+    45,
+    48
+   ],
+   "anchor": {
+    "line": 48,
+    "words": "ye who hold the keys of the gates of heaven"
+   },
+   "speaker": "The author of the Demonstration, in his own voice",
+   "questions": [
+    "C4.S4",
+    "C7.S5"
+   ],
+   "establishes": "From Adam, Cain, Nineveh and the prophets Aphrahat argues that God offers repentance and does not reject the penitent. He then tells those who hold the keys to restore a sinner as a brother.",
+   "limit": "One author's scriptural case. Its quotations are often loose, as the translator notes. It urges mercy on those who grant penance; it does not report what they did."
+  },
+  {
+   "id": "p4",
+   "label": "Mercy is no licence",
+   "ref": "Dem. VII, sect. 17",
+   "lines": [
+    54,
+    54
+   ],
+   "anchor": {
+    "line": 54,
+    "words": "he who has sinned and repented is not equal to him who has kept himself far from sin"
+   },
+   "speaker": "The author of the Demonstration, in his own voice",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Aphrahat says repentance is for the needy, and urges the hearer to keep from needing it: a repentant sinner is healed but the scars are recognised.",
+   "limit": "Advice from one author. The translator says the argument of this section is far from clear.",
+   "read_with": "Section 23."
+  },
+  {
+   "id": "p5",
+   "label": "Warnings before baptism",
+   "ref": "Dem. VII, sects. 18-22",
+   "lines": [
+    55,
+    59
+   ],
+   "anchor": {
+    "line": 57,
+    "words": "warn all (who are in) the covenant of God"
+   },
+   "speaker": "The author of the Demonstration, in his own voice",
+   "questions": [
+    "C7.S1",
+    "C8.S5"
+   ],
+   "establishes": "Using Gideon's army, Aphrahat tells preachers to warn 'the covenant of God', and those choosing virginity, before baptism. Whoever wants marriage should marry first; whoever fears the struggle should draw back.",
+   "limit": "One author's instruction, built on a figure from Gideon. A footnote takes 'covenant' as probably meaning monks. It is not evidence that every convert anywhere was held to this."
+  },
+  {
+   "id": "p6",
+   "label": "Those who hide sin, those refused penance",
+   "ref": "Dem. VII, sects. 25-26",
+   "lines": [
+    62,
+    63
+   ],
+   "anchor": {
+    "line": 62,
+    "words": "give penitence to thy fellow man"
+   },
+   "speaker": "The author of the Demonstration, in his own voice",
+   "questions": [
+    "C7.S5",
+    "C4.S4"
+   ],
+   "establishes": "Some beaten in this struggle justify themselves instead of repenting; another confesses and is refused penance. Aphrahat urges the 'master of the house of Christ' to grant it, and shepherds to tend the weak.",
+   "limit": "Aphrahat's description of his own time, written to correct it. It cannot show how common either case was."
+  },
+  {
+   "id": "p7",
+   "label": "Repentance only while this world lasts",
+   "ref": "Dem. VII, sect. 27",
+   "lines": [
+    64,
+    64
+   ],
+   "anchor": {
+    "line": 64,
+    "words": "there is not again repentance"
+   },
+   "speaker": "The author of the Demonstration, in his own voice",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Aphrahat says this is a time of grace with room for repentance, and that after departure from this life there is no further repentance.",
+   "limit": "One author's closing exhortation. It speaks of repentance after death, not of prayers for the dead or of what the dead experience."
+  }
+ ]
+}

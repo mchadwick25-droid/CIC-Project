@@ -1,0 +1,420 @@
+{
+ "schema_version": 1,
+ "work_key": "schaff-second-helvetic-confession-heidelberg-catec/the-heidelberg-catechism-1563",
+ "file": "schaff_second-helvetic-confession-heidelberg-catechism_1919.txt",
+ "title": "The Heidelberg Catechism (1563), as presented in Schaff's history of the creeds",
+ "row_ids": [
+  "schaff_second-helvetic-confession-heidelberg-catechism_1919--the-heidelberg-catechism-1563-2",
+  "schaff_second-helvetic-confession-heidelberg-catechism_1919--the-heidelberg-catechism-1563",
+  "schaff_second-helvetic-confession-heidelberg-catechism_1919--the-heidelberg-catechism-1563-3"
+ ],
+ "work_lines": [
+  1598,
+  3070
+ ],
+ "in_brief": "A question-and-answer summary of Reformed faith, issued in German at Heidelberg in 1563 by order of the Elector Frederick III. This file holds Philip Schaff's history and appraisal of it, with a few answers quoted, not the whole catechism. A full English text is held separately.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Schaff says it was built on two Latin drafts by Ursinus and a German draft by Olevianus, and calls Ursinus its chief author.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1938,
+     "words": "was prepared on the basis of two"
+    },
+    {
+     "line": 1854,
+     "words": "the chief author of the Heidelberg"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "Schaff says the two authors made free use of the catechisms of Calvin, Lasky and Bullinger, and that the Elector made some corrections.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1945,
+     "words": "time, they made free and independent use of the Catechisms"
+    },
+    {
+     "line": 1947,
+     "words": "the preparation, and even made some corrections."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Schaff says it was published early in 1563, in German. The Elector's preface, dated 19 January 1563, says he had had it made.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1951,
+     "words": "ion and approval. It was published early in 1563"
+    },
+    {
+     "line": 1954,
+     "words": "Preface of the Elector, dated Tuesday, January 19, 1563"
+    },
+    {
+     "line": 1957,
+     "words": "he had caused to be made and"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "It was made for the Electoral Palatinate; a synod of its chief ministers and teachers at Heidelberg received it for revision and approval in December 1562.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1937,
+     "words": "as it is named after the country for which it was intended"
+    },
+    {
+     "line": 1949,
+     "words": "In December, 1562, Frederick submitted the work to a general synod"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Schaff traces it to quarrels over the Lord's Supper at Heidelberg; Frederick wanted harmony of teaching and a solid base for instructing the young.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1784,
+     "words": "This public scandal was the immediate occasion of the"
+    },
+    {
+     "line": 1806,
+     "words": "which was to secure harmony of teaching"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "As Schaff reports it, the preface addresses superintendents, clergy and schoolmasters, and sets the catechism for churches and schools, for the rising generation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1955,
+     "words": "informs the superintendents, clergymen, and schoolmasters"
+    },
+    {
+     "line": 1959,
+     "words": "from the Word of God, to be used hereafter in churches and schools"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Schaff calls it both a guide for teaching the young and a confession of faith for the church, with answers often too long for children.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2329,
+     "words": "The Heidelberg Catechism answers the double purpose"
+    },
+    {
+     "line": 2334,
+     "words": "Its only defect is that its answers are mostly"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It gives a Reformed, not Lutheran, confession. Schaff says it addresses the learner as a church member, who answers from real or prospective personal experience.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1817,
+     "words": "He was the first German prince who professed"
+    },
+    {
+     "line": 2498,
+     "words": "They are subjective, and address the catechumen"
+    },
+    {
+     "line": 2340,
+     "words": "most catholic and popular of all the Beformed symbols"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The original is German. A Latin translation was made by order of the Elector, which Schaff judges much weaker than the German.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2027,
+     "words": "A Latin translation, for the use of colleges, was made by order of"
+    },
+    {
+     "line": 2030,
+     "words": "inferior to the German in force and unction"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Schaff reports three official editions in 1563. The first lacks Question 80, the second has part of it, the third gives it in full.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1964,
+     "words": "There appeared, in the year 1563, three official editions"
+    },
+    {
+     "line": 1975,
+     "words": "In the first edition this question was"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This file is Schaff's history, not the full catechism; it quotes only some answers. A separate 1840 church volume prints an English text to Question 129.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2092,
+     "words": "to the German original, may be seen from the following specimens"
+    },
+    {
+     "line": 2718,
+     "words": "Question 1. What is thy only comfort in life and death",
+     "file": "reformed-dutch-church_constitution-catechism-confession-canons-liturgy_1840.txt"
+    },
+    {
+     "line": 4533,
+     "words": "What doth the word",
+     "file": "reformed-dutch-church_constitution-catechism-confession-canons-liturgy_1840.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Schaff reports that synods at Wesel, Emden and Dort (1568 to 1574) enjoined its use, and that the Synod of Dort in 1619 refused the Arminians' call for revision.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2723,
+     "words": "The synods of Wesel, 1568, of"
+    },
+    {
+     "line": 2751,
+     "words": "the famous General Synod of Dort, after a careful examination"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Schaff says every English version he prints except the last follows the Latin where it departs from the German, for example \"delivered\" for \"redeemed\" in Question 1.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2309,
+     "words": "All the English versions, except the last, follow the Latin"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Schaff writes as a warm admirer who also criticises it: he doubts the wisdom of putting the controversial Question 80 into a catechism for youth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2333,
+     "words": "As a catechism it is an acknowledged masterpiece"
+    },
+    {
+     "line": 1989,
+     "words": "But the wisdom of inserting"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Schaff says strict Lutherans attacked the catechism for alleged Zwinglian and Calvinistic heresies, and Jesuits attacked it for Question 80. Ursinus wrote a defence of it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2615,
+     "words": "After its publication it was violently assailed"
+    },
+    {
+     "line": 2617,
+     "words": "by Jesuits on account of the condemnation of the idolatry"
+    },
+    {
+     "line": 2621,
+     "words": "Ursinus wrote an able"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Schaff judges that Question 44 reads Christ's descent into hell wrongly, as a figure for his suffering on the cross.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2456,
+     "words": "Ques. 44 is hardly an"
+    },
+    {
+     "line": 2460,
+     "words": "while the Catechism, following Calvin and Lasky"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the catechism was drafted, approved and published",
+   "ref": "Preparation and Publication",
+   "lines": [
+    1934,
+    1960
+   ],
+   "anchor": {
+    "line": 1949,
+    "words": "In December, 1562, Frederick submitted the work to a general synod"
+   },
+   "speaker": "Philip Schaff, as historian",
+   "questions": [],
+   "establishes": "Schaff reports the drafts, the Elector's part, the synod's review, publication in 1563, and its purpose for churches, schools and the young.",
+   "limit": "A nineteenth-century historian's account; the Elector's preface is summarised, not quoted in full."
+  },
+  {
+   "id": "p2",
+   "label": "The added question against the Mass",
+   "ref": "Question 80",
+   "lines": [
+    1962,
+    1998
+   ],
+   "anchor": {
+    "line": 1977,
+    "words": "This question was inserted by the express"
+   },
+   "speaker": "Schaff, quoting a few words of Question 80",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Schaff quotes Question 80 as calling the Roman mass a denial of Christ's one sacrifice and an accursed idolatry; it was absent at first and added by the Elector's command.",
+   "limit": "A polemical statement from one side, quoted in a few words. Schaff's judgement on it, and on the wisdom of adding it, is his own.",
+   "read_with": "The full answer in English: reformed-dutch-church_constitution-catechism-confession-canons-liturgy_1840.txt, lines 3789-3807"
+  },
+  {
+   "id": "p3",
+   "label": "The first two questions in German, Latin and English",
+   "ref": "Questions 1-2",
+   "lines": [
+    2091,
+    2325
+   ],
+   "anchor": {
+    "line": 2197,
+    "words": "That in soul and body, whether I live or"
+   },
+   "speaker": "The Catechism, in several translations",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "The believer's only comfort is belonging to Christ, who paid for sin and assures of eternal life; three things must be known: sin, deliverance, gratitude.",
+   "limit": "Only two questions. The German is badly scanned and the Latin has scan errors; the English versions differ, and all but the last follow the Latin."
+  },
+  {
+   "id": "p4",
+   "label": "Schaff on its use and its reserve about predestination",
+   "ref": "Character",
+   "lines": [
+    2327,
+    2355
+   ],
+   "anchor": {
+    "line": 2346,
+    "words": "and the transcendent mysteries of eternal decrees. The doctrine of"
+   },
+   "speaker": "Philip Schaff, appraising the work",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Schaff says it presents election as comfort and says nothing of a double decree or limited atonement, though its authors were strict predestinarians.",
+   "limit": "Schaff's reading of the whole catechism, favourable to it; the catechism's own answers are not quoted here."
+  },
+  {
+   "id": "p5",
+   "label": "Faith and providence, quoted from Questions 21 and 28",
+   "ref": "Questions 21 and 28",
+   "lines": [
+    2389,
+    2443
+   ],
+   "anchor": {
+    "line": 2418,
+    "words": "It would be difficult to find a more evangelical definition of faith"
+   },
+   "speaker": "The Catechism as quoted by Schaff",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Faith is both knowledge and a trust worked by the Spirit, with forgiveness given by grace for Christ's sake; providence teaches patience and thankfulness.",
+   "limit": "Excerpts chosen by an admirer, surrounded by his praise."
+  },
+  {
+   "id": "p6",
+   "label": "The Synod of Dort keeps the catechism unchanged",
+   "ref": "History of the Catechism",
+   "lines": [
+    2721,
+    2761
+   ],
+   "anchor": {
+    "line": 2751,
+    "words": "the famous General Synod of Dort, after a careful examination"
+   },
+   "speaker": "Schaff, quoting the Synod of Dort's judgement",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Schaff says the Arminians sought revision; Dort refused, judging the catechism an accurate summary of faith to be retained, with foreign delegates agreeing.",
+   "limit": "One side's account; the Arminian case is given only as a wish to remove features. The printed \"sixteenth century\" for their request does not fit Dort's answer in 1619."
+  }
+ ]
+}

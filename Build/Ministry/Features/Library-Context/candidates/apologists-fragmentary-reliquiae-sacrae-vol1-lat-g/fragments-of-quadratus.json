@@ -59,13 +59,17 @@
   {
    "id": "c3",
    "field": "uncertainty",
-   "statement": "A note in Routh's edition says Valesius, Tillemont and others, for reasons of date, do not accept that the bishop and the apologist were one, and treats the question as uncertain.",
+   "statement": "A note in Routh's edition says Valesius, Tillemont and others, for reasons of date which it calls far from clear, doubt that bishop and apologist were one. It leaves the question uncertain.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 5191,
      "words": "Licet viris doctissimis Valesio"
+    },
+    {
+     "line": 5194,
+     "words": "ob temporum rationes, sed minime expeditas"
     },
     {
      "line": 5202,
@@ -274,6 +278,24 @@
      "words": "sunt tamen multa in"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Jerome's letter to Magnus says the book calmed a severe persecution. McGiffert says Eusebius's Chronicle is wrong to credit the apologies with winning a favourable edict from Hadrian.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5257,
+     "words": "persecutionem gravissimam illius excellens"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21008,
+     "words": "apologies were the cause of a favorable edict"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -304,7 +326,7 @@
    "ref": "Jerome, On Illustrious Men 19",
    "lines": [
     5161,
-    5196
+    5206
    ],
    "anchor": {
     "line": 5168,

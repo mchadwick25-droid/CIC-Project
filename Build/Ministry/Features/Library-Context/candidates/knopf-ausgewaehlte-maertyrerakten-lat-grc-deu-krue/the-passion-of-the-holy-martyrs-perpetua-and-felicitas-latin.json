@@ -10,7 +10,7 @@
   2909,
   3545
  ],
- "in_brief": "A Latin account of young catechumens at Carthage condemned to the beasts. It holds a prologue and ending by an editor, Perpetua's own prison narrative and visions, and a vision Saturus wrote. An 1891 editor thought the compiler was Tertullian; that is an argument from style and outlook.",
+ "in_brief": "A Latin account of young catechumens condemned to the beasts, at Carthage according to an old chronicle. An editor's prologue and ending frame Perpetua's own prison narrative and visions, and a vision Saturus wrote. Robinson (1891) thought the editor was Tertullian; others disagreed. This scan is damaged where Felicitas gives birth.",
  "claims": [
   {
    "id": "c1",
@@ -47,7 +47,7 @@
    "field": "authorship",
    "statement": "Robinson (1891) argues from style and Montanist tone that the editor was Tertullian, while granting that no tradition connects a name with the work.",
    "basis": "other_source",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
@@ -144,7 +144,7 @@
   {
    "id": "c9",
    "field": "genre",
-   "statement": "It is a composite martyr account: prologue, first-person prison diary with visions, another visionary's report, and an eyewitness-style narrative of the arena.",
+   "statement": "It is a composite martyr account of a group of young catechumens: prologue, Perpetua's first-person prison narrative with visions, Saturus's vision, and an editor's narrative of the arena.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -153,8 +153,16 @@
      "words": "Si uetera fidei exempla"
     },
     {
+     "line": 2965,
+     "words": "Apprehensi sunt adolescentes catechumini"
+    },
+    {
      "line": 3013,
      "words": "uideo scalam acream mirae magnitudinis"
+    },
+    {
+     "line": 3244,
+     "words": "Sed et Saturus benedictus hance uisionem suam edidit"
     },
     {
      "line": 3391,
@@ -165,7 +173,7 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "Robinson argues that the Latin is the original and the Greek a translation; a footnote says a scholar had earlier thought otherwise.",
+   "statement": "Robinson argues that the Latin is the original and the Greek a translation. Rendel Harris, who found the Greek text, first argued the reverse, but Robinson reports that he changed his mind.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -173,6 +181,11 @@
      "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
      "line": 302,
      "words": "I shall from the outset speak of the Latin original"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 276,
+     "words": "Greek form has endeavoured to prove that it is the original"
     },
     {
      "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
@@ -214,7 +227,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The Knopf scan loses lines on Felicitas's delivery; Robinson's printing has the full reply and says she bore a girl, whom a sister raised.",
+   "statement": "The Knopf scan garbles Felicitas's reply in labour and loses the words on the birth. Robinson's printing has the full reply and says she bore a girl, whom a sister raised.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -232,6 +245,68 @@
      "words": "quam sibi quaedam soror in filiam educauit"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Delehaye (1921) thinks Tertullian probably only framed the work with preface and conclusion. He sees a Montanist leaning there, not a Montanist manifesto, and names Neumann and Monceaux as against Tertullian.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 2813,
+     "words": "ne s'est point borné à encadrer la passion rédigée"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 2825,
+     "words": "non comme un manifeste du Montanisme, mais comme"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 2757,
+     "words": "Contre Tertullien se prononcent K."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Robinson says only one manuscript, from Monte Cassino, keeps the Passion nearly whole. Two others, he adds, leave out the entire preface.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 192,
+     "words": "upon its literary history; and in only one manuscript"
+    },
+    {
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+     "line": 3086,
+     "words": "West: for both Cod. Salisburg. and Cod. Compend. have omitted"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "A shorter set of Latin Acts also survives in many manuscripts. Delehaye says it contradicts this Passion on several points and wrongly sets the events at Thuburbo under Valerian and Gallienus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 2848,
+     "words": "nuscrits, une autre forme des actes de Perpétue et"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 2891,
+     "words": "Carthage, sous Septime Sévère, mais à Thurburbo"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -242,7 +317,7 @@
    "ref": "Chapter I",
    "lines": [
     2910,
-    2962
+    2963
    ],
    "anchor": {
     "line": 2956,
@@ -252,7 +327,7 @@
    "questions": [
     "C2.S4"
    ],
-   "establishes": "The editor argues that God still works as promised, so fresh prophecies, visions and martyrdoms should be recorded and read in church to God's glory.",
+   "establishes": "The editor argues that God still works as promised, so fresh prophecies, visions and martyrdoms should be written down and read to God's glory.",
    "limit": "One compiler's case for new revelation; it is not a statement by the whole church."
   },
   {
@@ -302,7 +377,7 @@
    "ref": "Chapters V-VI",
    "lines": [
     3033,
-    3082
+    3083
    ],
    "anchor": {
     "line": 3074,
@@ -332,6 +407,7 @@
    "speaker": "Perpetua, in the first person",
    "questions": [
     "C3.S5",
+    "C13.S7",
     "C8.S1"
    ],
    "establishes": "She sees her dead seven-year-old brother thirsty in a dark place, prays daily for him, then sees him refreshed and concludes he has been moved from punishment.",
@@ -363,7 +439,7 @@
    "ref": "Chapters XV-XVI",
    "lines": [
     3317,
-    3378
+    3380
    ],
    "anchor": {
     "line": 3326,
@@ -383,7 +459,7 @@
    "ref": "Chapters XVIII-XXI",
    "lines": [
     3391,
-    3524
+    3525
    ],
    "anchor": {
     "line": 3515,

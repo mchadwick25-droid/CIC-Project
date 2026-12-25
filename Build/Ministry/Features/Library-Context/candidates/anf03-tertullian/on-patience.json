@@ -1,0 +1,452 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/on-patience",
+ "file": "anf03_tertullian.xml",
+ "title": "On Patience",
+ "row_ids": [
+  "anf03_tertullian--on-patience"
+ ],
+ "work_lines": [
+  60158,
+  61281
+ ],
+ "in_brief": "A moral treatise on patience, with God and Christ as its examples. It traces impatience to the devil and every sin to impatience, and applies this to loss, insult, grief, revenge and bodily suffering. The writer opens by confessing that he lacks patience himself. This is Thelwall's English translation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints it as Tertullian's, in Thelwall's translation; Neander and Kaye both list De Patientia among his works.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 60167,
+     "words": "Translated by the Rev. S."
+    },
+    {
+     "line": 1066,
+     "words": "7. De Patientia."
+    },
+    {
+     "line": 1103,
+     "words": "7. De Patientia."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Neander lists it before Tertullian's Montanism, and Kaye probably so. A note says Kaye uses a passage on flight as proof. Thelwall warns that such sorting is hard.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1095,
+     "words": "I. Pre-Montanist (probably)."
+    },
+    {
+     "line": 1066,
+     "words": "7. De Patientia."
+    },
+    {
+     "line": 61031,
+     "words": "[Kaye compares this with"
+    },
+    {
+     "line": 1003,
+     "words": "there are two formidable obstacles"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "date",
+   "statement": "The American editor's opening note says it was written \"possibly as late as\" AD 202.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 60165,
+     "words": "possibly as late as"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The writer says it is rash for him to write, being unfit to practise patience, and that discussing what he lacks will be a kind of solace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60173,
+     "words": "I fully confess unto the"
+    },
+    {
+     "line": 60193,
+     "words": "that which it is not given one to enjoy"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It speaks to fellow Christians, using \"us\" for servants of the living God and of Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60331,
+     "words": "us to be found with a character in accordance"
+    },
+    {
+     "line": 60676,
+     "words": "Far from a servant of Christ be such a"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "An exhortation on one virtue. God and Christ are its examples and the devil the source of impatience; loss, insult, bereavement, revenge and bodily suffering are then treated in turn.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60601,
+     "words": "while we run through the causes of"
+    },
+    {
+     "line": 60408,
+     "words": "Let us therefore consider, concerning"
+    },
+    {
+     "line": 60239,
+     "words": "God Himself in the"
+    },
+    {
+     "line": 60603,
+     "words": "If our spirit is aroused by the loss of property"
+    },
+    {
+     "line": 60690,
+     "words": "bitterness break out in malediction"
+    },
+    {
+     "line": 60739,
+     "words": "species of impatience under the loss"
+    },
+    {
+     "line": 60773,
+     "words": "the lust of revenge"
+    },
+    {
+     "line": 60990,
+     "words": "What, therefore, is the business of"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It contrasts Christian patience, called heavenly and true, with the patience of the nations, which it says the devil taught and which is doomed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61167,
+     "words": "not false and disgraceful, like as is"
+    },
+    {
+     "line": 61168,
+     "words": "patience of the nations of the earth"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The volume's preface speaks of Tertullian's difficult Latin; this text is Thelwall's English.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 445,
+     "words": "The crabbed Latin of the great Tertullian"
+    },
+    {
+     "line": 60167,
+     "words": "Translated by the Rev. S."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is the Ante-Nicene Fathers volume 3 text, with footnotes on readings, a few editorial changes to the English, and closing Elucidations by the American editor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61010,
+     "words": "have removed an ambiguity by slightly touching"
+    },
+    {
+     "line": 61122,
+     "words": "Oehler’s reading, who takes"
+    },
+    {
+     "line": 61201,
+     "words": "Let me quote words which, many years ago"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The argument leans on Scripture throughout, with Abraham, Job and Stephen among its examples and many sayings of the Lord.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60557,
+     "words": "Abraham believed God, and"
+    },
+    {
+     "line": 61061,
+     "words": "stoned, and prays for pardon to his foes"
+    },
+    {
+     "line": 61063,
+     "words": "of every species of patience! Job."
+    },
+    {
+     "line": 60604,
+     "words": "commonished by the Lord"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "It charges Israel with failing God always through impatience, and with laying hands on the prophets and on the Lord himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60526,
+     "words": "Israel himself also always failed"
+    },
+    {
+     "line": 60546,
+     "words": "did they lay hands on the prophets"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "It retells Scripture freely. A note finds no authority in Scripture for its statement that Job preferred to have his children restored \"in that day\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61094,
+     "words": "but he preferred to have them restored him"
+    },
+    {
+     "line": 61095,
+     "words": "There is no authority for this"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The writer says every sin can be ascribed to impatience, which he finds born in the devil himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60515,
+     "words": "to speak compendiously, every"
+    },
+    {
+     "line": 60420,
+     "words": "I detect the nativity of impatience in the devil"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the treatise and its notes, lines 60158-61192, and the Elucidations to line 61281"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "the treatise's notes and Elucidations and the volume's introductions, lines 560-1430"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Christ as the pattern of patience",
+   "ref": "ch. 3",
+   "lines": [
+    60255,
+    60316
+   ],
+   "anchor": {
+    "line": 60303,
+    "words": "when about to depart, He wished to be sated"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C1.S1",
+    "C1.S6"
+   ],
+   "establishes": "Christ bore birth, growth, rejection, betrayal and mockery without striking back, and stopped the disciple's sword; patience is shown to be God's nature.",
+   "limit": "A moral reading of the Gospel story to urge imitation."
+  },
+  {
+   "id": "p2",
+   "label": "The devil, impatience and the first sin",
+   "ref": "ch. 5",
+   "lines": [
+    60395,
+    60553
+   ],
+   "anchor": {
+    "line": 60441,
+    "words": "man into crime. The woman,"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C13.S1",
+    "C2.S7"
+   ],
+   "establishes": "He finds impatience born in the devil, who could not bear creation being put under man, so envied and deceived him. He traces it through Eve, Adam and Cain, and ascribes every sin to it.",
+   "limit": "A rhetorical account of evil's origin built round one virtue, with harsh words on Israel."
+  },
+  {
+   "id": "p3",
+   "label": "Losing property and giving alms",
+   "ref": "ch. 7",
+   "lines": [
+    60599,
+    60665
+   ],
+   "anchor": {
+    "line": 60642,
+    "words": "Patience in losses is an exercise in bestowing"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C10.S1",
+    "C10.S2"
+   ],
+   "establishes": "Christians should bear loss without grief, since all things are God's; one who cannot bear loss will hardly give, and must value soul above money.",
+   "limit": "Exhortation to an ideal, not a record of what Christians gave or how they bore losses."
+  },
+  {
+   "id": "p4",
+   "label": "Grief for the dead",
+   "ref": "ch. 9",
+   "lines": [
+    60737,
+    60766
+   ],
+   "anchor": {
+    "line": 60746,
+    "words": "is certainty as to the resurrection"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C12.S5",
+    "C14.S2",
+    "C3.S6"
+   ],
+   "establishes": "Because the dead will rise, the departed are to be longed for with patience and not lamented as lost.",
+   "limit": "One teacher's strict counsel on mourning; it suggests some asserted a right to grieve."
+  },
+  {
+   "id": "p5",
+   "label": "Leaving revenge to God",
+   "ref": "ch. 10",
+   "lines": [
+    60770,
+    60832
+   ],
+   "anchor": {
+    "line": 60790,
+    "words": "is absolute, that evil is not to be repaid"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Revenge is as much wrong as the first injury; evil is not to be repaid, and vengeance belongs to God, who rewards patience.",
+   "limit": "General moral teaching aimed at personal retaliation and judging a neighbour."
+  },
+  {
+   "id": "p6",
+   "label": "Forgiveness, separation and repentance",
+   "ref": "ch. 12",
+   "lines": [
+    60893,
+    60976
+   ],
+   "anchor": {
+    "line": 60921,
+    "words": "ministers to Repentance, (accustomed as Repentance"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C8.S4",
+    "C4.S4"
+   ],
+   "establishes": "Patience makes peace with a brother and, after a separation on lawful grounds, waits for the other's repentance, like the shepherd and the prodigal's father.",
+   "limit": "A brief remark on separated couples, not a full teaching on divorce. The notes say it is disputed which cause for separation he means."
+  },
+  {
+   "id": "p8",
+   "label": "Troubles from the devil, ourselves and the Lord",
+   "ref": "ch. 11",
+   "lines": [
+    60836,
+    60889
+   ],
+   "anchor": {
+    "line": 60857,
+    "words": "thanks and rejoice, over and above, at being thought worthy"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Some troubles come from the Evil One, some from our own fault, and some, he says, from the Lord as chastening for those he loves. All should be met with patience, which is promised happiness.",
+   "limit": "One teacher's exhortation, read out of the Beatitudes. It urges endurance and is not a full account of why suffering happens."
+  },
+  {
+   "id": "p7",
+   "label": "Patience of the body and martyrdom",
+   "ref": "chs. 13-14",
+   "lines": [
+    60980,
+    61100
+   ],
+   "anchor": {
+    "line": 61049,
+    "words": "every preparation for subverting or punishing faith"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S5",
+    "C9.S2"
+   ],
+   "establishes": "Fasting, plain food and sackcloth please God; bodily patience supports celibacy, imprisonment and martyrdom, with Isaiah, Stephen and Job as examples.",
+   "limit": "His ideal of endurance; the claim that fasting appeases God is his own theology."
+  }
+ ]
+}

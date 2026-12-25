@@ -1,0 +1,331 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf109-chrysostom-priesthood-ascetic-homilies-sta/letter-to-a-young-widow",
+ "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+ "title": "Letter to a Young Widow (John Chrysostom)",
+ "row_ids": [
+  "npnf109_chrysostom-priesthood-ascetic-homilies-statutes--letter-to-a-young-widow"
+ ],
+ "work_lines": [
+  9102,
+  9764
+ ],
+ "in_brief": "Chrysostom consoles a young woman whose husband Therasius has died. He calls widowhood an honour, says her husband is safe with God, and urges her not to remarry. The 1889 translator dates it between 378 and 382.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints this as Chrysostom's letter. Its writer recalls being taught by a pagan sophist, whom the translator's note names as Libanius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9110,
+     "words": "letter to a young widow"
+    },
+    {
+     "line": 9253,
+     "words": "who believe, but even amongst unbelievers also. For once when I was"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The letter addresses a young widow whose husband was Therasius; the writer says she lived with him five years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9311,
+     "words": "with the blessed Therasius you enjoyed honour and consideration"
+    },
+    {
+     "line": 9373,
+     "words": "company with him, not to dwell with him for five years as thou"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Her husband had served the emperor, and the writer had heard that he would soon have reached the rank of prefect.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9417,
+     "words": "also for the sake of those great hopes of distinction which were"
+    },
+    {
+     "line": 9336,
+     "words": "angels and archangels. For here on earth whilst he was serving the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The writer waited until her first grief had eased, and wrote after hearing from her uncle that she might now listen to comfort.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9162,
+     "words": "this account I abstained from troubling you when your sorrow was at"
+    },
+    {
+     "line": 9178,
+     "words": "have only just ventured to break silence because I have heard"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The translator dates it after the emperor's death at Hadrianople in 378, mentioned as recent, and before Theodosius defeated the Goths in 382.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9128,
+     "words": "contains a reference"
+    },
+    {
+     "line": 9133,
+     "words": "impunity, and insolently mocking the timidity of the imperial"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a letter of consolation that turns to advice: remain a widow, lay up wealth in heaven and stop mourning.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9155,
+     "words": "mourning and tears, but to make good provision also for the healing"
+    },
+    {
+     "line": 9754,
+     "words": "desisting from mourning and lamentation do thou hold on to the same"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer asks her to keep her bed untouched by any other man in her husband's honour, so as to join him afterwards.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9370,
+     "words": "you specially long for) keep thy bed in his honour sacred from the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The volume's editor says Chrysostom disapproved of second marriage, not as sinful or illegal, but as below an ideal of marriage and high piety.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1286,
+     "words": "young widow on the glory of widowhood, and the duty of continuing"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The volume's editor counts Chrysostom among the Greek Fathers, so the letter was presumably written in Greek and is read here in translation.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1742,
+     "words": "Chrysostom was the most fruitful author among the"
+    },
+    {
+     "line": 9112,
+     "words": "translated with introduction and"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The text read here is W. R. W. Stephens's English with a short introduction and notes, in Nicene and Post-Nicene Fathers volume 9 (1889).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9115,
+     "words": "rev. w. r. w. stephens,"
+    },
+    {
+     "line": 483,
+     "words": "New York, March, 1889."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "In the survey of nine reigning emperors and their widows, the names come from the translator's footnotes; one identification he marks as doubtful.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9464,
+     "words": "Now passing over ancient times, of those who"
+    },
+    {
+     "line": 9480,
+     "words": "Doubtful, possibly first wife of Valentinian I.,"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "When to offer comfort to the grieving",
+   "ref": "Section 1",
+   "lines": [
+    9151,
+    9203
+   ],
+   "anchor": {
+    "line": 9168,
+    "words": "of my own. For whilst the tempest is still severe, and a full gale"
+   },
+   "speaker": "Chrysostom to the widow",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Comfort offered at the height of grief only provokes it; the writer waited, and now asks her to listen to him and to women around her.",
+   "limit": "One writer's pastoral practice. It includes his view that women feel suffering more sharply."
+  },
+  {
+   "id": "p2",
+   "label": "Widow is a name of honour",
+   "ref": "Section 2",
+   "lines": [
+    9219,
+    9322
+   ],
+   "anchor": {
+    "line": 9264,
+    "words": "the admiration and praise enjoyed by widowhood not only amongst"
+   },
+   "speaker": "Chrysostom, citing Paul and recalling his teacher",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Citing 1 Timothy 5, he ranks widowhood as an honourable state, recalls his mother's twenty years of it, and says God now takes her husband's place.",
+   "limit": "His argument toward not remarrying; it does not show what widows themselves thought, and says some remarried or formed secret unions."
+  },
+  {
+   "id": "p3",
+   "label": "Death is a move to a better place",
+   "ref": "Section 3",
+   "lines": [
+    9324,
+    9362
+   ],
+   "anchor": {
+    "line": 9333,
+    "words": "this death is not death, but only a kind of emigration and"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C3.S5",
+    "C3.S6"
+   ],
+   "establishes": "A good man who has died has not ceased to exist; he has gone to his king, to safety and peace, so mourning should give way to joy.",
+   "limit": "Said of a man the writer judges godly; he says a shameful life would rightly be lamented."
+  },
+  {
+   "id": "p4",
+   "label": "Love across death, reunion, and visions",
+   "ref": "Section 3",
+   "lines": [
+    9364,
+    9413
+   ],
+   "anchor": {
+    "line": 9404,
+    "words": "such as is fitting for them to have who dwell in Heaven. And if you"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C3.S6",
+    "C13.S7"
+   ],
+   "establishes": "If she lives as he did, she will rejoin him for endless ages; and it may be that he will visit her in visions.",
+   "limit": "Reunion is tied to a like way of life, not to the marriage bond. The visions are offered as a possibility, not promised."
+  },
+  {
+   "id": "p5",
+   "label": "The many widows of the Gothic war",
+   "ref": "Section 5",
+   "lines": [
+    9513,
+    9550
+   ],
+   "anchor": {
+    "line": 9529,
+    "words": "of thy sorrow. But these women have been deprived of all these"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Unlike war widows who got only news of a death, or none, she heard his last words, buried him with honour and can visit his grave.",
+   "limit": "Consolation by comparison. It glimpses the burial customs of a well-off household; the account of the emperor's death is what returning soldiers told."
+  },
+  {
+   "id": "p6",
+   "label": "Send your property to heaven",
+   "ref": "Section 7",
+   "lines": [
+    9669,
+    9694
+   ],
+   "anchor": {
+    "line": 9673,
+    "words": "Heaven. Send away thy possessions to that good husband of thine and"
+   },
+   "speaker": "Chrysostom",
+   "questions": [],
+   "establishes": "He advises her to lodge her wealth in heaven, where no schemer can reach it, gaining eternal life, her husband's company and freedom from anxiety.",
+   "limit": "Addressed to a wealthy widow exposed to people with designs on her property; these lines do not spell out how the deposit is made."
+  },
+  {
+   "id": "p7",
+   "label": "An early death may have spared him",
+   "ref": "Section 7",
+   "lines": [
+    9696,
+    9762
+   ],
+   "anchor": {
+    "line": 9740,
+    "words": "before he breathed his last. For now we are confident that by the"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "The hoped-for prefecture was uncertain and dangerous; dying now, he left unstained and will shine near the King, where she may rejoin him.",
+   "limit": "Consolation for one bereavement. It argues from what might have happened and should not be read as a general answer to why people die young."
+  }
+ ]
+}

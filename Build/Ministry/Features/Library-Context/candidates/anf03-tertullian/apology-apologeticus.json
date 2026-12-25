@@ -1,0 +1,487 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/apology-apologeticus",
+ "file": "anf03_tertullian.xml",
+ "title": "Apology (Apologeticus)",
+ "row_ids": [
+  "anf03_tertullian--apology-apologeticus",
+  "anf03_tertullian--apology-apologeticus-2"
+ ],
+ "work_lines": [
+  1434,
+  4967
+ ],
+ "in_brief": "A written defence of Christians addressed to Roman rulers, printed in S. Thelwall's English. It attacks condemnation for the name alone, answers charges such as child-killing and disloyalty, and describes Christian belief and common life. It is an advocate's case, and its date was disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints the Apology as Tertullian's, in S. Thelwall's translation. Neander and Kaye both list it among his works.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1439,
+     "words": "Translated by the Rev. S. Thelwall"
+    },
+    {
+     "line": 1070,
+     "words": "12. Apologeticus."
+    },
+    {
+     "line": 1155,
+     "words": "33. The Apology."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Editors here disagree on the date: they report Mosheim's 198, Kaye's 204 and Allix's 217. Thelwall calls it perhaps the most contested of all.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1445,
+     "words": "Mosheim says"
+    },
+    {
+     "line": 960,
+     "words": "perhaps at once the most contested"
+    },
+    {
+     "line": 965,
+     "words": "different authorities vary from Mosheim"
+    },
+    {
+     "line": 967,
+     "words": "by the very learned Allix, who assigns it to 217"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The work names Niger and Albinus and says confederates in their treasons are still daily brought to light, which suggests a date soon after Albinus's defeat, put at 197.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3712,
+     "words": "came a Cassius, a Niger, an Albinus"
+    },
+    {
+     "line": 3724,
+     "words": "are now daily brought to light"
+    },
+    {
+     "line": 4773,
+     "words": "Defeat of Albinus 197."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It addresses the rulers of the Roman Empire who sit to administer justice, and near its end calls on the \"good presidents\" to go on.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1448,
+     "words": "Rulers of the Roman"
+    },
+    {
+     "line": 4651,
+     "words": "But go zealously on, good presidents"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writer says severe treatment of Christians in recent private judgments stands in the way of their defending themselves, so he offers the truth in a written book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1455,
+     "words": "the extreme severities inflicted on"
+    },
+    {
+     "line": 1458,
+     "words": "secret pathway of a noiseless"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a legal and public defence. It protests condemnation unheard, refutes charges such as child-killing and disloyalty, turns charges back on the accusers, then sets out Christian belief and common life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1743,
+     "words": "I shall now take my stand on the plea"
+    },
+    {
+     "line": 2643,
+     "words": "turn now to an exhibition of what our religion"
+    },
+    {
+     "line": 1804,
+     "words": "am an infant-killer"
+    },
+    {
+     "line": 3563,
+     "words": "think that we care nothing for the welfare of"
+    },
+    {
+     "line": 3869,
+     "words": "peculiarities of the Christian society"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer speaks as a Christian for Christians, attacking pagan religion and Roman practice. It gives the defender's case, not an even account of the accusers.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1469,
+     "words": "besides the odium of an unjust deed"
+    },
+    {
+     "line": 1746,
+     "words": "retort them on the objectors"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "place",
+   "statement": "Speaking of child sacrifice in Africa, the writer appeals to soldiers \"of our country\", which points to an African author.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2078,
+     "words": "Children were openly sacrificed in Africa"
+    },
+    {
+     "line": 2082,
+     "words": "as the soldiers of our country still can testify"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The preface speaks of Tertullian's difficult Latin; this text is Thelwall's English.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 445,
+     "words": "The crabbed Latin of the great Tertullian"
+    },
+    {
+     "line": 1439,
+     "words": "Translated by the Rev. S. Thelwall"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the Ante-Nicene Fathers volume 3 text, with bracketed American notes and closing Elucidations by the editor, which are not part of the ancient work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 875,
+     "words": "Mr. Thelwall, the translator of the Third volume"
+    },
+    {
+     "line": 4684,
+     "words": "The arrangement I have"
+    },
+    {
+     "line": 53,
+     "words": "ANF03. Latin Christianity"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The American editor calls the two books Ad Nationes a recapitulation of the Apology. Thelwall leans to the reverse order, with the Apology as a kind of new edition of Ad Nationes.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4745,
+     "words": "by the two books Ad Nationes"
+    },
+    {
+     "line": 971,
+     "words": "favour the idea of those who date the"
+    },
+    {
+     "line": 972,
+     "words": "consider the latter as a kind of"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The writer draws on non-Christian records, citing Pliny's inquiry to Trajan and the emperor's reply, and quoting Tacitus in order to refute him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1566,
+     "words": "For the younger Pliny, when"
+    },
+    {
+     "line": 2583,
+     "words": "But the said Cornelius Tacitus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Its history includes claims that Tiberius proposed Christ's divinity to the senate and Pilate became a Christian. The editor notes that Kaye leans to the doubters on Tiberius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1829,
+     "words": "whose days the Christian name made its entry"
+    },
+    {
+     "line": 2978,
+     "words": "now in fact a Christian in his own"
+    },
+    {
+     "line": 4790,
+     "words": "his abundant candour this author leans to the doubters"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "It speaks harshly of the Jews, calling their scattering proof of their sin and saying their outcries extorted the sentence of crucifixion from Pilate.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2853,
+     "words": "Scattered abroad, a race"
+    },
+    {
+     "line": 2943,
+     "words": "outcries against Him, extorted a sentence"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "The work says Severus repealed certain laws \"but yesterday\". A note reports that Kaye sees no reason to doubt it was written in Severus's reign.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1781,
+     "words": "Has not Severus, that most resolute of rulers, but yesterday"
+    },
+    {
+     "line": 1783,
+     "words": "Kaye sees no reason to doubt that the Apology was written during"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "the work's opening note and Elucidations, lines 1434-1446 and 4679-4967, and the volume's introductions, lines 560-1430"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Condemned for the name alone",
+   "ref": "chs. 1-2",
+   "lines": [
+    1447,
+    1678
+   ],
+   "anchor": {
+    "line": 1597,
+    "words": "Christians alone you torture, to make them"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Christians are condemned for confessing the name without inquiry into crimes, tortured to deny, and not to be sought out yet punished if brought forward.",
+   "limit": "A defender's account of court practice, argued for effect; it quotes Pliny and Trajan through his own summary."
+  },
+  {
+   "id": "p2",
+   "label": "Christian teaching on God and Christ",
+   "ref": "ch. 21",
+   "lines": [
+    2824,
+    2997
+   ],
+   "anchor": {
+    "line": 2891,
+    "words": "so that He is the Son of God"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C1.S2",
+    "C1.S3",
+    "C1.S4",
+    "C11.S1"
+   ],
+   "establishes": "Christ is the Word, God of God and light of light, born of a virgin, crucified, raised and taken up; the writer faults the Jews for rejecting him.",
+   "limit": "One writer's summary shaped for pagan readers, with sharp polemic against Jews."
+  },
+  {
+   "id": "p3",
+   "label": "Praying for emperors who are not gods",
+   "ref": "chs. 30-33",
+   "lines": [
+    3505,
+    3635
+   ],
+   "anchor": {
+    "line": 3525,
+    "words": "Without ceasing, for all our emperors"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S3",
+    "C7.S3"
+   ],
+   "establishes": "Christians pray constantly for emperors and the empire, honour the emperor as set by God, yet will not call him God or swear by his genius.",
+   "limit": "A plea answering a charge of disloyalty; it states what Christians ought to do as much as what all did."
+  },
+  {
+   "id": "p4",
+   "label": "No revenge, though Christians are many",
+   "ref": "ch. 37",
+   "lines": [
+    3773,
+    3829
+   ],
+   "anchor": {
+    "line": 3786,
+    "words": "banded together as we are"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S1",
+    "C9.S3"
+   ],
+   "establishes": "He says officials and mobs attack Christians, even their dead, yet they do not retaliate, though they are numerous in every place.",
+   "limit": "The vast numbers are an advocate's claim, not a count. The American editor defends them as probable and calls the question a vexed one."
+  },
+  {
+   "id": "p5",
+   "label": "The gathering, the fund and the love feast",
+   "ref": "ch. 39",
+   "lines": [
+    3866,
+    3989
+   ],
+   "anchor": {
+    "line": 3900,
+    "words": "are, as it were, piety"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S4",
+    "C10.S2",
+    "C10.S3",
+    "C10.S4",
+    "C6.S1"
+   ],
+   "establishes": "Christians meet to pray and read; tried elders preside; voluntary monthly gifts support the needy; a modest meal called agape begins and ends with prayer.",
+   "limit": "An idealised picture offered to outsiders; the meal he describes here is the one he calls agape, a religious supper."
+  },
+  {
+   "id": "p6",
+   "label": "Living among pagans, with limits",
+   "ref": "ch. 42",
+   "lines": [
+    4111,
+    4165
+   ],
+   "anchor": {
+    "line": 4122,
+    "words": "So we sojourn with you in the world"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S2",
+    "C12.S1",
+    "C10.S7",
+    "C9.S4"
+   ],
+   "establishes": "Christians share markets, baths, work, sea travel and soldiering with others, but keep away from religious ceremonies, shows and temple payments.",
+   "limit": "Written to answer a charge of uselessness; On Idolatry, ch. 19, printed in this volume, rejects military service for believers."
+  },
+  {
+   "id": "p7",
+   "label": "Resurrection and endless judgment",
+   "ref": "ch. 48",
+   "lines": [
+    4443,
+    4547
+   ],
+   "anchor": {
+    "line": 4528,
+    "words": "human race shall be raised again"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S6"
+   ],
+   "establishes": "The whole race will be raised in the body and judged; God's servants live with him, and others suffer unending fire that does not consume.",
+   "limit": "One teacher's argument to pagan rulers, using analogies from nature."
+  },
+  {
+   "id": "p8",
+   "label": "The blood of Christians is seed",
+   "ref": "ch. 50",
+   "lines": [
+    4593,
+    4675
+   ],
+   "anchor": {
+    "line": 4660,
+    "words": "the blood of Christians is seed"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "Christians do not love suffering for itself but count death under sentence a victory; persecution makes them grow and draws inquirers.",
+   "limit": "A closing flourish from an advocate; it shows an ideal of martyrdom, not how every Christian behaved."
+  }
+ ]
+}

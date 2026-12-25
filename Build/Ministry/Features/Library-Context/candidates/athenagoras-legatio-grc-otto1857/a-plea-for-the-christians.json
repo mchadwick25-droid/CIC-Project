@@ -1,0 +1,525 @@
+{
+ "schema_version": 1,
+ "work_key": "athenagoras-legatio-grc-otto1857/a-plea-for-the-christians",
+ "file": "athenagoras_legatio-grc_otto1857.txt",
+ "title": "A Plea for the Christians (Athenagoras)",
+ "row_ids": [
+  "athenagoras_legatio-grc_otto1857--a-plea-for-the-christians"
+ ],
+ "work_lines": [
+  68,
+  1606
+ ],
+ "in_brief": "Athenagoras, a Christian, addresses a plea in Greek to the emperors Marcus Aurelius and Commodus. He answers charges of atheism, cannibalism and incest and describes Christian belief and conduct. Its exact date and delivery have been disputed. It is an advocate's case.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading names Athenagoras, an Athenian and Christian philosopher, and calls the work an embassy concerning Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69,
+     "words": "<head>ΑΘΗΝΑΓΟΡΟΥ"
+    },
+    {
+     "line": 70,
+     "words": "ΑΘΗΝΑΙΟΥ ΦΙΛΟΣΟΦΟΥ ΧΡΙΣΤΙΑΝΟΥ"
+    },
+    {
+     "line": 71,
+     "words": "ΠΡΕΣΒΕΙΑ ΠΕΡΙ ΧΡΙΣΤΙΑΝΩΝ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "It is addressed to the emperors Marcus Aurelius Antoninus and Lucius Aurelius Commodus, hailed as conquerors of Armenia and Sarmatia and, above all, philosophers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72,
+     "words": "Αὐτοκράτορσιν Μάρκῳ Αὐρηλίῳ Ἀντωνίνῳ καὶ Λουκίῳ"
+    },
+    {
+     "line": 73,
+     "words": "Αὐρηλίῳ Κομμόδῳ, Ἀρμενιακοῖς"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Athenagoras writes that Christians are harassed, plundered and persecuted for their name alone. He answers three charges: atheism, feasts like that of Thyestes (eating human flesh) and unions like that of Oedipus (incest).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 106,
+     "words": "ἐλαύνεσθαι καὶ φέρεσθαι καὶ διώκεσθαι"
+    },
+    {
+     "line": 179,
+     "words": "Τρία ἐπιφημίζουσιν ἡμῖν ἐγκλήματα"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Goodspeed (1914) says the text stands in the Arethas manuscript, Paris Greek 451, written by Baanes in 914 and corrected by Arethas, and that all other manuscripts of it go back to that one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt",
+     "line": 15581,
+     "words": "stehen in dem beri"
+    },
+    {
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt",
+     "line": 15582,
+     "words": "im Jahre 914 von Baanes geschrieben"
+    },
+    {
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt",
+     "line": 15583,
+     "words": "Alle anderen Handschriften der beiden Schriften"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a plea to rulers in defence of Christians. It asks that they be tried for actual wrongdoing, not condemned for bearing a name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154,
+     "words": "ἀξιοῦμεν, μὴ ὅτι Χριστιανοὶ λεγόμεθα μισεῖσθαι"
+    },
+    {
+     "line": 159,
+     "words": "ἐπὶ δὲ τῷ ἀδικήματι"
+    },
+    {
+     "line": 110,
+     "words": "δεόμεθα ὑμῶν καὶ περὶ ἡμῶν τι σκέψασθαι"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Editors differ. The American series' introduction says about 177; Goodspeed in 1914 says 177 to 180. Maran argues for 176, reporting others for 177, 168 and 166.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 11366,
+     "words": "about <span class=\"sc\" id=\"v.i-p13.2\">a.d.</span> 177"
+    },
+    {
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt",
+     "line": 15576,
+     "words": "zwischen 177 und"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 15192,
+     "words": "Oblata anno 176"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 15343,
+     "words": "anno 177 Baronius, Petavius et Tillemontius existimant"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 15346,
+     "words": "anno 168, Pagius vero anno 166"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The text speaks of its rulers as father and son and prays that the son receive the kingdom from the father. Maran used this against dating it under Lucius Verus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 713,
+     "words": "ὡς γὰρ ὑμῖν πατρὶ"
+    },
+    {
+     "line": 1601,
+     "words": "εὐχόμεθα ἵνα παῖς"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 15359,
+     "words": "neuter alterius pater"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "A Christian speaks as one of the accused, saying \"we\". He praises the emperors' learning and gentleness while asking them to stop the mistreatment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "Διόπερ τὸ πρᾶον ὑμῶν καὶ ἥμερον"
+    },
+    {
+     "line": 100,
+     "words": "Ἡμεῖς δὲ οἱ λεγόμενοι Χριστιανοί"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "This is an advocate's case. He says no slave has made such charges against Christians, even falsely; the letter from Gaul in Eusebius reports heathen servants who, in fear of torture, did.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1539,
+     "words": "δοῦλοί εἰσιν ἡμῖν"
+    },
+    {
+     "line": 1540,
+     "words": "ἀλλὰ καὶ τούτων οὐδεὶς καθ᾿ ἡμῶν"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 27024,
+     "words": "accused us falsely of Thyestean banquets"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Whether it ever reached the emperors was disputed. The American series says it was presented; Maran rejects Bayle's view that it was only written privately.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 11366,
+     "words": "was presented to the Emperors Aurelius and Commodus"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 15452,
+     "words": "stianorum nomine putat, sed tantum scriptam privatlim"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Greek.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: grc"
+    },
+    {
+     "line": 75,
+     "words": "Ἡ ὑμετέρα, μεγάλοι βασιλέων, οἰκουμένη"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The held Greek is the Perseus project's keyed transcription of Otto's 1857 Jena edition, without the apparatus, licensed CC BY-SA 4.0.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "transcribed from Otto's 1857 text"
+    },
+    {
+     "line": 8,
+     "words": "apparatus, where present, is not included"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The older introduction in the American series reports only two ancient references to Athenagoras, by Methodius and Philip of Side, and notes that Eusebius says nothing of him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 11347,
+     "words": "the name of Athenagoras is scarcely ever mentioned"
+    },
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 11357,
+     "words": "is very remarkable that Eusebius should have been altogether silent"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Philip of Side, in a later excerpt, calls Athenagoras first head of the Alexandrian school and has the plea addressed to Hadrian and Antoninus. Maran rejects both; the American introduction thinks the headship probably wrong.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 15228,
+     "words": "Scholae Alexandrinae primus praefuit Athenagoras"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 15263,
+     "words": "cum Apologiam Athenagorae imperatoribus Adriano"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 15266,
+     "words": "Non libenter crediderim Athenagoram"
+    },
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 11372,
+     "words": "but this is probably incorrect"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Chapter 36 puts off discussing the resurrection. The American introduction thinks his treatise On the Resurrection was probably written somewhat later. The Library's note says some question whether that treatise is his.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1590,
+     "words": "ἀνακείσθω μὲν ὁ περὶ τῆς ἀναστάσεως"
+    },
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 11369,
+     "words": "this work was composed somewhat later than"
+    },
+    {
+     "file": "athenagoras_de-resurrectione-grc_otto1857.txt",
+     "line": 9,
+     "words": "Attribution to Athenagoras is held by many but questioned by some"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "Where it was presented is uncertain. Goodspeed thinks probably Rome, citing chapter 16; Maran links it to the emperor's journey through Greece, Syria and Egypt in 176.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt",
+     "line": 15577,
+     "words": "wahrscheinlich zu Rom (c. 16)"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 15436,
+     "words": "imponere videtur susceptum hoc anno iter a M. Aurelio"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The charges and the treatment Christians ask to be freed from",
+   "ref": "chapters 1-3",
+   "lines": [
+    75,
+    201
+   ],
+   "anchor": {
+    "line": 179,
+    "words": "Τρία ἐπιφημίζουσιν ἡμῖν ἐγκλήματα"
+   },
+   "speaker": "Athenagoras",
+   "questions": [
+    "C9.S1",
+    "C12.S6"
+   ],
+   "establishes": "He says Christians are plundered and then attacked in body and life for their name; three charges are made against them; he asks for trial on deeds.",
+   "limit": "An advocate's own account, addressed to the emperors. It shows what he says was done and alleged; it gives no numbers and no particular cases here."
+  },
+  {
+   "id": "p2",
+   "label": "God the Father, the Son as God's Word, and the Spirit",
+   "ref": "chapter 10",
+   "lines": [
+    404,
+    445
+   ],
+   "anchor": {
+    "line": 410,
+    "words": "γὰρ καὶ υἱὸν τοῦ θεοῦ"
+   },
+   "speaker": "Athenagoras",
+   "questions": [
+    "C2.S3",
+    "C2.S4"
+   ],
+   "establishes": "God the Father, God the Son and the Holy Spirit are one in power, distinct in order. The Son is the Father's first offspring, yet did not come into being; the Spirit flows from God.",
+   "limit": "One apologist's explanation to non-Christian rulers, answering a charge of atheism. It is his wording, not a formal statement by a church body.",
+   "read_with": "Chapter 24 (from line 1074) returns to the three."
+  },
+  {
+   "id": "p3",
+   "label": "Loving enemies, ordinary believers, and judgment",
+   "ref": "chapters 11-12",
+   "lines": [
+    446,
+    520
+   ],
+   "anchor": {
+    "line": 473,
+    "words": "ἂν ἰδιώτας καὶ χειροτέχνας καὶ γραΐδια"
+   },
+   "speaker": "Athenagoras",
+   "questions": [
+    "C10.S7",
+    "C3.S1"
+   ],
+   "establishes": "He quotes the command to love enemies, says unlearned Christians, craftsmen and old women show its worth in deeds, and says Christians live so because they expect to answer to God.",
+   "limit": "A contrast drawn with philosophers to commend Christians. It shows that he counts such people among them, not their numbers or how consistently they lived so.",
+   "read_with": "Chapter 31 (from line 1401) on life after death and judgment."
+  },
+  {
+   "id": "p4",
+   "label": "Why Christians offer no sacrifices and do not worship images",
+   "ref": "chapters 13-15",
+   "lines": [
+    521,
+    607
+   ],
+   "anchor": {
+    "line": 527,
+    "words": "οὐ δεῖται αἵματος οὐδὲ"
+   },
+   "speaker": "Athenagoras",
+   "questions": [
+    "C11.S2",
+    "C2.S8"
+   ],
+   "establishes": "He says the Maker needs no blood or incense, only a bloodless sacrifice and reasoned worship; points out that cities disagree about their gods; and refuses to worship images because matter is not God.",
+   "limit": "A defence against the charge of atheism, using his own account of other peoples' worship. It addresses images in worship, not every kind of picture.",
+   "read_with": "Chapters 16-18 continue the argument; chapter 26 (from line 1183) says demons draw people to the idols, while the gods named were once human beings."
+  },
+  {
+   "id": "p5",
+   "label": "Angels, the ruler of matter, and demons",
+   "ref": "chapters 24-25",
+   "lines": [
+    1074,
+    1182
+   ],
+   "anchor": {
+    "line": 1118,
+    "words": "ὁ τῆς ὕλης καὶ τῶν ἐν αὐτῇ εἰδῶν ἄρχων"
+   },
+   "speaker": "Athenagoras",
+   "questions": [
+    "C13.S1",
+    "C13.S4",
+    "C2.S7"
+   ],
+   "establishes": "God made angels free and gave them charge of parts of creation. The ruler of matter and others fell; giants came from angels and virgins; the giants' souls are wandering demons.",
+   "limit": "One writer's account, which he grounds in the prophets and sets beside poets and philosophers. His term here is \"ruler of matter\". It should not be taken as every Christian's view."
+  },
+  {
+   "id": "p6",
+   "label": "Chastity, the kiss, marriage and remarriage",
+   "ref": "chapters 32-33",
+   "lines": [
+    1441,
+    1505
+   ],
+   "anchor": {
+    "line": 1488,
+    "words": "καταγηράσκοντας ἀγάμους"
+   },
+   "speaker": "Athenagoras",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "He says look, thought and kiss are guarded; Christians marry for children; many men and women grow old unmarried, hoping to be closer to God; remarriage, even after a wife's death, is veiled adultery.",
+   "limit": "An ideal stated to rulers by one apologist to refute charges of incest. It does not show how widely the rule on remarriage was held or kept."
+  },
+  {
+   "id": "p7",
+   "label": "Bloodshed, slaves, abortion, exposure and the resurrection",
+   "ref": "chapters 35-36",
+   "lines": [
+    1534,
+    1595
+   ],
+   "anchor": {
+    "line": 1539,
+    "words": "δοῦλοί εἰσιν ἡμῖν"
+   },
+   "speaker": "Athenagoras",
+   "questions": [
+    "C8.S5",
+    "C8.S3",
+    "C9.S4",
+    "C12.S1",
+    "C3.S6"
+   ],
+   "establishes": "He says Christians have slaves, some more and some fewer; they avoid gladiator and beast shows, will not watch even a just execution, call abortion murder, reject exposing infants, and expect bodily resurrection.",
+   "limit": "Said to disprove cannibalism: the author's claim about Christian practice. The slaves appear as witnesses who accused no one; the letter from Gaul in Eusebius reports servants who did."
+  },
+  {
+   "id": "p8",
+   "label": "Guesses of poets and philosophers, and the prophets",
+   "ref": "chapter 7",
+   "lines": [
+    311,
+    336
+   ],
+   "anchor": {
+    "line": 328,
+    "words": "προφήτας μάρτυρας"
+   },
+   "speaker": "Athenagoras",
+   "questions": [
+    "C11.S3",
+    "C2.S4"
+   ],
+   "establishes": "He says poets and philosophers sought God by their own conjecture and disagreed, while Christians have prophets whose mouths the Spirit moved like instruments.",
+   "limit": "His argument for ranking Christian teaching above human opinion. Chapter 9 names the prophets as Moses, Isaiah, Jeremiah and the rest, so this concerns scripture's prophets, not prophets of his own day.",
+   "read_with": "Chapters 5-6 (from line 230) cite poets and philosophers in support of one God; chapter 9 (from line 381) names the prophets."
+  }
+ ]
+}

@@ -10,7 +10,7 @@
   23975,
   30952
  ],
- "in_brief": "Gregory, bishop of Rome, wrote this guide for bishops to John of Ravenna at the start of his own time in office. It covers who should rule, how to live, how to teach different kinds of people, and how to guard against pride. It states ideals, not what bishops did.",
+ "in_brief": "Gregory, bishop of Rome, wrote this guide to a bishop's office for John of Ravenna at the start of his own time in office. It covers how to come to rule, how to live, how to teach different kinds of people, and how to remember one's own weakness. Its editor warns of far-fetched readings of Scripture.",
  "claims": [
   {
    "id": "c1",
@@ -168,7 +168,7 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "Barmby says Augustine appears to have taken it to England, on King Alfred's word, and that Alfred translated or paraphrased it into West Saxon.",
+   "statement": "Barmby says the monk Augustine appears to have taken it to England, on King Alfred's word, and that Alfred translated or paraphrased it into West Saxon.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -226,6 +226,23 @@
     {
      "line": 24104,
      "words": "critical knowledge is frequently at fault; and far-fetched mystical"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Barmby reports that Licinianus, a bishop in Spain, praised the book highly but feared its standard for bishops might prove too high for ordinary attainment.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24022,
+     "words": "among the Epistles one addressed to Gregory from Licinianus"
+    },
+    {
+     "line": 24024,
+     "words": "though a fear is expressed lest the standard required"
     }
    ]
   }
@@ -309,7 +326,7 @@
     "C6.S8"
    ],
    "establishes": "Gregory warns those in charge against bad example, and tells those under them not to attack blameworthy superiors but to keep the yoke of reverence.",
-   "limit": "Counsel to subordinates and superiors in general, using Saul and David. It is one writer's view and does not say what was done about offenders."
+   "limit": "Counsel to subordinates and superiors in general, using Saul and David. It is one writer's view of how to bear bad superiors, not a rule for how offenders were dealt with."
   },
   {
    "id": "p5",
@@ -328,7 +345,7 @@
     "C8.S3"
    ],
    "establishes": "Gregory tells servants not to despise their masters, and masters that those they hold are their equals by nature and fellow-servants.",
-   "limit": "It affirms equal nature while upholding servants' obedience. It does not ask masters to free anyone."
+   "limit": "Moral counsel on conduct within servitude: it affirms equal nature while upholding servants' obedience. It is not evidence of how households behaved."
   },
   {
    "id": "p6",
@@ -348,7 +365,8 @@
     "C4.S7"
    ],
    "establishes": "Gregory says givers only dispense what is not their own, and that alms cannot buy freedom to go on sinning; he warns the covetous of judgment.",
-   "limit": "Exhortation to hearers, resting on quoted Scripture. It speaks of alms redeeming sins, and should be read with that sentence whole."
+   "limit": "Exhortation to hearers, resting on quoted Scripture. It speaks of alms redeeming sins, and should be read with that sentence whole.",
+   "read_with": "Part III, ch. 21, lines 28542-28600, where Gregory says giving to the needy pays a debt of justice"
   },
   {
    "id": "p7",

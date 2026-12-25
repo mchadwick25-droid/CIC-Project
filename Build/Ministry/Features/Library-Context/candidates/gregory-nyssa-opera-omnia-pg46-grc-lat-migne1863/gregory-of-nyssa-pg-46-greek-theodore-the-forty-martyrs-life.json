@@ -1,0 +1,446 @@
+{
+ "schema_version": 1,
+ "work_key": "gregory-nyssa-opera-omnia-pg46-grc-lat-migne1863/gregory-of-nyssa-pg-46-greek-theodore-the-forty-martyrs-life",
+ "file": "gregory-nyssa_opera-omnia-pg46-grc-lat_migne1863.txt",
+ "title": "Gregory of Nyssa: sermons on usury and the poor, on Theodore and the Forty Martyrs, and the Life of Gregory the Wonderworker (Greek)",
+ "row_ids": [
+  "gregory-nyssa_opera-omnia-pg46-grc-lat_migne1863--sermons-martyrs-thaumaturgus-usurers-pg-46-greek"
+ ],
+ "work_lines": [
+  32111,
+  69877
+ ],
+ "in_brief": "Greek sermons by Gregory of Nyssa on lending, love of the poor and the martyrs, with his Life of Gregory the Wonderworker, in Migne's volume 46. Some were preached during a fast or on martyr commemorations. The Life tells of wonders, and older editors disputed the creed it quotes. The scan has errors: check any quotation against the page.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The sermon against usurers is headed as by Gregory, bishop of Nyssa; the Life of Gregory the Wonderworker is headed as by the same author.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32117,
+     "words": "ΑΓΊΟΙΣ ΓΡΗΓΟΡΙΟΥ͂"
+    },
+    {
+     "line": 65211,
+     "words": "ΤΟΥ ΔΑΥ̓ΤΟΥ ΕἸΙΣΤΟΝ ΒΙΟΝ ΤΟΥ͂ ΔΓΙΟΥ͂ ΓΡΗΓΟΡΙΟΥ͂"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "The usury sermon ends by sending borrowers to the writing of \"our\" Father Basil, who, it says, dealt with them more than with greedy lenders.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33693,
+     "words": "Πατὴρ ἡμῶν Βασίλειος ἐν τῷ ἰδίῳ"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "In the second homily on the Forty Martyrs the speaker praises the great Basil, who had honoured these saints with his wisdom before him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56844,
+     "words": "εἴτε τὸν πρὸ ἡμῶν διὰ"
+    },
+    {
+     "line": 56853,
+     "words": "οὕτως οὐδὲ τὸν μέγαν Βασίλειον"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The works are in Greek. The file's header says the Latin column beside them is garbled in this scan and cannot be used.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: grc (Greek column; the parallel Latin translation column is garbled"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "This is volume 46 of Migne's Greek Patrology, printed at Paris; the file gives 1863 as the archive catalogue's date, the title page year not being legible.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1863 (archive.org catalogue date; the title-page year is not legible"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The repository's header calls this scan a second witness only, with character errors in the Greek. Nothing is quotable until checked against the page image.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Second witness for quotation: nothing here is quotable until the passage is checked"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The first sermon on love of the poor is preached during a fast: two earlier days had dealt with the pleasures of throat and belly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33755,
+     "words": "Ἐπειδὴ τοίνυν ἐν δύο ταῖς προλαδούσαις ἡμέραις,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The homily on Theodore addresses a crowd from town and country who have gathered at the martyr's holy place in winter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54175,
+     "words": "βασίλειον ἱεράτευμα, οἱ πανταχόθεν ἀστιχοί τε χαὶ"
+    },
+    {
+     "line": 54179,
+     "words": "χαὶ ταῦτα ὥρᾳ"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The Theodore homily says the speaker believes the martyr calmed the barbarian storm and halted the Scythian war the year before.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54203,
+     "words": "ὡς πιστεύομεν, χαὶ τοῦ παρελθόντος ἐνιαυτοῦ τὴν"
+    },
+    {
+     "line": 54205,
+     "words": "ἀγρίων Σκυθῶν ἔστησε πόλεμον"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "The second homily on the Forty Martyrs marks their commemoration, which the speaker says he announced to his hearers the day before.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56735,
+     "words": "Ἐγὼ δὲ μνήμην μαρτύρων τελῶν, καὶ ταύτην τῇ"
+    },
+    {
+     "line": 56736,
+     "words": "προτεραίᾳ χηρύξας ὑμῖν"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "That homily speaks from family involvement: the speaker's mother arranged the first festival over the martyrs' relics and summoned him to it while he was still a layman.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57545,
+     "words": "ἡ μήτηρ ἡ"
+    },
+    {
+     "line": 57562,
+     "words": "νέον ὄντα, κὰν τοῖς λαϊχοῖς ἀριθμούμενον"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "genre",
+   "statement": "The Life of Gregory the Wonderworker is a speech of praise to a gathered audience. It refuses the customary non-Christian rules for such speeches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65231,
+     "words": "τοῦ παρόντος ἡ μῶν συλλόγον. Γρηγόριος γὰρ ὁ Μέγας,"
+    },
+    {
+     "line": 65356,
+     "words": "τὴν τῶν ἔξω συνήθειαν ταῖς τεχνιχαῖς τῶν ἐγχωμίων"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "At the end of the Life, the author says other wonders are still remembered. He left them out to spare unbelieving hearers, who might take the truth for falsehood because of its greatness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69856,
+     "words": "Ἔστι δὲ καὶ ἄλλα τῇ μνήμῃ μέχρι"
+    },
+    {
+     "line": 69858,
+     "words": "ματα, ἅπερ φειδόμενοι τῆς ἀπιστούσης ἀχοῇς"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The volume prints other works between these, such as a sermon on the deity of Son and Spirit, so the line range given here is not all one work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40891,
+     "words": "ΠΕΡῚ ΘΕΟΤΗΤΟΣ ΥἹΟΥ͂ ΚΑΙ ΠΝΕΥΜΑΤῸΣ"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The creed in the Life's vision story is disputed. The American Ante-Nicene editor thinks it very doubtful as the Wonderworker's work; he reports Lardner calling it a fourth-century fabrication and Cave judging more favourably.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 1001,
+     "words": "But it is very doubtful whether"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 1011,
+     "words": "Lardner thinks it a fabrication of the fourth"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 1013,
+     "words": "learned judgment is more favourable"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "The second homily on the Forty Martyrs is headed as a speech of praise delivered in the martyrs' shrine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56704,
+     "words": "ΔΟΓῸΣ ΕΓΚΩΜΙΑΣΤΙ͂ΚΟΣ"
+    },
+    {
+     "line": 56707,
+     "words": "ΡΗΘΕΙΣῈΝΤΩ ΜΑΛΡΤΥΡΙΩ"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "For a calendar year: the openings, endings and passages cited from each of these works, and the file header. The usury sermon's Latin footnote on dating (near line 32235) is too damaged to rely on."
+  },
+  {
+   "field": "place",
+   "looked_in": "For a named town where each sermon was preached: the headings, openings and cited passages of each work. The village and nearby town in lines 57508-57510 belong to the healing story, not to the place of preaching."
+  },
+  {
+   "field": "transmission",
+   "looked_in": "The file header and the sampled editor's footnotes, which are damaged in this scan."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Give, or lend without interest; do not shut the door",
+   "ref": "Against Those Who Lend at Interest, close",
+   "lines": [
+    33599,
+    33696
+   ],
+   "anchor": {
+    "line": 33628,
+    "words": "Ἐγὼ πρῶτον μὲν τὸ δωρεῖσθαι χηρύσσω"
+   },
+   "speaker": "Gregory, after a usurer's story; he reports usurers' grumbled objections",
+   "questions": [
+    "C10.S5"
+   ],
+   "establishes": "Answering lenders who threaten to stop lending, he urges giving first, then lending without interest, and holds refusal and usury alike punishable.",
+   "limit": "One preacher's moral demand; it does not show what lenders in his town did. Greek read from an uncorrected scan."
+  },
+  {
+   "id": "p2",
+   "label": "Fasting that opens the house to captives and homeless",
+   "ref": "On the Love of the Poor, first sermon",
+   "lines": [
+    33919,
+    34086
+   ],
+   "anchor": {
+    "line": 34001,
+    "words": "Πλῆθος γὰρ αἰχμαλώτων"
+   },
+   "speaker": "Gregory, preaching",
+   "questions": [
+    "C10.S4",
+    "C7.S5"
+   ],
+   "establishes": "Fasting from food is worthless without turning from wrong; he points to many captives, strangers and homeless beggars at people's doors and asks hearers to take them in.",
+   "limit": "One preacher's exhortation and description of his own present time; it does not show how hearers responded."
+  },
+  {
+   "id": "p3",
+   "label": "Do not shun the diseased who share your nature",
+   "ref": "On the Love of the Poor, second sermon",
+   "lines": [
+    35201,
+    35476
+   ],
+   "anchor": {
+    "line": 35214,
+    "words": "Λὕτη δέ ἐστι, τὸ μὴ ἀλλοτριοῦσθαι"
+   },
+   "speaker": "Gregory, preaching; he relates the sufferers' complaints",
+   "questions": [
+    "C10.S4",
+    "C12.S4"
+   ],
+   "establishes": "He urges care for people wasted by a grave disease, describes their disfigurement and begging, and says they are driven from homes, gatherings and shared water.",
+   "limit": "A vivid sermon picture meant to move hearers; it does not measure how common such exclusion was. He speaks of a grievous sickness; giving it a modern name would be our inference."
+  },
+  {
+   "id": "p4",
+   "label": "At the martyr's shrine: paintings, relics, dust and prayer",
+   "ref": "Encomium on Theodore",
+   "lines": [
+    54254,
+    54425
+   ],
+   "anchor": {
+    "line": 54358,
+    "words": "ἁγιασμὸν χαὶ εὐλογίαν τὴν ἐπαφὴν εἶναι"
+   },
+   "speaker": "Gregory, preaching at the shrine",
+   "questions": [
+    "C13.S5",
+    "C7.S4"
+   ],
+   "establishes": "He describes a painted, richly built shrine, visitors who believe touching the coffin brings blessing, dust taken where allowed as a gift, and requests for the martyr's intercession.",
+   "limit": "One preacher's description and endorsement at one shrine; it is not a survey of other churches. Greek read from an uncorrected scan."
+  },
+  {
+   "id": "p5",
+   "label": "Relics at the family village, parents buried beside them",
+   "ref": "Second homily on the Forty Martyrs, later part",
+   "lines": [
+    57497,
+    57596
+   ],
+   "anchor": {
+    "line": 57502,
+    "words": "πατέρων τὰ σώματα τοῖς τῶν στρατιωτῶν"
+   },
+   "speaker": "Gregory, telling his own experiences",
+   "questions": [
+    "C13.S5",
+    "C13.S7",
+    "C3.S6"
+   ],
+   "establishes": "He says the martyrs' dust is shared through the world, that he laid his parents beside relics for the resurrection, and recounts a soldier's healing and his own dream.",
+   "limit": "His own testimony, told to show the martyrs live and act. He says he met the healed soldier, who was telling everyone; the dream rests on his word alone."
+  },
+  {
+   "id": "p6",
+   "label": "The creed received in a night vision",
+   "ref": "Life of Gregory the Wonderworker",
+   "lines": [
+    66419,
+    66643
+   ],
+   "anchor": {
+    "line": 66532,
+    "words": "γὰρ λέγεται παρὰ τῆς"
+   },
+   "speaker": "Gregory of Nyssa as narrator, reporting what is said; then the creed's words",
+   "questions": [
+    "C2.S3",
+    "C6.S4"
+   ],
+   "establishes": "The Life tells that, at the request of the Lord's mother, John gave Gregory a Trinitarian creed, which it quotes, saying his church still keeps the writing from his hand.",
+   "limit": "A later writer's account, marked as report. It is not independent proof of the vision or the handwritten copy, and editors have disputed whether the creed is the Wonderworker's."
+  },
+  {
+   "id": "p7",
+   "label": "Persecution and the bishop's advice to flee",
+   "ref": "Life of Gregory the Wonderworker",
+   "lines": [
+    68811,
+    69029
+   ],
+   "anchor": {
+    "line": 68984,
+    "words": "γίνεται τῇ Ἐχχλησίᾳ μιχρὸν ὑποχωρῆσαι"
+   },
+   "speaker": "Gregory of Nyssa as narrator",
+   "questions": [
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "An imperial order demands that Christians return to the old worship. Amid arrests, torture and families informing on each other, the Wonderworker advises the church to withdraw for a while, and leaves first himself.",
+   "limit": "A praising biography's account of an earlier persecution, told by an admirer who defends the flight."
+  },
+  {
+   "id": "p8",
+   "label": "Martyr festivals offered to new converts",
+   "ref": "Life of Gregory the Wonderworker",
+   "lines": [
+    69466,
+    69520
+   ],
+   "anchor": {
+    "line": 69513,
+    "words": "ἐπαφῆχεν αὐτοῖς ταῖς τῶν ἁγίων μαρτύρων"
+   },
+   "speaker": "Gregory of Nyssa as narrator",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "He says that after the persecution the Wonderworker set up festivals for the martyrs and let the people rejoice at them, since bodily pleasures kept many simple people attached to idols.",
+   "limit": "The biographer's explanation and praise of the policy, written after the event."
+  }
+ ]
+}
