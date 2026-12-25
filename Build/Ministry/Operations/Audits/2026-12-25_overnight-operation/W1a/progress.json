@@ -1,24 +1,22 @@
 {
  "workstream": "W1a",
- "updated_utc": "2026-12-25T05:59Z",
+ "updated_utc": "2026-12-25T06:03Z",
  "done": [
   "screening of all four worlds",
-  "syr: every claim record read; highest-risk records checked against sources",
-  "alx: every claim record read; highest-risk records checked against sources"
+  "syr, alx, desert: every claim record read; highest-risk records checked against sources"
  ],
  "in_progress": [
-  "desert"
+  "cappadocian"
  ],
  "remaining": [
-  "cappadocian",
   "second pass in risk order"
  ],
  "blockers": [],
  "counts": {
   "screened": 455,
-  "examined": 218,
-  "source_verified": 50,
-  "candidate_prepared": 37,
+  "examined": 311,
+  "source_verified": 67,
+  "candidate_prepared": 51,
   "independently_checked": 0,
   "unresolved": 0
  },

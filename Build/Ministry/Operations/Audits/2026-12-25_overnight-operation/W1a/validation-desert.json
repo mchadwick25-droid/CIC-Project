@@ -1,0 +1,31 @@
+{
+ "candidates": 14,
+ "baseline_findings": 77,
+ "overlay_findings": 89,
+ "diff": {
+  "readability": {
+   "new": [],
+   "gone": [
+    "desert.dw.marriage-ending: positions[1] scores FK grade 10.3, above the ceiling of 10"
+   ]
+  },
+  "status-ready": {
+   "new": [
+    "desert.demo.center-coming-to-belief: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.demo.honest-limit-scripture-difficulty: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.demo.identity-collision-divorce: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.demo.identity-collision-womens-authority: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.demo.lament-suffering: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.dw.judgment-and-resurrection: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.dw.marriage-ending: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.dw.melitian-power: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.limit.doubt-and-doctrine: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.limit.f2-scripture-detail: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.limit.original-sin-eucharist-faith: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.limit.outsiders-condemned: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.limit.tithe: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic"
+   ],
+   "gone": []
+  }
+ }
+}

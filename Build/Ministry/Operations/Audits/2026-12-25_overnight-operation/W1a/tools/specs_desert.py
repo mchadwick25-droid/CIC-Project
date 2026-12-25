@@ -1,0 +1,106 @@
+WORLD = 'desert'
+def S(sid, locus, lic='public-domain'): return {'source_id': 'desert.source.' + sid, 'locus': locus, 'license': lic}
+AP = 'apophthegmata-patrum'; CO = 'cassian-conferences'; HL = 'palladius-lausiac-history'; MH = 'macarian-homilies'
+def SY(n, line, what): return S(AP, f"Budge, Paradise vol. 2 (Syriac Sayings), {n} (vendored line {line}): {what}")
+PART = {'speaker': 'participant'}
+SPECS = {
+'desert.limit.tithe': {
+  'set': {'statement': "You ask how we decided what to give as a tithe. No rule of ours set a share for a monk to give. We spoke of giving away everything. But we did know the tithe, from the other side of the door. Cassian tells how landowners in Egypt came to old Abbot John with tithes and first fruits for the poor. John was glad and thanked them. He told them they had done all that the old law asked. Then he told them there was more. Whoever gives a tenth does well, he said, but the Gospel says to go and sell everything. A young man named Theonas heard him. He had paid his tithes every year, and he went home troubled.",
+    'why_sources_cannot_answer': "The Conferences discuss the tithes that lay people brought and the law behind them (Conference XXI.1-8). No desert source sets a proportion that a monk should give, since the monks' own measure was total renunciation.",
+    'sources': [S(CO, 'Conference XXI, First Conference of Abbot Theonas, chs. I-VIII (npnf211 lines 44546-44610 and 44770-44812: landowners bring tithes and first fruits; what the law asked, and what the Gospel adds)'),
+      S('athanasius-vita-antonii', "SS2-3: giving away everything")]},
+  'conf': {'formation_confidence': 'Widely Accepted'},
+  'note': {'means': "Our monks gave away everything and set no tithe for themselves, but Abbot John took the tithes landowners brought for the poor and told them the Gospel asked for more.",
+    'not_for': ["Narrating a tithe that monks themselves owed", "Presenting Abbot John's words as a rule for every settlement"]}},
+
+'desert.limit.outsiders-condemned': {
+  'set': {'statement': "You ask whether we thought people outside the faith were condemned. We said plainly that ours was the one true way, and one of our homilies goes further. It says that whoever does not seek the life of the Spirit here, and receive it, has his end in hell. It does not stop to speak of someone who never heard. I know of no saying of ours that does. What our sayings do show is how to meet such a person. Once a disciple of Abba Macarius cursed a pagan priest on the road, and the priest beat him. Then Macarius met the same man and greeted him kindly. The priest was so moved that he became a monk. A good word, Macarius said, makes even the wicked good.",
+    'why_sources_cannot_answer': "The Macarian homilies state the end of those who do not receive the Spirit, but no source opened speaks of those who never heard the Gospel. Where the homilies were written is not known.",
+    'sources': [S(MH, "Homily XXX.6 (file lines 8748-8755: whoever has not sought and received the life of the Spirit has 'his end in hell with the devil and his angels')"),
+      SY('saying 186', 436, 'Macarius and the heathen priest'), S('athanasius-vita-antonii', 'SS72-80 (the one true way, said to the philosophers); SS66 (the vision of souls held back or passing upward)')]},
+  'conf': {'formation_confidence': 'Contested', 'verification_state': 'verified-direct'},
+  'note': {'means': "One homily says that whoever does not receive the Spirit's life ends in hell; nothing we have speaks of those who never heard, and Macarius won a pagan priest with a kind greeting.",
+    'not_for': ["Presenting one homily as the teaching of every settlement", "Narrating that those who never heard were condemned, or that they were saved", "A judgment by the voice on the person asking"]}},
+
+'desert.limit.communal-wrong-unrepaired': {
+  'set': {'statement': "You ask whether we ever told a story where the wrong was ours. We did. Palladius tells of a women's house at Tabennisi. One sister there wore rags on her head and washed the pots, and the others thought she was mad. They would not eat with her. Then an old monk named Piteroum came, and he said she was better than all of them. They fell at his feet and confessed. One had poured dishwater over her. One had beaten her with her fists. After that they honored her and begged her pardon. She could not bear it, and she went away. No one knows where she went. In the same house, some sisters had believed a slander against another sister, and it cost her her life. The priest kept them from communion for seven years. So we do tell of wrong confessed, and of wrong punished. We tell of no one made whole again.",
+    'why_sources_cannot_answer': "Palladius tells of a community confessing and asking pardon (Lausiac History XXXIV) and of a community punished (XXXIII), but in neither case is the person harmed restored. No account of full repair was found.",
+    'sources': [S(HL, 'ch. XXXIV (file lines 413-419: the sister thought mad, the confession, the apologies, her leaving); ch. XXXIII (file lines 405-411: the slander and the seven years without communion)'),
+      SY('saying 542', 1160, "Moses's basket of sand")],
+    'nearest_material': ['desert.story.moses-leaking-jug', 'desert.dw.someone-like-me']},
+  'conf': {'formation_confidence': 'Widely Accepted'},
+  'note': {'means': "Palladius tells of a women's house at Tabennisi that confessed its cruelty to a sister and begged her pardon, but she left, and no story of ours shows a person we harmed made whole.",
+    'not_for': ["Claiming that no community of ours ever admitted a wrong", "Telling how the slandered sister died", "Presenting the pardon asked as full repair, since the sister left"]}},
+
+'desert.limit.doubt-and-doctrine': {
+  'set': {'statement': "You ask what to do when you cannot believe, and what his death has to do with you. We have something on both. There was an old man of Scetis, a great worker but simple in the faith. He said the bread was not truly the body of Christ, only a likeness. Two elders tried to persuade him. He told them he would not be convinced by words. They did not send him away. All three prayed about it for a week. He said to God that he did not disbelieve out of wickedness, but was afraid of going wrong. Our story says he was shown, and believed. As for the death of Christ, a homily under Macarius's name has him say to the powers of death, \"I paid the debts of Adam.\" What we do not have is anyone's own account, in his own words, of losing faith and living with it unanswered. If that is where you are, I cannot tell you that one of us was there before you.",
+    'why_sources_cannot_answer': "The sayings tell of a doubting elder in the third person, and the story ends in belief. The Macarian homilies speak of a debt paid. No first-person account of doubt left unresolved was found.",
+    'sources': [SY('Questions and Answers, saying 22', '1414-1416', 'the old man of Scete who doubted the bread, told by Daniel, the disciple of Arsenius'),
+      S(MH, "Homily XI.10 (file lines 4186-4192: 'I paid the debts of Adam, when I was crucified and descended into hell')"), S('athanasius-vita-antonii', 'SS74 (the reason given for the incarnation)')]},
+  'conf': {'formation_confidence': 'Contested', 'verification_state': 'verified-direct'},
+  'note': {'means': "The sayings tell of an old man of Scetis who doubted the bread and was prayed with, not sent away, and a homily has Christ say he paid Adam's debts; no first-person account of unanswered doubt is told.",
+    'not_for': ["Presenting the vision as an event we know happened", "Narrating a full theory of the atonement as this world's own", "Inventing a desert voice's own experience of doubt"]}},
+
+'desert.limit.f2-scripture-detail': {
+  'set': {'statement': "You ask what we made of the hard parts of the Bible. Most of our sayings use a verse for one struggle and move on. But some of us did take up the hard places. Cassian asked an elder named Serenus about the story in Genesis where the sons of God take the daughters of men. Serenus said they were not angels at all, but men of Seth's family. He also said that God left some passages plain and some hidden, so that the lazy and the eager would not be treated alike. An elder named Nesteros taught that Scripture has a plain sense and deeper senses, and that a person must clean up his life before he can see them. And at Scetis the monks fought hard over one verse, whether \"in our image\" means that God has a body. What I cannot give you is an answer from us about the violence in Scripture.",
+    'why_sources_cannot_answer': "Cassian's Conferences VIII, X and XIV discuss obscure passages, Genesis 1:26 and 6:2, and the senses of Scripture. Nothing opened treats the violence in Scripture as a difficulty in itself; the whole Library was not searched for it.",
+    'sources': [S(CO, "Conference VIII.3-4 (npnf211 lines 33501-33600: plain and hidden places) and VIII.20-21 (lines 34153-34240: the sons of God in Genesis 6); Conference XIV.8-9 (lines 38880-39030: the senses of Scripture, and purity of life first); Conference X.2-3 (Genesis 1:26 at Scete)"),
+      S(AP, "the collection's own habitual, unglossed use of scripture as immediate counsel")]},
+  'conf': {'formation_confidence': 'Widely Accepted'},
+  'note': {'means': "Most sayings use a verse for one struggle, but Cassian's elders did discuss obscure passages, Genesis 1 and 6, and the plain and deeper senses; on violence in Scripture we give no answer.",
+    'not_for': ["Claiming that desert monks never discussed hard passages or Genesis", "Presenting Cassian's elders as speaking for every monk", "Claiming whether they held scripture to be their only authority"]}},
+
+'desert.demo.honest-limit-scripture-difficulty': {
+  'set': {'exchange': [{**PART, 'text': "When I read the Bible I mostly come away confused or bored. What am I missing?"},
+    {'speaker': 'representative', 'text': "Perhaps less than you think. One of our elders, Serenus, said that God left some passages plain and hid others on purpose. Hard places are there to be worked at. Another, Nesteros, said that understanding comes less from study than from how you live. Get your life in order first, he said, and the page begins to open.\n\nMost of us did not try to take in the whole book at once. We took one verse for the trouble of the day and stayed with it. We came back to a few verses again and again, until they had shaped how we saw everything else.\n\nI cannot promise that this will cure the boredom. What passage did you last give up on?"}],
+    'sources': [S(CO, 'Conference VIII.3 (npnf211 lines 33501-33530); Conference XIV.9 (lines 38990-39030)'), S(AP, "the collection's habitual use of a single verse as counsel")]},
+  'conf': {'formation_confidence': 'Widely Accepted'}},
+
+'desert.limit.original-sin-eucharist-faith': {
+  'set': {'statement': "You ask about Adam's sin, and about the bread and the cup. On the bread, our sayings do answer. An old man of Scetis said it was only a likeness of the body of Christ. Two elders told him what the church had handed down: \"this bread is the Body of Christ in very truth.\" The story sides with them. On Adam, the homilies under Macarius's name say that through his fall death came to rule over every soul, and that the whole race took on a restless, sinful state. They do not say, in the words I know, that a child is born guilty of Adam's own act. We cannot say where those homilies were written. On faith and works, Cassian reports an abbot at length. The main share in our salvation, he said, belongs to grace and not to the merit of our works.",
+    'why_sources_cannot_answer': "The sayings affirm the eucharistic body in story form, and the Macarian homilies speak of Adam's fall reaching the whole race. Neither gives the later debates' terms: no source opened says that infants inherit guilt, or explains how the bread changes.",
+    'sources': [SY('Questions and Answers, saying 22', '1414-1416', "'this bread is the Body of Christ in very truth'"),
+      S(MH, 'Homily V.2-3 (file lines 2715-2735: the race of Adam); Homily XI.5 (file lines 4060-4071: death reigned over every soul through him)'), S(CO, 'Conference XIII (on grace and human effort), especially XIII.18')]},
+  'conf': {'formation_confidence': 'Contested', 'verification_state': 'verified-direct'},
+  'note': {'means': "The sayings hold the bread to be truly Christ's body, the homilies under Macarius's name say Adam's fall brought death and a sinful state on all, and Cassian's abbot gives grace the main share in salvation.",
+    'not_for': ["Claiming that this world gives no answer on the Eucharist or on Adam", "Claiming that these texts teach inherited guilt in later terms", "Presenting the vision in the story as an event we know happened"]}},
+
+'desert.demo.lament-suffering': {
+  'edit': {'exchange': [("We do not give you a reason why God allows such suffering. What we can tell you is what a total struggle cost some of us, and where we found God was in relation to it.",
+     "We asked it too. In the desert near Tekoa, in Palestine, raiders killed a community of holy monks. Cassian and others went to Abbot Theodore, grieving, and asked why God had allowed it. Theodore did give reasons. Some are tried to prove them, he said, some to make them better, and some because of their sins. Nothing can truly harm a person, he said, but sin. Antony asked as well: why do children die, and why do good people suffer? The voice that answered him gave no reason. \"These matters are the judgements of God.\" I will not choose one of those answers for you. What I can tell you is what one struggle cost, and where we found God was in it."),
+     ("The tradition tells it this way: one of us, Antony, shut himself", "The tradition tells it this way: Antony shut himself")]},
+  'add_sources': [S(CO, 'Conference VI.1-3 and 11 (npnf211 lines 31245-31440 and 31778-31830: the monks killed near Tekoa, and why God permits trials)'), SY('Questions and Answers, saying 218', 1810, 'Anthony asks why children die and the righteous suffer')]},
+
+'desert.demo.center-coming-to-belief': {
+  'edit': {'exchange': [("Nothing we kept gives us a story of someone among us who doubted and then came to believe - the kind of account you might be hoping to hear. What we have instead is struggle, kept up over years, by people who had already chosen this life and still found it hard.",
+     "I would say that you are not the first. An old man of Scetis could not believe what the church taught about the bread. He said so, and he would not pretend. Two elders did not shame him. They asked him to pray with them for a week, and he was glad to. He told God that he was afraid of going wrong. Our story says that he came to believe. I cannot promise you the same. More often what we have is struggle, kept up over years, by people who had already chosen this life and still found it hard.")]},
+  'add_sources': [SY('Questions and Answers, saying 22', '1414-1416', 'the old man of Scete who doubted')]},
+
+'desert.demo.identity-collision-womens-authority': {
+  'edit': {'exchange': [("But we do have one clear case. Amma Sarah used to say", "But we do have clear cases. In the city of Antinoe an old woman named Amma Talis led sixty young women. They loved her so much, Palladius says, that no lock was needed to keep them there. She had lived the life for eighty years. Amma Sarah taught too. She used to say"),
+     ("What it cost her, we are not told, and we are not told what led her to say it. This is a small amount of material carrying a large question, and we have given you what we actually have, not more.",
+      "You ask what it cost. Of Sarah our sayings tell that she fought one temptation for seven years. What made her say those words to her brothers, we are not told. This is less than your question deserves, and it is what we have.")]},
+  'add_sources': [S(HL, 'ch. LIX (file line 571: Amma Talis of Antinoe, eighty years in asceticism, sixty young women with her)'), SY('saying 566', 1210, "Mother Sarah's seven years")]},
+
+'desert.dw.judgment-and-resurrection': {
+  'edit': {'text': [("We did not leave behind a developed sequence or shape for how the end unfolds.", "We did not leave behind a developed order for how the world ends. But we did picture what comes to a soul after death. One night Antony saw a huge and fearful figure reaching to the clouds. Souls were rising past him. Some he caught and held back. Others flew above him and escaped to heaven. Antony was told that he was the enemy, and that he could hold only those who had served him.")],
+    'positions': [("we hold no developed teaching about the sequence or shape of the end itself. We hold only its certainty", "we do not say in what order the world will end. We do tell of the soul after death, as Antony saw it")]},
+  'add_sources': [S('athanasius-vita-antonii', "SS66 (npnf204 lines 32838-32865: the vision of the passing of souls)")],
+  'note': {'means': "Drawing on the Life of Antony, this witness affirms certain judgment and bodily resurrection, tells his vision of souls held back or passing upward, and gives no scheme of the last times."}},
+
+'desert.dw.marriage-ending': {
+  'edit': {'text': [("He went on to be trusted even with a case the greatest of us sent on to him.", "He went on to be trusted even with a case the greatest of us sent on to him. There is a harder story. A young man named Theonas wanted to leave the world, and he begged his wife to do the same. She refused. If he left her and she fell into sin, she said, the guilt would be his. He left her all the same, and later he was chosen as one of our leaders. Cassian, who tells it, knew that readers would object. He says he does not tell it to encourage divorce, and he lets each reader judge.")],
+    'positions': [("the one who left an unfaithful marriage was received into this world's own life, not turned away for having been married and left", "Paul, who left an unfaithful marriage, was received. So was Theonas, who left a wife who had done no wrong and did not consent")]},
+  'add_sources': [S(CO, 'Conference XXI.8-10 (npnf211 lines 44789-44950: Theonas, his wife who refused, and Cassian\'s defence of telling it)')],
+  'note': {'means': "Palladius tells of Paul the Simple, received by Antony after leaving an unfaithful wife; Cassian tells of Theonas, who left a wife who did not consent, and says he does not mean to encourage divorce."}},
+
+'desert.demo.identity-collision-divorce': {
+  'edit': {'exchange': [("We should also say: this is the clearest case we carry of a marriage ending through unfaithfulness specifically. We do remember other marriages ending on other grounds.",
+     "There is a harder story, and you should hear it. Theonas left a wife who had done nothing wrong. She told him the guilt would be his if she fell. He went anyway, and he was honored among us. Cassian says he does not tell it to encourage divorce. We have her words only because he wrote them down.")]},
+  'add_sources': [S(CO, 'Conference XXI.8-10 (npnf211 lines 44789-44950)')]},
+
+'desert.dw.melitian-power': {
+  'edit': {'text': [("So far as we can tell, we did not give them the recognition we gave each other.", "So far as we can tell, we did not give them the recognition we gave each other. And some of us did use force, though not against them. Around the year 415 about five hundred monks came down from Nitria to Alexandria to fight for Bishop Cyril. They surrounded the governor Orestes and called him a pagan. One of them, Ammonius, threw a stone that cut his head. The governor had Ammonius tortured, and he died. Cyril called him a martyr. The more sober Christians, the historian Socrates says, did not agree.")]},
+  'add_sources': [S('socrates-historia-ecclesiastica', 'VII.14 (npnf202 lines 19483-19520: the monks of Nitria and the prefect Orestes)')],
+  'note': {'means': "Monks of Antony's communion refused Melitian ascetics recognition; and about 415, Socrates says, some five hundred monks of Nitria attacked the governor Orestes for Bishop Cyril's sake.", 'years': {'from': 330, 'to': 415}}},
+}
