@@ -1,6 +1,6 @@
 {
  "workstream": "W4",
- "updated_utc": "2026-12-25T06:07Z",
+ "updated_utc": "2026-12-25T06:58Z",
  "done": [
   "inventory and screen of 1,199 texts",
   "quotation match against the whole Library",
@@ -9,33 +9,37 @@
   "63 map stories read",
   "90 or so traditions of eras 2, 3, 5, 6 read",
   "findings and corrections",
-  "six improved drafts"
+  "six improved drafts",
+  "random samples with a fault rate: 30 people, 24 traditions, 12 councils",
+  "reviewer corrections to W4-018, 022, 039 and two drafts"
  ],
  "in_progress": [],
  "remaining": [
   "documented stories of eras 9 and 10 not in the sample",
-  "traditions of eras 4 and 7-10",
-  "people and council profiles",
+  "traditions and people outside the samples",
+  "the sentences of the sampled texts not reached (fault-rate/tally.csv)",
   "a fresh source check of the six drafts"
  ],
  "blockers": [],
  "counts": {
-  "screened": 665,
-  "examined": 479,
+  "screened": 607,
+  "examined": 497,
   "not_examined": 1,
-  "candidate_prepared": 31,
-  "source_verified": 23
+  "candidate_prepared": 40,
+  "source_verified": 49,
+  "unresolved": 5
  },
  "findings": {
   "blocking": 10,
-  "major": 21,
-  "minor": 16
+  "major": 24,
+  "minor": 24
  },
  "paths": {
   "findings": "findings.jsonl",
   "editorial": "editorial.jsonl",
   "correct": "examined-correct.jsonl",
   "corrections": "corrections/Corrections.md",
+  "fault_rate": "fault-rate/tally.csv",
   "drafts": "improved-drafts/",
   "status": "status.csv"
  }

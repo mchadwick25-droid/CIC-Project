@@ -1,0 +1,59 @@
+{
+ "people": {
+  "sampled": 30,
+  "rated": 30,
+  "texts_with_fault": 3,
+  "percent": 10,
+  "range95": [
+   3,
+   26
+  ],
+  "texts_with_major_fault": 1,
+  "major_percent": 3,
+  "major_range95": [
+   1,
+   17
+  ],
+  "sentences": 840,
+  "sentences_checked": 417,
+  "sentences_faulty": 3
+ },
+ "traditions": {
+  "sampled": 24,
+  "rated": 18,
+  "texts_with_fault": 6,
+  "percent": 33,
+  "range95": [
+   16,
+   56
+  ],
+  "texts_with_major_fault": 3,
+  "major_percent": 17,
+  "major_range95": [
+   6,
+   39
+  ],
+  "sentences": 348,
+  "sentences_checked": 95,
+  "sentences_faulty": 7
+ },
+ "councils": {
+  "sampled": 12,
+  "rated": 12,
+  "texts_with_fault": 0,
+  "percent": 0,
+  "range95": [
+   0,
+   24
+  ],
+  "texts_with_major_fault": 0,
+  "major_percent": 0,
+  "major_range95": [
+   0,
+   24
+  ],
+  "sentences": 380,
+  "sentences_checked": 107,
+  "sentences_faulty": 0
+ }
+}

@@ -1,7 +1,7 @@
 T = 'cic/texts/'
 F = [
  dict(item='map:flagellants-of-1260', original_claim="In the spring of 1260, as Italy's cities recovered from the Ghibelline victory at Montaperti",
-  problem='Montaperti was fought on 4 September 1260, after the movement had begun at Perugia in the spring.', defect_type='wrong order of events', severity='major',
+  problem='Montaperti was fought on 4 September 1260, after the movement had begun at Perugia in the spring.', defect_type='wrong order of events', severity='minor',
   proposed_wording="In the spring of 1260, as war between the Guelf and Ghibelline cities built toward the battle of Montaperti that September", confidence='Documented',
   source_file=T + 'underhill_jacopone-da-todi-poet-and-mystic_beck1919.txt', source_lines='1637', source_passage='the victory of the Ghibellines at Montaperti (1260)', remaining_uncertainty='The Library passage gives the year only. The day, 4 September, is from general knowledge.'),
  dict(item='map:montecorvino-at-khanbaliq', original_claim='still the only Latin bishop China had ever had',

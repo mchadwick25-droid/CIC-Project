@@ -1,10 +1,10 @@
 # W4, Church Family Tree: summary
 
-Proposed work for Mark's review. No live text was changed. The ten blocking findings are one reviewer's claims and need an independent check before anyone acts on them.
+Proposed work for Mark's review. No live text was changed. The night's independent reviewer confirmed all ten blocking findings, one of them (W4-022) with a change of wording. W4-018 and W4-039 were corrected as the reviewer asked, and so were two of the drafts.
 
 ## The main result
 
-**The short "documented stories" are the weak point.** Of 511, 463 carry the note "primary text not yet read". That pattern was known. What is new is how often the primary text, now in the Library, contradicts them. The errors sit mostly in eras 1 to 7, in vivid details: who did it, why, and how it ended. The people profiles are much better. In three cases the tree's own profile is right and its story is wrong (Apollinaris, Victor of Tunnuna, Ulfila).
+**The short "documented stories" are the weak point.** Of 511, 463 carry the note "primary text not yet read". That pattern was known. What is new is how often the primary text, now in the Library, contradicts them. The errors sit mostly in eras 1 to 7, in vivid details: who did it, why, and how it ended. The people profiles are much better, and a random sample now bears that out (see “Fault rate”). In three cases the tree's own profile is right and its story is wrong (Apollinaris, Victor of Tunnuna, Ulfila).
 
 ## Most serious (all with replacement wording; Dunstan’s recording is already hidden, the rest are live)
 
@@ -18,22 +18,34 @@ Proposed work for Mark's review. No live text was changed. The ten blocking find
 8. **Theodoric** (era 3). "Earlier than anyone on the Catholic side" is false: Tertullian and Lactantius said it first.
 9. **Apphianus** (era 1). A motive is invented for Eusebius.
 
+## Fault rate of the parts nobody had verified
+
+Random samples, seed 20261225, drawn from texts only screened or read before. Each group stands alone.
+
+| Group | Sampled | Could be rated | With a fault | Rate (95% range) | With a major fault |
+|---|---|---|---|---|---|
+| People profiles | 30 | 30 | 3 | 10% (3 to 26) | 1 |
+| Traditions | 24 | 18 | 6 | 33% (16 to 56) | 3 |
+| Councils | 12 of 12 | 12 | 0 | none found | 0 |
+
+**These rates are floors, not ceilings.** About half the sentences of the people profiles were confirmed in a source, and somewhat more than a quarter of those of the traditions and councils. `fault-rate/Report.md` has the detail.
+
 ## Counts
 
-47 findings in 36 texts: 10 blocking, 21 major, 16 minor. 42 have a source or the text itself behind the correction or need only arithmetic; five rest on general knowledge and are marked `examined`. 18 editorial items are kept apart. 32 texts or scenes were checked and found right, most of them only in part.
+58 findings in 46 texts: 10 blocking, 24 major, 24 minor. 52 have a source or the text itself behind the correction or need only arithmetic; six rest on general knowledge and are marked `examined`. 20 editorial items are kept apart. In 83 texts or scenes no fault was found in the parts checked.
 
 | Era | Texts | Read or checked | Findings |
 |---|---|---|---|
-| 1 | 83 | 34 | 3 |
-| 2 | 128 | 57 | 8 |
-| 3 | 147 | 63 | 13 |
-| 4 | 129 | 44 | 4 |
-| 5 | 78 | 72 | 6 |
-| 6 | 65 | 60 | 3 |
-| 7 | 103 | 59 | 6 |
-| 8 | 128 | 77 | 3 |
-| 9 | 173 | 38 | 1 |
-| 10 | 165 | 29 | 0 |
+| 1 | 83 | 40 | 4 |
+| 2 | 128 | 73 | 9 |
+| 3 | 147 | 75 | 14 |
+| 4 | 129 | 55 | 7 |
+| 5 | 78 | 73 | 7 |
+| 6 | 65 | 60 | 4 |
+| 7 | 103 | 62 | 6 |
+| 8 | 128 | 80 | 4 |
+| 9 | 173 | 41 | 2 |
+| 10 | 165 | 32 | 1 |
 
 "Read" means read with judgment, not checked line by line. `status.csv` gives the word for each text.
 
@@ -50,12 +62,12 @@ Sabas, Victor, Ashot, Migault, Arbaleste and Rabban Sauma, with claim-to-source 
 
 ## Not done, and limits
 
-- Screened by script only: 138 stories of eras 9 and 10, 250 people, 12 councils, and most traditions of eras 4 and 7 to 10. One story was held as a blind review.
+- Screened by script only: 138 stories of eras 9 and 10, 220 people, and most traditions of eras 4 and 7 to 10. One story was held as a blind review.
 - Several checks rest on a Latin or English version, not the original. The Life of Sabas is the weakest.
 - The quotation search covers printed wording only. A low score often means our own rendering, not a fault.
 
 ## Suggested next step
 
-Have a fresh hand confirm the ten blocking findings, and then check every remaining "not yet read" story whose primary text is in the Library, eras 1 to 7 first.
+Correct the ten confirmed blocking faults first. After the stories, check the traditions that show no sources: the sample finds about one in three with a fault.
 
 Files: `corrections/Corrections.md` (start here), `findings.jsonl`, `editorial.jsonl`, `examined-correct.jsonl`, `improved-drafts/Claim-Tables.md`, `inventory.csv`, `screening.csv`, `quote-match.jsonl`, `scripts/`.

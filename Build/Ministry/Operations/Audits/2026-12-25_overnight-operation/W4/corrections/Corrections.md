@@ -9,9 +9,19 @@ Proposed for Mark’s review. Nothing here is approved, and no live text was cha
 `palestinian-church-pre-constantinian#0`. Invented motive and scene. Eusebius says only that Apphianus slipped away from “us who lived in the house with him”. He gives no such reason for writing.
 
 - **Now:** Eusebius knew that and told the story anyway, because he had been in the room when Apphianus did not come back.
-- **Proposed:** Eusebius, who shared that house, calls it a daring deed done “through a divine power which led him forward.”
+- **Proposed:** Eusebius, who shared that house, calls it a daring deed, done, he thought, through a divine power.
 - **Source:** `cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml`, lines 46385-46395. “eluded both us who lived in the house with him and the whole band of soldiers that surrounded the governor”
 - **New recording:** yes
+
+### W4-048, major: Marcion of Pontus
+
+`marcion-of-pontus`. Two hundred sesterces is a trifling sum. Tertullian’s Latin is “ducentis sestertiis”, which is usually read as two hundred thousand, a fortune. The profile follows the held English translation. Its card repeats the figure and says the sources give no modern value.
+
+- **Now:** and gave it money, two hundred sesterces, in the first warmth of his faith.
+- **Proposed:** and gave it a fortune in the first warmth of his faith: two hundred thousand sesterces, by the usual reading of Tertullian’s Latin.
+- **Source:** `cic/texts/tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt; cic/texts/anf03_tertullian.xml`, lines 1777; 21339-21341. “cum ducentis sestertiis quae ecclesiae intulerat … with the two hundred sesterces which he had brought into the church”
+- **New recording:** yes
+- **Still uncertain:** The Latin form can be read either way; no held commentary settles it. Cite a modern edition before release.
 
 ### W4-023, major: Pamphilus and the Boy Who Asked for the Bodies
 
@@ -65,8 +75,8 @@ Proposed for Mark’s review. Nothing here is approved, and no live text was cha
 `apollinarian-christianity#0`. Sozomen’s chapter on the works (V.18) names no Psalms paraphrase and no elder Apollinaris. The surviving verse Psalter is of debated authorship, as the caveat says, so the text cannot call it the piece that survives.
 
 - **Now:** Sozomen adds that the elder’s paraphrase of the Psalms in hexameters was so good that it was still being read, and it is the one piece of the enterprise that survives
-- **Proposed:** Sozomen thought they would rank with the ancients, if people were not so partial to the old writers. A verse Psalter under the name Apollinaris survives, but who wrote it is disputed.
-- **Source:** `cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml`, lines 36690-36725. “He also wrote comedies in imitation of Menander, tragedies resembling those of Euripides, and odes on the model of Pindar.”
+- **Proposed:** Sozomen thought the works would rank with the ancients, if people were not so partial to the old writers. He also says that men sang the son’s verses at parties and at their daily work, and that women sang them at the loom. A verse Psalter under the name Apollinaris survives, but who wrote it is disputed.
+- **Source:** `cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml`, lines 36690-36725; 39020-39030. “He also wrote comedies in imitation of Menander, tragedies resembling those of Euripides, and odes on the model of Pindar.”
 - **New recording:** yes
 
 ### W4-016, major: Excommunicated for a Friendship with a Sophist
@@ -97,6 +107,16 @@ Proposed for Mark’s review. Nothing here is approved, and no live text was cha
 - **Source:** `cic/texts/philostorgius_ecclesiastical-history_walford1855.txt; cic/texts/npnf205_gregory-nyssa-dogmatic-treatises.txt`, lines 178; 3281-3400. “This very district the emperor Julian had given to Aetius as a sign of his good-will and affection.”
 - **New recording:** yes
 - **Still uncertain:** Only Against Eunomius I.6 was read, not the whole work. That Aetius’s birth is “a slave’s son” is also loose: Gregory says Aetius himself escaped from serfdom in a vineyard.
+
+### W4-050, minor: Leo of Rome
+
+`leo-of-rome`. His letter to the council, which introduces the envoys, is dated 26 June 451. The July letter to the empress says they have already been sent.
+
+- **Now:** In July 451 Leo accepted it and sent his envoys.
+- **Proposed:** In June 451 Leo accepted it and sent his envoys.
+- **Source:** `cic/texts/npnf212_leo-great-gregory-great.xml`, lines 8570. “Dated 26th of June, in the consulship of the illustrious Adelfius (451)”
+- **New recording:** yes
+- **Still uncertain:** The editors note that the day may be 27 June.
 
 ### W4-019, minor: Three Letters to a Girl Taking the Veil
 
@@ -213,6 +233,15 @@ Proposed for Mark’s review. Nothing here is approved, and no live text was cha
 - **New recording:** no (not in the recorded text)
 - **Still uncertain:** Read in Hefele, who cites the pope’s Encyclica; the Encyclica itself was not opened.
 
+### W4-049, minor: Columba
+
+`columba`. He settled in Britain, but he went back. Adomnán tells of a stay in Ireland, with a visit from Durrow to the monks of Clonmacnoise, and the profile’s own translator dates it about 585.
+
+- **Now:** leaving home for good.
+- **Proposed:** and he made his home there, going back to Ireland only on visits.
+- **Source:** `cic/texts/adomnan_life-of-saint-columba_huyshe1905.txt`, lines 1512-1516; 2734-2737. “It was in about the year 585 that, as Adamnan tells us, Columba visited the monasteries of Durrow … and St. Kiaran’s monastery of Clonmacnoise”
+- **New recording:** yes
+
 ### W4-047, minor: Scholastica’s Storm
 
 `early-benedictine-italian-monasticism#1`. Gregory gives no such reason. He says only that Benedict went down to meet her at a place belonging to the abbey, not far from the gate.
@@ -262,6 +291,15 @@ Proposed for Mark’s review. Nothing here is approved, and no live text was cha
 - **New recording:** already stale; waits for a new script. **Draft:** `improved-drafts/ashot-the-merciful.md`
 - **Still uncertain:** Matthew of Edessa’s version was not opened. The “rule” may be his, and could stand under his name.
 
+### W4-053, major: Late Anglo-Saxon Christianity
+
+`late-anglo-saxon-christianity`. Alfred puts the loss of learning before the ravaging. The churches then stood full of books, he says, but God’s servants could not understand them.
+
+- **Now:** In the Viking wars, Alfred of Wessex wrote, the churches were ravaged and burned, and learning all but died out.
+- **Proposed:** Before the Viking wars ravaged and burned them, Alfred of Wessex wrote, the churches of England stood full of books, but few of God’s servants could understand them. Learning had already decayed.
+- **Source:** `cic/texts/alfred-the-great_west-saxon-version-of-gregorys-pastoral-care-ang-eng_sweet1871.txt`, lines 256-261; 303-312. “I saw, before it had been all ravaged and burnt, how the churches throughout the whole of England stood filled with treasures and books … but they had very little knowledge of the books”
+- **New recording:** yes
+
 ### W4-012, major: Ælfheah Will Not Be Ransomed
 
 `late-anglo-saxon-christianity#0`. The story says the Chronicle records this. The Chronicle gives no sum for the archbishop. It says he would promise no money and forbade any ransom, and that the tribute paid for the country was 8,000 pounds in one version and 48,000 in others.
@@ -271,6 +309,25 @@ Proposed for Mark’s review. Nothing here is approved, and no live text was cha
 - **Source:** `cic/texts/anglo-saxon-chronicle_newly-translated_gomme1909.txt`, lines 7600-7640. “because he would not promise them any money, but forbade that anything should be given for his ransom”
 - **New recording:** already stale; waits for a new script
 - **Still uncertain:** The 3,000 pounds is in a later writer; it could return with that writer named.
+
+### W4-058, minor: Cluniac Reform Monasticism
+
+`cluniac-reform-monasticism`. The great church was only begun in 1088 and was dedicated in 1130, after this entry closes.
+
+- **Now:** By the eleventh century Cluny's church was the largest in Christendom.
+- **Proposed:** In 1088 the monks began a new church, and when it was finished in the next century it was the largest in Christendom.
+- **Source:** none opened
+- **New recording:** already stale; waits for a new script
+- **Still uncertain:** From general knowledge; no source opened. Not counted in the fault rate.
+
+### W4-054, minor: Late Anglo-Saxon Christianity
+
+`late-anglo-saxon-christianity`. Alfred says this of the time when he came to the throne, not of the later time when he began the translations. By then, he says, there were learned men again.
+
+- **Now:** When Alfred set out to rebuild, he wrote, he could not think of one man south of the Thames who could translate a Latin letter.
+- **Proposed:** When he came to the throne, he wrote, he could not remember one man south of the Thames who could translate a Latin letter.
+- **Source:** `cic/texts/alfred-the-great_west-saxon-version-of-gregorys-pastoral-care-ang-eng_sweet1871.txt`, lines 256-262. “There were so few of them that I cannot remember a single one south of the Thames when I came to the throne.”
+- **New recording:** yes
 
 ## Era 5
 
@@ -282,16 +339,6 @@ Proposed for Mark’s review. Nothing here is approved, and no live text was cha
 - **Proposed:** He argued it out with them. If Father, Son and Spirit are equal, he asked, how can one be the cause of another? The cardinals thought highly of him, the History says, for his power of argument. Then he asked them to set the discussion aside. He had come from far countries, he said, neither to dispute nor to teach, but to receive a blessing from the pope and the shrines of the saints, and to deliver the words of his king.
 - **Source:** `cic/texts/yahballaha-sauma_monks-of-kublai-khan_budge1928.txt`, lines 7205-7330. “they held him in high esteem because of his power of argument. … “I have come from remote countries neither to discuss, nor to instruct [men] in matter of the Faith, but I came that I might receive a blessing from Mar Papa””
 - **New recording:** yes
-
-### W4-039, major: The Flagellants of 1260
-
-`map:flagellants-of-1260`. Montaperti was fought on 4 September 1260, after the movement had begun at Perugia in the spring.
-
-- **Now:** In the spring of 1260, as Italy's cities recovered from the Ghibelline victory at Montaperti
-- **Proposed:** In the spring of 1260, as war between the Guelf and Ghibelline cities built toward the battle of Montaperti that September
-- **Source:** `cic/texts/underhill_jacopone-da-todi-poet-and-mystic_beck1919.txt`, lines 1637. “the victory of the Ghibellines at Montaperti (1260)”
-- **New recording:** yes
-- **Still uncertain:** The Library passage gives the year only. The day, 4 September, is from general knowledge.
 
 ### W4-031, major: Bar Hebraeus Is Mourned by Four Churches
 
@@ -313,6 +360,26 @@ Proposed for Mark’s review. Nothing here is approved, and no live text was cha
 - **New recording:** yes
 - **Still uncertain:** The bull itself was not opened; the day, 15 May, is from general knowledge and should be confirmed.
 
+### W4-039, minor: The Flagellants of 1260
+
+`map:flagellants-of-1260`. Montaperti was fought on 4 September 1260, after the movement had begun at Perugia in the spring.
+
+- **Now:** In the spring of 1260, as Italy's cities recovered from the Ghibelline victory at Montaperti
+- **Proposed:** In the spring of 1260, as war between the Guelf and Ghibelline cities built toward the battle of Montaperti that September
+- **Source:** `cic/texts/underhill_jacopone-da-todi-poet-and-mystic_beck1919.txt`, lines 1637. “the victory of the Ghibellines at Montaperti (1260)”
+- **New recording:** yes
+- **Still uncertain:** The Library passage gives the year only. The day, 4 September, is from general knowledge.
+
+### W4-055, minor: Maronite Christianity
+
+`maronite-christianity`. The one witness the text names puts the union around 1182, more than eighty years after the crusaders arrived. William of Tyre says the Maronites went to Aimery, the Latin patriarch of Antioch, after nearly five hundred years apart.
+
+- **Now:** What is clear is that when the crusaders came, the Maronites joined in communion with Rome.
+- **Proposed:** What is clear is that in the age of the crusades the Maronites joined in communion with Rome.
+- **Source:** `cic/texts/william-tyre_historia-rerum-in-partibus-transmarinis-gestarum-v2-lat-fra_rhc1844.txt`, lines 26903-26920. “cum per annos pene quingentos cujusdam Maronis haeresiarchae errorem fuissent secuti … ad patriarcham Antiochenum Aimericum … accesserunt”
+- **New recording:** yes
+- **Still uncertain:** Later Maronite writers claim an unbroken communion. William writes from the Latin side.
+
 ### W4-033, minor: White Bread for Our Lords the Sick
 
 `military-religious-orders-templars-hospitallers#0`. Jerusalem fell in October 1187, five years after 1182.
@@ -333,6 +400,16 @@ Proposed for Mark’s review. Nothing here is approved, and no live text was cha
 - **Still uncertain:** The chronology of 1154 to 1156 varies between sources, so the grandson’s few months could just overlap the visit. The Arabic text was not opened.
 
 ## Era 6
+
+### W4-051, major: The Byzantine Church, Palaiologan Era
+
+`byzantine-church-palaiologan`. The patriarch, Joseph II, did not sign. He died at Florence on 10 June 1439, and the Greeks signed on 5 July. The “why” field makes the same mistake.
+
+- **Now:** The emperor and the patriarch went to Italy, and in 1439 they signed a union with Rome at the Council of Florence.
+- **Proposed:** The emperor and the patriarch went to Italy. The patriarch died at Florence in June 1439, and in July the emperor and the Greek bishops with him signed a union with Rome.
+- **Source:** `cic/texts/doukas_historia-byzantina-grc-lat_bekker1834.txt; cic/texts/sphrantzes-cananus-anagnostes_chronicles-grc-lat_bekker1838.txt`, lines 32660-32664; index, “Iosephus patriarcha … Florentiae moritur”. “patriarcham scilicet Iunii die 10 … obiisse. decreto vero non subsignaverunt Graeci nisi Iulii sequentis die 5 (OCR corrected)”
+- **New recording:** yes
+- **Still uncertain:** Correct the “why” field in the same pass.
 
 ### W4-036, major: ‘Better the Turkish Turban Than the Latin Mitre’
 
@@ -452,7 +529,27 @@ Proposed for Mark’s review. Nothing here is approved, and no live text was cha
 - **New recording:** yes
 - **Still uncertain:** From general knowledge; Overton, The Nonjurors, in the Library should settle it.
 
+### W4-057, minor: Vietnamese Catholicism — Vicars Apostolic and Catechists
+
+`vietnamese-catholicism-to-1815`. He sailed on 23 July 1669 and reached Tonkin on 30 August 1669. The ordinations and the synod of February 1670 followed.
+
+- **Now:** Lambert de la Motte reached Tonkin in 1670.
+- **Proposed:** Lambert de la Motte reached Tonkin in August 1669.
+- **Source:** `cic/texts/launay_histoire-generale-de-la-societe-des-missions-etrangeres-t1-fra_1894.txt`, lines 12098; 12127-12128. “Le 23 juillet: il arriva au Tonkin le 30 août suivant après avoir touché à l’île de Hai-nan.”
+- **New recording:** yes
+- **Still uncertain:** Launay counts ten men given minor orders and twenty given the tonsure (lines 12400-12401), not the 48 in the text. The book by George Dutton that the entry names is not held, so the 48 is unresolved.
+
 ## Era 9
+
+### W4-052, major: The Confessional Lutheran Revival & the Emigrations
+
+`confessional-lutheran-revival-emigrations`. The declaration of 27 September 1817 calls for the union and says he is far from wanting to force it or decide it for them. The force came later, over the common order of worship. The “why” field makes the same mistake.
+
+- **Now:** In 1817 the king of Prussia ordered his Lutheran and Reformed subjects into one united church.
+- **Proposed:** In 1817 the king of Prussia called on his Lutheran and Reformed subjects to join in one united church. He wrote that he would not force it on them, but in the 1830s his government did use force.
+- **Source:** `cic/texts/nitzsch_urkundenbuch-der-evangelischen-union-deu_bonn1853.txt; cic/texts/foerster-erich_die-entstehung-der-preussischen-landeskirche-bd1-2-deu_mohr1905-1907.txt`, lines 6479-6488; note on p. 278, correcting Nitzsch. “so weit bin Ich, ihre Rechte und Freiheiten achtend, davon entfernt, sie aufdringen und in dieser Angelegenheit etwas verfügen und bestimmen zu wollen (Fraktur scan, OCR corrected by hand)”
+- **New recording:** yes
+- **Still uncertain:** The date when force began (about 1830) is from general knowledge. Correct “why” and the relations summary in the same pass.
 
 ### W4-046, minor: The Nurses of 1793
 
@@ -463,3 +560,15 @@ Proposed for Mark’s review. Nothing here is approved, and no live text was cha
 - **Source:** none opened
 - **New recording:** yes
 - **Still uncertain:** From general knowledge; no source opened.
+
+## Era 10
+
+### W4-056, minor: Protestantism in Latin America
+
+`protestantism-in-latin-america`. The congress’s own report counts 304 representatives without the visitors: 149 from Latin America and 155 from the United States, Canada, England, Spain and Italy. The local visitors came on top. It speaks of twenty-two nations.
+
+- **Now:** It drew 304 delegates and visitors from 21 nations.
+- **Proposed:** Its report counts 304 delegates, 149 of them from Latin America, with local visitors besides.
+- **Source:** `cic/texts/congress-christian-work-latin-america_panama-1916-v1_1917.txt`, lines 1322-1343. “149 representatives from the former and 155 from the United States, Canada, England, Spain and Italy. This did not include 174 accredited visitors from Panama and the Canal Zone”
+- **New recording:** yes
+- **Still uncertain:** The next sentence, “Few of them were Latin Americans”, needs its own source. The 149 came from Latin America; the report does not say there how many were missionaries from abroad. Volume 3 gives 204 local visitors, not 174.

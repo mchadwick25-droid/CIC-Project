@@ -67,7 +67,7 @@ Replaces `the-huguenots#1`. File: `migault_trials-of-a-french-protestant-family_
 | 6 | The signature, the "dagger-thrusts", the noblewoman, Peter | 2744-2835 |
 | 7 | January 1688 and the baskets; the return; 19 April; 8 May; the confession at Rotterdam | 3480-3700; 4255-4310 |
 
-- **The quotation** keeps the printed English almost word for word, joining two sentences that stand close together. It should be rendered from the French (`migault_journal-fra_weiss-clouzot1910.txt`), which was not opened in this pass.
+- **The quotation** keeps the printed English almost word for word, corrected on 2026-12-25 after review so that nothing inside the quotation marks is altered. It should be rendered from the French (`migault_journal-fra_weiss-clouzot1910.txt`), which was not opened in this pass.
 - **Outside the journal:** that worship was banned in 1685 is common knowledge.
 - **Teaser:** Soldiers put a schoolmaster's wife before a fire to make her give up her faith. She did not. Years later he signed the paper himself, and told his children so.
 
@@ -85,7 +85,7 @@ Replaces `the-huguenots#0`. File: `mornay-charlotte_huguenot-family-in-the-xvi-c
 | 7 | The inn, the shared bed, the lace, the call for wine | 5585-5620 |
 | 8 | The vine-grower, the big bed, Sedan on 1 November, the borrowed clothes | 5640-5715 |
 
-- **Length:** 527 words or so, about the engine's flag for a part and under its flag for a story.
+- **Length:** about 580 words, past the engine's flag for a part and under its flag for a story; the friend’s doubt and the passing woman were added after review (lines 5550-5565).
 - **To check:** her printed "All Souls' Day, Nov. 1st" is All Saints' Day; the draft gives the date only.
 
 ## 6. Rabban Sauma and the Cardinals (`rabban-sauma-in-rome.brief.txt`)

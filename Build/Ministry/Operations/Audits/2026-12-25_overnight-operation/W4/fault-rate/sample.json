@@ -1,0 +1,160 @@
+{
+ "seed": 20261225,
+ "people_frame": 250,
+ "tradition_frame": {
+  "1": 20,
+  "2": 22,
+  "3": 18,
+  "4": 22,
+  "5": 27,
+  "6": 24,
+  "7": 36,
+  "8": 50,
+  "9": 62,
+  "10": 71
+ },
+ "people": [
+  "abbess-bugga",
+  "augustine-of-canterbury",
+  "auxentius-of-durostorum",
+  "avitus-of-vienne",
+  "caesarius-of-arles",
+  "columba",
+  "dhuoda",
+  "dionysius-of-alexandria",
+  "dionysius-of-tel-mahre",
+  "eusebius-of-nicomedia",
+  "fulgentius-of-ruspe",
+  "heraclius",
+  "hilary-of-poitiers",
+  "hippolytus-of-rome",
+  "innocent-iii",
+  "leo-of-rome",
+  "leoba",
+  "macrina-the-younger",
+  "marcion-of-pontus",
+  "martin-i-of-rome",
+  "novatian",
+  "pelagius",
+  "philostorgius",
+  "philoxenus-of-mabbug",
+  "possidius-of-calama",
+  "theodora-wife-of-justinian",
+  "theodore-of-tarsus",
+  "tirechan",
+  "vardan-mamikonian",
+  "venantius-fortunatus"
+ ],
+ "traditions": [
+  [
+   1,
+   "palestinian-church-pre-constantinian"
+  ],
+  [
+   2,
+   "melitian-schism"
+  ],
+  [
+   2,
+   "palestinian-ascetic-monasticism-early"
+  ],
+  [
+   3,
+   "church-of-caucasian-albania"
+  ],
+  [
+   3,
+   "gothic-and-vandal-homoian-christianity"
+  ],
+  [
+   4,
+   "cluniac-reform-monasticism"
+  ],
+  [
+   4,
+   "cyrillo-methodian-slavic-christianity"
+  ],
+  [
+   4,
+   "late-anglo-saxon-christianity"
+  ],
+  [
+   5,
+   "armenian-cilicia"
+  ],
+  [
+   5,
+   "maronite-christianity"
+  ],
+  [
+   6,
+   "byzantine-church-palaiologan"
+  ],
+  [
+   6,
+   "carthusians-later-middle-ages"
+  ],
+  [
+   7,
+   "lutheran-wittenberg-and-its-congregations"
+  ],
+  [
+   7,
+   "schwenckfelders"
+  ],
+  [
+   7,
+   "the-reformed-cities-zurich-and-geneva"
+  ],
+  [
+   8,
+   "armenian-apostolic-church-era-8"
+  ],
+  [
+   8,
+   "romanian-greek-catholic-church-1698-1815"
+  ],
+  [
+   8,
+   "vietnamese-catholicism-to-1815"
+  ],
+  [
+   9,
+   "confessional-lutheran-revival-emigrations"
+  ],
+  [
+   9,
+   "plymouth-brethren-and-dispensational-formation"
+  ],
+  [
+   9,
+   "the-kollyvades-and-greek-renewal"
+  ],
+  [
+   10,
+   "philippine-catholicism-twentieth-century"
+  ],
+  [
+   10,
+   "protestantism-in-latin-america"
+  ],
+  [
+   10,
+   "the-liturgical-movement"
+  ]
+ ],
+ "councils": [
+  "conference-of-carthage-411",
+  "council-of-arles-314",
+  "council-of-chalcedon-451",
+  "council-of-dvin-609",
+  "council-of-ephesus-431",
+  "council-of-nicaea-325",
+  "council-of-sardica-343",
+  "councils-of-ariminum-and-seleucia-359",
+  "councils-of-rome-and-carthage-251",
+  "first-council-of-constantinople-381",
+  "second-council-of-constantinople-553",
+  "third-council-of-toledo-589"
+ ]
+}
