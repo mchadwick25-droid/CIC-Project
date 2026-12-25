@@ -1,9 +1,10 @@
 {
  "workstream": "review4",
- "updated_utc": "2026-12-25T08:30Z",
+ "updated_utc": "2026-12-25T09:02Z",
  "done": [
   "W1e at 6ec22d4e",
-  "W1d at 725d5d2b"
+  "W1d at 725d5d2b",
+  "W1b at ea788c49: 156 to 165, final texts of 092, 093, 104, 106, three restored guards"
  ],
  "in_progress": [],
  "remaining": [],
@@ -17,6 +18,10 @@
   "verdicts.jsonl",
   "controls.jsonl",
   "counts.json",
-  "sample.md"
- ]
+  "sample.md",
+  "verdicts-w1b.jsonl"
+ ],
+ "counts_w1b": {
+  "independently_checked": 17
+ }
 }

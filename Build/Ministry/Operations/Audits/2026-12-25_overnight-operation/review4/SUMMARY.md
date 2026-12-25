@@ -71,3 +71,15 @@ Yes, with three notes. The map row for Calvin's volume 8 covers Servetus, not Bo
 - I read passages in context, not whole works. The Homoian Latin I saw only at its headings, as the worker did.
 - I saw each finding's title and line numbers before its source, and sometimes had the worker's reasoning for one record open while reading the next.
 - Not checked: 20 minor findings (one of them, W1e-058, is outside the rates), the W1c-sample wording that both workers carried over (except two guards), and the 123 other records passed as sound. I did not rerun the gates.
+
+## W1b: the last pieces (`ea788c49`)
+Ten findings, four final texts and three restored guards. Details: `verdicts-w1b.jsonl`.
+
+- **`gallic.story.paesius-and-john` (161) is confirmed as major.** In the Latin the abbot John asks, so the hermit Paesius says the sun never saw him eating, and John says it never saw him angry. The record swaps them. The draft is sound; three notes in it still describe the old quotation.
+- **156 is confirmed as major, 157 is lowered to minor.** Public penance went on in Augustine's church. Record 157 already carries a guard that says so.
+- **158 to 160 and 162 to 165** are all real and minor. In 159 the old claim is still in one line.
+- **Final texts:** 092, 093 and 106 are done. 104 needs one guard, against saying that the emperor's policy drove the reception.
+- **The three guards** are back and sound. `don.dw.not-a-death-wish` is rightly held for Mark.
+- **Slip to fix:** the draft for 156 has `license: public-domain []`.
+
+With these, W1b's serious faults come to 15 of 103 for lpc (15%) and 16 of 156 for gallic (10%). Don stays at 73 of 153 (48%), from the first review.
