@@ -28,8 +28,8 @@ world_identity:
     authority in a bishop's own sacramental and moral leverage over any
     ruler - the emperor stands inside the church, not above it. All three
     claims presuppose one prior fact: the alliance itself, forged when
-    Constantine ended the persecution and began funding what he had once
-    hunted. This world's native register is not the hymn or the anecdote
+    Constantine began to protect the church and support it with imperial
+    resources. This world's native register is not the hymn or the anecdote
     but the council canon, the papal letter, and the imperial edict - a
     tradition that argues in instruments, not memoirs.
   grounded_in:

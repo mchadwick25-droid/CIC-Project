@@ -18,6 +18,9 @@ sources:
 - source_id: ijc.source.eusebius-vita-constantini
   locus: "I.28-32 (npnf201 from line 61185); the edition's notes doubt the details of the daylight vision"
   license: public-domain
+- source_id: ijc.source.lactantius-de-mortibus
+  locus: "24; 34-37; 44; 48 (anf07 lines 10337, 10477-10500, 10675-10690: Constantine restores Christian worship, 306; Galerius lets Christians worship again, April 311; Maximinus Daia withdraws that toleration in the East; the agreement of Constantine and Licinius, 313). Lactantius writes as Constantine's supporter."
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -39,18 +42,20 @@ narrative_tier_justification: 'Tier 1 (documented historical narrative): a named
   that limitation carried, not smoothed.'
 tellable_as: the vision Constantine saw, as Eusebius tells it, which the emperor told to him himself.
 text: >-
-  Eusebius tells what Constantine himself told him, long afterward and under
-  oath. On campaign, about noon, Constantine saw
+  In 311, after a long persecution, the emperor Galerius let Christians worship
+  again. The next year Constantine marched on Rome. Eusebius tells what
+  Constantine himself told him, long afterward and under oath. On campaign,
+  about noon, Constantine saw
   with his own eyes a cross of light in the sky, above the sun, carrying the
   words: Conquer by this. His whole army, he said, saw it too. That night, in his sleep,
   Christ appeared to him with the same sign and commanded him to make a
   standard of it and carry it before his armies. He did. Then came the battle at the Milvian Bridge. Eusebius is
   careful about how he knows this. He is a witness once removed, reporting
   what a ruler wanted remembered about his own rise, after that ruler's death.
-  But what followed is not in doubt in anyone's account. An emperor who had
-  seen this sign stopped hunting the church that carried it. Within a year,
-  toleration was law.
-telling: "Eusebius tells what Constantine himself told him, long afterward and under oath. While he was on campaign, about noon, Constantine said he saw with his own eyes a cross of light in the sky above the sun. It carried the words \"Conquer by this.\" His whole army, he said, saw it too.\n\nThat night, Eusebius says, Christ appeared to Constantine in his sleep with the same sign. Christ commanded him to make a standard of it and to carry it before his armies. Constantine did so, and then came the battle at the Milvian Bridge.\n\nEusebius reports what a ruler wanted remembered about his own rise, and he wrote it after that ruler's death.\n\nConstantine stopped hunting the church, and within a year toleration was law."
+  Constantine won the battle. In 313 he and his fellow emperor Licinius went further than Galerius had.
+  They gave all people the freedom to worship as they chose,
+  and they ordered that the churches get back the property they had lost.
+telling: "In 311, after a long persecution, the emperor Galerius let Christians worship again. The next year Constantine marched on Rome.\n\nEusebius tells what Constantine himself told him, long afterward and under oath. While he was on campaign, about noon, Constantine said he saw with his own eyes a cross of light in the sky above the sun. It carried the words \"Conquer by this.\" His whole army, he said, saw it too.\n\nThat night, Eusebius says, Christ appeared to Constantine in his sleep with the same sign. Christ commanded him to make a standard of it and to carry it before his armies. Constantine did so, and then came the battle at the Milvian Bridge.\n\nEusebius reports what a ruler wanted remembered about his own rise, and he wrote it after that ruler's death.\n\nConstantine won the battle. In 313 he and his fellow emperor Licinius went further than Galerius had. They gave all people the freedom to worship as they chose, and they ordered that the churches get back the property they had lost."
 absent_detail: "What Constantine actually experienced, and when his own convictions actually changed, is not recoverable - the account is his own telling, decades on, through his own admiring historian. The earlier account (Lactantius) has a dream, and shields, not a standard; the two are told side by side, never merged. The outcome is not in doubt; the experience is testimony."
 modern_contrast: >-
   A modern reader may take Eusebius's account as a straightforward eyewitness report, the way a
@@ -64,7 +69,7 @@ use_note:
   not_for:
     - "a claim that Eusebius's account is a straightforward eyewitness report"
     - "a claim that it is the single correct version of what happened"
-  years: {from: 312, to: 312}
+  years: {from: 311, to: 313}
   status: reviewed
 ---
 Rebuilt from the reviewed legacy Doc_09 story 1

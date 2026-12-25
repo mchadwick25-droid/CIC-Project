@@ -19,8 +19,8 @@ skim:
     text: >-
       Between 312 and 451 CE, the Christian church in Rome, Constantinople,
       and Milan went from a hunted community to a partner of imperial power.
-      In 312 the emperor Constantine allied himself with a church he had
-      once persecuted. Bishops now gathered in councils an emperor summoned and paid for. The church gained legal
+      In 312 the emperor Constantine won Rome, and he became the church's
+      patron. Bishops now gathered in councils an emperor summoned and paid for. The church gained legal
       standing, wealth, and a seat near the throne. It also had to decide
       what that nearness would cost. Three claims competed for who held
       final authority in the church. Rome traced its standing back to the
@@ -41,11 +41,11 @@ orientation:
       standing gave him leverage over any ruler.
     grounded_in: [ijc.core.imperial-juridical, ijc.gravity.sacramental-institutional-tension]
   - text: >-
-      In 312 Constantine fought the battle at the Milvian Bridge. Eusebius
+      In 311, after a long persecution, the emperor Galerius let Christians
+      worship again. The next year Constantine fought the battle at the Milvian Bridge. Eusebius
       tells what Constantine himself told him long afterward. About noon, he said, he saw a cross of light with the words "Conquer by this." His whole army, he said, saw it too. Lactantius wrote earlier and
       tells it differently. In his account a dream told Constantine to mark
-      Christ's sign on his soldiers' shields. The emperor stopped hunting the church,
-      and within a year toleration was law.
+      Christ's sign on his soldiers' shields. Constantine won the battle. In 313 he and his fellow emperor Licinius went further than Galerius had. They gave all people the freedom to worship as they chose, and they ordered that the churches get back the property they had lost.
     grounded_in: [ijc.story.vision-and-alliance, ijc.story.dream-before-battle, ijc.contested.constantine-conversion, ijc.force.constantine-alliance]
   - text: >-
       A council in the East deposed Athanasius, the bishop of Alexandria. In 341 Julius, bishop of Rome, wrote back that the custom was to
