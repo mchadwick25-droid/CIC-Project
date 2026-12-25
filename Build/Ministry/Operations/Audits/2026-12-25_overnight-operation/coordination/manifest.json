@@ -96,28 +96,58 @@
    "commit": "a66275fe",
    "scope": "W4b",
    "next": ""
+  },
+  "R4": {
+   "branch": "claude/overnight-review4",
+   "session": "session_01JMNsSE4XxnXcNWjXx3CYVH",
+   "state": "finished",
+   "commit": "3e08f826",
+   "scope": "W1d W1e"
+  },
+  "R5": {
+   "branch": "claude/overnight-review5",
+   "session": "session_01JMNsSCbj8NGVPyWpvQ9NGs",
+   "state": "finished",
+   "commit": "13a75cda",
+   "scope": "W4d"
   }
  },
- "updated_utc": "2026-12-25T07:58:00Z",
+ "updated_utc": "2026-12-25T08:55:00Z",
  "scope_check": "07:53 UTC: every branch changes only the overnight folder",
  "second_wave": {
   "W1d": {
    "branch": "claude/overnight-w1d",
    "session": "session_01JMNsSDXXA8RLiWeNbT2bBX",
    "scope": "unopened records: ijc hal pahc",
-   "state": "running"
+   "state": "finished",
+   "commit": "6825939a"
   },
   "W1e": {
    "branch": "claude/overnight-w1e",
    "session": "session_01JMNsSDBXdA2GPpNkoF25gT",
    "scope": "unopened records: rzg witt",
-   "state": "running"
+   "state": "finished",
+   "commit": "dfaecf54"
   },
   "W4d": {
    "branch": "claude/overnight-w4d",
    "session": "session_01JMNsSAnPmu3aYz2PoU6W1p",
    "scope": "Church Family Tree tradition texts",
+   "state": "finished",
+   "commit": "d51e4b1f"
+  },
+  "W4e": {
+   "branch": "claude/overnight-w4e",
+   "session": "session_01JMNsSBz9yz5tfn36ZFsKhQ",
+   "scope": "Church Family Tree people profiles",
    "state": "running"
   }
+ },
+ "totals": {
+  "standing_historical_findings": 918,
+  "blocking": 97,
+  "major": 450,
+  "minor": 371,
+  "draft_records": 519
  }
 }
